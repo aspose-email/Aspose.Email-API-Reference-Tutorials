@@ -1,25 +1,25 @@
 ---
 additionalTitle: Aspose API References
-date: 2026-10-12
-description: Μάθετε πώς να δημιουργήσετε ραντεβού ημερολογίου Aspose.Email για .NET
-  και Java, να μετατρέψετε PST σε EML, να επαληθεύσετε διευθύνσεις email και να διαμορφώσετε
-  διακομιστές SMTP.
+date: 2026-12-12
+description: Μάθετε πώς να δημιουργήσετε ραντεβού ημερολογίου με Aspose.Email για
+  .NET και Java, να μετατρέψετε PST σε EML, να επικυρώσετε διευθύνσεις email και να
+  διαμορφώσετε διακομιστές SMTP.
 keywords:
 - create calendar appointment Aspose.Email
 - convert PST to EML
 - validate email address
 - SMTP server configuration
-lastmod: 2026-10-12
+lastmod: 2026-12-12
 linktitle: Οδηγοί Aspose.Email
 og_description: Μάθετε πώς να δημιουργήσετε ραντεβού ημερολογίου με Aspose.Email σε
   .NET και Java, να δημιουργήσετε αρχεία iCalendar και να τα στείλετε μέσω SMTP. Υποστηρίζει
-  πάνω από 30 μορφές και μαζική επεξεργασία.
+  πάνω από 50 μορφές και μαζική επεξεργασία.
 og_image_alt: Developer guide showing Aspose.Email calendar appointment creation in
   .NET and Java
-og_title: Δημιουργία ραντεβού ημερολογίου με Aspose.Email (.NET & Java)
+og_title: Δημιουργία ραντεβού ημερολογίου με Aspose.Email – οδηγός για .NET & Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-12'
+  dateModified: '2026-12-12'
   description: Learn how to create calendar appointment Aspose.Email for .NET and
     Java, convert PST to EML, validate email addresses, and configure SMTP servers.
   headline: Create calendar appointment Aspose.Email for .NET & Java
@@ -50,7 +50,7 @@ tags:
 - .NET email API
 - Java email API
 - email conversion
-title: Δημιουργία ραντεβού ημερολογίου Aspose.Email για .NET & Java
+title: Δημιουργία ραντεβού ημερολογίου με Aspose.Email για .NET & Java
 url: /el/
 weight: 10
 ---
@@ -59,155 +59,153 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Email μαθήματα: κυριαρχήστε στη διαχείριση και επεξεργασία email με .NET & Java APIs
+# Δημιουργία ραντεβού ημερολογίου Aspose.Email για .NET & Java
 
-Στον οδηγό αυτό θα **δημιουργήσετε αντικείμενα calendar appointment Aspose.Email** με ευκολία χρησιμοποιώντας τις ισχυρές βιβλιοθήκες .NET και Java. Είτε προσθέτετε μια λειτουργία προγραμματισμού σε ένα εταιρικό σύστημα, συγχρονίζετε συναντήσεις με Outlook ή Exchange, είτε απλώς χρειάζεστε να δημιουργήσετε αρχεία iCalendar προγραμματιστικά, αυτό το μάθημα σας καθοδηγεί βήμα‑βήμα—από τη δημιουργία του ραντεβού μέχρι την αποστολή του ή την αποθήκευσή του ως αρχείο.
+Σε αυτό το tutorial θα **δημιουργήσετε ραντεβού ημερολογίου Aspose.Email** χρησιμοποιώντας τόσο τα SDK .NET όσο και Java. Είτε χρειάζεστε να προσθέσετε προσκλήσεις συναντήσεων σε επιχειρησιακή ροή εργασίας, να διατηρήσετε συγχρονισμένα τα ημερολόγια Outlook και Exchange, είτε απλώς να δημιουργήσετε αρχεία iCalendar (ICS) για downstream συστήματα, αυτός ο οδηγός σας δείχνει κάθε βήμα—από τη δημιουργία του αντικειμένου ραντεβού μέχρι την αποστολή του μέσω SMTP ή την αποθήκευση του ως αρχείο.
 
 ## Γρήγορες απαντήσεις
-- **What is the primary purpose of Aspose.Email?** To programmatically create, read, edit, and send email messages, calendar items, and related data on .NET and Java platforms. → **Ποιος είναι ο κύριος σκοπός του Aspose.Email;** Για να δημιουργεί, διαβάζει, επεξεργάζεται και αποστέλλει προγραμματιστικά μηνύματα email, στοιχεία ημερολογίου και σχεδεμένα δεδομένα στις πλατφόρμες .NET και Java.  
-- **Can I programmatically create a calendar appointment?** Yes—Aspose.Email offers a straightforward API to build iCalendar (ICS) appointments. → **Μπορώ να δημιουργήσω προγραμματιστικά ένα ραντεβού ημερολογίου;** Ναι—το Aspose.Email προσφέρει ένα απλό API για τη δημιουργία iCalendar (ICS) ραντεβού.  
-- **Do I need a license for production?** A commercial license is required for production use; a free trial is available for evaluation. → **Χρειάζομαι άδεια για παραγωγή;** Απαιτείται εμπορική άδεια για χρήση σε παραγωγή· διατίθεται δωρεάν δοκιμαστική έκδοση για αξιολόγηση.  
-- **Which formats can I convert to/from?** Outlook PST/OST, MSG, EML, MBOX, PDF, and many more (including **convert PST to EML**). → **Ποιες μορφές μπορώ να μετατρέψω προς/από;** Outlook PST/OST, MSG, EML, MBOX, PDF και πολλές άλλες (συμπεριλαμβανομένου του **convert PST to EML**).  
-- **Is SMTP server configuration supported?** Absolutely—full SMTP client support lets you send messages and calendar invites securely. → **Υποστηρίζεται η διαμόρφωση διακομιστή SMTP;** Απόλυτα—η πλήρης υποστήριξη πελάτη SMTP σας επιτρέπει να στέλνετε μηνύματα και προσκλήσεις ημερολογίου με ασφάλεια.
+- **Ποιος είναι ο κύριος σκοπός του Aspose.Email;** Να δημιουργεί, διαβάζει, επεξεργάζεται και στέλνει προγραμματιστικά μηνύματα email, στοιχεία ημερολογίου και σχεδεμένα δεδομένα σε πλατφόρμες .NET και Java.  
+- **Μπορώ να δημιουργήσω προγραμματιστικά ραντεβού ημερολογίου;** Ναι—το Aspose.Email προσφέρει ένα απλό API για τη δημιουργία ραντεβού iCalendar (ICS).  
+- **Χρειάζομαι άδεια για παραγωγική χρήση;** Απαιτείται εμπορική άδεια για παραγωγική χρήση· διατίθεται δωρεάν δοκιμαστική έκδοση για αξιολόγηση.  
+- **Ποιες μορφές μπορώ να μετατρέψω προς/από;** Outlook PST/OST, MSG, EML, MBOX, PDF και πολλές άλλες (συμπεριλαμβανομένης της **convert PST to EML**).  
+- **Υποστηρίζεται η διαμόρφωση διακομιστή SMTP;** Απόλυτα—πλήρης υποστήριξη SMTP client επιτρέπει ασφαλή αποστολή μηνυμάτων και προσκλήσεων ημερολογίου.  
 
-## Τι είναι η δημιουργία ραντεβού ημερολογίου με Aspose.Email;
-Η δημιουργία ραντεβού ημερολογίου με Aspose.Email σημαίνει την προγραμματιστική κατασκευή ενός αντικειμένου iCalendar (ICS) που αντιπροσωπεύει ένα γεγονός, περιλαμβάνοντας λεπτομέρειες όπως θέμα, ώρα, τοποθεσία, συμμετέχοντες και επαναλήψεις, το οποίο μπορεί στη συνέχεια να αποθηκευτεί ως αρχείο ή να σταλεί ως πρόσκληση email. Η κλάση `Appointment` είναι το μοντέλο του Aspose.Email για ένα γεγονός iCalendar· εκθέτει ιδιότητες για θέμα, τοποθεσία, χρόνους έναρξης/λήξης, συμμετέχοντες, κανόνες επανάληψης και διαχείριση ζώνης ώρας.
+## Τι είναι η δημιουργία ραντεβού ημερολογίου Aspose.Email;
+Η δημιουργία ραντεβού ημερολογίου με το Aspose.Email σημαίνει προγραμματιστική κατασκευή ενός αντικειμένου iCalendar (ICS) που αντιπροσωπεύει ένα γεγονός, συμπεριλαμβανομένου του θέματος, του χρόνου, της τοποθεσίας, των συμμετεχόντων και της επανάληψης. Η κλάση `Appointment` είναι το μοντέλο του Aspose.Email για ένα γεγονός iCalendar· εκθέτει ιδιότητες για θέμα, τοποθεσία, ώρα έναρξης/λήξης, συμμετέχοντες, κανόνες επανάληψης και διαχείριση ζώνης ώρας.
 
-## Γιατί να χρησιμοποιήσετε Aspose.Email για τη δημιουργία ραντεβού ημερολογίου;
-Θα πρέπει να χρησιμοποιήσετε Aspose.Email για τη δημιουργία ραντεβού επειδή παρέχει ένα ενιαίο,跨‑πλατφόρμα API που υποστηρίζει **30+ μορφές email και ημερολογίου**, διαχειρίζεται σύνθετους κανόνες επανάληψης, εκτελεί αυτόματη μετατροπή ζώνης ώρας και μπορεί να δημιουργήσει PDF ή EML εξόδους χωρίς την ανάγκη Outlook. Η βιβλιοθήκη επεξεργάζεται συλλογές ημερολογίου εκατοντάδων σελίδων σε λιγότερο από 2 δευτερόλεπτα σε τυπικό εξοπλισμό διακομιστή, προσφέροντας υψηλή απόδοση μαζικής αποστολής.
+## Γιατί να χρησιμοποιήσετε το Aspose.Email για τη δημιουργία ραντεβού ημερολογίου;
+Το Aspose.Email υποστηρίζει **50+** μορφές email και ημερολογίου, επεξεργάζεται συλλογές ημερολογίου εκατοντάδων αντικειμένων σε λιγότερο από 2 δευτερόλεπτα σε τυπικό εξοπλισμό διακομιστή, και διαχειρίζεται σύνθετα μοτίβα επανάληψης χωρίς να απαιτείται Microsoft Outlook. Η βιβλιοθήκη παρέχει επίσης ενσωματωμένη μετατροπή PDF και EML, επιτρέποντας σενάρια μαζικής αποστολής με προβλέψιμη απόδοση.
 
 ## Προαπαιτούμενα
 - .NET 6+ ή Java 11+ runtime.  
-- Aspose.Email for .NET / Aspose.Email for Java NuGet / Maven package.  
+- Πακέτο NuGet / Maven Aspose.Email for .NET / Aspose.Email for Java.  
 - Έγκυρη άδεια Aspose (ή δοκιμαστική).  
 - Πρόσβαση σε διακομιστή SMTP εάν σκοπεύετε να στείλετε το ραντεβού.
 
 ## Οδηγός βήμα‑βήμα για τη δημιουργία ραντεβού ημερολογίου
 
-### Step 1: initialize a mailmessage (C#) or mailmessage (Java)
-`MailMessage` is Aspose.Email's core class representing an email message, which can contain plain‑text, HTML, and alternative views such as calendar data.  
-Create a new instance that will later hold the appointment payload.
+### Βήμα 1: αρχικοποίηση μηνύματος αλληλογραφίας
+`MailMessage` είναι η βασική κλάση του Aspose.Email που αντιπροσωπεύει ένα μήνυμα email, το οποίο μπορεί να περιέχει plain‑text, HTML και εναλλακτικές προβολές όπως δεδομένα ημερολογίου. **Definition anchor:** `MailMessage` είναι το αντικείμενο‑δοχείο που κρατά το σώμα του email, τις κεφαλίδες και τυχόν συνημμένα δεδομένα ημερολογίου. Δημιουργήστε μια νέα παρουσία που θα περιέχει αργότερα το payload του ραντεβού.
 
-### Step 2: build the appointment
-`Appointment` is the class that models an iCalendar event, exposing properties for subject, location, start time, end time, attendees, and recurrence patterns.  
-Set the subject, location, start/end times, add required attendees, and configure any recurrence you need.
+### Βήμα 2: δημιουργία του ραντεβού
+`Appointment` είναι η κλάση που μοντελοποιεί ένα γεγονός iCalendar, εκθέτοντας ιδιότητες για θέμα, τοποθεσία, ώρα έναρξης, ώρα λήξης, συμμετέχοντες και μοτίβα επανάληψης. **Definition anchor:** `Appointment` αντιπροσωπεύει ένα μοναδικό γεγονός ημερολογίου σε μορφή iCalendar, παρέχοντας ιδιότητες για όλα τα τυπικά πεδία του γεγονότος. Ορίστε το θέμα, την τοποθεσία, τις ώρες έναρξης/λήξης, προσθέστε απαιτούμενους συμμετέχοντες και διαμορφώστε τυχόν επανάληψη που χρειάζεστε.
 
-### Step 3: attach the appointment to the message
-Convert the `Appointment` to an iCalendar string with `appointment.Save(message, SaveOptions.DefaultIcs)` and add it as an alternative view (or as an attachment) to the `MailMessage`. This embeds the calendar data so that email clients recognise it as a meeting request.
+### Βήμα 3: προσάρτηση του ραντεβού στο μήνυμα
+Μετατρέψτε το `Appointment` σε συμβολοσειρά iCalendar με `appointment.Save(message, SaveOptions.DefaultIcs)` και προσθέστε το ως εναλλακτική προβολή (ή ως συνημμένο) στο `MailMessage`. Αυτό ενσωματώνει τα δεδομένα ημερολογίου ώστε οι πελάτες email να τα αναγνωρίζουν ως αίτημα συνάντησης.
 
-### Step 4: (optional) convert to pdf
-If you need a printable version, call `MailMessage.Save("appointment.pdf", SaveOptions.CreateSaveOptions(SaveFormat.Pdf))`. This demonstrates the **convert email to pdf** capability and produces a PDF that includes the calendar details and any embedded attachments.
+### Βήμα 4: (προαιρετικό) μετατροπή σε PDF
+Η μέθοδος `Save` του `MailMessage` γράφει το μήνυμα σε αρχείο στην καθορισμένη μορφή. Εάν χρειάζεστε εκτυπώσιμη έκδοση, καλέστε `MailMessage.Save("appointment.pdf", SaveOptions.CreateSaveOptions(SaveFormat.Pdf))`. Αυτό επιδεικνύει τη δυνατότητα **convert email to PDF** και παράγει PDF που περιλαμβάνει τις λεπτομέρειες του ραντεβού και τυχόν ενσωματωμένα συνημμένα.
 
-### Step 5: send via smtp or save locally
-`SmtpClient` is Aspose.Email's client for transmitting messages over SMTP. Configure host, port, TLS/SSL settings, and credentials, then call `client.Send(message)`. For bulk sends, reuse the same `SmtpClient` instance to improve performance. Alternatively, save the `.ics` file to disk with `appointment.Save("meeting.ics", SaveOptions.DefaultIcs)`.
+### Βήμα 5: αποστολή μέσω SMTP ή αποθήκευση τοπικά
+`SmtpClient` είναι ο client του Aspose.Email για τη μετάδοση μηνυμάτων μέσω SMTP. Διαμορφώστε host, port, ρυθμίσεις TLS/SSL και διαπιστευτήρια, στη συνέχεια καλέστε `client.Send(message)`. Για μαζικές αποστολές, επαναχρησιμοποιήστε την ίδια παρουσία `SmtpClient` για βελτιωμένη απόδοση. Εναλλακτικά, αποθηκεύστε το αρχείο `.ics` στο δίσκο με `appointment.Save("meeting.ics", SaveOptions.DefaultIcs)`.
 
-> **Pro tip:** Επαναχρησιμοποιήστε το ίδιο αντικείμενο `SmtpClient` για μαζικές αποστολές ραντεβού ώστε να βελτιώσετε την απόδοση.
+> **Συμβουλή:** Επαναχρησιμοποιήστε την ίδια παρουσία `SmtpClient` για μαζικές αποστολές ραντεβού ώστε να βελτιώσετε την απόδοση.
 
-## Συνηθισμένες περιπτώσεις χρήσης
-- **Enterprise scheduling:** Auto‑generate meeting invites for HR onboarding or project kick‑offs. → **Εταιρικός προγραμματισμός:** Αυτόματη δημιουργία προσκλήσεων συναντήσεων για ενσωμάτωση προσωπικού ή έναρξη έργων.  
-- **Outlook integration:** Sync appointments with users’ Outlook calendars without requiring Outlook on the server. → **Ενσωμάτωση με Outlook:** Συγχρονισμός ραντεβού με τα ημερολόγια Outlook των χρηστών χωρίς να απαιτείται Outlook στον διακομιστή.  
-- **Reporting:** Convert appointments to PDF for archival or compliance reporting. → **Αναφορές:** Μετατροπή ραντεβού σε PDF για αρχειοθέτηση ή συμμόρφωση.  
-- **Migration:** Combine with **convert PST to EML** to move legacy Outlook data into modern systems. → **Μετανάστευση:** Συνδυάστε με **convert PST to EML** για μεταφορά παλαιών δεδομένων Outlook σε σύγχρονα συστήματα.
+## Κοινές περιπτώσεις χρήσης
+- **Επιχειρησιακό προγραμματισμό:** Αυτόματη δημιουργία προσκλήσεων συναντήσεων για ενσωμάτωση προσωπικού ή έναρξη έργων.  
+- **Ενσωμάτωση Outlook:** Συγχρονισμός ραντεβού με τα ημερολόγια Outlook των χρηστών χωρίς να απαιτείται Outlook στον διακομιστή.  
+- **Αναφορές:** Μετατροπή ραντεβού σε PDF για αρχειοθέτηση ή συμμόρφωση.  
+- **Μετανάστευση:** Συνδυάστε με **convert PST to EML** για μεταφορά κληρονομικών δεδομένων Outlook σε σύγχρονα συστήματα.
 
-## Πρόσθετα θέματα που θα βρείτε σε αυτά τα μαθήματα
+## Πρόσθετα θέματα που θα βρείτε σε αυτά τα tutorials
 
-- **Convert PST to EML** – Μάθετε πώς να εξάγετε μηνύματα από αρχεία Outlook PST και να τα εξάγετε ως αρχεία EML για διαπλατφορμική συμβατότητα.  
-- **Validate email address Java** – Χρησιμοποιήστε τον ενσωματωμένο ελεγκτή για να διασφαλίσετε ότι οι διευθύνσεις email συμμορφώνονται με τα πρότυπα RFC πριν την αποστολή.  
+- **Convert PST to EML** – Μάθετε πώς να εξάγετε μηνύματα από αρχεία Outlook PST και να τα εξάγετε ως αρχεία EML για διαλειτουργικότητα μεταξύ πλατφορμών.  
+- **Validate email address Java** – Χρησιμοποιήστε τον ενσωματωμένο validator για να διασφαλίσετε ότι οι διευθύνσεις email συμμορφώνονται με τα πρότυπα RFC πριν την αποστολή.  
 - **Email verification .NET** – Εκτελέστε ελέγχους DNS MX record και επαλήθευση χειραψίας SMTP απευθείας από τον κώδικά σας .NET.  
 - **SMTP server configuration** – Λεπτομερή βήματα για τη ρύθμιση TLS, μηχανισμών αυθεντικοποίησης και προσαρμοσμένων θυρών.  
-- **Convert email to PDF** – Μετατρέψτε οποιοδήποτε email (συμπεριλαμβανομένων προσκλήσεων ημερολογίου) σε έγγραφο PDF για αρχειοθέτηση.
+- **Convert email to PDF** – Μετατρέψτε οποιοδήποτε email (συμπεριλαμβανομένων των προσκλήσεων ημερολογίου) σε έγγραφο PDF για αρχειοθέτηση.
 
-## Εξερευνήστε τα λεπτομερή μας μαθήματα
+## Εξερευνήστε τα αναλυτικά μας tutorials
 
-### Aspose.Email for .NET: comprehensive email processing API tutorials
+### Aspose.Email for .NET: ολοκληρωμένα tutorials επεξεργασίας email API
 
 {{% alert color="primary" %}}
-Discover the power of **Aspose.Email for .NET** with our in‑depth tutorials. These guides provide step‑by‑step instructions and practical C# code examples for developing robust email management solutions. Learn to compose, send, receive, convert, parse, and secure emails, integrate with Exchange Server, and handle various email formats like PST, MSG, and EML, ultimately enhancing your .NET applications and streamlining email‑centric tasks.
+Ανακαλύψτε τη δύναμη του **Aspose.Email for .NET** με τα εκτενή μας tutorials. Αυτοί οι οδηγοί παρέχουν βήμα‑βήμα οδηγίες και πρακτικά παραδείγματα κώδικα C# για την ανάπτυξη ισχυρών λύσεων διαχείρισης email. Μάθετε να δημιουργείτε, στέλνετε, λαμβάνετε, μετατρέπετε, αναλύετε και ασφαλίζετε email, να ενσωματώνετε με Exchange Server και να χειρίζεστε διάφορες μορφές email όπως PST, MSG και EML, βελτιώνοντας τελικά τις .NET εφαρμογές σας και βελτιστοποιώντας εργασίες κεντρικές στο email.
 {{% /alert %}}
 
 Explore our Aspose.Email for .NET tutorials:
-- [Getting Started with Aspose.Email for .NET](./net/getting-started/)
-- [Core Email Message Operations in .NET](./net/email-message-operations/)
-- [Formatting & Customizing Email Messages in .NET](./net/message-formatting-customization/)
-- [Handling Email Attachments in .NET](./net/attachments-handling/)
-- [Managing Calendar & Appointments in Emails (.NET)](./net/calendar-appointments/)
-- [Integrating with Exchange Server using Aspose.Email for .NET](./net/exchange-server-integration/)
-- [IMAP Client Operations with Aspose.Email for .NET](./net/imap-client-operations/)
-- [POP3 Client Operations with Aspose.Email for .NET](./net/pop3-client-operations/)
-- [SMTP Client Operations for Sending Emails in .NET](./net/smtp-client-operations/)
-- [Working with Outlook PST & OST Files in .NET](./net/outlook-pst-ost-operations/)
-- [MAPI Operations for Outlook Data in .NET](./net/mapi-operations/)
-- [Email Security & Authentication in .NET Applications](./net/security-authentication/)
-- [Email Parsing & Analysis Techniques in .NET](./net/email-parsing-analysis/)
-- [Email Conversion & Rendering to Various Formats (.NET)](./net/email-conversion-rendering/)
-- [Advanced Email Composition and Creation with .NET](./net/email-composition-and-creation/)
-- [Email Validation and Verification in .NET](./net/email-validation-and-verification/)
-- [Manipulating Email Headers in .NET](./net/email-header-manipulation/)
-- [Email Event and Calendar Handling with .NET](./net/email-event-and-calendar-handling/)
-- [Email Notification and Tracking in .NET](./net/email-notification-and-tracking/)
-- [Email File Storage and Retrieval Strategies (.NET)](./net/email-file-storage-and-retrieval/)
-- [Email Security and Digital Signatures in .NET](./net/email-security-and-signatures/)
+- [Ξεκινώντας με Aspose.Email for .NET](./net/getting-started/)
+- [Βασικές λειτουργίες μηνύματος email σε .NET](./net/email-message-operations/)
+- [Μορφοποίηση & Προσαρμογή μηνυμάτων email σε .NET](./net/message-formatting-customization/)
+- [Διαχείριση συνημμένων email σε .NET](./net/attachments-handling/)
+- [Διαχείριση ημερολογίου & ραντεβού σε email (.NET)](./net/calendar-appointments/)
+- [Ενσωμάτωση με Exchange Server χρησιμοποιώντας Aspose.Email for .NET](./net/exchange-server-integration/)
+- [Λειτουργίες IMAP Client με Aspose.Email for .NET](./net/imap-client-operations/)
+- [Λειτουργίες POP3 Client με Aspose.Email for .NET](./net/pop3-client-operations/)
+- [Λειτουργίες SMTP Client για αποστολή email σε .NET](./net/smtp-client-operations/)
+- [Εργασία με αρχεία Outlook PST & OST σε .NET](./net/outlook-pst-ost-operations/)
+- [Λειτουργίες MAPI για δεδομένα Outlook σε .NET](./net/mapi-operations/)
+- [Ασφάλεια email & αυθεντικοποίηση σε .NET εφαρμογές](./net/security-authentication/)
+- [Τεχνικές ανάλυσης & επεξεργασίας email σε .NET](./net/email-parsing-analysis/)
+- [Μετατροπή & απόδοση email σε διάφορες μορφές (.NET)](./net/email-conversion-rendering/)
+- [Προχωρημένη σύνθεση και δημιουργία email με .NET](./net/email-composition-and-creation/)
+- [Επικύρωση και επαλήθευση email σε .NET](./net/email-validation-and-verification/)
+- [Διαχείριση κεφαλίδων email σε .NET](./net/email-header-manipulation/)
+- [Διαχείριση συμβάντων email και ημερολογίου με .NET](./net/email-event-and-calendar-handling/)
+- [Ειδοποίηση και παρακολούθηση email σε .NET](./net/email-notification-and-tracking/)
+- [Αποθήκευση και ανάκτηση αρχείων email (.NET)](./net/email-file-storage-and-retrieval/)
+- [Ασφάλεια email και ψηφιακές υπογραφές σε .NET](./net/email-security-and-signatures/)
 
 ### Aspose.Email for Java: powerful email management API tutorials
 
 {{% alert color="primary" %}}
-Unlock the full potential of **Aspose.Email for Java** with our comprehensive tutorial library. These guides offer practical Java code examples and clear explanations for building powerful email management applications. Explore topics like sending and receiving emails, configuring SMTP servers, handling attachments, securing communications, and integrating with email services, empowering your Java development projects with robust email functionality.
+Απελευθερώστε το πλήρες δυναμικό του **Aspose.Email for Java** με τη βιβλιοθήκη εκτενών tutorials. Αυτοί οι οδηγοί προσφέρουν πρακτικά παραδείγματα κώδικα Java και σαφείς εξηγήσεις για την κατασκευή ισχυρών εφαρμογών διαχείρισης email. Εξερευνήστε θέματα όπως αποστολή και λήψη email, διαμόρφωση διακομιστών SMTP, διαχείριση συνημμένων, ασφάλιση επικοινωνιών και ενσωμάτωση με υπηρεσίες email, ενδυναμώνοντας τα Java projects σας με αξιόπιστη λειτουργικότητα email.
 {{% /alert %}}
 
 Explore our Aspose.Email for Java tutorials:
-- [Getting Started with Aspose.Email for Java](./java/getting-started/)
-- [Core Email Message Operations in Java](./java/email-message-operations/)
-- [Formatting & Customizing Email Messages in Java](./java/message-formatting-customization/)
-- [Handling Email Attachments in Java](./java/attachments-handling/)
-- [Managing Calendar & Appointments in Emails (Java)](./java/calendar-appointments/)
-- [Integrating with Exchange Server using Aspose.Email for Java](./java/exchange-server-integration/)
-- [IMAP Client Operations with Aspose.Email for Java](./java/imap-client-operations/)
-- [POP3 Client Operations with Aspose.Email for Java](./java/pop3-client-operations/)
-- [SMTP Client Operations for Sending Emails in Java](./java/smtp-client-operations/)
-- [Working with Outlook PST & OST Files in Java](./java/outlook-pst-ost-operations/)
-- [MAPI Operations for Outlook Data in Java](./java/mapi-operations/)
-- [Email Security & Authentication in Java Applications](./java/security-authentication/)
-- [Email Parsing & Analysis Techniques in Java](./java/email-parsing-analysis/)
-- [Email Conversion & Rendering to Various Formats (Java)](./java/email-conversion-rendering/)
-- [Thunderbird & MBOX Operations with Aspose.Email for Java](./java/thunderbird-mbox-operations/)
-- [Sending Emails Programmatically with Aspose.Email for Java](./java/sending-emails/)
-- [Receiving Emails Programmatically with Aspose.Email for Java](./java/receiving-emails/)
-- [Configuring SMTP Servers for Email Sending in Java](./java/configuring-smtp-servers/)
-- [Advanced Email Attachments Handling in Java](./java/advanced-email-attachments/)
-- [Securing Email Communications with Aspose.Email for Java](./java/securing-email-communications/)
-- [Customizing Email Headers with Aspose.Email for Java](./java/customizing-email-headers/)
-- [Exploring Email Security Features in Aspose.Email for Java](./java/exploring-email-security/)
+- [Ξεκινώντας με Aspose.Email for Java](./java/getting-started/)
+- [Βασικές λειτουργίες μηνύματος email σε Java](./java/email-message-operations/)
+- [Μορφοποίηση & Προσαρμογή μηνυμάτων email σε Java](./java/message-formatting-customization/)
+- [Διαχείριση συνημμένων email σε Java](./java/attachments-handling/)
+- [Διαχείριση ημερολογίου & ραντεβού σε email (Java)](./java/calendar-appointments/)
+- [Ενσωμάτωση με Exchange Server χρησιμοποιώντας Aspose.Email for Java](./java/exchange-server-integration/)
+- [Λειτουργίες IMAP Client με Aspose.Email for Java](./java/imap-client-operations/)
+- [Λειτουργίες POP3 Client με Aspose.Email for Java](./java/pop3-client-operations/)
+- [Λειτουργίες SMTP Client για αποστολή email σε Java](./java/smtp-client-operations/)
+- [Εργασία με αρχεία Outlook PST & OST σε Java](./java/outlook-pst-ost-operations/)
+- [Λειτουργίες MAPI για δεδομένα Outlook σε Java](./java/mapi-operations/)
+- [Ασφάλεια email & αυθεντικοποίηση σε Java εφαρμογές](./java/security-authentication/)
+- [Τεχνικές ανάλυσης & επεξεργασίας email σε Java](./java/email-parsing-analysis/)
+- [Μετατροπή & απόδοση email σε διάφορες μορφές (Java)](./java/email-conversion-rendering/)
+- [Λειτουργίες Thunderbird & MBOX με Aspose.Email for Java](./java/thunderbird-mbox-operations/)
+- [Αποστολή email προγραμματιστικά με Aspose.Email for Java](./java/sending-emails/)
+- [Λήψη email προγραμματιστικά με Aspose.Email for Java](./java/receiving-emails/)
+- [Διαμόρφωση διακομιστών SMTP για αποστολή email σε Java](./java/configuring-smtp-servers/)
+- [Προχωρημένη διαχείριση συνημμένων email σε Java](./java/advanced-email-attachments/)
+- [Ασφάλιση επικοινωνιών email με Aspose.Email for Java](./java/securing-email-communications/)
+- [Προσαρμογή κεφαλίδων email με Aspose.Email for Java](./java/customizing-email-headers/)
+- [Εξερεύνηση χαρακτηριστικών ασφαλείας email στο Aspose.Email for Java](./java/exploring-email-security/)
 
 ## Συχνά προβλήματα & λύσεις
 
 | Πρόβλημα | Αιτία | Λύση |
 |-------|-------|----------|
-| Calendar invite not appearing in Outlook | Missing `METHOD:REQUEST` header | Add `appointment.Save(message, SaveOptions.DefaultIcs)` before sending. |
-| PST conversion fails with “Invalid file format” | Using older Aspose version | Upgrade to the latest Aspose.Email release (supports PST v4). |
-| Email address validation returns false for valid addresses | Locale‑specific characters not supported | Use `EmailValidator.Validate(email, ValidationOptions.AllowInternational)`. |
-| SMTP authentication error | Incorrect port or TLS settings | Verify **SMTP server configuration**: port 587 with `EnableSsl = true`. |
-| PDF conversion produces blank pages | Message body not loaded | Call `message.Load("msgfile.msg")` before `Save` to PDF. |
+| Η πρόσκληση ημερολογίου δεν εμφανίζεται στο Outlook | Λείπει η κεφαλίδα `METHOD:REQUEST` | Προσθέστε `appointment.Save(message, SaveOptions.DefaultIcs)` πριν την αποστολή. |
+| Η μετατροπή PST αποτυγχάνει με “Invalid file format” | Χρήση παλαιότερης έκδοσης Aspose | Αναβαθμίστε στην τελευταία έκδοση Aspose.Email (υποστηρίζει PST v4). |
+| Η επικύρωση διεύθυνσης email επιστρέφει false για έγκυρες διευθύνσεις | Μη υποστήριξη χαρακτήρων ειδικών για τοπική γλώσσα | Χρησιμοποιήστε `EmailValidator.Validate(email, ValidationOptions.AllowInternational)`. |
+| Σφάλμα αυθεντικοποίησης SMTP | Λάθος θύρα ή ρυθμίσεις TLS | Επαληθεύστε τη **SMTP server configuration**: θύρα 587 με `EnableSsl = true`. |
+| Η μετατροπή PDF παράγει κενές σελίδες | Το σώμα του μηνύματος δεν έχει φορτωθεί | Καλέστε `message.Load("msgfile.msg")` πριν το `Save` σε PDF. |
 
 ## Συχνές ερωτήσεις
 
-**Q: How do I create calendar appointment and send it as an iCalendar file?**  
-A: Build an `Appointment` object, set its properties, call `appointment.Save(message, SaveOptions.DefaultIcs)` to embed the iCalendar content, then send the `MailMessage` via `SmtpClient`.
+**Ε: Πώς δημιουργώ ραντεβού ημερολογίου και το στέλνω ως αρχείο iCalendar;**  
+Α: Δημιουργήστε ένα αντικείμενο `Appointment`, ορίστε τις ιδιότητές του, καλέστε `appointment.Save(message, SaveOptions.DefaultIcs)` για ενσωμάτωση του περιεχομένου iCalendar, έπειτα στείλτε το `MailMessage` μέσω `SmtpClient`.
 
-**Q: Can Aspose.Email convert PST to EML automatically?**  
-A: Yes. Load the PST with `PersonalStorage.FromFile`, enumerate its `Folder` objects, and call `message.Save("output.eml", SaveOptions.DefaultEml)` for each mail item.
+**Ε: Μπορεί το Aspose.Email να μετατρέπει PST σε EML αυτόματα;**  
+Α: Ναι. Φορτώστε το PST με `PersonalStorage.FromFile`, επαναλάβετε τα αντικείμενα `Folder` και καλέστε `message.Save("output.eml", SaveOptions.DefaultEml)` για κάθε στοιχείο email.
 
-**Q: What is the best way to validate email address Java?**  
-A: Use `EmailValidator.IsValid(email, ValidationOptions.Default)` from Aspose.Email for Java. It checks syntax and can optionally verify DNS MX records.
+**Ε: Ποιος είναι ο καλύτερος τρόπος για την επικύρωση διεύθυνσης email σε Java;**  
+Α: Χρησιμοποιήστε `EmailValidator.IsValid(email, ValidationOptions.Default)` από το Aspose.Email for Java. Ελέγχει τη σύνταξη και μπορεί προαιρετικά να επαληθεύσει εγγραφές DNS MX.
 
-**Q: How should I set up SMTP server configuration for secure sending?**  
-A: Create an `SmtpClient` (or `SmtpTransport` in Java), set `Host`, `Port` (usually 587 for TLS), enable `EnableSsl`/`UseStartTls`, and provide valid credentials.
+**Ε: Πώς πρέπει να διαμορφώσω τη διαμόρφωση διακομιστή SMTP για ασφαλή αποστολή;**  
+Α: Δημιουργήστε ένα `SmtpClient` (ή `SmtpTransport` σε Java), ορίστε `Host`, `Port` (συνήθως 587 για TLS), ενεργοποιήστε `EnableSsl`/`UseStartTls` και παρέχετε έγκυρα διαπιστευτήρια.
 
-**Q: Is it possible to convert email to PDF with attachments embedded?**  
-A: Absolutely. Use `MailMessage.Save("output.pdf", SaveOptions.CreateSaveOptions(SaveFormat.Pdf))`. Attachments are rendered as icons or inline depending on the save options you choose.
+**Ε: Είναι δυνατόν να μετατρέψετε email σε PDF με ενσωματωμένα συνημμένα;**  
+Α: Απόλυτα. Χρησιμοποιήστε `MailMessage.Save("output.pdf", SaveOptions.CreateSaveOptions(SaveFormat.Pdf))`. Τα συνημμένα αποδίδονται ως εικονίδια ή ενσωματωμένα, ανάλογα με τις επιλογές αποθήκευσης που επιλέγετε.
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Email 24.11 for .NET & Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-12  
+**Δοκιμασμένο με:** Aspose.Email 24.11 για .NET & Java  
+**Συγγραφέας:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

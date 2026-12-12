@@ -1,25 +1,27 @@
 ---
-date: 2026-10-12
-description: Erfahren Sie, wie Sie Bilder in HTML-E-Mails mit Aspose.Email für Java
-  einbetten, HTML-E-Mails mit eingebetteten Bildern senden und die Größe von E-Mail-Anhängen
+date: 2026-12-12
+description: Erfahren Sie, wie Sie Bilder in E-Mails mit Aspose.Email for Java einbetten,
+  HTML email mit eingebetteten Bildern senden und die Größe von E-Mail-Anhängen effizient
   reduzieren.
+images:
+- /java/advanced-email-attachments/embedding-images-as-attachments/og-image.png
 keywords:
-- reduce email attachment size
+- how to embed images
 - create email with image
-- optimize image for email
-- send html email java
-- embed cid image email
-lastmod: 2026-10-12
-linktitle: Wie man ein Bild per E-Mail mit Aspose.Email anhängt
-og_description: Reduzieren Sie die Größe von E-Mail-Anhängen und betten Sie Bilder
-  in HTML-E-Mails mit Aspose.Email für Java ein. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung,
-  um reichhaltige HTML-E-Mails effizient zu senden.
+- reduce email attachment size
+- optimize image size email
+- send html email images
+lastmod: 2026-12-12
+linktitle: Wie man Bilder in E-Mails mit Aspose.Email for Java einbettet
+og_description: Erfahren Sie, wie Sie Bilder in E-Mails mit Aspose.Email for Java
+  einbetten, HTML email mit eingebetteten Bildern senden und die Anhanggröße unter
+  5 MB für zuverlässige Zustellung halten.
 og_image_alt: 'Developer guide: embed images in HTML email while reducing attachment
   size with Aspose.Email for Java'
-og_title: Reduzieren Sie die Größe von E-Mail-Anhängen mit Aspose.Email für Java
+og_title: Wie man Bilder in E-Mails mit Aspose.Email for Java einbettet
 schemas:
 - author: Aspose
-  dateModified: '2026-10-12'
+  dateModified: '2026-12-12'
   description: Learn how to embed images in HTML email using Aspose.Email for Java,
     send HTML email with embedded images, and reduce email attachment size.
   headline: Reduce email attachment size with Aspose.Email for Java
@@ -38,7 +40,7 @@ schemas:
       width='400' height='300'>`.
     question: Is there a way to control image dimensions in the email?
   - answer: While there’s no strict SMTP limit, most mail providers recommend keeping
-      total email size under 5 MB. Optimizing image size helps stay well within this
+      total email size under 5 MB. Optimizing image size helps stay well within this
       limit.
     question: Are there size limits for embedded images?
   type: FAQPage
@@ -49,7 +51,7 @@ tags:
 - Java email API
 - embed images email
 - HTML email
-title: Reduzieren Sie die Größe von E-Mail-Anhängen mit Aspose.Email für Java
+title: Wie man Bilder in E-Mails mit Aspose.Email for Java einbettet
 url: /de/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
@@ -58,33 +60,32 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Reduzieren Sie die Größe von E-Mail-Anhängen mit Aspose.Email für Java
+# Wie man Bilder in E-Mails mit Aspose.Email für Java einbettet
 
-Das direkte Einbetten von Bildern in eine HTML‑E‑Mail sorgt nicht nur für ein poliertes Aussehen der Nachricht, sondern **reduziert die Größe von E‑Mail‑Anhängen**, weil das Bild Teil des MIME‑Bodies und nicht einer separaten Datei ist. In diesem Tutorial lernen Sie, wie Sie eine E‑Mail mit Bild erstellen, das Bild über einen CID‑Verweis einbetten und bewährte Tipps zur **Optimierung von Bildern für E‑Mails** anwenden, damit die endgültige Nachricht leicht bleibt. Außerdem sehen Sie, wie Sie HTML‑E‑Mails im Java‑Stil mit Aspose.Email senden und die Gesamtdatenmenge deutlich unter den üblichen Postfachgrenzen halten.
+Das direkte Einbetten von Bildern in eine HTML‑E‑Mail sorgt nicht nur für ein professionelles Aussehen der Nachricht, sondern **reduziert die Größe von E‑Mail‑Anhängen**, weil das Bild Teil des MIME‑Körpers wird und nicht als separate Datei. In diesem Tutorial lernen Sie, wie man **eine E‑Mail mit Bild erstellt**, das Bild über einen CID‑Verweis einbettet und bewährte Tipps anwendet, um **Bilder für E‑Mails zu optimieren**, sodass die endgültige Nutzlast deutlich unter den üblichen Postfach‑Grenzwerten bleibt.
 
 ## Schnelle Antworten
-- **Welche Klasse erstellt die E‑Mail‑Nachricht?** `MailMessage` – der Kerncontainer für Betreff, Empfänger und Body.  
+- **Welche Klasse erstellt die E‑Mail‑Nachricht?** `MailMessage` – der Kerncontainer für Betreff, Empfänger und Inhalt.  
 - **Welches Objekt ermöglicht das Einbetten eines Bildes in den HTML‑Body?** `LinkedResource` – es umschließt den Bild‑Stream und weist eine Content‑ID zu.  
-- **Benötige ich eine Lizenz für den Produktionseinsatz?** Ja – eine kommerzielle Aspose.Email‑Lizenz ist erforderlich, um Evaluationsbeschränkungen zu entfernen.  
-- **Wie kann ich die Anhangsgröße reduzieren?** Optimieren Sie das Bild (Größe auf ≤600 px ändern, unter 100 KB komprimieren), bevor Sie es hinzufügen.  
+- **Benötige ich eine Lizenz für den Produktionseinsatz?** Ja – eine kommerzielle Aspose.Email‑Lizenz ist erforderlich, um Evaluations‑Beschränkungen zu entfernen.  
+- **Wie kann ich die Anhangsgröße reduzieren?** Optimieren Sie das Bild (Größe auf ≤600 px ändern, Komprimierung unter 100 KB) bevor Sie es hinzufügen.  
 - **Kann ich mehrere Bilder einbetten?** Absolut – fügen Sie für jedes Bild eine eindeutige Content‑ID hinzu und referenzieren Sie sie mit `cid:`‑URIs.
 
-## Was ist ein eingebettetes Bild in HTML‑E‑Mails?
-Ein Bild einzubetten bedeutet, das Bild in die MIME‑Struktur der E‑Mail einzufügen, sodass der Empfänger es inline sieht. Das Bild wird über eine **Content‑ID (CID)** referenziert, die das HTML‑`<img>`‑Tag direkt aus dem Nachrichten‑Body lädt, wodurch separate Anhänge entfallen und die Gesamtabmessung kleiner bleibt.
+## Was ist ein eingebettetes Bild in HTML‑E‑Mail?
+Ein Bild einzubetten bedeutet, das Bild in die MIME‑Struktur der E‑Mail zu integrieren, sodass der Empfänger es inline sieht. Das Bild wird über eine **Content‑ID (CID)** referenziert, die das HTML‑`<img>`‑Tag direkt aus dem Nachrichtenkörper lädt, wodurch separate Anhänge entfallen und die Gesamgröße kleiner bleibt.
 
-## Warum HTML‑E‑Mails mit eingebetteten Bildern senden?
-Das Einbetten von Bildern in HTML ermöglicht es, ansprechendere Newsletter, Produktankündigungen oder Support‑Tickets zu gestalten. Empfänger sehen die Grafik sofort, ohne einen Anhang herunterladen zu müssen, was Öffnungsraten und das gesamte Engagement verbessert. Die meisten E‑Mail‑Clients unterstützen CID‑Bilder, und das Einbetten vermeidet zusätzliche Download‑Schritte, was zu schnellerer Darstellung und geringerem Bandbreitenverbrauch führt.
+## Warum HTML‑E‑Mails mit eingebettetem Bild senden?
+Das Einbetten von Bildern in HTML ermöglicht es, ansprechendere Newsletter, Produktankündigungen oder Support‑Tickets zu gestalten. Empfänger sehen die Grafik sofort, ohne einen Anhang herunterladen zu müssen, was die Öffnungsraten und das allgemeine Engagement verbessert. Die meisten E‑Mail‑Clients unterstützen CID‑Bilder, und das Einbetten vermeidet zusätzliche Download‑Schritte, was zu schnellerer Darstellung und geringerem Bandbreitenverbrauch führt.
 
 ## Voraussetzungen
 - **Aspose.Email für Java** – Download von der offiziellen Seite: [Aspose.Email Java download](https://releases.aspose.com/email/java/).  
 - Zugriff auf einen SMTP‑Server (Gmail, Outlook oder Ihren eigenen Relay).  
 - Eine Bilddatei (JPEG, PNG oder GIF), die Sie einbetten möchten.
 
-> **Pro‑Tipp:** *Optimieren Sie die Bildgröße für E‑Mails*, indem Sie die Breite auf ≤600 px verkleinern und auf ≤100 KB komprimieren. Das verkürzt die Ladezeit und verhindert das Erreichen von Postfachgrößen‑Limits.
+> **Pro‑Tipp:** *Optimieren Sie die Bildgröße für E‑Mails*, indem Sie die Breite auf ≤600 px reduzieren und auf ≤100 KB komprimieren. Das verkürzt die Ladezeit und verhindert das Erreichen von Postfach‑Größenbeschränkungen.
 
 ## Erstellen einer E‑Mail‑Nachricht
 `MailMessage` ist das oberste Objekt von Aspose.Email, das eine einzelne E‑Mail darstellt. Es enthält Betreff, Absender, Empfänger und den Body (Plain‑Text oder HTML).  
-
 Die Klasse `MailMessage` ist das zentrale Modell zum Erstellen und Senden von E‑Mail‑Nachrichten in Aspose.Email für Java.
 
 ```java
@@ -97,7 +98,7 @@ MailMessage message = new MailMessage();
 
 ## Bild als Anhang hinzufügen
 `LinkedResource` stellt einen MIME‑Teil dar, der inline in einer E‑Mail eingebettet werden kann.  
-Vor dem Einbetten fügen Sie die Bilddatei zur Anhangssammlung der Nachricht hinzu. Der Anhang wird zu einem Stream, auf den `LinkedResource` später verweisen kann.
+Die Klasse `LinkedResource` umschließt einen Stream (z. B. eine Bilddatei) und macht ihn über eine Content‑ID für die Inline‑Anzeige verfügbar.
 
 ```java
 // Specify the path to the image file
@@ -110,7 +111,7 @@ message.getAttachments().add(attachment);
 
 ## Einbetten des angehängten Bildes in HTML
 `LinkedResource` wird verwendet, um einen Bild‑Stream an eine Content‑ID für die Inline‑Anzeige zu binden.  
-Um das Bild im HTML‑Body anzuzeigen, erstellen Sie ein `LinkedResource`, das auf das angehängte Bild zeigt, und setzen Sie dessen Content‑ID (z. B. `image1`). Referenzieren Sie dann diese ID im HTML mittels des `cid:`‑URI‑Schemas.
+Erstellen Sie ein `LinkedResource`, das auf das angehängte Bild verweist, weisen Sie eine Content‑ID zu (z. B. `image1`) und referenzieren Sie diese ID im HTML mittels des `cid:`‑URI‑Schemas.
 
 ```java
 // Create a LinkedResource for the attached image
@@ -123,13 +124,11 @@ message.setHtmlBody(htmlBody);
 message.getLinkedResources().addItem(linkedImage);
 ```
 
-> **Warum `LinkedResource` verwenden?** Es signalisiert dem Client, dass das Bild Teil des Nachrichten‑Bodies ist, was für **send html email java**‑Szenarien, die Inline‑Grafiken benötigen, entscheidend ist.
+> **Warum `LinkedResource` verwenden?** Es signalisiert dem Client, dass das Bild Teil des Nachrichtenkörpers ist, was für **send html email java**‑Szenarien, die Inline‑Grafiken benötigen, entscheidend ist.
 
 ## Senden der E‑Mail
-`SmtpClient` ist die Klasse, die die SMTP‑Kommunikation zum Senden von Nachrichten übernimmt.  
-`SmtpClient` führt die eigentliche Übertragung aus. Konfigurieren Sie sie mit Ihrem Server‑Host, Port und Anmeldedaten und rufen Sie dann `send` auf, um die `MailMessage` zu versenden.  
-
-`SmtpClient` ist die SMTP‑Transportklasse von Aspose.Email, die die zusammengesetzte `MailMessage` sicher an den Ziel‑Mail‑Server sendet.
+`SmtpClient` ist die SMTP‑Transportklasse von Aspose.Email, die die erstellte `MailMessage` sicher an den Ziel‑Mail‑Server sendet.  
+Konfigurieren Sie `SmtpClient` mit Ihrem Server‑Host, Port und Anmeldedaten und rufen Sie anschließend `send` auf, um die Nachricht zu übermitteln.
 
 ```java
 // Initialize the SmtpClient
@@ -139,61 +138,58 @@ SmtpClient client = new SmtpClient("smtp.example.com", 587, "your_username", "yo
 client.send(message);
 ```
 
-Wenn der Empfänger die E‑Mail öffnet, rendert der HTML‑Body das Bild inline und bietet ein nahtloses visuelles Erlebnis, während die Gesamtdatenmenge klein bleibt.
+Wenn der Empfänger die E‑Mail öffnet, rendert der HTML‑Body das Bild inline und liefert ein nahtloses visuelles Erlebnis, während die Gesamtnutzlast klein bleibt.
 
-## Wie man mehrere Bilder in einer E‑Mail einbettet
-`LinkedResource` stellt einen MIME‑Teil dar, der inline in einer E‑Mail eingebettet werden kann.  
-Fügen Sie jedes Bild als separaten Anhang hinzu, erstellen Sie für jedes ein eigenes `LinkedResource` und weisen Sie eine eindeutige Content‑ID wie `image2`, `image3` usw. zu. Referenzieren Sie sie im HTML mit `src='cid:image2'`. Dieses Muster skaliert für Newsletter mit Dutzenden von Grafiken, ohne die Nachrichtengröße zu erhöhen.
+## Wie bettet man mehrere Bilder in einer E‑Mail ein?
+Fügen Sie jedes Bild als separaten Anhang hinzu, erstellen Sie für jedes ein eigenes `LinkedResource` und weisen Sie eine eindeutige Content‑ID zu, z. B. `image2`, `image3` usw. Referenzieren Sie sie im HTML mit `src='cid:image2'`. Dieses Muster lässt sich auf Newsletter mit Dutzenden von Grafiken skalieren, ohne die Nachrichtengröße zu erhöhen.
 
 ## Tipps zur Reduzierung der E‑Mail‑Anhangsgröße
-- **Größe ändern**: Das Bild auf die exakt benötigten Abmessungen verkleinern (typischerweise ≤600 px Breite).  
-- **Komprimieren** mit Werkzeugen wie ImageMagick oder Online‑Kompressoren, um die Datei unter 100 KB zu halten.  
-- **Richtiges Format wählen**: JPEG für Fotos, PNG für Grafiken mit Transparenz.  
-- **EXIF‑Metadaten entfernen**, falls nicht benötigt.  
-- **Progressives JPEG verwenden** für schnelleres progressives Rendering in unterstützten Clients.
+- **Größe ändern**: Passen Sie das Bild auf die exakt benötigten Abmessungen an (typischerweise ≤600 px Breite).  
+- **Komprimieren** Sie das Bild mit Werkzeugen wie ImageMagick oder Online‑Kompressoren, um die Datei unter 100 KB zu halten.  
+- **Wählen Sie das passende Format**: JPEG für Fotos, PNG für Grafiken mit Transparenz.  
+- **Entfernen Sie EXIF‑Metadaten**, falls nicht benötigt.  
+- **Verwenden Sie progressive JPEGs** für schnelleres progressives Rendering in unterstützten Clients.
 
-## Häufige Probleme & Fehlerbehebung
+## Häufige Probleme & Fehlersuche
 | Problem | Ursache | Lösung |
 |---------|---------|--------|
 | Bild wird nicht angezeigt | Falsche Content‑ID oder fehlendes `LinkedResource` | Überprüfen Sie, dass `linkedImage.setContentId("image1")` mit dem `src='cid:image1'` im HTML übereinstimmt. |
-| Große E‑Mail‑Größe | Nicht optimiertes Bild (hohe Auflösung) | Bild vor dem Anhängen verkleinern/komprimieren; Ziel ≤100 KB. |
+| Große E‑Mail‑Größe | Unoptimiertes Bild (hohe Auflösung) | Größe ändern/komprimieren Sie das Bild vor dem Anhängen; Ziel ≤100 KB. |
 | E‑Mail als Spam markiert | Fehlende korrekte MIME‑Header | Stellen Sie sicher, dass `SmtpClient` TLS/STARTTLS verwendet und setzen Sie eine klare `From`‑Adresse. |
-| Inline‑Bild erscheint als Anhang | Client unterstützt CID nicht | Geben Sie eine Fallback‑URL im `<img>`‑Tag an (`src='cid:image1' alt='Image'`). |
+| Inline‑Bild erscheint als Anhang | Client unterstützt CID nicht | Geben Sie eine alternative URL im `<img>`‑Tag an (`src='cid:image1' alt='Image'`). |
 
 ## Häufig gestellte Fragen
 
-**F: Wie kann ich mehrere Bilder in einer einzigen E‑Mail einbetten?**  
-A: Wiederholen Sie die Schritte für Anhang und `LinkedResource` für jedes Bild, weisen Sie eine eindeutige Content‑ID zu (z. B. `image2`, `image3`) und referenzieren Sie sie im HTML.
+**Q: Wie kann ich mehrere Bilder in einer einzigen E‑Mail einbetten?**  
+A: Wiederholen Sie die Anhang‑ und `LinkedResource`‑Schritte für jedes Bild, weisen Sie eine eindeutige Content‑ID zu (z. B. `image2`, `image3`) und referenzieren Sie sie im HTML.
 
-**F: Kann ich Bilder in Klartext‑E‑Mails einbetten?**  
+**Q: Kann ich Bilder in Klartext‑E‑Mails einbetten?**  
 A: Das Klartext‑Format unterstützt keine eingebetteten Bilder. Sie können nur URLs einfügen, die Empfänger anklicken können, um das Bild online zu sehen.
 
-**F: Welche Bildformate sind sicher für das Einbetten in E‑Mails?**  
+**Q: Welche Bildformate sind sicher für das Einbetten in E‑Mails?**  
 A: JPEG, PNG und GIF werden breit unterstützt. Verwenden Sie JPEG für Fotos und PNG für Grafiken mit Transparenz.
 
-**F: Gibt es eine Möglichkeit, die Bildabmessungen in der E‑Mail zu steuern?**  
+**Q: Gibt es eine Möglichkeit, Bildabmessungen in der E‑Mail zu steuern?**  
 A: Ja – fügen Sie `width`/`height`‑Attribute zum `<img>`‑Tag hinzu, z. B. `<img src='cid:image1' width='400' height='300'>`.
 
-**F: Gibt es Größenbeschränkungen für eingebettete Bilder?**  
-A: Obwohl es kein striktes SMTP‑Limit gibt, empfehlen die meisten Mail‑Provider, die gesamte E‑Mail‑Größe unter 5 MB zu halten. Die Optimierung der Bildgröße hilft, deutlich unter diesem Limit zu bleiben.
+**Q: Gibt es Größenbeschränkungen für eingebettete Bilder?**  
+A: Obwohl es kein striktes SMTP‑Limit gibt, empfehlen die meisten Mail‑Provider, die gesamte E‑Mail‑Größe unter 5 MB zu halten. Die Optimierung der Bildgröße hilft, deutlich unter dieser Grenze zu bleiben.
 
 ---
 
-**Zuletzt aktualisiert:** 2026-10-12  
-**Getestet mit:** Aspose.Email für Java 24.11 (zum Zeitpunkt des Schreibens aktuell)  
+**Zuletzt aktualisiert:** 2026-12-12  
+**Getestet mit:** Aspose.Email für Java 24.11 (aktuell zum Zeitpunkt des Schreibens)  
 **Autor:** Aspose
 
 ## Verwandte Tutorials
 
-- [Verwaltung der E‑Mail‑Anhangsgrößen‑Grenze mit Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
-- [Erstellen und Senden von E‑Mail‑Anhängen mit Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
+- [Verwaltung der E‑Mail‑Anhangsgrößenbegrenzung mit Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
+- [Erstellen und Senden von E‑Mail‑Anhängen Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Wie man Anhänge aus MSG‑Dateien mit Aspose.Email für Java extrahiert](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
