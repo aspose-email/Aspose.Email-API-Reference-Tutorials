@@ -1,25 +1,26 @@
 ---
-date: 2026-10-12
-description: Learn how to embed images in HTML email using Aspose.Email for Java,
-  send HTML email with embedded images, and reduce email attachment size.
+date: 2026-12-12
+description: Learn how to embed images in email with Aspose.Email for Java, send HTML
+  email with embedded images, and reduce email attachment size efficiently.
 images:
 - /java/advanced-email-attachments/embedding-images-as-attachments/og-image.png
 keywords:
-- reduce email attachment size
+- how to embed images
 - create email with image
-- optimize image for email
-- send html email java
-- embed cid image email
-lastmod: 2026-10-12
-linktitle: How to Attach Image to Email with Aspsoe.Email
-og_description: Reduce email attachment size and embed images in HTML email using
-  Aspose.Email for Java. Follow this step‑by‑step guide to send rich HTML email efficiently.
+- reduce email attachment size
+- optimize image size email
+- send html email images
+lastmod: 2026-12-12
+linktitle: How to embed images in email with Aspose.Email for Java
+og_description: Learn how to embed images in email with Aspose.Email for Java, send
+  HTML email with embedded images, and keep attachment size under 5 MB for reliable
+  delivery.
 og_image_alt: 'Developer guide: embed images in HTML email while reducing attachment
   size with Aspose.Email for Java'
-og_title: Reduce email attachment size with Aspose.Email for Java
+og_title: How to embed images in email with Aspose.Email for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-12'
+  dateModified: '2026-12-12'
   description: Learn how to embed images in HTML email using Aspose.Email for Java,
     send HTML email with embedded images, and reduce email attachment size.
   headline: Reduce email attachment size with Aspose.Email for Java
@@ -38,7 +39,7 @@ schemas:
       width='400' height='300'>`.
     question: Is there a way to control image dimensions in the email?
   - answer: While there’s no strict SMTP limit, most mail providers recommend keeping
-      total email size under 5 MB. Optimizing image size helps stay well within this
+      total email size under 5 MB. Optimizing image size helps stay well within this
       limit.
     question: Are there size limits for embedded images?
   type: FAQPage
@@ -49,7 +50,7 @@ tags:
 - Java email API
 - embed images email
 - HTML email
-title: Reduce email attachment size with Aspose.Email for Java
+title: How to embed images in email with Aspose.Email for Java
 url: /java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
@@ -58,9 +59,9 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Reduce email attachment size with Aspose.Email for Java
+# How to embed images in email with Aspose.Email for Java
 
-Embedding images directly into an HTML email not only makes the message look polished, it also **reduces email attachment size** because the image is part of the MIME body rather than a separate file. In this tutorial you’ll learn how to create email with image, embed the image using a CID reference, and apply best‑practice tips to **optimize image for email** so the final message stays lightweight. You’ll also see how to send HTML email Java‑style with Aspose.Email and keep the total payload well under typical mailbox limits.
+Embedding images directly into an HTML email not only makes the message look polished, it also **reduces email attachment size** because the image becomes part of the MIME body rather than a separate file. In this tutorial you’ll learn how to **create email with image**, embed the image using a CID reference, and apply best‑practice tips to **optimize image for email** so the final payload stays well under typical mailbox limits.
 
 ## Quick answers
 - **What class creates the email message?** `MailMessage` – the core container for subject, recipients and body.  
@@ -97,7 +98,8 @@ MailMessage message = new MailMessage();
 
 ## Adding image as attachment
 `LinkedResource` represents a MIME part that can be embedded inline in an email.  
-Before embedding, you add the image file to the message’s attachment collection. The attachment becomes a stream that `LinkedResource` can later reference.
+
+The `LinkedResource` class wraps a stream (such as an image file) and makes it available for inline display via a Content‑ID.
 
 ```java
 // Specify the path to the image file
@@ -110,7 +112,8 @@ message.getAttachments().add(attachment);
 
 ## Embedding the attached image in HTML
 `LinkedResource` is used to bind an image stream to a Content‑ID for inline display.  
-To display the image inside the HTML body, create a `LinkedResource` that points to the attached image and set its Content‑ID (e.g., `image1`). Then reference that ID in the HTML using the `cid:` URI scheme.
+
+Create a `LinkedResource` that points to the attached image, assign a Content‑ID (e.g., `image1`), and reference that ID in the HTML using the `cid:` URI scheme.
 
 ```java
 // Create a LinkedResource for the attached image
@@ -126,10 +129,9 @@ message.getLinkedResources().addItem(linkedImage);
 > **Why use `LinkedResource`?** It signals to the client that the image is part of the message body, which is essential for **send html email java** scenarios that require inline graphics.
 
 ## Sending the email
-`SmtpClient` is the class that handles SMTP communication for sending messages.  
-`SmtpClient` handles the actual transmission. Configure it with your server host, port, and credentials, then call `send` to dispatch the `MailMessage`.  
+`SmtpClient` is Aspose.Email’s SMTP transport class that securely sends the composed `MailMessage` to the target mail server.  
 
-`SmtpClient` is Aspose.Email’s SMTP transport class that securely sends the composed `MailMessage` to the target mail server.
+Configure `SmtpClient` with your server host, port, and credentials, then call `send` to dispatch the message.
 
 ```java
 // Initialize the SmtpClient
@@ -141,8 +143,7 @@ client.send(message);
 
 When the recipient opens the email, the HTML body renders the image inline, delivering a seamless visual experience while keeping the overall payload small.
 
-## How to embed multiple images email
-`LinkedResource` represents a MIME part that can be embedded inline in an email.  
+## How to embed multiple images email?
 Add each picture as a separate attachment, create a distinct `LinkedResource` for each, and assign a unique Content‑ID such as `image2`, `image3`, etc. Reference them in the HTML with `src='cid:image2'`. This pattern scales to newsletters with dozens of graphics without inflating the message size.
 
 ## Tips to reduce email attachment size
@@ -179,21 +180,19 @@ A: While there’s no strict SMTP limit, most mail providers recommend keeping t
 
 ---
 
-**Last Updated:** 2026-10-12  
+**Last Updated:** 2026-12-12  
 **Tested with:** Aspose.Email for Java 24.11 (latest at time of writing)  
 **Author:** Aspose
 
-## Related Tutorials
+## Related tutorials
 
 - [Email Attachment Size Limit Management with Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Build Send Emails Attachments Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [How to extract attachments from msg files using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}

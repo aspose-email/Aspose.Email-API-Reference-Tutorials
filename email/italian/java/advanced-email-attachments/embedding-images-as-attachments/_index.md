@@ -1,25 +1,27 @@
 ---
-date: 2026-10-12
-description: Scopri come incorporare immagini nelle email HTML usando Aspose.Email
-  per Java, inviare email HTML con immagini incorporate e ridurre le dimensioni degli
-  allegati email.
+date: 2026-12-12
+description: Scopri come incorporare immagini nelle email con Aspose.Email for Java,
+  inviare email HTML con immagini incorporate e ridurre efficientemente le dimensioni
+  degli allegati delle email.
+images:
+- /java/advanced-email-attachments/embedding-images-as-attachments/og-image.png
 keywords:
-- reduce email attachment size
+- how to embed images
 - create email with image
-- optimize image for email
-- send html email java
-- embed cid image email
-lastmod: 2026-10-12
-linktitle: Come allegare un'immagine a un'email con Aspose.Email
-og_description: Riduci le dimensioni degli allegati email e incorpora immagini nelle
-  email HTML usando Aspose.Email per Java. Segui questa guida passo‑passo per inviare
-  email HTML ricche in modo efficiente.
+- reduce email attachment size
+- optimize image size email
+- send html email images
+lastmod: 2026-12-12
+linktitle: Come incorporare immagini nelle email con Aspose.Email for Java
+og_description: Scopri come incorporare immagini nelle email con Aspose.Email for
+  Java, inviare email HTML con immagini incorporate e mantenere le dimensioni degli
+  allegati sotto i 5 MB per una consegna affidabile.
 og_image_alt: 'Developer guide: embed images in HTML email while reducing attachment
   size with Aspose.Email for Java'
-og_title: Ridurre le dimensioni degli allegati email con Aspose.Email per Java
+og_title: Come incorporare immagini nelle email con Aspose.Email for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-12'
+  dateModified: '2026-12-12'
   description: Learn how to embed images in HTML email using Aspose.Email for Java,
     send HTML email with embedded images, and reduce email attachment size.
   headline: Reduce email attachment size with Aspose.Email for Java
@@ -38,7 +40,7 @@ schemas:
       width='400' height='300'>`.
     question: Is there a way to control image dimensions in the email?
   - answer: While there’s no strict SMTP limit, most mail providers recommend keeping
-      total email size under 5 MB. Optimizing image size helps stay well within this
+      total email size under 5 MB. Optimizing image size helps stay well within this
       limit.
     question: Are there size limits for embedded images?
   type: FAQPage
@@ -49,7 +51,7 @@ tags:
 - Java email API
 - embed images email
 - HTML email
-title: Ridurre le dimensioni degli allegati email con Aspose.Email per Java
+title: Come incorporare immagini nelle email con Aspose.Email for Java
 url: /it/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
@@ -58,29 +60,29 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Riduci le dimensioni degli allegati email con Aspose.Email per Java
+# Come incorporare immagini nelle email con Aspose.Email per Java
 
-Incorporare le immagini direttamente in un'email HTML non solo rende il messaggio più curato, ma **riduce le dimensioni degli allegati email** perché l'immagine fa parte del corpo MIME anziché di un file separato. In questo tutorial imparerai a creare un'email con immagine, incorporare l'immagine usando un riferimento CID e applicare consigli di best‑practice per **ottimizzare l'immagine per l'email** così che il messaggio finale rimanga leggero. Vedrai anche come inviare email HTML in stile Java con Aspose.Email e mantenere il carico totale ben al di sotto dei limiti tipici delle caselle di posta.
+Incorporare le immagini direttamente in un'email HTML non solo rende il messaggio più curato, ma **riduce la dimensione degli allegati email** perché l'immagine diventa parte del corpo MIME anziché un file separato. In questo tutorial imparerai a **creare email con immagine**, incorporare l'immagine usando un riferimento CID e applicare consigli di best‑practice per **ottimizzare l'immagine per l'email** così il payload finale rimane ben al di sotto dei limiti tipici delle caselle di posta.
 
 ## Risposte rapide
 - **Quale classe crea il messaggio email?** `MailMessage` – il contenitore principale per oggetto, destinatari e corpo.  
 - **Quale oggetto consente di incorporare un'immagine nel corpo HTML?** `LinkedResource` – avvolge lo stream dell'immagine e assegna un Content‑ID.  
-- **È necessaria una licenza per l'uso in produzione?** Sì – è necessaria una licenza commerciale di Aspose.Email per rimuovere i limiti di valutazione.  
-- **Come posso ridurre le dimensioni dell'allegato?** Ottimizza l'immagine (ridimensiona a ≤600 px, comprimi sotto 100 KB) prima di aggiungerla.  
+- **È necessaria una licenza per l'uso in produzione?** Sì – è richiesta una licenza commerciale di Aspose.Email per rimuovere i limiti di valutazione.  
+- **Come posso ridurre la dimensione dell'allegato?** Ottimizza l'immagine (ridimensiona a ≤600 px, comprimi sotto 100 KB) prima di aggiungerla.  
 - **Posso incorporare più immagini?** Assolutamente – aggiungi un Content‑ID unico per ogni immagine e riferisciti a loro con gli URI `cid:`.
 
-## Cos'è l'email HTML con immagine incorporata?
-Incorporare un'immagine significa inserire la foto nella struttura MIME dell'email in modo che il destinatario la veda in linea. L'immagine è referenziata da un **Content‑ID (CID)**, che il tag HTML `<img>` carica direttamente dal corpo del messaggio, eliminando gli allegati separati e mantenendo le dimensioni complessive più piccole.
+## Cos'è l'immagine incorporata in un'email HTML?
+Incorporare un'immagine significa inserire la foto nella struttura MIME dell'email affinché il destinatario la veda in linea. L'immagine è referenziata da un **Content‑ID (CID)**, che il tag HTML `<img>` carica direttamente dal corpo del messaggio, eliminando allegati separati e mantenendo la dimensione complessiva più piccola.
 
 ## Perché inviare email HTML con immagine incorporata?
-Incorporare immagini all'interno dell'HTML ti consente di progettare newsletter più ricche, annunci di prodotto o ticket di supporto. I destinatari vedono il contenuto visivo immediatamente, senza dover scaricare un allegato, il che migliora i tassi di apertura e l'engagement complessivo. La maggior parte dei client email supporta le immagini CID, e l'incorporamento evita passaggi di download aggiuntivi, portando a un rendering più veloce e a un minore utilizzo della larghezza di banda.
+Incorporare immagini all'interno dell'HTML consente di progettare newsletter più ricche, annunci di prodotto o ticket di supporto. I destinatari vedono il contenuto visivo immediatamente, senza dover scaricare un allegato, migliorando i tassi di apertura e l'engagement complessivo. La maggior parte dei client email supporta le immagini CID, e l'incorporamento evita passaggi di download aggiuntivi, portando a un rendering più veloce e a un minore utilizzo di banda.
 
 ## Prerequisiti
 - **Aspose.Email for Java** – scarica dal sito ufficiale: [Aspose.Email Java download](https://releases.aspose.com/email/java/).  
 - Accesso a un server SMTP (Gmail, Outlook o il tuo relay).  
 - Un file immagine (JPEG, PNG o GIF) che desideri incorporare.
 
-> **Consiglio professionale:** *Ottimizza le dimensioni dell'immagine per l'email* ridimensionandola a una larghezza ≤600 px e comprimendola a ≤100 KB. Questo riduce i tempi di caricamento ed evita di superare i limiti di dimensione della casella di posta.
+> **Suggerimento professionale:** *Ottimizza le dimensioni dell'immagine per l'email* ridimensionando a una larghezza ≤600 px e comprimendo a ≤100 KB. Questo riduce i tempi di caricamento ed evita di superare i limiti di dimensione della casella di posta.
 
 ## Creazione di un messaggio email
 `MailMessage` è l'oggetto di livello superiore di Aspose.Email che rappresenta una singola email. Contiene l'oggetto, il mittente, i destinatari e il corpo (testo semplice o HTML).  
@@ -95,9 +97,10 @@ import com.aspose.email.*;
 MailMessage message = new MailMessage();
 ```
 
-## Aggiungere l'immagine come allegato
+## Aggiungere immagine come allegato
 `LinkedResource` rappresenta una parte MIME che può essere incorporata in linea in un'email.  
-Prima dell'incorporamento, aggiungi il file immagine alla collezione di allegati del messaggio. L'allegato diventa uno stream che `LinkedResource` può poi referenziare.
+
+La classe `LinkedResource` avvolge uno stream (ad esempio un file immagine) e lo rende disponibile per la visualizzazione in linea tramite un Content‑ID.
 
 ```java
 // Specify the path to the image file
@@ -109,8 +112,9 @@ message.getAttachments().add(attachment);
 ```
 
 ## Incorporare l'immagine allegata in HTML
-`LinkedResource` è usato per collegare uno stream di immagine a un Content‑ID per la visualizzazione in linea.  
-Per visualizzare l'immagine all'interno del corpo HTML, crea un `LinkedResource` che punti all'immagine allegata e imposta il suo Content‑ID (ad esempio, `image1`). Poi riferisci quell'ID nell'HTML usando lo schema URI `cid:`.
+`LinkedResource` è usato per associare uno stream di immagine a un Content‑ID per la visualizzazione in linea.  
+
+Crea un `LinkedResource` che punti all'immagine allegata, assegna un Content‑ID (ad es., `image1`) e riferisci quell'ID nell'HTML usando lo schema URI `cid:`.
 
 ```java
 // Create a LinkedResource for the attached image
@@ -123,13 +127,12 @@ message.setHtmlBody(htmlBody);
 message.getLinkedResources().addItem(linkedImage);
 ```
 
-> **Perché usare `LinkedResource`?** Segnala al client che l'immagine fa parte del corpo del messaggio, il che è essenziale per gli scenari **send html email java** che richiedono grafiche in linea.
+> **Perché usare `LinkedResource`?** Segnala al client che l'immagine fa parte del corpo del messaggio, il che è essenziale per gli scenari **send html email java** che richiedono grafiche inline.
 
 ## Invio dell'email
-`SmtpClient` è la classe che gestisce la comunicazione SMTP per l'invio dei messaggi.  
-`SmtpClient` gestisce la trasmissione effettiva. Configuralo con l'host del tuo server, la porta e le credenziali, quindi chiama `send` per inviare il `MailMessage`.  
+`SmtpClient` è la classe di trasporto SMTP di Aspose.Email che invia in modo sicuro il `MailMessage` composto al server di posta di destinazione.  
 
-`SmtpClient` è la classe di trasporto SMTP di Aspose.Email che invia in modo sicuro il `MailMessage` composto al server di posta di destinazione.
+Configura `SmtpClient` con l'host del server, la porta e le credenziali, quindi chiama `send` per inviare il messaggio.
 
 ```java
 // Initialize the SmtpClient
@@ -139,49 +142,48 @@ SmtpClient client = new SmtpClient("smtp.example.com", 587, "your_username", "yo
 client.send(message);
 ```
 
-Quando il destinatario apre l'email, il corpo HTML visualizza l'immagine in linea, offrendo un'esperienza visiva fluida mantenendo il carico complessivo ridotto.
+Quando il destinatario apre l'email, il corpo HTML rende l'immagine in linea, offrendo un'esperienza visiva fluida mantenendo il payload complessivo piccolo.
 
-## Come incorporare più immagini in un'email
-`LinkedResource` rappresenta una parte MIME che può essere incorporata in linea in un'email.  
-Aggiungi ogni immagine come allegato separato, crea un `LinkedResource` distinto per ciascuna e assegna un Content‑ID unico come `image2`, `image3`, ecc. Riferiscili nell'HTML con `src='cid:image2'`. Questo schema scala a newsletter con decine di grafiche senza gonfiare le dimensioni del messaggio.
+## Come incorporare più immagini in un'email?
+Aggiungi ogni foto come allegato separato, crea un `LinkedResource` distinto per ciascuna e assegna un Content‑ID unico come `image2`, `image3`, ecc. Riferiscili nell'HTML con `src='cid:image2'`. Questo schema scala a newsletter con decine di grafiche senza gonfiare la dimensione del messaggio.
 
-## Suggerimenti per ridurre le dimensioni degli allegati email
+## Suggerimenti per ridurre la dimensione degli allegati email
 - **Ridimensiona** l'immagine alle dimensioni esatte necessarie (tipicamente ≤600 px di larghezza).  
 - **Comprimi** usando strumenti come ImageMagick o compressori online per mantenere il file sotto 100 KB.  
-- **Scegli il formato giusto**: JPEG per foto, PNG per grafiche con trasparenza.  
+- **Scegli il formato corretto**: JPEG per foto, PNG per grafiche con trasparenza.  
 - **Rimuovi i metadati EXIF** se non sono necessari.  
-- **Usa JPEG progressivo** per un rendering progressivo più veloce nei client supportati.
+- **Usa JPEG progressivo** per una resa più rapida nei client che lo supportano.
 
 ## Problemi comuni e risoluzione
 | Problema | Causa | Soluzione |
 |----------|-------|-----------|
 | Immagine non visualizzata | Content‑ID errato o `LinkedResource` mancante | Verifica che `linkedImage.setContentId("image1")` corrisponda al `src='cid:image1'` nell'HTML. |
-| Dimensione email elevata | Immagine non ottimizzata (alta risoluzione) | Ridimensiona/comprimi l'immagine prima di allegarla; puntare a ≤100 KB. |
-| Email segnalata come spam | Intestazioni MIME mancanti o non corrette | Assicurati che `SmtpClient` utilizzi TLS/STARTTLS e imposta un indirizzo `From` chiaro. |
-| L'immagine in linea appare come allegato | Il client non supporta CID | Fornisci un URL di fallback nel tag `<img>` (`src='cid:image1' alt='Image'`). |
+| Dimensione email elevata | Immagine non ottimizzata (alta risoluzione) | Ridimensiona/comprimi l'immagine prima di allegarla; mira a ≤100 KB. |
+| Email segnalata come spam | Mancano intestazioni MIME corrette | Assicurati che `SmtpClient` utilizzi TLS/STARTTLS e imposta un indirizzo `From` chiaro. |
+| L'immagine inline appare come allegato | Il client non supporta CID | Fornisci un URL di fallback nel tag `<img>` (`src='cid:image1' alt='Image'`). |
 
 ## Domande frequenti
 
-**D: Come posso incorporare più immagini in una singola email?**  
-R: Ripeti i passaggi di allegato e `LinkedResource` per ogni immagine, assegnando un Content‑ID unico (ad es., `image2`, `image3`) e riferendoli nell'HTML.
+**Q: Come posso incorporare più immagini in una singola email?**  
+A: Ripeti i passaggi di allegato e `LinkedResource` per ogni immagine, assegnando un Content‑ID unico (ad es., `image2`, `image3`) e riferendoli nell'HTML.
 
-**D: Posso incorporare immagini in email di solo testo?**  
-R: Il formato di solo testo non supporta immagini incorporate. Puoi includere solo URL che i destinatari possono cliccare per visualizzare l'immagine online.
+**Q: Posso incorporare immagini in email di solo testo?**  
+A: Il formato plain‑text non supporta immagini incorporate. Puoi includere solo URL che i destinatari possono cliccare per visualizzare l'immagine online.
 
-**D: Quali formati immagine sono sicuri per l'incorporamento nelle email?**  
-R: JPEG, PNG e GIF sono ampiamente supportati. Usa JPEG per fotografie e PNG per grafiche con trasparenza.
+**Q: Quali formati immagine sono sicuri per l'incorporamento nelle email?**  
+A: JPEG, PNG e GIF sono ampiamente supportati. Usa JPEG per fotografie e PNG per grafiche con trasparenza.
 
-**D: È possibile controllare le dimensioni dell'immagine nell'email?**  
-R: Sì—aggiungi gli attributi `width`/`height` al tag `<img>`, ad esempio `<img src='cid:image1' width='400' height='300'>`.
+**Q: È possibile controllare le dimensioni dell'immagine nell'email?**  
+A: Sì—aggiungi gli attributi `width`/`height` al tag `<img>`, ad es., `<img src='cid:image1' width='400' height='300'>`.
 
-**D: Esistono limiti di dimensione per le immagini incorporate?**  
-R: Sebbene non esista un limite SMTP rigido, la maggior parte dei provider di posta consiglia di mantenere la dimensione totale dell'email sotto 5 MB. Ottimizzare le dimensioni dell'immagine aiuta a rimanere ben al di sotto di questo limite.
+**Q: Esistono limiti di dimensione per le immagini incorporate?**  
+A: Sebbene non vi siano limiti SMTP rigidi, la maggior parte dei provider consiglia di mantenere la dimensione totale dell'email sotto 5 MB. Ottimizzare le dimensioni dell'immagine aiuta a rimanere ben al di sotto di questo limite.
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested with:** Aspose.Email for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-12  
+**Testato con:** Aspose.Email for Java 24.11 (ultima versione al momento della stesura)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
@@ -189,11 +191,9 @@ R: Sebbene non esista un limite SMTP rigido, la maggior parte dei provider di po
 - [Creare e inviare email con allegati Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Come estrarre gli allegati da file msg usando Aspose.Email per Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
