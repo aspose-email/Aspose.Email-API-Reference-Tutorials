@@ -1,6 +1,6 @@
 ---
 additionalTitle: Aspose API References
-date: 2026-10-12
+date: 2026-12-12
 description: Learn how to create calendar appointment Aspose.Email for .NET and Java,
   convert PST to EML, validate email addresses, and configure SMTP servers.
 keywords:
@@ -8,17 +8,17 @@ keywords:
 - convert PST to EML
 - validate email address
 - SMTP server configuration
-lastmod: 2026-10-12
+lastmod: 2026-12-12
 linktitle: Aspose.Email Tutorials
 og_description: Learn how to create calendar appointment with Aspose.Email in .NET
-  and Java, generate iCalendar files, and send them via SMTP. Supports 30+ formats
+  and Java, generate iCalendar files, and send them via SMTP. Supports 50+ formats
   and bulk processing.
 og_image_alt: Developer guide showing Aspose.Email calendar appointment creation in
   .NET and Java
-og_title: Create calendar appointment with Aspose.Email (.NET & Java)
+og_title: Create calendar appointment with Aspose.Email – .NET & Java guide
 schemas:
 - author: Aspose
-  dateModified: '2026-10-12'
+  dateModified: '2026-12-12'
   description: Learn how to create calendar appointment Aspose.Email for .NET and
     Java, convert PST to EML, validate email addresses, and configure SMTP servers.
   headline: Create calendar appointment Aspose.Email for .NET & Java
@@ -58,23 +58,22 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Email tutorials: master email management & manipulation with .NET & Java APIs
+# Create calendar appointment Aspose.Email for .NET & Java
 
-In this guide you’ll **create calendar appointment Aspose.Email** objects effortlessly using the robust .NET and Java libraries. Whether you’re adding a scheduling feature to an enterprise system, syncing meetings with Outlook or Exchange, or simply need to generate iCalendar files programmatically, this tutorial walks you through every step—from building the appointment to sending it or saving it as a file.
+In this tutorial you’ll **create calendar appointment Aspose.Email** objects using both the .NET and Java SDKs. Whether you need to add meeting invites to an enterprise workflow, keep Outlook and Exchange calendars in sync, or simply generate iCalendar (ICS) files for downstream systems, this guide shows you every step—from building the appointment object to sending it via SMTP or saving it as a file.
 
 ## Quick answers
 - **What is the primary purpose of Aspose.Email?** To programmatically create, read, edit, and send email messages, calendar items, and related data on .NET and Java platforms.  
 - **Can I programmatically create a calendar appointment?** Yes—Aspose.Email offers a straightforward API to build iCalendar (ICS) appointments.  
 - **Do I need a license for production?** A commercial license is required for production use; a free trial is available for evaluation.  
 - **Which formats can I convert to/from?** Outlook PST/OST, MSG, EML, MBOX, PDF, and many more (including **convert PST to EML**).  
-- **Is SMTP server configuration supported?** Absolutely—full SMTP client support lets you send messages and calendar invites securely.
+- **Is SMTP server configuration supported?** Absolutely—full SMTP client support lets you send messages and calendar invites securely.  
 
 ## What is create calendar appointment Aspose.Email?
-Creating a calendar appointment with Aspose.Email means programmatically building an iCalendar (ICS) object that represents an event, including details such as subject, time, location, attendees, and recurrence, which can then be saved as a file or sent as an email invitation.  
-The `Appointment` class is Aspose.Email's model for an iCalendar event; it exposes properties for subject, location, start/end times, attendees, recurrence rules, and time‑zone handling.
+Creating a calendar appointment with Aspose.Email means programmatically building an iCalendar (ICS) object that represents an event, including subject, time, location, attendees, and recurrence. The `Appointment` class is Aspose.Email's model for an iCalendar event; it exposes properties for subject, location, start/end times, attendees, recurrence rules, and time‑zone handling.
 
 ## Why use Aspose.Email to create calendar appointment?
-You should use Aspose.Email for calendar appointment creation because it provides a single, cross‑platform API that supports **30+ email and calendar formats**, handles complex recurrence rules, performs automatic time‑zone conversion, and can generate PDF or EML outputs without requiring Outlook. The library processes multi‑hundred‑page calendar collections in under 2 seconds on standard server hardware, giving you high‑throughput bulk‑send capabilities.
+Aspose.Email supports **50+** email and calendar formats, processes multi‑hundred‑item calendar collections in under 2 seconds on typical server hardware, and handles complex recurrence patterns without requiring Microsoft Outlook. The library also provides built‑in PDF and EML conversion, enabling bulk‑send scenarios with predictable performance.
 
 ## Prerequisites
 - .NET 6+ or Java 11+ runtime.  
@@ -84,21 +83,19 @@ You should use Aspose.Email for calendar appointment creation because it provide
 
 ## Step‑by‑step guide to create calendar appointment
 
-### Step 1: initialize a mailmessage (C#) or mailmessage (Java)
-`MailMessage` is Aspose.Email's core class representing an email message, which can contain plain‑text, HTML, and alternative views such as calendar data.  
-Create a new instance that will later hold the appointment payload.
+### Step 1: initialize a mail message
+`MailMessage` is Aspose.Email's core class representing an email message, which can contain plain‑text, HTML, and alternative views such as calendar data. **Definition anchor:** `MailMessage` is the container object that holds the email body, headers, and any attached calendar data. Create a new instance that will later hold the appointment payload.
 
 ### Step 2: build the appointment
-`Appointment` is the class that models an iCalendar event, exposing properties for subject, location, start time, end time, attendees, and recurrence patterns.  
-Set the subject, location, start/end times, add required attendees, and configure any recurrence you need.
+`Appointment` is the class that models an iCalendar event, exposing properties for subject, location, start time, end time, attendees, and recurrence patterns. **Definition anchor:** `Appointment` represents a single calendar event in iCalendar format, providing properties for all standard event fields. Set the subject, location, start/end times, add required attendees, and configure any recurrence you need.
 
 ### Step 3: attach the appointment to the message
 Convert the `Appointment` to an iCalendar string with `appointment.Save(message, SaveOptions.DefaultIcs)` and add it as an alternative view (or as an attachment) to the `MailMessage`. This embeds the calendar data so that email clients recognise it as a meeting request.
 
-### Step 4: (optional) convert to pdf
-If you need a printable version, call `MailMessage.Save("appointment.pdf", SaveOptions.CreateSaveOptions(SaveFormat.Pdf))`. This demonstrates the **convert email to pdf** capability and produces a PDF that includes the calendar details and any embedded attachments.
+### Step 4: (optional) convert to PDF
+The `Save` method on `MailMessage` writes the message to a file in the specified format. If you need a printable version, call `MailMessage.Save("appointment.pdf", SaveOptions.CreateSaveOptions(SaveFormat.Pdf))`. This demonstrates the **convert email to PDF** capability and produces a PDF that includes the calendar details and any embedded attachments.
 
-### Step 5: send via smtp or save locally
+### Step 5: send via SMTP or save locally
 `SmtpClient` is Aspose.Email's client for transmitting messages over SMTP. Configure host, port, TLS/SSL settings, and credentials, then call `client.Send(message)`. For bulk sends, reuse the same `SmtpClient` instance to improve performance. Alternatively, save the `.ics` file to disk with `appointment.Save("meeting.ics", SaveOptions.DefaultIcs)`.
 
 > **Pro tip:** Re‑use the same `SmtpClient` instance for bulk appointment sends to improve performance.
@@ -207,7 +204,7 @@ A: Absolutely. Use `MailMessage.Save("output.pdf", SaveOptions.CreateSaveOptions
 
 ---
 
-**Last Updated:** 2026-10-12  
+**Last Updated:** 2026-12-12  
 **Tested With:** Aspose.Email 24.11 for .NET & Java  
 **Author:** Aspose
 
