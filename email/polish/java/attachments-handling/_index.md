@@ -1,21 +1,29 @@
 ---
-date: 2026-05-23
-description: Dowiedz się, jak wyodrębniać załączniki e-mail w Javie przy użyciu Aspose.Email,
-  odczytywać załączniki eml w Javie oraz efektywnie obsługiwać pliki MSG, PST i EML.
+date: 2026-12-17
+description: Dowiedz się, jak wyodrębnić załączniki e‑mail w języku Java przy użyciu
+  Aspose.Email, obejmując formaty PST, MSG i EML, oraz uzyskaj szybkie przykłady kodu.
 keywords:
 - extract email attachments java
 - read eml attachments java
 - Aspose.Email Java attachment extraction
+lastmod: 2026-12-17
+og_description: Wyodrębnij załączniki e‑mail w języku Java przy użyciu Aspose.Email.
+  Dowiedz się, jak pobierać pliki z formatów PST, MSG i EML przy użyciu krok po kroku
+  kodu Java.
+og_image_alt: Developer guide showing Java code to extract email attachments with
+  Aspose.Email
+og_title: Jak wyodrębnić załączniki e‑mail w języku Java przy użyciu Aspose.Email
+  – kompletny przewodnik
 schemas:
 - author: Aspose
-  dateModified: '2026-05-23'
-  description: Learn how to extract email attachments Java using Aspose.Email, read
-    eml attachments java, and handle MSG, PST, and EML files efficiently.
-  headline: Extract Email Attachments Java with Aspose.Email – Complete Guide
+  dateModified: '2026-12-17'
+  description: Learn how to extract email attachments java with Aspose.Email, covering
+    PST, MSG, and EML formats, and get quick code examples.
+  headline: How to extract email attachments java using Aspose.Email – complete guide
   type: TechArticle
-- description: Learn how to extract email attachments Java using Aspose.Email, read
-    eml attachments java, and handle MSG, PST, and EML files efficiently.
-  name: Extract Email Attachments Java with Aspose.Email – Complete Guide
+- description: Learn how to extract email attachments java with Aspose.Email, covering
+    PST, MSG, and EML formats, and get quick code examples.
+  name: How to extract email attachments java using Aspose.Email – complete guide
   steps:
   - name: '**Load the PST** – Create a `PersonalStorage` instance by providing the
       PST path (and password if needed).'
@@ -37,6 +45,18 @@ schemas:
       to persist the file.'
     text: '**Save each attachment** – Use `attachment.save("output/" + attachment.getName())`
       to persist the file.'
+  - name: Load the MSG with `MailMessage.load("message.msg")`.
+    text: Load the MSG with `MailMessage.load("message.msg")`.
+  - name: Call `mailMessage.getAttachments()` to get the collection.
+    text: Call `mailMessage.getAttachments()` to get the collection.
+  - name: Iterate the collection and call `attachment.save("output/" + attachment.getName())`
+      for each file.
+    text: Iterate the collection and call `attachment.save("output/" + attachment.getName())`
+      for each file.
+  - name: Load the EML using `MailMessage.load("email.eml")`.
+    text: Load the EML using `MailMessage.load("email.eml")`.
+  - name: Access `mailMessage.getAttachments()` to retrieve all parts.
+    text: Access `mailMessage.getAttachments()` to retrieve all parts.
   type: HowTo
 - questions:
   - answer: Load the file with `MailMessage.load("file.msg")` and call `mailMessage.getAttachments()`;
@@ -57,127 +77,158 @@ schemas:
       leaks.
     question: Do I need to manually close streams after saving attachments?
   type: FAQPage
-title: Wyodrębnianie załączników e-mail w Javie z Aspose.Email – Kompletny przewodnik
-url: /pl/java/attachments-handling/
-weight: 4
+tags:
+- email attachments
+- Aspose.Email
+- Java email processing
+title: Jak wyodrębnić załączniki e‑mail w języku Java przy użyciu Aspose.Email – kompletny
+  przewodnik
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Wyodrębnianie załączników e‑mail w Javie z Aspose.Email – Kompletny przewodnik
 
-W tym hubie odkryjesz wszystko, czego potrzebujesz, aby **wyodrębniać załączniki e‑mail** z najpopularniejszych formatów poczty przy użyciu Aspose.Email dla Javy. Niezależnie od tego, czy tworzysz usługę przetwarzania poczty, archiwizujesz dane Outlooka, czy po prostu potrzebujesz wyciągnąć pliki z wiadomości MSG, EML lub PST, te przewodniki krok po kroku pokażą, jak zrobić to szybko i niezawodnie. **extract email attachments java** jest głównym zadaniem, a Aspose.Email zapewnia najbardziej kompleksowe API Java do jego realizacji.
+# Wyodrębnianie załączników e‑mail w Javie przy użyciu Aspose.Email – kompletny przewodnik
+
+W tym samouczku nauczysz się **extract email attachments java** od początku do końca przy użyciu Aspose.Email dla Javy. Niezależnie od tego, czy tworzysz usługę przetwarzania poczty, archiwizujesz dane Outlooka, czy potrzebujesz wyciągnąć pliki z wiadomości MSG, EML lub PST, poniższe kroki pokażą, jak zrobić to szybko, niezawodnie i przy minimalnym zużyciu pamięci.
 
 ## Szybkie odpowiedzi
-- **Jaki jest najprostszy sposób na wyodrębnienie załączników z pliku PST?** Użyj `PersonalStorage` aby otworzyć PST i iterować przez obiekty `Message`, wywołując `Message.getAttachments()`.  
-- **Czy mogę wyodrębnić wbudowane (inline) obrazy jako osobne pliki?** Tak – traktuj je jak zwykłe załączniki; Aspose.Email udostępnia je poprzez to samo API.  
-- **Czy potrzebuję licencji do uruchomienia przykładów?** Tymczasowa licencja działa w środowisku deweloperskim; pełna licencja jest wymagana w produkcji.  
-- **Jakie formaty są obsługiwane przy wyodrębnianiu załączników?** Pliki MSG, EML, EMLX, MHTML oraz PST są w pełni obsługiwane.  
-- **Czy istnieje sposób na automatyczne zapisywanie wyodrębnionych plików?** Oczywiście – wywołaj `Attachment.save(filePath)` w pętli, aby zapisać każdy załącznik na dysku.
+- **Jaki jest najprostszy sposób na wyodrębnienie załączników z pliku PST?** Open the PST with `PersonalStorage.fromFile`, navigate to the desired folder, iterate each `Message`, call `Message.getAttachments()`, and save each `Attachment` to disk.  
+- **Czy mogę wyodrębnić wbudowane (inline) obrazy jako osobne pliki?** Yes – inline images appear in the same `Attachment` collection and can be saved with `Attachment.save`.  
+- **Czy potrzebuję licencji do uruchomienia przykładów?** A temporary development license works for testing; a full license is required for production deployments.  
+- **Jakie formaty są obsługiwane przy wyodrębnianiu załączników?** MSG, EML, EMLX, MHTML, and PST files are all fully supported by Aspose.Email.  
+- **Czy istnieje sposób na automatyczne zapisywanie wyodrębnionych plików?** Absolutely – call `Attachment.save(filePath)` inside a loop to write each attachment to the filesystem.
 
 ## Co to jest extract email attachments java?
-`extract email attachments java` to proces programowego odczytywania wiadomości e‑mail (lub pliku skrzynki pocztowej) w Javie i zapisywania wszelkich załączonych plików w lokalnym systemie plików. Operacja ta pozwala automatyzować archiwizację dokumentów, skanowanie wirusów lub routowanie oparte na treści bez ręcznej interakcji użytkownika. Korzystając z Aspose.Email, możesz obsługiwać zwykłe, inline oraz załączniki zakodowane w TNEF jednolicie, niezależnie od pierwotnego formatu e‑mail.
+`extract email attachments java` oznacza odczytywanie e‑maila w Javie i zapisywanie jego załączonych plików na dysku. Ta operacja pozwala automatyzować archiwizację, skanowanie wirusów lub routing oparty na treści bez ręcznej interakcji użytkownika. Aspose.Email traktuje zwykłe, wbudowane i zakodowane w TNEF załączniki jednolicie, niezależnie od pierwotnego formatu e‑maila.
 
-## Dlaczego warto używać Aspose.Email dla Javy do wyodrębniania załączników e‑mail?
-- **Szerokie wsparcie formatów** – Obsługuje ponad 50 formatów wejściowych i wyjściowych, w tym MSG, EML, PST, MHTML i EMLX, bez konieczności posiadania Outlooka na maszynie hosta.  
-- **Czyste API Java** – Brak interakcji COM ani zależności specyficznych dla platformy, co czyni je idealnym dla środowisk Linux, Windows lub konteneryzowanych.  
-- **Przetwarzanie oparte na strumieniach** – Obsługuje skrzynki pocztowe liczące setki stron przy niskim zużyciu pamięci; ograniczeniem jest jedynie dostępna przestrzeń dyskowa.  
-- **Zaawansowana obsługa załączników** – Zapewnia wbudowane wsparcie dla zwykłych, inline oraz załączników zakodowanych w TNEF, osiągając 99,9 % skuteczności w obsłudze złożonych wiadomości Outlook.
+## Dlaczego używać Aspose.Email dla Javy do wyodrębniania załączników e‑mail?
+Używanie Aspose.Email dla Javy zapewnia niezawodny, niezależny od platformy sposób pracy z plikami e‑mail. Obsługuje szeroką gamę formatów, oferuje przetwarzanie oparte na strumieniach, aby utrzymać niskie zużycie pamięci, oraz zawiera jednolite API Attachment, które obsługuje zwykłe, wbudowane i zakodowane w TNEF pliki, co przyspiesza i zwiększa solidność tworzenia aplikacji.
+
+- **Szerokie pokrycie formatów** – Aspose.Email obsługuje **ponad 50** formatów wejściowych i wyjściowych, w tym MSG, EML, PST, MHTML i EMLX, bez wymogu posiadania Outlooka na maszynie hosta.  
+- **Czyste API Java** – Brak interakcji COM ani zależności specyficznych dla platformy, więc możesz uruchamiać na Linuxie, Windowsie lub w kontenerach Docker.  
+- **Przetwarzanie oparte na strumieniach** – Biblioteka może obsługiwać skrzynki pocztowe z **setkami tysięcy wiadomości**, utrzymując zużycie pamięci poniżej **200 MB**, ponieważ każda wiadomość jest strumieniowana, a nie w pełni wczytywana.  
+- **Zaawansowana obsługa załączników** – Zwykłe, wbudowane i zakodowane w TNEF załączniki są udostępniane przez jedyne API `Attachment`, zapewniając **99,9 % skuteczności** przy skomplikowanych wiadomościach Outlook.
 
 ## Wymagania wstępne
-- Java 8 lub wyższa.  
-- Biblioteka Aspose.Email for Java (pobierz z oficjalnej strony).  
+- Java 8 lub nowsza zainstalowana na Twojej maszynie deweloperskiej.  
+- Biblioteka Aspose.Email for Java (pobierz z oficjalnej strony Aspose).  
 - Tymczasowa lub pełna licencja Aspose do użytku produkcyjnego.  
 
 ## Jak wyodrębnić załączniki z pliku PST przy użyciu Aspose.Email dla Javy?
+Otwórz plik PST, przejdź do docelowego folderu, iteruj każdą wiadomość, pobierz jej załączniki i zapisz je na dysku – wszystko w kilku zwięzłych linijkach kodu Java. To podejście wykorzystuje możliwości strumieniowe Aspose.Email, zapewniając, że nawet duże skrzynki pocztowe są przetwarzane wydajnie bez wyczerpania pamięci systemowej.
 
-`PersonalStorage` reprezentuje plik PST i udostępnia metody dostępu do jego folderów i wiadomości.  
-`Message` reprezentuje pojedynczy e‑mail przechowywany w folderze PST.
+`PersonalStorage` jest klasą Aspose.Email reprezentującą plik PST na dysku.  
+`Message` jest obiektem modelującym pojedynczy e‑mail przechowywany w folderze PST.  
+`Attachment` reprezentuje dowolny plik załączony do `Message`, zarówno zwykły, jak i wbudowany.
 
-Otwórz PST za pomocą `PersonalStorage.fromFile`, przejdź do żądanego folderu i iteruj po każdym obiekcie `Message`, aby pobrać jego kolekcję `Attachment`. Wywołaj `Attachment.save` dla każdego elementu, aby zapisać plik na dysku. Ten wzorzec skaluje się do dużych plików PST, ponieważ API strumieniuje każdą wiadomość zamiast ładować całą skrzynkę do pamięci.
-
-### Przewodnik krok po kroku
 1. **Załaduj PST** – Utwórz instancję `PersonalStorage`, podając ścieżkę do pliku PST (oraz hasło, jeśli jest potrzebne).  
 2. **Wybierz folder** – Użyj `personalStorage.getRootFolder().getSubFolder("Inbox")` lub dowolnego innego folderu, który chcesz przetworzyć.  
-3. **Iteruj wiadomości** – Przejdź w pętli przez `folder.getContents()`; każdy element to obiekt `Message`.  
+3. **Iteruj wiadomości** – Przejdź pętlą po `folder.getContents()`; każdy element jest obiektem `Message`.  
 4. **Pobierz załączniki** – Wywołaj `message.getAttachments()` i iteruj po zwróconej kolekcji.  
-5. **Zapisz każdy załącznik** – Użyj `attachment.save("output/" + attachment.getName())`, aby zachować plik.
+5. **Zapisz każdy załącznik** – Użyj `attachment.save("output/" + attachment.getName())`, aby zapisać plik.
 
 ## Jak wyodrębnić załączniki z pliku MSG przy użyciu Aspose.Email dla Javy?
+`MailMessage` jest klasą Aspose.Email modelującą wiadomość e‑mail, którą można załadować z plików MSG, EML i innych formatów. Ładując plik MSG do obiektu MailMessage, możesz uzyskać dostęp do jego kolekcji załączników i zapisać każdy plik, upraszczając proces wyodrębniania dla pojedynczych wiadomości.
 
-`MailMessage` jest klasą Aspose.Email modelującą wiadomość e‑mail i może być wczytana z plików MSG, EML i innych formatów.
+`Attachment` (ta sama klasa co powyżej) reprezentuje zarówno zwykłe, jak i wbudowane pliki.
 
-Wczytaj plik MSG za pomocą `MailMessage.load`, a następnie wywołaj `mailMessage.getAttachments()`, aby uzyskać listę załączników. API traktuje obrazy inline tak samo jak zwykłe pliki, więc możesz je zapisać jednym wywołaniem `Attachment.save`. To podejście działa zarówno dla pojedynczych plików MSG, jak i strumieni MSG otrzymywanych przez sieć.
+1. Załaduj MSG przy użyciu `MailMessage.load("message.msg")`.  
+2. Wywołaj `mailMessage.getAttachments()`, aby uzyskać kolekcję.  
+3. Przejdź kolekcję i wywołaj `attachment.save("output/" + attachment.getName())` dla każdego pliku.
 
 ## Jak odczytać załączniki EML w Javie?
-`MailMessage` jest klasą Aspose.Email modelującą wiadomość e‑mail i może być wczytana z plików MSG, EML i innych formatów.
+`MailMessage` obsługuje również pliki EML, udostępniając każdą część MIME jako `Attachment`. Ładując plik EML, możesz wyliczyć jego załączniki, opcjonalnie filtrować je według dyspozycji lub rozmiaru i zapisać na dysku, co umożliwia prostą obróbkę standardowych wiadomości e‑mail.
 
-Użyj `MailMessage.load` na pliku `.eml`, a następnie uzyskaj dostęp do kolekcji `Attachments`. Biblioteka automatycznie parsuje części MIME, udostępniając każdy załącznik jako obiekt `Attachment`. Możesz także sprawdzić nagłówki `Content‑Disposition`, aby odróżnić załączniki inline od zwykłych, oraz opcjonalnie filtrować według typu pliku lub rozmiaru przed przetworzeniem.
+`MailMessage` obsługuje również pliki EML, udostępniając każdą część MIME jako `Attachment`. API automatycznie rozróżnia obrazy wbudowane od zwykłych plików za pomocą flagi `isInline()`.
+
+1. Załaduj EML przy użyciu `MailMessage.load("email.eml")`.  
+2. Uzyskaj dostęp do `mailMessage.getAttachments()`, aby pobrać wszystkie części.  
+3. Opcjonalnie filtruj według `attachment.getContentDisposition()` lub rozmiaru przed zapisem.  
+4. Zapisz każdy załącznik przy użyciu `attachment.save("output/" + attachment.getName())`.
 
 ## Typowe problemy i rozwiązania
-- **Zaszyfrowane pliki PST** – Podaj hasło przy tworzeniu instancji `PersonalStorage`: `PersonalStorage.fromFile("file.pst", "password")`.  
+- **Zaszyfrowane pliki PST** – Podaj hasło przy otwieraniu instancji `PersonalStorage`: `PersonalStorage.fromFile("file.pst", "password")`.  
 - **Duże strumienie załączników** – Preferuj `Attachment.save(outputStream)`, aby zapisać bezpośrednio do `FileOutputStream` i uniknąć ładowania całego pliku do pamięci.  
-- **Brakujące obrazy inline** – Upewnij się, że sprawdzasz `attachment.isInline()`; obrazy inline są nadal zwracane przez `getAttachments()` i mogą być zapisane jak każdy inny plik.  
-- **Wycieki pamięci** – Biblioteka automatycznie zwalnia wewnętrzne strumienie po zakończeniu `Attachment.save()`, ale zamykaj wszelkie własne strumienie, które otwierasz.
+- **Brak wbudowanych obrazów** – Sprawdź `attachment.isInline()`; wbudowane obrazy są nadal zwracane przez `getAttachments()` i mogą być zapisane jak każdy inny plik.  
+- **Wycieki pamięci** – Biblioteka automatycznie zwalnia wewnętrzne strumienie po zakończeniu `Attachment.save()`, ale zamykaj własne otwarte strumienie.
 
 ## Najczęściej zadawane pytania
 
 **Q: Jak wyodrębnić załączniki e‑mail z pojedynczego pliku MSG?**  
-A: Wczytaj plik za pomocą `MailMessage.load("file.msg")` i wywołaj `mailMessage.getAttachments()`; następnie iteruj i zapisz każdy załącznik.
+A: Załaduj plik przy użyciu `MailMessage.load("file.msg")` i wywołaj `mailMessage.getAttachments()`; następnie iteruj i zapisz każdy załącznik.
 
 **Q: Czy mogę wyodrębnić załączniki z zaszyfrowanych lub chronionych hasłem plików PST?**  
 A: Tak. Podaj hasło przy otwieraniu instancji `PersonalStorage`: `PersonalStorage.fromFile("file.pst", password)`.
 
-**Q: Jaka jest różnica między zwykłymi a inline załącznikami?**  
-A: Zwykłe załączniki są oddzielnymi plikami, natomiast załączniki inline są osadzone w treści e‑maila (często obrazy). Aspose.Email traktuje oba jako obiekty `Attachment`, umożliwiając jednolitą obsługę.
+**Q: Jaka jest różnica między zwykłymi a wbudowanymi załącznikami?**  
+A: Zwykłe załączniki są oddzielnymi plikami, natomiast wbudowane załączniki są osadzone w treści e‑maila (często obrazy). Aspose.Email traktuje oba jako obiekty `Attachment`, umożliwiając jednolite ich obsługiwanie.
 
 **Q: Czy istnieje limit rozmiaru załączników, które mogę wyodrębnić?**  
-A: Biblioteka strumieniuje dane, więc ograniczeniem jest jedynie dostępna pamięć i przestrzeń dyskowa, a nie rozmiar załącznika.
+A: Biblioteka strumieniuje dane, więc ograniczeniem jest jedynie dostępna pamięć i miejsce na dysku, a nie rozmiar załącznika.
 
 **Q: Czy muszę ręcznie zamykać strumienie po zapisaniu załączników?**  
-A: Gdy używasz `Attachment.save()`, biblioteka automatycznie zajmuje się zwalnianiem strumieni, ale jeśli otwierasz własne strumienie, pamiętaj o ich zamknięciu, aby uniknąć wycieków.
+A: Gdy używasz `Attachment.save()`, biblioteka automatycznie zarządza zamykaniem strumieni, ale jeśli otwierasz własne strumienie, pamiętaj o ich zamknięciu, aby uniknąć wycieków.
 
 ## Dodatkowe zasoby
 
-- [Dokumentacja Aspose.Email dla Javy](https://docs.aspose.com/email/java/)
-- [Referencja API Aspose.Email dla Javy](https://reference.aspose.com/email/java/)
-- [Pobierz Aspose.Email dla Javy](https://releases.aspose.com/email/java/)
+- [Dokumentacja Aspose.Email dla Javy]({{< relref "/java/" >}})
+- [Referencja API Aspose.Email dla Javy]({{< relref "/java/" >}})
+- [Pobierz Aspose.Email dla Javy]({{< relref "/java/" >}})
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
-- [Darmowe wsparcie](https://forum.aspose.com/)
+- [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 ### Dostępne samouczki
 
-- [Aspose.Email dla Javy: Efektywne parsowanie i zarządzanie załącznikami MSG](./aspose-email-java-master-msg-attachments-parsing/)
-- [Aspose.Email dla Javy: Jak efektywnie parsować i zapisywać załączniki e‑mail](./aspose-email-java-parse-save-attachments/)
-- [Wyodrębnianie załączników e‑mail z plików PST przy użyciu Aspose.Email dla Javy: Przewodnik krok po kroku](./extract-email-attachments-pst-aspose-java/)
-- [Wyodrębnianie załączników inline z plików MSG przy użyciu Aspose.Email w Javie](./extract-inline-attachments-msg-files-java-aspose-email/)
-- [Jak tworzyć i wysyłać e‑maile z załącznikami przy użyciu Aspose.Email dla Javy](./build-send-emails-attachments-aspose-email-java/)
-- [Jak wczytać i sprawdzić załączniki e‑mail przy użyciu Aspose.Email dla Javy: Przewodnik dewelopera](./aspose-email-java-load-inspect-attachments/)
-- [Jak zarządzać załącznikami EML przy użyciu Aspose.Email dla Javy: Kompletny przewodnik](./manage-eml-attachments-aspose-email-java/)
-- [Jak pobrać opisy zawartości załączników e‑mail przy użyciu Aspose.Email dla Javy](./retrieve-email-attachment-content-descriptions-aspose-email-java/)
-- [Wstawianie i zamiana załączników MSG przy użyciu Aspose.Email Java: Kompleksowy przewodnik](./mastering-attachment-manipulation-aspose-email-java/)
-- [Mistrzostwo w Aspose.Email Java: Obsługa załączników TNEF i techniki konwersji](./aspose-email-java-tnef-attachments-guide/)
-- [Mistrzostwo w obsłudze plików EML z załącznikami TNEF przy użyciu Aspose.Email dla Javy](./aspose-email-java-eml-tnef-handling/)
-- [Zachowanie załączników TNEF w plikach EML przy użyciu Aspose.Email dla Javy: Kompleksowy przewodnik](./preserve-tnef-attachments-eml-aspose-email-java/)
+- [Aspose.Email dla Javy: Efektywne parsowanie i zarządzanie załącznikami MSG]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
+- [Aspose.Email dla Javy: Jak efektywnie parsować i zapisywać załączniki e‑mail]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
+- [Wyodrębnianie załączników e‑mail z plików PST przy użyciu Aspose.Email dla Javy: Przewodnik krok po kroku]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [Wyodrębnianie wbudowanych załączników z plików MSG przy użyciu Aspose.Email w Javie]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
+- [Jak tworzyć i wysyłać e‑maile z załącznikami przy użyciu Aspose.Email dla Javy]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
+- [Jak ładować i przeglądać załączniki e‑mail przy użyciu Aspose.Email dla Javy: Przewodnik dla programistów]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
+- [Jak zarządzać załącznikami EML przy użyciu Aspose.Email dla Javy: Kompletny przewodnik]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
+- [Jak pobrać opisy zawartości załączników e‑mail przy użyciu Aspose.Email dla Javy]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
+- [Wstawianie i zamiana załączników MSG przy użyciu Aspose.Email Java: Kompletny przewodnik]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
+- [Mistrz Aspose.Email Java: Obsługa załączników TNEF i techniki konwersji]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
+- [Mistrz obsługi plików EML z załącznikami TNEF przy użyciu Aspose.Email dla Javy]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
+- [Zachowanie załączników TNEF w plikach EML przy użyciu Aspose.Email dla Javy: Kompletny przewodnik]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
 
-**Ostatnia aktualizacja:** 2026-05-23  
+### Powiązane samouczki
+
+- [Jak ładować i zapisywać pliki EML w Javie z Aspose.Email: Kompletny przewodnik]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
+- [Jak wyodrębnić załączniki e‑mail z plików EML przy użyciu Aspose.Email dla Javy – Kompletny przewodnik]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
+- [Wyodrębnianie załączników e‑mail w Javie – użycie Aspose.Email dla plików PST – Przewodnik krok po kroku]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+
+---
+
+**Ostatnia aktualizacja:** 2026-12-17  
 **Testowano z:** Aspose.Email for Java 24.9  
 **Autor:** Aspose
 
-## Powiązane samouczki
 
-- [Jak wczytać i zapisać pliki EML w Javie z Aspose.Email: Kompletny przewodnik](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
-- [Jak wyodrębnić załączniki e‑mail z plików EML przy użyciu Aspose.Email dla Javy – Kompletny przewodnik](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-- [Wyodrębnianie załączników e‑mail w Javie – przy użyciu Aspose.Email dla plików PST – Przewodnik krok po kroku](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
+
+
+
+
+
+
+```java
+// Example: Extract attachments from a PST file
+PersonalStorage pst = PersonalStorage.fromFile("sample.pst");
+FolderInfo inbox = pst.getRootFolder().getSubFolder("Inbox");
+for (MessageInfo msgInfo : inbox.getContents()) {
+    MailMessage msg = pst.extractMessage(msgInfo);
+    for (Attachment att : msg.getAttachments()) {
+        att.save("output/" + att.getName());
+    }
+}
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
-{{< blocks/products/products-backtop-button >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

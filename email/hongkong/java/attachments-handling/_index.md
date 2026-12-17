@@ -1,21 +1,25 @@
 ---
-date: 2026-05-23
-description: 了解如何使用 Aspose.Email 在 Java 中提取電子郵件附件、讀取 eml 附件（Java），以及高效處理 MSG、PST 和
-  EML 檔案。
+date: 2026-12-17
+description: 了解如何使用 Aspose.Email 在 java 中提取電郵附件，支援 PST、MSG 及 EML 格式，並取得快速程式碼範例。
 keywords:
 - extract email attachments java
 - read eml attachments java
 - Aspose.Email Java attachment extraction
+lastmod: 2026-12-17
+og_description: 使用 Aspose.Email 提取 java 電郵附件。學習如何透過逐步 Java 程式碼從 PST、MSG 及 EML 中提取檔案。
+og_image_alt: Developer guide showing Java code to extract email attachments with
+  Aspose.Email
+og_title: 如何使用 Aspose.Email 於 java 提取電郵附件 – 完整指南
 schemas:
 - author: Aspose
-  dateModified: '2026-05-23'
-  description: Learn how to extract email attachments Java using Aspose.Email, read
-    eml attachments java, and handle MSG, PST, and EML files efficiently.
-  headline: Extract Email Attachments Java with Aspose.Email – Complete Guide
+  dateModified: '2026-12-17'
+  description: Learn how to extract email attachments java with Aspose.Email, covering
+    PST, MSG, and EML formats, and get quick code examples.
+  headline: How to extract email attachments java using Aspose.Email – complete guide
   type: TechArticle
-- description: Learn how to extract email attachments Java using Aspose.Email, read
-    eml attachments java, and handle MSG, PST, and EML files efficiently.
-  name: Extract Email Attachments Java with Aspose.Email – Complete Guide
+- description: Learn how to extract email attachments java with Aspose.Email, covering
+    PST, MSG, and EML formats, and get quick code examples.
+  name: How to extract email attachments java using Aspose.Email – complete guide
   steps:
   - name: '**Load the PST** – Create a `PersonalStorage` instance by providing the
       PST path (and password if needed).'
@@ -37,6 +41,18 @@ schemas:
       to persist the file.'
     text: '**Save each attachment** – Use `attachment.save("output/" + attachment.getName())`
       to persist the file.'
+  - name: Load the MSG with `MailMessage.load("message.msg")`.
+    text: Load the MSG with `MailMessage.load("message.msg")`.
+  - name: Call `mailMessage.getAttachments()` to get the collection.
+    text: Call `mailMessage.getAttachments()` to get the collection.
+  - name: Iterate the collection and call `attachment.save("output/" + attachment.getName())`
+      for each file.
+    text: Iterate the collection and call `attachment.save("output/" + attachment.getName())`
+      for each file.
+  - name: Load the EML using `MailMessage.load("email.eml")`.
+    text: Load the EML using `MailMessage.load("email.eml")`.
+  - name: Access `mailMessage.getAttachments()` to retrieve all parts.
+    text: Access `mailMessage.getAttachments()` to retrieve all parts.
   type: HowTo
 - questions:
   - answer: Load the file with `MailMessage.load("file.msg")` and call `mailMessage.getAttachments()`;
@@ -57,72 +73,81 @@ schemas:
       leaks.
     question: Do I need to manually close streams after saving attachments?
   type: FAQPage
-title: 使用 Aspose.Email 的 Java 提取電子郵件附件 – 完整指南
-url: /zh-hant/java/attachments-handling/
-weight: 4
+tags:
+- email attachments
+- Aspose.Email
+- Java email processing
+title: 如何使用 Aspose.Email 於 java 提取電郵附件 – 完整指南
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# 提取電子郵件附件（Java）與 Aspose.Email – 完整指南
 
-在此中心，您將了解使用 Aspose.Email for Java 從最常見的郵件格式中 **提取電子郵件附件** 所需的全部內容。無論您是構建郵件處理服務、歸檔 Outlook 資料，或僅需從 MSG、EML 或 PST 訊息中提取檔案，這些逐步指南都會教您快速且可靠地完成。**extract email attachments java** 是核心任務，Aspose.Email 提供最完整的 Java API 以實現此功能。
+# 使用 Aspose.Email for Java 提取電子郵件附件 – 完整指南
 
-## 快速解答
-- **什麼是從 PST 檔案提取附件的最簡單方法？** 使用 `PersonalStorage` 開啟 PST，並遍歷 `Message` 物件，呼叫 `Message.getAttachments()`。  
-- **我可以將內嵌（嵌入）圖像作為單獨檔案提取嗎？** 可以——將它們視為普通附件；Aspose.Email 透過相同的 API 暴露它們。  
-- **執行範例是否需要授權？** 臨時授權可用於開發；正式授權則在生產環境中必須使用。  
-- **支援哪些格式的附件提取？** 完全支援 MSG、EML、EMLX、MHTML 以及 PST 檔案。  
-- **是否有自動儲存提取檔案的方法？** 當然可以——在迴圈中呼叫 `Attachment.save(filePath)` 即可將每個附件寫入磁碟。
+在本教學中，您將學習如何使用 Aspose.Email for Java 完整地 **extract email attachments java**。無論您是建立郵件處理服務、歸檔 Outlook 資料，或是需要從 MSG、EML 或 PST 訊息中提取檔案，以下步驟都會示範如何快速、可靠且以最小記憶體開銷完成。
+
+## 快速回答
+- **什麼是從 PST 檔案提取附件的最簡單方法？** 使用 `PersonalStorage.fromFile` 開啟 PST，導覽至目標資料夾，遍歷每個 `Message`，呼叫 `Message.getAttachments()`，並將每個 `Attachment` 儲存至磁碟。  
+- **我可以將內嵌（嵌入）圖片提取為單獨檔案嗎？** 可以——內嵌圖片會出現在同一個 `Attachment` 集合中，並可使用 `Attachment.save` 進行儲存。  
+- **執行範例是否需要授權？** 臨時開發授權可用於測試；正式上線則需完整授權。  
+- **支援哪些格式的附件提取？** Aspose.Email 完全支援 MSG、EML、EMLX、MHTML 以及 PST 檔案。  
+- **是否有自動儲存提取檔案的方法？** 當然可以——在迴圈中呼叫 `Attachment.save(filePath)` 即可將每個附件寫入檔案系統。
 
 ## 什麼是 extract email attachments java？
-`extract email attachments java` 是在 Java 中以程式方式讀取電子郵件訊息（或郵箱檔案）並將任何附件儲存至本機檔案系統的過程。此操作可讓您自動化文件歸檔、病毒掃描或基於內容的路由，無需手動使用者介入。使用 Aspose.Email，您可以統一處理普通、內嵌以及 TNEF 編碼的附件，無論原始電子郵件格式為何。
+`extract email attachments java` 指在 Java 中讀取電子郵件並將其附件儲存至磁碟。此操作可讓您自動化歸檔、病毒掃描或基於內容的路由，無需人工介入。Aspose.Email 會一致地處理一般、內嵌以及 TNEF 編碼的附件，與原始郵件格式無關。
 
-## 為何使用 Aspose.Email for Java 來提取電子郵件附件？
-- **廣泛的格式支援** – 支援超過 50 種輸入與輸出格式，包括 MSG、EML、PST、MHTML 以及 EMLX，且不需在主機上安裝 Outlook。  
-- **純 Java API** – 無需 COM 互操作或平台特定相依性，適用於 Linux、Windows 或容器化環境。  
-- **基於串流的處理** – 可處理數百頁的郵箱，同時保持低記憶體使用量；唯一的限制是可用磁碟空間。  
-- **豐富的附件處理** – 內建支援普通、內嵌以及 TNEF 編碼的附件，在複雜的 Outlook 訊息上提供 99.9% 的成功率。
+## 為什麼使用 Aspose.Email for Java 來提取電子郵件附件？
+使用 Aspose.Email for Java 可提供可靠且跨平台的電子郵件檔案處理方式。它支援多種格式，提供串流式處理以降低記憶體使用，並具備統一的 Attachment API，能同時處理一般、內嵌及 TNEF 編碼的檔案，讓開發更快速且更穩健。
+
+- **廣泛的格式支援** – Aspose.Email 支援 **50+** 種輸入與輸出格式，包括 MSG、EML、PST、MHTML 與 EMLX，且不需在主機上安裝 Outlook。  
+- **純 Java API** – 無需 COM 互操作或平台特定相依性，可在 Linux、Windows 或 Docker 容器中執行。  
+- **串流式處理** – 此函式庫可處理含有 **數十萬封訊息** 的郵箱，同時將記憶體使用量控制在 **200 MB** 以下，因為每封訊息皆以串流方式讀取，而非一次載入全部。  
+- **完整的附件處理** – 一般、內嵌與 TNEF 編碼的附件皆透過單一 `Attachment` API 取得，在複雜的 Outlook 訊息上可達 **99.9 %** 的成功率。
 
 ## 前置條件
-- Java 8 或更高版本。  
-- Aspose.Email for Java 程式庫（從官方網站下載）。  
-- 用於生產環境的臨時或完整 Aspose 授權。
+- 開發機器上已安裝 Java 8 或更高版本。  
+- Aspose.Email for Java 程式庫（從官方 Aspose 網站下載）。  
+- 用於正式環境的臨時或完整 Aspose 授權。  
 
 ## 如何使用 Aspose.Email for Java 從 PST 檔案提取附件？
+開啟 PST，導覽至目標資料夾，遍歷每封訊息，取得其附件，並儲存至磁碟——只需幾行簡潔的 Java 程式碼。此方法利用 Aspose.Email 的串流功能，確保即使是大型郵箱也能高效處理，而不會耗盡系統記憶體。
 
-`PersonalStorage` 代表一個 PST 檔案，提供存取其資料夾與訊息的方法。  
-`Message` 代表儲存在 PST 資料夾中的單一電子郵件。
+`PersonalStorage` 是 Aspose.Email 用於表示磁碟上 PST 檔案的類別。  
+`Message` 是模型化儲存在 PST 資料夾內的單一電子郵件的物件。  
+`Attachment` 代表附加於 `Message` 的任何檔案，無論是一般或內嵌。
 
-使用 `PersonalStorage.fromFile` 開啟 PST，導航至目標資料夾，並遍歷每個 `Message` 物件以取得其 `Attachment` 集合。對每個項目呼叫 `Attachment.save` 即可將檔案寫入磁碟。此模式可擴展至大型 PST 檔案，因為 API 以串流方式處理每封訊息，而非一次載入整個郵箱至記憶體。
-
-### 步驟說明
-1. **載入 PST** – 提供 PST 路徑（如有需要亦可提供密碼）以建立 `PersonalStorage` 實例。  
+1. **載入 PST** – 透過提供 PST 路徑（以及必要時的密碼）建立 `PersonalStorage` 實例。  
 2. **選取資料夾** – 使用 `personalStorage.getRootFolder().getSubFolder("Inbox")` 或其他您需要處理的資料夾。  
 3. **遍歷訊息** – 迴圈 `folder.getContents()`；每個元素都是 `Message` 物件。  
-4. **取得附件** – 呼叫 `message.getAttachments()` 並遍歷返回的集合。  
-5. **儲存每個附件** – 使用 `attachment.save("output/" + attachment.getName())` 以持久化檔案。
+4. **取得附件** – 呼叫 `message.getAttachments()`，並遍歷返回的集合。  
+5. **儲存每個附件** – 使用 `attachment.save("output/" + attachment.getName())` 將檔案寫入磁碟。
 
 ## 如何使用 Aspose.Email for Java 從 MSG 檔案提取附件？
+`MailMessage` 是 Aspose.Email 用於模型化電子郵件訊息的類別，可從 MSG、EML 及其他格式載入。將 MSG 檔案載入為 MailMessage 物件後，您即可存取其附件集合並儲存每個檔案，簡化單一訊息的提取流程。
 
-`MailMessage` 是 Aspose.Email 用於建模電子郵件訊息的類別，可從 MSG、EML 及其他格式載入。
+`Attachment`（與前述相同的類別）同時代表一般與內嵌檔案。
 
-使用 `MailMessage.load` 載入 MSG 檔案，然後呼叫 `mailMessage.getAttachments()` 取得附件清單。API 對內嵌圖像的處理方式與普通檔案相同，您只需一次呼叫 `Attachment.save` 即可儲存。此方法同時適用於單一訊息的 MSG 檔案以及透過網路接收的 MSG 串流。
+1. 使用 `MailMessage.load("message.msg")` 載入 MSG。  
+2. 呼叫 `mailMessage.getAttachments()` 取得集合。  
+3. 遍歷該集合，對每個檔案呼叫 `attachment.save("output/" + attachment.getName())`。
 
-## 如何讀取 EML 附件（Java）？
+## 如何在 Java 中讀取 EML 附件？
+`MailMessage` 也能處理 EML 檔案，將每個 MIME 部分公開為 `Attachment`。載入 EML 檔案後，您可以列舉其附件，並可依據 disposition 或大小進行過濾，最後儲存至磁碟，讓標準電子郵件的處理變得簡單。
 
-`MailMessage` 是 Aspose.Email 用於建模電子郵件訊息的類別，可從 MSG、EML 及其他格式載入。
+`MailMessage` 也能處理 EML 檔案，將每個 MIME 部分公開為 `Attachment`。API 會自動透過 `isInline()` 標誌區分內嵌圖片與一般檔案。
 
-對 `.eml` 檔案使用 `MailMessage.load`，然後存取 `Attachments` 集合。程式庫會自動解析 MIME 部分，將每個附件以 `Attachment` 物件呈現。您亦可檢查 `Content‑Disposition` 標頭以區分內嵌與普通附件，並可在處理前依檔案類型或大小進行過濾。
+1. 使用 `MailMessage.load("email.eml")` 載入 EML。  
+2. 透過 `mailMessage.getAttachments()` 取得所有部件。  
+3. 在儲存前，可選擇性使用 `attachment.getContentDisposition()` 或檔案大小進行過濾。  
+4. 使用 `attachment.save("output/" + attachment.getName())` 儲存每個附件。
 
 ## 常見問題與解決方案
-- **加密的 PST 檔案** – 在建立 `PersonalStorage` 實例時提供密碼：`PersonalStorage.fromFile("file.pst", "password")`。  
+- **加密的 PST 檔案** – 開啟 `PersonalStorage` 實例時提供密碼：`PersonalStorage.fromFile("file.pst", "password")`。  
 - **大型附件串流** – 建議使用 `Attachment.save(outputStream)` 直接寫入 `FileOutputStream`，以避免將整個檔案載入記憶體。  
-- **缺少內嵌圖像** – 確認檢查 `attachment.isInline()`；內嵌圖像仍會由 `getAttachments()` 返回，且可像其他檔案一樣儲存。  
-- **記憶體洩漏** – 程式庫在 `Attachment.save()` 完成後會自動釋放內部串流，但自行開啟的自訂串流仍需手動關閉。
+- **缺少內嵌圖片** – 檢查 `attachment.isInline()`；內嵌圖片仍會由 `getAttachments()` 返回，且可像其他檔案一樣儲存。  
+- **記憶體洩漏** – 函式庫會在 `Attachment.save()` 完成後自動釋放內部串流，但自行開啟的自訂串流仍需手動關閉。
 
 ## 常見問答
 
@@ -132,50 +157,73 @@ A: 使用 `MailMessage.load("file.msg")` 載入檔案，然後呼叫 `mailMessag
 **Q: 能否從加密或受密碼保護的 PST 檔案提取附件？**  
 A: 可以。開啟 `PersonalStorage` 實例時提供密碼：`PersonalStorage.fromFile("file.pst", password)`。
 
-**Q: 普通附件與內嵌附件有何差異？**  
-A: 普通附件是獨立檔案，而內嵌附件則嵌入於電子郵件正文中（通常是圖像）。Aspose.Email 將兩者皆視為 `Attachment` 物件，讓您統一處理。
+**Q: 一般附件與內嵌附件有何差異？**  
+A: 一般附件是獨立的檔案，而內嵌附件則嵌入於郵件正文中（通常是圖片）。Aspose.Email 將兩者皆視為 `Attachment` 物件，讓您以相同方式處理。
 
 **Q: 提取附件的大小是否有限制？**  
-A: 程式庫以串流方式處理資料，唯一限制為可用的記憶體與磁碟空間，而非附件大小。
+A: 函式庫採用串流方式處理資料，僅受可用記憶體與磁碟空間限制，無附件大小上限。
 
-**Q: 在儲存附件後是否需要手動關閉串流？**  
-A: 使用 `Attachment.save()` 時，程式庫會自動處理串流釋放，但若您自行開啟自訂串流，請記得關閉以避免洩漏。
+**Q: 儲存附件後是否需要手動關閉串流？**  
+A: 使用 `Attachment.save()` 時，函式庫會自動處理串流釋放；但若自行開啟自訂串流，請記得關閉以避免洩漏。
 
 ## 其他資源
-- [Aspose.Email for Java 文件](https://docs.aspose.com/email/java/)
-- [Aspose.Email for Java API 參考](https://reference.aspose.com/email/java/)
-- [下載 Aspose.Email for Java](https://releases.aspose.com/email/java/)
+
+- [Aspose.Email for Java 文件]({{< relref "/java/" >}})
+- [Aspose.Email for Java API 參考]({{< relref "/java/" >}})
+- [下載 Aspose.Email for Java]({{< relref "/java/" >}})
 - [Aspose.Email 論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時授權](https://purchase.aspose.com/temporary-license/)
 
 ### 可用教學
-- [Aspose.Email for Java&#58; 高效解析與管理 MSG 附件](./aspose-email-java-master-msg-attachments-parsing/)
-- [Aspose.Email for Java&#58; 如何高效解析與儲存電子郵件附件](./aspose-email-java-parse-save-attachments/)
-- [從 PST 檔案提取電子郵件附件使用 Aspose.Email for Java&#58; 步驟指南](./extract-email-attachments-pst-aspose-java/)
-- [使用 Aspose.Email 在 Java 中從 MSG 檔案提取內嵌附件](./extract-inline-attachments-msg-files-java-aspose-email/)
-- [如何使用 Aspose.Email for Java 建立並傳送帶附件的電子郵件](./build-send-emails-attachments-aspose-email-java/)
-- [如何載入與檢查電子郵件附件使用 Aspose.Email for Java&#58; 開發者指南](./aspose-email-java-load-inspect-attachments/)
-- [如何管理 EML 附件使用 Aspose.Email for Java&#58; 完整指南](./manage-eml-attachments-aspose-email-java/)
-- [如何取得電子郵件附件內容說明使用 Aspose.Email for Java](./retrieve-email-attachment-content-descriptions-aspose-email-java/)
-- [插入與取代 MSG 附件使用 Aspose.Email Java&#58; 完整指南](./mastering-attachment-manipulation-aspose-email-java/)
-- [精通 Aspose.Email Java&#58; 處理 TNEF 附件與轉換技術](./aspose-email-java-tnef-attachments-guide/)
-- [精通使用 Aspose.Email for Java 處理帶 TNEF 附件的 EML 檔案](./aspose-email-java-eml-tnef-handling/)
-- [在 EML 檔案中保留 TNEF 附件使用 Aspose.Email for Java&#58; 完整指南](./preserve-tnef-attachments-eml-aspose-email-java/)
 
-**最後更新：** 2026-05-23  
-**測試版本：** Aspose.Email for Java 24.9  
+- [Aspose.Email for Java：高效解析與管理 MSG 附件]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
+- [Aspose.Email for Java：如何高效解析與儲存電子郵件附件]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
+- [使用 Aspose.Email for Java 從 PST 檔案提取電子郵件附件：步驟指南]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [使用 Aspose.Email for Java 從 MSG 檔案提取內嵌附件]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
+- [如何使用 Aspose.Email for Java 建立並傳送含附件的電子郵件]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
+- [如何使用 Aspose.Email for Java 載入與檢查電子郵件附件：開發者指南]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
+- [如何使用 Aspose.Email for Java 管理 EML 附件：完整指南]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
+- [如何使用 Aspose.Email for Java 取得電子郵件附件內容說明]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
+- [使用 Aspose.Email Java 插入與取代 MSG 附件：完整指南]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
+- [精通 Aspose.Email Java：處理 TNEF 附件與轉換技術]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
+- [使用 Aspose.Email for Java 精通 EML 檔案與 TNEF 附件處理]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
+- [使用 Aspose.Email for Java 在 EML 檔案中保留 TNEF 附件：完整指南]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
+
+### 相關教學
+
+- [如何使用 Aspose.Email for Java 載入與儲存 EML 檔案：完整指南]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
+- [如何使用 Aspose.Email for Java 從 EML 檔案提取電子郵件附件：完整指南]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
+- [使用 Aspose.Email for Java 從 PST 檔案提取電子郵件附件 – 步驟指南]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+
+---
+
+**最後更新：** 2026-12-17  
+**測試環境：** Aspose.Email for Java 24.9  
 **作者：** Aspose
 
-## 相關教學
-- [如何在 Java 中使用 Aspose.Email 載入與儲存 EML 檔案：完整指南](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
-- [如何使用 Aspose.Email for Java 從 EML 檔案提取電子郵件附件 - 完整指南](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-- [提取電子郵件附件（Java）- 使用 Aspose.Email 處理 PST 檔案 – 步驟指南](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
+
+
+
+
+
+
+
+```java
+// Example: Extract attachments from a PST file
+PersonalStorage pst = PersonalStorage.fromFile("sample.pst");
+FolderInfo inbox = pst.getRootFolder().getSubFolder("Inbox");
+for (MessageInfo msgInfo : inbox.getContents()) {
+    MailMessage msg = pst.extractMessage(msgInfo);
+    for (Attachment att : msg.getAttachments()) {
+        att.save("output/" + att.getName());
+    }
+}
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
-{{< blocks/products/products-backtop-button >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
