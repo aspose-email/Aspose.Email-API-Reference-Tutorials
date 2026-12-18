@@ -1,22 +1,28 @@
 ---
-date: 2026-05-23
-description: Aspose.Email kullanarak Java'da e-posta eklerini nasıl çıkaracağınızı
-  öğrenin, Java ile eml eklerini okuyun ve MSG, PST ve EML dosyalarını verimli bir
-  şekilde işleyin.
+date: 2026-12-17
+description: Aspose.Email ile Java kullanarak e-posta eklerini nasıl çıkaracağınızı
+  öğrenin, PST, MSG ve EML formatlarını kapsar ve hızlı kod örnekleri alın.
 keywords:
 - extract email attachments java
 - read eml attachments java
 - Aspose.Email Java attachment extraction
+lastmod: 2026-12-17
+og_description: Aspose.Email kullanarak Java ile e-posta eklerini çıkarın. PST, MSG
+  ve EML dosyalarını adım adım Java kodu ile nasıl alacağınızı öğrenin.
+og_image_alt: Developer guide showing Java code to extract email attachments with
+  Aspose.Email
+og_title: Aspose.Email kullanarak Java ile e-posta eklerini nasıl çıkarılır – tam
+  rehber
 schemas:
 - author: Aspose
-  dateModified: '2026-05-23'
-  description: Learn how to extract email attachments Java using Aspose.Email, read
-    eml attachments java, and handle MSG, PST, and EML files efficiently.
-  headline: Extract Email Attachments Java with Aspose.Email – Complete Guide
+  dateModified: '2026-12-17'
+  description: Learn how to extract email attachments java with Aspose.Email, covering
+    PST, MSG, and EML formats, and get quick code examples.
+  headline: How to extract email attachments java using Aspose.Email – complete guide
   type: TechArticle
-- description: Learn how to extract email attachments Java using Aspose.Email, read
-    eml attachments java, and handle MSG, PST, and EML files efficiently.
-  name: Extract Email Attachments Java with Aspose.Email – Complete Guide
+- description: Learn how to extract email attachments java with Aspose.Email, covering
+    PST, MSG, and EML formats, and get quick code examples.
+  name: How to extract email attachments java using Aspose.Email – complete guide
   steps:
   - name: '**Load the PST** – Create a `PersonalStorage` instance by providing the
       PST path (and password if needed).'
@@ -38,6 +44,18 @@ schemas:
       to persist the file.'
     text: '**Save each attachment** – Use `attachment.save("output/" + attachment.getName())`
       to persist the file.'
+  - name: Load the MSG with `MailMessage.load("message.msg")`.
+    text: Load the MSG with `MailMessage.load("message.msg")`.
+  - name: Call `mailMessage.getAttachments()` to get the collection.
+    text: Call `mailMessage.getAttachments()` to get the collection.
+  - name: Iterate the collection and call `attachment.save("output/" + attachment.getName())`
+      for each file.
+    text: Iterate the collection and call `attachment.save("output/" + attachment.getName())`
+      for each file.
+  - name: Load the EML using `MailMessage.load("email.eml")`.
+    text: Load the EML using `MailMessage.load("email.eml")`.
+  - name: Access `mailMessage.getAttachments()` to retrieve all parts.
+    text: Access `mailMessage.getAttachments()` to retrieve all parts.
   type: HowTo
 - questions:
   - answer: Load the file with `MailMessage.load("file.msg")` and call `mailMessage.getAttachments()`;
@@ -58,124 +76,158 @@ schemas:
       leaks.
     question: Do I need to manually close streams after saving attachments?
   type: FAQPage
-title: Java ile Aspose.Email kullanarak E-posta Eklerini Çıkarma – Tam Kılavuz
-url: /tr/java/attachments-handling/
-weight: 4
+tags:
+- email attachments
+- Aspose.Email
+- Java email processing
+title: Aspose.Email kullanarak Java ile e-posta eklerini nasıl çıkarılır – tam rehber
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Aspose.Email ile Java'da E-posta Eklerini Çıkarma – Tam Kılavuz
 
-Bu merkezde, Aspose.Email for Java kullanarak en yaygın posta formatlarından **extract email attachments** işlemini gerçekleştirmek için ihtiyacınız olan her şeyi keşfedeceksiniz. İster bir posta işleme servisi oluşturuyor olun, Outlook verilerini arşivliyor olun ya da sadece MSG, EML veya PST mesajlarından dosyaları çıkarmanız gerekiyor olsun, bu adım‑adım kılavuzlar bunu hızlı ve güvenilir bir şekilde nasıl yapacağınızı gösterir. **extract email attachments java** temel görevdir ve Aspose.Email bunu başarmak için en kapsamlı Java API'sini sunar.
+# E-posta eklerini Java ile Aspose.Email kullanarak çıkarma – tam kılavuz
+
+Bu öğreticide **extract email attachments java** konusunu baştan sona Aspose.Email for Java kullanarak öğreneceksiniz. İster bir posta işleme servisi oluşturuyor olun, Outlook verilerini arşivliyor olun ya da MSG, EML veya PST mesajlarından dosya çekmeniz gerekiyor olsun, aşağıdaki adımlar bunu hızlı, güvenilir ve minimum bellek yüküyle nasıl yapacağınızı gösterir.
 
 ## Hızlı Yanıtlar
-- **PST dosyasından ekleri çıkarmanın en kolay yolu nedir?** PST'yi açmak ve `Message` nesneleri üzerinde döngü yapmak için `PersonalStorage` kullanın, `Message.getAttachments()` metodunu çağırın.  
-- **Satır içi (gömülü) görüntüleri ayrı dosyalar olarak çıkarabilir miyim?** Evet – bunları normal ekler gibi ele alın; Aspose.Email aynı API üzerinden bunları sunar.  
-- **Örnekleri çalıştırmak için lisansa ihtiyacım var mı?** Geliştirme için geçici bir lisans yeterlidir; üretim için tam lisans gereklidir.  
-- **Ek çıkarma için hangi formatlar destekleniyor?** MSG, EML, EMLX, MHTML ve PST dosyaları tamamen desteklenir.  
-- **Çıkarılan dosyaları otomatik olarak kaydetmenin bir yolu var mı?** Kesinlikle – her ek'i diske yazmak için bir döngü içinde `Attachment.save(filePath)` çağırın.
+- **PST dosyasından ekleri çıkarmanın en kolay yolu nedir?** Open the PST with `PersonalStorage.fromFile`, navigate to the desired folder, iterate each `Message`, call `Message.getAttachments()`, and save each `Attachment` to disk.  
+- **Satır içi (gömülü) görüntüleri ayrı dosyalar olarak çıkarabilir miyim?** Yes – inline images appear in the same `Attachment` collection and can be saved with `Attachment.save`.  
+- **Örnekleri çalıştırmak için lisansa ihtiyacım var mı?** A temporary development license works for testing; a full license is required for production deployments.  
+- **Ek çıkarma için hangi formatlar destekleniyor?** MSG, EML, EMLX, MHTML, and PST files are all fully supported by Aspose.Email.  
+- **Çıkarılan dosyaları otomatik olarak kaydetmenin bir yolu var mı?** Absolutely – call `Attachment.save(filePath)` inside a loop to write each attachment to the filesystem.
 
 ## extract email attachments java nedir?
-`extract email attachments java`, Java'da bir e-posta mesajını (veya posta kutusu dosyasını) programlı olarak okuyup ekli dosyaları yerel dosya sistemine kaydetme işlemidir. Bu işlem, belge arşivleme, virüs tarama veya içerik‑tabanlı yönlendirme gibi görevleri manuel kullanıcı etkileşimi olmadan otomatikleştirmenizi sağlar. Aspose.Email kullanarak, orijinal e-posta formatı ne olursa olsun, normal, satır içi ve TNEF‑kodlu ekleri tek tip şekilde işleyebilirsiniz.
+`extract email attachments java` Java'da bir e-posta okuma ve ekli dosyalarını diske kaydetme anlamına gelir. Bu işlem, arşivleme, virüs tarama veya içerik‑tabanlı yönlendirmeyi manuel kullanıcı etkileşimi olmadan otomatikleştirmenizi sağlar. Aspose.Email, orijinal e-posta formatına bakılmaksızın, normal, satır içi ve TNEF‑kodlu ekleri aynı şekilde işler.
 
-## Aspose.Email for Java ile e-posta eklerini çıkarmak neden tercih edilmeli?
-- **Geniş format kapsamı** – MSG, EML, PST, MHTML ve EMLX dahil olmak üzere 50+ giriş ve çıkış formatını, host makinede Outlook gerektirmeden destekler.  
-- **Saf Java API** – COM etkileşimi veya platform‑özel bağımlılıkları yoktur, bu da Linux, Windows veya konteyner ortamları için idealdir.  
-- **Akış‑tabanlı işleme** – Çok sayfalı posta kutularını düşük bellek kullanımıyla işler; tek sınırlama mevcut disk alanıdır.  
-- **Zengin ek işleme** – Normal, satır içi ve TNEF‑kodlu ekler için yerleşik destek sunar, karmaşık Outlook mesajlarında %99,9 başarı oranı sağlar.
+## Aspose.Email for Java'ı e-posta eklerini çıkarmak için neden kullanmalısınız?
+Aspose.Email for Java, e-posta dosyalarıyla çalışmak için güvenilir, platform‑bağımsız bir yol sunar. Geniş bir format yelpazesini destekler, bellek kullanımını düşük tutmak için akış‑tabanlı işleme sunar ve normal, satır içi ve TNEF‑kodlu dosyaları yöneten birleşik bir Attachment API'si içerir; bu da geliştirmeyi daha hızlı ve daha sağlam hâle getirir.
+
+- **Geniş format kapsamı** – Aspose.Email, **50+** giriş ve çıkış formatını destekler, MSG, EML, PST, MHTML ve EMLX dahil, host makinede Outlook gerektirmez.  
+- **Saf Java API** – COM etkileşimi veya platform‑özel bağımlılıkları yoktur, bu yüzden Linux, Windows veya Docker konteynerlerinde çalıştırabilirsiniz.  
+- **Akış‑tabanlı işleme** – Kütüphane, **yüz binlerce mesaj** içeren posta kutularını **200 MB** altında bellek kullanımıyla işleyebilir, çünkü her mesaj tam olarak yüklenmek yerine akış olarak işlenir.  
+- **Zengin ek işleme** – Normal, satır içi ve TNEF‑kodlu ekler tek bir `Attachment` API'si üzerinden sunulur, karmaşık Outlook mesajlarında **%99,9** başarı oranı sağlar.
 
 ## Önkoşullar
-- Java 8 ve üzeri.  
-- Aspose.Email for Java kütüphanesi (resmi siteden indirin).  
-- Üretim kullanımı için geçici veya tam Aspose lisansı.  
+- Geliştirme makinenizde Java 8 veya daha üst bir sürüm yüklü.  
+- Aspose.Email for Java kütüphanesi (resmi Aspose sitesinden indirin).  
+- Üretim kullanımı için geçici veya tam bir Aspose lisansı.
 
 ## Aspose.Email for Java kullanarak PST dosyasından ekleri nasıl çıkarabilirsiniz?
-`PersonalStorage`, bir PST dosyasını temsil eder ve klasörlerine ve mesajlarına erişim sağlayan yöntemler sunar. `Message`, bir PST klasöründe depolanan bireysel e-postayı temsil eder.
+PST'yi açın, hedef klasöre gidin, her mesajı yineleyin, eklerini alın ve diske kaydedin – tüm bunlar birkaç kısa Java kod satırıyla yapılır. Bu yaklaşım, Aspose.Email’in akış yeteneklerini kullanarak büyük posta kutularının bile sistem belleğini tüketmeden verimli bir şekilde işlenmesini sağlar.
 
-PST'yi `PersonalStorage.fromFile` ile açın, istediğiniz klasöre gidin ve her `Message` nesnesi üzerinden `Attachment` koleksiyonunu alın. Her öğe için `Attachment.save` çağırarak dosyayı diske yazın. Bu desen, API her mesajı akış olarak işlediği için büyük PST dosyalarına da ölçeklenir; tüm posta kutusunu belleğe yüklemez.
+`PersonalStorage` diskteki bir PST dosyasını temsil eden Aspose.Email sınıfıdır.  
+`Message` bir PST klasöründe depolanan bireysel e-postayı modelleyen nesnedir.  
+`Attachment` bir `Message`e eklenmiş herhangi bir dosyayı temsil eder; normal ya da satır içi olsun.
 
-### Adım‑Adım Kılavuz
-1. **PST'yi Yükleyin** – PST yolunu (ve gerekirse şifreyi) sağlayarak bir `PersonalStorage` örneği oluşturun.  
-2. **Bir klasör seçin** – `personalStorage.getRootFolder().getSubFolder("Inbox")` veya işlemek istediğiniz başka bir klasörü kullanın.  
-3. **Mesajları döngüye alın** – `folder.getContents()` üzerinden döngü yapın; her öğe bir `Message` nesnesidir.  
-4. **Ekleri alın** – `message.getAttachments()` metodunu çağırın ve dönen koleksiyonu döngüleyin.  
-5. **Her eki kaydedin** – `attachment.save("output/" + attachment.getName())` kullanarak dosyayı kalıcı hale getirin.
+1. **PST'yi yükleyin** – PST yolunu (ve gerekirse şifreyi) sağlayarak bir `PersonalStorage` örneği oluşturun.  
+2. **Bir klasör seçin** – `personalStorage.getRootFolder().getSubFolder("Inbox")` kullanın veya işlemek istediğiniz başka bir klasörü seçin.  
+3. **Mesajları yineleyin** – `folder.getContents()` üzerinden döngü oluşturun; her öğe bir `Message` nesnesidir.  
+4. **Ekleri alın** – `message.getAttachments()` çağırın ve dönen koleksiyonu yineleyin.  
+5. **Her eki kaydedin** – Dosyayı kalıcı hale getirmek için `attachment.save("output/" + attachment.getName())` kullanın.
 
 ## Aspose.Email for Java kullanarak MSG dosyasından ekleri nasıl çıkarabilirsiniz?
-`MailMessage`, bir e-posta mesajını modelleyen Aspose.Email sınıfıdır ve MSG, EML ve diğer formatlardan yüklenebilir.
+`MailMessage` MSG, EML ve diğer formatlardan yüklenebilen bir e-posta mesajını modelleyen Aspose.Email sınıfıdır. Bir MSG dosyasını MailMessage nesnesine yükleyerek ek koleksiyonuna erişebilir ve her dosyayı kaydedebilirsiniz; bu, tek mesajlar için çıkarma sürecini basitleştirir.
 
-MSG dosyasını `MailMessage.load` ile yükleyin, ardından ek listesini elde etmek için `mailMessage.getAttachments()` çağırın. API satır içi görüntüleri normal dosyalar gibi ele alır, bu yüzden `Attachment.save` ile tek bir çağrıyla kaydedebilirsiniz. Bu yaklaşım tek‑mesaj MSG dosyaları ve ağ üzerinden alınan MSG akışları için de çalışır.
+`Attachment` (yukarıdaki aynı sınıf) hem normal hem de satır içi dosyaları temsil eder.
 
-## EML eklerini Java'da nasıl okuyabilirsiniz?
-`MailMessage`, bir e-posta mesajını modelleyen Aspose.Email sınıfıdır ve MSG, EML ve diğer formatlardan yüklenebilir.
+1. `MailMessage.load("message.msg")` ile MSG dosyasını yükleyin.  
+2. Koleksiyonu almak için `mailMessage.getAttachments()` çağırın.  
+3. Koleksiyonu yineleyin ve her dosya için `attachment.save("output/" + attachment.getName())` çağırın.
 
-`.eml` dosyası üzerinde `MailMessage.load` kullanın, ardından `Attachments` koleksiyonuna erişin. Kütüphane MIME bölümlerini otomatik olarak ayrıştırır ve her ek'i bir `Attachment` nesnesi olarak sunar. `Content‑Disposition` başlıklarını inceleyerek satır içi ve normal ekleri ayırabilir, ayrıca dosya türü veya boyutuna göre filtreleme yapabilirsiniz.
+## Java'da EML eklerini nasıl okuyabilirsiniz?
+`MailMessage` aynı zamanda EML dosyalarını da işler, her MIME bölümünü bir `Attachment` olarak ortaya çıkarır. Bir EML dosyasını yükleyerek eklerini listeleyebilir, isteğe bağlı olarak durum ya da boyuta göre filtreleyebilir ve diske kaydedebilirsiniz; bu, standart e-posta mesajlarının doğrudan işlenmesini sağlar.
 
-## Yaygın Sorunlar ve Çözümler
-- **Şifreli PST dosyaları** – `PersonalStorage` örneğini oluştururken şifreyi sağlayın: `PersonalStorage.fromFile("file.pst", "password")`.  
-- **Büyük ek akışları** – `Attachment.save(outputStream)` kullanarak doğrudan bir `FileOutputStream`'e yazın ve tüm dosyayı belleğe yüklemekten kaçının.  
-- **Eksik satır içi görüntüler** – `attachment.isInline()` kontrol ettiğinizden emin olun; satır içi görüntüler `getAttachments()` tarafından hâlâ döndürülür ve diğer dosyalar gibi kaydedilebilir.  
-- **Bellek sızıntıları** – Kütüphane, `Attachment.save()` tamamlandığında iç akışları otomatik olarak kapatır, ancak kendiniz açtığınız özel akışları kapatmayı unutmayın.
+`MailMessage` aynı zamanda EML dosyalarını da işler, her MIME bölümünü bir `Attachment` olarak ortaya çıkarır.  
+API, `isInline()` bayrağı aracılığıyla satır içi görüntüleri normal dosyalardan otomatik olarak ayırır.
+
+1. `MailMessage.load("email.eml")` kullanarak EML'yi yükleyin.  
+2. Tüm bölümleri almak için `mailMessage.getAttachments()` erişin.  
+3. Kaydetmeden önce isteğe bağlı olarak `attachment.getContentDisposition()` veya boyuta göre filtreleyin.  
+4. `attachment.save("output/" + attachment.getName())` ile her eki kaydedin.
+
+## Yaygın sorunlar ve çözümler
+- **Şifreli PST dosyaları** – `PersonalStorage` örneğini açarken şifreyi sağlayın: `PersonalStorage.fromFile("file.pst", "password")`.  
+- **Büyük ek akışları** – Tüm dosyayı belleğe yüklemek yerine doğrudan bir `FileOutputStream`'e yazmak için `Attachment.save(outputStream)` tercih edin.  
+- **Eksik satır içi görüntüler** – `attachment.isInline()` kontrol edin; satır içi görüntüler `getAttachments()` tarafından hâlâ döndürülür ve diğer dosyalar gibi kaydedilebilir.  
+- **Bellek sızıntıları** – Kütüphane, `Attachment.save()` tamamlandığında iç akışları otomatik olarak kapatır, ancak kendiniz açtığınız özel akışları kapatmayı unutmayın.  
 
 ## Sıkça Sorulan Sorular
 
-**S: Tek bir MSG dosyasından e-posta eklerini nasıl çıkarırım?**  
-C: Dosyayı `MailMessage.load("file.msg")` ile yükleyin ve `mailMessage.getAttachments()` çağırın; ardından döngüyle her eki kaydedin.
+**Q: Tek bir MSG dosyasından e-posta eklerini nasıl çıkarırım?**  
+A: Dosyayı `MailMessage.load("file.msg")` ile yükleyin ve `mailMessage.getAttachments()` çağırın; ardından yineleyerek her eki kaydedin.
 
-**S: Şifreli veya parola korumalı PST dosyalarından ekleri çıkarabilir miyim?**  
-C: Evet. `PersonalStorage` örneğini açarken şifreyi sağlayın: `PersonalStorage.fromFile("file.pst", password)`.
+**Q: Şifreli veya parola‑korumalı PST dosyalarından ekleri çıkarabilir miyim?**  
+A: Evet. `PersonalStorage` örneğini açarken şifreyi sağlayın: `PersonalStorage.fromFile("file.pst", password)`.
 
-**S: Normal ve satır içi ekler arasındaki fark nedir?**  
-C: Normal ekler ayrı dosyalardır, satır içi ekler ise e-posta gövdesine gömülüdür (genellikle görüntüler). Aspose.Email her ikisini de `Attachment` nesneleri olarak ele alır, böylece aynı şekilde işleyebilirsiniz.
+**Q: Normal ve satır içi ekler arasındaki fark nedir?**  
+A: Normal ekler ayrı dosyalardır, satır içi ekler ise e-posta gövdesine gömülüdür (genellikle görüntüler). Aspose.Email her ikisini de `Attachment` nesneleri olarak ele alır, böylece aynı şekilde işleyebilirsiniz.
 
-**S: Çıkarabileceğim eklerin boyutu için bir limit var mı?**  
-C: Kütüphane veriyi akış olarak işler, bu yüzden sınırlama yalnızca mevcut bellek ve disk alanıdır, ek boyutu değil.
+**Q: Çıkarabileceğim eklerin boyutu için bir limit var mı?**  
+A: Kütüphane verileri akış olarak işler, bu yüzden yalnızca mevcut bellek ve disk alanı ile sınırlısınız, ek boyutu ile değil.
 
-**S: Ekleri kaydettikten sonra akışları manuel olarak kapatmam gerekiyor mu?**  
-C: `Attachment.save()` kullandığınızda kütüphane akışların kapatılmasını otomatik olarak halleder, ancak özel akışlar açtıysanız sızıntıyı önlemek için kapatmayı unutmayın.
+**Q: Ekleri kaydettikten sonra akışları manuel olarak kapatmam gerekir mi?**  
+A: `Attachment.save()` kullandığınızda kütüphane akışların kapatılmasını otomatik olarak halleder, ancak özel akışlar açtıysanız sızıntıyı önlemek için onları kapatmayı unutmayın.
 
-## Ek Kaynaklar
+## Ek kaynaklar
 
-- [Aspose.Email for Java Belgeleri](https://docs.aspose.com/email/java/)
-- [Aspose.Email for Java API Referansı](https://reference.aspose.com/email/java/)
-- [Aspose.Email for Java'ı İndir](https://releases.aspose.com/email/java/)
-- [Aspose.Email Forum](https://forum.aspose.com/c/email)
+- [Aspose.Email for Java Belgeleri]({{< relref "/java/" >}})
+- [Aspose.Email for Java API Referansı]({{< relref "/java/" >}})
+- [Aspose.Email for Java'ı İndir]({{< relref "/java/" >}})
+- [Aspose.Email Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
-### Mevcut Eğitimler
+### Mevcut öğreticiler
 
-- [Aspose.Email for Java: MSG Eklerini Verimli Şekilde Ayrıştırma ve Yönetme](./aspose-email-java-master-msg-attachments-parsing/)
-- [Aspose.Email for Java: E-posta Eklerini Verimli Şekilde Ayrıştırma ve Kaydetme](./aspose-email-java-parse-save-attachments/)
-- [Aspose.Email for Java ile PST Dosyalarından E-posta Eklerini Çıkarma: Adım‑Adım Kılavuz](./extract-email-attachments-pst-aspose-java/)
-- [Aspose.Email ile Java'da MSG Dosyalarından Satır İçi Ekleri Çıkarma](./extract-inline-attachments-msg-files-java-aspose-email/)
-- [Aspose.Email for Java Kullanarak Ekli E-postalar Oluşturma ve Gönderme](./build-send-emails-attachments-aspose-email-java/)
-- [Aspose.Email for Java ile E-posta Eklerini Yükleme ve İnceleme: Geliştirici Kılavuzu](./aspose-email-java-load-inspect-attachments/)
-- [Aspose.Email for Java ile EML Eklerini Yönetme: Tam Kılavuz](./manage-eml-attachments-aspose-email-java/)
-- [Aspose.Email for Java ile E-posta Eklerinin İçerik Açıklamalarını Alma](./retrieve-email-attachment-content-descriptions-aspose-email-java/)
-- [Aspose.Email Java ile MSG Eklerini Ekleme ve Değiştirme: Kapsamlı Kılavuz](./mastering-attachment-manipulation-aspose-email-java/)
-- [Aspose.Email Java: TNEF Eklerini İşleme ve Dönüştürme Teknikleri](./aspose-email-java-tnef-attachments-guide/)
-- [Aspose.Email for Java ile TNEF Ekli EML Dosyalarını Yönetme](./aspose-email-java-eml-tnef-handling/)
-- [Aspose.Email for Java ile EML Dosyalarında TNEF Eklerini Korumak: Kapsamlı Kılavuz](./preserve-tnef-attachments-eml-aspose-email-java/)
+- [Aspose.Email for Java: MSG Eklerini Verimli Şekilde Ayrıştırma ve Yönetme]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
+- [Aspose.Email for Java: E-posta Eklerini Verimli Şekilde Ayrıştırma ve Kaydetme]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
+- [Aspose.Email for Java kullanarak PST Dosyalarından E-posta Eklerini Çıkarma: Adım Adım Kılavuz]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [Aspose.Email ile Java'da MSG Dosyalarından Satır İçi Ekleri Çıkarma]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
+- [Aspose.Email for Java kullanarak Ekli E-postalar Oluşturma ve Gönderme]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
+- [Aspose.Email for Java kullanarak E-posta Eklerini Yükleme ve İnceleme: Geliştirici Kılavuzu]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
+- [Aspose.Email for Java ile EML Eklerini Yönetme: Tam Kılavuz]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
+- [Aspose.Email for Java kullanarak E-posta Eklerinin İçerik Açıklamalarını Alma]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
+- [Aspose.Email Java ile MSG Eklerini Ekleme ve Değiştirme: Kapsamlı Kılavuz]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
+- [Aspose.Email Java'da Ustalaşın: TNEF Eklerini İşleme ve Dönüştürme Teknikleri]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
+- [Aspose.Email for Java ile TNEF Ekli EML Dosyalarını Yönetme]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
+- [Aspose.Email for Java ile EML Dosyalarında TNEF Eklerini Korumak: Kapsamlı Kılavuz]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
 
-**Son Güncelleme:** 2026-05-23  
+### İlgili öğreticiler
+
+- [Aspose.Email ile Java'da EML Dosyalarını Yükleme ve Kaydetme: Tam Kılavuz]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
+- [Aspose.Email for Java kullanarak EML Dosyalarından E-posta Eklerini Çıkarma - Tam Kılavuz]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
+- [Aspose.Email for PST Dosyaları ile Java'da E-posta Eklerini Çıkarma – Adım Adım Kılavuz]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+
+---
+
+**Son Güncelleme:** 2026-12-17  
 **Test Edilen Versiyon:** Aspose.Email for Java 24.9  
 **Yazar:** Aspose
 
-## İlgili Eğitimler
 
-- [Aspose.Email ile Java'da EML Dosyalarını Yükleme ve Kaydetme: Tam Kılavuz](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
-- [Aspose.Email for Java ile EML Dosyalarından E-posta Eklerini Çıkarma - Tam Kılavuz](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-- [Aspose.Email ile PST Dosyalarından E-posta Eklerini Çıkarma - Adım‑Adım Kılavuz](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
+
+
+
+
+
+
+```java
+// Example: Extract attachments from a PST file
+PersonalStorage pst = PersonalStorage.fromFile("sample.pst");
+FolderInfo inbox = pst.getRootFolder().getSubFolder("Inbox");
+for (MessageInfo msgInfo : inbox.getContents()) {
+    MailMessage msg = pst.extractMessage(msgInfo);
+    for (Attachment att : msg.getAttachments()) {
+        att.save("output/" + att.getName());
+    }
+}
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
-{{< blocks/products/products-backtop-button >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
