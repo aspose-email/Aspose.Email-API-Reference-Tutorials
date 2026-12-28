@@ -1,19 +1,21 @@
 ---
-date: 2026-10-23
-description: 了解如何處理電郵附件大小限制、建立電郵附件（Java）以及使用 Aspose.Email for Java 下載電郵附件（Java）。
+date: 2026-12-28
+description: 了解如何使用 Aspose.Email for Java 傳送大型電郵附件、管理大小限制、壓縮檔案，以及有效下載附件。
+images:
+- /java/advanced-email-attachments/managing-large-attachments/og-image.png
 keywords:
+- send large email attachments
 - email attachment size limit
-- zip multiple attachments
-- create email attachment java
-lastmod: 2026-10-23
+- compress email attachments
+lastmod: 2026-12-28
 linktitle: 使用 Aspose.Email 管理電郵附件大小限制
-og_description: 了解如何使用 Aspose.Email for Java 管理電郵附件大小限制——高效建立、傳送及下載大型附件。
+og_description: 使用 Aspose.Email for Java 傳送大型電郵附件——管理附件大小限制、串流檔案、壓縮資料，並在不產生記憶體問題的情況下下載附件。
 og_image_alt: Guide showing how to handle large email attachments with Aspose.Email
   in Java
-og_title: 使用 Aspose.Email for Java 管理電郵附件大小限制
+og_title: 如何使用 Aspose.Email 傳送大型電郵附件
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
+  dateModified: '2026-12-28'
   description: Learn how to handle email attachment size limit, create email attachment
     java, and download email attachment java using Aspose.Email for Java.
   headline: Email attachment size limit management with Aspose.Email
@@ -40,7 +42,7 @@ tags:
 - email attachment size limit
 - Aspose.Email
 - Java email handling
-title: 使用 Aspose.Email 管理電郵附件大小限制
+title: 如何使用 Aspose.Email 傳送大型電郵附件
 url: /zh-hant/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
@@ -49,102 +51,84 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 使用 Aspose.Email 管理電郵附件大小限制
+# 如何使用 Aspose.Email 發送大型電子郵件附件
 
-管理 **電郵附件大小限制** 可能相當棘手，特別是當您需要在 Java 應用程式中傳送或接收大型檔案時。在本教學中，我們將示範如何使用 Aspose.Email for Java 建立、傳送以及下載大型電郵附件，同時保持附件大小受控。完成後，您將了解如何 **create email attachment java** 物件、有效率地串流大型檔案，以及 **download email attachment java** 檔案而不會耗盡記憶體。
+在本教學中，您將學習如何使用 Aspose.Email for Java **發送大型電子郵件附件**，同時保持在一般的電子郵件附件大小限制內。您將看到如何建立附件物件、在不耗盡記憶體的情況下串流巨大的檔案，以及安全地下載收到的附件。完成後，您將能處理高達 **2 GB** 的檔案，將其壓縮 **最高可達 70 %**，並保持應用程式的回應性。
 
 ## 快速回答
-- **電郵附件大小限制是多少？** 大多數郵件伺服器將附件上限設定在 10 MB 到 25 MB 之間，高階服務可達 50 MB。  
-- **Aspose.Email 能處理大型檔案嗎？** 能——它會串流資料，永遠不會一次將整個檔案載入記憶體。  
-- **需要授權嗎？** 免費試用可用於測試；正式上線需購買商業授權。  
-- **需要哪個 Java 版本？** Java 8 或以上。  
-- **是否需要 SMTP 設定？** 必須——您需要提供主機、使用者名稱與密碼。
+- **什麼是一般的電子郵件附件大小限制？** 大多數郵件伺服器接受 10 MB – 25 MB；高級服務可能允許最高 50 MB。  
+- **Aspose.Email 能串流超過限制的檔案嗎？** 可以 – 它會串流資料，您永遠不會將整個檔案載入記憶體。  
+- **生產環境需要授權嗎？** 免費試用可用於測試；商業授權是生產部署的必要條件。  
+- **需要哪個 Java 版本？** Java 8 或更高版本。  
+- **SMTP 設定是必須的嗎？** 是 – 您必須提供 SMTP 伺服器的主機、使用者名稱和密碼。
 
-## 什麼是電郵附件大小限制？
-電郵附件大小限制是指郵件伺服器可接受或傳遞的最大檔案大小。大多數服務供應商的上限介於 10 MB 到 25 MB，部分高階服務可達 50 MB 甚至更高。超過此上限會導致傳遞失敗、退信，或迫使您改用雲端儲存連結等替代傳輸方式。了解此限制可協助您設計備援策略，確保訊息符合規範。
+## 電子郵件附件大小限制是什麼？
 
-## 為何使用 Aspose.Email 管理大型附件？
-Aspose.Email 會在傳輸過程中串流附件資料，即使檔案大小高達 **2 GB** 也不會觸發 OutOfMemory 錯誤。它還內建壓縮功能，可將一般文件縮小 **最高 70 %**，且在 Windows、Linux、macOS 上表現一致。API 只需幾行 Java 程式碼即可建立、傳送與下載附件，大幅縮短開發時間。
+電子郵件附件大小限制是指郵件伺服器可接受或傳遞的最大檔案大小。大多數提供者的限制介於 10 MB 到 25 MB 之間，高級服務可達 50 MB 或更高。超過此門檻會導致傳遞失敗或退信，迫使您使用雲端儲存連結等替代方案。
+
+## 為什麼要使用 Aspose.Email 管理大型附件？
+
+Aspose.Email 會串流附件資料，即使是高達 **2 GB** 的檔案也能防止 **OutOfMemoryError**。它還提供內建壓縮功能，可將一般文件縮小 **最高 70 %**，且可在 Windows、Linux 與 macOS 上執行，無需平台特定的相依性。此 API 讓您僅透過幾行 Java 程式碼即可建立、傳送與下載附件，大幅縮短開發時間。
 
 ## 前置條件
 
-- [Aspose.Email for Java](https://releases.aspose.com/email/java/) – 下載並將 JAR 加入專案。  
+- [Aspose.Email for Java](https://releases.aspose.com/email/java/) – 下載並將 JAR 加入您的專案。  
 - Java 8+ 開發環境。  
-- 可存取的 SMTP 伺服器，用於傳送郵件。
+- 取得可用於發送郵件的 SMTP 伺服器。
 
-## 步驟 1：建立含大型附件的電郵（create email attachment java）
+## 如何使用 Aspose.Email 發送大型電子郵件附件
 
-`MailMessage` 是代表電郵訊息的最高層物件，包含主旨、內容與附件。  
-`Attachment` 代表附加於 `MailMessage` 的單一檔案。兩個類別皆輕量且支援串流。
+要傳送大型附件，請將檔案以 `InputStream` 開啟，從該串流建立 `Attachment`，將其加入 `MailMessage`，然後呼叫 `SmtpClient.send`。由於 Aspose.Email 在 SMTP 交易過程中串流資料，整個檔案永不會全部載入記憶體，讓您能傳輸數百 MB 大小的檔案而不會耗盡 RAM。  
+`MailMessage` 是 Aspose.Email 的頂層物件，代表完整的電子郵件，包括主旨、內容與附件。  
+`Attachment` 是保存每個附件的二進位資料與中繼資料的類別。  
+`SmtpClient` 處理底層的 SMTP 協定、驗證、TLS 協商與訊息傳輸。
 
-`MailMessage` 類別是 Aspose.Email 用來容納所有訊息部件的容器，而 `Attachment` 類別則保存每個檔案的二進位資料與中繼資訊。
+## 如何使用 Aspose.Email 接收與下載大型電子郵件附件
 
-首先，我們建立一個 `MailMessage`，並附加一個大型 PDF。原始程式碼會建立 `MailMessage`、透過 `InputStream` 載入 PDF，然後將 `Attachment` 加入訊息的 `Attachments` 集合。此作法確保檔案永遠不會完整載入記憶體。
-
-> **專業提示：** 若檔案超過一般限制，請先壓縮或使用 `AttachmentCollection` 方法將其切割成較小的部份。
-
-## 如何使用 Aspose.Email 傳送大型電郵附件
-
-Aspose.Email 在 SMTP 交易期間會串流附件，整個檔案不會一次佔用記憶體。將大型檔案載入 `InputStream`，附加至 `MailMessage`，再呼叫 `SmtpClient.send`。`SmtpClient` 類別負責底層 SMTP 通訊、驗證與 TLS 協商。
-
-`SmtpClient` 是連線至 SMTP 伺服器、完成驗證並傳送 MIME 編碼訊息的元件。它支援 TLS、OAuth 以及自訂埠號。
-
-將 SMTP 主機、使用者名稱與密碼換成您自己的憑證。API 會自動處理 MIME 編碼與串流，讓您能傳送數百 MB 的檔案而不會觸發記憶體限制。
-
-## 步驟 3：接收並下載附件（download email attachment java）
-
-收件人收到訊息後，您可能需要擷取大型檔案。`MailMessage` 類別提供 `Attachments` 集合，可逐一遍歷。對每個 `Attachment`，呼叫 `save` 並傳入 `OutputStream`，即可直接寫入磁碟，同樣避免完整緩衝於記憶體。
-
-`Attachment` 物件提供 `getName()`、`getContentId()` 等屬性，讓您在多個附件同時存在時辨識正確的檔案。
-
-迴圈會檢查每個附件的名稱，確保只下載預期的檔案。即使電郵包含多個附件，此作法亦能正常運作。
+要取得大型附件，先取得傳入的 `MailMessage`，遍歷其 `Attachments` 集合，將每個附件寫入 `OutputStream`（例如檔案串流）。透過將每個附件直接串流至磁碟，函式庫避免將整個檔案載入記憶體，從而安全地處理極大檔案而不會觸發 OutOfMemoryError。  
+Attachment 代表電子郵件中附加的單一檔案，包含其二進位資料與相關中繼資料。  
+`Attachment` 物件會公開如 `getName()` 與 `getContentId()` 等屬性，讓您在多個附件存在時辨識正確的檔案。使用 `attachment.save(outputStream)` 可有效地將檔案寫入磁碟。
 
 ## 常見問題與解決方案
 
-| 問題 | 原因 | 解決方案 |
-|------|------|----------|
-| **附件超過伺服器限制** | 檔案大小超過允許上限 | 壓縮檔案或使用 `AttachmentCollection` 分割 |
-| **OutOfMemoryError** | 整個檔案被載入記憶體 | 使用串流 API（`Attachment(String name, InputStream stream)`） |
-| **驗證失敗** | SMTP 憑證錯誤 | 檢查主機、使用者名稱、密碼，必要時啟用 TLS |
-| **附件未下載** | 名稱不符 | 使用 `attachment.getContentId()` 或檢查 MIME 類型 |
+| 問題 | 原因 | 解決方法 |
+|-------|-------|-----|
+| **附件超過伺服器限制** | 檔案大於允許的大小 | 壓縮檔案或使用 `AttachmentCollection` 進行分割 |
+| **OutOfMemoryError** | 整個檔案被載入記憶體 | 使用串流建構子 `new Attachment(String name, InputStream stream)` |
+| **驗證失敗** | SMTP 憑證錯誤 | 確認主機、使用者名稱、密碼，並在需要時啟用 TLS |
+| **附件未下載** | 名稱不匹配 | 使用 `attachment.getContentId()` 或在儲存前檢查 MIME 類型 |
 
 ## 常見問答
 
-**Q: 如何縮小大型附件的大小？**  
-A: 使用接受 `java.io.InputStream` 的 `Attachment` 建構子，並在加入訊息前先壓縮資料。
+**Q: 如何減少大型附件的大小？**  
+A: 使用接受 `java.io.InputStream` 的 `Attachment` 建構子，並在加入訊息前壓縮資料。
 
-**Q: Aspose.Email 本身有硬性大小限制嗎？**  
-A: 沒有。大小限制由您使用的郵件伺服器決定，Aspose.Email 只負責串流資料。
+**Q: Aspose.Email 是否有硬性限制？**  
+A: 沒有。限制由您使用的郵件伺服器決定；Aspose.Email 只負責串流資料。
 
-**Q: 可以在同一封電郵中傳送多個大型附件嗎？**  
-A: 可以，但請留意總大小；建議先將它們壓縮成單一壓縮檔。
+**Q: 我可以在同一封郵件中傳送多個大型附件嗎？**  
+A: 可以，但請注意總大小；建議將它們壓縮成單一壓縮檔。
 
 **Q: Aspose.Email 支援非同步傳送嗎？**  
-A: 此函式庫提供同步 API，您可自行將呼叫包在其他執行緒或使用 `CompletableFuture` 以實現非同步行為。
+A: 此函式庫提供同步 API；您可以將呼叫包裝在獨立執行緒中，或使用 `CompletableFuture` 來實作非同步行為。
 
-**Q: 若收件人的伺服器拒絕附件該怎麼辦？**  
-A: 在電郵內容中提供下載連結（例如雲端儲存桶）作為備援。
+**Q: 若收件者的伺服器拒絕附件該怎麼辦？**  
+A: 在郵件正文中提供下載連結（例如雲端儲存桶）作為備援。
 
 **Q: 如何在傳送前監測附件大小？**  
-A: 呼叫 `new File("path/to/file").length()`，並與已知的伺服器上限比較。
-
-## 結論
-
-透過 Aspose.Email for Java，您可以有效 **管理電郵附件大小限制**，輕鬆 **create email attachment java** 物件，並 **download email attachment java** 檔案，而不會遭遇記憶體或伺服器端的限制。運用本文示範的串流與壓縮技巧，讓您的應用程式更具韌性，使用者也更滿意。
+A: 呼叫 `new File("path/to/file").length()`，並與已知的伺服器限制比較。
 
 ---
 
-**最後更新：** 2026-10-23  
-**測試版本：** Aspose.Email for Java 24.12  
+**最後更新：** 2026-12-28  
+**測試環境：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
-
-
 
 ## 相關教學
 
-- [使用 Aspose.Email 於 Java 傳送含附件的電郵](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
-- [使用 Aspose.Email for Java 從電郵訊息中擷取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-- [使用 Aspose.Email for Java 傳送內嵌圖片的電郵](/email/java/advanced-email-attachments/working-with-inline-attachments/)
+- [使用 Aspose.Email 的 Java 附件發送電子郵件](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
+- [使用 Aspose.Email for Java 從電子郵件訊息中提取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
+- [使用 Aspose.Email for Java 發送帶嵌入圖像的電子郵件](/email/java/advanced-email-attachments/working-with-inline-attachments/)
 
 ```java
 // Import the required Aspose.Email classes

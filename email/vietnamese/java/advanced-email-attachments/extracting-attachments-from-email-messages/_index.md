@@ -1,33 +1,33 @@
 ---
-date: 2026-10-23
-description: Tìm hiểu cách lưu tệp đính kèm email bằng Aspose Email for Java. Hướng
-  dẫn chi tiết này chỉ ra cách trích xuất tệp từ các tin nhắn MSG hoặc EML và lưu
-  chúng vào thư mục.
-keywords:
-- save email attachments
-- how to extract attachments
-- extract attachments to folder
-- extract msg attachments
-- read msg file java
-lastmod: 2026-10-23
-linktitle: Trích xuất tệp đính kèm từ tin nhắn email trong Aspose.Email
-og_description: Tìm hiểu cách lưu tệp đính kèm email bằng Aspose Email for Java. Hướng
-  dẫn này sẽ chỉ dẫn bạn cách trích xuất tệp từ các tin nhắn MSG hoặc EML và lưu chúng
+date: 2026-12-28
+description: Tìm hiểu cách lưu tệp đính kèm bằng Aspose Email for Java. Hướng dẫn
+  từng bước này cho thấy cách trích xuất tệp từ tin nhắn MSG hoặc EML và lưu chúng
   vào thư mục.
+images:
+- /java/advanced-email-attachments/extracting-attachments-from-email-messages/og-image.png
+keywords:
+- how to save attachments
+- how to extract attachments
+- save attachments to folder
+- extract attachments to folder
+- read msg file java
+lastmod: 2026-12-28
+linktitle: Trích xuất Tệp Đính Kèm từ Tin Nhắn Email trong Aspose.Email
+og_description: Tìm hiểu cách lưu tệp đính kèm với Aspose Email for Java. Hướng dẫn
+  này sẽ đưa bạn qua quá trình trích xuất tệp từ tin nhắn MSG hoặc EML và lưu chúng
+  vào thư mục chỉ trong vài dòng mã.
 og_image_alt: 'Developer guide: save email attachments with Aspose Email for Java'
-og_title: Cách lưu tệp đính kèm email bằng Aspose Email for Java
+og_title: Cách lưu tệp đính kèm với Aspose Email for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
-  description: Learn how to save email attachments using Aspose Email for Java. This
-    step‑by‑step guide shows extracting files from MSG or EML messages and storing
-    them to a folder.
-  headline: How to save email attachments with Aspose Email for Java
+  dateModified: '2026-12-28'
+  description: Learn how to save attachments using Aspose Email for Java. This step‑by‑step
+    guide shows extracting files from MSG or EML messages and storing them to a folder.
+  headline: How to save attachments with Aspose Email for Java
   type: TechArticle
-- description: Learn how to save email attachments using Aspose Email for Java. This
-    step‑by‑step guide shows extracting files from MSG or EML messages and storing
-    them to a folder.
-  name: How to save email attachments with Aspose Email for Java
+- description: Learn how to save attachments using Aspose Email for Java. This step‑by‑step
+    guide shows extracting files from MSG or EML messages and storing them to a folder.
+  name: How to save attachments with Aspose Email for Java
   steps:
   - name: create a Java project
     text: Start a new Maven, Gradle, or plain IDE project. No special configuration
@@ -69,7 +69,7 @@ tags:
 - Java email processing
 - msg extraction
 - save attachments
-title: Cách lưu tệp đính kèm email bằng Aspose Email for Java
+title: Cách lưu tệp đính kèm với Aspose Email for Java
 url: /vi/java/advanced-email-attachments/extracting-attachments-from-email-messages/
 weight: 13
 ---
@@ -78,45 +78,97 @@ weight: 13
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cách lưu tệp đính kèm email bằng Aspose Email cho Java
+# Cách lưu tệp đính kèm với Aspose Email cho Java
 
-Khi bạn cần **lưu tệp đính kèm email** từ các tệp MSG hoặc EML, Aspose Email cho Java giúp công việc trở nên dễ dàng. Trong **bài hướng dẫn Aspose Email** này, chúng tôi sẽ hướng dẫn bạn mọi thứ cần biết để **trích xuất và lưu tệp đính kèm email** từ một tệp MSG hoặc EML, từng bước một. Khi kết thúc hướng dẫn, bạn sẽ có một chương trình Java sẵn sàng chạy, lấy mọi tệp đính kèm từ một tin nhắn và lưu chúng vào đĩa.
+Khi bạn cần **lưu tệp đính kèm email** từ các tệp MSG hoặc EML, hướng dẫn này chỉ ra **cách lưu tệp đính kèm** bằng cách sử dụng Aspose Email cho Java, giúp công việc trở nên dễ dàng. Khi kết thúc tutorial, bạn sẽ có một chương trình Java sẵn sàng chạy, trích xuất mọi tệp đính kèm từ một tin nhắn và lưu chúng vào thư mục bạn chọn.
 
 ## Câu trả lời nhanh
-- **Thư viện tôi cần là gì?** Aspose Email cho Java (tải xuống từ trang chính thức).  
-- **Các định dạng tệp nào được hỗ trợ?** MSG, EML, MIME, và hơn 30 định dạng bổ sung.  
-- **Tôi có cần giấy phép cho việc phát triển không?** Bản dùng thử miễn phí đủ cho việc thử nghiệm; giấy phép thương mại cần thiết cho môi trường sản xuất.  
+- **Thư viện tôi cần là gì?** Aspose Email for Java (tải xuống từ trang chính thức).  
+- **Các định dạng tệp nào được hỗ trợ?** MSG, EML, MIME, và hơn 30 định dạng khác.  
+- **Tôi có cần giấy phép cho việc phát triển không?** Bản dùng thử miễn phí hoạt động cho việc thử nghiệm; giấy phép thương mại cần thiết cho môi trường sản xuất.  
 - **Cần bao nhiêu dòng mã?** Ít hơn 20 dòng để lưu tất cả tệp đính kèm.  
-- **Có thể chạy trên bất kỳ hệ điều hành nào không?** Có – Java đa nền tảng, vì vậy mã hoạt động trên Windows, Linux và macOS.
+- **Tôi có thể chạy trên bất kỳ hệ điều hành nào không?** Có – Java đa nền tảng, vì vậy mã hoạt động trên Windows, Linux và macOS.
 
 ## “Trích xuất tệp đính kèm email” là gì?
 Việc trích xuất tệp đính kèm email có nghĩa là đọc một tệp email, xác định mỗi tệp đính kèm (PDF, hình ảnh, tài liệu, v.v.), và ghi các tệp đó vào một thư mục trên máy tính hoặc máy chủ của bạn. Điều này hữu ích cho việc lưu trữ, khai thác dữ liệu, hoặc đưa các tệp đính kèm vào các quy trình downstream.
 
-## Tại sao nên dùng Aspose Email cho Java để lưu tệp đính kèm email?
-Aspose Email hỗ trợ **hơn 50 định dạng đầu vào và đầu ra** — bao gồm MSG, EML và MIME thô — và có thể xử lý các tin nhắn hàng trăm trang mà không cần tải toàn bộ tệp vào bộ nhớ. Thư viện thuần Java, **không yêu cầu phụ thuộc native bên ngoài**, và tải các tin nhắn lớn lên tới 500 MB trong vòng chưa đầy hai giây trên phần cứng tiêu chuẩn, làm cho nó trở thành lựa chọn hiệu năng cao cho việc trích xuất quy mô doanh nghiệp.
+## Cách lưu tệp đính kèm từ tin nhắn email?
+Lớp `MailMessage` đại diện cho một tin nhắn email được tải vào bộ nhớ. Tải email bằng `MailMessage.load`, lấy các tệp đính kèm qua `message.getAttachments()`, và gọi phương thức `save` của mỗi tệp đính kèm với thư mục đích. Mô hình ba bước này hoạt động cho các tệp MSG, EML và MIME thô, và đảm bảo mọi tệp được ghi đúng.
 
 ## Cách trích xuất tệp đính kèm từ tệp msg
-Dưới đây là hướng dẫn ngắn gọn, từng bước, bao phủ mọi thứ từ thiết lập dự án đến việc lưu mỗi tệp đính kèm vào đĩa.
+Lớp `MailMessage` là lớp cốt lõi của Aspose.Email, đại diện cho một tin nhắn email duy nhất trong bộ nhớ.  
+Lớp `Attachment` là đối tượng cấp cao nhất của Aspose Email mô hình hoá mỗi tệp đính kèm. Sau khi tải tin nhắn, bạn chỉ cần lặp qua bộ sưu tập các tệp đính kèm và lưu mỗi tệp.
 
-### Câu trả lời trực tiếp
-Lớp `MailMessage` là lớp chính trong Aspose.Email mô hình hoá một email và cho phép tải từ các định dạng MSG, EML hoặc MIME.  
-Lớp `Attachment` đại diện cho một tệp được đính kèm vào email và cung cấp các phương thức để truy cập nội dung và lưu nó vào đĩa.  
+> **Mẹo chuyên nghiệp:** Sử dụng `message.getAttachments().size()` để xác minh rằng tin nhắn thực sự chứa tệp đính kèm trước khi vào vòng lặp.
 
-Để trích xuất tệp đính kèm từ các tệp MSG, tải tin nhắn bằng `MailMessage.load`, lấy bộ sưu tập tệp đính kèm qua `message.getAttachments()`, và lặp qua mỗi đối tượng `Attachment`, gọi phương thức `save` của nó với thư mục đầu ra mong muốn. Cách tiếp cận ba bước đơn giản này xử lý bất kỳ số lượng tệp đính kèm nào một cách hiệu quả.
+## Cách lưu tệp đính kèm vào thư mục?
+Xác định đường dẫn thư mục có thể ghi và truyền nó vào phương thức `save` của mỗi đối tượng `Attachment`. Thư viện tạo tệp với tên gốc, giữ nguyên phần mở rộng và kiểu nội dung, vì vậy bạn không cần các bước chuyển đổi bổ sung. Cách tiếp cận này hoạt động cho bất kỳ số lượng tệp đính kèm nào và duy trì siêu dữ liệu gốc của chúng.
 
-### Yêu cầu trước
+## Yêu cầu trước
 1. **Java Development Environment** – JDK 8 hoặc cao hơn đã được cài đặt.  
-2. **Aspose Email cho Java** – Tải thư viện từ [download Aspose Email for Java](https://releases.aspose.com/email/java/) và thêm vào dự án của bạn.  
+2. **Aspose Email for Java** – Tải thư viện từ [download Aspose Email for Java](https://releases.aspose.com/email/java/) và thêm vào dự án của bạn.  
 3. **Email Message** – Một tệp MSG hoặc EML chứa một hoặc nhiều tệp đính kèm.
 
-### Bước 1: tạo dự án Java
-Bắt đầu một dự án Maven, Gradle, hoặc dự án IDE thuần. Không cần cấu hình đặc biệt nào ngoài bố cục dự án Java tiêu chuẩn.
+## Bước 1: tạo dự án Java
+Bắt đầu một dự án Maven, Gradle hoặc IDE thông thường mới. Không cần cấu hình đặc biệt nào ngoài bố cục dự án Java tiêu chuẩn.
 
-### Bước 2: thêm thư viện Aspose Email
-Đặt JAR đã tải vào classpath của dự án. Nếu bạn dùng Maven, thêm dependency như trong tài liệu chính thức (cùng JAR được tham chiếu bởi liên kết ở trên).
+## Bước 2: thêm thư viện Aspose Email
+Đặt JAR đã tải xuống vào classpath của dự án. Nếu bạn dùng Maven, thêm phụ thuộc như được mô tả trong tài liệu chính thức (JAR giống nhau được tham chiếu bởi liên kết ở trên).
 
-### Bước 3: viết mã trích xuất
-Lớp `MailMessage` là đối tượng cấp cao nhất của Aspose Email đại diện cho một tệp email duy nhất trong bộ nhớ. Lớp `Attachment` mô hình hoá mỗi tệp đính kèm. Sau khi tải tin nhắn, bạn chỉ cần lặp qua bộ sưu tập tệp đính kèm và lưu mỗi tệp.
+## Bước 3: viết mã trích xuất
+`MailMessage` là lớp cốt lõi của Aspose.Email, đại diện cho một tin nhắn email duy nhất trong bộ nhớ.  
+`Attachment` mô hình hoá mỗi tệp đính kèm và cung cấp phương thức `save` để ghi nội dung ra đĩa. Sau khi tải tin nhắn, lặp qua `message.getAttachments()` và gọi `attachment.save(outputFolder)` cho mỗi mục.
+
+## Bước 4: biên dịch và chạy
+Chạy chương trình từ IDE hoặc dòng lệnh. Nếu mọi thứ đã được thiết lập đúng, các tệp đính kèm sẽ xuất hiện trong thư mục bạn đã chỉ định.
+
+## Các vấn đề thường gặp & khắc phục
+
+| Vấn đề | Nguyên nhân | Giải pháp |
+|-------|------------|-----------|
+| **Không có tệp đính kèm nào được lưu** | Đường dẫn tệp sai hoặc tin nhắn không có tệp đính kèm | Xác minh đường dẫn tin nhắn và kiểm tra `message.getAttachments().size()` trước vòng lặp. |
+| **Bị từ chối truy cập khi lưu** | Quyền thư mục đích | Chọn thư mục mà tiến trình Java có quyền ghi, hoặc chạy chương trình với quyền cao hơn. |
+| **Định dạng tệp không được hỗ trợ** | Sử dụng phiên bản Aspose Email cũ | Cập nhật lên phiên bản Aspose Email for Java mới nhất. |
+
+## Câu hỏi thường gặp
+
+**Q: Làm sao tôi có thể tải Aspose Email cho Java?**  
+A: Bạn có thể tải Aspose Email cho Java từ trang web tại [download Aspose Email for Java](https://releases.aspose.com/email/java/).
+
+**Q: Tôi có thể sử dụng Aspose Email cho Java trong các dự án thương mại của mình không?**  
+A: Có, Aspose Email cho Java có thể được sử dụng trong cả dự án cá nhân và thương mại. Kiểm tra chi tiết giấy phép trên trang web để biết thêm thông tin.
+
+**Q: Có tài liệu nào cho Aspose Email cho Java không?**  
+A: Chắc chắn! Bạn có thể tìm tài liệu cho Aspose Email cho Java tại [Aspose Email for Java documentation](https://reference.aspose.com/email/java/).
+
+**Q: Aspose Email cho Java hỗ trợ những định dạng email nào?**  
+A: Aspose Email cho Java hỗ trợ nhiều định dạng email, bao gồm MSG, EML và các định dạng khác. Tham khảo tài liệu để có danh sách đầy đủ các định dạng được hỗ trợ.
+
+**Q: Tôi có thể nhận hỗ trợ cho Aspose Email cho Java ở đâu?**  
+A: Đối với bất kỳ hỗ trợ kỹ thuật hoặc thắc mắc nào, bạn có thể liên hệ với đội ngũ hỗ trợ của Aspose qua các kênh hỗ trợ của họ.
+
+## Kết luận
+Lưu tệp đính kèm email là một nhiệm vụ phổ biến trong các ứng dụng xử lý email, và với Aspose Email cho Java bạn có thể thực hiện nó chỉ trong vài dòng mã. Dù bạn cần **lưu tệp đính kèm từ các tệp MSG** hay tự động hoá việc trích xuất hàng loạt trên hàng ngàn tin nhắn, thư viện cung cấp giải pháp đáng tin cậy, đa nền tảng. Tích hợp đoạn mã này vào các dự án Java hiện có và bắt đầu xử lý tệp đính kèm ngay hôm nay.
+
+---
+
+**Cập nhật lần cuối:** 2026-12-28  
+**Kiểm tra với:** Aspose.Email for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
+
+## Hướng dẫn liên quan
+
+- [Trích xuất tệp đính kèm email Java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/attachments-handling/)
+- [Trích xuất tệp đính kèm nội tuyến từ tệp Msg bằng Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
+- [Aspose Email Java Master – Phân tích tệp đính kèm Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
+
+
+
+
+
+
+
+
 
 ```java
 import com.aspose.email.MailMessage;
@@ -135,52 +187,6 @@ public class ExtractAttachments {
     }
 }
 ```
-
-> **Pro tip:** Sử dụng `message.getAttachments().size()` để xác minh rằng tin nhắn thực sự chứa tệp đính kèm trước khi vào vòng lặp.
-
-### Bước 4: biên dịch và chạy
-Chạy chương trình từ IDE hoặc dòng lệnh. Nếu mọi thứ được thiết lập đúng, các tệp đính kèm sẽ xuất hiện trong thư mục bạn chỉ định.
-
-## Các vấn đề thường gặp & khắc phục
-
-| Vấn đề | Lý do | Giải pháp |
-|-------|--------|----------|
-| **Không có tệp đính kèm nào được lưu** | Đường dẫn tệp sai hoặc tin nhắn không có tệp đính kèm | Xác minh đường dẫn tin nhắn và kiểm tra `message.getAttachments().size()` trước khi vào vòng lặp. |
-| **Bị từ chối truy cập khi lưu** | Quyền thư mục đích | Chọn một thư mục mà quá trình Java có quyền ghi, hoặc chạy chương trình với quyền nâng cao. |
-| **Định dạng tệp không được hỗ trợ** | Sử dụng phiên bản Aspose Email cũ | Cập nhật lên phiên bản Aspose Email for Java mới nhất. |
-
-## Câu hỏi thường gặp
-
-**Q: Làm thế nào để tải Aspose Email cho Java?**  
-A: Bạn có thể tải Aspose Email cho Java từ trang web tại [download Aspose Email for Java](https://releases.aspose.com/email/java/).
-
-**Q: Tôi có thể sử dụng Aspose Email cho Java trong các dự án thương mại của mình không?**  
-A: Có, Aspose Email cho Java có thể được sử dụng trong cả dự án cá nhân và thương mại. Kiểm tra chi tiết giấy phép trên trang web để biết thêm thông tin.
-
-**Q: Có tài liệu nào cho Aspose Email cho Java không?**  
-A: Chắc chắn! Bạn có thể tìm tài liệu cho Aspose Email cho Java tại [Aspose Email for Java documentation](https://reference.aspose.com/email/java/).
-
-**Q: Aspose Email cho Java hỗ trợ những định dạng email nào?**  
-A: Aspose Email cho Java hỗ trợ nhiều định dạng email, bao gồm MSG, EML và các định dạng khác. Tham khảo tài liệu để biết danh sách đầy đủ các định dạng được hỗ trợ.
-
-**Q: Tôi có thể nhận hỗ trợ cho Aspose Email cho Java ở đâu?**  
-A: Đối với bất kỳ hỗ trợ kỹ thuật hoặc câu hỏi nào, bạn có thể liên hệ với đội ngũ hỗ trợ của Aspose qua các kênh hỗ trợ của họ.
-
-## Kết luận
-Lưu tệp đính kèm email là một nhiệm vụ phổ biến trong các ứng dụng xử lý email, và với Aspose Email cho Java bạn có thể thực hiện nó chỉ trong vài dòng mã. Dù bạn cần **lưu tệp đính kèm email từ các tệp MSG** hay tự động hoá việc trích xuất hàng loạt trên hàng ngàn tin nhắn, thư viện cung cấp giải pháp đáng tin cậy, đa nền tảng. Tích hợp đoạn mã này vào các dự án Java hiện có và bắt đầu xử lý tệp đính kèm ngay hôm nay.
-
----
-
-**Cập nhật lần cuối:** 2026-10-23  
-**Đã kiểm tra với:** Aspose.Email for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
-**Tác giả:** Aspose
-
-## Hướng dẫn liên quan
-
-- [Trích xuất tệp đính kèm email Java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/attachments-handling/)
-- [Trích xuất tệp đính kèm nội tuyến từ tệp Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-- [Aspose Email Java Master Msg Attachments Parsing](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
