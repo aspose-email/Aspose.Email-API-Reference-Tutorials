@@ -176,11 +176,15 @@ Java'da Aspose.Email ile bir POP3 istemcisini başlatma, mesajları listeleme, t
 Bu çözümü uygulamaya hazır mısınız? Ziyaret edin [Aspose indirme sayfası](https://releases.aspose.com/email/java/) Başlamak için!
 
 ## SSS Bölümü
-1. **POP3 nedir ve neden Java ile birlikte kullanılmalıdır?**
-   POP3 (Post Office Protocol 3), e-posta istemcilerinin bir sunucudan mesajları almasına olanak tanır. Java'da Aspose.Email'i kullanmak, e-postaları programatik olarak yönetmek için sağlam ve güvenli yöntemler sağlar.
-2. **Sıra numaraları veya benzersiz kimlikler kullanarak tüm e-postaları aynı anda alabilir miyim?**
-   Evet, birden fazla e-postayı aynı anda almak için mevcut tanımlayıcılara göre toplu istekler gönderebilirsiniz; ancak ağ ve bellek kısıtlamalarına dikkat edin.
-3. **POP3'ün IMAP'e göre sınırlamaları nelerdir?**
-   IMAP'den farklı olarak POP3, genellikle sunucuyla bağlantı kurmadan mesajları indirmek için kullanılır; cihazlar arasında klasör senkronizasyonunu veya mesaj dizisini desteklemez.
-4. **E-posta alımı sırasında oluşan hataları nasıl çözerim?**
-   Ağ operasyonlarınızda istisnaları düzgün bir şekilde ele almak ve sorun giderme için hata ayrıntılarını günlüğe kaydetmek amacıyla try-catch bloklarını uygulayın.
+
+**POP3 nedir ve neden Java ile birlikte kullanılmalıdır?**  
+POP3 (Post Office Protocol 3), e-posta istemcilerinin bir sunucudan mesajları almasına olanak tanır. Java'da Aspose.Email'i kullanmak, e-postaları programatik olarak yönetmek için sağlam ve güvenli yöntemler sağlar.
+
+**Sıra numaraları veya benzersiz kimlikler kullanarak tüm e-postaları aynı anda alabilir miyim?**  
+Evet, birden fazla e-postayı aynı anda almak için mevcut tanımlayıcılara göre toplu istekler gönderebilirsiniz; ancak ağ ve bellek kısıtlamalarına dikkat edin.
+
+**POP3'ün IMAP'e göre sınırlamaları nelerdir?**  
+IMAP'den farklı olarak POP3, genellikle sunucuyla bağlantı kurmadan mesajları indirmek için kullanılır; cihazlar arasında klasör senkronizasyonunu veya mesaj dizisini desteklemez.
+
+**E-posta alımı sırasında oluşan hataları nasıl çözerim?**  
+Ağ operasyonlarınızda istisnaları düzgün bir şekilde ele almak ve sorun giderme için hata ayrıntılarını günlüğe kaydetmek amacıyla try-catch bloklarını uygulayın.

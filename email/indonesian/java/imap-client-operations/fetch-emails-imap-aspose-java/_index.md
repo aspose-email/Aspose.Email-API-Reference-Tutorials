@@ -145,16 +145,21 @@ Dalam tutorial ini, kami mempelajari cara menghubungkan ke server IMAP dan menga
 Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Email yang lebih canggih, seperti penanganan lampiran atau integrasi dengan protokol email lain seperti POP3 dan SMTP. Ambil tindakan sekarang dengan menerapkan solusi-solusi ini untuk menyederhanakan tugas-tugas pemrosesan email Anda!
 
 ## Bagian FAQ (H2)
-1. **Apa manfaat utama menggunakan Aspose.Email untuk Java?**
-   - Ini menyederhanakan koneksi ke server email dan pengelolaan email secara terprogram, sehingga meningkatkan produktivitas.
-2. **Bagaimana cara menangani kesalahan saat mengambil email?**
-   - Terapkan mekanisme penanganan kesalahan seperti blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
-3. **Dapatkah saya menggunakan Aspose.Email dengan framework Java lain seperti Spring Boot?**
-   - Ya, dapat diintegrasikan ke berbagai aplikasi berbasis Java untuk manajemen email yang lancar.
-4. **Apa saja protokol keamanan yang didukung oleh Aspose.Email?**
-   - Mendukung protokol enkripsi SSL/TLS untuk memastikan koneksi aman.
-5. **Bagaimana cara mengoptimalkan kinerja saat mengambil email dalam jumlah besar?**
-   - Memanfaatkan pemrosesan batch dan teknik manajemen memori yang efisien untuk meningkatkan kinerja.
+
+**Apa manfaat utama menggunakan Aspose.Email untuk Java?**  
+Ini menyederhanakan koneksi ke server email dan pengelolaan email secara terprogram, sehingga meningkatkan produktivitas.
+
+**Bagaimana cara menangani kesalahan saat mengambil email?**  
+Terapkan mekanisme penanganan kesalahan seperti blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
+
+**Dapatkah saya menggunakan Aspose.Email dengan framework Java lain seperti Spring Boot?**  
+Ya, dapat diintegrasikan ke berbagai aplikasi berbasis Java untuk manajemen email yang lancar.
+
+**Apa saja protokol keamanan yang didukung oleh Aspose.Email?**  
+Mendukung protokol enkripsi SSL/TLS untuk memastikan koneksi aman.
+
+**Bagaimana cara mengoptimalkan kinerja saat mengambil email dalam jumlah besar?**  
+Memanfaatkan pemrosesan batch dan teknik manajemen memori yang efisien untuk meningkatkan kinerja.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/)

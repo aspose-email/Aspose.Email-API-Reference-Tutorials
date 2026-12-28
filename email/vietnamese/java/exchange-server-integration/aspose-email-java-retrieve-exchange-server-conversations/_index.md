@@ -135,16 +135,20 @@ Bạn đã học cách kết nối với Exchange Server bằng Aspose.Email for
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện giúp đơn giản hóa việc làm việc với máy chủ email trong các ứng dụng Java.
-2. **Tôi có thể xử lý khối lượng lớn cuộc trò chuyện như thế nào?**
-   - Xử lý dữ liệu thành các phần có thể quản lý được để tránh các vấn đề về bộ nhớ.
-3. **Tôi có thể sử dụng tính năng này mà không cần mua giấy phép không?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
-4. **Nếu kết nối của tôi tới máy chủ Exchange không thành công thì sao?**
-   - Kiểm tra cài đặt mạng và xác minh thông tin máy chủ.
-5. **Làm thế nào để tích hợp Aspose.Email với các framework Java khác?**
-   - Sử dụng API của nó trong các dự án hiện tại của bạn, đảm bảo khả năng tương thích với hệ thống xây dựng như Maven.
+**Aspose.Email cho Java là gì?**  
+Một thư viện giúp đơn giản hóa việc làm việc với máy chủ email trong các ứng dụng Java.
+
+**Tôi có thể xử lý khối lượng lớn cuộc trò chuyện như thế nào?**  
+Xử lý dữ liệu thành các phần có thể quản lý được để tránh các vấn đề về bộ nhớ.
+
+**Tôi có thể sử dụng tính năng này mà không cần mua giấy phép không?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
+
+**Nếu kết nối của tôi tới máy chủ Exchange không thành công thì sao?**  
+Kiểm tra cài đặt mạng và xác minh thông tin máy chủ.
+
+**Làm thế nào để tích hợp Aspose.Email với các framework Java khác?**  
+Sử dụng API của nó trong các dự án hiện tại của bạn, đảm bảo khả năng tương thích với hệ thống xây dựng như Maven.
 
 ## Tài nguyên
 

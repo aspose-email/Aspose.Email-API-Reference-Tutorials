@@ -187,5 +187,5 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fung
 
 ## Bagian FAQ
 
-**1. Apa itu Aspose.Email untuk .NET?**
-- Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan format email dalam aplikasi .NET, menawarkan fitur seperti membaca, membuat, dan mengonversi email.
+**1. Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan format email dalam aplikasi .NET, menawarkan fitur seperti membaca, membuat, dan mengonversi email.

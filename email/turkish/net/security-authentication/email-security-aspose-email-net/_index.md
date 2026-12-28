@@ -152,16 +152,20 @@ Artık, Aspose.Email for .NET kullanarak e-postaları nasıl yükleyeceğinizi, 
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamaları içinde mesaj yükleme, gönderme ve alma dahil olmak üzere e-postaları yönetmek için bir kütüphane.
-2. **Şifreleme hatasını nasıl giderebilirim?**
-   - Sertifikaların geçerli olduğundan ve süresinin dolmadığından emin olun. Dosya yollarınızı ve izinlerinizi kontrol edin.
-3. **Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java ve Android de dahil olmak üzere birçok platform için kütüphaneler sağlıyor.
-4. **Aspose.Email kullanarak hangi tür e-postaları şifreleyebilirim?**
-   - Herhangi bir MIME uyumlu e-posta mesajını şifreleyebilirsiniz.
-5. **Birden fazla e-postayı şifreleme veya şifre çözme için toplu olarak işlemek mümkün müdür?**
-   - Evet, bir mesaj koleksiyonu üzerinde yineleme yapın ve aynı mantığı bir döngüde uygulayın.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içinde mesaj yükleme, gönderme ve alma dahil olmak üzere e-postaları yönetmek için bir kütüphane.
+
+**Şifreleme hatasını nasıl giderebilirim?**  
+Sertifikaların geçerli olduğundan ve süresinin dolmadığından emin olun. Dosya yollarınızı ve izinlerinizi kontrol edin.
+
+**Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java ve Android de dahil olmak üzere birçok platform için kütüphaneler sağlıyor.
+
+**Aspose.Email kullanarak hangi tür e-postaları şifreleyebilirim?**  
+Herhangi bir MIME uyumlu e-posta mesajını şifreleyebilirsiniz.
+
+**Birden fazla e-postayı şifreleme veya şifre çözme için toplu olarak işlemek mümkün müdür?**  
+Evet, bir mesaj koleksiyonu üzerinde yineleme yapın ve aynı mantığı bir döngüde uygulayın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

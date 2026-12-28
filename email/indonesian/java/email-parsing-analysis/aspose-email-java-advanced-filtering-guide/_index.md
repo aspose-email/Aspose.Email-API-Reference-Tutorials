@@ -216,25 +216,25 @@ Mengoptimalkan kinerja sangat penting saat menangani volume data email yang besa
 ## Bagian FAQ
 
 **Q1: Apa cara terbaik menangani ParseException dalam filter tanggal?**  
-- **A:** Selalu bungkus pemanggilan `sdf.parse()` dalam blok try‑catch untuk menangani pengecualian parsing secara elegan.
+Selalu bungkus pemanggilan `sdf.parse()` dalam blok try‑catch untuk menangani pengecualian parsing secara elegan.
 
 **Q2: Bisakah saya menggunakan Aspose.Email untuk Java dengan protokol email lain selain Exchange?**  
-- **A:** Ya, Aspose.Email mendukung berbagai protokol termasuk IMAP dan POP3. Lihat dokumentasi untuk detailnya.
+Ya, Aspose.Email mendukung berbagai protokol termasuk IMAP dan POP3. Lihat dokumentasi untuk detailnya.
 
 **Q3: Bagaimana saya dapat mengoptimalkan kinerja kueri pada kotak surat besar?**  
-- **A:** Optimalkan dengan mempersempit kondisi filter sebanyak mungkin dan pertimbangkan penggunaan mekanisme paging.
+Optimalkan dengan mempersempit kondisi filter sebanyak mungkin dan pertimbangkan penggunaan mekanisme paging.
 
 **Q4: Apakah perlu membeli lisensi segera setelah mencoba percobaan gratis?**  
-- **A:** Meskipun percobaan gratis sangat baik untuk evaluasi, membeli lisensi membuka semua fitur tanpa batasan.
+Meskipun percobaan gratis sangat baik untuk evaluasi, membeli lisensi membuka semua fitur tanpa batasan.
 
 **Q5: Bagaimana cara mengintegrasikan Aspose.Email dengan aplikasi Java lain?**  
-- **A:** Gunakan Aspose.Email sebagai pustaka dalam proyek Java Anda. Ia menawarkan integrasi yang sederhana.
+Gunakan Aspose.Email sebagai pustaka dalam proyek Java Anda. Ia menawarkan integrasi yang sederhana.
 
 **Q6: Bisakah saya menggabungkan lebih dari dua kondisi dengan logika AND/OR?**  
-- **A:** Ya—hubungkan kondisi tambahan pada `MailQueryBuilder` yang sama atau susun panggilan OR sesuai kebutuhan.
+Ya—hubungkan kondisi tambahan pada `MailQueryBuilder` yang sama atau susun panggilan OR sesuai kebutuhan.
 
 **Q7: Apakah filter case‑sensitive juga berfungsi untuk baris subjek?**  
-- **A:** Tentu saja. Berikan `true` ke metode `contains` untuk bidang apa pun yang ingin Anda cocokkan secara case‑sensitive.
+Tentu saja. Berikan `true` ke metode `contains` untuk bidang apa pun yang ingin Anda cocokkan secara case‑sensitive.
 
 ---
 

@@ -138,20 +138,20 @@ Mostanra már alaposan ismernie kell az e-mail fejlécek beállítását és tes
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Átfogó könyvtár e-mailek létrehozásához, küldéséhez és kezeléséhez Java alkalmazásokban.
+**Mi az Aspose.Email Java-hoz?**  
+Átfogó könyvtár e-mailek létrehozásához, küldéséhez és kezeléséhez Java alkalmazásokban.
 
-2. **Hogyan állíthatok be egyéni fejléceket egy e-mailben?**
-   - Használd a `addHeader` a módszer `MailMessage` osztály, hogy tartalmazzon minden további metaadatot.
+**Hogyan állíthatok be egyéni fejléceket egy e-mailben?**  
+Használd a `addHeader` a módszer `MailMessage` osztály, hogy tartalmazzon minden további metaadatot.
 
-3. **Használhatom az Aspose.Emailt tömeges e-mail műveletekhez?**
-   - Igen, de ügyeljen a teljesítmény optimalizálására és az erőforrások hatékony kezelésére.
+**Használhatom az Aspose.Emailt tömeges e-mail műveletekhez?**  
+Igen, de ügyeljen a teljesítmény optimalizálására és az erőforrások hatékony kezelésére.
 
-4. **Hol találok további információt az Aspose.Email használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.Email használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és API-referenciákért.
 
-5. **Mi van, ha az e-mailjeim nem megfelelően küldődnek el?**
-   - Ellenőrizd, hogy minden kötelező mező ki van-e töltve, és érvényes formátumot követ-e, különösen az e-mail címek és a fejlécek esetében.
+**Mi van, ha az e-mailjeim nem megfelelően küldődnek el?**  
+Ellenőrizd, hogy minden kötelező mező ki van-e töltve, és érvényes formátumot követ-e, különösen az e-mail címek és a fejlécek esetében.
 
 ## Erőforrás
 

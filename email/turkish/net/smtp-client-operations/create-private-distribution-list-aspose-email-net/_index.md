@@ -126,16 +126,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak özel bir dağıtım listesi olu�
 Bu çözümü projelerinize uygulamaya başlayın ve e-posta yönetimi yeteneklerinizi bugünden geliştirin!
 
 ## SSS Bölümü
-1. **Dağıtım listeleri oluştururken Aspose.Email'in birincil kullanım durumu nedir?**
-   - Microsoft Exchange'de e-posta gruplarının oluşturulması ve yönetilmesinin otomatikleştirilmesi.
-2. **Programlama bilgim olmadan özel dağıtım listesi oluşturabilir miyim?**
-   - Bu eğitim için biraz C# kodlaması gerekmesine rağmen, Aspose.Email gibi önceden oluşturulmuş kütüphaneleri kullanmak süreci önemli ölçüde basitleştirir.
-3. **EWS istemci kimlik doğrulamasını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı kimlik bilgileri veya URL biçimleri sıklıkla kimlik doğrulama hatalarına neden olur; bu ayarları iki kez kontrol edin.
-4. **Aspose.Email ile e-posta çözümlerimi nasıl ölçeklendirebilirim?**
-   - Toplu işlemler için özellikleri kullanın ve bunları daha büyük otomasyon çerçevelerine entegre edin.
-5. **Oluşturabileceğim dağıtım listelerinin sayısında bir sınır var mı?**
-   - Exchange sunucunuzun yapılandırması sınırlamalar getirebilir; gerekirse yöneticinize danışın.
+
+**Dağıtım listeleri oluştururken Aspose.Email'in birincil kullanım durumu nedir?**  
+Microsoft Exchange'de e-posta gruplarının oluşturulması ve yönetilmesinin otomatikleştirilmesi.
+
+**Programlama bilgim olmadan özel dağıtım listesi oluşturabilir miyim?**  
+Bu eğitim için biraz C# kodlaması gerekmesine rağmen, Aspose.Email gibi önceden oluşturulmuş kütüphaneleri kullanmak süreci önemli ölçüde basitleştirir.
+
+**EWS istemci kimlik doğrulamasını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı kimlik bilgileri veya URL biçimleri sıklıkla kimlik doğrulama hatalarına neden olur; bu ayarları iki kez kontrol edin.
+
+**Aspose.Email ile e-posta çözümlerimi nasıl ölçeklendirebilirim?**  
+Toplu işlemler için özellikleri kullanın ve bunları daha büyük otomasyon çerçevelerine entegre edin.
+
+**Oluşturabileceğim dağıtım listelerinin sayısında bir sınır var mı?**  
+Exchange sunucunuzun yapılandırması sınırlamalar getirebilir; gerekirse yöneticinize danışın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

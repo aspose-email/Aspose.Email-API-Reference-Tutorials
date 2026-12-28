@@ -173,16 +173,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Email ell
 
 ## FAQ-sektion
 
-1. **Vad är det primära syftet med att ansluta till en EWS-server med Aspose.Email?**
-   - För att hantera e-postmeddelanden och distributionslistor programmatiskt.
-2. **Kan jag lista alla e-postmappar, inte bara distributionslistor?**
-   - Ja, liknande metoder finns tillgängliga för att lista olika typer av e-postdata.
-3. **Är det möjligt att ta bort enskilda medlemmar från en distributionslista?**
-   - Även om den här handledningen handlar om att ta bort hela listor, stöder Aspose.Email även medlemshantering.
-4. **Vad ska jag göra om anslutningen till EWS-servern misslyckas?**
-   - Kontrollera dina inloggningsuppgifter, nätverksanslutning och eventuella brandväggsregler som kan störa åtkomsten.
-5. **Finns det några prestandapåverkan vid hantering av stora distributionslistor?**
-   - Prestanda kan optimeras genom att använda batchbehandling och asynkrona metoder.
+**Vad är det primära syftet med att ansluta till en EWS-server med Aspose.Email?**  
+För att hantera e-postmeddelanden och distributionslistor programmatiskt.
+
+**Kan jag lista alla e-postmappar, inte bara distributionslistor?**  
+Ja, liknande metoder finns tillgängliga för att lista olika typer av e-postdata.
+
+**Är det möjligt att ta bort enskilda medlemmar från en distributionslista?**  
+Även om den här handledningen handlar om att ta bort hela listor, stöder Aspose.Email även medlemshantering.
+
+**Vad ska jag göra om anslutningen till EWS-servern misslyckas?**  
+Kontrollera dina inloggningsuppgifter, nätverksanslutning och eventuella brandväggsregler som kan störa åtkomsten.
+
+**Finns det några prestandapåverkan vid hantering av stora distributionslistor?**  
+Prestanda kan optimeras genom att använda batchbehandling och asynkrona metoder.
 
 ## Resurser
 

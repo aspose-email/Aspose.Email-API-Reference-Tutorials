@@ -135,16 +135,20 @@ Você aprendeu a se conectar a um servidor Exchange usando o Aspose.Email para J
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para Java?**
-   - Uma biblioteca que simplifica o trabalho com servidores de e-mail em aplicativos Java.
-2. **Como lidar com grandes volumes de conversas?**
-   - Processe dados em pedaços gerenciáveis para evitar problemas de memória.
-3. **Posso usar esse recurso sem adquirir uma licença?**
-   - Comece com uma avaliação gratuita ou uma licença temporária para fins de avaliação.
-4. **E se minha conexão com o servidor Exchange falhar?**
-   - Verifique as configurações de rede e verifique as credenciais do servidor.
-5. **Como integro o Aspose.Email com outras estruturas Java?**
-   - Utilize sua API em seus projetos existentes, garantindo compatibilidade com seu sistema de construção, como o Maven.
+**O que é Aspose.Email para Java?**  
+Uma biblioteca que simplifica o trabalho com servidores de e-mail em aplicativos Java.
+
+**Como lidar com grandes volumes de conversas?**  
+Processe dados em pedaços gerenciáveis para evitar problemas de memória.
+
+**Posso usar esse recurso sem adquirir uma licença?**  
+Comece com uma avaliação gratuita ou uma licença temporária para fins de avaliação.
+
+**E se minha conexão com o servidor Exchange falhar?**  
+Verifique as configurações de rede e verifique as credenciais do servidor.
+
+**Como integro o Aspose.Email com outras estruturas Java?**  
+Utilize sua API em seus projetos existentes, garantindo compatibilidade com seu sistema de construção, como o Maven.
 
 ## Recursos
 

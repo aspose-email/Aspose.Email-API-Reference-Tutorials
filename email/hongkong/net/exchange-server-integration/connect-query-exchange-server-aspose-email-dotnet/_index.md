@@ -160,16 +160,21 @@ MailQuery query = builder.GetQuery();
 若要繼續使用 Aspose.Email，請探索其他功能，例如日曆整合或附件處理。我們鼓勵您在專案中實施這些解決方案，並了解它們如何提高效率。
 
 ## 常見問題部分
-1. **如何設定使用 Aspose.Email 的環境？**
-   - 如前所示，透過 .NET CLI 或套件管理器控制台安裝庫，並確保您可以存取啟用了 EWS 的 Exchange 伺服器。
-2. **我可以連線到任何版本的 Exchange Server 嗎？**
-   - 是的，但請確保您的伺服器支援 EWS 並滿足身份驗證和連接的任何特定要求。
-3. **連接到 EWS 時有哪些常見問題？**
-   - 憑證不正確或網路限制可能會導致連線失敗。請確保所有資訊正確無誤，如有必要，請諮詢您的 IT 部門。
-4. **如何排除 ExchangeQueryBuilder 中的查詢失敗故障？**
-   - 仔細檢查 `ExchangeQueryBuilder` 任何可能導致意外結果的語法錯誤或邏輯問題。
-5. **是否為 Aspose.Email 用戶提供支援？**
-   - 是的，訪問 [Aspose 支援](https://forum.aspose.com/c/email/10) 尋求有關具體問題或故障排除協助的協助。
+
+**如何設定使用 Aspose.Email 的環境？**  
+如前所示，透過 .NET CLI 或套件管理器控制台安裝庫，並確保您可以存取啟用了 EWS 的 Exchange 伺服器。
+
+**我可以連線到任何版本的 Exchange Server 嗎？**  
+是的，但請確保您的伺服器支援 EWS 並滿足身份驗證和連接的任何特定要求。
+
+**連接到 EWS 時有哪些常見問題？**  
+憑證不正確或網路限制可能會導致連線失敗。請確保所有資訊正確無誤，如有必要，請諮詢您的 IT 部門。
+
+**如何排除 ExchangeQueryBuilder 中的查詢失敗故障？**  
+仔細檢查 `ExchangeQueryBuilder` 任何可能導致意外結果的語法錯誤或邏輯問題。
+
+**是否為 Aspose.Email 用戶提供支援？**  
+是的，訪問 [Aspose 支援](https://forum.aspose.com/c/email/10) 尋求有關具體問題或故障排除協助的協助。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

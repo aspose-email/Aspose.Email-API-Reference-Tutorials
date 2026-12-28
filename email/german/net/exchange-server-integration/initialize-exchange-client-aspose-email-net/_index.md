@@ -151,20 +151,20 @@ Sind Sie bereit, die E-Mail-Funktionen Ihrer Anwendung auf die nächste Stufe zu
 
 ## FAQ-Bereich
 
-1. **Was sind die Voraussetzungen für die Verwendung von Aspose.Email .NET?**
-   - Sie benötigen eine kompatible .NET-Umgebung und Zugangsdaten für Ihren Exchange-Server.
+**Was sind die Voraussetzungen für die Verwendung von Aspose.Email .NET?**  
+Sie benötigen eine kompatible .NET-Umgebung und Zugangsdaten für Ihren Exchange-Server.
 
-2. **Wie behebe ich Authentifizierungsprobleme mit ExchangeClient?**
-   - Stellen Sie sicher, dass Sie die richtigen Anmeldeinformationen eingegeben haben, und prüfen Sie, ob es Netzwerkeinschränkungen gibt, die den Zugriff verhindern.
+**Wie behebe ich Authentifizierungsprobleme mit ExchangeClient?**  
+Stellen Sie sicher, dass Sie die richtigen Anmeldeinformationen eingegeben haben, und prüfen Sie, ob es Netzwerkeinschränkungen gibt, die den Zugriff verhindern.
 
-3. **Kann Aspose.Email E-Mails von verschiedenen Versionen von Exchange-Servern verwalten?**
-   - Ja, Aspose.Email unterstützt eine Vielzahl von Microsoft Exchange-Serverversionen.
+**Kann Aspose.Email E-Mails von verschiedenen Versionen von Exchange-Servern verwalten?**  
+Ja, Aspose.Email unterstützt eine Vielzahl von Microsoft Exchange-Serverversionen.
 
-4. **Ist es möglich, Nachrichten nach anderen Kriterien als der ID zu filtern?**
-   - Während sich dieses Tutorial auf Nachrichten-IDs konzentriert, bietet Aspose.Email zusätzliche Methoden zum Filtern nach Datum, Absender und mehr.
+**Ist es möglich, Nachrichten nach anderen Kriterien als der ID zu filtern?**  
+Während sich dieses Tutorial auf Nachrichten-IDs konzentriert, bietet Aspose.Email zusätzliche Methoden zum Filtern nach Datum, Absender und mehr.
 
-5. **Was soll ich tun, wenn die Methode ListMessagesById keine Ergebnisse zurückgibt?**
-   - Überprüfen Sie, ob die Nachrichten-ID korrekt ist, und prüfen Sie die Gültigkeit der Posteingangs-URI.
+**Was soll ich tun, wenn die Methode ListMessagesById keine Ergebnisse zurückgibt?**  
+Überprüfen Sie, ob die Nachrichten-ID korrekt ist, und prüfen Sie die Gültigkeit der Posteingangs-URI.
 
 ## Ressourcen
 

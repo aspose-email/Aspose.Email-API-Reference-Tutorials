@@ -139,16 +139,21 @@ Siguiendo esta guía, ahora cuenta con una base sólida para acceder a buzones P
 Para explorar más a fondo, considere profundizar en la documentación de Aspose.Email y experimentar con funcionalidades adicionales como la integración de SMTP o IMAP.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una potente biblioteca diseñada para manejar protocolos de correo electrónico en aplicaciones .NET.
-2. **¿Cómo configuro una licencia temporal para Aspose.Email?**
-   - Solicitar una licencia temporal a través de [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
-3. **¿Puedo utilizar esta configuración con diferentes servidores de correo electrónico?**
-   - Sí, asegúrese de actualizar los detalles y las credenciales del servidor según corresponda.
-4. **¿Qué debo hacer si mi aplicación no logra conectarse a través del proxy?**
-   - Verifique nuevamente la configuración del proxy y los permisos de red; consulte los registros para obtener mensajes de error detallados.
-5. **¿Cómo puedo mejorar el rendimiento de la recuperación de correo electrónico?**
-   - Utilice métodos asincrónicos siempre que sea posible y optimice su configuración de proxy.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca diseñada para manejar protocolos de correo electrónico en aplicaciones .NET.
+
+**¿Cómo configuro una licencia temporal para Aspose.Email?**  
+Solicitar una licencia temporal a través de [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
+
+**¿Puedo utilizar esta configuración con diferentes servidores de correo electrónico?**  
+Sí, asegúrese de actualizar los detalles y las credenciales del servidor según corresponda.
+
+**¿Qué debo hacer si mi aplicación no logra conectarse a través del proxy?**  
+Verifique nuevamente la configuración del proxy y los permisos de red; consulte los registros para obtener mensajes de error detallados.
+
+**¿Cómo puedo mejorar el rendimiento de la recuperación de correo electrónico?**  
+Utilice métodos asincrónicos siempre que sea posible y optimice su configuración de proxy.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

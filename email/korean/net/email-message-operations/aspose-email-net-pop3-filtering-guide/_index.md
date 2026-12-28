@@ -102,16 +102,22 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 이제 .NET에서 Aspose.Email을 사용하여 POP3 서버에 연결하고 이메일을 필터링하는 데 필요한 필수 기술을 익혔습니다. 이러한 기술을 구현하면 이메일 관리 프로세스를 크게 향상시킬 수 있습니다.
 Aspose.Email의 기능을 더 자세히 알아보려면 이메일 구문 분석이나 IMAP 등 다른 프로토콜과의 통합과 같은 다른 기능들을 시험해 보세요. 테스트 환경에서 구현을 직접 시험해 보는 것도 좋습니다!
 ## FAQ 섹션
-1. **POP3란 무엇인가요?**
-   - POP3(Post Office Protocol 3)는 로컬 이메일 클라이언트가 원격 서버에서 이메일을 검색하는 데 사용하는 인터넷 표준 프로토콜입니다.
-2. **Aspose.Email을 .NET Framework와 .NET Core 모두에 사용할 수 있나요?**
-   - 네, Aspose.Email은 두 플랫폼을 모두 지원하므로 개발 환경에서 유연성을 누릴 수 있습니다.
-3. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
-4. **발신자로 이메일을 필터링할 수 있나요?**
-   - 네, 사용할 수 있습니다 `builder.From.Contains("sender@example.com")` 특정 발신자의 메시지를 필터링합니다.
-5. **이메일 관리를 위해 Aspose.Email을 사용하면 어떤 이점이 있나요?**
-   - Aspose.Email은 서버 연결, 이메일 필터링, 구문 분석 기능 등 강력한 기능을 제공하여 이메일 처리 작업을 효율적으로 간소화합니다.
+
+**POP3란 무엇인가요?**  
+POP3(Post Office Protocol 3)는 로컬 이메일 클라이언트가 원격 서버에서 이메일을 검색하는 데 사용하는 인터넷 표준 프로토콜입니다.
+
+**Aspose.Email을 .NET Framework와 .NET Core 모두에 사용할 수 있나요?**  
+네, Aspose.Email은 두 플랫폼을 모두 지원하므로 개발 환경에서 유연성을 누릴 수 있습니다.
+
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
+
+**발신자로 이메일을 필터링할 수 있나요?**  
+네, 사용할 수 있습니다 `builder.From.Contains("sender@example.com")` 특정 발신자의 메시지를 필터링합니다.
+
+**이메일 관리를 위해 Aspose.Email을 사용하면 어떤 이점이 있나요?**  
+Aspose.Email은 서버 연결, 이메일 필터링, 구문 분석 기능 등 강력한 기능을 제공하여 이메일 처리 작업을 효율적으로 간소화합니다.
+
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
 - [최신 버전 다운로드](https://releases.aspose.com/email/net/)

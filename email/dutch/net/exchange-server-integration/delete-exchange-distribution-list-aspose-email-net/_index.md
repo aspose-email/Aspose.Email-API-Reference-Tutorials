@@ -137,16 +137,21 @@ U hebt nu geleerd hoe u een Exchange-distributielijst verwijdert met Aspose.Emai
 Klaar om deze oplossing te implementeren? Probeer het vandaag nog en stroomlijn uw Exchange-beheer!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email .NET?**
-   - Een krachtige bibliotheek die naadloze interactie met e-mailservers mogelijk maakt, waaronder Microsoft Exchange.
-2. **Hoe ga ik om met uitzonderingen bij het verwijderen van een lijst?**
-   - Gebruik try-catch-blokken om mogelijke fouten tijdens het verwijderingsproces te beheren.
-3. **Kan deze methode worden gebruikt voor andere soorten lijsten?**
-   - Hoewel de focus ligt op distributielijsten, bestaan er vergelijkbare methoden voor contactgroepen en resourcelijsten.
-4. **Wat zijn veelvoorkomende valkuilen bij het gebruik van Aspose.Email .NET?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste inloggegevens en problemen met de netwerkconnectiviteit.
-5. **Is er een manier om alle distributielijsten te tonen voordat ze worden verwijderd?**
-   - Ja, je kunt gebruiken `client.ListDistributionLists()` om alle beschikbare lijsten op te halen voor beoordeling.
+
+**Wat is Aspose.Email .NET?**  
+Een krachtige bibliotheek die naadloze interactie met e-mailservers mogelijk maakt, waaronder Microsoft Exchange.
+
+**Hoe ga ik om met uitzonderingen bij het verwijderen van een lijst?**  
+Gebruik try-catch-blokken om mogelijke fouten tijdens het verwijderingsproces te beheren.
+
+**Kan deze methode worden gebruikt voor andere soorten lijsten?**  
+Hoewel de focus ligt op distributielijsten, bestaan er vergelijkbare methoden voor contactgroepen en resourcelijsten.
+
+**Wat zijn veelvoorkomende valkuilen bij het gebruik van Aspose.Email .NET?**  
+Veelvoorkomende problemen zijn onder meer onjuiste inloggegevens en problemen met de netwerkconnectiviteit.
+
+**Is er een manier om alle distributielijsten te tonen voordat ze worden verwijderd?**  
+Ja, je kunt gebruiken `client.ListDistributionLists()` om alle beschikbare lijsten op te halen voor beoordeling.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

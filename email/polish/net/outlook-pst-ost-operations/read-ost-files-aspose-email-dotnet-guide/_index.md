@@ -135,20 +135,20 @@ W tym przewodniku omówiliśmy konfigurację i używanie Aspose.Email dla .NET d
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Email dla .NET w moim projekcie?**
-   - Aby dodać go do projektu, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak opisano wcześniej.
+**Jak zainstalować Aspose.Email dla .NET w moim projekcie?**  
+Aby dodać go do projektu, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak opisano wcześniej.
 
-2. **Czy mogę używać Aspose.Email dla .NET z innymi formatami plików niż OST?**
-   - Tak, Aspose.Email obsługuje szeroką gamę formatów wiadomości e-mail i przechowywania danych, w tym PST i MSG.
+**Czy mogę używać Aspose.Email dla .NET z innymi formatami plików niż OST?**  
+Tak, Aspose.Email obsługuje szeroką gamę formatów wiadomości e-mail i przechowywania danych, w tym PST i MSG.
 
-3. **Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas odczytu dużych plików OST?**
-   - Zapewnij właściwe zarządzanie pamięcią, prawidłowo rozmieszczając obiekty i rozważ przetwarzanie w mniejszych blokach.
+**Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas odczytu dużych plików OST?**  
+Zapewnij właściwe zarządzanie pamięcią, prawidłowo rozmieszczając obiekty i rozważ przetwarzanie w mniejszych blokach.
 
-4. **Czy Aspose.Email obsługuje operacje asynchroniczne?**
-   - Tak, Aspose.Email oferuje asynchroniczne metody zwiększające wydajność.
+**Czy Aspose.Email obsługuje operacje asynchroniczne?**  
+Tak, Aspose.Email oferuje asynchroniczne metody zwiększające wydajność.
 
-5. **Gdzie mogę znaleźć więcej informacji na temat rozwiązywania problemów z Aspose.Email?**
-   - Odwiedź [Fora Aspose](https://forum.aspose.com/c/email/10) o wsparcie społeczności i oficjalne.
+**Gdzie mogę znaleźć więcej informacji na temat rozwiązywania problemów z Aspose.Email?**  
+Odwiedź [Fora Aspose](https://forum.aspose.com/c/email/10) o wsparcie społeczności i oficjalne.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Email .NET API Reference](https://reference.aspose.com/email/net/)

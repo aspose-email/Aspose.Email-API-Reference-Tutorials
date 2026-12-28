@@ -217,18 +217,16 @@ A: Absolutamente. Antes de llamar a `extractAttachments`, puede inspeccionar cad
 **Q:** *¿Necesito una licencia para desarrollo?*  
 A: Una licencia temporal es suficiente para pruebas. Para producción, compre una licencia completa para eliminar las limitaciones de evaluación.
 
-## FAQ adicional (compatible con IA)
-
-**Q:** *¿Cómo puedo extraer solo archivos adjuntos PDF (java extract pdf attachments)?*  
+**Q: *¿Cómo puedo extraer solo archivos adjuntos PDF (java extract pdf attachments)?***  
 A: Después de obtener cada `MapiAttachment`, verifique la extensión del archivo con `attachment.getLongFileName().endsWith(".pdf")` antes de guardar.
 
-**Q:** *¿Dónde puedo encontrar ejemplos de código más detallados para el aspose email java tutorial?*  
+**Q: *¿Dónde puedo encontrar ejemplos de código más detallados para el aspose email java tutorial?***  
 A: La documentación oficial y el repositorio de ejemplos proporcionan ejemplos extensos—vea los enlaces a continuación.
 
-**Q:** *¿Es la biblioteca compatible con versiones más recientes de Java (p.ej., JDK 21)?*  
+**Q: *¿Es la biblioteca compatible con versiones más recientes de Java (p.ej., JDK 21)?***  
 A: Sí, Aspose.Email para Java es compatible hacia adelante; solo asegúrese de usar el clasificador apropiado (p.ej., `jdk21`) cuando esté disponible.
 
-**Q:** *¿Puedo ejecutar esta extracción como un trabajo programado en un servidor Linux?*  
+**Q: *¿Puedo ejecutar esta extracción como un trabajo programado en un servidor Linux?***  
 A: Absolutamente. Empaquete el código en un JAR, configure un trabajo cron y asegúrese de que el servidor tenga el JDK y el entorno Maven requeridos.
 
 ## Recursos

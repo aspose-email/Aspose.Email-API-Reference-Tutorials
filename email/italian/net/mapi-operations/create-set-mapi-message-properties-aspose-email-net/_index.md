@@ -168,16 +168,21 @@ Ora hai imparato a creare e impostare proprietà su MapiMessages utilizzando Asp
 **Chiamata all'azione:** Prova a implementare queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso gestire più destinatari?**
-   - Aggiungi ogni destinatario utilizzando `mapiMsg.Recipients.Add()` con diverso `MapiRecipientType` valori.
-2. **È possibile modificare le proprietà personalizzate in un secondo momento?**
-   - Sì, usa `mapiMsg.SetProperty()` per aggiornare o aggiungere nuove proprietà.
-3. **Cosa succede se riscontro problemi di memoria?**
-   - Assicurare il corretto smaltimento degli oggetti e prendere in considerazione l'utilizzo di metodi asincroni per una migliore gestione delle risorse.
-4. **Aspose.Email è adatto all'elaborazione di grandi volumi di posta elettronica?**
-   - Assolutamente! È progettato per l'efficienza, ma monitorate sempre le prestazioni negli ambienti di produzione.
-5. **Come posso risolvere i problemi di integrazione con altri sistemi?**
-   - Se riscontri problemi durante l'integrazione, consulta i registri dettagliati e utilizza le risorse di supporto disponibili.
+
+**Come posso gestire più destinatari?**  
+Aggiungi ogni destinatario utilizzando `mapiMsg.Recipients.Add()` con diverso `MapiRecipientType` valori.
+
+**È possibile modificare le proprietà personalizzate in un secondo momento?**  
+Sì, usa `mapiMsg.SetProperty()` per aggiornare o aggiungere nuove proprietà.
+
+**Cosa succede se riscontro problemi di memoria?**  
+Assicurare il corretto smaltimento degli oggetti e prendere in considerazione l'utilizzo di metodi asincroni per una migliore gestione delle risorse.
+
+**Aspose.Email è adatto all'elaborazione di grandi volumi di posta elettronica?**  
+Assolutamente! È progettato per l'efficienza, ma monitorate sempre le prestazioni negli ambienti di produzione.
+
+**Come posso risolvere i problemi di integrazione con altri sistemi?**  
+Se riscontri problemi durante l'integrazione, consulta i registri dettagliati e utilizza le risorse di supporto disponibili.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)

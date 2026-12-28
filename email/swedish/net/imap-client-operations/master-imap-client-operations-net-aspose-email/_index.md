@@ -182,16 +182,20 @@ Du har nu lärt dig hur du ansluter, tar bort och byter namn på mappar med hjä
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag autentiseringsfel för IMAP-servern?**
-   - Kontrollera att inloggningsuppgifterna är korrekta och nätverksbehörigheterna.
-2. **Vad ska jag göra om en mapp inte finns när jag byter namn på den?**
-   - Bekräfta att mappnamnet finns innan du försöker byta namn på det.
-3. **Kan Aspose.Email användas med andra e-postprotokoll?**
-   - Ja, Aspose.Email stöder även POP3 och SMTP.
-4. **Hur kan jag optimera Aspose.Emails prestanda i storskaliga applikationer?**
-   - Använd effektiva anslutningsinställningar och hantera resurser korrekt.
-5. **Vilka är några long-tail-nyckelord relaterade till Aspose.Email .NET?**
-   - "Aspose.Email .NET IMAP-klientåtgärder", "säkra IMAP-anslutningar med Aspose.Email"
+**Hur hanterar jag autentiseringsfel för IMAP-servern?**  
+Kontrollera att inloggningsuppgifterna är korrekta och nätverksbehörigheterna.
+
+**Vad ska jag göra om en mapp inte finns när jag byter namn på den?**  
+Bekräfta att mappnamnet finns innan du försöker byta namn på det.
+
+**Kan Aspose.Email användas med andra e-postprotokoll?**  
+Ja, Aspose.Email stöder även POP3 och SMTP.
+
+**Hur kan jag optimera Aspose.Emails prestanda i storskaliga applikationer?**  
+Använd effektiva anslutningsinställningar och hantera resurser korrekt.
+
+**Vilka är några long-tail-nyckelord relaterade till Aspose.Email .NET?**  
+"Aspose.Email .NET IMAP-klientåtgärder", "säkra IMAP-anslutningar med Aspose.Email"
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

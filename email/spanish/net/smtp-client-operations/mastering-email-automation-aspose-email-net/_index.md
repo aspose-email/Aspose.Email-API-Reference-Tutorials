@@ -140,16 +140,21 @@ Ya domina los fundamentos de la implementación de Aspose.Email para .NET. Sigui
 ¿Listo para llevar tu aplicación al siguiente nivel? ¡Prueba a implementar estas soluciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué plataformas admite Aspose.Email .NET?**
-   - Es compatible con todos los principales marcos .NET, incluidos .NET Core y .NET 5+.
-2. **¿Puedo utilizar Aspose.Email para operaciones de correo electrónico a gran escala?**
-   - Sí, está diseñado para gestionar el procesamiento de correo electrónico de gran volumen de manera eficiente.
-3. **¿Existe algún costo asociado con el uso de Aspose.Email?**
-   - Hay opciones de prueba gratuitas disponibles; sin embargo, las funciones completas requieren la compra de una licencia.
-4. **¿Cómo puedo solucionar problemas de conexión SMTP?**
-   - Asegúrese de que los datos y credenciales de su servidor sean correctos. Compruebe la configuración del firewall de la red.
-5. **¿Puedo analizar correos electrónicos de varias cuentas simultáneamente?**
-   - Sí, inicializando por separado `ImapClient` o `Pop3Client` instancias para cada cuenta.
+
+**¿Qué plataformas admite Aspose.Email .NET?**  
+Es compatible con todos los principales marcos .NET, incluidos .NET Core y .NET 5+.
+
+**¿Puedo utilizar Aspose.Email para operaciones de correo electrónico a gran escala?**  
+Sí, está diseñado para gestionar el procesamiento de correo electrónico de gran volumen de manera eficiente.
+
+**¿Existe algún costo asociado con el uso de Aspose.Email?**  
+Hay opciones de prueba gratuitas disponibles; sin embargo, las funciones completas requieren la compra de una licencia.
+
+**¿Cómo puedo solucionar problemas de conexión SMTP?**  
+Asegúrese de que los datos y credenciales de su servidor sean correctos. Compruebe la configuración del firewall de la red.
+
+**¿Puedo analizar correos electrónicos de varias cuentas simultáneamente?**  
+Sí, inicializando por separado `ImapClient` o `Pop3Client` instancias para cada cuenta.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

@@ -189,8 +189,8 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Email által kínál
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java?**  
-   Az Aspose.Email for Java egy olyan könyvtár, amely megkönnyíti az e-mail kommunikációt a Microsoft Exchange szerverekkel Java használatával.
+**Mi az Aspose.Email Java?**  
+Az Aspose.Email for Java egy olyan könyvtár, amely megkönnyíti az e-mail kommunikációt a Microsoft Exchange szerverekkel Java használatával.
 
-2. **Hogyan tudom beállítani az Aspose.Email-t a projektemben?**  
-   Adja hozzá a Maven függőséget a `pom.xml` és konfigurálja a környezetét a fent leírtak szerint.
+**Hogyan tudom beállítani az Aspose.Email-t a projektemben?**  
+Adja hozzá a Maven függőséget a `pom.xml` és konfigurálja a környezetét a fent leírtak szerint.

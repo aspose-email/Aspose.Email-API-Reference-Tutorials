@@ -143,16 +143,21 @@ for (ImapMessageInfo message : messages) {
 準備好嘗試了嗎？把今天學到的知識運用到測驗項目中，探索各種可能性！
 
 ## 常見問題部分
-1. **如果不使用 Maven，如何為 Java 設定 Aspose.Email？**
-   - 從以下位置下載 JAR 文件 [Aspose 下載](https://releases.aspose.com/email/java/) 並將其新增至專案的類別路徑。
-2. **我可以將 Aspose.Email for Java 與其他電子郵件協定（如 SMTP 或 POP3）一起使用嗎？**
-   - 是的，Aspose.Email 支援多種協議，包括 SMTP、POP3 等。
-3. **有效處理大量電子郵件的最佳方法是什麼？**
-   - 利用分頁並優化排序參數來有效管理記憶體使用。
-4. **如何確保我的電子郵件檢索過程的安全？**
-   - 使用 SSL/TLS 加密並確保已更新您的安全性設定 `ImapClient`。
-5. **如果我遇到 Aspose.Email for Java 的效能問題怎麼辦？**
-   - 審查資源利用率、優化配置並諮詢 [Aspose 論壇](https://forum.aspose.com/c/email/10) 以獲得支持。
+
+**如果不使用 Maven，如何為 Java 設定 Aspose.Email？**  
+從以下位置下載 JAR 文件 [Aspose 下載](https://releases.aspose.com/email/java/) 並將其新增至專案的類別路徑。
+
+**我可以將 Aspose.Email for Java 與其他電子郵件協定（如 SMTP 或 POP3）一起使用嗎？**  
+是的，Aspose.Email 支援多種協議，包括 SMTP、POP3 等。
+
+**有效處理大量電子郵件的最佳方法是什麼？**  
+利用分頁並優化排序參數來有效管理記憶體使用。
+
+**如何確保我的電子郵件檢索過程的安全？**  
+使用 SSL/TLS 加密並確保已更新您的安全性設定 `ImapClient`。
+
+**如果我遇到 Aspose.Email for Java 的效能問題怎麼辦？**  
+審查資源利用率、優化配置並諮詢 [Aspose 論壇](https://forum.aspose.com/c/email/10) 以獲得支持。
 
 ## 資源
 - **文件**： [Aspose Email Java 文檔](https://reference.aspose.com/email/java/)

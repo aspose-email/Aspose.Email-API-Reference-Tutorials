@@ -181,16 +181,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.Email untuk .NET tanpa lisensi?** 
-   Ya, Anda dapat memulai dengan uji coba gratis tetapi akan menemui batasan setelah 30 hari.
-2. **Apa metode utama untuk menginstal Aspose.Email?**
-   Gunakan .NET CLI atau Konsol Manajer Paket untuk menambahkannya ke proyek Anda.
-3. **Bagaimana cara mengatur zona waktu untuk klien EWS saya?**
-   Tetapkan yang valid `TimezoneId` tali ke `client.TimezoneId` milik.
-4. **Apa yang harus saya lakukan jika koneksi saya terputus?**
-   Verifikasi kredensial jaringan, URL server, dan konektivitas internet Anda.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**
-   Operasi batch, kelola sumber daya secara efisien, dan saring kueri secara efektif.
+**Bisakah saya menggunakan Aspose.Email untuk .NET tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis tetapi akan menemui batasan setelah 30 hari.
+
+**Apa metode utama untuk menginstal Aspose.Email?**  
+Gunakan .NET CLI atau Konsol Manajer Paket untuk menambahkannya ke proyek Anda.
+
+**Bagaimana cara mengatur zona waktu untuk klien EWS saya?**  
+Tetapkan yang valid `TimezoneId` tali ke `client.TimezoneId` milik.
+
+**Apa yang harus saya lakukan jika koneksi saya terputus?**  
+Verifikasi kredensial jaringan, URL server, dan konektivitas internet Anda.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**  
+Operasi batch, kelola sumber daya secara efisien, dan saring kueri secara efektif.
 
 ## Sumber daya
 

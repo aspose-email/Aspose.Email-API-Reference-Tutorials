@@ -189,14 +189,14 @@ ImapQueryBuilder 用于过滤未读电子邮件，确保您只处理尚未阅读
 
 ## 常见问题解答部分
 
-1. **TLS 和 SSL 之间有什么区别？**
-   - 两者都是加密协议；但是，TLS 是 SSL 的更安全版本。
+**TLS 和 SSL 之间有什么区别？**  
+两者都是加密协议；但是，TLS 是 SSL 的更安全版本。
 
-2. **我可以将 Aspose.Email for .NET 与其他电子邮件协议（如 POP3）一起使用吗？**
-   - 是的，Aspose.Email 支持各种协议，包括 POP3、SMTP 和 Exchange Web Services (EWS)。
+**我可以将 Aspose.Email for .NET 与其他电子邮件协议（如 POP3）一起使用吗？**  
+是的，Aspose.Email 支持各种协议，包括 POP3、SMTP 和 Exchange Web Services (EWS)。
 
-3. **如何处理连接到 IMAP 服务器时出现的错误？**
-   - 使用 try-catch 块来管理异常并实现与网络相关的问题的重试逻辑。
+**如何处理连接到 IMAP 服务器时出现的错误？**  
+使用 try-catch 块来管理异常并实现与网络相关的问题的重试逻辑。
 
-4. **可以使用 Aspose.Email .NET 下载附件吗？**
-   - 当然！您可以使用 Aspose.Email 的 API 获取并保存电子邮件附件。
+**可以使用 Aspose.Email .NET 下载附件吗？**  
+当然！您可以使用 Aspose.Email 的 API 获取并保存电子邮件附件。

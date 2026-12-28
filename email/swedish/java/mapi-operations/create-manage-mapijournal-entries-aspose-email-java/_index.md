@@ -173,16 +173,21 @@ Du har nu lärt dig hur du använder Aspose.Email för Java för att skapa MAPI-
 Överväg att utforska andra funktioner i Aspose.Email, som att manipulera kalenderhändelser eller integrera med Outlook-tjänster.
 
 ## FAQ-sektion
-1. **Hur felsöker jag problem med bilagor?**
-   - Se till att filsökvägarna är korrekta och att filerna finns på angivna platser.
-2. **Vad händer om min PST-fil är stor?**
-   - Överväg att dela upp poster i flera PST-filer för bättre prestanda.
-3. **Kan jag använda detta med andra e-postformat?**
-   - Ja, Aspose.Email stöder olika format; se dokumentationen för mer information.
-4. **Finns det en gräns för antalet bilagor?**
-   - Den praktiska gränsen beror på systemets minneskapacitet och filstorlekar.
-5. **Hur hanterar jag undantag i Aspose.Email?**
-   - Använd try-catch-block för att hantera potentiella IOExceptions eller andra undantag.
+
+**Hur felsöker jag problem med bilagor?**  
+Se till att filsökvägarna är korrekta och att filerna finns på angivna platser.
+
+**Vad händer om min PST-fil är stor?**  
+Överväg att dela upp poster i flera PST-filer för bättre prestanda.
+
+**Kan jag använda detta med andra e-postformat?**  
+Ja, Aspose.Email stöder olika format; se dokumentationen för mer information.
+
+**Finns det en gräns för antalet bilagor?**  
+Den praktiska gränsen beror på systemets minneskapacitet och filstorlekar.
+
+**Hur hanterar jag undantag i Aspose.Email?**  
+Använd try-catch-block för att hantera potentiella IOExceptions eller andra undantag.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email Java API](https://reference.aspose.com/email/java/)

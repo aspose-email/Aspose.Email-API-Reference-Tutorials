@@ -144,16 +144,21 @@ By following this guide, you now have a solid foundation for accessing POP3 mail
 For further exploration, consider diving deeper into the Aspose.Email documentation and experimenting with additional functionalities like SMTP or IMAP integration.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A powerful library designed to handle email protocols in .NET applications.
-2. **How do I set up a temporary license for Aspose.Email?**
-   - Request a temporary license through [Aspose's website](https://purchase.aspose.com/temporary-license/).
-3. **Can I use this setup with different email servers?**
-   - Yes, ensure you update the server details and credentials accordingly.
-4. **What should I do if my application fails to connect via proxy?**
-   - Double-check your proxy settings and network permissions; consult logs for detailed error messages.
-5. **How can I improve email fetching performance?**
-   - Use asynchronous methods where possible and optimize your proxy configuration.
+
+**What is Aspose.Email for .NET?**  
+A powerful library designed to handle email protocols in .NET applications.
+
+**How do I set up a temporary license for Aspose.Email?**  
+Request a temporary license through [Aspose's website](https://purchase.aspose.com/temporary-license/).
+
+**Can I use this setup with different email servers?**  
+Yes, ensure you update the server details and credentials accordingly.
+
+**What should I do if my application fails to connect via proxy?**  
+Double-check your proxy settings and network permissions; consult logs for detailed error messages.
+
+**How can I improve email fetching performance?**  
+Use asynchronous methods where possible and optimize your proxy configuration.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

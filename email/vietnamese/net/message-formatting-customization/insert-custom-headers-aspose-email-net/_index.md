@@ -146,20 +146,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử ngay hô
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tiêu đề email tùy chỉnh là gì?**
-   - Tiêu đề email tùy chỉnh là siêu dữ liệu bổ sung được chèn vào email, không hiển thị trong nội dung email nhưng có thể được sử dụng cho nhiều mục đích khác nhau như theo dõi hoặc tuân thủ.
+**Tiêu đề email tùy chỉnh là gì?**  
+Tiêu đề email tùy chỉnh là siêu dữ liệu bổ sung được chèn vào email, không hiển thị trong nội dung email nhưng có thể được sử dụng cho nhiều mục đích khác nhau như theo dõi hoặc tuân thủ.
 
-2. **Làm thế nào để đảm bảo khả năng tương thích với các ứng dụng email khác nhau?**
-   - Sử dụng tiêu đề chuẩn khi có thể và thử nghiệm trên nhiều ứng dụng email phổ biến để đảm bảo hành vi nhất quán.
+**Làm thế nào để đảm bảo khả năng tương thích với các ứng dụng email khác nhau?**  
+Sử dụng tiêu đề chuẩn khi có thể và thử nghiệm trên nhiều ứng dụng email phổ biến để đảm bảo hành vi nhất quán.
 
-3. **Tiêu đề tùy chỉnh có thể ảnh hưởng đến khả năng gửi email không?**
-   - Nói chung là không, nhưng hãy tránh sử dụng quá nhiều tiêu đề không chuẩn vì một số bộ lọc thư rác có thể đánh dấu chúng.
+**Tiêu đề tùy chỉnh có thể ảnh hưởng đến khả năng gửi email không?**  
+Nói chung là không, nhưng hãy tránh sử dụng quá nhiều tiêu đề không chuẩn vì một số bộ lọc thư rác có thể đánh dấu chúng.
 
-4. **Tôi phải xử lý lỗi trong hoạt động của Aspose.Email như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn và ghi lại mọi ngoại lệ để khắc phục sự cố.
+**Tôi phải xử lý lỗi trong hoạt động của Aspose.Email như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn và ghi lại mọi ngoại lệ để khắc phục sự cố.
 
-5. **Tôi có thể sửa đổi tiêu đề hiện có thay vì thêm tiêu đề mới không?**
-   - Vâng, sử dụng `Headers["header-name"] = "new-value"` cú pháp để cập nhật các tiêu đề hiện có.
+**Tôi có thể sửa đổi tiêu đề hiện có thay vì thêm tiêu đề mới không?**  
+Vâng, sử dụng `Headers["header-name"] = "new-value"` cú pháp để cập nhật các tiêu đề hiện có.
 
 ## Tài nguyên
 

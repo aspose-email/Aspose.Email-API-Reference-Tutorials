@@ -174,16 +174,21 @@ Aby zapewnić optymalną wydajność:
 Udało Ci się skonfigurować Aspose.Email dla Javy, połączyć się z serwerem Exchange i utworzyć żądania spotkań. Te umiejętności otwierają liczne możliwości zwiększenia efektywności komunikacji w Twojej organizacji. Kontynuuj eksplorację innych funkcji Aspose.Email, odnosząc się do [dokumentacja](https://reference.aspose.com/email/java/).
 
 ## Sekcja FAQ (H2)
-1. **Czym jest Aspose.Email dla Java?**
-   - Biblioteka upraszczająca automatyzację poczty e-mail i integrację z protokołami serwerowymi, takimi jak Exchange.
-2. **Jak mogę nabyć licencję na Aspose.Email?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub uzyskaj tymczasową licencję na tej samej stronie.
-3. **Czy mogę używać Aspose.Email bez serwera Exchange?**
-   - Tak, obsługuje różne protokoły poczty elektronicznej, w tym SMTP i IMAP.
-4. **Jakie są typowe problemy podczas konfiguracji `ExchangeClient`?**
-   - Błędy połączenia często wynikają z nieprawidłowego adresu URL serwera lub nieprawidłowych danych uwierzytelniających.
-5. **Jak mogę zoptymalizować wydajność za pomocą Aspose.Email?**
-   - Regularne aktualizacje i efektywne metody kodowania pozwalają utrzymać optymalną wydajność.
+
+**Czym jest Aspose.Email dla Java?**  
+Biblioteka upraszczająca automatyzację poczty e-mail i integrację z protokołami serwerowymi, takimi jak Exchange.
+
+**Jak mogę nabyć licencję na Aspose.Email?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub uzyskaj tymczasową licencję na tej samej stronie.
+
+**Czy mogę używać Aspose.Email bez serwera Exchange?**  
+Tak, obsługuje różne protokoły poczty elektronicznej, w tym SMTP i IMAP.
+
+**Jakie są typowe problemy podczas konfiguracji `ExchangeClient`?**  
+Błędy połączenia często wynikają z nieprawidłowego adresu URL serwera lub nieprawidłowych danych uwierzytelniających.
+
+**Jak mogę zoptymalizować wydajność za pomocą Aspose.Email?**  
+Regularne aktualizacje i efektywne metody kodowania pozwalają utrzymać optymalną wydajność.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)

@@ -121,20 +121,21 @@ You've now learned how to set up an `ImapClient` using Aspose.Email for .NET, co
 Next steps could include exploring additional features of the Aspose.Email library or integrating this functionality into larger systems like CRM platforms.
 
 ## FAQ Section
-1. **How do I handle IMAP server connection errors?**
-   - Use try-catch blocks to manage exceptions and ensure proper error logging for debugging.
 
-2. **Can I use Aspose.Email for .NET with non-Gmail servers?**
-   - Yes, configure the `ImapClient` host, username, password, and port settings according to your email provider’s specifications.
+**How do I handle IMAP server connection errors?**  
+Use try-catch blocks to manage exceptions and ensure proper error logging for debugging.
 
-3. **What are some security considerations when using IMAP over SSL?**
-   - Always ensure that you're connecting over a secure port (like 993) and verify server certificates if possible.
+**Can I use Aspose.Email for .NET with non-Gmail servers?**  
+Yes, configure the `ImapClient` host, username, password, and port settings according to your email provider’s specifications.
 
-4. **How do I select a different folder in the mailbox?**
-   - Use `imapClient.SelectFolder("FolderName")` to switch between folders before performing operations.
+**What are some security considerations when using IMAP over SSL?**  
+Always ensure that you're connecting over a secure port (like 993) and verify server certificates if possible.
 
-5. **What happens if an email flag removal fails?**
-   - Implement proper error handling and logging within your try-catch blocks to manage failures gracefully.
+**How do I select a different folder in the mailbox?**  
+Use `imapClient.SelectFolder("FolderName")` to switch between folders before performing operations.
+
+**What happens if an email flag removal fails?**  
+Implement proper error handling and logging within your try-catch blocks to manage failures gracefully.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

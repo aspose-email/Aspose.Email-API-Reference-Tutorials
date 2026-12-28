@@ -169,17 +169,17 @@ Tome uma atitude hoje mesmo e comece a implementar essas soluções em seus apli
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca poderosa para processar e-mails, suportando vários formatos como MSG, EML, etc.
-   
-2. **Como lidar com vários anexos aninhados?**
-   - Iterar através do `Attachments` coleta e aplicar lógica de extração semelhante a cada anexo.
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca poderosa para processar e-mails, suportando vários formatos como MSG, EML, etc.
 
-3. **Esta solução pode funcionar com outros clientes de e-mail além do Outlook?**
-   - Sim, o Aspose.Email suporta uma ampla variedade de formatos, o que o torna versátil para diferentes ambientes.
+**Como lidar com vários anexos aninhados?**  
+Iterar através do `Attachments` coleta e aplicar lógica de extração semelhante a cada anexo.
 
-4. **Quais são alguns problemas comuns ao extrair anexos?**
-   - As armadilhas comuns incluem caminhos de arquivo incorretos e formatos de anexo não suportados; verifique a compatibilidade antes do processamento.
+**Esta solução pode funcionar com outros clientes de e-mail além do Outlook?**  
+Sim, o Aspose.Email suporta uma ampla variedade de formatos, o que o torna versátil para diferentes ambientes.
 
-5. **Existe um limite para o tamanho dos e-mails que posso processar com esse método?**
-   - Embora o Aspose.Email seja robusto, e-mails muito grandes podem exigir estratégias adicionais de gerenciamento de memória.
+**Quais são alguns problemas comuns ao extrair anexos?**  
+As armadilhas comuns incluem caminhos de arquivo incorretos e formatos de anexo não suportados; verifique a compatibilidade antes do processamento.
+
+**Existe um limite para o tamanho dos e-mails que posso processar com esse método?**  
+Embora o Aspose.Email seja robusto, e-mails muito grandes podem exigir estratégias adicionais de gerenciamento de memória.

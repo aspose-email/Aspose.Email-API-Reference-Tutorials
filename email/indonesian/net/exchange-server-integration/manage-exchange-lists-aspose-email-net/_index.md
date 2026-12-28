@@ -155,25 +155,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam lingkungan
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   
-   Aspose.Email untuk .NET menyediakan alat yang tangguh untuk pemrosesan dan pengelolaan email, termasuk menghubungkan ke Microsoft Exchange Server.
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Aspose.Email untuk .NET menyediakan alat yang tangguh untuk pemrosesan dan pengelolaan email, termasuk menghubungkan ke Microsoft Exchange Server.
 
-2. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke EWS?**
-   
-   Pastikan kredensial Anda benar dan URL server cocok dengan pengaturan lingkungan Anda.
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke EWS?**  
+Pastikan kredensial Anda benar dan URL server cocok dengan pengaturan lingkungan Anda.
 
-3. **Bisakah saya menggunakan tutorial ini dengan versi .NET mana pun?**
-   
-   Ya, selama Anda menggunakan versi yang kompatibel (misalnya, .NET Framework 4.x atau yang lebih baru, .NET Core/5+/6+).
+**Bisakah saya menggunakan tutorial ini dengan versi .NET mana pun?**  
+Ya, selama Anda menggunakan versi yang kompatibel (misalnya, .NET Framework 4.x atau yang lebih baru, .NET Core/5+/6+).
 
-4. **Apa yang harus saya lakukan jika pembaruan daftar distribusi gagal?**
-   
-   Periksa apakah `ChangeKey` terkini dan valid sebelum membuat perubahan.
+**Apa yang harus saya lakukan jika pembaruan daftar distribusi gagal?**  
+Periksa apakah `ChangeKey` terkini dan valid sebelum membuat perubahan.
 
-5. **Bagaimana saya bisa mendapatkan dukungan untuk masalah Aspose.Email?**
-   
-   Kunjungi mereka [forum dukungan](https://forum.aspose.com/c/email/10) untuk bantuan atas masalah yang Anda hadapi.
+**Bagaimana saya bisa mendapatkan dukungan untuk masalah Aspose.Email?**  
+Kunjungi mereka [forum dukungan](https://forum.aspose.com/c/email/10) untuk bantuan atas masalah yang Anda hadapi.
 
 ## Sumber daya
 

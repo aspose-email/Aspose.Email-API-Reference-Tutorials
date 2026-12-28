@@ -156,20 +156,21 @@ By following this guide, you have learned how to create and manage MAPI tasks in
 - Share this knowledge with colleagues to boost team efficiency.
 
 ## FAQ Section
-1. **What is a MAPI Task?**
-   A MAPI task is an item in Microsoft Outlook used for tracking activities and deadlines.
 
-2. **How do I manage large PST files efficiently?**
-   Regularly archive old tasks, optimize folder structures, and monitor memory usage.
+**What is a MAPI Task?**  
+A MAPI task is an item in Microsoft Outlook used for tracking activities and deadlines.
 
-3. **Can Aspose.Email handle multiple file formats?**
-   Yes, it supports various email and storage formats, including EML, MSG, and PST.
+**How do I manage large PST files efficiently?**  
+Regularly archive old tasks, optimize folder structures, and monitor memory usage.
 
-4. **Is there a limit to the number of tasks in a PST?**
-   Limits depend on your system resources; managing large data effectively is key.
+**Can Aspose.Email handle multiple file formats?**  
+Yes, it supports various email and storage formats, including EML, MSG, and PST.
 
-5. **What are common errors when setting task properties?**
-   Common issues include incorrect date formats or null values for mandatory fields.
+**Is there a limit to the number of tasks in a PST?**  
+Limits depend on your system resources; managing large data effectively is key.
+
+**What are common errors when setting task properties?**  
+Common issues include incorrect date formats or null values for mandatory fields.
 
 ## Resources
 - [Aspose.Email Java Documentation](https://reference.aspose.com/email/java/)

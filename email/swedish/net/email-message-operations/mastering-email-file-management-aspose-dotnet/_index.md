@@ -172,16 +172,20 @@ Implementera dessa lösningar i dina projekt och se vilken skillnad de gör!
 
 ## FAQ-sektion
 
-1. **Vilka format kan Aspose.Email för .NET hantera?**
-   - Den stöder ett brett utbud av e-postformat, inklusive EML, MSG, MHTML och mer.
-2. **Kan jag extrahera bilagor från krypterade e-postmeddelanden?**
-   - Ja, men du måste dekryptera e-postmeddelandena först innan du bearbetar dem med Aspose.Email.
-3. **Är det möjligt att ändra ett e-postmeddelande innan man sparar bilagor?**
-   - Absolut! Använd `MailMessage` invända för att redigera eller uppdatera e-postmeddelanden efter behov.
-4. **Hur hanterar jag stora e-postfiler effektivt?**
-   - Bearbeta filer i bitar och använd minneshanteringstekniker som att kassera strömmar efter användning.
-5. **Kan Aspose.Email användas för att skicka e-post?**
-   - Ja, den stöder olika protokoll inklusive SMTP för att skicka e-postmeddelanden programmatiskt.
+**Vilka format kan Aspose.Email för .NET hantera?**  
+Den stöder ett brett utbud av e-postformat, inklusive EML, MSG, MHTML och mer.
+
+**Kan jag extrahera bilagor från krypterade e-postmeddelanden?**  
+Ja, men du måste dekryptera e-postmeddelandena först innan du bearbetar dem med Aspose.Email.
+
+**Är det möjligt att ändra ett e-postmeddelande innan man sparar bilagor?**  
+Absolut! Använd `MailMessage` invända för att redigera eller uppdatera e-postmeddelanden efter behov.
+
+**Hur hanterar jag stora e-postfiler effektivt?**  
+Bearbeta filer i bitar och använd minneshanteringstekniker som att kassera strömmar efter användning.
+
+**Kan Aspose.Email användas för att skicka e-post?**  
+Ja, den stöder olika protokoll inklusive SMTP för att skicka e-postmeddelanden programmatiskt.
 
 ## Resurser
 

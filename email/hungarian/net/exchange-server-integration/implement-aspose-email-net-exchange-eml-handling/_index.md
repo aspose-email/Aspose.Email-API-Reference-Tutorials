@@ -165,16 +165,20 @@ Készen állsz a kihívásra? Látogass el ide: [Az Aspose dokumentációja](htt
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hitelesítési hibákat az Exchange kliens inicializálásakor?**
-   - Ellenőrizd a szerver URL-címét, felhasználónevét, jelszavadat és domain hitelesítő adatait.
-2. **Mit tegyek, ha `ListMessages` üres gyűjteményt ad vissza?**
-   - Ellenőrizze, hogy hozzáfér-e a megadott postaládához, és ellenőrizze, hogy nincsenek-e hálózati problémák.
-3. **Menthetek üzeneteket az EML-től eltérő formátumban?**
-   - Igen, az Aspose.Email támogatja az üzenetek mentését különféle formátumokban, például MSG, MHTML stb.
-4. **Hogyan javíthatom a teljesítményt nagyszámú e-mail feldolgozása esetén?**
-   - Implementáljon kötegelt feldolgozást, és fontolja meg az aszinkron műveleteket a hatékonyság növelése érdekében.
-5. **Hol találok további forrásokat a hibaelhárításhoz?**
-   - Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/email/10) közösségi segítségért és szakértői tanácsért.
+**Hogyan kezeljem a hitelesítési hibákat az Exchange kliens inicializálásakor?**  
+Ellenőrizd a szerver URL-címét, felhasználónevét, jelszavadat és domain hitelesítő adatait.
+
+**Mit tegyek, ha `ListMessages` üres gyűjteményt ad vissza?**  
+Ellenőrizze, hogy hozzáfér-e a megadott postaládához, és ellenőrizze, hogy nincsenek-e hálózati problémák.
+
+**Menthetek üzeneteket az EML-től eltérő formátumban?**  
+Igen, az Aspose.Email támogatja az üzenetek mentését különféle formátumokban, például MSG, MHTML stb.
+
+**Hogyan javíthatom a teljesítményt nagyszámú e-mail feldolgozása esetén?**  
+Implementáljon kötegelt feldolgozást, és fontolja meg az aszinkron műveleteket a hatékonyság növelése érdekében.
+
+**Hol találok további forrásokat a hibaelhárításhoz?**  
+Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/email/10) közösségi segítségért és szakértői tanácsért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)

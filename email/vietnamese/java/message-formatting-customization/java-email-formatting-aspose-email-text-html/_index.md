@@ -145,16 +145,21 @@ Bây giờ bạn đã biết cách định dạng các cuộc hẹn qua email b�
 Sẵn sàng để tiến xa hơn? Hãy tìm hiểu các nguồn tài nguyên bên dưới để biết thêm thông tin và hỗ trợ!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý thế nào khi có nhiều múi giờ khác nhau khi có cuộc hẹn?**
-   - Sử dụng `Appointment` các phương pháp như `setTimeZone()` để quản lý sự chênh lệch múi giờ một cách hiệu quả.
-2. **Tôi có thể định dạng cuộc hẹn định kỳ không?**
-   - Có, Aspose.Email hỗ trợ định dạng chi tiết của từng lần xuất hiện trong một chuỗi.
-3. **Nếu định dạng của tôi không hiển thị đúng trong email thì sao?**
-   - Đảm bảo ứng dụng email hỗ trợ HTML và thử nghiệm với nhiều ứng dụng email khác nhau để đảm bảo khả năng tương thích.
-4. **Có hỗ trợ cho các ngôn ngữ hoặc bộ ký tự khác không?**
-   - Có, hãy xử lý việc quốc tế hóa bằng cách thiết lập ngôn ngữ phù hợp trong tùy chọn định dạng của bạn.
-5. **Làm thế nào để khắc phục sự cố với Aspose.Email?**
-   - Tham khảo diễn đàn hoặc tài liệu của Aspose hoặc liên hệ với nhóm hỗ trợ của họ để được hướng dẫn cụ thể.
+
+**Tôi phải xử lý thế nào khi có nhiều múi giờ khác nhau khi có cuộc hẹn?**  
+Sử dụng `Appointment` các phương pháp như `setTimeZone()` để quản lý sự chênh lệch múi giờ một cách hiệu quả.
+
+**Tôi có thể định dạng cuộc hẹn định kỳ không?**  
+Có, Aspose.Email hỗ trợ định dạng chi tiết của từng lần xuất hiện trong một chuỗi.
+
+**Nếu định dạng của tôi không hiển thị đúng trong email thì sao?**  
+Đảm bảo ứng dụng email hỗ trợ HTML và thử nghiệm với nhiều ứng dụng email khác nhau để đảm bảo khả năng tương thích.
+
+**Có hỗ trợ cho các ngôn ngữ hoặc bộ ký tự khác không?**  
+Có, hãy xử lý việc quốc tế hóa bằng cách thiết lập ngôn ngữ phù hợp trong tùy chọn định dạng của bạn.
+
+**Làm thế nào để khắc phục sự cố với Aspose.Email?**  
+Tham khảo diễn đàn hoặc tài liệu của Aspose hoặc liên hệ với nhóm hỗ trợ của họ để được hướng dẫn cụ thể.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)

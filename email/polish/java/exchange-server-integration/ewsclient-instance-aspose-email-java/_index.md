@@ -83,16 +83,22 @@ W tym samouczku dowiedziałeś się, jak skonfigurować i utworzyć instancję E
 **Następne kroki:**
 Poznaj dodatkowe funkcjonalności w bibliotece Aspose.Email, takie jak zarządzanie wydarzeniami w kalendarzu lub obsługa załączników. Rozważ zintegrowanie tych funkcji ze swoimi projektami, aby jeszcze bardziej rozszerzyć możliwości swojej aplikacji.
 ## Sekcja FAQ
-1. **Czym jest EWS?**
-   - Usługi Exchange Web Services (EWS) umożliwiają programowy dostęp do skrzynek pocztowych Microsoft Exchange i powiązanych z nimi usług.
-2. **Czy mogę używać Aspose.Email for Java w projekcie komercyjnym?**
-   - Tak, ale będziesz musiał uzyskać odpowiednią licencję.
-3. **Jakie są najczęstsze problemy przy łączeniu się z EWS?**
-   - Częstą przyczyną są nieprawidłowe dane uwierzytelniające lub adresy URL serwerów.
-4. **Jak radzić sobie z wyjątkami w kodzie?**
-   - Stosuj bloki try-catch w celu sprawnego zarządzania wyjątkami w ramach operacji sieciowych.
-5. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami Java?**
-   - Zaleca się używanie JDK 16 lub nowszego w celu zapewnienia zgodności z najnowszymi funkcjami bibliotek.
+
+**Czym jest EWS?**  
+Usługi Exchange Web Services (EWS) umożliwiają programowy dostęp do skrzynek pocztowych Microsoft Exchange i powiązanych z nimi usług.
+
+**Czy mogę używać Aspose.Email for Java w projekcie komercyjnym?**  
+Tak, ale będziesz musiał uzyskać odpowiednią licencję.
+
+**Jakie są najczęstsze problemy przy łączeniu się z EWS?**  
+Częstą przyczyną są nieprawidłowe dane uwierzytelniające lub adresy URL serwerów.
+
+**Jak radzić sobie z wyjątkami w kodzie?**  
+Stosuj bloki try-catch w celu sprawnego zarządzania wyjątkami w ramach operacji sieciowych.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami Java?**  
+Zaleca się używanie JDK 16 lub nowszego w celu zapewnienia zgodności z najnowszymi funkcjami bibliotek.
+
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/java/)
 - [Pobierz Aspose.Email dla Java](https://releases.aspose.com/email/java/)

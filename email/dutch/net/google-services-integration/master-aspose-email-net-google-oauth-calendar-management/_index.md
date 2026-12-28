@@ -174,16 +174,21 @@ Deze tutorial behandelde het instellen van Aspose.Email voor .NET, het implement
 Voor verdere verkenning kunt u overwegen dieper in te gaan op de [Aspose.Email-documentatie](https://reference.aspose.com/email/net/) of geavanceerde functies verkennen, zoals het verwerken van bijlagen en e-mails.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email?**
-   - Een .NET-bibliotheek die het maken, bewerken en beheren van e-mailberichten vereenvoudigt.
-2. **Hoe verkrijg ik OAuth-inloggegevens voor Google?**
-   - Maak een project in de Google Cloud Console om de client-ID en het geheim te verkrijgen.
-3. **Kan ik meerdere agenda's beheren met Aspose.Email?**
-   - Ja, u kunt meerdere agenda's per gebruiker maken, ophalen en bijwerken.
-4. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Email voor OAuth?**
-   - Zorg ervoor dat de inloggegevens juist zijn; tokens moeten regelmatig worden vernieuwd.
-5. **Hoe verwerk ik e-mailbijlagen met Aspose.Email?**
-   - Gebruik de methoden voor bijlageverwerking van de bibliotheek om bijlagen efficiënt toe te voegen of op te halen.
+
+**Wat is Aspose.Email?**  
+Een .NET-bibliotheek die het maken, bewerken en beheren van e-mailberichten vereenvoudigt.
+
+**Hoe verkrijg ik OAuth-inloggegevens voor Google?**  
+Maak een project in de Google Cloud Console om de client-ID en het geheim te verkrijgen.
+
+**Kan ik meerdere agenda's beheren met Aspose.Email?**  
+Ja, u kunt meerdere agenda's per gebruiker maken, ophalen en bijwerken.
+
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Email voor OAuth?**  
+Zorg ervoor dat de inloggegevens juist zijn; tokens moeten regelmatig worden vernieuwd.
+
+**Hoe verwerk ik e-mailbijlagen met Aspose.Email?**  
+Gebruik de methoden voor bijlageverwerking van de bibliotheek om bijlagen efficiënt toe te voegen of op te halen.
 
 ## Bronnen
 - **Documentatie:** [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)

@@ -165,16 +165,20 @@ Redo att anta utmaningen? Gå vidare till [Asposes dokumentation](https://refere
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag autentiseringsfel när jag initierar Exchange-klienten?**
-   - Dubbelkolla din server-URL, användarnamn, lösenord och domänuppgifter.
-2. **Vad ska jag göra om `ListMessages` returnerar en tom samling?**
-   - Kontrollera att du har åtkomst till den angivna postlådan och kontrollera om det finns några nätverksproblem.
-3. **Kan jag spara meddelanden i andra format än EML?**
-   - Ja, Aspose.Email stöder att spara meddelanden i olika format som MSG, MHTML, etc.
-4. **Hur kan jag förbättra prestandan när jag bearbetar ett stort antal e-postmeddelanden?**
-   - Implementera batchbearbetning och överväg asynkrona operationer för att förbättra effektiviteten.
-5. **Var hittar jag ytterligare resurser för felsökning?**
-   - Besök [Aspose supportforum](https://forum.aspose.com/c/email/10) för samhällshjälp och expertråd.
+**Hur hanterar jag autentiseringsfel när jag initierar Exchange-klienten?**  
+Dubbelkolla din server-URL, användarnamn, lösenord och domänuppgifter.
+
+**Vad ska jag göra om `ListMessages` returnerar en tom samling?**  
+Kontrollera att du har åtkomst till den angivna postlådan och kontrollera om det finns några nätverksproblem.
+
+**Kan jag spara meddelanden i andra format än EML?**  
+Ja, Aspose.Email stöder att spara meddelanden i olika format som MSG, MHTML, etc.
+
+**Hur kan jag förbättra prestandan när jag bearbetar ett stort antal e-postmeddelanden?**  
+Implementera batchbearbetning och överväg asynkrona operationer för att förbättra effektiviteten.
+
+**Var hittar jag ytterligare resurser för felsökning?**  
+Besök [Aspose supportforum](https://forum.aspose.com/c/email/10) för samhällshjälp och expertråd.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)

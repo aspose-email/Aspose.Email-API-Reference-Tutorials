@@ -172,16 +172,20 @@ Ahora comprende completamente cómo cargar archivos de correo electrónico y ext
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué formatos puede manejar Aspose.Email para .NET?**
-   - Admite una amplia gama de formatos de correo electrónico, incluidos EML, MSG, MHTML y más.
-2. **¿Puedo extraer archivos adjuntos de correos electrónicos cifrados?**
-   - Sí, pero primero deberás descifrar los correos electrónicos antes de procesarlos con Aspose.Email.
-3. **¿Es posible modificar un correo electrónico antes de guardar los archivos adjuntos?**
-   - ¡Por supuesto! Usa el `MailMessage` objeto para editar o actualizar correos electrónicos según sea necesario.
-4. **¿Cómo puedo gestionar archivos de correo electrónico grandes de manera eficiente?**
-   - Procese los archivos en fragmentos y utilice técnicas de gestión de memoria, como la eliminación de flujos después de su uso.
-5. **¿Se puede utilizar Aspose.Email para enviar correos electrónicos?**
-   - Sí, admite varios protocolos, incluido SMTP para enviar correos electrónicos mediante programación.
+**¿Qué formatos puede manejar Aspose.Email para .NET?**  
+Admite una amplia gama de formatos de correo electrónico, incluidos EML, MSG, MHTML y más.
+
+**¿Puedo extraer archivos adjuntos de correos electrónicos cifrados?**  
+Sí, pero primero deberás descifrar los correos electrónicos antes de procesarlos con Aspose.Email.
+
+**¿Es posible modificar un correo electrónico antes de guardar los archivos adjuntos?**  
+¡Por supuesto! Usa el `MailMessage` objeto para editar o actualizar correos electrónicos según sea necesario.
+
+**¿Cómo puedo gestionar archivos de correo electrónico grandes de manera eficiente?**  
+Procese los archivos en fragmentos y utilice técnicas de gestión de memoria, como la eliminación de flujos después de su uso.
+
+**¿Se puede utilizar Aspose.Email para enviar correos electrónicos?**  
+Sí, admite varios protocolos, incluido SMTP para enviar correos electrónicos mediante programación.
 
 ## Recursos
 

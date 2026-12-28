@@ -121,16 +121,21 @@ Most már elsajátítottad az IMAP kliens beállítását az Aspose.Email for Ja
 **Következő lépések**Kísérletezzen különböző konfigurációkkal, és fedezze fel az Aspose.Email for Java által kínált speciális funkciókat.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email Java-hoz?**
-   - Ez egy átfogó könyvtár e-mailek Java alkalmazásokban történő kezeléséhez, amely különféle protokollokat támogat, beleértve az IMAP-ot is.
-2. **Hogyan kezelhetem a csatlakozási hibákat az IMAP kliensemben?**
-   - Győződjön meg arról, hogy a szerver adatai helyesek, és ellenőrizze a hálózati kapcsolatot.
-3. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, van egy ingyenes próbaverzió az első teszteléshez.
-4. **Milyen titkosítási protokollokat támogat az Aspose.Email?**
-   - Támogatja a TLS-t más biztonságos kommunikációs protokollok mellett.
-5. **Hol találok további forrásokat az Aspose.Email használatával kapcsolatban?**
-   - Látogass el a hivatalos dokumentációba és fórumokra részletes útmutatókért és közösségi támogatásért.
+
+**Mi az Aspose.Email Java-hoz?**  
+Ez egy átfogó könyvtár e-mailek Java alkalmazásokban történő kezeléséhez, amely különféle protokollokat támogat, beleértve az IMAP-ot is.
+
+**Hogyan kezelhetem a csatlakozási hibákat az IMAP kliensemben?**  
+Győződjön meg arról, hogy a szerver adatai helyesek, és ellenőrizze a hálózati kapcsolatot.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, van egy ingyenes próbaverzió az első teszteléshez.
+
+**Milyen titkosítási protokollokat támogat az Aspose.Email?**  
+Támogatja a TLS-t más biztonságos kommunikációs protokollok mellett.
+
+**Hol találok további forrásokat az Aspose.Email használatával kapcsolatban?**  
+Látogass el a hivatalos dokumentációba és fórumokra részletes útmutatókért és közösségi támogatásért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

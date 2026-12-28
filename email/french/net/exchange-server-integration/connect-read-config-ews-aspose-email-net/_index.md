@@ -173,16 +173,20 @@ En suivant ce guide, vous avez appris à vous connecter aux services Web Microso
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque conçue pour fonctionner avec des protocoles de messagerie tels que EWS, POP3 et IMAP.
-2. **Comment gérer les erreurs d’authentification lors de la connexion à EWS ?**
-   - Vérifiez vos informations d’identification et assurez-vous qu’ils disposent des autorisations nécessaires.
-3. **Aspose.Email peut-il être utilisé avec des serveurs Exchange sur site ?**
-   - Oui, mais assurez-vous que le serveur prend en charge EWS et que vous fournissez des détails URI corrects.
-4. **Quels sont les problèmes de performances courants lors de l’utilisation d’Aspose.Email ?**
-   - La latence du réseau, l’élimination inappropriée des ressources et la gestion inefficace des données peuvent affecter les performances.
-5. **Où puis-je trouver de l'aide pour Aspose.Email ?**
-   - Visitez leur [forum d'assistance](https://forum.aspose.com/c/email/10) ou consulter la documentation officielle.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque conçue pour fonctionner avec des protocoles de messagerie tels que EWS, POP3 et IMAP.
+
+**Comment gérer les erreurs d’authentification lors de la connexion à EWS ?**  
+Vérifiez vos informations d’identification et assurez-vous qu’ils disposent des autorisations nécessaires.
+
+**Aspose.Email peut-il être utilisé avec des serveurs Exchange sur site ?**  
+Oui, mais assurez-vous que le serveur prend en charge EWS et que vous fournissez des détails URI corrects.
+
+**Quels sont les problèmes de performances courants lors de l’utilisation d’Aspose.Email ?**  
+La latence du réseau, l’élimination inappropriée des ressources et la gestion inefficace des données peuvent affecter les performances.
+
+**Où puis-je trouver de l'aide pour Aspose.Email ?**  
+Visitez leur [forum d'assistance](https://forum.aspose.com/c/email/10) ou consulter la documentation officielle.
 
 ## Ressources
 

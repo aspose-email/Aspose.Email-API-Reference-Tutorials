@@ -139,16 +139,21 @@ Postępując zgodnie z tym przewodnikiem, masz teraz solidne podstawy do uzyskiw
 Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z dokumentacją Aspose.Email i poeksperymentowanie z dodatkowymi funkcjami, takimi jak integracja SMTP lub IMAP.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Potężna biblioteka przeznaczona do obsługi protokołów poczty elektronicznej w aplikacjach .NET.
-2. **Jak skonfigurować tymczasową licencję dla Aspose.Email?**
-   - Poproś o tymczasową licencję za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Czy mogę używać tej konfiguracji z różnymi serwerami pocztowymi?**
-   - Tak, pamiętaj o odpowiedniej aktualizacji danych i poświadczeń serwera.
-4. **Co powinienem zrobić, jeśli moja aplikacja nie może nawiązać połączenia przez serwer proxy?**
-   - Sprawdź dokładnie ustawienia serwera proxy i uprawnienia sieciowe; przejrzyj dzienniki w celu uzyskania szczegółowych komunikatów o błędach.
-5. **Jak mogę poprawić wydajność pobierania wiadomości e-mail?**
-   - W miarę możliwości używaj metod asynchronicznych i optymalizuj konfigurację serwera proxy.
+
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka przeznaczona do obsługi protokołów poczty elektronicznej w aplikacjach .NET.
+
+**Jak skonfigurować tymczasową licencję dla Aspose.Email?**  
+Poproś o tymczasową licencję za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Czy mogę używać tej konfiguracji z różnymi serwerami pocztowymi?**  
+Tak, pamiętaj o odpowiedniej aktualizacji danych i poświadczeń serwera.
+
+**Co powinienem zrobić, jeśli moja aplikacja nie może nawiązać połączenia przez serwer proxy?**  
+Sprawdź dokładnie ustawienia serwera proxy i uprawnienia sieciowe; przejrzyj dzienniki w celu uzyskania szczegółowych komunikatów o błędach.
+
+**Jak mogę poprawić wydajność pobierania wiadomości e-mail?**  
+W miarę możliwości używaj metod asynchronicznych i optymalizuj konfigurację serwera proxy.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

@@ -121,16 +121,21 @@ imapClient.setSecurityOptions(SecurityOptions.SSLImplicit); // 隐式 SSL 已启
 **后续步骤**：尝试不同的配置并探索 Aspose.Email for Java 提供的高级功能。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for Java？**
-   - 它是一个用于在 Java 应用程序中管理电子邮件的综合库，支持包括 IMAP 在内的各种协议。
-2. **如何处理 IMAP 客户端中的连接错误？**
-   - 确保您的服务器详细信息正确并检查网络连接。
-3. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，可以免费试用进行初步测试。
-4. **Aspose.Email 支持哪些加密协议？**
-   - 它支持 TLS 和其他安全通信协议。
-5. **在哪里可以找到有关使用 Aspose.Email 的更多资源？**
-   - 访问官方文档和论坛获取详细指南和社区支持。
+
+**什么是 Aspose.Email for Java？**  
+它是一个用于在 Java 应用程序中管理电子邮件的综合库，支持包括 IMAP 在内的各种协议。
+
+**如何处理 IMAP 客户端中的连接错误？**  
+确保您的服务器详细信息正确并检查网络连接。
+
+**我可以免费使用 Aspose.Email 吗？**  
+是的，可以免费试用进行初步测试。
+
+**Aspose.Email 支持哪些加密协议？**  
+它支持 TLS 和其他安全通信协议。
+
+**在哪里可以找到有关使用 Aspose.Email 的更多资源？**  
+访问官方文档和论坛获取详细指南和社区支持。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)

@@ -139,20 +139,20 @@ message.Attachments.Replace(1, "new 1");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？** 
-   - 一个综合库，有助于在 .NET 应用程序内处理电子邮件消息。
+**什么是 Aspose.Email for .NET？**  
+一个综合库，有助于在 .NET 应用程序内处理电子邮件消息。
 
-2. **我可以免费使用 Aspose.Email 吗？**
-   - 从免费试用开始并获得临时许可证以探索其全部功能。
+**我可以免费使用 Aspose.Email 吗？**  
+从免费试用开始并获得临时许可证以探索其全部功能。
 
-3. **是否可以使用 Aspose.Email 处理不同的文件格式？**
-   - 是的，该库支持各种电子邮件格式，包括 EML、MSG、MHTML 等。
+**是否可以使用 Aspose.Email 处理不同的文件格式？**  
+是的，该库支持各种电子邮件格式，包括 EML、MSG、MHTML 等。
 
-4. **如何管理电子邮件中的附件？**
-   - 使用 `MapiMessage.Attachments` 集合来添加、删除或替换消息中的附件。
+**如何管理电子邮件中的附件？**  
+使用 `MapiMessage.Attachments` 集合来添加、删除或替换消息中的附件。
 
-5. **使用 Aspose.Email 与 .NET 的最佳实践有哪些？**
-   - 通过适当地处理流和内存对象来确保正确的资源管理。
+**使用 Aspose.Email 与 .NET 的最佳实践有哪些？**  
+通过适当地处理流和内存对象来确保正确的资源管理。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)

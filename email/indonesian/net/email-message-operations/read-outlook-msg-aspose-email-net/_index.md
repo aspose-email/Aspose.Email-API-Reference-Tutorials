@@ -127,16 +127,21 @@ Siap untuk memulai? Cobalah langkah-langkah dalam panduan ini dan lihat bagaiman
 ## Bagian FAQ
 
 ### Pertanyaan yang Sering Diajukan
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET jika saya menggunakan IDE yang berbeda?**
-   - Anda dapat menggunakan NuGet Package Manager melalui lingkungan pengembangan yang didukung dengan mencari "Aspose.Email".
-2. **Apa cara terbaik untuk menangani kesalahan saat membaca berkas pesan?**
-   - Terapkan blok try-catch dan catat pengecualian untuk manajemen kesalahan yang lebih baik.
-3. **Bisakah saya mengekstrak lampiran dari file .msg menggunakan Aspose.Email?**
-   - Ya, gunakan `MapiMessage.Attachments` untuk mengakses lampiran email.
-4. **Apakah ada biaya lisensi untuk Aspose.Email?**
-   - Tersedia uji coba gratis; namun, penggunaan berkelanjutan biasanya memerlukan pembelian lisensi.
-5. **Bagaimana cara berkontribusi atau memberi masukan pada Aspose.Email?**
-   - Bergabunglah dengan forum komunitas Aspose [Di Sini](https://forum.aspose.com/c/email/10) untuk berbagi pemikiran dan mengajukan pertanyaan.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET jika saya menggunakan IDE yang berbeda?**  
+Anda dapat menggunakan NuGet Package Manager melalui lingkungan pengembangan yang didukung dengan mencari "Aspose.Email".
+
+**Apa cara terbaik untuk menangani kesalahan saat membaca berkas pesan?**  
+Terapkan blok try-catch dan catat pengecualian untuk manajemen kesalahan yang lebih baik.
+
+**Bisakah saya mengekstrak lampiran dari file .msg menggunakan Aspose.Email?**  
+Ya, gunakan `MapiMessage.Attachments` untuk mengakses lampiran email.
+
+**Apakah ada biaya lisensi untuk Aspose.Email?**  
+Tersedia uji coba gratis; namun, penggunaan berkelanjutan biasanya memerlukan pembelian lisensi.
+
+**Bagaimana cara berkontribusi atau memberi masukan pada Aspose.Email?**  
+Bergabunglah dengan forum komunitas Aspose [Di Sini](https://forum.aspose.com/c/email/10) untuk berbagi pemikiran dan mengajukan pertanyaan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

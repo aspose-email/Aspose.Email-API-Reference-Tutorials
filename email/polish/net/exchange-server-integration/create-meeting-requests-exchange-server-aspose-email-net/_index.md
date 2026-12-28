@@ -178,20 +178,20 @@ Zachęcamy Cię do wypróbowania tego rozwiązania w swoich projektach i przekon
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, dostępna jest wersja próbna pozwalająca poznać jej funkcje.
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, dostępna jest wersja próbna pozwalająca poznać jej funkcje.
 
-2. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z serwerem Exchange?**
-   - Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy serwer zezwala na połączenia z Twojej sieci.
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z serwerem Exchange?**  
+Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy serwer zezwala na połączenia z Twojej sieci.
 
-3. **Co mam zrobić, jeśli mój termin nie pojawia się w kalendarzach adresatów?**
-   - Sprawdź, czy w wiadomości e-mail znajduje się prawidłowe zaproszenie do kalendarza jako alternatywny widok.
+**Co mam zrobić, jeśli mój termin nie pojawia się w kalendarzach adresatów?**  
+Sprawdź, czy w wiadomości e-mail znajduje się prawidłowe zaproszenie do kalendarza jako alternatywny widok.
 
-4. **Czy tę metodę można stosować dla różnych typów serwerów?**
-   - W tym samouczku skupiono się na serwerach Exchange, ale Aspose.Email obsługuje różne protokoły.
+**Czy tę metodę można stosować dla różnych typów serwerów?**  
+W tym samouczku skupiono się na serwerach Exchange, ale Aspose.Email obsługuje różne protokoły.
 
-5. **Jak mogę zarządzać odwoływaniem spotkań za pomocą kodu?**
-   - Zmień szczegóły spotkania i wyślij je ponownie z zaktualizowanymi informacjami, aby powiadomić uczestników.
+**Jak mogę zarządzać odwoływaniem spotkań za pomocą kodu?**  
+Zmień szczegóły spotkania i wyślij je ponownie z zaktualizowanymi informacjami, aby powiadomić uczestników.
 
 ## Zasoby
 

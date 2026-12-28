@@ -149,11 +149,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menerapkan fitur kirim email den
 Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan Aspose.Email atau pengintegrasian kemampuan email ini ke dalam aplikasi yang lebih besar. Kami mendorong Anda untuk bereksperimen dan mengembangkan apa yang telah Anda pelajari di sini.
 
 ## Bagian FAQ
-1. **Apa itu sertifikat terpisah?** Tanda tangan sertifikat terpisah memberikan keaslian tanpa menanamkan tanda tangan digital dalam konten email.
-2. **Bagaimana cara menangani pengecualian saat mengirim email?** Gunakan blok try-catch untuk menangkap dan mencatat kesalahan apa pun selama operasi SMTP.
-3. **Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?** Ya, Aspose.Email tersedia untuk berbagai platform, termasuk Java dan C++.
-4. **Apa saja masalah umum saat mengonfigurasi pengaturan SMTP?** Kredensial atau konfigurasi port yang salah sering kali menyebabkan kegagalan koneksi.
-5. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?** Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan meminta lisensi sementara gratis.
+
+**Apa itu sertifikat terpisah?**  
+Tanda tangan sertifikat terpisah memberikan keaslian tanpa menanamkan tanda tangan digital dalam konten email.
+
+**Bagaimana cara menangani pengecualian saat mengirim email?**  
+Gunakan blok try-catch untuk menangkap dan mencatat kesalahan apa pun selama operasi SMTP.
+
+**Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**  
+Ya, Aspose.Email tersedia untuk berbagai platform, termasuk Java dan C++.
+
+**Apa saja masalah umum saat mengonfigurasi pengaturan SMTP?**  
+Kredensial atau konfigurasi port yang salah sering kali menyebabkan kegagalan koneksi.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan meminta lisensi sementara gratis.
 
 ## Sumber daya
 - **Dokumentasi:** https://reference.aspose.com/email/net/

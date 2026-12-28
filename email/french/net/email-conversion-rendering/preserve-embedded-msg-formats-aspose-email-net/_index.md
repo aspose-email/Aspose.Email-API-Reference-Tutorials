@@ -117,20 +117,20 @@ Prêt à approfondir vos connaissances ? Implémentez cette solution dans vos p
 
 ## Section FAQ
 
-1. **Comment Aspose.Email gère-t-il efficacement les fichiers de courrier électronique volumineux ?**
-   - Aspose.Email est conçu pour gérer de grands ensembles de données avec une utilisation optimisée des ressources, garantissant une empreinte mémoire minimale.
+**Comment Aspose.Email gère-t-il efficacement les fichiers de courrier électronique volumineux ?**  
+Aspose.Email est conçu pour gérer de grands ensembles de données avec une utilisation optimisée des ressources, garantissant une empreinte mémoire minimale.
 
-2. **Puis-je utiliser Aspose.Email pour le traitement par lots d'e-mails ?**
-   - Oui, il prend en charge les opérations par lots qui peuvent être planifiées ou déclenchées selon les besoins.
+**Puis-je utiliser Aspose.Email pour le traitement par lots d'e-mails ?**  
+Oui, il prend en charge les opérations par lots qui peuvent être planifiées ou déclenchées selon les besoins.
 
-3. **Existe-t-il un support pour d’autres formats de courrier électronique en plus de MSG et EML ?**
-   - Absolument ! Aspose.Email prend en charge une large gamme de formats, notamment PST, OST, etc.
+**Existe-t-il un support pour d’autres formats de courrier électronique en plus de MSG et EML ?**  
+Absolument ! Aspose.Email prend en charge une large gamme de formats, notamment PST, OST, etc.
 
-4. **Que faire si je rencontre des problèmes avec la conservation des messages intégrés ?**
-   - Assurez-vous d'utiliser la dernière version et vérifiez le [forum d'assistance](https://forum.aspose.com/c/email/10) à titre indicatif.
+**Que faire si je rencontre des problèmes avec la conservation des messages intégrés ?**  
+Assurez-vous d'utiliser la dernière version et vérifiez le [forum d'assistance](https://forum.aspose.com/c/email/10) à titre indicatif.
 
-5. **Aspose.Email peut-il s'intégrer à d'autres bibliothèques ou frameworks .NET ?**
-   - Oui, il est hautement compatible avec les bibliothèques .NET populaires et peut être intégré dans des architectures système plus larges.
+**Aspose.Email peut-il s'intégrer à d'autres bibliothèques ou frameworks .NET ?**  
+Oui, il est hautement compatible avec les bibliothèques .NET populaires et peut être intégré dans des architectures système plus larges.
 
 ## Ressources
 

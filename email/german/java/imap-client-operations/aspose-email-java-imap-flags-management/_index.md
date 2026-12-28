@@ -108,20 +108,21 @@ So gewährleisten Sie eine optimale Leistung:
 Durch die Integration von Aspose.Email für Java in Ihre Projekte können Sie E-Mail-Flags in einem IMAP-Postfach effizient verwalten. Dieses Tutorial behandelte das Setzen und Entfernen von Nachrichten-Flags anhand praktischer Beispiele und gab Einblicke in die Leistungsoptimierung. Im nächsten Schritt können Sie weitere Funktionen der Bibliothek erkunden oder die Integration in andere Systeme in Betracht ziehen, um die Funktionalität zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für Java?**
-   - Eine leistungsstarke API zur E-Mail-Verarbeitung, die verschiedene Protokolle unterstützt, einschließlich IMAP.
 
-2. **Wie bewältige ich große Mengen an E-Mails effizient?**
-   - Nutzen Sie die Stapelverarbeitung und optimieren Sie die Verbindungseinstellungen.
+**Was ist Aspose.Email für Java?**  
+Eine leistungsstarke API zur E-Mail-Verarbeitung, die verschiedene Protokolle unterstützt, einschließlich IMAP.
 
-3. **Kann ich Aspose.Email mit anderen Programmiersprachen verwenden?**
-   - Ja, es ist auch für .NET und andere Plattformen verfügbar.
+**Wie bewältige ich große Mengen an E-Mails effizient?**  
+Nutzen Sie die Stapelverarbeitung und optimieren Sie die Verbindungseinstellungen.
 
-4. **Welche Sicherheitsimplikationen hat die Verwendung von IMAP in Java-Anwendungen?**
-   - Verwenden Sie immer sichere Verbindungen (SSL/TLS) und gehen Sie sicher mit Anmeldeinformationen um.
+**Kann ich Aspose.Email mit anderen Programmiersprachen verwenden?**  
+Ja, es ist auch für .NET und andere Plattformen verfügbar.
 
-5. **Wie verwalte ich Lizenzen für Aspose.Email?**
-   - Besuchen Sie ihre Website, um eine Testversion zu beantragen oder ein Abonnement zu erwerben.
+**Welche Sicherheitsimplikationen hat die Verwendung von IMAP in Java-Anwendungen?**  
+Verwenden Sie immer sichere Verbindungen (SSL/TLS) und gehen Sie sicher mit Anmeldeinformationen um.
+
+**Wie verwalte ich Lizenzen für Aspose.Email?**  
+Besuchen Sie ihre Website, um eine Testversion zu beantragen oder ein Abonnement zu erwerben.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/)

@@ -166,16 +166,20 @@ Klaar om uw applicatie te verbeteren? Probeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als er een time-outfout optreedt bij het verbinden met de SMTP-server?**
-   - Zorg ervoor dat de netwerkinstellingen uitgaande verbindingen op de opgegeven poort toestaan en dat er geen firewallbeperkingen zijn.
-2. **Kan Aspose.Email voor .NET gebruikt worden in commerciële applicaties?**
-   - Ja, maar u moet een licentie voor productiegebruik aanschaffen nadat u de gratis proefversie hebt geëvalueerd.
-3. **Hoe ga ik om met SSL-certificaatvalidatiefouten bij het verbinden?**
-   - Zorg ervoor dat de datum en tijd van uw systeem correct zijn en overweeg indien nodig om aangepaste logica voor certificaatvalidatie te implementeren.
-4. **Welke versies van .NET Framework of Core ondersteunt Aspose.Email?**
-   - Aspose.Email voor .NET ondersteunt een breed scala aan .NET-versies; raadpleeg de [documentatie](https://reference.aspose.com/email/net/) voor details.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Email voor .NET?**
-   - Ja, u kunt op hun website hulp zoeken [ondersteuningsforum](https://forum.aspose.com/c/email/10).
+**Wat moet ik doen als er een time-outfout optreedt bij het verbinden met de SMTP-server?**  
+Zorg ervoor dat de netwerkinstellingen uitgaande verbindingen op de opgegeven poort toestaan en dat er geen firewallbeperkingen zijn.
+
+**Kan Aspose.Email voor .NET gebruikt worden in commerciële applicaties?**  
+Ja, maar u moet een licentie voor productiegebruik aanschaffen nadat u de gratis proefversie hebt geëvalueerd.
+
+**Hoe ga ik om met SSL-certificaatvalidatiefouten bij het verbinden?**  
+Zorg ervoor dat de datum en tijd van uw systeem correct zijn en overweeg indien nodig om aangepaste logica voor certificaatvalidatie te implementeren.
+
+**Welke versies van .NET Framework of Core ondersteunt Aspose.Email?**  
+Aspose.Email voor .NET ondersteunt een breed scala aan .NET-versies; raadpleeg de [documentatie](https://reference.aspose.com/email/net/) voor details.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Email voor .NET?**  
+Ja, u kunt op hun website hulp zoeken [ondersteuningsforum](https://forum.aspose.com/c/email/10).
 
 ## Bronnen
 

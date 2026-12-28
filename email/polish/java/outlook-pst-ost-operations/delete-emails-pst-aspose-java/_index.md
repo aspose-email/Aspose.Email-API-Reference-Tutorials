@@ -134,16 +134,22 @@ Zintegruj Aspose.Email z innymi systemami, takimi jak bazy danych lub przechowyw
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak używać Aspose.Email for Java do usuwania elementów z plików PST zarówno indywidualnie, jak i zbiorczo. Eksperymentuj z różnymi warunkami i zapytaniami, aby dostosować rozwiązanie do swoich potrzeb. Eksperymentuj dalej, integrując te możliwości z większymi systemami zarządzania pocztą e-mail.
 Gotowy, aby przenieść swoje umiejętności zarządzania pocztą e-mail na wyższy poziom? Spróbuj wdrożyć to rozwiązanie już dziś!
 ## Sekcja FAQ
-**P: Czym jest Aspose.Email dla Java?**
-A: Jest to biblioteka umożliwiająca programistom manipulowanie i przetwarzanie wiadomości e-mail w różnych formatach, w tym plików PST.
-**P: Jak skonfigurować środowisko do korzystania z Aspose.Email?**
-A: Zainstaluj JDK 16 lub nowszą wersję, dodaj Aspose.Email jako zależność Maven i skonfiguruj środowisko IDE.
-**P: Czy mogę usuwać elementy na podstawie innych kryteriów niż temat wiadomości e-mail?**
-O: Tak, możesz modyfikować zapytania, aby filtrować je według nadawcy, daty lub innych atrybutów.
-**P: Jakie są najczęstsze problemy występujące podczas usuwania wiadomości e-mail z plików PST?**
-A: Upewnij się, że definicje ścieżek są poprawne i obsługuj wyjątki w przypadku błędów dostępu do plików.
-**P: Jak mogę uzyskać licencję na Aspose.Email?**
-A: Odwiedź stronę internetową Aspose, aby zakupić licencję lub poprosić o tymczasową licencję w celach ewaluacyjnych.
+
+**P: Czym jest Aspose.Email dla Java?**  
+Jest to biblioteka umożliwiająca programistom manipulowanie i przetwarzanie wiadomości e-mail w różnych formatach, w tym plików PST.
+
+**P: Jak skonfigurować środowisko do korzystania z Aspose.Email?**  
+Zainstaluj JDK 16 lub nowszą wersję, dodaj Aspose.Email jako zależność Maven i skonfiguruj środowisko IDE.
+
+**P: Czy mogę usuwać elementy na podstawie innych kryteriów niż temat wiadomości e-mail?**  
+Tak, możesz modyfikować zapytania, aby filtrować je według nadawcy, daty lub innych atrybutów.
+
+**P: Jakie są najczęstsze problemy występujące podczas usuwania wiadomości e-mail z plików PST?**  
+Upewnij się, że definicje ścieżek są poprawne i obsługuj wyjątki w przypadku błędów dostępu do plików.
+
+**P: Jak mogę uzyskać licencję na Aspose.Email?**  
+Odwiedź stronę internetową Aspose, aby zakupić licencję lub poprosić o tymczasową licencję w celach ewaluacyjnych.
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Email Java](https://reference.aspose.com/email/java/)
 - **Pobierać:** [Wydania Aspose Email Java](https://releases.aspose.com/email/java/)

@@ -137,20 +137,21 @@ U zou nu een gedegen begrip moeten hebben van hoe u Aspose.Email voor .NET kunt 
 Als u uw kennis verder wilt uitbreiden, kunt u de Aspose.Email-documentatie raadplegen of proberen deze functies te integreren in complexere projecten.
 
 ## FAQ-sectie
-**Vraag 1:** Hoe verwerk ik grote PST-bestanden met Aspose.Email?
-- **A1:** Overweeg om ze in delen te verwerken en zorg ervoor dat er voldoende systeembronnen beschikbaar zijn.
 
-**Vraag 2:** Kan ik Aspose.Email voor .NET gebruiken om PST-bestanden te lezen zonder een nieuw bestand te maken?
-- **A2:** Ja, u kunt bestaande PST-bestanden openen met `FromFile` methode zonder de inhoud ervan te wijzigen.
+**Vraag 1: Hoe verwerk ik grote PST-bestanden met Aspose.Email?**  
+Overweeg om ze in delen te verwerken en zorg ervoor dat er voldoende systeembronnen beschikbaar zijn.
 
-**Vraag 3:** Zit er een limiet aan het aantal wachtwoorden dat ik in bulk kan instellen of verwijderen?
-- **A3:** Elke bewerking wordt per bestand afzonderlijk uitgevoerd. Voor bulkbewerkingen doorloopt u de lijst met bestanden.
+**Vraag 2: Kan ik Aspose.Email voor .NET gebruiken om PST-bestanden te lezen zonder een nieuw bestand te maken?**  
+Ja, u kunt bestaande PST-bestanden openen met `FromFile` methode zonder de inhoud ervan te wijzigen.
 
-**Vraag 4:** Zijn er beperkingen bij het instellen van wachtwoorden voor PST-bestanden?
-- **A4:** Zorg ervoor dat u compatibele versies van Aspose.Email en .NET gebruikt om compatibiliteitsproblemen te voorkomen.
+**Vraag 3: Zit er een limiet aan het aantal wachtwoorden dat ik in bulk kan instellen of verwijderen?**  
+Elke bewerking wordt per bestand afzonderlijk uitgevoerd. Voor bulkbewerkingen doorloopt u de lijst met bestanden.
 
-**Vraag 5:** Hoe kan ik de veiligheid van mijn PST-bestanden in cloudomgevingen garanderen?
-- **A5:** Gebruik sterke, unieke wachtwoorden en overweeg de aanvullende encryptiemethoden die uw cloudopslagprovider aanbiedt.
+**Vraag 4: Zijn er beperkingen bij het instellen van wachtwoorden voor PST-bestanden?**  
+Zorg ervoor dat u compatibele versies van Aspose.Email en .NET gebruikt om compatibiliteitsproblemen te voorkomen.
+
+**Vraag 5: Hoe kan ik de veiligheid van mijn PST-bestanden in cloudomgevingen garanderen?**  
+Gebruik sterke, unieke wachtwoorden en overweeg de aanvullende encryptiemethoden die uw cloudopslagprovider aanbiedt.
 
 ## Bronnen
 Voor meer informatie en bronnen, zie:

@@ -136,16 +136,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Email für Java einrichten,
 Zu den nächsten Schritten könnte die Erkundung zusätzlicher Funktionen der Aspose.Email-Bibliothek oder die Integration mit anderen Systemen wie Datenbanken zur dynamischen Generierung von E-Mail-Inhalten gehören.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Anhängen in E-Mails um?**
-   - Verwenden Sie die Anhangsverwaltungsfunktionen von Aspose.Email, um Dateien effizient zu kodieren und anzuhängen.
-2. **Kann ich E-Mails im HTML-Format senden?**
-   - Ja, stellen Sie die `MailMessage.isBodyHtml` Eigentum zu `true` und fügen Sie Ihren HTML-Inhalt ein.
-3. **Was ist, wenn mein SMTP-Server SSL/TLS erfordert?**
-   - Konfigurieren `SmtpClient` mit `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **Wie verwalte ich E-Mail-Kontingente?**
-   - Überwachen Sie Ihre SMTP-Nutzung und führen Sie Kontrollen durch, um innerhalb der Grenzen zu bleiben. Verwenden Sie möglicherweise Webhooks für Warnungen.
-5. **Kann Aspose.Email E-Mail-Vorlagen verarbeiten?**
-   - Ja, nutzen Sie die Funktionen der Bibliothek, um Vorlagen vor dem Senden mit dynamischen Daten zu laden und zu füllen.
+
+**Wie gehe ich mit großen Anhängen in E-Mails um?**  
+Verwenden Sie die Anhangsverwaltungsfunktionen von Aspose.Email, um Dateien effizient zu kodieren und anzuhängen.
+
+**Kann ich E-Mails im HTML-Format senden?**  
+Ja, stellen Sie die `MailMessage.isBodyHtml` Eigentum zu `true` und fügen Sie Ihren HTML-Inhalt ein.
+
+**Was ist, wenn mein SMTP-Server SSL/TLS erfordert?**  
+Konfigurieren `SmtpClient` mit `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**Wie verwalte ich E-Mail-Kontingente?**  
+Überwachen Sie Ihre SMTP-Nutzung und führen Sie Kontrollen durch, um innerhalb der Grenzen zu bleiben. Verwenden Sie möglicherweise Webhooks für Warnungen.
+
+**Kann Aspose.Email E-Mail-Vorlagen verarbeiten?**  
+Ja, nutzen Sie die Funktionen der Bibliothek, um Vorlagen vor dem Senden mit dynamischen Daten zu laden und zu füllen.
 
 ## Ressourcen
 - [Aspose.Email Java-Dokumentation](https://reference.aspose.com/email/java/)

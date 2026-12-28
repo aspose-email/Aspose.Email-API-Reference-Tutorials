@@ -151,20 +151,21 @@ Ya aprendió a enviar correos electrónicos sincrónicamente con Aspose.Email pa
 ¡Intenta implementar estas habilidades en tu próximo proyecto para mejorar las funciones de comunicación de tu aplicación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**  
-   Una potente biblioteca diseñada para gestionar la creación, configuración y entrega de correo electrónico dentro de aplicaciones .NET.
 
-2. **¿Cómo puedo solucionar problemas de conexión SMTP?**  
-   Verifique la configuración del servidor, verifique la conectividad de la red y asegúrese de que las credenciales sean correctas.
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca diseñada para gestionar la creación, configuración y entrega de correo electrónico dentro de aplicaciones .NET.
 
-3. **¿Puedo enviar correos electrónicos masivos con Aspose.Email?**  
-   Sí, puedes configurar tu aplicación para gestionar múltiples envíos de correo electrónico de manera eficiente.
+**¿Cómo puedo solucionar problemas de conexión SMTP?**  
+Verifique la configuración del servidor, verifique la conectividad de la red y asegúrese de que las credenciales sean correctas.
 
-4. **¿Aspose.Email es gratuito?**  
-   Hay una versión de prueba disponible; sin embargo, se requiere una licencia para disfrutar de la funcionalidad completa sin limitaciones.
+**¿Puedo enviar correos electrónicos masivos con Aspose.Email?**  
+Sí, puedes configurar tu aplicación para gestionar múltiples envíos de correo electrónico de manera eficiente.
 
-5. **¿Cómo puedo garantizar que mis correos electrónicos sean seguros?**  
-   Utilice la configuración SSL/TLS y valide los certificados del servidor al configurar su `SmtpClient`.
+**¿Aspose.Email es gratuito?**  
+Hay una versión de prueba disponible; sin embargo, se requiere una licencia para disfrutar de la funcionalidad completa sin limitaciones.
+
+**¿Cómo puedo garantizar que mis correos electrónicos sean seguros?**  
+Utilice la configuración SSL/TLS y valide los certificados del servidor al configurar su `SmtpClient`.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

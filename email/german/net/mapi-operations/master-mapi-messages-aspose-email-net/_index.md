@@ -167,16 +167,21 @@ Sie haben nun erfahren, wie Sie MAPI-Nachrichten erstellen und verwalten mit **A
 Machen Sie den nächsten Schritt, indem Sie diese Lösungen in Ihre Projekte integrieren oder erweiterte Funktionen erkunden, die in Aspose.Email verfügbar sind!
 
 ## FAQ-Bereich
-1. **Was ist eine MapiMessage?**
-   - Eine MAPI-Nachricht ist ein Objekt, das eine E-Mail darstellt und das Festlegen verschiedener Eigenschaften wie Flags und Abstimmungsoptionen ermöglicht.
-2. **Kann ich Aspose.Email verwenden, ohne sofort eine Lizenz zu erwerben?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz, um zunächst die Funktionen zu erkunden.
-3. **Wie entferne ich bestimmte Abstimmungsschaltflächen aus einer Nachricht?**
-   - Verwenden `FollowUpManager.RemoveVotingButton()` -Methode, wobei das Nachrichtenobjekt und der Schaltflächentext übergeben werden.
-4. **Ist es möglich, mit dieser Bibliothek E-Mail-Entwürfe zu erstellen?**
-   - Ja, durch Umschalten der `MSGFLAG_UNSENT` Flagge entsprechend.
-5. **Welche Leistungsaspekte gibt es bei der Verwendung von Aspose.Email?**
-   - Eine effiziente Speicherverwaltung ist von entscheidender Bedeutung. Entsorgen Sie nicht mehr benötigte Objekte und ziehen Sie asynchrone Vorgänge in Betracht, um die Reaktionsfähigkeit der Anwendung zu verbessern.
+
+**Was ist eine MapiMessage?**  
+Eine MAPI-Nachricht ist ein Objekt, das eine E-Mail darstellt und das Festlegen verschiedener Eigenschaften wie Flags und Abstimmungsoptionen ermöglicht.
+
+**Kann ich Aspose.Email verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz, um zunächst die Funktionen zu erkunden.
+
+**Wie entferne ich bestimmte Abstimmungsschaltflächen aus einer Nachricht?**  
+Verwenden `FollowUpManager.RemoveVotingButton()` -Methode, wobei das Nachrichtenobjekt und der Schaltflächentext übergeben werden.
+
+**Ist es möglich, mit dieser Bibliothek E-Mail-Entwürfe zu erstellen?**  
+Ja, durch Umschalten der `MSGFLAG_UNSENT` Flagge entsprechend.
+
+**Welche Leistungsaspekte gibt es bei der Verwendung von Aspose.Email?**  
+Eine effiziente Speicherverwaltung ist von entscheidender Bedeutung. Entsorgen Sie nicht mehr benötigte Objekte und ziehen Sie asynchrone Vorgänge in Betracht, um die Reaktionsfähigkeit der Anwendung zu verbessern.
 
 ## Ressourcen
 - [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/)

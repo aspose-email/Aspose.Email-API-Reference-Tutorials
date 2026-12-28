@@ -156,20 +156,20 @@ Experimente implementar esta solução hoje mesmo para otimizar seus processos d
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Email para .NET?**
-   - Use o .NET CLI, o Gerenciador de Pacotes ou a interface de usuário do Gerenciador de Pacotes NuGet, conforme descrito acima.
+**Como instalo o Aspose.Email para .NET?**  
+Use o .NET CLI, o Gerenciador de Pacotes ou a interface de usuário do Gerenciador de Pacotes NuGet, conforme descrito acima.
 
-2. **Para que são usados os IDs de mensagens MIME?**
-   - Eles identificam exclusivamente cada mensagem em um servidor IMAP, útil para tarefas de processamento de e-mail.
+**Para que são usados os IDs de mensagens MIME?**  
+Eles identificam exclusivamente cada mensagem em um servidor IMAP, útil para tarefas de processamento de e-mail.
 
-3. **Posso usar o Aspose.Email sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de avaliação.
+**Posso usar o Aspose.Email sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de avaliação.
 
-4. **Quais são os problemas comuns ao listar IDs MIME?**
-   - Problemas comuns incluem credenciais incorretas ou erros de rede; certifique-se de que os detalhes do seu servidor estejam corretos.
+**Quais são os problemas comuns ao listar IDs MIME?**  
+Problemas comuns incluem credenciais incorretas ou erros de rede; certifique-se de que os detalhes do seu servidor estejam corretos.
 
-5. **Como o Aspose.Email melhora o gerenciamento de e-mail em aplicativos .NET?**
-   - Ele fornece ferramentas robustas e eficientes para lidar com e-mails em vários protocolos, simplificando tarefas de integração e processamento.
+**Como o Aspose.Email melhora o gerenciamento de e-mail em aplicativos .NET?**  
+Ele fornece ferramentas robustas e eficientes para lidar com e-mails em vários protocolos, simplificando tarefas de integração e processamento.
 
 ## Recursos
 

@@ -139,20 +139,21 @@ Gratulálunk! Megtanulta, hogyan inicializálhat egy EWS klienst, és hogyan ké
 Az Aspose.Email további funkcióinak megismeréséhez érdemes áttanulmányozni a részletes dokumentációt, vagy kipróbálni további funkciókat, például a naptárkezelést vagy a névjegyek szinkronizálását.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a kivételeket az EWS kliens inicializálásakor?**
-- A try-catch blokkok segítségével hatékonyan kezelheti a kivételeket, és értelmes hibaüzeneteket biztosíthat.
 
-**2. kérdés: Működhet az Aspose.Email nem Microsoft levelezőszerverekkel?**
-- Elsősorban Microsoft Exchange-hez készült, de harmadik féltől származó kiterjesztések vagy alternatívák is elérhetők lehetnek más platformokhoz.
+**1. kérdés: Hogyan kezeljem a kivételeket az EWS kliens inicializálásakor?**  
+A try-catch blokkok segítségével hatékonyan kezelheti a kivételeket, és értelmes hibaüzeneteket biztosíthat.
 
-**3. kérdés: Mi az egységes üzenetküldési konfiguráció?**
-- Az egységes üzenetküldés (UM) konfigurációja lehetővé teszi a hang- és e-mail-szolgáltatások integrációját, olyan funkciókat engedélyezve, mint a hangposta e-mailbe konvertálása.
+**2. kérdés: Működhet az Aspose.Email nem Microsoft levelezőszerverekkel?**  
+Elsősorban Microsoft Exchange-hez készült, de harmadik féltől származó kiterjesztések vagy alternatívák is elérhetők lehetnek más platformokhoz.
 
-**4. kérdés: Hogyan optimalizálhatom az Aspose.Email teljesítményét egy nagyméretű alkalmazásban?**
-- Kövesse a memóriakezelés ajánlott gyakorlatát, és fontolja meg az aszinkron feldolgozást a betöltési idők csökkentése érdekében.
+**3. kérdés: Mi az egységes üzenetküldési konfiguráció?**  
+Az egységes üzenetküldés (UM) konfigurációja lehetővé teszi a hang- és e-mail-szolgáltatások integrációját, olyan funkciókat engedélyezve, mint a hangposta e-mailbe konvertálása.
 
-**5. kérdés: Milyen előnyei vannak az Aspose.Email használatának más könyvtárakkal szemben?**
-- Átfogó támogatást nyújt az Exchange-specifikus funkciókhoz, beleértve a zökkenőmentes naptár- és névjegyintegrációt.
+**4. kérdés: Hogyan optimalizálhatom az Aspose.Email teljesítményét egy nagyméretű alkalmazásban?**  
+Kövesse a memóriakezelés ajánlott gyakorlatát, és fontolja meg az aszinkron feldolgozást a betöltési idők csökkentése érdekében.
+
+**5. kérdés: Milyen előnyei vannak az Aspose.Email használatának más könyvtárakkal szemben?**  
+Átfogó támogatást nyújt az Exchange-specifikus funkciókhoz, beleértve a zökkenőmentes naptár- és névjegyintegrációt.
 
 ## Erőforrás
 További információkért és forrásokért:

@@ -122,15 +122,20 @@ Sie verfügen nun über ein solides Verständnis für die Paginierung von Nachri
 - Integrieren Sie es mit anderen Systemen wie CRM oder Analysetools für erweiterte Funktionalität.
 
 ## FAQ-Bereich
-1. **Wie viele Elemente kann ich maximal pro Seite festlegen?**
+
+**Wie viele Elemente kann ich maximal pro Seite festlegen?**  
 Das Limit hängt von der Konfiguration Ihres Exchange-Servers ab, aber durch Festlegen einer angemessenen Zahl wie 10–50 können Sie die Leistung effektiv verwalten.
-2. **Wie gehe ich mit Netzwerkunterbrechungen während des Paging um?**
+
+**Wie gehe ich mit Netzwerkunterbrechungen während des Paging um?**  
 Implementieren Sie eine Wiederholungslogik und Ausnahmebehandlung, um bei vorübergehenden Verbindungsproblemen Robustheit zu gewährleisten.
-3. **Kann ich Aspose.Email mit anderen E-Mail-Protokollen außer EWS verwenden?**
+
+**Kann ich Aspose.Email mit anderen E-Mail-Protokollen außer EWS verwenden?**  
 Ja, Aspose.Email unterstützt IMAP, POP3 und mehr und ermöglicht so vielseitige Integrationsoptionen.
-4. **Ist eine Paging-Funktion erforderlich, wenn mein Postfach klein ist?**
+
+**Ist eine Paging-Funktion erforderlich, wenn mein Postfach klein ist?**  
 Obwohl es nicht immer erforderlich ist, kann Paging dennoch Vorteile hinsichtlich eines konsistenten Leistungsmanagements bieten.
-5. **Was passiert, wenn sich die Server-URL nach der Ersteinrichtung ändert?**
+
+**Was passiert, wenn sich die Server-URL nach der Ersteinrichtung ändert?**  
 Aktualisieren Sie Ihre `IEWSClient` Instanz mit der neuen URL, um die Konnektivität aufrechtzuerhalten.
 
 ## Ressourcen

@@ -151,20 +151,21 @@ Vous savez maintenant comment envoyer des e-mails de manière synchrone avec Asp
 Essayez de mettre en œuvre ces compétences dans votre prochain projet pour améliorer les fonctionnalités de communication de votre application !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**  
-   Une bibliothèque puissante conçue pour gérer la création, la configuration et la livraison des e-mails dans les applications .NET.
 
-2. **Comment résoudre les problèmes de connexion SMTP ?**  
-   Vérifiez les paramètres du serveur, vérifiez la connectivité réseau et assurez-vous que les informations d’identification sont correctes.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante conçue pour gérer la création, la configuration et la livraison des e-mails dans les applications .NET.
 
-3. **Puis-je envoyer des e-mails en masse avec Aspose.Email ?**  
-   Oui, vous pouvez configurer votre application pour gérer efficacement plusieurs envois d’e-mails.
+**Comment résoudre les problèmes de connexion SMTP ?**  
+Vérifiez les paramètres du serveur, vérifiez la connectivité réseau et assurez-vous que les informations d’identification sont correctes.
 
-4. **L'utilisation d'Aspose.Email est-elle gratuite ?**  
-   Une version d'essai est disponible ; cependant, une licence est requise pour bénéficier de toutes les fonctionnalités sans limitations.
+**Puis-je envoyer des e-mails en masse avec Aspose.Email ?**  
+Oui, vous pouvez configurer votre application pour gérer efficacement plusieurs envois d’e-mails.
 
-5. **Comment puis-je m’assurer que mes e-mails sont sécurisés ?**  
-   Utilisez les paramètres SSL/TLS et validez les certificats du serveur lors de la configuration de votre `SmtpClient`.
+**L'utilisation d'Aspose.Email est-elle gratuite ?**  
+Une version d'essai est disponible ; cependant, une licence est requise pour bénéficier de toutes les fonctionnalités sans limitations.
+
+**Comment puis-je m’assurer que mes e-mails sont sécurisés ?**  
+Utilisez les paramètres SSL/TLS et validez les certificats du serveur lors de la configuration de votre `SmtpClient`.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

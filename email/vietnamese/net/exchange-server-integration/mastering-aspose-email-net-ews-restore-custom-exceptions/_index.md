@@ -187,9 +187,12 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 Sẵn sàng thực hiện bước tiếp theo? Triển khai các chiến lược này vào dự án của bạn và trải nghiệm quản lý email hợp lý!
 
 ## Phần Câu hỏi thường gặp
-1. **Ngoại lệ tùy chỉnh trong .NET là gì?**
-   - Cơ chế xử lý lỗi do người dùng xác định, phù hợp với các tình huống cụ thể.
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn.
-3. **Tôi có thể sử dụng Aspose.Email với các phiên bản .NET Framework cũ hơn không?**
-   - Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu của thư viện.
+
+**Ngoại lệ tùy chỉnh trong .NET là gì?**  
+Cơ chế xử lý lỗi do người dùng xác định, phù hợp với các tình huống cụ thể.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Email với các phiên bản .NET Framework cũ hơn không?**  
+Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu của thư viện.

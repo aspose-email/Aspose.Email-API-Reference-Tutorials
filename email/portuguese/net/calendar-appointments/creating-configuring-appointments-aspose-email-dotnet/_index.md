@@ -129,16 +129,20 @@ Este guia equipou você com o conhecimento necessário para criar e configurar c
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Email para agendar compromissos recorrentes?**
-   - Sim, configurando padrões de recorrência dentro do `Appointment` objeto.
-2. **É possível integrar isso com calendários de terceiros?**
-   - Com certeza! Use o formato de arquivo ICS salvo para compatibilidade.
-3. **Quais são algumas armadilhas comuns ao criar compromissos programaticamente?**
-   - Garanta que os fusos horários e formatos de data sejam consistentes em todos os sistemas.
-4. **Como lidar com atualizações de compromissos em um ambiente multiusuário?**
-   - Implemente lógica para verificar compromissos existentes antes de atualizar ou criar novos.
-5. **O Aspose.Email pode manipular anexos em eventos do calendário?**
-   - Os anexos podem ser gerenciados, mas requerem tratamento adicional dentro do `Appointment` objeto.
+**Posso usar o Aspose.Email para agendar compromissos recorrentes?**  
+Sim, configurando padrões de recorrência dentro do `Appointment` objeto.
+
+**É possível integrar isso com calendários de terceiros?**  
+Com certeza! Use o formato de arquivo ICS salvo para compatibilidade.
+
+**Quais são algumas armadilhas comuns ao criar compromissos programaticamente?**  
+Garanta que os fusos horários e formatos de data sejam consistentes em todos os sistemas.
+
+**Como lidar com atualizações de compromissos em um ambiente multiusuário?**  
+Implemente lógica para verificar compromissos existentes antes de atualizar ou criar novos.
+
+**O Aspose.Email pode manipular anexos em eventos do calendário?**  
+Os anexos podem ser gerenciados, mas requerem tratamento adicional dentro do `Appointment` objeto.
 
 ## Recursos
 

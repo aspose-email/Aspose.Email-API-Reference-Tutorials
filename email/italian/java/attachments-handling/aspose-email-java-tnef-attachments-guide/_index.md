@@ -243,15 +243,13 @@ Verifica che i percorsi dei file passati all'API siano corretti, che i file esis
 **Q5: Qual è il modo migliore per gestire allegati di grandi dimensioni con Aspose.Email?**  
 Elabora gli allegati in stream o blocchi più piccoli e chiudi sempre gli stream prontamente. Questo riduce la pressione sulla memoria e previene `OutOfMemoryError`.
 
-## Domande frequenti (aggiuntive)
-
-**Q: Aspose.Email rimuove automaticamente TNEF durante la conversione in EML?**  
+**Q6: Aspose.Email rimuove automaticamente TNEF durante la conversione in EML?**  
 No. Per impostazione predefinita, i dati TNEF sono preservati. Puoi controllare questo comportamento con `MailConversionOptions.setConvertAsTnef`.
 
-**Q: Posso elencare programmaticamente tutti gli allegati in un messaggio caricato?**  
+**Q7: Posso elencare programmaticamente tutti gli allegati in un messaggio caricato?**  
 Sì — usa `mail.getAttachments()` che restituisce una collezione su cui puoi iterare.
 
-**Q: Esiste un modo per convertire batch i file msg in eml in un'unica esecuzione?**  
+**Q8: Esiste un modo per convertire batch i file msg in eml in un'unica esecuzione?**  
 Assolutamente. Scorri i file, applica i passaggi di conversione mostrati sopra e salva ogni risultato.
 
 Risorse correlate: [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Scarica una licenza temporanea dalla pagina di rilascio di Aspose.Email Java: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).

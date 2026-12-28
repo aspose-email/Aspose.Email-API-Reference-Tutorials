@@ -174,16 +174,21 @@ import com.aspose.email.Appointment;
 您已成功设置 Aspose.Email for Java，连接到 Exchange 服务器，并创建了会议请求。这些技能将为您提升组织的沟通效率带来无限可能。继续探索 Aspose.Email 的其他功能，请参阅 [文档](https://reference。aspose.com/email/java/).
 
 ## 常见问题解答部分（H2）
-1. **什么是 Aspose.Email for Java？**
-   - 简化电子邮件自动化和与 Exchange 等服务器协议集成的库。
-2. **如何获取 Aspose.Email 的许可证？**
-   - 访问 [Aspose的购买网站](https://purchase.aspose.com/buy) 或从同一页面获取临时许可证。
-3. **我可以在没有 Exchange Server 的情况下使用 Aspose.Email 吗？**
-   - 是的，它支持各种电子邮件协议，包括 SMTP 和 IMAP。
-4. **设置时常见问题有哪些 `ExchangeClient`？**
-   - 连接错误通常是由于服务器 URL 或凭据不正确而引起的。
-5. **如何使用 Aspose.Email 优化性能？**
-   - 定期更新和高效的编码实践有助于保持最佳性能。
+
+**什么是 Aspose.Email for Java？**  
+简化电子邮件自动化和与 Exchange 等服务器协议集成的库。
+
+**如何获取 Aspose.Email 的许可证？**  
+访问 [Aspose的购买网站](https://purchase.aspose.com/buy) 或从同一页面获取临时许可证。
+
+**我可以在没有 Exchange Server 的情况下使用 Aspose.Email 吗？**  
+是的，它支持各种电子邮件协议，包括 SMTP 和 IMAP。
+
+**设置时常见问题有哪些 `ExchangeClient`？**  
+连接错误通常是由于服务器 URL 或凭据不正确而引起的。
+
+**如何使用 Aspose.Email 优化性能？**  
+定期更新和高效的编码实践有助于保持最佳性能。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)

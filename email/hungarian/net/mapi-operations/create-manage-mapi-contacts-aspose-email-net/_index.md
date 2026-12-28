@@ -138,20 +138,20 @@ Nyugodtan fedezze fel tovább, és alkalmazza ezeket a megoldásokat a projektje
 
 ## GYIK szekció
 
-1. **Mi az a MAPI?**
-   - A MAPI a Messaging Application Programming Interface rövidítése, amely megkönnyíti az üzenetküldő alkalmazások más szolgáltatásokkal való integrációját.
+**Mi az a MAPI?**  
+A MAPI a Messaging Application Programming Interface rövidítése, amely megkönnyíti az üzenetküldő alkalmazások más szolgáltatásokkal való integrációját.
 
-2. **Hogyan kezelhetem a nagyméretű kapcsolati adathalmazokat?**
-   - Hatékony memóriakezelési technikákat alkalmazzon és optimalizálja az I/O műveleteket a nagy adathalmazok hatékony kezelése érdekében.
+**Hogyan kezelhetem a nagyméretű kapcsolati adathalmazokat?**  
+Hatékony memóriakezelési technikákat alkalmazzon és optimalizálja az I/O műveleteket a nagy adathalmazok hatékony kezelése érdekében.
 
-3. **Integrálhatom az Aspose.Email névjegyeket az Outlookkal?**
-   - Igen, az Aspose.Email támogatja a névjegyek Microsoft Outlookkal kompatibilis formátumokban történő exportálását, lehetővé téve a zökkenőmentes integrációt.
+**Integrálhatom az Aspose.Email névjegyeket az Outlookkal?**  
+Igen, az Aspose.Email támogatja a névjegyek Microsoft Outlookkal kompatibilis formátumokban történő exportálását, lehetővé téve a zökkenőmentes integrációt.
 
-4. **Milyen gyakori problémák merülhetnek fel MAPI-kapcsolatok létrehozásakor?**
-   - A helytelen elérési utak és a hiányzó könyvtárhivatkozások gyakori problémák; győződjön meg arról, hogy a környezete megfelelően van beállítva.
+**Milyen gyakori problémák merülhetnek fel MAPI-kapcsolatok létrehozásakor?**  
+A helytelen elérési utak és a hiányzó könyvtárhivatkozások gyakori problémák; győződjön meg arról, hogy a környezete megfelelően van beállítva.
 
-5. **Van támogatás a kapcsolatfelvételi frissítésekhez?**
-   - Igen, módosíthatja a meglévő névjegyeket úgy, hogy betölti őket egy `MapiContact` objektumot, és frissíti a tulajdonságaikat mentés előtt.
+**Van támogatás a kapcsolatfelvételi frissítésekhez?**  
+Igen, módosíthatja a meglévő névjegyeket úgy, hogy betölti őket egy `MapiContact` objektumot, és frissíti a tulajdonságaikat mentés előtt.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

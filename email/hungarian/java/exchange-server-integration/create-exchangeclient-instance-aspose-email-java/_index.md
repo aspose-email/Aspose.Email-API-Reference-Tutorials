@@ -137,20 +137,20 @@ Készen áll a megoldás bevezetésére? Próbálja ki, és nézze meg, hogyan e
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a Java alkalmazások számára, hogy különböző e-mail szerverekkel, köztük a Microsoft Exchange-kel is kommunikáljanak.
+**Mi az Aspose.Email Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a Java alkalmazások számára, hogy különböző e-mail szerverekkel, köztük a Microsoft Exchange-kel is kommunikáljanak.
 
-2. **Hogyan kezeljem a hitelesítési hibákat egy létrehozásakor? `ExchangeClient` példány?**
-   - Ellenőrizze a hitelesítő adatait, és győződjön meg arról, hogy a kiszolgáló URL-címe helyes.
+**Hogyan kezeljem a hitelesítési hibákat egy létrehozásakor? `ExchangeClient` példány?**  
+Ellenőrizze a hitelesítő adatait, és győződjön meg arról, hogy a kiszolgáló URL-címe helyes.
 
-3. **Használhatom az Aspose.Emailt Java-ban kereskedelmi projektekben?**
-   - Igen, de érvényes licencre van szükséged. Ingyenes próbaverzióval kezdheted, vagy vásárolhatsz licencet.
+**Használhatom az Aspose.Emailt Java-ban kereskedelmi projektekben?**  
+Igen, de érvényes licencre van szükséged. Ingyenes próbaverzióval kezdheted, vagy vásárolhatsz licencet.
 
-4. **Milyen gyakori teljesítményproblémák merülnek fel az Aspose.Email használatakor?**
-   - A hálózati késleltetés és a nem hatékony memóriahasználat tipikus problémák. Optimalizáljon kötegelt műveletekkel és hatékony erőforrás-kezeléssel.
+**Milyen gyakori teljesítményproblémák merülnek fel az Aspose.Email használatakor?**  
+A hálózati késleltetés és a nem hatékony memóriahasználat tipikus problémák. Optimalizáljon kötegelt műveletekkel és hatékony erőforrás-kezeléssel.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal.
 
 ## Erőforrások (H2)
 

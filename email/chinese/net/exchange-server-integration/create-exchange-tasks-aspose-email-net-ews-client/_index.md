@@ -138,20 +138,20 @@ client.CreateTask(tasksUri, task);
 
 ## 常见问题解答部分
 
-1. **什么是 EWSClient？**
-   - 这 `EWSClient` 是 Aspose.Email 中的一个类，可促进与 Microsoft Exchange Web 服务的交互。
+**什么是 EWSClient？**  
+这 `EWSClient` 是 Aspose.Email 中的一个类，可促进与 Microsoft Exchange Web 服务的交互。
 
-2. **我可以使用此方法来更新现有任务吗？**
-   - 是的，您可以通过先检索任务然后应用更改来以类似的方式修改和更新任务。
+**我可以使用此方法来更新现有任务吗？**  
+是的，您可以通过先检索任务然后应用更改来以类似的方式修改和更新任务。
 
-3. **Exchange 支持哪些任务状态？**
-   - 常见的任务状态包括 `NotStarted`， `InProgress`， 和 `Completed`。
+**Exchange 支持哪些任务状态？**  
+常见的任务状态包括 `NotStarted`， `InProgress`， 和 `Completed`。
 
-4. **如何处理身份验证错误？**
-   - 确保您的凭据正确，检查网络权限，并验证服务器 URL 的准确性。
+**如何处理身份验证错误？**  
+确保您的凭据正确，检查网络权限，并验证服务器 URL 的准确性。
 
-5. **Aspose.Email 是否与所有版本的 .NET 兼容？**
-   - Aspose.Email 支持 .NET Framework 和 .NET Core 版本，因此兼容性应该很广泛。
+**Aspose.Email 是否与所有版本的 .NET 兼容？**  
+Aspose.Email 支持 .NET Framework 和 .NET Core 版本，因此兼容性应该很广泛。
 
 ## 资源
 

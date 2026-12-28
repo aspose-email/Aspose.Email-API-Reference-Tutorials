@@ -139,20 +139,20 @@ Anda telah mempelajari cara memuat dan menyimpan pesan email sebagai file MHT me
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk menangani email, item kalender, dan file data Outlook dalam aplikasi .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk menangani email, item kalender, dan file data Outlook dalam aplikasi .NET.
 
-2. **Bagaimana cara menyimpan email sebagai PDF menggunakan Aspose.Email?**
-   - Gunakan `SaveOptions.SaveFormat.Pdf` pilihan dengan `MailMessage.Save()` metode.
+**Bagaimana cara menyimpan email sebagai PDF menggunakan Aspose.Email?**  
+Gunakan `SaveOptions.SaveFormat.Pdf` pilihan dengan `MailMessage.Save()` metode.
 
-3. **Dapatkah saya menyesuaikan bagian email mana yang disimpan?**
-   - Ya, melalui konfigurasi terperinci di `MhtSaveOptions`.
+**Dapatkah saya menyesuaikan bagian email mana yang disimpan?**  
+Ya, melalui konfigurasi terperinci di `MhtSaveOptions`.
 
-4. **Jenis email apa yang dapat dimuat dengan Aspose.Email?**
-   - Ini mendukung berbagai format termasuk `.msg`Bahasa Indonesia: `.eml`, dan banyak lagi.
+**Jenis email apa yang dapat dimuat dengan Aspose.Email?**  
+Ini mendukung berbagai format termasuk `.msg`Bahasa Indonesia: `.eml`, dan banyak lagi.
 
-5. **Apakah ada batasan ukuran email yang dapat saya simpan?**
-   - Kinerja dapat bervariasi berdasarkan sumber daya sistem, tetapi email yang lebih besar umumnya didukung.
+**Apakah ada batasan ukuran email yang dapat saya simpan?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem, tetapi email yang lebih besar umumnya didukung.
 
 ## Sumber daya
 

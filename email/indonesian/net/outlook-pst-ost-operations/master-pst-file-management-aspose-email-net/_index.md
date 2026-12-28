@@ -141,20 +141,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengel
 
 ## Bagian FAQ
 
-1. **Apa itu berkas PST?**
-   - File Tabel Penyimpanan Pribadi (PST) menyimpan email, kontak, dan acara kalender untuk Microsoft Outlook.
+**Apa itu berkas PST?**  
+File Tabel Penyimpanan Pribadi (PST) menyimpan email, kontak, dan acara kalender untuk Microsoft Outlook.
 
-2. **Bisakah Aspose.Email menangani file PST berukuran besar?**
-   - Ya, ia secara efisien mengelola berkas besar dengan penggunaan memori yang dioptimalkan.
+**Bisakah Aspose.Email menangani file PST berukuran besar?**  
+Ya, ia secara efisien mengelola berkas besar dengan penggunaan memori yang dioptimalkan.
 
-3. **Apakah ada dukungan untuk format email lainnya?**
-   - Tentu saja! Aspose.Email mendukung berbagai format seperti EML, MSG, dan banyak lagi.
+**Apakah ada dukungan untuk format email lainnya?**  
+Tentu saja! Aspose.Email mendukung berbagai format seperti EML, MSG, dan banyak lagi.
 
-4. **Bagaimana cara memecahkan masalah selama pemuatan PST?**
-   - Pastikan jalur berkas benar dan sistem Anda memiliki izin yang cukup untuk mengakses berkas tersebut.
+**Bagaimana cara memecahkan masalah selama pemuatan PST?**  
+Pastikan jalur berkas benar dan sistem Anda memiliki izin yang cukup untuk mengakses berkas tersebut.
 
-5. **Bisakah pembaruan dibatalkan?**
-   - Meskipun pembaruan biasanya bersifat permanen, menyimpan cadangan sebelum membuat perubahan dapat membantu mengembalikannya jika perlu.
+**Bisakah pembaruan dibatalkan?**  
+Meskipun pembaruan biasanya bersifat permanen, menyimpan cadangan sebelum membuat perubahan dapat membantu mengembalikannya jika perlu.
 
 ## Sumber daya
 

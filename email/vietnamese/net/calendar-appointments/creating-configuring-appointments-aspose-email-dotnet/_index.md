@@ -129,16 +129,20 @@ Hướng dẫn này cung cấp cho bạn kiến thức để tạo và cấu hì
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email để lên lịch các cuộc hẹn định kỳ không?**
-   - Có, bằng cách thiết lập các mẫu lặp lại trong `Appointment` sự vật.
-2. **Có thể tích hợp tính năng này với lịch của bên thứ ba không?**
-   - Chắc chắn rồi! Sử dụng định dạng tệp ICS đã lưu để đảm bảo tính tương thích.
-3. **Một số sai lầm thường gặp khi tạo cuộc hẹn theo chương trình là gì?**
-   - Đảm bảo múi giờ và định dạng ngày tháng thống nhất trên mọi hệ thống.
-4. **Tôi phải xử lý cập nhật cuộc hẹn như thế nào trong môi trường nhiều người dùng?**
-   - Triển khai logic để kiểm tra các cuộc hẹn hiện có trước khi cập nhật hoặc tạo cuộc hẹn mới.
-5. **Aspose.Email có thể xử lý tệp đính kèm trong sự kiện lịch không?**
-   - Các tệp đính kèm có thể được quản lý, nhưng chúng cần được xử lý bổ sung trong `Appointment` sự vật.
+**Tôi có thể sử dụng Aspose.Email để lên lịch các cuộc hẹn định kỳ không?**  
+Có, bằng cách thiết lập các mẫu lặp lại trong `Appointment` sự vật.
+
+**Có thể tích hợp tính năng này với lịch của bên thứ ba không?**  
+Chắc chắn rồi! Sử dụng định dạng tệp ICS đã lưu để đảm bảo tính tương thích.
+
+**Một số sai lầm thường gặp khi tạo cuộc hẹn theo chương trình là gì?**  
+Đảm bảo múi giờ và định dạng ngày tháng thống nhất trên mọi hệ thống.
+
+**Tôi phải xử lý cập nhật cuộc hẹn như thế nào trong môi trường nhiều người dùng?**  
+Triển khai logic để kiểm tra các cuộc hẹn hiện có trước khi cập nhật hoặc tạo cuộc hẹn mới.
+
+**Aspose.Email có thể xử lý tệp đính kèm trong sự kiện lịch không?**  
+Các tệp đính kèm có thể được quản lý, nhưng chúng cần được xử lý bổ sung trong `Appointment` sự vật.
 
 ## Tài nguyên
 

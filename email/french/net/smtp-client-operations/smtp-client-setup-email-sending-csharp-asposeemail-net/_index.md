@@ -161,16 +161,20 @@ Expérimentez des fonctionnalités supplémentaires d'Aspose.Email telles que le
 
 ## Section FAQ
 
-1. **Quelle est la différence entre `SmtpClient` et `MailMessage`?**
-   - `SmtpClient` gère la connexion et la transmission via SMTP, tandis que `MailMessage` construit le contenu de l'e-mail.
-2. **Puis-je utiliser Aspose.Email pour des projets commerciaux ?**
-   - Oui, Aspose.Email prend en charge les essais gratuits et les licences payantes pour une utilisation commerciale.
-3. **Comment gérer efficacement l’envoi d’e-mails en masse ?**
-   - Envisagez d’utiliser le traitement par lots et les méthodes asynchrones pour gérer de gros volumes d’e-mails.
-4. **Que faire si mon serveur SMTP nécessite une authentification à deux facteurs (2FA) ?**
-   - Vous devrez peut-être générer et utiliser un mot de passe spécifique à l'application au lieu de votre mot de passe de compte habituel.
-5. **Comment résoudre les problèmes d’envoi d’e-mails ?**
-   - Vérifiez les journaux pour les exceptions, vérifiez la connectivité réseau et assurez-vous que les paramètres SMTP sont corrects.
+**Quelle est la différence entre `SmtpClient` et `MailMessage`?**  
+`SmtpClient` gère la connexion et la transmission via SMTP, tandis que `MailMessage` construit le contenu de l'e-mail.
+
+**Puis-je utiliser Aspose.Email pour des projets commerciaux ?**  
+Oui, Aspose.Email prend en charge les essais gratuits et les licences payantes pour une utilisation commerciale.
+
+**Comment gérer efficacement l’envoi d’e-mails en masse ?**  
+Envisagez d’utiliser le traitement par lots et les méthodes asynchrones pour gérer de gros volumes d’e-mails.
+
+**Que faire si mon serveur SMTP nécessite une authentification à deux facteurs (2FA) ?**  
+Vous devrez peut-être générer et utiliser un mot de passe spécifique à l'application au lieu de votre mot de passe de compte habituel.
+
+**Comment résoudre les problèmes d’envoi d’e-mails ?**  
+Vérifiez les journaux pour les exceptions, vérifiez la connectivité réseau et assurez-vous que les paramètres SMTP sont corrects.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

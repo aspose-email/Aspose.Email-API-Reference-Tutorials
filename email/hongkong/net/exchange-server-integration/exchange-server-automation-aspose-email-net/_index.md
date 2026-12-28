@@ -149,16 +149,21 @@ foreach (InboxRule inboxRule in inboxRules)
 **後續步驟**：探索 Aspose.Email 提供的其他功能，例如發送電子郵件或管理日曆，以進一步增強應用程式的功能。
 
 ## 常見問題部分
-1. **如何使用 Aspose.Email 處理身份驗證錯誤？**
-   - 確保憑證正確並具有必要的權限。
-2. **Aspose.Email 可以在生產環境中免費使用嗎？**
-   - 可以免費試用，但必須購買許可證才能用於完整的生產用途。
-3. **使用 Aspose.Email 與 .NET 的系統需求為何？**
-   - 需要 .NET 4.5 或更高版本以及啟用 EWS 的 Exchange 伺服器。
-4. **如何有效管理大量收件匣規則？**
-   - 使用批次和高效查詢技術來最大限度地減少資源消耗。
-5. **是否可以將 Aspose.Email 與 Exchange 以外的其他電子郵件用戶端整合？**
-   - 是的，Aspose.Email 支援多種協議，包括 IMAP、POP3 和 SMTP。
+
+**如何使用 Aspose.Email 處理身份驗證錯誤？**  
+確保憑證正確並具有必要的權限。
+
+**Aspose.Email 可以在生產環境中免費使用嗎？**  
+可以免費試用，但必須購買許可證才能用於完整的生產用途。
+
+**使用 Aspose.Email 與 .NET 的系統需求為何？**  
+需要 .NET 4.5 或更高版本以及啟用 EWS 的 Exchange 伺服器。
+
+**如何有效管理大量收件匣規則？**  
+使用批次和高效查詢技術來最大限度地減少資源消耗。
+
+**是否可以將 Aspose.Email 與 Exchange 以外的其他電子郵件用戶端整合？**  
+是的，Aspose.Email 支援多種協議，包括 IMAP、POP3 和 SMTP。
 
 ## 資源
 - [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)

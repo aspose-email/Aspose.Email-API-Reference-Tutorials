@@ -157,16 +157,20 @@ Most már elsajátítottad egy SMTP kliens beállítását az Aspose.Email .NET 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET?**
-   - Átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az e-mailek küldését és fogadását a .NET alkalmazásokon belül.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
-3. **Használható az Aspose.Email tömeges e-mail küldésre?**
-   - Igen, támogatja a sorkezelést és a kötegelt feldolgozást a hatékony tömeges e-mail műveletekhez.
-4. **Milyen titkosítási protokollokat támogat az Aspose.Email?**
-   - Támogatja a TLS/SSL protokollokat a biztonságos e-mail-átvitelhez.
-5. **Hogyan kezelhetem a sikertelen e-mail küldéseket az Aspose.Email segítségével?**
-   - Használj eseménykezelőket, mint például `FailedQueueSending` a hibák hatékony kezelésére és naplózására.
+**Mi az Aspose.Email .NET?**  
+Átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az e-mailek küldését és fogadását a .NET alkalmazásokon belül.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
+
+**Használható az Aspose.Email tömeges e-mail küldésre?**  
+Igen, támogatja a sorkezelést és a kötegelt feldolgozást a hatékony tömeges e-mail műveletekhez.
+
+**Milyen titkosítási protokollokat támogat az Aspose.Email?**  
+Támogatja a TLS/SSL protokollokat a biztonságos e-mail-átvitelhez.
+
+**Hogyan kezelhetem a sikertelen e-mail küldéseket az Aspose.Email segítségével?**  
+Használj eseménykezelőket, mint például `FailedQueueSending` a hibák hatékony kezelésére és naplózására.
 
 ## Erőforrás
 

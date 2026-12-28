@@ -162,16 +162,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.E
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang menyediakan fungsionalitas terkait email, termasuk pembuatan dan penjadwalan tugas dalam aplikasi .NET.
-2. **Bagaimana cara menangani perbedaan zona waktu saat membuat tugas?**
-   - Menggunakan `TimeZone.CurrentTimeZone.GetUtcOffset` untuk menyesuaikan tanggal berdasarkan pengaturan sistem lokal.
-3. **Bisakah saya mengatur pola pengulangan yang berbeda dengan Aspose.Email?**
-   - Ya, selain pengulangan bulanan, Anda juga dapat mengonfigurasi pola harian atau tahunan.
-4. **Apa saja pilihan lisensi untuk Aspose.Email?**
-   - Mulailah dengan uji coba gratis, minta lisensi sementara, atau beli langganan untuk penggunaan jangka panjang.
-5. **Bagaimana cara memecahkan masalah umum saat pembuatan tugas?**
-   - Verifikasi pengaturan zona waktu dan parameter pengulangan untuk memastikan tugas berjalan seperti yang diharapkan.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang menyediakan fungsionalitas terkait email, termasuk pembuatan dan penjadwalan tugas dalam aplikasi .NET.
+
+**Bagaimana cara menangani perbedaan zona waktu saat membuat tugas?**  
+Menggunakan `TimeZone.CurrentTimeZone.GetUtcOffset` untuk menyesuaikan tanggal berdasarkan pengaturan sistem lokal.
+
+**Bisakah saya mengatur pola pengulangan yang berbeda dengan Aspose.Email?**  
+Ya, selain pengulangan bulanan, Anda juga dapat mengonfigurasi pola harian atau tahunan.
+
+**Apa saja pilihan lisensi untuk Aspose.Email?**  
+Mulailah dengan uji coba gratis, minta lisensi sementara, atau beli langganan untuk penggunaan jangka panjang.
+
+**Bagaimana cara memecahkan masalah umum saat pembuatan tugas?**  
+Verifikasi pengaturan zona waktu dan parameter pengulangan untuk memastikan tugas berjalan seperti yang diharapkan.
 
 ## Sumber daya
 

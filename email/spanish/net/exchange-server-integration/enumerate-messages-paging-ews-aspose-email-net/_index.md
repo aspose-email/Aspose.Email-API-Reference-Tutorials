@@ -122,15 +122,20 @@ Ahora comprende a fondo cómo paginar mensajes con Aspose.Email para .NET con EW
 - Integre con otros sistemas como CRM o herramientas de análisis para mejorar la funcionalidad.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el número máximo de elementos que puedo configurar por página?**
+
+**¿Cuál es el número máximo de elementos que puedo configurar por página?**  
 El límite depende de la configuración de su servidor Exchange, pero establecer un número razonable como 10-50 ayuda a administrar el rendimiento de manera efectiva.
-2. **¿Cómo manejo las interrupciones de la red durante la paginación?**
+
+**¿Cómo manejo las interrupciones de la red durante la paginación?**  
 Implemente la lógica de reintento y el manejo de excepciones para garantizar la solidez en caso de problemas de conectividad temporales.
-3. **¿Puedo utilizar Aspose.Email con otros protocolos de correo electrónico además de EWS?**
+
+**¿Puedo utilizar Aspose.Email con otros protocolos de correo electrónico además de EWS?**  
 Sí, Aspose.Email admite IMAP, POP3 y más, lo que permite opciones de integración versátiles.
-4. **¿Es necesario el paginador si mi buzón es pequeño?**
+
+**¿Es necesario el paginador si mi buzón es pequeño?**  
 Si bien no siempre es necesaria, la paginación puede ofrecer beneficios en términos de gestión consistente del rendimiento.
-5. **¿Qué sucede si la URL del servidor cambia después de la configuración inicial?**
+
+**¿Qué sucede si la URL del servidor cambia después de la configuración inicial?**  
 Actualiza tu `IEWSClient` instancia con la nueva URL para mantener la conectividad.
 
 ## Recursos

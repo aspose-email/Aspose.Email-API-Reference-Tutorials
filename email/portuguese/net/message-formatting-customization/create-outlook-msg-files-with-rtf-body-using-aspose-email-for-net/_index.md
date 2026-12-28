@@ -109,16 +109,22 @@ Neste tutorial, você aprendeu a criar arquivos MSG do Outlook com corpo RTF usa
 Como próximos passos, explore recursos adicionais do Aspose.Email, como ler e modificar arquivos MSG existentes ou integrar com outros sistemas como SharePoint ou bancos de dados.
 Experimente implementar esta solução em seus projetos para agilizar os processos de tratamento de e-mails!
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, você pode baixar uma licença temporária para explorar todos os seus recursos sem limitações.
-2. **Como lidar com anexos ao criar arquivos MSG?**
-   - Use o `Attachments` propriedade de `MailMessage` para adicionar quaisquer anexos necessários antes de convertê-lo para `MapiMessage`.
-3. **O Aspose.Email é compatível com .NET Core e .NET 5/6?**
-   - Sim, o Aspose.Email é totalmente compatível com as versões modernas do .NET.
-4. **Quais são as limitações de tamanho de arquivo para arquivos MSG?**
-   - Os arquivos MSG podem ser bem grandes, mas os limites práticos dependem do conteúdo do e-mail e dos anexos.
-5. **Posso converter arquivos MSG de volta para HTML?**
-   - Sim, você pode usar os métodos do Aspose.Email para ler arquivos MSG e extrair o conteúdo do corpo HTML deles.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, você pode baixar uma licença temporária para explorar todos os seus recursos sem limitações.
+
+**Como lidar com anexos ao criar arquivos MSG?**  
+Use o `Attachments` propriedade de `MailMessage` para adicionar quaisquer anexos necessários antes de convertê-lo para `MapiMessage`.
+
+**O Aspose.Email é compatível com .NET Core e .NET 5/6?**  
+Sim, o Aspose.Email é totalmente compatível com as versões modernas do .NET.
+
+**Quais são as limitações de tamanho de arquivo para arquivos MSG?**  
+Os arquivos MSG podem ser bem grandes, mas os limites práticos dependem do conteúdo do e-mail e dos anexos.
+
+**Posso converter arquivos MSG de volta para HTML?**  
+Sim, você pode usar os métodos do Aspose.Email para ler arquivos MSG e extrair o conteúdo do corpo HTML deles.
+
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
 - [Baixe o Aspose.Email para .NET](https://releases.aspose.com/email/net/)

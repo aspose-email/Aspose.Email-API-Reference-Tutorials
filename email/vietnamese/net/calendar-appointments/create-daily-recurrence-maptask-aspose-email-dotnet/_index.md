@@ -133,16 +133,21 @@ Bây giờ bạn đã biết cách tạo và cấu hình một `MapiTask` với 
 Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử áp dụng các khái niệm này vào một dự án ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   - Đây là thư viện toàn diện để xử lý email, lịch và các hoạt động liên quan đến tác vụ theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể thiết lập các mẫu lặp lại khác ngoài hàng ngày không?**
-   - Có, bạn có thể cấu hình các mẫu lặp lại hàng tuần, hàng tháng hoặc tùy chỉnh bằng cách sử dụng `MapiCalendarRecurrencePatternType`.
-3. **Có thể lưu tác vụ ở định dạng khác ngoài .msg không?**
-   - Aspose.Email hỗ trợ nhiều định dạng khác nhau; tham khảo [Nhiệm vụLưuĐịnh dạng](https://reference.aspose.com/email/net/) để có thêm nhiều lựa chọn hơn.
-4. **Tôi phải xử lý ngoại lệ như thế nào khi lưu tác vụ?**
-   - Triển khai các khối try-catch xung quanh logic lưu tác vụ của bạn để quản lý mọi lỗi một cách hiệu quả.
-5. **Tôi có thể lấy giấy phép tạm thời cho Aspose.Email ở đâu?**
-   - Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là thư viện toàn diện để xử lý email, lịch và các hoạt động liên quan đến tác vụ theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể thiết lập các mẫu lặp lại khác ngoài hàng ngày không?**  
+Có, bạn có thể cấu hình các mẫu lặp lại hàng tuần, hàng tháng hoặc tùy chỉnh bằng cách sử dụng `MapiCalendarRecurrencePatternType`.
+
+**Có thể lưu tác vụ ở định dạng khác ngoài .msg không?**  
+Aspose.Email hỗ trợ nhiều định dạng khác nhau; tham khảo [Nhiệm vụLưuĐịnh dạng](https://reference.aspose.com/email/net/) để có thêm nhiều lựa chọn hơn.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi lưu tác vụ?**  
+Triển khai các khối try-catch xung quanh logic lưu tác vụ của bạn để quản lý mọi lỗi một cách hiệu quả.
+
+**Tôi có thể lấy giấy phép tạm thời cho Aspose.Email ở đâu?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

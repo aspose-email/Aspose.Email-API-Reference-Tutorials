@@ -154,17 +154,21 @@ Overweeg als volgende stap om aanvullende functies van Aspose.Email voor .NET te
 
 ## FAQ-sectie
 
-1. **Wat zijn de voordelen van het gebruik van Aspose.Email voor .NET?**
-   - Biedt robuuste mogelijkheden voor e-mailbeheer.
-   - Integreert naadloos met EWS en biedt uitgebreide controle over Exchange-mailboxen.
-2. **Kan ik deze bibliotheek gebruiken voor Outlook 365?**
-   - Ja, Aspose.Email ondersteunt verbinding met verschillende versies van Outlook, waaronder Outlook 365.
-3. **Wat zijn de systeemvereisten voor Aspose.Email .NET?**
-   - Compatibel met elke omgeving die .NET Framework of .NET Core ondersteunt.
-4. **Hoe ga ik om met authenticatiefouten bij het instellen van EWS-clientverbindingen?**
-   - Zorg ervoor dat uw referenties en domein correct zijn geconfigureerd en controleer de netwerktoegang tot uw Exchange-server.
-5. **Wordt multithreaded e-mailverwerking ondersteund?**
-   - Ja, Aspose.Email ondersteunt asynchrone bewerkingen, waardoor meerdere e-mailtaken efficiënt tegelijkertijd kunnen worden verwerkt.
+**Wat zijn de voordelen van het gebruik van Aspose.Email voor .NET?**  
+Biedt robuuste mogelijkheden voor e-mailbeheer.
+- Integreert naadloos met EWS en biedt uitgebreide controle over Exchange-mailboxen.
+
+**Kan ik deze bibliotheek gebruiken voor Outlook 365?**  
+Ja, Aspose.Email ondersteunt verbinding met verschillende versies van Outlook, waaronder Outlook 365.
+
+**Wat zijn de systeemvereisten voor Aspose.Email .NET?**  
+Compatibel met elke omgeving die .NET Framework of .NET Core ondersteunt.
+
+**Hoe ga ik om met authenticatiefouten bij het instellen van EWS-clientverbindingen?**  
+Zorg ervoor dat uw referenties en domein correct zijn geconfigureerd en controleer de netwerktoegang tot uw Exchange-server.
+
+**Wordt multithreaded e-mailverwerking ondersteund?**  
+Ja, Aspose.Email ondersteunt asynchrone bewerkingen, waardoor meerdere e-mailtaken efficiënt tegelijkertijd kunnen worden verwerkt.
 
 ## Bronnen
 - **Documentatie:** [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)

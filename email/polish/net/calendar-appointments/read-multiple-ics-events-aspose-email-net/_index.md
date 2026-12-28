@@ -120,16 +120,20 @@ W tym przewodniku opisano, jak odczytywać wiele zdarzeń z jednego obiektu. `.i
 
 ## Sekcja FAQ
 
-1. **Czym jest plik ICS?**
-   - Jakiś `.ics` Plik przechowuje informacje o wydarzeniach w standardowym formacie dla kalendarzy cyfrowych.
-2. **Jak wydajnie obsługiwać duże pliki .ics?**
-   - Rozważ przetwarzanie zdarzeń w mniejszych partiach i użycie metod asynchronicznych.
-3. **Czy Aspose.Email obsługuje inne formaty kalendarza?**
-   - Tak, obsługuje różne funkcje związane z kalendarzem `.ics` akta.
-4. **Co mam zrobić, jeśli ścieżka do pliku jest nieprawidłowa?**
-   - Sprawdź dokładnie ścieżki katalogów i upewnij się, że aplikacja ma niezbędne uprawnienia.
-5. **Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej wersji próbnej Aspose.Email?**
-   - Bezpłatna wersja próbna może mieć ograniczenia użytkowania. Aby korzystać z pełnej wersji funkcji, należy rozważyć uaktualnienie.
+**Czym jest plik ICS?**  
+Jakiś `.ics` Plik przechowuje informacje o wydarzeniach w standardowym formacie dla kalendarzy cyfrowych.
+
+**Jak wydajnie obsługiwać duże pliki .ics?**  
+Rozważ przetwarzanie zdarzeń w mniejszych partiach i użycie metod asynchronicznych.
+
+**Czy Aspose.Email obsługuje inne formaty kalendarza?**  
+Tak, obsługuje różne funkcje związane z kalendarzem `.ics` akta.
+
+**Co mam zrobić, jeśli ścieżka do pliku jest nieprawidłowa?**  
+Sprawdź dokładnie ścieżki katalogów i upewnij się, że aplikacja ma niezbędne uprawnienia.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej wersji próbnej Aspose.Email?**  
+Bezpłatna wersja próbna może mieć ograniczenia użytkowania. Aby korzystać z pełnej wersji funkcji, należy rozważyć uaktualnienie.
 
 ## Zasoby
 

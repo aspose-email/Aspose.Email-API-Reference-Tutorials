@@ -178,20 +178,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, có phiên bản dùng thử để bạn khám phá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, có phiên bản dùng thử để bạn khám phá các tính năng của nó.
 
-2. **Làm thế nào để xử lý lỗi xác thực khi kết nối với Exchange Server?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác và máy chủ cho phép kết nối từ mạng của bạn.
+**Làm thế nào để xử lý lỗi xác thực khi kết nối với Exchange Server?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và máy chủ cho phép kết nối từ mạng của bạn.
 
-3. **Tôi phải làm gì nếu cuộc hẹn của tôi không hiển thị trong lịch của người nhận?**
-   - Xác minh rằng email của bạn bao gồm lời mời lịch hợp lệ dưới dạng chế độ xem thay thế.
+**Tôi phải làm gì nếu cuộc hẹn của tôi không hiển thị trong lịch của người nhận?**  
+Xác minh rằng email của bạn bao gồm lời mời lịch hợp lệ dưới dạng chế độ xem thay thế.
 
-4. **Phương pháp này có thể sử dụng cho nhiều loại máy chủ khác nhau không?**
-   - Hướng dẫn này tập trung vào Exchange Server, nhưng Aspose.Email hỗ trợ nhiều giao thức khác nhau.
+**Phương pháp này có thể sử dụng cho nhiều loại máy chủ khác nhau không?**  
+Hướng dẫn này tập trung vào Exchange Server, nhưng Aspose.Email hỗ trợ nhiều giao thức khác nhau.
 
-5. **Tôi có thể quản lý việc hủy cuộc họp thông qua mã như thế nào?**
-   - Sửa đổi thông tin chi tiết về cuộc hẹn và gửi lại thông tin cập nhật để thông báo cho người tham dự.
+**Tôi có thể quản lý việc hủy cuộc họp thông qua mã như thế nào?**  
+Sửa đổi thông tin chi tiết về cuộc hẹn và gửi lại thông tin cập nhật để thông báo cho người tham dự.
 
 ## Tài nguyên
 

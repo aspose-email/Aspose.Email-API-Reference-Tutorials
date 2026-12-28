@@ -208,20 +208,20 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı ve bu süreçte karş
 
 ## SSS Bölümü
 
-1. **IMAP sunucusunun zaman aşımını nasıl yönetirim?**
-   - Ağ ayarlarınızın kararlı bağlantılara izin verdiğinden emin olun; gerekirse zaman aşımı değerlerini ayarlayın.
+**IMAP sunucusunun zaman aşımını nasıl yönetirim?**  
+Ağ ayarlarınızın kararlı bağlantılara izin verdiğinden emin olun; gerekirse zaman aşımı değerlerini ayarlayın.
 
-2. **Aspose.Email standart dışı IMAP sunucularında kullanılabilir mi?**
-   - Evet, standart IMAP protokollerini destekledikleri sürece.
+**Aspose.Email standart dışı IMAP sunucularında kullanılabilir mi?**  
+Evet, standart IMAP protokollerini destekledikleri sürece.
 
-3. **Aspose.Email'i yerel .NET kütüphanelerine göre kullanmanın avantajları nelerdir?**
-   - Daha kapsamlı özellikler sunuyor ve sorgulama gibi karmaşık görevler için entegrasyonu daha kolay.
+**Aspose.Email'i yerel .NET kütüphanelerine göre kullanmanın avantajları nelerdir?**  
+Daha kapsamlı özellikler sunuyor ve sorgulama gibi karmaşık görevler için entegrasyonu daha kolay.
 
-4. **SSL/TLS bağlantıları için destek var mı?**
-   - Evet, yapılandırabilirsiniz `ImapClient` güvenli bağlantılar kullanmak.
+**SSL/TLS bağlantıları için destek var mı?**  
+Evet, yapılandırabilirsiniz `ImapClient` güvenli bağlantılar kullanmak.
 
-5. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Sayfalandırmayı kullanın ve sorgu başına işlenen mesaj sayısını sınırlayın.
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Sayfalandırmayı kullanın ve sorgu başına işlenen mesaj sayısını sınırlayın.
 
 ## Kaynaklar
 

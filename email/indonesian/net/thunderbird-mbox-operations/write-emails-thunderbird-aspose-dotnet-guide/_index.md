@@ -141,20 +141,20 @@ Langkah selanjutnya termasuk menjelajahi lebih banyak fitur Aspose.Email dan men
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani file mbox berukuran besar?**
-- Gunakan teknik pagination untuk memproses email dalam beberapa bagian daripada memuat seluruh file sekaligus.
+**Q1: Bagaimana cara menangani file mbox berukuran besar?**  
+Gunakan teknik pagination untuk memproses email dalam beberapa bagian daripada memuat seluruh file sekaligus.
 
-**Q2: Dapatkah saya mengintegrasikan ini dengan klien email lain selain Thunderbird?**
-- Ya, Aspose.Email mendukung berbagai format penyimpanan dan klien, membuatnya sangat serbaguna.
+**Q2: Dapatkah saya mengintegrasikan ini dengan klien email lain selain Thunderbird?**  
+Ya, Aspose.Email mendukung berbagai format penyimpanan dan klien, membuatnya sangat serbaguna.
 
-**Q3: Apa yang harus saya lakukan jika file mbox saya rusak?**
-- Gunakan fungsi perbaikan Aspose.Email untuk mencoba memulihkan file mbox.
+**Q3: Apa yang harus saya lakukan jika file mbox saya rusak?**  
+Gunakan fungsi perbaikan Aspose.Email untuk mencoba memulihkan file mbox.
 
-**Q4: Apakah ada batasan berapa banyak email yang dapat ditulis sekaligus?**
-- Tidak ada batasan khusus, tetapi pertimbangkan dampak kinerja saat menulis volume besar sekaligus.
+**Q4: Apakah ada batasan berapa banyak email yang dapat ditulis sekaligus?**  
+Tidak ada batasan khusus, tetapi pertimbangkan dampak kinerja saat menulis volume besar sekaligus.
 
-**Q5: Bagaimana cara memastikan keamanan thread saat menulis email?**
-- Gunakan mekanisme sinkronisasi seperti kunci untuk mengelola akses bersamaan ke file mbox.
+**Q5: Bagaimana cara memastikan keamanan thread saat menulis email?**  
+Gunakan mekanisme sinkronisasi seperti kunci untuk mengelola akses bersamaan ke file mbox.
 
 ## Sumber daya
 

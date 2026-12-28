@@ -198,5 +198,6 @@ Bu IMAP işlevlerini Aspose.Email for Java ile öğrenerek, e-postaları uygulam
 Uygulamanızın e-posta yönetimi yeteneklerini geliştirmek için bu çözümleri bugün deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Email nedir?**
-   - IMAP işlemleri de dahil olmak üzere kapsamlı e-posta yönetimi ve yönetimi özellikleri sağlayan bir kütüphane.
+
+**Aspose.Email nedir?**  
+IMAP işlemleri de dahil olmak üzere kapsamlı e-posta yönetimi ve yönetimi özellikleri sağlayan bir kütüphane.

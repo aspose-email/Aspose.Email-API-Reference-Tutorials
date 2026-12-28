@@ -114,16 +114,21 @@ while ((msg = reader.readNextMessage()) != null) {
 考虑探索 Aspose.Email 的更多高级功能，例如转换电子邮件或管理附件，以进一步增强您的项目。
 
 ## 常见问题解答部分
-1. **如何获得免费试用许可证？**
-   - 访问 [免费试用页面](https://releases.aspose.com/email/java/) 并按照提供的说明进行操作。
-2. **如果我的 MBOX 文件太大而无法处理怎么办？**
-   - 考虑拆分文件或优化 Java 内存设置。
-3. **我可以使用 Aspose.Email 读取加密的 MBOX 文件吗？**
-   - 是的，但解密可能需要额外的步骤，具体取决于您的加密方法。
-4. **如何处理读取过程中的异常？**
-   - 围绕读取逻辑实现 try-catch 块以有效地管理和记录错误。
-5. **除了 MBOX 之外，还支持其他电子邮件格式吗？**
-   - Aspose.Email 支持多种格式，包括 PST、MSG、EML 等。
+
+**如何获得免费试用许可证？**  
+访问 [免费试用页面](https://releases.aspose.com/email/java/) 并按照提供的说明进行操作。
+
+**如果我的 MBOX 文件太大而无法处理怎么办？**  
+考虑拆分文件或优化 Java 内存设置。
+
+**我可以使用 Aspose.Email 读取加密的 MBOX 文件吗？**  
+是的，但解密可能需要额外的步骤，具体取决于您的加密方法。
+
+**如何处理读取过程中的异常？**  
+围绕读取逻辑实现 try-catch 块以有效地管理和记录错误。
+
+**除了 MBOX 之外，还支持其他电子邮件格式吗？**  
+Aspose.Email 支持多种格式，包括 PST、MSG、EML 等。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)

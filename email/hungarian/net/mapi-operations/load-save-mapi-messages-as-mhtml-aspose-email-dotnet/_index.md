@@ -159,11 +159,15 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be MAPI üzeneteket fáj
 - Fedezze fel az Aspose.Email for .NET által biztosított további funkciókat.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, kipróbálhatja a teljes funkciókészletet egy 30 napos ingyenes próbaverzióval, korlátozások nélkül.
-2. **Milyen formátumokat támogat az Aspose.Email a MAPI és az MHTML mellett?**
-   - Különböző e-mail formátumokat támogat, beleértve az EML-t, MSG-t, PST-t és egyebeket.
-3. **Hogyan kezelhetek nagy fájlokat az Aspose.Emailben?**
-   - Használjon memóriahatékony technikákat, például streamelést nagy fájlok olvasásához/írásához.
-4. **Integrálhatom ezt a funkciót egy webes alkalmazásba?**
-   - Abszolút! Ez a funkció ideális olyan webes alkalmazásokhoz, amelyek e-mail-kezelési funkciókat igényelnek.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, kipróbálhatja a teljes funkciókészletet egy 30 napos ingyenes próbaverzióval, korlátozások nélkül.
+
+**Milyen formátumokat támogat az Aspose.Email a MAPI és az MHTML mellett?**  
+Különböző e-mail formátumokat támogat, beleértve az EML-t, MSG-t, PST-t és egyebeket.
+
+**Hogyan kezelhetek nagy fájlokat az Aspose.Emailben?**  
+Használjon memóriahatékony technikákat, például streamelést nagy fájlok olvasásához/írásához.
+
+**Integrálhatom ezt a funkciót egy webes alkalmazásba?**  
+Abszolút! Ez a funkció ideális olyan webes alkalmazásokhoz, amelyek e-mail-kezelési funkciókat igényelnek.

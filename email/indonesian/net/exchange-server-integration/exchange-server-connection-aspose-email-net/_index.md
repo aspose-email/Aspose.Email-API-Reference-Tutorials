@@ -154,20 +154,20 @@ Cobalah menerapkan koneksi ini dalam proyek Anda hari ini, dan lihat bagaimana i
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang memfasilitasi otomatisasi email pada server Exchange menggunakan .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang memfasilitasi otomatisasi email pada server Exchange menggunakan .NET.
 
-2. **Dapatkah saya menggunakan Aspose.Email dengan versi .NET yang berbeda?**
-   - Ya, ini mendukung .NET Framework dan .NET Core/5+/6+.
+**Dapatkah saya menggunakan Aspose.Email dengan versi .NET yang berbeda?**  
+Ya, ini mendukung .NET Framework dan .NET Core/5+/6+.
 
-3. **Apakah saya memerlukan koneksi internet untuk terhubung ke server Exchange lokal saya?**
-   - Koneksi internet diperlukan hanya jika server Anda memerlukan autentikasi melalui web.
+**Apakah saya memerlukan koneksi internet untuk terhubung ke server Exchange lokal saya?**  
+Koneksi internet diperlukan hanya jika server Anda memerlukan autentikasi melalui web.
 
-4. **Bagaimana cara menangani kedaluwarsa lisensi untuk Aspose.Email?**
-   - Perbarui lisensi Anda melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy) sebelum kedaluwarsa.
+**Bagaimana cara menangani kedaluwarsa lisensi untuk Aspose.Email?**  
+Perbarui lisensi Anda melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy) sebelum kedaluwarsa.
 
-5. **Apa saja masalah umum saat menghubungkan ke Exchange Server?**
-   - Masalah umum meliputi URL server yang salah, kredensial tidak valid, dan masalah konektivitas jaringan.
+**Apa saja masalah umum saat menghubungkan ke Exchange Server?**  
+Masalah umum meliputi URL server yang salah, kredensial tidak valid, dan masalah konektivitas jaringan.
 
 ## Sumber daya
 

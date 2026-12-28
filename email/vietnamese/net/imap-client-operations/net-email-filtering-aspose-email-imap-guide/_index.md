@@ -163,11 +163,15 @@ Bây giờ bạn đã học cách kết nối với máy chủ IMAP và thực h
 Sẵn sàng thử chưa? Áp dụng các kỹ thuật này vào dự án tiếp theo của bạn và hợp lý hóa quy trình quản lý email của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **IMAP là gì và nó khác với POP3 như thế nào?**
-   - IMAP (Giao thức truy cập tin nhắn Internet) cho phép bạn truy cập email trực tiếp trên máy chủ, hỗ trợ nhiều thiết bị truy cập cùng một tài khoản. Ngược lại, POP3 (Giao thức Bưu điện 3) tải xuống tin nhắn để lưu trữ cục bộ và thường xóa chúng khỏi máy chủ.
-2. **Làm thế nào tôi có thể lọc email theo người gửi bằng Aspose.Email?**
-   - Sử dụng `builder.From.Contains("sender@example.com")` trong bạn `ImapQueryBuilder` để lọc các email được gửi từ một địa chỉ cụ thể.
-3. **Tôi phải làm gì nếu kết nối IMAP của tôi liên tục bị lỗi?**
-   - Kiểm tra kết nối mạng, xác minh thông tin chi tiết và thông tin đăng nhập của máy chủ và đảm bảo không có hạn chế tường lửa nào chặn cổng (thường là 143 đối với IMAP).
-4. **Aspose.Email có thể xử lý khối lượng email lớn một cách hiệu quả không?**
-   - Có, bằng cách sử dụng các kỹ thuật xây dựng truy vấn và quản lý tài nguyên hiệu quả.
+
+**IMAP là gì và nó khác với POP3 như thế nào?**  
+IMAP (Giao thức truy cập tin nhắn Internet) cho phép bạn truy cập email trực tiếp trên máy chủ, hỗ trợ nhiều thiết bị truy cập cùng một tài khoản. Ngược lại, POP3 (Giao thức Bưu điện 3) tải xuống tin nhắn để lưu trữ cục bộ và thường xóa chúng khỏi máy chủ.
+
+**Làm thế nào tôi có thể lọc email theo người gửi bằng Aspose.Email?**  
+Sử dụng `builder.From.Contains("sender@example.com")` trong bạn `ImapQueryBuilder` để lọc các email được gửi từ một địa chỉ cụ thể.
+
+**Tôi phải làm gì nếu kết nối IMAP của tôi liên tục bị lỗi?**  
+Kiểm tra kết nối mạng, xác minh thông tin chi tiết và thông tin đăng nhập của máy chủ và đảm bảo không có hạn chế tường lửa nào chặn cổng (thường là 143 đối với IMAP).
+
+**Aspose.Email có thể xử lý khối lượng email lớn một cách hiệu quả không?**  
+Có, bằng cách sử dụng các kỹ thuật xây dựng truy vấn và quản lý tài nguyên hiệu quả.

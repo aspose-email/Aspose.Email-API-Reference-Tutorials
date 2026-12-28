@@ -167,16 +167,21 @@ Agora você explorou como criar e gerenciar mensagens MAPI com **Aspose.Email** 
 Dê o próximo passo integrando essas soluções aos seus projetos ou explorando recursos mais avançados disponíveis no Aspose.Email!
 
 ## Seção de perguntas frequentes
-1. **O que é uma MapiMessage?**
-   - Uma mensagem MAPI é um objeto que representa um e-mail, que permite definir várias propriedades, como sinalizadores e opções de votação.
-2. **Posso usar o Aspose.Email sem comprar uma licença imediatamente?**
-   - Sim, comece com uma avaliação gratuita ou uma licença temporária para explorar seus recursos primeiro.
-3. **Como faço para remover botões de votação específicos de uma mensagem?**
-   - Usar `FollowUpManager.RemoveVotingButton()` método, passando o objeto de mensagem e o texto do botão.
-4. **É possível criar rascunhos de e-mails usando esta biblioteca?**
-   - Sim, alternando o `MSGFLAG_UNSENT` sinalizar apropriadamente.
-5. **Quais são algumas considerações de desempenho ao usar o Aspose.Email?**
-   - O gerenciamento eficiente de memória é crucial; descarte objetos que não são mais necessários e considere operações assíncronas para melhor capacidade de resposta do aplicativo.
+
+**O que é uma MapiMessage?**  
+Uma mensagem MAPI é um objeto que representa um e-mail, que permite definir várias propriedades, como sinalizadores e opções de votação.
+
+**Posso usar o Aspose.Email sem comprar uma licença imediatamente?**  
+Sim, comece com uma avaliação gratuita ou uma licença temporária para explorar seus recursos primeiro.
+
+**Como faço para remover botões de votação específicos de uma mensagem?**  
+Usar `FollowUpManager.RemoveVotingButton()` método, passando o objeto de mensagem e o texto do botão.
+
+**É possível criar rascunhos de e-mails usando esta biblioteca?**  
+Sim, alternando o `MSGFLAG_UNSENT` sinalizar apropriadamente.
+
+**Quais são algumas considerações de desempenho ao usar o Aspose.Email?**  
+O gerenciamento eficiente de memória é crucial; descarte objetos que não são mais necessários e considere operações assíncronas para melhor capacidade de resposta do aplicativo.
 
 ## Recursos
 - [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)

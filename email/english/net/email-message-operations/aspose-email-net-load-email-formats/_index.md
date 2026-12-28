@@ -161,17 +161,20 @@ Try implementing the solution in your projects today and experience the power of
 
 ## FAQ Section
 
-1. **What file formats does Aspose.Email support?**
-   - It supports EML, HTML, MHTML, MSG, and more.
-   
-2. **How can I obtain a free trial license?**
-   - Visit [Aspose's website](https://purchase.aspose.com/temporary-license/) to request one.
-3. **Can I use Aspose.Email in commercial applications?**
-   - Yes, after purchasing a license, it can be used for commercial purposes.
-4. **What are some common issues when loading emails?**
-   - Incorrect file paths or missing dependencies often cause problems.
-5. **How do I integrate Aspose.Email with other systems?**
-   - Use its extensive API to connect and exchange data between different platforms.
+**What file formats does Aspose.Email support?**  
+It supports EML, HTML, MHTML, MSG, and more.
+
+**How can I obtain a free trial license?**  
+Visit [Aspose's website](https://purchase.aspose.com/temporary-license/) to request one.
+
+**Can I use Aspose.Email in commercial applications?**  
+Yes, after purchasing a license, it can be used for commercial purposes.
+
+**What are some common issues when loading emails?**  
+Incorrect file paths or missing dependencies often cause problems.
+
+**How do I integrate Aspose.Email with other systems?**  
+Use its extensive API to connect and exchange data between different platforms.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

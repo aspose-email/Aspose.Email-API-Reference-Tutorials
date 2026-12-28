@@ -145,20 +145,20 @@ Pour améliorer davantage vos compétences, explorez les fonctionnalités suppl�
 
 ## Section FAQ
 
-**1. Comment installer Aspose.Email pour .NET ?**
-- Utilisez la commande .NET CLI `dotnet add package Aspose.Email`, ou via le gestionnaire de paquets avec `Install-Package Aspose.Email`.
+**1. Comment installer Aspose.Email pour .NET ?**  
+Utilisez la commande .NET CLI `dotnet add package Aspose.Email`, ou via le gestionnaire de paquets avec `Install-Package Aspose.Email`.
 
-**2. Qu'est-ce que le filtrage des e-mails sensible à la casse ?**
-- Il s'agit de rechercher des e-mails dont la capitalisation exacte dans les sujets ou le contenu correspond aux critères de recherche.
+**2. Qu'est-ce que le filtrage des e-mails sensible à la casse ?**  
+Il s'agit de rechercher des e-mails dont la capitalisation exacte dans les sujets ou le contenu correspond aux critères de recherche.
 
-**3. Puis-je utiliser Aspose.Email gratuitement ?**
-- Oui, vous pouvez commencer par un essai gratuit. Pour une évaluation plus complète, obtenez une licence temporaire.
+**3. Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit. Pour une évaluation plus complète, obtenez une licence temporaire.
 
-**4. Quels sont les problèmes courants lors de la connexion à un serveur Exchange ?**
-- Assurez-vous que vos identifiants et l'URL du serveur sont corrects. Vérifiez la connectivité réseau et les paramètres du pare-feu qui pourraient bloquer la connexion.
+**4. Quels sont les problèmes courants lors de la connexion à un serveur Exchange ?**  
+Assurez-vous que vos identifiants et l'URL du serveur sont corrects. Vérifiez la connectivité réseau et les paramètres du pare-feu qui pourraient bloquer la connexion.
 
-**5. Comment gérer de gros volumes de filtrage de courrier électronique ?**
-- Optimisez les requêtes en utilisant des conditions spécifiques et paginez les résultats si nécessaire pour gérer efficacement l'utilisation de la mémoire.
+**5. Comment gérer de gros volumes de filtrage de courrier électronique ?**  
+Optimisez les requêtes en utilisant des conditions spécifiques et paginez les résultats si nécessaire pour gérer efficacement l'utilisation de la mémoire.
 
 ## Ressources
 

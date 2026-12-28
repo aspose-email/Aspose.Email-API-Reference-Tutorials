@@ -141,20 +141,20 @@ Gotowy do wdrożenia tego rozwiązania? Zacznij konwertować e-maile pewnie już
 
 ## Sekcja FAQ
 
-1. **Czy mogę konwertować wiele plików EML jednocześnie?**
-   - Tak, można przeglądać katalog plików EML i stosować tę samą logikę ładowania i zapisywania.
+**Czy mogę konwertować wiele plików EML jednocześnie?**  
+Tak, można przeglądać katalog plików EML i stosować tę samą logikę ładowania i zapisywania.
 
-2. **Czy możliwe jest zachowanie załączników podczas konwersji?**
-   - Zdecydowanie, Aspose.Email bezproblemowo obsługuje załączniki podczas konwersji.
+**Czy możliwe jest zachowanie załączników podczas konwersji?**  
+Zdecydowanie, Aspose.Email bezproblemowo obsługuje załączniki podczas konwersji.
 
-3. **Jak radzić sobie z wyjątkami podczas konwersji wiadomości e-mail?**
-   - Użyj bloków try-catch, aby zarządzać potencjalnymi błędami, takimi jak nieodnaleziony plik lub odmowa dostępu.
+**Jak radzić sobie z wyjątkami podczas konwersji wiadomości e-mail?**  
+Użyj bloków try-catch, aby zarządzać potencjalnymi błędami, takimi jak nieodnaleziony plik lub odmowa dostępu.
 
-4. **Czy tę metodę można stosować do przetwarzania wsadowego wiadomości e-mail?**
-   - Tak, można zautomatyzować proces za pomocą skryptów, które iterują po dużych zbiorach danych plików EML.
+**Czy tę metodę można stosować do przetwarzania wsadowego wiadomości e-mail?**  
+Tak, można zautomatyzować proces za pomocą skryptów, które iterują po dużych zbiorach danych plików EML.
 
-5. **Jakie są wymagania systemowe do uruchomienia Aspose.Email?**
-   - Upewnij się, że masz kompatybilną platformę .NET Framework i niezbędne uprawnienia do odczytu/zapisu plików.
+**Jakie są wymagania systemowe do uruchomienia Aspose.Email?**  
+Upewnij się, że masz kompatybilną platformę .NET Framework i niezbędne uprawnienia do odczytu/zapisu plików.
 
 ## Zasoby
 

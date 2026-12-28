@@ -139,20 +139,20 @@ Aspose.Email for .NET'i kullanarak e-posta mesajlarını MHT dosyaları olarak y
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-postaları, takvim öğelerini ve Outlook veri dosyalarını yönetmek için kapsamlı bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-postaları, takvim öğelerini ve Outlook veri dosyalarını yönetmek için kapsamlı bir kütüphane.
 
-2. **Aspose.Email kullanarak bir e-postayı PDF olarak nasıl kaydederim?**
-   - Kullanın `SaveOptions.SaveFormat.Pdf` seçeneği ile `MailMessage.Save()` yöntem.
+**Aspose.Email kullanarak bir e-postayı PDF olarak nasıl kaydederim?**  
+Kullanın `SaveOptions.SaveFormat.Pdf` seçeneği ile `MailMessage.Save()` yöntem.
 
-3. **E-postanın hangi bölümlerinin kaydedileceğini özelleştirebilir miyim?**
-   - Evet, ayrıntılı yapılandırma yoluyla `MhtSaveOptions`.
+**E-postanın hangi bölümlerinin kaydedileceğini özelleştirebilir miyim?**  
+Evet, ayrıntılı yapılandırma yoluyla `MhtSaveOptions`.
 
-4. **Aspose.Email ile hangi tür e-postalar yüklenebilir?**
-   - Aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.msg`, `.eml`ve daha fazlası.
+**Aspose.Email ile hangi tür e-postalar yüklenebilir?**  
+Aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.msg`, `.eml`ve daha fazlası.
 
-5. **Kaydedebileceğim e-postaların boyutunda bir sınır var mı?**
-   - Performans sistem kaynaklarına bağlı olarak değişebilir, ancak genellikle daha büyük e-postalar desteklenir.
+**Kaydedebileceğim e-postaların boyutunda bir sınır var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişebilir, ancak genellikle daha büyük e-postalar desteklenir.
 
 ## Kaynaklar
 

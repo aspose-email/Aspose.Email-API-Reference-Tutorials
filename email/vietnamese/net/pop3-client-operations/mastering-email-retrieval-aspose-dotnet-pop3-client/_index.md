@@ -172,20 +172,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy bắt đầu v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực với máy chủ POP3 như thế nào?**
-   - Kiểm tra lại tên người dùng, mật khẩu và cài đặt máy chủ. Đảm bảo tài khoản của bạn cho phép các ứng dụng kém an toàn hơn nếu sử dụng Gmail.
+**Tôi phải xử lý lỗi xác thực với máy chủ POP3 như thế nào?**  
+Kiểm tra lại tên người dùng, mật khẩu và cài đặt máy chủ. Đảm bảo tài khoản của bạn cho phép các ứng dụng kém an toàn hơn nếu sử dụng Gmail.
 
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trên bất kỳ nền tảng nào không?**
-   - Có, nó hỗ trợ nhiều nền tảng khác nhau bao gồm Windows, Linux và macOS.
+**Tôi có thể sử dụng Aspose.Email cho .NET trên bất kỳ nền tảng nào không?**  
+Có, nó hỗ trợ nhiều nền tảng khác nhau bao gồm Windows, Linux và macOS.
 
-3. **Sử dụng POP3 thay vì IMAP có tác động gì tới vấn đề bảo mật?**
-   - POP3 thường tải email xuống thiết bị cục bộ, kém an toàn hơn nếu không được quản lý đúng cách so với IMAP lưu trữ email trên máy chủ.
+**Sử dụng POP3 thay vì IMAP có tác động gì tới vấn đề bảo mật?**  
+POP3 thường tải email xuống thiết bị cục bộ, kém an toàn hơn nếu không được quản lý đúng cách so với IMAP lưu trữ email trên máy chủ.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-5. **Một số vấn đề thường gặp khi cấu hình Pop3Client là gì?**
-   - Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng, hạn chế tường lửa hoặc sử dụng thông tin đăng nhập đã lỗi thời.
+**Một số vấn đề thường gặp khi cấu hình Pop3Client là gì?**  
+Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng, hạn chế tường lửa hoặc sử dụng thông tin đăng nhập đã lỗi thời.
 
 ## Tài nguyên
 

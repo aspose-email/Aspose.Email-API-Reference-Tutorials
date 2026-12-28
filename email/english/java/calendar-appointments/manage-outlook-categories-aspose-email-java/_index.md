@@ -188,19 +188,17 @@ A4: Implement efficient memory handling and batch operations for optimal perform
 **Q5: Where can I find more documentation on Aspose.Email features?**  
 A5: Visit the [Aspose Email Documentation](https://reference.aspose.com/email/java/) for detailed guides and API references.
 
-## Additional Frequently Asked Questions
+**Q6: Does Aspose.Email support other email formats like EML or PST?**  
+A6: Yes, the library can read and write EML, MSG, PST, and other common formats.
 
-**Q: Does Aspose.Email support other email formats like EML or PST?**  
-A: Yes, the library can read and write EML, MSG, PST, and other common formats.
+**Q7: Can I programmatically assign colors to categories?**  
+A7: Category colors are managed by Outlook; you can set the category name, and Outlook will apply the associated color if it exists.
 
-**Q: Can I programmatically assign colors to categories?**  
-A: Category colors are managed by Outlook; you can set the category name, and Outlook will apply the associated color if it exists.
+**Q8: How do I work with categories in a multi‑threaded environment?**  
+A8: Create separate `MapiMessage` instances per thread or synchronize access to shared objects to avoid concurrency issues.
 
-**Q: How do I work with categories in a multi‑threaded environment?**  
-A: Create separate `MapiMessage` instances per thread or synchronize access to shared objects to avoid concurrency issues.
-
-**Q: Is there a way to list all available categories in the Outlook profile?**  
-A: You can retrieve the default category list via the `FollowUpManager.getAllCategories()` method (available in newer versions).
+**Q9: Is there a way to list all available categories in the Outlook profile?**  
+A9: You can retrieve the default category list via the `FollowUpManager.getAllCategories()` method (available in newer versions).
 
 ---
 

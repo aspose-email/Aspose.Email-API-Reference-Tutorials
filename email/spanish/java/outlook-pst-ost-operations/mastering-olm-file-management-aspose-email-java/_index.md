@@ -165,20 +165,20 @@ Ya domina la carga y recuperación de jerarquías de carpetas del almacenamiento
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el almacenamiento OLM en Outlook?**
-   - Los archivos OLM son archivos de almacenamiento sin conexión que utiliza Microsoft Outlook para archivar datos de correo electrónico.
+**¿Qué es el almacenamiento OLM en Outlook?**  
+Los archivos OLM son archivos de almacenamiento sin conexión que utiliza Microsoft Outlook para archivar datos de correo electrónico.
 
-2. **¿Puedo utilizar Aspose.Email Java con otros formatos de archivo?**
-   - Sí, Aspose.Email admite una amplia gama de formatos de correo electrónico y calendario más allá de OLM.
+**¿Puedo utilizar Aspose.Email Java con otros formatos de archivo?**  
+Sí, Aspose.Email admite una amplia gama de formatos de correo electrónico y calendario más allá de OLM.
 
-3. **¿Cómo puedo manejar archivos OLM grandes de manera eficiente?**
-   - Considere procesar correos electrónicos en lotes para administrar el uso de memoria de manera eficaz.
+**¿Cómo puedo manejar archivos OLM grandes de manera eficiente?**  
+Considere procesar correos electrónicos en lotes para administrar el uso de memoria de manera eficaz.
 
-4. **¿Existe soporte para acceso multiproceso con Aspose.Email Java?**
-   - Si bien Aspose.Email es seguro para subprocesos, debes administrar el acceso simultáneo a los recursos compartidos de forma adecuada.
+**¿Existe soporte para acceso multiproceso con Aspose.Email Java?**  
+Si bien Aspose.Email es seguro para subprocesos, debes administrar el acceso simultáneo a los recursos compartidos de forma adecuada.
 
-5. **¿Puedo personalizar el proceso de recuperación de la jerarquía de carpetas?**
-   - Sí, ampliar y modificar el `OlmFolder` Clase según sea necesario para adaptarse a requisitos específicos.
+**¿Puedo personalizar el proceso de recuperación de la jerarquía de carpetas?**  
+Sí, ampliar y modificar el `OlmFolder` Clase según sea necesario para adaptarse a requisitos específicos.
 
 ## Recursos
 

@@ -173,16 +173,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Email für Java MAPI-Journaleinträge 
 Erwägen Sie, andere Funktionen von Aspose.Email zu erkunden, z. B. die Bearbeitung von Kalenderereignissen oder die Integration mit Outlook-Diensten.
 
 ## FAQ-Bereich
-1. **Wie behebe ich Probleme mit Anhängen?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und die Dateien an den angegebenen Speicherorten vorhanden sind.
-2. **Was ist, wenn meine PST-Datei groß ist?**
-   - Erwägen Sie, Einträge für eine bessere Leistung in mehrere PSTs aufzuteilen.
-3. **Kann ich dies mit anderen E-Mail-Formaten verwenden?**
-   - Ja, Aspose.Email unterstützt verschiedene Formate. Weitere Informationen finden Sie in der Dokumentation.
-4. **Gibt es eine Begrenzung für die Anzahl der Anhänge?**
-   - Die praktische Grenze hängt von der Speicherkapazität und Dateigröße Ihres Systems ab.
-5. **Wie behandle ich Ausnahmen in Aspose.Email?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle IOExceptions oder andere Ausnahmen zu verwalten.
+
+**Wie behebe ich Probleme mit Anhängen?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und die Dateien an den angegebenen Speicherorten vorhanden sind.
+
+**Was ist, wenn meine PST-Datei groß ist?**  
+Erwägen Sie, Einträge für eine bessere Leistung in mehrere PSTs aufzuteilen.
+
+**Kann ich dies mit anderen E-Mail-Formaten verwenden?**  
+Ja, Aspose.Email unterstützt verschiedene Formate. Weitere Informationen finden Sie in der Dokumentation.
+
+**Gibt es eine Begrenzung für die Anzahl der Anhänge?**  
+Die praktische Grenze hängt von der Speicherkapazität und Dateigröße Ihres Systems ab.
+
+**Wie behandle ich Ausnahmen in Aspose.Email?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle IOExceptions oder andere Ausnahmen zu verwalten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose E-Mail Java API](https://reference.aspose.com/email/java/)

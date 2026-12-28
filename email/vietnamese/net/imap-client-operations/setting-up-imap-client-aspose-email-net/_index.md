@@ -145,16 +145,21 @@ Tối ưu hóa hiệu suất ứng dụng của bạn bằng cách:
 Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập máy khách IMAP và lấy tiêu đề ListUnsubscribe bằng Aspose.Email cho .NET. Bằng cách làm theo các bước này, bạn có thể nâng cao khả năng quản lý email của ứng dụng một cách hiệu quả và an toàn. Chúng tôi khuyến khích bạn khám phá thêm các chức năng khác do Aspose.Email cung cấp để tận dụng tối đa tiềm năng của nó trong các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, có bản dùng thử miễn phí. Để có quyền truy cập mở rộng, hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ.
-2. **Aspose.Email hỗ trợ những giao thức mã hóa nào?**
-   - Nó hỗ trợ các giao thức mã hóa TLS và SSL để đảm bảo liên lạc email an toàn.
-3. **Có thể quản lý nhiều hộp thư bằng Aspose.Email không?**
-   - Có, bạn có thể xử lý nhiều hộp thư bằng cách khởi tạo riêng biệt `ImapClient` trường hợp cho mỗi hộp thư.
-4. **Làm thế nào để khắc phục lỗi kết nối?**
-   - Xác minh thông tin chi tiết về máy chủ và cài đặt mạng của bạn. Kiểm tra tài liệu hoặc diễn đàn hỗ trợ nếu sự cố vẫn tiếp diễn.
-5. **Một số biện pháp tốt nhất để sử dụng Aspose.Email trong môi trường sản xuất là gì?**
-   - Triển khai xử lý lỗi, tối ưu hóa việc sử dụng tài nguyên và tuân thủ các nguyên tắc bảo mật.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, có bản dùng thử miễn phí. Để có quyền truy cập mở rộng, hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ.
+
+**Aspose.Email hỗ trợ những giao thức mã hóa nào?**  
+Nó hỗ trợ các giao thức mã hóa TLS và SSL để đảm bảo liên lạc email an toàn.
+
+**Có thể quản lý nhiều hộp thư bằng Aspose.Email không?**  
+Có, bạn có thể xử lý nhiều hộp thư bằng cách khởi tạo riêng biệt `ImapClient` trường hợp cho mỗi hộp thư.
+
+**Làm thế nào để khắc phục lỗi kết nối?**  
+Xác minh thông tin chi tiết về máy chủ và cài đặt mạng của bạn. Kiểm tra tài liệu hoặc diễn đàn hỗ trợ nếu sự cố vẫn tiếp diễn.
+
+**Một số biện pháp tốt nhất để sử dụng Aspose.Email trong môi trường sản xuất là gì?**  
+Triển khai xử lý lỗi, tối ưu hóa việc sử dụng tài nguyên và tuân thủ các nguyên tắc bảo mật.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)

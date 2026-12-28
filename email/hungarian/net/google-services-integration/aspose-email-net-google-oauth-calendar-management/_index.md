@@ -157,20 +157,20 @@ Ezután érdemes lehet az Aspose.Email további funkcióit is megvizsgálni, vag
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy olyan könyvtár, amely e-mail-kezelési funkciókat kínál, beleértve az OAuth hitelesítést és a Google Naptár kezelését.
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan könyvtár, amely e-mail-kezelési funkciókat kínál, beleértve az OAuth hitelesítést és a Google Naptár kezelését.
 
-2. **Hogyan szerezhetek frissítési tokent?**
-   - Használd a `GoogleOAuthHelper.GetAccessToken` metódus mind a hozzáférési, mind a frissítési tokenek lekérésére.
+**Hogyan szerezhetek frissítési tokent?**  
+Használd a `GoogleOAuthHelper.GetAccessToken` metódus mind a hozzáférési, mind a frissítési tokenek lekérésére.
 
-3. **Frissíthetek egyszerre több naptárat?**
-   - Míg az Aspose.Email műveletenként egy naptárat kezel, a kötegelt frissítésekhez ciklusonként is végighaladhat a naptárazonosítókon.
+**Frissíthetek egyszerre több naptárat?**  
+Míg az Aspose.Email műveletenként egy naptárat kezel, a kötegelt frissítésekhez ciklusonként is végighaladhat a naptárazonosítókon.
 
-4. **Mit tegyek, ha lejár a hozzáférési tokenem?**
-   - Használja a frissítési tokent egy új hozzáférési token beszerzéséhez a hívás segítségével. `GoogleOAuthHelper.GetAccessToken` újra.
+**Mit tegyek, ha lejár a hozzáférési tokenem?**  
+Használja a frissítési tokent egy új hozzáférési token beszerzéséhez a hívás segítségével. `GoogleOAuthHelper.GetAccessToken` újra.
 
-5. **Hol találok további példákat az Aspose.Email funkcióira?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Email funkcióira?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

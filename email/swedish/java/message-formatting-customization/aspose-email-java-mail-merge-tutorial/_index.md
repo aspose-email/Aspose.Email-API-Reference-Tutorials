@@ -200,16 +200,20 @@ Genom att följa den här handledningen har du lärt dig hur du konfigurerar Asp
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för Java?**
-   - Ett kraftfullt bibliotek för hantering av e-postmeddelanden i Java-applikationer.
-2. **Hur hanterar jag stora datamängder i dokumentkoppling?**
-   - Överväg att använda streaming-API:er och optimera din datastruktur.
-3. **Kan jag använda andra platsmarkörer än text i mallen?**
-   - Ja, du kan använda anpassade rutiner för att generera dynamiskt innehåll.
-4. **Vilka är vanliga problem vid installation av dokumentkoppling?**
-   - Kontrollera om det finns felaktiga platshållarnamn eller kolumner i datakällan som inte stämmer.
-5. **Hur får jag support om jag stöter på problem?**
-   - Besök Aspose-forum eller deras officiella supportkanaler.
+**Vad är Aspose.Email för Java?**  
+Ett kraftfullt bibliotek för hantering av e-postmeddelanden i Java-applikationer.
+
+**Hur hanterar jag stora datamängder i dokumentkoppling?**  
+Överväg att använda streaming-API:er och optimera din datastruktur.
+
+**Kan jag använda andra platsmarkörer än text i mallen?**  
+Ja, du kan använda anpassade rutiner för att generera dynamiskt innehåll.
+
+**Vilka är vanliga problem vid installation av dokumentkoppling?**  
+Kontrollera om det finns felaktiga platshållarnamn eller kolumner i datakällan som inte stämmer.
+
+**Hur får jag support om jag stöter på problem?**  
+Besök Aspose-forum eller deras officiella supportkanaler.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/java/)

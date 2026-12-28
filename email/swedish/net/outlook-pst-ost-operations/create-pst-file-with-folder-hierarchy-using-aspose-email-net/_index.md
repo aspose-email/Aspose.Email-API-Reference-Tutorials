@@ -127,20 +127,20 @@ Försök att implementera dessa tekniker i dina projekt och dela med dig av dina
 
 ## FAQ-sektion
 
-1. **Vad är en PST-fil?**
-   - En PST-fil (Personal Storage Table) används av Microsoft Outlook för att lagra e-postmeddelanden, kalenderhändelser och andra objekt lokalt på en användares dator.
+**Vad är en PST-fil?**  
+En PST-fil (Personal Storage Table) används av Microsoft Outlook för att lagra e-postmeddelanden, kalenderhändelser och andra objekt lokalt på en användares dator.
 
-2. **Kan jag skapa kapslade mappar i PST-filen?**
-   - Ja, du kan definiera flera nivåer av mapphierarki med hjälp av strängnotation som visas i den här handledningen.
+**Kan jag skapa kapslade mappar i PST-filen?**  
+Ja, du kan definiera flera nivåer av mapphierarki med hjälp av strängnotation som visas i den här handledningen.
 
-3. **Är Aspose.Email för .NET gratis?**
-   - Aspose.Email erbjuder en gratis provperiod med begränsad funktionalitet. För fullständig åtkomst måste du köpa en licens eller begära en tillfällig.
+**Är Aspose.Email för .NET gratis?**  
+Aspose.Email erbjuder en gratis provperiod med begränsad funktionalitet. För fullständig åtkomst måste du köpa en licens eller begära en tillfällig.
 
-4. **Hur säkerställer jag dataintegritet när jag skapar PST-filer?**
-   - Hantera alltid undantag korrekt och validera dina sökvägar före åtgärder. Kassera resurser med hjälp av `Dispose()` metod.
+**Hur säkerställer jag dataintegritet när jag skapar PST-filer?**  
+Hantera alltid undantag korrekt och validera dina sökvägar före åtgärder. Kassera resurser med hjälp av `Dispose()` metod.
 
-5. **Kan Aspose.Email användas i webbapplikationer?**
-   - Ja, den är utformad för att fungera sömlöst i olika .NET-miljöer, inklusive webbapplikationer.
+**Kan Aspose.Email användas i webbapplikationer?**  
+Ja, den är utformad för att fungera sömlöst i olika .NET-miljöer, inklusive webbapplikationer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

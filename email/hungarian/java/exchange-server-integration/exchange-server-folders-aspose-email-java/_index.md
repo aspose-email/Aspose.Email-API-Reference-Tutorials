@@ -149,16 +149,20 @@ Fedezzen fel további funkciókat a következő helyen: [Aspose e-mail Java doku
 
 ## GYIK szekció
 
-1. **Mi az az EWS?**
-   - Az Exchange Web Services (EWS) egy olyan protokoll, amely lehetővé teszi a programozott interakciót a Microsoft Exchange szerverekkel.
-2. **Használhatom az Aspose.Emailt Java-ban licenc vásárlása nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
-3. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a szerver URL-címe és hitelesítő adatai helyesek. Ellenőrizze a hálózati kapcsolatot, ha a problémák továbbra is fennállnak.
-4. **Az EWS-en kívül más protokollok is támogatottak?**
-   - Az Aspose.Email az EWS mellett több protokollt is támogat, például az IMAP-ot, a POP3-at és az SMTP-t.
-5. **Integrálhatom az Aspose.Email-t más Java keretrendszerekkel?**
-   - Igen, zökkenőmentesen integrálható Spring Boot alkalmazásokba vagy bármilyen Java alapú projektbe.
+**Mi az az EWS?**  
+Az Exchange Web Services (EWS) egy olyan protokoll, amely lehetővé teszi a programozott interakciót a Microsoft Exchange szerverekkel.
+
+**Használhatom az Aspose.Emailt Java-ban licenc vásárlása nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
+
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a szerver URL-címe és hitelesítő adatai helyesek. Ellenőrizze a hálózati kapcsolatot, ha a problémák továbbra is fennállnak.
+
+**Az EWS-en kívül más protokollok is támogatottak?**  
+Az Aspose.Email az EWS mellett több protokollt is támogat, például az IMAP-ot, a POP3-at és az SMTP-t.
+
+**Integrálhatom az Aspose.Email-t más Java keretrendszerekkel?**  
+Igen, zökkenőmentesen integrálható Spring Boot alkalmazásokba vagy bármilyen Java alapú projektbe.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail Java dokumentációhoz](https://reference.aspose.com/email/java/)

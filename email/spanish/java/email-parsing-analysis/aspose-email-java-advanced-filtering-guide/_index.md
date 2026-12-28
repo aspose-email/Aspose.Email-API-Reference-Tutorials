@@ -216,25 +216,25 @@ Optimizar el rendimiento es crucial al manejar grandes volúmenes de datos de co
 ## Sección de preguntas frecuentes
 
 **P1: ¿Cuál es la mejor manera de manejar ParseException en filtros de fecha?**  
-- **R:** Siempre envuelva las llamadas a `sdf.parse()` en bloques try‑catch para manejar las excepciones de análisis de forma elegante.
+Siempre envuelva las llamadas a `sdf.parse()` en bloques try‑catch para manejar las excepciones de análisis de forma elegante.
 
 **P2: ¿Puedo usar Aspose.Email para Java con otros protocolos de correo además de Exchange?**  
-- **R:** Sí, Aspose.Email admite varios protocolos, incluidos IMAP y POP3. Consulte la documentación para más detalles.
+Sí, Aspose.Email admite varios protocolos, incluidos IMAP y POP3. Consulte la documentación para más detalles.
 
 **P3: ¿Cómo puedo optimizar el rendimiento de las consultas en buzones grandes?**  
-- **R:** Optimice afinando tanto como sea posible las condiciones de filtro y considere usar mecanismos de paginación.
+Optimice afinando tanto como sea posible las condiciones de filtro y considere usar mecanismos de paginación.
 
 **P4: ¿Es necesario comprar una licencia inmediatamente después de probar la versión gratuita?**  
-- **R:** Aunque la prueba gratuita es excelente para la evaluación, comprar una licencia desbloquea todas las funciones sin limitaciones.
+Aunque la prueba gratuita es excelente para la evaluación, comprar una licencia desbloquea todas las funciones sin limitaciones.
 
 **P5: ¿Cómo integro Aspose.Email con otras aplicaciones Java?**  
-- **R:** Use Aspose.Email como una biblioteca en sus proyectos Java. Ofrece una integración sencilla.
+Use Aspose.Email como una biblioteca en sus proyectos Java. Ofrece una integración sencilla.
 
 **P6: ¿Puedo combinar más de dos condiciones con lógica AND/OR?**  
-- **R:** Sí—encadene condiciones adicionales en el mismo `MailQueryBuilder` o anide llamadas OR según sea necesario.
+Sí—encadene condiciones adicionales en el mismo `MailQueryBuilder` o anide llamadas OR según sea necesario.
 
 **P7: ¿El filtrado sensible a mayúsculas funciona también para la línea de asunto?**  
-- **R:** Absolutamente. Pase `true` al método `contains` para cualquier campo que desee comparar de forma sensible a mayúsculas.
+Absolutamente. Pase `true` al método `contains` para cualquier campo que desee comparar de forma sensible a mayúsculas.
 
 ---
 

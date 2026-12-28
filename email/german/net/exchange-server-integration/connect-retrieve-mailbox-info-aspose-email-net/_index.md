@@ -131,16 +131,21 @@ Sie haben gelernt, wie Sie mit Aspose.Email für .NET eine Verbindung zu einem E
 Um die Erkundung weiter zu vertiefen, können Sie sich mit den zusätzlichen Funktionen von Aspose.Email befassen, beispielsweise mit dem Senden von E-Mails oder der Interaktion mit Kalenderelementen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine Bibliothek zum Verwalten von E-Mail-Funktionen, einschließlich der Verbindung mit EWS in C#-Anwendungen.
-2. **Kann ich dies unter Windows und Linux verwenden?**
-   - Ja, Aspose.Email unterstützt beide Plattformen, da es mit .NET funktioniert.
-3. **Was sind die Systemanforderungen für die Verwendung von Aspose.Email?**
-   - Erforderlich ist eine kompatible Version von .NET Framework oder Core sowie Zugriff auf eine unterstützte IDE wie Visual Studio.
-4. **Fallen für die Nutzung von Aspose.Email Kosten an?**
-   - Beginnen Sie mit einer kostenlosen Testversion, für die weitere Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
-5. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass das Konto über ausreichende Berechtigungen auf dem Exchange-Server verfügt.
+
+**Was ist Aspose.Email für .NET?**  
+Eine Bibliothek zum Verwalten von E-Mail-Funktionen, einschließlich der Verbindung mit EWS in C#-Anwendungen.
+
+**Kann ich dies unter Windows und Linux verwenden?**  
+Ja, Aspose.Email unterstützt beide Plattformen, da es mit .NET funktioniert.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Email?**  
+Erforderlich ist eine kompatible Version von .NET Framework oder Core sowie Zugriff auf eine unterstützte IDE wie Visual Studio.
+
+**Fallen für die Nutzung von Aspose.Email Kosten an?**  
+Beginnen Sie mit einer kostenlosen Testversion, für die weitere Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass das Konto über ausreichende Berechtigungen auf dem Exchange-Server verfügt.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

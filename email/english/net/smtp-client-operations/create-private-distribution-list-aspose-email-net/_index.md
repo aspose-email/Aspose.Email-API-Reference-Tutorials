@@ -131,16 +131,21 @@ In this tutorial, you've learned how to create a private distribution list using
 Start implementing this solution in your projects, and enhance your email management capabilities today!
 
 ## FAQ Section
-1. **What is the primary use case for Aspose.Email in creating distribution lists?**
-   - Automating the creation and management of email groups on Microsoft Exchange.
-2. **Can I create a private distribution list without programming knowledge?**
-   - While this tutorial requires some C# coding, using pre-built libraries like Aspose.Email simplifies the process significantly.
-3. **What are common issues when setting up EWS client authentication?**
-   - Incorrect credentials or URL formats often cause authentication failures; double-check these settings.
-4. **How can I scale my email solutions with Aspose.Email?**
-   - Utilize features for bulk operations and integrate them into larger automation frameworks.
-5. **Is there a limit to the number of distribution lists I can create?**
-   - Limits may be imposed by your Exchange server's configuration; consult your administrator if needed.
+
+**What is the primary use case for Aspose.Email in creating distribution lists?**  
+Automating the creation and management of email groups on Microsoft Exchange.
+
+**Can I create a private distribution list without programming knowledge?**  
+While this tutorial requires some C# coding, using pre-built libraries like Aspose.Email simplifies the process significantly.
+
+**What are common issues when setting up EWS client authentication?**  
+Incorrect credentials or URL formats often cause authentication failures; double-check these settings.
+
+**How can I scale my email solutions with Aspose.Email?**  
+Utilize features for bulk operations and integrate them into larger automation frameworks.
+
+**Is there a limit to the number of distribution lists I can create?**  
+Limits may be imposed by your Exchange server's configuration; consult your administrator if needed.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

@@ -159,11 +159,15 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat pesan MAPI dari file dan 
 - Jelajahi fungsionalitas tambahan yang disediakan oleh Aspose.Email untuk .NET.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis 30 hari untuk menguji kemampuan penuh tanpa batasan.
-2. **Format apa yang didukung Aspose.Email selain MAPI dan MHTML?**
-   - Mendukung berbagai format email termasuk EML, MSG, PST, dan banyak lagi.
-3. **Bagaimana cara menangani file besar di Aspose.Email?**
-   - Gunakan teknik hemat memori seperti streaming untuk membaca/menulis file besar.
-4. **Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi web?**
-   - Tentu saja! Fungsionalitas ini ideal untuk aplikasi web yang memerlukan fitur manajemen email.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis 30 hari untuk menguji kemampuan penuh tanpa batasan.
+
+**Format apa yang didukung Aspose.Email selain MAPI dan MHTML?**  
+Mendukung berbagai format email termasuk EML, MSG, PST, dan banyak lagi.
+
+**Bagaimana cara menangani file besar di Aspose.Email?**  
+Gunakan teknik hemat memori seperti streaming untuk membaca/menulis file besar.
+
+**Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi web?**  
+Tentu saja! Fungsionalitas ini ideal untuk aplikasi web yang memerlukan fitur manajemen email.

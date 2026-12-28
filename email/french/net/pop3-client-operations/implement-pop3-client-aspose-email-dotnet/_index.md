@@ -165,11 +165,15 @@ Voici quelques applications concrètes pour cette configuration :
 Félicitations ! Vous avez configuré avec succès une connexion client POP3 et appris à récupérer et enregistrer des e-mails avec Aspose.Email pour .NET. Cette bibliothèque simplifie la gestion des e-mails dans vos applications, facilitant ainsi l'intégration de fonctionnalités de messagerie sophistiquées. Pour approfondir vos compétences, envisagez d'explorer d'autres fonctionnalités de la bibliothèque Aspose.Email ou d'intégrer cette fonctionnalité à d'autres systèmes, comme les plateformes CRM.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète pour la gestion des opérations de messagerie dans les applications .NET, prenant en charge divers protocoles, notamment POP3.
-2. **Comment configurer mon environnement de développement pour utiliser Aspose.Email ?**
-   - Installez le package Aspose.Email via NuGet et assurez-vous que votre environnement .NET est correctement configuré.
-3. **Puis-je utiliser cette configuration avec des fournisseurs de messagerie autres que Gmail ?**
-   - Oui, il suffit de mettre à jour le `host` variable pour correspondre à l'adresse du serveur POP3 de votre fournisseur.
-4. **Quelles mesures de sécurité dois-je prendre en compte lors de l’utilisation d’Aspose.Email pour récupérer des e-mails ?**
-   - Assurez-vous toujours de connexions sécurisées et gérez les données sensibles comme les mots de passe de manière responsable.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète pour la gestion des opérations de messagerie dans les applications .NET, prenant en charge divers protocoles, notamment POP3.
+
+**Comment configurer mon environnement de développement pour utiliser Aspose.Email ?**  
+Installez le package Aspose.Email via NuGet et assurez-vous que votre environnement .NET est correctement configuré.
+
+**Puis-je utiliser cette configuration avec des fournisseurs de messagerie autres que Gmail ?**  
+Oui, il suffit de mettre à jour le `host` variable pour correspondre à l'adresse du serveur POP3 de votre fournisseur.
+
+**Quelles mesures de sécurité dois-je prendre en compte lors de l’utilisation d’Aspose.Email pour récupérer des e-mails ?**  
+Assurez-vous toujours de connexions sécurisées et gérez les données sensibles comme les mots de passe de manière responsable.

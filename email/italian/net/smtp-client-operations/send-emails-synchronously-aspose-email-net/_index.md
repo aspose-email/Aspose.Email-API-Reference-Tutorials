@@ -151,20 +151,21 @@ Ora hai imparato come inviare email in modo sincrono utilizzando Aspose.Email pe
 Prova a implementare queste competenze nel tuo prossimo progetto per migliorare le funzionalità di comunicazione della tua applicazione!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**  
-   Una potente libreria progettata per gestire la creazione, la configurazione e l'invio di e-mail all'interno di applicazioni .NET.
 
-2. **Come posso risolvere i problemi di connessione SMTP?**  
-   Verificare le impostazioni del server, controllare la connettività di rete e assicurarsi che le credenziali siano corrette.
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria progettata per gestire la creazione, la configurazione e l'invio di e-mail all'interno di applicazioni .NET.
 
-3. **Posso inviare email in blocco con Aspose.Email?**  
-   Sì, puoi configurare la tua applicazione per gestire in modo efficiente l'invio di più email.
+**Come posso risolvere i problemi di connessione SMTP?**  
+Verificare le impostazioni del server, controllare la connettività di rete e assicurarsi che le credenziali siano corrette.
 
-4. **Aspose.Email è gratuito?**  
-   È disponibile una versione di prova; tuttavia, per usufruire di tutte le funzionalità senza limitazioni è necessaria una licenza.
+**Posso inviare email in blocco con Aspose.Email?**  
+Sì, puoi configurare la tua applicazione per gestire in modo efficiente l'invio di più email.
 
-5. **Come posso garantire che le mie e-mail siano sicure?**  
-   Utilizzare le impostazioni SSL/TLS e convalidare i certificati del server durante la configurazione `SmtpClient`.
+**Aspose.Email è gratuito?**  
+È disponibile una versione di prova; tuttavia, per usufruire di tutte le funzionalità senza limitazioni è necessaria una licenza.
+
+**Come posso garantire che le mie e-mail siano sicure?**  
+Utilizzare le impostazioni SSL/TLS e convalidare i certificati del server durante la configurazione `SmtpClient`.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

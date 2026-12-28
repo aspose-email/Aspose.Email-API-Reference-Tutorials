@@ -136,16 +136,21 @@ U zou nu een goed begrip moeten hebben van hoe u asynchrone IMAP-e-maillijsten k
 Ontdek de verdere mogelijkheden van Aspose.Email en overweeg de integratie ervan in complexere workflows of systemen. Probeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met fouten tijdens de asynchrone bewerking?**
-   - Gebruik try-catch-blokken om uitzonderingen op te vangen en foutmeldingen te loggen voor probleemoplossing.
-2. **Kan ik dit gebruiken met andere e-mailproviders dan Gmail?**
-   - Ja, pas de `Host`, `Username`, `Password`, En `Port` instellingen dienovereenkomstig.
-3. **Wat moet ik doen als mijn verbinding verbroken wordt?**
-   - Controleer de stabiliteit van het netwerk en overweeg om opnieuw te proberen logica in uw code te implementeren.
-4. **Is Aspose.Email .NET compatibel met alle versies van .NET Core/5+?**
-   - Ja, het ondersteunt een breed scala aan .NET-frameworks en -versies.
-5. **Hoe kan ik e-mails filteren op datum in plaats van op onderwerp?**
-   - Gebruik de `builder.Date` eigenschap om datumbereiken in uw query op te geven.
+
+**Hoe ga ik om met fouten tijdens de asynchrone bewerking?**  
+Gebruik try-catch-blokken om uitzonderingen op te vangen en foutmeldingen te loggen voor probleemoplossing.
+
+**Kan ik dit gebruiken met andere e-mailproviders dan Gmail?**  
+Ja, pas de `Host`, `Username`, `Password`, En `Port` instellingen dienovereenkomstig.
+
+**Wat moet ik doen als mijn verbinding verbroken wordt?**  
+Controleer de stabiliteit van het netwerk en overweeg om opnieuw te proberen logica in uw code te implementeren.
+
+**Is Aspose.Email .NET compatibel met alle versies van .NET Core/5+?**  
+Ja, het ondersteunt een breed scala aan .NET-frameworks en -versies.
+
+**Hoe kan ik e-mails filteren op datum in plaats van op onderwerp?**  
+Gebruik de `builder.Date` eigenschap om datumbereiken in uw query op te geven.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

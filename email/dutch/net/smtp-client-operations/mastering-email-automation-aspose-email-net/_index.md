@@ -140,16 +140,21 @@ Je beheerst nu de basisprincipes van de implementatie van Aspose.Email voor .NET
 Klaar om je applicatie naar een hoger niveau te tillen? Probeer deze oplossingen vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Welke platforms ondersteunt Aspose.Email .NET?**
-   - Het ondersteunt alle belangrijke .NET-frameworks, waaronder .NET Core en .NET 5+.
-2. **Kan ik Aspose.Email gebruiken voor grootschalige e-mailbewerkingen?**
-   - Ja, het is ontworpen om grote hoeveelheden e-mails efficiënt te verwerken.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Email?**
-   - Er zijn gratis proefversies beschikbaar, maar om alle functies te kunnen gebruiken, moet u een licentie aanschaffen.
-4. **Hoe los ik problemen met de SMTP-verbinding op?**
-   - Zorg ervoor dat uw servergegevens en -referenties correct zijn. Controleer de firewallinstellingen van uw netwerk.
-5. **Kan ik e-mails van meerdere accounts tegelijk verwerken?**
-   - Ja, door aparte initialisatie `ImapClient` of `Pop3Client` instanties voor elk account.
+
+**Welke platforms ondersteunt Aspose.Email .NET?**  
+Het ondersteunt alle belangrijke .NET-frameworks, waaronder .NET Core en .NET 5+.
+
+**Kan ik Aspose.Email gebruiken voor grootschalige e-mailbewerkingen?**  
+Ja, het is ontworpen om grote hoeveelheden e-mails efficiënt te verwerken.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Email?**  
+Er zijn gratis proefversies beschikbaar, maar om alle functies te kunnen gebruiken, moet u een licentie aanschaffen.
+
+**Hoe los ik problemen met de SMTP-verbinding op?**  
+Zorg ervoor dat uw servergegevens en -referenties correct zijn. Controleer de firewallinstellingen van uw netwerk.
+
+**Kan ik e-mails van meerdere accounts tegelijk verwerken?**  
+Ja, door aparte initialisatie `ImapClient` of `Pop3Client` instanties voor elk account.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

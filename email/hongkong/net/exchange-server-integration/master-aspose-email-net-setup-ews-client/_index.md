@@ -181,16 +181,20 @@ IEWSClient client = EWSClient.GetEWSClient("https://您的 Exchange 伺服器/ew
 
 ## 常見問題部分
 
-1. **我可以在沒有許可證的情況下使用 Aspose.Email for .NET 嗎？** 
-   是的，您可以開始免費試用，但 30 天後會遇到限制。
-2. **安裝 Aspose.Email 的主要方法是什麼？**
-   使用 .NET CLI 或套件管理器控制台將其新增至您的專案。
-3. **如何設定我的 EWS 用戶端的時區？**
-   分配有效的 `TimezoneId` 字串 `client.TimezoneId` 財產。
-4. **如果連線失敗我該怎麼辦？**
-   驗證您的網路憑證、伺服器 URL 和網際網路連線。
-5. **使用 Aspose.Email 時如何優化效能？**
-   批次操作，高效率管理資源，有效過濾查詢。
+**我可以在沒有許可證的情況下使用 Aspose.Email for .NET 嗎？**  
+是的，您可以開始免費試用，但 30 天後會遇到限制。
+
+**安裝 Aspose.Email 的主要方法是什麼？**  
+使用 .NET CLI 或套件管理器控制台將其新增至您的專案。
+
+**如何設定我的 EWS 用戶端的時區？**  
+分配有效的 `TimezoneId` 字串 `client.TimezoneId` 財產。
+
+**如果連線失敗我該怎麼辦？**  
+驗證您的網路憑證、伺服器 URL 和網際網路連線。
+
+**使用 Aspose.Email 時如何優化效能？**  
+批次操作，高效率管理資源，有效過濾查詢。
 
 ## 資源
 

@@ -155,16 +155,20 @@ Prêt à vous lancer ? Essayez d'implémenter cette solution dans votre prochai
 
 ## Section FAQ
 
-1. **Comment configurer Aspose.Email avec Maven ?**
-   - Ajoutez le bloc de dépendance montré précédemment dans votre `pom.xml`.
-2. **Que faire si mon application doit gérer plusieurs fichiers MSG simultanément ?**
-   - Envisagez d’utiliser le multithreading ou le traitement asynchrone pour plus d’efficacité.
-3. **Puis-je utiliser Aspose.Email sans licence ?**
-   - Oui, mais avec des limitations d’évaluation, sauf si vous demandez une licence temporaire.
-4. **Comment gérer les exceptions lors du chargement des fichiers MSG ?**
-   - Utilisez des blocs try-catch autour de votre code de chargement de fichiers pour gérer efficacement les erreurs potentielles.
-5. **Où puis-je trouver plus de ressources sur Aspose.Email pour Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/email/java/) et [Page de téléchargement](https://releases.aspose.com/email/java/).
+**Comment configurer Aspose.Email avec Maven ?**  
+Ajoutez le bloc de dépendance montré précédemment dans votre `pom.xml`.
+
+**Que faire si mon application doit gérer plusieurs fichiers MSG simultanément ?**  
+Envisagez d’utiliser le multithreading ou le traitement asynchrone pour plus d’efficacité.
+
+**Puis-je utiliser Aspose.Email sans licence ?**  
+Oui, mais avec des limitations d’évaluation, sauf si vous demandez une licence temporaire.
+
+**Comment gérer les exceptions lors du chargement des fichiers MSG ?**  
+Utilisez des blocs try-catch autour de votre code de chargement de fichiers pour gérer efficacement les erreurs potentielles.
+
+**Où puis-je trouver plus de ressources sur Aspose.Email pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/email/java/) et [Page de téléchargement](https://releases.aspose.com/email/java/).
 
 ## Ressources
 

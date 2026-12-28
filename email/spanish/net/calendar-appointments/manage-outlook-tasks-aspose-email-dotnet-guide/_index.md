@@ -153,16 +153,21 @@ Siguiendo esta guía, ha aprendido a crear y configurar tareas MAPI con Aspose.E
 ¿Listo para dar el siguiente paso? ¡Implementa esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga sus instrucciones para obtener una licencia temporal.
-2. **¿Puedo integrar la gestión de tareas con otros sistemas de software?**
-   - Sí, puede utilizar API para conectar las funcionalidades de Aspose.Email con sistemas CRM o ERP para automatizar la creación y actualizaciones de tareas.
-3. **¿Cuáles son los errores comunes al crear archivos PST?**
-   - Los problemas comunes incluyen errores de ruta de archivo y problemas de permisos. Asegúrese de que su aplicación tenga acceso de escritura al directorio especificado.
-4. **¿Es posible actualizar una tarea MAPI existente?**
-   - Sí, puede recuperar y modificar tareas cargándolas desde un archivo PST usando `MapiMessage.Load` y actualizar sus propiedades.
-5. **¿Cómo puedo gestionar grandes volúmenes de tareas de manera eficiente?**
-   - Considere procesar tareas en lotes y optimice su código para operaciones asincrónicas para mejorar el rendimiento.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga sus instrucciones para obtener una licencia temporal.
+
+**¿Puedo integrar la gestión de tareas con otros sistemas de software?**  
+Sí, puede utilizar API para conectar las funcionalidades de Aspose.Email con sistemas CRM o ERP para automatizar la creación y actualizaciones de tareas.
+
+**¿Cuáles son los errores comunes al crear archivos PST?**  
+Los problemas comunes incluyen errores de ruta de archivo y problemas de permisos. Asegúrese de que su aplicación tenga acceso de escritura al directorio especificado.
+
+**¿Es posible actualizar una tarea MAPI existente?**  
+Sí, puede recuperar y modificar tareas cargándolas desde un archivo PST usando `MapiMessage.Load` y actualizar sus propiedades.
+
+**¿Cómo puedo gestionar grandes volúmenes de tareas de manera eficiente?**  
+Considere procesar tareas en lotes y optimice su código para operaciones asincrónicas para mejorar el rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)

@@ -165,16 +165,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## 常见问题解答部分
 
-1. **初始化 Exchange 客户端时如何处理身份验证错误？**
-   - 仔细检查您的服务器 URL、用户名、密码和域凭据。
-2. **如果 `ListMessages` 返回一个空集合？**
-   - 验证您是否有权访问指定的邮箱并检查是否存在任何网络问题。
-3. **我可以用 EML 以外的格式保存消息吗？**
-   - 是的，Aspose.Email 支持以各种格式保存消息，如 MSG、MHTML 等。
-4. **处理大量电子邮件时如何提高性能？**
-   - 实现批处理并考虑异步操作以提高效率。
-5. **在哪里可以找到用于故障排除的其他资源？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求社区援助和专家建议。
+**初始化 Exchange 客户端时如何处理身份验证错误？**  
+仔细检查您的服务器 URL、用户名、密码和域凭据。
+
+**如果 `ListMessages` 返回一个空集合？**  
+验证您是否有权访问指定的邮箱并检查是否存在任何网络问题。
+
+**我可以用 EML 以外的格式保存消息吗？**  
+是的，Aspose.Email 支持以各种格式保存消息，如 MSG、MHTML 等。
+
+**处理大量电子邮件时如何提高性能？**  
+实现批处理并考虑异步操作以提高效率。
+
+**在哪里可以找到用于故障排除的其他资源？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求社区援助和专家建议。
 
 ## 资源
 - **文档：** [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)

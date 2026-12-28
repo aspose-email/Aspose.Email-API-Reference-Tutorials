@@ -189,8 +189,8 @@ Para mejorar aún más tus habilidades, explora las funcionalidades adicionales 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email Java?**  
-   Aspose.Email para Java es una biblioteca que facilita la comunicación por correo electrónico con servidores Microsoft Exchange mediante Java.
+**¿Qué es Aspose.Email Java?**  
+Aspose.Email para Java es una biblioteca que facilita la comunicación por correo electrónico con servidores Microsoft Exchange mediante Java.
 
-2. **¿Cómo configuro Aspose.Email en mi proyecto?**  
-   Agregue la dependencia de Maven a su `pom.xml` y configure su entorno como se describe arriba.
+**¿Cómo configuro Aspose.Email en mi proyecto?**  
+Agregue la dependencia de Maven a su `pom.xml` y configure su entorno como se describe arriba.

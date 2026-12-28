@@ -176,11 +176,15 @@ Você concluiu com sucesso a inicialização de um cliente POP3, a listagem de m
 Pronto para implementar esta solução? Visite o [Página de download do Aspose](https://releases.aspose.com/email/java/) para começar!
 
 ## Seção de perguntas frequentes
-1. **O que é POP3 e por que usá-lo com Java?**
-   O POP3 (Post Office Protocol 3) permite que clientes de e-mail recuperem mensagens de um servidor. O uso do Aspose.Email em Java fornece métodos robustos e seguros para gerenciar e-mails programaticamente.
-2. **Posso buscar todos os e-mails de uma vez usando números de sequência ou IDs exclusivos?**
-   Sim, você pode fazer solicitações em lote com base nos identificadores disponíveis para buscar vários e-mails simultaneamente, mas tenha em mente as restrições de rede e memória.
-3. **Quais são as limitações do POP3 em comparação ao IMAP?**
-   Ao contrário do IMAP, o POP3 é normalmente usado para baixar mensagens sem manter uma conexão com o servidor; ele não oferece suporte à sincronização de pastas ou ao encadeamento de mensagens entre dispositivos.
-4. **Como lidar com erros durante a busca de e-mails?**
-   Implemente blocos try-catch em suas operações de rede para lidar com exceções e registrar detalhes de erros para solução de problemas.
+
+**O que é POP3 e por que usá-lo com Java?**  
+O POP3 (Post Office Protocol 3) permite que clientes de e-mail recuperem mensagens de um servidor. O uso do Aspose.Email em Java fornece métodos robustos e seguros para gerenciar e-mails programaticamente.
+
+**Posso buscar todos os e-mails de uma vez usando números de sequência ou IDs exclusivos?**  
+Sim, você pode fazer solicitações em lote com base nos identificadores disponíveis para buscar vários e-mails simultaneamente, mas tenha em mente as restrições de rede e memória.
+
+**Quais são as limitações do POP3 em comparação ao IMAP?**  
+Ao contrário do IMAP, o POP3 é normalmente usado para baixar mensagens sem manter uma conexão com o servidor; ele não oferece suporte à sincronização de pastas ou ao encadeamento de mensagens entre dispositivos.
+
+**Como lidar com erros durante a busca de e-mails?**  
+Implemente blocos try-catch em suas operações de rede para lidar com exceções e registrar detalhes de erros para solução de problemas.

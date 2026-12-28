@@ -153,16 +153,21 @@ Install-Package Aspose.Email
 準備好實施這些解決方案了嗎？前往 [Aspose 的文檔](https://reference.aspose.com/email/net/) 了解更多並立即開始您的旅程！
 
 ## 常見問題部分
-1. **Aspose.Email for .NET 的主要用途是什麼？**
-   - 它有助於電子郵件管理，包括 Exchange 伺服器上的任務處理。
-2. **連接到 Exchange 伺服器時如何處理身份驗證問題？**
-   - 確保您使用的憑證正確並驗證與伺服器的網路連線。
-3. **除了 Microsoft Exchange 之外，此方法還可以用於其他電子郵件服務嗎？**
-   - Aspose.Email 主要為 Exchange 設計，但支援可與不同服務搭配使用的各種協定。
-4. **如果我的任務沒有正確更新，我該怎麼辦？**
-   - 檢查您的網路連線並確保任務 URI 正確。
-5. **在哪裡可以找到更多使用 Aspose.Email 的範例？**
-   - 訪問 [Aspose 的範例頁面](https://reference.aspose.com/email/net/) 以獲得全面的教程。
+
+**Aspose.Email for .NET 的主要用途是什麼？**  
+它有助於電子郵件管理，包括 Exchange 伺服器上的任務處理。
+
+**連接到 Exchange 伺服器時如何處理身份驗證問題？**  
+確保您使用的憑證正確並驗證與伺服器的網路連線。
+
+**除了 Microsoft Exchange 之外，此方法還可以用於其他電子郵件服務嗎？**  
+Aspose.Email 主要為 Exchange 設計，但支援可與不同服務搭配使用的各種協定。
+
+**如果我的任務沒有正確更新，我該怎麼辦？**  
+檢查您的網路連線並確保任務 URI 正確。
+
+**在哪裡可以找到更多使用 Aspose.Email 的範例？**  
+訪問 [Aspose 的範例頁面](https://reference.aspose.com/email/net/) 以獲得全面的教程。
 
 ## 資源
 - **文件**：深入了解 [Aspose 的電子郵件文檔](https://reference。aspose.com/email/net/).

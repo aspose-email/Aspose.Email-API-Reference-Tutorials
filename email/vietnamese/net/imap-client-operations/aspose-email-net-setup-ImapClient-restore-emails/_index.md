@@ -140,16 +140,21 @@ Bây giờ, bạn đã được trang bị đầy đủ để thiết lập mộ
 Sẵn sàng nâng cao kỹ năng tự động hóa email của bạn lên một tầm cao mới? Triển khai các giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi cài đặt máy chủ IMAP trong Aspose.Email cho .NET?**
-   - Cập nhật `Host`, `Username`, `Password`, Và `Port` tính chất của `ImapClient`.
-2. **Tôi có thể khôi phục email từ nhiều tệp PST cùng lúc không?**
-   - Có, lặp lại từng tệp PST bằng vòng lặp và áp dụng phương pháp khôi phục.
-3. **Tôi phải làm gì nếu kết nối tới máy chủ IMAP không thành công?**
-   - Kiểm tra kết nối mạng, xác minh thông tin đăng nhập và đảm bảo cài đặt máy chủ chính xác.
-4. **Có thể sử dụng Aspose.Email cho .NET trong môi trường đa luồng không?**
-   - Có, nhưng phải đảm bảo tính an toàn của luồng khi truy cập tài nguyên được chia sẻ.
-5. **Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?**
-   - Sử dụng các phương pháp không đồng bộ và xử lý hàng loạt khi có thể để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+
+**Làm thế nào để thay đổi cài đặt máy chủ IMAP trong Aspose.Email cho .NET?**  
+Cập nhật `Host`, `Username`, `Password`, Và `Port` tính chất của `ImapClient`.
+
+**Tôi có thể khôi phục email từ nhiều tệp PST cùng lúc không?**  
+Có, lặp lại từng tệp PST bằng vòng lặp và áp dụng phương pháp khôi phục.
+
+**Tôi phải làm gì nếu kết nối tới máy chủ IMAP không thành công?**  
+Kiểm tra kết nối mạng, xác minh thông tin đăng nhập và đảm bảo cài đặt máy chủ chính xác.
+
+**Có thể sử dụng Aspose.Email cho .NET trong môi trường đa luồng không?**  
+Có, nhưng phải đảm bảo tính an toàn của luồng khi truy cập tài nguyên được chia sẻ.
+
+**Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?**  
+Sử dụng các phương pháp không đồng bộ và xử lý hàng loạt khi có thể để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Email cho .NET](https://reference.aspose.com/email/net/)

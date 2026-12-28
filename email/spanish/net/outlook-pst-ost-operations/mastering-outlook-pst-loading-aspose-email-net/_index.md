@@ -174,20 +174,20 @@ Este tutorial le ha guiado en la carga de archivos PST de Outlook con Aspose.Ema
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si encuentro una "FileNotFoundException"?**
-   - Asegúrese de que la ruta a su archivo PST sea correcta y accesible.
+**¿Qué pasa si encuentro una "FileNotFoundException"?**  
+Asegúrese de que la ruta a su archivo PST sea correcta y accesible.
 
-2. **¿Puedo cargar varios archivos PST simultáneamente?**
-   - Sí, creando áreas separadas `PersonalStorage` instancias para cada archivo.
+**¿Puedo cargar varios archivos PST simultáneamente?**  
+Sí, creando áreas separadas `PersonalStorage` instancias para cada archivo.
 
-3. **¿Aspose.Email es compatible con todas las versiones .NET?**
-   - Consulte la documentación oficial para obtener detalles de compatibilidad con versiones específicas de .NET.
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Consulte la documentación oficial para obtener detalles de compatibilidad con versiones específicas de .NET.
 
-4. **¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**
-   - Considere procesar correos electrónicos en lotes más pequeños y utilizar métodos asincrónicos.
+**¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**  
+Considere procesar correos electrónicos en lotes más pequeños y utilizar métodos asincrónicos.
 
-5. **¿Cuáles son algunos errores comunes al cargar archivos PST y cómo se pueden resolver?**
-   - Los problemas comunes incluyen rutas de archivos o permisos incorrectos; asegúrese de que las rutas sean correctas y accesibles.
+**¿Cuáles son algunos errores comunes al cargar archivos PST y cómo se pueden resolver?**  
+Los problemas comunes incluyen rutas de archivos o permisos incorrectos; asegúrese de que las rutas sean correctas y accesibles.
 
 ## Recursos
 

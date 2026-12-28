@@ -144,8 +144,9 @@ Artık, Aspose.Email for .NET'in çoklu bağlantı yeteneklerine sahip Pop3Clien
 Sonraki adımlar arasında Aspose.Email'in gelişmiş özelliklerini daha derinlemesine incelemek veya POP3 istemci kurulumunu projelerinizdeki özel ihtiyaçları karşılayacak şekilde uyarlamak yer alıyor.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'te çoklu bağlantı modu nedir?**
-   - Çoklu bağlantı modu, bir POP3 sunucusuna aynı anda birden fazla bağlantı kurulmasına olanak vererek veri alma hızını ve verimliliğini artırır.
-   
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Aspose.Email'i projenize eklemek için .NET CLI veya Paket Yöneticisi aracılığıyla sağlanan kurulum komutlarını kullanın.
+
+**Aspose.Email for .NET'te çoklu bağlantı modu nedir?**  
+Çoklu bağlantı modu, bir POP3 sunucusuna aynı anda birden fazla bağlantı kurulmasına olanak vererek veri alma hızını ve verimliliğini artırır.
+
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Aspose.Email'i projenize eklemek için .NET CLI veya Paket Yöneticisi aracılığıyla sağlanan kurulum komutlarını kullanın.

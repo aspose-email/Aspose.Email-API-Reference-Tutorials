@@ -151,20 +151,20 @@ Nästa steg kan innefatta att utforska avancerade e-postkonfigurationer, till ex
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag undantag när jag konfigurerar MailMessage?**
-- Använd try-catch-block runt kritiska operationer och logga fel för analys.
+**F1: Hur hanterar jag undantag när jag konfigurerar MailMessage?**  
+Använd try-catch-block runt kritiska operationer och logga fel för analys.
 
-**F2: Kan Aspose.Email användas i en flertrådad miljö?**
-- Ja, säkerställ trådsäkerhet genom att hantera delade resurser korrekt.
+**F2: Kan Aspose.Email användas i en flertrådad miljö?**  
+Ja, säkerställ trådsäkerhet genom att hantera delade resurser korrekt.
 
-**F3: Vad händer om mina e-postadresser genereras dynamiskt?**
-- Validera dynamiskt hämtade adresser innan du lägger till dem i MailMessage-egenskaper.
+**F3: Vad händer om mina e-postadresser genereras dynamiskt?**  
+Validera dynamiskt hämtade adresser innan du lägger till dem i MailMessage-egenskaper.
 
-**F4: Hur anpassar jag ämnesraden eller brödtexten i ett e-postmeddelande?**
-- Använda `message.Subject` och `message.Body` egenskaper för att ange anpassat innehåll.
+**F4: Hur anpassar jag ämnesraden eller brödtexten i ett e-postmeddelande?**  
+Använda `message.Subject` och `message.Body` egenskaper för att ange anpassat innehåll.
 
-**F5: Finns det en gräns för antalet mottagare i fälten Till, CC eller BCC?**
-- Även om Aspose.Email inte har några hårda begränsningar, bör du tänka på serverrestriktioner när du skickar massutskickade e-postmeddelanden.
+**F5: Finns det en gräns för antalet mottagare i fälten Till, CC eller BCC?**  
+Även om Aspose.Email inte har några hårda begränsningar, bör du tänka på serverrestriktioner när du skickar massutskickade e-postmeddelanden.
 
 ## Resurser
 

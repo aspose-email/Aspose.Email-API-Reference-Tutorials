@@ -151,20 +151,21 @@ En suivant ce guide, vous avez appris à créer et gérer des tâches MAPI dans 
 - Partagez ces connaissances avec vos collègues pour améliorer l’efficacité de l’équipe.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une tâche MAPI ?**
-   Une tâche MAPI est un élément de Microsoft Outlook utilisé pour suivre les activités et les délais.
 
-2. **Comment gérer efficacement les fichiers PST volumineux ?**
-   Archivez régulièrement les anciennes tâches, optimisez les structures de dossiers et surveillez l'utilisation de la mémoire.
+**Qu'est-ce qu'une tâche MAPI ?**  
+Une tâche MAPI est un élément de Microsoft Outlook utilisé pour suivre les activités et les délais.
 
-3. **Aspose.Email peut-il gérer plusieurs formats de fichiers ?**
-   Oui, il prend en charge divers formats de courrier électronique et de stockage, notamment EML, MSG et PST.
+**Comment gérer efficacement les fichiers PST volumineux ?**  
+Archivez régulièrement les anciennes tâches, optimisez les structures de dossiers et surveillez l'utilisation de la mémoire.
 
-4. **Existe-t-il une limite au nombre de tâches dans un PST ?**
-   Les limites dépendent des ressources de votre système ; la gestion efficace des données volumineuses est essentielle.
+**Aspose.Email peut-il gérer plusieurs formats de fichiers ?**  
+Oui, il prend en charge divers formats de courrier électronique et de stockage, notamment EML, MSG et PST.
 
-5. **Quelles sont les erreurs courantes lors de la définition des propriétés d’une tâche ?**
-   Les problèmes courants incluent des formats de date incorrects ou des valeurs nulles pour les champs obligatoires.
+**Existe-t-il une limite au nombre de tâches dans un PST ?**  
+Les limites dépendent des ressources de votre système ; la gestion efficace des données volumineuses est essentielle.
+
+**Quelles sont les erreurs courantes lors de la définition des propriétés d’une tâche ?**  
+Les problèmes courants incluent des formats de date incorrects ou des valeurs nulles pour les champs obligatoires.
 
 ## Ressources
 - [Documentation Java d'Aspose.Email](https://reference.aspose.com/email/java/)

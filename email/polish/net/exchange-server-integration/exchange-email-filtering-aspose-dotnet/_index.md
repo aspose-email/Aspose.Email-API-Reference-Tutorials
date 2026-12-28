@@ -145,20 +145,20 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 
 ## Sekcja FAQ
 
-**1. Jak zainstalować Aspose.Email dla .NET?**
-- Użyj polecenia .NET CLI `dotnet add package Aspose.Email`lub za pomocą Menedżera pakietów `Install-Package Aspose.Email`.
+**1. Jak zainstalować Aspose.Email dla .NET?**  
+Użyj polecenia .NET CLI `dotnet add package Aspose.Email`lub za pomocą Menedżera pakietów `Install-Package Aspose.Email`.
 
-**2. Na czym polega filtrowanie wiadomości e-mail z uwzględnieniem wielkości liter?**
-- Polega ona na wyszukiwaniu wiadomości e-mail, w których wielkość liter w temacie lub treści dokładnie odpowiada kryteriom wyszukiwania.
+**2. Na czym polega filtrowanie wiadomości e-mail z uwzględnieniem wielkości liter?**  
+Polega ona na wyszukiwaniu wiadomości e-mail, w których wielkość liter w temacie lub treści dokładnie odpowiada kryteriom wyszukiwania.
 
-**3. Czy mogę używać Aspose.Email za darmo?**
-- Tak, możesz zacząć od bezpłatnego okresu próbnego. W celu rozszerzonej oceny, uzyskaj tymczasową licencję.
+**3. Czy mogę używać Aspose.Email za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego. W celu rozszerzonej oceny, uzyskaj tymczasową licencję.
 
-**4. Jakie są najczęstsze problemy występujące podczas łączenia się z serwerem Exchange?**
-- Upewnij się, że Twoje dane uwierzytelniające i adres URL serwera są poprawne. Sprawdź łączność sieciową i ustawienia zapory, które mogą blokować połączenie.
+**4. Jakie są najczęstsze problemy występujące podczas łączenia się z serwerem Exchange?**  
+Upewnij się, że Twoje dane uwierzytelniające i adres URL serwera są poprawne. Sprawdź łączność sieciową i ustawienia zapory, które mogą blokować połączenie.
 
-**5. Jak radzić sobie z filtrowaniem dużej ilości wiadomości e-mail?**
-- Optymalizuj zapytania, używając określonych warunków i, jeśli to konieczne, dziel wyniki na strony, aby skutecznie zarządzać wykorzystaniem pamięci.
+**5. Jak radzić sobie z filtrowaniem dużej ilości wiadomości e-mail?**  
+Optymalizuj zapytania, używając określonych warunków i, jeśli to konieczne, dziel wyniki na strony, aby skutecznie zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 

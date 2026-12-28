@@ -139,20 +139,21 @@ Java를 통해 POP3 서버에 연결하는 것이 매우 유용한 실제 시나
 이 가이드가 마음에 드셨다면, 도움이 될 만한 동료와 공유해 주세요!
 
 ## FAQ 섹션
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - POP3, IMAP, SMTP 등 다양한 프로토콜을 지원하는 Java 애플리케이션의 이메일 관리를 위한 포괄적인 라이브러리입니다.
 
-2. **Aspose.Email에서 인증 오류를 어떻게 처리하나요?**
-   - 제공된 자격 증명이 올바른지, 그리고 귀하의 계정에 서버에 액세스할 수 있는 권한이 있는지 확인하세요.
+**Java용 Aspose.Email이란 무엇인가요?**  
+POP3, IMAP, SMTP 등 다양한 프로토콜을 지원하는 Java 애플리케이션의 이메일 관리를 위한 포괄적인 라이브러리입니다.
 
-3. **라이선스 없이 Aspose.Email을 사용할 수 있나요?**
-   - 네, 무료 평가판 라이선스로 시작하여 기능을 평가해 볼 수 있습니다.
+**Aspose.Email에서 인증 오류를 어떻게 처리하나요?**  
+제공된 자격 증명이 올바른지, 그리고 귀하의 계정에 서버에 액세스할 수 있는 권한이 있는지 확인하세요.
 
-4. **Aspose.Email에서는 다른 이메일 프로토콜을 지원하나요?**
-   - 물론입니다! POP3 외에도 IMAP과 SMTP를 지원합니다.
+**라이선스 없이 Aspose.Email을 사용할 수 있나요?**  
+네, 무료 평가판 라이선스로 시작하여 기능을 평가해 볼 수 있습니다.
 
-5. **Java에서 Aspose.Email을 사용하는 더 많은 예는 어디에서 볼 수 있나요?**
-   - 탐색하다 [Aspose 예제 페이지](https://reference.aspose.com/email/java/) 다양한 사용 사례와 코드 조각에 대해.
+**Aspose.Email에서는 다른 이메일 프로토콜을 지원하나요?**  
+물론입니다! POP3 외에도 IMAP과 SMTP를 지원합니다.
+
+**Java에서 Aspose.Email을 사용하는 더 많은 예는 어디에서 볼 수 있나요?**  
+탐색하다 [Aspose 예제 페이지](https://reference.aspose.com/email/java/) 다양한 사용 사례와 코드 조각에 대해.
 
 ## 자원
 - **선적 서류 비치:** [Aspose 이메일 문서](https://reference.aspose.com/email/java/)

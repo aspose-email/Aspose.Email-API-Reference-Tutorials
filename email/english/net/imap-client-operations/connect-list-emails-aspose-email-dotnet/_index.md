@@ -133,16 +133,21 @@ To ensure optimal performance when using Aspose.Email:
 This guide covered connecting to Microsoft Exchange Server and listing inbox messages using Aspose.Email for .NET. We walked through setting up the library, connecting to the server, and retrieving email details programmatically. Explore additional features such as sending emails or managing calendar events with Aspose.Email to deepen your understanding.
 
 ## FAQ Section
-1. **How do I handle authentication errors?**
-   - Ensure credentials are correct and that the user has necessary permissions.
-2. **What if I'm unable to connect to the Exchange server?**
-   - Check your network connection and verify the server URL is accessible.
-3. **Can Aspose.Email be used for other email services besides Exchange?**
-   - Yes, it supports POP3, IMAP, SMTP, and more.
-4. **Is there a limit on the number of emails I can retrieve at once?**
-   - The library fetches messages in manageable batches to avoid performance issues.
-5. **How do I debug connection issues with Aspose.Email?**
-   - Enable detailed logging within your application to capture error details for troubleshooting.
+
+**How do I handle authentication errors?**  
+Ensure credentials are correct and that the user has necessary permissions.
+
+**What if I'm unable to connect to the Exchange server?**  
+Check your network connection and verify the server URL is accessible.
+
+**Can Aspose.Email be used for other email services besides Exchange?**  
+Yes, it supports POP3, IMAP, SMTP, and more.
+
+**Is there a limit on the number of emails I can retrieve at once?**  
+The library fetches messages in manageable batches to avoid performance issues.
+
+**How do I debug connection issues with Aspose.Email?**  
+Enable detailed logging within your application to capture error details for troubleshooting.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

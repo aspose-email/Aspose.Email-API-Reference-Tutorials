@@ -155,25 +155,20 @@ Ya ha aprendido a conectarse a un servidor Exchange con Aspose.Email, crear list
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Email para .NET?**
-   
-   Aspose.Email para .NET proporciona herramientas sólidas para el procesamiento y la gestión de correo electrónico, incluida la conexión a servidores Microsoft Exchange.
+**¿Para qué se utiliza Aspose.Email para .NET?**  
+Aspose.Email para .NET proporciona herramientas sólidas para el procesamiento y la gestión de correo electrónico, incluida la conexión a servidores Microsoft Exchange.
 
-2. **¿Cómo manejo los errores de autenticación al conectarme a EWS?**
-   
-   Asegúrese de que sus credenciales sean correctas y que la URL del servidor coincida con la configuración de su entorno.
+**¿Cómo manejo los errores de autenticación al conectarme a EWS?**  
+Asegúrese de que sus credenciales sean correctas y que la URL del servidor coincida con la configuración de su entorno.
 
-3. **¿Puedo usar este tutorial con cualquier versión de .NET?**
-   
-   Sí, siempre que utilices una versión compatible (por ejemplo, .NET Framework 4.x o posterior, .NET Core/5+/6+).
+**¿Puedo usar este tutorial con cualquier versión de .NET?**  
+Sí, siempre que utilices una versión compatible (por ejemplo, .NET Framework 4.x o posterior, .NET Core/5+/6+).
 
-4. **¿Qué debo hacer si falla la actualización de la lista de distribución?**
-   
-   Compruebe que el `ChangeKey` esté actual y sea válido antes de realizar cambios.
+**¿Qué debo hacer si falla la actualización de la lista de distribución?**  
+Compruebe que el `ChangeKey` esté actual y sea válido antes de realizar cambios.
 
-5. **¿Cómo puedo obtener ayuda para problemas con Aspose.Email?**
-   
-   Visita sus [foro de soporte](https://forum.aspose.com/c/email/10) para obtener ayuda con cualquier problema que encuentre.
+**¿Cómo puedo obtener ayuda para problemas con Aspose.Email?**  
+Visita sus [foro de soporte](https://forum.aspose.com/c/email/10) para obtener ayuda con cualquier problema que encuentre.
 
 ## Recursos
 

@@ -155,20 +155,20 @@ Artık Aspose.Email for .NET ile e-postaları TNEF olarak gönderme konusunda us
 
 ## SSS Bölümü
 
-1. **TNEF nedir?**
-   - TNEF, Outlook'un zengin içerikli ekler göndermek için kullandığı Transport Neutral Encapsulation Format'ın (Taşıma Tarafsız Kapsülleme Biçimi) kısaltmasıdır.
-   
-2. **Aspose.Email'i diğer .NET framework'leriyle birlikte kullanabilir miyim?**
-   - Evet, .NET'in belirli sürümüyle uyumluluğu sağlayın.
+**TNEF nedir?**  
+TNEF, Outlook'un zengin içerikli ekler göndermek için kullandığı Transport Neutral Encapsulation Format'ın (Taşıma Tarafsız Kapsülleme Biçimi) kısaltmasıdır.
 
-3. **E-posta şifrelemesini TNEF ile nasıl hallederim?**
-   - Kullanın `SecurityOptions` mülk `SmtpClient` güvenlik ayarlarını yapılandırmak için.
+**Aspose.Email'i diğer .NET framework'leriyle birlikte kullanabilir miyim?**  
+Evet, .NET'in belirli sürümüyle uyumluluğu sağlayın.
 
-4. **SMTP sunucum TNEF'i desteklemiyorsa ne olur?**
-   - Farklı bir sunucu seçmeniz veya uygulamanızın işlevselliğini ayarlamanız gerekebilir.
+**E-posta şifrelemesini TNEF ile nasıl hallederim?**  
+Kullanın `SecurityOptions` mülk `SmtpClient` güvenlik ayarlarını yapılandırmak için.
 
-5. **Aspose.Email for .NET ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Şuna bakın: [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk desteği ve sorun giderme ipuçları için.
+**SMTP sunucum TNEF'i desteklemiyorsa ne olur?**  
+Farklı bir sunucu seçmeniz veya uygulamanızın işlevselliğini ayarlamanız gerekebilir.
+
+**Aspose.Email for .NET ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Şuna bakın: [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk desteği ve sorun giderme ipuçları için.
 
 ## Kaynaklar
 

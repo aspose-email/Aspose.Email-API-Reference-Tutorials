@@ -146,20 +146,20 @@ Siap menerapkan solusi ini? Cobalah hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu header email khusus?**
-   - Header email kustom adalah metadata tambahan yang disisipkan ke dalam email yang tidak terlihat di badan tetapi dapat digunakan untuk berbagai tujuan seperti pelacakan atau kepatuhan.
+**Apa itu header email khusus?**  
+Header email kustom adalah metadata tambahan yang disisipkan ke dalam email yang tidak terlihat di badan tetapi dapat digunakan untuk berbagai tujuan seperti pelacakan atau kepatuhan.
 
-2. **Bagaimana cara memastikan kompatibilitas dengan klien email yang berbeda?**
-   - Gunakan header standar jika memungkinkan dan uji di seluruh klien email populer untuk memastikan perilaku yang konsisten.
+**Bagaimana cara memastikan kompatibilitas dengan klien email yang berbeda?**  
+Gunakan header standar jika memungkinkan dan uji di seluruh klien email populer untuk memastikan perilaku yang konsisten.
 
-3. **Bisakah header khusus memengaruhi pengiriman email?**
-   - Secara umum, tidak, tetapi hindari penggunaan header non-standar secara berlebihan, karena beberapa filter spam mungkin menandainya.
+**Bisakah header khusus memengaruhi pengiriman email?**  
+Secara umum, tidak, tetapi hindari penggunaan header non-standar secara berlebihan, karena beberapa filter spam mungkin menandainya.
 
-4. **Bagaimana cara menangani kesalahan dalam operasi Aspose.Email?**
-   - Terapkan blok try-catch di sekitar kode Anda dan catat semua pengecualian untuk pemecahan masalah.
+**Bagaimana cara menangani kesalahan dalam operasi Aspose.Email?**  
+Terapkan blok try-catch di sekitar kode Anda dan catat semua pengecualian untuk pemecahan masalah.
 
-5. **Bisakah saya memodifikasi header yang ada, tanpa perlu menambah yang baru?**
-   - Ya, gunakan `Headers["header-name"] = "new-value"` untuk memperbarui header yang ada.
+**Bisakah saya memodifikasi header yang ada, tanpa perlu menambah yang baru?**  
+Ya, gunakan `Headers["header-name"] = "new-value"` untuk memperbarui header yang ada.
 
 ## Sumber daya
 

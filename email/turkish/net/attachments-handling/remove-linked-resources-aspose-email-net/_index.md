@@ -120,16 +120,21 @@ Daha detaylı araştırma için bu uygulamaları daha büyük uygulamalara enteg
 - Keşfedin [Aspose Belgeleri](https://reference.aspose.com/email/net/) daha gelişmiş kullanım durumları için.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında e-posta formatlarını işlemesine ve düzenlemesine olanak tanıyan güçlü bir kütüphane.
-2. **Sadece belirli türdeki ekleri mi kaldırabilirim?**
-   - Evet, ekleri kaldırmadan önce türlerine göre filtreleyebilirsiniz.
-3. **Bağlantılı kaynağı olmayan e-postaları nasıl yönetirim?**
-   - Kod sorunsuz bir şekilde çalışacaktır; kaldırılacak kaynak bulamayacaktır.
-4. **Aspose.Email ticari amaçlarla ücretsiz kullanılabilir mi?**
-   - Deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
-5. **Aspose.Email'i .NET üzerinde kullanmak için sistem gereksinimleri nelerdir?**
-   - NuGet paketlerini destekleyen herhangi bir .NET ortamı Aspose.Email'i kullanabilir.
+
+**Aspose.Email for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında e-posta formatlarını işlemesine ve düzenlemesine olanak tanıyan güçlü bir kütüphane.
+
+**Sadece belirli türdeki ekleri mi kaldırabilirim?**  
+Evet, ekleri kaldırmadan önce türlerine göre filtreleyebilirsiniz.
+
+**Bağlantılı kaynağı olmayan e-postaları nasıl yönetirim?**  
+Kod sorunsuz bir şekilde çalışacaktır; kaldırılacak kaynak bulamayacaktır.
+
+**Aspose.Email ticari amaçlarla ücretsiz kullanılabilir mi?**  
+Deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
+
+**Aspose.Email'i .NET üzerinde kullanmak için sistem gereksinimleri nelerdir?**  
+NuGet paketlerini destekleyen herhangi bir .NET ortamı Aspose.Email'i kullanabilir.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/email/net/)

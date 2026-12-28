@@ -128,20 +128,20 @@ Bu adımları projelerinizde uygulayıp daha fazlasını keşfetmekten çekinmey
 
 ## SSS Bölümü
 
-1. **MAPI görevi nedir?** 
-   MAPI görevi, MAPI protokollerini destekleyen e-posta istemcileri içindeki zamanlanmış görevleri veya hatırlatıcıları temsil eder ve genellikle MSG dosyalarında saklanır.
+**MAPI görevi nedir?**  
+MAPI görevi, MAPI protokollerini destekleyen e-posta istemcileri içindeki zamanlanmış görevleri veya hatırlatıcıları temsil eder ve genellikle MSG dosyalarında saklanır.
 
-2. **Aspose.Email büyük miktardaki .msg dosyalarını verimli bir şekilde işleyebilir mi?**
-   Evet, yukarıda belirtilen doğru kaynak yönetimi ve optimizasyonları ile.
+**Aspose.Email büyük miktardaki .msg dosyalarını verimli bir şekilde işleyebilir mi?**  
+Evet, yukarıda belirtilen doğru kaynak yönetimi ve optimizasyonları ile.
 
-3. **Aspose.Email'i üretim amaçlı kullanmak için ticari lisansa ihtiyacım var mı?**
-   Deneme süresinin ötesinde üretim ortamları için ticari lisans gereklidir.
+**Aspose.Email'i üretim amaçlı kullanmak için ticari lisansa ihtiyacım var mı?**  
+Deneme süresinin ötesinde üretim ortamları için ticari lisans gereklidir.
 
-4. **.msg dosyam düzgün yüklenmiyorsa sorunu nasıl giderebilirim?**
-   Dosya yolunu doğrulayın ve geçerli bir MAPI mesaj dosyası olduğundan emin olun.
+**.msg dosyam düzgün yüklenmiyorsa sorunu nasıl giderebilirim?**  
+Dosya yolunu doğrulayın ve geçerli bir MAPI mesaj dosyası olduğundan emin olun.
 
-5. **Aspose.Email ile yaygın entegrasyonlar nelerdir?**
-   Gelişmiş iş akışı otomasyonu için CRM sistemleri, görev zamanlayıcıları veya özel uygulamalarla entegrasyon.
+**Aspose.Email ile yaygın entegrasyonlar nelerdir?**  
+Gelişmiş iş akışı otomasyonu için CRM sistemleri, görev zamanlayıcıları veya özel uygulamalarla entegrasyon.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

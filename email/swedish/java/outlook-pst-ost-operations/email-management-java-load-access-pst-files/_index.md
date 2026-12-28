@@ -136,9 +136,12 @@ I den här handledningen har du lärt dig hur du laddar och öppnar Outlook PST-
 **Nästa steg**Implementera den här lösningen i dina egna projekt eller utforska avancerade funktioner som erbjuds av Aspose.Email för Java.
 
 ## FAQ-sektion
-1. **Vad är en PST-fil?**
-   - En PST-fil (Personal Storage Table) är ett dataformat som används av Microsoft Outlook för att lagra e-postmeddelanden, bilagor och andra objekt lokalt på din dator.
-2. **Kan jag bearbeta flera PST-filer samtidigt med Aspose.Email för Java?**
-   - Ja, hantera flera PST-filer genom att skapa separata `PersonalStorage` instanser för varje fil och bearbeta dem oberoende av varandra.
-3. **Hur hanterar jag stora PST-filer utan att minnet tar slut?**
-   - Implementera strategier för lata laddningar och optimera din kod för att bearbeta data i mindre bitar istället för att ladda allt i minnet på en gång.
+
+**Vad är en PST-fil?**  
+En PST-fil (Personal Storage Table) är ett dataformat som används av Microsoft Outlook för att lagra e-postmeddelanden, bilagor och andra objekt lokalt på din dator.
+
+**Kan jag bearbeta flera PST-filer samtidigt med Aspose.Email för Java?**  
+Ja, hantera flera PST-filer genom att skapa separata `PersonalStorage` instanser för varje fil och bearbeta dem oberoende av varandra.
+
+**Hur hanterar jag stora PST-filer utan att minnet tar slut?**  
+Implementera strategier för lata laddningar och optimera din kod för att bearbeta data i mindre bitar istället för att ladda allt i minnet på en gång.

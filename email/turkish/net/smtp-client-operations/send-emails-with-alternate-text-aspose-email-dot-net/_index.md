@@ -175,16 +175,20 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Daha fazla bilgi ve de
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**  
-   Geliştiricilerin .NET uygulamaları içerisinde programlı olarak e-posta oluşturmalarına, düzenlemelerine ve göndermelerine yardımcı olmak için tasarlanmış bir kütüphanedir.
-2. **Aspose.Email'i kullanmaya nasıl başlarım?**  
-   Öncelikle paketi NuGet aracılığıyla yükleyip SMTP yapılandırmanızı bu kılavuzda gösterildiği gibi ayarlayın.
-3. **Aspose.Email'i ticari projelerde kullanabilir miyim?**  
-   Evet, lisans satın aldıktan sonra veya deneme sürümünü kullanarak özelliklerini değerlendirebilirsiniz.
-4. **E-postalardaki alternatif görünümler nelerdir?**  
-   Hem HTML hem de düz metin e-posta versiyonlarını göndermenize olanak tanırlar ve tüm e-posta istemcileriyle uyumluluğu garanti altına alırlar.
-5. **E-posta gönderirken istisnaları nasıl ele alabilirim?**  
-   Etrafınıza try-catch blokları uygulayın `SmtpClient.Send` eğitimde gösterildiği gibi metot çağrıları.
+**Aspose.Email for .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde programlı olarak e-posta oluşturmalarına, düzenlemelerine ve göndermelerine yardımcı olmak için tasarlanmış bir kütüphanedir.
+
+**Aspose.Email'i kullanmaya nasıl başlarım?**  
+Öncelikle paketi NuGet aracılığıyla yükleyip SMTP yapılandırmanızı bu kılavuzda gösterildiği gibi ayarlayın.
+
+**Aspose.Email'i ticari projelerde kullanabilir miyim?**  
+Evet, lisans satın aldıktan sonra veya deneme sürümünü kullanarak özelliklerini değerlendirebilirsiniz.
+
+**E-postalardaki alternatif görünümler nelerdir?**  
+Hem HTML hem de düz metin e-posta versiyonlarını göndermenize olanak tanırlar ve tüm e-posta istemcileriyle uyumluluğu garanti altına alırlar.
+
+**E-posta gönderirken istisnaları nasıl ele alabilirim?**  
+Etrafınıza try-catch blokları uygulayın `SmtpClient.Send` eğitimde gösterildiği gibi metot çağrıları.
 
 ## Kaynaklar
 

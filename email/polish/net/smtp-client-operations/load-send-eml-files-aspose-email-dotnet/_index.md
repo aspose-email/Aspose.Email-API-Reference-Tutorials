@@ -160,20 +160,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć prostą apli
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać załączniki podczas ładowania plików EML?**
-   - Użyj `MailMessage.Attachments` właściwość umożliwiająca zarządzanie załącznikami plików.
+**Jak obsługiwać załączniki podczas ładowania plików EML?**  
+Użyj `MailMessage.Attachments` właściwość umożliwiająca zarządzanie załącznikami plików.
 
-2. **Czy Aspose.Email obsługuje inne formaty wiadomości e-mail poza EML?**
-   - Tak, obsługuje różne formaty, w tym MSG i MHT.
+**Czy Aspose.Email obsługuje inne formaty wiadomości e-mail poza EML?**  
+Tak, obsługuje różne formaty, w tym MSG i MHT.
 
-3. **Co zrobić, jeśli mój serwer SMTP wymaga protokołu SSL/TLS?**
-   - Skonfiguruj swój `SmtpClient` z odpowiednimi ustawieniami zabezpieczeń przy użyciu `client.SecurityOptions`.
+**Co zrobić, jeśli mój serwer SMTP wymaga protokołu SSL/TLS?**  
+Skonfiguruj swój `SmtpClient` z odpowiednimi ustawieniami zabezpieczeń przy użyciu `client.SecurityOptions`.
 
-4. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-5. **Jakie są najczęstsze błędy występujące przy wysyłaniu wiadomości e-mail i jak mogę je naprawić?**
-   - Typowe problemy obejmują nieprawidłowe poświadczenia lub ustawienia serwera. Upewnij się, że wszystkie konfiguracje są zgodne z wymaganiami dostawcy SMTP.
+**Jakie są najczęstsze błędy występujące przy wysyłaniu wiadomości e-mail i jak mogę je naprawić?**  
+Typowe problemy obejmują nieprawidłowe poświadczenia lub ustawienia serwera. Upewnij się, że wszystkie konfiguracje są zgodne z wymaganiami dostawcy SMTP.
 
 ## Zasoby
 

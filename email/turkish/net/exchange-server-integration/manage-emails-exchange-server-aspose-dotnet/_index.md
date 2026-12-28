@@ -178,12 +178,15 @@ Bir sonraki adım olarak, e-postaları kriterlere göre filtreleme veya kapsaml�
 
 ## SSS Bölümü
 
-1. **Exchange Server'daki bağlantı sorunlarını nasıl giderebilirim?**
-   - Sunucu URL'sinin, kullanıcı adının, şifrenin ve alan adının doğru olduğunu doğrulayın.
-   - Exchange sunucusuna olan ağ bağlantısını kontrol edin.
-2. **Aspose.Email büyük miktardaki e-postaları verimli bir şekilde yönetebilir mi?**
-   - Evet, toplu işleme ve asenkron işlemleri kullanarak büyük veri kümelerini etkili bir şekilde yönetebilir.
-3. **Mesajları hangi formatlarda kaydedebilirim?**
-   - Aspose.Email, EML'nin yanı sıra MSG, MHTML gibi çeşitli formatları da destekler.
-4. **Exchange Server'ın farklı sürümleri için destek var mı?**
-   - Evet, Aspose.Email Microsoft Exchange Server'ın birden fazla sürümüyle uyumludur.
+**Exchange Server'daki bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu URL'sinin, kullanıcı adının, şifrenin ve alan adının doğru olduğunu doğrulayın.
+- Exchange sunucusuna olan ağ bağlantısını kontrol edin.
+
+**Aspose.Email büyük miktardaki e-postaları verimli bir şekilde yönetebilir mi?**  
+Evet, toplu işleme ve asenkron işlemleri kullanarak büyük veri kümelerini etkili bir şekilde yönetebilir.
+
+**Mesajları hangi formatlarda kaydedebilirim?**  
+Aspose.Email, EML'nin yanı sıra MSG, MHTML gibi çeşitli formatları da destekler.
+
+**Exchange Server'ın farklı sürümleri için destek var mı?**  
+Evet, Aspose.Email Microsoft Exchange Server'ın birden fazla sürümüyle uyumludur.

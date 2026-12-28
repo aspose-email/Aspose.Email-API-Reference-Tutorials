@@ -144,8 +144,9 @@ questo punto, dovresti avere una chiara comprensione di come impostare e configu
 I passaggi successivi includono l'approfondimento delle funzionalità avanzate di Aspose.Email o la personalizzazione della configurazione del client POP3 per soddisfare le esigenze specifiche dei tuoi progetti.
 
 ## Sezione FAQ
-1. **Che cos'è la modalità multi-connessione in Aspose.Email per .NET?**
-   - La modalità multi-connessione consente più connessioni simultanee a un server POP3, migliorando la velocità e l'efficienza del recupero dei dati.
-   
-2. **Come faccio a installare Aspose.Email per .NET?**
-   - Utilizzare i comandi di installazione forniti tramite .NET CLI o Package Manager per aggiungere Aspose.Email al progetto.
+
+**Che cos'è la modalità multi-connessione in Aspose.Email per .NET?**  
+La modalità multi-connessione consente più connessioni simultanee a un server POP3, migliorando la velocità e l'efficienza del recupero dei dati.
+
+**Come faccio a installare Aspose.Email per .NET?**  
+Utilizzare i comandi di installazione forniti tramite .NET CLI o Package Manager per aggiungere Aspose.Email al progetto.

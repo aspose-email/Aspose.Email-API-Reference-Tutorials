@@ -205,11 +205,15 @@ Console.WriteLine($"Number of messages found: {messages.Count}");
 通过集成其他 Aspose.Email 功能或深入研究高级查询技术来进一步探索。
 
 ## 常见问题解答部分
-1. **Aspose.Email for .NET 的主要用途是什么？**
-   - 它通过 IMAP、POP3 和 SMTP 协议实现无缝电子邮件检索和管理。
-2. **我可以使用 Aspose.Email 连接到安全的 IMAP 服务器吗？**
-   - 是的，配置您的 `ImapClient` 根据需要使用 SSL/TLS 选项。
-3. **如何高效地处理大量电子邮件？**
-   - 使用批处理和高效的查询结构来有效地管理资源。
-4. **在 .NET 中，有哪些可以替代 Aspose.Email 进行电子邮件检索的方案？**
-   - 考虑像 MailKit 或 System.Net.Mail 这样的库，但 Aspose.Email 提供了更广泛的功能。
+
+**Aspose.Email for .NET 的主要用途是什么？**  
+它通过 IMAP、POP3 和 SMTP 协议实现无缝电子邮件检索和管理。
+
+**我可以使用 Aspose.Email 连接到安全的 IMAP 服务器吗？**  
+是的，配置您的 `ImapClient` 根据需要使用 SSL/TLS 选项。
+
+**如何高效地处理大量电子邮件？**  
+使用批处理和高效的查询结构来有效地管理资源。
+
+**在 .NET 中，有哪些可以替代 Aspose.Email 进行电子邮件检索的方案？**  
+考虑像 MailKit 或 System.Net.Mail 这样的库，但 Aspose.Email 提供了更广泛的功能。

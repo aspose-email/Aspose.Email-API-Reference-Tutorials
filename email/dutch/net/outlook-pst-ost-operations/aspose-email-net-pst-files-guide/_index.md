@@ -112,16 +112,21 @@ beheerst nu de basisprincipes van het laden en openen van PST-bestanden met Aspo
 **Volgende stappen**Experimenteer met de verschillende functies van Aspose.Email en integreer ze in uw applicaties om complexe zakelijke behoeften op te lossen.
 
 ## FAQ-sectie
-1. **Hoe los ik problemen met de toegang tot bestanden op?**
-   - Controleer het pad en de machtigingen van het PST-bestand en zorg dat het bestand niet beschadigd is.
-2. **Kan Aspose.Email grote PST-bestanden efficiënt verwerken?**
-   - Ja, met het juiste resourcebeheer kunt u zelfs grote PST-bestanden verwerken.
-3. **Is er een manier om e-mails te filteren op datum wanneer ik ze open vanuit een PST-bestand?**
-   - Implementeer aangepaste logica met behulp van `MailMessage` Eigenschappen om te filteren op basis van datums.
-4. **Wat moet ik doen als er fouten optreden tijdens de installatie?**
-   - Zorg ervoor dat uw omgeving voldoet aan de vereisten en controleer op netwerkproblemen of pakketconflicten.
-5. **Hoe kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Email?**
-   - Gebruik de [Aspose Forums](https://forum.aspose.com/c/email/10) voor community-ondersteuning of neem direct contact op met hun technische team.
+
+**Hoe los ik problemen met de toegang tot bestanden op?**  
+Controleer het pad en de machtigingen van het PST-bestand en zorg dat het bestand niet beschadigd is.
+
+**Kan Aspose.Email grote PST-bestanden efficiënt verwerken?**  
+Ja, met het juiste resourcebeheer kunt u zelfs grote PST-bestanden verwerken.
+
+**Is er een manier om e-mails te filteren op datum wanneer ik ze open vanuit een PST-bestand?**  
+Implementeer aangepaste logica met behulp van `MailMessage` Eigenschappen om te filteren op basis van datums.
+
+**Wat moet ik doen als er fouten optreden tijdens de installatie?**  
+Zorg ervoor dat uw omgeving voldoet aan de vereisten en controleer op netwerkproblemen of pakketconflicten.
+
+**Hoe kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Email?**  
+Gebruik de [Aspose Forums](https://forum.aspose.com/c/email/10) voor community-ondersteuning of neem direct contact op met hun technische team.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

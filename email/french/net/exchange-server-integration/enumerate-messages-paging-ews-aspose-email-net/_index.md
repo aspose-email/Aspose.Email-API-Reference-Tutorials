@@ -122,15 +122,20 @@ Vous maîtrisez désormais parfaitement la pagination des messages avec Aspose.E
 - Intégrez-vous à d'autres systèmes tels que CRM ou outils d'analyse pour des fonctionnalités améliorées.
 
 ## Section FAQ
-1. **Quel est le nombre maximum d'éléments que je peux définir par page ?**
+
+**Quel est le nombre maximum d'éléments que je peux définir par page ?**  
 La limite dépend de la configuration de votre serveur Exchange, mais la définition d’un nombre raisonnable comme 10 à 50 permet de gérer efficacement les performances.
-2. **Comment gérer les interruptions de réseau pendant la pagination ?**
+
+**Comment gérer les interruptions de réseau pendant la pagination ?**  
 Implémentez une logique de nouvelle tentative et une gestion des exceptions pour garantir la robustesse en cas de problèmes de connectivité temporaires.
-3. **Puis-je utiliser Aspose.Email avec d'autres protocoles de messagerie en plus d'EWS ?**
+
+**Puis-je utiliser Aspose.Email avec d'autres protocoles de messagerie en plus d'EWS ?**  
 Oui, Aspose.Email prend en charge IMAP, POP3 et plus encore, permettant des options d'intégration polyvalentes.
-4. **La pagination est-elle nécessaire si ma boîte aux lettres est petite ?**
+
+**La pagination est-elle nécessaire si ma boîte aux lettres est petite ?**  
 Bien que cela ne soit pas toujours nécessaire, la pagination peut néanmoins offrir des avantages en termes de gestion cohérente des performances.
-5. **Que se passe-t-il si l’URL du serveur change après la configuration initiale ?**
+
+**Que se passe-t-il si l’URL du serveur change après la configuration initiale ?**  
 Mettez à jour votre `IEWSClient` instance avec la nouvelle URL pour maintenir la connectivité.
 
 ## Ressources

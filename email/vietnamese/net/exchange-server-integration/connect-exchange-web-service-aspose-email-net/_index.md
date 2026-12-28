@@ -183,9 +183,12 @@ Bây giờ bạn đã học cách kết nối với Exchange Web Service bằng 
 Sẵn sàng triển khai các khái niệm này? Hãy thử và xem Aspose.Email có thể cải thiện ứng dụng của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện cung cấp các chức năng tương tác với các giao thức email như EWS, IMAP, SMTP, v.v.
-2. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và hoạt động không đồng bộ.
-3. **Tôi có thể kết nối với các phiên bản khác nhau của Exchange Server không?**
-   - Có, Aspose.Email hỗ trợ nhiều phiên bản máy chủ Exchange thông qua EWS.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện cung cấp các chức năng tương tác với các giao thức email như EWS, IMAP, SMTP, v.v.
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và hoạt động không đồng bộ.
+
+**Tôi có thể kết nối với các phiên bản khác nhau của Exchange Server không?**  
+Có, Aspose.Email hỗ trợ nhiều phiên bản máy chủ Exchange thông qua EWS.

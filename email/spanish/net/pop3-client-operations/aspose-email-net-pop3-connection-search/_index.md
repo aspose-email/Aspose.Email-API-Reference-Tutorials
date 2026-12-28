@@ -195,13 +195,18 @@ Aprendió cómo conectarse a un servidor POP3 y aplicar filtros que distingan en
 ¿Listo para implementar estas soluciones? ¡Pruébalas en tu próximo proyecto y comprueba de primera mano las mejoras en la eficiencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca robusta que simplifica las operaciones de correo electrónico dentro de aplicaciones .NET, ofreciendo funciones como conectarse a servidores POP3 y aplicar filtros de búsqueda.
-2. **¿Necesito alguna configuración especial para utilizar Aspose.Email?**
-   - Asegúrese de tener un entorno .NET compatible y acceso a las credenciales de su servidor POP3.
-3. **¿Puede esta biblioteca manejar grandes volúmenes de correos electrónicos?**
-   - Sí, está diseñado para el procesamiento eficiente de operaciones de correo electrónico tanto en entornos de pequeña escala como empresariales.
-4. **¿Qué tan seguro es utilizar Aspose.Email para manejar datos confidenciales?**
-   - Admite conexiones seguras (POP3S) y cumple con las mejores prácticas de seguridad y protección de datos.
-5. **¿Dónde puedo encontrar más recursos o apoyo?**
-   - Visita el [Documentación de Aspose](https://docs.aspose.com/email/net/) y foros comunitarios para obtener más ayuda.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca robusta que simplifica las operaciones de correo electrónico dentro de aplicaciones .NET, ofreciendo funciones como conectarse a servidores POP3 y aplicar filtros de búsqueda.
+
+**¿Necesito alguna configuración especial para utilizar Aspose.Email?**  
+Asegúrese de tener un entorno .NET compatible y acceso a las credenciales de su servidor POP3.
+
+**¿Puede esta biblioteca manejar grandes volúmenes de correos electrónicos?**  
+Sí, está diseñado para el procesamiento eficiente de operaciones de correo electrónico tanto en entornos de pequeña escala como empresariales.
+
+**¿Qué tan seguro es utilizar Aspose.Email para manejar datos confidenciales?**  
+Admite conexiones seguras (POP3S) y cumple con las mejores prácticas de seguridad y protección de datos.
+
+**¿Dónde puedo encontrar más recursos o apoyo?**  
+Visita el [Documentación de Aspose](https://docs.aspose.com/email/net/) y foros comunitarios para obtener más ayuda.

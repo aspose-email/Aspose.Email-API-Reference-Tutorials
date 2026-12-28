@@ -133,20 +133,20 @@ Hãy thử áp dụng các giải pháp này vào dự án của bạn ngay hôm
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xác minh xem máy chủ của tôi có hỗ trợ TLS không?**
-   - Kiểm tra nhà cung cấp email hoặc tài liệu máy chủ của bạn để biết các giao thức và cổng được hỗ trợ.
+**Làm thế nào để xác minh xem máy chủ của tôi có hỗ trợ TLS không?**  
+Kiểm tra nhà cung cấp email hoặc tài liệu máy chủ của bạn để biết các giao thức và cổng được hỗ trợ.
 
-2. **Tôi phải làm gì nếu gặp lỗi xác thực?**
-   - Đảm bảo thông tin đăng nhập là chính xác và trùng khớp với thông tin đăng nhập được sử dụng bởi các ứng dụng IMAP khác như Thunderbird hoặc Outlook.
+**Tôi phải làm gì nếu gặp lỗi xác thực?**  
+Đảm bảo thông tin đăng nhập là chính xác và trùng khớp với thông tin đăng nhập được sử dụng bởi các ứng dụng IMAP khác như Thunderbird hoặc Outlook.
 
-3. **Tôi có thể tùy chỉnh thêm các tùy chọn bảo mật không?**
-   - Vâng, khám phá `SecurityOptions` để tinh chỉnh cài đặt kết nối của bạn dựa trên các yêu cầu cụ thể của máy chủ.
+**Tôi có thể tùy chỉnh thêm các tùy chọn bảo mật không?**  
+Vâng, khám phá `SecurityOptions` để tinh chỉnh cài đặt kết nối của bạn dựa trên các yêu cầu cụ thể của máy chủ.
 
-4. **Tại sao chế độ đa kết nối lại quan trọng đối với hiệu suất?**
-   - Nó cho phép tải nhiều email cùng lúc, giảm thời gian chờ và cải thiện thông lượng trong các ứng dụng xử lý khối lượng lớn dữ liệu email.
+**Tại sao chế độ đa kết nối lại quan trọng đối với hiệu suất?**  
+Nó cho phép tải nhiều email cùng lúc, giảm thời gian chờ và cải thiện thông lượng trong các ứng dụng xử lý khối lượng lớn dữ liệu email.
 
-5. **Tôi phải làm sao nếu cần phiên bản khác của Aspose.Email?**
-   - Ghé thăm [Tải xuống Aspose](https://releases.aspose.com/email/java/) trang để tìm các phiên bản khác hoặc kiểm tra các bản cập nhật trên chúng [Trang mua hàng](https://purchase.aspose.com/buy).
+**Tôi phải làm sao nếu cần phiên bản khác của Aspose.Email?**  
+Ghé thăm [Tải xuống Aspose](https://releases.aspose.com/email/java/) trang để tìm các phiên bản khác hoặc kiểm tra các bản cập nhật trên chúng [Trang mua hàng](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 

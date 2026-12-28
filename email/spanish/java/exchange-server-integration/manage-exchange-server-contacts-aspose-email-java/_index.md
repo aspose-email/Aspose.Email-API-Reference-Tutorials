@@ -232,16 +232,20 @@ A continuación, considere explorar funciones más avanzadas de Aspose.Email o i
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar problemas de conexión con el servidor Exchange?**
-   - Asegúrese de que sus credenciales y la URI del servidor sean correctas.
-2. **¿Puedo usar Aspose.Email para Java con cualquier versión de Exchange Server?**
-   - Sí, pero es mejor probar la compatibilidad ya que las características pueden variar.
-3. **¿Qué pasa si encuentro pérdidas de memoria al usar Aspose.Email?**
-   - Supervise el uso de memoria de su aplicación y optimice las prácticas de manejo de datos.
-4. **¿Cómo puedo automatizar las actualizaciones de contactos en el servidor?**
-   - Programe scripts regulares que utilicen los métodos de actualización de Aspose.Email.
-5. **¿Hay alguna forma de validar direcciones de correo electrónico antes de agregarlas?**
-   - Implemente una lógica de validación personalizada o utilice bibliotecas de terceros para la validación previa.
+**¿Cómo puedo solucionar problemas de conexión con el servidor Exchange?**  
+Asegúrese de que sus credenciales y la URI del servidor sean correctas.
+
+**¿Puedo usar Aspose.Email para Java con cualquier versión de Exchange Server?**  
+Sí, pero es mejor probar la compatibilidad ya que las características pueden variar.
+
+**¿Qué pasa si encuentro pérdidas de memoria al usar Aspose.Email?**  
+Supervise el uso de memoria de su aplicación y optimice las prácticas de manejo de datos.
+
+**¿Cómo puedo automatizar las actualizaciones de contactos en el servidor?**  
+Programe scripts regulares que utilicen los métodos de actualización de Aspose.Email.
+
+**¿Hay alguna forma de validar direcciones de correo electrónico antes de agregarlas?**  
+Implemente una lógica de validación personalizada o utilice bibliotecas de terceros para la validación previa.
 
 ## Recursos
 

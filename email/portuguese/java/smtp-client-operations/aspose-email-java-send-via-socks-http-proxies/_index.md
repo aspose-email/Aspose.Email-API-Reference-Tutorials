@@ -155,20 +155,20 @@ Considere explorar mais recursos oferecidos pelo Aspose.Email ou integrá-lo a o
 
 ## Seção de perguntas frequentes
 
-1. **O que é um proxy SOCKS?**
-   - Um proxy SOCKS é um tipo de proxy de rede que roteia o tráfego na camada de transporte, suportando vários protocolos como HTTP e FTP.
+**O que é um proxy SOCKS?**  
+Um proxy SOCKS é um tipo de proxy de rede que roteia o tráfego na camada de transporte, suportando vários protocolos como HTTP e FTP.
 
-2. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visita [este link](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita.
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visita [este link](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita.
 
-3. **Os proxies podem afetar o tempo de entrega de e-mails?**
-   - Sim, usar um proxy pode introduzir latência devido à etapa de roteamento adicional.
+**Os proxies podem afetar o tempo de entrega de e-mails?**  
+Sim, usar um proxy pode introduzir latência devido à etapa de roteamento adicional.
 
-4. **O SOCKS5 é melhor que o HTTP para enviar e-mails?**
-   - Depende do seu caso de uso. O SOCKS5 suporta mais protocolos e métodos de autenticação em comparação ao HTTP.
+**O SOCKS5 é melhor que o HTTP para enviar e-mails?**  
+Depende do seu caso de uso. O SOCKS5 suporta mais protocolos e métodos de autenticação em comparação ao HTTP.
 
-5. **Como soluciono problemas de conexão com proxies?**
-   - Certifique-se de que as configurações de proxy estejam corretas, verifique a conectividade de rede e verifique os logs em busca de erros.
+**Como soluciono problemas de conexão com proxies?**  
+Certifique-se de que as configurações de proxy estejam corretas, verifique a conectividade de rede e verifique os logs em busca de erros.
 
 ## Recursos
 

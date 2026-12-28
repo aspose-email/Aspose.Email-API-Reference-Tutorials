@@ -160,20 +160,20 @@ Los próximos pasos podrían incluir explorar funciones adicionales que ofrece A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos MBOX grandes?**
-   - Considere procesar mensajes en lotes más pequeños y asegúrese de disponer de recursos de manera eficiente para administrar el uso de la memoria.
+**¿Cómo manejo archivos MBOX grandes?**  
+Considere procesar mensajes en lotes más pequeños y asegúrese de disponer de recursos de manera eficiente para administrar el uso de la memoria.
 
-2. **¿Puedo utilizar esta solución para sistemas de correo electrónico en vivo?**
-   - Sí, pero asegúrese de cumplir con las normas de seguridad y privacidad al acceder y manipular correos electrónicos de forma programada.
+**¿Puedo utilizar esta solución para sistemas de correo electrónico en vivo?**  
+Sí, pero asegúrese de cumplir con las normas de seguridad y privacidad al acceder y manipular correos electrónicos de forma programada.
 
-3. **¿Qué pasa si mi línea de asunto contiene caracteres especiales?**
-   - Utilice el `Replace` método para sustituir cualquier carácter que pueda no ser válido en los nombres de archivos.
+**¿Qué pasa si mi línea de asunto contiene caracteres especiales?**  
+Utilice el `Replace` método para sustituir cualquier carácter que pueda no ser válido en los nombres de archivos.
 
-4. **¿Cómo puedo solucionar errores al leer o guardar mensajes?**
-   - Verifique las excepciones lanzadas por los métodos Aspose.Email y asegúrese de que sus rutas estén configuradas correctamente.
+**¿Cómo puedo solucionar errores al leer o guardar mensajes?**  
+Verifique las excepciones lanzadas por los métodos Aspose.Email y asegúrese de que sus rutas estén configuradas correctamente.
 
-5. **¿Es posible filtrar correos electrónicos antes de guardarlos?**
-   - Sí, aplique condiciones dentro del bucle para procesar solo correos electrónicos específicos según criterios como el remitente o la fecha.
+**¿Es posible filtrar correos electrónicos antes de guardarlos?**  
+Sí, aplique condiciones dentro del bucle para procesar solo correos electrónicos específicos según criterios como el remitente o la fecha.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

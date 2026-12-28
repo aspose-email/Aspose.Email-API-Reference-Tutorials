@@ -140,16 +140,20 @@ Redo att dyka djupare? Implementera den här lösningen i ditt projekt idag!
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag tidszoner när jag skapar möten?**
-   Ställ in `TimeZone` egendom som använder `TimeZoneInfo`.
-2. **Kan jag lägga till flera deltagare samtidigt?**
-   Ja, använd en loop eller samling för att lägga till flera `MailAddress` föremål.
-3. **Vad händer om min sökväg är felaktig när jag sparar en ICS-fil?**
-   Se till att din applikation har nödvändiga behörigheter och verifiera att katalogen finns innan du sparar.
-4. **Hur säkerställer jag kompatibilitet med olika kalenderappar?**
-   Följ ICS-standarder noggrant och testa på flera plattformar där det är möjligt.
-5. **Kan Aspose.Email hantera återkommande möten?**
-   Ja, utforska `RecurrencePattern` för att ställa in återkommande händelser.
+**Hur hanterar jag tidszoner när jag skapar möten?**  
+Ställ in `TimeZone` egendom som använder `TimeZoneInfo`.
+
+**Kan jag lägga till flera deltagare samtidigt?**  
+Ja, använd en loop eller samling för att lägga till flera `MailAddress` föremål.
+
+**Vad händer om min sökväg är felaktig när jag sparar en ICS-fil?**  
+Se till att din applikation har nödvändiga behörigheter och verifiera att katalogen finns innan du sparar.
+
+**Hur säkerställer jag kompatibilitet med olika kalenderappar?**  
+Följ ICS-standarder noggrant och testa på flera plattformar där det är möjligt.
+
+**Kan Aspose.Email hantera återkommande möten?**  
+Ja, utforska `RecurrencePattern` för att ställa in återkommande händelser.
 
 ## Resurser
 - **Dokumentation:** [Aspose Email .NET-dokumentation](https://reference.aspose.com/email/net/)

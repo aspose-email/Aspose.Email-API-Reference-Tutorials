@@ -154,20 +154,21 @@ catch (Exception ex)
 - 探索 Aspose.Email 的电子邮件处理和自动化功能。
 
 ## 常见问题解答部分
-1. **使用 SOCKS 代理和 Aspose.Email 的主要好处是什么？**  
-   SOCKS 代理允许安全、间接访问电子邮件服务器，增强不同网络之间的隐私和安全性。
 
-2. **通过代理访问文件夹时如何处理异常？**  
-   使用 try-catch 块来优雅地管理网络问题或身份验证失败等错误。
+**使用 SOCKS 代理和 Aspose.Email 的主要好处是什么？**  
+SOCKS 代理允许安全、间接访问电子邮件服务器，增强不同网络之间的隐私和安全性。
 
-3. **Aspose.Email 可以用于电子邮件自动化任务吗？**  
-   是的，它非常适合自动执行发送电子邮件、管理附件和组织收件箱内容等任务。
+**通过代理访问文件夹时如何处理异常？**  
+使用 try-catch 块来优雅地管理网络问题或身份验证失败等错误。
 
-4. **使用 Aspose.Email 与 .NET 的先决条件是什么？**  
-   您需要对 C# 和 .NET 有基本的了解，并且能够访问 IMAP 服务器和开发环境。
+**Aspose.Email 可以用于电子邮件自动化任务吗？**  
+是的，它非常适合自动执行发送电子邮件、管理附件和组织收件箱内容等任务。
 
-5. **在哪里可以找到有关 Aspose.Email 的更多资源？**  
-   访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。
+**使用 Aspose.Email 与 .NET 的先决条件是什么？**  
+您需要对 C# 和 .NET 有基本的了解，并且能够访问 IMAP 服务器和开发环境。
+
+**在哪里可以找到有关 Aspose.Email 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - 文档： [Aspose Email .NET 文档](https://reference.aspose.com/email/net/)

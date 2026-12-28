@@ -167,20 +167,20 @@ Kolejne kroki obejmują zapoznanie się z zaawansowanymi funkcjami biblioteki As
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Potężna biblioteka do pracy z pocztą e-mail, obsługująca różne protokoły, takie jak EWS, IMAP, POP3.
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka do pracy z pocztą e-mail, obsługująca różne protokoły, takie jak EWS, IMAP, POP3.
 
-2. **Czy mogę użyć licencji tymczasowej do projektów długoterminowych?**
-   - Licencje tymczasowe są przeznaczone do oceny. W przypadku projektów długoterminowych rozważ zakup pełnej licencji.
+**Czy mogę użyć licencji tymczasowej do projektów długoterminowych?**  
+Licencje tymczasowe są przeznaczone do oceny. W przypadku projektów długoterminowych rozważ zakup pełnej licencji.
 
-3. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje różne platformy .NET, w tym .NET Core i .NET Framework.
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje różne platformy .NET, w tym .NET Core i .NET Framework.
 
-4. **Jak obsługiwać wyjątki w operacjach Aspose.Email?**
-   - Stosuj bloki try-catch w kodzie, aby skutecznie zarządzać wyjątkami.
+**Jak obsługiwać wyjątki w operacjach Aspose.Email?**  
+Stosuj bloki try-catch w kodzie, aby skutecznie zarządzać wyjątkami.
 
-5. **Czy mogę dostosować treść wiadomości e-mail podczas ich dołączania?**
-   - Tak, możesz określić wiersze tematu, treść i inne właściwości za pomocą `MailMessage`.
+**Czy mogę dostosować treść wiadomości e-mail podczas ich dołączania?**  
+Tak, możesz określić wiersze tematu, treść i inne właściwości za pomocą `MailMessage`.
 
 ## Zasoby
 

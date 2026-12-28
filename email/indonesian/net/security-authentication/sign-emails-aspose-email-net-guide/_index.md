@@ -119,16 +119,21 @@ Dalam tutorial ini, kami membahas cara memuat sertifikat X.509 dan menandatangan
 **Langkah Berikutnya**: Jelajahi fitur tambahan Aspose.Email, seperti mengirim email yang ditandatangani melalui SMTP atau integrasi dengan aplikasi lain.
 
 ## Bagian FAQ
-1. **Apa itu tanda tangan digital?**
-   - Tanda tangan digital memverifikasi keaslian dan integritas pesan email.
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan versi uji coba; membeli lisensi untuk fitur yang diperluas.
-3. **Bagaimana cara memecahkan masalah kesalahan sertifikat?**
-   - Periksa ulang jalur berkas, kata sandi, dan pastikan sertifikat valid.
-4. **Apa saja masalah umum saat menandatangani email?**
-   - Masalah umum meliputi konfigurasi yang salah dan masalah jaringan selama pengiriman.
-5. **Bisakah Aspose.Email terintegrasi dengan sistem lain?**
-   - Ya, dapat diintegrasikan dengan berbagai platform untuk meningkatkan fungsionalitas.
+
+**Apa itu tanda tangan digital?**  
+Tanda tangan digital memverifikasi keaslian dan integritas pesan email.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan versi uji coba; membeli lisensi untuk fitur yang diperluas.
+
+**Bagaimana cara memecahkan masalah kesalahan sertifikat?**  
+Periksa ulang jalur berkas, kata sandi, dan pastikan sertifikat valid.
+
+**Apa saja masalah umum saat menandatangani email?**  
+Masalah umum meliputi konfigurasi yang salah dan masalah jaringan selama pengiriman.
+
+**Bisakah Aspose.Email terintegrasi dengan sistem lain?**  
+Ya, dapat diintegrasikan dengan berbagai platform untuk meningkatkan fungsionalitas.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

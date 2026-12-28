@@ -120,16 +120,21 @@ foreach (var attachment in mailMessage.Attachments)
 - 探索 [Aspose 文档](https://reference.aspose.com/email/net/) 用于更高级的用例。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的库，允许开发人员在 .NET 应用程序中处理和操作电子邮件格式。
-2. **我可以只删除特定类型的附件吗？**
-   - 是的，您可以在删除附件之前按类型进行过滤。
-3. **如何处理没有链接资源的电子邮件？**
-   - 代码将顺利执行；它只是找不到任何需要删除的资源。
-4. **Aspose.Email 可以免费用于商业目的吗？**
-   - 有试用版可用，但必须购买许可证才能用于商业用途。
-5. **在 .NET 上使用 Aspose.Email 的系统要求是什么？**
-   - 任何支持 NuGet 包的 .NET 环境都可以使用 Aspose.Email。
+
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，允许开发人员在 .NET 应用程序中处理和操作电子邮件格式。
+
+**我可以只删除特定类型的附件吗？**  
+是的，您可以在删除附件之前按类型进行过滤。
+
+**如何处理没有链接资源的电子邮件？**  
+代码将顺利执行；它只是找不到任何需要删除的资源。
+
+**Aspose.Email 可以免费用于商业目的吗？**  
+有试用版可用，但必须购买许可证才能用于商业用途。
+
+**在 .NET 上使用 Aspose.Email 的系统要求是什么？**  
+任何支持 NuGet 包的 .NET 环境都可以使用 Aspose.Email。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/email/net/)

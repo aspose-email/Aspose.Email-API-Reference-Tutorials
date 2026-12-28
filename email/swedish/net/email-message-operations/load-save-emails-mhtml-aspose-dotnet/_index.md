@@ -151,20 +151,20 @@ För att ytterligare utöka dina kunskaper kan du utforska ytterligare funktione
 
 ## FAQ-sektion
 
-1. **Vad är MHTML?**
-   - MHTML (MIME HTML) är ett arkivformat för webbsidor som används för att kombinera resurser som länkas från sidan till en enda fil.
+**Vad är MHTML?**  
+MHTML (MIME HTML) är ett arkivformat för webbsidor som används för att kombinera resurser som länkas från sidan till en enda fil.
 
-2. **Kan jag ladda e-postmeddelanden direkt från en server med Aspose.Email för .NET?**
-   - Ja, Aspose.Email stöder inläsning av e-postmeddelanden från olika källor, inklusive IMAP- och POP3-servrar.
+**Kan jag ladda e-postmeddelanden direkt från en server med Aspose.Email för .NET?**  
+Ja, Aspose.Email stöder inläsning av e-postmeddelanden från olika källor, inklusive IMAP- och POP3-servrar.
 
-3. **Hur hanterar jag stora e-postbilagor när jag sparar som MHTML?**
-   - Överväg att bearbeta bilagor separat för att hantera resursanvändningen effektivt.
+**Hur hanterar jag stora e-postbilagor när jag sparar som MHTML?**  
+Överväg att bearbeta bilagor separat för att hantera resursanvändningen effektivt.
 
-4. **Är det möjligt att anpassa utseendet på MHT-filer ytterligare?**
-   - Ja, du kan utforma dina e-postmeddelanden med CSS i MHT-filen för ett skräddarsytt utseende.
+**Är det möjligt att anpassa utseendet på MHT-filer ytterligare?**  
+Ja, du kan utforma dina e-postmeddelanden med CSS i MHT-filen för ett skräddarsytt utseende.
 
-5. **Vilka är några vanliga problem när man sparar e-postmeddelanden som MHTML?**
-   - Vanliga problem inkluderar felaktiga sökvägar och otillräckliga behörigheter; se till att dessa aspekter är korrekt konfigurerade.
+**Vilka är några vanliga problem när man sparar e-postmeddelanden som MHTML?**  
+Vanliga problem inkluderar felaktiga sökvägar och otillräckliga behörigheter; se till att dessa aspekter är korrekt konfigurerade.
 
 ## Resurser
 

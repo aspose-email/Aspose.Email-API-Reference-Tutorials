@@ -150,16 +150,21 @@ Pronti a implementare queste soluzioni? Provate il codice sul vostro sistema ed 
 ## Sezione FAQ
 
 ### Domande frequenti
-1. **Che cosa è EWS e perché utilizzarlo con Aspose.Email?**
-   - Exchange Web Services (EWS) è un protocollo basato su SOAP che consente agli sviluppatori di interagire con le cassette postali di Microsoft Exchange.
-2. **Posso elencare le sottocartelle all'interno delle cartelle pubbliche?**
-   - Sì, esplora il contenuto di ogni cartella utilizzando metodi ricorsivi o specificando l'URI della cartella padre.
-3. **Cosa devo fare se la connessione a EWS si interrompe?**
-   - Verifica le credenziali e la connettività di rete. Controlla le regole del firewall che influiscono sull'accesso al server Exchange.
-4. **Come posso gestire in modo efficiente un gran numero di cartelle?**
-   - Implementa la paginazione nella logica di recupero per una migliore gestione delle risorse.
-5. **Esistono altri modi per interagire con le e-mail utilizzando Aspose.Email?**
-   - Sì, esplora funzionalità come l'invio e la ricezione di e-mail e attività di gestione complesse disponibili tramite la libreria.
+
+**Che cosa è EWS e perché utilizzarlo con Aspose.Email?**  
+Exchange Web Services (EWS) è un protocollo basato su SOAP che consente agli sviluppatori di interagire con le cassette postali di Microsoft Exchange.
+
+**Posso elencare le sottocartelle all'interno delle cartelle pubbliche?**  
+Sì, esplora il contenuto di ogni cartella utilizzando metodi ricorsivi o specificando l'URI della cartella padre.
+
+**Cosa devo fare se la connessione a EWS si interrompe?**  
+Verifica le credenziali e la connettività di rete. Controlla le regole del firewall che influiscono sull'accesso al server Exchange.
+
+**Come posso gestire in modo efficiente un gran numero di cartelle?**  
+Implementa la paginazione nella logica di recupero per una migliore gestione delle risorse.
+
+**Esistono altri modi per interagire con le e-mail utilizzando Aspose.Email?**  
+Sì, esplora funzionalità come l'invio e la ricezione di e-mail e attività di gestione complesse disponibili tramite la libreria.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

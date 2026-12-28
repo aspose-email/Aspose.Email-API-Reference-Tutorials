@@ -131,17 +131,20 @@ Khám phá thêm bằng cách thử nghiệm các tính năng khác của Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng phương pháp này cho nhiều tệp OLM không?**
-   - Có, bạn có thể lặp qua một tập hợp các đường dẫn tệp OLM và áp dụng cùng một logic.
-   
-2. **Nếu tệp OLM của tôi bị hỏng thì sao?**
-   - Đảm bảo tệp của bạn không bị hỏng trước khi thử tải tệp. Aspose.Email có thể đưa ra ngoại lệ nếu tệp không hợp lệ.
-3. **Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý các thư mục theo từng bước và sử dụng các kỹ thuật tiết kiệm bộ nhớ.
-4. **Tính năng này có hạn chế nào không?**
-   - Hãy lưu ý đến những hạn chế về tài nguyên của hệ thống khi xử lý các tập dữ liệu rất lớn.
-5. **Có thể sử dụng cái này trong ứng dụng web không?**
-   - Chắc chắn rồi, chỉ cần đảm bảo rằng môi trường máy chủ có quyền truy cập vào các phụ thuộc cần thiết.
+**Tôi có thể sử dụng phương pháp này cho nhiều tệp OLM không?**  
+Có, bạn có thể lặp qua một tập hợp các đường dẫn tệp OLM và áp dụng cùng một logic.
+
+**Nếu tệp OLM của tôi bị hỏng thì sao?**  
+Đảm bảo tệp của bạn không bị hỏng trước khi thử tải tệp. Aspose.Email có thể đưa ra ngoại lệ nếu tệp không hợp lệ.
+
+**Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các thư mục theo từng bước và sử dụng các kỹ thuật tiết kiệm bộ nhớ.
+
+**Tính năng này có hạn chế nào không?**  
+Hãy lưu ý đến những hạn chế về tài nguyên của hệ thống khi xử lý các tập dữ liệu rất lớn.
+
+**Có thể sử dụng cái này trong ứng dụng web không?**  
+Chắc chắn rồi, chỉ cần đảm bảo rằng môi trường máy chủ có quyền truy cập vào các phụ thuộc cần thiết.
 
 ## Tài nguyên
 

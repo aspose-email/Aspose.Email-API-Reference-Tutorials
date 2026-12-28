@@ -117,16 +117,21 @@ Siguiendo esta guía, ahora posee las habilidades para extraer resultados de vot
 Como siguiente paso, considere explorar otras funcionalidades de Aspose.Email, como crear o modificar correos electrónicos mediante programación.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el caso de uso principal para extraer los resultados de las votaciones de los mensajes MAPI?**
-   - Es ideal para automatizar procesos de encuestas y recopilación de comentarios.
-2. **¿Puedo leer respuestas de correos electrónicos sin derecho a voto utilizando este método?**
-   - Esta funcionalidad específica apunta a las propiedades de votación en los mensajes MAPI.
-3. **¿Cómo manejo los errores durante la carga de mensajes?**
-   - Implemente bloques try-catch para manejar con elegancia excepciones como archivos no encontrados o problemas de acceso.
-4. **¿Existe un límite en la cantidad de respuestas de destinatarios que se pueden procesar?**
-   - No hay un límite específico, pero el rendimiento puede variar según los recursos del sistema y la complejidad del mensaje.
-5. **¿Cómo puedo garantizar la privacidad de los datos al gestionar respuestas por correo electrónico?**
-   - Cumpla siempre con las normas de protección de datos como el RGPD, garantizando que la información confidencial se gestione de forma adecuada.
+
+**¿Cuál es el caso de uso principal para extraer los resultados de las votaciones de los mensajes MAPI?**  
+Es ideal para automatizar procesos de encuestas y recopilación de comentarios.
+
+**¿Puedo leer respuestas de correos electrónicos sin derecho a voto utilizando este método?**  
+Esta funcionalidad específica apunta a las propiedades de votación en los mensajes MAPI.
+
+**¿Cómo manejo los errores durante la carga de mensajes?**  
+Implemente bloques try-catch para manejar con elegancia excepciones como archivos no encontrados o problemas de acceso.
+
+**¿Existe un límite en la cantidad de respuestas de destinatarios que se pueden procesar?**  
+No hay un límite específico, pero el rendimiento puede variar según los recursos del sistema y la complejidad del mensaje.
+
+**¿Cómo puedo garantizar la privacidad de los datos al gestionar respuestas por correo electrónico?**  
+Cumpla siempre con las normas de protección de datos como el RGPD, garantizando que la información confidencial se gestione de forma adecuada.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email para .NET](https://reference.aspose.com/email/net/)

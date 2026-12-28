@@ -144,20 +144,20 @@ Denemeye hazır mısınız? Bu çözümleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
 
-1. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, 30 günlük ücretsiz denemeyle başlayın ve daha uzun süreli değerlendirme için geçici bir lisans talep edin.
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, 30 günlük ücretsiz denemeyle başlayın ve daha uzun süreli değerlendirme için geçici bir lisans talep edin.
 
-2. **Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için asenkron yöntemleri ve toplu işlemleri kullanın.
+**Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Performansı optimize etmek için asenkron yöntemleri ve toplu işlemleri kullanın.
 
-3. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Hem .NET Core'u hem de tam .NET Framework'ü destekler. Resmi sitede daha yeni sürümlerle uyumluluğu kontrol edin.
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Hem .NET Core'u hem de tam .NET Framework'ü destekler. Resmi sitede daha yeni sürümlerle uyumluluğu kontrol edin.
 
-4. **Lisanslama hatasıyla karşılaşırsam ne olur?**
-   - Lisans dosyanızın proje dizininize doğru şekilde yerleştirildiğinden ve uygun şekilde referanslandığından emin olun.
+**Lisanslama hatasıyla karşılaşırsam ne olur?**  
+Lisans dosyanızın proje dizininize doğru şekilde yerleştirildiğinden ve uygun şekilde referanslandığından emin olun.
 
-5. **Aspose.Email olmadan PST dosyalarından şifreleri kaldırabilir miyim?**
-   - Üçüncü taraf araçları kullanarak bunu yapmak mümkün olsa da Aspose.Email, .NET uygulamalarına özel programatik bir yaklaşım sunar.
+**Aspose.Email olmadan PST dosyalarından şifreleri kaldırabilir miyim?**  
+Üçüncü taraf araçları kullanarak bunu yapmak mümkün olsa da Aspose.Email, .NET uygulamalarına özel programatik bir yaklaşım sunar.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

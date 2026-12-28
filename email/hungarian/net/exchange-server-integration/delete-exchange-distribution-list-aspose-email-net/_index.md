@@ -137,16 +137,21 @@ Most már megtanultad, hogyan törölhetsz egy Exchange terjesztési listát az 
 Készen áll a megoldás bevezetésére? Próbálja ki még ma, és egyszerűsítse Exchange-kezelési feladatait!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET?**
-   - Egy nagy teljesítményű könyvtár, amely zökkenőmentes interakciót tesz lehetővé az e-mail szerverekkel, beleértve a Microsoft Exchange-et is.
-2. **Hogyan kezeljem a kivételeket egy lista törlésekor?**
-   - A try-catch blokkok segítségével kezelheti a törlési folyamat során esetlegesen előforduló hibákat.
-3. **Használható ez a módszer más típusú listákhoz is?**
-   - Bár a terjesztési listákra összpontosít, hasonló módszerek léteznek a kapcsolattartó csoportok és az erőforráslisták esetében is.
-4. **Milyen gyakori buktatók vannak az Aspose.Email .NET használatában?**
-   - Gyakori problémák közé tartoznak a helytelen hitelesítő adatok és a hálózati kapcsolódási problémák.
-5. **Van mód arra, hogy törlés előtt listázzam az összes terjesztési listát?**
-   - Igen, használhatod `client.ListDistributionLists()` az összes elérhető lista lekérése áttekintésre.
+
+**Mi az Aspose.Email .NET?**  
+Egy nagy teljesítményű könyvtár, amely zökkenőmentes interakciót tesz lehetővé az e-mail szerverekkel, beleértve a Microsoft Exchange-et is.
+
+**Hogyan kezeljem a kivételeket egy lista törlésekor?**  
+A try-catch blokkok segítségével kezelheti a törlési folyamat során esetlegesen előforduló hibákat.
+
+**Használható ez a módszer más típusú listákhoz is?**  
+Bár a terjesztési listákra összpontosít, hasonló módszerek léteznek a kapcsolattartó csoportok és az erőforráslisták esetében is.
+
+**Milyen gyakori buktatók vannak az Aspose.Email .NET használatában?**  
+Gyakori problémák közé tartoznak a helytelen hitelesítő adatok és a hálózati kapcsolódási problémák.
+
+**Van mód arra, hogy törlés előtt listázzam az összes terjesztési listát?**  
+Igen, használhatod `client.ListDistributionLists()` az összes elérhető lista lekérése áttekintésre.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

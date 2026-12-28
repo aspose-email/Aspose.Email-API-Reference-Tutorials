@@ -136,9 +136,12 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat dan mengakses file PST Ou
 **Langkah Berikutnya**Terapkan solusi ini dalam proyek Anda sendiri atau jelajahi fungsionalitas lanjutan yang ditawarkan oleh Aspose.Email untuk Java.
 
 ## Bagian FAQ
-1. **Apa itu berkas PST?**
-   - File PST (Personal Storage Table) adalah format data yang digunakan oleh Microsoft Outlook untuk menyimpan email, lampiran, dan item lainnya secara lokal di komputer Anda.
-2. **Bisakah saya memproses beberapa file PST secara bersamaan menggunakan Aspose.Email untuk Java?**
-   - Ya, kelola beberapa file PST dengan membuat file terpisah `PersonalStorage` contoh untuk setiap berkas dan memprosesnya secara independen.
-3. **Bagaimana cara menangani file PST besar tanpa kehabisan memori?**
-   - Terapkan strategi pemuatan lambat dan optimalkan kode Anda untuk memproses data dalam potongan yang lebih kecil daripada memuat semuanya ke dalam memori sekaligus.
+
+**Apa itu berkas PST?**  
+File PST (Personal Storage Table) adalah format data yang digunakan oleh Microsoft Outlook untuk menyimpan email, lampiran, dan item lainnya secara lokal di komputer Anda.
+
+**Bisakah saya memproses beberapa file PST secara bersamaan menggunakan Aspose.Email untuk Java?**  
+Ya, kelola beberapa file PST dengan membuat file terpisah `PersonalStorage` contoh untuk setiap berkas dan memprosesnya secara independen.
+
+**Bagaimana cara menangani file PST besar tanpa kehabisan memori?**  
+Terapkan strategi pemuatan lambat dan optimalkan kode Anda untuk memproses data dalam potongan yang lebih kecil daripada memuat semuanya ke dalam memori sekaligus.

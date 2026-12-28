@@ -150,16 +150,21 @@ Bereit, diese Lösungen zu implementieren? Testen Sie den Code auf Ihrem System 
 ## FAQ-Bereich
 
 ### Häufig gestellte Fragen
-1. **Was ist EWS und warum sollte man es mit Aspose.Email verwenden?**
-   - Exchange Web Services (EWS) ist ein SOAP-basiertes Protokoll, das Entwicklern die Interaktion mit Microsoft Exchange-Postfächern ermöglicht.
-2. **Kann ich Unterordner in öffentlichen Ordnern auflisten?**
-   - Ja, erkunden Sie den Inhalt jedes Ordners mit rekursiven Methoden oder durch Angabe der URI des übergeordneten Ordners.
-3. **Was soll ich tun, wenn meine Verbindung zu EWS fehlschlägt?**
-   - Überprüfen Sie die Anmeldeinformationen und die Netzwerkkonnektivität. Überprüfen Sie die Firewall-Regeln, die den Zugriff auf den Exchange-Server betreffen.
-4. **Wie kann ich eine große Anzahl von Ordnern effizient verwalten?**
-   - Implementieren Sie die Paginierung in Ihrer Abruflogik für eine bessere Ressourcenverwaltung.
-5. **Gibt es andere Möglichkeiten, mit Aspose.Email mit E-Mails zu interagieren?**
-   - Ja, erkunden Sie Funktionen wie das Senden und Empfangen von E-Mails und komplexe Verwaltungsaufgaben, die in der Bibliothek verfügbar sind.
+
+**Was ist EWS und warum sollte man es mit Aspose.Email verwenden?**  
+Exchange Web Services (EWS) ist ein SOAP-basiertes Protokoll, das Entwicklern die Interaktion mit Microsoft Exchange-Postfächern ermöglicht.
+
+**Kann ich Unterordner in öffentlichen Ordnern auflisten?**  
+Ja, erkunden Sie den Inhalt jedes Ordners mit rekursiven Methoden oder durch Angabe der URI des übergeordneten Ordners.
+
+**Was soll ich tun, wenn meine Verbindung zu EWS fehlschlägt?**  
+Überprüfen Sie die Anmeldeinformationen und die Netzwerkkonnektivität. Überprüfen Sie die Firewall-Regeln, die den Zugriff auf den Exchange-Server betreffen.
+
+**Wie kann ich eine große Anzahl von Ordnern effizient verwalten?**  
+Implementieren Sie die Paginierung in Ihrer Abruflogik für eine bessere Ressourcenverwaltung.
+
+**Gibt es andere Möglichkeiten, mit Aspose.Email mit E-Mails zu interagieren?**  
+Ja, erkunden Sie Funktionen wie das Senden und Empfangen von E-Mails und komplexe Verwaltungsaufgaben, die in der Bibliothek verfügbar sind.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

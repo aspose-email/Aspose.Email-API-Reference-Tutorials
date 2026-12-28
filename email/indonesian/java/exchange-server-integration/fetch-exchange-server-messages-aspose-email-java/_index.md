@@ -155,20 +155,20 @@ Langkah selanjutnya termasuk mengeksplorasi fungsi lain dalam Aspose.Email atau 
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara mengonfigurasi beberapa koneksi kotak surat?**
-- Gunakan contoh terpisah dari `IEWSClient` untuk setiap kotak surat, menyediakan kredensial yang unik.
+**Q1: Bagaimana cara mengonfigurasi beberapa koneksi kotak surat?**  
+Gunakan contoh terpisah dari `IEWSClient` untuk setiap kotak surat, menyediakan kredensial yang unik.
 
-**Q2: Dapatkah Aspose.Email menangani lampiran secara berbeda berdasarkan jenis file?**
-- Ya, ulangi melalui `msg.getAttachments()` koleksi dan terapkan logika berdasarkan ekstensi file atau tipe MIME.
+**Q2: Dapatkah Aspose.Email menangani lampiran secara berbeda berdasarkan jenis file?**  
+Ya, ulangi melalui `msg.getAttachments()` koleksi dan terapkan logika berdasarkan ekstensi file atau tipe MIME.
 
-**Q3: Bagaimana cara memecahkan masalah koneksi dengan EWS?**
-- Pastikan URL server Anda benar. Verifikasi kredensial dan pengaturan jaringan.
+**Q3: Bagaimana cara memecahkan masalah koneksi dengan EWS?**  
+Pastikan URL server Anda benar. Verifikasi kredensial dan pengaturan jaringan.
 
-**Q4: Apa saja praktik terbaik untuk menangani himpunan data besar dengan paging?**
-- Sesuaikan `itemsPerPage` parameter untuk menyeimbangkan antara kinerja dan penggunaan memori.
+**Q4: Apa saja praktik terbaik untuk menangani himpunan data besar dengan paging?**  
+Sesuaikan `itemsPerPage` parameter untuk menyeimbangkan antara kinerja dan penggunaan memori.
 
-**Q5: Apakah ada dukungan untuk server email lain selain Exchange?**
-- Aspose.Email juga mendukung protokol IMAP, POP3, dan SMTP; lihat dokumentasinya untuk detail lebih lanjut.
+**Q5: Apakah ada dukungan untuk server email lain selain Exchange?**  
+Aspose.Email juga mendukung protokol IMAP, POP3, dan SMTP; lihat dokumentasinya untuk detail lebih lanjut.
 
 ## Sumber daya
 

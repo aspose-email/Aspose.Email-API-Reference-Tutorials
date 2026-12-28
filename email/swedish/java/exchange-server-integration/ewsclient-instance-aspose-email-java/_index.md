@@ -83,16 +83,22 @@ I den här handledningen har du lärt dig hur du konfigurerar och skapar en EWSC
 **Nästa steg:**
 Utforska ytterligare funktioner i Aspose.Email-biblioteket, som att hantera kalenderhändelser eller bilagor. Överväg att integrera dessa funktioner i dina projekt för att ytterligare utöka programmets möjligheter.
 ## FAQ-sektion
-1. **Vad är EWS?**
-   - Exchange Web Services (EWS) tillåter programmatisk åtkomst till Microsoft Exchange-postlådor och relaterade tjänster.
-2. **Kan jag använda Aspose.Email för Java i ett kommersiellt projekt?**
-   - Ja, men du måste skaffa rätt licens.
-3. **Vilka är vanliga problem vid anslutning till EWS?**
-   - Felaktiga inloggningsuppgifter eller server-URL:er är vanliga boven.
-4. **Hur hanterar jag undantag i min kod?**
-   - Använd try-catch-block runt dina nätverksoperationer för att hantera undantag på ett smidigt sätt.
-5. **Är Aspose.Email kompatibelt med alla Java-versioner?**
-   - Det rekommenderas att använda JDK 16 eller senare för kompatibilitet med de senaste biblioteksfunktionerna.
+
+**Vad är EWS?**  
+Exchange Web Services (EWS) tillåter programmatisk åtkomst till Microsoft Exchange-postlådor och relaterade tjänster.
+
+**Kan jag använda Aspose.Email för Java i ett kommersiellt projekt?**  
+Ja, men du måste skaffa rätt licens.
+
+**Vilka är vanliga problem vid anslutning till EWS?**  
+Felaktiga inloggningsuppgifter eller server-URL:er är vanliga boven.
+
+**Hur hanterar jag undantag i min kod?**  
+Använd try-catch-block runt dina nätverksoperationer för att hantera undantag på ett smidigt sätt.
+
+**Är Aspose.Email kompatibelt med alla Java-versioner?**  
+Det rekommenderas att använda JDK 16 eller senare för kompatibilitet med de senaste biblioteksfunktionerna.
+
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/java/)
 - [Ladda ner Aspose.Email för Java](https://releases.aspose.com/email/java/)

@@ -142,17 +142,21 @@ In deze handleiding hebt u geleerd hoe u Outlook OLM-mappaden kunt lezen en afdr
 Klaar om deze oplossing in uw projecten te implementeren? Experimenteer eerst met de meegeleverde codefragmenten en pas ze aan uw behoeften aan. Veel plezier met coderen!
 
 ## FAQ-sectie
-1. **Hoe kan ik grote OLM-bestanden efficiënt verwerken?**
-   - Gebruik gebufferde leestechnieken en beheer het geheugengebruik zorgvuldig om prestatieknelpunten te voorkomen.
-   
-2. **Kan Aspose.Email gebruikt worden voor andere formaten dan OLM?**
-   - Ja, het ondersteunt meerdere e-mailbestandsindelingen, zoals PST, MSG, EML en meer.
-3. **Wat is het voordeel van het gebruik van een tijdelijke licentie?**
-   - Met een tijdelijke licentie kunt u tijdens uw beoordelingsperiode alle functies zonder beperkingen evalueren.
-4. **Hoe integreer ik deze functionaliteit met andere systemen?**
-   - Gebruik API-eindpunten of gegevensexportmechanismen om informatie over de mapstructuur te verbinden met CRM- of databasesystemen.
-5. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email?**
-   - Zorg ervoor dat u .NET Core SDK hebt geïnstalleerd en Visual Studio hebt ingesteld op uw ontwikkelcomputer.
+
+**Hoe kan ik grote OLM-bestanden efficiënt verwerken?**  
+Gebruik gebufferde leestechnieken en beheer het geheugengebruik zorgvuldig om prestatieknelpunten te voorkomen.
+
+**Kan Aspose.Email gebruikt worden voor andere formaten dan OLM?**  
+Ja, het ondersteunt meerdere e-mailbestandsindelingen, zoals PST, MSG, EML en meer.
+
+**Wat is het voordeel van het gebruik van een tijdelijke licentie?**  
+Met een tijdelijke licentie kunt u tijdens uw beoordelingsperiode alle functies zonder beperkingen evalueren.
+
+**Hoe integreer ik deze functionaliteit met andere systemen?**  
+Gebruik API-eindpunten of gegevensexportmechanismen om informatie over de mapstructuur te verbinden met CRM- of databasesystemen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email?**  
+Zorg ervoor dat u .NET Core SDK hebt geïnstalleerd en Visual Studio hebt ingesteld op uw ontwikkelcomputer.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

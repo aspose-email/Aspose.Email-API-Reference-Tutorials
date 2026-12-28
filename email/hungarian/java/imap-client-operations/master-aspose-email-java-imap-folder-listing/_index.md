@@ -157,16 +157,20 @@ Készen állsz a kihívásra? Kezdj bele még ma!
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az IMAP-kapcsolat időtúllépéseit?**
-   - Növelje az időtúllépési beállításokat a `ImapClient` ha szükséges.
-2. **Használhatom az Aspose.Emailt nagyméretű e-mail-feldolgozáshoz?**
-   - Igen, de vegye figyelembe a teljesítményoptimalizálást és a memóriakezelési gyakorlatokat.
-3. **Van mód e-mailek szűrésére tárgy vagy feladó szerint az Aspose.Email használatával?**
-   - Használja a következőben elérhető keresési feltételeket: `ImapClient` szűréshez.
-4. **Hogyan kezeljem az SSL/TLS kézfogási hibákat?**
-   - Győződjön meg arról, hogy a szerver támogatja a szükséges protokollokat, és ellenőrizze a biztonsági tanúsítvány érvényességét.
-5. **Melyek az IMAP-kiszolgálók hitelesítési hibáinak gyakori okai?**
-   - A helytelen hitelesítő adatok vagy az alkalmazásspecifikus jelszavakat igénylő fiókbeállítások hibákat okozhatnak.
+**Hogyan kezeljem az IMAP-kapcsolat időtúllépéseit?**  
+Növelje az időtúllépési beállításokat a `ImapClient` ha szükséges.
+
+**Használhatom az Aspose.Emailt nagyméretű e-mail-feldolgozáshoz?**  
+Igen, de vegye figyelembe a teljesítményoptimalizálást és a memóriakezelési gyakorlatokat.
+
+**Van mód e-mailek szűrésére tárgy vagy feladó szerint az Aspose.Email használatával?**  
+Használja a következőben elérhető keresési feltételeket: `ImapClient` szűréshez.
+
+**Hogyan kezeljem az SSL/TLS kézfogási hibákat?**  
+Győződjön meg arról, hogy a szerver támogatja a szükséges protokollokat, és ellenőrizze a biztonsági tanúsítvány érvényességét.
+
+**Melyek az IMAP-kiszolgálók hitelesítési hibáinak gyakori okai?**  
+A helytelen hitelesítő adatok vagy az alkalmazásspecifikus jelszavakat igénylő fiókbeállítások hibákat okozhatnak.
 
 ## Erőforrás
 - [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)

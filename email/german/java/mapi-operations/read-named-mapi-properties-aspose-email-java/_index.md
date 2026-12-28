@@ -190,9 +190,11 @@ Probieren Sie es doch einfach mal aus! Die Implementierung dieser Lösung kann d
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große E-Mails effizient mit Aspose.Email?**
-   - Nutzen Sie Streaming-APIs, um Anhänge zu verarbeiten, ohne ganze Dateien in den Speicher zu laden.
-2. **Kann ich Eigenschaften aus mehreren Anhängen gleichzeitig lesen?**
-   - Ja, iterieren Sie über die Anhangssammlung und wenden Sie für jedes Element eine ähnliche Eigenschaftsextraktionslogik an.
-3. **Was ist, wenn meine Anwendung E-Mails in anderen Formaten als MSG oder EML verarbeiten muss?**
-   - Aspose.Email unterstützt verschiedene E-Mail-Formate; siehe [Asposes Dokumentation](https://docs.aspose.com/email/java/) für Details.
+**Wie verarbeite ich große E-Mails effizient mit Aspose.Email?**  
+Nutzen Sie Streaming-APIs, um Anhänge zu verarbeiten, ohne ganze Dateien in den Speicher zu laden.
+
+**Kann ich Eigenschaften aus mehreren Anhängen gleichzeitig lesen?**  
+Ja, iterieren Sie über die Anhangssammlung und wenden Sie für jedes Element eine ähnliche Eigenschaftsextraktionslogik an.
+
+**Was ist, wenn meine Anwendung E-Mails in anderen Formaten als MSG oder EML verarbeiten muss?**  
+Aspose.Email unterstützt verschiedene E-Mail-Formate; siehe [Asposes Dokumentation](https://docs.aspose.com/email/java/) für Details.

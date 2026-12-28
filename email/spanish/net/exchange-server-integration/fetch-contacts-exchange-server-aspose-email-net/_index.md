@@ -133,20 +133,20 @@ estas alturas, ya debería comprender bien cómo configurar y usar Aspose.Email 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.Email para .NET?**
-   - Para administrar correos electrónicos, calendarios y contactos en servidores Exchange mediante programación.
+**¿Cuál es el uso principal de Aspose.Email para .NET?**  
+Para administrar correos electrónicos, calendarios y contactos en servidores Exchange mediante programación.
 
-2. **¿Puedo obtener varios contactos a la vez usando Aspose.Email?**
-   - Sí, puede recuperar una lista de contactos e iterarlos para realizar operaciones masivas.
+**¿Puedo obtener varios contactos a la vez usando Aspose.Email?**  
+Sí, puede recuperar una lista de contactos e iterarlos para realizar operaciones masivas.
 
-3. **¿Es posible filtrar contactos durante la recuperación?**
-   - Si bien el filtrado directo no es compatible con la llamada API básica, puedes implementar lógica en tu aplicación después de obtener todos los contactos.
+**¿Es posible filtrar contactos durante la recuperación?**  
+Si bien el filtrado directo no es compatible con la llamada API básica, puedes implementar lógica en tu aplicación después de obtener todos los contactos.
 
-4. **¿Cómo manejo los errores al utilizar Aspose.Email para .NET?**
-   - Implemente el manejo de excepciones utilizando bloques try-catch y registre detalles de errores para la resolución de problemas.
+**¿Cómo manejo los errores al utilizar Aspose.Email para .NET?**  
+Implemente el manejo de excepciones utilizando bloques try-catch y registre detalles de errores para la resolución de problemas.
 
-5. **¿Cuáles son algunos problemas de rendimiento comunes con Aspose.Email?**
-   - Los problemas comunes incluyen llamadas API excesivas, gestión inadecuada de recursos y métodos de procesamiento de datos ineficientes.
+**¿Cuáles son algunos problemas de rendimiento comunes con Aspose.Email?**  
+Los problemas comunes incluyen llamadas API excesivas, gestión inadecuada de recursos y métodos de procesamiento de datos ineficientes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

@@ -131,16 +131,21 @@ In dieser Anleitung wurde die Konvertierung von MSG-Dateien in TNEF mit Aspose.E
 **Bereit zum Ausprobieren?** Implementieren Sie diese Lösungen in Ihren Projekten und erleben Sie nahtlose E-Mail-Konvertierungen.
 
 ## FAQ-Bereich
-1. **Was ist TNEF und warum wird es verwendet?**
-   - TNEF (Transport Neutral Encapsulation Format) kapselt alle umfangreichen Inhalte einer E-Mail und stellt sicher, dass während des Transports keine Daten verloren gehen.
-2. **Wie gehe ich mit großen Anhängen bei der Konvertierung in TNEF um?**
-   - Stellen Sie sicher, dass Ihr System über ausreichend Speicher verfügt, und verwalten Sie die Ressourcen effizient, indem Sie Objekte ordnungsgemäß entsorgen.
-3. **Kann Aspose.Email E-Mails aus anderen Formaten als MSG konvertieren?**
-   - Ja, es unterstützt eine breite Palette von E-Mail-Formaten für Lade- und Speichervorgänge.
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Email?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz; erwerben Sie eine Volllizenz für die erweiterte Nutzung.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10) für Community-Support und Tipps zur Fehlerbehebung.
+
+**Was ist TNEF und warum wird es verwendet?**  
+TNEF (Transport Neutral Encapsulation Format) kapselt alle umfangreichen Inhalte einer E-Mail und stellt sicher, dass während des Transports keine Daten verloren gehen.
+
+**Wie gehe ich mit großen Anhängen bei der Konvertierung in TNEF um?**  
+Stellen Sie sicher, dass Ihr System über ausreichend Speicher verfügt, und verwalten Sie die Ressourcen effizient, indem Sie Objekte ordnungsgemäß entsorgen.
+
+**Kann Aspose.Email E-Mails aus anderen Formaten als MSG konvertieren?**  
+Ja, es unterstützt eine breite Palette von E-Mail-Formaten für Lade- und Speichervorgänge.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Email?**  
+Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz; erwerben Sie eine Volllizenz für die erweiterte Nutzung.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10) für Community-Support und Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/).

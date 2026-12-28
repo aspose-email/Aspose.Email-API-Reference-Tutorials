@@ -137,16 +137,21 @@ Bây giờ bạn đã biết cách xóa danh sách phân phối Exchange bằng 
 Sẵn sàng triển khai giải pháp này? Hãy dùng thử ngay hôm nay và đơn giản hóa các tác vụ quản lý Exchange của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép tương tác liền mạch với các máy chủ email, bao gồm cả Microsoft Exchange.
-2. **Tôi phải xử lý ngoại lệ như thế nào khi xóa danh sách?**
-   - Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn trong quá trình xóa.
-3. **Phương pháp này có thể sử dụng cho các loại danh sách khác không?**
-   - Ngoài việc tập trung vào danh sách phân phối, các phương pháp tương tự cũng áp dụng cho nhóm liên lạc và danh sách tài nguyên.
-4. **Những sai lầm thường gặp khi sử dụng Aspose.Email .NET là gì?**
-   - Các vấn đề thường gặp bao gồm thông tin đăng nhập không chính xác và sự cố kết nối mạng.
-5. **Có cách nào để liệt kê tất cả danh sách phân phối trước khi xóa không?**
-   - Có, bạn có thể sử dụng `client.ListDistributionLists()` để lấy tất cả các danh sách có sẵn để xem xét.
+
+**Aspose.Email .NET là gì?**  
+Một thư viện mạnh mẽ cho phép tương tác liền mạch với các máy chủ email, bao gồm cả Microsoft Exchange.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi xóa danh sách?**  
+Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn trong quá trình xóa.
+
+**Phương pháp này có thể sử dụng cho các loại danh sách khác không?**  
+Ngoài việc tập trung vào danh sách phân phối, các phương pháp tương tự cũng áp dụng cho nhóm liên lạc và danh sách tài nguyên.
+
+**Những sai lầm thường gặp khi sử dụng Aspose.Email .NET là gì?**  
+Các vấn đề thường gặp bao gồm thông tin đăng nhập không chính xác và sự cố kết nối mạng.
+
+**Có cách nào để liệt kê tất cả danh sách phân phối trước khi xóa không?**  
+Có, bạn có thể sử dụng `client.ListDistributionLists()` để lấy tất cả các danh sách có sẵn để xem xét.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

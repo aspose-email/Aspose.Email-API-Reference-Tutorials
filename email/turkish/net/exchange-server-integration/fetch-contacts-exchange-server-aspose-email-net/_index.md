@@ -133,20 +133,20 @@ Daha ileri gitmeye hazır mısınız? Aspose.Email for .NET ile neler başarabil
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET'in birincil kullanımı nedir?**
-   - Exchange sunucularındaki e-postaları, takvimleri ve kişileri programlı olarak yönetmek.
+**Aspose.Email for .NET'in birincil kullanımı nedir?**  
+Exchange sunucularındaki e-postaları, takvimleri ve kişileri programlı olarak yönetmek.
 
-2. **Aspose.Email kullanarak aynı anda birden fazla kişiye ulaşabilir miyim?**
-   - Evet, bir kişi listesini alabilir ve toplu işlemler gerçekleştirmek için bunlar üzerinde yineleme yapabilirsiniz.
+**Aspose.Email kullanarak aynı anda birden fazla kişiye ulaşabilir miyim?**  
+Evet, bir kişi listesini alabilir ve toplu işlemler gerçekleştirmek için bunlar üzerinde yineleme yapabilirsiniz.
 
-3. **Geri alma sırasında kişileri filtrelemek mümkün mü?**
-   - Temel API çağrısında doğrudan filtreleme desteklenmese de, tüm kişileri getirdikten sonra mantığı uygulamanıza uygulayabilirsiniz.
+**Geri alma sırasında kişileri filtrelemek mümkün mü?**  
+Temel API çağrısında doğrudan filtreleme desteklenmese de, tüm kişileri getirdikten sonra mantığı uygulamanıza uygulayabilirsiniz.
 
-4. **Aspose.Email for .NET kullanırken hatalarla nasıl başa çıkabilirim?**
-   - Try-catch bloklarını kullanarak istisna işlemeyi uygulayın ve sorun giderme için hata ayrıntılarını günlüğe kaydedin.
+**Aspose.Email for .NET kullanırken hatalarla nasıl başa çıkabilirim?**  
+Try-catch bloklarını kullanarak istisna işlemeyi uygulayın ve sorun giderme için hata ayrıntılarını günlüğe kaydedin.
 
-5. **Aspose.Email'de karşılaşılan yaygın performans sorunları nelerdir?**
-   - Yaygın sorunlar arasında aşırı API çağrıları, uygunsuz kaynak yönetimi ve verimsiz veri işleme yöntemleri yer almaktadır.
+**Aspose.Email'de karşılaşılan yaygın performans sorunları nelerdir?**  
+Yaygın sorunlar arasında aşırı API çağrıları, uygunsuz kaynak yönetimi ve verimsiz veri işleme yöntemleri yer almaktadır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

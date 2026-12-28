@@ -141,16 +141,21 @@ Agora, você já deve ter uma sólida compreensão da criação de eventos do Ca
 Pronto para levar suas habilidades de gerenciamento de calendário para o próximo nível? Experimente implementar esta solução em seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Quais são os requisitos de sistema para usar o Aspose.Email .NET?**
-   - Você precisa de um ambiente .NET (por exemplo, Visual Studio) e acesso à biblioteca Aspose.Email.
-2. **Como lidar com erros ao definir lembretes?**
-   - Certifique-se de que seus dados de entrada sejam válidos, especialmente datas e horários, para evitar erros comuns.
-3. **Posso criar eventos recorrentes usando essa abordagem?**
-   - Sim, modificando o `Appointment` propriedades do objeto antes de convertê-lo em um `MapiMessage`.
-4. **É possível integrar esse recurso a um aplicativo existente?**
-   - Com certeza! O Aspose.Email pode ser integrado a vários aplicativos .NET.
-5. **E se eu tiver problemas de licenciamento?**
-   - Consulte o site oficial da Aspose para obter orientações sobre como obter e solucionar problemas de licenças.
+
+**Quais são os requisitos de sistema para usar o Aspose.Email .NET?**  
+Você precisa de um ambiente .NET (por exemplo, Visual Studio) e acesso à biblioteca Aspose.Email.
+
+**Como lidar com erros ao definir lembretes?**  
+Certifique-se de que seus dados de entrada sejam válidos, especialmente datas e horários, para evitar erros comuns.
+
+**Posso criar eventos recorrentes usando essa abordagem?**  
+Sim, modificando o `Appointment` propriedades do objeto antes de convertê-lo em um `MapiMessage`.
+
+**É possível integrar esse recurso a um aplicativo existente?**  
+Com certeza! O Aspose.Email pode ser integrado a vários aplicativos .NET.
+
+**E se eu tiver problemas de licenciamento?**  
+Consulte o site oficial da Aspose para obter orientações sobre como obter e solucionar problemas de licenças.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

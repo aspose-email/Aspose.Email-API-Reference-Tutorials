@@ -109,20 +109,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET Erinner
 Entdecken Sie weitere Funktionen von Aspose.Email für .NET und erwägen Sie die Integration mit anderen Systemen für umfassende Lösungen zur E-Mail-Automatisierung.
 
 ## FAQ-Bereich
-**F1: Wie stelle ich eine Erinnerung für eine bestimmte Uhrzeit ein?**
-- Legen Sie die `ReminderTime` Eigenschaft zu Ihrem gewünschten Benachrichtigungszeitpunkt.
 
-**F2: Kann ich Erinnerungen nach dem Einrichten deaktivieren?**
-- Ja, einfach einstellen `ReminderSet` auf falsch.
+**F1: Wie stelle ich eine Erinnerung für eine bestimmte Uhrzeit ein?**  
+Legen Sie die `ReminderTime` Eigenschaft zu Ihrem gewünschten Benachrichtigungszeitpunkt.
 
-**F3: Welche häufigen Fehler treten bei der Verwendung von Aspose.Email auf?**
-- Zu den häufigsten Problemen zählen falsche Verzeichnispfade und inkompatible Bibliotheksversionen.
+**F2: Kann ich Erinnerungen nach dem Einrichten deaktivieren?**  
+Ja, einfach einstellen `ReminderSet` auf falsch.
 
-**F4: Wie integriere ich dies in andere Systeme?**
-- Verwenden Sie die API von Aspose.Email, um eine Verbindung mit verschiedenen E-Mail-Clients und -Diensten herzustellen.
+**F3: Welche häufigen Fehler treten bei der Verwendung von Aspose.Email auf?**  
+Zu den häufigsten Problemen zählen falsche Verzeichnispfade und inkompatible Bibliotheksversionen.
 
-**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der Erinnerungen?**
-- Es gibt keine besonderen Einschränkungen, aber stellen Sie eine effiziente Speicherverwaltung sicher.
+**F4: Wie integriere ich dies in andere Systeme?**  
+Verwenden Sie die API von Aspose.Email, um eine Verbindung mit verschiedenen E-Mail-Clients und -Diensten herzustellen.
+
+**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der Erinnerungen?**  
+Es gibt keine besonderen Einschränkungen, aber stellen Sie eine effiziente Speicherverwaltung sicher.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter:

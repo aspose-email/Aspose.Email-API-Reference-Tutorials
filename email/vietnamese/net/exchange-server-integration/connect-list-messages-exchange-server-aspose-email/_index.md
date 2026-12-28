@@ -132,17 +132,22 @@ Bạn đã học cách kết nối với máy chủ Exchange và liệt kê các
 Hãy thử áp dụng những giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố kết nối với Aspose.Email?**
-   - Đảm bảo URL máy chủ và thông tin đăng nhập chính xác.
-   - Kiểm tra kết nối mạng với máy chủ Exchange.
-2. **Aspose.Email có thể xử lý hộp thư lớn một cách hiệu quả không?**
-   - Có, bằng cách sử dụng các kỹ thuật phân trang và lọc để quản lý lượng dữ liệu một cách hiệu quả.
-3. **Có thể sử dụng Aspose.Email với máy chủ không phải Exchange không?**
-   - Được thiết kế chủ yếu cho máy chủ Exchange; tuy nhiên, hãy khám phá các API thay thế cho các loại máy chủ khác.
-4. **Chi phí cấp phép cho Aspose.Email là bao nhiêu?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết giá chi tiết và các tùy chọn.
-5. **Làm thế nào để tôi đóng góp vào diễn đàn hỗ trợ cộng đồng của Aspose?**
-   - Chia sẻ hiểu biết của bạn hoặc tìm kiếm sự giúp đỡ tại [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
+
+**Làm thế nào để khắc phục sự cố kết nối với Aspose.Email?**  
+Đảm bảo URL máy chủ và thông tin đăng nhập chính xác.
+- Kiểm tra kết nối mạng với máy chủ Exchange.
+
+**Aspose.Email có thể xử lý hộp thư lớn một cách hiệu quả không?**  
+Có, bằng cách sử dụng các kỹ thuật phân trang và lọc để quản lý lượng dữ liệu một cách hiệu quả.
+
+**Có thể sử dụng Aspose.Email với máy chủ không phải Exchange không?**  
+Được thiết kế chủ yếu cho máy chủ Exchange; tuy nhiên, hãy khám phá các API thay thế cho các loại máy chủ khác.
+
+**Chi phí cấp phép cho Aspose.Email là bao nhiêu?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết giá chi tiết và các tùy chọn.
+
+**Làm thế nào để tôi đóng góp vào diễn đàn hỗ trợ cộng đồng của Aspose?**  
+Chia sẻ hiểu biết của bạn hoặc tìm kiếm sự giúp đỡ tại [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chuyên sâu về [Tài liệu Aspose](https://reference.aspose.com/email/net/)

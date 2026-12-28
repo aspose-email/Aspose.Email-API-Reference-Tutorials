@@ -142,17 +142,21 @@ En esta guía, aprendió a leer e imprimir rutas de carpetas OLM de Outlook con 
 ¿Listo para implementar esta solución en tus proyectos? Empieza experimentando con los fragmentos de código proporcionados y ajustándolos a tus necesidades. ¡Que disfrutes programando!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar archivos OLM grandes de manera eficiente?**
-   - Utilice técnicas de lectura en buffer y administre el uso de la memoria con cuidado para evitar cuellos de botella en el rendimiento.
-   
-2. **¿Se puede utilizar Aspose.Email para otros formatos que no sean OLM?**
-   - Sí, admite múltiples formatos de archivos de correo electrónico, como PST, MSG, EML y más.
-3. **¿Cuál es la ventaja de utilizar una licencia temporal?**
-   - Una licencia temporal le permite evaluar todas las funciones sin limitaciones durante su período de evaluación.
-4. **¿Cómo integro esta funcionalidad con otros sistemas?**
-   - Utilice puntos finales de API o mecanismos de exportación de datos para conectar la información de la estructura de carpetas con CRM o sistemas de bases de datos.
-5. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Email?**
-   - Asegúrese de tener instalado el SDK .NET Core y configurado Visual Studio en su máquina de desarrollo.
+
+**¿Cómo puedo manejar archivos OLM grandes de manera eficiente?**  
+Utilice técnicas de lectura en buffer y administre el uso de la memoria con cuidado para evitar cuellos de botella en el rendimiento.
+
+**¿Se puede utilizar Aspose.Email para otros formatos que no sean OLM?**  
+Sí, admite múltiples formatos de archivos de correo electrónico, como PST, MSG, EML y más.
+
+**¿Cuál es la ventaja de utilizar una licencia temporal?**  
+Una licencia temporal le permite evaluar todas las funciones sin limitaciones durante su período de evaluación.
+
+**¿Cómo integro esta funcionalidad con otros sistemas?**  
+Utilice puntos finales de API o mecanismos de exportación de datos para conectar la información de la estructura de carpetas con CRM o sistemas de bases de datos.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Email?**  
+Asegúrese de tener instalado el SDK .NET Core y configurado Visual Studio en su máquina de desarrollo.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

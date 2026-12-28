@@ -126,16 +126,22 @@ mailMessage.Dispose();
 Seguindo este guia, você configurou com sucesso um proxy HTTP para comunicação SMTP usando Aspose.Email no .NET. Essa configuração permite que seus aplicativos enviem e-mails de forma confiável, mesmo em redes com restrições.
 Para aprimorar ainda mais suas habilidades, considere explorar recursos adicionais da biblioteca Aspose.Email e integrá-los a fluxos de trabalho de e-mail mais complexos.
 ## Seção de perguntas frequentes (H2)
-1. **Como lidar com a autenticação por proxy?**
-   - Se o seu proxy exigir autenticação, especifique as credenciais do usuário ao criá-lo `HttpProxy` exemplo.
-2. **O que devo fazer se os e-mails não estiverem sendo enviados?**
-   - Verifique os detalhes do servidor SMTP, verifique a conectividade de rede e certifique-se de que as configurações de proxy estejam corretas.
-3. **O Aspose.Email pode manipular anexos em e-mails?**
-   - Sim, você pode adicionar anexos ao seu `MailMessage` instâncias antes de enviá-las.
-4. **Existe uma maneira de enviar e-mails em massa de forma eficiente?**
-   - Considere técnicas de processamento em lote e monitore o uso da rede para obter um desempenho ideal.
-5. **Quais são as opções de licenciamento disponíveis com o Aspose.Email?**
-   - Você pode começar com um teste gratuito, obter uma licença temporária ou comprar uma licença completa, de acordo com suas necessidades.
+
+**Como lidar com a autenticação por proxy?**  
+Se o seu proxy exigir autenticação, especifique as credenciais do usuário ao criá-lo `HttpProxy` exemplo.
+
+**O que devo fazer se os e-mails não estiverem sendo enviados?**  
+Verifique os detalhes do servidor SMTP, verifique a conectividade de rede e certifique-se de que as configurações de proxy estejam corretas.
+
+**O Aspose.Email pode manipular anexos em e-mails?**  
+Sim, você pode adicionar anexos ao seu `MailMessage` instâncias antes de enviá-las.
+
+**Existe uma maneira de enviar e-mails em massa de forma eficiente?**  
+Considere técnicas de processamento em lote e monitore o uso da rede para obter um desempenho ideal.
+
+**Quais são as opções de licenciamento disponíveis com o Aspose.Email?**  
+Você pode começar com um teste gratuito, obter uma licença temporária ou comprar uma licença completa, de acordo com suas necessidades.
+
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
 - [Baixe a última versão](https://releases.aspose.com/email/net/)

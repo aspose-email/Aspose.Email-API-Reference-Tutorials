@@ -181,20 +181,20 @@ Daha detaylı araştırma için ek yönetimi veya gelişmiş filtreleme seçenek
 
 ## SSS Bölümü
 
-**S1: Aspose.Email ile bağlantı hatalarını nasıl çözerim?**
-- Sunucu adresinizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Bağlantı mantığının etrafına try-catch bloklarını uygulayarak istisnaları zarif bir şekilde işleyin.
+**S1: Aspose.Email ile bağlantı hatalarını nasıl çözerim?**  
+Sunucu adresinizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Bağlantı mantığının etrafına try-catch bloklarını uygulayarak istisnaları zarif bir şekilde işleyin.
 
-**S2: Birden fazla IMAP klasörünü aynı anda izleyebilir miyim?**
-- Evet, farklı klasörleri izlemeye başlamak için şunu çağırabilirsiniz: `StartMonitoring` her klasör için.
+**S2: Birden fazla IMAP klasörünü aynı anda izleyebilir miyim?**  
+Evet, farklı klasörleri izlemeye başlamak için şunu çağırabilirsiniz: `StartMonitoring` her klasör için.
 
-**S3: Başvurum e-posta bildirimlerini hemen almazsa ne olur?**
-- Ağ bağlantınızı kontrol edin ve sunucunuzun IDLE gibi gerçek zamanlı bildirim protokollerini desteklediğinden emin olun.
+**S3: Başvurum e-posta bildirimlerini hemen almazsa ne olur?**  
+Ağ bağlantınızı kontrol edin ve sunucunuzun IDLE gibi gerçek zamanlı bildirim protokollerini desteklediğinden emin olun.
 
-**S4: Aspose.Email ile SMTP bağlantılarını nasıl güvenli hale getirebilirim?**
-- SSL/TLS ayarlarını kullanın `SmtpClient` İletişimin güvenliğini sağlamak için yapılandırma.
+**S4: Aspose.Email ile SMTP bağlantılarını nasıl güvenli hale getirebilirim?**  
+SSL/TLS ayarlarını kullanın `SmtpClient` İletişimin güvenliğini sağlamak için yapılandırma.
 
-**S5: E-posta izlemeyi geçici olarak duraklatmanın bir yolu var mı?**
-- Doğrudan desteklenmese de, gerektiğinde izlemeyi durdurabilir ve yeniden başlatabilirsiniz. `StopMonitoring` Ve `StartMonitoring`.
+**S5: E-posta izlemeyi geçici olarak duraklatmanın bir yolu var mı?**  
+Doğrudan desteklenmese de, gerektiğinde izlemeyi durdurabilir ve yeniden başlatabilirsiniz. `StopMonitoring` Ve `StartMonitoring`.
 
 ## Kaynaklar
 

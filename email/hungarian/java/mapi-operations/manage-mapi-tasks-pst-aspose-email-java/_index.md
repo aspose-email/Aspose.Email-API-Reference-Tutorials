@@ -151,20 +151,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és kezelhetsz 
 - Oszd meg ezt a tudást a kollégáiddal a csapat hatékonyságának növelése érdekében.
 
 ## GYIK szekció
-1. **Mi az a MAPI feladat?**
-   A MAPI-feladat egy elem a Microsoft Outlookban, amelyet tevékenységek és határidők nyomon követésére használnak.
 
-2. **Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**
-   Rendszeresen archiválja a régi feladatokat, optimalizálja a mappaszerkezetet és figyelje a memóriahasználatot.
+**Mi az a MAPI feladat?**  
+A MAPI-feladat egy elem a Microsoft Outlookban, amelyet tevékenységek és határidők nyomon követésére használnak.
 
-3. **Az Aspose.Email képes több fájlformátumot kezelni?**
-   Igen, támogatja a különféle e-mail és tárolási formátumokat, beleértve az EML-t, az MSG-t és a PST-t.
+**Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**  
+Rendszeresen archiválja a régi feladatokat, optimalizálja a mappaszerkezetet és figyelje a memóriahasználatot.
 
-4. **Van-e korlátozás a feladatok számára egy PST-ben?**
-   A korlátok a rendszer erőforrásaitól függenek; a nagy adatmennyiségek hatékony kezelése kulcsfontosságú.
+**Az Aspose.Email képes több fájlformátumot kezelni?**  
+Igen, támogatja a különféle e-mail és tárolási formátumokat, beleértve az EML-t, az MSG-t és a PST-t.
 
-5. **Milyen gyakori hibák fordulnak elő a feladattulajdonságok beállításakor?**
-   Gyakori problémák közé tartoznak a helytelen dátumformátumok vagy a kötelező mezők üres értékei.
+**Van-e korlátozás a feladatok számára egy PST-ben?**  
+A korlátok a rendszer erőforrásaitól függenek; a nagy adatmennyiségek hatékony kezelése kulcsfontosságú.
+
+**Milyen gyakori hibák fordulnak elő a feladattulajdonságok beállításakor?**  
+Gyakori problémák közé tartoznak a helytelen dátumformátumok vagy a kötelező mezők üres értékei.
 
 ## Erőforrás
 - [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)

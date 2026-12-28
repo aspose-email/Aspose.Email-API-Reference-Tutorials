@@ -162,20 +162,20 @@ Trong hướng dẫn này, bạn đã học cách tải, sửa đổi và lưu t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi như thế nào khi tải tệp MSG?**
-   - Đảm bảo đường dẫn tệp chính xác và tệp không bị hỏng. Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
-   
-2. **Aspose.Email có thể xử lý email ở chế độ hàng loạt không?**
-   - Có, bạn có thể tự động xử lý nhiều email bằng cách lặp lại các tập hợp tệp tin nhắn.
+**Tôi phải xử lý lỗi như thế nào khi tải tệp MSG?**  
+Đảm bảo đường dẫn tệp chính xác và tệp không bị hỏng. Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
 
-3. **Mô hình cấp phép cho Aspose.Email là gì?**
-   - Aspose cung cấp cả giấy phép dùng thử và thương mại, cho phép linh hoạt dựa trên nhu cầu sử dụng của bạn.
+**Aspose.Email có thể xử lý email ở chế độ hàng loạt không?**  
+Có, bạn có thể tự động xử lý nhiều email bằng cách lặp lại các tập hợp tệp tin nhắn.
 
-4. **Aspose.Email có tương thích với các ngôn ngữ lập trình khác không?**
-   - Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp các thư viện cho Java, C++, v.v.
+**Mô hình cấp phép cho Aspose.Email là gì?**  
+Aspose cung cấp cả giấy phép dùng thử và thương mại, cho phép linh hoạt dựa trên nhu cầu sử dụng của bạn.
 
-5. **Tôi có thể đóng góp vào cộng đồng phát triển của Aspose như thế nào?**
-   - Tham gia vào các diễn đàn như [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) hoặc khám phá kho lưu trữ GitHub của họ để tìm kiếm đóng góp.
+**Aspose.Email có tương thích với các ngôn ngữ lập trình khác không?**  
+Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp các thư viện cho Java, C++, v.v.
+
+**Tôi có thể đóng góp vào cộng đồng phát triển của Aspose như thế nào?**  
+Tham gia vào các diễn đàn như [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) hoặc khám phá kho lưu trữ GitHub của họ để tìm kiếm đóng góp.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

@@ -178,20 +178,20 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und zu s
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, es ist eine Testversion verfügbar, um die Funktionen zu erkunden.
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, es ist eine Testversion verfügbar, um die Funktionen zu erkunden.
 
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit Exchange Server um?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass der Server Verbindungen von Ihrem Netzwerk zulässt.
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit Exchange Server um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass der Server Verbindungen von Ihrem Netzwerk zulässt.
 
-3. **Was soll ich tun, wenn mein Termin nicht im Kalender der Empfänger angezeigt wird?**
-   - Stellen Sie sicher, dass Ihre E-Mail eine gültige Kalendereinladung als alternative Ansicht enthält.
+**Was soll ich tun, wenn mein Termin nicht im Kalender der Empfänger angezeigt wird?**  
+Stellen Sie sicher, dass Ihre E-Mail eine gültige Kalendereinladung als alternative Ansicht enthält.
 
-4. **Kann diese Methode für verschiedene Servertypen verwendet werden?**
-   - Dieses Tutorial konzentriert sich auf Exchange-Server, aber Aspose.Email unterstützt verschiedene Protokolle.
+**Kann diese Methode für verschiedene Servertypen verwendet werden?**  
+Dieses Tutorial konzentriert sich auf Exchange-Server, aber Aspose.Email unterstützt verschiedene Protokolle.
 
-5. **Wie kann ich Besprechungsabsagen über den Code verwalten?**
-   - Ändern Sie die Termindetails und senden Sie den Termin mit aktualisierten Informationen erneut, um die Teilnehmer zu benachrichtigen.
+**Wie kann ich Besprechungsabsagen über den Code verwalten?**  
+Ändern Sie die Termindetails und senden Sie den Termin mit aktualisierten Informationen erneut, um die Teilnehmer zu benachrichtigen.
 
 ## Ressourcen
 

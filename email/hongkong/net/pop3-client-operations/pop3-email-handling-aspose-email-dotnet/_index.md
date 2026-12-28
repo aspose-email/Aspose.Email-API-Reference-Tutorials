@@ -171,16 +171,20 @@ IList<MailMessage> fetchedMessagesByUidMC = pop3Client.FetchMessages(uniqueIdAr)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個用於管理 .NET 應用程式中的電子郵件操作的綜合庫。
-2. **如何使用 Aspose.Email 有效處理大量電子郵件？**
-   - 透過使用批次和重複使用進行最佳化 `Pop3Client` 實例以最大限度地減少資源消耗。
-3. **我可以將 Aspose.Email 用於企業級應用程式嗎？**
-   - 是的，它具有可擴展性，適用於小型專案和大型企業解決方案。
-4. **Aspose.Email 提供哪些安全功能？**
-   - 它支援在連接埠 995 上使用 SSL/TLS 的安全連接，以保護傳輸過程中的資料。
-5. **如何解決 POP3 伺服器的連線問題？**
-   - 確保憑證、主機詳細資料和網路設定正確。如有必要，請檢查防火牆配置。
+**什麼是 Aspose.Email for .NET？**  
+它是一個用於管理 .NET 應用程式中的電子郵件操作的綜合庫。
+
+**如何使用 Aspose.Email 有效處理大量電子郵件？**  
+透過使用批次和重複使用進行最佳化 `Pop3Client` 實例以最大限度地減少資源消耗。
+
+**我可以將 Aspose.Email 用於企業級應用程式嗎？**  
+是的，它具有可擴展性，適用於小型專案和大型企業解決方案。
+
+**Aspose.Email 提供哪些安全功能？**  
+它支援在連接埠 995 上使用 SSL/TLS 的安全連接，以保護傳輸過程中的資料。
+
+**如何解決 POP3 伺服器的連線問題？**  
+確保憑證、主機詳細資料和網路設定正確。如有必要，請檢查防火牆配置。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)

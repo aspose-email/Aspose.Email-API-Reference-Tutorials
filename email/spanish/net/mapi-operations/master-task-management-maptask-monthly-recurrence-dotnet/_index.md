@@ -162,16 +162,20 @@ Siguiendo este tutorial, aprendió a aprovechar Aspose.Email para .NET para crea
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca que proporciona funcionalidades relacionadas con el correo electrónico, incluida la creación y programación de tareas en aplicaciones .NET.
-2. **¿Cómo manejo las diferencias de zona horaria al crear tareas?**
-   - Usar `TimeZone.CurrentTimeZone.GetUtcOffset` para ajustar las fechas según la configuración del sistema local.
-3. **¿Puedo configurar diferentes patrones de recurrencia con Aspose.Email?**
-   - Sí, además de las recurrencias mensuales, también puedes configurar patrones diarios o anuales.
-4. **¿Cuáles son las opciones de licencia para Aspose.Email?**
-   - Comience con una prueba gratuita, solicite una licencia temporal o compre una suscripción para uso a largo plazo.
-5. **¿Cómo puedo solucionar problemas comunes con la creación de tareas?**
-   - Verifique la configuración de la zona horaria y los parámetros de recurrencia para garantizar que las tareas se comporten como se espera.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca que proporciona funcionalidades relacionadas con el correo electrónico, incluida la creación y programación de tareas en aplicaciones .NET.
+
+**¿Cómo manejo las diferencias de zona horaria al crear tareas?**  
+Usar `TimeZone.CurrentTimeZone.GetUtcOffset` para ajustar las fechas según la configuración del sistema local.
+
+**¿Puedo configurar diferentes patrones de recurrencia con Aspose.Email?**  
+Sí, además de las recurrencias mensuales, también puedes configurar patrones diarios o anuales.
+
+**¿Cuáles son las opciones de licencia para Aspose.Email?**  
+Comience con una prueba gratuita, solicite una licencia temporal o compre una suscripción para uso a largo plazo.
+
+**¿Cómo puedo solucionar problemas comunes con la creación de tareas?**  
+Verifique la configuración de la zona horaria y los parámetros de recurrencia para garantizar que las tareas se comporten como se espera.
 
 ## Recursos
 

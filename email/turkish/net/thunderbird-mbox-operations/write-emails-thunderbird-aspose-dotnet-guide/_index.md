@@ -141,20 +141,20 @@ Sonraki adımlar arasında Aspose.Email'in daha fazla özelliğini keşfetmek ve
 
 ## SSS Bölümü
 
-**S1: Büyük mbox dosyalarını nasıl idare edebilirim?**
-- Tüm dosyayı bir kerede yüklemek yerine, e-postaları parçalar halinde işlemek için sayfalandırma tekniklerini kullanın.
+**S1: Büyük mbox dosyalarını nasıl idare edebilirim?**  
+Tüm dosyayı bir kerede yüklemek yerine, e-postaları parçalar halinde işlemek için sayfalandırma tekniklerini kullanın.
 
-**S2: Bunu Thunderbird dışındaki diğer e-posta istemcileriyle entegre edebilir miyim?**
-- Evet, Aspose.Email çeşitli depolama biçimlerini ve istemcilerini destekler ve bu da onu oldukça çok yönlü hale getirir.
+**S2: Bunu Thunderbird dışındaki diğer e-posta istemcileriyle entegre edebilir miyim?**  
+Evet, Aspose.Email çeşitli depolama biçimlerini ve istemcilerini destekler ve bu da onu oldukça çok yönlü hale getirir.
 
-**S3: mbox dosyam bozulursa ne yapmalıyım?**
-- Mbox dosyasını kurtarmayı denemek için Aspose.Email'in onarım işlevlerini kullanın.
+**S3: mbox dosyam bozulursa ne yapmalıyım?**  
+Mbox dosyasını kurtarmayı denemek için Aspose.Email'in onarım işlevlerini kullanın.
 
-**S4: Bir seferde yazılabilecek e-posta sayısında bir sınır var mı?**
-- Belirli bir sınır yok, ancak büyük hacimli dosyaları aynı anda yazarken performans etkilerini göz önünde bulundurun.
+**S4: Bir seferde yazılabilecek e-posta sayısında bir sınır var mı?**  
+Belirli bir sınır yok, ancak büyük hacimli dosyaları aynı anda yazarken performans etkilerini göz önünde bulundurun.
 
-**S5: E-posta yazarken konu güvenliğini nasıl sağlayabilirim?**
-- Mbox dosyasına eşzamanlı erişimi yönetmek için kilitler gibi senkronizasyon mekanizmalarını kullanın.
+**S5: E-posta yazarken konu güvenliğini nasıl sağlayabilirim?**  
+Mbox dosyasına eşzamanlı erişimi yönetmek için kilitler gibi senkronizasyon mekanizmalarını kullanın.
 
 ## Kaynaklar
 

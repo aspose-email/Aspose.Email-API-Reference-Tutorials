@@ -146,20 +146,20 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie noch heute aus
 
 ## FAQ-Bereich
 
-1. **Was ist ein benutzerdefinierter E-Mail-Header?**
-   - Ein benutzerdefinierter E-Mail-Header besteht aus zusätzlichen Metadaten, die in eine E-Mail eingefügt werden und im Text nicht sichtbar sind, aber für verschiedene Zwecke wie Nachverfolgung oder Compliance verwendet werden können.
+**Was ist ein benutzerdefinierter E-Mail-Header?**  
+Ein benutzerdefinierter E-Mail-Header besteht aus zusätzlichen Metadaten, die in eine E-Mail eingefügt werden und im Text nicht sichtbar sind, aber für verschiedene Zwecke wie Nachverfolgung oder Compliance verwendet werden können.
 
-2. **Wie stelle ich die Kompatibilität mit verschiedenen E-Mail-Clients sicher?**
-   - Verwenden Sie nach Möglichkeit Standardheader und testen Sie sie mit gängigen E-Mail-Clients, um ein konsistentes Verhalten sicherzustellen.
+**Wie stelle ich die Kompatibilität mit verschiedenen E-Mail-Clients sicher?**  
+Verwenden Sie nach Möglichkeit Standardheader und testen Sie sie mit gängigen E-Mail-Clients, um ein konsistentes Verhalten sicherzustellen.
 
-3. **Können benutzerdefinierte Header die Zustellbarkeit von E-Mails beeinträchtigen?**
-   - Im Allgemeinen nicht, aber vermeiden Sie die übermäßige Verwendung nicht standardmäßiger Header, da diese von einigen Spamfiltern markiert werden könnten.
+**Können benutzerdefinierte Header die Zustellbarkeit von E-Mails beeinträchtigen?**  
+Im Allgemeinen nicht, aber vermeiden Sie die übermäßige Verwendung nicht standardmäßiger Header, da diese von einigen Spamfiltern markiert werden könnten.
 
-4. **Wie gehe ich mit Fehlern in Aspose.Email-Vorgängen um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code und protokollieren Sie alle Ausnahmen zur Fehlerbehebung.
+**Wie gehe ich mit Fehlern in Aspose.Email-Vorgängen um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code und protokollieren Sie alle Ausnahmen zur Fehlerbehebung.
 
-5. **Kann ich vorhandene Header ändern, anstatt neue hinzuzufügen?**
-   - Ja, verwenden Sie die `Headers["header-name"] = "new-value"` Syntax zum Aktualisieren vorhandener Header.
+**Kann ich vorhandene Header ändern, anstatt neue hinzuzufügen?**  
+Ja, verwenden Sie die `Headers["header-name"] = "new-value"` Syntax zum Aktualisieren vorhandener Header.
 
 ## Ressourcen
 

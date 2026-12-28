@@ -166,16 +166,20 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projet
 
 ## Section FAQ
 
-1. **Comment gérer l’expiration des jetons ?**
-   - Utilisez le jeton d’actualisation pour obtenir de nouveaux jetons d’accès selon vos besoins.
-2. **Puis-je créer des contacts avec des champs personnalisés ?**
-   - Oui, Aspose.Email prend en charge une large gamme d’attributs de contact.
-3. **Que se passe-t-il si mes appels API échouent par intermittence ?**
-   - Implémentez la logique de nouvelle tentative et assurez la stabilité du réseau avant d’exécuter les requêtes.
-4. **Existe-t-il un support pour les environnements multilingues ?**
-   - Aspose.Email est conçu pour être polyvalent sur différentes plates-formes de développement.
-5. **Comment puis-je sécuriser les informations d’identification des clients ?**
-   - Stockez-les en toute sécurité à l’aide de variables d’environnement ou d’un système de coffre-fort sécurisé.
+**Comment gérer l’expiration des jetons ?**  
+Utilisez le jeton d’actualisation pour obtenir de nouveaux jetons d’accès selon vos besoins.
+
+**Puis-je créer des contacts avec des champs personnalisés ?**  
+Oui, Aspose.Email prend en charge une large gamme d’attributs de contact.
+
+**Que se passe-t-il si mes appels API échouent par intermittence ?**  
+Implémentez la logique de nouvelle tentative et assurez la stabilité du réseau avant d’exécuter les requêtes.
+
+**Existe-t-il un support pour les environnements multilingues ?**  
+Aspose.Email est conçu pour être polyvalent sur différentes plates-formes de développement.
+
+**Comment puis-je sécuriser les informations d’identification des clients ?**  
+Stockez-les en toute sécurité à l’aide de variables d’environnement ou d’un système de coffre-fort sécurisé.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

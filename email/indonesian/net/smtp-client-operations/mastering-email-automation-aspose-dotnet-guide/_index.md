@@ -134,20 +134,20 @@ Anda kini telah menguasai pembuatan dan pengiriman email dengan pemberitahuan pe
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang canggih untuk menangani pembuatan dan pengelolaan email secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang canggih untuk menangani pembuatan dan pengelolaan email secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara menangani pengiriman email yang gagal?**
-   - Gunakan opsi pemberitahuan pengiriman yang diatur di `MailMessage` untuk mengingatkan Anda tentang kegagalan.
+**Bagaimana cara menangani pengiriman email yang gagal?**  
+Gunakan opsi pemberitahuan pengiriman yang diatur di `MailMessage` untuk mengingatkan Anda tentang kegagalan.
 
-3. **Bisakah saya mengirim email massal menggunakan Aspose.Email?**
-   - Ya, konfigurasikan klien SMTP Anda untuk pengiriman batch dan kelola sumber daya secara efisien.
+**Bisakah saya mengirim email massal menggunakan Aspose.Email?**  
+Ya, konfigurasikan klien SMTP Anda untuk pengiriman batch dan kelola sumber daya secara efisien.
 
-4. **Untuk apa header MIME digunakan?**
-   - Mereka menyediakan informasi tambahan tentang email, seperti pemberitahuan pengiriman atau metadata khusus.
+**Untuk apa header MIME digunakan?**  
+Mereka menyediakan informasi tambahan tentang email, seperti pemberitahuan pengiriman atau metadata khusus.
 
-5. **Bagaimana cara mendapatkan uji coba gratis Aspose.Email?**
-   - Kunjungi situs web mereka untuk meminta lisensi sementara untuk tujuan evaluasi.
+**Bagaimana cara mendapatkan uji coba gratis Aspose.Email?**  
+Kunjungi situs web mereka untuk meminta lisensi sementara untuk tujuan evaluasi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Email .NET](https://reference.aspose.com/email/net/)

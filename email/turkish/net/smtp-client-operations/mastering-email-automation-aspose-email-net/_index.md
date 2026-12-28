@@ -140,16 +140,21 @@ Artık Aspose.Email for .NET'i uygulamanın temellerine hakim oldunuz. Bu kılav
 Uygulamanızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email .NET hangi platformları destekliyor?**
-   - .NET Core ve .NET 5+ dahil olmak üzere tüm önemli .NET framework'lerini destekler.
-2. **Aspose.Email'i büyük ölçekli e-posta işlemleri için kullanabilir miyim?**
-   - Evet, yüksek hacimli e-posta işlemlerini verimli bir şekilde gerçekleştirecek şekilde tasarlanmıştır.
-3. **Aspose.Email'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme seçenekleri mevcut; ancak tüm özellikleri kullanabilmek için lisans satın almanız gerekiyor.
-4. **SMTP bağlantı sorunlarını nasıl giderebilirim?**
-   - Sunucu ayrıntılarınızın ve kimlik bilgilerinizin doğru olduğundan emin olun. Ağ güvenlik duvarı ayarlarını kontrol edin.
-5. **Birden fazla hesaptan gelen e-postaları aynı anda ayrıştırabilir miyim?**
-   - Evet, ayrı başlatarak `ImapClient` veya `Pop3Client` Her hesap için örnekler.
+
+**Aspose.Email .NET hangi platformları destekliyor?**  
+.NET Core ve .NET 5+ dahil olmak üzere tüm önemli .NET framework'lerini destekler.
+
+**Aspose.Email'i büyük ölçekli e-posta işlemleri için kullanabilir miyim?**  
+Evet, yüksek hacimli e-posta işlemlerini verimli bir şekilde gerçekleştirecek şekilde tasarlanmıştır.
+
+**Aspose.Email'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme seçenekleri mevcut; ancak tüm özellikleri kullanabilmek için lisans satın almanız gerekiyor.
+
+**SMTP bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu ayrıntılarınızın ve kimlik bilgilerinizin doğru olduğundan emin olun. Ağ güvenlik duvarı ayarlarını kontrol edin.
+
+**Birden fazla hesaptan gelen e-postaları aynı anda ayrıştırabilir miyim?**  
+Evet, ayrı başlatarak `ImapClient` veya `Pop3Client` Her hesap için örnekler.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

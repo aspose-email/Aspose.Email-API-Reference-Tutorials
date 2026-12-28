@@ -133,20 +133,20 @@ Bereit für den nächsten Schritt? Entdecken Sie die offizielle Dokumentation un
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.Email für .NET?**
-   - Zum programmgesteuerten Verwalten von E-Mails, Kalendern und Kontakten auf Exchange-Servern.
+**Was ist die Hauptverwendung von Aspose.Email für .NET?**  
+Zum programmgesteuerten Verwalten von E-Mails, Kalendern und Kontakten auf Exchange-Servern.
 
-2. **Kann ich mit Aspose.Email mehrere Kontakte gleichzeitig abrufen?**
-   - Ja, Sie können eine Kontaktliste abrufen und diese durchlaufen, um Massenvorgänge durchzuführen.
+**Kann ich mit Aspose.Email mehrere Kontakte gleichzeitig abrufen?**  
+Ja, Sie können eine Kontaktliste abrufen und diese durchlaufen, um Massenvorgänge durchzuführen.
 
-3. **Ist es möglich, Kontakte beim Abrufen zu filtern?**
-   - Während die direkte Filterung im grundlegenden API-Aufruf nicht unterstützt wird, können Sie nach dem Abrufen aller Kontakte eine Logik in Ihrer Anwendung implementieren.
+**Ist es möglich, Kontakte beim Abrufen zu filtern?**  
+Während die direkte Filterung im grundlegenden API-Aufruf nicht unterstützt wird, können Sie nach dem Abrufen aller Kontakte eine Logik in Ihrer Anwendung implementieren.
 
-4. **Wie behandle ich Fehler bei der Verwendung von Aspose.Email für .NET?**
-   - Implementieren Sie die Ausnahmebehandlung mithilfe von Try-Catch-Blöcken und protokollieren Sie Fehlerdetails zur Fehlerbehebung.
+**Wie behandle ich Fehler bei der Verwendung von Aspose.Email für .NET?**  
+Implementieren Sie die Ausnahmebehandlung mithilfe von Try-Catch-Blöcken und protokollieren Sie Fehlerdetails zur Fehlerbehebung.
 
-5. **Was sind einige häufige Leistungsprobleme mit Aspose.Email?**
-   - Zu den häufigsten Problemen zählen übermäßige API-Aufrufe, unsachgemäße Ressourcenverwaltung und ineffiziente Datenverarbeitungsmethoden.
+**Was sind einige häufige Leistungsprobleme mit Aspose.Email?**  
+Zu den häufigsten Problemen zählen übermäßige API-Aufrufe, unsachgemäße Ressourcenverwaltung und ineffiziente Datenverarbeitungsmethoden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

@@ -155,16 +155,20 @@ To take the next step, explore more features offered by Aspose.Email for Java an
 
 ## FAQ Section
 
-1. **How do I handle attachments in emails using Aspose.Email?**
-   - Use `MailMessage`'s `addAttachment()` method to include files in your email.
-2. **Can I use OAuth 2.0 for authentication instead of a password?**
-   - Yes, configure the SMTP client with OAuth credentials following Gmail’s guidelines.
-3. **What are common errors when sending emails through Aspose.Email?**
-   - Common issues include incorrect server settings and network connectivity problems.
-4. **Is it possible to send HTML formatted emails?**
-   - Set `message.isBodyHtml(true);` to enable HTML content in your email body.
-5. **How can I handle large volumes of emails efficiently?**
-   - Consider implementing a queue system and sending emails asynchronously.
+**How do I handle attachments in emails using Aspose.Email?**  
+Use `MailMessage`'s `addAttachment()` method to include files in your email.
+
+**Can I use OAuth 2.0 for authentication instead of a password?**  
+Yes, configure the SMTP client with OAuth credentials following Gmail’s guidelines.
+
+**What are common errors when sending emails through Aspose.Email?**  
+Common issues include incorrect server settings and network connectivity problems.
+
+**Is it possible to send HTML formatted emails?**  
+Set `message.isBodyHtml(true);` to enable HTML content in your email body.
+
+**How can I handle large volumes of emails efficiently?**  
+Consider implementing a queue system and sending emails asynchronously.
 
 ## Resources
 

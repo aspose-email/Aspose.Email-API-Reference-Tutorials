@@ -189,14 +189,14 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara TLS dan SSL?**
-   - Keduanya adalah protokol enkripsi; namun, TLS adalah versi SSL yang lebih aman.
+**Apa perbedaan antara TLS dan SSL?**  
+Keduanya adalah protokol enkripsi; namun, TLS adalah versi SSL yang lebih aman.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET dengan protokol email lain seperti POP3?**
-   - Ya, Aspose.Email mendukung berbagai protokol termasuk POP3, SMTP, dan Exchange Web Services (EWS).
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dengan protokol email lain seperti POP3?**  
+Ya, Aspose.Email mendukung berbagai protokol termasuk POP3, SMTP, dan Exchange Web Services (EWS).
 
-3. **Bagaimana cara menangani kesalahan saat menghubungkan ke server IMAP?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan menerapkan logika percobaan ulang untuk masalah terkait jaringan.
+**Bagaimana cara menangani kesalahan saat menghubungkan ke server IMAP?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan menerapkan logika percobaan ulang untuk masalah terkait jaringan.
 
-4. **Apakah mungkin untuk mengunduh lampiran dengan Aspose.Email .NET?**
-   - Tentu saja! Anda dapat mengambil dan menyimpan lampiran email menggunakan API Aspose.Email.
+**Apakah mungkin untuk mengunduh lampiran dengan Aspose.Email .NET?**  
+Tentu saja! Anda dapat mengambil dan menyimpan lampiran email menggunakan API Aspose.Email.

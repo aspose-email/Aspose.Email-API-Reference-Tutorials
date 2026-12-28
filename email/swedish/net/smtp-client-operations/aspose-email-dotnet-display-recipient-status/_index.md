@@ -115,16 +115,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man läser och vi
 Redo att implementera detta i dina projekt? Börja med att testa med en exempelfil och utforska ytterligare funktioner som erbjuds av Aspose.Email.
 
 ## FAQ-sektion
-1. **Vad är MAPI?**  
-   MAPI (Messaging Application Programming Interface) är ett protokoll som används för e-posthantering, särskilt i Microsoft Outlook.
-2. **Hur hanterar jag olika mottagarstatusvärden?**  
-   Kontrollera `RecipientTrackStatus` egenskap mot definierade enums för att avgöra om de accepterade, avböjde eller inte svarade.
-3. **Kan detta integreras med andra plattformar?**  
-   Ja, Aspose.Email kan integreras med olika system, inklusive CRM och projektledningsverktyg.
-4. **Vilka är de bästa metoderna för minneshantering i .NET när man använder Aspose.Email?**  
-   Kassera objekt på rätt sätt och hantera undantag för att säkerställa effektiv resursanvändning.
-5. **Hur felsöker jag problem med filsökvägar?**  
-   Kontrollera att den angivna katalogen finns och att ditt program har läs-/skrivbehörighet.
+
+**Vad är MAPI?**  
+MAPI (Messaging Application Programming Interface) är ett protokoll som används för e-posthantering, särskilt i Microsoft Outlook.
+
+**Hur hanterar jag olika mottagarstatusvärden?**  
+Kontrollera `RecipientTrackStatus` egenskap mot definierade enums för att avgöra om de accepterade, avböjde eller inte svarade.
+
+**Kan detta integreras med andra plattformar?**  
+Ja, Aspose.Email kan integreras med olika system, inklusive CRM och projektledningsverktyg.
+
+**Vilka är de bästa metoderna för minneshantering i .NET när man använder Aspose.Email?**  
+Kassera objekt på rätt sätt och hantera undantag för att säkerställa effektiv resursanvändning.
+
+**Hur felsöker jag problem med filsökvägar?**  
+Kontrollera att den angivna katalogen finns och att ditt program har läs-/skrivbehörighet.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

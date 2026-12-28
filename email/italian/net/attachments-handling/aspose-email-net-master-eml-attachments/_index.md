@@ -135,16 +135,21 @@ In questo tutorial, hai imparato come caricare e gestire in modo efficiente gli 
 **Prossimi passi**: sperimenta diversi tipi di file di posta elettronica o esplora le funzionalità aggiuntive offerte da Aspose.Email per migliorare ulteriormente le tue applicazioni.
 
 ## Sezione FAQ
-1. **Come gestire gli allegati di grandi dimensioni?**
-   - Si consiglia di utilizzare tecniche di streaming e di monitorare l'utilizzo della memoria.
-2. **Posso utilizzare Aspose.Email per .NET in progetti commerciali?**
-   - Sì, ma assicurati di avere la licenza appropriata.
-3. **Quali sono i problemi più comuni durante il caricamento dei file EML?**
-   - Errori nel percorso del file o specifiche di formato errate possono causare guasti.
-4. **Sono supportati altri formati di posta elettronica oltre a EML?**
-   - Aspose.Email supporta vari formati, tra cui MSG e MHTML.
-5. **Come posso ottenere assistenza per la risoluzione dei problemi?**
-   - Visita il [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10) per l'assistenza alla comunità.
+
+**Come gestire gli allegati di grandi dimensioni?**  
+Si consiglia di utilizzare tecniche di streaming e di monitorare l'utilizzo della memoria.
+
+**Posso utilizzare Aspose.Email per .NET in progetti commerciali?**  
+Sì, ma assicurati di avere la licenza appropriata.
+
+**Quali sono i problemi più comuni durante il caricamento dei file EML?**  
+Errori nel percorso del file o specifiche di formato errate possono causare guasti.
+
+**Sono supportati altri formati di posta elettronica oltre a EML?**  
+Aspose.Email supporta vari formati, tra cui MSG e MHTML.
+
+**Come posso ottenere assistenza per la risoluzione dei problemi?**  
+Visita il [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10) per l'assistenza alla comunità.
 
 ## Risorse
 - **Documentazione**: Esplora le guide approfondite su [Documentazione di Aspose](https://reference.aspose.com/email/net/).

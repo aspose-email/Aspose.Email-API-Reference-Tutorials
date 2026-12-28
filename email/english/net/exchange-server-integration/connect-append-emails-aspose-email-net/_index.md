@@ -169,16 +169,21 @@ In this tutorial, you've learned how to connect to an IMAP server using Aspose.E
 To continue exploring Aspose.Email's features, consider delving into additional functionalities such as fetching and processing emails from servers.
 
 ## FAQ Section
-1. **What are the prerequisites for using Aspose.Email?**
-   - You need a basic understanding of C# and a .NET development environment.
-2. **How do I obtain a license for Aspose.Email?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to buy or request a temporary license.
-3. **Can I use Aspose.Email with other email protocols like POP3?**
-   - Yes, Aspose.Email supports various protocols including POP3 and SMTP.
-4. **What should I do if I encounter connection issues?**
-   - Verify your network settings and ensure the IMAP server is accessible on port 993.
-5. **How can I handle large volumes of email with Aspose.Email?**
-   - Consider batch processing and efficient resource management for optimal performance.
+
+**What are the prerequisites for using Aspose.Email?**  
+You need a basic understanding of C# and a .NET development environment.
+
+**How do I obtain a license for Aspose.Email?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to buy or request a temporary license.
+
+**Can I use Aspose.Email with other email protocols like POP3?**  
+Yes, Aspose.Email supports various protocols including POP3 and SMTP.
+
+**What should I do if I encounter connection issues?**  
+Verify your network settings and ensure the IMAP server is accessible on port 993.
+
+**How can I handle large volumes of email with Aspose.Email?**  
+Consider batch processing and efficient resource management for optimal performance.
 
 ## Resources
 - [Aspose Email Documentation](https://reference.aspose.com/email/net/)

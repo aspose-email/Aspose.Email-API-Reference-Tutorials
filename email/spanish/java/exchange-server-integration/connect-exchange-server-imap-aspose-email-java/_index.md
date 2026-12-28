@@ -176,20 +176,20 @@ Esta guía le proporciona los conocimientos necesarios para conectarse a un serv
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Email Java?**
-   - Se utiliza para tareas de gestión de correo electrónico, como conectarse a servidores a través de IMAP y procesar correos electrónicos.
+**¿Para qué se utiliza Aspose.Email Java?**  
+Se utiliza para tareas de gestión de correo electrónico, como conectarse a servidores a través de IMAP y procesar correos electrónicos.
 
-2. **¿Cómo manejo los errores durante la conexión?**
-   - Utilice bloques try-catch alrededor de su código de conexión para administrar con elegancia las excepciones y registrar problemas.
+**¿Cómo manejo los errores durante la conexión?**  
+Utilice bloques try-catch alrededor de su código de conexión para administrar con elegancia las excepciones y registrar problemas.
 
-3. **¿Se puede utilizar Aspose.Email Java con otros protocolos además de IMAP?**
-   - Sí, también admite POP3 y SMTP para diferentes tareas de gestión de correo electrónico.
+**¿Se puede utilizar Aspose.Email Java con otros protocolos además de IMAP?**  
+Sí, también admite POP3 y SMTP para diferentes tareas de gestión de correo electrónico.
 
-4. **¿Existe un límite en la cantidad de mensajes que puedo recuperar a la vez?**
-   - Si bien no existe un límite estricto, tenga en cuenta el rendimiento y la carga del servidor al obtener grandes cantidades de correos electrónicos.
+**¿Existe un límite en la cantidad de mensajes que puedo recuperar a la vez?**  
+Si bien no existe un límite estricto, tenga en cuenta el rendimiento y la carga del servidor al obtener grandes cantidades de correos electrónicos.
 
-5. **¿Cómo administro las licencias para Aspose.Email Java?**
-   - Obtenga una prueba gratuita o compre una licencia desde su sitio web y aplíquela utilizando el `License` clase en su aplicación.
+**¿Cómo administro las licencias para Aspose.Email Java?**  
+Obtenga una prueba gratuita o compre una licencia desde su sitio web y aplíquela utilizando el `License` clase en su aplicación.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

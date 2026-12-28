@@ -108,16 +108,21 @@ Dieses Tutorial hat Sie durch das Extrahieren des Headers „Content-Description
 **Nächste Schritte**Entdecken Sie zusätzliche Funktionen von Aspose.Email oder andere Funktionalitäten wie die Handhabung eingebetteter Bilder in E-Mails.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email?**
-   - Eine umfassende Bibliothek zur E-Mail-Verarbeitung in .NET-Anwendungen.
-2. **Wie gehe ich mit Anhängen ohne „Inhaltsbeschreibung“ um?**
-   - Implementieren Sie Fallback-Mechanismen wie Protokollierung oder manuelle Überprüfungsflags.
-3. **Kann ich mit Aspose.Email andere Header extrahieren?**
-   - Ja, greifen Sie auf verschiedene Header zu, indem Sie deren Namen in der `Headers` Sammlung.
-4. **Was soll ich tun, wenn ein Anhang fehlt?**
-   - Integrieren Sie eine Fehlerbehandlung, um E-Mails ohne Anhänge problemlos zu verwalten.
-5. **Ist Aspose.Email für groß angelegte Anwendungen geeignet?**
-   - Auf jeden Fall, aber berücksichtigen Sie Leistungsoptimierungen und bewährte Methoden zur Ressourcenverwaltung.
+
+**Was ist Aspose.Email?**  
+Eine umfassende Bibliothek zur E-Mail-Verarbeitung in .NET-Anwendungen.
+
+**Wie gehe ich mit Anhängen ohne „Inhaltsbeschreibung“ um?**  
+Implementieren Sie Fallback-Mechanismen wie Protokollierung oder manuelle Überprüfungsflags.
+
+**Kann ich mit Aspose.Email andere Header extrahieren?**  
+Ja, greifen Sie auf verschiedene Header zu, indem Sie deren Namen in der `Headers` Sammlung.
+
+**Was soll ich tun, wenn ein Anhang fehlt?**  
+Integrieren Sie eine Fehlerbehandlung, um E-Mails ohne Anhänge problemlos zu verwalten.
+
+**Ist Aspose.Email für groß angelegte Anwendungen geeignet?**  
+Auf jeden Fall, aber berücksichtigen Sie Leistungsoptimierungen und bewährte Methoden zur Ressourcenverwaltung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email .NET-Referenz](https://reference.aspose.com/email/net/)

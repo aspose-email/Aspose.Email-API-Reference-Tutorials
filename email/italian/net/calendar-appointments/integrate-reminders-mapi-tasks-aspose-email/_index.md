@@ -109,20 +109,21 @@ In questo tutorial, hai imparato come aggiungere promemoria alle attività MAPI 
 Esplora ulteriori funzionalità di Aspose.Email per .NET e valuta la possibilità di integrarlo con altri sistemi per ottenere soluzioni complete di automazione della posta elettronica.
 
 ## Sezione FAQ
-**D1: Come faccio a impostare un promemoria per un orario specifico?**
-- Imposta il `ReminderTime` proprietà all'orario di notifica desiderato.
 
-**D2: Posso disattivare i promemoria dopo averli impostati?**
-- Sì, basta impostare `ReminderSet` a falso.
+**D1: Come faccio a impostare un promemoria per un orario specifico?**  
+Imposta il `ReminderTime` proprietà all'orario di notifica desiderato.
 
-**D3: Quali sono alcuni errori comuni quando si utilizza Aspose.Email?**
-- Tra i problemi più comuni rientrano percorsi di directory errati e versioni di librerie incompatibili.
+**D2: Posso disattivare i promemoria dopo averli impostati?**  
+Sì, basta impostare `ReminderSet` a falso.
 
-**D4: Come posso integrarlo con altri sistemi?**
-- Utilizza l'API di Aspose.Email per connetterti a vari client e servizi di posta elettronica.
+**D3: Quali sono alcuni errori comuni quando si utilizza Aspose.Email?**  
+Tra i problemi più comuni rientrano percorsi di directory errati e versioni di librerie incompatibili.
 
-**D5: Ci sono limitazioni al numero di promemoria?**
-- Non ci sono limitazioni specifiche, ma è necessario garantire una gestione efficiente della memoria.
+**D4: Come posso integrarlo con altri sistemi?**  
+Utilizza l'API di Aspose.Email per connetterti a vari client e servizi di posta elettronica.
+
+**D5: Ci sono limitazioni al numero di promemoria?**  
+Non ci sono limitazioni specifiche, ma è necessario garantire una gestione efficiente della memoria.
 
 ## Risorse
 Per ulteriori informazioni e risorse, visitare:

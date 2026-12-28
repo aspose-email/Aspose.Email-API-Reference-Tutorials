@@ -134,20 +134,20 @@ Gotowy do rozpoczęcia wdrażania? Zanurz się głębiej w [Dokumentacja Aspose.
 
 ## Sekcja FAQ
 
-1. **Do czego służy format TNEF?**
-   - TNEF to format, który kapsułkuje wiadomości e-mail, aby zachować ich właściwości w różnych klientach poczty e-mail i zapewnić spójny wygląd.
+**Do czego służy format TNEF?**  
+TNEF to format, który kapsułkuje wiadomości e-mail, aby zachować ich właściwości w różnych klientach poczty e-mail i zapewnić spójny wygląd.
 
-2. **Czy Aspose.Email może wydajnie obsługiwać duże partie wiadomości e-mail?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i przetwarzaniu asynchronicznym może on efektywnie obsługiwać duże wolumeny.
+**Czy Aspose.Email może wydajnie obsługiwać duże partie wiadomości e-mail?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i przetwarzaniu asynchronicznym może on efektywnie obsługiwać duże wolumeny.
 
-3. **Czy bezpłatna wersja próbna jest wystarczająca do celów testowych?**
-   - Oczywiście! Bezpłatna wersja próbna zapewnia pełny dostęp do funkcji, co czyni ją idealną do oceny.
+**Czy bezpłatna wersja próbna jest wystarczająca do celów testowych?**  
+Oczywiście! Bezpłatna wersja próbna zapewnia pełny dostęp do funkcji, co czyni ją idealną do oceny.
 
-4. **Jak ubiegać się o tymczasową licencję?**
-   - Zastosuj tymczasową licencję, postępując zgodnie z instrukcjami w [Dokumentacja Aspose](https://purchase.aspose.com/temporary-license/).
+**Jak ubiegać się o tymczasową licencję?**  
+Zastosuj tymczasową licencję, postępując zgodnie z instrukcjami w [Dokumentacja Aspose](https://purchase.aspose.com/temporary-license/).
 
-5. **Jakie są najczęstsze pułapki podczas konwersji?**
-   - Upewnij się, że ścieżki do plików są poprawne i obsługuj wyjątki, aby wychwycić wszelkie problemy z dostępem do plików lub ich zawartością.
+**Jakie są najczęstsze pułapki podczas konwersji?**  
+Upewnij się, że ścieżki do plików są poprawne i obsługuj wyjątki, aby wychwycić wszelkie problemy z dostępem do plików lub ich zawartością.
 
 ## Zasoby
 

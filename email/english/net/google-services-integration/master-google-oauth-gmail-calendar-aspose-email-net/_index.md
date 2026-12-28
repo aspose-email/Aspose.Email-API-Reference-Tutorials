@@ -157,20 +157,21 @@ You've learned how to implement Google OAuth authentication and perform calendar
 **Next Steps**: Explore further functionalities of Aspose.Email or integrate it with systems like Microsoft Outlook or custom CRM solutions.
 
 ## FAQ Section
-1. **What is the difference between access tokens and refresh tokens in OAuth?**
-   - Access tokens are used for API requests, while refresh tokens renew expired access tokens without user intervention.
 
-2. **Can I use Aspose.Email to manage emails other than Gmail?**
-   - Yes, it supports various email services like Outlook, Yahoo Mail, and more.
+**What is the difference between access tokens and refresh tokens in OAuth?**  
+Access tokens are used for API requests, while refresh tokens renew expired access tokens without user intervention.
 
-3. **How do I handle OAuth errors with Google APIs?**
-   - Ensure your credentials are valid and that necessary permissions are enabled in the Google Developer Console.
+**Can I use Aspose.Email to manage emails other than Gmail?**  
+Yes, it supports various email services like Outlook, Yahoo Mail, and more.
 
-4. **What should I do if I encounter performance issues with Aspose.Email?**
-   - Optimize API usage and manage resources efficiently as discussed in the Performance Considerations section.
+**How do I handle OAuth errors with Google APIs?**  
+Ensure your credentials are valid and that necessary permissions are enabled in the Google Developer Console.
 
-5. **Is it possible to schedule recurring appointments using Aspose.Email?**
-   - Yes, define recurrence rules when creating an appointment object.
+**What should I do if I encounter performance issues with Aspose.Email?**  
+Optimize API usage and manage resources efficiently as discussed in the Performance Considerations section.
+
+**Is it possible to schedule recurring appointments using Aspose.Email?**  
+Yes, define recurrence rules when creating an appointment object.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

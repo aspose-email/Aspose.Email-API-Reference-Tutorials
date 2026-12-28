@@ -154,20 +154,21 @@ Siguiendo esta guía, ha aprendido a conectarse a un servidor IMAP con Aspose.Em
 - Explore las capacidades de Aspose.Email para el procesamiento y la automatización del correo electrónico.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el beneficio principal de utilizar un proxy SOCKS con Aspose.Email?**  
-   Un proxy SOCKS permite un acceso indirecto y seguro a los servidores de correo electrónico, mejorando la privacidad y la seguridad en diferentes redes.
 
-2. **¿Cómo manejo las excepciones al acceder a carpetas a través de un proxy?**  
-   Utilice bloques try-catch para gestionar con elegancia errores como problemas de red o fallas de autenticación.
+**¿Cuál es el beneficio principal de utilizar un proxy SOCKS con Aspose.Email?**  
+Un proxy SOCKS permite un acceso indirecto y seguro a los servidores de correo electrónico, mejorando la privacidad y la seguridad en diferentes redes.
 
-3. **¿Se puede utilizar Aspose.Email para tareas de automatización de correo electrónico?**  
-   Sí, es muy adecuado para automatizar tareas como enviar correos electrónicos, administrar archivos adjuntos y organizar el contenido de la bandeja de entrada.
+**¿Cómo manejo las excepciones al acceder a carpetas a través de un proxy?**  
+Utilice bloques try-catch para gestionar con elegancia errores como problemas de red o fallas de autenticación.
 
-4. **¿Cuáles son los requisitos previos para utilizar Aspose.Email con .NET?**  
-   Necesitará un conocimiento básico de C# y .NET, junto con acceso a un servidor IMAP y un entorno de desarrollo.
+**¿Se puede utilizar Aspose.Email para tareas de automatización de correo electrónico?**  
+Sí, es muy adecuado para automatizar tareas como enviar correos electrónicos, administrar archivos adjuntos y organizar el contenido de la bandeja de entrada.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Email?**  
-   Visita el [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y referencias API.
+**¿Cuáles son los requisitos previos para utilizar Aspose.Email con .NET?**  
+Necesitará un conocimiento básico de C# y .NET, junto con acceso a un servidor IMAP y un entorno de desarrollo.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Email?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y referencias API.
 
 ## Recursos
 - Documentación: [Documentación de Aspose Email .NET](https://reference.aspose.com/email/net/)

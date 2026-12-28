@@ -160,20 +160,20 @@ Bu eğitim, bir Exchange Server'a bağlanma, e-posta oluşturma ve ekleme ve EWS
 
 ## SSS Bölümü
 
-1. **Exchange Web Hizmetleri (EWS) Nedir?**
-   - EWS, Exchange Server işlevlerine programlı erişim sağlayarak e-postalar, takvimler, kişiler vb. ile etkileşim kurulmasını sağlar.
+**Exchange Web Hizmetleri (EWS) Nedir?**  
+EWS, Exchange Server işlevlerine programlı erişim sağlayarak e-postalar, takvimler, kişiler vb. ile etkileşim kurulmasını sağlar.
 
-2. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
 
-3. **Aspose.Email'i çok iş parçacıklı bir ortamda kullanabilir miyim?**
-   - Evet, ancak iş parçacıkları arasındaki çakışmaları önlemek için örnekleri düzgün bir şekilde yönetin.
+**Aspose.Email'i çok iş parçacıklı bir ortamda kullanabilir miyim?**  
+Evet, ancak iş parçacıkları arasındaki çakışmaları önlemek için örnekleri düzgün bir şekilde yönetin.
 
-4. **Exchange Server'a bağlanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Bağlantı hatalarına ağ bağlantısı sorunları, hatalı kimlik bilgileri veya sunucunun kapalı kalması neden olabilir.
+**Exchange Server'a bağlanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Bağlantı hatalarına ağ bağlantısı sorunları, hatalı kimlik bilgileri veya sunucunun kapalı kalması neden olabilir.
 
-5. **Aspose.Email ile e-posta işleme performansını nasıl optimize edebilirim?**
-   - Verimliliği artırmak için asenkron işlemleri ve uygun kaynak yönetimi tekniklerini kullanın.
+**Aspose.Email ile e-posta işleme performansını nasıl optimize edebilirim?**  
+Verimliliği artırmak için asenkron işlemleri ve uygun kaynak yönetimi tekniklerini kullanın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

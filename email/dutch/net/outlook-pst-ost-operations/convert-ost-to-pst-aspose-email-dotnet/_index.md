@@ -137,20 +137,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing en verbeter uw databeh
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen OST- en PST-bestanden?**  
-   - OST-bestanden (Offline Storage Table) worden gebruikt voor offline toegang in Microsoft Outlook, terwijl PST-bestanden (Personal Storage Table) standaardindelingen zijn voor het opslaan van e-mailberichten en andere items.
+**Wat is het verschil tussen OST- en PST-bestanden?**  
+OST-bestanden (Offline Storage Table) worden gebruikt voor offline toegang in Microsoft Outlook, terwijl PST-bestanden (Personal Storage Table) standaardindelingen zijn voor het opslaan van e-mailberichten en andere items.
 
-2. **Kan ik grote OST-bestanden converteren zonder prestatieproblemen?**  
-   - Ja, met goed geheugenbeheer en de mogelijkheid om het bestand in segmenten te verwerken, kunt u grotere OST-bestanden efficiënter verwerken.
+**Kan ik grote OST-bestanden converteren zonder prestatieproblemen?**  
+Ja, met goed geheugenbeheer en de mogelijkheid om het bestand in segmenten te verwerken, kunt u grotere OST-bestanden efficiënter verwerken.
 
-3. **Heb ik een licentie nodig om Aspose.Email te gebruiken?**  
-   - Er is een gratis proefversie beschikbaar voor de basisfuncties. Voor volledige toegang raden wij u echter aan een licentie aan te schaffen of een tijdelijke licentie aan te vragen.
+**Heb ik een licentie nodig om Aspose.Email te gebruiken?**  
+Er is een gratis proefversie beschikbaar voor de basisfuncties. Voor volledige toegang raden wij u echter aan een licentie aan te schaffen of een tijdelijke licentie aan te vragen.
 
-4. **Wat zijn de meest voorkomende fouten tijdens de conversie?**  
-   - Veelvoorkomende problemen zijn onder meer bestandsbeschadiging en machtigingsfouten. Controleer altijd de integriteit van uw bestanden en de mapmachtigingen.
+**Wat zijn de meest voorkomende fouten tijdens de conversie?**  
+Veelvoorkomende problemen zijn onder meer bestandsbeschadiging en machtigingsfouten. Controleer altijd de integriteit van uw bestanden en de mapmachtigingen.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**  
-   - Houd uw bibliotheek up-to-date, beheer bronnen effectief en overweeg om grote bestanden in delen te verwerken om de prestaties te verbeteren.
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**  
+Houd uw bibliotheek up-to-date, beheer bronnen effectief en overweeg om grote bestanden in delen te verwerken om de prestaties te verbeteren.
 
 ## Bronnen
 

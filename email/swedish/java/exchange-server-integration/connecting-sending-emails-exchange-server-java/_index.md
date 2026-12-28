@@ -164,16 +164,20 @@ Utforska ytterligare funktioner som erbjuds av Aspose.Email, såsom att ta emot 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för Java?**
-   - Ett omfattande bibliotek för e-posthantering som stöder att skicka, ta emot och bearbeta e-postmeddelanden med olika protokoll, inklusive EWS.
-2. **Hur kan jag få en testlicens för Aspose.Email?**
-   - Besök [Aspose gratis provsida](https://releases.aspose.com/email/java/) för att ladda ner en tillfällig licens.
-3. **Kan jag använda det här biblioteket med andra Java-ramverk som Spring eller Hibernate?**
-   - Ja, du kan integrera Aspose.Email sömlöst i alla Java-baserade applikationsramverk.
-4. **Vilka är de vanligaste problemen när man ansluter till en Exchange Server?**
-   - Felaktiga server-URL:er, ogiltiga inloggningsuppgifter och problem med nätverksanslutningen är vanliga problem.
-5. **Hur felsöker jag misslyckade e-postleveranser?**
-   - Kontrollera loggarna för felmeddelanden, verifiera serverstatus och se till att ditt e-postinnehåll följer standardformaten.
+**Vad är Aspose.Email för Java?**  
+Ett omfattande bibliotek för e-posthantering som stöder att skicka, ta emot och bearbeta e-postmeddelanden med olika protokoll, inklusive EWS.
+
+**Hur kan jag få en testlicens för Aspose.Email?**  
+Besök [Aspose gratis provsida](https://releases.aspose.com/email/java/) för att ladda ner en tillfällig licens.
+
+**Kan jag använda det här biblioteket med andra Java-ramverk som Spring eller Hibernate?**  
+Ja, du kan integrera Aspose.Email sömlöst i alla Java-baserade applikationsramverk.
+
+**Vilka är de vanligaste problemen när man ansluter till en Exchange Server?**  
+Felaktiga server-URL:er, ogiltiga inloggningsuppgifter och problem med nätverksanslutningen är vanliga problem.
+
+**Hur felsöker jag misslyckade e-postleveranser?**  
+Kontrollera loggarna för felmeddelanden, verifiera serverstatus och se till att ditt e-postinnehåll följer standardformaten.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)

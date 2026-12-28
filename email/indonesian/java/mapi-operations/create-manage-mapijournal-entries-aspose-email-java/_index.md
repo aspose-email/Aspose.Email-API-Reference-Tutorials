@@ -173,16 +173,21 @@ Anda kini telah mempelajari cara menggunakan Aspose.Email untuk Java guna membua
 Pertimbangkan untuk menjelajahi fitur Aspose.Email lainnya, seperti memanipulasi acara kalender atau mengintegrasikan dengan layanan Outlook.
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah lampiran?**
-   - Pastikan jalur berkas sudah benar dan berkas ada di lokasi yang ditentukan.
-2. **Bagaimana jika berkas PST saya berukuran besar?**
-   - Pertimbangkan untuk membagi entri menjadi beberapa PST untuk kinerja yang lebih baik.
-3. **Bisakah saya menggunakan ini dengan format email lain?**
-   - Ya, Aspose.Email mendukung berbagai format; periksa dokumentasi untuk detailnya.
-4. **Apakah ada batasan jumlah lampiran?**
-   - Batasan praktisnya bergantung pada kapasitas memori dan ukuran file sistem Anda.
-5. **Bagaimana cara menangani pengecualian di Aspose.Email?**
-   - Gunakan blok try-catch untuk mengelola potensi IOExceptions atau pengecualian lainnya.
+
+**Bagaimana cara memecahkan masalah lampiran?**  
+Pastikan jalur berkas sudah benar dan berkas ada di lokasi yang ditentukan.
+
+**Bagaimana jika berkas PST saya berukuran besar?**  
+Pertimbangkan untuk membagi entri menjadi beberapa PST untuk kinerja yang lebih baik.
+
+**Bisakah saya menggunakan ini dengan format email lain?**  
+Ya, Aspose.Email mendukung berbagai format; periksa dokumentasi untuk detailnya.
+
+**Apakah ada batasan jumlah lampiran?**  
+Batasan praktisnya bergantung pada kapasitas memori dan ukuran file sistem Anda.
+
+**Bagaimana cara menangani pengecualian di Aspose.Email?**  
+Gunakan blok try-catch untuk mengelola potensi IOExceptions atau pengecualian lainnya.
 
 ## Sumber daya
 - **Dokumentasi**: [API Java Email Aspose](https://reference.aspose.com/email/java/)

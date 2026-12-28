@@ -130,16 +130,21 @@ W tym samouczku nauczyłeś się, jak ustawić ustawienia regionalne dla bieżą
 Gotowy do wdrożenia tych rozwiązań? Wypróbuj opisane powyżej kroki i zintegruj je ze swoimi projektami!
 
 ## Sekcja FAQ
-1. **Jak ustawić konkretną lokalizację dla mojej aplikacji Java korzystającej z Aspose.Email?**
-   - Używać `CurrentThreadSettings.setLocale()` z żądanym ciągiem ustawień regionalnych, np. „en-US”.
-2. **Czy mogę używać Aspose.Email do przetwarzania wsadowego wiadomości e-mail?**
-   - Tak, jest on zaprojektowany do wydajnego wykonywania operacji masowych.
-3. **Co się stanie, jeśli utworzenie pliku PST nie powiedzie się z powodu niewystarczających uprawnień?**
-   - Upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonej ścieżce katalogu.
-4. **W jaki sposób mogę uzyskać tymczasową licencję na Aspose.Email Java?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą funkcji Aspose.Email?**
-   - Sprawdź kompleksową [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/).
+
+**Jak ustawić konkretną lokalizację dla mojej aplikacji Java korzystającej z Aspose.Email?**  
+Używać `CurrentThreadSettings.setLocale()` z żądanym ciągiem ustawień regionalnych, np. „en-US”.
+
+**Czy mogę używać Aspose.Email do przetwarzania wsadowego wiadomości e-mail?**  
+Tak, jest on zaprojektowany do wydajnego wykonywania operacji masowych.
+
+**Co się stanie, jeśli utworzenie pliku PST nie powiedzie się z powodu niewystarczających uprawnień?**  
+Upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonej ścieżce katalogu.
+
+**W jaki sposób mogę uzyskać tymczasową licencję na Aspose.Email Java?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą funkcji Aspose.Email?**  
+Sprawdź kompleksową [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/).
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj wszystkie funkcjonalności [Tutaj](https://reference.aspose.com/email/java/).

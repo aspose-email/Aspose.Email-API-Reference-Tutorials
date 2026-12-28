@@ -133,20 +133,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memverifikasi apakah server saya mendukung TLS?**
-   - Tanyakan pada penyedia email atau dokumentasi server Anda untuk protokol dan port yang didukung.
+**Bagaimana cara memverifikasi apakah server saya mendukung TLS?**  
+Tanyakan pada penyedia email atau dokumentasi server Anda untuk protokol dan port yang didukung.
 
-2. **Apa yang harus saya lakukan jika saya menemukan kesalahan autentikasi?**
-   - Pastikan kredensialnya benar dan cocok dengan yang digunakan oleh klien IMAP lain seperti Thunderbird atau Outlook.
+**Apa yang harus saya lakukan jika saya menemukan kesalahan autentikasi?**  
+Pastikan kredensialnya benar dan cocok dengan yang digunakan oleh klien IMAP lain seperti Thunderbird atau Outlook.
 
-3. **Bisakah saya menyesuaikan opsi keamanan lebih lanjut?**
-   - Ya, jelajahi `SecurityOptions` untuk menyempurnakan pengaturan koneksi Anda berdasarkan persyaratan server tertentu.
+**Bisakah saya menyesuaikan opsi keamanan lebih lanjut?**  
+Ya, jelajahi `SecurityOptions` untuk menyempurnakan pengaturan koneksi Anda berdasarkan persyaratan server tertentu.
 
-4. **Mengapa mode multi-koneksi penting untuk kinerja?**
-   - Fitur ini memungkinkan pengambilan beberapa email secara serentak, mengurangi waktu tunggu, dan meningkatkan hasil dalam aplikasi yang memproses data email dalam jumlah besar.
+**Mengapa mode multi-koneksi penting untuk kinerja?**  
+Fitur ini memungkinkan pengambilan beberapa email secara serentak, mengurangi waktu tunggu, dan meningkatkan hasil dalam aplikasi yang memproses data email dalam jumlah besar.
 
-5. **Bagaimana jika saya memerlukan versi Aspose.Email yang berbeda?**
-   - Kunjungi [Unduhan Aspose](https://releases.aspose.com/email/java/) halaman untuk menemukan versi lain atau memeriksa pembaruan di [Halaman Pembelian](https://purchase.aspose.com/buy).
+**Bagaimana jika saya memerlukan versi Aspose.Email yang berbeda?**  
+Kunjungi [Unduhan Aspose](https://releases.aspose.com/email/java/) halaman untuk menemukan versi lain atau memeriksa pembaruan di [Halaman Pembelian](https://purchase.aspose.com/buy).
 
 ## Sumber daya
 

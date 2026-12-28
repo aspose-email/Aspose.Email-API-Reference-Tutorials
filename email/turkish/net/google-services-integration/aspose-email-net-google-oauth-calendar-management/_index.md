@@ -157,20 +157,20 @@ Daha sonra, Aspose.Email'in ek özelliklerini keşfetmeyi veya uygulamanızın y
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - OAuth kimlik doğrulaması ve Google Takvim yönetimi de dahil olmak üzere e-posta işleme işlevleri sağlayan bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+OAuth kimlik doğrulaması ve Google Takvim yönetimi de dahil olmak üzere e-posta işleme işlevleri sağlayan bir kütüphane.
 
-2. **Yenileme jetonunu nasıl alabilirim?**
-   - Kullanın `GoogleOAuthHelper.GetAccessToken` hem erişim hem de yenileme belirteçlerini almak için bir yöntem.
+**Yenileme jetonunu nasıl alabilirim?**  
+Kullanın `GoogleOAuthHelper.GetAccessToken` hem erişim hem de yenileme belirteçlerini almak için bir yöntem.
 
-3. **Birden fazla takvimi aynı anda güncelleyebilir miyim?**
-   - Aspose.Email işlem başına bir takvim işlerken, toplu güncellemeler için takvim kimlikleri arasında geçiş yapabilirsiniz.
+**Birden fazla takvimi aynı anda güncelleyebilir miyim?**  
+Aspose.Email işlem başına bir takvim işlerken, toplu güncellemeler için takvim kimlikleri arasında geçiş yapabilirsiniz.
 
-4. **Erişim belirtecimin süresi dolarsa ne yapmalıyım?**
-   - Yeni bir erişim belirteci almak için yenileme belirtecini kullanın ve şunu çağırın: `GoogleOAuthHelper.GetAccessToken` Tekrar.
+**Erişim belirtecimin süresi dolarsa ne yapmalıyım?**  
+Yeni bir erişim belirteci almak için yenileme belirtecini kullanın ve şunu çağırın: `GoogleOAuthHelper.GetAccessToken` Tekrar.
 
-5. **Aspose.Email özelliklerinin daha fazla örneğini nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Aspose.Email özelliklerinin daha fazla örneğini nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 

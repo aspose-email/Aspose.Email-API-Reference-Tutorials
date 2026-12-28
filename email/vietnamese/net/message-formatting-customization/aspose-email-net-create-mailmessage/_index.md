@@ -151,20 +151,20 @@ Các bước tiếp theo có thể bao gồm khám phá các cấu hình thư n�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để xử lý các ngoại lệ khi cấu hình MailMessage?**
-- Sử dụng các khối try-catch xung quanh các hoạt động quan trọng và ghi lại lỗi để phân tích.
+**Câu hỏi 1: Làm thế nào để xử lý các ngoại lệ khi cấu hình MailMessage?**  
+Sử dụng các khối try-catch xung quanh các hoạt động quan trọng và ghi lại lỗi để phân tích.
 
-**Câu hỏi 2: Aspose.Email có thể được sử dụng trong môi trường đa luồng không?**
-- Có, đảm bảo tính an toàn của luồng bằng cách quản lý tài nguyên được chia sẻ đúng cách.
+**Câu hỏi 2: Aspose.Email có thể được sử dụng trong môi trường đa luồng không?**  
+Có, đảm bảo tính an toàn của luồng bằng cách quản lý tài nguyên được chia sẻ đúng cách.
 
-**Câu hỏi 3: Nếu địa chỉ email của tôi được tạo động thì sao?**
-- Xác thực các địa chỉ được lấy động trước khi thêm chúng vào thuộc tính MailMessage.
+**Câu hỏi 3: Nếu địa chỉ email của tôi được tạo động thì sao?**  
+Xác thực các địa chỉ được lấy động trước khi thêm chúng vào thuộc tính MailMessage.
 
-**Câu hỏi 4: Làm thế nào để tùy chỉnh dòng chủ đề hoặc nội dung của email?**
-- Sử dụng `message.Subject` Và `message.Body` thuộc tính để thiết lập nội dung tùy chỉnh.
+**Câu hỏi 4: Làm thế nào để tùy chỉnh dòng chủ đề hoặc nội dung của email?**  
+Sử dụng `message.Subject` Và `message.Body` thuộc tính để thiết lập nội dung tùy chỉnh.
 
-**Câu hỏi 5: Có giới hạn số người nhận trong các mục Đến, CC hoặc BCC không?**
-- Mặc dù Aspose.Email không áp đặt giới hạn cứng, hãy cân nhắc đến những hạn chế của máy chủ khi gửi email hàng loạt.
+**Câu hỏi 5: Có giới hạn số người nhận trong các mục Đến, CC hoặc BCC không?**  
+Mặc dù Aspose.Email không áp đặt giới hạn cứng, hãy cân nhắc đến những hạn chế của máy chủ khi gửi email hàng loạt.
 
 ## Tài nguyên
 

@@ -128,20 +128,20 @@ Sind Sie bereit, das Gelernte in die Praxis umzusetzen? Setzen Sie diese Schritt
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Email für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur E-Mail-Verarbeitung mit Funktionen wie der Einrichtung eines SMTP-Clients und dem Abrufen von Serverfunktionen.
+**Wofür wird Aspose.Email für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur E-Mail-Verarbeitung mit Funktionen wie der Einrichtung eines SMTP-Clients und dem Abrufen von Serverfunktionen.
 
-2. **Wie stelle ich mit Aspose.Email eine sichere E-Mail-Übertragung sicher?**
-   - Verwenden `SecurityOptions.Auto` um automatisch das beste verfügbare Sicherheitsprotokoll auszuwählen.
+**Wie stelle ich mit Aspose.Email eine sichere E-Mail-Übertragung sicher?**  
+Verwenden `SecurityOptions.Auto` um automatisch das beste verfügbare Sicherheitsprotokoll auszuwählen.
 
-3. **Kann ich Serverfunktionen von jedem SMTP-Server abrufen?**
-   - Ja, solange Ihr SMTP-Client richtig konfiguriert und verbunden ist.
+**Kann ich Serverfunktionen von jedem SMTP-Server abrufen?**  
+Ja, solange Ihr SMTP-Client richtig konfiguriert und verbunden ist.
 
-4. **Was soll ich tun, wenn mein SMTP-Client keine Verbindung herstellen kann?**
-   - Überprüfen Sie die Netzwerkeinstellungen, stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Port-Zugänglichkeit.
+**Was soll ich tun, wenn mein SMTP-Client keine Verbindung herstellen kann?**  
+Überprüfen Sie die Netzwerkeinstellungen, stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Port-Zugänglichkeit.
 
-5. **Wie kann ich die Leistung bei der Verwendung von Aspose.Email für Java optimieren?**
-   - Befolgen Sie die Best Practices für die Ressourcenverwaltung und konfigurieren Sie Ihren SMTP-Client effektiv.
+**Wie kann ich die Leistung bei der Verwendung von Aspose.Email für Java optimieren?**  
+Befolgen Sie die Best Practices für die Ressourcenverwaltung und konfigurieren Sie Ihren SMTP-Client effektiv.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

@@ -155,20 +155,20 @@ System.out.println("Items retrieved: " + retrievedItems);
 
 ## 常见问题解答部分
 
-**Q1：如何配置多个邮箱连接？**
-- 使用单独的实例 `IEWSClient` 为每个邮箱提供唯一的凭据。
+**如何配置多个邮箱连接？**  
+使用单独的实例 `IEWSClient` 为每个邮箱提供唯一的凭据。
 
-**问题2：Aspose.Email 能否根据文件类型以不同方式处理附件？**
-- 是的，迭代 `msg.getAttachments()` 根据文件扩展名或 MIME 类型收集并应用逻辑。
+**Aspose.Email 能否根据文件类型以不同方式处理附件？**  
+是的，迭代 `msg.getAttachments()` 根据文件扩展名或 MIME 类型收集并应用逻辑。
 
-**问题 3：如何解决 EWS 连接问题？**
-- 确保您的服务器 URL 正确。验证凭据和网络设置。
+**如何解决 EWS 连接问题？**  
+确保您的服务器 URL 正确。验证凭据和网络设置。
 
-**问题 4：使用分页处理大型数据集的最佳实践有哪些？**
-- 调整 `itemsPerPage` 参数来平衡性能和内存使用情况。
+**使用分页处理大型数据集的最佳实践有哪些？**  
+调整 `itemsPerPage` 参数来平衡性能和内存使用情况。
 
-**Q5：除了 Exchange 之外，还支持其他电子邮件服务器吗？**
-- Aspose.Email 还支持 IMAP、POP3 和 SMTP 协议；有关更多详细信息，请参阅其文档。
+**除了 Exchange 之外，还支持其他电子邮件服务器吗？**  
+Aspose.Email 还支持 IMAP、POP3 和 SMTP 协议；有关更多详细信息，请参阅其文档。
 
 ## 资源
 

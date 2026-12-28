@@ -188,20 +188,20 @@ Az útmutató követésével megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolg
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja az IMAP hitelesítési hibáinak kezelésének?**
-   - Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a kétfaktoros hitelesítés beállításai megfelelően vannak konfigurálva az e-mail fiókjában.
+**Mi a legjobb módja az IMAP hitelesítési hibáinak kezelésének?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a kétfaktoros hitelesítés beállításai megfelelően vannak konfigurálva az e-mail fiókjában.
 
-2. **Hogyan optimalizálhatom a nagy postaládák biztonsági mentésének teljesítményét?**
-   - Használjon többkapcsolatos módot, szükség esetén állítsa be a kötegek méretét, és vegye figyelembe a hálózati sávszélesség-korlátokat.
+**Hogyan optimalizálhatom a nagy postaládák biztonsági mentésének teljesítményét?**  
+Használjon többkapcsolatos módot, szükség esetén állítsa be a kötegek méretét, és vegye figyelembe a hálózati sávszélesség-korlátokat.
 
-3. **Az Aspose.Email képes kezelni a különböző IMAP szerverkonfigurációkat?**
-   - Igen, különféle biztonsági opciókat és csatlakozási beállításokat támogat a különböző szerverigények kielégítése érdekében.
+**Az Aspose.Email képes kezelni a különböző IMAP szerverkonfigurációkat?**  
+Igen, különféle biztonsági opciókat és csatlakozási beállításokat támogat a különböző szerverigények kielégítése érdekében.
 
-4. **Lehetséges egyszerre több fiókból származó e-mailekről biztonsági másolatot készíteni?**
-   - Bár egyetlen műveletben közvetlenül nem támogatott, párhuzamos feldolgozást valósíthat meg minden fiókhoz többszálú technikák használatával.
+**Lehetséges egyszerre több fiókból származó e-mailekről biztonsági másolatot készíteni?**  
+Bár egyetlen műveletben közvetlenül nem támogatott, párhuzamos feldolgozást valósíthat meg minden fiókhoz többszálú technikák használatával.
 
-5. **Mit tegyek, ha a biztonsági mentési folyamat közben meghiúsul?**
-   - Tekintse át a hibanaplókat az adott problémákra vonatkozóan, és győződjön meg arról, hogy elegendő lemezterület áll rendelkezésre a PST fájl létrehozásához.
+**Mit tegyek, ha a biztonsági mentési folyamat közben meghiúsul?**  
+Tekintse át a hibanaplókat az adott problémákra vonatkozóan, és győződjön meg arról, hogy elegendő lemezterület áll rendelkezésre a PST fájl létrehozásához.
 
 ## Erőforrás
 

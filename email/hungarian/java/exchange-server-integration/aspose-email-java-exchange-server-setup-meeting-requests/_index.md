@@ -174,16 +174,21 @@ Az optimális teljesítmény biztosítása érdekében:
 Sikeresen beállította az Aspose.Emailt Java-hoz, csatlakozott egy Exchange Serverhez, és létrehozott egy értekezlet-összehívást. Ezek a készségek számos lehetőséget nyitnak meg a szervezete kommunikációs hatékonyságának javítására. Folytassa az Aspose.Email egyéb funkcióinak felfedezését a következő hivatkozásra kattintva. [dokumentáció](https://reference.aspose.com/email/java/).
 
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Email Java-hoz?**
-   - Egy olyan könyvtár, amely leegyszerűsíti az e-mail automatizálását és integrációját olyan szerverprotokollokkal, mint az Exchange.
-2. **Hogyan szerezhetek licencet az Aspose.Emailhez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy szerezzen be egy ideiglenes engedélyt ugyanazon az oldalon.
-3. **Használhatom az Aspose.Emailt Exchange Server nélkül?**
-   - Igen, támogatja a különféle e-mail protokollokat, beleértve az SMTP-t és az IMAP-ot.
-4. **Milyen gyakori problémák merülhetnek fel a beállítás során? `ExchangeClient`?**
-   - A csatlakozási hibák gyakran helytelen szerver URL-ek vagy hitelesítő adatok miatt merülnek fel.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Email segítségével?**
-   - rendszeres frissítések és a hatékony kódolási gyakorlatok segítenek az optimális teljesítmény fenntartásában.
+
+**Mi az Aspose.Email Java-hoz?**  
+Egy olyan könyvtár, amely leegyszerűsíti az e-mail automatizálását és integrációját olyan szerverprotokollokkal, mint az Exchange.
+
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy szerezzen be egy ideiglenes engedélyt ugyanazon az oldalon.
+
+**Használhatom az Aspose.Emailt Exchange Server nélkül?**  
+Igen, támogatja a különféle e-mail protokollokat, beleértve az SMTP-t és az IMAP-ot.
+
+**Milyen gyakori problémák merülhetnek fel a beállítás során? `ExchangeClient`?**  
+A csatlakozási hibák gyakran helytelen szerver URL-ek vagy hitelesítő adatok miatt merülnek fel.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Email segítségével?**  
+rendszeres frissítések és a hatékony kódolási gyakorlatok segítenek az optimális teljesítmény fenntartásában.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

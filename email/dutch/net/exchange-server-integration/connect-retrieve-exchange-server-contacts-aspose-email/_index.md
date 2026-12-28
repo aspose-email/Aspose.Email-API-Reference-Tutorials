@@ -121,16 +121,21 @@ Houd bij het werken met Aspose.Email en Exchange Server rekening met het volgend
 Je hebt nu geleerd hoe je verbinding kunt maken met een Exchange Server met Aspose.Email voor .NET en contacten kunt ophalen. Deze functionaliteit kan applicaties zoals CRM-systemen of e-mailbeheertools verbeteren. Lees verder in de [Aspose.Email-documentatie](https://reference.aspose.com/email/net/) voor extra functies.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek voor e-mailbeheer, inclusief verbinding met Exchange-servers.
-2. **Hoe ga ik om met authenticatiefouten?**
-   - Controleer uw inloggegevens en domeininstellingen nogmaals. Zorg ervoor dat de benodigde rechten zijn verleend.
-3. **Kan ik contacten van meerdere accounts tegelijk ophalen?**
-   - Ja, initialiseer apart `ExchangeClient` instanties voor elk account.
-4. **Wat zijn veelvoorkomende prestatieproblemen met Aspose.Email?**
-   - Inefficiënt geheugengebruik bij het verwerken van grote hoeveelheden data. Optimaliseer door batchbewerkingen en asynchrone methoden te gebruiken.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor communityondersteuning of raadpleeg de officiële documentatie voor handleidingen voor probleemoplossing.
+
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek voor e-mailbeheer, inclusief verbinding met Exchange-servers.
+
+**Hoe ga ik om met authenticatiefouten?**  
+Controleer uw inloggegevens en domeininstellingen nogmaals. Zorg ervoor dat de benodigde rechten zijn verleend.
+
+**Kan ik contacten van meerdere accounts tegelijk ophalen?**  
+Ja, initialiseer apart `ExchangeClient` instanties voor elk account.
+
+**Wat zijn veelvoorkomende prestatieproblemen met Aspose.Email?**  
+Inefficiënt geheugengebruik bij het verwerken van grote hoeveelheden data. Optimaliseer door batchbewerkingen en asynchrone methoden te gebruiken.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor communityondersteuning of raadpleeg de officiële documentatie voor handleidingen voor probleemoplossing.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

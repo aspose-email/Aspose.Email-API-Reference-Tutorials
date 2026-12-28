@@ -141,20 +141,20 @@ Nächste Schritte: Experimentieren Sie, indem Sie das IMAP-Client-Setup in Ihre 
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Authentifizierungsfehler?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und dass der Server SSL/TLS auf Port 993 unterstützt.
-   
-2. **Kann ich diesen Code für andere IMAP-Server verwenden?**
-   - Ja, ersetzen `"imap.gmail.com"` mit der Adresse Ihres Servers und passen Sie die Einstellungen entsprechend an.
+**Wie behebe ich Authentifizierungsfehler?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und dass der Server SSL/TLS auf Port 993 unterstützt.
 
-3. **Was bedeutet `SecurityOptions.Auto` Tun?**
-   - Es handelt automatisch das beste verfügbare Sicherheitsprotokoll (SSL/TLS) aus.
-   
-4. **Wie kann ich Nachrichten in anderen Formaten als EML speichern?**
-   - Verwenden Sie die Konvertierungsmethoden von Aspose.Email, um gespeicherte E-Mails in verschiedene Formate wie MSG oder PDF umzuwandeln.
+**Kann ich diesen Code für andere IMAP-Server verwenden?**  
+Ja, ersetzen `"imap.gmail.com"` mit der Adresse Ihres Servers und passen Sie die Einstellungen entsprechend an.
 
-5. **Was soll ich tun, wenn `client.ListMessages()` gibt eine leere Sammlung zurück?**
-   - Stellen Sie sicher, dass Sie über Zugriffsrechte für den Posteingang verfügen, und prüfen Sie, ob Netzwerkprobleme vorliegen.
+**Was bedeutet `SecurityOptions.Auto` Tun?**  
+Es handelt automatisch das beste verfügbare Sicherheitsprotokoll (SSL/TLS) aus.
+
+**Wie kann ich Nachrichten in anderen Formaten als EML speichern?**  
+Verwenden Sie die Konvertierungsmethoden von Aspose.Email, um gespeicherte E-Mails in verschiedene Formate wie MSG oder PDF umzuwandeln.
+
+**Was soll ich tun, wenn `client.ListMessages()` gibt eine leere Sammlung zurück?**  
+Stellen Sie sicher, dass Sie über Zugriffsrechte für den Posteingang verfügen, und prüfen Sie, ob Netzwerkprobleme vorliegen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

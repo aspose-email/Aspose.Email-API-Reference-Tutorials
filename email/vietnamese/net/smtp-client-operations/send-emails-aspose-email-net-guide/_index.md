@@ -146,20 +146,20 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm các tính năng nâng ca
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa Send và Submit trong Aspose.Email là gì?**
-   - *Gửi* ngay lập tức gửi email qua máy chủ; *Nộp* đưa nó vào hàng đợi cục bộ trước khi gửi.
-   
-2. **Tôi phải xử lý lỗi xác thực như thế nào khi sử dụng EWSClient?**
-   - Đảm bảo thông tin đăng nhập là chính xác và kiểm tra kết nối mạng với máy chủ Exchange của bạn.
+**Sự khác biệt giữa Send và Submit trong Aspose.Email là gì?**  
+*Gửi* ngay lập tức gửi email qua máy chủ; *Nộp* đưa nó vào hàng đợi cục bộ trước khi gửi.
 
-3. **Tôi có thể gửi email HTML bằng Aspose.Email không?**
-   - Vâng, bạn có thể xây dựng `MailMessage` các đối tượng có nội dung HTML trong phần thân.
+**Tôi phải xử lý lỗi xác thực như thế nào khi sử dụng EWSClient?**  
+Đảm bảo thông tin đăng nhập là chính xác và kiểm tra kết nối mạng với máy chủ Exchange của bạn.
 
-4. **Làm thế nào để khắc phục sự cố liên quan đến xử lý sự kiện?**
-   - Kiểm tra mã đăng ký sự kiện để tìm lỗi và đảm bảo trình xử lý được xác định đúng.
+**Tôi có thể gửi email HTML bằng Aspose.Email không?**  
+Vâng, bạn có thể xây dựng `MailMessage` các đối tượng có nội dung HTML trong phần thân.
 
-5. **Có giới hạn số lượng email tôi có thể gửi bằng Aspose.Email không?**
-   - Giới hạn sử dụng phụ thuộc vào cấu hình máy chủ của bạn; hãy tham khảo nhà cung cấp nếu cần.
+**Làm thế nào để khắc phục sự cố liên quan đến xử lý sự kiện?**  
+Kiểm tra mã đăng ký sự kiện để tìm lỗi và đảm bảo trình xử lý được xác định đúng.
+
+**Có giới hạn số lượng email tôi có thể gửi bằng Aspose.Email không?**  
+Giới hạn sử dụng phụ thuộc vào cấu hình máy chủ của bạn; hãy tham khảo nhà cung cấp nếu cần.
 
 ## Tài nguyên
 

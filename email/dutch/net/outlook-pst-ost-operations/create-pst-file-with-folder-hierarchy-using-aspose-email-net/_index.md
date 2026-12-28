@@ -127,20 +127,20 @@ Probeer deze technieken in uw projecten toe te passen en deel uw ervaringen!
 
 ## FAQ-sectie
 
-1. **Wat is een PST-bestand?**
-   - Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mailberichten, agenda-items en andere items lokaal op de computer van een gebruiker op te slaan.
+**Wat is een PST-bestand?**  
+Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mailberichten, agenda-items en andere items lokaal op de computer van een gebruiker op te slaan.
 
-2. **Kan ik geneste mappen aanmaken binnen het PST-bestand?**
-   - Ja, u kunt meerdere niveaus van maphiërarchie definiëren met behulp van tekenreeksnotatie, zoals in deze tutorial wordt getoond.
+**Kan ik geneste mappen aanmaken binnen het PST-bestand?**  
+Ja, u kunt meerdere niveaus van maphiërarchie definiëren met behulp van tekenreeksnotatie, zoals in deze tutorial wordt getoond.
 
-3. **Is Aspose.Email voor .NET gratis?**
-   - Aspose.Email biedt een gratis proefperiode met beperkte functionaliteit. Voor volledige toegang moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+**Is Aspose.Email voor .NET gratis?**  
+Aspose.Email biedt een gratis proefperiode met beperkte functionaliteit. Voor volledige toegang moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
 
-4. **Hoe garandeer ik de integriteit van gegevens bij het maken van PST-bestanden?**
-   - Behandel uitzonderingen altijd correct en valideer uw paden vóór bewerkingen. Verwijder resources met behulp van de `Dispose()` methode.
+**Hoe garandeer ik de integriteit van gegevens bij het maken van PST-bestanden?**  
+Behandel uitzonderingen altijd correct en valideer uw paden vóór bewerkingen. Verwijder resources met behulp van de `Dispose()` methode.
 
-5. **Kan Aspose.Email gebruikt worden in webapplicaties?**
-   - Ja, het is ontworpen om naadloos te werken in verschillende .NET-omgevingen, waaronder webapplicaties.
+**Kan Aspose.Email gebruikt worden in webapplicaties?**  
+Ja, het is ontworpen om naadloos te werken in verschillende .NET-omgevingen, waaronder webapplicaties.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

@@ -192,16 +192,20 @@ You now have a solid understanding of how to use Aspose.Email for Java for effic
 
 ## FAQ Section
 
-1. **How do I handle authentication errors?**
-   - Verify that the credentials are correct and match the IMAP server settings in your `ImapClient`.
-2. **Can I delete messages from folders other than Inbox?**
-   - Yes, use `client.selectFolder()` to choose any folder before performing deletions.
-3. **Is it possible to undo a deletion with Aspose.Email?**
-   - Once deleted, IMAP servers typically do not support message recovery. Always ensure you have backups or archives as needed.
-4. **What if I encounter connection timeouts?**
-   - Increase the timeout settings in your `ImapClient` configuration or check network stability.
-5. **Can Aspose.Email handle encrypted emails for deletion?**
-   - Yes, but make sure your client supports the encryption protocols used by your IMAP server.
+**How do I handle authentication errors?**  
+Verify that the credentials are correct and match the IMAP server settings in your `ImapClient`.
+
+**Can I delete messages from folders other than Inbox?**  
+Yes, use `client.selectFolder()` to choose any folder before performing deletions.
+
+**Is it possible to undo a deletion with Aspose.Email?**  
+Once deleted, IMAP servers typically do not support message recovery. Always ensure you have backups or archives as needed.
+
+**What if I encounter connection timeouts?**  
+Increase the timeout settings in your `ImapClient` configuration or check network stability.
+
+**Can Aspose.Email handle encrypted emails for deletion?**  
+Yes, but make sure your client supports the encryption protocols used by your IMAP server.
 
 ## Resources
 

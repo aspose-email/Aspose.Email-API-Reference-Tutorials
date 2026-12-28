@@ -136,16 +136,20 @@ Um die Funktionen noch weiter zu erkunden, können Sie tiefer in die Dokumentati
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn der PST-Dateipfad falsch ist?**
-   - Sicherstellen `dataDir` verweist auf das richtige Verzeichnis, in dem Ihre PST-Dateien gespeichert sind.
-2. **Wie behebe ich Fehler bei der Kennwortüberprüfung?**
-   - Überprüfen Sie das angegebene Kennwort noch einmal und stellen Sie sicher, dass es mit dem in der PST-Datei festgelegten Kennwort übereinstimmt.
-3. **Kann diese Methode große PST-Dateien effizient verarbeiten?**
-   - Ja, Aspose.Email ist für die Verarbeitung großer Dateien optimiert. Überwachen Sie jedoch die Speichernutzung in leistungskritischen Anwendungen.
-4. **Gibt es eine kostenlose Version von Aspose.Email?**
-   - Um die Funktionen der Bibliothek vor dem Kauf zu testen, ist eine Testversion verfügbar.
-5. **Wo finde ich weitere Informationen zur .NET-E-Mail-Verwaltung mit Aspose?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Beispiele.
+**Was passiert, wenn der PST-Dateipfad falsch ist?**  
+Sicherstellen `dataDir` verweist auf das richtige Verzeichnis, in dem Ihre PST-Dateien gespeichert sind.
+
+**Wie behebe ich Fehler bei der Kennwortüberprüfung?**  
+Überprüfen Sie das angegebene Kennwort noch einmal und stellen Sie sicher, dass es mit dem in der PST-Datei festgelegten Kennwort übereinstimmt.
+
+**Kann diese Methode große PST-Dateien effizient verarbeiten?**  
+Ja, Aspose.Email ist für die Verarbeitung großer Dateien optimiert. Überwachen Sie jedoch die Speichernutzung in leistungskritischen Anwendungen.
+
+**Gibt es eine kostenlose Version von Aspose.Email?**  
+Um die Funktionen der Bibliothek vor dem Kauf zu testen, ist eine Testversion verfügbar.
+
+**Wo finde ich weitere Informationen zur .NET-E-Mail-Verwaltung mit Aspose?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 

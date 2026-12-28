@@ -137,16 +137,21 @@ Bu eğitim boyunca, PST dosyasındaki kullanıcı tarafından oluşturulan klas�
 Daha fazla araştırma için Aspose.Email'in daha gelişmiş özelliklerini incelemeyi veya kapsamlı veri yönetimi çözümleri için veritabanları gibi diğer sistemlerle entegre etmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.Email'i nasıl yüklerim?**
-   - Kütüphaneyi eklemek için Visual Studio'daki NuGet Paket Yöneticisini kullanın.
-2. **Aspose.Email'i Windows ve Linux'ta kullanabilir miyim?**
-   - Evet, .NET Core ile uyumlu birden fazla platformu destekler.
-3. **Aspose.Email kullanırken belleği yönetmenin en iyi yolu nedir?**
-   - Kaynakları serbest bırakmak için, kullanımdan sonra nesneleri her zaman uygun şekilde atın.
-4. **Üretim amaçlı kullanım için lisans gerekli mi?**
-   - Deneme süresinin ötesinde satın alınmış veya geçici bir lisansa ihtiyaç vardır.
-5. **Klasörleri diğer kriterlere göre nasıl filtreleyebilirim?**
-   - Değiştir `PersonalStorageQueryBuilder` ihtiyaçlarınıza göre koşullar.
+
+**Aspose.Email'i nasıl yüklerim?**  
+Kütüphaneyi eklemek için Visual Studio'daki NuGet Paket Yöneticisini kullanın.
+
+**Aspose.Email'i Windows ve Linux'ta kullanabilir miyim?**  
+Evet, .NET Core ile uyumlu birden fazla platformu destekler.
+
+**Aspose.Email kullanırken belleği yönetmenin en iyi yolu nedir?**  
+Kaynakları serbest bırakmak için, kullanımdan sonra nesneleri her zaman uygun şekilde atın.
+
+**Üretim amaçlı kullanım için lisans gerekli mi?**  
+Deneme süresinin ötesinde satın alınmış veya geçici bir lisansa ihtiyaç vardır.
+
+**Klasörleri diğer kriterlere göre nasıl filtreleyebilirim?**  
+Değiştir `PersonalStorageQueryBuilder` ihtiyaçlarınıza göre koşullar.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)

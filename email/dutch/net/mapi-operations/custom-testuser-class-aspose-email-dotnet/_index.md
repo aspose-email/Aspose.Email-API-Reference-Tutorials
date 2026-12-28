@@ -182,20 +182,20 @@ Door deze tutorial te volgen, heb je geleerd hoe je een op maat gemaakt `TestUse
 
 ## FAQ-sectie
 
-1. **Wat is operatoroverloading in C#?**
-   - Met operatoroverbelasting kunt u het gedrag van standaardoperators aanpassen (bijvoorbeeld: `==`) voor uw eigen lessen.
+**Wat is operatoroverloading in C#?**  
+Met operatoroverbelasting kunt u het gedrag van standaardoperators aanpassen (bijvoorbeeld: `==`) voor uw eigen lessen.
 
-2. **Hoe installeer ik Aspose.Email met NuGet?**
-   - Open de gebruikersinterface van NuGet Package Manager, zoek naar 'Aspose.Email' en klik op Installeren.
+**Hoe installeer ik Aspose.Email met NuGet?**  
+Open de gebruikersinterface van NuGet Package Manager, zoek naar 'Aspose.Email' en klik op Installeren.
 
-3. **Kan ik Aspose.Email gebruiken in een commercieel project?**
-   - Ja, maar u moet een licentie kopen nadat de gratis proefperiode is afgelopen.
+**Kan ik Aspose.Email gebruiken in een commercieel project?**  
+Ja, maar u moet een licentie kopen nadat de gratis proefperiode is afgelopen.
 
-4. **Wat is impliciete conversie in C#?**
-   - Impliciete conversie zorgt ervoor dat een object van één type als een ander type gebruikt kan worden, zonder dat hiervoor expliciet een omzetting nodig is.
+**Wat is impliciete conversie in C#?**  
+Impliciete conversie zorgt ervoor dat een object van één type als een ander type gebruikt kan worden, zonder dat hiervoor expliciet een omzetting nodig is.
 
-5. **Hoe ga ik om met null-waarden in gebruikersvergelijkingen?**
-   - Zorg ervoor dat uw `Equals` De methode verwerkt null-controles op een elegante manier en retourneert false als een van de operanden null is.
+**Hoe ga ik om met null-waarden in gebruikersvergelijkingen?**  
+Zorg ervoor dat uw `Equals` De methode verwerkt null-controles op een elegante manier en retourneert false als een van de operanden null is.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/)

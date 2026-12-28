@@ -163,11 +163,15 @@ Para explorar mais os recursos do Aspose.Email, considere analisar sua extensa d
 Pronto para experimentar? Implemente essas técnicas no seu próximo projeto e simplifique seus processos de gerenciamento de e-mails!
 
 ## Seção de perguntas frequentes
-1. **O que é IMAP e como ele difere do POP3?**
-   - O IMAP (Internet Message Access Protocol) permite que você acesse e-mails diretamente no servidor, permitindo que vários dispositivos acessem a mesma conta. O POP3 (Post Office Protocol 3), por outro lado, baixa mensagens para armazenamento local e normalmente as exclui do servidor.
-2. **Como posso filtrar e-mails com base no remetente usando o Aspose.Email?**
-   - Utilizar `builder.From.Contains("sender@example.com")` em seu `ImapQueryBuilder` para filtrar e-mails enviados de um endereço específico.
-3. **O que devo fazer se minha conexão IMAP falhar repetidamente?**
-   - Verifique a conectividade de rede, verifique os detalhes e credenciais do servidor e certifique-se de que não haja restrições de firewall bloqueando a porta (geralmente 143 para IMAP).
-4. **O Aspose.Email pode lidar com grandes volumes de e-mails com eficiência?**
-   - Sim, usando técnicas eficientes de criação de consultas e gerenciamento de recursos.
+
+**O que é IMAP e como ele difere do POP3?**  
+O IMAP (Internet Message Access Protocol) permite que você acesse e-mails diretamente no servidor, permitindo que vários dispositivos acessem a mesma conta. O POP3 (Post Office Protocol 3), por outro lado, baixa mensagens para armazenamento local e normalmente as exclui do servidor.
+
+**Como posso filtrar e-mails com base no remetente usando o Aspose.Email?**  
+Utilizar `builder.From.Contains("sender@example.com")` em seu `ImapQueryBuilder` para filtrar e-mails enviados de um endereço específico.
+
+**O que devo fazer se minha conexão IMAP falhar repetidamente?**  
+Verifique a conectividade de rede, verifique os detalhes e credenciais do servidor e certifique-se de que não haja restrições de firewall bloqueando a porta (geralmente 143 para IMAP).
+
+**O Aspose.Email pode lidar com grandes volumes de e-mails com eficiência?**  
+Sim, usando técnicas eficientes de criação de consultas e gerenciamento de recursos.

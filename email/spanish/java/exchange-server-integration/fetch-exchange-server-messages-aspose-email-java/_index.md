@@ -155,20 +155,20 @@ Los próximos pasos incluyen explorar otras funcionalidades de Aspose.Email o in
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo configuro múltiples conexiones de buzón de correo?**
-- Utilice instancias separadas de `IEWSClient` para cada buzón, proporcionando credenciales únicas.
+**P1: ¿Cómo configuro múltiples conexiones de buzón de correo?**  
+Utilice instancias separadas de `IEWSClient` para cada buzón, proporcionando credenciales únicas.
 
-**P2: ¿Puede Aspose.Email gestionar los archivos adjuntos de forma diferente según el tipo de archivo?**
-- Sí, iterar a través de la `msg.getAttachments()` recopilación y aplicación de lógica basada en extensiones de archivo o tipos MIME.
+**P2: ¿Puede Aspose.Email gestionar los archivos adjuntos de forma diferente según el tipo de archivo?**  
+Sí, iterar a través de la `msg.getAttachments()` recopilación y aplicación de lógica basada en extensiones de archivo o tipos MIME.
 
-**P3: ¿Cómo puedo solucionar problemas de conexión con EWS?**
-- Asegúrese de que la URL de su servidor sea correcta. Verifique las credenciales y la configuración de red.
+**P3: ¿Cómo puedo solucionar problemas de conexión con EWS?**  
+Asegúrese de que la URL de su servidor sea correcta. Verifique las credenciales y la configuración de red.
 
-**P4: ¿Cuáles son algunas de las mejores prácticas para manejar grandes conjuntos de datos con paginación?**
-- Ajustar el `itemsPerPage` parámetro para equilibrar entre rendimiento y uso de memoria.
+**P4: ¿Cuáles son algunas de las mejores prácticas para manejar grandes conjuntos de datos con paginación?**  
+Ajustar el `itemsPerPage` parámetro para equilibrar entre rendimiento y uso de memoria.
 
-**P5: ¿Hay soporte para otros servidores de correo electrónico además de Exchange?**
-- Aspose.Email también admite los protocolos IMAP, POP3 y SMTP; consulte su documentación para obtener más detalles.
+**P5: ¿Hay soporte para otros servidores de correo electrónico además de Exchange?**  
+Aspose.Email también admite los protocolos IMAP, POP3 y SMTP; consulte su documentación para obtener más detalles.
 
 ## Recursos
 

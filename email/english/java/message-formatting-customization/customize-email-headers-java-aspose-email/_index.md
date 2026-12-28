@@ -143,20 +143,20 @@ By now, you should have a solid understanding of how to set and customize email 
 
 ## FAQ Section
 
-1. **What is Aspose.Email for Java?**
-   - A comprehensive library to create, send, and manage emails in Java applications.
+**What is Aspose.Email for Java?**  
+A comprehensive library to create, send, and manage emails in Java applications.
 
-2. **How do I set custom headers in an email?**
-   - Use the `addHeader` method of the `MailMessage` class to include any additional metadata.
+**How do I set custom headers in an email?**  
+Use the `addHeader` method of the `MailMessage` class to include any additional metadata.
 
-3. **Can I use Aspose.Email for bulk email operations?**
-   - Yes, but ensure you optimize performance and manage resources effectively.
+**Can I use Aspose.Email for bulk email operations?**  
+Yes, but ensure you optimize performance and manage resources effectively.
 
-4. **Where can I find more information on using Aspose.Email?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/email/java/) for detailed guides and API references.
+**Where can I find more information on using Aspose.Email?**  
+Visit the [Aspose documentation](https://reference.aspose.com/email/java/) for detailed guides and API references.
 
-5. **What if my emails aren't sending correctly?**
-   - Check that all required fields are set and follow valid formats, especially email addresses and headers.
+**What if my emails aren't sending correctly?**  
+Check that all required fields are set and follow valid formats, especially email addresses and headers.
 
 ## Resources
 

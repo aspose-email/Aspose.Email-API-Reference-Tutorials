@@ -167,16 +167,21 @@ Anda sekarang telah menjelajahi cara membuat dan mengelola pesan MAPI dengan **A
 Ambil langkah berikutnya dengan mengintegrasikan solusi ini ke dalam proyek Anda atau jelajahi fitur-fitur lebih canggih yang tersedia di Aspose.Email!
 
 ## Bagian FAQ
-1. **Apa itu MapiMessage?**
-   - Pesan MAPI adalah objek yang mewakili email, yang memungkinkan pengaturan berbagai properti seperti bendera dan opsi pemungutan suara.
-2. **Bisakah saya langsung menggunakan Aspose.Email tanpa membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya terlebih dahulu.
-3. **Bagaimana cara menghapus tombol pemungutan suara tertentu dari sebuah pesan?**
-   - Menggunakan `FollowUpManager.RemoveVotingButton()` metode, meneruskan objek pesan dan teks tombol.
-4. **Apakah mungkin membuat draf email menggunakan pustaka ini?**
-   - Ya, dengan mengaktifkan/menonaktifkan `MSGFLAG_UNSENT` tandai dengan tepat.
-5. **Apa saja pertimbangan kinerja saat menggunakan Aspose.Email?**
-   - Manajemen memori yang efisien sangatlah penting; buang objek yang tidak lagi diperlukan dan pertimbangkan operasi asinkron untuk respons aplikasi yang lebih baik.
+
+**Apa itu MapiMessage?**  
+Pesan MAPI adalah objek yang mewakili email, yang memungkinkan pengaturan berbagai properti seperti bendera dan opsi pemungutan suara.
+
+**Bisakah saya langsung menggunakan Aspose.Email tanpa membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya terlebih dahulu.
+
+**Bagaimana cara menghapus tombol pemungutan suara tertentu dari sebuah pesan?**  
+Menggunakan `FollowUpManager.RemoveVotingButton()` metode, meneruskan objek pesan dan teks tombol.
+
+**Apakah mungkin membuat draf email menggunakan pustaka ini?**  
+Ya, dengan mengaktifkan/menonaktifkan `MSGFLAG_UNSENT` tandai dengan tepat.
+
+**Apa saja pertimbangan kinerja saat menggunakan Aspose.Email?**  
+Manajemen memori yang efisien sangatlah penting; buang objek yang tidak lagi diperlukan dan pertimbangkan operasi asinkron untuk respons aplikasi yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

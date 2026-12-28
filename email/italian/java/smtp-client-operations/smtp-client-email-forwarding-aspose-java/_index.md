@@ -142,16 +142,21 @@ Ora hai imparato a configurare un client SMTP e ad inoltrare le email utilizzand
 Pronti a implementare queste soluzioni? Iniziate configurando il vostro ambiente e scoprite le possibilità offerte da Aspose.Email!
 
 ## Sezione FAQ
-1. **A cosa serve SMTP nelle configurazioni di posta elettronica?**
-   - SMTP (Simple Mail Transfer Protocol) è utilizzato per inviare e-mail attraverso le reti, garantendo una consegna sicura dal mittente al destinatario.
-2. **Come posso risolvere i problemi di autenticazione con Aspose.Email?**
-   - Controlla attentamente l'accuratezza di nome utente e password. Verifica se il server richiede opzioni di sicurezza o porte specifiche.
-3. **Aspose.Email può gestire gli allegati nei messaggi inoltrati?**
-   - Sì, Aspose.Email supporta la gestione fluida degli allegati e-mail durante le operazioni di inoltro.
-4. **Qual è il ruolo di SecurityOptions.SSLExplicit nella configurazione SMTP?**
-   - Specifica che la crittografia SSL deve essere avviata esplicitamente dal client, garantendo una comunicazione sicura con il server.
-5. **Come posso ottenere una licenza temporanea per Aspose.Email?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea per un accesso esteso senza limitazioni di valutazione.
+
+**A cosa serve SMTP nelle configurazioni di posta elettronica?**  
+SMTP (Simple Mail Transfer Protocol) è utilizzato per inviare e-mail attraverso le reti, garantendo una consegna sicura dal mittente al destinatario.
+
+**Come posso risolvere i problemi di autenticazione con Aspose.Email?**  
+Controlla attentamente l'accuratezza di nome utente e password. Verifica se il server richiede opzioni di sicurezza o porte specifiche.
+
+**Aspose.Email può gestire gli allegati nei messaggi inoltrati?**  
+Sì, Aspose.Email supporta la gestione fluida degli allegati e-mail durante le operazioni di inoltro.
+
+**Qual è il ruolo di SecurityOptions.SSLExplicit nella configurazione SMTP?**  
+Specifica che la crittografia SSL deve essere avviata esplicitamente dal client, garantendo una comunicazione sicura con il server.
+
+**Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea per un accesso esteso senza limitazioni di valutazione.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose Email](https://reference.aspose.com/email/java/)

@@ -137,20 +137,21 @@ Vous devriez maintenant maîtriser l'utilisation d'Aspose.Email pour .NET pour c
 Pour approfondir vos connaissances, explorez la documentation Aspose.Email ou essayez d'intégrer ces fonctionnalités dans des projets plus complexes.
 
 ## Section FAQ
-**Q1 :** Comment gérer les fichiers PST volumineux avec Aspose.Email ?
-- **A1 :** Envisagez de les traiter par morceaux et assurez-vous que des ressources système suffisantes sont disponibles.
 
-**Q2 :** Puis-je utiliser Aspose.Email pour .NET pour lire les fichiers PST sans en créer un nouveau ?
-- **A2:** Oui, vous pouvez ouvrir des fichiers PST existants en utilisant `FromFile` méthode sans modifier leur contenu.
+**Q1: Comment gérer les fichiers PST volumineux avec Aspose.Email ?**  
+Envisagez de les traiter par morceaux et assurez-vous que des ressources système suffisantes sont disponibles.
 
-**Q3 :** Existe-t-il une limite au nombre de mots de passe que je peux définir ou supprimer lors d'opérations groupées ?
-- **A3:** Chaque opération est effectuée individuellement par fichier ; pour les opérations en masse, parcourez votre liste de fichiers.
+**Q2: Puis-je utiliser Aspose.Email pour .NET pour lire les fichiers PST sans en créer un nouveau ?**  
+Oui, vous pouvez ouvrir des fichiers PST existants en utilisant `FromFile` méthode sans modifier leur contenu.
 
-**Q4 :** Existe-t-il des limitations lors de la définition de mots de passe sur les fichiers PST ?
-- **A4:** Assurez-vous d’utiliser des versions compatibles d’Aspose.Email et .NET pour éviter les problèmes de compatibilité.
+**Q3: Existe-t-il une limite au nombre de mots de passe que je peux définir ou supprimer lors d'opérations groupées ?**  
+Chaque opération est effectuée individuellement par fichier ; pour les opérations en masse, parcourez votre liste de fichiers.
 
-**Q5 :** Comment puis-je garantir la sécurité de mes fichiers PST dans les environnements cloud ?
-- **A5:** Utilisez des mots de passe forts et uniques et envisagez des méthodes de cryptage supplémentaires fournies par votre fournisseur de stockage cloud.
+**Q4: Existe-t-il des limitations lors de la définition de mots de passe sur les fichiers PST ?**  
+Assurez-vous d’utiliser des versions compatibles d’Aspose.Email et .NET pour éviter les problèmes de compatibilité.
+
+**Q5: Comment puis-je garantir la sécurité de mes fichiers PST dans les environnements cloud ?**  
+Utilisez des mots de passe forts et uniques et envisagez des méthodes de cryptage supplémentaires fournies par votre fournisseur de stockage cloud.
 
 ## Ressources
 Pour plus de lectures et de ressources, explorez :

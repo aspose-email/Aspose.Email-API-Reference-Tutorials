@@ -139,20 +139,20 @@ I passaggi successivi includono l'esplorazione delle funzionalità avanzate di A
 
 ## Sezione FAQ
 
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.Email?**
-   - Per eseguire in modo efficiente Aspose.Email è richiesto Java Development Kit 16 o versione successiva.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email?**  
+Per eseguire in modo efficiente Aspose.Email è richiesto Java Development Kit 16 o versione successiva.
 
-2. **Come posso risolvere i problemi di connessione con il mio server IMAP?**
-   - Controlla i dettagli dell'host, le credenziali e assicurati che la porta 993 sia aperta nelle impostazioni del firewall.
+**Come posso risolvere i problemi di connessione con il mio server IMAP?**  
+Controlla i dettagli dell'host, le credenziali e assicurati che la porta 993 sia aperta nelle impostazioni del firewall.
 
-3. **Posso ripristinare contenuti non ricorsivi da un file PST?**
-   - Sì, regola il `ImapRestoreSettings` per disabilitare il ripristino ricorsivo se necessario.
+**Posso ripristinare contenuti non ricorsivi da un file PST?**  
+Sì, regola il `ImapRestoreSettings` per disabilitare il ripristino ricorsivo se necessario.
 
-4. **Quali sono i vantaggi dell'utilizzo di TLS per la comunicazione IMAP?**
-   - L'utilizzo di TLS garantisce che tutti i dati scambiati tra client e server siano crittografati, migliorando la sicurezza.
+**Quali sono i vantaggi dell'utilizzo di TLS per la comunicazione IMAP?**  
+L'utilizzo di TLS garantisce che tutti i dati scambiati tra client e server siano crittografati, migliorando la sicurezza.
 
-5. **Come posso ottenere una licenza temporanea per Aspose.Email?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
+**Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
 
 ## Risorse
 

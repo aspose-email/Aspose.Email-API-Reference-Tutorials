@@ -148,20 +148,20 @@ hebt nu geleerd hoe u verbinding kunt maken met EWS met Aspose.Email voor .NET, 
 
 ## FAQ-sectie
 
-1. **Hoe kan ik omgaan met verschillende tijdzones bij het filteren van afspraken?**
-   Zorg ervoor dat de `DateTime` Objecten die in query's worden gebruikt, houden rekening met tijdzoneverschillen door UTC-indelingen te gebruiken of door lokale tijden dienovereenkomstig te converteren.
+**Hoe kan ik omgaan met verschillende tijdzones bij het filteren van afspraken?**  
+Zorg ervoor dat de `DateTime` Objecten die in query's worden gebruikt, houden rekening met tijdzoneverschillen door UTC-indelingen te gebruiken of door lokale tijden dienovereenkomstig te converteren.
 
-2. **Wat moet ik doen als ik authenticatiefouten tegenkom bij EWS?**
-   Controleer uw inloggegevens en zorg ervoor dat u over de juiste machtigingen beschikt om toegang te krijgen tot uw mailbox en agendagegevens.
+**Wat moet ik doen als ik authenticatiefouten tegenkom bij EWS?**  
+Controleer uw inloggegevens en zorg ervoor dat u over de juiste machtigingen beschikt om toegang te krijgen tot uw mailbox en agendagegevens.
 
-3. **Kan Aspose.Email gebruikt worden met andere e-maildiensten dan Exchange?**
-   Hoewel primair ontworpen voor EWS, controleer [Aspose-documentatie](https://reference.aspose.com/email/net/) voor ondersteuning bij andere services.
+**Kan Aspose.Email gebruikt worden met andere e-maildiensten dan Exchange?**  
+Hoewel primair ontworpen voor EWS, controleer [Aspose-documentatie](https://reference.aspose.com/email/net/) voor ondersteuning bij andere services.
 
-4. **Hoe verwerk ik efficiënt grote hoeveelheden afspraakgegevens?**
-   Implementeer paginering- of batchverwerkingstechnieken om bronnen te beheren en de prestaties te verbeteren.
+**Hoe verwerk ik efficiënt grote hoeveelheden afspraakgegevens?**  
+Implementeer paginering- of batchverwerkingstechnieken om bronnen te beheren en de prestaties te verbeteren.
 
-5. **Is er een manier om de filtering te testen zonder dat dit de live-data beïnvloedt?**
-   Overweeg om een ontwikkelingsmailbox met voorbeeldafspraken te gebruiken voor testdoeleinden.
+**Is er een manier om de filtering te testen zonder dat dit de live-data beïnvloedt?**  
+Overweeg om een ontwikkelingsmailbox met voorbeeldafspraken te gebruiken voor testdoeleinden.
 
 ## Bronnen
 

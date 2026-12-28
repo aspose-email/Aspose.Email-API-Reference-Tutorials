@@ -167,16 +167,20 @@ Artık, EWS'ye bağlanma ve Aspose.Email for Java kullanarak özel e-posta özel
 
 ## SSS Bölümü
 
-1. **Aspose.Email for Java'nın deneme sürümünü kullanabilir miyim?**
-   - Evet, Aspose'un web sitesinde bulunan ücretsiz deneme sürümünü kullanarak tüm özelliklere erişebilirsiniz.
-2. **Özel e-posta özelliklerinin temel faydaları nelerdir?**
-   - Daha iyi veri yönetimi ve entegrasyonu için ek meta veri eklemenize olanak tanırlar.
-3. **Aspose.Email ile e-postaları asenkron olarak göndermek mümkün müdür?**
-   - Doğrudan asenkron destek ek işlem gerektirebilirken, engellemeyen iş parçacıklarında ileti işlemeyi yönetebilirsiniz.
-4. **EWS ile bağlantı sorunlarını nasıl giderebilirim?**
-   - Sunucu URL'nizi, kimlik bilgilerinizi doğrulayın ve ağ bağlantısının olduğundan emin olun.
-5. **Performans optimizasyonu için nelere dikkat etmeliyim?**
-   - Bağlantının yeniden kullanımını, verimli bellek yönetimini ve eşzamansız işleme tekniklerini göz önünde bulundurun.
+**Aspose.Email for Java'nın deneme sürümünü kullanabilir miyim?**  
+Evet, Aspose'un web sitesinde bulunan ücretsiz deneme sürümünü kullanarak tüm özelliklere erişebilirsiniz.
+
+**Özel e-posta özelliklerinin temel faydaları nelerdir?**  
+Daha iyi veri yönetimi ve entegrasyonu için ek meta veri eklemenize olanak tanırlar.
+
+**Aspose.Email ile e-postaları asenkron olarak göndermek mümkün müdür?**  
+Doğrudan asenkron destek ek işlem gerektirebilirken, engellemeyen iş parçacıklarında ileti işlemeyi yönetebilirsiniz.
+
+**EWS ile bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu URL'nizi, kimlik bilgilerinizi doğrulayın ve ağ bağlantısının olduğundan emin olun.
+
+**Performans optimizasyonu için nelere dikkat etmeliyim?**  
+Bağlantının yeniden kullanımını, verimli bellek yönetimini ve eşzamansız işleme tekniklerini göz önünde bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

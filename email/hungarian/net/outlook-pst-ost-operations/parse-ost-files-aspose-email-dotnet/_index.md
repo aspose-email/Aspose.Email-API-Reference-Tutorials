@@ -173,16 +173,21 @@ Az útmutató követésével megtanultad, hogyan elemezheted az OST fájlokat é
 Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Próbáld ki még ma!
 
 ## GYIK szekció
-1. **Mi az az OST fájl?**
-   - Az OST (Offline Storage Table) fájl az Exchange e-mailek másolatát helyileg tárolja az eszközén.
-2. **Feldolgozhatok beágyazott mappákat egy OST fájlban?**
-   - Igen, a rekurzív módszer `WalkFolders` hatékonyan kezeli a beágyazott mappastruktúrákat.
-3. **Hogyan kezelhetem hatékonyan a nagy OST fájlokat?**
-   - Használjon hatékony elemzési technikákat és figyelje az erőforrás-felhasználást a teljesítmény optimalizálása érdekében.
-4. **Szükséges licenc az Aspose.Email használatához?**
-   - Kezdetben elegendő egy ingyenes próbaverzió vagy ideiglenes licenc, de hosszabb távú használat esetén érdemes megfontolni a vásárlást.
-5. **Milyen gyakori problémák merülnek fel az Aspose.Email használatakor?**
-   - Gyakori problémák lehetnek a fájlelérési útvonal hibák és a memóriaszivárgások; biztosítsa a megfelelő kivételkezelést és erőforrás-gazdálkodást.
+
+**Mi az az OST fájl?**  
+Az OST (Offline Storage Table) fájl az Exchange e-mailek másolatát helyileg tárolja az eszközén.
+
+**Feldolgozhatok beágyazott mappákat egy OST fájlban?**  
+Igen, a rekurzív módszer `WalkFolders` hatékonyan kezeli a beágyazott mappastruktúrákat.
+
+**Hogyan kezelhetem hatékonyan a nagy OST fájlokat?**  
+Használjon hatékony elemzési technikákat és figyelje az erőforrás-felhasználást a teljesítmény optimalizálása érdekében.
+
+**Szükséges licenc az Aspose.Email használatához?**  
+Kezdetben elegendő egy ingyenes próbaverzió vagy ideiglenes licenc, de hosszabb távú használat esetén érdemes megfontolni a vásárlást.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Email használatakor?**  
+Gyakori problémák lehetnek a fájlelérési útvonal hibák és a memóriaszivárgások; biztosítsa a megfelelő kivételkezelést és erőforrás-gazdálkodást.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

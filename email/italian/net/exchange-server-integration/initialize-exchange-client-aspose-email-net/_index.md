@@ -151,20 +151,20 @@ Pronti a portare le funzionalità email della vostra applicazione a un livello s
 
 ## Sezione FAQ
 
-1. **Quali sono i prerequisiti per utilizzare Aspose.Email .NET?**
-   - Sono necessari un ambiente .NET compatibile e le credenziali di accesso al server Exchange.
+**Quali sono i prerequisiti per utilizzare Aspose.Email .NET?**  
+Sono necessari un ambiente .NET compatibile e le credenziali di accesso al server Exchange.
 
-2. **Come posso gestire i problemi di autenticazione con ExchangeClient?**
-   - Assicurati di aver inserito le credenziali corrette e controlla se ci sono restrizioni di rete che impediscono l'accesso.
+**Come posso gestire i problemi di autenticazione con ExchangeClient?**  
+Assicurati di aver inserito le credenziali corrette e controlla se ci sono restrizioni di rete che impediscono l'accesso.
 
-3. **Aspose.Email può gestire le email provenienti da diverse versioni dei server Exchange?**
-   - Sì, Aspose.Email supporta un'ampia gamma di versioni del server Microsoft Exchange.
+**Aspose.Email può gestire le email provenienti da diverse versioni dei server Exchange?**  
+Sì, Aspose.Email supporta un'ampia gamma di versioni del server Microsoft Exchange.
 
-4. **È possibile filtrare i messaggi in base a criteri diversi dall'ID?**
-   - Sebbene questo tutorial si concentri sugli ID dei messaggi, Aspose.Email offre metodi aggiuntivi per filtrare per data, mittente e altro ancora.
+**È possibile filtrare i messaggi in base a criteri diversi dall'ID?**  
+Sebbene questo tutorial si concentri sugli ID dei messaggi, Aspose.Email offre metodi aggiuntivi per filtrare per data, mittente e altro ancora.
 
-5. **Cosa devo fare se il metodo ListMessagesById non restituisce risultati?**
-   - Verificare che l'ID del messaggio sia corretto e controllare la validità dell'URI della posta in arrivo.
+**Cosa devo fare se il metodo ListMessagesById non restituisce risultati?**  
+Verificare che l'ID del messaggio sia corretto e controllare la validità dell'URI della posta in arrivo.
 
 ## Risorse
 

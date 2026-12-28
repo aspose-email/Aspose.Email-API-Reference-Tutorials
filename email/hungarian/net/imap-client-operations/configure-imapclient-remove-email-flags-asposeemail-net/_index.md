@@ -116,20 +116,21 @@ Most már megtanultad, hogyan kell beállítani egy `ImapClient` Az Aspose.Email
 A következő lépések magukban foglalhatják az Aspose.Email könyvtár további funkcióinak feltárását, vagy ennek a funkciónak az integrálását nagyobb rendszerekbe, például CRM platformokba.
 
 ## GYIK szekció
-1. **Hogyan kezeljem az IMAP szerver csatlakozási hibáit?**
-   - Használj try-catch blokkokat a kivételek kezelésére és a megfelelő hibanaplózás biztosítására a hibakereséshez.
 
-2. **Használhatom az Aspose.Email for .NET-et nem Gmail szerverekkel?**
-   - Igen, konfigurálja a `ImapClient` a gazdagép, a felhasználónév, a jelszó és a port beállításait az e-mail-szolgáltató specifikációi szerint.
+**Hogyan kezeljem az IMAP szerver csatlakozási hibáit?**  
+Használj try-catch blokkokat a kivételek kezelésére és a megfelelő hibanaplózás biztosítására a hibakereséshez.
 
-3. **Milyen biztonsági szempontokat kell figyelembe venni az IMAP SSL-en keresztüli használatakor?**
-   - Mindig győződj meg róla, hogy biztonságos porton (például 993-ason) keresztül csatlakozol, és ha lehetséges, ellenőrizd a szerver tanúsítványait.
+**Használhatom az Aspose.Email for .NET-et nem Gmail szerverekkel?**  
+Igen, konfigurálja a `ImapClient` a gazdagép, a felhasználónév, a jelszó és a port beállításait az e-mail-szolgáltató specifikációi szerint.
 
-4. **Hogyan tudok egy másik mappát kiválasztani a postaládában?**
-   - Használat `imapClient.SelectFolder("FolderName")` a mappák közötti váltáshoz a műveletek végrehajtása előtt.
+**Milyen biztonsági szempontokat kell figyelembe venni az IMAP SSL-en keresztüli használatakor?**  
+Mindig győződj meg róla, hogy biztonságos porton (például 993-ason) keresztül csatlakozol, és ha lehetséges, ellenőrizd a szerver tanúsítványait.
 
-5. **Mi történik, ha az e-mailben történő jelölés eltávolítása sikertelen?**
-   - A hibák szabályos kezelése érdekében implementáljon megfelelő hibakezelést és naplózást a try-catch blokkokban.
+**Hogyan tudok egy másik mappát kiválasztani a postaládában?**  
+Használat `imapClient.SelectFolder("FolderName")` a mappák közötti váltáshoz a műveletek végrehajtása előtt.
+
+**Mi történik, ha az e-mailben történő jelölés eltávolítása sikertelen?**  
+A hibák szabályos kezelése érdekében implementáljon megfelelő hibakezelést és naplózást a try-catch blokkokban.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

@@ -254,18 +254,6 @@ Untuk mengoptimalkan kinerja saat menggunakan Aspose.Email:
 - **Problem:** Mengonversi MSG ke EML kehilangan format.  
   **Solution:** Gunakan versi Aspose.Email terbaru dan hindari memodifikasi objek pesan sebelum memanggil `save`.
 
-## Bagian FAQ
-1. **What is Aspose.Email for Java?**  
-   - Sebuah perpustakaan yang memungkinkan Anda bekerja dengan format email seperti MSG dan EML dalam aplikasi Java.  
-2. **How do I install Aspose.Email using Maven?**  
-   - Tambahkan dependensi yang ditentukan ke `pom.xml` Anda.  
-3. **Can I parse attachments from emails without saving them locally?**  
-   - Ya, Anda dapat memproses lampiran langsung di memori.  
-4. **Is it possible to embed multiple messages in one email?**  
-   - Tentu saja! Anda dapat menambahkan sebanyak mungkin pesan yang disematkan sesuai kebutuhan.  
-5. **What should I do if my embedded message isn’t displaying correctly?**  
-   - Pastikan lampiran ditambahkan dengan benar dan periksa adanya masalah format.
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: How do I load a MSG file with Aspose.Email for Java?**  
@@ -282,6 +270,21 @@ A: Lisensi yang valid diperlukan untuk penggunaan produksi; uji coba gratis hany
 
 **Q: Are there any common pitfalls when reading embedded messages?**  
 A: Pastikan Anda merujuk indeks lampiran yang tepat dan verifikasi bahwa konten yang disematkan merupakan file MSG yang valid.
+
+**Q: What is Aspose.Email for Java?**  
+A: Sebuah perpustakaan yang memungkinkan Anda bekerja dengan format email seperti MSG dan EML dalam aplikasi Java.  
+
+**Q: How do I install Aspose.Email using Maven?**  
+A: Tambahkan dependensi yang ditentukan ke `pom.xml` Anda.  
+
+**Q: Can I parse attachments from emails without saving them locally?**  
+A: Ya, Anda dapat memproses lampiran langsung di memori.  
+
+**Q: Is it possible to embed multiple messages in one email?**  
+A: Tentu saja! Anda dapat menambahkan sebanyak mungkin pesan yang disematkan sesuai kebutuhan.  
+
+**Q: What should I do if my embedded message isn’t displaying correctly?**  
+A: Pastikan lampiran ditambahkan dengan benar dan periksa adanya masalah format.
 
 ## Sumber Daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/java/)  

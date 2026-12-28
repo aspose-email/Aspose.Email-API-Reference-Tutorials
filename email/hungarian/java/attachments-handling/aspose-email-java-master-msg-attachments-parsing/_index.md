@@ -257,18 +257,6 @@ Az Aspose.Email használata során a teljesítmény optimalizálásához:
 - **Probléma:** A MSG‑t EML‑re konvertálva elveszik a formázás.  
   **Megoldás:** Használja az Aspose.Email legújabb verzióját, és ne módosítsa az üzenetobjektumot a `save` hívása előtt.
 
-## FAQ szekció
-1. **Mi az Aspose.Email for Java?**  
-   - Egy könyvtár, amely lehetővé teszi az MSG és EML formátumokkal való munkát Java‑alkalmazásokban.  
-2. **Hogyan telepítem az Aspose.Email‑et Maven‑nel?**  
-   - Adja hozzá a megadott függőséget a `pom.xml`‑hez.  
-3. **Parsolhatok-e mellékleteket e‑mailből anélkül, hogy helyileg menteném őket?**  
-   - Igen, a mellékleteket közvetlenül memóriában is feldolgozhatja.  
-4. **Lehet több üzenetet beágyazni egy e‑mailbe?**  
-   - Természetesen! Tetszőleges számú beágyazott üzenetet hozzáadhat.  
-5. **Mit tegyek, ha a beágyazott üzenet nem jelenik meg helyesen?**  
-   - Ellenőrizze, hogy a melléklet helyesen van-e hozzáadva, és vizsgálja meg a formázási problémákat.
-
 ## Gyakran feltett kérdések
 
 **Q: Hogyan töltök be egy MSG‑fájlt az Aspose.Email for Java‑val?**  
@@ -285,6 +273,21 @@ A: Igen, a termeléshez érvényes licenc szükséges; az ingyenes próba csak k
 
 **Q: Vannak gyakori buktatók a beágyazott üzenetek olvasásakor?**  
 A: Győződjön meg arról, hogy a megfelelő melléklet indexet használja, és ellenőrizze, hogy a beágyazott tartalom érvényes MSG‑fájl.
+
+**Q: Mi az Aspose.Email for Java?**  
+A: Egy könyvtár, amely lehetővé teszi az MSG és EML formátumokkal való munkát Java‑alkalmazásokban.  
+
+**Q: Hogyan telepítem az Aspose.Email‑et Maven‑nel?**  
+A: Adja hozzá a megadott függőséget a `pom.xml`‑hez.  
+
+**Q: Parsolhatok-e mellékleteket e‑mailből anélkül, hogy helyileg menteném őket?**  
+A: Igen, a mellékleteket közvetlenül memóriában is feldolgozhatja.  
+
+**Q: Lehet több üzenetet beágyazni egy e‑mailbe?**  
+A: Természetesen! Tetszőleges számú beágyazott üzenetet hozzáadhat.  
+
+**Q: Mit tegyek, ha a beágyazott üzenet nem jelenik meg helyesen?**  
+A: Ellenőrizze, hogy a melléklet helyesen van-e hozzáadva, és vizsgálja meg a formázási problémákat.
 
 ## Források
 - [Aspose.Email Documentation](https://reference.aspose.com/email/java/)  

@@ -150,16 +150,22 @@ Seguir as melhores práticas ajudará a manter uma operação tranquila ao lidar
 Agora você aprendeu a baixar mensagens de Pastas Públicas do Exchange usando o Aspose.Email para .NET. Esse recurso pode aprimorar significativamente sua estratégia de gerenciamento de e-mail, tornando-a mais eficiente e automatizada. 
 Como próximos passos, considere explorar outros recursos fornecidos pelo Aspose.Email ou integrar esta solução a um fluxo de trabalho maior.
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre EWS e IMAP/POP3?**
-   - O EWS oferece integração mais profunda com recursos específicos do Exchange em comparação ao IMAP e ao POP3.
-2. **Como posso lidar com grandes pastas públicas de forma eficiente?**
-   - Use processamento em lote e paginação para gerenciar o uso de memória de forma eficaz.
-3. **O Aspose.Email .NET é compatível com todas as versões do Exchange Server?**
-   - Sim, ele suporta uma ampla variedade de versões do servidor Exchange; no entanto, verifique a compatibilidade de recursos específicos.
-4. **O que devo fazer se a autenticação falhar?**
-   - Verifique suas credenciais e acesso de rede ao servidor Exchange.
-5. **Esta solução pode ser adaptada para outros serviços de e-mail?**
-   - Embora o Aspose.Email tenha como alvo principal os serviços da Microsoft, ele oferece suporte para diversas plataformas com alguma personalização.
+
+**Qual é a diferença entre EWS e IMAP/POP3?**  
+O EWS oferece integração mais profunda com recursos específicos do Exchange em comparação ao IMAP e ao POP3.
+
+**Como posso lidar com grandes pastas públicas de forma eficiente?**  
+Use processamento em lote e paginação para gerenciar o uso de memória de forma eficaz.
+
+**O Aspose.Email .NET é compatível com todas as versões do Exchange Server?**  
+Sim, ele suporta uma ampla variedade de versões do servidor Exchange; no entanto, verifique a compatibilidade de recursos específicos.
+
+**O que devo fazer se a autenticação falhar?**  
+Verifique suas credenciais e acesso de rede ao servidor Exchange.
+
+**Esta solução pode ser adaptada para outros serviços de e-mail?**  
+Embora o Aspose.Email tenha como alvo principal os serviços da Microsoft, ele oferece suporte para diversas plataformas com alguma personalização.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Download**: [Comunicados de e-mail da Aspose](https://releases.aspose.com/email/net/)

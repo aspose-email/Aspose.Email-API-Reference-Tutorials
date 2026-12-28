@@ -182,16 +182,20 @@ Artık Aspose.Email .NET kitaplığını kullanarak klasörleri nasıl bağlayac
 
 ## SSS Bölümü
 
-1. **IMAP sunucusu kimlik doğrulama hatalarını nasıl halledebilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan emin olun ve ağ izinlerini kontrol edin.
-2. **Yeniden adlandırdığımda bir klasör mevcut değilse ne yapmalıyım?**
-   - Yeniden adlandırmayı denemeden önce klasör adının mevcut olduğundan emin olun.
-3. **Aspose.Email diğer e-posta protokolleriyle birlikte kullanılabilir mi?**
-   - Evet, Aspose.Email POP3 ve SMTP'yi de destekliyor.
-4. **Büyük ölçekli uygulamalarda Aspose.Email performansını nasıl optimize edebilirim?**
-   - Verimli bağlantı ayarlarını kullanın ve kaynakları doğru şekilde yönetin.
-5. **Aspose.Email .NET ile ilgili bazı uzun kuyruklu anahtar kelimeler nelerdir?**
-   - "Aspose.Email .NET IMAP istemci işlemleri", "Aspose.Email ile güvenli IMAP bağlantıları"
+**IMAP sunucusu kimlik doğrulama hatalarını nasıl halledebilirim?**  
+Kimlik bilgilerinizin doğru olduğundan emin olun ve ağ izinlerini kontrol edin.
+
+**Yeniden adlandırdığımda bir klasör mevcut değilse ne yapmalıyım?**  
+Yeniden adlandırmayı denemeden önce klasör adının mevcut olduğundan emin olun.
+
+**Aspose.Email diğer e-posta protokolleriyle birlikte kullanılabilir mi?**  
+Evet, Aspose.Email POP3 ve SMTP'yi de destekliyor.
+
+**Büyük ölçekli uygulamalarda Aspose.Email performansını nasıl optimize edebilirim?**  
+Verimli bağlantı ayarlarını kullanın ve kaynakları doğru şekilde yönetin.
+
+**Aspose.Email .NET ile ilgili bazı uzun kuyruklu anahtar kelimeler nelerdir?**  
+"Aspose.Email .NET IMAP istemci işlemleri", "Aspose.Email ile güvenli IMAP bağlantıları"
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

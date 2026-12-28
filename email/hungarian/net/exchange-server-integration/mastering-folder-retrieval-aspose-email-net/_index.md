@@ -104,16 +104,22 @@ Az Aspose.Email használatakor fontos figyelembe venni a teljesítményoptimaliz
 Ebben az oktatóanyagban megtanultad, hogyan kérhetsz le hatékonyan mappainformációkat egy Exchange Serverről az Aspose.Email for .NET segítségével, lapozási támogatással. Megvizsgáltad a környezet beállítását, a szerverhez való csatlakozást és a lapozás megvalósítását az optimális teljesítmény érdekében. 
 **Következő lépések:** Kísérletezz tovább ezen funkciók nagyobb alkalmazásokba való integrálásával, vagy az Aspose.Email könyvtár további funkcióinak felfedezésével.
 ## GYIK szekció
-1. **Hogyan kezeli az Aspose.Email a nagy adathalmazokat?**
-   - A lapozási támogatásnak köszönhetően hatékonyan kezeli a nagy mappalistákat a memória túlterhelésének megelőzése érdekében.
-2. **Használhatom az Aspose.Email for .NET-et egy webes alkalmazásban?**
-   - Igen, elég sokoldalú mind asztali, mind webes alkalmazásokhoz.
-3. **Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**
-   - .NET Framework 4.6-os vagy újabb, illetve .NET Core/5+ verzió szükséges hozzá.
-4. **Van mód az Aspose.Email tesztelésére vásárlás nélkül?**
-   - Egy ideiglenes licenc lehetővé teszi, hogy a vásárlás előtt kiértékelje a funkcióit.
-5. **Hogyan tudom elhárítani az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**
-   - Győződjön meg arról, hogy a helyes szerver URL-címeket, hitelesítő adatokat és hálózati konfigurációkat használja.
+
+**Hogyan kezeli az Aspose.Email a nagy adathalmazokat?**  
+A lapozási támogatásnak köszönhetően hatékonyan kezeli a nagy mappalistákat a memória túlterhelésének megelőzése érdekében.
+
+**Használhatom az Aspose.Email for .NET-et egy webes alkalmazásban?**  
+Igen, elég sokoldalú mind asztali, mind webes alkalmazásokhoz.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**  
+.NET Framework 4.6-os vagy újabb, illetve .NET Core/5+ verzió szükséges hozzá.
+
+**Van mód az Aspose.Email tesztelésére vásárlás nélkül?**  
+Egy ideiglenes licenc lehetővé teszi, hogy a vásárlás előtt kiértékelje a funkcióit.
+
+**Hogyan tudom elhárítani az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**  
+Győződjön meg arról, hogy a helyes szerver URL-címeket, hitelesítő adatokat és hálózati konfigurációkat használja.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
 - [Aspose.Email letöltése .NET-hez](https://releases.aspose.com/email/net/)

@@ -143,17 +143,20 @@ Nästa steg kan innefatta att utforska andra funktioner i Aspose.Email-bibliotek
 
 ## FAQ-sektion
 
-1. **Vad är en EWS-URL?**
-   - Det är en URL (Uniform Resource Locator) som används för att ansluta applikationer till Microsoft Exchange-servrar via Exchange Web Services.
-   
-2. **Hur förbättrar Autodiscover e-posthanteringen?**
-   - Den automatiserar hämtningen av serveranslutningsinformation, vilket minimerar manuell installation och fel.
-3. **Kan jag använda Aspose.Email för flera konton samtidigt?**
-   - Ja, du kan initiera separata instanser av `AutodiscoverService` för olika konton.
-4. **Vad händer om mina nätverksuppgifter är felaktiga?**
-   - Se till att din e-postadress och ditt lösenord är korrekta och att de har nödvändiga behörigheter för att komma åt Exchange-tjänsterna.
-5. **Finns det något sätt att hantera undantag under automatisk identifiering?**
-   - Implementera try-catch-block runt din autodiscover-logik för att hantera potentiella undantag på ett smidigt sätt.
+**Vad är en EWS-URL?**  
+Det är en URL (Uniform Resource Locator) som används för att ansluta applikationer till Microsoft Exchange-servrar via Exchange Web Services.
+
+**Hur förbättrar Autodiscover e-posthanteringen?**  
+Den automatiserar hämtningen av serveranslutningsinformation, vilket minimerar manuell installation och fel.
+
+**Kan jag använda Aspose.Email för flera konton samtidigt?**  
+Ja, du kan initiera separata instanser av `AutodiscoverService` för olika konton.
+
+**Vad händer om mina nätverksuppgifter är felaktiga?**  
+Se till att din e-postadress och ditt lösenord är korrekta och att de har nödvändiga behörigheter för att komma åt Exchange-tjänsterna.
+
+**Finns det något sätt att hantera undantag under automatisk identifiering?**  
+Implementera try-catch-block runt din autodiscover-logik för att hantera potentiella undantag på ett smidigt sätt.
 
 ## Resurser
 

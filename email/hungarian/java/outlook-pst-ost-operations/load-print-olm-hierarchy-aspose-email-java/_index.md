@@ -131,17 +131,20 @@ Fedezze fel a lehetőségeket az Aspose.Email további funkcióival kísérletez
 
 ## GYIK szekció
 
-1. **Használhatom ezt a módszert több OLM fájlhoz?**
-   - Igen, végigmehetsz az OLM fájlútvonalak gyűjteményén, és alkalmazhatod ugyanazt a logikát.
-   
-2. **Mi van, ha az OLM fájlom sérült?**
-   - A betöltés megkísérlése előtt győződjön meg arról, hogy a fájl nem sérült. Az Aspose.Email kivételeket dobhat, ha a fájl érvénytelen.
-3. **Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**
-   - Fontolja meg a mappák fokozatos feldolgozását és a memóriahatékony technikák használatát.
-4. **Vannak-e korlátozások ezzel a funkcióval kapcsolatban?**
-   - Nagyon nagy adathalmazok kezelésekor ügyeljen a rendszer erőforrás-korlátaira.
-5. **Használható ez egy webes alkalmazásban?**
-   - Természetesen, csak győződjön meg arról, hogy a szerverkörnyezet hozzáfér a szükséges függőségekhez.
+**Használhatom ezt a módszert több OLM fájlhoz?**  
+Igen, végigmehetsz az OLM fájlútvonalak gyűjteményén, és alkalmazhatod ugyanazt a logikát.
+
+**Mi van, ha az OLM fájlom sérült?**  
+A betöltés megkísérlése előtt győződjön meg arról, hogy a fájl nem sérült. Az Aspose.Email kivételeket dobhat, ha a fájl érvénytelen.
+
+**Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**  
+Fontolja meg a mappák fokozatos feldolgozását és a memóriahatékony technikák használatát.
+
+**Vannak-e korlátozások ezzel a funkcióval kapcsolatban?**  
+Nagyon nagy adathalmazok kezelésekor ügyeljen a rendszer erőforrás-korlátaira.
+
+**Használható ez egy webes alkalmazásban?**  
+Természetesen, csak győződjön meg arról, hogy a szerverkörnyezet hozzáfér a szükséges függőségekhez.
 
 ## Erőforrás
 

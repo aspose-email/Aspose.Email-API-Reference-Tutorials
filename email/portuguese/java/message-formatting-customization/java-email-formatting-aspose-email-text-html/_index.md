@@ -145,16 +145,21 @@ Agora que você aprendeu a formatar compromissos por e-mail usando o Aspose.Emai
 Pronto para ir mais longe? Explore os recursos abaixo para obter mais informações e suporte!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com diferentes fusos horários nos compromissos?**
-   - Usar `Appointment` métodos como `setTimeZone()` para gerenciar diferenças de fuso horário de forma eficaz.
-2. **Posso formatar compromissos recorrentes?**
-   - Sim, o Aspose.Email suporta a formatação de detalhes de cada ocorrência dentro de uma série.
-3. **E se minha formatação não for exibida corretamente nos e-mails?**
-   - Certifique-se de que o cliente de e-mail suporta HTML e teste com diferentes clientes para verificar a compatibilidade.
-4. **Há suporte para outros idiomas ou conjuntos de caracteres?**
-   - Sim, lide com a internacionalização definindo localidades apropriadas em suas opções de formatação.
-5. **Como posso solucionar problemas com o Aspose.Email?**
-   - Consulte os fóruns ou a documentação do Aspose ou entre em contato com a equipe de suporte para obter orientações específicas.
+
+**Como lidar com diferentes fusos horários nos compromissos?**  
+Usar `Appointment` métodos como `setTimeZone()` para gerenciar diferenças de fuso horário de forma eficaz.
+
+**Posso formatar compromissos recorrentes?**  
+Sim, o Aspose.Email suporta a formatação de detalhes de cada ocorrência dentro de uma série.
+
+**E se minha formatação não for exibida corretamente nos e-mails?**  
+Certifique-se de que o cliente de e-mail suporta HTML e teste com diferentes clientes para verificar a compatibilidade.
+
+**Há suporte para outros idiomas ou conjuntos de caracteres?**  
+Sim, lide com a internacionalização definindo localidades apropriadas em suas opções de formatação.
+
+**Como posso solucionar problemas com o Aspose.Email?**  
+Consulte os fóruns ou a documentação do Aspose ou entre em contato com a equipe de suporte para obter orientações específicas.
 
 ## Recursos
 - [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)

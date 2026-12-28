@@ -112,16 +112,21 @@ Vous avez appris à enregistrer des e-mails à partir de fichiers PST dans `Memo
 - Envisagez d’intégrer cette fonctionnalité à vos solutions de gestion de messagerie existantes.
 
 ## Section FAQ
-1. **Puis-je enregistrer des e-mails à partir de dossiers autres que la boîte de réception ?**
-   - Oui, modifiez le chemin du dossier dans `GetSubFolder("Inbox")` vers n'importe quel nom de dossier souhaité.
-2. **Que se passe-t-il si un fichier PST est protégé par mot de passe ?**
-   - Vous devrez fournir des informations d'identification ou supprimer la protection avant d'accéder au contenu.
-3. **Comment gérer les exceptions lors de l'extraction des e-mails ?**
-   - Implémentez des blocs try-catch autour d'opérations critiques telles que `FromFile` et `SaveMessageToStream`.
-4. **Est-il possible de sauvegarder des e-mails sur le disque à partir d'un MemoryStream ?**
-   - Oui, en écrivant le `MemoryStream` contenu dans un fichier à l'aide de méthodes .NET standard.
-5. **Aspose.Email peut-il gérer efficacement les fichiers PST volumineux ?**
-   - Oui, mais pensez à optimiser votre code pour les performances et l’utilisation de la mémoire comme indiqué précédemment.
+
+**Puis-je enregistrer des e-mails à partir de dossiers autres que la boîte de réception ?**  
+Oui, modifiez le chemin du dossier dans `GetSubFolder("Inbox")` vers n'importe quel nom de dossier souhaité.
+
+**Que se passe-t-il si un fichier PST est protégé par mot de passe ?**  
+Vous devrez fournir des informations d'identification ou supprimer la protection avant d'accéder au contenu.
+
+**Comment gérer les exceptions lors de l'extraction des e-mails ?**  
+Implémentez des blocs try-catch autour d'opérations critiques telles que `FromFile` et `SaveMessageToStream`.
+
+**Est-il possible de sauvegarder des e-mails sur le disque à partir d'un MemoryStream ?**  
+Oui, en écrivant le `MemoryStream` contenu dans un fichier à l'aide de méthodes .NET standard.
+
+**Aspose.Email peut-il gérer efficacement les fichiers PST volumineux ?**  
+Oui, mais pensez à optimiser votre code pour les performances et l’utilisation de la mémoire comme indiqué précédemment.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

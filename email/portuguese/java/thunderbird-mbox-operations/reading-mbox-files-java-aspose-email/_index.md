@@ -114,16 +114,21 @@ Agora você aprendeu a configurar e utilizar a biblioteca Aspose.Email para Java
 Considere explorar recursos mais avançados do Aspose.Email, como conversão de e-mails ou gerenciamento de anexos, para aprimorar ainda mais seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença de teste gratuita?**
-   - Visite o [página de teste gratuito](https://releases.aspose.com/email/java/) e siga as instruções fornecidas.
-2. **E se meu arquivo MBOX for muito grande para processamento?**
-   - Considere dividir seu arquivo ou otimizar as configurações de memória do Java.
-3. **Posso ler arquivos MBOX criptografados com o Aspose.Email?**
-   - Sim, mas a descriptografia pode exigir etapas adicionais dependendo do seu método de criptografia.
-4. **Como lidar com exceções durante a leitura?**
-   - Implemente blocos try-catch em torno da lógica de leitura para gerenciar e registrar erros de forma eficaz.
-5. **Há suporte para outros formatos de e-mail além do MBOX?**
-   - O Aspose.Email suporta uma ampla variedade de formatos, incluindo PST, MSG, EML e muito mais.
+
+**Como obtenho uma licença de teste gratuita?**  
+Visite o [página de teste gratuito](https://releases.aspose.com/email/java/) e siga as instruções fornecidas.
+
+**E se meu arquivo MBOX for muito grande para processamento?**  
+Considere dividir seu arquivo ou otimizar as configurações de memória do Java.
+
+**Posso ler arquivos MBOX criptografados com o Aspose.Email?**  
+Sim, mas a descriptografia pode exigir etapas adicionais dependendo do seu método de criptografia.
+
+**Como lidar com exceções durante a leitura?**  
+Implemente blocos try-catch em torno da lógica de leitura para gerenciar e registrar erros de forma eficaz.
+
+**Há suporte para outros formatos de e-mail além do MBOX?**  
+O Aspose.Email suporta uma ampla variedade de formatos, incluindo PST, MSG, EML e muito mais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)

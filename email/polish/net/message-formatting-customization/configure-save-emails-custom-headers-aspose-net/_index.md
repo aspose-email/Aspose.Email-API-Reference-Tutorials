@@ -143,11 +143,21 @@ W tym samouczku nauczyłeś się, jak zainicjować wiadomość e-mail za pomocą
 Odkryj więcej funkcji Aspose.Email, zagłębiając się w jego [dokumentacja](https://reference.aspose.com/email/net/). Spróbuj wdrożyć różne konfiguracje, aby zobaczyć, jak wpłyną one na dostarczanie i przetwarzanie wiadomości e-mail.
 
 ## Sekcja FAQ
-1. **Jak dodać wiele niestandardowych nagłówków?** Użyj `Headers.Add` metodę dla każdego nagłówka, który chcesz uwzględnić, zapewniając unikatowe nazwy.
-2. **Czy Aspose.Email obsługuje załączniki?** Tak, obsługuje dodawanie różnych typów załączników poprzez funkcje zarządzania załącznikami.
-3. **Czy istnieje limit rozmiaru wiadomości e-mail przy zapisywaniu jej za pomocą Aspose.Email?** Pliki .msg mają swoje ograniczenia, zazwyczaj wynoszące 20–25 MB, jednak aby skutecznie zarządzać dużymi wiadomościami e-mail, konieczne może być zastosowanie technik dzielenia lub kompresji.
-4. **Jak radzić sobie z wyjątkami podczas przetwarzania wiadomości e-mail?** Wdrożenie bloków try-catch w celu sprawnego zarządzania błędami podczas tworzenia i zapisywania wiadomości e-mail.
-5. **Jakie są najlepsze praktyki korzystania z Aspose.Email z niestandardowymi nagłówkami?** Upewnij się, że nagłówki są zgodne ze standardami RFC, jeśli ma to zastosowanie, nie ujawniaj poufnych danych i przeprowadź dokładne testy w różnych klientach poczty e-mail.
+
+**Jak dodać wiele niestandardowych nagłówków?**  
+Użyj `Headers.Add` metodę dla każdego nagłówka, który chcesz uwzględnić, zapewniając unikatowe nazwy.
+
+**Czy Aspose.Email obsługuje załączniki?**  
+Tak, obsługuje dodawanie różnych typów załączników poprzez funkcje zarządzania załącznikami.
+
+**Czy istnieje limit rozmiaru wiadomości e-mail przy zapisywaniu jej za pomocą Aspose.Email?**  
+Pliki .msg mają swoje ograniczenia, zazwyczaj wynoszące 20–25 MB, jednak aby skutecznie zarządzać dużymi wiadomościami e-mail, konieczne może być zastosowanie technik dzielenia lub kompresji.
+
+**Jak radzić sobie z wyjątkami podczas przetwarzania wiadomości e-mail?**  
+Wdrożenie bloków try-catch w celu sprawnego zarządzania błędami podczas tworzenia i zapisywania wiadomości e-mail.
+
+**Jakie są najlepsze praktyki korzystania z Aspose.Email z niestandardowymi nagłówkami?**  
+Upewnij się, że nagłówki są zgodne ze standardami RFC, jeśli ma to zastosowanie, nie ujawniaj poufnych danych i przeprowadź dokładne testy w różnych klientach poczty e-mail.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

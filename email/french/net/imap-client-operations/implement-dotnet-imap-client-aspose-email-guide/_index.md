@@ -176,16 +176,21 @@ En suivant ce guide, vous avez acquis les connaissances nécessaires pour initia
 Explorez les fonctionnalités supplémentaires d'Aspose.Email ou intégrez-le à d'autres systèmes pour des fonctionnalités améliorées. [Documentation d'Aspose](https://reference.aspose.com/email/net/) pour des guides et des exemples plus approfondis.
 
 ## FAQ
-1. **Quelles sont les conditions préalables à l'utilisation d'Aspose.Email ?**
-   - .NET Core SDK, un compte de messagerie compatible IMAP et des connaissances de base en C#.
-2. **Comment gérer les options de sécurité pour les connexions IMAP ?**
-   - Utiliser `SecurityOptions.Auto` pour la négociation SSL/TLS automatique.
-3. **Cette configuration peut-elle être utilisée avec d’autres fournisseurs que Gmail ?**
-   - Oui, ajustez simplement l'hôte, le port et les informations d'identification en conséquence.
-4. **Quelle est une bonne pratique pour gérer les exceptions dans les opérations de messagerie électronique ?**
-   - Implémentez des blocs try-catch autour des opérations réseau pour gérer les problèmes de connectivité potentiels.
-5. **Comment puis-je optimiser les performances lorsque je traite de gros volumes d’e-mails ?**
-   - Envisagez d’utiliser des techniques de streaming et de gérer efficacement les connexions.
+
+**Quelles sont les conditions préalables à l'utilisation d'Aspose.Email ?**  
+.NET Core SDK, un compte de messagerie compatible IMAP et des connaissances de base en C#.
+
+**Comment gérer les options de sécurité pour les connexions IMAP ?**  
+Utiliser `SecurityOptions.Auto` pour la négociation SSL/TLS automatique.
+
+**Cette configuration peut-elle être utilisée avec d’autres fournisseurs que Gmail ?**  
+Oui, ajustez simplement l'hôte, le port et les informations d'identification en conséquence.
+
+**Quelle est une bonne pratique pour gérer les exceptions dans les opérations de messagerie électronique ?**  
+Implémentez des blocs try-catch autour des opérations réseau pour gérer les problèmes de connectivité potentiels.
+
+**Comment puis-je optimiser les performances lorsque je traite de gros volumes d’e-mails ?**  
+Envisagez d’utiliser des techniques de streaming et de gérer efficacement les connexions.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

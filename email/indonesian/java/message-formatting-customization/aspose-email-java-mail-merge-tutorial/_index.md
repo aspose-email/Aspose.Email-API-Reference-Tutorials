@@ -200,16 +200,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyiapkan Aspose.Ema
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka yang canggih untuk menangani email dalam aplikasi Java.
-2. **Bagaimana cara menangani kumpulan data besar di Mail Merge?**
-   - Pertimbangkan untuk menggunakan API streaming dan mengoptimalkan struktur data Anda.
-3. **Bisakah saya menggunakan placeholder selain teks dalam templat?**
-   - Ya, Anda dapat menggunakan rutin khusus untuk menghasilkan konten dinamis.
-4. **Apa saja masalah umum selama pengaturan Gabungan Surat?**
-   - Periksa nama tempat penampung yang salah atau kolom sumber data yang tidak cocok.
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi forum Aspose atau saluran dukungan resmi mereka.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka yang canggih untuk menangani email dalam aplikasi Java.
+
+**Bagaimana cara menangani kumpulan data besar di Mail Merge?**  
+Pertimbangkan untuk menggunakan API streaming dan mengoptimalkan struktur data Anda.
+
+**Bisakah saya menggunakan placeholder selain teks dalam templat?**  
+Ya, Anda dapat menggunakan rutin khusus untuk menghasilkan konten dinamis.
+
+**Apa saja masalah umum selama pengaturan Gabungan Surat?**  
+Periksa nama tempat penampung yang salah atau kolom sumber data yang tidak cocok.
+
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi forum Aspose atau saluran dukungan resmi mereka.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/java/)

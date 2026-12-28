@@ -160,20 +160,20 @@ Ce tutoriel vous a guidé dans la connexion à un serveur Exchange, la création
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Exchange Web Services (EWS) ?**
-   - EWS fournit un accès programmatique aux fonctionnalités d'Exchange Server, permettant l'interaction avec les e-mails, les calendriers, les contacts, etc.
+**Qu'est-ce qu'Exchange Web Services (EWS) ?**  
+EWS fournit un accès programmatique aux fonctionnalités d'Exchange Server, permettant l'interaction avec les e-mails, les calendriers, les contacts, etc.
 
-2. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   - Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
 
-3. **Puis-je utiliser Aspose.Email dans un environnement multithread ?**
-   - Oui, mais gérez correctement les instances pour éviter les conflits entre les threads.
+**Puis-je utiliser Aspose.Email dans un environnement multithread ?**  
+Oui, mais gérez correctement les instances pour éviter les conflits entre les threads.
 
-4. **Quels sont les problèmes courants lors de la connexion à Exchange Server ?**
-   - Des problèmes de connectivité réseau, des informations d'identification incorrectes ou des temps d'arrêt du serveur peuvent entraîner des échecs de connexion.
+**Quels sont les problèmes courants lors de la connexion à Exchange Server ?**  
+Des problèmes de connectivité réseau, des informations d'identification incorrectes ou des temps d'arrêt du serveur peuvent entraîner des échecs de connexion.
 
-5. **Comment puis-je optimiser les performances de traitement des e-mails avec Aspose.Email ?**
-   - Utilisez des opérations asynchrones et des techniques de gestion des ressources appropriées pour une efficacité accrue.
+**Comment puis-je optimiser les performances de traitement des e-mails avec Aspose.Email ?**  
+Utilisez des opérations asynchrones et des techniques de gestion des ressources appropriées pour une efficacité accrue.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

@@ -109,16 +109,22 @@ Trong hướng dẫn này, bạn đã học cách tạo tệp MSG Outlook với 
 Bước tiếp theo, hãy khám phá các tính năng bổ sung của Aspose.Email, chẳng hạn như đọc và sửa đổi các tệp MSG hiện có hoặc tích hợp với các hệ thống khác như SharePoint hoặc cơ sở dữ liệu.
 Hãy thử triển khai giải pháp này vào dự án của bạn để hợp lý hóa quy trình xử lý email!
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, bạn có thể tải xuống giấy phép tạm thời để khám phá đầy đủ tính năng mà không bị giới hạn.
-2. **Tôi phải xử lý tệp đính kèm như thế nào khi tạo tệp MSG?**
-   - Sử dụng `Attachments` tài sản của `MailMessage` để thêm bất kỳ tệp đính kèm cần thiết nào trước khi chuyển đổi nó thành `MapiMessage`.
-3. **Aspose.Email có tương thích với .NET Core và .NET 5/6 không?**
-   - Có, Aspose.Email hoàn toàn tương thích với các phiên bản .NET hiện đại.
-4. **Giới hạn kích thước tệp tin MSG là gì?**
-   - Tệp MSG có thể khá lớn, nhưng giới hạn thực tế phụ thuộc vào nội dung email và tệp đính kèm.
-5. **Tôi có thể chuyển đổi file MSG trở lại HTML không?**
-   - Có, bạn có thể sử dụng phương pháp của Aspose.Email để đọc tệp MSG và trích xuất nội dung HTML của chúng.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, bạn có thể tải xuống giấy phép tạm thời để khám phá đầy đủ tính năng mà không bị giới hạn.
+
+**Tôi phải xử lý tệp đính kèm như thế nào khi tạo tệp MSG?**  
+Sử dụng `Attachments` tài sản của `MailMessage` để thêm bất kỳ tệp đính kèm cần thiết nào trước khi chuyển đổi nó thành `MapiMessage`.
+
+**Aspose.Email có tương thích với .NET Core và .NET 5/6 không?**  
+Có, Aspose.Email hoàn toàn tương thích với các phiên bản .NET hiện đại.
+
+**Giới hạn kích thước tệp tin MSG là gì?**  
+Tệp MSG có thể khá lớn, nhưng giới hạn thực tế phụ thuộc vào nội dung email và tệp đính kèm.
+
+**Tôi có thể chuyển đổi file MSG trở lại HTML không?**  
+Có, bạn có thể sử dụng phương pháp của Aspose.Email để đọc tệp MSG và trích xuất nội dung HTML của chúng.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
 - [Tải xuống Aspose.Email cho .NET](https://releases.aspose.com/email/net/)

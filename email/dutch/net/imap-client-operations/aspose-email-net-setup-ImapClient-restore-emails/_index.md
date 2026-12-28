@@ -140,16 +140,21 @@ Tegenwoordig zou je goed toegerust moeten zijn om een `ImapClient` en e-mails he
 Klaar om je vaardigheden op het gebied van e-mailautomatisering naar een hoger niveau te tillen? Implementeer deze oplossingen vandaag nog!
 
 ## FAQ-sectie
-1. **Hoe wijzig ik de IMAP-serverinstellingen in Aspose.Email voor .NET?**
-   - Update `Host`, `Username`, `Password`, En `Port` eigenschappen van de `ImapClient`.
-2. **Kan ik e-mails uit meerdere PST-bestanden tegelijk herstellen?**
-   - Ja, doorloop elk PST-bestand met behulp van een lus en pas de herstelmethode toe.
-3. **Wat moet ik doen als mijn verbinding met de IMAP-server mislukt?**
-   - Controleer de netwerkconnectiviteit, verifieer de inloggegevens en zorg dat de serverinstellingen correct zijn.
-4. **Is het mogelijk om Aspose.Email voor .NET te gebruiken in een multithreaded omgeving?**
-   - Ja, maar zorg voor threadveiligheid bij het benaderen van gedeelde bronnen.
-5. **Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken met Aspose.Email?**
-   - Gebruik waar mogelijk asynchrone methoden en batchverwerking om het geheugengebruik effectief te beheren.
+
+**Hoe wijzig ik de IMAP-serverinstellingen in Aspose.Email voor .NET?**  
+Update `Host`, `Username`, `Password`, En `Port` eigenschappen van de `ImapClient`.
+
+**Kan ik e-mails uit meerdere PST-bestanden tegelijk herstellen?**  
+Ja, doorloop elk PST-bestand met behulp van een lus en pas de herstelmethode toe.
+
+**Wat moet ik doen als mijn verbinding met de IMAP-server mislukt?**  
+Controleer de netwerkconnectiviteit, verifieer de inloggegevens en zorg dat de serverinstellingen correct zijn.
+
+**Is het mogelijk om Aspose.Email voor .NET te gebruiken in een multithreaded omgeving?**  
+Ja, maar zorg voor threadveiligheid bij het benaderen van gedeelde bronnen.
+
+**Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken met Aspose.Email?**  
+Gebruik waar mogelijk asynchrone methoden en batchverwerking om het geheugengebruik effectief te beheren.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email voor .NET](https://reference.aspose.com/email/net/)

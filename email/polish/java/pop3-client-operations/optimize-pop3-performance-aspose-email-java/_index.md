@@ -144,11 +144,21 @@ Rozumiejąc różnice między trybami multi-connection i single-connection w Asp
 Kolejne kroki mogą obejmować integrację tych optymalizacji z większymi systemami lub eksplorację innych funkcji Aspose.Email w celu dalszego zwiększenia wydajności.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica pomiędzy trybem połączenia wielokrotnych i pojedynczych?** Tryb wielokrotnego połączenia wykorzystuje wiele połączeń jednocześnie, aby przyspieszyć pobieranie danych, podczas gdy tryb pojedynczego połączenia korzysta z jednego połączenia na raz.
-2. **Jak skonfigurować Aspose.Email za pomocą Maven?** Dodaj określoną zależność w swoim `pom.xml`.
-3. **Czy mogę przetestować Aspose.Email przed zakupem?** Tak, możesz pobrać bezpłatną wersję próbną ze strony z informacjami o wersjach.
-4. **Jakiego wzrostu wydajności mogę oczekiwać korzystając z trybu wielu połączeń?** Zależy to od warunków serwera i sieci, ale zazwyczaj zapewnia szybszy dostęp do danych.
-5. **Czy istnieją jakieś szczególne wymagania dotyczące korzystania z trybu wielokrotnego połączenia?** Twój serwer POP3 musi obsługiwać wiele równoczesnych połączeń.
+
+**Jaka jest różnica pomiędzy trybem połączenia wielokrotnych i pojedynczych?**  
+Tryb wielokrotnego połączenia wykorzystuje wiele połączeń jednocześnie, aby przyspieszyć pobieranie danych, podczas gdy tryb pojedynczego połączenia korzysta z jednego połączenia na raz.
+
+**Jak skonfigurować Aspose.Email za pomocą Maven?**  
+Dodaj określoną zależność w swoim `pom.xml`.
+
+**Czy mogę przetestować Aspose.Email przed zakupem?**  
+Tak, możesz pobrać bezpłatną wersję próbną ze strony z informacjami o wersjach.
+
+**Jakiego wzrostu wydajności mogę oczekiwać korzystając z trybu wielu połączeń?**  
+Zależy to od warunków serwera i sieci, ale zazwyczaj zapewnia szybszy dostęp do danych.
+
+**Czy istnieją jakieś szczególne wymagania dotyczące korzystania z trybu wielokrotnego połączenia?**  
+Twój serwer POP3 musi obsługiwać wiele równoczesnych połączeń.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)

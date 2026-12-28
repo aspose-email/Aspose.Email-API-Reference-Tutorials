@@ -181,13 +181,18 @@ Mengoptimalkan kinerja adalah kunci saat bekerja dengan data email dalam jumlah 
 Dengan menguasai ExchangeClient dari Aspose.Email, Anda dapat meningkatkan kemampuan pengelolaan email secara signifikan. Panduan ini telah membekali Anda dengan berbagai alat dan teknik yang dibutuhkan untuk memfilter email secara efektif dalam berbagai skenario. Untuk lebih jauh mengeksplorasi apa yang ditawarkan Aspose.Email untuk .NET, pelajari dokumentasinya atau coba terapkan solusi ini dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email?**
-   - Aspose.Email untuk .NET adalah pustaka yang menyederhanakan pembuatan dan pengelolaan email dan kotak surat menggunakan C#.
-2. **Bagaimana cara menginstal Aspose.Email?**
-   - Gunakan NuGet Package Manager, perintah CLI, atau instalasi IDE langsung untuk menambahkannya ke proyek Anda.
-3. **Apa sajakah penggunaan umum ExchangeClient?**
-   - Mengotomatiskan penyaringan email berdasarkan berbagai kriteria seperti tanggal, pengirim, dan penerima.
-4. **Bisakah saya memfilter email berdasarkan jenis konten?**
-   - Ya, menggunakan pembuat kueri seperti `ExchangeQueryBuilder`, Anda dapat menentukan jenis konten termasuk pemberitahuan pengiriman.
-5. **Bagaimana jika aplikasi saya mogok saat mengakses kotak surat besar?**
-   - Pastikan manajemen memori dan penanganan koneksi yang efisien sebagaimana diuraikan dalam bagian pertimbangan kinerja.
+
+**Apa itu Aspose.Email?**  
+Aspose.Email untuk .NET adalah pustaka yang menyederhanakan pembuatan dan pengelolaan email dan kotak surat menggunakan C#.
+
+**Bagaimana cara menginstal Aspose.Email?**  
+Gunakan NuGet Package Manager, perintah CLI, atau instalasi IDE langsung untuk menambahkannya ke proyek Anda.
+
+**Apa sajakah penggunaan umum ExchangeClient?**  
+Mengotomatiskan penyaringan email berdasarkan berbagai kriteria seperti tanggal, pengirim, dan penerima.
+
+**Bisakah saya memfilter email berdasarkan jenis konten?**  
+Ya, menggunakan pembuat kueri seperti `ExchangeQueryBuilder`, Anda dapat menentukan jenis konten termasuk pemberitahuan pengiriman.
+
+**Bagaimana jika aplikasi saya mogok saat mengakses kotak surat besar?**  
+Pastikan manajemen memori dan penanganan koneksi yang efisien sebagaimana diuraikan dalam bagian pertimbangan kinerja.

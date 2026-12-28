@@ -138,20 +138,20 @@ Sonraki adımlarda Aspose.Email'in diğer işlevlerini keşfedin veya bu betikle
 
 ## SSS Bölümü
 
-1. **EWSClient nedir?**
-   - The `EWSClient` Microsoft Exchange Web Service ile etkileşimi kolaylaştıran Aspose.Email'de bir sınıftır.
+**EWSClient nedir?**  
+The `EWSClient` Microsoft Exchange Web Service ile etkileşimi kolaylaştıran Aspose.Email'de bir sınıftır.
 
-2. **Mevcut görevleri güncellemek için bu yöntemi kullanabilir miyim?**
-   - Evet, benzer şekilde görevleri önce alıp sonra değişiklikleri uygulayarak değiştirebilir ve güncelleyebilirsiniz.
+**Mevcut görevleri güncellemek için bu yöntemi kullanabilir miyim?**  
+Evet, benzer şekilde görevleri önce alıp sonra değişiklikleri uygulayarak değiştirebilir ve güncelleyebilirsiniz.
 
-3. **Exchange'de desteklenen görev durumları nelerdir?**
-   - Yaygın görev durumları şunları içerir: `NotStarted`, `InProgress`, Ve `Completed`.
+**Exchange'de desteklenen görev durumları nelerdir?**  
+Yaygın görev durumları şunları içerir: `NotStarted`, `InProgress`, Ve `Completed`.
 
-4. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan emin olun, ağ izinlerini kontrol edin ve sunucu URL'sinin doğruluğunu onaylayın.
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan emin olun, ağ izinlerini kontrol edin ve sunucu URL'sinin doğruluğunu onaylayın.
 
-5. **Aspose.Email .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Aspose.Email hem .NET Framework hem de .NET Core sürümlerini desteklediğinden uyumluluğun geniş olması gerekir.
+**Aspose.Email .NET'in tüm sürümleriyle uyumlu mudur?**  
+Aspose.Email hem .NET Framework hem de .NET Core sürümlerini desteklediğinden uyumluluğun geniş olması gerekir.
 
 ## Kaynaklar
 

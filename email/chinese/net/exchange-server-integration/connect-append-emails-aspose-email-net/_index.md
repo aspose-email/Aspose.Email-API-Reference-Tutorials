@@ -164,16 +164,21 @@ finally
 要继续探索 Aspose.Email 的功能，请考虑深入研究其他功能，例如从服务器获取和处理电子邮件。
 
 ## 常见问题解答部分
-1. **使用 Aspose.Email 的先决条件是什么？**
-   - 您需要对 C# 和 .NET 开发环境有基本的了解。
-2. **如何获得 Aspose.Email 的许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 购买或申请临时许可证。
-3. **我可以将 Aspose.Email 与其他电子邮件协议（如 POP3）一起使用吗？**
-   - 是的，Aspose.Email 支持各种协议，包括 POP3 和 SMTP。
-4. **如果遇到连接问题该怎么办？**
-   - 验证您的网络设置并确保 IMAP 服务器可在端口 993 上访问。
-5. **如何使用 Aspose.Email 处理大量电子邮件？**
-   - 考虑批处理和高效的资源管理以获得最佳性能。
+
+**使用 Aspose.Email 的先决条件是什么？**  
+您需要对 C# 和 .NET 开发环境有基本的了解。
+
+**如何获得 Aspose.Email 的许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 购买或申请临时许可证。
+
+**我可以将 Aspose.Email 与其他电子邮件协议（如 POP3）一起使用吗？**  
+是的，Aspose.Email 支持各种协议，包括 POP3 和 SMTP。
+
+**如果遇到连接问题该怎么办？**  
+验证您的网络设置并确保 IMAP 服务器可在端口 993 上访问。
+
+**如何使用 Aspose.Email 处理大量电子邮件？**  
+考虑批处理和高效的资源管理以获得最佳性能。
 
 ## 资源
 - [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)

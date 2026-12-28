@@ -146,20 +146,20 @@ Dans une prochaine étape, envisagez d’explorer des fonctionnalités plus avan
 
 ## Section FAQ
 
-1. **Quelle est la différence entre Envoyer et Soumettre dans Aspose.Email ?**
-   - *Envoyer* envoie immédiatement un e-mail via le serveur ; *Soumettre* le met en file d'attente localement avant de l'envoyer.
-   
-2. **Comment gérer les erreurs d’authentification lors de l’utilisation d’EWSClient ?**
-   - Assurez-vous que les informations d’identification sont correctes et vérifiez la connectivité réseau à votre serveur Exchange.
+**Quelle est la différence entre Envoyer et Soumettre dans Aspose.Email ?**  
+*Envoyer* envoie immédiatement un e-mail via le serveur ; *Soumettre* le met en file d'attente localement avant de l'envoyer.
 
-3. **Puis-je envoyer des e-mails HTML avec Aspose.Email ?**
-   - Oui, vous pouvez construire `MailMessage` objets avec du contenu HTML dans le corps.
+**Comment gérer les erreurs d’authentification lors de l’utilisation d’EWSClient ?**  
+Assurez-vous que les informations d’identification sont correctes et vérifiez la connectivité réseau à votre serveur Exchange.
 
-4. **Comment résoudre les problèmes de gestion des événements ?**
-   - Vérifiez le code d’enregistrement de l’événement pour détecter les erreurs et assurez-vous que les gestionnaires sont correctement définis.
+**Puis-je envoyer des e-mails HTML avec Aspose.Email ?**  
+Oui, vous pouvez construire `MailMessage` objets avec du contenu HTML dans le corps.
 
-5. **Existe-t-il une limite au nombre d'e-mails que je peux envoyer en utilisant Aspose.Email ?**
-   - Les limites d'utilisation dépendent de la configuration de votre serveur ; consultez votre fournisseur si nécessaire.
+**Comment résoudre les problèmes de gestion des événements ?**  
+Vérifiez le code d’enregistrement de l’événement pour détecter les erreurs et assurez-vous que les gestionnaires sont correctement définis.
+
+**Existe-t-il une limite au nombre d'e-mails que je peux envoyer en utilisant Aspose.Email ?**  
+Les limites d'utilisation dépendent de la configuration de votre serveur ; consultez votre fournisseur si nécessaire.
 
 ## Ressources
 

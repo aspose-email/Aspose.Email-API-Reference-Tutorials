@@ -137,20 +137,21 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbin
 Bereit für den nächsten Schritt? Implementieren Sie diese Lösungen in Ihren Projekten und überzeugen Sie sich selbst, wie sie Ihre E-Mail-Verwaltungsprozesse optimieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine umfassende Bibliothek zur Verwaltung von E-Mails, die verschiedene Protokolle unterstützt, darunter IMAP, SMTP, POP3 usw.
 
-2. **Kann ich Aspose.Email mit jeder Programmiersprache verwenden?**
-   - Während sich dieser Leitfaden auf C# konzentriert, unterstützt Aspose.Email über die jeweiligen APIs auch Java und andere Sprachen.
+**Was ist Aspose.Email für .NET?**  
+Eine umfassende Bibliothek zur Verwaltung von E-Mails, die verschiedene Protokolle unterstützt, darunter IMAP, SMTP, POP3 usw.
 
-3. **Wie behebe ich Verbindungsprobleme mit dem IMAP-Server?**
-   - Überprüfen Sie Ihre Anmeldeinformationen, stellen Sie sicher, dass Port 993 geöffnet ist, und überprüfen Sie, ob die TLS-Verschlüsselungseinstellungen richtig konfiguriert sind.
+**Kann ich Aspose.Email mit jeder Programmiersprache verwenden?**  
+Während sich dieser Leitfaden auf C# konzentriert, unterstützt Aspose.Email über die jeweiligen APIs auch Java und andere Sprachen.
 
-4. **Ist es möglich, mit Aspose.Email E-Mails aus anderen Ordnern als dem Posteingang abzurufen?**
-   - Ja, Sie können auf E-Mails in jedem auf dem IMAP-Server verfügbaren Postfachordner zugreifen und diese verwalten.
+**Wie behebe ich Verbindungsprobleme mit dem IMAP-Server?**  
+Überprüfen Sie Ihre Anmeldeinformationen, stellen Sie sicher, dass Port 993 geöffnet ist, und überprüfen Sie, ob die TLS-Verschlüsselungseinstellungen richtig konfiguriert sind.
 
-5. **Wie handhabt Aspose.Email die Sicherheit bei der Verbindung mit einem IMAP-Server?**
-   - Es unterstützt TLS-Verschlüsselung und ermöglicht die Konfiguration verschiedener Sicherheitsoptionen für sichere E-Mail-Kommunikation.
+**Ist es möglich, mit Aspose.Email E-Mails aus anderen Ordnern als dem Posteingang abzurufen?**  
+Ja, Sie können auf E-Mails in jedem auf dem IMAP-Server verfügbaren Postfachordner zugreifen und diese verwalten.
+
+**Wie handhabt Aspose.Email die Sicherheit bei der Verbindung mit einem IMAP-Server?**  
+Es unterstützt TLS-Verschlüsselung und ermöglicht die Konfiguration verschiedener Sicherheitsoptionen für sichere E-Mail-Kommunikation.
 
 ## Ressourcen
 - [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/)

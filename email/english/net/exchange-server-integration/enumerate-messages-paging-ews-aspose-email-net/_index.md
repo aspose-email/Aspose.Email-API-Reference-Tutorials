@@ -127,15 +127,20 @@ You now have a solid understanding of how to paginate through messages using Asp
 - Integrate with other systems like CRM or analytics tools for enhanced functionality.
 
 ## FAQ Section
-1. **What is the maximum number of items I can set per page?**
+
+**What is the maximum number of items I can set per page?**  
 The limit depends on your Exchange server configuration, but setting a reasonable number like 10-50 helps manage performance effectively.
-2. **How do I handle network interruptions during paging?**
+
+**How do I handle network interruptions during paging?**  
 Implement retry logic and exception handling to ensure robustness in case of temporary connectivity issues.
-3. **Can I use Aspose.Email with other email protocols besides EWS?**
+
+**Can I use Aspose.Email with other email protocols besides EWS?**  
 Yes, Aspose.Email supports IMAP, POP3, and more, allowing for versatile integration options.
-4. **Is paging necessary if my mailbox is small?**
+
+**Is paging necessary if my mailbox is small?**  
 While not always required, paging can still offer benefits in terms of consistent performance management.
-5. **What happens if the server URL changes after initial setup?**
+
+**What happens if the server URL changes after initial setup?**  
 Update your `IEWSClient` instance with the new URL to maintain connectivity.
 
 ## Resources

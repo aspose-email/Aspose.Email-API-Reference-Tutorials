@@ -248,8 +248,6 @@ A: Raccogli il tuo codice in un blocco try‑catch, registra lo stack trace dell
 **Q: Quali best practice di sicurezza dovrei seguire?**  
 A: Convalida tutti gli indirizzi email, sanitizza i percorsi dei file e non incorporare mai dati forniti dall'utente direttamente nel corpo dell'email senza escape.
 
-## FAQ (Aggiuntive)
-
 **Q: Posso usare questo approccio senza un server SMTP?**  
 A: Sì—Aspose.Email ti consente di creare e salvare messaggi (ad es., MSG, EML) senza inviarli tramite SMTP.
 

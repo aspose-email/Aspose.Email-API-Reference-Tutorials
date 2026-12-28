@@ -155,16 +155,20 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya ç
 
 ## SSS Bölümü
 
-1. **Aspose.Email'i Maven ile nasıl kurarım?**
-   - Daha önce gösterilen bağımlılık bloğunu şuraya ekleyin: `pom.xml`.
-2. **Uygulamamın aynı anda birden fazla MSG dosyasını işlemesi gerekirse ne olur?**
-   - Verimlilik için çoklu iş parçacığı veya asenkron işlemeyi kullanmayı düşünün.
-3. **Lisans olmadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, ancak geçici lisans başvurusunda bulunmadığınız sürece değerlendirme kısıtlamalarıyla.
-4. **MSG dosyalarını yüklerken istisnaları nasıl ele alabilirim?**
-   - Olası hataları etkili bir şekilde yönetmek için dosya yükleme kodunuzun etrafında try-catch blokları kullanın.
-5. **Aspose.Email for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/java/) Ve [İndirme Sayfası](https://releases.aspose.com/email/java/).
+**Aspose.Email'i Maven ile nasıl kurarım?**  
+Daha önce gösterilen bağımlılık bloğunu şuraya ekleyin: `pom.xml`.
+
+**Uygulamamın aynı anda birden fazla MSG dosyasını işlemesi gerekirse ne olur?**  
+Verimlilik için çoklu iş parçacığı veya asenkron işlemeyi kullanmayı düşünün.
+
+**Lisans olmadan Aspose.Email'i kullanabilir miyim?**  
+Evet, ancak geçici lisans başvurusunda bulunmadığınız sürece değerlendirme kısıtlamalarıyla.
+
+**MSG dosyalarını yüklerken istisnaları nasıl ele alabilirim?**  
+Olası hataları etkili bir şekilde yönetmek için dosya yükleme kodunuzun etrafında try-catch blokları kullanın.
+
+**Aspose.Email for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/java/) Ve [İndirme Sayfası](https://releases.aspose.com/email/java/).
 
 ## Kaynaklar
 

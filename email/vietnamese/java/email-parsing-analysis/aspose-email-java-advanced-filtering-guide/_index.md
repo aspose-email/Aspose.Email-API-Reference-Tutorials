@@ -215,25 +215,25 @@ Tối ưu hóa hiệu năng là rất quan trọng khi xử lý khối lượng 
 ## Mục FAQ
 
 **Q1: Cách tốt nhất để xử lý ParseException trong bộ lọc ngày là gì?**  
-- **A:** Luôn bao bọc các lời gọi `sdf.parse()` trong khối try‑catch để xử lý ngoại lệ phân tích một cách nhẹ nhàng.
+Luôn bao bọc các lời gọi `sdf.parse()` trong khối try‑catch để xử lý ngoại lệ phân tích một cách nhẹ nhàng.
 
 **Q2: Tôi có thể sử dụng Aspose.Email cho Java với các giao thức email khác ngoài Exchange không?**  
-- **A:** Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP và POP3. Tham khảo tài liệu để biết chi tiết.
+Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP và POP3. Tham khảo tài liệu để biết chi tiết.
 
 **Q3: Làm thế nào để tối ưu hiệu năng truy vấn trong hộp thư lớn?**  
-- **A:** Tối ưu bằng cách thu hẹp các điều kiện lọc càng nhiều càng tốt và cân nhắc sử dụng cơ chế phân trang.
+Tối ưu bằng cách thu hẹp các điều kiện lọc càng nhiều càng tốt và cân nhắc sử dụng cơ chế phân trang.
 
 **Q4: Có cần mua giấy phép ngay sau khi dùng thử miễn phí không?**  
-- **A:** Mặc dù bản dùng thử miễn phí rất tốt để đánh giá, việc mua giấy phép sẽ mở khóa toàn bộ tính năng mà không có giới hạn.
+Mặc dù bản dùng thử miễn phí rất tốt để đánh giá, việc mua giấy phép sẽ mở khóa toàn bộ tính năng mà không có giới hạn.
 
 **Q5: Làm thế nào để tích hợp Aspose.Email với các ứng dụng Java khác?**  
-- **A:** Sử dụng Aspose.Email như một thư viện trong dự án Java của bạn. Nó cung cấp tích hợp đơn giản.
+Sử dụng Aspose.Email như một thư viện trong dự án Java của bạn. Nó cung cấp tích hợp đơn giản.
 
 **Q6: Tôi có thể kết hợp hơn hai điều kiện với logic AND/OR không?**  
-- **A:** Có — nối các điều kiện bổ sung trên cùng một `MailQueryBuilder` hoặc lồng các lời gọi OR khi cần.
+Có — nối các điều kiện bổ sung trên cùng một `MailQueryBuilder` hoặc lồng các lời gọi OR khi cần.
 
 **Q7: Bộ lọc phân biệt chữ hoa chữ thường có hoạt động cho tiêu đề không?**  
-- **A:** Chắc chắn. Truyền `true` vào phương thức `contains` cho bất kỳ trường nào bạn muốn so khớp phân biệt chữ hoa chữ thường.
+Chắc chắn. Truyền `true` vào phương thức `contains` cho bất kỳ trường nào bạn muốn so khớp phân biệt chữ hoa chữ thường.
 
 ---
 

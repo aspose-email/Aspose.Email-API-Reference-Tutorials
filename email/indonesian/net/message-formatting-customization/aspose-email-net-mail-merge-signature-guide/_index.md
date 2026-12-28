@@ -153,20 +153,21 @@ Tutorial ini menyediakan panduan lengkap tentang penerapan gabungan surat dengan
 Siap untuk membawa otomatisasi email Anda ke tingkat berikutnya? Jelajahi [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) untuk mendapatkan lebih banyak wawasan dan kiat!
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah kesalahan koneksi SMTP di Aspose.Email?**
-   - Pastikan pengaturan server, kredensial, dan konektivitas jaringan yang benar.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk mengirim email dengan lampiran?**
-   - Ya, Anda dapat melampirkan file menggunakan `Attachments` milik `MailMessage`.
+**Bagaimana cara memecahkan masalah kesalahan koneksi SMTP di Aspose.Email?**  
+Pastikan pengaturan server, kredensial, dan konektivitas jaringan yang benar.
 
-3. **Apakah mungkin untuk memformat konten email menggunakan HTML di Aspose.Email?**
-   - Tentu saja! Gunakan `HtmlBody` properti untuk menyertakan konten HTML.
+**Dapatkah saya menggunakan Aspose.Email untuk mengirim email dengan lampiran?**  
+Ya, Anda dapat melampirkan file menggunakan `Attachments` milik `MailMessage`.
 
-4. **Apa saja masalah umum dengan operasi gabungan surat?**
-   - Pengikatan data atau sintaksis templat yang salah dapat menyebabkan kesalahan.
+**Apakah mungkin untuk memformat konten email menggunakan HTML di Aspose.Email?**  
+Tentu saja! Gunakan `HtmlBody` properti untuk menyertakan konten HTML.
 
-5. **Bagaimana cara mengelola email bervolume besar secara efisien?**
-   - Terapkan batching dan optimalkan kueri sumber data Anda untuk kinerja yang lebih baik.
+**Apa saja masalah umum dengan operasi gabungan surat?**  
+Pengikatan data atau sintaksis templat yang salah dapat menyebabkan kesalahan.
+
+**Bagaimana cara mengelola email bervolume besar secara efisien?**  
+Terapkan batching dan optimalkan kueri sumber data Anda untuk kinerja yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

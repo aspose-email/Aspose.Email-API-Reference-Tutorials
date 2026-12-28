@@ -174,16 +174,21 @@ Vous savez maintenant comment configurer un client EWS avec Aspose.Email pour .N
 Essayez d’implémenter ces solutions dans vos projets dès aujourd’hui et voyez comment elles rationalisent vos processus de gestion des tâches !
 
 ## Section FAQ
-1. **Comment gérer les erreurs d'authentification avec Aspose.Email ?**
-   - Assurez-vous que les informations d’identification fournies sont correctes et que vous disposez des autorisations nécessaires pour accéder à EWS.
-2. **Puis-je récupérer des tâches à partir de plusieurs boîtes aux lettres à l’aide de cette configuration ?**
-   - Oui, en modifiant le `mailboxUri` pour pointer vers différentes boîtes aux lettres.
-3. **Que faire si mon serveur nécessite des connexions SSL/TLS ?**
-   - Configurez votre client réseau pour appliquer des connexions sécurisées selon les besoins.
-4. **Aspose.Email pour .NET est-il compatible avec toutes les versions d'Exchange ?**
-   - Il prend en charge plusieurs versions, mais vérifiez toujours la compatibilité de la version spécifique dans la documentation.
-5. **Comment résoudre les problèmes de connexion avec EWS ?**
-   - Vérifiez la disponibilité du serveur et les configurations réseau ; examinez les journaux pour obtenir des messages d’erreur détaillés.
+
+**Comment gérer les erreurs d'authentification avec Aspose.Email ?**  
+Assurez-vous que les informations d’identification fournies sont correctes et que vous disposez des autorisations nécessaires pour accéder à EWS.
+
+**Puis-je récupérer des tâches à partir de plusieurs boîtes aux lettres à l’aide de cette configuration ?**  
+Oui, en modifiant le `mailboxUri` pour pointer vers différentes boîtes aux lettres.
+
+**Que faire si mon serveur nécessite des connexions SSL/TLS ?**  
+Configurez votre client réseau pour appliquer des connexions sécurisées selon les besoins.
+
+**Aspose.Email pour .NET est-il compatible avec toutes les versions d'Exchange ?**  
+Il prend en charge plusieurs versions, mais vérifiez toujours la compatibilité de la version spécifique dans la documentation.
+
+**Comment résoudre les problèmes de connexion avec EWS ?**  
+Vérifiez la disponibilité du serveur et les configurations réseau ; examinez les journaux pour obtenir des messages d’erreur détaillés.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

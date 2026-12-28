@@ -174,16 +174,21 @@ Om optimale prestaties te garanderen:
 hebt Aspose.Email voor Java succesvol geïnstalleerd, verbinding gemaakt met een Exchange Server en vergaderverzoeken aangemaakt. Deze vaardigheden bieden talloze mogelijkheden om de communicatie-efficiëntie van uw organisatie te verbeteren. Ontdek verder de andere functies van Aspose.Email door de [documentatie](https://reference.aspose.com/email/java/).
 
 ## FAQ-sectie (H2)
-1. **Wat is Aspose.Email voor Java?**
-   - Een bibliotheek die e-mail automatisering en integratie met serverprotocollen zoals Exchange vereenvoudigt.
-2. **Hoe kom ik aan een licentie voor Aspose.Email?**
-   - Bezoek [De aankoopsite van Aspose](https://purchase.aspose.com/buy) of verkrijg een tijdelijke licentie via dezelfde pagina.
-3. **Kan ik Aspose.Email gebruiken zonder Exchange Server?**
-   - Ja, het ondersteunt verschillende e-mailprotocollen, waaronder SMTP en IMAP.
-4. **Wat zijn veelvoorkomende problemen bij het instellen `ExchangeClient`?**
-   - Verbindingsfouten ontstaan vaak doordat de server-URL's of de inloggegevens onjuist zijn.
-5. **Hoe kan ik de prestaties van Aspose.Email optimaliseren?**
-   - Regelmatige updates en efficiënte coderingspraktijken zorgen ervoor dat u optimale prestaties behoudt.
+
+**Wat is Aspose.Email voor Java?**  
+Een bibliotheek die e-mail automatisering en integratie met serverprotocollen zoals Exchange vereenvoudigt.
+
+**Hoe kom ik aan een licentie voor Aspose.Email?**  
+Bezoek [De aankoopsite van Aspose](https://purchase.aspose.com/buy) of verkrijg een tijdelijke licentie via dezelfde pagina.
+
+**Kan ik Aspose.Email gebruiken zonder Exchange Server?**  
+Ja, het ondersteunt verschillende e-mailprotocollen, waaronder SMTP en IMAP.
+
+**Wat zijn veelvoorkomende problemen bij het instellen `ExchangeClient`?**  
+Verbindingsfouten ontstaan vaak doordat de server-URL's of de inloggegevens onjuist zijn.
+
+**Hoe kan ik de prestaties van Aspose.Email optimaliseren?**  
+Regelmatige updates en efficiënte coderingspraktijken zorgen ervoor dat u optimale prestaties behoudt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

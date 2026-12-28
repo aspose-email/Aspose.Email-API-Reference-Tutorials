@@ -143,16 +143,20 @@ Redo att ta dina kunskaper vidare? Försök att implementera den här lösningen
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Email för .NET med äldre versioner av .NET Frameworks?**
-   - Ja, men säkerställ kompatibilitet genom att kontrollera Asposes dokumentation för vilka ramverk som stöds.
-2. **Hur hanterar jag flera inbäddade meddelanden i ett e-postmeddelande?**
-   - Iterera igenom samlingen av bilagor och tillämpa identifieringslogiken på varje bilaga.
-3. **Finns det en gräns för antalet e-postmeddelanden jag kan bearbeta med Aspose.Email?**
-   - Nej, men prestandan kan variera beroende på systemresurser och e-postmeddelandenas komplexitet.
-4. **Vad ska jag göra om den inbäddade meddelandekontrollen returnerar falskt men jag misstänker att ett e-postmeddelande är kapslat?**
-   - Kontrollera att den bifogade filens innehållstyp matchar förväntade standarder för inbäddade meddelanden.
-5. **Kan jag använda Aspose.Email för att hantera bilagor utöver att identifiera meddelanden?**
-   - Absolut! Aspose.Email erbjuder ett brett utbud av funktioner för att hantera olika typer av bilagor och e-postfunktioner.
+**Kan jag använda Aspose.Email för .NET med äldre versioner av .NET Frameworks?**  
+Ja, men säkerställ kompatibilitet genom att kontrollera Asposes dokumentation för vilka ramverk som stöds.
+
+**Hur hanterar jag flera inbäddade meddelanden i ett e-postmeddelande?**  
+Iterera igenom samlingen av bilagor och tillämpa identifieringslogiken på varje bilaga.
+
+**Finns det en gräns för antalet e-postmeddelanden jag kan bearbeta med Aspose.Email?**  
+Nej, men prestandan kan variera beroende på systemresurser och e-postmeddelandenas komplexitet.
+
+**Vad ska jag göra om den inbäddade meddelandekontrollen returnerar falskt men jag misstänker att ett e-postmeddelande är kapslat?**  
+Kontrollera att den bifogade filens innehållstyp matchar förväntade standarder för inbäddade meddelanden.
+
+**Kan jag använda Aspose.Email för att hantera bilagor utöver att identifiera meddelanden?**  
+Absolut! Aspose.Email erbjuder ett brett utbud av funktioner för att hantera olika typer av bilagor och e-postfunktioner.
 
 ## Resurser
 - **Dokumentation**: [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

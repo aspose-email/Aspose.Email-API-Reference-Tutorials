@@ -136,9 +136,12 @@ Trong hướng dẫn này, bạn đã học cách tải và truy cập các tệ
 **Các bước tiếp theo**:Triển khai giải pháp này vào dự án của riêng bạn hoặc khám phá các chức năng nâng cao do Aspose.Email for Java cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp PST là gì?**
-   - Tệp PST (Bảng lưu trữ cá nhân) là định dạng dữ liệu được Microsoft Outlook sử dụng để lưu trữ email, tệp đính kèm và các mục khác cục bộ trên máy tính của bạn.
-2. **Tôi có thể xử lý nhiều tệp PST cùng lúc bằng Aspose.Email for Java không?**
-   - Có, quản lý nhiều tệp PST bằng cách tạo các tệp riêng biệt `PersonalStorage` các trường hợp cho mỗi tệp và xử lý chúng một cách độc lập.
-3. **Làm thế nào để xử lý các tệp PST lớn mà không hết bộ nhớ?**
-   - Triển khai các chiến lược tải chậm và tối ưu hóa mã của bạn để xử lý dữ liệu thành các phần nhỏ hơn thay vì tải mọi thứ vào bộ nhớ cùng một lúc.
+
+**Tệp PST là gì?**  
+Tệp PST (Bảng lưu trữ cá nhân) là định dạng dữ liệu được Microsoft Outlook sử dụng để lưu trữ email, tệp đính kèm và các mục khác cục bộ trên máy tính của bạn.
+
+**Tôi có thể xử lý nhiều tệp PST cùng lúc bằng Aspose.Email for Java không?**  
+Có, quản lý nhiều tệp PST bằng cách tạo các tệp riêng biệt `PersonalStorage` các trường hợp cho mỗi tệp và xử lý chúng một cách độc lập.
+
+**Làm thế nào để xử lý các tệp PST lớn mà không hết bộ nhớ?**  
+Triển khai các chiến lược tải chậm và tối ưu hóa mã của bạn để xử lý dữ liệu thành các phần nhỏ hơn thay vì tải mọi thứ vào bộ nhớ cùng một lúc.

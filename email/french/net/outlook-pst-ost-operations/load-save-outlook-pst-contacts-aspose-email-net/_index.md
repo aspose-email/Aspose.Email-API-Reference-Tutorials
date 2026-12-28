@@ -163,20 +163,20 @@ Prêt à mettre en pratique vos nouvelles compétences ? Testez différents fic
 
 ## Section FAQ
 
-1. **Puis-je charger des fichiers PST à partir d'un stockage cloud ?**
-   - Oui, vous aurez besoin d’étapes supplémentaires pour télécharger le fichier localement avant de le charger.
+**Puis-je charger des fichiers PST à partir d'un stockage cloud ?**  
+Oui, vous aurez besoin d’étapes supplémentaires pour télécharger le fichier localement avant de le charger.
 
-2. **Que faire si mon fichier PST est crypté ?**
-   - Assurez-vous d'avoir le mot de passe correct défini lors de l'accès au fichier PST à l'aide d'Aspose.Email.
+**Que faire si mon fichier PST est crypté ?**  
+Assurez-vous d'avoir le mot de passe correct défini lors de l'accès au fichier PST à l'aide d'Aspose.Email.
 
-3. **Comment gérer des fichiers PST volumineux sans manquer de mémoire ?**
-   - Envisagez de traiter les contacts en lots plus petits et d’éliminer les objets rapidement.
+**Comment gérer des fichiers PST volumineux sans manquer de mémoire ?**  
+Envisagez de traiter les contacts en lots plus petits et d’éliminer les objets rapidement.
 
-4. **Cette méthode peut-elle être utilisée avec des versions plus anciennes d’Outlook ?**
-   - Oui, tant que le format PST est pris en charge par ces versions.
+**Cette méthode peut-elle être utilisée avec des versions plus anciennes d’Outlook ?**  
+Oui, tant que le format PST est pris en charge par ces versions.
 
-5. **Quelles sont les erreurs courantes que je pourrais rencontrer ?**
-   - Des dossiers manquants ou des chemins de fichiers incorrects peuvent entraîner des exceptions ; assurez-vous que vos structures de répertoires sont exactes.
+**Quelles sont les erreurs courantes que je pourrais rencontrer ?**  
+Des dossiers manquants ou des chemins de fichiers incorrects peuvent entraîner des exceptions ; assurez-vous que vos structures de répertoires sont exactes.
 
 ## Ressources
 

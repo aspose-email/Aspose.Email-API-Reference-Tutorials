@@ -145,16 +145,21 @@ In questo tutorial, abbiamo illustrato come configurare un client Exchange utili
 Pronti a portare le vostre competenze di automazione delle email a un livello superiore? Provate a implementare queste funzionalità nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Email per .NET?**
-   - Si tratta di una libreria progettata per facilitare la gestione e l'elaborazione della posta elettronica nelle applicazioni .NET.
-2. **Come gestisco gli errori di autenticazione con Aspose.Email?**
-   - Assicurarsi che le credenziali siano corrette; controllare la connettività del server e le impostazioni del firewall.
-3. **Posso usare Aspose.Email per distribuzioni su larga scala?**
-   - Sì, è scalabile, ma assicurati che la tua infrastruttura possa supportare il carico.
-4. **In quali formati è possibile salvare le email utilizzando Aspose.Email?**
-   - Principalmente file MSG, con opzioni per la conversione in altri formati come EML o PST.
-5. **Come posso ottenere una licenza temporanea per test prolungati?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per i dettagli sull'acquisizione di una licenza temporanea.
+
+**A cosa serve Aspose.Email per .NET?**  
+Si tratta di una libreria progettata per facilitare la gestione e l'elaborazione della posta elettronica nelle applicazioni .NET.
+
+**Come gestisco gli errori di autenticazione con Aspose.Email?**  
+Assicurarsi che le credenziali siano corrette; controllare la connettività del server e le impostazioni del firewall.
+
+**Posso usare Aspose.Email per distribuzioni su larga scala?**  
+Sì, è scalabile, ma assicurati che la tua infrastruttura possa supportare il carico.
+
+**In quali formati è possibile salvare le email utilizzando Aspose.Email?**  
+Principalmente file MSG, con opzioni per la conversione in altri formati come EML o PST.
+
+**Come posso ottenere una licenza temporanea per test prolungati?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per i dettagli sull'acquisizione di una licenza temporanea.
 
 ## Risorse
 - **Documentazione**: Esplora guide complete su [Documentazione di Aspose](https://reference.aspose.com/email/net/)

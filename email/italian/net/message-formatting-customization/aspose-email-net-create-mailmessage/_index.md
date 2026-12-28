@@ -151,20 +151,20 @@ I passaggi successivi potrebbero includere l'esplorazione di configurazioni avan
 
 ## Sezione FAQ
 
-**D1: Come gestisco le eccezioni durante la configurazione di MailMessage?**
-- Utilizzare blocchi try-catch per le operazioni critiche e registrare gli errori per l'analisi.
+**D1: Come gestisco le eccezioni durante la configurazione di MailMessage?**  
+Utilizzare blocchi try-catch per le operazioni critiche e registrare gli errori per l'analisi.
 
-**D2: Aspose.Email può essere utilizzato in un ambiente multi-thread?**
-- Sì, garantire la sicurezza dei thread gestendo correttamente le risorse condivise.
+**D2: Aspose.Email può essere utilizzato in un ambiente multi-thread?**  
+Sì, garantire la sicurezza dei thread gestendo correttamente le risorse condivise.
 
-**D3: Cosa succede se i miei indirizzi email vengono generati dinamicamente?**
-- Convalida gli indirizzi recuperati dinamicamente prima di aggiungerli alle proprietà MailMessage.
+**D3: Cosa succede se i miei indirizzi email vengono generati dinamicamente?**  
+Convalida gli indirizzi recuperati dinamicamente prima di aggiungerli alle proprietà MailMessage.
 
-**D4: Come posso personalizzare l'oggetto o il corpo di un'e-mail?**
-- Utilizzo `message.Subject` E `message.Body` proprietà per impostare contenuti personalizzati.
+**D4: Come posso personalizzare l'oggetto o il corpo di un'e-mail?**  
+Utilizzo `message.Subject` E `message.Body` proprietà per impostare contenuti personalizzati.
 
-**D5: Esiste un limite al numero di destinatari nei campi A, CC o CCN?**
-- Sebbene Aspose.Email non imponga limiti rigidi, quando si inviano e-mail in blocco è opportuno tenere in considerazione le restrizioni del server.
+**D5: Esiste un limite al numero di destinatari nei campi A, CC o CCN?**  
+Sebbene Aspose.Email non imponga limiti rigidi, quando si inviano e-mail in blocco è opportuno tenere in considerazione le restrizioni del server.
 
 ## Risorse
 

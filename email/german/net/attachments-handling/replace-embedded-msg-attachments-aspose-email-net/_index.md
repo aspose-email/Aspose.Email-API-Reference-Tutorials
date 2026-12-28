@@ -139,20 +139,20 @@ Bereit für die Implementierung dieser Lösung? Besuchen Sie unseren Ressourcenb
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?** 
-   - Eine umfassende Bibliothek, die die Bearbeitung von E-Mail-Nachrichten innerhalb von .NET-Anwendungen erleichtert.
+**Was ist Aspose.Email für .NET?**  
+Eine umfassende Bibliothek, die die Bearbeitung von E-Mail-Nachrichten innerhalb von .NET-Anwendungen erleichtert.
 
-2. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Beginnen Sie mit einer kostenlosen Testversion und erwerben Sie eine temporäre Lizenz, um alle Funktionen zu erkunden.
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Beginnen Sie mit einer kostenlosen Testversion und erwerben Sie eine temporäre Lizenz, um alle Funktionen zu erkunden.
 
-3. **Ist es möglich, mit Aspose.Email verschiedene Dateiformate zu verarbeiten?**
-   - Ja, die Bibliothek unterstützt verschiedene E-Mail-Formate, darunter EML, MSG, MHTML usw.
+**Ist es möglich, mit Aspose.Email verschiedene Dateiformate zu verarbeiten?**  
+Ja, die Bibliothek unterstützt verschiedene E-Mail-Formate, darunter EML, MSG, MHTML usw.
 
-4. **Wie verwalte ich Anhänge in einer E-Mail-Nachricht?**
-   - Verwenden Sie die `MapiMessage.Attachments` Sammlung zum Hinzufügen, Entfernen oder Ersetzen von Anhängen innerhalb einer Nachricht.
+**Wie verwalte ich Anhänge in einer E-Mail-Nachricht?**  
+Verwenden Sie die `MapiMessage.Attachments` Sammlung zum Hinzufügen, Entfernen oder Ersetzen von Anhängen innerhalb einer Nachricht.
 
-5. **Was sind einige Best Practices für die Verwendung von Aspose.Email mit .NET?**
-   - Sorgen Sie für eine ordnungsgemäße Ressourcenverwaltung, indem Sie Streams und Speicherobjekte entsprechend entsorgen.
+**Was sind einige Best Practices für die Verwendung von Aspose.Email mit .NET?**  
+Sorgen Sie für eine ordnungsgemäße Ressourcenverwaltung, indem Sie Streams und Speicherobjekte entsprechend entsorgen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

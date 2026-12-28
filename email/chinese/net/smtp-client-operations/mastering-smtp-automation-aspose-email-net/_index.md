@@ -157,16 +157,20 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email .NET？**
-   - 一个综合库，用于在 .NET 应用程序中处理电子邮件操作，包括发送和接收电子邮件。
-2. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
-3. **Aspose.Email 可以用于批量发送电子邮件吗？**
-   - 是的，它支持队列管理和批处理，以实现高效的批量电子邮件操作。
-4. **Aspose.Email 支持哪些加密协议？**
-   - 它支持 TLS/SSL 协议，以实现安全的电子邮件传输。
-5. **如何使用 Aspose.Email 处理发送失败的电子邮件？**
-   - 使用类似事件处理程序 `FailedQueueSending` 有效地管理和记录故障。
+**什么是 Aspose.Email .NET？**  
+一个综合库，用于在 .NET 应用程序中处理电子邮件操作，包括发送和接收电子邮件。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+
+**Aspose.Email 可以用于批量发送电子邮件吗？**  
+是的，它支持队列管理和批处理，以实现高效的批量电子邮件操作。
+
+**Aspose.Email 支持哪些加密协议？**  
+它支持 TLS/SSL 协议，以实现安全的电子邮件传输。
+
+**如何使用 Aspose.Email 处理发送失败的电子邮件？**  
+使用类似事件处理程序 `FailedQueueSending` 有效地管理和记录故障。
 
 ## 资源
 

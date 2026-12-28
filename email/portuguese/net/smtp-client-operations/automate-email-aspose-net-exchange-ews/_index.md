@@ -144,20 +144,20 @@ Pronto para implementar essas soluções no seu projeto? Explore os recursos do 
 
 ## Seção de perguntas frequentes
 
-**P1: Qual é a versão mínima do .NET necessária para usar o Aspose.Email?**
-- R1: Pelo menos .NET Framework 4.5 ou .NET Core 2.0.
+**Qual é a versão mínima do .NET necessária para usar o Aspose.Email?**  
+Pelo menos .NET Framework 4.5 ou .NET Core 2.0.
 
-**P2: Como lidar com falhas de autenticação ao conectar a um servidor Exchange?**
-- A2: Verifique as credenciais e a precisão do domínio e verifique a conectividade de rede.
+**Como lidar com falhas de autenticação ao conectar a um servidor Exchange?**  
+Verifique as credenciais e a precisão do domínio e verifique a conectividade de rede.
 
-**T3: Posso enviar e-mails com anexos usando o Aspose.Email para .NET?**
-- A3: Sim, adicione arquivos ao `Attachments` coleção de uma `MailMessage`.
+**Posso enviar e-mails com anexos usando o Aspose.Email para .NET?**  
+Sim, adicione arquivos ao `Attachments` coleção de uma `MailMessage`.
 
-**T4: É possível integrar esta solução a um aplicativo web ASP.NET Core?**
-- R4: Com certeza! Esta configuração funciona em qualquer ambiente .NET, incluindo ASP.NET Core.
+**É possível integrar esta solução a um aplicativo web ASP.NET Core?**  
+Com certeza! Esta configuração funciona em qualquer ambiente .NET, incluindo ASP.NET Core.
 
-**P5: Como lidar com vários destinatários ao enviar e-mails?**
-- A5: Use uma string separada por ponto e vírgula ou adicione cada destinatário com `msg.To.Add()` método.
+**Como lidar com vários destinatários ao enviar e-mails?**  
+Use uma string separada por ponto e vírgula ou adicione cada destinatário com `msg.To.Add()` método.
 
 ## Recursos
 

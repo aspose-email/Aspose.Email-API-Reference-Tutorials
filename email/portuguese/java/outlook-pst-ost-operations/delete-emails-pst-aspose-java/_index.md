@@ -134,16 +134,22 @@ Integre o Aspose.Email com outros sistemas, como bancos de dados ou armazenament
 Seguindo este guia, você aprendeu a usar o Aspose.Email para Java para excluir itens de arquivos PST individualmente e em massa. Experimente diferentes condições e consultas para adaptar a solução às suas necessidades. Explore mais integrando esses recursos a sistemas maiores de gerenciamento de e-mail.
 Pronto para levar suas habilidades de gerenciamento de e-mail para o próximo nível? Experimente implementar esta solução hoje mesmo!
 ## Seção de perguntas frequentes
-**P: O que é Aspose.Email para Java?**
+
+**P: O que é Aspose.Email para Java?**  
 R: É uma biblioteca que permite aos desenvolvedores manipular e processar e-mails em vários formatos, incluindo arquivos PST.
-**P: Como configuro meu ambiente para usar o Aspose.Email?**
+
+**P: Como configuro meu ambiente para usar o Aspose.Email?**  
 R: Instale o JDK 16 ou posterior, adicione Aspose.Email como uma dependência do Maven e configure seu IDE.
-**P: Posso excluir itens com base em outros critérios além do assunto do e-mail?**
+
+**P: Posso excluir itens com base em outros critérios além do assunto do e-mail?**  
 R: Sim, você pode modificar consultas para filtrar por remetente, data ou outros atributos.
-**P: Quais são alguns problemas comuns ao excluir e-mails de arquivos PST?**
+
+**P: Quais são alguns problemas comuns ao excluir e-mails de arquivos PST?**  
 R: Garanta definições de caminho corretas e trate exceções para erros de acesso a arquivos.
-**P: Como obtenho uma licença para o Aspose.Email?**
+
+**P: Como obtenho uma licença para o Aspose.Email?**  
 R: Visite o site da Aspose para comprar uma licença ou solicitar uma temporária para fins de avaliação.
+
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose Email](https://reference.aspose.com/email/java/)
 - **Download:** [Versões Java do Aspose Email](https://releases.aspose.com/email/java/)

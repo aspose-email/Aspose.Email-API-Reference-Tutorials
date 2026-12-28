@@ -145,16 +145,21 @@ I den här handledningen har vi utforskat hur man kan utnyttja Aspose.Email för
 Redo att dyka djupare? Försök att tillämpa dessa koncept i ett projekt eller utforska [Aspose.Email-dokumentation](https://reference.aspose.com/email/java/) för mer insikter.
 
 ## FAQ-sektion
-1. **Vad är IMAP4 ID-tillägget?**
-   - Den används av klienter för att kommunicera sina funktioner och identitet till servern.
-2. **Hur hanterar jag anslutningsfel i Aspose.Email?**
-   - Implementera try-catch-block runt nätverksanrop och kontrollera om det finns specifika undantag.
-3. **Kan jag använda Aspose.Email med olika e-postleverantörer?**
-   - Ja, den stöder ett brett utbud av IMAP-servrar, inklusive Gmail, Yahoo och andra.
-4. **Vilka är fördelarna med att använda utökade listkommandon i IMAP?**
-   - De låter dig hämta detaljerade mappattribut utöver bara namn.
-5. **Är Aspose.Email Java lämpligt för företagsapplikationer?**
-   - Absolut, dess robusta funktioner gör den idealisk för e-postlösningar på företagsnivå.
+
+**Vad är IMAP4 ID-tillägget?**  
+Den används av klienter för att kommunicera sina funktioner och identitet till servern.
+
+**Hur hanterar jag anslutningsfel i Aspose.Email?**  
+Implementera try-catch-block runt nätverksanrop och kontrollera om det finns specifika undantag.
+
+**Kan jag använda Aspose.Email med olika e-postleverantörer?**  
+Ja, den stöder ett brett utbud av IMAP-servrar, inklusive Gmail, Yahoo och andra.
+
+**Vilka är fördelarna med att använda utökade listkommandon i IMAP?**  
+De låter dig hämta detaljerade mappattribut utöver bara namn.
+
+**Är Aspose.Email Java lämpligt för företagsapplikationer?**  
+Absolut, dess robusta funktioner gör den idealisk för e-postlösningar på företagsnivå.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)

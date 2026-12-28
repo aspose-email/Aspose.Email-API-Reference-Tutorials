@@ -114,16 +114,21 @@ Artık MBOX dosyalarını etkili bir şekilde okumak için Aspose.Email for Java
 Projelerinizi daha da geliştirmek için Aspose.Email'in e-postaları dönüştürme veya ekleri yönetme gibi daha gelişmiş özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/email/java/) ve verilen talimatları izleyin.
-2. **MBOX dosyam işlenemeyecek kadar büyükse ne yapmalıyım?**
-   - Dosyanızı bölmeyi veya Java bellek ayarlarınızı optimize etmeyi düşünün.
-3. **Aspose.Email ile şifrelenmiş MBOX dosyalarını okuyabilir miyim?**
-   - Evet, ancak şifreleme yönteminize bağlı olarak şifre çözme işlemi ek adımlar gerektirebilir.
-4. **Okuma sırasında istisnaları nasıl ele alırım?**
-   - Hataları etkili bir şekilde yönetmek ve kaydetmek için okuma mantığının etrafına try-catch bloklarını uygulayın.
-5. **MBOX dışında başka e-posta formatları için destek var mı?**
-   - Aspose.Email, PST, MSG, EML ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/email/java/) ve verilen talimatları izleyin.
+
+**MBOX dosyam işlenemeyecek kadar büyükse ne yapmalıyım?**  
+Dosyanızı bölmeyi veya Java bellek ayarlarınızı optimize etmeyi düşünün.
+
+**Aspose.Email ile şifrelenmiş MBOX dosyalarını okuyabilir miyim?**  
+Evet, ancak şifreleme yönteminize bağlı olarak şifre çözme işlemi ek adımlar gerektirebilir.
+
+**Okuma sırasında istisnaları nasıl ele alırım?**  
+Hataları etkili bir şekilde yönetmek ve kaydetmek için okuma mantığının etrafına try-catch bloklarını uygulayın.
+
+**MBOX dışında başka e-posta formatları için destek var mı?**  
+Aspose.Email, PST, MSG, EML ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

@@ -166,16 +166,20 @@ För vidare utforskning kan du överväga att experimentera med ytterligare frå
 
 ## FAQ-sektion
 
-1. **Kan jag dela PST-filer efter andra kriterier än datum?**
-   - Ja, Aspose.Email stöder olika filtreringsalternativ utöver datum, till exempel avsändare och ämne.
-2. **Hur hanterar jag överlappande datumintervall i mina frågor?**
-   - Se till att dina datumintervall utesluter varandra om inte avsiktlig överlappning krävs för specifika användningsfall.
-3. **Vad händer om sökvägen till utdatakatalogen är felaktig?**
-   - Dubbelkolla sökvägens syntax och se till att den finns eller skapa den innan du kör delningsåtgärden.
-4. **Finns det en gräns för hur många PST-filer som kan genereras från en enda delning?**
-   - Antalet resulterande filer beror på dina kriterier; se dock till att systemresurserna är tillräckliga för att hantera flera utdata.
-5. **Kan jag tillämpa den här metoden på PST-filer som är större än 2 GB?**
-   - Ja, Aspose.Email hanterar stora PST-filer effektivt, men överväg att dela upp dem i mindre segment om prestandaproblem uppstår.
+**Kan jag dela PST-filer efter andra kriterier än datum?**  
+Ja, Aspose.Email stöder olika filtreringsalternativ utöver datum, till exempel avsändare och ämne.
+
+**Hur hanterar jag överlappande datumintervall i mina frågor?**  
+Se till att dina datumintervall utesluter varandra om inte avsiktlig överlappning krävs för specifika användningsfall.
+
+**Vad händer om sökvägen till utdatakatalogen är felaktig?**  
+Dubbelkolla sökvägens syntax och se till att den finns eller skapa den innan du kör delningsåtgärden.
+
+**Finns det en gräns för hur många PST-filer som kan genereras från en enda delning?**  
+Antalet resulterande filer beror på dina kriterier; se dock till att systemresurserna är tillräckliga för att hantera flera utdata.
+
+**Kan jag tillämpa den här metoden på PST-filer som är större än 2 GB?**  
+Ja, Aspose.Email hanterar stora PST-filer effektivt, men överväg att dela upp dem i mindre segment om prestandaproblem uppstår.
 
 ## Resurser
 

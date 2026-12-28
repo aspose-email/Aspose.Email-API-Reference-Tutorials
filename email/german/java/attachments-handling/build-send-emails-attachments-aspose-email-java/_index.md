@@ -250,8 +250,6 @@ A: Umgeben Sie Ihren Code mit einem try‑catch‑Block, protokollieren Sie den 
 **F: Welche Sicherheits‑Best Practices sollte ich beachten?**  
 A: Validieren Sie alle E‑Mail‑Adressen, bereinigen Sie Dateipfade und betten Sie niemals benutzergenerierte Daten ohne Escaping direkt in den E‑Mail‑Body ein.
 
-## FAQ (Zusätzlich)
-
 **F: Kann ich diesen Ansatz ohne SMTP‑Server verwenden?**  
 A: Ja – Aspose.Email ermöglicht das Erstellen und Speichern von Nachrichten (z. B. MSG, EML) ohne Versand über SMTP.
 

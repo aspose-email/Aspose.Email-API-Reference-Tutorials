@@ -139,20 +139,20 @@ Ready to start implementing? Dive deeper into the [Aspose.Email documentation](h
 
 ## FAQ Section
 
-1. **What is TNEF format used for?**
-   - TNEF is a format that encapsulates email messages to maintain properties across different email clients, ensuring consistent appearance.
+**What is TNEF format used for?**  
+TNEF is a format that encapsulates email messages to maintain properties across different email clients, ensuring consistent appearance.
 
-2. **Can Aspose.Email handle large batches of emails efficiently?**
-   - Yes, with proper memory management and asynchronous processing, it can handle large volumes effectively.
+**Can Aspose.Email handle large batches of emails efficiently?**  
+Yes, with proper memory management and asynchronous processing, it can handle large volumes effectively.
 
-3. **Is the free trial version sufficient for testing purposes?**
-   - Absolutely! The free trial provides full access to features, making it ideal for evaluation.
+**Is the free trial version sufficient for testing purposes?**  
+Absolutely! The free trial provides full access to features, making it ideal for evaluation.
 
-4. **How do I apply a temporary license?**
-   - Apply your temporary license by following instructions in the [Aspose documentation](https://purchase.aspose.com/temporary-license/).
+**How do I apply a temporary license?**  
+Apply your temporary license by following instructions in the [Aspose documentation](https://purchase.aspose.com/temporary-license/).
 
-5. **What are some common pitfalls during conversion?**
-   - Ensure file paths are correct and handle exceptions to catch any issues with file access or content.
+**What are some common pitfalls during conversion?**  
+Ensure file paths are correct and handle exceptions to catch any issues with file access or content.
 
 ## Resources
 

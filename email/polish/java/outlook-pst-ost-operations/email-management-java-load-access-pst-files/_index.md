@@ -136,9 +136,12 @@ W tym samouczku nauczyłeś się, jak ładować i uzyskiwać dostęp do plików 
 **Następne kroki**:Wdróż to rozwiązanie we własnych projektach lub zapoznaj się z zaawansowanymi funkcjonalnościami oferowanymi przez Aspose.Email dla Java.
 
 ## Sekcja FAQ
-1. **Czym jest plik PST?**
-   - Plik PST (Personal Storage Table) to format danych używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, załączników i innych elementów lokalnie na komputerze.
-2. **Czy mogę przetwarzać wiele plików PST jednocześnie, używając Aspose.Email dla Java?**
-   - Tak, zarządzaj wieloma plikami PST, tworząc oddzielne `PersonalStorage` instancji dla każdego pliku i przetwarzać je niezależnie.
-3. **Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**
-   - Wdrażaj strategie leniwego ładowania i optymalizuj kod tak, aby dane były przetwarzane w mniejszych porcjach, zamiast ładować je do pamięci od razu.
+
+**Czym jest plik PST?**  
+Plik PST (Personal Storage Table) to format danych używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, załączników i innych elementów lokalnie na komputerze.
+
+**Czy mogę przetwarzać wiele plików PST jednocześnie, używając Aspose.Email dla Java?**  
+Tak, zarządzaj wieloma plikami PST, tworząc oddzielne `PersonalStorage` instancji dla każdego pliku i przetwarzać je niezależnie.
+
+**Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**  
+Wdrażaj strategie leniwego ładowania i optymalizuj kod tak, aby dane były przetwarzane w mniejszych porcjach, zamiast ładować je do pamięci od razu.

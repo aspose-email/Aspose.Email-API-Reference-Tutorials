@@ -237,21 +237,19 @@ A2: Igen, elindulhatsz egy ingyenes próba verzióval. Azonban a próba verzió 
 A3: Az Aspose.Email támogatja a legtöbb népszerű formátum közötti konvertálást – beleértve az EML, MSG és MHTML formátumokat – de ellenőrizd a konkrét formátumtámogatást a [documentation](https://reference.aspose.com/email/java/) oldalon.
 
 **Q4: Hogyan hárítsam el a file‑not‑found hibákat az Aspose.Email‑nél?**  
-A5: Ellenőrizd, hogy az API‑nak átadott fájl útvonalak helyesek-e, a fájlok léteznek-e, és a futtató folyamat rendelkezik‑e olvasási/írási jogosultságokkal az adott könyvtárakhoz.
+A4: Ellenőrizd, hogy az API‑nak átadott fájl útvonalak helyesek-e, a fájlok léteznek-e, és a futtató folyamat rendelkezik‑e olvasási/írási jogosultságokkal az adott könyvtárakhoz.
 
 **Q5: Mi a legjobb módja a nagy mellékletek kezelésének az Aspose.Email‑del?**  
 A5: Kezeld a mellékleteket kisebb stream‑ekben vagy darabokban, és mindig zárd le a stream‑eket időben. Ez csökkenti a memória nyomást és megakadályozza a `OutOfMemoryError`‑t.
 
-## Gyakran ismételt kérdések (kiegészítő)
+**Q6: Az Aspose.Email automatikusan eltávolítja a TNEF‑et EML‑re konvertáláskor?**  
+A6: Nem. Alapértelmezés szerint a TNEF adat megmarad. Ezt a viselkedést a `MailConversionOptions.setConvertAsTnef`‑el szabályozhatod.
 
-**Q: Az Aspose.Email automatikusan eltávolítja a TNEF‑et EML‑re konvertáláskor?**  
-A: Nem. Alapértelmezés szerint a TNEF adat megmarad. Ezt a viselkedést a `MailConversionOptions.setConvertAsTnef`‑el szabályozhatod.
+**Q7: Programozottan felsorolhatom az összes mellékletet egy betöltött üzenetben?**  
+A7: Igen – használd a `mail.getAttachments()`‑t, amely egy gyűjteményt ad vissza, amelyet iterálhatsz.
 
-**Q: Programozottan felsorolhatom az összes mellékletet egy betöltött üzenetben?**  
-A: Igen – használd a `mail.getAttachments()`‑t, amely egy gyűjteményt ad vissza, amelyet iterálhatsz.
-
-**Q: Van mód egy futásban kötegelt konvertálásra a msg fájlokból eml‑be?**  
-A: Természetesen. Iterálj a fájlokon, alkalmazd a fent bemutatott konverziós lépéseket, és mentsd el minden eredményt.
+**Q8: Van mód egy futásban kötegelt konvertálásra a msg fájlokból eml‑be?**  
+A8: Természetesen. Iterálj a fájlokon, alkalmazd a fent bemutatott konverziós lépéseket, és mentsd el minden eredményt.
 
 **Kapcsolódó erőforrások:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Download a temporary license from the Aspose.Email Java releases page: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 

@@ -120,20 +120,20 @@ Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya ba�
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir ve neden kullanmalıyım?**
-   - PST dosyalarının yüklenmesi gibi e-posta işleme görevlerini basitleştirerek geliştiricilerin uygulamalarına gelişmiş e-posta işlevlerini entegre etmelerini sağlar.
+**Aspose.Email for .NET nedir ve neden kullanmalıyım?**  
+PST dosyalarının yüklenmesi gibi e-posta işleme görevlerini basitleştirerek geliştiricilerin uygulamalarına gelişmiş e-posta işlevlerini entegre etmelerini sağlar.
 
-2. **Aspose.Email'i projeme nasıl kurarım?**
-   - Aspose.Email paketini NuGet Paket Yöneticisi'ni kullanarak veya çalıştırarak ekleyin `dotnet add package Aspose.Email` .NET CLI aracılığıyla.
+**Aspose.Email'i projeme nasıl kurarım?**  
+Aspose.Email paketini NuGet Paket Yöneticisi'ni kullanarak veya çalıştırarak ekleyin `dotnet add package Aspose.Email` .NET CLI aracılığıyla.
 
-3. **Aspose.Email ile şifrelenmiş PST dosyalarını yükleyebilir miyim?**
-   - Evet, gerekli kimlik bilgilerini sağlamanız durumunda Aspose.Email şifrelenmiş PST dosyalarının yüklenmesini destekler.
+**Aspose.Email ile şifrelenmiş PST dosyalarını yükleyebilir miyim?**  
+Evet, gerekli kimlik bilgilerini sağlamanız durumunda Aspose.Email şifrelenmiş PST dosyalarının yüklenmesini destekler.
 
-4. **PST dosyası yüklenirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya eksik bağımlılıklar bulunur. Kurulumunuzun bu kılavuzun önkoşullarıyla eşleştiğinden emin olun.
+**PST dosyası yüklenirken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya eksik bağımlılıklar bulunur. Kurulumunuzun bu kılavuzun önkoşullarıyla eşleştiğinden emin olun.
 
-5. **Aspose.Email'in özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/email/net/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.Email'in özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/email/net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/email/net/).

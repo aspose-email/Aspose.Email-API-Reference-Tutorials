@@ -151,16 +151,21 @@ Az útmutató követésével elsajátítottad az OAuth Gmail-hozzáférés és -
 **Következő lépések**Kísérletezz az Aspose.Email által biztosított további funkciókkal, és fedezd fel a további integrációkat.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különböző platformokon keresztül dolgozzanak e-mailekkel.
-2. **Hogyan kezeljem a lejárt OAuth tokeneket?**
-   - Használja a frissítési tokent új hozzáférési token beszerzéséhez, amikor szükséges.
-3. **Letölthetek névjegyeket több Gmail-fiókból egyszerre?**
-   - Igen, külön inicializálással `IGmailClient` példányok minden fiókhoz.
-4. **Milyen formátumokban menthetem el a névjegyeket?**
-   - Az MSG és a VCF az Aspose.Email által támogatott, gyakran használt formátumok.
-5. **Van-e korlátozás a lehívható kapcsolatok számára?**
-   - A Google API-knak használati korlátaik vannak; a részletekért lásd a dokumentációjukat.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különböző platformokon keresztül dolgozzanak e-mailekkel.
+
+**Hogyan kezeljem a lejárt OAuth tokeneket?**  
+Használja a frissítési tokent új hozzáférési token beszerzéséhez, amikor szükséges.
+
+**Letölthetek névjegyeket több Gmail-fiókból egyszerre?**  
+Igen, külön inicializálással `IGmailClient` példányok minden fiókhoz.
+
+**Milyen formátumokban menthetem el a névjegyeket?**  
+Az MSG és a VCF az Aspose.Email által támogatott, gyakran használt formátumok.
+
+**Van-e korlátozás a lehívható kapcsolatok számára?**  
+A Google API-knak használati korlátaik vannak; a részletekért lásd a dokumentációjukat.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

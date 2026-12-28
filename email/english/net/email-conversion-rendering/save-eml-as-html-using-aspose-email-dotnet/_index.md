@@ -192,5 +192,5 @@ To further enhance your skills, consider exploring additional functionalities of
 
 ## FAQ Section
 
-**1. What is Aspose.Email for .NET?**
-- It's a library that enables developers to work with email formats in .NET applications, offering features like reading, creating, and converting emails.
+**1. What is Aspose.Email for .NET?**  
+It's a library that enables developers to work with email formats in .NET applications, offering features like reading, creating, and converting emails.

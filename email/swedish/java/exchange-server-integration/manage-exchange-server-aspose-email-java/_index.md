@@ -167,11 +167,15 @@ Automatisera meddelandeorganisationen genom att flytta dem baserat på specifika
 Den här omfattande guiden gav dig stegen för att ansluta och hantera en Exchange Server med Aspose.Email för Java. Genom att följa dessa instruktioner kan du avsevärt förbättra din applikations e-posthanteringsfunktioner.
 Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Email-biblioteket och integrera det med andra system i ditt arbetsflöde. Redo att dyka djupare? Utforska [Aspose-dokumentation](https://reference.aspose.com/email/java/) för ytterligare insikter!
 ## FAQ-sektion
-1. **Hur felsöker jag anslutningsproblem?**
-   - Se till att server-URI, användarnamn, lösenord och domän är korrekt.
-2. **Kan Aspose.Email hantera stora brevlådor?**
-   - Ja, men överväg prestandaoptimeringar för stora datamängder.
-3. **Vilka är licenskraven för produktionsanvändning?**
-   - Ett giltigt köp eller en tillfällig licens krävs för full funktionalitet utan begränsningar.
-4. **Är Java 16 ett strikt krav?**
-   - Även om det rekommenderas, kontrollera kompatibiliteten med din JDK-version.
+
+**Hur felsöker jag anslutningsproblem?**  
+Se till att server-URI, användarnamn, lösenord och domän är korrekt.
+
+**Kan Aspose.Email hantera stora brevlådor?**  
+Ja, men överväg prestandaoptimeringar för stora datamängder.
+
+**Vilka är licenskraven för produktionsanvändning?**  
+Ett giltigt köp eller en tillfällig licens krävs för full funktionalitet utan begränsningar.
+
+**Är Java 16 ett strikt krav?**  
+Även om det rekommenderas, kontrollera kompatibiliteten med din JDK-version.

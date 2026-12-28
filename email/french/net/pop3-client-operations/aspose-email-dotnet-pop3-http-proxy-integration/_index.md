@@ -139,16 +139,21 @@ En suivant ce guide, vous disposez désormais de bases solides pour accéder aux
 Pour une exploration plus approfondie, envisagez de plonger plus profondément dans la documentation Aspose.Email et d'expérimenter des fonctionnalités supplémentaires telles que l'intégration SMTP ou IMAP.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque puissante conçue pour gérer les protocoles de messagerie dans les applications .NET.
-2. **Comment configurer une licence temporaire pour Aspose.Email ?**
-   - Demandez une licence temporaire via [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Puis-je utiliser cette configuration avec différents serveurs de messagerie ?**
-   - Oui, assurez-vous de mettre à jour les détails du serveur et les informations d'identification en conséquence.
-4. **Que dois-je faire si mon application ne parvient pas à se connecter via un proxy ?**
-   - Vérifiez vos paramètres proxy et vos autorisations réseau ; consultez les journaux pour obtenir des messages d’erreur détaillés.
-5. **Comment puis-je améliorer les performances de récupération des e-mails ?**
-   - Utilisez des méthodes asynchrones lorsque cela est possible et optimisez votre configuration proxy.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante conçue pour gérer les protocoles de messagerie dans les applications .NET.
+
+**Comment configurer une licence temporaire pour Aspose.Email ?**  
+Demandez une licence temporaire via [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Puis-je utiliser cette configuration avec différents serveurs de messagerie ?**  
+Oui, assurez-vous de mettre à jour les détails du serveur et les informations d'identification en conséquence.
+
+**Que dois-je faire si mon application ne parvient pas à se connecter via un proxy ?**  
+Vérifiez vos paramètres proxy et vos autorisations réseau ; consultez les journaux pour obtenir des messages d’erreur détaillés.
+
+**Comment puis-je améliorer les performances de récupération des e-mails ?**  
+Utilisez des méthodes asynchrones lorsque cela est possible et optimisez votre configuration proxy.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

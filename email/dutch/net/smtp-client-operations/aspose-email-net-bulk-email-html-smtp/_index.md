@@ -158,16 +158,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Email voor .NET eff
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars programmatisch e-mails kunnen maken, bewerken en verzenden.
-2. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, begin met een tijdelijke licentie van [Aspose's site](https://purchase.aspose.com/temporary-license/).
-3. **Hoe pas ik de HTML-tekst van een e-mail aan?**
-   - Gebruik tijdelijke aanduidingen in uw HTML-inhoud en voeg ze dynamisch samen met behulp van de sjabloonengine van Aspose.Email.
-4. **Wat zijn veelvoorkomende SMTP-fouten en hoe kan ik deze oplossen?**
-   - Problemen zijn vaak te wijten aan onjuiste inloggegevens of serverconfiguraties. Zorg ervoor dat alle instellingen correct zijn en raadpleeg [Handleidingen voor het oplossen van SMTP-problemen](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Is het mogelijk om e-mails asynchroon te versturen?**
-   - Ja, implementeer asynchrone patronen voor betere prestaties tijdens bulk-e-mailbewerkingen.
+**Wat is Aspose.Email voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars programmatisch e-mails kunnen maken, bewerken en verzenden.
+
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, begin met een tijdelijke licentie van [Aspose's site](https://purchase.aspose.com/temporary-license/).
+
+**Hoe pas ik de HTML-tekst van een e-mail aan?**  
+Gebruik tijdelijke aanduidingen in uw HTML-inhoud en voeg ze dynamisch samen met behulp van de sjabloonengine van Aspose.Email.
+
+**Wat zijn veelvoorkomende SMTP-fouten en hoe kan ik deze oplossen?**  
+Problemen zijn vaak te wijten aan onjuiste inloggegevens of serverconfiguraties. Zorg ervoor dat alle instellingen correct zijn en raadpleeg [Handleidingen voor het oplossen van SMTP-problemen](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Is het mogelijk om e-mails asynchroon te versturen?**  
+Ja, implementeer asynchrone patronen voor betere prestaties tijdens bulk-e-mailbewerkingen.
 
 ## Bronnen
 

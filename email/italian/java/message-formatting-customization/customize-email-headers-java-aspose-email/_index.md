@@ -138,20 +138,20 @@ A questo punto, dovresti avere una solida conoscenza di come impostare e persona
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per Java?**
-   - Una libreria completa per creare, inviare e gestire e-mail nelle applicazioni Java.
+**Che cos'è Aspose.Email per Java?**  
+Una libreria completa per creare, inviare e gestire e-mail nelle applicazioni Java.
 
-2. **Come posso impostare intestazioni personalizzate in un'e-mail?**
-   - Utilizzare il `addHeader` metodo del `MailMessage` classe per includere eventuali metadati aggiuntivi.
+**Come posso impostare intestazioni personalizzate in un'e-mail?**  
+Utilizzare il `addHeader` metodo del `MailMessage` classe per includere eventuali metadati aggiuntivi.
 
-3. **Posso usare Aspose.Email per operazioni di invio di e-mail in blocco?**
-   - Sì, ma assicurati di ottimizzare le prestazioni e di gestire le risorse in modo efficace.
+**Posso usare Aspose.Email per operazioni di invio di e-mail in blocco?**  
+Sì, ma assicurati di ottimizzare le prestazioni e di gestire le risorse in modo efficace.
 
-4. **Dove posso trovare maggiori informazioni sull'utilizzo di Aspose.Email?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate e riferimenti API.
+**Dove posso trovare maggiori informazioni sull'utilizzo di Aspose.Email?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate e riferimenti API.
 
-5. **Cosa succede se le mie email non vengono inviate correttamente?**
-   - Verificare che tutti i campi obbligatori siano impostati e seguano formati validi, in particolare gli indirizzi email e le intestazioni.
+**Cosa succede se le mie email non vengono inviate correttamente?**  
+Verificare che tutti i campi obbligatori siano impostati e seguano formati validi, in particolare gli indirizzi email e le intestazioni.
 
 ## Risorse
 

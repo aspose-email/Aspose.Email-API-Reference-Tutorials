@@ -157,20 +157,20 @@ Em seguida, considere explorar recursos adicionais do Aspose.Email ou integrá-l
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca que fornece funcionalidades de gerenciamento de e-mail, incluindo autenticação OAuth e gerenciamento do Google Agenda.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca que fornece funcionalidades de gerenciamento de e-mail, incluindo autenticação OAuth e gerenciamento do Google Agenda.
 
-2. **Como obtenho um token de atualização?**
-   - Use o `GoogleOAuthHelper.GetAccessToken` método para recuperar tokens de acesso e atualização.
+**Como obtenho um token de atualização?**  
+Use o `GoogleOAuthHelper.GetAccessToken` método para recuperar tokens de acesso e atualização.
 
-3. **Posso atualizar vários calendários de uma só vez?**
-   - Embora o Aspose.Email gerencie um calendário por operação, você pode percorrer os IDs dos calendários para atualizações em lote.
+**Posso atualizar vários calendários de uma só vez?**  
+Embora o Aspose.Email gerencie um calendário por operação, você pode percorrer os IDs dos calendários para atualizações em lote.
 
-4. **O que devo fazer se meu token de acesso expirar?**
-   - Use o token de atualização para obter um novo token de acesso chamando `GoogleOAuthHelper.GetAccessToken` de novo.
+**O que devo fazer se meu token de acesso expirar?**  
+Use o token de atualização para obter um novo token de acesso chamando `GoogleOAuthHelper.GetAccessToken` de novo.
 
-5. **Onde posso encontrar mais exemplos de recursos do Aspose.Email?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e exemplos de código.
+**Onde posso encontrar mais exemplos de recursos do Aspose.Email?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 

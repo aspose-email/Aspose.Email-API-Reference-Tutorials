@@ -141,16 +141,20 @@ For further exploration, consider diving deeper into Aspose.Email's documentatio
 
 ## FAQ Section
 
-1. **What if the PST file path is incorrect?**
-   - Ensure `dataDir` points to the correct directory where your PST files are stored.
-2. **How do I troubleshoot password validation failures?**
-   - Double-check the provided password and ensure it matches the one set on the PST file.
-3. **Can this method handle large PST files efficiently?**
-   - Yes, Aspose.Email is optimized for handling large files; however, monitor memory usage in performance-critical applications.
-4. **Is there a free version of Aspose.Email available?**
-   - A trial version is available to test the library's capabilities before purchasing.
-5. **Where can I find more information on .NET email management with Aspose?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/email/net/) for comprehensive guides and examples.
+**What if the PST file path is incorrect?**  
+Ensure `dataDir` points to the correct directory where your PST files are stored.
+
+**How do I troubleshoot password validation failures?**  
+Double-check the provided password and ensure it matches the one set on the PST file.
+
+**Can this method handle large PST files efficiently?**  
+Yes, Aspose.Email is optimized for handling large files; however, monitor memory usage in performance-critical applications.
+
+**Is there a free version of Aspose.Email available?**  
+A trial version is available to test the library's capabilities before purchasing.
+
+**Where can I find more information on .NET email management with Aspose?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/email/net/) for comprehensive guides and examples.
 
 ## Resources
 

@@ -138,16 +138,21 @@ for (ImapMessageInfo imapMessageInfo : messageInfoCol) {
 通过在实际场景中应用此解决方案或探索 Aspose.Email for Java 提供的更多高级功能来采取下一步！
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Email 连接到 IMAP 服务器？**
-   - 设置你的 `ImapClient` 包括主机、端口、用户名和密码。
-2. **Aspose.Email 中有哪些安全选项？**
-   - 使用 TLS 加密协议和 SSL 隐式安全实现安全连接。
-3. **我可以使用此设置从多个文件夹中获取电子邮件吗？**
-   - 是的，使用类似方法 `selectFolder` 在获取消息之前在文件夹之间切换。
-4. **如何高效地处理大量电子邮件？**
-   - 分批获取并通过处理后处置资源来管理内存使用情况。
-5. **在哪里可以找到有关 Aspose.Email for Java 的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/email/java/) 以获得详细的指南和示例。
+
+**如何使用 Aspose.Email 连接到 IMAP 服务器？**  
+设置你的 `ImapClient` 包括主机、端口、用户名和密码。
+
+**Aspose.Email 中有哪些安全选项？**  
+使用 TLS 加密协议和 SSL 隐式安全实现安全连接。
+
+**我可以使用此设置从多个文件夹中获取电子邮件吗？**  
+是的，使用类似方法 `selectFolder` 在获取消息之前在文件夹之间切换。
+
+**如何高效地处理大量电子邮件？**  
+分批获取并通过处理后处置资源来管理内存使用情况。
+
+**在哪里可以找到有关 Aspose.Email for Java 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/java/) 以获得详细的指南和示例。
 
 ## 资源
 - **文档**： [Aspose 电子邮件文档](https://reference.aspose.com/email/java/)

@@ -133,20 +133,20 @@ Pronti a implementare questa soluzione nei vostri progetti? Consultate le risors
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente grandi volumi di posta elettronica?**
-   - Utilizzare tecniche di elaborazione batch e ottimizzare le impostazioni di memoria Java.
+**Come posso gestire in modo efficiente grandi volumi di posta elettronica?**  
+Utilizzare tecniche di elaborazione batch e ottimizzare le impostazioni di memoria Java.
 
-2. **Aspose.Email può estrarre anche corpi di testo normale?**
-   - Sì, usa `getHtmlBodyText(false)` per convertire l'HTML in testo normale senza link.
+**Aspose.Email può estrarre anche corpi di testo normale?**  
+Sì, usa `getHtmlBodyText(false)` per convertire l'HTML in testo normale senza link.
 
-3. **Cosa succede se il contenuto estratto contiene codice HTML non valido?**
-   - Per un'ulteriore sanificazione dell'HTML, si consiglia di utilizzare librerie aggiuntive come Jsoup.
+**Cosa succede se il contenuto estratto contiene codice HTML non valido?**  
+Per un'ulteriore sanificazione dell'HTML, si consiglia di utilizzare librerie aggiuntive come Jsoup.
 
-4. **È possibile personalizzare il comportamento di estrazione degli URL?**
-   - Attualmente, Aspose.Email fornisce l'inclusione/esclusione di base tramite parametri booleani; la personalizzazione avanzata potrebbe richiedere una post-elaborazione.
+**È possibile personalizzare il comportamento di estrazione degli URL?**  
+Attualmente, Aspose.Email fornisce l'inclusione/esclusione di base tramite parametri booleani; la personalizzazione avanzata potrebbe richiedere una post-elaborazione.
 
-5. **Come posso risolvere i problemi di licenza con Aspose.Email?**
-   - Assicurati che il file di licenza sia posizionato e caricato correttamente nel contesto dell'applicazione.
+**Come posso risolvere i problemi di licenza con Aspose.Email?**  
+Assicurati che il file di licenza sia posizionato e caricato correttamente nel contesto dell'applicazione.
 
 ## Risorse
 

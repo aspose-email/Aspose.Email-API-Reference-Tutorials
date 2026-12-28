@@ -109,16 +109,21 @@ Jelajahi lebih banyak fitur Aspose.Email, seperti mengambil email atau mengelola
 Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan rasakan kemudahan menangani email secara terprogram!
 
 ## Bagian FAQ
-1. **Apa itu server IMAP?**
-   - Server IMAP (Internet Message Access Protocol) menyimpan pesan email di server pusat, yang memungkinkan klien untuk melihat dan mengelola kotak surat mereka dari jarak jauh.
-2. **Bagaimana cara memecahkan masalah koneksi dengan Aspose.Email?**
-   - Pastikan alamat server, nama pengguna, dan kata sandi yang digunakan benar. Periksa masalah jaringan atau batasan firewall yang mungkin memblokir koneksi.
-3. **Dapatkah saya menggunakan Aspose.Email untuk aplikasi komersial?**
-   - Ya, tetapi Anda harus membeli lisensi untuk penggunaan komersial di luar masa uji coba.
-4. **Fitur keamanan apa yang didukung Aspose.Email saat menghubungkan ke server IMAP?**
-   - Mendukung enkripsi SSL/TLS untuk mengamankan komunikasi dengan server.
-5. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Memanfaatkan pemrosesan batch dan metode asinkron yang disediakan oleh Aspose.Email untuk mengelola sumber daya secara efektif.
+
+**Apa itu server IMAP?**  
+Server IMAP (Internet Message Access Protocol) menyimpan pesan email di server pusat, yang memungkinkan klien untuk melihat dan mengelola kotak surat mereka dari jarak jauh.
+
+**Bagaimana cara memecahkan masalah koneksi dengan Aspose.Email?**  
+Pastikan alamat server, nama pengguna, dan kata sandi yang digunakan benar. Periksa masalah jaringan atau batasan firewall yang mungkin memblokir koneksi.
+
+**Dapatkah saya menggunakan Aspose.Email untuk aplikasi komersial?**  
+Ya, tetapi Anda harus membeli lisensi untuk penggunaan komersial di luar masa uji coba.
+
+**Fitur keamanan apa yang didukung Aspose.Email saat menghubungkan ke server IMAP?**  
+Mendukung enkripsi SSL/TLS untuk mengamankan komunikasi dengan server.
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Memanfaatkan pemrosesan batch dan metode asinkron yang disediakan oleh Aspose.Email untuk mengelola sumber daya secara efektif.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)

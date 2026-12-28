@@ -149,16 +149,21 @@ Explore other features of Aspose.Email to further enhance your email handling ca
 **Call-to-Action:** Try implementing this solution in your next project!
 
 ## FAQ Section
-1. **How do I handle large attachments with Aspose.Email?**
-   - Consider using streaming APIs and compressing files before attaching.
-2. **Can Aspose.Email handle different file formats?**
-   - Yes, it supports a wide range of MIME types for various file formats.
-3. **What are common SMTP errors with Aspose.Email?**
-   - Common issues include authentication failures and incorrect server configurations.
-4. **Is there a limit on the number of attachments I can add?**
-   - The limit depends on your email provider, but keeping it under 20 is generally advisable.
-5. **How do I troubleshoot attachment errors?**
-   - Ensure file paths are correct, check for sufficient permissions, and verify SMTP settings.
+
+**How do I handle large attachments with Aspose.Email?**  
+Consider using streaming APIs and compressing files before attaching.
+
+**Can Aspose.Email handle different file formats?**  
+Yes, it supports a wide range of MIME types for various file formats.
+
+**What are common SMTP errors with Aspose.Email?**  
+Common issues include authentication failures and incorrect server configurations.
+
+**Is there a limit on the number of attachments I can add?**  
+The limit depends on your email provider, but keeping it under 20 is generally advisable.
+
+**How do I troubleshoot attachment errors?**  
+Ensure file paths are correct, check for sufficient permissions, and verify SMTP settings.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

@@ -150,16 +150,20 @@ Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt.
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?** 
-   Det är ett kraftfullt bibliotek för e-postbehandling och hantering i .NET-miljön.
-2. **Hur installerar jag Aspose.Email i mitt projekt?**
-   Använd NuGet Package Manager eller CLI-kommandon som visats tidigare.
-3. **Kan jag använda Aspose.Email med vilken version av Exchange Server som helst?**
-   Ja, det stöder olika versioner men kontrollera alltid kompatibiliteten för specifika funktioner.
-4. **Vad händer om jag stöter på autentiseringsfel när jag ansluter till servern?**
-   Verifiera dina inloggningsuppgifter och se till att användarkontot har tillräckliga behörigheter.
-5. **Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**
-   Överväg batchbehandling, asynkrona operationer och effektiva minneshanteringstekniker.
+**Vad är Aspose.Email för .NET?**  
+Det är ett kraftfullt bibliotek för e-postbehandling och hantering i .NET-miljön.
+
+**Hur installerar jag Aspose.Email i mitt projekt?**  
+Använd NuGet Package Manager eller CLI-kommandon som visats tidigare.
+
+**Kan jag använda Aspose.Email med vilken version av Exchange Server som helst?**  
+Ja, det stöder olika versioner men kontrollera alltid kompatibiliteten för specifika funktioner.
+
+**Vad händer om jag stöter på autentiseringsfel när jag ansluter till servern?**  
+Verifiera dina inloggningsuppgifter och se till att användarkontot har tillräckliga behörigheter.
+
+**Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**  
+Överväg batchbehandling, asynkrona operationer och effektiva minneshanteringstekniker.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

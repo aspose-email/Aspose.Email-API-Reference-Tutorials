@@ -129,20 +129,20 @@ Zachęcamy Państwa do wypróbowania tych rozwiązań w swoich projektach!
 
 ## Sekcja FAQ
 
-1. **Czym jest plik OFT?**
-   - Plik OFT to format szablonu używany w programie Microsoft Outlook do zapisywania wiadomości e-mail w celu ich ponownego wykorzystania.
+**Czym jest plik OFT?**  
+Plik OFT to format szablonu używany w programie Microsoft Outlook do zapisywania wiadomości e-mail w celu ich ponownego wykorzystania.
 
-2. **Czy mogę zapisywać inne formaty za pomocą Aspose.Email?**
-   - Tak, Aspose.Email obsługuje różne formaty wiadomości e-mail, takie jak MSG i EML.
+**Czy mogę zapisywać inne formaty za pomocą Aspose.Email?**  
+Tak, Aspose.Email obsługuje różne formaty wiadomości e-mail, takie jak MSG i EML.
 
-3. **Czy istnieje ograniczenie rozmiaru szablonu wiadomości e-mail?**
-   - Chociaż Aspose.Email dobrze radzi sobie z dużymi plikami, zawsze należy upewnić się, że aplikacja potrafi efektywnie zarządzać pamięcią.
+**Czy istnieje ograniczenie rozmiaru szablonu wiadomości e-mail?**  
+Chociaż Aspose.Email dobrze radzi sobie z dużymi plikami, zawsze należy upewnić się, że aplikacja potrafi efektywnie zarządzać pamięcią.
 
-4. **Jak rozwiązać problem, jeśli plik OFT nie jest zapisywany prawidłowo?**
-   - Sprawdź uprawnienia do katalogów, zweryfikuj ścieżki i upewnij się, że wszystkie niezbędne konfiguracje są na swoim miejscu.
+**Jak rozwiązać problem, jeśli plik OFT nie jest zapisywany prawidłowo?**  
+Sprawdź uprawnienia do katalogów, zweryfikuj ścieżki i upewnij się, że wszystkie niezbędne konfiguracje są na swoim miejscu.
 
-5. **Czy można to zintegrować z innymi systemami?**
-   - Oczywiście! Aspose.Email działa dobrze w ramach szerszych ram automatyzacji lub aplikacji, które wymagają funkcjonalności poczty e-mail.
+**Czy można to zintegrować z innymi systemami?**  
+Oczywiście! Aspose.Email działa dobrze w ramach szerszych ram automatyzacji lub aplikacji, które wymagają funkcjonalności poczty e-mail.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

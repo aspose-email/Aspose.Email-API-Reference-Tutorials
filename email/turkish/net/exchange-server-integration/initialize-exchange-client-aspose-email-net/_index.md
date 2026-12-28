@@ -151,20 +151,20 @@ Uygulamanızın e-posta yeteneklerini bir üst seviyeye taşımaya hazır mısı
 
 ## SSS Bölümü
 
-1. **Aspose.Email .NET'i kullanmak için ön koşullar nelerdir?**
-   - Uyumlu bir .NET ortamına ve Exchange sunucunuza erişim kimlik bilgilerine ihtiyacınız var.
+**Aspose.Email .NET'i kullanmak için ön koşullar nelerdir?**  
+Uyumlu bir .NET ortamına ve Exchange sunucunuza erişim kimlik bilgilerine ihtiyacınız var.
 
-2. **ExchangeClient ile kimlik doğrulama sorunlarını nasıl çözebilirim?**
-   - Doğru kimlik bilgilerini girdiğinizden emin olun ve erişimi engelleyen herhangi bir ağ kısıtlaması olup olmadığını kontrol edin.
+**ExchangeClient ile kimlik doğrulama sorunlarını nasıl çözebilirim?**  
+Doğru kimlik bilgilerini girdiğinizden emin olun ve erişimi engelleyen herhangi bir ağ kısıtlaması olup olmadığını kontrol edin.
 
-3. **Aspose.Email farklı Exchange sunucu sürümlerinden gelen e-postaları yönetebilir mi?**
-   - Evet, Aspose.Email çok çeşitli Microsoft Exchange sunucu sürümlerini destekler.
+**Aspose.Email farklı Exchange sunucu sürümlerinden gelen e-postaları yönetebilir mi?**  
+Evet, Aspose.Email çok çeşitli Microsoft Exchange sunucu sürümlerini destekler.
 
-4. **Mesajları ID dışındaki kriterlere göre filtrelemek mümkün mü?**
-   - Bu eğitim mesaj kimliklerine odaklanırken, Aspose.Email tarihe, gönderene ve daha fazlasına göre filtreleme için ek yöntemler sunar.
+**Mesajları ID dışındaki kriterlere göre filtrelemek mümkün mü?**  
+Bu eğitim mesaj kimliklerine odaklanırken, Aspose.Email tarihe, gönderene ve daha fazlasına göre filtreleme için ek yöntemler sunar.
 
-5. **ListMessagesById yöntemi hiçbir sonuç döndürmezse ne yapmalıyım?**
-   - Mesaj kimliğinin doğru olduğunu doğrulayın ve gelen kutusu URI'sinin geçerliliğini kontrol edin.
+**ListMessagesById yöntemi hiçbir sonuç döndürmezse ne yapmalıyım?**  
+Mesaj kimliğinin doğru olduğunu doğrulayın ve gelen kutusu URI'sinin geçerliliğini kontrol edin.
 
 ## Kaynaklar
 

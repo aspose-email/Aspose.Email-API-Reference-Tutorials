@@ -143,16 +143,21 @@ Congratulations! You've learned how to connect to an Exchange Server, create sub
 **Next Steps:** Experiment with additional functionalities like sending emails or managing calendar events using Aspose.Email for enhanced productivity.
 
 ## FAQ Section
-1. **What is Aspose.Email for Java?**
-   - It's a library enabling developers to interact with email protocols and formats, including Exchange Server.
-2. **How do I obtain a license for Aspose.Email?**
-   - You can get a temporary free trial or purchase a full license through their official website.
-3. **Can I manage other email services using Aspose.Email?**
-   - Yes, it supports several protocols and formats beyond Microsoft Exchange.
-4. **What are the benefits of using subfolders in Contacts?**
-   - Subfolders help organize contacts by categories such as departments or projects, improving accessibility and management efficiency.
-5. **How do I troubleshoot connection issues with Exchange Server?**
-   - Verify your server URL, credentials, and network settings; check Aspose.Email documentation for common errors.
+
+**What is Aspose.Email for Java?**  
+It's a library enabling developers to interact with email protocols and formats, including Exchange Server.
+
+**How do I obtain a license for Aspose.Email?**  
+You can get a temporary free trial or purchase a full license through their official website.
+
+**Can I manage other email services using Aspose.Email?**  
+Yes, it supports several protocols and formats beyond Microsoft Exchange.
+
+**What are the benefits of using subfolders in Contacts?**  
+Subfolders help organize contacts by categories such as departments or projects, improving accessibility and management efficiency.
+
+**How do I troubleshoot connection issues with Exchange Server?**  
+Verify your server URL, credentials, and network settings; check Aspose.Email documentation for common errors.
 
 ## Resources
 - **Documentation:** [Aspose Email Java Reference](https://reference.aspose.com/email/java/)

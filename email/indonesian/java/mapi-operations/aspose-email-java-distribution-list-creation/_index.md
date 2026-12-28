@@ -134,16 +134,20 @@ Anda sekarang harus memahami cara membuat dan menyimpan daftar distribusi menggu
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka lengkap untuk tugas pemrosesan email dalam aplikasi Java.
-2. **Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**
-   - Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan di atas.
-3. **Dapatkah saya menggunakan Aspose.Email untuk manajemen email berskala besar?**
-   - Ya, dirancang untuk menangani operasi massal secara efisien.
-4. **Apa yang harus saya pertimbangkan untuk mengoptimalkan kinerja?**
-   - Kelola penggunaan memori dan jaga ukuran daftar tetap wajar.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) dan halaman unduhan untuk panduan terperinci dan pembaruan.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka lengkap untuk tugas pemrosesan email dalam aplikasi Java.
+
+**Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**  
+Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan Aspose.Email untuk manajemen email berskala besar?**  
+Ya, dirancang untuk menangani operasi massal secara efisien.
+
+**Apa yang harus saya pertimbangkan untuk mengoptimalkan kinerja?**  
+Kelola penggunaan memori dan jaga ukuran daftar tetap wajar.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) dan halaman unduhan untuk panduan terperinci dan pembaruan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Java Aspose Email](https://reference.aspose.com/email/java/).

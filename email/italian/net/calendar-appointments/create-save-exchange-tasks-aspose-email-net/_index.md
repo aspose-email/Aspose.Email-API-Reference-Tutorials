@@ -144,20 +144,20 @@ Seguendo questa guida, hai imparato a creare e salvare attività di Exchange uti
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Email per .NET?**
-   - Utilizza .NET CLI, Package Manager o NuGet UI per aggiungerlo al tuo progetto.
+**Come faccio a installare Aspose.Email per .NET?**  
+Utilizza .NET CLI, Package Manager o NuGet UI per aggiungerlo al tuo progetto.
 
-2. **Che cosa è una licenza temporanea?**
-   - Una licenza temporanea consente l'accesso completo alle funzionalità senza doverlo acquistare, ed è ideale per la valutazione.
+**Che cosa è una licenza temporanea?**  
+Una licenza temporanea consente l'accesso completo alle funzionalità senza doverlo acquistare, ed è ideale per la valutazione.
 
-3. **Posso utilizzare Aspose.Email in progetti commerciali?**
-   - Sì, ma è necessario acquisire una licenza appropriata da Aspose.
+**Posso utilizzare Aspose.Email in progetti commerciali?**  
+Sì, ma è necessario acquisire una licenza appropriata da Aspose.
 
-4. **Come faccio a salvare le attività come file .msg?**
-   - Utilizzare il `Save` metodo con un percorso file valido sul tuo sistema.
+**Come faccio a salvare le attività come file .msg?**  
+Utilizzare il `Save` metodo con un percorso file valido sul tuo sistema.
 
-5. **Quali sono i problemi più comuni quando si utilizza Aspose.Email?**
-   - Controllare la corretta licenza, assicurarsi che esistano percorsi per il salvataggio dei file e verificare la compatibilità delle API.
+**Quali sono i problemi più comuni quando si utilizza Aspose.Email?**  
+Controllare la corretta licenza, assicurarsi che esistano percorsi per il salvataggio dei file e verificare la compatibilità delle API.
 
 ## Risorse
 

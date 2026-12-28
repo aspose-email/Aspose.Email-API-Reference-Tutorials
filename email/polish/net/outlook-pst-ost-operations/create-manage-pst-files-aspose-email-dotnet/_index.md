@@ -156,20 +156,20 @@ Gotowy, aby wprowadzić nową wiedzę w życie? Spróbuj wdrożyć te rozwiązan
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże pliki PST przy użyciu Aspose.Email dla .NET?**
-   - Warto podzielić zadania na mniejsze, łatwiejsze do opanowania części i skorzystać z technik przetwarzania wsadowego.
+**Jak efektywnie obsługiwać duże pliki PST przy użyciu Aspose.Email dla .NET?**  
+Warto podzielić zadania na mniejsze, łatwiejsze do opanowania części i skorzystać z technik przetwarzania wsadowego.
 
-2. **Czy mogę utworzyć zagnieżdżone podfoldery w pliku PST?**
-   - Tak, możesz rekurencyjnie dodawać podfoldery w celu jeszcze lepszej organizacji wiadomości e-mail.
+**Czy mogę utworzyć zagnieżdżone podfoldery w pliku PST?**  
+Tak, możesz rekurencyjnie dodawać podfoldery w celu jeszcze lepszej organizacji wiadomości e-mail.
 
-3. **Jakie są ograniczenia tworzenia plików PST za pomocą Aspose.Email dla platformy .NET?**
-   - Mimo że jest to zaawansowane rozwiązanie, korzystanie z formatów Unicode lub ANSI zapewnia zgodność ze specyfikacjami formatu programu Outlook.
+**Jakie są ograniczenia tworzenia plików PST za pomocą Aspose.Email dla platformy .NET?**  
+Mimo że jest to zaawansowane rozwiązanie, korzystanie z formatów Unicode lub ANSI zapewnia zgodność ze specyfikacjami formatu programu Outlook.
 
-4. **Jak rozwiązać problemy ze ścieżką pliku podczas tworzenia pliku PST?**
-   - Sprawdź dokładnie uprawnienia i ścieżki do katalogów, aby upewnić się, że Twoja aplikacja będzie do nich miała dostęp.
+**Jak rozwiązać problemy ze ścieżką pliku podczas tworzenia pliku PST?**  
+Sprawdź dokładnie uprawnienia i ścieżki do katalogów, aby upewnić się, że Twoja aplikacja będzie do nich miała dostęp.
 
-5. **Czy Aspose.Email można używać w środowisku wielowątkowym do jednoczesnego przetwarzania wielu plików PST?**
-   - Tak, ale należy zachować ostrożność w zarządzaniu bezpieczeństwem wątków, aby uniknąć konfliktów podczas dostępu do współdzielonych zasobów.
+**Czy Aspose.Email można używać w środowisku wielowątkowym do jednoczesnego przetwarzania wielu plików PST?**  
+Tak, ale należy zachować ostrożność w zarządzaniu bezpieczeństwem wątków, aby uniknąć konfliktów podczas dostępu do współdzielonych zasobów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

@@ -140,20 +140,20 @@ Jelajahi fungsionalitas Aspose.Email lebih lanjut atau coba integrasikan dengan 
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengubah frekuensi pengulangan?**
-   Ya, sesuaikan `Period` properti dalam pola pengulangan untuk mengatur frekuensi yang berbeda.
+**Bisakah saya mengubah frekuensi pengulangan?**  
+Ya, sesuaikan `Period` properti dalam pola pengulangan untuk mengatur frekuensi yang berbeda.
 
-2. **Bagaimana jika zona waktu saya berubah?**
-   Perbarui `localZone` dan menghitung ulang rentang waktu untuk mencerminkan pengaturan tanggal dan waktu yang akurat.
+**Bagaimana jika zona waktu saya berubah?**  
+Perbarui `localZone` dan menghitung ulang rentang waktu untuk mencerminkan pengaturan tanggal dan waktu yang akurat.
 
-3. **Bagaimana cara menghentikan tugas yang berulang?**
-   Ubah `EndType` properti atau menghapus tugas dari sistem penyimpanan Anda.
+**Bagaimana cara menghentikan tugas yang berulang?**  
+Ubah `EndType` properti atau menghapus tugas dari sistem penyimpanan Anda.
 
-4. **Apakah Aspose.Email .NET gratis untuk digunakan?**
-   Tersedia untuk uji coba gratis, tetapi penggunaan komersial memerlukan pembelian lisensi.
+**Apakah Aspose.Email .NET gratis untuk digunakan?**  
+Tersedia untuk uji coba gratis, tetapi penggunaan komersial memerlukan pembelian lisensi.
 
-5. **Bisakah ini diintegrasikan dengan sistem lain?**
-   Ya, dapat digunakan bersama CRM dan alat manajemen proyek untuk penjadwalan tugas yang komprehensif.
+**Bisakah ini diintegrasikan dengan sistem lain?**  
+Ya, dapat digunakan bersama CRM dan alat manajemen proyek untuk penjadwalan tugas yang komprehensif.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

@@ -143,20 +143,20 @@ Probeer het eens en pas toe wat je vandaag hebt geleerd!
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Email voor .NET gebruiken in commerciële applicaties?**
-   - Ja, zolang u de juiste licentie van Aspose heeft.
+**Kan ik Aspose.Email voor .NET gebruiken in commerciële applicaties?**  
+Ja, zolang u de juiste licentie van Aspose heeft.
 
-2. **Welke bestandsformaten kan Aspose.Email verwerken?**
-   - Het ondersteunt meerdere formaten, waaronder EML, MSG en MHTML.
+**Welke bestandsformaten kan Aspose.Email verwerken?**  
+Het ondersteunt meerdere formaten, waaronder EML, MSG en MHTML.
 
-3. **Is Aspose.Email compatibel met alle versies van .NET?**
-   - Ja, het is compatibel met de meest recente .NET frameworks.
+**Is Aspose.Email compatibel met alle versies van .NET?**  
+Ja, het is compatibel met de meest recente .NET frameworks.
 
-4. **Hoe beheer ik grote hoeveelheden e-mail?**
-   - Maak waar mogelijk gebruik van efficiënte geheugenbeheermethoden en batchverwerking.
+**Hoe beheer ik grote hoeveelheden e-mail?**  
+Maak waar mogelijk gebruik van efficiënte geheugenbeheermethoden en batchverwerking.
 
-5. **Wat moet ik doen als er een foutmelding verschijnt bij het opslaan van e-mails?**
-   - Zorg ervoor dat de paden juist zijn en dat de bestandsmachtigingen goed zijn ingesteld.
+**Wat moet ik doen als er een foutmelding verschijnt bij het opslaan van e-mails?**  
+Zorg ervoor dat de paden juist zijn en dat de bestandsmachtigingen goed zijn ingesteld.
 
 ## Bronnen
 

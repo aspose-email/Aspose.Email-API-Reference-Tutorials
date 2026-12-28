@@ -189,14 +189,14 @@ Klaar om dit in de praktijk te brengen? Probeer eens een dagelijks terugkerende 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?** 
-   Het wordt gebruikt voor het programmatisch maken, verzenden en beheren van e-mails en taken op verschillende platforms.
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Het wordt gebruikt voor het programmatisch maken, verzenden en beheren van e-mails en taken op verschillende platforms.
 
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   Installeer het via NuGet met behulp van de meegegeven opdrachten of via de Package Manager-gebruikersinterface van Visual Studio.
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Installeer het via NuGet met behulp van de meegegeven opdrachten of via de Package Manager-gebruikersinterface van Visual Studio.
 
-3. **Kan ik een taak instellen zodat deze wekelijks terugkeert in plaats van dagelijks?**
-   Ja, u kunt het type en de interval van het terugkeerpatroon indien nodig wijzigen.
+**Kan ik een taak instellen zodat deze wekelijks terugkeert in plaats van dagelijks?**  
+Ja, u kunt het type en de interval van het terugkeerpatroon indien nodig wijzigen.
 
-4. **Wat moet ik doen als mijn taken niet correct worden opgeslagen in Outlook?**
-   Zorg ervoor dat uw Outlook-client MAPI-taken ondersteunt en controleer of het bestandspad correct is bij het opslaan.
+**Wat moet ik doen als mijn taken niet correct worden opgeslagen in Outlook?**  
+Zorg ervoor dat uw Outlook-client MAPI-taken ondersteunt en controleer of het bestandspad correct is bij het opslaan.

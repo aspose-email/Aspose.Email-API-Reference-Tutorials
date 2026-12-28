@@ -149,8 +149,9 @@ By now, you should have a clear understanding of how to set up and configure Asp
 Next steps include diving deeper into advanced features of Aspose.Email or tailoring the POP3 client setup to meet specific needs in your projects.
 
 ## FAQ Section
-1. **What is multi-connection mode in Aspose.Email for .NET?**
-   - Multi-connection mode allows multiple simultaneous connections to a POP3 server, enhancing data retrieval speed and efficiency.
-   
-2. **How do I install Aspose.Email for .NET?**
-   - Use the provided installation commands via .NET CLI or Package Manager to add Aspose.Email to your project.
+
+**What is multi-connection mode in Aspose.Email for .NET?**  
+Multi-connection mode allows multiple simultaneous connections to a POP3 server, enhancing data retrieval speed and efficiency.
+
+**How do I install Aspose.Email for .NET?**  
+Use the provided installation commands via .NET CLI or Package Manager to add Aspose.Email to your project.

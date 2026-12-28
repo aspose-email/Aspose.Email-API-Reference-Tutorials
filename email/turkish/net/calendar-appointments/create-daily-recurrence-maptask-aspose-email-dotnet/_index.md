@@ -133,16 +133,21 @@ Artık bir `MapiTask` Aspose.Email for .NET kullanarak günlük tekrarlama ile. 
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu kavramları bugün bir projede uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET ne için kullanılır?**
-   - .NET uygulamalarında e-posta, takvim ve görevle ilgili işlemleri programlı olarak yönetmek için kapsamlı bir kütüphanedir.
-2. **Günlük dışında başka tekrarlama desenleri ayarlayabilir miyim?**
-   - Evet, haftalık, aylık veya özel yineleme desenlerini kullanarak yapılandırabilirsiniz. `MapiCalendarRecurrencePatternType`.
-3. **Görevleri .msg dışında bir formatta kaydetmek mümkün müdür?**
-   - Aspose.Email çeşitli formatları destekler; bkz. [GörevKaydetBiçimlendir](https://reference.aspose.com/email/net/) Daha fazla seçenek için.
-4. **Görevleri kaydederken istisnaları nasıl ele alabilirim?**
-   - Görev kaydetme mantığınız etrafına try-catch blokları uygulayarak hataları zarif bir şekilde yönetin.
-5. **Aspose.Email için geçici lisansı nereden alabilirim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Aspose.Email for .NET ne için kullanılır?**  
+.NET uygulamalarında e-posta, takvim ve görevle ilgili işlemleri programlı olarak yönetmek için kapsamlı bir kütüphanedir.
+
+**Günlük dışında başka tekrarlama desenleri ayarlayabilir miyim?**  
+Evet, haftalık, aylık veya özel yineleme desenlerini kullanarak yapılandırabilirsiniz. `MapiCalendarRecurrencePatternType`.
+
+**Görevleri .msg dışında bir formatta kaydetmek mümkün müdür?**  
+Aspose.Email çeşitli formatları destekler; bkz. [GörevKaydetBiçimlendir](https://reference.aspose.com/email/net/) Daha fazla seçenek için.
+
+**Görevleri kaydederken istisnaları nasıl ele alabilirim?**  
+Görev kaydetme mantığınız etrafına try-catch blokları uygulayarak hataları zarif bir şekilde yönetin.
+
+**Aspose.Email için geçici lisansı nereden alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

@@ -182,20 +182,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mendesain kustom `Tes
 
 ## Bagian FAQ
 
-1. **Apa itu operator overloading di C#?**
-   - Overloading operator memungkinkan penyesuaian perilaku operator standar (misalnya, `==`) untuk kelas Anda sendiri.
+**Apa itu operator overloading di C#?**  
+Overloading operator memungkinkan penyesuaian perilaku operator standar (misalnya, `==`) untuk kelas Anda sendiri.
 
-2. **Bagaimana cara menginstal Aspose.Email menggunakan NuGet?**
-   - Buka UI NuGet Package Manager, cari "Aspose.Email," dan klik Instal.
+**Bagaimana cara menginstal Aspose.Email menggunakan NuGet?**  
+Buka UI NuGet Package Manager, cari "Aspose.Email," dan klik Instal.
 
-3. **Dapatkah saya menggunakan Aspose.Email dalam proyek komersial?**
-   - Ya, tetapi Anda perlu membeli lisensi setelah masa uji coba gratis Anda berakhir.
+**Dapatkah saya menggunakan Aspose.Email dalam proyek komersial?**  
+Ya, tetapi Anda perlu membeli lisensi setelah masa uji coba gratis Anda berakhir.
 
-4. **Apa itu konversi implisit dalam C#?**
-   - Konversi implisit memperbolehkan suatu objek dari satu tipe untuk digunakan sebagai tipe lain tanpa pengecoran eksplisit.
+**Apa itu konversi implisit dalam C#?**  
+Konversi implisit memperbolehkan suatu objek dari satu tipe untuk digunakan sebagai tipe lain tanpa pengecoran eksplisit.
 
-5. **Bagaimana cara menangani nilai null dalam perbandingan pengguna?**
-   - Pastikan Anda `Equals` metode menangani pemeriksaan null dengan baik, mengembalikan false jika salah satu operan bernilai null.
+**Bagaimana cara menangani nilai null dalam perbandingan pengguna?**  
+Pastikan Anda `Equals` metode menangani pemeriksaan null dengan baik, mengembalikan false jika salah satu operan bernilai null.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)

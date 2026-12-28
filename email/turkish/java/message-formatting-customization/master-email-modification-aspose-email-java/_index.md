@@ -171,20 +171,20 @@ Bu kılavuzu takip ederek, Aspose.Email for Java kullanarak bir e-postanın çe�
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Email for Java'yı kullanmak için sistem gereksinimleri nelerdir?**
-   - JDK 16 veya üzeri sürüme sahip olduğunuzdan emin olun ve projenize kütüphane bağımlılığını ekleyin.
+**Aspose.Email for Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+JDK 16 veya üzeri sürüme sahip olduğunuzdan emin olun ve projenize kütüphane bağımlılığını ekleyin.
 
-2. **E-posta dosyası yüklenirken istisnaları nasıl ele alırım?**
-   - Dosya işlemleri sırasında olası IOException'ları yönetmek için try-catch bloklarını kullanın.
+**E-posta dosyası yüklenirken istisnaları nasıl ele alırım?**  
+Dosya işlemleri sırasında olası IOException'ları yönetmek için try-catch bloklarını kullanın.
 
-3. **Aspose.Email for Java ile ekleri düzenleyebilir miyim?**
-   - Evet, kütüphanenin sağladığı yöntemleri kullanarak ekleri düzenleyebilirsiniz.
+**Aspose.Email for Java ile ekleri düzenleyebilir miyim?**  
+Evet, kütüphanenin sağladığı yöntemleri kullanarak ekleri düzenleyebilirsiniz.
 
-4. **Aspose.Email üzerinden doğrudan e-posta göndermek mümkün müdür?**
-   - Aspose.Email manipülasyon ve ayrıştırmaya odaklanırken, gönderme yetenekleri için SMTP istemcileriyle entegrasyon mümkündür.
+**Aspose.Email üzerinden doğrudan e-posta göndermek mümkün müdür?**  
+Aspose.Email manipülasyon ve ayrıştırmaya odaklanırken, gönderme yetenekleri için SMTP istemcileriyle entegrasyon mümkündür.
 
-5. **Büyük e-posta dosyalarını işlerken bellek sorunlarını nasıl çözebilirim?**
-   - Nesne yaşam döngülerini dikkatli bir şekilde yöneterek kodunuzu optimize edin ve e-postaları daha küçük gruplar halinde işlemeyi düşünün.
+**Büyük e-posta dosyalarını işlerken bellek sorunlarını nasıl çözebilirim?**  
+Nesne yaşam döngülerini dikkatli bir şekilde yöneterek kodunuzu optimize edin ve e-postaları daha küçük gruplar halinde işlemeyi düşünün.
 
 ## Kaynaklar
 

@@ -133,20 +133,20 @@ Versuchen Sie noch heute, diese Lösungen in Ihrem Projekt zu implementieren!
 
 ## FAQ-Bereich
 
-1. **Wie überprüfe ich, ob mein Server TLS unterstützt?**
-   - Informieren Sie sich bei Ihrem E-Mail-Anbieter oder in der Serverdokumentation über unterstützte Protokolle und Ports.
+**Wie überprüfe ich, ob mein Server TLS unterstützt?**  
+Informieren Sie sich bei Ihrem E-Mail-Anbieter oder in der Serverdokumentation über unterstützte Protokolle und Ports.
 
-2. **Was soll ich tun, wenn Authentifizierungsfehler auftreten?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und mit denen anderer IMAP-Clients wie Thunderbird oder Outlook übereinstimmen.
+**Was soll ich tun, wenn Authentifizierungsfehler auftreten?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und mit denen anderer IMAP-Clients wie Thunderbird oder Outlook übereinstimmen.
 
-3. **Kann ich die Sicherheitsoptionen weiter anpassen?**
-   - Ja, erkunden `SecurityOptions` um Ihre Verbindungseinstellungen basierend auf spezifischen Serveranforderungen zu optimieren.
+**Kann ich die Sicherheitsoptionen weiter anpassen?**  
+Ja, erkunden `SecurityOptions` um Ihre Verbindungseinstellungen basierend auf spezifischen Serveranforderungen zu optimieren.
 
-4. **Warum ist der Mehrfachverbindungsmodus für die Leistung wichtig?**
-   - Es ermöglicht das gleichzeitige Abrufen mehrerer E-Mails, verkürzt Wartezeiten und verbessert den Durchsatz in Anwendungen, die große Mengen an E-Mail-Daten verarbeiten.
+**Warum ist der Mehrfachverbindungsmodus für die Leistung wichtig?**  
+Es ermöglicht das gleichzeitige Abrufen mehrerer E-Mails, verkürzt Wartezeiten und verbessert den Durchsatz in Anwendungen, die große Mengen an E-Mail-Daten verarbeiten.
 
-5. **Was ist, wenn ich eine andere Version von Aspose.Email benötige?**
-   - Besuchen Sie die [Aspose Downloads](https://releases.aspose.com/email/java/) Seite, um andere Versionen zu finden oder nach Updates auf ihren [Kaufseite](https://purchase.aspose.com/buy).
+**Was ist, wenn ich eine andere Version von Aspose.Email benötige?**  
+Besuchen Sie die [Aspose Downloads](https://releases.aspose.com/email/java/) Seite, um andere Versionen zu finden oder nach Updates auf ihren [Kaufseite](https://purchase.aspose.com/buy).
 
 ## Ressourcen
 

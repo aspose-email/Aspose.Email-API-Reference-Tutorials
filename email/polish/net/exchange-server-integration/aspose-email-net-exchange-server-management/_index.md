@@ -121,20 +121,21 @@ Optymalizacja wydajności może mieć kluczowe znaczenie przy zarządzaniu duż�
 Wykorzystując Aspose.Email .NET z klientem EWS, nauczyłeś się, jak skutecznie zarządzać listami dystrybucyjnymi na serwerze Exchange. Te umiejętności pozwalają Ci usprawnić procesy komunikacji w Twojej organizacji. Rozważ zbadanie dalszych integracji lub automatyzację dodatkowych zadań związanych z pocztą e-mail!
 
 ## Sekcja FAQ
-**P1: Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**
-- Sprawdź poprawność danych uwierzytelniających i adresów URL oraz sprawdź łączność sieciową.
 
-**P2: Czy Aspose.Email może zarządzać innymi aspektami serwera Exchange?**
-- Tak, obsługuje różne operacje, takie jak zarządzanie wiadomościami i dostęp do kalendarza.
+**P1: Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**  
+Sprawdź poprawność danych uwierzytelniających i adresów URL oraz sprawdź łączność sieciową.
 
-**P3: Czy możliwe jest zintegrowanie tego rozwiązania z aplikacjami innych firm?**
-- Oczywiście, pod warunkiem, że będą mogły komunikować się poprzez API i usługi sieciowe.
+**P2: Czy Aspose.Email może zarządzać innymi aspektami serwera Exchange?**  
+Tak, obsługuje różne operacje, takie jak zarządzanie wiadomościami i dostęp do kalendarza.
 
-**P4: Jakie są ograniczenia bezpłatnej licencji próbnej?**
-- Bezpłatne wersje próbne mogą mieć ograniczenia funkcji lub limity użytkowania.
+**P3: Czy możliwe jest zintegrowanie tego rozwiązania z aplikacjami innych firm?**  
+Oczywiście, pod warunkiem, że będą mogły komunikować się poprzez API i usługi sieciowe.
 
-**P5: Jak efektywnie obsługiwać duże listy dystrybucyjne?**
-- Wprowadź paginację i przetwarzanie wsadowe, aby lepiej zarządzać zasobami.
+**P4: Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+Bezpłatne wersje próbne mogą mieć ograniczenia funkcji lub limity użytkowania.
+
+**P5: Jak efektywnie obsługiwać duże listy dystrybucyjne?**  
+Wprowadź paginację i przetwarzanie wsadowe, aby lepiej zarządzać zasobami.
 
 ## Zasoby
 Dalsze informacje i narzędzia znajdziesz pod poniższymi linkami:

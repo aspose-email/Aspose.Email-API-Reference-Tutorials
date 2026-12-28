@@ -167,11 +167,15 @@ Automatizálja az üzenetek rendszerezését azáltal, hogy meghatározott krit�
 Ez az átfogó útmutató bemutatja az Exchange Server Aspose.Email for Java használatával történő csatlakoztatásának és kezelésének lépéseit. Az utasítások követésével jelentősen javíthatja alkalmazása e-mail-kezelési képességeit.
 A következő lépések közé tartozik az Aspose.Email könyvtár fejlettebb funkcióinak felfedezése és integrálása a munkafolyamat más rendszereivel. Készen állsz a mélyebb elmélyülésre? Fedezd fel a [Aspose dokumentáció](https://reference.aspose.com/email/java/) további információkért!
 ## GYIK szekció
-1. **Hogyan oldhatom meg a csatlakozási problémákat?**
-   - Győződjön meg a helyes szerver URI-ról, felhasználónévről, jelszóról és domainről.
-2. **Képes az Aspose.Email nagy postaládákat kezelni?**
-   - Igen, de vegye figyelembe a teljesítményoptimalizálást nagy adathalmazok esetén.
-3. **Milyen licencfeltételek vonatkoznak a termelési felhasználásra?**
-   - korlátozások nélküli teljes funkcionalitáshoz érvényes vásárlási vagy ideiglenes licenc szükséges.
-4. **Szigorú követelmény a Java 16?**
-   - Bár ajánlott, ellenőrizze a kompatibilitást a JDK verziójával.
+
+**Hogyan oldhatom meg a csatlakozási problémákat?**  
+Győződjön meg a helyes szerver URI-ról, felhasználónévről, jelszóról és domainről.
+
+**Képes az Aspose.Email nagy postaládákat kezelni?**  
+Igen, de vegye figyelembe a teljesítményoptimalizálást nagy adathalmazok esetén.
+
+**Milyen licencfeltételek vonatkoznak a termelési felhasználásra?**  
+korlátozások nélküli teljes funkcionalitáshoz érvényes vásárlási vagy ideiglenes licenc szükséges.
+
+**Szigorú követelmény a Java 16?**  
+Bár ajánlott, ellenőrizze a kompatibilitást a JDK verziójával.

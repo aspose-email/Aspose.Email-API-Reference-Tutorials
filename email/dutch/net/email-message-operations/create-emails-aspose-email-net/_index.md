@@ -181,20 +181,20 @@ In deze tutorial hebt u geleerd hoe u e-mailberichten kunt maken en configureren
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik NuGet Package Manager in Visual Studio of de .NET CLI-opdracht `dotnet add package Aspose.Email`.
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik NuGet Package Manager in Visual Studio of de .NET CLI-opdracht `dotnet add package Aspose.Email`.
 
-2. **Kan ik e-mails opslaan in andere formaten dan EML?**
-   - Ja, Aspose.Email ondersteunt onder andere MSG en MHTML.
+**Kan ik e-mails opslaan in andere formaten dan EML?**  
+Ja, Aspose.Email ondersteunt onder andere MSG en MHTML.
 
-3. **Wat is een EML-bestandsformaat?**
-   - EML is een formaat voor het opslaan van e-mailberichten dat door de meeste e-mailclients kan worden gelezen.
+**Wat is een EML-bestandsformaat?**  
+EML is een formaat voor het opslaan van e-mailberichten dat door de meeste e-mailclients kan worden gelezen.
 
-4. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Overweeg batchverwerking en efficiënt geheugenbeheer.
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Overweeg batchverwerking en efficiënt geheugenbeheer.
 
-5. **Zijn er licentiekosten voor Aspose.Email?**
-   - Er is een gratis proefversie beschikbaar. Voor de volledige functionaliteit zijn er ook aankoopmogelijkheden.
+**Zijn er licentiekosten voor Aspose.Email?**  
+Er is een gratis proefversie beschikbaar. Voor de volledige functionaliteit zijn er ook aankoopmogelijkheden.
 
 ## Bronnen
 

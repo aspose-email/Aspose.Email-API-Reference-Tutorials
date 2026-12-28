@@ -187,9 +187,12 @@ catch (CustomAbortRestoreException)
 準備好踏出下一步了嗎？在您的專案中實施這些策略，體驗精簡的電子郵件管理！
 
 ## 常見問題部分
-1. **.NET 中的自訂異常是什麼？**
-   - 針對特定場景自訂的使用者定義錯誤處理機制。
-2. **如何安裝 Aspose.Email for .NET？**
-   - 使用 NuGet 套件管理器或 .NET CLI 將套件新增至您的專案。
-3. **我可以將 Aspose.Email 與舊版的 .NET Framework 一起使用嗎？**
-   - 是的，但請檢查庫的文檔以確保相容性。
+
+**.NET 中的自訂異常是什麼？**  
+針對特定場景自訂的使用者定義錯誤處理機制。
+
+**如何安裝 Aspose.Email for .NET？**  
+使用 NuGet 套件管理器或 .NET CLI 將套件新增至您的專案。
+
+**我可以將 Aspose.Email 與舊版的 .NET Framework 一起使用嗎？**  
+是的，但請檢查庫的文檔以確保相容性。

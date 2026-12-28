@@ -151,20 +151,21 @@ Bây giờ bạn đã biết cách gửi email đồng bộ bằng Aspose.Email 
 Hãy thử áp dụng những kỹ năng này vào dự án tiếp theo của bạn để nâng cao tính năng giao tiếp của ứng dụng!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**  
-   Một thư viện mạnh mẽ được thiết kế để xử lý việc tạo, cấu hình và gửi email trong các ứng dụng .NET.
 
-2. **Làm thế nào để khắc phục sự cố kết nối SMTP?**  
-   Xác minh cài đặt máy chủ, kiểm tra kết nối mạng và đảm bảo thông tin đăng nhập là chính xác.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ được thiết kế để xử lý việc tạo, cấu hình và gửi email trong các ứng dụng .NET.
 
-3. **Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**  
-   Có, bạn có thể cấu hình ứng dụng của mình để xử lý nhiều lần gửi email một cách hiệu quả.
+**Làm thế nào để khắc phục sự cố kết nối SMTP?**  
+Xác minh cài đặt máy chủ, kiểm tra kết nối mạng và đảm bảo thông tin đăng nhập là chính xác.
 
-4. **Aspose.Email có miễn phí sử dụng không?**  
-   Có phiên bản dùng thử; tuy nhiên, cần phải có giấy phép để sử dụng đầy đủ chức năng mà không có giới hạn.
+**Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**  
+Có, bạn có thể cấu hình ứng dụng của mình để xử lý nhiều lần gửi email một cách hiệu quả.
 
-5. **Làm sao để đảm bảo email của tôi được an toàn?**  
-   Sử dụng cài đặt SSL/TLS và xác thực chứng chỉ máy chủ khi cấu hình `SmtpClient`.
+**Aspose.Email có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; tuy nhiên, cần phải có giấy phép để sử dụng đầy đủ chức năng mà không có giới hạn.
+
+**Làm sao để đảm bảo email của tôi được an toàn?**  
+Sử dụng cài đặt SSL/TLS và xác thực chứng chỉ máy chủ khi cấu hình `SmtpClient`.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

@@ -203,5 +203,6 @@ By mastering these IMAP functionalities with Aspose.Email for Java, you can effi
 Try implementing these solutions today to enhance your application's email management capabilities!
 
 ## FAQ Section
-1. **What is Aspose.Email?**
-   - A library that provides comprehensive email manipulation and management features, including IMAP operations.
+
+**What is Aspose.Email?**  
+A library that provides comprehensive email manipulation and management features, including IMAP operations.

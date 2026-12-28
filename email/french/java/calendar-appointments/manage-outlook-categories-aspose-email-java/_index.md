@@ -174,33 +174,32 @@ Dans ce tutoriel, nous avons exploré comment **add outlook categories java** en
 Prêt à essayer de gérer les catégories dans Outlook ? Implémentez ces solutions dès aujourd'hui et profitez d'une organisation améliorée de vos e‑mails !
 
 ## Section FAQ
-**Q1 : Puis-je utiliser Aspose.Email pour Java sur n'importe quelle plateforme ?**  
-A1 : Oui, tant que votre environnement supporte JDK 16 ou supérieur.
+**Q1: Puis-je utiliser Aspose.Email pour Java sur n'importe quelle plateforme ?**  
+A1: Oui, tant que votre environnement supporte JDK 16 ou supérieur.
 
-**Q2 : Comment gérer les erreurs lors de l'ajout de catégories ?**  
-A2 : Assurez‑vous que les noms de catégories sont des chaînes valides et vérifiez les exceptions dans votre code pour gérer les problèmes inattendus.
+**Q2: Comment gérer les erreurs lors de l'ajout de catégories ?**  
+A2: Assurez‑vous que les noms de catégories sont des chaînes valides et vérifiez les exceptions dans votre code pour gérer les problèmes inattendus.
 
-**Q3 : Y a‑t‑il une limite au nombre de catégories que je peux ajouter ?**  
-A3 : Outlook supporte généralement jusqu'à 10 catégories par message, mais il est préférable de se référer aux dernières directives de Microsoft.
+**Q3: Y a‑t‑il une limite au nombre de catégories que je peux ajouter ?**  
+A3: Outlook supporte généralement jusqu'à 10 catégories par message, mais il est préférable de se référer aux dernières directives de Microsoft.
 
-**Q4 : Comment garantir une haute performance lors du traitement de gros volumes d'e‑mails ?**  
-A4 : Mettez en œuvre une gestion efficace de la mémoire et des opérations par lots pour des performances optimales.
+**Q4: Comment garantir une haute performance lors du traitement de gros volumes d'e‑mails ?**  
+A4: Mettez en œuvre une gestion efficace de la mémoire et des opérations par lots pour des performances optimales.
 
-**Q5 : Où puis‑je trouver plus de documentation sur les fonctionnalités d'Aspose.Email ?**  
-A5 : Consultez la [Aspose Email Documentation](https://reference.aspose.com/email/java/) pour des guides détaillés et des références d'API.
+**Q5: Où puis‑je trouver plus de documentation sur les fonctionnalités d'Aspose.Email ?**  
+A5: Consultez la [Aspose Email Documentation](https://reference.aspose.com/email/java/) pour des guides détaillés et des références d'API.
 
-## Questions fréquemment posées supplémentaires
-**Q : Aspose.Email prend‑il en charge d'autres formats d'e‑mail comme EML ou PST ?**  
-A : Oui, la bibliothèque peut lire et écrire les formats EML, MSG, PST et d'autres formats courants.
+**Q6: Aspose.Email prend‑il en charge d'autres formats d'e‑mail comme EML ou PST ?**  
+A6: Oui, la bibliothèque peut lire et écrire les formats EML, MSG, PST et d'autres formats courants.
 
-**Q : Puis‑je assigner des couleurs aux catégories de façon programmatique ?**  
-A : Les couleurs des catégories sont gérées par Outlook ; vous pouvez définir le nom de la catégorie, et Outlook appliquera la couleur associée si elle existe.
+**Q7: Puis‑je assigner des couleurs aux catégories de façon programmatique ?**  
+A7: Les couleurs des catégories sont gérées par Outlook ; vous pouvez définir le nom de la catégorie, et Outlook appliquera la couleur associée si elle existe.
 
-**Q : Comment travailler avec les catégories dans un environnement multi‑threadé ?**  
-A : Créez des instances `MapiMessage` séparées par thread ou synchronisez l'accès aux objets partagés pour éviter les problèmes de concurrence.
+**Q8: Comment travailler avec les catégories dans un environnement multi‑threadé ?**  
+A8: Créez des instances `MapiMessage` séparées par thread ou synchronisez l'accès aux objets partagés pour éviter les problèmes de concurrence.
 
-**Q : Existe‑t‑il un moyen de lister toutes les catégories disponibles dans le profil Outlook ?**  
-A : Vous pouvez récupérer la liste des catégories par défaut via la méthode `FollowUpManager.getAllCategories()` (disponible dans les versions plus récentes).
+**Q9: Existe‑t‑il un moyen de lister toutes les catégories disponibles dans le profil Outlook ?**  
+A9: Vous pouvez récupérer la liste des catégories par défaut via la méthode `FollowUpManager.getAllCategories()` (disponible dans les versions plus récentes).
 
 ---
 

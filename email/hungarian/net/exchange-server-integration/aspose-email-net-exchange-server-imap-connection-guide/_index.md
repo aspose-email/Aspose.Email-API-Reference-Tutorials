@@ -173,5 +173,6 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz egy Exchange Serverh
 Fontolja meg ezen funkciók integrálását nagyobb projektekbe a nagyobb termelékenység és a gördülékenyebb munkafolyamatok érdekében. Készen áll a megvalósításra? Látogasson el ide: [Az Aspose hivatalos forrásai](https://reference.aspose.com/email/net/) hogy elkezdhesd!
 
 ## GYIK szekció
-**1. Mi az Aspose.Email .NET, és miért érdemes használnom?**
-- *Válasz*Az Aspose.Email .NET egy könyvtár, amely .NET alkalmazásokban programozottan kezeli az e-mail feladatokat. Különböző protokollt támogat, beleértve az IMAP-ot is az Exchange szerverekhez való csatlakozáshoz.
+
+**1. Mi az Aspose.Email .NET, és miért érdemes használnom?**  
+*Válasz*Az Aspose.Email .NET egy könyvtár, amely .NET alkalmazásokban programozottan kezeli az e-mail feladatokat. Különböző protokollt támogat, beleértve az IMAP-ot is az Exchange szerverekhez való csatlakozáshoz.

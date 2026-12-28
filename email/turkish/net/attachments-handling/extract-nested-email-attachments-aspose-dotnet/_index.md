@@ -169,17 +169,17 @@ Bugün harekete geçin ve bu çözümleri uygulamalarınızda uygulamaya başlay
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - MSG, EML gibi çeşitli formatları destekleyen, e-postaları işlemek için güçlü bir kütüphanedir.
-   
-2. **Birden fazla iç içe eki nasıl idare edebilirim?**
-   - Üzerinden yineleme yapın `Attachments` toplayın ve her bir eke benzer çıkarma mantığını uygulayın.
+**Aspose.Email for .NET nedir?**  
+MSG, EML gibi çeşitli formatları destekleyen, e-postaları işlemek için güçlü bir kütüphanedir.
 
-3. **Bu çözüm Outlook haricindeki diğer e-posta istemcileriyle de çalışabilir mi?**
-   - Evet, Aspose.Email çok çeşitli formatları destekler ve bu da onu farklı ortamlar için çok yönlü hale getirir.
+**Birden fazla iç içe eki nasıl idare edebilirim?**  
+Üzerinden yineleme yapın `Attachments` toplayın ve her bir eke benzer çıkarma mantığını uygulayın.
 
-4. **Ekleri çıkarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın hatalar arasında yanlış dosya yolları ve desteklenmeyen ek biçimleri yer alır; işleme başlamadan önce uyumluluğu kontrol edin.
+**Bu çözüm Outlook haricindeki diğer e-posta istemcileriyle de çalışabilir mi?**  
+Evet, Aspose.Email çok çeşitli formatları destekler ve bu da onu farklı ortamlar için çok yönlü hale getirir.
 
-5. **Bu yöntemle işleyebileceğim e-postaların boyutunda bir sınır var mı?**
-   - Aspose.Email sağlam bir yapıda olmasına rağmen, çok büyük e-postalar ek bellek yönetim stratejileri gerektirebilir.
+**Ekleri çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın hatalar arasında yanlış dosya yolları ve desteklenmeyen ek biçimleri yer alır; işleme başlamadan önce uyumluluğu kontrol edin.
+
+**Bu yöntemle işleyebileceğim e-postaların boyutunda bir sınır var mı?**  
+Aspose.Email sağlam bir yapıda olmasına rağmen, çok büyük e-postalar ek bellek yönetim stratejileri gerektirebilir.

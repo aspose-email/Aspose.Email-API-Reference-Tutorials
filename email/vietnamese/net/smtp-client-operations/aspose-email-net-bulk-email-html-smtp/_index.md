@@ -158,16 +158,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và gửi email theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Vâng, hãy bắt đầu với giấy phép tạm thời từ [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Làm thế nào để tùy chỉnh nội dung HTML của email?**
-   - Sử dụng chỗ giữ chỗ trong nội dung HTML của bạn và hợp nhất chúng một cách linh hoạt bằng công cụ mẫu của Aspose.Email.
-4. **Lỗi SMTP thường gặp là gì và tôi có thể khắc phục chúng như thế nào?**
-   - Các vấn đề thường bao gồm thông tin đăng nhập không chính xác hoặc cấu hình máy chủ. Đảm bảo tất cả các cài đặt đều chính xác và tham khảo [Hướng dẫn khắc phục sự cố SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Có thể gửi email không đồng bộ được không?**
-   - Có, hãy triển khai các mẫu không đồng bộ để có hiệu suất tốt hơn trong các hoạt động gửi email hàng loạt.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và gửi email theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Vâng, hãy bắt đầu với giấy phép tạm thời từ [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Làm thế nào để tùy chỉnh nội dung HTML của email?**  
+Sử dụng chỗ giữ chỗ trong nội dung HTML của bạn và hợp nhất chúng một cách linh hoạt bằng công cụ mẫu của Aspose.Email.
+
+**Lỗi SMTP thường gặp là gì và tôi có thể khắc phục chúng như thế nào?**  
+Các vấn đề thường bao gồm thông tin đăng nhập không chính xác hoặc cấu hình máy chủ. Đảm bảo tất cả các cài đặt đều chính xác và tham khảo [Hướng dẫn khắc phục sự cố SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Có thể gửi email không đồng bộ được không?**  
+Có, hãy triển khai các mẫu không đồng bộ để có hiệu suất tốt hơn trong các hoạt động gửi email hàng loạt.
 
 ## Tài nguyên
 

@@ -152,16 +152,20 @@ Agora, você já deve ter uma sólida compreensão de como carregar, criptografa
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca para gerenciar e-mails, incluindo carregamento, envio e recebimento de mensagens em aplicativos .NET.
-2. **Como soluciono um erro de criptografia?**
-   - Certifique-se de que os certificados sejam válidos e não tenham expirado. Verifique os caminhos dos arquivos e as permissões.
-3. **Posso usar o Aspose.Email com outras linguagens de programação?**
-   - Sim, o Aspose fornece bibliotecas para diversas plataformas, incluindo Java e Android.
-4. **Que tipos de e-mails posso criptografar usando o Aspose.Email?**
-   - Você pode criptografar qualquer mensagem de e-mail compatível com MIME.
-5. **É possível processar vários e-mails em lote para criptografar ou descriptografar?**
-   - Sim, itere sobre uma coleção de mensagens e aplique a mesma lógica em um loop.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca para gerenciar e-mails, incluindo carregamento, envio e recebimento de mensagens em aplicativos .NET.
+
+**Como soluciono um erro de criptografia?**  
+Certifique-se de que os certificados sejam válidos e não tenham expirado. Verifique os caminhos dos arquivos e as permissões.
+
+**Posso usar o Aspose.Email com outras linguagens de programação?**  
+Sim, o Aspose fornece bibliotecas para diversas plataformas, incluindo Java e Android.
+
+**Que tipos de e-mails posso criptografar usando o Aspose.Email?**  
+Você pode criptografar qualquer mensagem de e-mail compatível com MIME.
+
+**É possível processar vários e-mails em lote para criptografar ou descriptografar?**  
+Sim, itere sobre uma coleção de mensagens e aplique a mesma lógica em um loop.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

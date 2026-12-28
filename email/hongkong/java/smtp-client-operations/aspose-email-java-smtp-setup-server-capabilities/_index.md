@@ -128,20 +128,20 @@ for (String str : caps) {
 
 ## 常見問題部分
 
-1. **Aspose.Email for Java 用於什麼？**
-   - 它是一個功能強大的電子郵件處理庫，具有 SMTP 用戶端設定和伺服器功能檢索等功能。
+**Aspose.Email for Java 用於什麼？**  
+它是一個功能強大的電子郵件處理庫，具有 SMTP 用戶端設定和伺服器功能檢索等功能。
 
-2. **如何確保使用 Aspose.Email 安全地傳輸電子郵件？**
-   - 使用 `SecurityOptions.Auto` 自動選擇最佳可用的安全協定。
+**如何確保使用 Aspose.Email 安全地傳輸電子郵件？**  
+使用 `SecurityOptions.Auto` 自動選擇最佳可用的安全協定。
 
-3. **我可以從任何 SMTP 伺服器檢索伺服器功能嗎？**
-   - 是的，只要您的 SMTP 用戶端配置正確並連接正確。
+**我可以從任何 SMTP 伺服器檢索伺服器功能嗎？**  
+是的，只要您的 SMTP 用戶端配置正確並連接正確。
 
-4. **如果我的 SMTP 用戶端連線失敗，我該怎麼辦？**
-   - 檢查網路設置，確保憑證正確，並驗證連接埠可存取性。
+**如果我的 SMTP 用戶端連線失敗，我該怎麼辦？**  
+檢查網路設置，確保憑證正確，並驗證連接埠可存取性。
 
-5. **使用 Aspose.Email for Java 時如何優化效能？**
-   - 遵循資源管理最佳實務並有效設定您的 SMTP 用戶端。
+**使用 Aspose.Email for Java 時如何優化效能？**  
+遵循資源管理最佳實務並有效設定您的 SMTP 用戶端。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)

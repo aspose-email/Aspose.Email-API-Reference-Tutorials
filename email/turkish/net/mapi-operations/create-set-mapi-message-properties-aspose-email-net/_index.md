@@ -168,16 +168,21 @@ Artık Aspose.Email for .NET kullanarak MapiMessages'da özellik oluşturma ve a
 **Harekete Geçme Çağrısı:** Bu teknikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Birden fazla alıcıyı nasıl idare edebilirim?**
-   - Her alıcıyı kullanarak ekleyin `mapiMsg.Recipients.Add()` farklı `MapiRecipientType` değerler.
-2. **Özel özellikler daha sonra değiştirilebilir mi?**
-   - Evet, kullan `mapiMsg.SetProperty()` yeni özellikler eklemek veya güncellemek için.
-3. **Ya hafıza sorunlarıyla karşılaşırsam?**
-   - Nesnelerin uygun şekilde elden çıkarılmasını sağlayın ve daha iyi kaynak yönetimi için eşzamansız yöntemlerin kullanılmasını değerlendirin.
-4. **Aspose.Email yüksek hacimli e-posta işlemleri için uygun mudur?**
-   - Kesinlikle! Verimlilik için tasarlanmıştır, ancak üretim ortamlarında performansı her zaman izleyin.
-5. **Diğer sistemlerle entegrasyon sorunlarını nasıl giderebilirim?**
-   - Entegrasyon sırasında sorun yaşarsanız ayrıntılı kayıtlara bakın ve mevcut destek kaynaklarından yararlanın.
+
+**Birden fazla alıcıyı nasıl idare edebilirim?**  
+Her alıcıyı kullanarak ekleyin `mapiMsg.Recipients.Add()` farklı `MapiRecipientType` değerler.
+
+**Özel özellikler daha sonra değiştirilebilir mi?**  
+Evet, kullan `mapiMsg.SetProperty()` yeni özellikler eklemek veya güncellemek için.
+
+**Ya hafıza sorunlarıyla karşılaşırsam?**  
+Nesnelerin uygun şekilde elden çıkarılmasını sağlayın ve daha iyi kaynak yönetimi için eşzamansız yöntemlerin kullanılmasını değerlendirin.
+
+**Aspose.Email yüksek hacimli e-posta işlemleri için uygun mudur?**  
+Kesinlikle! Verimlilik için tasarlanmıştır, ancak üretim ortamlarında performansı her zaman izleyin.
+
+**Diğer sistemlerle entegrasyon sorunlarını nasıl giderebilirim?**  
+Entegrasyon sırasında sorun yaşarsanız ayrıntılı kayıtlara bakın ve mevcut destek kaynaklarından yararlanın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)

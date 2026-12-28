@@ -135,16 +135,21 @@ Neste tutorial, você aprendeu a carregar e gerenciar anexos EML com eficiência
 **Próximos passos**: Experimente diferentes tipos de arquivo de e-mail ou explore recursos adicionais oferecidos pelo Aspose.Email para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com anexos grandes?**
-   - Considere usar técnicas de streaming e monitore o uso de memória.
-2. **Posso usar o Aspose.Email para .NET em projetos comerciais?**
-   - Sim, mas certifique-se de ter a licença apropriada.
-3. **Quais são os problemas comuns ao carregar arquivos EML?**
-   - Erros de caminho de arquivo ou especificações de formato incorretas podem levar a falhas.
-4. **Há suporte para outros formatos de e-mail além de EML?**
-   - O Aspose.Email suporta vários formatos, incluindo MSG e MHTML.
-5. **Como obtenho ajuda para solução de problemas?**
-   - Visite o [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10) para assistência comunitária.
+
+**Como lidar com anexos grandes?**  
+Considere usar técnicas de streaming e monitore o uso de memória.
+
+**Posso usar o Aspose.Email para .NET em projetos comerciais?**  
+Sim, mas certifique-se de ter a licença apropriada.
+
+**Quais são os problemas comuns ao carregar arquivos EML?**  
+Erros de caminho de arquivo ou especificações de formato incorretas podem levar a falhas.
+
+**Há suporte para outros formatos de e-mail além de EML?**  
+O Aspose.Email suporta vários formatos, incluindo MSG e MHTML.
+
+**Como obtenho ajuda para solução de problemas?**  
+Visite o [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10) para assistência comunitária.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação da Aspose](https://reference.aspose.com/email/net/).

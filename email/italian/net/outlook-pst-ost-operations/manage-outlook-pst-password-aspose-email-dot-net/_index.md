@@ -144,20 +144,20 @@ Pronti a provarlo? Implementate queste soluzioni nei vostri progetti oggi stesso
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, inizia con una prova gratuita di 30 giorni e richiedi una licenza temporanea per una valutazione estesa.
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, inizia con una prova gratuita di 30 giorni e richiedi una licenza temporanea per una valutazione estesa.
 
-2. **Come posso gestire in modo efficiente i file PST di grandi dimensioni?**
-   - Utilizzare metodi asincroni ed elaborazione batch per ottimizzare le prestazioni.
+**Come posso gestire in modo efficiente i file PST di grandi dimensioni?**  
+Utilizzare metodi asincroni ed elaborazione batch per ottimizzare le prestazioni.
 
-3. **Aspose.Email è compatibile con tutte le versioni .NET?**
-   - Supporta sia .NET Core che il .NET Framework completo. Verifica la compatibilità con le versioni più recenti sul sito ufficiale.
+**Aspose.Email è compatibile con tutte le versioni .NET?**  
+Supporta sia .NET Core che il .NET Framework completo. Verifica la compatibilità con le versioni più recenti sul sito ufficiale.
 
-4. **Cosa succede se riscontro un errore di licenza?**
-   - Assicurati che il file di licenza sia posizionato correttamente nella directory del progetto e che vi sia un riferimento appropriato.
+**Cosa succede se riscontro un errore di licenza?**  
+Assicurati che il file di licenza sia posizionato correttamente nella directory del progetto e che vi sia un riferimento appropriato.
 
-5. **Posso rimuovere le password dai file PST senza Aspose.Email?**
-   - Sebbene sia possibile utilizzare strumenti di terze parti, Aspose.Email offre un approccio programmatico su misura per le applicazioni .NET.
+**Posso rimuovere le password dai file PST senza Aspose.Email?**  
+Sebbene sia possibile utilizzare strumenti di terze parti, Aspose.Email offre un approccio programmatico su misura per le applicazioni .NET.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

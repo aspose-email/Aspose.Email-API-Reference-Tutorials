@@ -154,20 +154,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET을 사용하여 Exchange 서버에서 이메일 자동화를 용이하게 해주는 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET을 사용하여 Exchange 서버에서 이메일 자동화를 용이하게 해주는 라이브러리입니다.
 
-2. **Aspose.Email을 다른 버전의 .NET과 함께 사용할 수 있나요?**
-   - 네, .NET Framework와 .NET Core/5+/6+를 지원합니다.
+**Aspose.Email을 다른 버전의 .NET과 함께 사용할 수 있나요?**  
+네, .NET Framework와 .NET Core/5+/6+를 지원합니다.
 
-3. **로컬 Exchange 서버에 연결하려면 인터넷 연결이 필요합니까?**
-   - 서버에 웹을 통한 인증이 필요한 경우에만 인터넷 연결이 필요합니다.
+**로컬 Exchange 서버에 연결하려면 인터넷 연결이 필요합니까?**  
+서버에 웹을 통한 인증이 필요한 경우에만 인터넷 연결이 필요합니다.
 
-4. **Aspose.Email의 라이선스 만료를 어떻게 처리하나요?**
-   - 다음을 통해 라이센스를 갱신하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 만료되기 전에.
+**Aspose.Email의 라이선스 만료를 어떻게 처리하나요?**  
+다음을 통해 라이센스를 갱신하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 만료되기 전에.
 
-5. **Exchange Server에 연결할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 서버 URL, 잘못된 자격 증명, 네트워크 연결 문제 등이 있습니다.
+**Exchange Server에 연결할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 서버 URL, 잘못된 자격 증명, 네트워크 연결 문제 등이 있습니다.
 
 ## 자원
 

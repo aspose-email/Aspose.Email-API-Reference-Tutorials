@@ -128,20 +128,20 @@ Redo att omsätta det du lärt dig i praktiken? Implementera dessa steg i ditt n
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Email för Java till?**
-   - Det är ett kraftfullt bibliotek för hantering av e-postmeddelanden med funktioner som konfiguration av SMTP-klienter och hämtning av serverfunktioner.
+**Vad används Aspose.Email för Java till?**  
+Det är ett kraftfullt bibliotek för hantering av e-postmeddelanden med funktioner som konfiguration av SMTP-klienter och hämtning av serverfunktioner.
 
-2. **Hur säkerställer jag säker e-postöverföring med Aspose.Email?**
-   - Använda `SecurityOptions.Auto` för att automatiskt välja det bästa tillgängliga säkerhetsprotokollet.
+**Hur säkerställer jag säker e-postöverföring med Aspose.Email?**  
+Använda `SecurityOptions.Auto` för att automatiskt välja det bästa tillgängliga säkerhetsprotokollet.
 
-3. **Kan jag hämta serverfunktioner från vilken SMTP-server som helst?**
-   - Ja, så länge din SMTP-klient är korrekt konfigurerad och ansluten.
+**Kan jag hämta serverfunktioner från vilken SMTP-server som helst?**  
+Ja, så länge din SMTP-klient är korrekt konfigurerad och ansluten.
 
-4. **Vad ska jag göra om min SMTP-klient inte kan ansluta?**
-   - Kontrollera nätverksinställningarna, se till att inloggningsuppgifterna är korrekta och verifiera portåtkomst.
+**Vad ska jag göra om min SMTP-klient inte kan ansluta?**  
+Kontrollera nätverksinställningarna, se till att inloggningsuppgifterna är korrekta och verifiera portåtkomst.
 
-5. **Hur kan jag optimera prestandan när jag använder Aspose.Email för Java?**
-   - Följ bästa praxis för resurshantering och konfigurera din SMTP-klient effektivt.
+**Hur kan jag optimera prestandan när jag använder Aspose.Email för Java?**  
+Följ bästa praxis för resurshantering och konfigurera din SMTP-klient effektivt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)

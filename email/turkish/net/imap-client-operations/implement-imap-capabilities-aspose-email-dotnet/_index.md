@@ -116,16 +116,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET'i nasıl kuracağınızı, bir 
 Başlamaya hazır mısınız? Bu adımları bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **IMAP sunucusunun yeteneği nedir?**
-   - Bir e-posta sunucusunun desteklediği, optimize edilmiş e-posta yönetimi için kullanılabilen belirli özellikleri ve komutları ifade eder.
-2. **Aspose.Email ile bağlantı hatalarını nasıl çözerim?**
-   - Ağ ayarlarını kontrol edin, kimlik bilgilerini doğrulayın ve sunucu adresinin doğru olduğundan emin olun.
-3. **Aspose.Email'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak uzun süreli kullanım için lisans satın almanız gerekecektir.
-4. **IMAP yeteneklerini alırken karşılaşılan bazı yaygın sorunlar nelerdir?**
-   - Hatalı kimlik bilgileri veya ağ sorunları, yeteneklerin başarılı bir şekilde alınmasını engelleyebilir.
-5. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Hem .NET Core hem de .NET Framework ile çalışacak şekilde tasarlanmıştır, ancak uyumluluk güncelleştirmeleri için her zaman en son belgeleri kontrol edin.
+
+**IMAP sunucusunun yeteneği nedir?**  
+Bir e-posta sunucusunun desteklediği, optimize edilmiş e-posta yönetimi için kullanılabilen belirli özellikleri ve komutları ifade eder.
+
+**Aspose.Email ile bağlantı hatalarını nasıl çözerim?**  
+Ağ ayarlarını kontrol edin, kimlik bilgilerini doğrulayın ve sunucu adresinin doğru olduğundan emin olun.
+
+**Aspose.Email'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak uzun süreli kullanım için lisans satın almanız gerekecektir.
+
+**IMAP yeteneklerini alırken karşılaşılan bazı yaygın sorunlar nelerdir?**  
+Hatalı kimlik bilgileri veya ağ sorunları, yeteneklerin başarılı bir şekilde alınmasını engelleyebilir.
+
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Hem .NET Core hem de .NET Framework ile çalışacak şekilde tasarlanmıştır, ancak uyumluluk güncelleştirmeleri için her zaman en son belgeleri kontrol edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

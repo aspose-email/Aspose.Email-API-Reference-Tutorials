@@ -129,20 +129,20 @@ Nós encorajamos você a tentar implementar essas soluções em seus projetos!
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo OFT?**
-   - Um arquivo OFT é um formato de modelo usado pelo Microsoft Outlook para salvar e-mails que podem ser reutilizados.
+**O que é um arquivo OFT?**  
+Um arquivo OFT é um formato de modelo usado pelo Microsoft Outlook para salvar e-mails que podem ser reutilizados.
 
-2. **Posso salvar outros formatos usando o Aspose.Email?**
-   - Sim, o Aspose.Email suporta vários formatos de e-mail, como MSG e EML.
+**Posso salvar outros formatos usando o Aspose.Email?**  
+Sim, o Aspose.Email suporta vários formatos de e-mail, como MSG e EML.
 
-3. **Existe um limite para o tamanho de um modelo de e-mail?**
-   - Embora o Aspose.Email lide bem com arquivos grandes, sempre certifique-se de que seu aplicativo possa gerenciar a memória com eficiência.
+**Existe um limite para o tamanho de um modelo de e-mail?**  
+Embora o Aspose.Email lide bem com arquivos grandes, sempre certifique-se de que seu aplicativo possa gerenciar a memória com eficiência.
 
-4. **Como faço para solucionar problemas se meu arquivo OFT não estiver sendo salvo corretamente?**
-   - Verifique as permissões do diretório, valide os caminhos e confirme se todas as configurações necessárias estão em vigor.
+**Como faço para solucionar problemas se meu arquivo OFT não estiver sendo salvo corretamente?**  
+Verifique as permissões do diretório, valide os caminhos e confirme se todas as configurações necessárias estão em vigor.
 
-5. **Isso pode ser integrado a outros sistemas?**
-   - Com certeza! O Aspose.Email funciona bem em estruturas de automação mais amplas ou em aplicativos que exigem funcionalidade de e-mail.
+**Isso pode ser integrado a outros sistemas?**  
+Com certeza! O Aspose.Email funciona bem em estruturas de automação mais amplas ou em aplicativos que exigem funcionalidade de e-mail.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

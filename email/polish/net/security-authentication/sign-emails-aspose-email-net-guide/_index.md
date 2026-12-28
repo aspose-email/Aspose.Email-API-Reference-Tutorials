@@ -119,16 +119,21 @@ W tym samouczku omówiliśmy, jak ładować certyfikaty X.509 i podpisywać wiad
 **Następne kroki**: Poznaj dodatkowe funkcje Aspose.Email, takie jak wysyłanie podpisanych wiadomości e-mail przez SMTP lub integrację z innymi aplikacjami.
 
 ## Sekcja FAQ
-1. **Czym jest podpis cyfrowy?**
-   - Podpis cyfrowy potwierdza autentyczność i integralność wiadomości e-mail.
-2. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, możesz zacząć od wersji próbnej; kup licencję na rozszerzone funkcje.
-3. **Jak rozwiązywać problemy z certyfikatami?**
-   - Sprawdź dokładnie ścieżki plików i hasła oraz upewnij się, że certyfikaty są ważne.
-4. **Jakie są najczęstsze problemy przy podpisywania wiadomości e-mail?**
-   - Do typowych problemów zaliczają się nieprawidłowa konfiguracja i problemy z siecią występujące podczas wysyłania.
-5. **Czy Aspose.Email można zintegrować z innymi systemami?**
-   - Tak, można go zintegrować z różnymi platformami w celu uzyskania rozszerzonej funkcjonalności.
+
+**Czym jest podpis cyfrowy?**  
+Podpis cyfrowy potwierdza autentyczność i integralność wiadomości e-mail.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, możesz zacząć od wersji próbnej; kup licencję na rozszerzone funkcje.
+
+**Jak rozwiązywać problemy z certyfikatami?**  
+Sprawdź dokładnie ścieżki plików i hasła oraz upewnij się, że certyfikaty są ważne.
+
+**Jakie są najczęstsze problemy przy podpisywania wiadomości e-mail?**  
+Do typowych problemów zaliczają się nieprawidłowa konfiguracja i problemy z siecią występujące podczas wysyłania.
+
+**Czy Aspose.Email można zintegrować z innymi systemami?**  
+Tak, można go zintegrować z różnymi platformami w celu uzyskania rozszerzonej funkcjonalności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

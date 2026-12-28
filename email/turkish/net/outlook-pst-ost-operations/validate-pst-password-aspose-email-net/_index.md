@@ -136,16 +136,20 @@ Daha fazla araştırma için Aspose.Email'in belgelerini daha derinlemesine ince
 
 ## SSS Bölümü
 
-1. **PST dosya yolu yanlışsa ne olur?**
-   - Emin olmak `dataDir` PST dosyalarınızın saklandığı doğru dizini gösterir.
-2. **Şifre doğrulama hatalarını nasıl giderebilirim?**
-   - Verilen şifreyi iki kez kontrol edin ve PST dosyasında ayarlanan şifreyle eşleştiğinden emin olun.
-3. **Bu yöntem büyük PST dosyalarını etkili bir şekilde işleyebilir mi?**
-   - Evet, Aspose.Email büyük dosyaları işlemek için optimize edilmiştir; ancak performans açısından kritik uygulamalarda bellek kullanımını izleyin.
-4. **Aspose.Email'in ücretsiz bir sürümü var mı?**
-   - Kütüphanenin yeteneklerini satın almadan önce test edebilmeniz için deneme sürümü mevcuttur.
-5. **Aspose ile .NET e-posta yönetimi hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve örnekler için.
+**PST dosya yolu yanlışsa ne olur?**  
+Emin olmak `dataDir` PST dosyalarınızın saklandığı doğru dizini gösterir.
+
+**Şifre doğrulama hatalarını nasıl giderebilirim?**  
+Verilen şifreyi iki kez kontrol edin ve PST dosyasında ayarlanan şifreyle eşleştiğinden emin olun.
+
+**Bu yöntem büyük PST dosyalarını etkili bir şekilde işleyebilir mi?**  
+Evet, Aspose.Email büyük dosyaları işlemek için optimize edilmiştir; ancak performans açısından kritik uygulamalarda bellek kullanımını izleyin.
+
+**Aspose.Email'in ücretsiz bir sürümü var mı?**  
+Kütüphanenin yeteneklerini satın almadan önce test edebilmeniz için deneme sürümü mevcuttur.
+
+**Aspose ile .NET e-posta yönetimi hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

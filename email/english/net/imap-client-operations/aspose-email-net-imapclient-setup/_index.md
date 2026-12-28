@@ -160,20 +160,20 @@ Ready to try it out? Head over to [Aspose.Email Documentation](https://reference
 
 ## FAQ Section
 
-1. **How do I install Aspose.Email in my project?**
-   - Use the .NET CLI, Package Manager, or NuGet UI as detailed earlier.
+**How do I install Aspose.Email in my project?**  
+Use the .NET CLI, Package Manager, or NuGet UI as detailed earlier.
 
-2. **Can I use this setup with any email server?**
-   - Yes, but ensure your server supports SSL on port 993 for secure connections.
+**Can I use this setup with any email server?**  
+Yes, but ensure your server supports SSL on port 993 for secure connections.
 
-3. **What is Multi-Connection Mode?**
-   - A configuration that allows multiple simultaneous IMAP connections, enhancing performance during bulk operations.
+**What is Multi-Connection Mode?**  
+A configuration that allows multiple simultaneous IMAP connections, enhancing performance during bulk operations.
 
-4. **How do I handle connection errors?**
-   - Implement try-catch blocks and log detailed error messages to troubleshoot issues effectively.
+**How do I handle connection errors?**  
+Implement try-catch blocks and log detailed error messages to troubleshoot issues effectively.
 
-5. **Is Aspose.Email suitable for commercial applications?**
-   - Yes, but ensure you have the appropriate license for long-term usage.
+**Is Aspose.Email suitable for commercial applications?**  
+Yes, but ensure you have the appropriate license for long-term usage.
 
 Explore more with [Aspose's Free Trial](https://releases.aspose.com/email/net/) or get a [Temporary License](https://purchase.aspose.com/temporary-license/). If you have questions, visit their [Support Forum](https://forum.aspose.com/c/email/10).
 

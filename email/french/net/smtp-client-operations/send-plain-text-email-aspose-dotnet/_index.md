@@ -144,20 +144,20 @@ N'hésitez pas à essayer d'implémenter ces étapes dans vos projets et voyez c
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs d’authentification SMTP ?**
-   - Assurez-vous que le nom d'utilisateur, le mot de passe et l'hôte sont corrects. Vérifiez si votre fournisseur SMTP a des exigences particulières.
+**Comment gérer les erreurs d’authentification SMTP ?**  
+Assurez-vous que le nom d'utilisateur, le mot de passe et l'hôte sont corrects. Vérifiez si votre fournisseur SMTP a des exigences particulières.
 
-2. **Puis-je envoyer des e-mails de manière asynchrone à l'aide d'Aspose.Email pour .NET ?**
-   - Oui, explorez les méthodes asynchrones fournies par la bibliothèque pour améliorer les performances des applications évolutives.
+**Puis-je envoyer des e-mails de manière asynchrone à l'aide d'Aspose.Email pour .NET ?**  
+Oui, explorez les méthodes asynchrones fournies par la bibliothèque pour améliorer les performances des applications évolutives.
 
-3. **Est-il possible de s'intégrer à d'autres fournisseurs de messagerie comme Gmail ou Outlook ?**
-   - Absolument. Configurez le `SmtpClient` instance avec des paramètres spécifiques requis par le fournisseur que vous avez choisi.
+**Est-il possible de s'intégrer à d'autres fournisseurs de messagerie comme Gmail ou Outlook ?**  
+Absolument. Configurez le `SmtpClient` instance avec des paramètres spécifiques requis par le fournisseur que vous avez choisi.
 
-4. **Que faire si je dois ajouter des pièces jointes à mes e-mails ?**
-   - Utilisez le `Attachments` collecte dans `MailMessage` pour inclure des fichiers avec votre e-mail.
+**Que faire si je dois ajouter des pièces jointes à mes e-mails ?**  
+Utilisez le `Attachments` collecte dans `MailMessage` pour inclure des fichiers avec votre e-mail.
 
-5. **Comment résoudre les problèmes lorsque les e-mails ne sont pas envoyés ?**
-   - Vérifiez les journaux pour les exceptions détectées pendant l'opération d'envoi et vérifiez la connectivité réseau et les paramètres SMTP.
+**Comment résoudre les problèmes lorsque les e-mails ne sont pas envoyés ?**  
+Vérifiez les journaux pour les exceptions détectées pendant l'opération d'envoi et vérifiez la connectivité réseau et les paramètres SMTP.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

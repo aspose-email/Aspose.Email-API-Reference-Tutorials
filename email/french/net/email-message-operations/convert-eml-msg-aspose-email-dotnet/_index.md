@@ -141,20 +141,20 @@ Prêt à mettre en œuvre cette solution ? Commencez à convertir vos e-mails e
 
 ## Section FAQ
 
-1. **Puis-je convertir plusieurs fichiers EML à la fois ?**
-   - Oui, vous pouvez parcourir un répertoire de fichiers EML et appliquer la même logique de chargement et d'enregistrement.
+**Puis-je convertir plusieurs fichiers EML à la fois ?**  
+Oui, vous pouvez parcourir un répertoire de fichiers EML et appliquer la même logique de chargement et d'enregistrement.
 
-2. **Est-il possible de conserver les pièces jointes lors de la conversion ?**
-   - Absolument, Aspose.Email gère les pièces jointes de manière transparente lors des conversions.
+**Est-il possible de conserver les pièces jointes lors de la conversion ?**  
+Absolument, Aspose.Email gère les pièces jointes de manière transparente lors des conversions.
 
-3. **Comment gérer les exceptions dans la conversion des e-mails ?**
-   - Utilisez les blocs try-catch pour gérer les erreurs potentielles telles que les scénarios de fichier introuvable ou d'accès refusé.
+**Comment gérer les exceptions dans la conversion des e-mails ?**  
+Utilisez les blocs try-catch pour gérer les erreurs potentielles telles que les scénarios de fichier introuvable ou d'accès refusé.
 
-4. **Cette méthode peut-elle être utilisée pour le traitement par lots des e-mails ?**
-   - Oui, automatisez le processus avec des scripts qui parcourent de grands ensembles de données de fichiers EML.
+**Cette méthode peut-elle être utilisée pour le traitement par lots des e-mails ?**  
+Oui, automatisez le processus avec des scripts qui parcourent de grands ensembles de données de fichiers EML.
 
-5. **Quelle est la configuration système requise pour exécuter Aspose.Email ?**
-   - Assurez-vous de disposer d’un framework .NET compatible et des autorisations nécessaires pour lire/écrire des fichiers.
+**Quelle est la configuration système requise pour exécuter Aspose.Email ?**  
+Assurez-vous de disposer d’un framework .NET compatible et des autorisations nécessaires pour lire/écrire des fichiers.
 
 ## Ressources
 

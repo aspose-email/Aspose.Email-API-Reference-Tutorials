@@ -201,13 +201,17 @@ Den här guiden utforskade hur man använder Aspose.Email för Java för att eff
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag IMAP-anslutningsfel?**
-   - Säkerställ korrekta serveruppgifter och kontrollera nätverksanslutningen.
-2. **Kan jag använda det här biblioteket med andra e-postprotokoll som SMTP?**
-   - Ja, Aspose.Email stöder även SMTP bland andra protokoll.
-3. **Vad händer om min server kräver OAuth-autentisering?**
-   - Se [Aspose-dokumentation](https://reference.aspose.com/email/java/) för att konfigurera OAuth.
-4. **Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**
-   - Implementera batchbearbetning och optimera återanvändning av anslutningar.
-5. **Är Aspose.Email lämpligt för företagsapplikationer?**
-   - Ja, den är utformad för att skalas upp med affärsbehov och stöder olika avancerade funktioner.
+**Hur hanterar jag IMAP-anslutningsfel?**  
+Säkerställ korrekta serveruppgifter och kontrollera nätverksanslutningen.
+
+**Kan jag använda det här biblioteket med andra e-postprotokoll som SMTP?**  
+Ja, Aspose.Email stöder även SMTP bland andra protokoll.
+
+**Vad händer om min server kräver OAuth-autentisering?**  
+Se [Aspose-dokumentation](https://reference.aspose.com/email/java/) för att konfigurera OAuth.
+
+**Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**  
+Implementera batchbearbetning och optimera återanvändning av anslutningar.
+
+**Är Aspose.Email lämpligt för företagsapplikationer?**  
+Ja, den är utformad för att skalas upp med affärsbehov och stöder olika avancerade funktioner.

@@ -155,20 +155,20 @@ Bạn đã sẵn sàng cải thiện email của mình chưa? Hãy bắt đầu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Email trong Java để thăm dò ý kiến là gì?**  
-   Aspose.Email cho phép bạn nhúng các cuộc thăm dò tương tác vào tin nhắn MAPI, tăng cường quá trình tương tác và ra quyết định.
+**Công dụng chính của Aspose.Email trong Java để thăm dò ý kiến là gì?**  
+Aspose.Email cho phép bạn nhúng các cuộc thăm dò tương tác vào tin nhắn MAPI, tăng cường quá trình tương tác và ra quyết định.
 
-2. **Tôi có thể tùy chỉnh các tùy chọn thăm dò ngoài những lựa chọn cơ bản không?**  
-   Có, bạn có thể chỉ định bất kỳ số lượng nút bỏ phiếu tùy chỉnh nào bằng cách điều chỉnh `setVotingButtons` tham số.
+**Tôi có thể tùy chỉnh các tùy chọn thăm dò ngoài những lựa chọn cơ bản không?**  
+Có, bạn có thể chỉ định bất kỳ số lượng nút bỏ phiếu tùy chỉnh nào bằng cách điều chỉnh `setVotingButtons` tham số.
 
-3. **Tôi có cần phải có giấy phép sử dụng Aspose.Email không?**  
-   Mặc dù bạn có thể sử dụng bản dùng thử miễn phí để đánh giá, nhưng việc mua bản quyền sẽ loại bỏ giới hạn và mở khóa đầy đủ tính năng.
+**Tôi có cần phải có giấy phép sử dụng Aspose.Email không?**  
+Mặc dù bạn có thể sử dụng bản dùng thử miễn phí để đánh giá, nhưng việc mua bản quyền sẽ loại bỏ giới hạn và mở khóa đầy đủ tính năng.
 
-4. **Làm thế nào để khắc phục sự cố khi lưu tin nhắn MAPI?**  
-   Đảm bảo đường dẫn thư mục đầu ra của bạn là chính xác và bạn có quyền ghi vào vị trí đã chỉ định.
+**Làm thế nào để khắc phục sự cố khi lưu tin nhắn MAPI?**  
+Đảm bảo đường dẫn thư mục đầu ra của bạn là chính xác và bạn có quyền ghi vào vị trí đã chỉ định.
 
-5. **Tôi có thể tích hợp thăm dò ý kiến với các hệ thống khác bằng Aspose.Email không?**  
-   Chắc chắn rồi! Kết quả thăm dò có thể được trích xuất và tích hợp vào CRM hoặc nền tảng phân tích để có thông tin chi tiết sâu hơn.
+**Tôi có thể tích hợp thăm dò ý kiến với các hệ thống khác bằng Aspose.Email không?**  
+Chắc chắn rồi! Kết quả thăm dò có thể được trích xuất và tích hợp vào CRM hoặc nền tảng phân tích để có thông tin chi tiết sâu hơn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Email Aspose](https://reference.aspose.com/email/java/)

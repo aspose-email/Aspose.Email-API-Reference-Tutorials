@@ -157,16 +157,21 @@ Bereksperimenlah dengan struktur HTML yang berbeda atau perluas fungsionalitas d
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini dalam proyek Anda untuk melihat manfaatnya secara langsung!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang hebat untuk pemrosesan dan penguraian email, termasuk ekstraksi konten HTML.
-2. **Bisakah saya menggunakan metode ini dengan struktur HTML yang rumit?**
-   - Ya, tetapi pastikan logika tambahan untuk tag atau atribut bersarang.
-3. **Bagaimana cara menangani HTML yang cacat?**
-   - Terapkan penanganan kesalahan untuk mengelola penutupan tag yang tidak terduga atau elemen yang hilang.
-4. **Apakah ada batasan jumlah tag jangkar yang diproses?**
-   - Tidak ada batasan yang melekat, tetapi pertimbangkan dampak kinerja dengan kumpulan data yang besar.
-5. **Bisakah metode ini digunakan dalam aplikasi web?**
-   - Tentu saja! Mereka terintegrasi dengan lancar ke dalam proyek ASP.NET untuk pemrosesan sisi server.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang hebat untuk pemrosesan dan penguraian email, termasuk ekstraksi konten HTML.
+
+**Bisakah saya menggunakan metode ini dengan struktur HTML yang rumit?**  
+Ya, tetapi pastikan logika tambahan untuk tag atau atribut bersarang.
+
+**Bagaimana cara menangani HTML yang cacat?**  
+Terapkan penanganan kesalahan untuk mengelola penutupan tag yang tidak terduga atau elemen yang hilang.
+
+**Apakah ada batasan jumlah tag jangkar yang diproses?**  
+Tidak ada batasan yang melekat, tetapi pertimbangkan dampak kinerja dengan kumpulan data yang besar.
+
+**Bisakah metode ini digunakan dalam aplikasi web?**  
+Tentu saja! Mereka terintegrasi dengan lancar ke dalam proyek ASP.NET untuk pemrosesan sisi server.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

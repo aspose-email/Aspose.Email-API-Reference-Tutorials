@@ -120,16 +120,20 @@ Questa guida ha spiegato come leggere più eventi da un `.ics` file utilizzando 
 
 ## Sezione FAQ
 
-1. **Che cos'è un file ICS?**
-   - UN `.ics` Il file memorizza le informazioni sugli eventi in un formato standardizzato per i calendari digitali.
-2. **Come posso gestire in modo efficiente i file .ics di grandi dimensioni?**
-   - Si consiglia di elaborare gli eventi in batch più piccoli e di utilizzare metodi asincroni.
-3. **Aspose.Email può leggere altri formati di calendario?**
-   - Sì, supporta varie funzionalità relative al calendario oltre `.ics` file.
-4. **Cosa devo fare se il percorso del mio file non è corretto?**
-   - Controllare attentamente i percorsi delle directory e assicurarsi che l'applicazione disponga delle autorizzazioni necessarie.
-5. **Ci sono limitazioni all'utilizzo della versione di prova gratuita di Aspose.Email?**
-   - La prova gratuita potrebbe avere dei limiti di utilizzo; si consiglia di effettuare l'aggiornamento per usufruire di tutte le funzionalità.
+**Che cos'è un file ICS?**  
+UN `.ics` Il file memorizza le informazioni sugli eventi in un formato standardizzato per i calendari digitali.
+
+**Come posso gestire in modo efficiente i file .ics di grandi dimensioni?**  
+Si consiglia di elaborare gli eventi in batch più piccoli e di utilizzare metodi asincroni.
+
+**Aspose.Email può leggere altri formati di calendario?**  
+Sì, supporta varie funzionalità relative al calendario oltre `.ics` file.
+
+**Cosa devo fare se il percorso del mio file non è corretto?**  
+Controllare attentamente i percorsi delle directory e assicurarsi che l'applicazione disponga delle autorizzazioni necessarie.
+
+**Ci sono limitazioni all'utilizzo della versione di prova gratuita di Aspose.Email?**  
+La prova gratuita potrebbe avere dei limiti di utilizzo; si consiglia di effettuare l'aggiornamento per usufruire di tutte le funzionalità.
 
 ## Risorse
 

@@ -119,20 +119,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke EWS dan m
 Siap untuk membawa keterampilan integrasi Anda ke tingkat berikutnya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah koneksi dengan EWS menggunakan Aspose.Email?**
-   - Pastikan kredensial dan URI akurat, dan periksa konektivitas jaringan.
 
-2. **Bisakah saya memperluas daftar distribusi pribadi juga?**
-   - Ya, gunakan `ExpandDistributionList` untuk daftar publik dan pribadi jika Anda memiliki izin yang diperlukan.
+**Bagaimana cara memecahkan masalah koneksi dengan EWS menggunakan Aspose.Email?**  
+Pastikan kredensial dan URI akurat, dan periksa konektivitas jaringan.
 
-3. **Apa saja kesalahan umum saat memperluas daftar?**
-   - Masalah umum mencakup kredensial yang salah atau izin yang tidak memadai untuk mengakses daftar.
+**Bisakah saya memperluas daftar distribusi pribadi juga?**  
+Ya, gunakan `ExpandDistributionList` untuk daftar publik dan pribadi jika Anda memiliki izin yang diperlukan.
 
-4. **Bagaimana saya dapat mengoptimalkan kinerja saat menangani daftar distribusi yang besar?**
-   - Gunakan struktur data yang efisien, permintaan batch, dan buang objek segera untuk mengelola sumber daya secara efektif.
+**Apa saja kesalahan umum saat memperluas daftar?**  
+Masalah umum mencakup kredensial yang salah atau izin yang tidak memadai untuk mengakses daftar.
 
-5. **Apakah Aspose.Email untuk .NET kompatibel dengan server email lain selain Exchange?**
-   - Meskipun dirancang terutama untuk EWS, Aspose.Email mendukung berbagai protokol seperti IMAP dan POP3 untuk kompatibilitas yang lebih luas.
+**Bagaimana saya dapat mengoptimalkan kinerja saat menangani daftar distribusi yang besar?**  
+Gunakan struktur data yang efisien, permintaan batch, dan buang objek segera untuk mengelola sumber daya secara efektif.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan server email lain selain Exchange?**  
+Meskipun dirancang terutama untuk EWS, Aspose.Email mendukung berbagai protokol seperti IMAP dan POP3 untuk kompatibilitas yang lebih luas.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

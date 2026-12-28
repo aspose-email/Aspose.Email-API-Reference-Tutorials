@@ -97,16 +97,22 @@ Chức năng IMAP của Aspose.Email có thể được tận dụng trong nhi�
 Trong hướng dẫn này, chúng tôi đã khám phá cách kết nối với máy chủ IMAP bằng Aspose.Email cho .NET. Bằng cách thiết lập `ImapClient` và quản lý kết nối hiệu quả, bạn có thể tích hợp các chức năng email mạnh mẽ vào ứng dụng của mình. Hãy cân nhắc khám phá thêm các tính năng do Aspose.Email cung cấp để nâng cao khả năng quản lý email của bạn.
 Các bước tiếp theo có thể bao gồm việc tìm hiểu sâu hơn về xử lý email hoặc tích hợp với các hệ thống khác để có giải pháp toàn diện.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố kết nối?**
-   - Xác minh thông tin chi tiết về máy chủ, kết nối mạng và cài đặt tường lửa.
-2. **Aspose.Email có thể xử lý nhiều tài khoản cùng lúc không?**
-   - Có, tạo riêng biệt `ImapClient` trường hợp cho mỗi tài khoản.
-3. **Lợi ích của việc sử dụng giấy phép tạm thời là gì?**
-   - Nó cho phép truy cập đầy đủ tính năng trong quá trình phát triển mà không cần phải cam kết mua ngay lập tức.
-4. **Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**
-   - Triển khai các kỹ thuật xử lý hàng loạt và quản lý tài nguyên.
-5. **Aspose.Email có phù hợp với các ứng dụng doanh nghiệp không?**
-   - Có, nó hỗ trợ các giải pháp có khả năng mở rộng với các tính năng mạnh mẽ phù hợp với nhu cầu của doanh nghiệp.
+
+**Làm thế nào để khắc phục sự cố kết nối?**  
+Xác minh thông tin chi tiết về máy chủ, kết nối mạng và cài đặt tường lửa.
+
+**Aspose.Email có thể xử lý nhiều tài khoản cùng lúc không?**  
+Có, tạo riêng biệt `ImapClient` trường hợp cho mỗi tài khoản.
+
+**Lợi ích của việc sử dụng giấy phép tạm thời là gì?**  
+Nó cho phép truy cập đầy đủ tính năng trong quá trình phát triển mà không cần phải cam kết mua ngay lập tức.
+
+**Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**  
+Triển khai các kỹ thuật xử lý hàng loạt và quản lý tài nguyên.
+
+**Aspose.Email có phù hợp với các ứng dụng doanh nghiệp không?**  
+Có, nó hỗ trợ các giải pháp có khả năng mở rộng với các tính năng mạnh mẽ phù hợp với nhu cầu của doanh nghiệp.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
 - **Tải về**: [Bản phát hành Aspose.Email](https://releases.aspose.com/email/net/)

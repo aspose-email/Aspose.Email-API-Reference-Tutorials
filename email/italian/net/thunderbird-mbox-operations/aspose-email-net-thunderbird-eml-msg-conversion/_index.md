@@ -160,20 +160,20 @@ I passaggi successivi potrebbero includere l'esplorazione di funzionalità aggiu
 
 ## Sezione FAQ
 
-1. **Come gestire i file MBOX di grandi dimensioni?**
-   - Si consiglia di elaborare i messaggi in batch più piccoli e di garantire uno smaltimento efficiente delle risorse per gestire l'utilizzo della memoria.
+**Come gestire i file MBOX di grandi dimensioni?**  
+Si consiglia di elaborare i messaggi in batch più piccoli e di garantire uno smaltimento efficiente delle risorse per gestire l'utilizzo della memoria.
 
-2. **Posso usare questa soluzione per i sistemi di posta elettronica in tempo reale?**
-   - Sì, ma assicurati di rispettare le normative sulla sicurezza e sulla privacy quando accedi e modifichi le email in modo programmatico.
+**Posso usare questa soluzione per i sistemi di posta elettronica in tempo reale?**  
+Sì, ma assicurati di rispettare le normative sulla sicurezza e sulla privacy quando accedi e modifichi le email in modo programmatico.
 
-3. **Cosa succede se l'oggetto della mia e-mail contiene caratteri speciali?**
-   - Utilizzare il `Replace` Metodo per sostituire eventuali caratteri non validi nei nomi dei file.
+**Cosa succede se l'oggetto della mia e-mail contiene caratteri speciali?**  
+Utilizzare il `Replace` Metodo per sostituire eventuali caratteri non validi nei nomi dei file.
 
-4. **Come posso risolvere gli errori durante la lettura o il salvataggio dei messaggi?**
-   - Controlla le eccezioni generate dai metodi Aspose.Email e assicurati che i percorsi siano impostati correttamente.
+**Come posso risolvere gli errori durante la lettura o il salvataggio dei messaggi?**  
+Controlla le eccezioni generate dai metodi Aspose.Email e assicurati che i percorsi siano impostati correttamente.
 
-5. **È possibile filtrare le email prima di salvarle?**
-   - Sì, applica condizioni all'interno del ciclo per elaborare solo email specifiche in base a criteri quali mittente o data.
+**È possibile filtrare le email prima di salvarle?**  
+Sì, applica condizioni all'interno del ciclo per elaborare solo email specifiche in base a criteri quali mittente o data.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

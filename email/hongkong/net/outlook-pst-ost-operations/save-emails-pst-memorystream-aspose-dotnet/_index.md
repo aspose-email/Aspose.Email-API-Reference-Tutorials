@@ -112,16 +112,21 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - 考慮將此功能整合到您現有的電子郵件管理解決方案中。
 
 ## 常見問題部分
-1. **我可以保存收件匣以外的資料夾中的電子郵件嗎？**
-   - 是的，修改資料夾路徑 `GetSubFolder("Inbox")` 為任何所需的資料夾名稱。
-2. **如果 PST 檔案受密碼保護會發生什麼情況？**
-   - 您需要提供憑證或刪除保護才能存取內容。
-3. **如何處理電子郵件擷取過程中的異常？**
-   - 圍繞關鍵操作實作 try-catch 區塊，例如 `FromFile` 和 `SaveMessageToStream`。
-4. **是否可以從 MemoryStream 將電子郵件儲存到磁碟？**
-   - 是的，透過編寫 `MemoryStream` 使用標準 .NET 方法將內容寫入檔案。
-5. **Aspose.Email 能有效處理大型 PST 檔案嗎？**
-   - 是的，但請考慮優化程式碼以提高效能和記憶體使用率，如前所述。
+
+**我可以保存收件匣以外的資料夾中的電子郵件嗎？**  
+是的，修改資料夾路徑 `GetSubFolder("Inbox")` 為任何所需的資料夾名稱。
+
+**如果 PST 檔案受密碼保護會發生什麼情況？**  
+您需要提供憑證或刪除保護才能存取內容。
+
+**如何處理電子郵件擷取過程中的異常？**  
+圍繞關鍵操作實作 try-catch 區塊，例如 `FromFile` 和 `SaveMessageToStream`。
+
+**是否可以從 MemoryStream 將電子郵件儲存到磁碟？**  
+是的，透過編寫 `MemoryStream` 使用標準 .NET 方法將內容寫入檔案。
+
+**Aspose.Email 能有效處理大型 PST 檔案嗎？**  
+是的，但請考慮優化程式碼以提高效能和記憶體使用率，如前所述。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

@@ -128,11 +128,21 @@ Al trabajar con Aspose.Email .NET, tenga en cuenta lo siguiente para optimizar e
 Para explorar más a fondo, considere profundizar en otras características ofrecidas por Aspose.Email o explorar posibilidades de integración adicionales con otros sistemas para aprovechar al máximo sus capacidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre los archivos adjuntos en línea y los regulares?**  Los archivos adjuntos en línea se integran dentro del cuerpo del correo electrónico (por ejemplo, imágenes en correos electrónicos HTML), mientras que los archivos adjuntos normales son archivos separados adjuntos al correo electrónico.
-2. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente con Aspose.Email?** Considere procesar correos electrónicos en lotes y utilizar operaciones asincrónicas siempre que sea posible.
-3. **¿Puede Aspose.Email funcionar con formatos de correo electrónico distintos a MSG?** Sí, Aspose.Email admite varios formatos de correo electrónico, incluidos EML, MBOX y más.
-4. **¿Qué pasa si encuentro un error al cargar mensajes?** Asegúrese de que las rutas de los archivos sean correctas y de que tenga los permisos adecuados para acceder a los archivos.
-5. **¿Cómo puedo optimizar el uso de la memoria cuando trabajo con archivos adjuntos grandes?** Deseche los objetos de forma adecuada y utilice técnicas de transmisión para manejar grandes datos.
+
+**¿Cuál es la diferencia entre los archivos adjuntos en línea y los regulares?**  
+Los archivos adjuntos en línea se integran dentro del cuerpo del correo electrónico (por ejemplo, imágenes en correos electrónicos HTML), mientras que los archivos adjuntos normales son archivos separados adjuntos al correo electrónico.
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente con Aspose.Email?**  
+Considere procesar correos electrónicos en lotes y utilizar operaciones asincrónicas siempre que sea posible.
+
+**¿Puede Aspose.Email funcionar con formatos de correo electrónico distintos a MSG?**  
+Sí, Aspose.Email admite varios formatos de correo electrónico, incluidos EML, MBOX y más.
+
+**¿Qué pasa si encuentro un error al cargar mensajes?**  
+Asegúrese de que las rutas de los archivos sean correctas y de que tenga los permisos adecuados para acceder a los archivos.
+
+**¿Cómo puedo optimizar el uso de la memoria cuando trabajo con archivos adjuntos grandes?**  
+Deseche los objetos de forma adecuada y utilice técnicas de transmisión para manejar grandes datos.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

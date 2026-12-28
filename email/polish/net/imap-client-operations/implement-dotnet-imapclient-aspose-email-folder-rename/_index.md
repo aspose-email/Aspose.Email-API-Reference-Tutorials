@@ -124,20 +124,21 @@ Teraz już wiesz, jak skonfigurować `ImapClient` i zmieniaj nazwy folderów za 
 W kolejnym kroku rozważ zapoznanie się z bardziej zaawansowanymi funkcjami biblioteki Aspose.Email lub zintegrowanie tych funkcjonalności z większymi aplikacjami.
 
 ## Sekcja FAQ
-**P1: Czym jest Aspose.Email dla platformy .NET?**
-- **A**:To kompleksowa biblioteka, która upraszcza pracę z protokołami pocztowymi w środowiskach .NET.
 
-**P2: Jak poradzić sobie z wyjątkami podczas zmiany nazw folderów?**
-- **A**:Używaj bloków try-catch, aby wychwytywać i rozwiązywać wszelkie problemy występujące podczas operacji na folderach.
+**P1: Czym jest Aspose.Email dla platformy .NET?**  
+**A**:To kompleksowa biblioteka, która upraszcza pracę z protokołami pocztowymi w środowiskach .NET.
 
-**P3: Czy Aspose.Email dla .NET współpracuje z innymi dostawcami poczty e-mail poza Gmailem?**
-- **A**: Tak, obsługuje różne serwery IMAP, pamiętaj tylko, aby podać prawidłowe dane serwera.
+**P2: Jak poradzić sobie z wyjątkami podczas zmiany nazw folderów?**  
+**A**:Używaj bloków try-catch, aby wychwytywać i rozwiązywać wszelkie problemy występujące podczas operacji na folderach.
 
-**P4: Co zrobić, jeśli podczas zmiany nazwy pojawi się błąd „Folder nie został znaleziony”?**
-- **A**: Przed próbą zmiany nazwy folderu sprawdź, czy jest ona poprawnie napisana i czy istnieje w skrzynce odbiorczej.
+**P3: Czy Aspose.Email dla .NET współpracuje z innymi dostawcami poczty e-mail poza Gmailem?**  
+**A**: Tak, obsługuje różne serwery IMAP, pamiętaj tylko, aby podać prawidłowe dane serwera.
 
-**P5: Czy istnieje sposób na przetestowanie tych funkcjonalności bez korzystania z moich faktycznych danych logowania do poczty e-mail?**
-- **A**: Rozważ utworzenie dedykowanego konta testowego na serwerze IMAP lub skorzystaj z usług pozorowanych do celów programistycznych.
+**P4: Co zrobić, jeśli podczas zmiany nazwy pojawi się błąd „Folder nie został znaleziony”?**  
+**A**: Przed próbą zmiany nazwy folderu sprawdź, czy jest ona poprawnie napisana i czy istnieje w skrzynce odbiorczej.
+
+**P5: Czy istnieje sposób na przetestowanie tych funkcjonalności bez korzystania z moich faktycznych danych logowania do poczty e-mail?**  
+**A**: Rozważ utworzenie dedykowanego konta testowego na serwerze IMAP lub skorzystaj z usług pozorowanych do celów programistycznych.
 
 ## Zasoby
 Dalsze informacje i zasoby znajdziesz pod poniższymi linkami:

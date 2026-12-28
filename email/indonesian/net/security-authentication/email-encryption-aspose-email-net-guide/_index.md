@@ -144,20 +144,20 @@ Siap mengamankan email Anda? Cobalah terapkan solusinya hari ini dan pastikan ko
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   - Ini adalah pustaka komprehensif untuk mengelola operasi email, termasuk mengirim, menerima, dan mengenkripsi email dalam aplikasi .NET.
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka komprehensif untuk mengelola operasi email, termasuk mengirim, menerima, dan mengenkripsi email dalam aplikasi .NET.
 
-2. **Bisakah saya menggunakan Aspose.Email di Windows dan Linux?**
-   - Ya, Aspose.Email mendukung pengembangan lintas-platform dengan .NET Core.
+**Bisakah saya menggunakan Aspose.Email di Windows dan Linux?**  
+Ya, Aspose.Email mendukung pengembangan lintas-platform dengan .NET Core.
 
-3. **Bagaimana cara menangani kesalahan selama enkripsi?**
-   - Periksa pengecualian yang terkait dengan masalah pemuatan sertifikat atau pemformatan pesan.
+**Bagaimana cara menangani kesalahan selama enkripsi?**  
+Periksa pengecualian yang terkait dengan masalah pemuatan sertifikat atau pemformatan pesan.
 
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Email?**
-   - Uji coba gratis tersedia; lebih dari itu, Anda mungkin perlu membeli lisensi.
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Email?**  
+Uji coba gratis tersedia; lebih dari itu, Anda mungkin perlu membeli lisensi.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang standar enkripsi email?**
-   - Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan spesifikasi terperinci.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang standar enkripsi email?**  
+Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan spesifikasi terperinci.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose Email .NET](https://reference.aspose.com/email/net/)

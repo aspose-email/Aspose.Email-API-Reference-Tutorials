@@ -175,16 +175,20 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa projektjeiben? További 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**  
-   Ez egy olyan könyvtár, amely segíti a fejlesztőket e-mailek programozott létrehozásában, kezelésében és küldésében .NET alkalmazásokon belül.
-2. **Hogyan kezdhetem el az Aspose.Email használatát?**  
-   Kezdje a csomag NuGeten keresztüli telepítésével és az SMTP-konfiguráció beállításával az útmutatóban leírtak szerint.
-3. **Használhatom az Aspose.Emailt kereskedelmi projektekhez?**  
-   Igen, licenc megvásárlása vagy a funkciók kipróbálása után próbaverzió használatával.
-4. **Mik azok az alternatív nézetek az e-mailekben?**  
-   Lehetővé teszik az e-mailek HTML és sima szöveges verzióinak küldését is, biztosítva a kompatibilitást minden e-mail klienssel.
-5. **Hogyan kezeljem a kivételeket e-mailek küldésekor?**  
-   Implementálj try-catch blokkokat a `SmtpClient.Send` metódushívások, ahogy az a bemutatóban is látható.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely segíti a fejlesztőket e-mailek programozott létrehozásában, kezelésében és küldésében .NET alkalmazásokon belül.
+
+**Hogyan kezdhetem el az Aspose.Email használatát?**  
+Kezdje a csomag NuGeten keresztüli telepítésével és az SMTP-konfiguráció beállításával az útmutatóban leírtak szerint.
+
+**Használhatom az Aspose.Emailt kereskedelmi projektekhez?**  
+Igen, licenc megvásárlása vagy a funkciók kipróbálása után próbaverzió használatával.
+
+**Mik azok az alternatív nézetek az e-mailekben?**  
+Lehetővé teszik az e-mailek HTML és sima szöveges verzióinak küldését is, biztosítva a kompatibilitást minden e-mail klienssel.
+
+**Hogyan kezeljem a kivételeket e-mailek küldésekor?**  
+Implementálj try-catch blokkokat a `SmtpClient.Send` metódushívások, ahogy az a bemutatóban is látható.
 
 ## Erőforrás
 

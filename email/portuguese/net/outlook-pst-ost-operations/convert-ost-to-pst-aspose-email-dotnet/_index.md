@@ -137,20 +137,20 @@ Pronto para experimentar? Implemente esta solução e aprimore seus recursos de 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre arquivos OST e PST?**  
-   - Os arquivos OST (Tabela de Armazenamento Offline) são usados para acesso offline no Microsoft Outlook, enquanto os arquivos PST (Tabela de Armazenamento Pessoal) são formatos padrão para armazenar mensagens de e-mail e outros itens.
+**Qual é a diferença entre arquivos OST e PST?**  
+Os arquivos OST (Tabela de Armazenamento Offline) são usados para acesso offline no Microsoft Outlook, enquanto os arquivos PST (Tabela de Armazenamento Pessoal) são formatos padrão para armazenar mensagens de e-mail e outros itens.
 
-2. **Posso converter arquivos OST grandes sem problemas de desempenho?**  
-   - Sim, com gerenciamento de memória adequado e possivelmente processamento do arquivo em segmentos, você pode lidar com arquivos OST maiores com eficiência.
+**Posso converter arquivos OST grandes sem problemas de desempenho?**  
+Sim, com gerenciamento de memória adequado e possivelmente processamento do arquivo em segmentos, você pode lidar com arquivos OST maiores com eficiência.
 
-3. **Preciso de uma licença para usar o Aspose.Email?**  
-   - Uma avaliação gratuita está disponível para recursos básicos; no entanto, para acesso total, é recomendável comprar uma licença ou obter uma temporária.
+**Preciso de uma licença para usar o Aspose.Email?**  
+Uma avaliação gratuita está disponível para recursos básicos; no entanto, para acesso total, é recomendável comprar uma licença ou obter uma temporária.
 
-4. **Quais são os erros comuns durante a conversão?**  
-   - Problemas comuns incluem corrupção de arquivos e erros de permissão. Sempre verifique a integridade dos seus arquivos e as permissões de diretório.
+**Quais são os erros comuns durante a conversão?**  
+Problemas comuns incluem corrupção de arquivos e erros de permissão. Sempre verifique a integridade dos seus arquivos e as permissões de diretório.
 
-5. **Como posso otimizar o desempenho ao usar o Aspose.Email?**  
-   - Mantenha sua biblioteca atualizada, gerencie recursos de forma eficaz e considere processar arquivos grandes em partes para melhorar o desempenho.
+**Como posso otimizar o desempenho ao usar o Aspose.Email?**  
+Mantenha sua biblioteca atualizada, gerencie recursos de forma eficaz e considere processar arquivos grandes em partes para melhorar o desempenho.
 
 ## Recursos
 

@@ -133,20 +133,20 @@ Bu çözümleri bugün projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
 
-1. **Sunucumun TLS'yi destekleyip desteklemediğini nasıl doğrularım?**
-   - Desteklenen protokoller ve portlar için e-posta sağlayıcınıza veya sunucunuzun belgelerine bakın.
+**Sunucumun TLS'yi destekleyip desteklemediğini nasıl doğrularım?**  
+Desteklenen protokoller ve portlar için e-posta sağlayıcınıza veya sunucunuzun belgelerine bakın.
 
-2. **Kimlik doğrulama hatalarıyla karşılaşırsam ne yapmalıyım?**
-   - Kimlik bilgilerinizin doğru olduğundan ve Thunderbird veya Outlook gibi diğer IMAP istemcileri tarafından kullanılan bilgilerle eşleştiğinden emin olun.
+**Kimlik doğrulama hatalarıyla karşılaşırsam ne yapmalıyım?**  
+Kimlik bilgilerinizin doğru olduğundan ve Thunderbird veya Outlook gibi diğer IMAP istemcileri tarafından kullanılan bilgilerle eşleştiğinden emin olun.
 
-3. **Güvenlik seçeneklerini daha fazla özelleştirebilir miyim?**
-   - Evet, keşfet `SecurityOptions` Bağlantı ayarlarınızı belirli sunucu gereksinimlerine göre hassas bir şekilde ayarlamak için.
+**Güvenlik seçeneklerini daha fazla özelleştirebilir miyim?**  
+Evet, keşfet `SecurityOptions` Bağlantı ayarlarınızı belirli sunucu gereksinimlerine göre hassas bir şekilde ayarlamak için.
 
-4. **Çoklu bağlantı modu performans açısından neden önemlidir?**
-   - Büyük miktarda e-posta verisi işleyen uygulamalarda, birden fazla e-postanın aynı anda alınmasını sağlayarak bekleme sürelerini azaltır ve verimi artırır.
+**Çoklu bağlantı modu performans açısından neden önemlidir?**  
+Büyük miktarda e-posta verisi işleyen uygulamalarda, birden fazla e-postanın aynı anda alınmasını sağlayarak bekleme sürelerini azaltır ve verimi artırır.
 
-5. **Aspose.Email'in farklı bir sürümüne ihtiyacım olursa ne olur?**
-   - Ziyaret edin [Aspose İndirmeleri](https://releases.aspose.com/email/java/) diğer sürümleri bulmak veya güncellemeleri kontrol etmek için sayfa [Satın Alma Sayfası](https://purchase.aspose.com/buy).
+**Aspose.Email'in farklı bir sürümüne ihtiyacım olursa ne olur?**  
+Ziyaret edin [Aspose İndirmeleri](https://releases.aspose.com/email/java/) diğer sürümleri bulmak veya güncellemeleri kontrol etmek için sayfa [Satın Alma Sayfası](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 

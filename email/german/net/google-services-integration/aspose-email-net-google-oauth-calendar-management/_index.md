@@ -157,20 +157,20 @@ Erwägen Sie als Nächstes, zusätzliche Funktionen von Aspose.Email zu erkunden
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine Bibliothek mit Funktionen zur E-Mail-Verarbeitung, einschließlich OAuth-Authentifizierung und Google Kalender-Verwaltung.
+**Was ist Aspose.Email für .NET?**  
+Eine Bibliothek mit Funktionen zur E-Mail-Verarbeitung, einschließlich OAuth-Authentifizierung und Google Kalender-Verwaltung.
 
-2. **Wie erhalte ich ein Aktualisierungstoken?**
-   - Verwenden Sie die `GoogleOAuthHelper.GetAccessToken` Methode zum Abrufen von Zugriffs- und Aktualisierungstoken.
+**Wie erhalte ich ein Aktualisierungstoken?**  
+Verwenden Sie die `GoogleOAuthHelper.GetAccessToken` Methode zum Abrufen von Zugriffs- und Aktualisierungstoken.
 
-3. **Kann ich mehrere Kalender gleichzeitig aktualisieren?**
-   - Während Aspose.Email einen Kalender pro Vorgang verarbeitet, können Sie für Stapelaktualisierungen Kalender-IDs durchlaufen.
+**Kann ich mehrere Kalender gleichzeitig aktualisieren?**  
+Während Aspose.Email einen Kalender pro Vorgang verarbeitet, können Sie für Stapelaktualisierungen Kalender-IDs durchlaufen.
 
-4. **Was soll ich tun, wenn mein Zugriffstoken abläuft?**
-   - Verwenden Sie das Aktualisierungstoken, um ein neues Zugriffstoken zu erhalten, indem Sie aufrufen `GoogleOAuthHelper.GetAccessToken` wieder.
+**Was soll ich tun, wenn mein Zugriffstoken abläuft?**  
+Verwenden Sie das Aktualisierungstoken, um ein neues Zugriffstoken zu erhalten, indem Sie aufrufen `GoogleOAuthHelper.GetAccessToken` wieder.
 
-5. **Wo finde ich weitere Beispiele für Aspose.Email-Funktionen?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele für Aspose.Email-Funktionen?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 

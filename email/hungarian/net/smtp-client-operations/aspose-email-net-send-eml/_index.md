@@ -150,20 +150,20 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektedben? Kezdj 
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email for .NET-et?**  
-   Ez egy hatékony könyvtár e-mailek kezeléséhez, beleértve az olvasását, írását és különféle formátumokban történő küldését.
+**Mire használják az Aspose.Email for .NET-et?**  
+Ez egy hatékony könyvtár e-mailek kezeléséhez, beleértve az olvasását, írását és különféle formátumokban történő küldését.
 
-2. **Küldhetek HTML e-maileket az Aspose.Email segítségével?**  
-   Igen, HTML formátumú e-maileket hozhat létre és küldhet a beállítással. `IsBodyHtml` tulajdonságot igazra állítani.
+**Küldhetek HTML e-maileket az Aspose.Email segítségével?**  
+Igen, HTML formátumú e-maileket hozhat létre és küldhet a beállítással. `IsBodyHtml` tulajdonságot igazra állítani.
 
-3. **Hogyan kezeljem az SMTP hitelesítési hibákat?**  
-   Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver engedélyezi a kapcsolatokat az Ön IP-címéről.
+**Hogyan kezeljem az SMTP hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver engedélyezi a kapcsolatokat az Ön IP-címéről.
 
-4. **Az Aspose.Email támogatja az EML fájlokban található mellékleteket?**  
-   Igen, csatolmányokkal rendelkező e-maileket is betölthet és küldhet a következő használatával: `MailMessage` osztály.
+**Az Aspose.Email támogatja az EML fájlokban található mellékleteket?**  
+Igen, csatolmányokkal rendelkező e-maileket is betölthet és küldhet a következő használatával: `MailMessage` osztály.
 
-5. **Használhatom ezt a könyvtárat kötegelt e-mail-feldolgozáshoz?**  
-   Abszolút! Optimalizálhatod a teljesítményt több e-mail egyidejű küldésével, miközben hatékonyan kezeled az erőforrásokat.
+**Használhatom ezt a könyvtárat kötegelt e-mail-feldolgozáshoz?**  
+Abszolút! Optimalizálhatod a teljesítményt több e-mail egyidejű küldésével, miközben hatékonyan kezeled az erőforrásokat.
 
 ## Erőforrás
 

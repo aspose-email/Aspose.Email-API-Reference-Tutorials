@@ -167,16 +167,20 @@ Agora, você já deve ter um conhecimento sólido sobre como se conectar ao EWS 
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar uma versão de teste do Aspose.Email para Java?**
-   - Sim, você pode acessar todos os recursos usando um teste gratuito disponível no site da Aspose.
-2. **Quais são os principais benefícios das propriedades de e-mail personalizadas?**
-   - Eles permitem que você anexe metadados adicionais para melhor gerenciamento e integração de dados.
-3. **É possível enviar e-mails de forma assíncrona com o Aspose.Email?**
-   - Embora o suporte assíncrono direto possa exigir tratamento adicional, você pode gerenciar o processamento de mensagens em threads não bloqueadores.
-4. **Como soluciono problemas de conexão com o EWS?**
-   - Verifique a URL do seu servidor, as credenciais e garanta a conectividade de rede.
-5. **O que devo considerar para otimização de desempenho?**
-   - Considere reutilização de conexão, gerenciamento eficiente de memória e técnicas de processamento assíncrono.
+**Posso usar uma versão de teste do Aspose.Email para Java?**  
+Sim, você pode acessar todos os recursos usando um teste gratuito disponível no site da Aspose.
+
+**Quais são os principais benefícios das propriedades de e-mail personalizadas?**  
+Eles permitem que você anexe metadados adicionais para melhor gerenciamento e integração de dados.
+
+**É possível enviar e-mails de forma assíncrona com o Aspose.Email?**  
+Embora o suporte assíncrono direto possa exigir tratamento adicional, você pode gerenciar o processamento de mensagens em threads não bloqueadores.
+
+**Como soluciono problemas de conexão com o EWS?**  
+Verifique a URL do seu servidor, as credenciais e garanta a conectividade de rede.
+
+**O que devo considerar para otimização de desempenho?**  
+Considere reutilização de conexão, gerenciamento eficiente de memória e técnicas de processamento assíncrono.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)

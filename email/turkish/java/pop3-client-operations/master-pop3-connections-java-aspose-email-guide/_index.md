@@ -139,20 +139,21 @@ Daha detaylı bilgi için:
 Eğer bu rehberi beğendiyseniz, bundan faydalanabilecek arkadaşlarınızla paylaşmaktan çekinmeyin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Email nedir?**
-   - POP3, IMAP ve SMTP gibi çeşitli protokolleri destekleyen, Java uygulamalarında e-posta yönetimi için kapsamlı bir kütüphane.
 
-2. **Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**
-   - Sağladığınız kimlik bilgilerinin doğru olduğundan ve hesabınızın sunucuya erişim iznine sahip olduğundan emin olun.
+**Java için Aspose.Email nedir?**  
+POP3, IMAP ve SMTP gibi çeşitli protokolleri destekleyen, Java uygulamalarında e-posta yönetimi için kapsamlı bir kütüphane.
 
-3. **Lisans olmadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, yeteneklerini değerlendirmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
+**Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**  
+Sağladığınız kimlik bilgilerinin doğru olduğundan ve hesabınızın sunucuya erişim iznine sahip olduğundan emin olun.
 
-4. **Aspose.Email'de diğer e-posta protokolleri için destek var mı?**
-   - Kesinlikle! POP3'e ek olarak IMAP ve SMTP'yi de destekliyor.
+**Lisans olmadan Aspose.Email'i kullanabilir miyim?**  
+Evet, yeteneklerini değerlendirmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
 
-5. **Java'da Aspose.Email kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Keşfedin [Aspose örnekleri sayfası](https://reference.aspose.com/email/java/) çeşitli kullanım durumları ve kod parçacıkları için.
+**Aspose.Email'de diğer e-posta protokolleri için destek var mı?**  
+Kesinlikle! POP3'e ek olarak IMAP ve SMTP'yi de destekliyor.
+
+**Java'da Aspose.Email kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Keşfedin [Aspose örnekleri sayfası](https://reference.aspose.com/email/java/) çeşitli kullanım durumları ve kod parçacıkları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/)

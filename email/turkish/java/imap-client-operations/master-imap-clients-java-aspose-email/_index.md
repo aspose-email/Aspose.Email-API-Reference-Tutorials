@@ -193,11 +193,11 @@ Java e-posta otomasyonunuzu bir üst seviyeye taşımaya hazır mısınız? Bu �
 
 ## SSS Bölümü
 
-1. **Maven dışındaki bir projede Aspose.Email'i nasıl kurarım?**
-   JAR dosyalarını Aspose web sitesinden manuel olarak indirebilir ve projenizin derleme yoluna ekleyebilirsiniz.
+**Maven dışındaki bir projede Aspose.Email'i nasıl kurarım?**  
+JAR dosyalarını Aspose web sitesinden manuel olarak indirebilir ve projenizin derleme yoluna ekleyebilirsiniz.
 
-2. **IMAP sunucum 993'ten farklı bir port kullanıyorsa ne olur?**
-   Değiştir `setPort` E-posta servis sağlayıcınızın sağladığı uygun port numarasıyla yöntemi kullanın.
+**IMAP sunucum 993'ten farklı bir port kullanıyorsa ne olur?**  
+Değiştir `setPort` E-posta servis sağlayıcınızın sağladığı uygun port numarasıyla yöntemi kullanın.
 
-3. **Bu kurulumu Gmail hesaplarım için kullanabilir miyim?**
-   Evet, ancak Google hesap ayarlarınızda 'Daha az güvenli uygulamalara izin ver' seçeneğini etkinleştirdiğinizden veya OAuth 2.0 kimlik doğrulamasını kullandığınızdan emin olun.
+**Bu kurulumu Gmail hesaplarım için kullanabilir miyim?**  
+Evet, ancak Google hesap ayarlarınızda 'Daha az güvenli uygulamalara izin ver' seçeneğini etkinleştirdiğinizden veya OAuth 2.0 kimlik doğrulamasını kullandığınızdan emin olun.

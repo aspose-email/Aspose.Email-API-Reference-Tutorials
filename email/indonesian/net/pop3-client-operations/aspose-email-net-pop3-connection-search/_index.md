@@ -195,13 +195,18 @@ Anda telah mempelajari cara menghubungkan ke server POP3 dan menerapkan filter p
 Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya dan lihat sendiri peningkatan efisiensinya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka tangguh yang menyederhanakan operasi email dalam aplikasi .NET, menawarkan fitur seperti menghubungkan ke server POP3 dan menerapkan filter pencarian.
-2. **Apakah saya memerlukan pengaturan khusus untuk menggunakan Aspose.Email?**
-   - Pastikan Anda memiliki lingkungan .NET yang kompatibel dan akses ke kredensial server POP3 Anda.
-3. **Bisakah perpustakaan ini menangani email dalam jumlah besar?**
-   - Ya, ini dirancang untuk pemrosesan operasi email yang efisien dalam lingkungan skala kecil dan perusahaan.
-4. **Seberapa amankah penggunaan Aspose.Email untuk menangani data sensitif?**
-   - Mendukung koneksi aman (POP3S) dan mematuhi praktik terbaik untuk keamanan dan perlindungan data.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan?**
-   - Kunjungi [Dokumentasi Aspose](https://docs.aspose.com/email/net/) dan forum komunitas untuk bantuan lebih lanjut.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka tangguh yang menyederhanakan operasi email dalam aplikasi .NET, menawarkan fitur seperti menghubungkan ke server POP3 dan menerapkan filter pencarian.
+
+**Apakah saya memerlukan pengaturan khusus untuk menggunakan Aspose.Email?**  
+Pastikan Anda memiliki lingkungan .NET yang kompatibel dan akses ke kredensial server POP3 Anda.
+
+**Bisakah perpustakaan ini menangani email dalam jumlah besar?**  
+Ya, ini dirancang untuk pemrosesan operasi email yang efisien dalam lingkungan skala kecil dan perusahaan.
+
+**Seberapa amankah penggunaan Aspose.Email untuk menangani data sensitif?**  
+Mendukung koneksi aman (POP3S) dan mematuhi praktik terbaik untuk keamanan dan perlindungan data.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan?**  
+Kunjungi [Dokumentasi Aspose](https://docs.aspose.com/email/net/) dan forum komunitas untuk bantuan lebih lanjut.

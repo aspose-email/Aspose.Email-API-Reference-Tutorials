@@ -108,16 +108,22 @@ Ao trabalhar com Aspose.Email em aplicativos .NET, considere estas dicas de dese
 Ao longo deste tutorial, você aprendeu a carregar uma mensagem de e-mail usando o Aspose.Email e exibir as informações do destinatário. Esse conhecimento básico pode ser expandido para criar aplicativos de processamento de e-mail mais complexos ou integrá-los a outros sistemas.
 Como próximos passos, considere explorar recursos adicionais do Aspose.Email para .NET, como o envio de e-mails ou a conversão entre diferentes formatos de e-mail. Experimente a biblioteca para descobrir como ela pode se encaixar nos seus projetos.
 ## Seção de perguntas frequentes
-1. **O que é MapiMessage?**
-   - É uma classe em Aspose.Email usada para manipular mensagens no formato MAPI.
-2. **Como começar a usar o Aspose.Email para .NET?**
-   - Instale a biblioteca via NuGet e configure sua licença.
-3. **Posso processar e-mails de outros formatos além do MSG?**
-   - Sim, o Aspose.Email suporta vários formatos de e-mail, como EML, MBOX, etc.
-4. **Quais são os problemas comuns ao usar o Aspose.Email para .NET?**
-   - Problemas comuns incluem erros de caminho de arquivo e limitações de recursos não licenciados; garanta uma configuração adequada para evitá-los.
-5. **Como posso otimizar o desempenho com grandes conjuntos de dados de e-mail?**
-   - Use processamento assíncrono e gerencie a memória de forma eficiente descartando objetos após o uso.
+
+**O que é MapiMessage?**  
+É uma classe em Aspose.Email usada para manipular mensagens no formato MAPI.
+
+**Como começar a usar o Aspose.Email para .NET?**  
+Instale a biblioteca via NuGet e configure sua licença.
+
+**Posso processar e-mails de outros formatos além do MSG?**  
+Sim, o Aspose.Email suporta vários formatos de e-mail, como EML, MBOX, etc.
+
+**Quais são os problemas comuns ao usar o Aspose.Email para .NET?**  
+Problemas comuns incluem erros de caminho de arquivo e limitações de recursos não licenciados; garanta uma configuração adequada para evitá-los.
+
+**Como posso otimizar o desempenho com grandes conjuntos de dados de e-mail?**  
+Use processamento assíncrono e gerencie a memória de forma eficiente descartando objetos após o uso.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Download**: [Comunicados de e-mail da Aspose](https://releases.aspose.com/email/net/)

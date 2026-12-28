@@ -181,20 +181,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és konfigurálhats
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - Használja a NuGet csomagkezelőt a Visual Studio-ban, vagy a .NET CLI parancsot `dotnet add package Aspose.Email`.
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Használja a NuGet csomagkezelőt a Visual Studio-ban, vagy a .NET CLI parancsot `dotnet add package Aspose.Email`.
 
-2. **Menthetek e-maileket az EML-től eltérő formátumban?**
-   - Igen, az Aspose.Email támogatja többek között az MSG-t és az MHTML-t.
+**Menthetek e-maileket az EML-től eltérő formátumban?**  
+Igen, az Aspose.Email támogatja többek között az MSG-t és az MHTML-t.
 
-3. **Mi az EML fájlformátum?**
-   - Az EML egy formátum e-mail üzenetek tárolására, amelyet a legtöbb e-mail kliens olvas.
+**Mi az EML fájlformátum?**  
+Az EML egy formátum e-mail üzenetek tárolására, amelyet a legtöbb e-mail kliens olvas.
 
-4. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Vegye figyelembe a kötegelt feldolgozást és a hatékony memóriakezelési gyakorlatokat.
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Vegye figyelembe a kötegelt feldolgozást és a hatékony memóriakezelési gyakorlatokat.
 
-5. **Vannak licencdíjak az Aspose.Email használatáért?**
-   - Ingyenes próbaverzió érhető el; a teljes funkcionalitásért vásárlási opciók is rendelkezésre állnak.
+**Vannak licencdíjak az Aspose.Email használatáért?**  
+Ingyenes próbaverzió érhető el; a teljes funkcionalitásért vásárlási opciók is rendelkezésre állnak.
 
 ## Erőforrás
 

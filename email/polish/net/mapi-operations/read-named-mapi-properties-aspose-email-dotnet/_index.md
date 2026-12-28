@@ -133,16 +133,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie odczytywać nazwane w�
 Gotowy, aby wykorzystać te umiejętności w praktyce? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego możliwości.
-2. **Jakie są najczęstsze problemy przy odczycie właściwości MAPI?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące identyfikatory właściwości.
-3. **Jak radzić sobie z dużą liczbą wiadomości e-mail?**
-   - Przetwarzaj wiadomości w partiach i wykorzystuj efektywne techniki zarządzania pamięcią.
-4. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje szeroką gamę środowisk .NET; zawsze sprawdzaj najnowsze informacje o zgodności.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email?**
-   - Oficjalna dokumentacja zawiera obszerne przykłady i przewodniki.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego możliwości.
+
+**Jakie są najczęstsze problemy przy odczycie właściwości MAPI?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące identyfikatory właściwości.
+
+**Jak radzić sobie z dużą liczbą wiadomości e-mail?**  
+Przetwarzaj wiadomości w partiach i wykorzystuj efektywne techniki zarządzania pamięcią.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje szeroką gamę środowisk .NET; zawsze sprawdzaj najnowsze informacje o zgodności.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email?**  
+Oficjalna dokumentacja zawiera obszerne przykłady i przewodniki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

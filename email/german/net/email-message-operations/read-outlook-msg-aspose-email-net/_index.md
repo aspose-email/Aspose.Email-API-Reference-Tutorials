@@ -127,16 +127,21 @@ Bereit zum Start? Probieren Sie die Schritte in diesem Handbuch aus und sehen Si
 ## FAQ-Bereich
 
 ### Häufig gestellte Fragen
-1. **Wie installiere ich Aspose.Email für .NET, wenn ich eine andere IDE verwende?**
-   - Sie können den NuGet-Paketmanager über jede unterstützte Entwicklungsumgebung verwenden, indem Sie nach „Aspose.Email“ suchen.
-2. **Wie gehe ich am besten mit Fehlern beim Lesen von Nachrichtendateien um?**
-   - Implementieren Sie Try-Catch-Blöcke und protokollieren Sie Ausnahmen für ein besseres Fehlermanagement.
-3. **Kann ich mit Aspose.Email Anhänge aus MSG-Dateien extrahieren?**
-   - Ja, verwenden `MapiMessage.Attachments` um auf E-Mail-Anhänge zuzugreifen.
-4. **Gibt es Lizenzgebühren für Aspose.Email?**
-   - Es stehen kostenlose Testversionen zur Verfügung. Für die weitere Nutzung ist jedoch normalerweise der Kauf einer Lizenz erforderlich.
-5. **Wie kann ich zu Aspose.Email beitragen oder Feedback geben?**
-   - Treten Sie dem Aspose-Community-Forum bei [Hier](https://forum.aspose.com/c/email/10) um Ihre Gedanken mitzuteilen und Fragen zu stellen.
+
+**Wie installiere ich Aspose.Email für .NET, wenn ich eine andere IDE verwende?**  
+Sie können den NuGet-Paketmanager über jede unterstützte Entwicklungsumgebung verwenden, indem Sie nach „Aspose.Email“ suchen.
+
+**Wie gehe ich am besten mit Fehlern beim Lesen von Nachrichtendateien um?**  
+Implementieren Sie Try-Catch-Blöcke und protokollieren Sie Ausnahmen für ein besseres Fehlermanagement.
+
+**Kann ich mit Aspose.Email Anhänge aus MSG-Dateien extrahieren?**  
+Ja, verwenden `MapiMessage.Attachments` um auf E-Mail-Anhänge zuzugreifen.
+
+**Gibt es Lizenzgebühren für Aspose.Email?**  
+Es stehen kostenlose Testversionen zur Verfügung. Für die weitere Nutzung ist jedoch normalerweise der Kauf einer Lizenz erforderlich.
+
+**Wie kann ich zu Aspose.Email beitragen oder Feedback geben?**  
+Treten Sie dem Aspose-Community-Forum bei [Hier](https://forum.aspose.com/c/email/10) um Ihre Gedanken mitzuteilen und Fragen zu stellen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

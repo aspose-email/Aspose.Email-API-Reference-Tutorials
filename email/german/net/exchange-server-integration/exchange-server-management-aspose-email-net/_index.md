@@ -144,20 +144,20 @@ Bereit zum Handeln? Setzen Sie diese Techniken in Ihrem nächsten Projekt ein!
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine leistungsstarke Bibliothek zur Verwaltung von E-Mails, die eine nahtlose Integration mit verschiedenen E-Mail-Diensten wie Exchange Server bietet.
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek zur Verwaltung von E-Mails, die eine nahtlose Integration mit verschiedenen E-Mail-Diensten wie Exchange Server bietet.
 
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit dem Server um?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und die Berechtigungen für Ihr Exchange-Konto richtig eingestellt sind.
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit dem Server um?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und die Berechtigungen für Ihr Exchange-Konto richtig eingestellt sind.
 
-3. **Kann ich mehrere Konversationen gleichzeitig verschieben?**
-   - Ja, iterieren Sie über eine Sammlung von Nachrichten und wenden Sie Stapelverarbeitungsvorgänge an, um die Effizienz zu steigern.
+**Kann ich mehrere Konversationen gleichzeitig verschieben?**  
+Ja, iterieren Sie über eine Sammlung von Nachrichten und wenden Sie Stapelverarbeitungsvorgänge an, um die Effizienz zu steigern.
 
-4. **Welche Leistungsprobleme sollte ich beachten?**
-   - Achten Sie bei der Verarbeitung großer E-Mail-Mengen auf die Netzwerknutzung und Speicherverwaltung.
+**Welche Leistungsprobleme sollte ich beachten?**  
+Achten Sie bei der Verarbeitung großer E-Mail-Mengen auf die Netzwerknutzung und Speicherverwaltung.
 
-5. **Wo finde ich weitere Ressourcen, um mehr über Aspose.Email zu erfahren?**
-   - Besuchen Sie die [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/) für detaillierte Anleitungen und Beispiele.
+**Wo finde ich weitere Ressourcen, um mehr über Aspose.Email zu erfahren?**  
+Besuchen Sie die [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/email/net/

@@ -108,16 +108,21 @@ Ce tutoriel vous a expliqué comment extraire l'en-tête « Content-Description
 **Prochaines étapes**Explorez les fonctionnalités supplémentaires d'Aspose.Email ou d'autres fonctionnalités telles que la gestion des images intégrées dans les e-mails.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email ?**
-   - Une bibliothèque complète pour le traitement des e-mails dans les applications .NET.
-2. **Comment gérer les pièces jointes sans « Description du contenu » ?**
-   - Implémentez des mécanismes de secours, tels que la journalisation ou les indicateurs de révision manuelle.
-3. **Puis-je extraire d'autres en-têtes à l'aide d'Aspose.Email ?**
-   - Oui, accédez à différents en-têtes en spécifiant leurs noms dans le `Headers` collection.
-4. **Que dois-je faire si une pièce jointe est manquante ?**
-   - Incluez la gestion des erreurs pour gérer les e-mails sans pièces jointes avec élégance.
-5. **Aspose.Email est-il adapté aux applications à grande échelle ?**
-   - Absolument, mais pensez aux optimisations de performances et aux meilleures pratiques de gestion des ressources.
+
+**Qu'est-ce qu'Aspose.Email ?**  
+Une bibliothèque complète pour le traitement des e-mails dans les applications .NET.
+
+**Comment gérer les pièces jointes sans « Description du contenu » ?**  
+Implémentez des mécanismes de secours, tels que la journalisation ou les indicateurs de révision manuelle.
+
+**Puis-je extraire d'autres en-têtes à l'aide d'Aspose.Email ?**  
+Oui, accédez à différents en-têtes en spécifiant leurs noms dans le `Headers` collection.
+
+**Que dois-je faire si une pièce jointe est manquante ?**  
+Incluez la gestion des erreurs pour gérer les e-mails sans pièces jointes avec élégance.
+
+**Aspose.Email est-il adapté aux applications à grande échelle ?**  
+Absolument, mais pensez aux optimisations de performances et aux meilleures pratiques de gestion des ressources.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Email .NET](https://reference.aspose.com/email/net/)

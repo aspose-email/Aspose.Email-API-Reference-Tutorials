@@ -144,8 +144,9 @@ Agora, você já deve ter uma compreensão clara de como instalar e configurar o
 Os próximos passos incluem aprofundar-se nos recursos avançados do Aspose.Email ou adaptar a configuração do cliente POP3 para atender às necessidades específicas dos seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é o modo de multiconexão no Aspose.Email para .NET?**
-   - O modo de conexão múltipla permite múltiplas conexões simultâneas a um servidor POP3, aumentando a velocidade e a eficiência da recuperação de dados.
-   
-2. **Como instalo o Aspose.Email para .NET?**
-   - Use os comandos de instalação fornecidos via .NET CLI ou Gerenciador de Pacotes para adicionar Aspose.Email ao seu projeto.
+
+**O que é o modo de multiconexão no Aspose.Email para .NET?**  
+O modo de conexão múltipla permite múltiplas conexões simultâneas a um servidor POP3, aumentando a velocidade e a eficiência da recuperação de dados.
+
+**Como instalo o Aspose.Email para .NET?**  
+Use os comandos de instalação fornecidos via .NET CLI ou Gerenciador de Pacotes para adicionar Aspose.Email ao seu projeto.

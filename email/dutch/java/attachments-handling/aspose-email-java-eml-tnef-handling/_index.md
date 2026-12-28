@@ -334,22 +334,20 @@ Begin met een gratis proefversie, kies vervolgens een tijdelijke of volledige co
 **Hoe los ik veelvoorkomende problemen met EML‑bestandsverwerking op?**  
 Controleer bestands‑paden, zorg voor de juiste bibliotheekversie, en verifieer dat `FileCompatibilityMode` is ingesteld om TNEF te behouden.
 
-## Veelgestelde vragen
+**Hoe kan ik programmatisch bepalen of een EML‑bestand TNEF‑data bevat?**  
+Inspecteer de collectie `MailMessage.getAttachments()` op een bijlage waarvan het content‑type gelijk is aan `application/ms‑tnef`; de aanwezigheid van zo’n bijlage duidt op ingesloten Outlook‑specifieke informatie.
 
-**Q: Hoe kan ik programmatisch bepalen of een EML‑bestand TNEF‑data bevat?**  
-A: Inspecteer de collectie `MailMessage.getAttachments()` op een bijlage waarvan het content‑type gelijk is aan `application/ms‑tnef`; de aanwezigheid van zo’n bijlage duidt op ingesloten Outlook‑specifieke informatie.
+**Is het mogelijk een TNEF‑rijke EML om te zetten naar een plain‑text EML terwijl de originele bijlagen behouden blijven?**  
+Ja—stel `FileCompatibilityMode.RemoveTnefAttachments` in bij het opslaan om TNEF te strippen maar reguliere bijlagen te behouden.
 
-**Q: Is het mogelijk een TNEF‑rijke EML om te zetten naar een plain‑text EML terwijl de originele bijlagen behouden blijven?**  
-A: Ja—stel `FileCompatibilityMode.RemoveTnefAttachments` in bij het opslaan om TNEF te strippen maar reguliere bijlagen te behouden.
+**Ondersteunt Aspose.Email async‑operaties voor het laden en opslaan van grote e‑mails?**  
+De bibliotheek biedt synchronische API’s; u kunt oproepen wikkelen in `CompletableFuture` of uw eigen thread‑pool gebruiken voor asynchrone uitvoering.
 
-**Q: Ondersteunt Aspose.Email async‑operaties voor het laden en opslaan van grote e‑mails?**  
-A: De bibliotheek biedt synchronische API’s; u kunt oproepen wikkelen in `CompletableFuture` of uw eigen thread‑pool gebruiken voor asynchrone uitvoering.
+**Kan ik een ingesloten afbeelding bijwerken zonder de originele MIME‑grenzen te wijzigen?**  
+Het bijwerken van de `ContentStream` van een `LinkedResource` behoudt de originele MIME‑headers en -grenzen.
 
-**Q: Kan ik een ingesloten afbeelding bijwerken zonder de originele MIME‑grenzen te wijzigen?**  
-A: Het bijwerken van de `ContentStream` van een `LinkedResource` behoudt de originele MIME‑headers en -grenzen.
-
-**Q: Zal het opgeslagen EML‑bestand leesbaar zijn voor standaard e‑mailclients zoals Thunderbird?**  
-A: Ja—bij opslaan met `PreserveTnefAttachments` kan Outlook het TNEF‑deel lezen, en andere clients tonen de standaarddelen correct.
+**Zal het opgeslagen EML‑bestand leesbaar zijn voor standaard e‑mailclients zoals Thunderbird?**  
+Ja—bij opslaan met `PreserveTnefAttachments` kan Outlook het TNEF‑deel lezen, en andere clients tonen de standaarddelen correct.
 
 ## Resources
 - [Aspose.Email‑documentatie](https://reference.aspose.com/email/java/)

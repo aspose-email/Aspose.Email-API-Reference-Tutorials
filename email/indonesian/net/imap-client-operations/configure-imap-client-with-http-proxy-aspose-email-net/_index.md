@@ -128,16 +128,21 @@ Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Email, seperti penguraian 
 Siap menerapkan pengetahuan ini? Terapkan solusi ini dalam proyek Anda dan rasakan pengelolaan email yang lancar!
 
 ## Bagian FAQ
-1. **Apa itu proxy HTTP, dan mengapa saya memerlukannya untuk akses IMAP?**
-   - Proksi HTTP bertindak sebagai perantara antara klien dan server, memberikan keamanan tambahan dan kontrol jaringan.
-2. **Bisakah Aspose.Email menangani protokol email lain selain IMAP?**
-   - Ya, mendukung POP3, SMTP, dan lainnya, memungkinkan solusi manajemen email yang serbaguna.
-3. **Bagaimana cara memecahkan masalah koneksi dengan proksi yang dikonfigurasi?**
-   - Verifikasi apakah pengaturan proxy Anda sesuai dengan yang diberikan oleh administrator jaringan Anda dan pastikan tidak ada batasan firewall.
-4. **Apa yang harus saya lakukan jika aplikasi saya menghabiskan terlalu banyak memori?**
-   - Tinjau penggunaan sumber daya, terutama saat memproses kotak surat besar, dan optimalkan kode untuk menangani sumber daya secara efisien.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Email untuk .NET?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
+
+**Apa itu proxy HTTP, dan mengapa saya memerlukannya untuk akses IMAP?**  
+Proksi HTTP bertindak sebagai perantara antara klien dan server, memberikan keamanan tambahan dan kontrol jaringan.
+
+**Bisakah Aspose.Email menangani protokol email lain selain IMAP?**  
+Ya, mendukung POP3, SMTP, dan lainnya, memungkinkan solusi manajemen email yang serbaguna.
+
+**Bagaimana cara memecahkan masalah koneksi dengan proksi yang dikonfigurasi?**  
+Verifikasi apakah pengaturan proxy Anda sesuai dengan yang diberikan oleh administrator jaringan Anda dan pastikan tidak ada batasan firewall.
+
+**Apa yang harus saya lakukan jika aplikasi saya menghabiskan terlalu banyak memori?**  
+Tinjau penggunaan sumber daya, terutama saat memproses kotak surat besar, dan optimalkan kode untuk menangani sumber daya secara efisien.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Email untuk .NET?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

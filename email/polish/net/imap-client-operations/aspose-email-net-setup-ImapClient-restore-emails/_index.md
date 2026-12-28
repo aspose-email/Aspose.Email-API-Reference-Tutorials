@@ -140,16 +140,21 @@ Teraz powinieneś być dobrze przygotowany do skonfigurowania `ImapClient` i prz
 Gotowy, aby przenieść swoje umiejętności automatyzacji poczty e-mail na wyższy poziom? Wdróż te rozwiązania już dziś!
 
 ## Sekcja FAQ
-1. **Jak zmienić ustawienia serwera IMAP w Aspose.Email dla .NET?**
-   - Aktualizacja `Host`, `Username`, `Password`, I `Port` właściwości `ImapClient`.
-2. **Czy mogę przywrócić wiadomości e-mail z wielu plików PST jednocześnie?**
-   - Tak, przejrzyj każdy plik PST za pomocą pętli i zastosuj metodę przywracania.
-3. **Co powinienem zrobić, jeśli połączenie z serwerem IMAP zostanie zerwane?**
-   - Sprawdź łączność sieciową, zweryfikuj dane uwierzytelniające i upewnij się, że ustawienia serwera są prawidłowe.
-4. **Czy możliwe jest użycie Aspose.Email dla .NET w środowisku wielowątkowym?**
-   - Tak, ale należy pamiętać o bezpieczeństwie wątków podczas uzyskiwania dostępu do zasobów współdzielonych.
-5. **Jak mogę wydajnie obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?**
-   - W miarę możliwości należy stosować metody asynchroniczne i przetwarzanie wsadowe, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**Jak zmienić ustawienia serwera IMAP w Aspose.Email dla .NET?**  
+Aktualizacja `Host`, `Username`, `Password`, I `Port` właściwości `ImapClient`.
+
+**Czy mogę przywrócić wiadomości e-mail z wielu plików PST jednocześnie?**  
+Tak, przejrzyj każdy plik PST za pomocą pętli i zastosuj metodę przywracania.
+
+**Co powinienem zrobić, jeśli połączenie z serwerem IMAP zostanie zerwane?**  
+Sprawdź łączność sieciową, zweryfikuj dane uwierzytelniające i upewnij się, że ustawienia serwera są prawidłowe.
+
+**Czy możliwe jest użycie Aspose.Email dla .NET w środowisku wielowątkowym?**  
+Tak, ale należy pamiętać o bezpieczeństwie wątków podczas uzyskiwania dostępu do zasobów współdzielonych.
+
+**Jak mogę wydajnie obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?**  
+W miarę możliwości należy stosować metody asynchroniczne i przetwarzanie wsadowe, aby efektywnie zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Email dla .NET](https://reference.aspose.com/email/net/)

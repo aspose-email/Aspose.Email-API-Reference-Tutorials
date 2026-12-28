@@ -135,16 +135,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie EML-Anhänge mit Aspose.Email für
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen E-Mail-Dateitypen oder erkunden Sie die zusätzlichen Funktionen von Aspose.Email, um Ihre Anwendungen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Anhängen um?**
-   - Erwägen Sie den Einsatz von Streaming-Techniken und überwachen Sie die Speichernutzung.
-2. **Kann ich Aspose.Email für .NET in kommerziellen Projekten verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie über die entsprechende Lizenz verfügen.
-3. **Welche Probleme treten häufig beim Laden von EML-Dateien auf?**
-   - Dateipfadfehler oder falsche Formatangaben können zu Ausfällen führen.
-4. **Gibt es Unterstützung für andere E-Mail-Formate außer EML?**
-   - Aspose.Email unterstützt verschiedene Formate, darunter MSG und MHTML.
-5. **Wie bekomme ich Hilfe bei der Fehlerbehebung?**
-   - Besuchen Sie die [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10) für die Unterstützung der Gemeinschaft.
+
+**Wie gehe ich mit großen Anhängen um?**  
+Erwägen Sie den Einsatz von Streaming-Techniken und überwachen Sie die Speichernutzung.
+
+**Kann ich Aspose.Email für .NET in kommerziellen Projekten verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie über die entsprechende Lizenz verfügen.
+
+**Welche Probleme treten häufig beim Laden von EML-Dateien auf?**  
+Dateipfadfehler oder falsche Formatangaben können zu Ausfällen führen.
+
+**Gibt es Unterstützung für andere E-Mail-Formate außer EML?**  
+Aspose.Email unterstützt verschiedene Formate, darunter MSG und MHTML.
+
+**Wie bekomme ich Hilfe bei der Fehlerbehebung?**  
+Besuchen Sie die [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10) für die Unterstützung der Gemeinschaft.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie ausführliche Anleitungen unter [Asposes Dokumentation](https://reference.aspose.com/email/net/).

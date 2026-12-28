@@ -139,16 +139,21 @@ Ebben az oktatóanyagban megtanultad, hogyan menthetsz e-maileket közvetlenül 
 - Fedezze fel az Aspose.Email for .NET által kínált egyéb funkciókat, például az e-mailek elemzését és kezelését.
 
 ## GYIK szekció
-1. **Mi az előnye az e-mailek elemzés nélküli mentésének?**
-   - Megőrzi az e-mail teljes szerkezetét és metaadatait.
-2. **Több e-mailt is el lehet menteni egyszerre ezzel a módszerrel?**
-   - Igen, az üzenetsorszámok ismétlésével.
-3. **Hogyan kezeljem a kivételeket az e-mailek mentése során?**
-   - Implementáljon try-catch blokkokat a hibák hatékony kezelése érdekében.
-4. **Mi van, ha a POP-kiszolgálóm eltérő hitelesítési módszereket igényel?**
-   - Állítsa be a `SecurityOptions` ingatlan ennek megfelelően.
-5. **Lehetséges az e-maileket az .eml-től eltérő formátumban menteni?**
-   - Bár ez az oktatóanyag a mentés másként `.eml`Az Aspose.Email különféle e-mail formátumokat támogat exportálás és konvertálás céljából.
+
+**Mi az előnye az e-mailek elemzés nélküli mentésének?**  
+Megőrzi az e-mail teljes szerkezetét és metaadatait.
+
+**Több e-mailt is el lehet menteni egyszerre ezzel a módszerrel?**  
+Igen, az üzenetsorszámok ismétlésével.
+
+**Hogyan kezeljem a kivételeket az e-mailek mentése során?**  
+Implementáljon try-catch blokkokat a hibák hatékony kezelése érdekében.
+
+**Mi van, ha a POP-kiszolgálóm eltérő hitelesítési módszereket igényel?**  
+Állítsa be a `SecurityOptions` ingatlan ennek megfelelően.
+
+**Lehetséges az e-maileket az .eml-től eltérő formátumban menteni?**  
+Bár ez az oktatóanyag a mentés másként `.eml`Az Aspose.Email különféle e-mail formátumokat támogat exportálás és konvertálás céljából.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

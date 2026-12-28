@@ -146,20 +146,21 @@ Bu öğreticiyi takip ederek artık Aspose.Email for .NET kullanarak bir Exchang
 Uygulamalarınızda Aspose.Email'in takvim entegrasyonu veya kişi yönetimi gibi diğer özelliklerini keşfederek potansiyelinden tam olarak yararlanın.
 
 ## SSS Bölümü
-1. **Aspose.Email için geçici lisans nasıl ayarlarım?**
-   - Ziyaret edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfasına gidin ve verilen talimatları izleyin.
 
-2. **Aspose.Email ile hangi .NET sürümleri uyumludur?**
-   - Aspose.Email .NET Framework 4.0 veya üzerini ve .NET Core'u destekler.
+**Aspose.Email için geçici lisans nasıl ayarlarım?**  
+Ziyaret edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfasına gidin ve verilen talimatları izleyin.
 
-3. **Exchange Server'daki takvimleri yönetmek için Aspose.Email'i kullanabilir miyim?**
-   - Evet, Aspose.Email takvim etkinliklerini yönetmek için kapsamlı destek sunuyor.
+**Aspose.Email ile hangi .NET sürümleri uyumludur?**  
+Aspose.Email .NET Framework 4.0 veya üzerini ve .NET Core'u destekler.
 
-4. **Aspose.Email ile e-posta işlemleri sırasında oluşan hataları nasıl çözebilirim?**
-   - Kodunuzun etrafına try-catch bloklarını uygulayın ve şuna başvurun: [belgeleme](https://reference.aspose.com/email/net/) Belirli hata işleme teknikleri için.
+**Exchange Server'daki takvimleri yönetmek için Aspose.Email'i kullanabilir miyim?**  
+Evet, Aspose.Email takvim etkinliklerini yönetmek için kapsamlı destek sunuyor.
 
-5. **Aspose.Email'i bir web uygulamasına entegre etmek mümkün müdür?**
-   - Kesinlikle, Aspose.Email ASP.NET uygulamalarına sorunsuz bir şekilde entegre edilebilir.
+**Aspose.Email ile e-posta işlemleri sırasında oluşan hataları nasıl çözebilirim?**  
+Kodunuzun etrafına try-catch bloklarını uygulayın ve şuna başvurun: [belgeleme](https://reference.aspose.com/email/net/) Belirli hata işleme teknikleri için.
+
+**Aspose.Email'i bir web uygulamasına entegre etmek mümkün müdür?**  
+Kesinlikle, Aspose.Email ASP.NET uygulamalarına sorunsuz bir şekilde entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/email/net/).

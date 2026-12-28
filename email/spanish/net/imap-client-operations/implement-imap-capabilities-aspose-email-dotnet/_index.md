@@ -116,16 +116,21 @@ Siguiendo esta guía, ha aprendido a configurar Aspose.Email para .NET, conectar
 ¿Listo para empezar? ¡Intenta implementar estos pasos en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una capacidad de servidor IMAP?**
-   - Se refiere a características y comandos específicos compatibles con un servidor de correo electrónico y que pueden aprovecharse para una gestión optimizada del correo electrónico.
-2. **¿Cómo manejo los errores de conexión con Aspose.Email?**
-   - Verifique la configuración de red, verifique las credenciales y asegúrese de que la dirección del servidor sea correcta.
-3. **¿Puedo utilizar Aspose.Email para proyectos comerciales?**
-   - Sí, pero necesitarás comprar una licencia para uso a largo plazo.
-4. **¿Cuáles son algunos problemas comunes al recuperar capacidades IMAP?**
-   - Credenciales incorrectas o problemas de red pueden impedir la recuperación exitosa de la capacidad.
-5. **¿Aspose.Email es compatible con todas las versiones .NET?**
-   - Está diseñado para funcionar con .NET Core y .NET Framework, pero siempre consulte la documentación más reciente para obtener actualizaciones de compatibilidad.
+
+**¿Qué es una capacidad de servidor IMAP?**  
+Se refiere a características y comandos específicos compatibles con un servidor de correo electrónico y que pueden aprovecharse para una gestión optimizada del correo electrónico.
+
+**¿Cómo manejo los errores de conexión con Aspose.Email?**  
+Verifique la configuración de red, verifique las credenciales y asegúrese de que la dirección del servidor sea correcta.
+
+**¿Puedo utilizar Aspose.Email para proyectos comerciales?**  
+Sí, pero necesitarás comprar una licencia para uso a largo plazo.
+
+**¿Cuáles son algunos problemas comunes al recuperar capacidades IMAP?**  
+Credenciales incorrectas o problemas de red pueden impedir la recuperación exitosa de la capacidad.
+
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Está diseñado para funcionar con .NET Core y .NET Framework, pero siempre consulte la documentación más reciente para obtener actualizaciones de compatibilidad.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

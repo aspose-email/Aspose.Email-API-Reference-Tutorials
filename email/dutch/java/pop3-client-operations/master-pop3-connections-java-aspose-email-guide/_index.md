@@ -139,20 +139,21 @@ Voor verdere verkenning:
 Vond je deze gids nuttig? Deel hem dan gerust met anderen die er ook baat bij kunnen hebben!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor Java?**
-   - Een uitgebreide bibliotheek voor e-mailbeheer in Java-toepassingen, met ondersteuning voor diverse protocollen zoals POP3, IMAP en SMTP.
 
-2. **Hoe ga ik om met authenticatiefouten met Aspose.Email?**
-   - Controleer of de opgegeven inloggegevens juist zijn en of uw account toestemming heeft om toegang te krijgen tot de server.
+**Wat is Aspose.Email voor Java?**  
+Een uitgebreide bibliotheek voor e-mailbeheer in Java-toepassingen, met ondersteuning voor diverse protocollen zoals POP3, IMAP en SMTP.
 
-3. **Kan ik Aspose.Email gebruiken zonder licentie?**
-   - Ja, u kunt beginnen met een gratis proeflicentie om de mogelijkheden ervan te evalueren.
+**Hoe ga ik om met authenticatiefouten met Aspose.Email?**  
+Controleer of de opgegeven inloggegevens juist zijn en of uw account toestemming heeft om toegang te krijgen tot de server.
 
-4. **Wordt er in Aspose.Email ondersteuning geboden voor andere e-mailprotocollen?**
-   - Absoluut! Naast POP3 ondersteunt het IMAP en SMTP.
+**Kan ik Aspose.Email gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proeflicentie om de mogelijkheden ervan te evalueren.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email in Java?**
-   - Ontdek de [Aspose-voorbeeldenpagina](https://reference.aspose.com/email/java/) voor verschillende use cases en codefragmenten.
+**Wordt er in Aspose.Email ondersteuning geboden voor andere e-mailprotocollen?**  
+Absoluut! Naast POP3 ondersteunt het IMAP en SMTP.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email in Java?**  
+Ontdek de [Aspose-voorbeeldenpagina](https://reference.aspose.com/email/java/) voor verschillende use cases en codefragmenten.
 
 ## Bronnen
 - **Documentatie:** [Aspose E-maildocumentatie](https://reference.aspose.com/email/java/)

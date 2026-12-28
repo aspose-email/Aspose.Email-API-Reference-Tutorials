@@ -132,20 +132,20 @@ Klaar om dit in de praktijk te brengen? Probeer vandaag nog een eenvoudige imple
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een uitgebreide bibliotheek voor het beheren van e-mailbewerkingen, inclusief validatie, binnen .NET-toepassingen.
+**Wat is Aspose.Email voor .NET?**  
+Een uitgebreide bibliotheek voor het beheren van e-mailbewerkingen, inclusief validatie, binnen .NET-toepassingen.
 
-2. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar om functies te testen voordat u tot aankoop overgaat of een tijdelijke licentie aanschaft.
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar om functies te testen voordat u tot aankoop overgaat of een tijdelijke licentie aanschaft.
 
-3. **Hoe ga ik om met ongeldige e-mailadressen?**
-   - Gebruik de `ValidationResult` object om gedetailleerde foutmeldingen te ontvangen en problemen dienovereenkomstig aan te pakken.
+**Hoe ga ik om met ongeldige e-mailadressen?**  
+Gebruik de `ValidationResult` object om gedetailleerde foutmeldingen te ontvangen en problemen dienovereenkomstig aan te pakken.
 
-4. **Is DNS-opzoeken noodzakelijk tijdens validatie?**
-   - Voor een grondige validatie kunnen DNS-opzoekingen optioneel worden uitgevoerd om het bestaan van het domein te verifiëren.
+**Is DNS-opzoeken noodzakelijk tijdens validatie?**  
+Voor een grondige validatie kunnen DNS-opzoekingen optioneel worden uitgevoerd om het bestaan van het domein te verifiëren.
 
-5. **Wat zijn enkele veelvoorkomende valkuilen bij e-mailvalidatie?**
-   - Het negeren van geïnternationaliseerde domeinen of het niet controleren van wegwerp-e-mailadressen zijn typische vergissingen.
+**Wat zijn enkele veelvoorkomende valkuilen bij e-mailvalidatie?**  
+Het negeren van geïnternationaliseerde domeinen of het niet controleren van wegwerp-e-mailadressen zijn typische vergissingen.
 
 ## Bronnen
 

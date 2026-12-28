@@ -128,16 +128,21 @@ Sau đây là một số trường hợp sử dụng thực tế để tích h�
 Hướng dẫn này bao gồm kết nối với Microsoft Exchange Server và liệt kê các tin nhắn hộp thư đến bằng Aspose.Email cho .NET. Chúng tôi đã hướng dẫn thiết lập thư viện, kết nối với máy chủ và truy xuất thông tin chi tiết về email theo chương trình. Khám phá các tính năng bổ sung như gửi email hoặc quản lý sự kiện lịch bằng Aspose.Email để hiểu sâu hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Đảm bảo thông tin đăng nhập là chính xác và người dùng có đủ quyền cần thiết.
-2. **Tôi phải làm sao nếu không thể kết nối với máy chủ Exchange?**
-   - Kiểm tra kết nối mạng của bạn và xác minh URL máy chủ có thể truy cập được.
-3. **Aspose.Email có thể được sử dụng cho các dịch vụ email khác ngoài Exchange không?**
-   - Có, nó hỗ trợ POP3, IMAP, SMTP và nhiều giao thức khác.
-4. **Có giới hạn số lượng email tôi có thể lấy cùng một lúc không?**
-   - Thư viện sẽ tải tin nhắn theo từng đợt có thể quản lý được để tránh các vấn đề về hiệu suất.
-5. **Làm thế nào để gỡ lỗi sự cố kết nối với Aspose.Email?**
-   - Cho phép ghi nhật ký chi tiết trong ứng dụng của bạn để nắm bắt thông tin chi tiết về lỗi nhằm khắc phục sự cố.
+
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Đảm bảo thông tin đăng nhập là chính xác và người dùng có đủ quyền cần thiết.
+
+**Tôi phải làm sao nếu không thể kết nối với máy chủ Exchange?**  
+Kiểm tra kết nối mạng của bạn và xác minh URL máy chủ có thể truy cập được.
+
+**Aspose.Email có thể được sử dụng cho các dịch vụ email khác ngoài Exchange không?**  
+Có, nó hỗ trợ POP3, IMAP, SMTP và nhiều giao thức khác.
+
+**Có giới hạn số lượng email tôi có thể lấy cùng một lúc không?**  
+Thư viện sẽ tải tin nhắn theo từng đợt có thể quản lý được để tránh các vấn đề về hiệu suất.
+
+**Làm thế nào để gỡ lỗi sự cố kết nối với Aspose.Email?**  
+Cho phép ghi nhật ký chi tiết trong ứng dụng của bạn để nắm bắt thông tin chi tiết về lỗi nhằm khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

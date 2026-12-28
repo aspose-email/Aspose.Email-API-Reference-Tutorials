@@ -143,16 +143,21 @@ Ontdek meer functies van Aspose.Email door de uitgebreide documentatie te raadpl
 Klaar om het uit te proberen? Implementeer wat je vandaag hebt geleerd in een testproject en ontdek de mogelijkheden!
 
 ## FAQ-sectie
-1. **Hoe stel ik Aspose.Email in voor Java als ik Maven niet gebruik?**
-   - Download het JAR-bestand van [Aspose-downloads](https://releases.aspose.com/email/java/) en voeg het toe aan het classpath van uw project.
-2. **Kan ik Aspose.Email voor Java gebruiken met andere e-mailprotocollen, zoals SMTP of POP3?**
-   - Ja, Aspose.Email ondersteunt meerdere protocollen, waaronder SMTP, POP3 en meer.
-3. **Wat is de beste manier om grote hoeveelheden e-mails efficiënt te verwerken?**
-   - Gebruik paginering en optimaliseer sorteerparameters om het geheugengebruik effectief te beheren.
-4. **Hoe kan ik het ophalen van e-mailberichten beveiligen?**
-   - Gebruik SSL/TLS-codering en zorg ervoor dat u de beveiligingsinstellingen in uw browser hebt bijgewerkt. `ImapClient`.
-5. **Wat moet ik doen als ik prestatieproblemen ondervind met Aspose.Email voor Java?**
-   - Controleer het resourcegebruik, optimaliseer configuraties en raadpleeg de [Aspose Forum](https://forum.aspose.com/c/email/10) voor ondersteuning.
+
+**Hoe stel ik Aspose.Email in voor Java als ik Maven niet gebruik?**  
+Download het JAR-bestand van [Aspose-downloads](https://releases.aspose.com/email/java/) en voeg het toe aan het classpath van uw project.
+
+**Kan ik Aspose.Email voor Java gebruiken met andere e-mailprotocollen, zoals SMTP of POP3?**  
+Ja, Aspose.Email ondersteunt meerdere protocollen, waaronder SMTP, POP3 en meer.
+
+**Wat is de beste manier om grote hoeveelheden e-mails efficiënt te verwerken?**  
+Gebruik paginering en optimaliseer sorteerparameters om het geheugengebruik effectief te beheren.
+
+**Hoe kan ik het ophalen van e-mailberichten beveiligen?**  
+Gebruik SSL/TLS-codering en zorg ervoor dat u de beveiligingsinstellingen in uw browser hebt bijgewerkt. `ImapClient`.
+
+**Wat moet ik doen als ik prestatieproblemen ondervind met Aspose.Email voor Java?**  
+Controleer het resourcegebruik, optimaliseer configuraties en raadpleeg de [Aspose Forum](https://forum.aspose.com/c/email/10) voor ondersteuning.
 
 ## Bronnen
 - **Documentatie**: [Aspose Email Java-documentatie](https://reference.aspose.com/email/java/)

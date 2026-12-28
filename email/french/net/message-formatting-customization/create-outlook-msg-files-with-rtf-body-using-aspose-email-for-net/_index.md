@@ -109,16 +109,22 @@ Dans ce tutoriel, vous avez appris à créer des fichiers MSG Outlook avec des c
 Dans les prochaines étapes, explorez les fonctionnalités supplémentaires d’Aspose.Email, telles que la lecture et la modification de fichiers MSG existants ou l’intégration avec d’autres systèmes comme SharePoint ou des bases de données.
 Essayez d’implémenter cette solution dans vos projets pour rationaliser les processus de gestion des e-mails !
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, vous pouvez télécharger une licence temporaire pour explorer toutes ses fonctionnalités sans limitations.
-2. **Comment gérer les pièces jointes lors de la création de fichiers MSG ?**
-   - Utilisez le `Attachments` propriété de `MailMessage` pour ajouter toutes les pièces jointes nécessaires avant de le convertir en `MapiMessage`.
-3. **Aspose.Email est-il compatible avec .NET Core et .NET 5/6 ?**
-   - Oui, Aspose.Email est entièrement compatible avec les versions .NET modernes.
-4. **Quelles sont les limitations de taille de fichier pour les fichiers MSG ?**
-   - Les fichiers MSG peuvent être assez volumineux, mais les limites pratiques dépendent du contenu de l'e-mail et des pièces jointes.
-5. **Puis-je reconvertir des fichiers MSG en HTML ?**
-   - Oui, vous pouvez utiliser les méthodes d'Aspose.Email pour lire les fichiers MSG et extraire leur contenu HTML.
+
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, vous pouvez télécharger une licence temporaire pour explorer toutes ses fonctionnalités sans limitations.
+
+**Comment gérer les pièces jointes lors de la création de fichiers MSG ?**  
+Utilisez le `Attachments` propriété de `MailMessage` pour ajouter toutes les pièces jointes nécessaires avant de le convertir en `MapiMessage`.
+
+**Aspose.Email est-il compatible avec .NET Core et .NET 5/6 ?**  
+Oui, Aspose.Email est entièrement compatible avec les versions .NET modernes.
+
+**Quelles sont les limitations de taille de fichier pour les fichiers MSG ?**  
+Les fichiers MSG peuvent être assez volumineux, mais les limites pratiques dépendent du contenu de l'e-mail et des pièces jointes.
+
+**Puis-je reconvertir des fichiers MSG en HTML ?**  
+Oui, vous pouvez utiliser les méthodes d'Aspose.Email pour lire les fichiers MSG et extraire leur contenu HTML.
+
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
 - [Télécharger Aspose.Email pour .NET](https://releases.aspose.com/email/net/)

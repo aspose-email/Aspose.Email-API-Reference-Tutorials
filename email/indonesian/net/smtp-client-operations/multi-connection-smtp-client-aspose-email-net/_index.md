@@ -180,7 +180,8 @@ Siap untuk menerapkan pengetahuan baru Anda? Pelajari skenario yang lebih komple
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan beberapa koneksi SMTP?**
-   - Beberapa koneksi dapat mengurangi waktu yang dibutuhkan untuk mengirim email bervolume besar dengan memungkinkan pengiriman bersamaan.
-2. **Dapatkah saya menggunakan Aspose.Email untuk aplikasi di luar .NET?**
-   - Ya, Aspose menawarkan pustaka untuk Java, C++, dan platform lainnya, masing-masing dengan fitur serupa.
+**Apa keuntungan menggunakan beberapa koneksi SMTP?**  
+Beberapa koneksi dapat mengurangi waktu yang dibutuhkan untuk mengirim email bervolume besar dengan memungkinkan pengiriman bersamaan.
+
+**Dapatkah saya menggunakan Aspose.Email untuk aplikasi di luar .NET?**  
+Ya, Aspose menawarkan pustaka untuk Java, C++, dan platform lainnya, masing-masing dengan fitur serupa.

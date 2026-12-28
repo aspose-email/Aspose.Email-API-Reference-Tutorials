@@ -166,16 +166,21 @@ En suivant ce guide, vous avez appris à initialiser un client IMAP en toute sé
 Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités de la bibliothèque Aspose.Email ou de l'intégrer à d'autres systèmes comme des plateformes CRM ou de gestion de tickets. Si vous êtes prêt, pourquoi ne pas vous lancer dans l'implémentation de ces solutions dans vos projets ?
 
 ## Section FAQ
-1. **Comment obtenir une licence d'essai gratuite pour Aspose.Email ?**
-   - Visite [Sorties d'Aspose](https://releases.aspose.com/email/java/) pour télécharger la bibliothèque et commencer avec un essai gratuit.
-2. **Quels protocoles de cryptage Aspose.Email prend-il en charge ?**
-   - Il prend en charge TLS et SSLImplicit, entre autres, garantissant une communication par courrier électronique sécurisée.
-3. **Puis-je intégrer Aspose.Email avec d’autres bibliothèques ou frameworks Java ?**
-   - Oui, il s'intègre parfaitement aux frameworks Java populaires comme Spring Boot pour un développement d'applications robuste.
-4. **Comment puis-je résoudre les problèmes de connexion avec le client IMAP ?**
-   - Vérifiez vos paramètres réseau, vérifiez les détails du serveur et assurez-vous que les configurations SSL sont correctes.
-5. **Quels sont les cas d’utilisation courants pour la création de plusieurs messages électroniques par programmation ?**
-   - Notifications en masse, campagnes marketing, automatisation du support client et personnalisation des e-mails basée sur les données.
+
+**Comment obtenir une licence d'essai gratuite pour Aspose.Email ?**  
+Visite [Sorties d'Aspose](https://releases.aspose.com/email/java/) pour télécharger la bibliothèque et commencer avec un essai gratuit.
+
+**Quels protocoles de cryptage Aspose.Email prend-il en charge ?**  
+Il prend en charge TLS et SSLImplicit, entre autres, garantissant une communication par courrier électronique sécurisée.
+
+**Puis-je intégrer Aspose.Email avec d’autres bibliothèques ou frameworks Java ?**  
+Oui, il s'intègre parfaitement aux frameworks Java populaires comme Spring Boot pour un développement d'applications robuste.
+
+**Comment puis-je résoudre les problèmes de connexion avec le client IMAP ?**  
+Vérifiez vos paramètres réseau, vérifiez les détails du serveur et assurez-vous que les configurations SSL sont correctes.
+
+**Quels sont les cas d’utilisation courants pour la création de plusieurs messages électroniques par programmation ?**  
+Notifications en masse, campagnes marketing, automatisation du support client et personnalisation des e-mails basée sur les données.
 
 ## Ressources
 Pour obtenir de l'aide et des informations plus détaillées :

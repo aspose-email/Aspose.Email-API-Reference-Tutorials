@@ -171,20 +171,20 @@ Siguiendo este tutorial, ha aprendido a conectarse eficazmente a un servidor Exc
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación?**  
-   Asegúrese de que sus credenciales sean correctas y que su cuenta tenga acceso a EWS.
+**¿Cómo manejo los errores de autenticación?**  
+Asegúrese de que sus credenciales sean correctas y que su cuenta tenga acceso a EWS.
 
-2. **¿Puedo obtener mensajes de subcarpetas?**  
-   Sí, especifique la URI de la carpeta en `ListMessages` método.
+**¿Puedo obtener mensajes de subcarpetas?**  
+Sí, especifique la URI de la carpeta en `ListMessages` método.
 
-3. **¿Qué pasa si se agota el tiempo de conexión?**  
-   Verifique la conectividad de la red y considere aumentar la configuración de tiempo de espera.
+**¿Qué pasa si se agota el tiempo de conexión?**  
+Verifique la conectividad de la red y considere aumentar la configuración de tiempo de espera.
 
-4. **¿Cómo filtro correos electrónicos por fecha o remitente?**  
-   Utilice las opciones de filtrado de EWS para limitar la lista antes de recuperar los mensajes.
+**¿Cómo filtro correos electrónicos por fecha o remitente?**  
+Utilice las opciones de filtrado de EWS para limitar la lista antes de recuperar los mensajes.
 
-5. **¿Aspose.Email es compatible con todas las versiones .NET?**  
-   Sí, es compatible con una variedad de marcos .NET desde la versión 2.0 en adelante.
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Sí, es compatible con una variedad de marcos .NET desde la versión 2.0 en adelante.
 
 ## Recursos
 

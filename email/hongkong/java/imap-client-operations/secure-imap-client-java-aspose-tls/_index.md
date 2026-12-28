@@ -133,20 +133,20 @@ imapClient.setUseMultiConnection(MultiConnectionMode.Enable);
 
 ## 常見問題部分
 
-1. **如何驗證我的伺服器是否支援 TLS？**
-   - 請向您的電子郵件提供者或伺服器文件查詢支援的協定和連接埠。
+**如何驗證我的伺服器是否支援 TLS？**  
+請向您的電子郵件提供者或伺服器文件查詢支援的協定和連接埠。
 
-2. **如果遇到身份驗證錯誤該怎麼辦？**
-   - 確保憑證正確且與其他 IMAP 用戶端（如 Thunderbird 或 Outlook）使用的憑證相符。
+**如果遇到身份驗證錯誤該怎麼辦？**  
+確保憑證正確且與其他 IMAP 用戶端（如 Thunderbird 或 Outlook）使用的憑證相符。
 
-3. **我可以進一步自訂安全選項嗎？**
-   - 是的，探索 `SecurityOptions` 根據特定的伺服器要求微調您的連線設定。
+**我可以進一步自訂安全選項嗎？**  
+是的，探索 `SecurityOptions` 根據特定的伺服器要求微調您的連線設定。
 
-4. **為什麼多連接模式對效能很重要？**
-   - 它允許同時獲取多封電子郵件，減少等待時間並提高處理大量電子郵件資料的應用程式的吞吐量。
+**為什麼多連接模式對效能很重要？**  
+它允許同時獲取多封電子郵件，減少等待時間並提高處理大量電子郵件資料的應用程式的吞吐量。
 
-5. **如果我需要不同版本的 Aspose.Email 怎麼辦？**
-   - 訪問 [Aspose 下載](https://releases.aspose.com/email/java/) 頁面來尋找其他版本或檢查其更新 [購買頁面](https://purchase。aspose.com/buy).
+**如果我需要不同版本的 Aspose.Email 怎麼辦？**  
+訪問 [Aspose 下載](https://releases.aspose.com/email/java/) 頁面來尋找其他版本或檢查其更新 [購買頁面](https://purchase。aspose.com/buy).
 
 ## 資源
 

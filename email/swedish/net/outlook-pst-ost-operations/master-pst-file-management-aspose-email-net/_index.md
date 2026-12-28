@@ -141,20 +141,20 @@ Vid det här laget bör du ha en gedigen förståelse för hur man hanterar PST-
 
 ## FAQ-sektion
 
-1. **Vad är en PST-fil?**
-   - En PST-fil (Personal Storage Table) lagrar e-postmeddelanden, kontakter och kalenderhändelser för Microsoft Outlook.
+**Vad är en PST-fil?**  
+En PST-fil (Personal Storage Table) lagrar e-postmeddelanden, kontakter och kalenderhändelser för Microsoft Outlook.
 
-2. **Kan Aspose.Email hantera stora PST-filer?**
-   - Ja, den hanterar stora filer effektivt med optimerad minnesanvändning.
+**Kan Aspose.Email hantera stora PST-filer?**  
+Ja, den hanterar stora filer effektivt med optimerad minnesanvändning.
 
-3. **Finns det stöd för andra e-postformat?**
-   - Absolut! Aspose.Email stöder olika format som EML, MSG och mer.
+**Finns det stöd för andra e-postformat?**  
+Absolut! Aspose.Email stöder olika format som EML, MSG och mer.
 
-4. **Hur felsöker jag problem vid inläsning av PST-filer?**
-   - Se till att filsökvägen är korrekt och att ditt system har tillräcklig behörighet för att komma åt filen.
+**Hur felsöker jag problem vid inläsning av PST-filer?**  
+Se till att filsökvägen är korrekt och att ditt system har tillräcklig behörighet för att komma åt filen.
 
-5. **Kan uppdateringar ångras?**
-   - Även om uppdateringar vanligtvis är permanenta, kan det vara bra att säkerhetskopiera dem innan man gör ändringar om det behövs.
+**Kan uppdateringar ångras?**  
+Även om uppdateringar vanligtvis är permanenta, kan det vara bra att säkerhetskopiera dem innan man gör ändringar om det behövs.
 
 ## Resurser
 

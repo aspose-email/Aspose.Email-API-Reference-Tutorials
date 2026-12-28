@@ -145,16 +145,21 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 ## 常見問題部分
 
 ### 常見問題：
-1. **什麼是 Zimbra TGZ 格式？**
-   - Zimbra 伺服器用於儲存電子郵件的專有存檔格式。
-2. **如何有效處理大型 TGZ 檔案？**
-   - 批次處理訊息或使用非同步方法。
-3. **Aspose.Email 除了可以讀取 Zimbra TGZ 之外的其他電子郵件格式嗎？**
-   - 是的，它支援多種格式，包括 PST、OST 和 MSG。
-4. **如果我在閱讀檔案時遇到錯誤怎麼辦？**
-   - 驗證檔案路徑的準確性、檢查存取權限並查看異常訊息以取得見解。
-5. **是否為 Aspose.Email 用戶提供支援？**
-   - 是的，可以獲得協助 [Aspose 的論壇](https://forum。aspose.com/c/email/10).
+
+**什麼是 Zimbra TGZ 格式？**  
+Zimbra 伺服器用於儲存電子郵件的專有存檔格式。
+
+**如何有效處理大型 TGZ 檔案？**  
+批次處理訊息或使用非同步方法。
+
+**Aspose.Email 除了可以讀取 Zimbra TGZ 之外的其他電子郵件格式嗎？**  
+是的，它支援多種格式，包括 PST、OST 和 MSG。
+
+**如果我在閱讀檔案時遇到錯誤怎麼辦？**  
+驗證檔案路徑的準確性、檢查存取權限並查看異常訊息以取得見解。
+
+**是否為 Aspose.Email 用戶提供支援？**  
+是的，可以獲得協助 [Aspose 的論壇](https://forum。aspose.com/c/email/10).
 
 ## 資源
 

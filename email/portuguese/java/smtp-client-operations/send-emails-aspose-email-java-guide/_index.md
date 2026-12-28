@@ -136,16 +136,21 @@ Neste tutorial, você aprendeu a configurar o Aspose.Email para Java, configurar
 Os próximos passos podem incluir explorar recursos adicionais da biblioteca Aspose.Email ou integrar com outros sistemas, como bancos de dados, para geração de conteúdo dinâmico de e-mail.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com anexos grandes em e-mails?**
-   - Use as funcionalidades de gerenciamento de anexos do Aspose.Email para codificar e anexar arquivos com eficiência.
-2. **Posso enviar e-mails em formato HTML?**
-   - Sim, defina o `MailMessage.isBodyHtml` propriedade para `true` inclua seu conteúdo HTML.
-3. **E se meu servidor SMTP exigir SSL/TLS?**
-   - Configurar `SmtpClient` com `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **Como gerencio cotas de e-mail?**
-   - Monitore seu uso de SMTP e implemente verificações para permanecer dentro dos limites, possivelmente usando webhooks para alertas.
-5. **O Aspose.Email pode manipular modelos de e-mail?**
-   - Sim, utilize os recursos da biblioteca para carregar e preencher modelos com dados dinâmicos antes de enviar.
+
+**Como lidar com anexos grandes em e-mails?**  
+Use as funcionalidades de gerenciamento de anexos do Aspose.Email para codificar e anexar arquivos com eficiência.
+
+**Posso enviar e-mails em formato HTML?**  
+Sim, defina o `MailMessage.isBodyHtml` propriedade para `true` inclua seu conteúdo HTML.
+
+**E se meu servidor SMTP exigir SSL/TLS?**  
+Configurar `SmtpClient` com `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**Como gerencio cotas de e-mail?**  
+Monitore seu uso de SMTP e implemente verificações para permanecer dentro dos limites, possivelmente usando webhooks para alertas.
+
+**O Aspose.Email pode manipular modelos de e-mail?**  
+Sim, utilize os recursos da biblioteca para carregar e preencher modelos com dados dinâmicos antes de enviar.
 
 ## Recursos
 - [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)

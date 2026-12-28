@@ -176,11 +176,15 @@ Ha completado con éxito la inicialización de un cliente POP3, el listado de me
 ¿Listo para implementar esta solución? Visita [Página de descarga de Aspose](https://releases.aspose.com/email/java/) ¡Para empezar!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es POP3 y por qué usarlo con Java?**
-   POP3 (Protocolo de Oficina Postal 3) permite a los clientes de correo electrónico recuperar mensajes de un servidor. El uso de Aspose.Email en Java proporciona métodos robustos y seguros para la gestión programática de correos electrónicos.
-2. **¿Puedo obtener todos los correos electrónicos a la vez utilizando números de secuencia o identificaciones únicas?**
-   Sí, puedes agrupar solicitudes según los identificadores disponibles para obtener varios correos electrónicos simultáneamente, pero ten en cuenta las limitaciones de memoria y de red.
-3. **¿Cuáles son las limitaciones de POP3 en comparación con IMAP?**
-   A diferencia de IMAP, POP3 normalmente se utiliza para descargar mensajes sin mantener una conexión con el servidor; no admite la sincronización de carpetas ni la transmisión de mensajes entre dispositivos.
-4. **¿Cómo puedo gestionar los errores durante la obtención de correo electrónico?**
-   Implemente bloques try-catch en sus operaciones de red para manejar con elegancia las excepciones y registrar detalles de errores para la resolución de problemas.
+
+**¿Qué es POP3 y por qué usarlo con Java?**  
+POP3 (Protocolo de Oficina Postal 3) permite a los clientes de correo electrónico recuperar mensajes de un servidor. El uso de Aspose.Email en Java proporciona métodos robustos y seguros para la gestión programática de correos electrónicos.
+
+**¿Puedo obtener todos los correos electrónicos a la vez utilizando números de secuencia o identificaciones únicas?**  
+Sí, puedes agrupar solicitudes según los identificadores disponibles para obtener varios correos electrónicos simultáneamente, pero ten en cuenta las limitaciones de memoria y de red.
+
+**¿Cuáles son las limitaciones de POP3 en comparación con IMAP?**  
+A diferencia de IMAP, POP3 normalmente se utiliza para descargar mensajes sin mantener una conexión con el servidor; no admite la sincronización de carpetas ni la transmisión de mensajes entre dispositivos.
+
+**¿Cómo puedo gestionar los errores durante la obtención de correo electrónico?**  
+Implemente bloques try-catch en sus operaciones de red para manejar con elegancia las excepciones y registrar detalles de errores para la resolución de problemas.

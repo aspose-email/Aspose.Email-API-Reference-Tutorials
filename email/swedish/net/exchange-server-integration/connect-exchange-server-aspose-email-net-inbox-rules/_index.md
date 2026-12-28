@@ -146,16 +146,21 @@ Utforska vidare genom att anpassa regler baserat på mer komplexa villkor eller 
 **Uppmaning till handling:** Försök att implementera dessa lösningar i din miljö för att se fördelarna på första hand!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek som möjliggör e-posthanteringsuppgifter, inklusive att skicka, ta emot och organisera e-postmeddelanden via Exchange-servrar.
-2. **Kan jag ansluta till vilken Exchange-server som helst med den här metoden?**
-   - Ja, så länge du har rätt inloggningsuppgifter och URL.
-3. **Hur hanterar jag autentiseringsfel när jag ansluter till servern?**
-   - Dubbelkolla ditt användarnamn, lösenord, domän och nätverksanslutning.
-4. **Vilka är några vanliga problem med regelskapande?**
-   - Säkerställ att mapp-ID:n finns; verifiera att villkoren är korrekt konfigurerade enligt e-postinnehåll eller avsändare.
-5. **Finns det en gräns för hur många regler jag kan skapa?**
-   - Även om Aspose.Email inte har några begränsningar, kontrollera din Exchange-servers policy för eventuella begränsningar.
+
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek som möjliggör e-posthanteringsuppgifter, inklusive att skicka, ta emot och organisera e-postmeddelanden via Exchange-servrar.
+
+**Kan jag ansluta till vilken Exchange-server som helst med den här metoden?**  
+Ja, så länge du har rätt inloggningsuppgifter och URL.
+
+**Hur hanterar jag autentiseringsfel när jag ansluter till servern?**  
+Dubbelkolla ditt användarnamn, lösenord, domän och nätverksanslutning.
+
+**Vilka är några vanliga problem med regelskapande?**  
+Säkerställ att mapp-ID:n finns; verifiera att villkoren är korrekt konfigurerade enligt e-postinnehåll eller avsändare.
+
+**Finns det en gräns för hur många regler jag kan skapa?**  
+Även om Aspose.Email inte har några begränsningar, kontrollera din Exchange-servers policy för eventuella begränsningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

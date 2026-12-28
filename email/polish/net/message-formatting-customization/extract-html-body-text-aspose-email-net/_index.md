@@ -124,16 +124,20 @@ Gotowy, aby rozwinąć swój projekt? Odkryj więcej funkcji w [Dokumentacja Asp
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email .NET?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie plikami i wiadomościami e-mail, w tym ich odczytywanie, zapisywanie i modyfikowanie.
-2. **Jak uwzględnić adresy URL w wyodrębnionym tekście?**
-   - Ustaw parametr na true podczas wywoływania `GetHtmlBodyText`.
-3. **Czy mogę wyodrębnić zwykły tekst z wielu wiadomości e-mail jednocześnie?**
-   - Tak, przetwarzaj każdy plik wiadomości e-mail osobno lub w celu zwiększenia wydajności wykorzystaj techniki przetwarzania równoległego.
-4. **Co się stanie, jeśli moje prawo jazdy będzie nieważne?**
-   - Do momentu zastosowania ważnej licencji będziesz mógł korzystać wyłącznie z funkcji wersji próbnej.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email?**
-   - Odwiedź [Repozytorium Aspose.Email GitHub](https://github.com/aspose-email/Aspose.Email-for-.NET) aby uzyskać przykłady kodu i samouczki.
+**Do czego służy Aspose.Email .NET?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie plikami i wiadomościami e-mail, w tym ich odczytywanie, zapisywanie i modyfikowanie.
+
+**Jak uwzględnić adresy URL w wyodrębnionym tekście?**  
+Ustaw parametr na true podczas wywoływania `GetHtmlBodyText`.
+
+**Czy mogę wyodrębnić zwykły tekst z wielu wiadomości e-mail jednocześnie?**  
+Tak, przetwarzaj każdy plik wiadomości e-mail osobno lub w celu zwiększenia wydajności wykorzystaj techniki przetwarzania równoległego.
+
+**Co się stanie, jeśli moje prawo jazdy będzie nieważne?**  
+Do momentu zastosowania ważnej licencji będziesz mógł korzystać wyłącznie z funkcji wersji próbnej.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email?**  
+Odwiedź [Repozytorium Aspose.Email GitHub](https://github.com/aspose-email/Aspose.Email-for-.NET) aby uzyskać przykłady kodu i samouczki.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

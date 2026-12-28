@@ -134,20 +134,20 @@ Agora você domina a criação e o envio de e-mails com notificações de entreg
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca poderosa para manipular a criação e o gerenciamento de e-mails programaticamente em aplicativos .NET.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca poderosa para manipular a criação e o gerenciamento de e-mails programaticamente em aplicativos .NET.
 
-2. **Como lidar com entregas de e-mail com falha?**
-   - Utilize as opções de notificação de entrega definidas em seu `MailMessage` para alertá-lo sobre falhas.
+**Como lidar com entregas de e-mail com falha?**  
+Utilize as opções de notificação de entrega definidas em seu `MailMessage` para alertá-lo sobre falhas.
 
-3. **Posso enviar e-mails em massa usando o Aspose.Email?**
-   - Sim, configure seu cliente SMTP para envio em lote e gerencie recursos com eficiência.
+**Posso enviar e-mails em massa usando o Aspose.Email?**  
+Sim, configure seu cliente SMTP para envio em lote e gerencie recursos com eficiência.
 
-4. **Para que são usados os cabeçalhos MIME?**
-   - Eles fornecem informações adicionais sobre o e-mail, como notificações de entrega ou metadados personalizados.
+**Para que são usados os cabeçalhos MIME?**  
+Eles fornecem informações adicionais sobre o e-mail, como notificações de entrega ou metadados personalizados.
 
-5. **Como faço para obter uma avaliação gratuita do Aspose.Email?**
-   - Visite o site deles para solicitar uma licença temporária para fins de avaliação.
+**Como faço para obter uma avaliação gratuita do Aspose.Email?**  
+Visite o site deles para solicitar uma licença temporária para fins de avaliação.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)

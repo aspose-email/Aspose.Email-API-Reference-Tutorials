@@ -160,16 +160,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách kết nối với E
 Để tiếp tục hành trình của bạn với Aspose.Email, hãy khám phá các tính năng khác như tích hợp lịch hoặc xử lý tệp đính kèm. Chúng tôi khuyến khích bạn triển khai các giải pháp này trong các dự án của mình và xem chúng nâng cao hiệu quả như thế nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập môi trường sử dụng Aspose.Email?**
-   - Cài đặt thư viện thông qua .NET CLI hoặc Package Manager Console như đã trình bày trước đó và đảm bảo bạn có quyền truy cập vào máy chủ Exchange có bật EWS.
-2. **Tôi có thể kết nối với bất kỳ phiên bản nào của Exchange Server không?**
-   - Có, nhưng hãy đảm bảo máy chủ của bạn hỗ trợ EWS và đáp ứng mọi yêu cầu cụ thể về xác thực và kết nối.
-3. **Một số vấn đề thường gặp khi kết nối với EWS là gì?**
-   - Thông tin đăng nhập không chính xác hoặc hạn chế mạng có thể ngăn kết nối thành công. Đảm bảo tất cả thông tin chi tiết đều chính xác và tham khảo bộ phận CNTT của bạn nếu cần.
-4. **Làm thế nào để khắc phục lỗi truy vấn trong ExchangeQueryBuilder?**
-   - Kiểm tra lại các tiêu chí đã đặt ra trong `ExchangeQueryBuilder` để phát hiện bất kỳ lỗi cú pháp hoặc vấn đề logic nào có thể gây ra kết quả không mong muốn.
-5. **Người dùng Aspose.Email có được hỗ trợ không?**
-   - Vâng, hãy ghé thăm [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được trợ giúp giải đáp các câu hỏi cụ thể hoặc hỗ trợ khắc phục sự cố.
+
+**Làm thế nào để thiết lập môi trường sử dụng Aspose.Email?**  
+Cài đặt thư viện thông qua .NET CLI hoặc Package Manager Console như đã trình bày trước đó và đảm bảo bạn có quyền truy cập vào máy chủ Exchange có bật EWS.
+
+**Tôi có thể kết nối với bất kỳ phiên bản nào của Exchange Server không?**  
+Có, nhưng hãy đảm bảo máy chủ của bạn hỗ trợ EWS và đáp ứng mọi yêu cầu cụ thể về xác thực và kết nối.
+
+**Một số vấn đề thường gặp khi kết nối với EWS là gì?**  
+Thông tin đăng nhập không chính xác hoặc hạn chế mạng có thể ngăn kết nối thành công. Đảm bảo tất cả thông tin chi tiết đều chính xác và tham khảo bộ phận CNTT của bạn nếu cần.
+
+**Làm thế nào để khắc phục lỗi truy vấn trong ExchangeQueryBuilder?**  
+Kiểm tra lại các tiêu chí đã đặt ra trong `ExchangeQueryBuilder` để phát hiện bất kỳ lỗi cú pháp hoặc vấn đề logic nào có thể gây ra kết quả không mong muốn.
+
+**Người dùng Aspose.Email có được hỗ trợ không?**  
+Vâng, hãy ghé thăm [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được trợ giúp giải đáp các câu hỏi cụ thể hoặc hỗ trợ khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

@@ -167,11 +167,15 @@ Mesajları belirli kriterlere göre taşıyarak mesaj organizasyonunu otomatikle
 Bu kapsamlı kılavuz, Aspose.Email for Java kullanarak bir Exchange Server'ı bağlama ve yönetme adımlarını size sağladı. Bu talimatları izleyerek, uygulamanızın e-posta yönetimi yeteneklerini önemli ölçüde geliştirebilirsiniz.
 Sonraki adımlar arasında Aspose.Email kütüphanesinin daha gelişmiş özelliklerini keşfetmek ve onu iş akışınızdaki diğer sistemlerle entegre etmek yer alır. Daha derine dalmaya hazır mısınız? [Aspose belgeleri](https://reference.aspose.com/email/java/) Daha fazla bilgi için!
 ## SSS Bölümü
-1. **Bağlantı sorunlarını nasıl giderebilirim?**
-   - Doğru sunucu URI'sini, kullanıcı adını, parolayı ve etki alanını sağlayın.
-2. **Aspose.Email büyük posta kutularını yönetebilir mi?**
-   - Evet, ancak büyük veri kümeleri için performans iyileştirmelerini göz önünde bulundurun.
-3. **Üretim amaçlı kullanım için lisans gereksinimleri nelerdir?**
-   - Sınırlama olmaksızın tam işlevsellik için geçerli bir satın alma veya geçici lisans gereklidir.
-4. **Java 16 kesin bir gereklilik mi?**
-   - Önerilirken, JDK sürümünüzle uyumluluğunu kontrol edin.
+
+**Bağlantı sorunlarını nasıl giderebilirim?**  
+Doğru sunucu URI'sini, kullanıcı adını, parolayı ve etki alanını sağlayın.
+
+**Aspose.Email büyük posta kutularını yönetebilir mi?**  
+Evet, ancak büyük veri kümeleri için performans iyileştirmelerini göz önünde bulundurun.
+
+**Üretim amaçlı kullanım için lisans gereksinimleri nelerdir?**  
+Sınırlama olmaksızın tam işlevsellik için geçerli bir satın alma veya geçici lisans gereklidir.
+
+**Java 16 kesin bir gereklilik mi?**  
+Önerilirken, JDK sürümünüzle uyumluluğunu kontrol edin.

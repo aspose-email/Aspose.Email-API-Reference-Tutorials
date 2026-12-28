@@ -141,16 +141,21 @@ Ora hai imparato come connetterti a un server IMAP utilizzando Aspose.Email per 
 
 ## Sezione FAQ
 ### Domande frequenti sulla connessione a un server IMAP con Java
-1. **Qual è il modo migliore per gestire gli errori di connessione?**
-   - Implementare la logica di ripetizione e registrare messaggi di errore dettagliati per la risoluzione dei problemi.
-2. **Posso utilizzare Aspose.Email per Java in un'applicazione commerciale?**
-   - Sì, ma devi ottenere una licenza valida da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
-3. **Come posso gestire in modo efficiente grandi volumi di email?**
-   - Utilizzare l'elaborazione batch e le operazioni asincrone per gestire il carico in modo efficace.
-4. **Quali misure di sicurezza dovrei prendere in considerazione quando mi connetto a un server IMAP?**
-   - Utilizzare sempre SSL/TLS per la crittografia e seguire le best practice per la gestione delle credenziali.
-5. **È possibile integrare Aspose.Email con altri framework Java?**
-   - Sì, puoi integrarlo perfettamente con framework come Spring o Hibernate per funzionalità avanzate.
+
+**Qual è il modo migliore per gestire gli errori di connessione?**  
+Implementare la logica di ripetizione e registrare messaggi di errore dettagliati per la risoluzione dei problemi.
+
+**Posso utilizzare Aspose.Email per Java in un'applicazione commerciale?**  
+Sì, ma devi ottenere una licenza valida da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
+
+**Come posso gestire in modo efficiente grandi volumi di email?**  
+Utilizzare l'elaborazione batch e le operazioni asincrone per gestire il carico in modo efficace.
+
+**Quali misure di sicurezza dovrei prendere in considerazione quando mi connetto a un server IMAP?**  
+Utilizzare sempre SSL/TLS per la crittografia e seguire le best practice per la gestione delle credenziali.
+
+**È possibile integrare Aspose.Email con altri framework Java?**  
+Sì, puoi integrarlo perfettamente con framework come Spring o Hibernate per funzionalità avanzate.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)

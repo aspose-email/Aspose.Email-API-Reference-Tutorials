@@ -144,20 +144,20 @@ Készen áll arra, hogy ezeket a megoldásokat megvalósítsa projektjében? Fed
 
 ## GYIK szekció
 
-**1. kérdés: Mi a .NET minimális verziója az Aspose.Email használatához?**
-- A1: Legalább .NET Framework 4.5 vagy .NET Core 2.0.
+**1. kérdés: Mi a .NET minimális verziója az Aspose.Email használatához?**  
+Legalább .NET Framework 4.5 vagy .NET Core 2.0.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**
-- A2: Ellenőrizze a hitelesítő adatok és a domain pontosságát, valamint a hálózati kapcsolatot.
+**2. kérdés: Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**  
+Ellenőrizze a hitelesítő adatok és a domain pontosságát, valamint a hálózati kapcsolatot.
 
-**3. kérdés: Küldhetek melléklettel ellátott e-maileket az Aspose.Email for .NET használatával?**
-- V3: Igen, adjunk hozzá fájlokat a `Attachments` egy gyűjtemény `MailMessage`.
+**3. kérdés: Küldhetek melléklettel ellátott e-maileket az Aspose.Email for .NET használatával?**  
+Igen, adjunk hozzá fájlokat a `Attachments` egy gyűjtemény `MailMessage`.
 
-**4. kérdés: Lehetséges ez a megoldás integrálni egy ASP.NET Core webes alkalmazásba?**
-- V4: Teljesen! Ez a beállítás bármilyen .NET környezetben működik, beleértve az ASP.NET Core-t is.
+**4. kérdés: Lehetséges ez a megoldás integrálni egy ASP.NET Core webes alkalmazásba?**  
+Teljesen! Ez a beállítás bármilyen .NET környezetben működik, beleértve az ASP.NET Core-t is.
 
-**5. kérdés: Hogyan kezelhetem a több címzettet e-mailek küldésekor?**
-- A5: Használjon pontosvesszővel elválasztott karakterláncot, vagy adja hozzá az egyes címzetteket a következővel: `msg.To.Add()` módszer.
+**5. kérdés: Hogyan kezelhetem a több címzettet e-mailek küldésekor?**  
+Használjon pontosvesszővel elválasztott karakterláncot, vagy adja hozzá az egyes címzetteket a következővel: `msg.To.Add()` módszer.
 
 ## Erőforrás
 

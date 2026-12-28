@@ -155,20 +155,20 @@ Most már elsajátítottad az e-mailek TNEF formátumban történő küldését 
 
 ## GYIK szekció
 
-1. **Mi az a TNEF?**
-   - A TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet az Outlook használ gazdag tartalmú mellékletek küldésére.
-   
-2. **Használhatom az Aspose.Emailt más .NET keretrendszerekkel?**
-   - Igen, győződjön meg a kompatibilitásról az Ön által használt .NET verzióval.
+**Mi az a TNEF?**  
+A TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet az Outlook használ gazdag tartalmú mellékletek küldésére.
 
-3. **Hogyan kezelhetem az e-mail titkosítást TNEF formátummal?**
-   - Használd a `SecurityOptions` ingatlan a `SmtpClient` a biztonsági beállítások konfigurálásához.
+**Használhatom az Aspose.Emailt más .NET keretrendszerekkel?**  
+Igen, győződjön meg a kompatibilitásról az Ön által használt .NET verzióval.
 
-4. **Mi van, ha az SMTP-kiszolgálóm nem támogatja a TNEF formátumot?**
-   - Lehet, hogy másik szervert kell választania, vagy módosítania kell az alkalmazás funkcióit.
+**Hogyan kezelhetem az e-mail titkosítást TNEF formátummal?**  
+Használd a `SecurityOptions` ingatlan a `SmtpClient` a biztonsági beállítások konfigurálásához.
 
-5. **Hogyan oldhatom meg az Aspose.Email for .NET gyakori problémáit?**
-   - Lásd a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért és hibaelhárítási tippekért.
+**Mi van, ha az SMTP-kiszolgálóm nem támogatja a TNEF formátumot?**  
+Lehet, hogy másik szervert kell választania, vagy módosítania kell az alkalmazás funkcióit.
+
+**Hogyan oldhatom meg az Aspose.Email for .NET gyakori problémáit?**  
+Lásd a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért és hibaelhárítási tippekért.
 
 ## Erőforrás
 

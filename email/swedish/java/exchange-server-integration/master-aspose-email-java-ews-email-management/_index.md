@@ -157,20 +157,20 @@ I den här handledningen har du lärt dig hur du ansluter till Microsoft Exchang
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Besök [Asposes licenssida](https://purchase.aspose.com/temporary-license/) att ansöka om en gratis provlicens.
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [Asposes licenssida](https://purchase.aspose.com/temporary-license/) att ansöka om en gratis provlicens.
 
-2. **Kan jag använda Aspose.Email med andra e-postservrar förutom Exchange?**
-   - Ja, Aspose.Email stöder olika protokoll inklusive IMAP, POP3 och SMTP utöver EWS.
+**Kan jag använda Aspose.Email med andra e-postservrar förutom Exchange?**  
+Ja, Aspose.Email stöder olika protokoll inklusive IMAP, POP3 och SMTP utöver EWS.
 
-3. **Vad ska jag göra om jag stöter på anslutningsproblem?**
-   - Verifiera nätverksinställningar, se till att korrekta inloggningsuppgifter används och kontrollera brandväggskonfigurationer som kan blockera åtkomst till serverns URL.
+**Vad ska jag göra om jag stöter på anslutningsproblem?**  
+Verifiera nätverksinställningar, se till att korrekta inloggningsuppgifter används och kontrollera brandväggskonfigurationer som kan blockera åtkomst till serverns URL.
 
-4. **Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**
-   - Använd paging- eller batchbehandlingstekniker som tillhandahålls av Aspose.Email för att hantera minnesanvändningen effektivt.
+**Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**  
+Använd paging- eller batchbehandlingstekniker som tillhandahålls av Aspose.Email för att hantera minnesanvändningen effektivt.
 
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Email för Java?**
-   - Utforska omfattande [dokumentation](https://reference.aspose.com/email/java/) och communityforum för ytterligare vägledning.
+**Var kan jag hitta fler resurser om hur man använder Aspose.Email för Java?**  
+Utforska omfattande [dokumentation](https://reference.aspose.com/email/java/) och communityforum för ytterligare vägledning.
 
 ## Resurser
 - Dokumentation: [Aspose e-post Java-referens](https://reference.aspose.com/email/java/)

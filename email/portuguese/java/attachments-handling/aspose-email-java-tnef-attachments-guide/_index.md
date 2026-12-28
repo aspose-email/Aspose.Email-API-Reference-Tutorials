@@ -238,21 +238,19 @@ A2: Sim, você pode começar com um teste gratuito. Contudo, a versão de avalia
 A3: Aspose.Email suporta conversão entre a maioria dos formatos populares—including EML, MSG e MHTML—but verify specific format support in the [documentation](https://reference.aspose.com/email/java/).
 
 **Q4: Como soluciono erros de arquivo não encontrado com o Aspose.Email?**  
-A5: Verifique se os caminhos de arquivo que você passa para a API estão corretos, se os arquivos existem e se o processo em execução tem permissões de leitura/escrita para esses diretórios.
+A4: Verifique se os caminhos de arquivo que você passa para a API estão corretos, se os arquivos existem e se o processo em execução tem permissões de leitura/escrita para esses diretórios.
 
 **Q5: Qual é a melhor forma de lidar com anexos grandes usando o Aspose.Email?**  
 A5: Processe anexos em streams ou blocos menores e sempre feche os streams prontamente. Isso reduz a pressão de memória e previne `OutOfMemoryError`.
 
-## Perguntas frequentes (adicionais)
+**Q6: O Aspose.Email remove automaticamente o TNEF ao converter para EML?**  
+A6: Não. Por padrão, os dados TNEF são preservados. Você pode controlar esse comportamento com `MailConversionOptions.setConvertAsTnef`.
 
-**Q: O Aspose.Email remove automaticamente o TNEF ao converter para EML?**  
-A: Não. Por padrão, os dados TNEF são preservados. Você pode controlar esse comportamento com `MailConversionOptions.setConvertAsTnef`.
+**Q7: Posso listar programaticamente todos os anexos em uma mensagem carregada?**  
+A7: Sim—use `mail.getAttachments()` que retorna uma coleção que pode ser iterada.
 
-**Q: Posso listar programaticamente todos os anexos em uma mensagem carregada?**  
-A: Sim—use `mail.getAttachments()` que retorna uma coleção que pode ser iterada.
-
-**Q: Existe uma forma de converter arquivos .msg para .eml em lote em uma única execução?**  
-A: Absolutamente. Percorra os arquivos, aplique as etapas de conversão mostradas acima e salve cada resultado.
+**Q8: Existe uma forma de converter arquivos .msg para .eml em lote em uma única execução?**  
+A8: Absolutamente. Percorra os arquivos, aplique as etapas de conversão mostradas acima e salve cada resultado.
 
 **Recursos relacionados:** [Documentação Aspose Email Java](https://reference.aspose.com/email/java/) | [Lançamentos do Aspose Email Java](https://releases.aspose.com/email/java/) | [Comprar Aspose.Email para Java](https://purchase.aspose.com/buy) | Baixe uma licença temporária na página de lançamentos do Aspose.Email Java: [Lançamentos do Aspose.Email Java](https://releases.aspose.com/email/java/).
 

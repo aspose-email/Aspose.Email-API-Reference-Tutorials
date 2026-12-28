@@ -119,20 +119,21 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbin
 Sind Sie bereit, Ihre Integrationsfähigkeiten auf die nächste Stufe zu heben? Implementieren Sie diese Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wie behebe ich Verbindungsprobleme mit EWS mithilfe von Aspose.Email?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen und URIs korrekt sind, und überprüfen Sie die Netzwerkkonnektivität.
 
-2. **Kann ich auch private Verteilerlisten erweitern?**
-   - Ja, verwenden `ExpandDistributionList` für öffentliche und private Listen, wenn Sie über die erforderlichen Berechtigungen verfügen.
+**Wie behebe ich Verbindungsprobleme mit EWS mithilfe von Aspose.Email?**  
+Stellen Sie sicher, dass die Anmeldeinformationen und URIs korrekt sind, und überprüfen Sie die Netzwerkkonnektivität.
 
-3. **Welche Fehler treten häufig beim Erweitern einer Liste auf?**
-   - Häufige Probleme sind falsche Anmeldeinformationen oder unzureichende Berechtigungen für den Zugriff auf die Liste.
+**Kann ich auch private Verteilerlisten erweitern?**  
+Ja, verwenden `ExpandDistributionList` für öffentliche und private Listen, wenn Sie über die erforderlichen Berechtigungen verfügen.
 
-4. **Wie kann ich die Leistung beim Umgang mit großen Verteilerlisten optimieren?**
-   - Verwenden Sie effiziente Datenstrukturen, Batch-Anfragen und entsorgen Sie Objekte umgehend, um Ressourcen effektiv zu verwalten.
+**Welche Fehler treten häufig beim Erweitern einer Liste auf?**  
+Häufige Probleme sind falsche Anmeldeinformationen oder unzureichende Berechtigungen für den Zugriff auf die Liste.
 
-5. **Ist Aspose.Email für .NET mit anderen E-Mail-Servern außer Exchange kompatibel?**
-   - Obwohl Aspose.Email in erster Linie für EWS entwickelt wurde, unterstützt es verschiedene Protokolle wie IMAP und POP3 für eine breitere Kompatibilität.
+**Wie kann ich die Leistung beim Umgang mit großen Verteilerlisten optimieren?**  
+Verwenden Sie effiziente Datenstrukturen, Batch-Anfragen und entsorgen Sie Objekte umgehend, um Ressourcen effektiv zu verwalten.
+
+**Ist Aspose.Email für .NET mit anderen E-Mail-Servern außer Exchange kompatibel?**  
+Obwohl Aspose.Email in erster Linie für EWS entwickelt wurde, unterstützt es verschiedene Protokolle wie IMAP und POP3 für eine breitere Kompatibilität.
 
 ## Ressourcen
 - [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/)

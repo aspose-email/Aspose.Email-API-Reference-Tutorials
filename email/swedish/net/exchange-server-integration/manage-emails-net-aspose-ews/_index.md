@@ -160,20 +160,20 @@ Den här handledningen guidade dig genom hur du ansluter till en Exchange Server
 
 ## FAQ-sektion
 
-1. **Vad är Exchange Web Services (EWS)?**
-   - EWS ger programmatisk åtkomst till Exchange Server-funktioner, vilket möjliggör interaktion med e-postmeddelanden, kalendrar, kontakter etc.
+**Vad är Exchange Web Services (EWS)?**  
+EWS ger programmatisk åtkomst till Exchange Server-funktioner, vilket möjliggör interaktion med e-postmeddelanden, kalendrar, kontakter etc.
 
-2. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
 
-3. **Kan jag använda Aspose.Email i en flertrådad miljö?**
-   - Ja, men hantera instanser korrekt för att undvika konflikter mellan trådar.
+**Kan jag använda Aspose.Email i en flertrådad miljö?**  
+Ja, men hantera instanser korrekt för att undvika konflikter mellan trådar.
 
-4. **Vilka är vanliga problem när man ansluter till Exchange Server?**
-   - Problem med nätverksanslutningen, felaktiga inloggningsuppgifter eller serverns driftstopp kan orsaka anslutningsfel.
+**Vilka är vanliga problem när man ansluter till Exchange Server?**  
+Problem med nätverksanslutningen, felaktiga inloggningsuppgifter eller serverns driftstopp kan orsaka anslutningsfel.
 
-5. **Hur kan jag optimera prestandan för e-postbehandling med Aspose.Email?**
-   - Använd asynkrona operationer och lämpliga resurshanteringstekniker för ökad effektivitet.
+**Hur kan jag optimera prestandan för e-postbehandling med Aspose.Email?**  
+Använd asynkrona operationer och lämpliga resurshanteringstekniker för ökad effektivitet.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

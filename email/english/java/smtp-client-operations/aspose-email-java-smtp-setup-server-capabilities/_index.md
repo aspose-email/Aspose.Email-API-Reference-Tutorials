@@ -133,20 +133,20 @@ Ready to put what you’ve learned into practice? Implement these steps in your 
 
 ## FAQ Section
 
-1. **What is Aspose.Email for Java used for?**
-   - It's a powerful library for handling emails with features like SMTP client setup and server capabilities retrieval.
+**What is Aspose.Email for Java used for?**  
+It's a powerful library for handling emails with features like SMTP client setup and server capabilities retrieval.
 
-2. **How do I ensure secure email transmission with Aspose.Email?**
-   - Use `SecurityOptions.Auto` to automatically select the best security protocol available.
+**How do I ensure secure email transmission with Aspose.Email?**  
+Use `SecurityOptions.Auto` to automatically select the best security protocol available.
 
-3. **Can I retrieve server capabilities from any SMTP server?**
-   - Yes, as long as your SMTP client is correctly configured and connected.
+**Can I retrieve server capabilities from any SMTP server?**  
+Yes, as long as your SMTP client is correctly configured and connected.
 
-4. **What should I do if my SMTP client fails to connect?**
-   - Check network settings, ensure correct credentials, and verify port accessibility.
+**What should I do if my SMTP client fails to connect?**  
+Check network settings, ensure correct credentials, and verify port accessibility.
 
-5. **How can I optimize performance when using Aspose.Email for Java?**
-   - Follow resource management best practices and configure your SMTP client effectively.
+**How can I optimize performance when using Aspose.Email for Java?**  
+Follow resource management best practices and configure your SMTP client effectively.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

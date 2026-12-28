@@ -168,16 +168,21 @@ Kami telah membahas cara mengatur pola pengulangan bulanan untuk tugas Outlook m
 Jelajahi fitur tambahan Aspose.Email atau bereksperimen dengan aturan pengulangan yang berbeda untuk menyesuaikan solusi lebih lanjut dengan kebutuhan Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap yang digunakan untuk pemrosesan email dalam aplikasi .NET.
-2. **Bagaimana cara menyiapkan versi uji coba Aspose.Email?**
-   - Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/email/net/) untuk mulai menguji fitur lengkap tanpa batasan.
-3. **Bisakah saya menyesuaikan pola pengulangan di luar interval bulanan?**
-   - Ya, Aspose.Email mendukung berbagai aturan pengulangan termasuk pola harian, mingguan, dan tahunan.
-4. **Bagaimana jika tugas saya memerlukan penyesuaian setelah mengatur pengulangan?**
-   - Anda dapat mengubah rincian tugas langsung di Outlook atau menyesuaikan logika kode untuk mencerminkan perubahan dalam penjadwalan Anda.
-5. **Bagaimana Aspose.Email menangani zona waktu yang berbeda?**
-   - Memungkinkan Anda menentukan zona waktu lokal, memastikan tugas Anda selaras dengan pengaturan regional.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap yang digunakan untuk pemrosesan email dalam aplikasi .NET.
+
+**Bagaimana cara menyiapkan versi uji coba Aspose.Email?**  
+Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/email/net/) untuk mulai menguji fitur lengkap tanpa batasan.
+
+**Bisakah saya menyesuaikan pola pengulangan di luar interval bulanan?**  
+Ya, Aspose.Email mendukung berbagai aturan pengulangan termasuk pola harian, mingguan, dan tahunan.
+
+**Bagaimana jika tugas saya memerlukan penyesuaian setelah mengatur pengulangan?**  
+Anda dapat mengubah rincian tugas langsung di Outlook atau menyesuaikan logika kode untuk mencerminkan perubahan dalam penjadwalan Anda.
+
+**Bagaimana Aspose.Email menangani zona waktu yang berbeda?**  
+Memungkinkan Anda menentukan zona waktu lokal, memastikan tugas Anda selaras dengan pengaturan regional.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Email .NET](https://reference.aspose.com/email/net/)

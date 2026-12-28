@@ -121,16 +121,21 @@ foreach (MapiContact contact in contacts)
 現在您已經學習如何使用 Aspose.Email for .NET 連線到 Exchange 伺服器並擷取聯絡人。此功能可增強 CRM 系統或電子郵件管理工具等應用程式。進一步了解，請查看 [Aspose.Email文檔](https://reference.aspose.com/email/net/) 以獲得附加功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個支援電子郵件管理的庫，包括連接到 Exchange 伺服器。
-2. **我該如何處理身份驗證失敗？**
-   - 仔細檢查您的憑證和網域設定。確保已授予必要的權限。
-3. **我可以同時從多個帳戶檢索聯絡人嗎？**
-   - 是的，單獨初始化 `ExchangeClient` 每個帳戶的實例。
-4. **Aspose.Email 常見的效能問題有哪些？**
-   - 處理大量資料時記憶體使用效率低。透過批次操作和使用非同步方法進行最佳化。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋求社群支援或查看官方文件以取得故障排除指南。
+
+**什麼是 Aspose.Email for .NET？**  
+一個支援電子郵件管理的庫，包括連接到 Exchange 伺服器。
+
+**我該如何處理身份驗證失敗？**  
+仔細檢查您的憑證和網域設定。確保已授予必要的權限。
+
+**我可以同時從多個帳戶檢索聯絡人嗎？**  
+是的，單獨初始化 `ExchangeClient` 每個帳戶的實例。
+
+**Aspose.Email 常見的效能問題有哪些？**  
+處理大量資料時記憶體使用效率低。透過批次操作和使用非同步方法進行最佳化。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋求社群支援或查看官方文件以取得故障排除指南。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)

@@ -151,20 +151,20 @@ Para mejorar aún más su aplicación, explore las funciones adicionales de Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar los errores de autenticación SMTP?**
-   - Verifique las credenciales y el acceso a la red. Utilice el registro para obtener información detallada sobre errores.
+**¿Cuál es la mejor manera de manejar los errores de autenticación SMTP?**  
+Verifique las credenciales y el acceso a la red. Utilice el registro para obtener información detallada sobre errores.
 
-2. **¿Puede Aspose.Email enviar correos electrónicos con archivos adjuntos?**
-   - Sí, puedes adjuntar archivos usando `MailMessage.Attachments.Add()` método.
+**¿Puede Aspose.Email enviar correos electrónicos con archivos adjuntos?**  
+Sí, puedes adjuntar archivos usando `MailMessage.Attachments.Add()` método.
 
-3. **¿Cómo puedo solucionar problemas de envíos de correo electrónico fallidos?**
-   - Verifique las configuraciones del servidor, asegúrese de que el puerto SMTP esté abierto y revise los registros de excepciones.
+**¿Cómo puedo solucionar problemas de envíos de correo electrónico fallidos?**  
+Verifique las configuraciones del servidor, asegúrese de que el puerto SMTP esté abierto y revise los registros de excepciones.
 
-4. **¿Hay alguna manera de probar el envío de correo electrónico sin acceder al servidor de producción?**
-   - Utilice las funciones de prueba de Aspose.Email o configure su cliente para un servidor SMTP de prueba.
+**¿Hay alguna manera de probar el envío de correo electrónico sin acceder al servidor de producción?**  
+Utilice las funciones de prueba de Aspose.Email o configure su cliente para un servidor SMTP de prueba.
 
-5. **¿Qué protocolos de seguridad admite Aspose.Email?**
-   - Admite SSL/TLS a través de `SecurityOptions.SSLExplicit` y otras configuraciones.
+**¿Qué protocolos de seguridad admite Aspose.Email?**  
+Admite SSL/TLS a través de `SecurityOptions.SSLExplicit` y otras configuraciones.
 
 ## Recursos
 

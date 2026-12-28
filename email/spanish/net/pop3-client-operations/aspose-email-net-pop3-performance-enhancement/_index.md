@@ -144,8 +144,9 @@ estas alturas, ya debería tener una comprensión clara de cómo configurar Aspo
 Los próximos pasos incluyen profundizar en las funciones avanzadas de Aspose.Email o adaptar la configuración del cliente POP3 para satisfacer las necesidades específicas de sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el modo de conexión múltiple en Aspose.Email para .NET?**
-   - El modo de conexión múltiple permite múltiples conexiones simultáneas a un servidor POP3, lo que mejora la velocidad y la eficiencia de la recuperación de datos.
-   
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice los comandos de instalación proporcionados a través de .NET CLI o el Administrador de paquetes para agregar Aspose.Email a su proyecto.
+
+**¿Qué es el modo de conexión múltiple en Aspose.Email para .NET?**  
+El modo de conexión múltiple permite múltiples conexiones simultáneas a un servidor POP3, lo que mejora la velocidad y la eficiencia de la recuperación de datos.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice los comandos de instalación proporcionados a través de .NET CLI o el Administrador de paquetes para agregar Aspose.Email a su proyecto.

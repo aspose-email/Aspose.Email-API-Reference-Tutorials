@@ -118,16 +118,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u EML-bestanden naar MHTML k
 Volgende stappen? Ontdek meer functies van Aspose.Email, zoals het maken van nieuwe e-mailberichten of integratie met systemen zoals Outlook en Exchange.
 
 ## FAQ-sectie
-1. **Kan ik meerdere EML-bestanden tegelijk converteren?** 
-   Ja, u kunt over een directory met EML-bestanden itereren en het conversieproces op elk bestand toepassen.
-2. **Wat als mijn e-mails bijlagen bevatten?**
-   In het MHTML-formaat blijven bijlagen behouden als onderdeel van de HTML-inhoud, zodat ze in uw uitvoerbestand worden opgenomen.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Email voor .NET?**
-   Er is een gratis proefversie beschikbaar, maar als u het programma wilt blijven gebruiken, moet u een licentie aanschaffen.
-4. **Kan ik EML naar andere formaten dan MHTML converteren?**
-   Ja, Aspose.Email ondersteunt verschillende e-mailformaten, waaronder MSG en EMLX.
-5. **Welke platformen ondersteunt Aspose.Email?**
-   Het is compatibel met .NET Framework en .NET Core op meerdere besturingssystemen.
+
+**Kan ik meerdere EML-bestanden tegelijk converteren?**  
+Ja, u kunt over een directory met EML-bestanden itereren en het conversieproces op elk bestand toepassen.
+
+**Wat als mijn e-mails bijlagen bevatten?**  
+In het MHTML-formaat blijven bijlagen behouden als onderdeel van de HTML-inhoud, zodat ze in uw uitvoerbestand worden opgenomen.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Email voor .NET?**  
+Er is een gratis proefversie beschikbaar, maar als u het programma wilt blijven gebruiken, moet u een licentie aanschaffen.
+
+**Kan ik EML naar andere formaten dan MHTML converteren?**  
+Ja, Aspose.Email ondersteunt verschillende e-mailformaten, waaronder MSG en EMLX.
+
+**Welke platformen ondersteunt Aspose.Email?**  
+Het is compatibel met .NET Framework en .NET Core op meerdere besturingssystemen.
 
 ## Bronnen
 - **Documentatie:** [Aspose-e-mail voor .NET-documentatie](https://reference.aspose.com/email/net/)

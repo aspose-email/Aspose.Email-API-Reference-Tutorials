@@ -116,16 +116,21 @@ In this tutorial, you've learned how to load email messages and display their at
 To continue exploring Aspose.Email's capabilities, consider diving into more advanced features like sending emails with attachments or parsing complex MIME types. Implement this solution today and streamline your email handling processes!
 
 ## FAQ Section
-1. **How do I install Aspose.Email for .NET?**
-   - Use the .NET CLI, Package Manager, or NuGet UI to add the library to your project.
-2. **Can I use Aspose.Email without a full license?**
-   - Yes, start with a free trial or request a temporary license for evaluation purposes.
-3. **What file formats can Aspose.Email handle?**
-   - It supports various email formats like EML, MSG, and MHTML.
-4. **How do I troubleshoot missing attachments?**
-   - Verify the source emails contain attachments before processing.
-5. **Is Aspose.Email compatible with all .NET versions?**
-   - Yes, it is compatible with .NET Framework and .NET Core/5+.
+
+**How do I install Aspose.Email for .NET?**  
+Use the .NET CLI, Package Manager, or NuGet UI to add the library to your project.
+
+**Can I use Aspose.Email without a full license?**  
+Yes, start with a free trial or request a temporary license for evaluation purposes.
+
+**What file formats can Aspose.Email handle?**  
+It supports various email formats like EML, MSG, and MHTML.
+
+**How do I troubleshoot missing attachments?**  
+Verify the source emails contain attachments before processing.
+
+**Is Aspose.Email compatible with all .NET versions?**  
+Yes, it is compatible with .NET Framework and .NET Core/5+.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

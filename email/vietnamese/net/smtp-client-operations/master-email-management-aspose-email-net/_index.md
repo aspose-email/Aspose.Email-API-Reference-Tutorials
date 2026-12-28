@@ -181,13 +181,18 @@ Tối ưu hóa hiệu suất là chìa khóa khi làm việc với khối lượ
 Bằng cách thành thạo ExchangeClient của Aspose.Email, bạn có thể cải thiện đáng kể khả năng quản lý email của mình. Hướng dẫn này đã trang bị cho bạn các công cụ và kỹ thuật cần thiết để lọc email hiệu quả trong nhiều tình huống khác nhau. Để khám phá thêm những gì Aspose.Email for .NET cung cấp, hãy tìm hiểu sâu hơn về tài liệu của họ hoặc thử triển khai các giải pháp này trong các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email là gì?**
-   - Aspose.Email for .NET là một thư viện giúp đơn giản hóa việc tạo và quản lý email và hộp thư bằng C#.
-2. **Làm thế nào để cài đặt Aspose.Email?**
-   - Sử dụng NuGet Package Manager, lệnh CLI hoặc cài đặt IDE trực tiếp để thêm vào dự án của bạn.
-3. **Một số công dụng phổ biến của ExchangeClient là gì?**
-   - Tự động lọc email dựa trên nhiều tiêu chí khác nhau như ngày, người gửi và người nhận.
-4. **Tôi có thể lọc email theo loại nội dung không?**
-   - Có, sử dụng trình xây dựng truy vấn như `ExchangeQueryBuilder`, bạn có thể chỉ định các loại nội dung bao gồm thông báo giao hàng.
-5. **Phải làm sao nếu ứng dụng của tôi bị sập khi truy cập vào các hộp thư lớn?**
-   - Đảm bảo quản lý bộ nhớ và xử lý kết nối hiệu quả như đã nêu trong phần cân nhắc về hiệu suất.
+
+**Aspose.Email là gì?**  
+Aspose.Email for .NET là một thư viện giúp đơn giản hóa việc tạo và quản lý email và hộp thư bằng C#.
+
+**Làm thế nào để cài đặt Aspose.Email?**  
+Sử dụng NuGet Package Manager, lệnh CLI hoặc cài đặt IDE trực tiếp để thêm vào dự án của bạn.
+
+**Một số công dụng phổ biến của ExchangeClient là gì?**  
+Tự động lọc email dựa trên nhiều tiêu chí khác nhau như ngày, người gửi và người nhận.
+
+**Tôi có thể lọc email theo loại nội dung không?**  
+Có, sử dụng trình xây dựng truy vấn như `ExchangeQueryBuilder`, bạn có thể chỉ định các loại nội dung bao gồm thông báo giao hàng.
+
+**Phải làm sao nếu ứng dụng của tôi bị sập khi truy cập vào các hộp thư lớn?**  
+Đảm bảo quản lý bộ nhớ và xử lý kết nối hiệu quả như đã nêu trong phần cân nhắc về hiệu suất.

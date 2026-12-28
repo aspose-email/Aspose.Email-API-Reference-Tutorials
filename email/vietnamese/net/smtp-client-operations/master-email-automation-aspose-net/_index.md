@@ -159,20 +159,20 @@ Sẵn sàng đưa kỹ năng tự động hóa email của bạn lên một tầ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý khối lượng lớn email khi sử dụng Aspose.Email cho .NET?**
-   - Sử dụng xử lý theo đợt và không đồng bộ để quản lý hiệu suất một cách hiệu quả.
+**Làm thế nào để xử lý khối lượng lớn email khi sử dụng Aspose.Email cho .NET?**  
+Sử dụng xử lý theo đợt và không đồng bộ để quản lý hiệu suất một cách hiệu quả.
 
-2. **Tôi có thể tích hợp Aspose.Email với các ứng dụng khác không?**
-   - Có, nó hỗ trợ tích hợp với nhiều hệ thống khác nhau thông qua API toàn diện của nó.
+**Tôi có thể tích hợp Aspose.Email với các ứng dụng khác không?**  
+Có, nó hỗ trợ tích hợp với nhiều hệ thống khác nhau thông qua API toàn diện của nó.
 
-3. **Những vấn đề thường gặp khi gửi email theo chương trình là gì?**
-   - Đảm bảo thông tin xác thực và quyền chính xác. Xác minh cả kết nối mạng.
+**Những vấn đề thường gặp khi gửi email theo chương trình là gì?**  
+Đảm bảo thông tin xác thực và quyền chính xác. Xác minh cả kết nối mạng.
 
-4. **Có cách nào để tùy chỉnh nội dung email một cách linh hoạt không?**
-   - Aspose.Email cho phép tạo nội dung động bằng cách sử dụng các mẫu và biến.
+**Có cách nào để tùy chỉnh nội dung email một cách linh hoạt không?**  
+Aspose.Email cho phép tạo nội dung động bằng cách sử dụng các mẫu và biến.
 
-5. **Làm thế nào để khắc phục lỗi đồng bộ hóa trong Exchange?**
-   - Kiểm tra quyền của người dùng, tính ổn định của mạng và đảm bảo phiên bản thư viện của bạn được cập nhật.
+**Làm thế nào để khắc phục lỗi đồng bộ hóa trong Exchange?**  
+Kiểm tra quyền của người dùng, tính ổn định của mạng và đảm bảo phiên bản thư viện của bạn được cập nhật.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

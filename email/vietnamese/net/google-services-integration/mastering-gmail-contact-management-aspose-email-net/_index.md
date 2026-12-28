@@ -166,16 +166,20 @@ Sẵn sàng đưa điều này tiến xa hơn nữa? Hãy thử triển khai cá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý việc hết hạn mã thông báo như thế nào?**
-   - Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới khi cần.
-2. **Tôi có thể tạo danh bạ bằng các trường tùy chỉnh không?**
-   - Có, Aspose.Email hỗ trợ nhiều thuộc tính liên hệ.
-3. **Nếu lệnh gọi API của tôi thỉnh thoảng không thành công thì sao?**
-   - Triển khai logic thử lại và đảm bảo tính ổn định của mạng trước khi thực hiện yêu cầu.
-4. **Có hỗ trợ môi trường đa ngôn ngữ không?**
-   - Aspose.Email được thiết kế để có thể sử dụng linh hoạt trên nhiều nền tảng phát triển khác nhau.
-5. **Tôi có thể bảo mật thông tin đăng nhập của khách hàng bằng cách nào?**
-   - Lưu trữ chúng một cách an toàn bằng cách sử dụng biến môi trường hoặc hệ thống kho lưu trữ an toàn.
+**Tôi phải xử lý việc hết hạn mã thông báo như thế nào?**  
+Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới khi cần.
+
+**Tôi có thể tạo danh bạ bằng các trường tùy chỉnh không?**  
+Có, Aspose.Email hỗ trợ nhiều thuộc tính liên hệ.
+
+**Nếu lệnh gọi API của tôi thỉnh thoảng không thành công thì sao?**  
+Triển khai logic thử lại và đảm bảo tính ổn định của mạng trước khi thực hiện yêu cầu.
+
+**Có hỗ trợ môi trường đa ngôn ngữ không?**  
+Aspose.Email được thiết kế để có thể sử dụng linh hoạt trên nhiều nền tảng phát triển khác nhau.
+
+**Tôi có thể bảo mật thông tin đăng nhập của khách hàng bằng cách nào?**  
+Lưu trữ chúng một cách an toàn bằng cách sử dụng biến môi trường hoặc hệ thống kho lưu trữ an toàn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

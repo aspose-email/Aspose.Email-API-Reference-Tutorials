@@ -120,16 +120,20 @@ Panduan ini telah membahas cara membaca beberapa peristiwa dari `.ics` file meng
 
 ## Bagian FAQ
 
-1. **Apa itu berkas ICS?**
-   - Sebuah `.ics` file menyimpan informasi acara dalam format standar untuk kalender digital.
-2. **Bagaimana cara menangani file .ics besar secara efisien?**
-   - Pertimbangkan untuk memproses kejadian dalam kelompok yang lebih kecil dan menggunakan metode asinkron.
-3. **Bisakah Aspose.Email membaca format kalender lainnya?**
-   - Ya, ini mendukung berbagai fungsi terkait kalender di luar `.ics` berkas.
-4. **Apa yang harus saya lakukan jika jalur berkas saya salah?**
-   - Periksa ulang jalur direktori dan pastikan aplikasi memiliki izin yang diperlukan.
-5. **Apakah ada batasan dalam menggunakan uji coba gratis Aspose.Email?**
-   - Uji coba gratis mungkin memiliki batasan penggunaan; pertimbangkan untuk meningkatkan versi untuk mendapatkan fitur lengkap.
+**Apa itu berkas ICS?**  
+Sebuah `.ics` file menyimpan informasi acara dalam format standar untuk kalender digital.
+
+**Bagaimana cara menangani file .ics besar secara efisien?**  
+Pertimbangkan untuk memproses kejadian dalam kelompok yang lebih kecil dan menggunakan metode asinkron.
+
+**Bisakah Aspose.Email membaca format kalender lainnya?**  
+Ya, ini mendukung berbagai fungsi terkait kalender di luar `.ics` berkas.
+
+**Apa yang harus saya lakukan jika jalur berkas saya salah?**  
+Periksa ulang jalur direktori dan pastikan aplikasi memiliki izin yang diperlukan.
+
+**Apakah ada batasan dalam menggunakan uji coba gratis Aspose.Email?**  
+Uji coba gratis mungkin memiliki batasan penggunaan; pertimbangkan untuk meningkatkan versi untuk mendapatkan fitur lengkap.
 
 ## Sumber daya
 

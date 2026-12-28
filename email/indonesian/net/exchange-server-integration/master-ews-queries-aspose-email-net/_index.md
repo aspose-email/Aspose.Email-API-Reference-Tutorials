@@ -152,16 +152,21 @@ Anda kini telah menguasai cara menghubungkan ke EWS dan membuat kueri kompleks m
 - Integrasikan solusi Anda ke dalam aplikasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan autentikasi?**
-   - Pastikan kredensial Anda benar dan Anda memiliki izin yang diperlukan untuk mengakses EWS.
-2. **Bisakah saya menggunakan ini untuk kotak surat besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan kueri untuk meningkatkan kinerja.
-3. **Bagaimana jika pertanyaan saya tidak menghasilkan hasil apa pun?**
-   - Periksa kembali ketentuan Anda dan pastikan sesuai dengan email yang Anda cari.
-4. **Bagaimana cara mengelola batasan kecepatan API?**
-   - Terapkan logika percobaan ulang dan hormati semua pedoman batas kecepatan yang diberikan oleh Microsoft.
-5. **Dapatkah saya menggunakan Aspose.Email dengan penyedia email lain?**
-   - Ya, Aspose.Email mendukung beberapa protokol di luar EWS.
+
+**Bagaimana cara menangani kesalahan autentikasi?**  
+Pastikan kredensial Anda benar dan Anda memiliki izin yang diperlukan untuk mengakses EWS.
+
+**Bisakah saya menggunakan ini untuk kotak surat besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan kueri untuk meningkatkan kinerja.
+
+**Bagaimana jika pertanyaan saya tidak menghasilkan hasil apa pun?**  
+Periksa kembali ketentuan Anda dan pastikan sesuai dengan email yang Anda cari.
+
+**Bagaimana cara mengelola batasan kecepatan API?**  
+Terapkan logika percobaan ulang dan hormati semua pedoman batas kecepatan yang diberikan oleh Microsoft.
+
+**Dapatkah saya menggunakan Aspose.Email dengan penyedia email lain?**  
+Ya, Aspose.Email mendukung beberapa protokol di luar EWS.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Email untuk .NET](https://reference.aspose.com/email/net/)

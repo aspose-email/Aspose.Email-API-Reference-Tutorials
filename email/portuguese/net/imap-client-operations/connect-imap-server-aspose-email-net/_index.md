@@ -132,20 +132,20 @@ Em seguida, tente implementar esses conceitos em um projeto e explore recursos a
 
 ## Seção de perguntas frequentes
 
-1. **O que é IMAP?**
-   - O Protocolo de Acesso a Mensagens da Internet (IMAP) permite que clientes de e-mail acessem mensagens armazenadas em um servidor de e-mail.
+**O que é IMAP?**  
+O Protocolo de Acesso a Mensagens da Internet (IMAP) permite que clientes de e-mail acessem mensagens armazenadas em um servidor de e-mail.
 
-2. **Posso usar o Aspose.Email para outros protocolos de e-mail?**
-   - Sim, o Aspose.Email também suporta POP3 e SMTP.
+**Posso usar o Aspose.Email para outros protocolos de e-mail?**  
+Sim, o Aspose.Email também suporta POP3 e SMTP.
 
-3. **Como lidar com erros ao conectar ao servidor IMAP?**
-   - Implemente blocos try-catch em torno de sua lógica de conexão para capturar exceções como `ImapException`.
+**Como lidar com erros ao conectar ao servidor IMAP?**  
+Implemente blocos try-catch em torno de sua lógica de conexão para capturar exceções como `ImapException`.
 
-4. **É necessário usar SSL/TLS para conexões seguras?**
-   - É altamente recomendável usar SSL/TLS para garantir a segurança dos dados durante a transmissão.
+**É necessário usar SSL/TLS para conexões seguras?**  
+É altamente recomendável usar SSL/TLS para garantir a segurança dos dados durante a transmissão.
 
-5. **Posso processar grandes volumes de e-mails com eficiência?**
-   - Sim, considere usar operações em lote e otimizar chamadas de rede, conforme discutido na seção de considerações de desempenho.
+**Posso processar grandes volumes de e-mails com eficiência?**  
+Sim, considere usar operações em lote e otimizar chamadas de rede, conforme discutido na seção de considerações de desempenho.
 
 ## Recursos
 

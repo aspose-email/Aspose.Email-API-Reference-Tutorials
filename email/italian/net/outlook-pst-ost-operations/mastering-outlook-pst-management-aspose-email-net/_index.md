@@ -156,20 +156,21 @@ Seguendo questo tutorial, hai acquisito preziose competenze nel caricamento, let
 Ti invitiamo a mettere in pratica quanto hai imparato oggi e a esplorare appieno il potenziale di Aspose.Email nei tuoi progetti!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Email?** 
-   Installare tramite .NET CLI, Package Manager o NuGet Package Manager UI come descritto in precedenza.
 
-2. **Posso eliminare i messaggi senza caricare l'intero file PST?**
-   Sebbene il caricamento sia necessario per accedere al contenuto del messaggio, è possibile ottimizzare le operazioni concentrandosi su cartelle specifiche.
+**Come faccio a installare Aspose.Email?**  
+Installare tramite .NET CLI, Package Manager o NuGet Package Manager UI come descritto in precedenza.
 
-3. **Cosa devo fare se la mia applicazione si blocca durante la gestione di file PST di grandi dimensioni?**
-   Provare a elaborare in batch più piccoli e assicurarsi che siano disponibili risorse di sistema sufficienti.
+**Posso eliminare i messaggi senza caricare l'intero file PST?**  
+Sebbene il caricamento sia necessario per accedere al contenuto del messaggio, è possibile ottimizzare le operazioni concentrandosi su cartelle specifiche.
 
-4. **Esiste un modo per gestire i file PST crittografati con Aspose.Email?**
-   Sì, ma potrebbero essere necessari ulteriori passaggi per decrittografare o autenticare l'accesso in base all'ambiente.
+**Cosa devo fare se la mia applicazione si blocca durante la gestione di file PST di grandi dimensioni?**  
+Provare a elaborare in batch più piccoli e assicurarsi che siano disponibili risorse di sistema sufficienti.
 
-5. **Come posso ottimizzare le prestazioni quando lavoro con grandi volumi di email?**
-   Utilizzare tecniche efficienti di looping e di elaborazione batch gestendo al contempo le risorse in modo efficace.
+**Esiste un modo per gestire i file PST crittografati con Aspose.Email?**  
+Sì, ma potrebbero essere necessari ulteriori passaggi per decrittografare o autenticare l'accesso in base all'ambiente.
+
+**Come posso ottimizzare le prestazioni quando lavoro con grandi volumi di email?**  
+Utilizzare tecniche efficienti di looping e di elaborazione batch gestendo al contempo le risorse in modo efficace.
 
 ## Risorse
 - [Aspose.Email per la documentazione .NET](https://reference.aspose.com/email/net/)

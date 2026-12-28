@@ -165,20 +165,20 @@ Prêt à mettre vos compétences en pratique ? Plongez plus profondément dans 
 
 ## Section FAQ
 
-1. **Qu'est-ce que le stockage OLM dans Outlook ?**
-   - Les fichiers OLM sont des fichiers de stockage hors ligne utilisés par Microsoft Outlook pour archiver les données de courrier électronique.
+**Qu'est-ce que le stockage OLM dans Outlook ?**  
+Les fichiers OLM sont des fichiers de stockage hors ligne utilisés par Microsoft Outlook pour archiver les données de courrier électronique.
 
-2. **Puis-je utiliser Aspose.Email Java avec d'autres formats de fichiers ?**
-   - Oui, Aspose.Email prend en charge une large gamme de formats de courrier électronique et de calendrier au-delà d'OLM.
+**Puis-je utiliser Aspose.Email Java avec d'autres formats de fichiers ?**  
+Oui, Aspose.Email prend en charge une large gamme de formats de courrier électronique et de calendrier au-delà d'OLM.
 
-3. **Comment gérer efficacement les fichiers OLM volumineux ?**
-   - Envisagez de traiter les e-mails par lots pour gérer efficacement l’utilisation de la mémoire.
+**Comment gérer efficacement les fichiers OLM volumineux ?**  
+Envisagez de traiter les e-mails par lots pour gérer efficacement l’utilisation de la mémoire.
 
-4. **Existe-t-il un support pour l'accès multithread avec Aspose.Email Java ?**
-   - Bien qu'Aspose.Email lui-même soit thread-safe, vous devez gérer l'accès simultané aux ressources partagées de manière appropriée.
+**Existe-t-il un support pour l'accès multithread avec Aspose.Email Java ?**  
+Bien qu'Aspose.Email lui-même soit thread-safe, vous devez gérer l'accès simultané aux ressources partagées de manière appropriée.
 
-5. **Puis-je personnaliser le processus de récupération de la hiérarchie des dossiers ?**
-   - Oui, étendre et modifier le `OlmFolder` classe selon les besoins pour répondre à des exigences spécifiques.
+**Puis-je personnaliser le processus de récupération de la hiérarchie des dossiers ?**  
+Oui, étendre et modifier le `OlmFolder` classe selon les besoins pour répondre à des exigences spécifiques.
 
 ## Ressources
 

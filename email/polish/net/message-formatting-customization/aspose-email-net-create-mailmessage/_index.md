@@ -151,20 +151,20 @@ Kolejne kroki mogą obejmować eksplorację zaawansowanych konfiguracji wiadomo�
 
 ## Sekcja FAQ
 
-**P1: Jak radzić sobie z wyjątkami podczas konfigurowania MailMessage?**
-- Stosuj bloki try-catch wokół krytycznych operacji i rejestruj błędy w celu analizy.
+**P1: Jak radzić sobie z wyjątkami podczas konfigurowania MailMessage?**  
+Stosuj bloki try-catch wokół krytycznych operacji i rejestruj błędy w celu analizy.
 
-**P2: Czy Aspose.Email można używać w środowisku wielowątkowym?**
-- Tak, należy zadbać o bezpieczeństwo wątków poprzez odpowiednie zarządzanie współdzielonymi zasobami.
+**P2: Czy Aspose.Email można używać w środowisku wielowątkowym?**  
+Tak, należy zadbać o bezpieczeństwo wątków poprzez odpowiednie zarządzanie współdzielonymi zasobami.
 
-**P3: Co się stanie, jeśli moje adresy e-mail są generowane dynamicznie?**
-- Sprawdź poprawność adresów pobranych dynamicznie przed dodaniem ich do właściwości MailMessage.
+**P3: Co się stanie, jeśli moje adresy e-mail są generowane dynamicznie?**  
+Sprawdź poprawność adresów pobranych dynamicznie przed dodaniem ich do właściwości MailMessage.
 
-**P4: Jak dostosować temat i treść wiadomości e-mail?**
-- Używać `message.Subject` I `message.Body` Właściwości umożliwiające ustawienie niestandardowej zawartości.
+**P4: Jak dostosować temat i treść wiadomości e-mail?**  
+Używać `message.Subject` I `message.Body` Właściwości umożliwiające ustawienie niestandardowej zawartości.
 
-**P5: Czy istnieje limit liczby odbiorców w polach Do, DW lub UDW?**
-- Chociaż Aspose.Email nie narzuca sztywnych limitów, należy wziąć pod uwagę ograniczenia serwera przy wysyłaniu masowych wiadomości e-mail.
+**P5: Czy istnieje limit liczby odbiorców w polach Do, DW lub UDW?**  
+Chociaż Aspose.Email nie narzuca sztywnych limitów, należy wziąć pod uwagę ograniczenia serwera przy wysyłaniu masowych wiadomości e-mail.
 
 ## Zasoby
 

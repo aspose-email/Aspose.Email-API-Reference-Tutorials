@@ -133,20 +133,20 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Daha fazla bilgi ve de
 
 ## SSS Bölümü
 
-1. **Büyük e-posta hacimlerini nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlem tekniklerini kullanın ve Java bellek ayarlarını optimize edin.
+**Büyük e-posta hacimlerini nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlem tekniklerini kullanın ve Java bellek ayarlarını optimize edin.
 
-2. **Aspose.Email düz metin gövdelerini de çıkarabilir mi?**
-   - Evet, kullan `getHtmlBodyText(false)` HTML'i bağlantıları olmayan düz metne dönüştürmek için.
+**Aspose.Email düz metin gövdelerini de çıkarabilir mi?**  
+Evet, kullan `getHtmlBodyText(false)` HTML'i bağlantıları olmayan düz metne dönüştürmek için.
 
-3. **Çıkarılan içerik hatalı HTML içeriyorsa ne olur?**
-   - Daha ileri HTML temizliği için Jsoup gibi ek kütüphaneler kullanmayı düşünün.
+**Çıkarılan içerik hatalı HTML içeriyorsa ne olur?**  
+Daha ileri HTML temizliği için Jsoup gibi ek kütüphaneler kullanmayı düşünün.
 
-4. **URL çıkarma davranışını özelleştirmek mümkün müdür?**
-   - Şu anda Aspose.Email, Boole parametreleri aracılığıyla temel dahil etme/hariç tutma özelliği sağlıyor; gelişmiş özelleştirmeler için son işlem gerekebilir.
+**URL çıkarma davranışını özelleştirmek mümkün müdür?**  
+Şu anda Aspose.Email, Boole parametreleri aracılığıyla temel dahil etme/hariç tutma özelliği sağlıyor; gelişmiş özelleştirmeler için son işlem gerekebilir.
 
-5. **Aspose.Email ile ilgili lisans sorunlarını nasıl giderebilirim?**
-   - Lisans dosyanızın uygulama bağlamınıza doğru şekilde yerleştirildiğinden ve yüklendiğinden emin olun.
+**Aspose.Email ile ilgili lisans sorunlarını nasıl giderebilirim?**  
+Lisans dosyanızın uygulama bağlamınıza doğru şekilde yerleştirildiğinden ve yüklendiğinden emin olun.
 
 ## Kaynaklar
 

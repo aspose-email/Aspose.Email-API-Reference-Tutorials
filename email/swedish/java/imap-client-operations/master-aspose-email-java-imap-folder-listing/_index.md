@@ -157,16 +157,20 @@ Redo att anta utmaningen? Börja implementera idag!
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag timeouts för IMAP-anslutningar?**
-   - Öka timeout-inställningarna i `ImapClient` om det behövs.
-2. **Kan jag använda Aspose.Email för storskalig e-posthantering?**
-   - Ja, men tänk på prestandaoptimeringar och minneshanteringsmetoder.
-3. **Finns det ett sätt att filtrera e-postmeddelanden efter ämne eller avsändare med hjälp av Aspose.Email?**
-   - Använd sökkriterier som finns i `ImapClient` för filtrering.
-4. **Hur hanterar jag SSL/TLS-handskakningsfel?**
-   - Se till att din server stöder de protokoll som krävs och kontrollera giltigheten av ditt säkerhetscertifikat.
-5. **Vilka är några vanliga orsaker till autentiseringsfel med IMAP-servrar?**
-   - Felaktiga inloggningsuppgifter eller kontoinställningar som kräver appspecifika lösenord kan orsaka fel.
+**Hur hanterar jag timeouts för IMAP-anslutningar?**  
+Öka timeout-inställningarna i `ImapClient` om det behövs.
+
+**Kan jag använda Aspose.Email för storskalig e-posthantering?**  
+Ja, men tänk på prestandaoptimeringar och minneshanteringsmetoder.
+
+**Finns det ett sätt att filtrera e-postmeddelanden efter ämne eller avsändare med hjälp av Aspose.Email?**  
+Använd sökkriterier som finns i `ImapClient` för filtrering.
+
+**Hur hanterar jag SSL/TLS-handskakningsfel?**  
+Se till att din server stöder de protokoll som krävs och kontrollera giltigheten av ditt säkerhetscertifikat.
+
+**Vilka är några vanliga orsaker till autentiseringsfel med IMAP-servrar?**  
+Felaktiga inloggningsuppgifter eller kontoinställningar som kräver appspecifika lösenord kan orsaka fel.
 
 ## Resurser
 - [Aspose.Email Java-dokumentation](https://reference.aspose.com/email/java/)

@@ -172,20 +172,20 @@ Pronto para implementar esta solução? Comece a programar hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de autenticação com servidores POP3?**
-   - Verifique novamente seu nome de usuário, senha e configurações do servidor. Certifique-se de que sua conta permite aplicativos menos seguros se você estiver usando o Gmail.
+**Como lidar com erros de autenticação com servidores POP3?**  
+Verifique novamente seu nome de usuário, senha e configurações do servidor. Certifique-se de que sua conta permite aplicativos menos seguros se você estiver usando o Gmail.
 
-2. **Posso usar o Aspose.Email para .NET em qualquer plataforma?**
-   - Sim, ele suporta várias plataformas, incluindo Windows, Linux e macOS.
+**Posso usar o Aspose.Email para .NET em qualquer plataforma?**  
+Sim, ele suporta várias plataformas, incluindo Windows, Linux e macOS.
 
-3. **Quais são as implicações de segurança do uso de POP3 em vez de IMAP?**
-   - POP3 normalmente baixa e-mails para um dispositivo local, o que pode ser menos seguro se não for gerenciado adequadamente em comparação ao IMAP, que mantém os e-mails no servidor.
+**Quais são as implicações de segurança do uso de POP3 em vez de IMAP?**  
+POP3 normalmente baixa e-mails para um dispositivo local, o que pode ser menos seguro se não for gerenciado adequadamente em comparação ao IMAP, que mantém os e-mails no servidor.
 
-4. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-5. **Quais são alguns problemas comuns ao configurar o Pop3Client?**
-   - Problemas comuns incluem configurações incorretas do servidor, restrições de firewall ou uso de credenciais desatualizadas.
+**Quais são alguns problemas comuns ao configurar o Pop3Client?**  
+Problemas comuns incluem configurações incorretas do servidor, restrições de firewall ou uso de credenciais desatualizadas.
 
 ## Recursos
 

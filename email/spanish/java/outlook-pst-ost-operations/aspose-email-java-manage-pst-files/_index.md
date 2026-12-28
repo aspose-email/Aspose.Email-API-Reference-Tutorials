@@ -148,20 +148,20 @@ Siguiendo esta guía, podrá crear y administrar archivos PST con Aspose.Email p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-   - Utilice el procesamiento por lotes y optimice el uso de la memoria para administrar grandes volúmenes de manera eficaz.
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Utilice el procesamiento por lotes y optimice el uso de la memoria para administrar grandes volúmenes de manera eficaz.
 
-2. **¿Puedo modificar correos electrónicos existentes en un archivo PST?**
-   - Sí, utilice las funciones de Aspose.Email para actualizar o manipular mensajes dentro de un PST.
+**¿Puedo modificar correos electrónicos existentes en un archivo PST?**  
+Sí, utilice las funciones de Aspose.Email para actualizar o manipular mensajes dentro de un PST.
 
-3. **¿Cuáles son las opciones de licencia para Aspose.Email?**
-   - Las opciones incluyen pruebas gratuitas, licencias temporales y compras completas desde [Supongamos](https://purchase.aspose.com/buy).
+**¿Cuáles son las opciones de licencia para Aspose.Email?**  
+Las opciones incluyen pruebas gratuitas, licencias temporales y compras completas desde [Supongamos](https://purchase.aspose.com/buy).
 
-4. **¿Cómo puedo integrar la gestión de PST con otras aplicaciones Java?**
-   - Aproveche la API de Aspose.Email para incorporar sin problemas funciones de manejo de correo electrónico.
+**¿Cómo puedo integrar la gestión de PST con otras aplicaciones Java?**  
+Aproveche la API de Aspose.Email para incorporar sin problemas funciones de manejo de correo electrónico.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Email para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) y [página de descarga](https://releases.aspose.com/email/java/).
+**¿Dónde puedo encontrar más recursos sobre Aspose.Email para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) y [página de descarga](https://releases.aspose.com/email/java/).
 
 Al dominar estas técnicas, podrá mejorar la gestión de correo electrónico de sus aplicaciones Java con Aspose.Email para Java. ¡Que disfrute programando!
 

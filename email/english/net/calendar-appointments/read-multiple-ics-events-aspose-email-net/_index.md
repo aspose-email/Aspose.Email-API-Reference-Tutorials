@@ -125,16 +125,20 @@ This guide has covered how to read multiple events from an `.ics` file using Asp
 
 ## FAQ Section
 
-1. **What is an ICS file?**
-   - An `.ics` file stores event information in a standardized format for digital calendars.
-2. **How do I handle large .ics files efficiently?**
-   - Consider processing events in smaller batches and using asynchronous methods.
-3. **Can Aspose.Email read other calendar formats?**
-   - Yes, it supports various calendar-related functionalities beyond `.ics` files.
-4. **What should I do if my file path is incorrect?**
-   - Double-check the directory paths and ensure the application has necessary permissions.
-5. **Are there any limitations to using a free trial of Aspose.Email?**
-   - The free trial may have usage limits; consider upgrading for full features.
+**What is an ICS file?**  
+An `.ics` file stores event information in a standardized format for digital calendars.
+
+**How do I handle large .ics files efficiently?**  
+Consider processing events in smaller batches and using asynchronous methods.
+
+**Can Aspose.Email read other calendar formats?**  
+Yes, it supports various calendar-related functionalities beyond `.ics` files.
+
+**What should I do if my file path is incorrect?**  
+Double-check the directory paths and ensure the application has necessary permissions.
+
+**Are there any limitations to using a free trial of Aspose.Email?**  
+The free trial may have usage limits; consider upgrading for full features.
 
 ## Resources
 

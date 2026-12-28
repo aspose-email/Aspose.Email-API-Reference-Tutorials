@@ -250,16 +250,14 @@ A : Wrap your code in a try‑catch block, log the exception stack trace, and 
 **Q : What security best practices should I follow?**  
 A : Validate all email addresses, sanitize file paths, and never embed user‑provided data directly into the email body without escaping.
 
-## FAQ (Supplémentaire)
+**Q: Can I use this approach without an SMTP server?**  
+A: Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
 
-**Q : Can I use this approach without an SMTP server?**  
-A : Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
+**Q: Does Aspose.Email support encrypting attachments?**  
+A: Yes, you can encrypt the entire message or specific attachments using the API’s security features.
 
-**Q : Does Aspose.Email support encrypting attachments?**  
-A : Yes, you can encrypt the entire message or specific attachments using the API’s security features.
-
-**Q : What is the maximum number of attachments I can add?**  
-A : Practically, the limit is governed by memory and the receiving mail server’s policies, not the library itself.
+**Q: What is the maximum number of attachments I can add?**  
+A: Practically, the limit is governed by memory and the receiving mail server’s policies, not the library itself.
 
 ## Conclusion
 

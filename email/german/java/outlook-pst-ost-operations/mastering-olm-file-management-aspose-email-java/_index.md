@@ -165,20 +165,20 @@ Bereit, Ihre Fähigkeiten in die Praxis umzusetzen? Tauchen Sie tiefer ein in di
 
 ## FAQ-Bereich
 
-1. **Was ist OLM-Speicher in Outlook?**
-   - OLM-Dateien sind Offline-Speicherdateien, die von Microsoft Outlook zum Archivieren von E-Mail-Daten verwendet werden.
+**Was ist OLM-Speicher in Outlook?**  
+OLM-Dateien sind Offline-Speicherdateien, die von Microsoft Outlook zum Archivieren von E-Mail-Daten verwendet werden.
 
-2. **Kann ich Aspose.Email Java mit anderen Dateiformaten verwenden?**
-   - Ja, Aspose.Email unterstützt über OLM hinaus eine breite Palette von E-Mail- und Kalenderformaten.
+**Kann ich Aspose.Email Java mit anderen Dateiformaten verwenden?**  
+Ja, Aspose.Email unterstützt über OLM hinaus eine breite Palette von E-Mail- und Kalenderformaten.
 
-3. **Wie verarbeite ich große OLM-Dateien effizient?**
-   - Erwägen Sie die Stapelverarbeitung von E-Mails, um die Speichernutzung effektiv zu verwalten.
+**Wie verarbeite ich große OLM-Dateien effizient?**  
+Erwägen Sie die Stapelverarbeitung von E-Mails, um die Speichernutzung effektiv zu verwalten.
 
-4. **Gibt es Unterstützung für Multithread-Zugriff mit Aspose.Email Java?**
-   - Obwohl Aspose.Email selbst threadsicher ist, sollten Sie den gleichzeitigen Zugriff auf gemeinsam genutzte Ressourcen entsprechend verwalten.
+**Gibt es Unterstützung für Multithread-Zugriff mit Aspose.Email Java?**  
+Obwohl Aspose.Email selbst threadsicher ist, sollten Sie den gleichzeitigen Zugriff auf gemeinsam genutzte Ressourcen entsprechend verwalten.
 
-5. **Kann ich den Abrufprozess der Ordnerhierarchie anpassen?**
-   - Ja, erweitern und ändern Sie die `OlmFolder` Klasse nach Bedarf, um den spezifischen Anforderungen gerecht zu werden.
+**Kann ich den Abrufprozess der Ordnerhierarchie anpassen?**  
+Ja, erweitern und ändern Sie die `OlmFolder` Klasse nach Bedarf, um den spezifischen Anforderungen gerecht zu werden.
 
 ## Ressourcen
 

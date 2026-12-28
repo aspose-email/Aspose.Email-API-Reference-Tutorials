@@ -144,20 +144,20 @@ Sind Sie bereit, diese Lösungen in Ihrem Projekt zu implementieren? Entdecken S
 
 ## FAQ-Bereich
 
-**F1: Welche .NET-Version ist mindestens erforderlich, um Aspose.Email zu verwenden?**
-- A1: Mindestens .NET Framework 4.5 oder .NET Core 2.0.
+**F1: Welche .NET-Version ist mindestens erforderlich, um Aspose.Email zu verwenden?**  
+Mindestens .NET Framework 4.5 oder .NET Core 2.0.
 
-**F2: Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit einem Exchange-Server um?**
-- A2: Überprüfen Sie die Anmeldeinformationen und die Domänengenauigkeit und prüfen Sie die Netzwerkkonnektivität.
+**F2: Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit einem Exchange-Server um?**  
+Überprüfen Sie die Anmeldeinformationen und die Domänengenauigkeit und prüfen Sie die Netzwerkkonnektivität.
 
-**F3: Kann ich mit Aspose.Email für .NET E-Mails mit Anhängen senden?**
-- A3: Ja, fügen Sie Dateien hinzu zum `Attachments` Sammlung eines `MailMessage`.
+**F3: Kann ich mit Aspose.Email für .NET E-Mails mit Anhängen senden?**  
+Ja, fügen Sie Dateien hinzu zum `Attachments` Sammlung eines `MailMessage`.
 
-**F4: Ist es möglich, diese Lösung in eine ASP.NET Core-Webanwendung zu integrieren?**
-- A4: Absolut! Dieses Setup funktioniert in jeder .NET-Umgebung, einschließlich ASP.NET Core.
+**F4: Ist es möglich, diese Lösung in eine ASP.NET Core-Webanwendung zu integrieren?**  
+Absolut! Dieses Setup funktioniert in jeder .NET-Umgebung, einschließlich ASP.NET Core.
 
-**F5: Wie gehe ich beim Senden von E-Mails mit mehreren Empfängern um?**
-- A5: Verwenden Sie eine durch Semikolon getrennte Zeichenfolge oder fügen Sie jeden Empfänger mit `msg.To.Add()` Verfahren.
+**F5: Wie gehe ich beim Senden von E-Mails mit mehreren Empfängern um?**  
+Verwenden Sie eine durch Semikolon getrennte Zeichenfolge oder fügen Sie jeden Empfänger mit `msg.To.Add()` Verfahren.
 
 ## Ressourcen
 

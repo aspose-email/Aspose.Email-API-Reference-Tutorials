@@ -157,16 +157,20 @@ Meydan okumaya hazır mısınız? Bugün uygulamaya başlayın!
 
 ## SSS Bölümü
 
-1. **IMAP bağlantı zaman aşımlarını nasıl yönetebilirim?**
-   - Zaman aşımı ayarlarını artırın `ImapClient` eğer gerekirse.
-2. **Aspose.Email'i büyük ölçekli e-posta işlemleri için kullanabilir miyim?**
-   - Evet, ancak performans iyileştirmelerini ve bellek yönetimi uygulamalarını da göz önünde bulundurun.
-3. **Aspose.Email kullanarak e-postaları konuya veya gönderene göre filtrelemenin bir yolu var mı?**
-   - Mevcut arama kriteri yöntemlerini kullanın `ImapClient` filtreleme için.
-4. **SSL/TLS el sıkışma hatalarını nasıl hallederim?**
-   - Sunucunuzun gerekli protokolleri desteklediğinden emin olun ve güvenlik sertifikanızın geçerliliğini kontrol edin.
-5. **IMAP sunucularında kimlik doğrulama hatalarının yaygın nedenleri nelerdir?**
-   - Uygulamaya özel şifreler gerektiren yanlış kimlik bilgileri veya hesap ayarları başarısızlıklara yol açabilir.
+**IMAP bağlantı zaman aşımlarını nasıl yönetebilirim?**  
+Zaman aşımı ayarlarını artırın `ImapClient` eğer gerekirse.
+
+**Aspose.Email'i büyük ölçekli e-posta işlemleri için kullanabilir miyim?**  
+Evet, ancak performans iyileştirmelerini ve bellek yönetimi uygulamalarını da göz önünde bulundurun.
+
+**Aspose.Email kullanarak e-postaları konuya veya gönderene göre filtrelemenin bir yolu var mı?**  
+Mevcut arama kriteri yöntemlerini kullanın `ImapClient` filtreleme için.
+
+**SSL/TLS el sıkışma hatalarını nasıl hallederim?**  
+Sunucunuzun gerekli protokolleri desteklediğinden emin olun ve güvenlik sertifikanızın geçerliliğini kontrol edin.
+
+**IMAP sunucularında kimlik doğrulama hatalarının yaygın nedenleri nelerdir?**  
+Uygulamaya özel şifreler gerektiren yanlış kimlik bilgileri veya hesap ayarları başarısızlıklara yol açabilir.
 
 ## Kaynaklar
 - [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)

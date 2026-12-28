@@ -122,13 +122,18 @@ Sie haben nun gelernt, wie Sie mit Aspose.Email für .NET jährlich wiederkehren
 - Entdecken Sie weitere Funktionen von Aspose.Email für .NET im Aufgabenmanagement und darüber hinaus.
 **Aufruf zum Handeln**: Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um die Aufgabenplanung zu vereinfachen!
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine leistungsstarke Bibliothek, die die Bearbeitung von E-Mail-Nachrichten, Kalendern und Aufgaben innerhalb von .NET-Anwendungen ermöglicht.
-2. **Wie gehe ich mit Lizenzproblemen mit Aspose.Email um?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie während der Testphasen eine temporäre Lizenz für die volle Funktionalität.
-3. **Kann ich dies in Nicht-Windows-Umgebungen verwenden?**
-   - Ja, Aspose.Email ist plattformübergreifend und funktioniert sowohl unter Linux als auch unter Windows.
-4. **Was passiert, wenn mein Wiederholungsmuster nicht wie erwartet zutrifft?**
-   - Überprüfen Sie Ihre `DayOfMonth` Und `MonthOfYear` Einstellungen, um sicherzustellen, dass sie Ihrem geplanten Zeitplan entsprechen.
-5. **Wo finde ich weitere Ressourcen zu MapiTasks?**
-   - Besuchen Sie die [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und API-Referenzen.
+
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek, die die Bearbeitung von E-Mail-Nachrichten, Kalendern und Aufgaben innerhalb von .NET-Anwendungen ermöglicht.
+
+**Wie gehe ich mit Lizenzproblemen mit Aspose.Email um?**  
+Beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie während der Testphasen eine temporäre Lizenz für die volle Funktionalität.
+
+**Kann ich dies in Nicht-Windows-Umgebungen verwenden?**  
+Ja, Aspose.Email ist plattformübergreifend und funktioniert sowohl unter Linux als auch unter Windows.
+
+**Was passiert, wenn mein Wiederholungsmuster nicht wie erwartet zutrifft?**  
+Überprüfen Sie Ihre `DayOfMonth` Und `MonthOfYear` Einstellungen, um sicherzustellen, dass sie Ihrem geplanten Zeitplan entsprechen.
+
+**Wo finde ich weitere Ressourcen zu MapiTasks?**  
+Besuchen Sie die [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und API-Referenzen.

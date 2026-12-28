@@ -251,18 +251,6 @@ Per ottimizzare le prestazioni quando si utilizza Aspose.Email:
 - **Problema:** La conversione da MSG a EML perde la formattazione.  
   **Soluzione:** Usa l'ultima versione di Aspose.Email e evita di modificare l'oggetto messaggio prima di chiamare `save`.
 
-## Sezione FAQ
-1. **Cos'è Aspose.Email per Java?**  
-   - Una libreria che consente di lavorare con formati email come MSG ed EML in applicazioni Java.  
-2. **Come installo Aspose.Email usando Maven?**  
-   - Aggiungi la dipendenza specificata al tuo `pom.xml`.  
-3. **Posso analizzare gli allegati dalle email senza salvarli localmente?**  
-   - Sì, è possibile processare gli allegati direttamente in memoria.  
-4. **È possibile incorporare più messaggi in una singola email?**  
-   - Assolutamente! Puoi aggiungere tutti i messaggi incorporati necessari.  
-5. **Cosa devo fare se il mio messaggio incorporato non viene visualizzato correttamente?**  
-   - Assicurati che l'allegato sia aggiunto correttamente e verifica eventuali problemi di formattazione.
-
 ## Domande frequenti
 
 **D: Come carico un file MSG con Aspose.Email per Java?**  
@@ -279,6 +267,21 @@ R: È richiesta una licenza valida per l'uso in produzione; una prova gratuita s
 
 **D: Ci sono insidie comuni nella lettura dei messaggi incorporati?**  
 R: Assicurati di fare riferimento all'indice corretto dell'allegato e verifica che il contenuto incorporato sia un file MSG valido.
+
+**D: Cos'è Aspose.Email per Java?**  
+R: Una libreria che consente di lavorare con formati email come MSG ed EML in applicazioni Java.  
+
+**D: Come installo Aspose.Email usando Maven?**  
+R: Aggiungi la dipendenza specificata al tuo `pom.xml`.  
+
+**D: Posso analizzare gli allegati dalle email senza salvarli localmente?**  
+R: Sì, è possibile processare gli allegati direttamente in memoria.  
+
+**D: È possibile incorporare più messaggi in una singola email?**  
+R: Assolutamente! Puoi aggiungere tutti i messaggi incorporati necessari.  
+
+**D: Cosa devo fare se il mio messaggio incorporato non viene visualizzato correttamente?**  
+R: Assicurati che l'allegato sia aggiunto correttamente e verifica eventuali problemi di formattazione.
 
 ## Risorse
 - [Aspose.Email Documentation](https://reference.aspose.com/email/java/)  

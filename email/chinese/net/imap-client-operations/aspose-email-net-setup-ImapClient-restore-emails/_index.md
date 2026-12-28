@@ -140,16 +140,21 @@ imapClient.Restore(pst, settings);
 准备好将您的电子邮件自动化技能提升到新的水平了吗？立即实施这些解决方案！
 
 ## 常见问题解答部分
-1. **如何更改 Aspose.Email for .NET 中的 IMAP 服务器设置？**
-   - 更新 `Host`， `Username`， `Password`， 和 `Port` 的属性 `ImapClient`。
-2. **我可以一次从多个 PST 文件恢复电子邮件吗？**
-   - 是的，使用循环遍历每个 PST 文件并应用恢复方法。
-3. **如果我与 IMAP 服务器的连接失败，我该怎么办？**
-   - 检查网络连接、验证凭据并确保服务器设置正确。
-4. **是否可以在多线程环境中使用 Aspose.Email for .NET？**
-   - 是的，但在访问共享资源时要确保线程安全。
-5. **如何使用 Aspose.Email 高效处理大量电子邮件？**
-   - 尽可能使用异步方法和批处理来有效管理内存使用情况。
+
+**如何更改 Aspose.Email for .NET 中的 IMAP 服务器设置？**  
+更新 `Host`， `Username`， `Password`， 和 `Port` 的属性 `ImapClient`。
+
+**我可以一次从多个 PST 文件恢复电子邮件吗？**  
+是的，使用循环遍历每个 PST 文件并应用恢复方法。
+
+**如果我与 IMAP 服务器的连接失败，我该怎么办？**  
+检查网络连接、验证凭据并确保服务器设置正确。
+
+**是否可以在多线程环境中使用 Aspose.Email for .NET？**  
+是的，但在访问共享资源时要确保线程安全。
+
+**如何使用 Aspose.Email 高效处理大量电子邮件？**  
+尽可能使用异步方法和批处理来有效管理内存使用情况。
 
 ## 资源
 - **文档**： [Aspose.Email for .NET](https://reference.aspose.com/email/net/)

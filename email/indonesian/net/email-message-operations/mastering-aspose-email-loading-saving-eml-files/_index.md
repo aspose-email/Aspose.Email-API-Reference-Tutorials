@@ -168,16 +168,21 @@ Untuk memastikan kinerja optimal saat bekerja dengan Aspose.Email:
 Kini Anda memiliki dasar yang kuat untuk menangani data email menggunakan Aspose.Email untuk .NET. Mulai dari memuat dan menampilkan file EML hingga menyimpannya dalam berbagai format, Anda siap untuk mengintegrasikan fungsi-fungsi ini ke dalam aplikasi Anda secara efektif. Pertimbangkan untuk mengeksplorasi fitur-fitur Aspose.Email lebih lanjut atau mengintegrasikannya dengan sistem lain untuk menyempurnakan solusi Anda. Kemungkinannya sangat luas!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani lampiran email besar menggunakan Aspose.Email?**
-   - Menggunakan `message.Attachments` pengumpulan dan proses setiap lampiran secara individual untuk manajemen memori yang lebih baik.
-2. **Bisakah saya menggunakan Aspose.Email dengan .NET Core?**
-   - Ya, Aspose.Email kompatibel dengan aplikasi .NET Framework dan .NET Core.
-3. **Apakah ada batasan jumlah email yang dapat saya proses sekaligus?**
-   - Meskipun tidak ada batasan yang pasti, pemrosesan batch besar mungkin memerlukan pertimbangan manajemen memori tambahan.
-4. **Bagaimana cara memecahkan masalah konversi format file?**
-   - Pastikan bahwa file sumber diformat dengan benar dan periksa pesan kesalahan untuk masalah spesifik yang terkait dengan metode Aspose.Email.
-5. **Bagaimana jika email berisi karakter non-ASCII?**
-   - Aspose.Email mendukung berbagai penyandian, memastikan penanganan karakter internasional yang tepat.
+
+**Bagaimana cara menangani lampiran email besar menggunakan Aspose.Email?**  
+Menggunakan `message.Attachments` pengumpulan dan proses setiap lampiran secara individual untuk manajemen memori yang lebih baik.
+
+**Bisakah saya menggunakan Aspose.Email dengan .NET Core?**  
+Ya, Aspose.Email kompatibel dengan aplikasi .NET Framework dan .NET Core.
+
+**Apakah ada batasan jumlah email yang dapat saya proses sekaligus?**  
+Meskipun tidak ada batasan yang pasti, pemrosesan batch besar mungkin memerlukan pertimbangan manajemen memori tambahan.
+
+**Bagaimana cara memecahkan masalah konversi format file?**  
+Pastikan bahwa file sumber diformat dengan benar dan periksa pesan kesalahan untuk masalah spesifik yang terkait dengan metode Aspose.Email.
+
+**Bagaimana jika email berisi karakter non-ASCII?**  
+Aspose.Email mendukung berbagai penyandian, memastikan penanganan karakter internasional yang tepat.
 
 ## Sumber daya
 Untuk eksplorasi lebih lanjut:

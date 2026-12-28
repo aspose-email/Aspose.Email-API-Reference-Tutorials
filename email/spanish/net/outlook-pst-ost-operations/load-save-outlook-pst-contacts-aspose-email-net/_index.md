@@ -163,20 +163,20 @@ Siguiendo esta guía, ha aprendido a cargar archivos PST de Outlook y a extraer 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cargar archivos PST desde el almacenamiento en la nube?**
-   - Sí, necesitarás pasos adicionales para descargar el archivo localmente antes de cargarlo.
+**¿Puedo cargar archivos PST desde el almacenamiento en la nube?**  
+Sí, necesitarás pasos adicionales para descargar el archivo localmente antes de cargarlo.
 
-2. **¿Qué pasa si mi archivo PST está encriptado?**
-   - Asegúrese de tener la contraseña correcta configurada al acceder al archivo PST mediante Aspose.Email.
+**¿Qué pasa si mi archivo PST está encriptado?**  
+Asegúrese de tener la contraseña correcta configurada al acceder al archivo PST mediante Aspose.Email.
 
-3. **¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**
-   - Considere procesar los contactos en lotes más pequeños y desechar los objetos rápidamente.
+**¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**  
+Considere procesar los contactos en lotes más pequeños y desechar los objetos rápidamente.
 
-4. **¿Se puede utilizar este método con versiones anteriores de Outlook?**
-   - Sí, siempre que el formato PST sea compatible con esas versiones.
+**¿Se puede utilizar este método con versiones anteriores de Outlook?**  
+Sí, siempre que el formato PST sea compatible con esas versiones.
 
-5. **¿Cuáles son algunos errores comunes que puedo encontrar?**
-   - Las carpetas faltantes o rutas de archivos incorrectas pueden generar excepciones; asegúrese de que las estructuras de sus directorios sean precisas.
+**¿Cuáles son algunos errores comunes que puedo encontrar?**  
+Las carpetas faltantes o rutas de archivos incorrectas pueden generar excepciones; asegúrese de que las estructuras de sus directorios sean precisas.
 
 ## Recursos
 

@@ -138,16 +138,21 @@ Wir haben untersucht, wie Sie mit Aspose.Email für Java eine Verbindung zu eine
 Machen Sie den nächsten Schritt, indem Sie diese Lösung in einem realen Szenario anwenden oder erweiterte Funktionen von Aspose.Email für Java erkunden!
 
 ## FAQ-Bereich
-1. **Wie verbinde ich mich mit Aspose.Email mit einem IMAP-Server?**
-   - Richten Sie Ihr `ImapClient` mit Host, Port, Benutzername und Passwort.
-2. **Welche Sicherheitsoptionen sind in Aspose.Email verfügbar?**
-   - Verwenden Sie TLS-Verschlüsselungsprotokolle und implizite SSL-Sicherheit für sichere Verbindungen.
-3. **Kann ich mit diesem Setup E-Mails aus mehreren Ordnern abrufen?**
-   - Ja, verwenden Sie Methoden wie `selectFolder` um vor dem Abrufen von Nachrichten zwischen Ordnern zu wechseln.
-4. **Wie bewältige ich große Mengen an E-Mails effizient?**
-   - Rufen Sie in Stapeln ab und verwalten Sie die Speichernutzung, indem Sie Ressourcen nach der Verarbeitung entsorgen.
-5. **Wo finde ich weitere Informationen zu Aspose.Email für Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/java/) für detaillierte Anleitungen und Beispiele.
+
+**Wie verbinde ich mich mit Aspose.Email mit einem IMAP-Server?**  
+Richten Sie Ihr `ImapClient` mit Host, Port, Benutzername und Passwort.
+
+**Welche Sicherheitsoptionen sind in Aspose.Email verfügbar?**  
+Verwenden Sie TLS-Verschlüsselungsprotokolle und implizite SSL-Sicherheit für sichere Verbindungen.
+
+**Kann ich mit diesem Setup E-Mails aus mehreren Ordnern abrufen?**  
+Ja, verwenden Sie Methoden wie `selectFolder` um vor dem Abrufen von Nachrichten zwischen Ordnern zu wechseln.
+
+**Wie bewältige ich große Mengen an E-Mails effizient?**  
+Rufen Sie in Stapeln ab und verwalten Sie die Speichernutzung, indem Sie Ressourcen nach der Verarbeitung entsorgen.
+
+**Wo finde ich weitere Informationen zu Aspose.Email für Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/java/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/)

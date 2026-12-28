@@ -137,20 +137,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak używać Aspose.Email dla .NET 
 Aby pogłębić swoją wiedzę, zapoznaj się z dokumentacją Aspose.Email lub spróbuj zintegrować te funkcje w bardziej złożonych projektach.
 
 ## Sekcja FAQ
-**Pytanie 1:** Jak obsługiwać duże pliki PST za pomocą Aspose.Email?
-- **A1:** Warto rozważyć przetwarzanie ich w częściach i upewnić się, że dostępne są wystarczające zasoby systemowe.
 
-**Pytanie 2:** Czy mogę używać Aspose.Email dla .NET do odczytywania plików PST bez konieczności tworzenia nowego pliku?
-- **A2:** Tak, możesz otwierać istniejące pliki PST za pomocą `FromFile` metodę bez modyfikowania ich zawartości.
+**Pytanie 1: Jak obsługiwać duże pliki PST za pomocą Aspose.Email?**  
+Warto rozważyć przetwarzanie ich w częściach i upewnić się, że dostępne są wystarczające zasoby systemowe.
 
-**Pytanie 3:** Czy istnieje limit liczby haseł, które mogę ustawić lub usunąć podczas operacji zbiorczych?
-- **A3:** Każda operacja wykonywana jest osobno dla każdego pliku. W przypadku operacji zbiorczych należy przejrzeć listę plików.
+**Pytanie 2: Czy mogę używać Aspose.Email dla .NET do odczytywania plików PST bez konieczności tworzenia nowego pliku?**  
+Tak, możesz otwierać istniejące pliki PST za pomocą `FromFile` metodę bez modyfikowania ich zawartości.
 
-**Pytanie 4:** Czy istnieją jakieś ograniczenia przy ustawianiu haseł w plikach PST?
-- **A4:** Upewnij się, że używasz zgodnych wersji Aspose.Email i .NET, aby uniknąć problemów ze zgodnością.
+**Pytanie 3: Czy istnieje limit liczby haseł, które mogę ustawić lub usunąć podczas operacji zbiorczych?**  
+Każda operacja wykonywana jest osobno dla każdego pliku. W przypadku operacji zbiorczych należy przejrzeć listę plików.
 
-**Pytanie 5:** Jak mogę zagwarantować bezpieczeństwo plików PST w środowiskach chmurowych?
-- **A5:** Używaj silnych, niepowtarzalnych haseł i rozważ dodatkowe metody szyfrowania udostępniane przez dostawcę pamięci masowej w chmurze.
+**Pytanie 4: Czy istnieją jakieś ograniczenia przy ustawianiu haseł w plikach PST?**  
+Upewnij się, że używasz zgodnych wersji Aspose.Email i .NET, aby uniknąć problemów ze zgodnością.
+
+**Pytanie 5: Jak mogę zagwarantować bezpieczeństwo plików PST w środowiskach chmurowych?**  
+Używaj silnych, niepowtarzalnych haseł i rozważ dodatkowe metody szyfrowania udostępniane przez dostawcę pamięci masowej w chmurze.
 
 ## Zasoby
 Aby uzyskać dalsze informacje i zasoby, zapoznaj się z poniższymi informacjami:

@@ -155,20 +155,20 @@ Siap untuk mencobanya? Kunjungi [Dokumentasi Aspose.Email](https://reference.asp
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memasang Aspose.Email di proyek saya?**
-   - Gunakan .NET CLI, Package Manager, atau NuGet UI seperti yang dijelaskan sebelumnya.
+**Bagaimana cara memasang Aspose.Email di proyek saya?**  
+Gunakan .NET CLI, Package Manager, atau NuGet UI seperti yang dijelaskan sebelumnya.
 
-2. **Bisakah saya menggunakan pengaturan ini dengan server email mana pun?**
-   - Ya, tetapi pastikan server Anda mendukung SSL pada port 993 untuk koneksi aman.
+**Bisakah saya menggunakan pengaturan ini dengan server email mana pun?**  
+Ya, tetapi pastikan server Anda mendukung SSL pada port 993 untuk koneksi aman.
 
-3. **Apa itu Mode Multi-Koneksi?**
-   - Konfigurasi yang memungkinkan beberapa koneksi IMAP simultan, meningkatkan kinerja selama operasi massal.
+**Apa itu Mode Multi-Koneksi?**  
+Konfigurasi yang memungkinkan beberapa koneksi IMAP simultan, meningkatkan kinerja selama operasi massal.
 
-4. **Bagaimana cara menangani kesalahan koneksi?**
-   - Terapkan blok try-catch dan catat pesan kesalahan terperinci untuk memecahkan masalah secara efektif.
+**Bagaimana cara menangani kesalahan koneksi?**  
+Terapkan blok try-catch dan catat pesan kesalahan terperinci untuk memecahkan masalah secara efektif.
 
-5. **Apakah Aspose.Email cocok untuk aplikasi komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan jangka panjang.
+**Apakah Aspose.Email cocok untuk aplikasi komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan jangka panjang.
 
 Jelajahi lebih lanjut dengan [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/) atau dapatkan [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)Jika Anda memiliki pertanyaan, kunjungi [Forum Dukungan](https://forum.aspose.com/c/email/10).
 

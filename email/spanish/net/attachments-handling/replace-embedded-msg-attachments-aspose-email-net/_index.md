@@ -139,20 +139,20 @@ Explore más funcionalidades de la biblioteca Aspose.Email o profundice en temas
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?** 
-   - Una biblioteca completa que facilita la manipulación de mensajes de correo electrónico dentro de aplicaciones .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca completa que facilita la manipulación de mensajes de correo electrónico dentro de aplicaciones .NET.
 
-2. **¿Puedo utilizar Aspose.Email gratis?**
-   - Comience con una prueba gratuita y obtenga una licencia temporal para explorar todas sus capacidades.
+**¿Puedo utilizar Aspose.Email gratis?**  
+Comience con una prueba gratuita y obtenga una licencia temporal para explorar todas sus capacidades.
 
-3. **¿Es posible manejar diferentes formatos de archivos usando Aspose.Email?**
-   - Sí, la biblioteca admite varios formatos de correo electrónico, incluidos EML, MSG, MHTML, etc.
+**¿Es posible manejar diferentes formatos de archivos usando Aspose.Email?**  
+Sí, la biblioteca admite varios formatos de correo electrónico, incluidos EML, MSG, MHTML, etc.
 
-4. **¿Cómo administro los archivos adjuntos en un mensaje de correo electrónico?**
-   - Utilice el `MapiMessage.Attachments` colección para agregar, eliminar o reemplazar archivos adjuntos dentro de un mensaje.
+**¿Cómo administro los archivos adjuntos en un mensaje de correo electrónico?**  
+Utilice el `MapiMessage.Attachments` colección para agregar, eliminar o reemplazar archivos adjuntos dentro de un mensaje.
 
-5. **¿Cuáles son algunas de las mejores prácticas para utilizar Aspose.Email con .NET?**
-   - Asegúrese de administrar adecuadamente los recursos eliminando secuencias y objetos de memoria de forma apropiada.
+**¿Cuáles son algunas de las mejores prácticas para utilizar Aspose.Email con .NET?**  
+Asegúrese de administrar adecuadamente los recursos eliminando secuencias y objetos de memoria de forma apropiada.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

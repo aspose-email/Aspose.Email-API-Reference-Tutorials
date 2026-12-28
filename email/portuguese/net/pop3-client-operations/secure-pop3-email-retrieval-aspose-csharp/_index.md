@@ -139,20 +139,20 @@ Neste tutorial, exploramos como usar o Aspose.Email para .NET para criar uma con
 
 ## Seção de perguntas frequentes
 
-1. **O que é um servidor POP3?**
-   - Um servidor Post Office Protocol 3 (POP3) gerencia a recuperação de e-mails de um provedor de serviços de e-mail.
+**O que é um servidor POP3?**  
+Um servidor Post Office Protocol 3 (POP3) gerencia a recuperação de e-mails de um provedor de serviços de e-mail.
 
-2. **Como lidar com conexões SSL no Aspose.Email para .NET?**
-   - Usar `SecurityOptions.Auto` para permitir a seleção automática de protocolos de segurança ou especificar `SecurityOptions.SSLExplicit`.
+**Como lidar com conexões SSL no Aspose.Email para .NET?**  
+Usar `SecurityOptions.Auto` para permitir a seleção automática de protocolos de segurança ou especificar `SecurityOptions.SSLExplicit`.
 
-3. **Posso baixar anexos junto com e-mails?**
-   - Sim, use o `SaveMessage` método e extrair anexos de itens de e-mail.
+**Posso baixar anexos junto com e-mails?**  
+Sim, use o `SaveMessage` método e extrair anexos de itens de e-mail.
 
-4. **E se minha conexão falhar devido a credenciais incorretas?**
-   - Certifique-se de que seu nome de usuário e senha estejam corretos e correspondam aos fornecidos pelo seu provedor de serviços de e-mail.
+**E se minha conexão falhar devido a credenciais incorretas?**  
+Certifique-se de que seu nome de usuário e senha estejam corretos e correspondam aos fornecidos pelo seu provedor de serviços de e-mail.
 
-5. **Como lidar com grandes volumes de e-mails de forma eficiente?**
-   - Implemente técnicas de paginação ou processamento em lote ao recuperar mensagens.
+**Como lidar com grandes volumes de e-mails de forma eficiente?**  
+Implemente técnicas de paginação ou processamento em lote ao recuperar mensagens.
 
 ## Recursos
 

@@ -148,20 +148,20 @@ Teraz wiesz, jak połączyć się z EWS za pomocą Aspose.Email dla .NET, filtro
 
 ## Sekcja FAQ
 
-1. **Jak zarządzać różnymi strefami czasowymi podczas filtrowania spotkań?**
-   Upewnij się, że `DateTime` obiekty używane w zapytaniach uwzględniają różnice stref czasowych, stosując formaty UTC lub odpowiednio przeliczając czas lokalny.
+**Jak zarządzać różnymi strefami czasowymi podczas filtrowania spotkań?**  
+Upewnij się, że `DateTime` obiekty używane w zapytaniach uwzględniają różnice stref czasowych, stosując formaty UTC lub odpowiednio przeliczając czas lokalny.
 
-2. **Co powinienem zrobić, jeśli napotkam błędy uwierzytelniania w EWS?**
-   Sprawdź dokładnie swoje dane uwierzytelniające i upewnij się, że masz niezbędne uprawnienia do dostępu do skrzynki pocztowej i danych kalendarza.
+**Co powinienem zrobić, jeśli napotkam błędy uwierzytelniania w EWS?**  
+Sprawdź dokładnie swoje dane uwierzytelniające i upewnij się, że masz niezbędne uprawnienia do dostępu do skrzynki pocztowej i danych kalendarza.
 
-3. **Czy Aspose.Email można używać z innymi usługami pocztowymi poza Exchange?**
-   Chociaż jest przeznaczony głównie do systemów EWS, sprawdź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać wsparcie dotyczące innych usług.
+**Czy Aspose.Email można używać z innymi usługami pocztowymi poza Exchange?**  
+Chociaż jest przeznaczony głównie do systemów EWS, sprawdź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać wsparcie dotyczące innych usług.
 
-4. **Jak efektywnie obsługiwać duże ilości danych dotyczących wizyt?**
-   Wprowadź techniki paginacji i przetwarzania wsadowego, aby zarządzać zasobami i zwiększyć wydajność.
+**Jak efektywnie obsługiwać duże ilości danych dotyczących wizyt?**  
+Wprowadź techniki paginacji i przetwarzania wsadowego, aby zarządzać zasobami i zwiększyć wydajność.
 
-5. **Czy istnieje sposób na przetestowanie filtrowania bez wpływu na dane na żywo?**
-   Rozważ użycie skrzynki pocztowej dla programistów z przykładowymi spotkaniami w celach testowych.
+**Czy istnieje sposób na przetestowanie filtrowania bez wpływu na dane na żywo?**  
+Rozważ użycie skrzynki pocztowej dla programistów z przykładowymi spotkaniami w celach testowych.
 
 ## Zasoby
 

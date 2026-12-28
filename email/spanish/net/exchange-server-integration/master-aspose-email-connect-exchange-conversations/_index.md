@@ -135,16 +135,20 @@ En este tutorial, aprendió a usar Aspose.Email para .NET para conectarse a un s
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación?**
-   - Asegúrese de que sus credenciales sean correctas y verifique si hay problemas de red.
-2. **¿Se puede utilizar este método para conectarse a Office 365?**
-   - Sí, el mismo enfoque funciona para conectarse a Office 365 Exchange Online de Microsoft.
-3. **¿Es posible filtrar conversaciones por fecha?**
-   - Implemente filtros adicionales utilizando los métodos de API de Aspose.Email.
-4. **¿Cuáles son las limitaciones de una licencia de prueba gratuita?**
-   - La prueba gratuita generalmente tiene restricciones de funciones y puede expirar después de un período determinado.
-5. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Utilice la paginación y el procesamiento por lotes para gestionar el uso de recursos de manera eficaz.
+**¿Cómo manejo los errores de autenticación?**  
+Asegúrese de que sus credenciales sean correctas y verifique si hay problemas de red.
+
+**¿Se puede utilizar este método para conectarse a Office 365?**  
+Sí, el mismo enfoque funciona para conectarse a Office 365 Exchange Online de Microsoft.
+
+**¿Es posible filtrar conversaciones por fecha?**  
+Implemente filtros adicionales utilizando los métodos de API de Aspose.Email.
+
+**¿Cuáles son las limitaciones de una licencia de prueba gratuita?**  
+La prueba gratuita generalmente tiene restricciones de funciones y puede expirar después de un período determinado.
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Utilice la paginación y el procesamiento por lotes para gestionar el uso de recursos de manera eficaz.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

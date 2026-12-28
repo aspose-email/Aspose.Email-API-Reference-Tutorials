@@ -154,17 +154,21 @@ Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Email f�
 
 ## FAQ-sektion
 
-1. **Vilka är fördelarna med att använda Aspose.Email för .NET?**
-   - Erbjuder robusta funktioner för e-posthantering.
-   - Integreras sömlöst med EWS och erbjuder omfattande kontroll över Exchange-postlådor.
-2. **Kan jag använda det här biblioteket för Outlook 365?**
-   - Ja, Aspose.Email stöder anslutning till olika versioner av Outlook, inklusive Outlook 365.
-3. **Vilka är systemkraven för Aspose.Email .NET?**
-   - Kompatibel med alla miljöer som stöder .NET Framework eller .NET Core.
-4. **Hur hanterar jag autentiseringsfel när jag konfigurerar EWS-klientanslutningar?**
-   - Se till att dina inloggningsuppgifter och din domän är korrekt konfigurerade och verifiera nätverksåtkomst till din Exchange-server.
-5. **Finns det stöd för flertrådad e-postbehandling?**
-   - Ja, Aspose.Email stöder asynkrona operationer, vilket möjliggör effektiv hantering av flera e-postuppgifter samtidigt.
+**Vilka är fördelarna med att använda Aspose.Email för .NET?**  
+Erbjuder robusta funktioner för e-posthantering.
+- Integreras sömlöst med EWS och erbjuder omfattande kontroll över Exchange-postlådor.
+
+**Kan jag använda det här biblioteket för Outlook 365?**  
+Ja, Aspose.Email stöder anslutning till olika versioner av Outlook, inklusive Outlook 365.
+
+**Vilka är systemkraven för Aspose.Email .NET?**  
+Kompatibel med alla miljöer som stöder .NET Framework eller .NET Core.
+
+**Hur hanterar jag autentiseringsfel när jag konfigurerar EWS-klientanslutningar?**  
+Se till att dina inloggningsuppgifter och din domän är korrekt konfigurerade och verifiera nätverksåtkomst till din Exchange-server.
+
+**Finns det stöd för flertrådad e-postbehandling?**  
+Ja, Aspose.Email stöder asynkrona operationer, vilket möjliggör effektiv hantering av flera e-postuppgifter samtidigt.
 
 ## Resurser
 - **Dokumentation:** [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

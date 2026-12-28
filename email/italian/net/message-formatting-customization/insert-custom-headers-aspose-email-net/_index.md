@@ -146,20 +146,20 @@ Pronti a implementare questa soluzione? Provatela oggi stesso!
 
 ## Sezione FAQ
 
-1. **Cos'è un'intestazione email personalizzata?**
-   - Un'intestazione email personalizzata è un metadato aggiuntivo inserito in un'email che non è visibile nel corpo ma può essere utilizzato per vari scopi, ad esempio per il monitoraggio o la conformità.
+**Cos'è un'intestazione email personalizzata?**  
+Un'intestazione email personalizzata è un metadato aggiuntivo inserito in un'email che non è visibile nel corpo ma può essere utilizzato per vari scopi, ad esempio per il monitoraggio o la conformità.
 
-2. **Come posso garantire la compatibilità con diversi client di posta elettronica?**
-   - Ove possibile, utilizzare intestazioni standard ed effettuare test sui client di posta elettronica più diffusi per garantire un comportamento coerente.
+**Come posso garantire la compatibilità con diversi client di posta elettronica?**  
+Ove possibile, utilizzare intestazioni standard ed effettuare test sui client di posta elettronica più diffusi per garantire un comportamento coerente.
 
-3. **Le intestazioni personalizzate possono influire sulla recapitabilità delle email?**
-   - In genere no, ma evita di utilizzare eccessivamente intestazioni non standard, poiché alcuni filtri antispam potrebbero segnalarle.
+**Le intestazioni personalizzate possono influire sulla recapitabilità delle email?**  
+In genere no, ma evita di utilizzare eccessivamente intestazioni non standard, poiché alcuni filtri antispam potrebbero segnalarle.
 
-4. **Come gestisco gli errori nelle operazioni Aspose.Email?**
-   - Implementa blocchi try-catch nel tuo codice e registra eventuali eccezioni per la risoluzione dei problemi.
+**Come gestisco gli errori nelle operazioni Aspose.Email?**  
+Implementa blocchi try-catch nel tuo codice e registra eventuali eccezioni per la risoluzione dei problemi.
 
-5. **Posso modificare le intestazioni esistenti invece di aggiungerne di nuove?**
-   - Sì, usa il `Headers["header-name"] = "new-value"` sintassi per aggiornare le intestazioni esistenti.
+**Posso modificare le intestazioni esistenti invece di aggiungerne di nuove?**  
+Sì, usa il `Headers["header-name"] = "new-value"` sintassi per aggiornare le intestazioni esistenti.
 
 ## Risorse
 

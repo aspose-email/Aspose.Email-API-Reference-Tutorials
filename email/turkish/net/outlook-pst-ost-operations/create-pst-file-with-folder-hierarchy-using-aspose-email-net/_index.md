@@ -127,20 +127,20 @@ Bu teknikleri projelerinizde uygulamaya çalışın ve deneyimlerinizi paylaşı
 
 ## SSS Bölümü
 
-1. **PST dosyası nedir?**
-   - PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-posta iletilerini, takvim etkinliklerini ve diğer öğeleri yerel olarak bir kullanıcının bilgisayarında depolamak için kullanılır.
+**PST dosyası nedir?**  
+PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-posta iletilerini, takvim etkinliklerini ve diğer öğeleri yerel olarak bir kullanıcının bilgisayarında depolamak için kullanılır.
 
-2. **PST dosyasının içinde iç içe klasörler oluşturabilir miyim?**
-   - Evet, bu eğitimde gösterildiği gibi dize gösterimini kullanarak birden fazla klasör hiyerarşisi düzeyi tanımlayabilirsiniz.
+**PST dosyasının içinde iç içe klasörler oluşturabilir miyim?**  
+Evet, bu eğitimde gösterildiği gibi dize gösterimini kullanarak birden fazla klasör hiyerarşisi düzeyi tanımlayabilirsiniz.
 
-3. **Aspose.Email for .NET ücretsiz mi?**
-   - Aspose.Email sınırlı işlevselliğe sahip ücretsiz bir deneme sunar. Tam erişim için bir lisans satın almanız veya geçici bir lisans talep etmeniz gerekir.
+**Aspose.Email for .NET ücretsiz mi?**  
+Aspose.Email sınırlı işlevselliğe sahip ücretsiz bir deneme sunar. Tam erişim için bir lisans satın almanız veya geçici bir lisans talep etmeniz gerekir.
 
-4. **PST dosyaları oluştururken veri bütünlüğünü nasıl sağlayabilirim?**
-   - İstisnaları her zaman düzgün bir şekilde ele alın ve işlemlerden önce yollarınızı doğrulayın. Kaynakları kullanarak elden çıkarın `Dispose()` yöntem.
+**PST dosyaları oluştururken veri bütünlüğünü nasıl sağlayabilirim?**  
+İstisnaları her zaman düzgün bir şekilde ele alın ve işlemlerden önce yollarınızı doğrulayın. Kaynakları kullanarak elden çıkarın `Dispose()` yöntem.
 
-5. **Aspose.Email web uygulamalarında kullanılabilir mi?**
-   - Evet, web uygulamaları da dahil olmak üzere çeşitli .NET ortamlarında sorunsuz çalışacak şekilde tasarlanmıştır.
+**Aspose.Email web uygulamalarında kullanılabilir mi?**  
+Evet, web uygulamaları da dahil olmak üzere çeşitli .NET ortamlarında sorunsuz çalışacak şekilde tasarlanmıştır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

@@ -131,16 +131,21 @@ Ez az útmutató az MSG fájlok TNEF formátumra konvertálását mutatta be az 
 **Készen állsz a kipróbálásra?** Implementálja ezeket a megoldásokat projektjeiben, és tapasztalja meg a zökkenőmentes e-mail konverziókat.
 
 ## GYIK szekció
-1. **Mi az a TNEF, és miért érdemes használni?**
-   - A TNEF (Transport Neutral Encapsulation Format) az e-mailben található összes gazdag tartalmat beágyazza, biztosítva, hogy az átvitel során ne legyen adatvesztés.
-2. **Hogyan kezeljem a nagyméretű mellékleteket TNEF formátumba konvertáláskor?**
-   - Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és az objektumok megfelelő megsemmisítésével hatékonyan kezelje az erőforrásokat.
-3. **Az Aspose.Email képes MSG-től eltérő formátumú e-maileket konvertálni?**
-   - Igen, a betöltési és mentési műveletekhez számos e-mail formátumot támogat.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**
-   - Kezdj egy ingyenes próbaverzióval vagy ideiglenes licenccel; vásárolj teljes licencet a hosszabb használathoz.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose e-mail fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért és hibaelhárítási tippekért.
+
+**Mi az a TNEF, és miért érdemes használni?**  
+A TNEF (Transport Neutral Encapsulation Format) az e-mailben található összes gazdag tartalmat beágyazza, biztosítva, hogy az átvitel során ne legyen adatvesztés.
+
+**Hogyan kezeljem a nagyméretű mellékleteket TNEF formátumba konvertáláskor?**  
+Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és az objektumok megfelelő megsemmisítésével hatékonyan kezelje az erőforrásokat.
+
+**Az Aspose.Email képes MSG-től eltérő formátumú e-maileket konvertálni?**  
+Igen, a betöltési és mentési műveletekhez számos e-mail formátumot támogat.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**  
+Kezdj egy ingyenes próbaverzióval vagy ideiglenes licenccel; vásárolj teljes licencet a hosszabb használathoz.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose e-mail fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért és hibaelhárítási tippekért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/).

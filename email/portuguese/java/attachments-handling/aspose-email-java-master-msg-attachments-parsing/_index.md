@@ -254,18 +254,6 @@ Para otimizar o desempenho ao usar Aspose.Email:
 - **Problema:** Conversão de MSG para EML perde formatação.  
   **Solução:** Use a versão mais recente do Aspose.Email e evite modificar o objeto de mensagem antes de chamar `save`.
 
-## Seção de Perguntas Frequentes
-1. **O que é Aspose.Email para Java?**  
-   - Uma biblioteca que permite trabalhar com formatos de e‑mail como MSG e EML em aplicações Java.  
-2. **Como instalo o Aspose.Email usando Maven?**  
-   - Adicione a dependência especificada ao seu `pom.xml`.  
-3. **Posso analisar anexos de e‑mails sem salvá‑los localmente?**  
-   - Sim, você pode processar os anexos diretamente na memória.  
-4. **É possível incorporar várias mensagens em um único e‑mail?**  
-   - Absolutamente! Você pode adicionar quantas mensagens incorporadas precisar.  
-5. **O que fazer se minha mensagem incorporada não for exibida corretamente?**  
-   - Verifique se o anexo foi adicionado corretamente e procure por possíveis problemas de formatação.
-
 ## Perguntas frequentes
 
 **Q: Como faço para carregar um arquivo MSG com Aspose.Email para Java?**  
@@ -282,6 +270,21 @@ A: Uma licença válida é necessária para uso em produção; um teste gratuito
 
 **Q: Existem armadilhas comuns ao ler mensagens incorporadas?**  
 A: Certifique‑se de referenciar o índice correto do anexo e verifique se o conteúdo incorporado é um arquivo MSG válido.
+
+**Q: O que é Aspose.Email para Java?**  
+A: Uma biblioteca que permite trabalhar com formatos de e‑mail como MSG e EML em aplicações Java.  
+
+**Q: Como instalo o Aspose.Email usando Maven?**  
+A: Adicione a dependência especificada ao seu `pom.xml`.  
+
+**Q: Posso analisar anexos de e‑mails sem salvá‑los localmente?**  
+A: Sim, você pode processar os anexos diretamente na memória.  
+
+**Q: É possível incorporar várias mensagens em um único e‑mail?**  
+A: Absolutamente! Você pode adicionar quantas mensagens incorporadas precisar.  
+
+**Q: O que fazer se minha mensagem incorporada não for exibida corretamente?**  
+A: Verifique se o anexo foi adicionado corretamente e procure por possíveis problemas de formatação.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/java/)  

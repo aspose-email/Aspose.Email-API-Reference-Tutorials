@@ -136,16 +136,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatod be az Aspose.Emailt Ja
 A következő lépések magukban foglalhatják az Aspose.Email könyvtár további funkcióinak felfedezését, vagy más rendszerekkel, például adatbázisokkal való integrációt a dinamikus e-mail tartalomgeneráláshoz.
 
 ## GYIK szekció
-1. **Hogyan kezeljem az e-mailekben található nagyméretű mellékleteket?**
-   - Használd az Aspose.Email mellékletkezelési funkcióit a fájlok hatékony kódolásához és csatolásához.
-2. **Küldhetek HTML formátumú e-maileket?**
-   - Igen, állítsa be a `MailMessage.isBodyHtml` ingatlan `true` és mellékeld a HTML-tartalmadat.
-3. **Mi van, ha az SMTP-kiszolgálóm SSL/TLS-t igényel?**
-   - Konfigurálás `SmtpClient` -vel `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **Hogyan kezelhetem az e-mail kvótákat?**
-   - Figyeld az SMTP-használatodat, és alkalmazz ellenőrzéseket a korlátokon belül maradás érdekében, esetleg webhookokat használva riasztásokhoz.
-5. **Az Aspose.Email képes kezelni az e-mail sablonokat?**
-   - Igen, a küldés előtt használd a könyvtár funkcióit a sablonok betöltéséhez és dinamikus adatokkal való feltöltéséhez.
+
+**Hogyan kezeljem az e-mailekben található nagyméretű mellékleteket?**  
+Használd az Aspose.Email mellékletkezelési funkcióit a fájlok hatékony kódolásához és csatolásához.
+
+**Küldhetek HTML formátumú e-maileket?**  
+Igen, állítsa be a `MailMessage.isBodyHtml` ingatlan `true` és mellékeld a HTML-tartalmadat.
+
+**Mi van, ha az SMTP-kiszolgálóm SSL/TLS-t igényel?**  
+Konfigurálás `SmtpClient` -vel `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**Hogyan kezelhetem az e-mail kvótákat?**  
+Figyeld az SMTP-használatodat, és alkalmazz ellenőrzéseket a korlátokon belül maradás érdekében, esetleg webhookokat használva riasztásokhoz.
+
+**Az Aspose.Email képes kezelni az e-mail sablonokat?**  
+Igen, a küldés előtt használd a könyvtár funkcióit a sablonok betöltéséhez és dinamikus adatokkal való feltöltéséhez.
 
 ## Erőforrás
 - [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)

@@ -114,16 +114,21 @@ Anda kini telah mempelajari cara menyiapkan dan memanfaatkan pustaka Aspose.Emai
 Pertimbangkan untuk menjelajahi fitur Aspose.Email yang lebih canggih, seperti mengonversi email atau mengelola lampiran, untuk lebih menyempurnakan proyek Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi uji coba gratis?**
-   - Kunjungi [halaman uji coba gratis](https://releases.aspose.com/email/java/) dan ikuti petunjuk yang diberikan.
-2. **Bagaimana jika file MBOX saya terlalu besar untuk diproses?**
-   - Pertimbangkan untuk membagi berkas Anda atau mengoptimalkan pengaturan memori Java.
-3. **Bisakah saya membaca file MBOX terenkripsi dengan Aspose.Email?**
-   - Ya, tetapi dekripsi mungkin memerlukan langkah tambahan tergantung pada metode enkripsi Anda.
-4. **Bagaimana cara menangani pengecualian selama membaca?**
-   - Terapkan blok try-catch di sekitar logika pembacaan untuk mengelola dan mencatat kesalahan secara efektif.
-5. **Apakah ada dukungan untuk format email lain selain MBOX?**
-   - Aspose.Email mendukung berbagai format, termasuk PST, MSG, EML, dan banyak lagi.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis?**  
+Kunjungi [halaman uji coba gratis](https://releases.aspose.com/email/java/) dan ikuti petunjuk yang diberikan.
+
+**Bagaimana jika file MBOX saya terlalu besar untuk diproses?**  
+Pertimbangkan untuk membagi berkas Anda atau mengoptimalkan pengaturan memori Java.
+
+**Bisakah saya membaca file MBOX terenkripsi dengan Aspose.Email?**  
+Ya, tetapi dekripsi mungkin memerlukan langkah tambahan tergantung pada metode enkripsi Anda.
+
+**Bagaimana cara menangani pengecualian selama membaca?**  
+Terapkan blok try-catch di sekitar logika pembacaan untuk mengelola dan mencatat kesalahan secara efektif.
+
+**Apakah ada dukungan untuk format email lain selain MBOX?**  
+Aspose.Email mendukung berbagai format, termasuk PST, MSG, EML, dan banyak lagi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)

@@ -138,20 +138,20 @@ Vid det här laget bör du ha en god förståelse för hur man ställer in och a
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för Java?**
-   - Ett omfattande bibliotek för att skapa, skicka och hantera e-postmeddelanden i Java-applikationer.
+**Vad är Aspose.Email för Java?**  
+Ett omfattande bibliotek för att skapa, skicka och hantera e-postmeddelanden i Java-applikationer.
 
-2. **Hur ställer jag in anpassade rubriker i ett e-postmeddelande?**
-   - Använd `addHeader` metod för `MailMessage` klassen för att inkludera eventuella ytterligare metadata.
+**Hur ställer jag in anpassade rubriker i ett e-postmeddelande?**  
+Använd `addHeader` metod för `MailMessage` klassen för att inkludera eventuella ytterligare metadata.
 
-3. **Kan jag använda Aspose.Email för massutskick av e-post?**
-   - Ja, men se till att du optimerar prestandan och hanterar resurser effektivt.
+**Kan jag använda Aspose.Email för massutskick av e-post?**  
+Ja, men se till att du optimerar prestandan och hanterar resurser effektivt.
 
-4. **Var kan jag hitta mer information om hur man använder Aspose.Email?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) för detaljerade guider och API-referenser.
+**Var kan jag hitta mer information om hur man använder Aspose.Email?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) för detaljerade guider och API-referenser.
 
-5. **Vad händer om mina e-postmeddelanden inte skickas korrekt?**
-   - Kontrollera att alla obligatoriska fält är ifyllda och följer giltiga format, särskilt e-postadresser och rubriker.
+**Vad händer om mina e-postmeddelanden inte skickas korrekt?**  
+Kontrollera att alla obligatoriska fält är ifyllda och följer giltiga format, särskilt e-postadresser och rubriker.
 
 ## Resurser
 

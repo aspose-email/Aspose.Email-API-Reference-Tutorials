@@ -147,16 +147,21 @@ Neste guia, exploramos como criar e salvar tarefas do Outlook usando o Aspose.Em
 **Chamada para ação:** Experimente implementar a solução em seu projeto hoje mesmo e tenha uma automação de tarefas otimizada!
 
 ## Seção de perguntas frequentes
-1. **Como começar a usar o Aspose.Email para .NET?**
-   - Instale a biblioteca via NuGet, inicialize-a em seu projeto e explore-a [documentação](https://reference.aspose.com/email/net/).
-2. **Quais são as opções de licenciamento para o Aspose.Email?**
-   - As opções variam de testes gratuitos a licenças temporárias e assinaturas. Visite o [página de compra](https://purchase.aspose.com/buy) para mais detalhes.
-3. **Posso integrar o Aspose.Email com outros sistemas?**
-   - Sim, ele oferece amplo suporte para integração com vários clientes e sistemas de e-mail.
-4. **Como lidar com erros ao salvar tarefas?**
-   - Certifique-se de que os caminhos estejam corretos e verifique as permissões dos arquivos. Consulte o [fórum de suporte](https://forum.aspose.com/c/email/10) para assistência.
-5. **O que devo considerar para um desempenho ideal?**
-   - Gerencie recursos com eficiência, use métodos assíncronos e siga as práticas de gerenciamento de memória do .NET.
+
+**Como começar a usar o Aspose.Email para .NET?**  
+Instale a biblioteca via NuGet, inicialize-a em seu projeto e explore-a [documentação](https://reference.aspose.com/email/net/).
+
+**Quais são as opções de licenciamento para o Aspose.Email?**  
+As opções variam de testes gratuitos a licenças temporárias e assinaturas. Visite o [página de compra](https://purchase.aspose.com/buy) para mais detalhes.
+
+**Posso integrar o Aspose.Email com outros sistemas?**  
+Sim, ele oferece amplo suporte para integração com vários clientes e sistemas de e-mail.
+
+**Como lidar com erros ao salvar tarefas?**  
+Certifique-se de que os caminhos estejam corretos e verifique as permissões dos arquivos. Consulte o [fórum de suporte](https://forum.aspose.com/c/email/10) para assistência.
+
+**O que devo considerar para um desempenho ideal?**  
+Gerencie recursos com eficiência, use métodos assíncronos e siga as práticas de gerenciamento de memória do .NET.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net/)

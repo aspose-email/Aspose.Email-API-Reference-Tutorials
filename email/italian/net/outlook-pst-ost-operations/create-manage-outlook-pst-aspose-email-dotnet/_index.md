@@ -153,20 +153,20 @@ Seguendo questa guida, ora disponi degli strumenti necessari per creare, modific
 
 ## Sezione FAQ
 
-1. **Che cos'è un file PST?**
-   - Un file PST è la tabella di archiviazione personale di Microsoft Outlook, utilizzata per archiviare copie di messaggi, eventi del calendario e altri elementi.
+**Che cos'è un file PST?**  
+Un file PST è la tabella di archiviazione personale di Microsoft Outlook, utilizzata per archiviare copie di messaggi, eventi del calendario e altri elementi.
 
-2. **Come posso gestire in modo efficiente file PST di grandi dimensioni con Aspose.Email?**
-   - Per ottimizzare le prestazioni, si consiglia di utilizzare l'elaborazione in batch e strutture dati efficienti.
+**Come posso gestire in modo efficiente file PST di grandi dimensioni con Aspose.Email?**  
+Per ottimizzare le prestazioni, si consiglia di utilizzare l'elaborazione in batch e strutture dati efficienti.
 
-3. **Posso aggiungere allegati alle e-mail nel file PST?**
-   - Sì, puoi usare `MapiMessage` metodi per includere allegati quando si aggiungono messaggi.
+**Posso aggiungere allegati alle e-mail nel file PST?**  
+Sì, puoi usare `MapiMessage` metodi per includere allegati quando si aggiungono messaggi.
 
-4. **Cosa succede se la mia licenza scade durante lo sviluppo?**
-   - Continua a testare con una versione di prova gratuita limitata e valuta l'acquisto di una licenza estesa per un accesso ininterrotto.
+**Cosa succede se la mia licenza scade durante lo sviluppo?**  
+Continua a testare con una versione di prova gratuita limitata e valuta l'acquisto di una licenza estesa per un accesso ininterrotto.
 
-5. **Come posso migrare i dati da un file PST a un altro?**
-   - Carica i file PST di origine e di destinazione, quindi trasferisci gli elementi utilizzando i metodi API di Aspose.Email.
+**Come posso migrare i dati da un file PST a un altro?**  
+Carica i file PST di origine e di destinazione, quindi trasferisci gli elementi utilizzando i metodi API di Aspose.Email.
 
 ## Risorse
 

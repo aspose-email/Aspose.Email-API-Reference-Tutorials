@@ -146,16 +146,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur opsi pemungut
 **Langkah Berikutnya**: Bereksperimenlah dengan konfigurasi berbeda dan jelajahi fungsionalitas tambahan yang ditawarkan oleh Aspose.Email.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fitur dasarnya.
-2. **Bagaimana pilihan pemungutan suara meningkatkan efisiensi komunikasi?**
-   - Mereka memungkinkan pengumpulan umpan balik yang cepat tanpa memerlukan rapat atau formulir terpisah.
-3. **Berapa biaya lisensi untuk Aspose.Email?**
-   - Rincian lisensi dan harga bervariasi; periksa situs web resmi Aspose untuk penawaran terkini.
-4. **Apakah Aspose.Email kompatibel dengan semua klien email?**
-   - Mendukung berbagai klien yang kompatibel dengan MAPI, meskipun fiturnya mungkin sedikit berbeda.
-5. **Bagaimana cara memecahkan masalah pengiriman pesan?**
-   - Periksa pengaturan jaringan dan pastikan konfigurasi yang benar dalam kode Anda untuk pemrosesan pesan yang lancar.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fitur dasarnya.
+
+**Bagaimana pilihan pemungutan suara meningkatkan efisiensi komunikasi?**  
+Mereka memungkinkan pengumpulan umpan balik yang cepat tanpa memerlukan rapat atau formulir terpisah.
+
+**Berapa biaya lisensi untuk Aspose.Email?**  
+Rincian lisensi dan harga bervariasi; periksa situs web resmi Aspose untuk penawaran terkini.
+
+**Apakah Aspose.Email kompatibel dengan semua klien email?**  
+Mendukung berbagai klien yang kompatibel dengan MAPI, meskipun fiturnya mungkin sedikit berbeda.
+
+**Bagaimana cara memecahkan masalah pengiriman pesan?**  
+Periksa pengaturan jaringan dan pastikan konfigurasi yang benar dalam kode Anda untuk pemrosesan pesan yang lancar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)

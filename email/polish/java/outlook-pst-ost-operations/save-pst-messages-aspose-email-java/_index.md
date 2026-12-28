@@ -180,20 +180,20 @@ Eksperymentuj z różnymi konfiguracjami i poznaj dodatkowe funkcje Aspose.Email
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki PST?**
-   - Stosuj techniki przesyłania strumieniowego, aby przetwarzać wiadomości w partiach, redukując obciążenie pamięci.
+**Jak wydajnie obsługiwać duże pliki PST?**  
+Stosuj techniki przesyłania strumieniowego, aby przetwarzać wiadomości w partiach, redukując obciążenie pamięci.
 
-2. **Czy mogę zapisywać wiadomości e-mail z folderów innych niż „mojaSkrzynka odbiorcza”?**
-   - Tak, dostosuj ścieżkę folderu w swoim kodzie, aby uzyskać dostęp do różnych podfolderów.
+**Czy mogę zapisywać wiadomości e-mail z folderów innych niż „mojaSkrzynka odbiorcza”?**  
+Tak, dostosuj ścieżkę folderu w swoim kodzie, aby uzyskać dostęp do różnych podfolderów.
 
-3. **Co zrobić, jeśli temat wiadomości zawiera nieprawidłowe znaki w nazwie pliku?**
-   - Wdrożenie logiki czyszczenia w celu zastąpienia lub usunięcia nieprawidłowych znaków przed użyciem ich w nazwach plików.
+**Co zrobić, jeśli temat wiadomości zawiera nieprawidłowe znaki w nazwie pliku?**  
+Wdrożenie logiki czyszczenia w celu zastąpienia lub usunięcia nieprawidłowych znaków przed użyciem ich w nazwach plików.
 
-4. **Jak radzić sobie z wyjątkami podczas zapisywania wiadomości?**
-   - Używaj bloków try-catch przy operacjach na plikach i rejestruj błędy w celu rozwiązywania problemów.
+**Jak radzić sobie z wyjątkami podczas zapisywania wiadomości?**  
+Używaj bloków try-catch przy operacjach na plikach i rejestruj błędy w celu rozwiązywania problemów.
 
-5. **Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**
-   - Zdecydowanie tak, skalowalna architektura sprawia, że idealnie nadaje się do przetwarzania poczty elektronicznej na dużą skalę.
+**Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**  
+Zdecydowanie tak, skalowalna architektura sprawia, że idealnie nadaje się do przetwarzania poczty elektronicznej na dużą skalę.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)

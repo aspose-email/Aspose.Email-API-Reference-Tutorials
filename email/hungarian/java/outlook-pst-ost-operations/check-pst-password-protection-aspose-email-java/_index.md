@@ -166,16 +166,20 @@ Készen állsz a megoldás bevezetésére? Próbáld ki, és nézd meg, hogyan e
 
 ## GYIK szekció
 
-1. **Mi a célja annak, hogy ellenőrizzük, hogy egy PST fájl jelszóval védett-e?**
-   - Az adatbiztonság biztosítása és az e-mail archívumok hozzáférés-vezérlési intézkedéseinek ellenőrzése érdekében.
-2. **Hogyan kezelhetek több PST fájlt egy könyvtárban?**
-   - Használd a Java fájlkezelési képességeit a fájlok közötti iterációhoz, és alkalmazd ugyanazt a logikát mindegyikre.
-3. **Az Aspose.Email tud működni titkosított e-mailekkel PST fájlokban?**
-   - Igen, képes kezelni az e-mail tárolás és titkosítás különböző aspektusait.
-4. **Mit tegyek, ha `isPasswordValid()` hamis értéket ad vissza?**
-   - Ellenőrizze a jelszó megadását, vagy nézze meg, hogy a PST fájlt más mechanizmus védi-e.
-5. **Hol találok további dokumentációt az Aspose.Email for Java-ról?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/email/java/) részletes útmutatókért és API-referenciákért.
+**Mi a célja annak, hogy ellenőrizzük, hogy egy PST fájl jelszóval védett-e?**  
+Az adatbiztonság biztosítása és az e-mail archívumok hozzáférés-vezérlési intézkedéseinek ellenőrzése érdekében.
+
+**Hogyan kezelhetek több PST fájlt egy könyvtárban?**  
+Használd a Java fájlkezelési képességeit a fájlok közötti iterációhoz, és alkalmazd ugyanazt a logikát mindegyikre.
+
+**Az Aspose.Email tud működni titkosított e-mailekkel PST fájlokban?**  
+Igen, képes kezelni az e-mail tárolás és titkosítás különböző aspektusait.
+
+**Mit tegyek, ha `isPasswordValid()` hamis értéket ad vissza?**  
+Ellenőrizze a jelszó megadását, vagy nézze meg, hogy a PST fájlt más mechanizmus védi-e.
+
+**Hol találok további dokumentációt az Aspose.Email for Java-ról?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/email/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

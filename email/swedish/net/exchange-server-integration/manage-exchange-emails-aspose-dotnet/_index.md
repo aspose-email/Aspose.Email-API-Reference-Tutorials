@@ -142,20 +142,20 @@ Redo att omsätta dina nya färdigheter i praktiken? Försök att implementera d
 
 ## FAQ-sektion
 
-1. **Vad är EWS och varför ska man använda det med Aspose.Email för .NET?**
-   - EWS (Exchange Web Services) tillåter programmatisk åtkomst till Exchange-servrar, vilket gör det idealiskt för automatiseringsuppgifter.
+**Vad är EWS och varför ska man använda det med Aspose.Email för .NET?**  
+EWS (Exchange Web Services) tillåter programmatisk åtkomst till Exchange-servrar, vilket gör det idealiskt för automatiseringsuppgifter.
 
-2. **Kan jag ansluta till lokala Exchange-servrar med den här metoden?**
-   - Ja, så länge din server stöder EWS och du har rätt URL och inloggningsuppgifter.
+**Kan jag ansluta till lokala Exchange-servrar med den här metoden?**  
+Ja, så länge din server stöder EWS och du har rätt URL och inloggningsuppgifter.
 
-3. **Hur hanterar jag autentiseringsfel när jag ansluter till Exchange?**
-   - Se till att ditt användarnamn, lösenord och domän är korrekta. Kontrollera också att nätverkspolicyerna tillåter åtkomst till servern.
+**Hur hanterar jag autentiseringsfel när jag ansluter till Exchange?**  
+Se till att ditt användarnamn, lösenord och domän är korrekta. Kontrollera också att nätverkspolicyerna tillåter åtkomst till servern.
 
-4. **Är det möjligt att filtrera e-postmeddelanden efter specifika kriterier när man listar meddelanden?**
-   - Ja, Aspose.Email tillhandahåller metoder för att tillämpa filter baserat på datum, avsändare eller andra attribut.
+**Är det möjligt att filtrera e-postmeddelanden efter specifika kriterier när man listar meddelanden?**  
+Ja, Aspose.Email tillhandahåller metoder för att tillämpa filter baserat på datum, avsändare eller andra attribut.
 
-5. **Hur hanterar jag stora mängder e-post effektivt?**
-   - Överväg att implementera personsökning och optimera nätverksanrop för att hantera prestanda effektivt.
+**Hur hanterar jag stora mängder e-post effektivt?**  
+Överväg att implementera personsökning och optimera nätverksanrop för att hantera prestanda effektivt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

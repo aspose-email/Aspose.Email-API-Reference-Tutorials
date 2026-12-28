@@ -138,16 +138,21 @@ Vi uppmuntrar dig att prova att implementera den här lösningen och se hur den 
 ## FAQ-sektion
 
 ### Vanliga frågor
-1. **Hur hanterar jag undantag under delningsprocessen?**
-   - Använd try-catch-block för att hantera oväntade fel på ett smidigt sätt.
-2. **Kan jag anpassa chunkstorleken dynamiskt baserat på filinnehåll?**
-   - Ja, justera `SplitInto` metodparametern efter behov för dina specifika krav.
-3. **Är det möjligt att spåra förloppet när man delar en PST-fil?**
-   - Prenumerera på evenemang som `StorageProcessed` och `ItemMoved` att övervaka framstegen.
-4. **Vad ska jag göra om mitt program får slut på minne under delningen?**
-   - Optimera din kod för bättre minnesanvändning, eventuellt genom att bearbeta mindre delar stegvis.
-5. **Hur kan jag säkerställa dataintegritet efter att ha delat en PST-fil?**
-   - Validera varje chunk för att bekräfta att alla e-postmeddelanden och bilagor har överförts korrekt.
+
+**Hur hanterar jag undantag under delningsprocessen?**  
+Använd try-catch-block för att hantera oväntade fel på ett smidigt sätt.
+
+**Kan jag anpassa chunkstorleken dynamiskt baserat på filinnehåll?**  
+Ja, justera `SplitInto` metodparametern efter behov för dina specifika krav.
+
+**Är det möjligt att spåra förloppet när man delar en PST-fil?**  
+Prenumerera på evenemang som `StorageProcessed` och `ItemMoved` att övervaka framstegen.
+
+**Vad ska jag göra om mitt program får slut på minne under delningen?**  
+Optimera din kod för bättre minnesanvändning, eventuellt genom att bearbeta mindre delar stegvis.
+
+**Hur kan jag säkerställa dataintegritet efter att ha delat en PST-fil?**  
+Validera varje chunk för att bekräfta att alla e-postmeddelanden och bilagor har överförts korrekt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

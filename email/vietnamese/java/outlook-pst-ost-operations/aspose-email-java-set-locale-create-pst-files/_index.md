@@ -130,16 +130,21 @@ Trong hướng dẫn này, bạn đã học cách thiết lập ngôn ngữ cho 
 Sẵn sàng triển khai các giải pháp này? Hãy thử các bước nêu trên và tích hợp chúng vào dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập ngôn ngữ cụ thể cho ứng dụng Java của tôi bằng Aspose.Email?**
-   - Sử dụng `CurrentThreadSettings.setLocale()` với chuỗi ngôn ngữ mong muốn, như "en-US".
-2. **Tôi có thể sử dụng Aspose.Email để xử lý hàng loạt email không?**
-   - Có, nó được thiết kế để xử lý hiệu quả các hoạt động số lượng lớn.
-3. **Phải làm sao nếu việc tạo tệp PST của tôi không thành công do không đủ quyền?**
-   - Đảm bảo ứng dụng của bạn có quyền ghi vào đường dẫn thư mục đã chỉ định.
-4. **Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Email Java?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
-5. **Tôi có thể tìm tài liệu chi tiết hơn về các tính năng của Aspose.Email ở đâu?**
-   - Kiểm tra toàn diện [Tài liệu Email Aspose](https://reference.aspose.com/email/java/).
+
+**Làm thế nào để thiết lập ngôn ngữ cụ thể cho ứng dụng Java của tôi bằng Aspose.Email?**  
+Sử dụng `CurrentThreadSettings.setLocale()` với chuỗi ngôn ngữ mong muốn, như "en-US".
+
+**Tôi có thể sử dụng Aspose.Email để xử lý hàng loạt email không?**  
+Có, nó được thiết kế để xử lý hiệu quả các hoạt động số lượng lớn.
+
+**Phải làm sao nếu việc tạo tệp PST của tôi không thành công do không đủ quyền?**  
+Đảm bảo ứng dụng của bạn có quyền ghi vào đường dẫn thư mục đã chỉ định.
+
+**Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Email Java?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+
+**Tôi có thể tìm tài liệu chi tiết hơn về các tính năng của Aspose.Email ở đâu?**  
+Kiểm tra toàn diện [Tài liệu Email Aspose](https://reference.aspose.com/email/java/).
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá tất cả các chức năng [đây](https://reference.aspose.com/email/java/).

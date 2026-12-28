@@ -168,20 +168,20 @@ Per approfondire ulteriormente, valuta la possibilità di integrare queste funzi
 
 ## Sezione FAQ
 
-**D1: Come posso effettuare l'autenticazione se le mie credenziali sono errate?**
-- Assicurati di avere il nome utente e la password corretti. Utilizza un metodo sicuro per archiviare e recuperare le credenziali.
+**D1: Come posso effettuare l'autenticazione se le mie credenziali sono errate?**  
+Assicurati di avere il nome utente e la password corretti. Utilizza un metodo sicuro per archiviare e recuperare le credenziali.
 
-**D2: Cosa dovrei fare se `MoveMessageToFolder` fallisce?**
-- Verificare che gli URI di origine e di destinazione siano validi e controllare che le autorizzazioni siano sufficienti.
+**D2: Cosa dovrei fare se `MoveMessageToFolder` fallisce?**  
+Verificare che gli URI di origine e di destinazione siano validi e controllare che le autorizzazioni siano sufficienti.
 
-**D3: Posso filtrare le email in base alla data utilizzando Aspose.Email?**
-- Sì, usa proprietà come `ReceivedTime` per filtrare i messaggi in base alla data di ricezione.
+**D3: Posso filtrare le email in base alla data utilizzando Aspose.Email?**  
+Sì, usa proprietà come `ReceivedTime` per filtrare i messaggi in base alla data di ricezione.
 
-**D4: Esiste un limite al numero di email che posso elaborare contemporaneamente?**
-- Sebbene non vi siano limiti rigidi, l'ottimizzazione delle dimensioni dei batch aiuta a gestire le prestazioni in modo efficace.
+**D4: Esiste un limite al numero di email che posso elaborare contemporaneamente?**  
+Sebbene non vi siano limiti rigidi, l'ottimizzazione delle dimensioni dei batch aiuta a gestire le prestazioni in modo efficace.
 
-**D5: Dove posso trovare altri esempi delle funzionalità di Aspose.Email?**
-- Visita [Documentazione di Aspose](https://reference.aspose.com/email/net/) per guide complete ed esempi di codice.
+**D5: Dove posso trovare altri esempi delle funzionalità di Aspose.Email?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/email/net/) per guide complete ed esempi di codice.
 
 ## Risorse
 Per approfondire le funzionalità di Aspose.Email, esplora le seguenti risorse:

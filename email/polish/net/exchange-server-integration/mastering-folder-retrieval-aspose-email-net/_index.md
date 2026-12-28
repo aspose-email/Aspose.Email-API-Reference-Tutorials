@@ -104,16 +104,22 @@ Pracując z Aspose.Email, ważne jest, aby wziąć pod uwagę optymalizację wyd
 W tym samouczku dowiedziałeś się, jak wydajnie pobierać informacje o folderach z serwera Exchange przy użyciu Aspose.Email dla .NET ze wsparciem stronicowania. Poznałeś konfigurowanie środowiska, łączenie się z serwerem i implementację stronicowania w celu uzyskania optymalnej wydajności. 
 **Następne kroki:** Eksperymentuj dalej, integrując te funkcje z większymi aplikacjami lub poznaj dodatkowe funkcjonalności w bibliotece Aspose.Email.
 ## Sekcja FAQ
-1. **W jaki sposób Aspose.Email obsługuje duże zbiory danych?**
-   - Wykorzystując obsługę stronicowania, aplikacja sprawnie zarządza dużymi listami folderów, zapobiegając przeciążeniu pamięci.
-2. **Czy mogę używać Aspose.Email dla .NET w aplikacji internetowej?**
-   - Tak, jest na tyle wszechstronny, że można go używać zarówno w aplikacjach desktopowych, jak i internetowych.
-3. **Jakie są wymagania systemowe dla korzystania z Aspose.Email?**
-   - Wymagany jest .NET Framework 4.6 lub nowszy albo .NET Core/5+.
-4. **Czy istnieje możliwość przetestowania Aspose.Email bez konieczności zakupu?**
-   - Licencja tymczasowa pozwala zapoznać się z jej funkcjami przed podjęciem decyzji o zakupie.
-5. **Jak mogę rozwiązać problemy z połączeniem z serwerem Exchange?**
-   - Upewnij się, że używasz prawidłowych adresów URL serwera, danych uwierzytelniających i konfiguracji sieci.
+
+**W jaki sposób Aspose.Email obsługuje duże zbiory danych?**  
+Wykorzystując obsługę stronicowania, aplikacja sprawnie zarządza dużymi listami folderów, zapobiegając przeciążeniu pamięci.
+
+**Czy mogę używać Aspose.Email dla .NET w aplikacji internetowej?**  
+Tak, jest na tyle wszechstronny, że można go używać zarówno w aplikacjach desktopowych, jak i internetowych.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Email?**  
+Wymagany jest .NET Framework 4.6 lub nowszy albo .NET Core/5+.
+
+**Czy istnieje możliwość przetestowania Aspose.Email bez konieczności zakupu?**  
+Licencja tymczasowa pozwala zapoznać się z jej funkcjami przed podjęciem decyzji o zakupie.
+
+**Jak mogę rozwiązać problemy z połączeniem z serwerem Exchange?**  
+Upewnij się, że używasz prawidłowych adresów URL serwera, danych uwierzytelniających i konfiguracji sieci.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
 - [Pobierz Aspose.Email dla .NET](https://releases.aspose.com/email/net/)

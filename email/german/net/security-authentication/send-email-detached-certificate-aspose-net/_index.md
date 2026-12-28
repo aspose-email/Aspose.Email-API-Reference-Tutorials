@@ -149,11 +149,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Funktion zum Senden von E-Mail
 Die nächsten Schritte könnten das Erkunden zusätzlicher Funktionen von Aspose.Email oder die Integration dieser E-Mail-Funktionen in größere Anwendungen umfassen. Wir ermutigen Sie, zu experimentieren und das hier Gelernte zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist ein Einzelzertifikat?** Eine separate Zertifikatssignatur sorgt für Authentizität, ohne dass die digitale Signatur in den E-Mail-Inhalt eingebettet wird.
-2. **Wie gehe ich mit Ausnahmen beim Senden von E-Mails um?** Verwenden Sie Try-Catch-Blöcke, um alle Fehler während des SMTP-Vorgangs zu erfassen und zu protokollieren.
-3. **Kann ich Aspose.Email mit anderen Programmiersprachen verwenden?** Ja, Aspose.Email ist für mehrere Plattformen verfügbar, einschließlich Java und C++.
-4. **Welche Probleme treten häufig bei der Konfiguration der SMTP-Einstellungen auf?** Falsche Anmeldeinformationen oder Portkonfigurationen führen häufig zu Verbindungsfehlern.
-5. **Wie erhalte ich eine temporäre Lizenz für Aspose.Email?** Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) und fordern Sie eine kostenlose temporäre Lizenz an.
+
+**Was ist ein Einzelzertifikat?**  
+Eine separate Zertifikatssignatur sorgt für Authentizität, ohne dass die digitale Signatur in den E-Mail-Inhalt eingebettet wird.
+
+**Wie gehe ich mit Ausnahmen beim Senden von E-Mails um?**  
+Verwenden Sie Try-Catch-Blöcke, um alle Fehler während des SMTP-Vorgangs zu erfassen und zu protokollieren.
+
+**Kann ich Aspose.Email mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose.Email ist für mehrere Plattformen verfügbar, einschließlich Java und C++.
+
+**Welche Probleme treten häufig bei der Konfiguration der SMTP-Einstellungen auf?**  
+Falsche Anmeldeinformationen oder Portkonfigurationen führen häufig zu Verbindungsfehlern.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) und fordern Sie eine kostenlose temporäre Lizenz an.
 
 ## Ressourcen
 - **Dokumentation:** https://reference.aspose.com/email/net/

@@ -119,16 +119,20 @@ Utforska mer om Aspose.Email genom att konsultera dess [omfattande dokumentation
 
 ## FAQ-sektion
 
-1. **Kan jag använda det här biblioteket för andra e-postformat?**
-   - Ja, Aspose.Email stöder format som MSG, MHT, etc.
-2. **Vilka är vanliga problem när man sparar e-postmeddelanden med bilagor?**
-   - Se till att filsökvägar och behörigheter är korrekta för att undvika åtkomstfel.
-3. **Hur hanterar jag stora bilagor effektivt?**
-   - Strömma bilagor direkt för att spara minne istället för att läsa in dem helt i minnet.
-4. **Är Aspose.Email kompatibelt med alla .NET-versioner?**
-   - Den stöder ett brett utbud av .NET-ramverk; kontrollera den senaste kompatibiliteten på deras [släppsida](https://releases.aspose.com/email/net/).
-5. **Vad ska jag göra om mina TNEF-bilagor inte bevaras?**
-   - Dubbelkolla din `EmlSaveOptions` konfiguration för att säkerställa att du har ställt in `FileCompatibilityMode` korrekt.
+**Kan jag använda det här biblioteket för andra e-postformat?**  
+Ja, Aspose.Email stöder format som MSG, MHT, etc.
+
+**Vilka är vanliga problem när man sparar e-postmeddelanden med bilagor?**  
+Se till att filsökvägar och behörigheter är korrekta för att undvika åtkomstfel.
+
+**Hur hanterar jag stora bilagor effektivt?**  
+Strömma bilagor direkt för att spara minne istället för att läsa in dem helt i minnet.
+
+**Är Aspose.Email kompatibelt med alla .NET-versioner?**  
+Den stöder ett brett utbud av .NET-ramverk; kontrollera den senaste kompatibiliteten på deras [släppsida](https://releases.aspose.com/email/net/).
+
+**Vad ska jag göra om mina TNEF-bilagor inte bevaras?**  
+Dubbelkolla din `EmlSaveOptions` konfiguration för att säkerställa att du har ställt in `FileCompatibilityMode` korrekt.
 
 ## Resurser
 

@@ -148,16 +148,21 @@ Redo att implementera det du har lärt dig? Försök att konfigurera ett automat
 ## FAQ-sektion
 
 Här är några vanliga frågor och svar relaterade till att använda Aspose.Email för .NET:
-1. **Hur hanterar jag undantag under SMTP-operationer?**
-   - Använd try-catch-block runt omkring `SmtpClient` metoder för att hantera nätverksrelaterade fel på ett smidigt sätt.
-2. **Vad händer om min SMTP-server använder en annan port?**
-   - Justera `Port` egendom i din `SmtpClient` konfiguration i enlighet därmed.
-3. **Kan jag vidarebefordra e-postmeddelanden med bilagor?**
-   - Ja, ladda e-postmeddelandet med bilagor och använd samma vidarebefordringsmetod som visas ovan.
-4. **Hur säkrar jag mina SMTP-uppgifter?**
-   - Undvik att hårdkoda dem direkt i din källkod; överväg att använda miljövariabler eller en säker valvtjänst.
-5. **Vilka alternativ finns det till SSLExplicit för säkerhetsåtgärder?**
-   - Andra alternativ inkluderar `Auto`, `SSLImplicit`och `None`, beroende på serverns kapacitet och krav.
+
+**Hur hanterar jag undantag under SMTP-operationer?**  
+Använd try-catch-block runt omkring `SmtpClient` metoder för att hantera nätverksrelaterade fel på ett smidigt sätt.
+
+**Vad händer om min SMTP-server använder en annan port?**  
+Justera `Port` egendom i din `SmtpClient` konfiguration i enlighet därmed.
+
+**Kan jag vidarebefordra e-postmeddelanden med bilagor?**  
+Ja, ladda e-postmeddelandet med bilagor och använd samma vidarebefordringsmetod som visas ovan.
+
+**Hur säkrar jag mina SMTP-uppgifter?**  
+Undvik att hårdkoda dem direkt i din källkod; överväg att använda miljövariabler eller en säker valvtjänst.
+
+**Vilka alternativ finns det till SSLExplicit för säkerhetsåtgärder?**  
+Andra alternativ inkluderar `Auto`, `SSLImplicit`och `None`, beroende på serverns kapacitet och krav.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email .NET-referens](https://reference.aspose.com/email/net/)

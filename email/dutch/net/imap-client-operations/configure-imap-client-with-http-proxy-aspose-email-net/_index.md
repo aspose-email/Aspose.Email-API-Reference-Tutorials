@@ -128,16 +128,21 @@ Overweeg om de aanvullende functies van Aspose.Email te verkennen, zoals het par
 Klaar om deze kennis toe te passen? Implementeer deze oplossingen in uw projecten en ervaar naadloos e-mailbeheer!
 
 ## FAQ-sectie
-1. **Wat is een HTTP-proxy en waarom heb ik die nodig voor IMAP-toegang?**
-   - Een HTTP-proxy fungeert als tussenpersoon tussen een client en een server en biedt extra beveiliging en netwerkcontrole.
-2. **Kan Aspose.Email andere e-mailprotocollen dan IMAP verwerken?**
-   - Ja, het ondersteunt POP3, SMTP en meer, waardoor u over veelzijdige oplossingen voor e-mailbeheer beschikt.
-3. **Hoe los ik verbindingsproblemen met de geconfigureerde proxy op?**
-   - Controleer of uw proxy-instellingen overeenkomen met de instellingen die u van uw netwerkbeheerder hebt gekregen en zorg dat er geen firewallbeperkingen zijn.
-4. **Wat moet ik doen als mijn applicatie te veel geheugen gebruikt?**
-   - Controleer het resourcegebruik, met name bij het verwerken van grote mailboxen, en optimaliseer de code om resources efficiënt te beheren.
-5. **Waar kan ik meer gedetailleerde documentatie vinden over Aspose.Email voor .NET?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is een HTTP-proxy en waarom heb ik die nodig voor IMAP-toegang?**  
+Een HTTP-proxy fungeert als tussenpersoon tussen een client en een server en biedt extra beveiliging en netwerkcontrole.
+
+**Kan Aspose.Email andere e-mailprotocollen dan IMAP verwerken?**  
+Ja, het ondersteunt POP3, SMTP en meer, waardoor u over veelzijdige oplossingen voor e-mailbeheer beschikt.
+
+**Hoe los ik verbindingsproblemen met de geconfigureerde proxy op?**  
+Controleer of uw proxy-instellingen overeenkomen met de instellingen die u van uw netwerkbeheerder hebt gekregen en zorg dat er geen firewallbeperkingen zijn.
+
+**Wat moet ik doen als mijn applicatie te veel geheugen gebruikt?**  
+Controleer het resourcegebruik, met name bij het verwerken van grote mailboxen, en optimaliseer de code om resources efficiënt te beheren.
+
+**Waar kan ik meer gedetailleerde documentatie vinden over Aspose.Email voor .NET?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

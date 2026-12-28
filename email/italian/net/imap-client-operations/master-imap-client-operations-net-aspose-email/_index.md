@@ -182,16 +182,20 @@ Ora hai imparato come connettere, eliminare e rinominare le cartelle utilizzando
 
 ## Sezione FAQ
 
-1. **Come gestisco gli errori di autenticazione del server IMAP?**
-   - Assicurarsi che le credenziali siano corrette e controllare le autorizzazioni di rete.
-2. **Cosa devo fare se una cartella non esiste quando la rinomino?**
-   - Prima di provare a rinominare la cartella, verifica che esista.
-3. **Aspose.Email può essere utilizzato con altri protocolli di posta elettronica?**
-   - Sì, Aspose.Email supporta anche POP3 e SMTP.
-4. **Come posso ottimizzare le prestazioni di Aspose.Email nelle applicazioni su larga scala?**
-   - Utilizzare impostazioni di connessione efficienti e gestire le risorse in modo appropriato.
-5. **Quali sono alcune parole chiave long-tail correlate ad Aspose.Email .NET?**
-   - "Operazioni client IMAP Aspose.Email .NET", "Connessioni IMAP sicure con Aspose.Email"
+**Come gestisco gli errori di autenticazione del server IMAP?**  
+Assicurarsi che le credenziali siano corrette e controllare le autorizzazioni di rete.
+
+**Cosa devo fare se una cartella non esiste quando la rinomino?**  
+Prima di provare a rinominare la cartella, verifica che esista.
+
+**Aspose.Email può essere utilizzato con altri protocolli di posta elettronica?**  
+Sì, Aspose.Email supporta anche POP3 e SMTP.
+
+**Come posso ottimizzare le prestazioni di Aspose.Email nelle applicazioni su larga scala?**  
+Utilizzare impostazioni di connessione efficienti e gestire le risorse in modo appropriato.
+
+**Quali sono alcune parole chiave long-tail correlate ad Aspose.Email .NET?**  
+"Operazioni client IMAP Aspose.Email .NET", "Connessioni IMAP sicure con Aspose.Email"
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

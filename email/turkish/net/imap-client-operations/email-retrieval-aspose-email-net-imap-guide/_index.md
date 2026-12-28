@@ -205,11 +205,15 @@ Artık Aspose.Email for .NET'in IMAP üzerinden e-postaları alma ve yönetme ko
 Diğer Aspose.Email özelliklerini entegre ederek veya gelişmiş sorgu tekniklerine dalarak daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'in birincil kullanımı nedir?**
-   - IMAP, POP3 ve SMTP protokolleri aracılığıyla sorunsuz e-posta alma ve yönetimini kolaylaştırır.
-2. **Aspose.Email kullanarak güvenli bir IMAP sunucusuna bağlanabilir miyim?**
-   - Evet, yapılandırın `ImapClient` Gerektiğinde SSL/TLS seçenekleriyle.
-3. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Kaynakları etkili bir şekilde yönetmek için toplu işleme ve verimli sorgu yapılarını kullanın.
-4. **.NET'te e-posta almak için Aspose.Email'e alternatifler nelerdir?**
-   - MailKit veya System.Net.Mail gibi kütüphaneleri düşünün, ancak Aspose.Email daha geniş işlevsellik sunar.
+
+**Aspose.Email for .NET'in birincil kullanımı nedir?**  
+IMAP, POP3 ve SMTP protokolleri aracılığıyla sorunsuz e-posta alma ve yönetimini kolaylaştırır.
+
+**Aspose.Email kullanarak güvenli bir IMAP sunucusuna bağlanabilir miyim?**  
+Evet, yapılandırın `ImapClient` Gerektiğinde SSL/TLS seçenekleriyle.
+
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için toplu işleme ve verimli sorgu yapılarını kullanın.
+
+**.NET'te e-posta almak için Aspose.Email'e alternatifler nelerdir?**  
+MailKit veya System.Net.Mail gibi kütüphaneleri düşünün, ancak Aspose.Email daha geniş işlevsellik sunar.

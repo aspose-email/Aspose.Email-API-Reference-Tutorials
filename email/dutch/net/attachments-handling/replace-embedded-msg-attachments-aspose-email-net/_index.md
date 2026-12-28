@@ -139,20 +139,20 @@ Klaar om deze oplossing te implementeren? Ga naar onze bronnensectie en begin me
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?** 
-   - Een uitgebreide bibliotheek die het bewerken van e-mailberichten binnen .NET-toepassingen vergemakkelijkt.
+**Wat is Aspose.Email voor .NET?**  
+Een uitgebreide bibliotheek die het bewerken van e-mailberichten binnen .NET-toepassingen vergemakkelijkt.
 
-2. **Kan ik Aspose.Email gratis gebruiken?**
-   - Begin met een gratis proefversie en schaf een tijdelijke licentie aan om alle mogelijkheden te ontdekken.
+**Kan ik Aspose.Email gratis gebruiken?**  
+Begin met een gratis proefversie en schaf een tijdelijke licentie aan om alle mogelijkheden te ontdekken.
 
-3. **Is het mogelijk om met Aspose.Email verschillende bestandsformaten te verwerken?**
-   - Ja, de bibliotheek ondersteunt verschillende e-mailformaten, waaronder EML, MSG, MHTML, etc.
+**Is het mogelijk om met Aspose.Email verschillende bestandsformaten te verwerken?**  
+Ja, de bibliotheek ondersteunt verschillende e-mailformaten, waaronder EML, MSG, MHTML, etc.
 
-4. **Hoe beheer ik bijlagen in een e-mailbericht?**
-   - Gebruik de `MapiMessage.Attachments` verzameling om bijlagen aan een bericht toe te voegen, te verwijderen of te vervangen.
+**Hoe beheer ik bijlagen in een e-mailbericht?**  
+Gebruik de `MapiMessage.Attachments` verzameling om bijlagen aan een bericht toe te voegen, te verwijderen of te vervangen.
 
-5. **Wat zijn enkele best practices voor het gebruik van Aspose.Email met .NET?**
-   - Zorg voor goed beheer van bronnen door stromen en geheugenobjecten op de juiste manier te verwijderen.
+**Wat zijn enkele best practices voor het gebruik van Aspose.Email met .NET?**  
+Zorg voor goed beheer van bronnen door stromen en geheugenobjecten op de juiste manier te verwijderen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

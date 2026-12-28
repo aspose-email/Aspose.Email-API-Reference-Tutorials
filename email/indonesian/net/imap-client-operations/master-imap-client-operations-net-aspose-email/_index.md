@@ -182,16 +182,20 @@ Anda kini telah mempelajari cara menghubungkan, menghapus, dan mengganti nama fo
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi server IMAP?**
-   - Pastikan kredensial benar dan periksa izin jaringan.
-2. **Apa yang harus saya lakukan jika suatu folder tidak ada saat mengganti namanya?**
-   - Konfirmasikan keberadaan nama folder sebelum mencoba mengganti namanya.
-3. **Bisakah Aspose.Email digunakan dengan protokol email lainnya?**
-   - Ya, Aspose.Email juga mendukung POP3 dan SMTP.
-4. **Bagaimana saya dapat mengoptimalkan kinerja Aspose.Email dalam aplikasi berskala besar?**
-   - Gunakan pengaturan koneksi yang efisien dan kelola sumber daya dengan benar.
-5. **Apa sajakah kata kunci ekor panjang yang terkait dengan Aspose.Email .NET?**
-   - "Operasi klien Aspose.Email .NET IMAP," "Koneksi IMAP aman dengan Aspose.Email"
+**Bagaimana cara menangani kesalahan autentikasi server IMAP?**  
+Pastikan kredensial benar dan periksa izin jaringan.
+
+**Apa yang harus saya lakukan jika suatu folder tidak ada saat mengganti namanya?**  
+Konfirmasikan keberadaan nama folder sebelum mencoba mengganti namanya.
+
+**Bisakah Aspose.Email digunakan dengan protokol email lainnya?**  
+Ya, Aspose.Email juga mendukung POP3 dan SMTP.
+
+**Bagaimana saya dapat mengoptimalkan kinerja Aspose.Email dalam aplikasi berskala besar?**  
+Gunakan pengaturan koneksi yang efisien dan kelola sumber daya dengan benar.
+
+**Apa sajakah kata kunci ekor panjang yang terkait dengan Aspose.Email .NET?**  
+"Operasi klien Aspose.Email .NET IMAP," "Koneksi IMAP aman dengan Aspose.Email"
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

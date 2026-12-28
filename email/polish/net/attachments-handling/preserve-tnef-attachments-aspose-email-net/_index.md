@@ -122,16 +122,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak zachowywać załączniki TNEF p
 Gotowy, aby wprowadzić to w życie? Spróbuj wdrożyć te rozwiązania i zobacz, jak usprawniają one procesy zarządzania pocztą e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest format TNEF i po co go zachowywać?**
-   *TNEF to skrót od Transport Neutral Encapsulation Format, używany głównie przez Microsoft Outlook. Zachowanie go zapewnia, że bogata zawartość załączników pozostanie nienaruszona.*
-2. **Czy mogę używać Aspose.Email z platformą .NET Core lub .NET 5/6+?**
-   *Tak, Aspose.Email obsługuje najnowsze wersje .NET.*
-3. **Jak rozwiązywać problemy z zachowaniem załączników TNEF?**
-   *Zapewnić `PreserveTnefAttachments` jest ustawiony na true i sprawdź, czy ścieżki plików są poprawne.*
-4. **Co zrobić, jeśli pliki EML po konwersji nadal są uszkodzone?**
-   *Sprawdź aktualizacje w Aspose.Email, ponieważ nowsze wersje mogą zawierać poprawki. Rozważ także dostosowanie opcji ładowania i zapisywania.*
-5. **Czy istnieje sposób na zautomatyzowanie tego procesu w przypadku masowego wysyłania wiadomości e-mail?**
-   *Tak, możesz wdrożyć przetwarzanie wsadowe, powtarzając pliki e-mail w obrębie logiki swojej aplikacji.*
+
+**Czym jest format TNEF i po co go zachowywać?**  
+*TNEF to skrót od Transport Neutral Encapsulation Format, używany głównie przez Microsoft Outlook. Zachowanie go zapewnia, że bogata zawartość załączników pozostanie nienaruszona.*
+
+**Czy mogę używać Aspose.Email z platformą .NET Core lub .NET 5/6+?**  
+*Tak, Aspose.Email obsługuje najnowsze wersje .NET.*
+
+**Jak rozwiązywać problemy z zachowaniem załączników TNEF?**  
+*Zapewnić `PreserveTnefAttachments` jest ustawiony na true i sprawdź, czy ścieżki plików są poprawne.*
+
+**Co zrobić, jeśli pliki EML po konwersji nadal są uszkodzone?**  
+*Sprawdź aktualizacje w Aspose.Email, ponieważ nowsze wersje mogą zawierać poprawki. Rozważ także dostosowanie opcji ładowania i zapisywania.*
+
+**Czy istnieje sposób na zautomatyzowanie tego procesu w przypadku masowego wysyłania wiadomości e-mail?**  
+*Tak, możesz wdrożyć przetwarzanie wsadowe, powtarzając pliki e-mail w obrębie logiki swojej aplikacji.*
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

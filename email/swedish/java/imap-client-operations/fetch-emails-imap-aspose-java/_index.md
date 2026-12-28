@@ -145,16 +145,21 @@ I den här handledningen utforskade vi hur man ansluter till en IMAP-server och 
 Överväg att utforska mer avancerade funktioner i Aspose.Email, som att hantera bilagor eller integrera med andra e-postprotokoll som POP3 och SMTP. Vidta åtgärder nu genom att implementera dessa lösningar för att effektivisera dina e-posthanteringsuppgifter!
 
 ## Vanliga frågor (H2)
-1. **Vad är den främsta fördelen med att använda Aspose.Email för Java?**
-   - Det förenklar anslutning till e-postservrar och hantering av e-postmeddelanden programmatiskt, vilket ökar produktiviteten.
-2. **Hur hanterar jag fel när jag hämtar e-postmeddelanden?**
-   - Implementera felhanteringsmekanismer som try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
-3. **Kan jag använda Aspose.Email med andra Java-ramverk som Spring Boot?**
-   - Ja, det kan integreras i olika Java-baserade applikationer för sömlös e-posthantering.
-4. **Vilka säkerhetsprotokoll stöds av Aspose.Email?**
-   - Den stöder SSL/TLS-krypteringsprotokoll för att säkerställa säkra anslutningar.
-5. **Hur optimerar jag prestandan när jag hämtar ett stort antal e-postmeddelanden?**
-   - Använd batchbehandling och effektiva minneshanteringstekniker för att förbättra prestandan.
+
+**Vad är den främsta fördelen med att använda Aspose.Email för Java?**  
+Det förenklar anslutning till e-postservrar och hantering av e-postmeddelanden programmatiskt, vilket ökar produktiviteten.
+
+**Hur hanterar jag fel när jag hämtar e-postmeddelanden?**  
+Implementera felhanteringsmekanismer som try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
+
+**Kan jag använda Aspose.Email med andra Java-ramverk som Spring Boot?**  
+Ja, det kan integreras i olika Java-baserade applikationer för sömlös e-posthantering.
+
+**Vilka säkerhetsprotokoll stöds av Aspose.Email?**  
+Den stöder SSL/TLS-krypteringsprotokoll för att säkerställa säkra anslutningar.
+
+**Hur optimerar jag prestandan när jag hämtar ett stort antal e-postmeddelanden?**  
+Använd batchbehandling och effektiva minneshanteringstekniker för att förbättra prestandan.
 
 ## Resurser
 - [Aspose e-postdokumentation](https://reference.aspose.com/email/java/)

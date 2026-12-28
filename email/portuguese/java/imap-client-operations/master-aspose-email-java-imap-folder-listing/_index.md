@@ -157,16 +157,20 @@ Pronto para encarar o desafio? Comece a implementar hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com tempos limite de conexão IMAP?**
-   - Aumentar as configurações de tempo limite em `ImapClient` se necessário.
-2. **Posso usar o Aspose.Email para processamento de e-mails em larga escala?**
-   - Sim, mas considere otimizações de desempenho e práticas de gerenciamento de memória.
-3. **Existe uma maneira de filtrar e-mails por assunto ou remetente usando o Aspose.Email?**
-   - Utilize métodos de critérios de pesquisa disponíveis em `ImapClient` para filtragem.
-4. **Como lidar com erros de handshake SSL/TLS?**
-   - Certifique-se de que seu servidor suporta os protocolos necessários e verifique a validade do seu certificado de segurança.
-5. **Quais são alguns motivos comuns para falhas de autenticação com servidores IMAP?**
-   - Credenciais incorretas ou configurações de conta que exigem senhas específicas do aplicativo podem causar falhas.
+**Como lidar com tempos limite de conexão IMAP?**  
+Aumentar as configurações de tempo limite em `ImapClient` se necessário.
+
+**Posso usar o Aspose.Email para processamento de e-mails em larga escala?**  
+Sim, mas considere otimizações de desempenho e práticas de gerenciamento de memória.
+
+**Existe uma maneira de filtrar e-mails por assunto ou remetente usando o Aspose.Email?**  
+Utilize métodos de critérios de pesquisa disponíveis em `ImapClient` para filtragem.
+
+**Como lidar com erros de handshake SSL/TLS?**  
+Certifique-se de que seu servidor suporta os protocolos necessários e verifique a validade do seu certificado de segurança.
+
+**Quais são alguns motivos comuns para falhas de autenticação com servidores IMAP?**  
+Credenciais incorretas ou configurações de conta que exigem senhas específicas do aplicativo podem causar falhas.
 
 ## Recursos
 - [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)

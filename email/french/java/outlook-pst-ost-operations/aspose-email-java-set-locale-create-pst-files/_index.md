@@ -130,16 +130,21 @@ Dans ce tutoriel, vous avez appris à définir les paramètres régionaux de vot
 Prêt à mettre en œuvre ces solutions ? Essayez les étapes décrites ci-dessus et intégrez-les à vos projets !
 
 ## Section FAQ
-1. **Comment définir des paramètres régionaux spécifiques pour mon application Java à l'aide d'Aspose.Email ?**
-   - Utiliser `CurrentThreadSettings.setLocale()` avec la chaîne de paramètres régionaux souhaitée, comme « en-US ».
-2. **Puis-je utiliser Aspose.Email pour le traitement par lots d'e-mails ?**
-   - Oui, il est conçu pour gérer efficacement les opérations en masse.
-3. **Que se passe-t-il si la création de mon fichier PST échoue en raison d’autorisations insuffisantes ?**
-   - Assurez-vous que votre application dispose d’un accès en écriture au chemin de répertoire spécifié.
-4. **Comment puis-je obtenir une licence temporaire pour Aspose.Email Java ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
-5. **Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Email ?**
-   - Consultez l'intégralité [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/).
+
+**Comment définir des paramètres régionaux spécifiques pour mon application Java à l'aide d'Aspose.Email ?**  
+Utiliser `CurrentThreadSettings.setLocale()` avec la chaîne de paramètres régionaux souhaitée, comme « en-US ».
+
+**Puis-je utiliser Aspose.Email pour le traitement par lots d'e-mails ?**  
+Oui, il est conçu pour gérer efficacement les opérations en masse.
+
+**Que se passe-t-il si la création de mon fichier PST échoue en raison d’autorisations insuffisantes ?**  
+Assurez-vous que votre application dispose d’un accès en écriture au chemin de répertoire spécifié.
+
+**Comment puis-je obtenir une licence temporaire pour Aspose.Email Java ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
+
+**Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Email ?**  
+Consultez l'intégralité [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/).
 
 ## Ressources
 - **Documentation**: Explorez toutes les fonctionnalités [ici](https://reference.aspose.com/email/java/).

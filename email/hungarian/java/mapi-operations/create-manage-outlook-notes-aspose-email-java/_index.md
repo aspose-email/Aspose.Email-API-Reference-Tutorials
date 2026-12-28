@@ -165,20 +165,20 @@ Mostanra már alaposan ismernie kell az Outlook-jegyzetek létrehozásának és 
 
 ## GYIK szekció
 
-1. **Mi az a MAPI-jegyzet?**
-   - MAPI-jegyzet egy olyan üzenettípus, amelyet a Microsoft Outlookban használnak rich text formázású jegyzetek tárolására.
+**Mi az a MAPI-jegyzet?**  
+MAPI-jegyzet egy olyan üzenettípus, amelyet a Microsoft Outlookban használnak rich text formázású jegyzetek tárolására.
 
-2. **Hogyan kezeljem a kivételeket egy jegyzet mentésekor?**
-   - A fájlműveletek során fellépő lehetséges IOException kivételek kezelésére try-catch blokkokat használhat.
+**Hogyan kezeljem a kivételeket egy jegyzet mentésekor?**  
+A fájlműveletek során fellépő lehetséges IOException kivételek kezelésére try-catch blokkokat használhat.
 
-3. **Testreszabhatom a jegyzeteim megjelenését?**
-   - Igen, fedezze fel a következőben elérhető további tulajdonságokat és metódusokat: `MapiNote` a testreszabáshoz.
+**Testreszabhatom a jegyzeteim megjelenését?**  
+Igen, fedezze fel a következőben elérhető további tulajdonságokat és metódusokat: `MapiNote` a testreszabáshoz.
 
-4. **Milyen gyakori problémák vannak az Aspose.Email integrációval?**
-   - A futásidejű hibák elkerülése érdekében győződjön meg arról, hogy az összes függőség megfelelően van konfigurálva a build útvonalban.
+**Milyen gyakori problémák vannak az Aspose.Email integrációval?**  
+A futásidejű hibák elkerülése érdekében győződjön meg arról, hogy az összes függőség megfelelően van konfigurálva a build útvonalban.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot az ügyfélszolgálatukkal.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot az ügyfélszolgálatukkal.
 
 ## Erőforrás
 

@@ -134,20 +134,20 @@ Sie beherrschen nun das Erstellen und Versenden von E-Mails mit Zustellbenachric
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Erstellung und Verwaltung von E-Mails in .NET-Anwendungen.
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Erstellung und Verwaltung von E-Mails in .NET-Anwendungen.
 
-2. **Wie gehe ich mit fehlgeschlagenen E-Mail-Zustellungen um?**
-   - Verwenden Sie die in Ihrem `MailMessage` um Sie auf Fehler aufmerksam zu machen.
+**Wie gehe ich mit fehlgeschlagenen E-Mail-Zustellungen um?**  
+Verwenden Sie die in Ihrem `MailMessage` um Sie auf Fehler aufmerksam zu machen.
 
-3. **Kann ich mit Aspose.Email Massen-E-Mails versenden?**
-   - Ja, konfigurieren Sie Ihren SMTP-Client für den Stapelversand und verwalten Sie Ressourcen effizient.
+**Kann ich mit Aspose.Email Massen-E-Mails versenden?**  
+Ja, konfigurieren Sie Ihren SMTP-Client für den Stapelversand und verwalten Sie Ressourcen effizient.
 
-4. **Wofür werden MIME-Header verwendet?**
-   - Sie liefern zusätzliche Informationen zur E-Mail, beispielsweise Zustellbenachrichtigungen oder benutzerdefinierte Metadaten.
+**Wofür werden MIME-Header verwendet?**  
+Sie liefern zusätzliche Informationen zur E-Mail, beispielsweise Zustellbenachrichtigungen oder benutzerdefinierte Metadaten.
 
-5. **Wie erhalte ich eine kostenlose Testversion von Aspose.Email?**
-   - Besuchen Sie deren Website, um eine temporäre Lizenz zu Evaluierungszwecken anzufordern.
+**Wie erhalte ich eine kostenlose Testversion von Aspose.Email?**  
+Besuchen Sie deren Website, um eine temporäre Lizenz zu Evaluierungszwecken anzufordern.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Email .NET Dokumentation](https://reference.aspose.com/email/net/)

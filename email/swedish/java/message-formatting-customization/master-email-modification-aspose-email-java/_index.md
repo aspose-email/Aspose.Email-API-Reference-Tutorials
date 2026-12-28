@@ -171,20 +171,20 @@ Genom att följa den här guiden har du lärt dig hur du ändrar olika egenskape
 
 ## Vanliga frågor (H2)
 
-1. **Vilka är systemkraven för att använda Aspose.Email för Java?**
-   - Se till att du har JDK 16 eller senare och inkludera biblioteksberoendet i ditt projekt.
+**Vilka är systemkraven för att använda Aspose.Email för Java?**  
+Se till att du har JDK 16 eller senare och inkludera biblioteksberoendet i ditt projekt.
 
-2. **Hur hanterar jag undantag när jag laddar en e-postfil?**
-   - Använd try-catch-block för att hantera potentiella IOExceptions under filoperationer.
+**Hur hanterar jag undantag när jag laddar en e-postfil?**  
+Använd try-catch-block för att hantera potentiella IOExceptions under filoperationer.
 
-3. **Kan jag ändra bilagor med Aspose.Email för Java?**
-   - Ja, du kan manipulera bilagor med hjälp av metoder som tillhandahålls av biblioteket.
+**Kan jag ändra bilagor med Aspose.Email för Java?**  
+Ja, du kan manipulera bilagor med hjälp av metoder som tillhandahålls av biblioteket.
 
-4. **Är det möjligt att skicka e-postmeddelanden direkt via Aspose.Email?**
-   - Medan Aspose.Email fokuserar på manipulation och parsning, är integration med SMTP-klienter möjlig för sändningsfunktioner.
+**Är det möjligt att skicka e-postmeddelanden direkt via Aspose.Email?**  
+Medan Aspose.Email fokuserar på manipulation och parsning, är integration med SMTP-klienter möjlig för sändningsfunktioner.
 
-5. **Hur löser jag minnesproblem när jag bearbetar stora e-postfiler?**
-   - Optimera din kod genom att noggrant hantera objektlivscykler och överväg att bearbeta e-postmeddelanden i mindre omgångar.
+**Hur löser jag minnesproblem när jag bearbetar stora e-postfiler?**  
+Optimera din kod genom att noggrant hantera objektlivscykler och överväg att bearbeta e-postmeddelanden i mindre omgångar.
 
 ## Resurser
 

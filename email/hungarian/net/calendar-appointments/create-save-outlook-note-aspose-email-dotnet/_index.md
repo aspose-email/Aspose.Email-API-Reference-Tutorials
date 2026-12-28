@@ -127,16 +127,21 @@ Most már megtanultad, hogyan hozhatsz létre és szabhatsz testre Outlook-jegyz
 Fedezd fel az Aspose.Email könyvtár további funkcióit, például az e-mail-kezelést vagy a naptárintegrációt, hogy még több lehetőséget aknázhass ki projektjeidben.
 
 ## GYIK szekció
-1. **Mi az a MAPI jegyzet?**
-   A MAPI-jegyzet egy olyan elem az Outlookban, amely lehetővé teszi a gyors jegyzetelést testreszabható tulajdonságokkal.
-2. **Dinamikusan megváltoztathatom a hangjegy színét?**
-   Igen, beállíthat különböző színeket az adott feltételek vagy követelmények alapján.
-3. **Lehetséges jegyzeteket MSG-től eltérő formátumban menteni?**
-   Jelenleg mentés `.msg` A fájl egyszerű az Aspose.Email for .NET segítségével.
-4. **Hogyan kezeljem a hibákat jegyzetek mentésekor?**
-   Implementálj try-catch blokkokat a `Save` módszer a potenciális kivételek szabályos kezelésére.
-5. **Használható ez a megközelítés webes alkalmazásokban?**
-   Igen, de győződjön meg arról, hogy a szerverkörnyezet támogatja a szükséges .NET keretrendszer verzióját és függőségeit.
+
+**Mi az a MAPI jegyzet?**  
+A MAPI-jegyzet egy olyan elem az Outlookban, amely lehetővé teszi a gyors jegyzetelést testreszabható tulajdonságokkal.
+
+**Dinamikusan megváltoztathatom a hangjegy színét?**  
+Igen, beállíthat különböző színeket az adott feltételek vagy követelmények alapján.
+
+**Lehetséges jegyzeteket MSG-től eltérő formátumban menteni?**  
+Jelenleg mentés `.msg` A fájl egyszerű az Aspose.Email for .NET segítségével.
+
+**Hogyan kezeljem a hibákat jegyzetek mentésekor?**  
+Implementálj try-catch blokkokat a `Save` módszer a potenciális kivételek szabályos kezelésére.
+
+**Használható ez a megközelítés webes alkalmazásokban?**  
+Igen, de győződjön meg arról, hogy a szerverkörnyezet támogatja a szükséges .NET keretrendszer verzióját és függőségeit.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

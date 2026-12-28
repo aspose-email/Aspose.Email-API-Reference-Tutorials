@@ -135,16 +135,20 @@ I den här handledningen lärde du dig hur du använder Aspose.Email för .NET f
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag autentiseringsfel?**
-   - Kontrollera att dina inloggningsuppgifter är korrekta och om det finns några nätverksproblem.
-2. **Kan den här metoden användas för att ansluta till Office 365?**
-   - Ja, samma metod fungerar för att ansluta till Microsofts Office 365 Exchange Online.
-3. **Är det möjligt att filtrera konversationer efter datum?**
-   - Implementera ytterligare filter med Aspose.Emails API-metoder.
-4. **Vilka är begränsningarna med en gratis provlicens?**
-   - Den kostnadsfria provperioden har vanligtvis funktionsbegränsningar och kan löpa ut efter en viss period.
-5. **Hur hanterar jag stora mängder e-postmeddelanden effektivt?**
-   - Använd paginering och batching för att hantera resursanvändningen effektivt.
+**Hur hanterar jag autentiseringsfel?**  
+Kontrollera att dina inloggningsuppgifter är korrekta och om det finns några nätverksproblem.
+
+**Kan den här metoden användas för att ansluta till Office 365?**  
+Ja, samma metod fungerar för att ansluta till Microsofts Office 365 Exchange Online.
+
+**Är det möjligt att filtrera konversationer efter datum?**  
+Implementera ytterligare filter med Aspose.Emails API-metoder.
+
+**Vilka är begränsningarna med en gratis provlicens?**  
+Den kostnadsfria provperioden har vanligtvis funktionsbegränsningar och kan löpa ut efter en viss period.
+
+**Hur hanterar jag stora mängder e-postmeddelanden effektivt?**  
+Använd paginering och batching för att hantera resursanvändningen effektivt.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

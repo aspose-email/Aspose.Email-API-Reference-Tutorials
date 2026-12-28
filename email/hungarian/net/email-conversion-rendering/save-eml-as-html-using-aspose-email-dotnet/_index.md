@@ -187,5 +187,5 @@ Készségeid további fejlesztése érdekében érdemes lehet megfontolni az Asp
 
 ## GYIK szekció
 
-**1. Mi az Aspose.Email .NET-hez?**
-- Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy e-mail formátumokkal dolgozzanak a .NET alkalmazásokban, olyan funkciókat kínálva, mint az e-mailek olvasása, létrehozása és konvertálása.
+**1. Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy e-mail formátumokkal dolgozzanak a .NET alkalmazásokban, olyan funkciókat kínálva, mint az e-mailek olvasása, létrehozása és konvertálása.

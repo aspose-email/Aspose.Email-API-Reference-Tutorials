@@ -166,16 +166,20 @@ Sẵn sàng nâng cao ứng dụng của bạn? Hãy thử triển khai giải p
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu gặp lỗi hết thời gian chờ khi kết nối với máy chủ SMTP?**
-   - Đảm bảo cài đặt mạng cho phép kết nối đi trên cổng đã chỉ định và không có hạn chế tường lửa.
-2. **Aspose.Email cho .NET có thể được sử dụng trong các ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần mua giấy phép để sử dụng sản xuất sau khi đánh giá bằng bản dùng thử miễn phí.
-3. **Tôi phải xử lý lỗi xác thực chứng chỉ SSL khi kết nối như thế nào?**
-   - Đảm bảo ngày và giờ của hệ thống là chính xác và cân nhắc triển khai logic xác thực chứng chỉ tùy chỉnh nếu cần.
-4. **Aspose.Email hỗ trợ những phiên bản .NET Framework hoặc Core nào?**
-   - Aspose.Email cho .NET hỗ trợ nhiều phiên bản .NET; tham khảo [tài liệu](https://reference.aspose.com/email/net/) để biết thông tin cụ thể.
-5. **Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Email cho .NET không?**
-   - Có, bạn có thể tìm kiếm sự hỗ trợ trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10).
+**Tôi phải làm sao nếu gặp lỗi hết thời gian chờ khi kết nối với máy chủ SMTP?**  
+Đảm bảo cài đặt mạng cho phép kết nối đi trên cổng đã chỉ định và không có hạn chế tường lửa.
+
+**Aspose.Email cho .NET có thể được sử dụng trong các ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần mua giấy phép để sử dụng sản xuất sau khi đánh giá bằng bản dùng thử miễn phí.
+
+**Tôi phải xử lý lỗi xác thực chứng chỉ SSL khi kết nối như thế nào?**  
+Đảm bảo ngày và giờ của hệ thống là chính xác và cân nhắc triển khai logic xác thực chứng chỉ tùy chỉnh nếu cần.
+
+**Aspose.Email hỗ trợ những phiên bản .NET Framework hoặc Core nào?**  
+Aspose.Email cho .NET hỗ trợ nhiều phiên bản .NET; tham khảo [tài liệu](https://reference.aspose.com/email/net/) để biết thông tin cụ thể.
+
+**Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Email cho .NET không?**  
+Có, bạn có thể tìm kiếm sự hỗ trợ trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10).
 
 ## Tài nguyên
 

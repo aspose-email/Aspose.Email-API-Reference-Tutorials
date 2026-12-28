@@ -136,16 +136,20 @@ För vidare utforskning, överväg att fördjupa dig i Aspose.Emails dokumentati
 
 ## FAQ-sektion
 
-1. **Vad händer om PST-filens sökväg är felaktig?**
-   - Säkerställa `dataDir` pekar till rätt katalog där dina PST-filer är lagrade.
-2. **Hur felsöker jag problem med lösenordsvalidering?**
-   - Dubbelkolla det angivna lösenordet och se till att det matchar det som är angett i PST-filen.
-3. **Kan den här metoden hantera stora PST-filer effektivt?**
-   - Ja, Aspose.Email är optimerad för att hantera stora filer; övervaka dock minnesanvändningen i prestandakritiska applikationer.
-4. **Finns det en gratisversion av Aspose.Email tillgänglig?**
-   - En testversion finns tillgänglig för att testa bibliotekets funktioner innan köp.
-5. **Var kan jag hitta mer information om .NET e-posthantering med Aspose?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och exempel.
+**Vad händer om PST-filens sökväg är felaktig?**  
+Säkerställa `dataDir` pekar till rätt katalog där dina PST-filer är lagrade.
+
+**Hur felsöker jag problem med lösenordsvalidering?**  
+Dubbelkolla det angivna lösenordet och se till att det matchar det som är angett i PST-filen.
+
+**Kan den här metoden hantera stora PST-filer effektivt?**  
+Ja, Aspose.Email är optimerad för att hantera stora filer; övervaka dock minnesanvändningen i prestandakritiska applikationer.
+
+**Finns det en gratisversion av Aspose.Email tillgänglig?**  
+En testversion finns tillgänglig för att testa bibliotekets funktioner innan köp.
+
+**Var kan jag hitta mer information om .NET e-posthantering med Aspose?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och exempel.
 
 ## Resurser
 

@@ -173,5 +173,6 @@ Trong hướng dẫn này, bạn đã học cách kết nối với Exchange Ser
 Hãy cân nhắc tích hợp các khả năng này vào các dự án lớn hơn để tăng năng suất và hợp lý hóa quy trình làm việc. Sẵn sàng triển khai? Hãy đến [Tài nguyên chính thức của Aspose](https://reference.aspose.com/email/net/) để bắt đầu!
 
 ## Phần Câu hỏi thường gặp
-**1. Aspose.Email .NET là gì và tại sao tôi nên sử dụng nó?**
-- *Trả lời*: Aspose.Email .NET là một thư viện để xử lý các tác vụ email theo chương trình trong các ứng dụng .NET. Nó hỗ trợ nhiều giao thức khác nhau bao gồm IMAP để kết nối với Exchange Server.
+
+**1. Aspose.Email .NET là gì và tại sao tôi nên sử dụng nó?**  
+*Trả lời*: Aspose.Email .NET là một thư viện để xử lý các tác vụ email theo chương trình trong các ứng dụng .NET. Nó hỗ trợ nhiều giao thức khác nhau bao gồm IMAP để kết nối với Exchange Server.

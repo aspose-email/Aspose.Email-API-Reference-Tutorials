@@ -133,20 +133,20 @@ Probeer deze oplossingen vandaag nog in uw project te implementeren!
 
 ## FAQ-sectie
 
-1. **Hoe controleer ik of mijn server TLS ondersteunt?**
-   - Raadpleeg uw e-mailprovider of serverdocumentatie voor ondersteunde protocollen en poorten.
+**Hoe controleer ik of mijn server TLS ondersteunt?**  
+Raadpleeg uw e-mailprovider of serverdocumentatie voor ondersteunde protocollen en poorten.
 
-2. **Wat moet ik doen als ik authenticatiefouten tegenkom?**
-   - Controleer of de inloggegevens juist zijn en overeenkomen met de gegevens van andere IMAP-clients, zoals Thunderbird of Outlook.
+**Wat moet ik doen als ik authenticatiefouten tegenkom?**  
+Controleer of de inloggegevens juist zijn en overeenkomen met de gegevens van andere IMAP-clients, zoals Thunderbird of Outlook.
 
-3. **Kan ik de beveiligingsopties verder aanpassen?**
-   - Ja, verkennen `SecurityOptions` om uw verbindingsinstellingen nauwkeurig af te stemmen op basis van de specifieke serververeisten.
+**Kan ik de beveiligingsopties verder aanpassen?**  
+Ja, verkennen `SecurityOptions` om uw verbindingsinstellingen nauwkeurig af te stemmen op basis van de specifieke serververeisten.
 
-4. **Waarom is de multi-verbindingsmodus belangrijk voor de prestaties?**
-   - Hiermee kunt u meerdere e-mails tegelijkertijd ophalen, waardoor wachttijden worden verkort en de doorvoer wordt verbeterd in toepassingen die grote hoeveelheden e-mailgegevens verwerken.
+**Waarom is de multi-verbindingsmodus belangrijk voor de prestaties?**  
+Hiermee kunt u meerdere e-mails tegelijkertijd ophalen, waardoor wachttijden worden verkort en de doorvoer wordt verbeterd in toepassingen die grote hoeveelheden e-mailgegevens verwerken.
 
-5. **Wat als ik een andere versie van Aspose.Email nodig heb?**
-   - Bezoek de [Aspose-downloads](https://releases.aspose.com/email/java/) pagina om andere versies te vinden of te controleren op updates op hun [Aankooppagina](https://purchase.aspose.com/buy).
+**Wat als ik een andere versie van Aspose.Email nodig heb?**  
+Bezoek de [Aspose-downloads](https://releases.aspose.com/email/java/) pagina om andere versies te vinden of te controleren op updates op hun [Aankooppagina](https://purchase.aspose.com/buy).
 
 ## Bronnen
 

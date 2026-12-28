@@ -146,20 +146,20 @@ Bu çözümü uygulamaya hazır mısınız? Bugün ortamınızı kurarak başlay
 
 ## SSS Bölümü
 
-1. **Aspose.Email for Java ne için kullanılır?**
-   - Exchange Web Services (EWS) aracılığıyla e-posta yönetimini, takvim senkronizasyonunu ve kişi işlemeyi kolaylaştırır.
+**Aspose.Email for Java ne için kullanılır?**  
+Exchange Web Services (EWS) aracılığıyla e-posta yönetimini, takvim senkronizasyonunu ve kişi işlemeyi kolaylaştırır.
 
-2. **EWS ile bağlantı sorunlarını nasıl giderebilirim?**
-   - Ağ bağlantısını, doğru URL'yi ve kimlik doğrulama bilgilerini doğrulayın.
+**EWS ile bağlantı sorunlarını nasıl giderebilirim?**  
+Ağ bağlantısını, doğru URL'yi ve kimlik doğrulama bilgilerini doğrulayın.
 
-3. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya satın alma işlemi yapmadan özellikleri keşfetmek için geçici bir lisans talep edebilirsiniz.
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya satın alma işlemi yapmadan özellikleri keşfetmek için geçici bir lisans talep edebilirsiniz.
 
-4. **Aspose.Email ile Java belleğini yönetmek için en iyi uygulamalar nelerdir?**
-   - Performansı optimize etmek için nesneleri derhal elden çıkarın ve verimli veri işleme sağlayın.
+**Aspose.Email ile Java belleğini yönetmek için en iyi uygulamalar nelerdir?**  
+Performansı optimize etmek için nesneleri derhal elden çıkarın ve verimli veri işleme sağlayın.
 
-5. **EWS API'yi kullanarak işlevselliği nasıl genişletebilirim?**
-   - Tarafından sunulan kapsamlı yöntemlerden yararlanın `IEWSClient` Çeşitli Exchange kaynaklarıyla etkileşim kurmak için.
+**EWS API'yi kullanarak işlevselliği nasıl genişletebilirim?**  
+Tarafından sunulan kapsamlı yöntemlerden yararlanın `IEWSClient` Çeşitli Exchange kaynaklarıyla etkileşim kurmak için.
 
 ## Kaynaklar
 

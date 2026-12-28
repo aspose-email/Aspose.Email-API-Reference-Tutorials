@@ -190,9 +190,11 @@ public class ReadMapiPropertyFromAttachmentFeature {
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Email 有效處理大量電子郵件？**
-   - 利用串流 API 處理附件，而無需將整個檔案載入到記憶體中。
-2. **我可以同時讀取多個附件的屬性嗎？**
-   - 是的，遍歷附件集合並對每個項目應用類似的屬性提取邏輯。
-3. **如果我的應用程式需要處理 MSG 或 EML 以外格式的電子郵件怎麼辦？**
-   - Aspose.Email 支援多種電子郵件格式；請參閱 [Aspose 的文檔](https://docs.aspose.com/email/java/) 了解詳情。
+**如何使用 Aspose.Email 有效處理大量電子郵件？**  
+利用串流 API 處理附件，而無需將整個檔案載入到記憶體中。
+
+**我可以同時讀取多個附件的屬性嗎？**  
+是的，遍歷附件集合並對每個項目應用類似的屬性提取邏輯。
+
+**如果我的應用程式需要處理 MSG 或 EML 以外格式的電子郵件怎麼辦？**  
+Aspose.Email 支援多種電子郵件格式；請參閱 [Aspose 的文檔](https://docs.aspose.com/email/java/) 了解詳情。

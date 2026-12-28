@@ -146,20 +146,20 @@ Készségeid további fejlesztéséhez érdemes lehet ezt a megoldást más rend
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - Csomagként való hozzáadáshoz használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét.
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Csomagként való hozzáadáshoz használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét.
 
-2. **Milyen gyakori problémák merülhetnek fel POP3 kliens beállításakor?**
-   - Győződjön meg a szerver adatainak és hitelesítő adatainak helyességéről. Ellenőrizze a biztonsági beállításokat, például az SSL/TLS konfigurációját.
+**Milyen gyakori problémák merülhetnek fel POP3 kliens beállításakor?**  
+Győződjön meg a szerver adatainak és hitelesítő adatainak helyességéről. Ellenőrizze a biztonsági beállításokat, például az SSL/TLS konfigurációját.
 
-3. **Használhatom az Aspose.Emailt kereskedelmi célokra?**
-   - Igen, kereskedelmi célú felhasználáshoz vásároljon licencet az Aspose weboldaláról.
+**Használhatom az Aspose.Emailt kereskedelmi célokra?**  
+Igen, kereskedelmi célú felhasználáshoz vásároljon licencet az Aspose weboldaláról.
 
-4. **Hogyan javítja az aszinkron lekérdezés a teljesítményt?**
-   - Lehetővé teszi az alkalmazás számára, hogy más feladatokat is elvégezzen, miközben e-mail adatokra vár, ezáltal javítva a válaszidőt.
+**Hogyan javítja az aszinkron lekérdezés a teljesítményt?**  
+Lehetővé teszi az alkalmazás számára, hogy más feladatokat is elvégezzen, miközben e-mail adatokra vár, ezáltal javítva a válaszidőt.
 
-5. **Milyen integrációs lehetőségek vannak az Aspose.Email-lel?**
-   - Integrálható CRM rendszerekkel, automatizálhatók a munkafolyamatok, vagy fejleszthetők az egyéni e-mail kliensek.
+**Milyen integrációs lehetőségek vannak az Aspose.Email-lel?**  
+Integrálható CRM rendszerekkel, automatizálhatók a munkafolyamatok, vagy fejleszthetők az egyéni e-mail kliensek.
 
 ## Erőforrás
 

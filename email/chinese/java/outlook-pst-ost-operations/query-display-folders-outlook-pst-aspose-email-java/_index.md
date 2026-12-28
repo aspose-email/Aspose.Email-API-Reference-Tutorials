@@ -154,17 +154,20 @@ finally {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 用于处理电子邮件格式（包括 PST 文件）的综合库。
-   
-2. **如何使用 Maven 设置 Aspose.Email？**
-   - 将上面提供的依赖片段添加到您的 `pom。xml`.
-3. **此解决方案可以与其他电子邮件客户端一起使用吗？**
-   - 是的，但您需要调整文件路径，并且可能对非 Outlook 格式使用不同的方法。
-4. **如果我在加载 PST 文件时遇到错误怎么办？**
-   - 验证路径是否正确并确保您的 Aspose.Email 库配置正确。
-5. **我如何获得 Aspose.Email 问题的支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
+**什么是 Aspose.Email for Java？**  
+用于处理电子邮件格式（包括 PST 文件）的综合库。
+
+**如何使用 Maven 设置 Aspose.Email？**  
+将上面提供的依赖片段添加到您的 `pom。xml`.
+
+**此解决方案可以与其他电子邮件客户端一起使用吗？**  
+是的，但您需要调整文件路径，并且可能对非 Outlook 格式使用不同的方法。
+
+**如果我在加载 PST 文件时遇到错误怎么办？**  
+验证路径是否正确并确保您的 Aspose.Email 库配置正确。
+
+**我如何获得 Aspose.Email 问题的支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
 
 ## 资源
 

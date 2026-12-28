@@ -174,16 +174,21 @@ Questo tutorial ha trattato la configurazione di Aspose.Email per .NET, l'implem
 Per ulteriori approfondimenti, si consiglia di approfondire l'argomento [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) o esplorare funzionalità avanzate come la gestione degli allegati e delle e-mail.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email?**
-   - Una libreria .NET che semplifica la creazione, la manipolazione e la gestione delle e-mail.
-2. **Come posso ottenere le credenziali OAuth per Google?**
-   - Crea un progetto nella Google Cloud Console per ottenere l'ID client e il segreto.
-3. **Posso gestire più calendari con Aspose.Email?**
-   - Sì, puoi creare, recuperare e aggiornare più calendari per utente.
-4. **Quali sono i problemi più comuni quando si utilizza Aspose.Email per OAuth?**
-   - Assicurarsi che le credenziali siano corrette: i token devono essere aggiornati periodicamente.
-5. **Come gestire gli allegati e-mail con Aspose.Email?**
-   - Utilizzare i metodi di gestione degli allegati della libreria per aggiungere o recuperare allegati in modo efficiente.
+
+**Che cos'è Aspose.Email?**  
+Una libreria .NET che semplifica la creazione, la manipolazione e la gestione delle e-mail.
+
+**Come posso ottenere le credenziali OAuth per Google?**  
+Crea un progetto nella Google Cloud Console per ottenere l'ID client e il segreto.
+
+**Posso gestire più calendari con Aspose.Email?**  
+Sì, puoi creare, recuperare e aggiornare più calendari per utente.
+
+**Quali sono i problemi più comuni quando si utilizza Aspose.Email per OAuth?**  
+Assicurarsi che le credenziali siano corrette: i token devono essere aggiornati periodicamente.
+
+**Come gestire gli allegati e-mail con Aspose.Email?**  
+Utilizzare i metodi di gestione degli allegati della libreria per aggiungere o recuperare allegati in modo efficiente.
 
 ## Risorse
 - **Documentazione:** [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/)

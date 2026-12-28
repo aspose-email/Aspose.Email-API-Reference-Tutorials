@@ -128,16 +128,20 @@ Erwägen Sie für weitere Erkundungen die Integration zusätzlicher Aspose.Email
 
 ## FAQ-Bereich
 
-1. **Welche Java-Version ist für Aspose.Email mindestens erforderlich?**
-   - Um die Kompatibilität mit den Funktionen von Aspose.Email sicherzustellen, wird JDK 16 oder höher empfohlen.
-2. **Wie kann ich eine kostenlose Testlizenz erhalten?**
-   - Besuchen [Kostenlose Testseite von Aspose](https://releases.aspose.com/email/java/) um die Bibliothek herunterzuladen und zu testen.
-3. **Welche Probleme treten häufig beim Erstellen von PST-Dateien auf?**
-   - Falsche Verzeichnispfade oder eine nicht lizenzierte Nutzung können zu Fehlern bei der Dateierstellung führen.
-4. **Kann ich verschachtelte Ordner mit mehr als drei Ebenen erstellen?**
-   - Ja, Aspose.Email unterstützt tief verschachtelte Ordnerstrukturen, je nach Bedarf Ihrer Anwendung.
-5. **Wie integriere ich dies in andere Systeme?**
-   - Aspose.Email bietet Integrationsmöglichkeiten mit verschiedenen E-Mail-Clients und Plattformen und ermöglicht so einen nahtlosen Datenaustausch.
+**Welche Java-Version ist für Aspose.Email mindestens erforderlich?**  
+Um die Kompatibilität mit den Funktionen von Aspose.Email sicherzustellen, wird JDK 16 oder höher empfohlen.
+
+**Wie kann ich eine kostenlose Testlizenz erhalten?**  
+Besuchen [Kostenlose Testseite von Aspose](https://releases.aspose.com/email/java/) um die Bibliothek herunterzuladen und zu testen.
+
+**Welche Probleme treten häufig beim Erstellen von PST-Dateien auf?**  
+Falsche Verzeichnispfade oder eine nicht lizenzierte Nutzung können zu Fehlern bei der Dateierstellung führen.
+
+**Kann ich verschachtelte Ordner mit mehr als drei Ebenen erstellen?**  
+Ja, Aspose.Email unterstützt tief verschachtelte Ordnerstrukturen, je nach Bedarf Ihrer Anwendung.
+
+**Wie integriere ich dies in andere Systeme?**  
+Aspose.Email bietet Integrationsmöglichkeiten mit verschiedenen E-Mail-Clients und Plattformen und ermöglicht so einen nahtlosen Datenaustausch.
 
 ## Ressourcen
 

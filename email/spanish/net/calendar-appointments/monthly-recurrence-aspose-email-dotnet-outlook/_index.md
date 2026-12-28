@@ -168,16 +168,21 @@ Hemos explicado cómo configurar patrones de recurrencia mensuales para las tare
 Explore características adicionales de Aspose.Email o experimente con diferentes reglas de recurrencia para adaptar la solución aún más a sus necesidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca completa utilizada para el procesamiento de correo electrónico en aplicaciones .NET.
-2. **¿Cómo configuro una versión de prueba de Aspose.Email?**
-   - Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/email/net/) para comenzar a probar las funciones completas sin limitaciones.
-3. **¿Puedo personalizar patrones de recurrencia más allá de intervalos mensuales?**
-   - Sí, Aspose.Email admite varias reglas de recurrencia, incluidos patrones diarios, semanales y anuales.
-4. **¿Qué pasa si mis tareas necesitan ajustes después de configurar una recurrencia?**
-   - Puede modificar los detalles de la tarea directamente en Outlook o ajustar la lógica del código para reflejar los cambios en su programación.
-5. **¿Cómo maneja Aspose.Email las diferentes zonas horarias?**
-   - Le permite especificar las diferencias horarias locales, garantizando que sus tareas se alineen con las configuraciones regionales.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca completa utilizada para el procesamiento de correo electrónico en aplicaciones .NET.
+
+**¿Cómo configuro una versión de prueba de Aspose.Email?**  
+Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/email/net/) para comenzar a probar las funciones completas sin limitaciones.
+
+**¿Puedo personalizar patrones de recurrencia más allá de intervalos mensuales?**  
+Sí, Aspose.Email admite varias reglas de recurrencia, incluidos patrones diarios, semanales y anuales.
+
+**¿Qué pasa si mis tareas necesitan ajustes después de configurar una recurrencia?**  
+Puede modificar los detalles de la tarea directamente en Outlook o ajustar la lógica del código para reflejar los cambios en su programación.
+
+**¿Cómo maneja Aspose.Email las diferentes zonas horarias?**  
+Le permite especificar las diferencias horarias locales, garantizando que sus tareas se alineen con las configuraciones regionales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose Email .NET](https://reference.aspose.com/email/net/)

@@ -157,16 +157,21 @@ Dieses Tutorial zeigt, wie Sie mit Aspose.Email für .NET E-Mail-Nachrichten mit
 Entdecken Sie weitere Funktionen von Aspose.Email, indem Sie deren [Dokumentation](https://reference.aspose.com/email/net/). Integrieren Sie diese Lösung in Ihre Projekte, um Planungsprozesse effektiv zu optimieren.
 
 ## FAQ-Bereich (H2)
-1. **Wie gehe ich mit Authentifizierungsproblemen mit SMTP um?**
-   - Überprüfen Sie die Anmeldeinformationen und stellen Sie sicher, dass für Gmail-Konten ein weniger sicherer App-Zugriff aktiviert ist.
-2. **Kann ich den E-Mail-Inhalt weiter anpassen?**
-   - Ja, verwenden Sie HTML-Texte oder -Anhänge, um Ihre E-Mails zu verbessern.
-3. **Was ist, wenn mein Termin täglich und nicht wöchentlich wiederholt werden muss?**
-   - Verwenden `DailyRecurrencePattern` mit ähnlichen Parametern wie `WeeklyRecurrencePattern`.
-4. **Wie behebe ich Probleme beim Senden fehlgeschlagener E-Mails?**
-   - Überprüfen Sie die Netzwerkkonnektivität, die SMTP-Servereinstellungen und die Spamfilter des Empfängers.
-5. **Ist es möglich, Aspose.Email in CRM-Systeme zu integrieren?**
-   - Ja, verwenden Sie Aspose.Email-APIs, um vor dem Senden von E-Mails Kontaktdaten aus Ihrem CRM abzurufen.
+
+**Wie gehe ich mit Authentifizierungsproblemen mit SMTP um?**  
+Überprüfen Sie die Anmeldeinformationen und stellen Sie sicher, dass für Gmail-Konten ein weniger sicherer App-Zugriff aktiviert ist.
+
+**Kann ich den E-Mail-Inhalt weiter anpassen?**  
+Ja, verwenden Sie HTML-Texte oder -Anhänge, um Ihre E-Mails zu verbessern.
+
+**Was ist, wenn mein Termin täglich und nicht wöchentlich wiederholt werden muss?**  
+Verwenden `DailyRecurrencePattern` mit ähnlichen Parametern wie `WeeklyRecurrencePattern`.
+
+**Wie behebe ich Probleme beim Senden fehlgeschlagener E-Mails?**  
+Überprüfen Sie die Netzwerkkonnektivität, die SMTP-Servereinstellungen und die Spamfilter des Empfängers.
+
+**Ist es möglich, Aspose.Email in CRM-Systeme zu integrieren?**  
+Ja, verwenden Sie Aspose.Email-APIs, um vor dem Senden von E-Mails Kontaktdaten aus Ihrem CRM abzurufen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

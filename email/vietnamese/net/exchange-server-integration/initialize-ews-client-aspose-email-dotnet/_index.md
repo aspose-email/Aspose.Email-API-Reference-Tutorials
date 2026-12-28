@@ -139,20 +139,21 @@ Xin chúc mừng! Bạn đã học cách khởi tạo máy khách EWS và truy x
 Để khám phá sâu hơn những gì Aspose.Email cung cấp, hãy cân nhắc tìm hiểu tài liệu mở rộng của họ hoặc thử nghiệm các chức năng bổ sung như quản lý lịch hoặc đồng bộ hóa danh bạ.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi phải xử lý các ngoại lệ như thế nào khi khởi tạo máy khách EWS?**
-- Sử dụng khối try-catch để quản lý ngoại lệ hiệu quả và cung cấp thông báo lỗi có ý nghĩa.
 
-**Câu hỏi 2: Aspose.Email có thể hoạt động với máy chủ email không phải của Microsoft không?**
-- Chủ yếu được thiết kế cho Microsoft Exchange, nhưng có thể có tiện ích mở rộng hoặc giải pháp thay thế của bên thứ ba cho các nền tảng khác.
+**Câu hỏi 1: Tôi phải xử lý các ngoại lệ như thế nào khi khởi tạo máy khách EWS?**  
+Sử dụng khối try-catch để quản lý ngoại lệ hiệu quả và cung cấp thông báo lỗi có ý nghĩa.
 
-**Câu hỏi 3: Cấu hình nhắn tin hợp nhất là gì?**
-- Cấu hình Unified Messaging (UM) cho phép tích hợp các dịch vụ thoại và email, kích hoạt các tính năng như chuyển thư thoại sang email.
+**Câu hỏi 2: Aspose.Email có thể hoạt động với máy chủ email không phải của Microsoft không?**  
+Chủ yếu được thiết kế cho Microsoft Exchange, nhưng có thể có tiện ích mở rộng hoặc giải pháp thay thế của bên thứ ba cho các nền tảng khác.
 
-**Câu hỏi 4: Làm thế nào để tối ưu hóa hiệu suất Aspose.Email trong ứng dụng quy mô lớn?**
-- Thực hiện các biện pháp tốt nhất để quản lý bộ nhớ và cân nhắc xử lý không đồng bộ để giảm thời gian tải.
+**Câu hỏi 3: Cấu hình nhắn tin hợp nhất là gì?**  
+Cấu hình Unified Messaging (UM) cho phép tích hợp các dịch vụ thoại và email, kích hoạt các tính năng như chuyển thư thoại sang email.
 
-**Câu hỏi 5: Sử dụng Aspose.Email có lợi ích gì so với các thư viện khác?**
-- Nó cung cấp hỗ trợ toàn diện cho các tính năng dành riêng cho Exchange, bao gồm tích hợp lịch và danh bạ liền mạch.
+**Câu hỏi 4: Làm thế nào để tối ưu hóa hiệu suất Aspose.Email trong ứng dụng quy mô lớn?**  
+Thực hiện các biện pháp tốt nhất để quản lý bộ nhớ và cân nhắc xử lý không đồng bộ để giảm thời gian tải.
+
+**Câu hỏi 5: Sử dụng Aspose.Email có lợi ích gì so với các thư viện khác?**  
+Nó cung cấp hỗ trợ toàn diện cho các tính năng dành riêng cho Exchange, bao gồm tích hợp lịch và danh bạ liền mạch.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài nguyên:

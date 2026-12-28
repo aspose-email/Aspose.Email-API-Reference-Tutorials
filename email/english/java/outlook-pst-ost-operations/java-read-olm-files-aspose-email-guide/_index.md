@@ -179,14 +179,17 @@ Explore further functionalities of the Aspose.Email library by visiting their [d
 
 ## FAQ Section
 
-1. **What is an OLM file?**
-   - An OLM file is a data file used by Mac Outlook to store emails, contacts, calendars, etc.
-   
-2. **How do I handle large OLM files efficiently?**
-   - Use batch processing and efficient memory management techniques to handle large datasets.
-3. **Can Aspose.Email be integrated with other email clients?**
-   - Yes, Aspose.Email supports a wide range of formats for integration with various systems.
-4. **What if my application crashes during processing?**
-   - Ensure proper exception handling and use `try-finally` blocks to manage resources effectively.
-5. **How do I update the library version in Maven?**
-   - Modify the `<version>` tag in your `pom.xml` file with the latest available version number from Aspose's [Maven repository](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**What is an OLM file?**  
+An OLM file is a data file used by Mac Outlook to store emails, contacts, calendars, etc.
+
+**How do I handle large OLM files efficiently?**  
+Use batch processing and efficient memory management techniques to handle large datasets.
+
+**Can Aspose.Email be integrated with other email clients?**  
+Yes, Aspose.Email supports a wide range of formats for integration with various systems.
+
+**What if my application crashes during processing?**  
+Ensure proper exception handling and use `try-finally` blocks to manage resources effectively.
+
+**How do I update the library version in Maven?**  
+Modify the `<version>` tag in your `pom.xml` file with the latest available version number from Aspose's [Maven repository](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

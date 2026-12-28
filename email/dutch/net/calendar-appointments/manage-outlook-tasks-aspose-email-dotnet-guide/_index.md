@@ -153,16 +153,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u MAPI-taken kunt maken en c
 Klaar voor de volgende stap? Implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) en volg hun instructies om een tijdelijk rijbewijs te verkrijgen.
-2. **Kan ik taakbeheer integreren met andere softwaresystemen?**
-   - Ja, u kunt API's gebruiken om Aspose.Email-functionaliteiten te verbinden met CRM- of ERP-systemen om het aanmaken en bijwerken van taken te automatiseren.
-3. **Wat zijn de meest voorkomende fouten bij het maken van PST-bestanden?**
-   - Veelvoorkomende problemen zijn onder meer fouten in het bestandspad en problemen met machtigingen. Zorg ervoor dat uw applicatie schrijftoegang heeft tot de opgegeven directory.
-4. **Is het mogelijk om een bestaande MAPI-taak bij te werken?**
-   - Ja, u kunt taken ophalen en wijzigen door ze te laden vanuit een PST-bestand met behulp van `MapiMessage.Load` en het updaten van hun eigenschappen.
-5. **Hoe kan ik grote hoeveelheden taken efficiënt afhandelen?**
-   - Overweeg taken in batches te verwerken en optimaliseer uw code voor asynchrone bewerkingen om de prestaties te verbeteren.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) en volg hun instructies om een tijdelijk rijbewijs te verkrijgen.
+
+**Kan ik taakbeheer integreren met andere softwaresystemen?**  
+Ja, u kunt API's gebruiken om Aspose.Email-functionaliteiten te verbinden met CRM- of ERP-systemen om het aanmaken en bijwerken van taken te automatiseren.
+
+**Wat zijn de meest voorkomende fouten bij het maken van PST-bestanden?**  
+Veelvoorkomende problemen zijn onder meer fouten in het bestandspad en problemen met machtigingen. Zorg ervoor dat uw applicatie schrijftoegang heeft tot de opgegeven directory.
+
+**Is het mogelijk om een bestaande MAPI-taak bij te werken?**  
+Ja, u kunt taken ophalen en wijzigen door ze te laden vanuit een PST-bestand met behulp van `MapiMessage.Load` en het updaten van hun eigenschappen.
+
+**Hoe kan ik grote hoeveelheden taken efficiënt afhandelen?**  
+Overweeg taken in batches te verwerken en optimaliseer uw code voor asynchrone bewerkingen om de prestaties te verbeteren.
 
 ## Bronnen
 - [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)

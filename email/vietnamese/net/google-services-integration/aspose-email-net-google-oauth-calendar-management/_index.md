@@ -157,20 +157,20 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Thư viện cung cấp các chức năng xử lý email, bao gồm xác thực OAuth và quản lý Lịch Google.
+**Aspose.Email cho .NET là gì?**  
+Thư viện cung cấp các chức năng xử lý email, bao gồm xác thực OAuth và quản lý Lịch Google.
 
-2. **Làm thế nào để tôi có thể nhận được mã thông báo làm mới?**
-   - Sử dụng `GoogleOAuthHelper.GetAccessToken` phương pháp để lấy cả mã thông báo truy cập và làm mới.
+**Làm thế nào để tôi có thể nhận được mã thông báo làm mới?**  
+Sử dụng `GoogleOAuthHelper.GetAccessToken` phương pháp để lấy cả mã thông báo truy cập và làm mới.
 
-3. **Tôi có thể cập nhật nhiều lịch cùng lúc không?**
-   - Trong khi Aspose.Email xử lý một lịch cho mỗi thao tác, bạn có thể lặp qua các ID lịch để cập nhật hàng loạt.
+**Tôi có thể cập nhật nhiều lịch cùng lúc không?**  
+Trong khi Aspose.Email xử lý một lịch cho mỗi thao tác, bạn có thể lặp qua các ID lịch để cập nhật hàng loạt.
 
-4. **Tôi phải làm gì nếu mã truy cập của tôi hết hạn?**
-   - Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới bằng cách gọi `GoogleOAuthHelper.GetAccessToken` lại.
+**Tôi phải làm gì nếu mã truy cập của tôi hết hạn?**  
+Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới bằng cách gọi `GoogleOAuthHelper.GetAccessToken` lại.
 
-5. **Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Email ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Email ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

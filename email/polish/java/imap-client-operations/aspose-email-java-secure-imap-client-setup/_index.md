@@ -166,16 +166,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak bezpiecznie zainicjować klient
 kolejnych krokach rozważ eksplorację dalszych funkcji biblioteki Aspose.Email lub zintegrowanie jej z innymi systemami, takimi jak CRM lub platformy ticketingowe. Jeśli jesteś gotowy, dlaczego nie zanurzyć się w implementacji tych rozwiązań w swoich projektach?
 
 ## Sekcja FAQ
-1. **Jak uzyskać bezpłatną licencję próbną na Aspose.Email?**
-   - Odwiedzać [Wydania Aspose](https://releases.aspose.com/email/java/) aby pobrać bibliotekę i rozpocząć bezpłatny okres próbny.
-2. **Jakie protokoły szyfrowania obsługuje Aspose.Email?**
-   - Obsługuje m.in. protokoły TLS i SSLImplicit, zapewniając bezpieczną komunikację e-mailową.
-3. **Czy mogę zintegrować Aspose.Email z innymi bibliotekami lub frameworkami Java?**
-   - Tak, płynnie integruje się z popularnymi frameworkami Java, takimi jak Spring Boot, umożliwiając tworzenie zaawansowanych aplikacji.
-4. **Jak mogę rozwiązać problemy z połączeniem z klientem IMAP?**
-   - Sprawdź ustawienia sieciowe, zweryfikuj dane serwera i upewnij się, że konfiguracja SSL jest prawidłowa.
-5. **Jakie są typowe przypadki użycia programowania umożliwiającego tworzenie wielu wiadomości e-mail?**
-   - Masowe powiadomienia, kampanie marketingowe, automatyzacja obsługi klienta i personalizacja wiadomości e-mail oparta na danych.
+
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Email?**  
+Odwiedzać [Wydania Aspose](https://releases.aspose.com/email/java/) aby pobrać bibliotekę i rozpocząć bezpłatny okres próbny.
+
+**Jakie protokoły szyfrowania obsługuje Aspose.Email?**  
+Obsługuje m.in. protokoły TLS i SSLImplicit, zapewniając bezpieczną komunikację e-mailową.
+
+**Czy mogę zintegrować Aspose.Email z innymi bibliotekami lub frameworkami Java?**  
+Tak, płynnie integruje się z popularnymi frameworkami Java, takimi jak Spring Boot, umożliwiając tworzenie zaawansowanych aplikacji.
+
+**Jak mogę rozwiązać problemy z połączeniem z klientem IMAP?**  
+Sprawdź ustawienia sieciowe, zweryfikuj dane serwera i upewnij się, że konfiguracja SSL jest prawidłowa.
+
+**Jakie są typowe przypadki użycia programowania umożliwiającego tworzenie wielu wiadomości e-mail?**  
+Masowe powiadomienia, kampanie marketingowe, automatyzacja obsługi klienta i personalizacja wiadomości e-mail oparta na danych.
 
 ## Zasoby
 Aby uzyskać dalszą pomoc i bardziej szczegółowe informacje:

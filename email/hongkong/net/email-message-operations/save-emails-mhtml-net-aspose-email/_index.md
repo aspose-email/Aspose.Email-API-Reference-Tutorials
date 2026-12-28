@@ -139,20 +139,20 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個綜合庫，用於處理 .NET 應用程式中的電子郵件、行事曆項目和 Outlook 資料檔。
+**什麼是 Aspose.Email for .NET？**  
+一個綜合庫，用於處理 .NET 應用程式中的電子郵件、行事曆項目和 Outlook 資料檔。
 
-2. **如何使用 Aspose.Email 將電子郵件儲存為 PDF？**
-   - 使用 `SaveOptions.SaveFormat.Pdf` 選項 `MailMessage.Save()` 方法。
+**如何使用 Aspose.Email 將電子郵件儲存為 PDF？**  
+使用 `SaveOptions.SaveFormat.Pdf` 選項 `MailMessage.Save()` 方法。
 
-3. **我可以自訂保存電子郵件的哪些部分嗎？**
-   - 是的，透過詳細配置 `MhtSaveOptions`。
+**我可以自訂保存電子郵件的哪些部分嗎？**  
+是的，透過詳細配置 `MhtSaveOptions`。
 
-4. **Aspose.Email 可以載入哪些類型的電子郵件？**
-   - 它支援各種格式，包括 `.msg`， `.eml`等等。
+**Aspose.Email 可以載入哪些類型的電子郵件？**  
+它支援各種格式，包括 `.msg`， `.eml`等等。
 
-5. **我可以儲存的電子郵件大小有限制嗎？**
-   - 效能可能因係統資源而異，但通常支援更大的電子郵件。
+**我可以儲存的電子郵件大小有限制嗎？**  
+效能可能因係統資源而異，但通常支援更大的電子郵件。
 
 ## 資源
 

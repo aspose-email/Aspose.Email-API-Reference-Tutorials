@@ -134,16 +134,20 @@ Als volgende stap kunt u overwegen om meer functies van Aspose.Email te verkenne
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om grote VCF-bestanden te verwerken met Aspose.Email?**
-   - Verwerk in kleinere batches en voer grondstoffen snel af.
-2. **Kan ik VCF-contacten rechtstreeks naar MSG converteren zonder tussenstappen?**
-   - Ja, door een VCF te laden en deze meteen op te slaan als MSG.
-3. **Wat als mijn licentie tijdens het gebruik verloopt?**
-   - Zorg ervoor dat in uw aanvraag wordt gecontroleerd of de licentie geldig is voordat u met de werkzaamheden begint.
-4. **Hoe los ik problemen met contactconversie op?**
-   - Raadpleeg de Aspose-documentatie of -forums voor veelvoorkomende problemen en oplossingen.
-5. **Kan Aspose.Email meerdere VCF-formaten verwerken?**
-   - Ja, verschillende versies van vCard-specificaties worden ondersteund.
+**Wat is de beste manier om grote VCF-bestanden te verwerken met Aspose.Email?**  
+Verwerk in kleinere batches en voer grondstoffen snel af.
+
+**Kan ik VCF-contacten rechtstreeks naar MSG converteren zonder tussenstappen?**  
+Ja, door een VCF te laden en deze meteen op te slaan als MSG.
+
+**Wat als mijn licentie tijdens het gebruik verloopt?**  
+Zorg ervoor dat in uw aanvraag wordt gecontroleerd of de licentie geldig is voordat u met de werkzaamheden begint.
+
+**Hoe los ik problemen met contactconversie op?**  
+Raadpleeg de Aspose-documentatie of -forums voor veelvoorkomende problemen en oplossingen.
+
+**Kan Aspose.Email meerdere VCF-formaten verwerken?**  
+Ja, verschillende versies van vCard-specificaties worden ondersteund.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

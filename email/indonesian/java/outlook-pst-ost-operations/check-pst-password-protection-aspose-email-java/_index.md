@@ -166,16 +166,20 @@ Siap menerapkan solusi ini? Cobalah dan lihat bagaimana Aspose.Email untuk Java 
 
 ## Bagian FAQ
 
-1. **Apa tujuan memeriksa apakah berkas PST dilindungi kata sandi?**
-   - Untuk memastikan keamanan data dan memverifikasi langkah-langkah pengendalian akses pada arsip email.
-2. **Bagaimana cara menangani beberapa berkas PST dalam satu direktori?**
-   - Gunakan kemampuan penanganan berkas Java untuk mengulangi berkas dan menerapkan logika yang sama untuk setiap berkas.
-3. **Bisakah Aspose.Email bekerja dengan email terenkripsi dalam file PST?**
-   - Ya, ia dapat mengelola berbagai aspek penyimpanan dan enkripsi email.
-4. **Apa yang harus saya lakukan jika `isPasswordValid()` mengembalikan false?**
-   - Verifikasi masukan kata sandi atau periksa apakah file PST dilindungi oleh mekanisme lain.
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Email untuk Java?**
-   - Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/email/java/) untuk panduan terperinci dan referensi API.
+**Apa tujuan memeriksa apakah berkas PST dilindungi kata sandi?**  
+Untuk memastikan keamanan data dan memverifikasi langkah-langkah pengendalian akses pada arsip email.
+
+**Bagaimana cara menangani beberapa berkas PST dalam satu direktori?**  
+Gunakan kemampuan penanganan berkas Java untuk mengulangi berkas dan menerapkan logika yang sama untuk setiap berkas.
+
+**Bisakah Aspose.Email bekerja dengan email terenkripsi dalam file PST?**  
+Ya, ia dapat mengelola berbagai aspek penyimpanan dan enkripsi email.
+
+**Apa yang harus saya lakukan jika `isPasswordValid()` mengembalikan false?**  
+Verifikasi masukan kata sandi atau periksa apakah file PST dilindungi oleh mekanisme lain.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Email untuk Java?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/email/java/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

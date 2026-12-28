@@ -163,20 +163,20 @@ Om uw vaardigheden verder uit te breiden:
 
 ## FAQ-sectie
 
-1. **Wat is de minimale versie van .NET die vereist is voor Aspose.Email?**
-   - Aspose.Email ondersteunt .NET Framework 4.6.1 en hoger, inclusief .NET Core en .NET Standard.
+**Wat is de minimale versie van .NET die vereist is voor Aspose.Email?**  
+Aspose.Email ondersteunt .NET Framework 4.6.1 en hoger, inclusief .NET Core en .NET Standard.
 
-2. **Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange?**
-   - Zorg ervoor dat uw inloggegevens juist zijn en dat de server-URI toegankelijk is vanaf uw netwerk.
+**Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange?**  
+Zorg ervoor dat uw inloggegevens juist zijn en dat de server-URI toegankelijk is vanaf uw netwerk.
 
-3. **Kan ik berichten uit andere mailboxen dan de Inbox weergeven?**
-   - Ja, aanpassen `MailboxInfo` met de URI van de gewenste map.
+**Kan ik berichten uit andere mailboxen dan de Inbox weergeven?**  
+Ja, aanpassen `MailboxInfo` met de URI van de gewenste map.
 
-4. **Wat moet ik doen als mijn applicatie onvoldoende geheugen heeft tijdens het verwerken van e-mails?**
-   - Overweeg om e-mails in kleinere batches te verwerken of optimaliseer uw code om grote datasets efficiënt te verwerken.
+**Wat moet ik doen als mijn applicatie onvoldoende geheugen heeft tijdens het verwerken van e-mails?**  
+Overweeg om e-mails in kleinere batches te verwerken of optimaliseer uw code om grote datasets efficiënt te verwerken.
 
-5. **Hoe kan ik Aspose.Email integreren met andere Microsoft-services zoals Azure Active Directory?**
-   - Gebruik de juiste connectoren en authenticatiemechanismen van Aspose.Email voor integratie met andere Microsoft-ecosystemen.
+**Hoe kan ik Aspose.Email integreren met andere Microsoft-services zoals Azure Active Directory?**  
+Gebruik de juiste connectoren en authenticatiemechanismen van Aspose.Email voor integratie met andere Microsoft-ecosystemen.
 
 ## Bronnen
 

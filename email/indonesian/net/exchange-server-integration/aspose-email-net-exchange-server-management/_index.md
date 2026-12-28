@@ -121,20 +121,21 @@ Mengoptimalkan kinerja saat mengelola sejumlah besar email dan kontak dapat menj
 Dengan memanfaatkan Aspose.Email .NET dengan klien EWS, Anda telah mempelajari cara mengelola daftar distribusi secara efisien di Exchange Server. Keterampilan ini memberdayakan Anda untuk menyederhanakan proses komunikasi dalam organisasi Anda. Pertimbangkan untuk mengeksplorasi integrasi lebih lanjut atau mengotomatiskan tugas terkait email tambahan berikutnya!
 
 ## Bagian FAQ
-**Q1: Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**
-- Pastikan kredensial dan URL benar, dan verifikasi konektivitas jaringan.
 
-**Q2: Dapatkah Aspose.Email mengelola aspek lain dari Exchange Server?**
-- Ya, ini mendukung berbagai operasi seperti manajemen pesan dan akses kalender.
+**Q1: Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**  
+Pastikan kredensial dan URL benar, dan verifikasi konektivitas jaringan.
 
-**Q3: Apakah mungkin untuk mengintegrasikan solusi ini dengan aplikasi pihak ketiga?**
-- Tentu saja, selama mereka dapat berinteraksi melalui API atau layanan web.
+**Q2: Dapatkah Aspose.Email mengelola aspek lain dari Exchange Server?**  
+Ya, ini mendukung berbagai operasi seperti manajemen pesan dan akses kalender.
 
-**Q4: Apa saja batasan lisensi uji coba gratis?**
-- Uji coba gratis mungkin memiliki batasan fitur atau batasan penggunaan.
+**Q3: Apakah mungkin untuk mengintegrasikan solusi ini dengan aplikasi pihak ketiga?**  
+Tentu saja, selama mereka dapat berinteraksi melalui API atau layanan web.
 
-**Q5: Bagaimana cara menangani daftar distribusi yang besar secara efisien?**
-- Terapkan pagination dan pemrosesan batch untuk mengelola sumber daya dengan lebih baik.
+**Q4: Apa saja batasan lisensi uji coba gratis?**  
+Uji coba gratis mungkin memiliki batasan fitur atau batasan penggunaan.
+
+**Q5: Bagaimana cara menangani daftar distribusi yang besar secara efisien?**  
+Terapkan pagination dan pemrosesan batch untuk mengelola sumber daya dengan lebih baik.
 
 ## Sumber daya
 Untuk bacaan dan alat tambahan, lihat tautan berikut:

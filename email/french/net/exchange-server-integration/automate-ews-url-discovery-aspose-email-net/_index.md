@@ -143,17 +143,20 @@ Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnal
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une URL EWS ?**
-   - Il s'agit d'un localisateur de ressources uniformes (URL) utilisé pour connecter des applications aux serveurs Microsoft Exchange via les services Web Exchange.
-   
-2. **Comment la découverte automatique améliore-t-elle la gestion des e-mails ?**
-   - Il automatise la récupération des détails de connexion au serveur, minimisant ainsi la configuration manuelle et les erreurs.
-3. **Puis-je utiliser Aspose.Email pour plusieurs comptes simultanément ?**
-   - Oui, vous pouvez initialiser des instances distinctes de `AutodiscoverService` pour différents comptes.
-4. **Que faire si mes informations d’identification réseau sont incorrectes ?**
-   - Assurez-vous que votre adresse e-mail et votre mot de passe sont corrects et qu'ils disposent des autorisations nécessaires pour accéder aux services Exchange.
-5. **Existe-t-il un moyen de gérer les exceptions lors de la découverte automatique ?**
-   - Implémentez des blocs try-catch autour de votre logique de découverte automatique pour gérer les exceptions potentielles avec élégance.
+**Qu'est-ce qu'une URL EWS ?**  
+Il s'agit d'un localisateur de ressources uniformes (URL) utilisé pour connecter des applications aux serveurs Microsoft Exchange via les services Web Exchange.
+
+**Comment la découverte automatique améliore-t-elle la gestion des e-mails ?**  
+Il automatise la récupération des détails de connexion au serveur, minimisant ainsi la configuration manuelle et les erreurs.
+
+**Puis-je utiliser Aspose.Email pour plusieurs comptes simultanément ?**  
+Oui, vous pouvez initialiser des instances distinctes de `AutodiscoverService` pour différents comptes.
+
+**Que faire si mes informations d’identification réseau sont incorrectes ?**  
+Assurez-vous que votre adresse e-mail et votre mot de passe sont corrects et qu'ils disposent des autorisations nécessaires pour accéder aux services Exchange.
+
+**Existe-t-il un moyen de gérer les exceptions lors de la découverte automatique ?**  
+Implémentez des blocs try-catch autour de votre logique de découverte automatique pour gérer les exceptions potentielles avec élégance.
 
 ## Ressources
 

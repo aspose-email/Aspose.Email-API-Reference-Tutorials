@@ -140,16 +140,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoim projekcie już d
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać strefy czasowe podczas tworzenia spotkań?**
-   Ustaw `TimeZone` nieruchomość korzystająca `TimeZoneInfo`.
-2. **Czy mogę dodać wielu uczestników jednocześnie?**
-   Tak, użyj pętli lub kolekcji, aby dodać wiele `MailAddress` obiekty.
-3. **Co zrobić, jeśli ścieżka do pliku jest nieprawidłowa podczas zapisywania pliku ICS?**
-   Przed zapisaniem sprawdź, czy Twoja aplikacja ma niezbędne uprawnienia i czy katalog istnieje.
-4. **Jak zapewnić kompatybilność z różnymi aplikacjami kalendarza?**
-   Ściśle przestrzegaj standardów ICS, w miarę możliwości przeprowadzając testy na wielu platformach.
-5. **Czy Aspose.Email obsługuje powtarzające się spotkania?**
-   Tak, eksploruj `RecurrencePattern` do konfigurowania powtarzających się wydarzeń.
+**Jak obsługiwać strefy czasowe podczas tworzenia spotkań?**  
+Ustaw `TimeZone` nieruchomość korzystająca `TimeZoneInfo`.
+
+**Czy mogę dodać wielu uczestników jednocześnie?**  
+Tak, użyj pętli lub kolekcji, aby dodać wiele `MailAddress` obiekty.
+
+**Co zrobić, jeśli ścieżka do pliku jest nieprawidłowa podczas zapisywania pliku ICS?**  
+Przed zapisaniem sprawdź, czy Twoja aplikacja ma niezbędne uprawnienia i czy katalog istnieje.
+
+**Jak zapewnić kompatybilność z różnymi aplikacjami kalendarza?**  
+Ściśle przestrzegaj standardów ICS, w miarę możliwości przeprowadzając testy na wielu platformach.
+
+**Czy Aspose.Email obsługuje powtarzające się spotkania?**  
+Tak, eksploruj `RecurrencePattern` do konfigurowania powtarzających się wydarzeń.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)

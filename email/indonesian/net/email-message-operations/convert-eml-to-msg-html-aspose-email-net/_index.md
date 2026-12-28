@@ -108,20 +108,21 @@ Dalam panduan ini, Anda telah mempelajari cara mengonversi file EML ke format MS
 Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur Aspose.Email lainnya atau mengintegrasikannya dengan sistem Anda yang sudah ada.
 
 ## Bagian FAQ
-**Q1: Apa perbedaan antara format EML dan MSG?**
-- **A:** File EML biasanya digunakan untuk pesan email individual, sedangkan format MSG khusus untuk Microsoft Outlook dan menyertakan metadata tambahan.
 
-**Q2: Bagaimana cara memastikan format HTML dipertahankan selama konversi?**
-- **A:** Mengatur `ForcedRtfBodyForAppointment` untuk salah dalam dirimu `MapiConversionOptions`.
+**Q1: Apa perbedaan antara format EML dan MSG?**  
+File EML biasanya digunakan untuk pesan email individual, sedangkan format MSG khusus untuk Microsoft Outlook dan menyertakan metadata tambahan.
 
-**Q3: Dapatkah Aspose.Email menangani lampiran selama konversi EML ke MSG?**
-- **A:** Ya, ini mendukung konversi lampiran email dengan lancar.
+**Q2: Bagaimana cara memastikan format HTML dipertahankan selama konversi?**  
+Mengatur `ForcedRtfBodyForAppointment` untuk salah dalam dirimu `MapiConversionOptions`.
 
-**Q4: Bagaimana jika email saya yang dikonversi tampak rusak?**
-- **A:** Verifikasi bahwa Anda menggunakan jalur berkas yang benar dan telah mengatur opsi Anda dengan benar.
+**Q3: Dapatkah Aspose.Email menangani lampiran selama konversi EML ke MSG?**  
+Ya, ini mendukung konversi lampiran email dengan lancar.
 
-**Q5: Bagaimana cara memperoleh lisensi sementara untuk Aspose.Email?**
-- **A:** Kunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) halaman untuk memintanya.
+**Q4: Bagaimana jika email saya yang dikonversi tampak rusak?**  
+Verifikasi bahwa Anda menggunakan jalur berkas yang benar dan telah mengatur opsi Anda dengan benar.
+
+**Q5: Bagaimana cara memperoleh lisensi sementara untuk Aspose.Email?**  
+Kunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) halaman untuk memintanya.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)

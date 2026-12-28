@@ -143,11 +143,21 @@ Sepanjang tutorial ini, Anda telah mempelajari cara menginisialisasi pesan email
 Jelajahi lebih banyak fitur Aspose.Email dengan mempelajarinya [dokumentasi](https://reference.aspose.com/email/net/)Cobalah menerapkan konfigurasi yang berbeda untuk melihat pengaruhnya terhadap pengiriman dan pemrosesan email.
 
 ## Bagian FAQ
-1. **Bagaimana cara menambahkan beberapa header khusus?** Gunakan `Headers.Add` metode untuk setiap tajuk yang ingin disertakan, memastikan nama yang unik.
-2. **Bisakah Aspose.Email menangani lampiran?** Ya, mendukung penambahan berbagai jenis lampiran melalui fitur manajemen lampirannya.
-3. **Apakah ada batasan ukuran email saat menyimpan dengan Aspose.Email?** Meskipun file .msg memiliki batasan bawaan, umumnya sekitar 20-25 MB, pengelolaan email besar secara efisien mungkin memerlukan teknik pemisahan atau kompresi.
-4. **Bagaimana cara menangani pengecualian dalam pemrosesan email?** Terapkan blok try-catch untuk mengelola kesalahan dengan baik selama proses pembuatan dan penyimpanan email.
-5. **Apa sajakah praktik terbaik untuk menggunakan Aspose.Email dengan header kustom?** Pastikan header mematuhi standar RFC jika berlaku, hindari paparan data sensitif, dan uji secara menyeluruh di berbagai klien email.
+
+**Bagaimana cara menambahkan beberapa header khusus?**  
+Gunakan `Headers.Add` metode untuk setiap tajuk yang ingin disertakan, memastikan nama yang unik.
+
+**Bisakah Aspose.Email menangani lampiran?**  
+Ya, mendukung penambahan berbagai jenis lampiran melalui fitur manajemen lampirannya.
+
+**Apakah ada batasan ukuran email saat menyimpan dengan Aspose.Email?**  
+Meskipun file .msg memiliki batasan bawaan, umumnya sekitar 20-25 MB, pengelolaan email besar secara efisien mungkin memerlukan teknik pemisahan atau kompresi.
+
+**Bagaimana cara menangani pengecualian dalam pemrosesan email?**  
+Terapkan blok try-catch untuk mengelola kesalahan dengan baik selama proses pembuatan dan penyimpanan email.
+
+**Apa sajakah praktik terbaik untuk menggunakan Aspose.Email dengan header kustom?**  
+Pastikan header mematuhi standar RFC jika berlaku, hindari paparan data sensitif, dan uji secara menyeluruh di berbagai klien email.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

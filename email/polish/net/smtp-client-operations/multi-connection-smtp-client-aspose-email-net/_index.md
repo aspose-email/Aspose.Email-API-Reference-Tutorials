@@ -180,7 +180,8 @@ Gotowy, aby wykorzystać nową wiedzę w praktyce? Zanurz się w bardziej złoż
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści z korzystania z wielu połączeń SMTP?**
-   - Wiele połączeń może skrócić czas potrzebny do wysłania dużej liczby wiadomości e-mail, umożliwiając ich równoczesne wysyłanie.
-2. **Czy mogę używać Aspose.Email w aplikacjach wykraczających poza platformę .NET?**
-   - Tak, Aspose oferuje biblioteki dla Java, C++ i innych platform, z których każda ma podobne funkcje.
+**Jakie są korzyści z korzystania z wielu połączeń SMTP?**  
+Wiele połączeń może skrócić czas potrzebny do wysłania dużej liczby wiadomości e-mail, umożliwiając ich równoczesne wysyłanie.
+
+**Czy mogę używać Aspose.Email w aplikacjach wykraczających poza platformę .NET?**  
+Tak, Aspose oferuje biblioteki dla Java, C++ i innych platform, z których każda ma podobne funkcje.

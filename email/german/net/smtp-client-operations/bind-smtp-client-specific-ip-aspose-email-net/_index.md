@@ -130,20 +130,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET einen S
 
 ## FAQ-Bereich
 
-**F1: Wie kann ich meine SMTP-Clientkonfiguration testen, ohne tatsächliche E-Mails zu senden?**
-- Verwenden Sie eine Staging-Umgebung oder einen alternativen Server, um die Einstellungen vor dem Livegang zu überprüfen.
+**F1: Wie kann ich meine SMTP-Clientkonfiguration testen, ohne tatsächliche E-Mails zu senden?**  
+Verwenden Sie eine Staging-Umgebung oder einen alternativen Server, um die Einstellungen vor dem Livegang zu überprüfen.
 
-**F2: Welche Auswirkungen hat die Bindung an eine bestimmte IP-Adresse auf die Sicherheit?**
-- Durch die Bindung an eine bestimmte IP werden vorhersehbare Netzwerkpfade gewährleistet und die mit dynamischen IP-Änderungen verbundenen Risiken verringert.
+**F2: Welche Auswirkungen hat die Bindung an eine bestimmte IP-Adresse auf die Sicherheit?**  
+Durch die Bindung an eine bestimmte IP werden vorhersehbare Netzwerkpfade gewährleistet und die mit dynamischen IP-Änderungen verbundenen Risiken verringert.
 
-**F3: Kann Aspose.Email neben SMTP mehrere E-Mail-Protokolle verarbeiten?**
-- Ja, es unterstützt POP3, IMAP4 und andere. Überprüfen [Asposes Dokumentation](https://reference.aspose.com/email/net/) für weitere Details.
+**F3: Kann Aspose.Email neben SMTP mehrere E-Mail-Protokolle verarbeiten?**  
+Ja, es unterstützt POP3, IMAP4 und andere. Überprüfen [Asposes Dokumentation](https://reference.aspose.com/email/net/) für weitere Details.
 
-**F4: Gibt es eine Möglichkeit, E-Mail-Anhänge mit Aspose.Email zu verwalten?**
-- Aspose.Email bietet robuste Methoden zur Verwaltung von Anhängen. Entdecken Sie die API für Funktionen zur Anhangsverwaltung.
+**F4: Gibt es eine Möglichkeit, E-Mail-Anhänge mit Aspose.Email zu verwalten?**  
+Aspose.Email bietet robuste Methoden zur Verwaltung von Anhängen. Entdecken Sie die API für Funktionen zur Anhangsverwaltung.
 
-**F5: Wie gehe ich mit Fehlern beim Senden von E-Mails über Aspose.Email um?**
-- Implementieren Sie die Fehlerbehandlung mithilfe von Try-Catch-Blöcken und protokollieren Sie detaillierte Meldungen zur Fehlerbehebung.
+**F5: Wie gehe ich mit Fehlern beim Senden von E-Mails über Aspose.Email um?**  
+Implementieren Sie die Fehlerbehandlung mithilfe von Try-Catch-Blöcken und protokollieren Sie detaillierte Meldungen zur Fehlerbehebung.
 
 ## Ressourcen
 

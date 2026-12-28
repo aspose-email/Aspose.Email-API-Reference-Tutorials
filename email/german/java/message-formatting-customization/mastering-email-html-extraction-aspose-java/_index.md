@@ -133,20 +133,20 @@ Möchten Sie diese Lösung in Ihren Projekten implementieren? Weitere Informatio
 
 ## FAQ-Bereich
 
-1. **Wie bewältige ich große E-Mail-Mengen effizient?**
-   - Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Java-Speichereinstellungen.
+**Wie bewältige ich große E-Mail-Mengen effizient?**  
+Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Java-Speichereinstellungen.
 
-2. **Kann Aspose.Email auch reine Textkörper extrahieren?**
-   - Ja, verwenden `getHtmlBodyText(false)` um HTML in einfachen Text ohne Links umzuwandeln.
+**Kann Aspose.Email auch reine Textkörper extrahieren?**  
+Ja, verwenden `getHtmlBodyText(false)` um HTML in einfachen Text ohne Links umzuwandeln.
 
-3. **Was passiert, wenn der extrahierte Inhalt fehlerhaftes HTML enthält?**
-   - Erwägen Sie die Verwendung zusätzlicher Bibliotheken wie Jsoup zur weiteren HTML-Bereinigung.
+**Was passiert, wenn der extrahierte Inhalt fehlerhaftes HTML enthält?**  
+Erwägen Sie die Verwendung zusätzlicher Bibliotheken wie Jsoup zur weiteren HTML-Bereinigung.
 
-4. **Ist es möglich, das Verhalten der URL-Extraktion anzupassen?**
-   - Derzeit bietet Aspose.Email eine grundlegende Ein-/Ausschlussfunktion über boolesche Parameter. Für eine erweiterte Anpassung ist möglicherweise eine Nachbearbeitung erforderlich.
+**Ist es möglich, das Verhalten der URL-Extraktion anzupassen?**  
+Derzeit bietet Aspose.Email eine grundlegende Ein-/Ausschlussfunktion über boolesche Parameter. Für eine erweiterte Anpassung ist möglicherweise eine Nachbearbeitung erforderlich.
 
-5. **Wie behebe ich Lizenzprobleme mit Aspose.Email?**
-   - Stellen Sie sicher, dass Ihre Lizenzdatei korrekt in Ihrem Anwendungskontext platziert und geladen wird.
+**Wie behebe ich Lizenzprobleme mit Aspose.Email?**  
+Stellen Sie sicher, dass Ihre Lizenzdatei korrekt in Ihrem Anwendungskontext platziert und geladen wird.
 
 ## Ressourcen
 

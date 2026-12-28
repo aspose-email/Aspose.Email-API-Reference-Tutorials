@@ -152,16 +152,21 @@ Du har nu bemästrat hur du kan ansluta till EWS och bygga komplexa frågor med 
 - Integrera din lösning i större applikationer.
 
 ## FAQ-sektion
-1. **Hur hanterar jag autentiseringsfel?**
-   - Se till att dina inloggningsuppgifter är korrekta och att du har nödvändig behörighet för att komma åt EWS.
-2. **Kan jag använda detta för stora brevlådor?**
-   - Ja, men överväg att optimera frågor för att förbättra prestandan.
-3. **Vad händer om min fråga inte ger några resultat?**
-   - Dubbelkolla dina villkor och se till att de matchar de e-postadresser du letar efter.
-4. **Hur hanterar jag API-hastighetsgränser?**
-   - Implementera logik för återförsök och respektera alla riktlinjer för hastighetsgränser som tillhandahålls av Microsoft.
-5. **Kan jag använda Aspose.Email med andra e-postleverantörer?**
-   - Ja, Aspose.Email stöder flera protokoll utöver EWS.
+
+**Hur hanterar jag autentiseringsfel?**  
+Se till att dina inloggningsuppgifter är korrekta och att du har nödvändig behörighet för att komma åt EWS.
+
+**Kan jag använda detta för stora brevlådor?**  
+Ja, men överväg att optimera frågor för att förbättra prestandan.
+
+**Vad händer om min fråga inte ger några resultat?**  
+Dubbelkolla dina villkor och se till att de matchar de e-postadresser du letar efter.
+
+**Hur hanterar jag API-hastighetsgränser?**  
+Implementera logik för återförsök och respektera alla riktlinjer för hastighetsgränser som tillhandahålls av Microsoft.
+
+**Kan jag använda Aspose.Email med andra e-postleverantörer?**  
+Ja, Aspose.Email stöder flera protokoll utöver EWS.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email för .NET-dokumentation](https://reference.aspose.com/email/net/)

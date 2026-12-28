@@ -169,16 +169,20 @@ Explore further functionalities offered by Aspose.Email, such as receiving email
 
 ## FAQ Section
 
-1. **What is Aspose.Email for Java?**
-   - A comprehensive library for email management that supports sending, receiving, and processing emails using different protocols, including EWS.
-2. **How can I get a trial license for Aspose.Email?**
-   - Visit the [Aspose free trial page](https://releases.aspose.com/email/java/) to download a temporary license.
-3. **Can I use this library with other Java frameworks like Spring or Hibernate?**
-   - Yes, you can integrate Aspose.Email within any Java-based application framework seamlessly.
-4. **What are the common issues when connecting to an Exchange Server?**
-   - Incorrect server URLs, invalid credentials, and network connectivity problems are typical issues encountered.
-5. **How do I troubleshoot failed email deliveries?**
-   - Check logs for error messages, verify server status, and ensure that your email content adheres to standard formats.
+**What is Aspose.Email for Java?**  
+A comprehensive library for email management that supports sending, receiving, and processing emails using different protocols, including EWS.
+
+**How can I get a trial license for Aspose.Email?**  
+Visit the [Aspose free trial page](https://releases.aspose.com/email/java/) to download a temporary license.
+
+**Can I use this library with other Java frameworks like Spring or Hibernate?**  
+Yes, you can integrate Aspose.Email within any Java-based application framework seamlessly.
+
+**What are the common issues when connecting to an Exchange Server?**  
+Incorrect server URLs, invalid credentials, and network connectivity problems are typical issues encountered.
+
+**How do I troubleshoot failed email deliveries?**  
+Check logs for error messages, verify server status, and ensure that your email content adheres to standard formats.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

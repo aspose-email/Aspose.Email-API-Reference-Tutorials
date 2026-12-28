@@ -127,16 +127,21 @@ Anda kini telah mempelajari cara membuat dan menyesuaikan catatan Outlook menggu
 Jangan ragu untuk menjelajahi fitur lebih lanjut dari pustaka Aspose.Email, seperti penanganan email atau integrasi kalender, untuk membuka lebih banyak potensi dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu catatan MAPI?**
-   Catatan MAPI adalah jenis item di Outlook yang memungkinkan pencatatan cepat dengan properti yang dapat disesuaikan.
-2. **Bisakah saya mengubah warna uang kertas secara dinamis?**
-   Ya, Anda dapat mengatur warna yang berbeda berdasarkan kondisi atau persyaratan tertentu.
-3. **Apakah mungkin untuk menyimpan catatan dalam format selain MSG?**
-   Saat ini, menabung sebagai `.msg` file mudah dilakukan dengan Aspose.Email untuk .NET.
-4. **Bagaimana cara menangani kesalahan saat menyimpan catatan?**
-   Terapkan blok try-catch di sekitar `Save` metode untuk mengelola potensi pengecualian dengan baik.
-5. **Bisakah pendekatan ini digunakan dalam aplikasi web?**
-   Ya, tetapi pastikan lingkungan server Anda mendukung versi dan dependensi .NET framework yang diperlukan.
+
+**Apa itu catatan MAPI?**  
+Catatan MAPI adalah jenis item di Outlook yang memungkinkan pencatatan cepat dengan properti yang dapat disesuaikan.
+
+**Bisakah saya mengubah warna uang kertas secara dinamis?**  
+Ya, Anda dapat mengatur warna yang berbeda berdasarkan kondisi atau persyaratan tertentu.
+
+**Apakah mungkin untuk menyimpan catatan dalam format selain MSG?**  
+Saat ini, menabung sebagai `.msg` file mudah dilakukan dengan Aspose.Email untuk .NET.
+
+**Bagaimana cara menangani kesalahan saat menyimpan catatan?**  
+Terapkan blok try-catch di sekitar `Save` metode untuk mengelola potensi pengecualian dengan baik.
+
+**Bisakah pendekatan ini digunakan dalam aplikasi web?**  
+Ya, tetapi pastikan lingkungan server Anda mendukung versi dan dependensi .NET framework yang diperlukan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

@@ -124,20 +124,20 @@ Khám phá thêm bằng cách tích hợp các tính năng này vào các ứng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo mẫu Outlook của tôi tương thích với các phiên bản Outlook khác nhau?**
-   - Aspose.Email đảm bảo khả năng tương thích trên nhiều phiên bản Outlook khác nhau bằng cách tuân thủ các định dạng email chuẩn.
+**Làm thế nào để đảm bảo mẫu Outlook của tôi tương thích với các phiên bản Outlook khác nhau?**  
+Aspose.Email đảm bảo khả năng tương thích trên nhiều phiên bản Outlook khác nhau bằng cách tuân thủ các định dạng email chuẩn.
 
-2. **Tôi có thể sửa đổi mẫu hiện có sau khi lưu dưới dạng OFT không?**
-   - Có, tải lại tệp OFT vào `MapiMessage` đối tượng và thực hiện thay đổi trước khi lưu lại.
+**Tôi có thể sửa đổi mẫu hiện có sau khi lưu dưới dạng OFT không?**  
+Có, tải lại tệp OFT vào `MapiMessage` đối tượng và thực hiện thay đổi trước khi lưu lại.
 
-3. **Những sai lầm thường gặp khi sử dụng Aspose.Email cho .NET với mẫu Outlook là gì?**
-   - Đảm bảo đường dẫn đến tệp được chỉ định chính xác và xử lý các ngoại lệ trong quá trình xử lý tệp.
+**Những sai lầm thường gặp khi sử dụng Aspose.Email cho .NET với mẫu Outlook là gì?**  
+Đảm bảo đường dẫn đến tệp được chỉ định chính xác và xử lý các ngoại lệ trong quá trình xử lý tệp.
 
-4. **Có thể tích hợp giải pháp này với các ứng dụng email khác ngoài Outlook không?**
-   - Mặc dù Aspose.Email được tối ưu hóa cho Outlook nhưng nhiều chức năng có thể được điều chỉnh để sử dụng với các giao thức email khác như SMTP hoặc IMAP.
+**Có thể tích hợp giải pháp này với các ứng dụng email khác ngoài Outlook không?**  
+Mặc dù Aspose.Email được tối ưu hóa cho Outlook nhưng nhiều chức năng có thể được điều chỉnh để sử dụng với các giao thức email khác như SMTP hoặc IMAP.
 
-5. **Làm thế nào để quản lý giấy phép triển khai Aspose.Email trên quy mô lớn?**
-   - Đối với các giải pháp doanh nghiệp, hãy liên hệ với Aspose để thảo luận về các tùy chọn cấp phép hàng loạt và hỗ trợ phù hợp với nhu cầu của bạn.
+**Làm thế nào để quản lý giấy phép triển khai Aspose.Email trên quy mô lớn?**  
+Đối với các giải pháp doanh nghiệp, hãy liên hệ với Aspose để thảo luận về các tùy chọn cấp phép hàng loạt và hỗ trợ phù hợp với nhu cầu của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

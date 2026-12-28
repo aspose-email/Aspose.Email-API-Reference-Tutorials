@@ -163,20 +163,20 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Experimenteer met ver
 
 ## FAQ-sectie
 
-1. **Kan ik PST-bestanden laden vanuit cloudopslag?**
-   - Ja, u moet aanvullende stappen doorlopen om het bestand lokaal te downloaden voordat u het kunt laden.
+**Kan ik PST-bestanden laden vanuit cloudopslag?**  
+Ja, u moet aanvullende stappen doorlopen om het bestand lokaal te downloaden voordat u het kunt laden.
 
-2. **Wat als mijn PST-bestand versleuteld is?**
-   - Zorg ervoor dat u het juiste wachtwoord hebt ingesteld wanneer u het PST-bestand opent met Aspose.Email.
+**Wat als mijn PST-bestand versleuteld is?**  
+Zorg ervoor dat u het juiste wachtwoord hebt ingesteld wanneer u het PST-bestand opent met Aspose.Email.
 
-3. **Hoe kan ik grote PST-bestanden verwerken zonder dat het geheugen vol raakt?**
-   - Overweeg om contacten in kleinere hoeveelheden te verwerken en voorwerpen zo snel mogelijk weg te gooien.
+**Hoe kan ik grote PST-bestanden verwerken zonder dat het geheugen vol raakt?**  
+Overweeg om contacten in kleinere hoeveelheden te verwerken en voorwerpen zo snel mogelijk weg te gooien.
 
-4. **Kan deze methode worden gebruikt met oudere versies van Outlook?**
-   - Ja, zolang het PST-formaat door deze versies wordt ondersteund.
+**Kan deze methode worden gebruikt met oudere versies van Outlook?**  
+Ja, zolang het PST-formaat door deze versies wordt ondersteund.
 
-5. **Welke fouten kan ik vaak tegenkomen?**
-   - Ontbrekende mappen of onjuiste bestandspaden kunnen tot uitzonderingen leiden. Zorg ervoor dat uw directorystructuren correct zijn.
+**Welke fouten kan ik vaak tegenkomen?**  
+Ontbrekende mappen of onjuiste bestandspaden kunnen tot uitzonderingen leiden. Zorg ervoor dat uw directorystructuren correct zijn.
 
 ## Bronnen
 

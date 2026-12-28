@@ -126,16 +126,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat daftar distribusi privat
 Mulailah menerapkan solusi ini dalam proyek Anda, dan tingkatkan kemampuan manajemen email Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa penggunaan utama Aspose.Email dalam membuat daftar distribusi?**
-   - Mengotomatiskan pembuatan dan pengelolaan grup email di Microsoft Exchange.
-2. **Bisakah saya membuat daftar distribusi pribadi tanpa pengetahuan pemrograman?**
-   - Meskipun tutorial ini memerlukan beberapa pengkodean C#, penggunaan pustaka yang telah dibuat sebelumnya seperti Aspose.Email menyederhanakan prosesnya secara signifikan.
-3. **Apa saja masalah umum saat menyiapkan autentikasi klien EWS?**
-   - Kredensial atau format URL yang salah sering kali menyebabkan kegagalan autentikasi; periksa ulang pengaturan ini.
-4. **Bagaimana saya dapat meningkatkan skala solusi email saya dengan Aspose.Email?**
-   - Memanfaatkan fitur untuk operasi massal dan mengintegrasikannya ke dalam kerangka kerja otomatisasi yang lebih besar.
-5. **Apakah ada batasan jumlah daftar distribusi yang dapat saya buat?**
-   - Batasan mungkin diberlakukan oleh konfigurasi server Exchange Anda; konsultasikan dengan administrator Anda jika diperlukan.
+
+**Apa penggunaan utama Aspose.Email dalam membuat daftar distribusi?**  
+Mengotomatiskan pembuatan dan pengelolaan grup email di Microsoft Exchange.
+
+**Bisakah saya membuat daftar distribusi pribadi tanpa pengetahuan pemrograman?**  
+Meskipun tutorial ini memerlukan beberapa pengkodean C#, penggunaan pustaka yang telah dibuat sebelumnya seperti Aspose.Email menyederhanakan prosesnya secara signifikan.
+
+**Apa saja masalah umum saat menyiapkan autentikasi klien EWS?**  
+Kredensial atau format URL yang salah sering kali menyebabkan kegagalan autentikasi; periksa ulang pengaturan ini.
+
+**Bagaimana saya dapat meningkatkan skala solusi email saya dengan Aspose.Email?**  
+Memanfaatkan fitur untuk operasi massal dan mengintegrasikannya ke dalam kerangka kerja otomatisasi yang lebih besar.
+
+**Apakah ada batasan jumlah daftar distribusi yang dapat saya buat?**  
+Batasan mungkin diberlakukan oleh konfigurasi server Exchange Anda; konsultasikan dengan administrator Anda jika diperlukan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

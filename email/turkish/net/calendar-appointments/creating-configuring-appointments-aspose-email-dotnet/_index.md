@@ -129,16 +129,20 @@ Bu kılavuz, Aspose.Email for .NET kullanarak randevular oluşturma ve yapıland
 
 ## SSS Bölümü
 
-1. **Tekrarlayan randevuları planlamak için Aspose.Email'i kullanabilir miyim?**
-   - Evet, tekrarlama desenlerini ayarlayarak `Appointment` nesne.
-2. **Bunu üçüncü parti takvimlerle entegre etmek mümkün mü?**
-   - Kesinlikle! Uyumluluk için kaydedilmiş ICS dosya biçimini kullanın.
-3. **Programlı randevu oluştururken sık karşılaşılan hatalar nelerdir?**
-   - Sistemler arasında saat dilimlerinin ve tarih biçimlerinin tutarlı olduğundan emin olun.
-4. **Çok kullanıcılı bir ortamda randevu güncellemelerini nasıl işlerim?**
-   - Yeni randevuları güncellemeden veya oluşturmadan önce mevcut randevuları kontrol etmek için mantığı uygulayın.
-5. **Aspose.Email takvim etkinliklerindeki ekleri işleyebilir mi?**
-   - Ekler yönetilebilir, ancak bunlar için ek işlem gerekir. `Appointment` nesne.
+**Tekrarlayan randevuları planlamak için Aspose.Email'i kullanabilir miyim?**  
+Evet, tekrarlama desenlerini ayarlayarak `Appointment` nesne.
+
+**Bunu üçüncü parti takvimlerle entegre etmek mümkün mü?**  
+Kesinlikle! Uyumluluk için kaydedilmiş ICS dosya biçimini kullanın.
+
+**Programlı randevu oluştururken sık karşılaşılan hatalar nelerdir?**  
+Sistemler arasında saat dilimlerinin ve tarih biçimlerinin tutarlı olduğundan emin olun.
+
+**Çok kullanıcılı bir ortamda randevu güncellemelerini nasıl işlerim?**  
+Yeni randevuları güncellemeden veya oluşturmadan önce mevcut randevuları kontrol etmek için mantığı uygulayın.
+
+**Aspose.Email takvim etkinliklerindeki ekleri işleyebilir mi?**  
+Ekler yönetilebilir, ancak bunlar için ek işlem gerekir. `Appointment` nesne.
 
 ## Kaynaklar
 

@@ -149,16 +149,21 @@ In deze tutorial heb je geleerd hoe je verbinding kunt maken met een Exchange-se
 **Volgende stappen**: Ontdek andere functies van Aspose.Email, zoals het verzenden van e-mails of het beheren van agenda's, om de mogelijkheden van uw applicatie verder uit te breiden.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met authenticatiefouten met Aspose.Email?**
-   - Zorg ervoor dat de inloggegevens juist zijn en dat u de juiste machtigingen heeft.
-2. **Kan Aspose.Email gratis gebruikt worden in productieomgevingen?**
-   - Er is een gratis proefversie beschikbaar, maar voor volledig productiegebruik moet u een licentie aanschaffen.
-3. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email met .NET?**
-   - Vereist .NET 4.5 of hoger en een Exchange-server met EWS ingeschakeld.
-4. **Hoe beheer ik efficiënt grote sets inboxregels?**
-   - Gebruik batchverwerking en efficiënte querytechnieken om het resourceverbruik te minimaliseren.
-5. **Is het mogelijk om Aspose.Email te integreren met andere e-mailclients dan Exchange?**
-   - Ja, Aspose.Email ondersteunt meerdere protocollen, waaronder IMAP, POP3 en SMTP.
+
+**Hoe ga ik om met authenticatiefouten met Aspose.Email?**  
+Zorg ervoor dat de inloggegevens juist zijn en dat u de juiste machtigingen heeft.
+
+**Kan Aspose.Email gratis gebruikt worden in productieomgevingen?**  
+Er is een gratis proefversie beschikbaar, maar voor volledig productiegebruik moet u een licentie aanschaffen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email met .NET?**  
+Vereist .NET 4.5 of hoger en een Exchange-server met EWS ingeschakeld.
+
+**Hoe beheer ik efficiënt grote sets inboxregels?**  
+Gebruik batchverwerking en efficiënte querytechnieken om het resourceverbruik te minimaliseren.
+
+**Is het mogelijk om Aspose.Email te integreren met andere e-mailclients dan Exchange?**  
+Ja, Aspose.Email ondersteunt meerdere protocollen, waaronder IMAP, POP3 en SMTP.
 
 ## Bronnen
 - [Aspose Email .NET-documentatie](https://reference.aspose.com/email/net/)

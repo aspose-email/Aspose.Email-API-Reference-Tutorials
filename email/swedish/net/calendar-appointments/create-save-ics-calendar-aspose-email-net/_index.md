@@ -132,20 +132,20 @@ I den här handledningen har du lärt dig hur du skapar och sparar kalendermöte
 
 ## FAQ-sektion
 
-1. **Vad är en ICS-fil?**
-   - En ICS-fil är ett universellt kalenderformat som används för att lagra händelseinformation som start-/sluttider och platser, kompatibelt med de flesta kalenderprogram.
+**Vad är en ICS-fil?**  
+En ICS-fil är ett universellt kalenderformat som används för att lagra händelseinformation som start-/sluttider och platser, kompatibelt med de flesta kalenderprogram.
 
-2. **Hur felsöker jag installationsproblem med Aspose.Email för .NET?**
-   - Se till att du har rätt version installerad via NuGet eller Package Manager-konsolen och kontrollera projektets beroenden.
+**Hur felsöker jag installationsproblem med Aspose.Email för .NET?**  
+Se till att du har rätt version installerad via NuGet eller Package Manager-konsolen och kontrollera projektets beroenden.
 
-3. **Kan jag använda Aspose.Email för .NET i kommersiella projekt?**
-   - Ja, men se till att du skaffar en giltig licens om du använder den efter provperioden.
+**Kan jag använda Aspose.Email för .NET i kommersiella projekt?**  
+Ja, men se till att du skaffar en giltig licens om du använder den efter provperioden.
 
-4. **Vilka är några vanliga fel när man sparar en ICS-fil?**
-   - Vanliga problem inkluderar felaktiga sökvägar eller otillräckliga behörigheter för att skriva filer.
+**Vilka är några vanliga fel när man sparar en ICS-fil?**  
+Vanliga problem inkluderar felaktiga sökvägar eller otillräckliga behörigheter för att skriva filer.
 
-5. **Hur utökar jag funktionaliteten för återkommande händelser?**
-   - Utforska Aspose.Emails dokumentation för hantering av återkommande möten, och utnyttja ytterligare metoder och egenskaper som tillhandahålls av biblioteket.
+**Hur utökar jag funktionaliteten för återkommande händelser?**  
+Utforska Aspose.Emails dokumentation för hantering av återkommande möten, och utnyttja ytterligare metoder och egenskaper som tillhandahålls av biblioteket.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

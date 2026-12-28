@@ -138,20 +138,20 @@ Pronto para levar suas habilidades para o próximo nível? Experimente implement
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para Java?**
-   - É uma biblioteca que fornece recursos abrangentes de manipulação de e-mail, incluindo suporte a POP3.
+**O que é Aspose.Email para Java?**  
+É uma biblioteca que fornece recursos abrangentes de manipulação de e-mail, incluindo suporte a POP3.
 
-2. **Como lidar com erros ao conectar a um servidor POP3?**
-   - Implemente o tratamento de erros usando blocos try-catch e verifique exceções específicas relacionadas a problemas de rede ou falhas de autenticação.
+**Como lidar com erros ao conectar a um servidor POP3?**  
+Implemente o tratamento de erros usando blocos try-catch e verifique exceções específicas relacionadas a problemas de rede ou falhas de autenticação.
 
-3. **O Aspose.Email também funciona com servidores IMAP?**
-   - Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP, SMTP e Exchange Web Services (EWS).
+**O Aspose.Email também funciona com servidores IMAP?**  
+Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP, SMTP e Exchange Web Services (EWS).
 
-4. **Quais são as opções de licenciamento para o Aspose.Email?**
-   - As opções incluem um teste gratuito, licenças temporárias para testes estendidos e licenças de compra completa para uso em produção.
+**Quais são as opções de licenciamento para o Aspose.Email?**  
+As opções incluem um teste gratuito, licenças temporárias para testes estendidos e licenças de compra completa para uso em produção.
 
-5. **Como posso otimizar o desempenho de recuperação de e-mail com o Aspose.Email?**
-   - Use o pool de conexões, limite os tamanhos de busca de mensagens e gerencie os recursos com eficiência para melhorar o desempenho.
+**Como posso otimizar o desempenho de recuperação de e-mail com o Aspose.Email?**  
+Use o pool de conexões, limite os tamanhos de busca de mensagens e gerencie os recursos com eficiência para melhorar o desempenho.
 
 ## Recursos
 

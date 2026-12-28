@@ -83,16 +83,22 @@ Bu eğitimde, Aspose.Email for Java kullanarak bir EWSClient örneğinin nasıl 
 **Sonraki Adımlar:**
 Takvim etkinliklerini yönetme veya ekleri işleme gibi Aspose.Email kitaplığındaki ek işlevleri keşfedin. Uygulamanızın yeteneklerini daha da genişletmek için bu özellikleri projelerinize entegre etmeyi düşünün.
 ## SSS Bölümü
-1. **EWS Nedir?**
-   - Exchange Web Hizmetleri (EWS), Microsoft Exchange posta kutularına ve ilgili hizmetlere programlı erişim sağlar.
-2. **Aspose.Email for Java'yı ticari bir projede kullanabilir miyim?**
-   - Evet, ancak uygun lisansı edinmeniz gerekecektir.
-3. **EWS'ye bağlanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı kimlik bilgileri veya sunucu URL'leri yaygın görülen sorunlardır.
-4. **Kodumdaki istisnaları nasıl ele alırım?**
-   - Ağ operasyonlarınızda istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
-5. **Aspose.Email tüm Java sürümleriyle uyumlu mudur?**
-   - En son kütüphane özellikleriyle uyumluluk için JDK 16 veya üzeri kullanılması önerilir.
+
+**EWS Nedir?**  
+Exchange Web Hizmetleri (EWS), Microsoft Exchange posta kutularına ve ilgili hizmetlere programlı erişim sağlar.
+
+**Aspose.Email for Java'yı ticari bir projede kullanabilir miyim?**  
+Evet, ancak uygun lisansı edinmeniz gerekecektir.
+
+**EWS'ye bağlanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı kimlik bilgileri veya sunucu URL'leri yaygın görülen sorunlardır.
+
+**Kodumdaki istisnaları nasıl ele alırım?**  
+Ağ operasyonlarınızda istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Email tüm Java sürümleriyle uyumlu mudur?**  
+En son kütüphane özellikleriyle uyumluluk için JDK 16 veya üzeri kullanılması önerilir.
+
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/java/)
 - [Java için Aspose.Email'i indirin](https://releases.aspose.com/email/java/)

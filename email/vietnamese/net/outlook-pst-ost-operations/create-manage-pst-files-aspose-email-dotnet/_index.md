@@ -156,20 +156,20 @@ Sẵn sàng áp dụng kiến thức mới của bạn vào thực tế? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp PST lớn một cách hiệu quả khi sử dụng Aspose.Email cho .NET?**
-   - Hãy cân nhắc việc chia nhỏ nhiệm vụ thành các phần nhỏ hơn, dễ quản lý hơn và sử dụng các kỹ thuật xử lý hàng loạt.
+**Làm thế nào để xử lý các tệp PST lớn một cách hiệu quả khi sử dụng Aspose.Email cho .NET?**  
+Hãy cân nhắc việc chia nhỏ nhiệm vụ thành các phần nhỏ hơn, dễ quản lý hơn và sử dụng các kỹ thuật xử lý hàng loạt.
 
-2. **Tôi có thể tạo các thư mục con lồng nhau trong một tệp PST không?**
-   - Có, bạn có thể thêm các thư mục con theo cách đệ quy để sắp xếp email của mình tốt hơn.
+**Tôi có thể tạo các thư mục con lồng nhau trong một tệp PST không?**  
+Có, bạn có thể thêm các thư mục con theo cách đệ quy để sắp xếp email của mình tốt hơn.
 
-3. **Những hạn chế của việc tạo tệp PST bằng Aspose.Email cho .NET là gì?**
-   - Mặc dù mạnh mẽ, hãy đảm bảo tuân thủ các thông số định dạng của Outlook khi sử dụng định dạng Unicode hoặc ANSI.
+**Những hạn chế của việc tạo tệp PST bằng Aspose.Email cho .NET là gì?**  
+Mặc dù mạnh mẽ, hãy đảm bảo tuân thủ các thông số định dạng của Outlook khi sử dụng định dạng Unicode hoặc ANSI.
 
-4. **Làm thế nào để giải quyết sự cố đường dẫn tệp trong quá trình tạo PST?**
-   - Kiểm tra lại quyền và đường dẫn thư mục để đảm bảo ứng dụng của bạn có thể truy cập được.
+**Làm thế nào để giải quyết sự cố đường dẫn tệp trong quá trình tạo PST?**  
+Kiểm tra lại quyền và đường dẫn thư mục để đảm bảo ứng dụng của bạn có thể truy cập được.
 
-5. **Có thể sử dụng Aspose.Email trong môi trường đa luồng để xử lý nhiều tệp PST cùng lúc không?**
-   - Có, nhưng hãy quản lý an toàn luồng cẩn thận để tránh xung đột khi truy cập tài nguyên dùng chung.
+**Có thể sử dụng Aspose.Email trong môi trường đa luồng để xử lý nhiều tệp PST cùng lúc không?**  
+Có, nhưng hãy quản lý an toàn luồng cẩn thận để tránh xung đột khi truy cập tài nguyên dùng chung.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

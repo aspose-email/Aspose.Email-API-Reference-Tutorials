@@ -124,20 +124,21 @@ Anda sekarang telah menguasai cara mengatur `ImapClient` dan mengganti nama fold
 Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur yang lebih canggih dari pustaka Aspose.Email atau mengintegrasikan fungsi-fungsi ini ke dalam aplikasi yang lebih besar.
 
 ## Bagian FAQ
-**Q1: Apa itu Aspose.Email untuk .NET?**
-- **A**: Ini adalah pustaka komprehensif yang menyederhanakan pekerjaan dengan protokol email di lingkungan .NET.
 
-**Q2: Bagaimana cara menangani pengecualian saat mengganti nama folder?**
-- **A**: Gunakan blok try-catch untuk menangkap dan mengatasi masalah apa pun selama operasi folder dengan baik.
+**Q1: Apa itu Aspose.Email untuk .NET?**  
+**A**: Ini adalah pustaka komprehensif yang menyederhanakan pekerjaan dengan protokol email di lingkungan .NET.
 
-**Q3: Dapatkah Aspose.Email untuk .NET berfungsi dengan penyedia email lain selain Gmail?**
-- **A**: Ya, ini mendukung berbagai server IMAP; pastikan Anda memberikan rincian server yang benar.
+**Q2: Bagaimana cara menangani pengecualian saat mengganti nama folder?**  
+**A**: Gunakan blok try-catch untuk menangkap dan mengatasi masalah apa pun selama operasi folder dengan baik.
 
-**Q4: Bagaimana jika saya menemui kesalahan "Folder Tidak Ditemukan" saat mengganti nama?**
-- **A**: Verifikasi bahwa nama folder dieja dengan benar dan ada di kotak surat Anda sebelum mencoba mengganti namanya.
+**Q3: Dapatkah Aspose.Email untuk .NET berfungsi dengan penyedia email lain selain Gmail?**  
+**A**: Ya, ini mendukung berbagai server IMAP; pastikan Anda memberikan rincian server yang benar.
 
-**Q5: Apakah ada cara untuk menguji fungsi ini tanpa menggunakan kredensial email saya yang sebenarnya?**
-- **A**Pertimbangkan untuk menyiapkan akun pengujian khusus di server IMAP Anda atau gunakan layanan tiruan untuk tujuan pengembangan.
+**Q4: Bagaimana jika saya menemui kesalahan "Folder Tidak Ditemukan" saat mengganti nama?**  
+**A**: Verifikasi bahwa nama folder dieja dengan benar dan ada di kotak surat Anda sebelum mencoba mengganti namanya.
+
+**Q5: Apakah ada cara untuk menguji fungsi ini tanpa menggunakan kredensial email saya yang sebenarnya?**  
+**A**Pertimbangkan untuk menyiapkan akun pengujian khusus di server IMAP Anda atau gunakan layanan tiruan untuk tujuan pengembangan.
 
 ## Sumber daya
 Untuk bacaan dan sumber daya lebih lanjut, lihat tautan berikut:

@@ -146,20 +146,20 @@ By now, you should have a solid understanding of how to manage PST files using A
 
 ## FAQ Section
 
-1. **What is a PST file?**
-   - A Personal Storage Table (PST) file stores emails, contacts, and calendar events for Microsoft Outlook.
+**What is a PST file?**  
+A Personal Storage Table (PST) file stores emails, contacts, and calendar events for Microsoft Outlook.
 
-2. **Can Aspose.Email handle large PST files?**
-   - Yes, it efficiently manages large files with optimized memory usage.
+**Can Aspose.Email handle large PST files?**  
+Yes, it efficiently manages large files with optimized memory usage.
 
-3. **Is there support for other email formats?**
-   - Absolutely! Aspose.Email supports various formats like EML, MSG, and more.
+**Is there support for other email formats?**  
+Absolutely! Aspose.Email supports various formats like EML, MSG, and more.
 
-4. **How do I troubleshoot issues during PST loading?**
-   - Ensure the file path is correct and that your system has sufficient permissions to access the file.
+**How do I troubleshoot issues during PST loading?**  
+Ensure the file path is correct and that your system has sufficient permissions to access the file.
 
-5. **Can updates be undone?**
-   - While updates are typically permanent, maintaining backups before making changes can help revert if necessary.
+**Can updates be undone?**  
+While updates are typically permanent, maintaining backups before making changes can help revert if necessary.
 
 ## Resources
 

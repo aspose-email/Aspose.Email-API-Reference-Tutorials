@@ -150,16 +150,21 @@ Pronto para implementar essas soluções? Teste o código em seu sistema e explo
 ## Seção de perguntas frequentes
 
 ### Perguntas frequentes
-1. **O que é EWS e por que usá-lo com Aspose.Email?**
-   - O Exchange Web Services (EWS) é um protocolo baseado em SOAP que permite que desenvolvedores interajam com caixas de correio do Microsoft Exchange.
-2. **Posso listar subpastas dentro de pastas públicas?**
-   - Sim, explore o conteúdo de cada pasta usando métodos recursivos ou especificando o URI da pasta pai.
-3. **O que devo fazer se minha conexão com o EWS falhar?**
-   - Verifique as credenciais e a conectividade de rede. Verifique as regras de firewall que afetam o acesso ao servidor Exchange.
-4. **Como posso lidar com um grande número de pastas de forma eficiente?**
-   - Implemente a paginação na sua lógica de recuperação para melhor gerenciamento de recursos.
-5. **Existem outras maneiras de interagir com e-mails usando o Aspose.Email?**
-   - Sim, explore funcionalidades como envio e recebimento de e-mails e tarefas complexas de gerenciamento disponíveis na biblioteca.
+
+**O que é EWS e por que usá-lo com Aspose.Email?**  
+O Exchange Web Services (EWS) é um protocolo baseado em SOAP que permite que desenvolvedores interajam com caixas de correio do Microsoft Exchange.
+
+**Posso listar subpastas dentro de pastas públicas?**  
+Sim, explore o conteúdo de cada pasta usando métodos recursivos ou especificando o URI da pasta pai.
+
+**O que devo fazer se minha conexão com o EWS falhar?**  
+Verifique as credenciais e a conectividade de rede. Verifique as regras de firewall que afetam o acesso ao servidor Exchange.
+
+**Como posso lidar com um grande número de pastas de forma eficiente?**  
+Implemente a paginação na sua lógica de recuperação para melhor gerenciamento de recursos.
+
+**Existem outras maneiras de interagir com e-mails usando o Aspose.Email?**  
+Sim, explore funcionalidades como envio e recebimento de e-mails e tarefas complexas de gerenciamento disponíveis na biblioteca.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

@@ -167,11 +167,15 @@ Tự động sắp xếp tin nhắn bằng cách di chuyển chúng dựa trên 
 Hướng dẫn toàn diện này cung cấp cho bạn các bước để kết nối và quản lý Exchange Server bằng Aspose.Email for Java. Bằng cách làm theo các hướng dẫn này, bạn có thể cải thiện đáng kể khả năng quản lý email của ứng dụng.
 Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn của thư viện Aspose.Email và tích hợp nó với các hệ thống khác trong quy trình làm việc của bạn. Sẵn sàng để tìm hiểu sâu hơn? Khám phá [Tài liệu Aspose](https://reference.aspose.com/email/java/) để có thêm thông tin chi tiết!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố kết nối?**
-   - Đảm bảo URI máy chủ, tên người dùng, mật khẩu và tên miền chính xác.
-2. **Aspose.Email có thể xử lý hộp thư lớn không?**
-   - Có, nhưng hãy cân nhắc tối ưu hóa hiệu suất cho các tập dữ liệu lớn.
-3. **Yêu cầu cấp phép để sử dụng cho mục đích sản xuất là gì?**
-   - Cần phải mua hợp lệ hoặc có giấy phép tạm thời để có đầy đủ chức năng mà không bị giới hạn.
-4. **Java 16 có phải là yêu cầu bắt buộc không?**
-   - Mặc dù được khuyến nghị, hãy kiểm tra khả năng tương thích với phiên bản JDK của bạn.
+
+**Làm thế nào để khắc phục sự cố kết nối?**  
+Đảm bảo URI máy chủ, tên người dùng, mật khẩu và tên miền chính xác.
+
+**Aspose.Email có thể xử lý hộp thư lớn không?**  
+Có, nhưng hãy cân nhắc tối ưu hóa hiệu suất cho các tập dữ liệu lớn.
+
+**Yêu cầu cấp phép để sử dụng cho mục đích sản xuất là gì?**  
+Cần phải mua hợp lệ hoặc có giấy phép tạm thời để có đầy đủ chức năng mà không bị giới hạn.
+
+**Java 16 có phải là yêu cầu bắt buộc không?**  
+Mặc dù được khuyến nghị, hãy kiểm tra khả năng tương thích với phiên bản JDK của bạn.

@@ -138,20 +138,20 @@ Untuk mengembangkannya lebih jauh, jelajahi fitur-fitur tambahan Aspose.Email se
 
 ## Bagian FAQ
 
-1. **Apa keuntungan utama menggunakan Aspose.Email untuk .NET?**
-   - Ini menyederhanakan operasi email yang rumit dengan API yang kuat, membuat tugas seperti modifikasi alamat menjadi mudah dan efisien.
+**Apa keuntungan utama menggunakan Aspose.Email untuk .NET?**  
+Ini menyederhanakan operasi email yang rumit dengan API yang kuat, membuat tugas seperti modifikasi alamat menjadi mudah dan efisien.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**
-   - Ya, Anda dapat membeli lisensi untuk menggunakannya secara komersial. Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk rinciannya.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**  
+Ya, Anda dapat membeli lisensi untuk menggunakannya secara komersial. Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk rinciannya.
 
-3. **Bagaimana cara menangani kesalahan saat mengubah alamat email?**
-   - Terapkan penanganan pengecualian di sekitar blok kode Anda dan periksa dokumentasi Aspose.Email untuk kode kesalahan tertentu.
+**Bagaimana cara menangani kesalahan saat mengubah alamat email?**  
+Terapkan penanganan pengecualian di sekitar blok kode Anda dan periksa dokumentasi Aspose.Email untuk kode kesalahan tertentu.
 
-4. **Apakah ada dukungan untuk karakter non-Inggris dalam nama yang ramah?**
-   - Ya, Aspose.Email mendukung penyandian UTF-8, yang memungkinkan penggunaan karakter internasional di tajuk email.
+**Apakah ada dukungan untuk karakter non-Inggris dalam nama yang ramah?**  
+Ya, Aspose.Email mendukung penyandian UTF-8, yang memungkinkan penggunaan karakter internasional di tajuk email.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email .NET?**
-   - Lihat di sini [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email .NET?**  
+Lihat di sini [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi**:Pelajari lebih lanjut di [Dokumentasi Aspose](https://reference.aspose.com/email/net/)

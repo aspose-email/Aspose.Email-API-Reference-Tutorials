@@ -176,16 +176,21 @@ public static void ListMessagesInFolder(ImapFolderInfo folderInfo, string rootFo
 Aspose.Email의 추가 기능을 살펴보거나 다른 시스템과 통합하여 기능을 강화하세요. 확인해 보세요. [Aspose의 문서](https://reference.aspose.com/email/net/) 더 자세한 가이드와 예시를 보려면 여기를 클릭하세요.
 
 ## 자주 묻는 질문
-1. **Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**
-   - .NET Core SDK, IMAP 지원 이메일 계정 및 기본 C# 지식.
-2. **IMAP 연결에 대한 보안 옵션을 어떻게 처리합니까?**
-   - 사용 `SecurityOptions.Auto` 자동 SSL/TLS 협상을 위해.
-3. **Gmail 이외의 다른 제공업체에서도 이 설정을 사용할 수 있나요?**
-   - 네, 호스트, 포트, 자격 증명을 적절히 조정하면 됩니다.
-4. **이메일 작업에서 예외를 처리하는 좋은 방법은 무엇입니까?**
-   - 잠재적인 연결 문제를 관리하기 위해 네트워크 작업에 try-catch 블록을 구현합니다.
-5. **대량의 이메일을 처리할 때 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 스트리밍 기술을 사용하고 연결을 효율적으로 관리하는 것을 고려하세요.
+
+**Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**  
+.NET Core SDK, IMAP 지원 이메일 계정 및 기본 C# 지식.
+
+**IMAP 연결에 대한 보안 옵션을 어떻게 처리합니까?**  
+사용 `SecurityOptions.Auto` 자동 SSL/TLS 협상을 위해.
+
+**Gmail 이외의 다른 제공업체에서도 이 설정을 사용할 수 있나요?**  
+네, 호스트, 포트, 자격 증명을 적절히 조정하면 됩니다.
+
+**이메일 작업에서 예외를 처리하는 좋은 방법은 무엇입니까?**  
+잠재적인 연결 문제를 관리하기 위해 네트워크 작업에 try-catch 블록을 구현합니다.
+
+**대량의 이메일을 처리할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+스트리밍 기술을 사용하고 연결을 효율적으로 관리하는 것을 고려하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)

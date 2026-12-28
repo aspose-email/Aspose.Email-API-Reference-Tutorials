@@ -198,5 +198,6 @@ Az Aspose.Email for Java ezen IMAP-funkcióinak elsajátításával hatékonyan 
 Próbálja ki ezeket a megoldásokat még ma, hogy javítsa alkalmazása e-mail-kezelési képességeit!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email?**
-   - Egy olyan könyvtár, amely átfogó e-mail-kezelési funkciókat kínál, beleértve az IMAP-műveleteket is.
+
+**Mi az Aspose.Email?**  
+Egy olyan könyvtár, amely átfogó e-mail-kezelési funkciókat kínál, beleértve az IMAP-műveleteket is.

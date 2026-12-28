@@ -142,17 +142,21 @@ Ebben az útmutatóban megtanultad, hogyan olvashatod és nyomtathatod ki az Out
 Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Kezdd azzal, hogy kísérletezel a mellékelt kódrészletekkel, és igazítod őket az igényeidhez. Jó kódolást!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**
-   - Használjon pufferelt olvasási technikákat, és kezelje gondosan a memóriahasználatot a teljesítménybeli szűk keresztmetszetek elkerülése érdekében.
-   
-2. **Használható az Aspose.Email az OLM-en kívüli formátumokhoz is?**
-   - Igen, több e-mail fájlformátumot is támogat, például PST, MSG, EML és egyebeket.
-3. **Mi az előnye az ideiglenes jogosítvány használatának?**
-   - Egy ideiglenes licenc lehetővé teszi, hogy korlátozás nélkül kipróbálhassa az összes funkciót az értékelési időszak alatt.
-4. **Hogyan integrálhatom ezt a funkciót más rendszerekkel?**
-   - Használjon API végpontokat vagy adatexportálási mechanizmusokat a mappaszerkezeti információk CRM- vagy adatbázis-rendszerekkel való összekapcsolásához.
-5. **Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**
-   - Győződjön meg arról, hogy a .NET Core SDK telepítve van, és a Visual Studio beállítva van a fejlesztőgépén.
+
+**Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**  
+Használjon pufferelt olvasási technikákat, és kezelje gondosan a memóriahasználatot a teljesítménybeli szűk keresztmetszetek elkerülése érdekében.
+
+**Használható az Aspose.Email az OLM-en kívüli formátumokhoz is?**  
+Igen, több e-mail fájlformátumot is támogat, például PST, MSG, EML és egyebeket.
+
+**Mi az előnye az ideiglenes jogosítvány használatának?**  
+Egy ideiglenes licenc lehetővé teszi, hogy korlátozás nélkül kipróbálhassa az összes funkciót az értékelési időszak alatt.
+
+**Hogyan integrálhatom ezt a funkciót más rendszerekkel?**  
+Használjon API végpontokat vagy adatexportálási mechanizmusokat a mappaszerkezeti információk CRM- vagy adatbázis-rendszerekkel való összekapcsolásához.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**  
+Győződjön meg arról, hogy a .NET Core SDK telepítve van, és a Visual Studio beállítva van a fejlesztőgépén.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

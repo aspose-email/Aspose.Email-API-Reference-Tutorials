@@ -150,16 +150,22 @@ Stosowanie najlepszych praktyk pomoże utrzymać płynną pracę przy przetwarza
 Teraz wiesz, jak pobierać wiadomości z Exchange Public Folders przy użyciu Aspose.Email dla .NET. Ta możliwość może znacznie usprawnić Twoją strategię zarządzania pocztą e-mail, czyniąc ją bardziej wydajną i zautomatyzowaną. 
 kolejnym kroku rozważ zapoznanie się z innymi funkcjami udostępnianymi przez Aspose.Email lub zintegrowanie tego rozwiązania z większym przepływem pracy.
 ## Sekcja FAQ
-1. **Jaka jest różnica pomiędzy EWS i IMAP/POP3?**
-   - W porównaniu z IMAP i POP3, EWS zapewnia głębszą integrację z funkcjami specyficznymi dla Exchange.
-2. **Jak mogę wydajnie obsługiwać duże foldery publiczne?**
-   - Wykorzystaj przetwarzanie wsadowe i paginację, aby efektywnie zarządzać wykorzystaniem pamięci.
-3. **Czy Aspose.Email .NET jest kompatybilny ze wszystkimi wersjami Exchange Server?**
-   - Tak, obsługuje szeroką gamę wersji serwera Exchange, jednak należy sprawdzić zgodność konkretnych funkcji.
-4. **Co powinienem zrobić, jeśli uwierzytelnianie się nie powiedzie?**
-   - Sprawdź swoje dane uwierzytelniające i dostęp sieciowy do serwera Exchange.
-5. **Czy to rozwiązanie można dostosować do innych usług poczty elektronicznej?**
-   - Chociaż Aspose.Email jest skierowany głównie do usług Microsoft, oferuje wsparcie dla różnych platform z pewnymi możliwościami personalizacji.
+
+**Jaka jest różnica pomiędzy EWS i IMAP/POP3?**  
+W porównaniu z IMAP i POP3, EWS zapewnia głębszą integrację z funkcjami specyficznymi dla Exchange.
+
+**Jak mogę wydajnie obsługiwać duże foldery publiczne?**  
+Wykorzystaj przetwarzanie wsadowe i paginację, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**Czy Aspose.Email .NET jest kompatybilny ze wszystkimi wersjami Exchange Server?**  
+Tak, obsługuje szeroką gamę wersji serwera Exchange, jednak należy sprawdzić zgodność konkretnych funkcji.
+
+**Co powinienem zrobić, jeśli uwierzytelnianie się nie powiedzie?**  
+Sprawdź swoje dane uwierzytelniające i dostęp sieciowy do serwera Exchange.
+
+**Czy to rozwiązanie można dostosować do innych usług poczty elektronicznej?**  
+Chociaż Aspose.Email jest skierowany głównie do usług Microsoft, oferuje wsparcie dla różnych platform z pewnymi możliwościami personalizacji.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Pobierać**: [Wydania e-mailowe Aspose](https://releases.aspose.com/email/net/)

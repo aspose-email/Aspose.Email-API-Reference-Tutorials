@@ -134,20 +134,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với email trong các ứng dụng .NET, cung cấp các tính năng như tạo, phân tích cú pháp và chuyển đổi email.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với email trong các ứng dụng .NET, cung cấp các tính năng như tạo, phân tích cú pháp và chuyển đổi email.
 
-2. **Tôi phải xử lý lỗi như thế nào khi tải tin nhắn từ mảng byte?**
-   - Triển khai các khối try-catch xung quanh logic xử lý dữ liệu của bạn để quản lý các ngoại lệ một cách hiệu quả.
+**Tôi phải xử lý lỗi như thế nào khi tải tin nhắn từ mảng byte?**  
+Triển khai các khối try-catch xung quanh logic xử lý dữ liệu của bạn để quản lý các ngoại lệ một cách hiệu quả.
 
-3. **Tôi có thể tải các định dạng email không phải .msg bằng Aspose.Email cho .NET không?**
-   - Có, bạn có thể làm việc với nhiều định dạng khác nhau như EML và MSG bằng cách sử dụng các phương pháp phù hợp do thư viện cung cấp.
+**Tôi có thể tải các định dạng email không phải .msg bằng Aspose.Email cho .NET không?**  
+Có, bạn có thể làm việc với nhiều định dạng khác nhau như EML và MSG bằng cách sử dụng các phương pháp phù hợp do thư viện cung cấp.
 
-4. **Aspose.Email có phù hợp để xử lý email quy mô lớn không?**
-   - Hoàn toàn đúng. Nó được thiết kế để xử lý hiệu quả các hoạt động khối lượng lớn, rất lý tưởng cho các ứng dụng doanh nghiệp.
+**Aspose.Email có phù hợp để xử lý email quy mô lớn không?**  
+Hoàn toàn đúng. Nó được thiết kế để xử lý hiệu quả các hoạt động khối lượng lớn, rất lý tưởng cho các ứng dụng doanh nghiệp.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Email trong ứng dụng của tôi?**
-   - Tập trung vào việc quản lý bộ nhớ hiệu quả, tận dụng các kỹ thuật lập trình không đồng bộ và lập hồ sơ ứng dụng của bạn để xác định các khu vực tối ưu hóa.
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Email trong ứng dụng của tôi?**  
+Tập trung vào việc quản lý bộ nhớ hiệu quả, tận dụng các kỹ thuật lập trình không đồng bộ và lập hồ sơ ứng dụng của bạn để xác định các khu vực tối ưu hóa.
 
 ## Tài nguyên
 

@@ -133,16 +133,21 @@ Bây giờ bạn đã có nền tảng vững chắc để truy cập và quản
 - Thử nghiệm tích hợp Aspose.Email vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Email cho .NET trên bất kỳ hệ điều hành nào không?**
-   - Có, miễn là bạn đã cài đặt môi trường .NET tương thích.
-2. **Cách tốt nhất để xử lý các tệp NSF lớn là gì?**
-   - Hãy cân nhắc việc xử lý tin nhắn theo từng phần và tối ưu hóa việc sử dụng bộ nhớ.
-3. **Làm thế nào để khắc phục sự cố đường dẫn tệp khi truy cập tệp NSF?**
-   - Kiểm tra lại đường dẫn thư mục và đảm bảo các quyền cần thiết đã được thiết lập.
-4. **Aspose.Email cho .NET có miễn phí sử dụng không?**
-   - Phần mềm này cung cấp bản dùng thử miễn phí, nhưng bạn sẽ cần giấy phép để sử dụng lâu dài.
-5. **Tôi có thể truy cập các tệp đính kèm trong tin nhắn NSF bằng thư viện này không?**
-   - Đúng, `MailMessage` cung cấp các phương pháp xử lý tệp đính kèm tin nhắn hiệu quả.
+
+**Tôi có thể sử dụng Aspose.Email cho .NET trên bất kỳ hệ điều hành nào không?**  
+Có, miễn là bạn đã cài đặt môi trường .NET tương thích.
+
+**Cách tốt nhất để xử lý các tệp NSF lớn là gì?**  
+Hãy cân nhắc việc xử lý tin nhắn theo từng phần và tối ưu hóa việc sử dụng bộ nhớ.
+
+**Làm thế nào để khắc phục sự cố đường dẫn tệp khi truy cập tệp NSF?**  
+Kiểm tra lại đường dẫn thư mục và đảm bảo các quyền cần thiết đã được thiết lập.
+
+**Aspose.Email cho .NET có miễn phí sử dụng không?**  
+Phần mềm này cung cấp bản dùng thử miễn phí, nhưng bạn sẽ cần giấy phép để sử dụng lâu dài.
+
+**Tôi có thể truy cập các tệp đính kèm trong tin nhắn NSF bằng thư viện này không?**  
+Đúng, `MailMessage` cung cấp các phương pháp xử lý tệp đính kèm tin nhắn hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/email/net/)

@@ -122,13 +122,18 @@ Ora hai imparato come creare e salvare attività MAPI con ricorrenza annuale uti
 - Esplora ulteriori funzionalità fornite da Aspose.Email per .NET nella gestione delle attività e oltre.
 **Chiamata all'azione**: Prova a implementare questa soluzione nel tuo prossimo progetto per semplificare la pianificazione delle attività!
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una potente libreria che consente la manipolazione di messaggi di posta elettronica, calendari e attività all'interno delle applicazioni .NET.
-2. **Come posso gestire i problemi di licenza con Aspose.Email?**
-   - Inizia con una prova gratuita o acquista una licenza temporanea per usufruire di tutte le funzionalità durante le fasi di test.
-3. **Posso utilizzarlo in ambienti non Windows?**
-   - Sì, Aspose.Email è multipiattaforma e funziona sia su Linux che su Windows.
-4. **Cosa succede se il mio schema di ricorrenza non si applica come previsto?**
-   - Ricontrolla il tuo `DayOfMonth` E `MonthOfYear` impostazioni per garantire che corrispondano alla pianificazione prevista.
-5. **Dove posso trovare altre risorse su MapiTasks?**
-   - Visita il [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) per guide complete e riferimenti API.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria che consente la manipolazione di messaggi di posta elettronica, calendari e attività all'interno delle applicazioni .NET.
+
+**Come posso gestire i problemi di licenza con Aspose.Email?**  
+Inizia con una prova gratuita o acquista una licenza temporanea per usufruire di tutte le funzionalità durante le fasi di test.
+
+**Posso utilizzarlo in ambienti non Windows?**  
+Sì, Aspose.Email è multipiattaforma e funziona sia su Linux che su Windows.
+
+**Cosa succede se il mio schema di ricorrenza non si applica come previsto?**  
+Ricontrolla il tuo `DayOfMonth` E `MonthOfYear` impostazioni per garantire che corrispondano alla pianificazione prevista.
+
+**Dove posso trovare altre risorse su MapiTasks?**  
+Visita il [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) per guide complete e riferimenti API.

@@ -152,16 +152,20 @@ A questo punto, dovresti avere una solida conoscenza di come caricare, crittogra
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria per la gestione delle e-mail, incluso il caricamento, l'invio e la ricezione di messaggi all'interno di applicazioni .NET.
-2. **Come posso risolvere un errore di crittografia?**
-   - Assicurati che i certificati siano validi e non scaduti. Controlla i percorsi e le autorizzazioni dei file.
-3. **Posso usare Aspose.Email con altri linguaggi di programmazione?**
-   - Sì, Aspose fornisce librerie per più piattaforme, tra cui Java e Android.
-4. **Quali tipi di email posso crittografare utilizzando Aspose.Email?**
-   - È possibile crittografare qualsiasi messaggio di posta elettronica conforme allo standard MIME.
-5. **È possibile elaborare in batch più e-mail per crittografarle o decrittografarle?**
-   - Sì, esegui un'iterazione su una raccolta di messaggi e applica la stessa logica in un ciclo.
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria per la gestione delle e-mail, incluso il caricamento, l'invio e la ricezione di messaggi all'interno di applicazioni .NET.
+
+**Come posso risolvere un errore di crittografia?**  
+Assicurati che i certificati siano validi e non scaduti. Controlla i percorsi e le autorizzazioni dei file.
+
+**Posso usare Aspose.Email con altri linguaggi di programmazione?**  
+Sì, Aspose fornisce librerie per più piattaforme, tra cui Java e Android.
+
+**Quali tipi di email posso crittografare utilizzando Aspose.Email?**  
+È possibile crittografare qualsiasi messaggio di posta elettronica conforme allo standard MIME.
+
+**È possibile elaborare in batch più e-mail per crittografarle o decrittografarle?**  
+Sì, esegui un'iterazione su una raccolta di messaggi e applica la stessa logica in un ciclo.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

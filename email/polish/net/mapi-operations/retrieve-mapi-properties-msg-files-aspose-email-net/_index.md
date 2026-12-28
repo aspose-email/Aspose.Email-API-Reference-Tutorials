@@ -118,11 +118,21 @@ Podczas pracy z Aspose.Email dla .NET należy wziąć pod uwagę następujące w
 Teraz powinieneś mieć solidne zrozumienie, jak pobierać właściwości MAPI z plików MSG za pomocą Aspose.Email dla .NET. Ta potężna biblioteka upraszcza złożone zadania i oferuje rozbudowaną funkcjonalność, którą można dostosować do konkretnych potrzeb. Aby nadal rozwijać swoje umiejętności, zapoznaj się z większą liczbą funkcji w [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/). Rozważ integrację innych funkcjonalności lub dalszą optymalizację wydajności w oparciu o wymagania Twojej aplikacji.
 
 ## Sekcja FAQ
-1. **A co jeśli nie mam prawa jazdy?** Możesz zacząć od bezpłatnego okresu próbnego, aby ocenić możliwości Aspose.Email przed zakupem licencji.
-2. **Jak wydajnie obsługiwać duże pliki MSG?** Wykorzystuj przetwarzanie wsadowe i metody asynchroniczne do efektywnego zarządzania zasobami.
-3. **Czy mogę wyodrębnić inne właściwości oprócz podmiotu?** Tak, możesz pobrać różne właściwości MAPI, odwołując się do ich odpowiednich `MapiPropertyTag`.
-4. **Jakie systemy operacyjne są obsługiwane przez Aspose.Email .NET?** Obsługuje środowiska Windows, Linux i MacOS.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?** Ten [Forum Aspose](https://forum.aspose.com/c/email/10) to świetne miejsce, aby zadać pytania i uzyskać wsparcie społeczności lub urzędników.
+
+**A co jeśli nie mam prawa jazdy?**  
+Możesz zacząć od bezpłatnego okresu próbnego, aby ocenić możliwości Aspose.Email przed zakupem licencji.
+
+**Jak wydajnie obsługiwać duże pliki MSG?**  
+Wykorzystuj przetwarzanie wsadowe i metody asynchroniczne do efektywnego zarządzania zasobami.
+
+**Czy mogę wyodrębnić inne właściwości oprócz podmiotu?**  
+Tak, możesz pobrać różne właściwości MAPI, odwołując się do ich odpowiednich `MapiPropertyTag`.
+
+**Jakie systemy operacyjne są obsługiwane przez Aspose.Email .NET?**  
+Obsługuje środowiska Windows, Linux i MacOS.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Ten [Forum Aspose](https://forum.aspose.com/c/email/10) to świetne miejsce, aby zadać pytania i uzyskać wsparcie społeczności lub urzędników.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

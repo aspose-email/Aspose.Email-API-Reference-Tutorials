@@ -139,16 +139,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thêm nút b
 Bạn đã sẵn sàng áp dụng điều này vào dự án của mình chưa? Hãy thử và trải nghiệm sự gia tăng năng suất!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp đính kèm lớn như thế nào khi thêm nút bỏ phiếu?** 
-   Đảm bảo bạn tối ưu hóa việc xử lý tệp và cân nhắc chia nhỏ các tác vụ thành các hoạt động nhỏ hơn.
-2. **Tôi có thể tùy chỉnh giao diện của nút bỏ phiếu không?** 
-   Các tùy chọn tùy chỉnh chỉ giới hạn ở văn bản; hãy đảm bảo ứng dụng email của bạn hỗ trợ các tính năng này.
-3. **Có thể thêm nhiều nút bình chọn không?**
-   Vâng, gọi `AddVotingButton` cho mỗi tùy chọn bạn muốn đưa vào tin nhắn của mình.
-4. **Nếu tin nhắn không lưu được sau khi sửa đổi thì sao?**
-   Kiểm tra quyền tệp và dung lượng đĩa. Đảm bảo không có hoạt động ghi đồng thời nào xảy ra.
-5. **Tôi có thể khắc phục sự cố về hiệu suất như thế nào?**
-   Theo dõi việc sử dụng tài nguyên và tối ưu hóa đường dẫn mã; cân nhắc việc lập hồ sơ ứng dụng của bạn để tìm ra điểm nghẽn.
+
+**Tôi phải xử lý các tệp đính kèm lớn như thế nào khi thêm nút bỏ phiếu?**  
+Đảm bảo bạn tối ưu hóa việc xử lý tệp và cân nhắc chia nhỏ các tác vụ thành các hoạt động nhỏ hơn.
+
+**Tôi có thể tùy chỉnh giao diện của nút bỏ phiếu không?**  
+Các tùy chọn tùy chỉnh chỉ giới hạn ở văn bản; hãy đảm bảo ứng dụng email của bạn hỗ trợ các tính năng này.
+
+**Có thể thêm nhiều nút bình chọn không?**  
+Vâng, gọi `AddVotingButton` cho mỗi tùy chọn bạn muốn đưa vào tin nhắn của mình.
+
+**Nếu tin nhắn không lưu được sau khi sửa đổi thì sao?**  
+Kiểm tra quyền tệp và dung lượng đĩa. Đảm bảo không có hoạt động ghi đồng thời nào xảy ra.
+
+**Tôi có thể khắc phục sự cố về hiệu suất như thế nào?**  
+Theo dõi việc sử dụng tài nguyên và tối ưu hóa đường dẫn mã; cân nhắc việc lập hồ sơ ứng dụng của bạn để tìm ra điểm nghẽn.
 
 ## Tài nguyên
 Để biết thêm thông tin và công cụ, hãy truy cập:

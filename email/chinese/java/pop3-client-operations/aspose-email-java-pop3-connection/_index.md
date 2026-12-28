@@ -97,16 +97,22 @@ Aspose.Email for Java 提供集成电子邮件功能的解决方案：
 - 考虑将此设置集成到更大的应用程序中，以实现自动化电子邮件管理。
 **号召性用语：** 立即在您的项目中实施这些解决方案并简化您的电子邮件连接！
 ## 常见问题解答部分
-1. **如何处理 POP3 服务器的身份验证失败？**
-   - 确保提供的凭据正确且具有必要的权限。
-2. **如果我的服务器使用非标准端口进行 SSL 连接怎么办？**
-   - 使用指定正确的端口 `client。setPort(portNumber);`.
-3. **Aspose.Email 可以在 Web 应用程序中使用吗？**
-   - 是的，它可以集成到 servlet 或任何基于 Java 的 Web 应用程序中。
-4. **如何解决 Aspose.Email 的代理身份验证问题？**
-   - 如果您的网络设置需要，请配置代理设置以包含凭据。
-5. **使用 Java 处理电子邮件有哪些替代方法？**
-   - 尽管 Aspose.Email 提供了高级功能和支持，但请考虑使用 JavaMail API 或其他库（如 Apache Commons Email）。
+
+**如何处理 POP3 服务器的身份验证失败？**  
+确保提供的凭据正确且具有必要的权限。
+
+**如果我的服务器使用非标准端口进行 SSL 连接怎么办？**  
+使用指定正确的端口 `client。setPort(portNumber);`.
+
+**Aspose.Email 可以在 Web 应用程序中使用吗？**  
+是的，它可以集成到 servlet 或任何基于 Java 的 Web 应用程序中。
+
+**如何解决 Aspose.Email 的代理身份验证问题？**  
+如果您的网络设置需要，请配置代理设置以包含凭据。
+
+**使用 Java 处理电子邮件有哪些替代方法？**  
+尽管 Aspose.Email 提供了高级功能和支持，但请考虑使用 JavaMail API 或其他库（如 Apache Commons Email）。
+
 ## 资源
 - **文档：** [Aspose.Email Java 文档](https://reference.aspose.com/email/java/)
 - **下载：** [Aspose.Email Java 版本](https://releases.aspose.com/email/java/)

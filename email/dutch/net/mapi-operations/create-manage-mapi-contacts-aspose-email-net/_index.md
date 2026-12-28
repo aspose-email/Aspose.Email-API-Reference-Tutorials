@@ -138,20 +138,20 @@ Ontdek het gerust verder en implementeer deze oplossingen in uw projecten!
 
 ## FAQ-sectie
 
-1. **Wat is MAPI?**
-   - MAPI staat voor Messaging Application Programming Interface en maakt de integratie van berichtenapplicaties met andere diensten mogelijk.
+**Wat is MAPI?**  
+MAPI staat voor Messaging Application Programming Interface en maakt de integratie van berichtenapplicaties met andere diensten mogelijk.
 
-2. **Hoe ga ik om met grote contactgegevens?**
-   - Gebruik efficiënte geheugenbeheertechnieken en optimaliseer I/O-bewerkingen om grote datasets effectief te beheren.
+**Hoe ga ik om met grote contactgegevens?**  
+Gebruik efficiënte geheugenbeheertechnieken en optimaliseer I/O-bewerkingen om grote datasets effectief te beheren.
 
-3. **Kan ik Aspose.Email-contacten integreren met Outlook?**
-   - Ja, Aspose.Email ondersteunt het exporteren van contactpersonen in formaten die compatibel zijn met Microsoft Outlook, wat zorgt voor naadloze integratie.
+**Kan ik Aspose.Email-contacten integreren met Outlook?**  
+Ja, Aspose.Email ondersteunt het exporteren van contactpersonen in formaten die compatibel zijn met Microsoft Outlook, wat zorgt voor naadloze integratie.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het maken van MAPI-contacten?**
-   - Onjuiste paden en ontbrekende bibliotheekverwijzingen zijn veelvoorkomende problemen. Zorg ervoor dat uw omgeving correct is ingesteld.
+**Wat zijn enkele veelvoorkomende problemen bij het maken van MAPI-contacten?**  
+Onjuiste paden en ontbrekende bibliotheekverwijzingen zijn veelvoorkomende problemen. Zorg ervoor dat uw omgeving correct is ingesteld.
 
-5. **Is er ondersteuning voor contactupdates?**
-   - Ja, u kunt bestaande contacten wijzigen door ze in een `MapiContact` object en werk de eigenschappen ervan bij voordat u ze opslaat.
+**Is er ondersteuning voor contactupdates?**  
+Ja, u kunt bestaande contacten wijzigen door ze in een `MapiContact` object en werk de eigenschappen ervan bij voordat u ze opslaat.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

@@ -139,20 +139,20 @@ Bạn đã học cách tải và lưu email dưới dạng tệp MHT bằng Aspo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện toàn diện để xử lý email, mục lịch và tệp dữ liệu Outlook trong các ứng dụng .NET.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện để xử lý email, mục lịch và tệp dữ liệu Outlook trong các ứng dụng .NET.
 
-2. **Làm thế nào để lưu email dưới dạng PDF bằng Aspose.Email?**
-   - Sử dụng `SaveOptions.SaveFormat.Pdf` tùy chọn với `MailMessage.Save()` phương pháp.
+**Làm thế nào để lưu email dưới dạng PDF bằng Aspose.Email?**  
+Sử dụng `SaveOptions.SaveFormat.Pdf` tùy chọn với `MailMessage.Save()` phương pháp.
 
-3. **Tôi có thể tùy chỉnh những phần nào của email được lưu không?**
-   - Có, thông qua cấu hình chi tiết trong `MhtSaveOptions`.
+**Tôi có thể tùy chỉnh những phần nào của email được lưu không?**  
+Có, thông qua cấu hình chi tiết trong `MhtSaveOptions`.
 
-4. **Aspose.Email có thể tải những loại email nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm `.msg`, `.eml`và nhiều hơn nữa.
+**Aspose.Email có thể tải những loại email nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm `.msg`, `.eml`và nhiều hơn nữa.
 
-5. **Có giới hạn về kích thước email tôi có thể lưu không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống, nhưng nhìn chung vẫn được hỗ trợ cho các email có dung lượng lớn.
+**Có giới hạn về kích thước email tôi có thể lưu không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống, nhưng nhìn chung vẫn được hỗ trợ cho các email có dung lượng lớn.
 
 ## Tài nguyên
 

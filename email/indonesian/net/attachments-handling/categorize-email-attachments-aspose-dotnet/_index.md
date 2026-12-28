@@ -128,11 +128,21 @@ Selamat! Anda telah berhasil mempelajari cara mengidentifikasi dan mengkategorik
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fitur-fitur lain yang ditawarkan oleh Aspose.Email atau jelajahi kemungkinan integrasi tambahan dengan sistem lain untuk memanfaatkan kemampuannya sepenuhnya.
 
 ## Bagian FAQ
-1. **Apa perbedaan antara lampiran inline dan biasa?**  Lampiran sebaris disematkan dalam badan email (misalnya, gambar dalam email HTML), sementara lampiran biasa merupakan file terpisah yang dilampirkan ke email.
-2. **Bagaimana cara menangani email bervolume besar secara efisien dengan Aspose.Email?** Pertimbangkan untuk memproses email secara massal dan manfaatkan operasi asinkron jika memungkinkan.
-3. **Bisakah Aspose.Email bekerja dengan format email selain MSG?** Ya, Aspose.Email mendukung berbagai format email termasuk EML, MBOX, dan banyak lagi.
-4. **Bagaimana jika saya mengalami kesalahan saat memuat pesan?** Pastikan jalur berkas sudah benar dan Anda mempunyai izin yang sesuai untuk mengakses berkas.
-5. **Bagaimana saya dapat mengoptimalkan penggunaan memori saat bekerja dengan lampiran berukuran besar?** Buang objek dengan tepat dan gunakan teknik streaming untuk menangani data besar.
+
+**Apa perbedaan antara lampiran inline dan biasa?**  
+Lampiran sebaris disematkan dalam badan email (misalnya, gambar dalam email HTML), sementara lampiran biasa merupakan file terpisah yang dilampirkan ke email.
+
+**Bagaimana cara menangani email bervolume besar secara efisien dengan Aspose.Email?**  
+Pertimbangkan untuk memproses email secara massal dan manfaatkan operasi asinkron jika memungkinkan.
+
+**Bisakah Aspose.Email bekerja dengan format email selain MSG?**  
+Ya, Aspose.Email mendukung berbagai format email termasuk EML, MBOX, dan banyak lagi.
+
+**Bagaimana jika saya mengalami kesalahan saat memuat pesan?**  
+Pastikan jalur berkas sudah benar dan Anda mempunyai izin yang sesuai untuk mengakses berkas.
+
+**Bagaimana saya dapat mengoptimalkan penggunaan memori saat bekerja dengan lampiran berukuran besar?**  
+Buang objek dengan tepat dan gunakan teknik streaming untuk menangani data besar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

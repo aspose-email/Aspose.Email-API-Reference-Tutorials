@@ -138,20 +138,20 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 
 ## 常见问题解答部分
 
-1. **什么是 PST 文件？** 
-   Microsoft Outlook 使用 PST（个人存储表）文件在您的计算机本地存储电子邮件、联系人和其他项目。
+**什么是 PST 文件？**  
+Microsoft Outlook 使用 PST（个人存储表）文件在您的计算机本地存储电子邮件、联系人和其他项目。
 
-2. **如何安装 Aspose.Email for .NET？**
-   使用本指南前面所示的 .NET CLI 或包管理器。
+**如何安装 Aspose.Email for .NET？**  
+使用本指南前面所示的 .NET CLI 或包管理器。
 
-3. **我可以使用 Aspose.Email 访问 PST 文件中的子文件夹吗？**
-   是的，您可以使用以下方式检索 PST 文件内的所有子文件夹并进行交互 `GetSubFolders()` 方法。
+**我可以使用 Aspose.Email 访问 PST 文件中的子文件夹吗？**  
+是的，您可以使用以下方式检索 PST 文件内的所有子文件夹并进行交互 `GetSubFolders()` 方法。
 
-4. **可以从 PST 文件夹中提取哪些类型的信息？**
-   您可以提取文件夹名称、项目总数和未读项目数等详细信息。
+**可以从 PST 文件夹中提取哪些类型的信息？**  
+您可以提取文件夹名称、项目总数和未读项目数等详细信息。
 
-5. **访问大型 PST 文件时有任何限制吗？**
-   大型 PST 文件可能需要高效的内存管理以防止性能问题。
+**访问大型 PST 文件时有任何限制吗？**  
+大型 PST 文件可能需要高效的内存管理以防止性能问题。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)

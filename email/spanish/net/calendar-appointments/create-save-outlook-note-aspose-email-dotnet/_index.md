@@ -127,16 +127,21 @@ Ya aprendió a crear y personalizar notas de Outlook con Aspose.Email para .NET.
 Siéntase libre de explorar más funciones de la biblioteca Aspose.Email, como el manejo de correo electrónico o la integración de calendario, para desbloquear aún más potencial en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una nota MAPI?**
-   Una nota MAPI es un tipo de elemento en Outlook que permite tomar notas rápidamente con propiedades personalizables.
-2. **¿Puedo cambiar el color de la nota dinámicamente?**
-   Sí, puede configurar diferentes colores según condiciones o requisitos específicos.
-3. **¿Es posible guardar notas en formatos distintos a MSG?**
-   Actualmente, guardar como `.msg` El archivo es sencillo con Aspose.Email para .NET.
-4. **¿Cómo manejo los errores al guardar notas?**
-   Implementar bloques try-catch alrededor de `Save` Método para gestionar posibles excepciones con elegancia.
-5. **¿Puede utilizarse este enfoque en aplicaciones web?**
-   Sí, pero asegúrese de que su entorno de servidor admita la versión y las dependencias de .NET Framework necesarias.
+
+**¿Qué es una nota MAPI?**  
+Una nota MAPI es un tipo de elemento en Outlook que permite tomar notas rápidamente con propiedades personalizables.
+
+**¿Puedo cambiar el color de la nota dinámicamente?**  
+Sí, puede configurar diferentes colores según condiciones o requisitos específicos.
+
+**¿Es posible guardar notas en formatos distintos a MSG?**  
+Actualmente, guardar como `.msg` El archivo es sencillo con Aspose.Email para .NET.
+
+**¿Cómo manejo los errores al guardar notas?**  
+Implementar bloques try-catch alrededor de `Save` Método para gestionar posibles excepciones con elegancia.
+
+**¿Puede utilizarse este enfoque en aplicaciones web?**  
+Sí, pero asegúrese de que su entorno de servidor admita la versión y las dependencias de .NET Framework necesarias.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

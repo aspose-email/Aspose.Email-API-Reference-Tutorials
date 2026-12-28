@@ -150,16 +150,22 @@ Seguire le best practice aiuterà a mantenere un funzionamento regolare quando s
 Ora hai imparato come scaricare i messaggi dalle cartelle pubbliche di Exchange utilizzando Aspose.Email per .NET. Questa funzionalità può migliorare significativamente la tua strategia di gestione della posta elettronica, rendendola più efficiente e automatizzata. 
 Come passaggi successivi, valuta la possibilità di esplorare altre funzionalità fornite da Aspose.Email o di integrare questa soluzione in un flusso di lavoro più ampio.
 ## Sezione FAQ
-1. **Qual è la differenza tra EWS e IMAP/POP3?**
-   - Rispetto a IMAP e POP3, EWS garantisce un'integrazione più profonda con le funzionalità specifiche di Exchange.
-2. **Come posso gestire in modo efficiente le cartelle pubbliche di grandi dimensioni?**
-   - Utilizzare l'elaborazione batch e la paginazione per gestire in modo efficace l'utilizzo della memoria.
-3. **Aspose.Email .NET è compatibile con tutte le versioni di Exchange Server?**
-   - Sì, supporta un'ampia gamma di versioni del server Exchange; tuttavia, verificare la compatibilità per funzionalità specifiche.
-4. **Cosa devo fare se l'autenticazione fallisce?**
-   - Controlla le tue credenziali e l'accesso alla rete del server Exchange.
-5. **Questa soluzione può essere adattata ad altri servizi di posta elettronica?**
-   - Sebbene Aspose.Email sia destinato principalmente ai servizi Microsoft, offre supporto per varie piattaforme con alcune personalizzazioni.
+
+**Qual è la differenza tra EWS e IMAP/POP3?**  
+Rispetto a IMAP e POP3, EWS garantisce un'integrazione più profonda con le funzionalità specifiche di Exchange.
+
+**Come posso gestire in modo efficiente le cartelle pubbliche di grandi dimensioni?**  
+Utilizzare l'elaborazione batch e la paginazione per gestire in modo efficace l'utilizzo della memoria.
+
+**Aspose.Email .NET è compatibile con tutte le versioni di Exchange Server?**  
+Sì, supporta un'ampia gamma di versioni del server Exchange; tuttavia, verificare la compatibilità per funzionalità specifiche.
+
+**Cosa devo fare se l'autenticazione fallisce?**  
+Controlla le tue credenziali e l'accesso alla rete del server Exchange.
+
+**Questa soluzione può essere adattata ad altri servizi di posta elettronica?**  
+Sebbene Aspose.Email sia destinato principalmente ai servizi Microsoft, offre supporto per varie piattaforme con alcune personalizzazioni.
+
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Scaricamento**: [Comunicati stampa di Aspose](https://releases.aspose.com/email/net/)

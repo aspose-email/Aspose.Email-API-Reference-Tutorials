@@ -138,20 +138,20 @@ Artık, Aspose.Email for Java kullanarak e-posta başlıklarının nasıl ayarla
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Email nedir?**
-   - Java uygulamalarında e-posta oluşturmak, göndermek ve yönetmek için kapsamlı bir kütüphane.
+**Java için Aspose.Email nedir?**  
+Java uygulamalarında e-posta oluşturmak, göndermek ve yönetmek için kapsamlı bir kütüphane.
 
-2. **Bir e-postada özel başlıkları nasıl ayarlarım?**
-   - Kullanın `addHeader` yöntemi `MailMessage` Herhangi bir ek meta veriyi eklemek için sınıf.
+**Bir e-postada özel başlıkları nasıl ayarlarım?**  
+Kullanın `addHeader` yöntemi `MailMessage` Herhangi bir ek meta veriyi eklemek için sınıf.
 
-3. **Toplu e-posta işlemleri için Aspose.Email'i kullanabilir miyim?**
-   - Evet, ancak performansınızı optimize ettiğinizden ve kaynaklarınızı etkili bir şekilde yönettiğinizden emin olun.
+**Toplu e-posta işlemleri için Aspose.Email'i kullanabilir miyim?**  
+Evet, ancak performansınızı optimize ettiğinizden ve kaynaklarınızı etkili bir şekilde yönettiğinizden emin olun.
 
-4. **Aspose.Email kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.Email kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
-5. **Ya e-postalarım düzgün gönderilmiyorsa?**
-   - Tüm zorunlu alanların ayarlandığından ve özellikle e-posta adresleri ve başlıklar olmak üzere geçerli formatlara uyduğundan emin olun.
+**Ya e-postalarım düzgün gönderilmiyorsa?**  
+Tüm zorunlu alanların ayarlandığından ve özellikle e-posta adresleri ve başlıklar olmak üzere geçerli formatlara uyduğundan emin olun.
 
 ## Kaynaklar
 

@@ -174,14 +174,17 @@ Explore outras funcionalidades da biblioteca Aspose.Email visitando seu [documen
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo OLM?**
-   - Um arquivo OLM é um arquivo de dados usado pelo Mac Outlook para armazenar e-mails, contatos, calendários, etc.
-   
-2. **Como lidar com arquivos OLM grandes de forma eficiente?**
-   - Use processamento em lote e técnicas eficientes de gerenciamento de memória para lidar com grandes conjuntos de dados.
-3. **O Aspose.Email pode ser integrado com outros clientes de e-mail?**
-   - Sim, o Aspose.Email suporta uma ampla variedade de formatos para integração com vários sistemas.
-4. **E se meu aplicativo travar durante o processamento?**
-   - Garantir o tratamento e uso adequados de exceções `try-finally` blocos para gerenciar recursos de forma eficaz.
-5. **Como atualizo a versão da biblioteca no Maven?**
-   - Modificar o `<version>` etiqueta em seu `pom.xml` arquivo com o último número de versão disponível do Aspose [Repositório Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**O que é um arquivo OLM?**  
+Um arquivo OLM é um arquivo de dados usado pelo Mac Outlook para armazenar e-mails, contatos, calendários, etc.
+
+**Como lidar com arquivos OLM grandes de forma eficiente?**  
+Use processamento em lote e técnicas eficientes de gerenciamento de memória para lidar com grandes conjuntos de dados.
+
+**O Aspose.Email pode ser integrado com outros clientes de e-mail?**  
+Sim, o Aspose.Email suporta uma ampla variedade de formatos para integração com vários sistemas.
+
+**E se meu aplicativo travar durante o processamento?**  
+Garantir o tratamento e uso adequados de exceções `try-finally` blocos para gerenciar recursos de forma eficaz.
+
+**Como atualizo a versão da biblioteca no Maven?**  
+Modificar o `<version>` etiqueta em seu `pom.xml` arquivo com o último número de versão disponível do Aspose [Repositório Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

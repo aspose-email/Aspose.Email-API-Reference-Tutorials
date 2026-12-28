@@ -135,16 +135,21 @@ den här handledningen har du lärt dig hur du effektivt laddar och hanterar EML
 **Nästa steg**Experimentera med olika e-postfiltyper eller utforska ytterligare funktioner som erbjuds av Aspose.Email för att ytterligare förbättra dina applikationer.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora bilagor?**
-   - Överväg att använda strömningstekniker och övervaka minnesanvändningen.
-2. **Kan jag använda Aspose.Email för .NET i kommersiella projekt?**
-   - Ja, men se till att du har rätt licens.
-3. **Vilka är vanliga problem när man laddar EML-filer?**
-   - Felaktiga filsökvägar eller formatspecifikationer kan leda till fel.
-4. **Finns det stöd för andra e-postformat förutom EML?**
-   - Aspose.Email stöder olika format inklusive MSG och MHTML.
-5. **Hur får jag hjälp med felsökning?**
-   - Besök [Aspose e-postforum](https://forum.aspose.com/c/email/10) för samhällshjälp.
+
+**Hur hanterar jag stora bilagor?**  
+Överväg att använda strömningstekniker och övervaka minnesanvändningen.
+
+**Kan jag använda Aspose.Email för .NET i kommersiella projekt?**  
+Ja, men se till att du har rätt licens.
+
+**Vilka är vanliga problem när man laddar EML-filer?**  
+Felaktiga filsökvägar eller formatspecifikationer kan leda till fel.
+
+**Finns det stöd för andra e-postformat förutom EML?**  
+Aspose.Email stöder olika format inklusive MSG och MHTML.
+
+**Hur får jag hjälp med felsökning?**  
+Besök [Aspose e-postforum](https://forum.aspose.com/c/email/10) för samhällshjälp.
 
 ## Resurser
 - **Dokumentation**Utforska djupgående guider på [Asposes dokumentation](https://reference.aspose.com/email/net/).

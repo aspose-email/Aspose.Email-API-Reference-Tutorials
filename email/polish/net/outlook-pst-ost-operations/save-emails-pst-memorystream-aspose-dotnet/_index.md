@@ -112,16 +112,21 @@ Dowiedziałeś się, jak zapisywać wiadomości e-mail z plików PST `MemoryStre
 - Warto rozważyć zintegrowanie tej funkcjonalności z istniejącymi rozwiązaniami do zarządzania pocztą e-mail.
 
 ## Sekcja FAQ
-1. **Czy mogę zapisywać wiadomości e-mail z folderów innych niż Skrzynka odbiorcza?**
-   - Tak, zmodyfikuj ścieżkę folderu w `GetSubFolder("Inbox")` do dowolnej wybranej nazwy folderu.
-2. **Co się stanie, jeśli plik PST będzie chroniony hasłem?**
-   - Aby uzyskać dostęp do treści, musisz podać dane uwierzytelniające lub usunąć zabezpieczenie.
-3. **Jak radzić sobie z wyjątkami podczas wyodrębniania wiadomości e-mail?**
-   - Wdrażaj bloki try-catch wokół krytycznych operacji, takich jak `FromFile` I `SaveMessageToStream`.
-4. **Czy można zapisywać wiadomości e-mail na dysku z poziomu MemoryStream?**
-   - Tak, pisząc `MemoryStream` zawartość do pliku przy użyciu standardowych metod .NET.
-5. **Czy Aspose.Email sprawnie obsługuje duże pliki PST?**
-   - Tak, ale rozważ optymalizację kodu pod kątem wydajności i wykorzystania pamięci, tak jak omówiono wcześniej.
+
+**Czy mogę zapisywać wiadomości e-mail z folderów innych niż Skrzynka odbiorcza?**  
+Tak, zmodyfikuj ścieżkę folderu w `GetSubFolder("Inbox")` do dowolnej wybranej nazwy folderu.
+
+**Co się stanie, jeśli plik PST będzie chroniony hasłem?**  
+Aby uzyskać dostęp do treści, musisz podać dane uwierzytelniające lub usunąć zabezpieczenie.
+
+**Jak radzić sobie z wyjątkami podczas wyodrębniania wiadomości e-mail?**  
+Wdrażaj bloki try-catch wokół krytycznych operacji, takich jak `FromFile` I `SaveMessageToStream`.
+
+**Czy można zapisywać wiadomości e-mail na dysku z poziomu MemoryStream?**  
+Tak, pisząc `MemoryStream` zawartość do pliku przy użyciu standardowych metod .NET.
+
+**Czy Aspose.Email sprawnie obsługuje duże pliki PST?**  
+Tak, ale rozważ optymalizację kodu pod kątem wydajności i wykorzystania pamięci, tak jak omówiono wcześniej.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

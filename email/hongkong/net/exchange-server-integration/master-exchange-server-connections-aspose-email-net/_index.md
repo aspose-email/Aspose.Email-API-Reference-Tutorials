@@ -132,20 +132,21 @@ client.DeleteUserConfiguration(userConfigName);
 準備好實施了嗎？ [下載 Aspose.Email](https://releases.aspose.com/email/net/) 立即開始增強您的應用程式！
 
 ## 常見問題部分
-1. **我可以將 Aspose.Email for .NET 與 Exchange Online（Office 365）一起使用嗎？**
-   - 是的，它同時支援本機 Exchange 伺服器和 Office 365。
 
-2. **連接到 Exchange 伺服器時有哪些常見問題？**
-   - 確保您的憑證具有正確的權限；驗證郵箱 URI 是否準確。
+**我可以將 Aspose.Email for .NET 與 Exchange Online（Office 365）一起使用嗎？**  
+是的，它同時支援本機 Exchange 伺服器和 Office 365。
 
-3. **使用 Aspose.Email for .NET 一次可以處理的電子郵件數量有限制嗎？**
-   - 雖然沒有硬性限制，但批量處理大量資料可以提高效能和可靠性。
+**連接到 Exchange 伺服器時有哪些常見問題？**  
+確保您的憑證具有正確的權限；驗證郵箱 URI 是否準確。
 
-4. **使用 Aspose.Email 時如何處理異常？**
-   - 使用 try-catch 區塊來管理連線或刪除任務等操作期間的潛在錯誤。
+**使用 Aspose.Email for .NET 一次可以處理的電子郵件數量有限制嗎？**  
+雖然沒有硬性限制，但批量處理大量資料可以提高效能和可靠性。
 
-5. **我可以自訂 Aspose.Email for .NET 處理的電子郵件格式嗎？**
-   - 是的，它支援各種格式，包括 EML、MSG 等，允許根據需要進行自訂。
+**使用 Aspose.Email 時如何處理異常？**  
+使用 try-catch 區塊來管理連線或刪除任務等操作期間的潛在錯誤。
+
+**我可以自訂 Aspose.Email for .NET 處理的電子郵件格式嗎？**  
+是的，它支援各種格式，包括 EML、MSG 等，允許根據需要進行自訂。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

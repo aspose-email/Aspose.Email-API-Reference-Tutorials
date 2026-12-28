@@ -137,20 +137,20 @@ Prêt à l'essayer ? Implémentez cette solution et améliorez vos capacités d
 
 ## Section FAQ
 
-1. **Quelle est la différence entre les fichiers OST et PST ?**  
-   - Les fichiers OST (Offline Storage Table) sont utilisés pour l'accès hors ligne dans Microsoft Outlook, tandis que les fichiers PST (Personal Storage Table) sont des formats standard pour stocker des messages électroniques et d'autres éléments.
+**Quelle est la différence entre les fichiers OST et PST ?**  
+Les fichiers OST (Offline Storage Table) sont utilisés pour l'accès hors ligne dans Microsoft Outlook, tandis que les fichiers PST (Personal Storage Table) sont des formats standard pour stocker des messages électroniques et d'autres éléments.
 
-2. **Puis-je convertir des fichiers OST volumineux sans problèmes de performances ?**  
-   - Oui, avec une gestion appropriée de la mémoire et éventuellement en traitant le fichier en segments, vous pouvez gérer efficacement des fichiers OST plus volumineux.
+**Puis-je convertir des fichiers OST volumineux sans problèmes de performances ?**  
+Oui, avec une gestion appropriée de la mémoire et éventuellement en traitant le fichier en segments, vous pouvez gérer efficacement des fichiers OST plus volumineux.
 
-3. **Ai-je besoin d'une licence pour utiliser Aspose.Email ?**  
-   - Un essai gratuit est disponible pour les fonctionnalités de base ; cependant, pour un accès complet, il est recommandé d'acheter une licence ou d'en obtenir une temporaire.
+**Ai-je besoin d'une licence pour utiliser Aspose.Email ?**  
+Un essai gratuit est disponible pour les fonctionnalités de base ; cependant, pour un accès complet, il est recommandé d'acheter une licence ou d'en obtenir une temporaire.
 
-4. **Quelles sont les erreurs courantes lors de la conversion ?**  
-   - Les problèmes courants incluent la corruption de fichiers et les erreurs d'autorisation. Vérifiez toujours l'intégrité de vos fichiers et les autorisations des répertoires.
+**Quelles sont les erreurs courantes lors de la conversion ?**  
+Les problèmes courants incluent la corruption de fichiers et les erreurs d'autorisation. Vérifiez toujours l'intégrité de vos fichiers et les autorisations des répertoires.
 
-5. **Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Email ?**  
-   - Maintenez votre bibliothèque à jour, gérez efficacement les ressources et envisagez de traiter les fichiers volumineux en plusieurs parties pour améliorer les performances.
+**Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Email ?**  
+Maintenez votre bibliothèque à jour, gérez efficacement les ressources et envisagez de traiter les fichiers volumineux en plusieurs parties pour améliorer les performances.
 
 ## Ressources
 

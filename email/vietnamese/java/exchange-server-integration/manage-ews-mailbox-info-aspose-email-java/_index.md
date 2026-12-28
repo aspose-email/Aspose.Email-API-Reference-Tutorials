@@ -126,16 +126,20 @@ Bây giờ bạn đã hiểu toàn diện về cách kết nối với EWS bằn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Email cho Java là gì?**
-   - JDK tương thích (tốt nhất là phiên bản 16 trở lên) và Maven để quản lý phụ thuộc.
-2. **Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**
-   - Xác minh thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết trên máy chủ Exchange.
-3. **Tôi có thể quản lý nhiều hộp thư cùng lúc không?**
-   - Có, bằng cách tạo ra riêng biệt `EWSClient` trường hợp cho mỗi hộp thư.
-4. **Tôi phải làm gì nếu ứng dụng của tôi hoạt động chậm?**
-   - Tối ưu hóa các cuộc gọi mạng và xem xét lại các hoạt động quản lý bộ nhớ Java của bạn.
-5. **Làm thế nào tôi có thể theo dõi các bản cập nhật của Aspose.Email for Java?**
-   - Kiểm tra tài liệu chính thức thường xuyên và tải xuống bản phát hành mới từ trang web của họ.
+**Yêu cầu hệ thống để sử dụng Aspose.Email cho Java là gì?**  
+JDK tương thích (tốt nhất là phiên bản 16 trở lên) và Maven để quản lý phụ thuộc.
+
+**Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**  
+Xác minh thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết trên máy chủ Exchange.
+
+**Tôi có thể quản lý nhiều hộp thư cùng lúc không?**  
+Có, bằng cách tạo ra riêng biệt `EWSClient` trường hợp cho mỗi hộp thư.
+
+**Tôi phải làm gì nếu ứng dụng của tôi hoạt động chậm?**  
+Tối ưu hóa các cuộc gọi mạng và xem xét lại các hoạt động quản lý bộ nhớ Java của bạn.
+
+**Làm thế nào tôi có thể theo dõi các bản cập nhật của Aspose.Email for Java?**  
+Kiểm tra tài liệu chính thức thường xuyên và tải xuống bản phát hành mới từ trang web của họ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

@@ -147,16 +147,21 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo và gửi email b
 **Kêu gọi hành động:** Hãy thử triển khai các bước này vào dự án của bạn để khai thác sức mạnh của việc gửi email theo chương trình bằng Java và Aspose.Email!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**
-   - Có, bằng cách lặp lại danh sách người nhận và cấu hình máy khách SMTP của bạn để gửi thư với khối lượng lớn.
-2. **Tôi phải làm gì nếu gặp lỗi xác thực với máy chủ SMTP của mình?**
-   - Kiểm tra lại cài đặt tên người dùng và mật khẩu của bạn và đảm bảo máy chủ SMTP được cấu hình để chấp nhận kết nối từ địa chỉ IP của ứng dụng.
-3. **Tôi phải xử lý tệp đính kèm trong email như thế nào?**
-   - Sử dụng `message.getAttachments().add()` để đính kèm tệp trước khi gửi email.
-4. **Có thể gửi tin nhắn định dạng HTML không?**
-   - Chắc chắn rồi! Đặt nội dung tin nhắn của bạn bằng cách sử dụng `setHtmlBody()` và bao gồm các thẻ HTML nếu cần.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc tham khảo tài liệu chính thức để được hướng dẫn.
+
+**Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**  
+Có, bằng cách lặp lại danh sách người nhận và cấu hình máy khách SMTP của bạn để gửi thư với khối lượng lớn.
+
+**Tôi phải làm gì nếu gặp lỗi xác thực với máy chủ SMTP của mình?**  
+Kiểm tra lại cài đặt tên người dùng và mật khẩu của bạn và đảm bảo máy chủ SMTP được cấu hình để chấp nhận kết nối từ địa chỉ IP của ứng dụng.
+
+**Tôi phải xử lý tệp đính kèm trong email như thế nào?**  
+Sử dụng `message.getAttachments().add()` để đính kèm tệp trước khi gửi email.
+
+**Có thể gửi tin nhắn định dạng HTML không?**  
+Chắc chắn rồi! Đặt nội dung tin nhắn của bạn bằng cách sử dụng `setHtmlBody()` và bao gồm các thẻ HTML nếu cần.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc tham khảo tài liệu chính thức để được hướng dẫn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu chính thức](https://reference.aspose.com/email/java/)

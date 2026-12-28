@@ -138,16 +138,21 @@ Gefeliciteerd! Je hebt geleerd hoe je verbinding kunt maken met een Exchange Ser
 **Volgende stappen:** Experimenteer met extra functionaliteiten, zoals het versturen van e-mails of het beheren van agenda-evenementen met Aspose.Email voor een verbeterde productiviteit.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor Java?**
-   - Het is een bibliotheek waarmee ontwikkelaars kunnen communiceren met e-mailprotocollen en -formaten, waaronder Exchange Server.
-2. **Hoe verkrijg ik een licentie voor Aspose.Email?**
-   - U kunt een tijdelijke gratis proefversie aanvragen of een volledige licentie kopen via hun officiële website.
-3. **Kan ik andere e-maildiensten beheren met Aspose.Email?**
-   - Ja, het ondersteunt meerdere protocollen en formaten naast Microsoft Exchange.
-4. **Wat zijn de voordelen van het gebruik van submappen in Contacten?**
-   - Met submappen kunt u contactpersonen ordenen op categorie, bijvoorbeeld afdeling of project. Hierdoor worden de toegankelijkheid en het beheer verbeterd.
-5. **Hoe los ik verbindingsproblemen met Exchange Server op?**
-   - Controleer de URL van uw server, uw inloggegevens en uw netwerkinstellingen. Raadpleeg de documentatie van Aspose.Email voor veelvoorkomende fouten.
+
+**Wat is Aspose.Email voor Java?**  
+Het is een bibliotheek waarmee ontwikkelaars kunnen communiceren met e-mailprotocollen en -formaten, waaronder Exchange Server.
+
+**Hoe verkrijg ik een licentie voor Aspose.Email?**  
+U kunt een tijdelijke gratis proefversie aanvragen of een volledige licentie kopen via hun officiële website.
+
+**Kan ik andere e-maildiensten beheren met Aspose.Email?**  
+Ja, het ondersteunt meerdere protocollen en formaten naast Microsoft Exchange.
+
+**Wat zijn de voordelen van het gebruik van submappen in Contacten?**  
+Met submappen kunt u contactpersonen ordenen op categorie, bijvoorbeeld afdeling of project. Hierdoor worden de toegankelijkheid en het beheer verbeterd.
+
+**Hoe los ik verbindingsproblemen met Exchange Server op?**  
+Controleer de URL van uw server, uw inloggegevens en uw netwerkinstellingen. Raadpleeg de documentatie van Aspose.Email voor veelvoorkomende fouten.
 
 ## Bronnen
 - **Documentatie:** [Aspose Email Java Referentie](https://reference.aspose.com/email/java/)

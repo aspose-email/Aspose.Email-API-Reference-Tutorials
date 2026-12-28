@@ -138,16 +138,21 @@ Java için Aspose.Email kullanarak bir IMAP sunucusuna nasıl bağlanacağınız
 Bu çözümü gerçek dünya senaryosunda uygulayarak bir sonraki adımı atın veya Aspose.Email for Java tarafından sunulan daha gelişmiş özellikleri keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.Email kullanarak bir IMAP sunucusuna nasıl bağlanırım?**
-   - Kurulumunuzu yapın `ImapClient` host, port, kullanıcı adı ve şifre ile.
-2. **Aspose.Email'de hangi güvenlik seçenekleri mevcuttur?**
-   - Güvenli bağlantılar için TLS şifreleme protokollerini ve SSL örtük güvenliğini kullanın.
-3. **Bu kurulumu kullanarak birden fazla klasörden e-posta alabilir miyim?**
-   - Evet, şu yöntemleri kullanın: `selectFolder` mesajları almadan önce klasörler arasında geçiş yapmak için.
-4. **Büyük miktardaki e-postaları nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu olarak getirin ve işleme sonrasında kaynakları elden çıkararak bellek kullanımını yönetin.
-5. **Aspose.Email for Java hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) Ayrıntılı kılavuzlar ve örnekler için.
+
+**Aspose.Email kullanarak bir IMAP sunucusuna nasıl bağlanırım?**  
+Kurulumunuzu yapın `ImapClient` host, port, kullanıcı adı ve şifre ile.
+
+**Aspose.Email'de hangi güvenlik seçenekleri mevcuttur?**  
+Güvenli bağlantılar için TLS şifreleme protokollerini ve SSL örtük güvenliğini kullanın.
+
+**Bu kurulumu kullanarak birden fazla klasörden e-posta alabilir miyim?**  
+Evet, şu yöntemleri kullanın: `selectFolder` mesajları almadan önce klasörler arasında geçiş yapmak için.
+
+**Büyük miktardaki e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+Toplu olarak getirin ve işleme sonrasında kaynakları elden çıkararak bellek kullanımını yönetin.
+
+**Aspose.Email for Java hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/)

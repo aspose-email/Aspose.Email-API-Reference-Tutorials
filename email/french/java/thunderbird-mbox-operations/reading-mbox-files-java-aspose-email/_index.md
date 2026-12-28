@@ -114,16 +114,21 @@ Vous savez maintenant comment configurer et utiliser la bibliothèque Aspose.Ema
 Envisagez d'explorer des fonctionnalités plus avancées d'Aspose.Email, telles que la conversion d'e-mails ou la gestion des pièces jointes, pour améliorer davantage vos projets.
 
 ## Section FAQ
-1. **Comment obtenir une licence d'essai gratuite ?**
-   - Visitez le [page d'essai gratuite](https://releases.aspose.com/email/java/) et suivez les instructions fournies.
-2. **Que faire si mon fichier MBOX est trop volumineux pour être traité ?**
-   - Envisagez de diviser votre fichier ou d’optimiser les paramètres de mémoire Java.
-3. **Puis-je lire des fichiers MBOX cryptés avec Aspose.Email ?**
-   - Oui, mais le décryptage peut nécessiter des étapes supplémentaires en fonction de votre méthode de cryptage.
-4. **Comment gérer les exceptions lors de la lecture ?**
-   - Implémentez des blocs try-catch autour de la logique de lecture pour gérer et enregistrer efficacement les erreurs.
-5. **Existe-t-il un support pour d’autres formats de courrier électronique en plus de MBOX ?**
-   - Aspose.Email prend en charge une large gamme de formats, notamment PST, MSG, EML, etc.
+
+**Comment obtenir une licence d'essai gratuite ?**  
+Visitez le [page d'essai gratuite](https://releases.aspose.com/email/java/) et suivez les instructions fournies.
+
+**Que faire si mon fichier MBOX est trop volumineux pour être traité ?**  
+Envisagez de diviser votre fichier ou d’optimiser les paramètres de mémoire Java.
+
+**Puis-je lire des fichiers MBOX cryptés avec Aspose.Email ?**  
+Oui, mais le décryptage peut nécessiter des étapes supplémentaires en fonction de votre méthode de cryptage.
+
+**Comment gérer les exceptions lors de la lecture ?**  
+Implémentez des blocs try-catch autour de la logique de lecture pour gérer et enregistrer efficacement les erreurs.
+
+**Existe-t-il un support pour d’autres formats de courrier électronique en plus de MBOX ?**  
+Aspose.Email prend en charge une large gamme de formats, notamment PST, MSG, EML, etc.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)

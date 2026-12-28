@@ -178,20 +178,20 @@ Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt 
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Email gratis?**
-   - Ja, en testversion finns tillgänglig för att utforska dess funktioner.
+**Kan jag använda Aspose.Email gratis?**  
+Ja, en testversion finns tillgänglig för att utforska dess funktioner.
 
-2. **Hur hanterar jag autentiseringsfel när jag ansluter till Exchange Server?**
-   - Se till att dina inloggningsuppgifter är korrekta och att servern tillåter anslutningar från ditt nätverk.
+**Hur hanterar jag autentiseringsfel när jag ansluter till Exchange Server?**  
+Se till att dina inloggningsuppgifter är korrekta och att servern tillåter anslutningar från ditt nätverk.
 
-3. **Vad ska jag göra om mitt möte inte visas i mottagarnas kalendrar?**
-   - Kontrollera att ditt e-postmeddelande innehåller en giltig kalenderinbjudan som en alternativ vy.
+**Vad ska jag göra om mitt möte inte visas i mottagarnas kalendrar?**  
+Kontrollera att ditt e-postmeddelande innehåller en giltig kalenderinbjudan som en alternativ vy.
 
-4. **Kan den här metoden användas för olika typer av servrar?**
-   - Den här handledningen fokuserar på Exchange-servrar, men Aspose.Email stöder olika protokoll.
+**Kan den här metoden användas för olika typer av servrar?**  
+Den här handledningen fokuserar på Exchange-servrar, men Aspose.Email stöder olika protokoll.
 
-5. **Hur kan jag hantera avbokningar av möten via koden?**
-   - Ändra mötesuppgifterna och skicka dem igen med uppdaterad information för att meddela deltagarna.
+**Hur kan jag hantera avbokningar av möten via koden?**  
+Ändra mötesuppgifterna och skicka dem igen med uppdaterad information för att meddela deltagarna.
 
 ## Resurser
 

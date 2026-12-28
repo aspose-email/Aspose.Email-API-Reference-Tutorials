@@ -154,17 +154,21 @@ Como próximos passos, considere explorar recursos adicionais do Aspose.Email pa
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os benefícios de usar o Aspose.Email para .NET?**
-   - Oferece recursos robustos de gerenciamento de e-mail.
-   - Integra-se perfeitamente ao EWS, oferecendo controle abrangente sobre as caixas de correio do Exchange.
-2. **Posso usar esta biblioteca para o Outlook 365?**
-   - Sim, o Aspose.Email suporta conexão com várias versões do Outlook, incluindo o Outlook 365.
-3. **Quais são os requisitos de sistema para o Aspose.Email .NET?**
-   - Compatível com qualquer ambiente que suporte .NET Framework ou .NET Core.
-4. **Como lidar com erros de autenticação ao configurar conexões de cliente EWS?**
-   - Certifique-se de que suas credenciais e domínio estejam configurados corretamente e verifique o acesso da rede ao seu servidor Exchange.
-5. **Há suporte para processamento de e-mail multithread?**
-   - Sim, o Aspose.Email suporta operações assíncronas, permitindo o manuseio eficiente de múltiplas tarefas de e-mail simultaneamente.
+**Quais são os benefícios de usar o Aspose.Email para .NET?**  
+Oferece recursos robustos de gerenciamento de e-mail.
+- Integra-se perfeitamente ao EWS, oferecendo controle abrangente sobre as caixas de correio do Exchange.
+
+**Posso usar esta biblioteca para o Outlook 365?**  
+Sim, o Aspose.Email suporta conexão com várias versões do Outlook, incluindo o Outlook 365.
+
+**Quais são os requisitos de sistema para o Aspose.Email .NET?**  
+Compatível com qualquer ambiente que suporte .NET Framework ou .NET Core.
+
+**Como lidar com erros de autenticação ao configurar conexões de cliente EWS?**  
+Certifique-se de que suas credenciais e domínio estejam configurados corretamente e verifique o acesso da rede ao seu servidor Exchange.
+
+**Há suporte para processamento de e-mail multithread?**  
+Sim, o Aspose.Email suporta operações assíncronas, permitindo o manuseio eficiente de múltiplas tarefas de e-mail simultaneamente.
 
 ## Recursos
 - **Documentação:** [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)

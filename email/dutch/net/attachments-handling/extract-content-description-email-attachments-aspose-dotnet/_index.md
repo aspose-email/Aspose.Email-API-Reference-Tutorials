@@ -108,16 +108,21 @@ Deze tutorial heeft je geholpen bij het extraheren van de 'Content-Description'-
 **Volgende stappen**Ontdek de extra functies van Aspose.Email of andere functionaliteiten zoals het verwerken van ingesloten afbeeldingen in e-mails.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email?**
-   - Een uitgebreide bibliotheek voor e-mailverwerking in .NET-toepassingen.
-2. **Hoe ga ik om met bijlagen zonder 'Inhoudsbeschrijving'?**
-   - Implementeer fallback-mechanismen, zoals logging of handmatige beoordelingsvlaggen.
-3. **Kan ik andere headers extraheren met Aspose.Email?**
-   - Ja, u kunt toegang krijgen tot verschillende headers door hun namen op te geven in de `Headers` verzameling.
-4. **Wat moet ik doen als een bijlage ontbreekt?**
-   - Gebruik foutverwerking om e-mails zonder bijlagen op een elegante manier te beheren.
-5. **Is Aspose.Email geschikt voor grootschalige toepassingen?**
-   - Absoluut, maar houd rekening met prestatie-optimalisatie en best practices voor resourcebeheer.
+
+**Wat is Aspose.Email?**  
+Een uitgebreide bibliotheek voor e-mailverwerking in .NET-toepassingen.
+
+**Hoe ga ik om met bijlagen zonder 'Inhoudsbeschrijving'?**  
+Implementeer fallback-mechanismen, zoals logging of handmatige beoordelingsvlaggen.
+
+**Kan ik andere headers extraheren met Aspose.Email?**  
+Ja, u kunt toegang krijgen tot verschillende headers door hun namen op te geven in de `Headers` verzameling.
+
+**Wat moet ik doen als een bijlage ontbreekt?**  
+Gebruik foutverwerking om e-mails zonder bijlagen op een elegante manier te beheren.
+
+**Is Aspose.Email geschikt voor grootschalige toepassingen?**  
+Absoluut, maar houd rekening met prestatie-optimalisatie en best practices voor resourcebeheer.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-referentie](https://reference.aspose.com/email/net/)

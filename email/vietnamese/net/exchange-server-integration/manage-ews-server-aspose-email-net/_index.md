@@ -173,16 +173,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích chính của việc kết nối với máy chủ EWS bằng Aspose.Email là gì?**
-   - Quản lý email và danh sách phân phối theo chương trình.
-2. **Tôi có thể liệt kê tất cả các thư mục email chứ không chỉ danh sách phân phối không?**
-   - Có, có những phương pháp tương tự để liệt kê các loại dữ liệu email khác nhau.
-3. **Có thể xóa từng thành viên khỏi danh sách phân phối không?**
-   - Trong khi hướng dẫn này bao gồm cách xóa toàn bộ danh sách, Aspose.Email cũng hỗ trợ các hoạt động quản lý thành viên.
-4. **Tôi phải làm gì nếu kết nối tới máy chủ EWS không thành công?**
-   - Kiểm tra thông tin đăng nhập, kết nối mạng và mọi quy tắc tường lửa có thể gây trở ngại cho việc truy cập.
-5. **Có tác động nào đến hiệu suất khi quản lý danh sách phân phối lớn không?**
-   - Hiệu suất có thể được tối ưu hóa bằng cách sử dụng xử lý hàng loạt và phương pháp không đồng bộ.
+**Mục đích chính của việc kết nối với máy chủ EWS bằng Aspose.Email là gì?**  
+Quản lý email và danh sách phân phối theo chương trình.
+
+**Tôi có thể liệt kê tất cả các thư mục email chứ không chỉ danh sách phân phối không?**  
+Có, có những phương pháp tương tự để liệt kê các loại dữ liệu email khác nhau.
+
+**Có thể xóa từng thành viên khỏi danh sách phân phối không?**  
+Trong khi hướng dẫn này bao gồm cách xóa toàn bộ danh sách, Aspose.Email cũng hỗ trợ các hoạt động quản lý thành viên.
+
+**Tôi phải làm gì nếu kết nối tới máy chủ EWS không thành công?**  
+Kiểm tra thông tin đăng nhập, kết nối mạng và mọi quy tắc tường lửa có thể gây trở ngại cho việc truy cập.
+
+**Có tác động nào đến hiệu suất khi quản lý danh sách phân phối lớn không?**  
+Hiệu suất có thể được tối ưu hóa bằng cách sử dụng xử lý hàng loạt và phương pháp không đồng bộ.
 
 ## Tài nguyên
 

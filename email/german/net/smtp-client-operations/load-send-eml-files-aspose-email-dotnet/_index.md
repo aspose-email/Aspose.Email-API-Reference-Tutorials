@@ -160,20 +160,20 @@ Sind Sie bereit, dieses Wissen in die Tat umzusetzen? Versuchen Sie, eine einfac
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Anhängen beim Laden von EML-Dateien um?**
-   - Verwenden Sie die `MailMessage.Attachments` Eigenschaft zum Verwalten von Dateianhängen.
+**Wie gehe ich mit Anhängen beim Laden von EML-Dateien um?**  
+Verwenden Sie die `MailMessage.Attachments` Eigenschaft zum Verwalten von Dateianhängen.
 
-2. **Kann Aspose.Email neben EML auch andere E-Mail-Formate unterstützen?**
-   - Ja, es unterstützt verschiedene Formate, einschließlich MSG und MHT.
+**Kann Aspose.Email neben EML auch andere E-Mail-Formate unterstützen?**  
+Ja, es unterstützt verschiedene Formate, einschließlich MSG und MHT.
 
-3. **Was ist, wenn mein SMTP-Server SSL/TLS erfordert?**
-   - Konfigurieren Sie Ihre `SmtpClient` mit den entsprechenden Sicherheitseinstellungen unter `client.SecurityOptions`.
+**Was ist, wenn mein SMTP-Server SSL/TLS erfordert?**  
+Konfigurieren Sie Ihre `SmtpClient` mit den entsprechenden Sicherheitseinstellungen unter `client.SecurityOptions`.
 
-4. **Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
-5. **Welche häufigen Fehler treten beim Senden von E-Mails auf und wie kann ich sie beheben?**
-   - Häufige Probleme sind falsche Anmeldeinformationen oder Servereinstellungen. Stellen Sie sicher, dass alle Konfigurationen den Anforderungen Ihres SMTP-Anbieters entsprechen.
+**Welche häufigen Fehler treten beim Senden von E-Mails auf und wie kann ich sie beheben?**  
+Häufige Probleme sind falsche Anmeldeinformationen oder Servereinstellungen. Stellen Sie sicher, dass alle Konfigurationen den Anforderungen Ihres SMTP-Anbieters entsprechen.
 
 ## Ressourcen
 

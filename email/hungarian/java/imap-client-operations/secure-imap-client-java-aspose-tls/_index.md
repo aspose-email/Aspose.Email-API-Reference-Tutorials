@@ -133,20 +133,20 @@ Próbáld meg megvalósítani ezeket a megoldásokat a projektedben még ma!
 
 ## GYIK szekció
 
-1. **Hogyan ellenőrizhetem, hogy a szerverem támogatja-e a TLS-t?**
-   - támogatott protokollokkal és portokkal kapcsolatban érdeklődjön az e-mail-szolgáltatójánál vagy a szerver dokumentációjában.
+**Hogyan ellenőrizhetem, hogy a szerverem támogatja-e a TLS-t?**  
+támogatott protokollokkal és portokkal kapcsolatban érdeklődjön az e-mail-szolgáltatójánál vagy a szerver dokumentációjában.
 
-2. **Mit tegyek, ha hitelesítési hibákat tapasztalok?**
-   - Győződjön meg arról, hogy a hitelesítő adatok helyesek, és megegyeznek a többi IMAP-kliens, például a Thunderbird vagy az Outlook által használt adatokkal.
+**Mit tegyek, ha hitelesítési hibákat tapasztalok?**  
+Győződjön meg arról, hogy a hitelesítő adatok helyesek, és megegyeznek a többi IMAP-kliens, például a Thunderbird vagy az Outlook által használt adatokkal.
 
-3. **Testreszabhatom a biztonsági beállításokat?**
-   - Igen, fedezd fel `SecurityOptions` a kapcsolatbeállítások finomhangolásához az adott szerverkövetelmények alapján.
+**Testreszabhatom a biztonsági beállításokat?**  
+Igen, fedezd fel `SecurityOptions` a kapcsolatbeállítások finomhangolásához az adott szerverkövetelmények alapján.
 
-4. **Miért fontos a többkapcsolatos mód a teljesítmény szempontjából?**
-   - Lehetővé teszi több e-mail egyidejű lekérését, csökkentve a várakozási időt és javítva az átviteli sebességet a nagy mennyiségű e-mail adatot feldolgozó alkalmazásokban.
+**Miért fontos a többkapcsolatos mód a teljesítmény szempontjából?**  
+Lehetővé teszi több e-mail egyidejű lekérését, csökkentve a várakozási időt és javítva az átviteli sebességet a nagy mennyiségű e-mail adatot feldolgozó alkalmazásokban.
 
-5. **Mi van, ha az Aspose.Email egy másik verziójára van szükségem?**
-   - Látogassa meg a [Aspose letöltések](https://releases.aspose.com/email/java/) oldalt más verziók kereséséhez vagy frissítések ellenőrzéséhez a [Vásárlási oldal](https://purchase.aspose.com/buy).
+**Mi van, ha az Aspose.Email egy másik verziójára van szükségem?**  
+Látogassa meg a [Aspose letöltések](https://releases.aspose.com/email/java/) oldalt más verziók kereséséhez vagy frissítések ellenőrzéséhez a [Vásárlási oldal](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 

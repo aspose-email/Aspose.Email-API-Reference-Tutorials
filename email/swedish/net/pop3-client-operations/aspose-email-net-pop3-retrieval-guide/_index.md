@@ -173,11 +173,15 @@ Nästa steg:
 - Integrera dessa funktioner i större applikationer eller arbetsflöden.
 
 ## FAQ-sektion
-1. **Hur felsöker jag anslutningsproblem med en POP3-server?**
-   - Se till att dina nätverksinställningar tillåter utgående anslutningar till den angivna porten (vanligtvis 110 för okrypterade). Kontrollera om inloggningsuppgifterna är korrekta och verifiera serverns tillgänglighet.
-2. **Kan Aspose.Email hantera krypterade anslutningar?**
-   - Ja, konfigurera din Pop3Client för att använda SSL/TLS genom att ange lämpliga egenskaper.
-3. **Vilka prestandaoptimeringar kan jag tillämpa när jag hämtar e-postmeddelanden?**
-   - Använd effektiva frågekriterier och bearbeta meddelanden i omgångar. Kassera objekt på lämpligt sätt för att hantera resurser effektivt.
-4. **Hur hanterar jag stora mängder e-posthämtning?**
-   - Implementera asynkron bearbetning och paginera resultat där det är möjligt för att bibehålla applikationens respons.
+
+**Hur felsöker jag anslutningsproblem med en POP3-server?**  
+Se till att dina nätverksinställningar tillåter utgående anslutningar till den angivna porten (vanligtvis 110 för okrypterade). Kontrollera om inloggningsuppgifterna är korrekta och verifiera serverns tillgänglighet.
+
+**Kan Aspose.Email hantera krypterade anslutningar?**  
+Ja, konfigurera din Pop3Client för att använda SSL/TLS genom att ange lämpliga egenskaper.
+
+**Vilka prestandaoptimeringar kan jag tillämpa när jag hämtar e-postmeddelanden?**  
+Använd effektiva frågekriterier och bearbeta meddelanden i omgångar. Kassera objekt på lämpligt sätt för att hantera resurser effektivt.
+
+**Hur hanterar jag stora mängder e-posthämtning?**  
+Implementera asynkron bearbetning och paginera resultat där det är möjligt för att bibehålla applikationens respons.

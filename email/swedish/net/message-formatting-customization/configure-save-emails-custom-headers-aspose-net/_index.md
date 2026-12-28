@@ -143,11 +143,21 @@ Genom den här handledningen har du lärt dig hur du initierar ett e-postmeddela
 Utforska fler funktioner i Aspose.Email genom att dyka in i dess [dokumentation](https://reference.aspose.com/email/net/)Försök att implementera olika konfigurationer för att se hur de påverkar leverans och bearbetning av e-post.
 
 ## FAQ-sektion
-1. **Hur lägger jag till flera anpassade rubriker?** Använd `Headers.Add` metod för varje rubrik du vill inkludera, vilket säkerställer unika namn.
-2. **Kan Aspose.Email hantera bilagor?** Ja, den har stöd för att lägga till olika typer av bilagor via dess funktioner för hantering av bilagor.
-3. **Finns det en gräns för e-poststorleken när man sparar med Aspose.Email?** Även om .msg-filer har inneboende begränsningar, vanligtvis runt 20–25 MB, kan effektiv hantering av stora e-postmeddelanden kräva delning eller komprimering.
-4. **Hur hanterar jag undantag i e-postbehandling?** Implementera try-catch-block för att hantera fel på ett smidigt sätt under skapande och sparande av e-postmeddelanden.
-5. **Vilka är några bästa metoder för att använda Aspose.Email med anpassade rubriker?** Se till att rubrikerna följer RFC-standarder där så är tillämpligt, undvik exponering av känslig data och testa noggrant med olika e-postklienter.
+
+**Hur lägger jag till flera anpassade rubriker?**  
+Använd `Headers.Add` metod för varje rubrik du vill inkludera, vilket säkerställer unika namn.
+
+**Kan Aspose.Email hantera bilagor?**  
+Ja, den har stöd för att lägga till olika typer av bilagor via dess funktioner för hantering av bilagor.
+
+**Finns det en gräns för e-poststorleken när man sparar med Aspose.Email?**  
+Även om .msg-filer har inneboende begränsningar, vanligtvis runt 20–25 MB, kan effektiv hantering av stora e-postmeddelanden kräva delning eller komprimering.
+
+**Hur hanterar jag undantag i e-postbehandling?**  
+Implementera try-catch-block för att hantera fel på ett smidigt sätt under skapande och sparande av e-postmeddelanden.
+
+**Vilka är några bästa metoder för att använda Aspose.Email med anpassade rubriker?**  
+Se till att rubrikerna följer RFC-standarder där så är tillämpligt, undvik exponering av känslig data och testa noggrant med olika e-postklienter.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

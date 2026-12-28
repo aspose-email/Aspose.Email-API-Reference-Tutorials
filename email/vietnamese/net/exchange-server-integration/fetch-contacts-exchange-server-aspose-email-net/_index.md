@@ -133,20 +133,20 @@ Sẵn sàng để tiến xa hơn? Khám phá tài liệu chính thức để tì
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Email cho .NET là gì?**
-   - Để quản lý email, lịch và danh bạ trên máy chủ Exchange theo chương trình.
+**Công dụng chính của Aspose.Email cho .NET là gì?**  
+Để quản lý email, lịch và danh bạ trên máy chủ Exchange theo chương trình.
 
-2. **Tôi có thể lấy nhiều liên hệ cùng lúc bằng Aspose.Email không?**
-   - Có, bạn có thể lấy danh sách liên hệ và lặp lại chúng để thực hiện các thao tác hàng loạt.
+**Tôi có thể lấy nhiều liên hệ cùng lúc bằng Aspose.Email không?**  
+Có, bạn có thể lấy danh sách liên hệ và lặp lại chúng để thực hiện các thao tác hàng loạt.
 
-3. **Có thể lọc danh bạ trong quá trình truy xuất không?**
-   - Mặc dù tính năng lọc trực tiếp không được hỗ trợ trong lệnh gọi API cơ bản, bạn vẫn có thể triển khai logic trong ứng dụng của mình sau khi lấy tất cả danh bạ.
+**Có thể lọc danh bạ trong quá trình truy xuất không?**  
+Mặc dù tính năng lọc trực tiếp không được hỗ trợ trong lệnh gọi API cơ bản, bạn vẫn có thể triển khai logic trong ứng dụng của mình sau khi lấy tất cả danh bạ.
 
-4. **Tôi phải xử lý lỗi như thế nào khi sử dụng Aspose.Email cho .NET?**
-   - Triển khai xử lý ngoại lệ bằng cách sử dụng khối try-catch và ghi lại chi tiết lỗi để khắc phục sự cố.
+**Tôi phải xử lý lỗi như thế nào khi sử dụng Aspose.Email cho .NET?**  
+Triển khai xử lý ngoại lệ bằng cách sử dụng khối try-catch và ghi lại chi tiết lỗi để khắc phục sự cố.
 
-5. **Một số vấn đề hiệu suất phổ biến với Aspose.Email là gì?**
-   - Các vấn đề phổ biến bao gồm các lệnh gọi API quá mức, quản lý tài nguyên không phù hợp và phương pháp xử lý dữ liệu không hiệu quả.
+**Một số vấn đề hiệu suất phổ biến với Aspose.Email là gì?**  
+Các vấn đề phổ biến bao gồm các lệnh gọi API quá mức, quản lý tài nguyên không phù hợp và phương pháp xử lý dữ liệu không hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

@@ -83,16 +83,22 @@ IEWSClient client = EWSClient.getEWSClient(
 **后续步骤：**
 探索 Aspose.Email 库中的其他功能，例如管理日历事件或处理附件。考虑将这些功能集成到您的项目中，以进一步扩展应用程序的功能。
 ## 常见问题解答部分
-1. **什么是 EWS？**
-   - Exchange Web 服务 (EWS) 允许以编程方式访问 Microsoft Exchange 邮箱和相关服务。
-2. **我可以在商业项目中使用 Aspose.Email for Java 吗？**
-   - 是的，但您需要获得适当的许可证。
-3. **连接到 EWS 时常见问题有哪些？**
-   - 不正确的凭证或服务器 URL 是常见的罪魁祸首。
-4. **如何处理代码中的异常？**
-   - 在网络操作中使用 try-catch 块来优雅地管理异常。
-5. **Aspose.Email 是否与所有 Java 版本兼容？**
-   - 建议使用 JDK 16 或更高版本以兼容最新的库功能。
+
+**什么是 EWS？**  
+Exchange Web 服务 (EWS) 允许以编程方式访问 Microsoft Exchange 邮箱和相关服务。
+
+**我可以在商业项目中使用 Aspose.Email for Java 吗？**  
+是的，但您需要获得适当的许可证。
+
+**连接到 EWS 时常见问题有哪些？**  
+不正确的凭证或服务器 URL 是常见的罪魁祸首。
+
+**如何处理代码中的异常？**  
+在网络操作中使用 try-catch 块来优雅地管理异常。
+
+**Aspose.Email 是否与所有 Java 版本兼容？**  
+建议使用 JDK 16 或更高版本以兼容最新的库功能。
+
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/java/)
 - [下载 Aspose.Email for Java](https://releases.aspose.com/email/java/)

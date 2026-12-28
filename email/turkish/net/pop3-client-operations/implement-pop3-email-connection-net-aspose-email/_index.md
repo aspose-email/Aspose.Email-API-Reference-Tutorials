@@ -129,20 +129,20 @@ Artık Aspose.Email for .NET kullanarak bir POP3 sunucusuna nasıl bağlanacağ�
 
 ## SSS Bölümü
 
-1. **POP3 nedir?**
-   - POP3, Posta Ofisi Protokolü sürüm 3'ün kısaltmasıdır ve bir sunucudan e-postaları almak için kullanılır.
+**POP3 nedir?**  
+POP3, Posta Ofisi Protokolü sürüm 3'ün kısaltmasıdır ve bir sunucudan e-postaları almak için kullanılır.
 
-2. **Aspose.Email ile bağlantı hatalarını nasıl çözerim?**
-   - Bağlantı mantığınız etrafında try-catch bloklarını kullanın ve sunucunun hata mesajlarını kontrol edin.
+**Aspose.Email ile bağlantı hatalarını nasıl çözerim?**  
+Bağlantı mantığınız etrafında try-catch bloklarını kullanın ve sunucunun hata mesajlarını kontrol edin.
 
-3. **Aspose.Email platformlar arası uygulamalarda kullanılabilir mi?**
-   - Evet, .NET Core/Standard'ı destekler ve bu da onu platformlar arası geliştirmeye uygun hale getirir.
+**Aspose.Email platformlar arası uygulamalarda kullanılabilir mi?**  
+Evet, .NET Core/Standard'ı destekler ve bu da onu platformlar arası geliştirmeye uygun hale getirir.
 
-4. **POP3 kullanırken güvenlik hususları nelerdir?**
-   - Kimlik bilgilerinizi ve verilerinizi korumak için her zaman güvenli portları (örneğin 995) kullanın ve SSL/TLS'yi etkinleştirin.
+**POP3 kullanırken güvenlik hususları nelerdir?**  
+Kimlik bilgilerinizi ve verilerinizi korumak için her zaman güvenli portları (örneğin 995) kullanın ve SSL/TLS'yi etkinleştirin.
 
-5. **Aspose.Email ile e-posta alımını nasıl özelleştirebilirim?**
-   - İndireceğiniz e-postaları özelleştirmek için kütüphanenin sağladığı filtreleri veya arama kriterlerini kullanın.
+**Aspose.Email ile e-posta alımını nasıl özelleştirebilirim?**  
+İndireceğiniz e-postaları özelleştirmek için kütüphanenin sağladığı filtreleri veya arama kriterlerini kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

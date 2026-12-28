@@ -133,16 +133,21 @@ Consider exploring additional features of Aspose.Email, such as email parsing, s
 Ready to apply this knowledge? Implement these solutions in your projects and experience seamless email management!
 
 ## FAQ Section
-1. **What is an HTTP proxy, and why would I need it for IMAP access?**
-   - An HTTP proxy acts as an intermediary between a client and server, providing additional security and network control.
-2. **Can Aspose.Email handle other email protocols besides IMAP?**
-   - Yes, it supports POP3, SMTP, and more, allowing versatile email management solutions.
-3. **How do I troubleshoot connection issues with the configured proxy?**
-   - Verify your proxy settings match those provided by your network administrator and ensure there are no firewall restrictions.
-4. **What should I do if my application is consuming too much memory?**
-   - Review resource usage, especially when processing large mailboxes, and optimize code to handle resources efficiently.
-5. **Where can I find more detailed documentation on Aspose.Email for .NET?**
-   - Visit the [official documentation](https://reference.aspose.com/email/net/) for comprehensive guides and API references.
+
+**What is an HTTP proxy, and why would I need it for IMAP access?**  
+An HTTP proxy acts as an intermediary between a client and server, providing additional security and network control.
+
+**Can Aspose.Email handle other email protocols besides IMAP?**  
+Yes, it supports POP3, SMTP, and more, allowing versatile email management solutions.
+
+**How do I troubleshoot connection issues with the configured proxy?**  
+Verify your proxy settings match those provided by your network administrator and ensure there are no firewall restrictions.
+
+**What should I do if my application is consuming too much memory?**  
+Review resource usage, especially when processing large mailboxes, and optimize code to handle resources efficiently.
+
+**Where can I find more detailed documentation on Aspose.Email for .NET?**  
+Visit the [official documentation](https://reference.aspose.com/email/net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

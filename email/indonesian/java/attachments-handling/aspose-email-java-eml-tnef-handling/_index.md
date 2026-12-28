@@ -323,21 +323,20 @@ Mulai dengan uji coba gratis, kemudian pilih lisensi sementara atau lisensi kome
 **Bagaimana cara memecahkan masalah umum dengan penanganan file EML?**  
 Periksa jalur file, pastikan Anda memiliki versi perpustakaan yang tepat, dan verifikasi bahwa `FileCompatibilityMode` diatur untuk mempertahankan TNEF.
 
-## Pertanyaan yang Sering Diajukan
-**Q: Bagaimana saya dapat menentukan secara programatik apakah file EML mengandung data TNEF?**  
-A: Periksa koleksi `MailMessage.getAttachments()` untuk lampiran yang tipe kontennya sama dengan `application/ms‑tnef`; keberadaan lampiran tersebut menunjukkan bahwa informasi khusus Outlook tersemat.
+**Bagaimana saya dapat menentukan secara programatik apakah file EML mengandung data TNEF?**  
+Periksa koleksi `MailMessage.getAttachments()` untuk lampiran yang tipe kontennya sama dengan `application/ms‑tnef`; keberadaan lampiran tersebut menunjukkan bahwa informasi khusus Outlook tersemat.
 
-**Q: Apakah memungkinkan mengonversi EML yang kaya TNEF menjadi EML teks biasa sambil mempertahankan lampiran asli?**  
-A: Ya—atur `FileCompatibilityMode.RemoveTnefAttachments` saat menyimpan untuk menghapus TNEF tetapi mempertahankan lampiran reguler.
+**Apakah memungkinkan mengonversi EML yang kaya TNEF menjadi EML teks biasa sambil mempertahankan lampiran asli?**  
+Ya—atur `FileCompatibilityMode.RemoveTnefAttachments` saat menyimpan untuk menghapus TNEF tetapi mempertahankan lampiran reguler.
 
-**Q: Apakah Aspose.Email mendukung operasi async untuk memuat dan menyimpan email besar?**  
-A: Perpustakaan menyediakan API sinkron; Anda dapat membungkus panggilan dalam `CompletableFuture` atau menggunakan pool thread Anda sendiri untuk perilaku asinkron.
+**Apakah Aspose.Email mendukung operasi async untuk memuat dan menyimpan email besar?**  
+Perpustakaan menyediakan API sinkron; Anda dapat membungkus panggilan dalam `CompletableFuture` atau menggunakan pool thread Anda sendiri untuk perilaku asinkron.
 
-**Q: Bisakah saya memperbarui gambar tersemat tanpa mengubah batas MIME asli?**  
-A: Memperbarui `ContentStream` dari `LinkedResource` mempertahankan header dan batas MIME asli.
+**Bisakah saya memperbarui gambar tersemat tanpa mengubah batas MIME asli?**  
+Memperbarui `ContentStream` dari `LinkedResource` mempertahankan header dan batas MIME asli.
 
-**Q: Apakah file EML yang disimpan dapat dibaca oleh klien email standar seperti Thunderbird?**  
-A: Ya—ketika disimpan dengan `PreserveTnefAttachments`, Outlook dapat membaca bagian TNEF, dan klien lain akan menampilkan bagian standar dengan benar.
+**Apakah file EML yang disimpan dapat dibaca oleh klien email standar seperti Thunderbird?**  
+Ya—ketika disimpan dengan `PreserveTnefAttachments`, Outlook dapat membaca bagian TNEF, dan klien lain akan menampilkan bagian standar dengan benar.
 
 ## Sumber Daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/java/)

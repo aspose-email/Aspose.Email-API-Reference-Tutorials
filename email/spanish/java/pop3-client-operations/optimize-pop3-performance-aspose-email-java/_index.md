@@ -144,11 +144,21 @@ Al comprender las diferencias entre los modos de conexión múltiple y de conexi
 Los próximos pasos podrían incluir la integración de estas optimizaciones en sistemas más grandes o la exploración de otras características de Aspose.Email para mejorar aún más el rendimiento.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre los modos de conexión múltiple y conexión única?** El modo de conexión múltiple utiliza múltiples conexiones simultáneamente para una recuperación de datos más rápida, mientras que el modo de conexión única utiliza una conexión a la vez.
-2. **¿Cómo configuro Aspose.Email con Maven?** Agregue la dependencia especificada en su `pom.xml`.
-3. **¿Puedo probar Aspose.Email antes de comprarlo?** Sí, descargue una prueba gratuita desde su página de lanzamientos.
-4. **¿Qué mejoras de rendimiento puedo esperar con el modo de conexión múltiple?** Depende de las condiciones del servidor y de la red, pero normalmente da como resultado un acceso más rápido a los datos.
-5. **¿Existen requisitos específicos para utilizar el modo de conexión múltiple?** Su servidor POP3 debe admitir múltiples conexiones simultáneas.
+
+**¿Cuál es la diferencia entre los modos de conexión múltiple y conexión única?**  
+El modo de conexión múltiple utiliza múltiples conexiones simultáneamente para una recuperación de datos más rápida, mientras que el modo de conexión única utiliza una conexión a la vez.
+
+**¿Cómo configuro Aspose.Email con Maven?**  
+Agregue la dependencia especificada en su `pom.xml`.
+
+**¿Puedo probar Aspose.Email antes de comprarlo?**  
+Sí, descargue una prueba gratuita desde su página de lanzamientos.
+
+**¿Qué mejoras de rendimiento puedo esperar con el modo de conexión múltiple?**  
+Depende de las condiciones del servidor y de la red, pero normalmente da como resultado un acceso más rápido a los datos.
+
+**¿Existen requisitos específicos para utilizar el modo de conexión múltiple?**  
+Su servidor POP3 debe admitir múltiples conexiones simultáneas.
 
 ## Recursos
 - [Documentación de Java de Aspose.Email](https://reference.aspose.com/email/java/)

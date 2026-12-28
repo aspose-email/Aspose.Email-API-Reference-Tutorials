@@ -132,20 +132,21 @@ Pour explorer davantage, envisagez de vous plonger dans des fonctionnalités plu
 Prêt à mettre en œuvre ? [Télécharger Aspose.Email](https://releases.aspose.com/email/net/) et commencez à améliorer vos applications dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Email pour .NET avec Exchange Online (Office 365) ?**
-   - Oui, il prend en charge les serveurs Exchange sur site et Office 365.
 
-2. **Quels sont les problèmes courants lors de la connexion à un serveur Exchange ?**
-   - Assurez-vous que vos informations d’identification disposent des autorisations appropriées ; vérifiez que l’URI de la boîte aux lettres est exact.
+**Puis-je utiliser Aspose.Email pour .NET avec Exchange Online (Office 365) ?**  
+Oui, il prend en charge les serveurs Exchange sur site et Office 365.
 
-3. **Existe-t-il une limite au nombre d'e-mails que je peux traiter simultanément avec Aspose.Email pour .NET ?**
-   - Bien qu'il n'y ait pas de limite stricte, le traitement de gros volumes par lots améliore les performances et la fiabilité.
+**Quels sont les problèmes courants lors de la connexion à un serveur Exchange ?**  
+Assurez-vous que vos informations d’identification disposent des autorisations appropriées ; vérifiez que l’URI de la boîte aux lettres est exact.
 
-4. **Comment gérer les exceptions lors de l'utilisation d'Aspose.Email ?**
-   - Utilisez des blocs try-catch pour gérer les erreurs potentielles lors d'opérations telles que les tâches de connexion ou de suppression.
+**Existe-t-il une limite au nombre d'e-mails que je peux traiter simultanément avec Aspose.Email pour .NET ?**  
+Bien qu'il n'y ait pas de limite stricte, le traitement de gros volumes par lots améliore les performances et la fiabilité.
 
-5. **Puis-je personnaliser les formats de courrier électronique traités par Aspose.Email pour .NET ?**
-   - Oui, il prend en charge divers formats, notamment EML, MSG, etc., permettant une personnalisation selon les besoins.
+**Comment gérer les exceptions lors de l'utilisation d'Aspose.Email ?**  
+Utilisez des blocs try-catch pour gérer les erreurs potentielles lors d'opérations telles que les tâches de connexion ou de suppression.
+
+**Puis-je personnaliser les formats de courrier électronique traités par Aspose.Email pour .NET ?**  
+Oui, il prend en charge divers formats, notamment EML, MSG, etc., permettant une personnalisation selon les besoins.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

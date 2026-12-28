@@ -151,20 +151,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và qu�
 - Chia sẻ kiến thức này với đồng nghiệp để tăng hiệu quả làm việc nhóm.
 
 ## Phần Câu hỏi thường gặp
-1. **Nhiệm vụ MAPI là gì?**
-   Tác vụ MAPI là một mục trong Microsoft Outlook được sử dụng để theo dõi các hoạt động và thời hạn.
 
-2. **Làm thế nào để quản lý các tập tin PST lớn một cách hiệu quả?**
-   Lưu trữ thường xuyên các tác vụ cũ, tối ưu hóa cấu trúc thư mục và theo dõi mức sử dụng bộ nhớ.
+**Nhiệm vụ MAPI là gì?**  
+Tác vụ MAPI là một mục trong Microsoft Outlook được sử dụng để theo dõi các hoạt động và thời hạn.
 
-3. **Aspose.Email có thể xử lý nhiều định dạng tệp không?**
-   Có, nó hỗ trợ nhiều định dạng email và lưu trữ khác nhau, bao gồm EML, MSG và PST.
+**Làm thế nào để quản lý các tập tin PST lớn một cách hiệu quả?**  
+Lưu trữ thường xuyên các tác vụ cũ, tối ưu hóa cấu trúc thư mục và theo dõi mức sử dụng bộ nhớ.
 
-4. **Có giới hạn số lượng tác vụ trong PST không?**
-   Giới hạn phụ thuộc vào tài nguyên hệ thống của bạn; quản lý dữ liệu lớn một cách hiệu quả là điều quan trọng.
+**Aspose.Email có thể xử lý nhiều định dạng tệp không?**  
+Có, nó hỗ trợ nhiều định dạng email và lưu trữ khác nhau, bao gồm EML, MSG và PST.
 
-5. **Những lỗi thường gặp khi thiết lập thuộc tính tác vụ là gì?**
-   Các vấn đề thường gặp bao gồm định dạng ngày tháng không chính xác hoặc giá trị null cho các trường bắt buộc.
+**Có giới hạn số lượng tác vụ trong PST không?**  
+Giới hạn phụ thuộc vào tài nguyên hệ thống của bạn; quản lý dữ liệu lớn một cách hiệu quả là điều quan trọng.
+
+**Những lỗi thường gặp khi thiết lập thuộc tính tác vụ là gì?**  
+Các vấn đề thường gặp bao gồm định dạng ngày tháng không chính xác hoặc giá trị null cho các trường bắt buộc.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)

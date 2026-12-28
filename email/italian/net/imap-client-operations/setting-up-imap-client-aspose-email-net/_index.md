@@ -145,16 +145,21 @@ Ottimizza le prestazioni della tua applicazione:
 In questa guida abbiamo illustrato come configurare un client IMAP e recuperare le intestazioni ListUnsubscribe utilizzando Aspose.Email per .NET. Seguendo questi passaggi, puoi migliorare le capacità di gestione della posta elettronica della tua applicazione in modo efficiente e sicuro. Ti invitiamo a esplorare ulteriori funzionalità offerte da Aspose.Email per sfruttarne appieno il potenziale nei tuoi progetti.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, è disponibile una prova gratuita. Per un accesso più esteso, si consiglia di acquistare una licenza temporanea o completa.
-2. **Quali protocolli di crittografia supporta Aspose.Email?**
-   - Supporta i protocolli di crittografia TLS e SSL per garantire comunicazioni e-mail sicure.
-3. **È possibile gestire più caselle di posta con Aspose.Email?**
-   - Sì, puoi gestire più cassette postali inizializzandone di separate `ImapClient` istanze per ogni casella di posta.
-4. **Come posso risolvere i problemi di connessione?**
-   - Verifica i dettagli del server e le impostazioni di rete. Consulta la documentazione o i forum di supporto se i problemi persistono.
-5. **Quali sono le best practice per l'utilizzo di Aspose.Email in ambienti di produzione?**
-   - Implementare la gestione degli errori, ottimizzare l'utilizzo delle risorse e rispettare le linee guida sulla sicurezza.
+
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, è disponibile una prova gratuita. Per un accesso più esteso, si consiglia di acquistare una licenza temporanea o completa.
+
+**Quali protocolli di crittografia supporta Aspose.Email?**  
+Supporta i protocolli di crittografia TLS e SSL per garantire comunicazioni e-mail sicure.
+
+**È possibile gestire più caselle di posta con Aspose.Email?**  
+Sì, puoi gestire più cassette postali inizializzandone di separate `ImapClient` istanze per ogni casella di posta.
+
+**Come posso risolvere i problemi di connessione?**  
+Verifica i dettagli del server e le impostazioni di rete. Consulta la documentazione o i forum di supporto se i problemi persistono.
+
+**Quali sono le best practice per l'utilizzo di Aspose.Email in ambienti di produzione?**  
+Implementare la gestione degli errori, ottimizzare l'utilizzo delle risorse e rispettare le linee guida sulla sicurezza.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)

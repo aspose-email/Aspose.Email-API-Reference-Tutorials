@@ -154,17 +154,21 @@ Sonraki adımlar olarak, Aspose.Email for .NET'in e-posta gönderme veya ekleri 
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET kullanmanın faydaları nelerdir?**
-   - Güçlü e-posta yönetimi yetenekleri sağlar.
-   - EWS ile kusursuz bir şekilde entegre olur ve Exchange posta kutuları üzerinde kapsamlı kontrol sunar.
-2. **Bu kütüphaneyi Outlook 365 için kullanabilir miyim?**
-   - Evet, Aspose.Email, Outlook 365 de dahil olmak üzere çeşitli Outlook sürümlerine bağlanmayı destekler.
-3. **Aspose.Email .NET için sistem gereksinimleri nelerdir?**
-   - .NET Framework veya .NET Core'u destekleyen her türlü ortamla uyumludur.
-4. **EWS istemci bağlantılarını kurarken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizin ve etki alanınızın doğru şekilde yapılandırıldığından emin olun ve Exchange sunucunuza ağ erişimini doğrulayın.
-5. **Çok iş parçacıklı e-posta işleme desteği var mı?**
-   - Evet, Aspose.Email asenkron işlemleri destekleyerek birden fazla e-posta görevinin aynı anda verimli bir şekilde işlenmesine olanak tanır.
+**Aspose.Email for .NET kullanmanın faydaları nelerdir?**  
+Güçlü e-posta yönetimi yetenekleri sağlar.
+- EWS ile kusursuz bir şekilde entegre olur ve Exchange posta kutuları üzerinde kapsamlı kontrol sunar.
+
+**Bu kütüphaneyi Outlook 365 için kullanabilir miyim?**  
+Evet, Aspose.Email, Outlook 365 de dahil olmak üzere çeşitli Outlook sürümlerine bağlanmayı destekler.
+
+**Aspose.Email .NET için sistem gereksinimleri nelerdir?**  
+.NET Framework veya .NET Core'u destekleyen her türlü ortamla uyumludur.
+
+**EWS istemci bağlantılarını kurarken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin ve etki alanınızın doğru şekilde yapılandırıldığından emin olun ve Exchange sunucunuza ağ erişimini doğrulayın.
+
+**Çok iş parçacıklı e-posta işleme desteği var mı?**  
+Evet, Aspose.Email asenkron işlemleri destekleyerek birden fazla e-posta görevinin aynı anda verimli bir şekilde işlenmesine olanak tanır.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)

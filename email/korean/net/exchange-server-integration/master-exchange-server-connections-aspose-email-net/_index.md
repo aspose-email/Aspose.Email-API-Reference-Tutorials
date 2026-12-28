@@ -132,20 +132,21 @@ Aspose.Email을 사용하는 동안 성능을 최적화하려면:
 구현할 준비가 되셨나요? [Aspose.Email 다운로드](https://releases.aspose.com/email/net/) 오늘부터 애플리케이션을 강화해보세요!
 
 ## FAQ 섹션
-1. **Exchange Online(Office 365)에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 온-프레미스 Exchange 서버와 Office 365를 모두 지원합니다.
 
-2. **Exchange 서버에 연결할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 자격 증명에 올바른 권한이 있는지 확인하세요. 사서함 URI가 정확한지 확인하세요.
+**Exchange Online(Office 365)에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 온-프레미스 Exchange 서버와 Office 365를 모두 지원합니다.
 
-3. **Aspose.Email for .NET을 사용하여 한 번에 처리할 수 있는 이메일 수에 제한이 있습니까?**
-   - 확실한 제한은 없지만, 대량의 작업을 일괄적으로 처리하면 성능과 안정성이 향상됩니다.
+**Exchange 서버에 연결할 때 흔히 발생하는 문제는 무엇입니까?**  
+자격 증명에 올바른 권한이 있는지 확인하세요. 사서함 URI가 정확한지 확인하세요.
 
-4. **Aspose.Email을 사용할 때 예외를 어떻게 처리하나요?**
-   - 연결이나 삭제 작업과 같은 작업 중에 발생할 수 있는 오류를 관리하려면 try-catch 블록을 사용합니다.
+**Aspose.Email for .NET을 사용하여 한 번에 처리할 수 있는 이메일 수에 제한이 있습니까?**  
+확실한 제한은 없지만, 대량의 작업을 일괄적으로 처리하면 성능과 안정성이 향상됩니다.
 
-5. **Aspose.Email for .NET에서 처리하는 이메일 형식을 사용자 정의할 수 있나요?**
-   - 네, EML, MSG 등 다양한 형식을 지원하므로 필요에 따라 사용자 정의가 가능합니다.
+**Aspose.Email을 사용할 때 예외를 어떻게 처리하나요?**  
+연결이나 삭제 작업과 같은 작업 중에 발생할 수 있는 오류를 관리하려면 try-catch 블록을 사용합니다.
+
+**Aspose.Email for .NET에서 처리하는 이메일 형식을 사용자 정의할 수 있나요?**  
+네, EML, MSG 등 다양한 형식을 지원하므로 필요에 따라 사용자 정의가 가능합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)

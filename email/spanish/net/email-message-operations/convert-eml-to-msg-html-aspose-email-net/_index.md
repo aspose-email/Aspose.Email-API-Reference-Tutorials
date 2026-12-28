@@ -108,20 +108,21 @@ En esta guía, aprendió a convertir archivos EML a formato MSG con cuerpo HTML 
 Para explorar más a fondo, considere profundizar en otras características de Aspose.Email o integrarlo con sus sistemas existentes.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cuál es la diferencia entre los formatos EML y MSG?**
-- **A:** Los archivos EML normalmente se utilizan para mensajes de correo electrónico individuales, mientras que el formato MSG es específico de Microsoft Outlook e incluye metadatos adicionales.
 
-**P2: ¿Cómo puedo garantizar que se conserve el formato HTML durante la conversión?**
-- **A:** Colocar `ForcedRtfBodyForAppointment` a falso en tu `MapiConversionOptions`.
+**¿Cuál es la diferencia entre los formatos EML y MSG?**  
+Los archivos EML normalmente se utilizan para mensajes de correo electrónico individuales, mientras que el formato MSG es específico de Microsoft Outlook e incluye metadatos adicionales.
 
-**P3: ¿Puede Aspose.Email manejar archivos adjuntos durante la conversión de EML a MSG?**
-- **A:** Sí, admite la conversión de archivos adjuntos de correo electrónico sin problemas.
+**¿Cómo puedo garantizar que se conserve el formato HTML durante la conversión?**  
+Colocar `ForcedRtfBodyForAppointment` a falso en tu `MapiConversionOptions`.
 
-**P4: ¿Qué pasa si mis correos electrónicos convertidos aparecen dañados?**
-- **A:** Verifique que esté utilizando las rutas de archivo correctas y que haya configurado sus opciones correctamente.
+**¿Puede Aspose.Email manejar archivos adjuntos durante la conversión de EML a MSG?**  
+Sí, admite la conversión de archivos adjuntos de correo electrónico sin problemas.
 
-**Q5: ¿Cómo puedo obtener una licencia temporal para Aspose.Email?**
-- **A:** Visita el [Licencia temporal](https://purchase.aspose.com/temporary-license/) Pagina para solicitar uno.
+**¿Qué pasa si mis correos electrónicos convertidos aparecen dañados?**  
+Verifique que esté utilizando las rutas de archivo correctas y que haya configurado sus opciones correctamente.
+
+**¿Cómo puedo obtener una licencia temporal para Aspose.Email?**  
+Visita el [Licencia temporal](https://purchase.aspose.com/temporary-license/) Pagina para solicitar uno.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)

@@ -137,16 +137,22 @@ En este tutorial, exploramos cómo crear y administrar archivos MSG de Outlook c
 - Explore otras capacidades de Aspose.Email para una mayor automatización.
 ¿Listo para actuar? ¡Empieza a implementar lo aprendido hoy mismo!
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Email para Java usando Maven?**
-   - Agregue el fragmento de dependencia proporcionado anteriormente en su `pom.xml`.
-2. **¿Qué es la compresión corporal en archivos MSG y por qué utilizarla?**
-   - La compresión del cuerpo reduce el tamaño del archivo al comprimir el contenido RTF, lo que hace que el almacenamiento sea más eficiente.
-3. **¿Puedo convertir cualquier mensaje de Outlook al formato MIME?**
-   - Sí, Aspose.Email admite la conversión de mensajes de Outlook a MIME para una compatibilidad más amplia.
-4. **¿Qué pasa si mi licencia expira durante el desarrollo?**
-   - Utilice una licencia temporal para evitar interrupciones en su proceso de desarrollo.
-5. **¿Dónde puedo encontrar documentación más detallada?**
-   - Visita [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/) para guías completas y referencias API.
+
+**¿Cómo instalo Aspose.Email para Java usando Maven?**  
+Agregue el fragmento de dependencia proporcionado anteriormente en su `pom.xml`.
+
+**¿Qué es la compresión corporal en archivos MSG y por qué utilizarla?**  
+La compresión del cuerpo reduce el tamaño del archivo al comprimir el contenido RTF, lo que hace que el almacenamiento sea más eficiente.
+
+**¿Puedo convertir cualquier mensaje de Outlook al formato MIME?**  
+Sí, Aspose.Email admite la conversión de mensajes de Outlook a MIME para una compatibilidad más amplia.
+
+**¿Qué pasa si mi licencia expira durante el desarrollo?**  
+Utilice una licencia temporal para evitar interrupciones en su proceso de desarrollo.
+
+**¿Dónde puedo encontrar documentación más detallada?**  
+Visita [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/) para guías completas y referencias API.
+
 ## Recursos
 - **Documentación:** [Referencia de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)
 - **Descargar Aspose.Correo electrónico:** [Lanzamientos de Aspose](https://releases.aspose.com/email/java/)

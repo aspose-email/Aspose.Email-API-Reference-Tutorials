@@ -167,11 +167,15 @@ Dans ce tutoriel, nous avons exploré comment implémenter Google OAuth dans .NE
 Plongez plus profondément en visitant le [Documentation Aspose](https://reference.aspose.com/email/net/) pour exploiter davantage de possibilités et de fonctionnalités avancées. Essayez d'intégrer ces solutions à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque qui simplifie la gestion des e-mails dans les applications .NET, offrant une intégration transparente avec divers protocoles et services de messagerie.
-2. **Comment gérer les jetons d’accès expirés ?**
-   - Utilisez le jeton d’actualisation pour obtenir de nouveaux jetons d’accès sans nécessiter une réauthentification de l’utilisateur.
-3. **Cette configuration peut-elle être utilisée pour des comptes non Gmail ?**
-   - Oui, mais vous devez garantir la compatibilité en configurant les informations d’identification OAuth de manière appropriée pour les autres fournisseurs de messagerie.
-4. **Quels sont les problèmes courants avec Google OAuth dans .NET ?**
-   - Les défis courants incluent une configuration client incorrecte et la gestion de l’expiration des jetons.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque qui simplifie la gestion des e-mails dans les applications .NET, offrant une intégration transparente avec divers protocoles et services de messagerie.
+
+**Comment gérer les jetons d’accès expirés ?**  
+Utilisez le jeton d’actualisation pour obtenir de nouveaux jetons d’accès sans nécessiter une réauthentification de l’utilisateur.
+
+**Cette configuration peut-elle être utilisée pour des comptes non Gmail ?**  
+Oui, mais vous devez garantir la compatibilité en configurant les informations d’identification OAuth de manière appropriée pour les autres fournisseurs de messagerie.
+
+**Quels sont les problèmes courants avec Google OAuth dans .NET ?**  
+Les défis courants incluent une configuration client incorrecte et la gestion de l’expiration des jetons.

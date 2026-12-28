@@ -141,20 +141,20 @@ I prossimi passi prevedono l'esplorazione di ulteriori funzionalità di Aspose.E
 
 ## Sezione FAQ
 
-**D1: Come posso gestire i file mbox di grandi dimensioni?**
-- Utilizzare tecniche di impaginazione per elaborare le email in blocchi anziché caricare l'intero file in una volta sola.
+**D1: Come posso gestire i file mbox di grandi dimensioni?**  
+Utilizzare tecniche di impaginazione per elaborare le email in blocchi anziché caricare l'intero file in una volta sola.
 
-**D2: Posso integrarlo con altri client di posta elettronica oltre a Thunderbird?**
-- Sì, Aspose.Email supporta vari formati di archiviazione e client, il che lo rende estremamente versatile.
+**D2: Posso integrarlo con altri client di posta elettronica oltre a Thunderbird?**  
+Sì, Aspose.Email supporta vari formati di archiviazione e client, il che lo rende estremamente versatile.
 
-**D3: Cosa devo fare se il mio file mbox è danneggiato?**
-- Utilizzare le funzionalità di riparazione di Aspose.Email per tentare di recuperare il file mbox.
+**D3: Cosa devo fare se il mio file mbox è danneggiato?**  
+Utilizzare le funzionalità di riparazione di Aspose.Email per tentare di recuperare il file mbox.
 
-**D4: Esiste un limite al numero di email che è possibile scrivere in una volta?**
-- Non esiste un limite specifico, ma bisogna considerare l'impatto sulle prestazioni quando si scrivono grandi volumi contemporaneamente.
+**D4: Esiste un limite al numero di email che è possibile scrivere in una volta?**  
+Non esiste un limite specifico, ma bisogna considerare l'impatto sulle prestazioni quando si scrivono grandi volumi contemporaneamente.
 
-**D5: Come posso garantire la sicurezza dei thread durante la scrittura delle email?**
-- Utilizzare meccanismi di sincronizzazione come i blocchi per gestire l'accesso simultaneo al file mbox.
+**D5: Come posso garantire la sicurezza dei thread durante la scrittura delle email?**  
+Utilizzare meccanismi di sincronizzazione come i blocchi per gestire l'accesso simultaneo al file mbox.
 
 ## Risorse
 

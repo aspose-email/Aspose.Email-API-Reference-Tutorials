@@ -190,9 +190,11 @@ Mengapa tidak mencobanya? Menerapkan solusi ini dapat meningkatkan cara Anda men
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani email besar secara efisien dengan Aspose.Email?**
-   - Memanfaatkan API streaming untuk memproses lampiran tanpa memuat seluruh file ke dalam memori.
-2. **Bisakah saya membaca properti dari beberapa lampiran secara bersamaan?**
-   - Ya, ulangi koleksi lampiran dan terapkan logika ekstraksi properti yang serupa untuk setiap item.
-3. **Bagaimana jika aplikasi saya perlu menangani email dalam format selain MSG atau EML?**
-   - Aspose.Email mendukung berbagai format email; lihat [Dokumentasi Aspose](https://docs.aspose.com/email/java/) untuk rinciannya.
+**Bagaimana cara menangani email besar secara efisien dengan Aspose.Email?**  
+Memanfaatkan API streaming untuk memproses lampiran tanpa memuat seluruh file ke dalam memori.
+
+**Bisakah saya membaca properti dari beberapa lampiran secara bersamaan?**  
+Ya, ulangi koleksi lampiran dan terapkan logika ekstraksi properti yang serupa untuk setiap item.
+
+**Bagaimana jika aplikasi saya perlu menangani email dalam format selain MSG atau EML?**  
+Aspose.Email mendukung berbagai format email; lihat [Dokumentasi Aspose](https://docs.aspose.com/email/java/) untuk rinciannya.

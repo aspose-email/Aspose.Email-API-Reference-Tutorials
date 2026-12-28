@@ -139,20 +139,21 @@ Para mayor exploración:
 Si te ha gustado esta guía, ¡no dudes en compartirla con tus compañeros a quienes les pueda resultar útil!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para Java?**
-   - Una biblioteca completa para la gestión de correo electrónico en aplicaciones Java, compatible con varios protocolos como POP3, IMAP y SMTP.
 
-2. **¿Cómo manejo los errores de autenticación con Aspose.Email?**
-   - Asegúrese de que las credenciales proporcionadas sean correctas y que su cuenta tenga permiso para acceder al servidor.
+**¿Qué es Aspose.Email para Java?**  
+Una biblioteca completa para la gestión de correo electrónico en aplicaciones Java, compatible con varios protocolos como POP3, IMAP y SMTP.
 
-3. **¿Puedo utilizar Aspose.Email sin una licencia?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita para evaluar sus capacidades.
+**¿Cómo manejo los errores de autenticación con Aspose.Email?**  
+Asegúrese de que las credenciales proporcionadas sean correctas y que su cuenta tenga permiso para acceder al servidor.
 
-4. **¿Hay soporte para otros protocolos de correo electrónico en Aspose.Email?**
-   - ¡Por supuesto! Además de POP3, es compatible con IMAP y SMTP.
+**¿Puedo utilizar Aspose.Email sin una licencia?**  
+Sí, puedes comenzar con una licencia de prueba gratuita para evaluar sus capacidades.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email en Java?**
-   - Explora el [Página de ejemplos de Aspose](https://reference.aspose.com/email/java/) para una variedad de casos de uso y fragmentos de código.
+**¿Hay soporte para otros protocolos de correo electrónico en Aspose.Email?**  
+¡Por supuesto! Además de POP3, es compatible con IMAP y SMTP.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email en Java?**  
+Explora el [Página de ejemplos de Aspose](https://reference.aspose.com/email/java/) para una variedad de casos de uso y fragmentos de código.
 
 ## Recursos
 - **Documentación:** [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/)

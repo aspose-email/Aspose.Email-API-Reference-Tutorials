@@ -177,20 +177,20 @@ Pronti a implementare queste soluzioni? Esplorate subito la libreria Aspose.Emai
 
 ## Sezione FAQ
 
-1. **Che cos'è un allegato MAPI?**
-   - Un allegato MAPI è una parte di un messaggio di posta elettronica che può contenere vari tipi di dati, tra cui messaggi o documenti incorporati.
-  
-2. **Come posso gestire in modo efficiente un gran numero di email con Aspose.Email?**
-   - Utilizzare tecniche di elaborazione batch e ottimizzare la gestione dei file per amministrare le risorse in modo efficace.
+**Che cos'è un allegato MAPI?**  
+Un allegato MAPI è una parte di un messaggio di posta elettronica che può contenere vari tipi di dati, tra cui messaggi o documenti incorporati.
 
-3. **Posso leggere allegati non incorporati utilizzando Aspose.Email?**
-   - Sì, Aspose.Email supporta la lettura di tutti i tipi di allegati nei messaggi MAPI.
-  
-4. **Quali sono le limitazioni di una licenza di prova gratuita per Aspose.Email?**
-   - La prova gratuita potrebbe imporre limiti di utilizzo alle chiamate API e alle funzionalità accessibili durante tale periodo.
+**Come posso gestire in modo efficiente un gran numero di email con Aspose.Email?**  
+Utilizzare tecniche di elaborazione batch e ottimizzare la gestione dei file per amministrare le risorse in modo efficace.
 
-5. **Come posso integrare Aspose.Email con altri sistemi?**
-   - Utilizza le solide API .NET di Aspose per creare integrazioni con sistemi di elaborazione e-mail, CRM o gestione dati esistenti.
+**Posso leggere allegati non incorporati utilizzando Aspose.Email?**  
+Sì, Aspose.Email supporta la lettura di tutti i tipi di allegati nei messaggi MAPI.
+
+**Quali sono le limitazioni di una licenza di prova gratuita per Aspose.Email?**  
+La prova gratuita potrebbe imporre limiti di utilizzo alle chiamate API e alle funzionalità accessibili durante tale periodo.
+
+**Come posso integrare Aspose.Email con altri sistemi?**  
+Utilizza le solide API .NET di Aspose per creare integrazioni con sistemi di elaborazione e-mail, CRM o gestione dati esistenti.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

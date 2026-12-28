@@ -132,17 +132,22 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 嘗試在您的下一個專案中實施這些解決方案！
 
 ## 常見問題部分
-1. **如何解決 Aspose.Email 的連線問題？**
-   - 確保伺服器 URL 和憑證正確。
-   - 檢查與 Exchange 伺服器的網路連線。
-2. **Aspose.Email 能有效處理大型信箱嗎？**
-   - 是的，透過使用分頁和過濾技術來有效地管理資料負載。
-3. **是否可以將 Aspose.Email 與非 Exchange 伺服器一起使用？**
-   - 主要為 Exchange 伺服器設計；但是，探索其他伺服器類型的替代 API。
-4. **Aspose.Email 的授權費用是多少？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解詳細的價格和選項。
-5. **我如何為 Aspose 的社群支援論壇做出貢獻？**
-   - 分享您的見解或尋求協助 [Aspose 論壇](https://forum。aspose.com/c/email/10).
+
+**如何解決 Aspose.Email 的連線問題？**  
+確保伺服器 URL 和憑證正確。
+- 檢查與 Exchange 伺服器的網路連線。
+
+**Aspose.Email 能有效處理大型信箱嗎？**  
+是的，透過使用分頁和過濾技術來有效地管理資料負載。
+
+**是否可以將 Aspose.Email 與非 Exchange 伺服器一起使用？**  
+主要為 Exchange 伺服器設計；但是，探索其他伺服器類型的替代 API。
+
+**Aspose.Email 的授權費用是多少？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解詳細的價格和選項。
+
+**我如何為 Aspose 的社群支援論壇做出貢獻？**  
+分享您的見解或尋求協助 [Aspose 論壇](https://forum。aspose.com/c/email/10).
 
 ## 資源
 - **文件:** 探索深入指南 [Aspose 文檔](https://reference.aspose.com/email/net/)

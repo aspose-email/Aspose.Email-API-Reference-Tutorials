@@ -188,20 +188,20 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till en IMAP-s
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera autentiseringsfel med IMAP?**
-   - Se till att dina inloggningsuppgifter är korrekta och att inställningarna för tvåfaktorsautentisering är korrekt konfigurerade på ditt e-postkonto.
+**Vilket är det bästa sättet att hantera autentiseringsfel med IMAP?**  
+Se till att dina inloggningsuppgifter är korrekta och att inställningarna för tvåfaktorsautentisering är korrekt konfigurerade på ditt e-postkonto.
 
-2. **Hur kan jag optimera säkerhetskopieringsprestanda för stora postlådor?**
-   - Använd fleranslutningsläge, justera batchstorlekar om tillämpligt och beakta begränsningar i nätverksbandbredden.
+**Hur kan jag optimera säkerhetskopieringsprestanda för stora postlådor?**  
+Använd fleranslutningsläge, justera batchstorlekar om tillämpligt och beakta begränsningar i nätverksbandbredden.
 
-3. **Kan Aspose.Email hantera olika IMAP-serverkonfigurationer?**
-   - Ja, den stöder olika säkerhetsalternativ och anslutningsinställningar för att tillgodose olika serverkrav.
+**Kan Aspose.Email hantera olika IMAP-serverkonfigurationer?**  
+Ja, den stöder olika säkerhetsalternativ och anslutningsinställningar för att tillgodose olika serverkrav.
 
-4. **Är det möjligt att säkerhetskopiera e-postmeddelanden från flera konton samtidigt?**
-   - Även om det inte direkt stöds i en enda operation, kan du implementera parallell bearbetning för varje konto med hjälp av flertrådningstekniker.
+**Är det möjligt att säkerhetskopiera e-postmeddelanden från flera konton samtidigt?**  
+Även om det inte direkt stöds i en enda operation, kan du implementera parallell bearbetning för varje konto med hjälp av flertrådningstekniker.
 
-5. **Vad ska jag göra om säkerhetskopieringsprocessen misslyckas halvvägs?**
-   - Granska felloggar för specifika problem och se till att det finns tillräckligt med diskutrymme för att generera PST-filen.
+**Vad ska jag göra om säkerhetskopieringsprocessen misslyckas halvvägs?**  
+Granska felloggar för specifika problem och se till att det finns tillräckligt med diskutrymme för att generera PST-filen.
 
 ## Resurser
 

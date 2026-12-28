@@ -109,16 +109,22 @@ I den här handledningen har du lärt dig hur du skapar Outlook MSG-filer med RT
 Som nästa steg, utforska ytterligare funktioner i Aspose.Email, till exempel att läsa och modifiera befintliga MSG-filer eller integrera med andra system som SharePoint eller databaser.
 Försök att implementera den här lösningen i dina projekt för att effektivisera e-posthanteringsprocesserna!
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Email gratis?**
-   - Ja, du kan ladda ner en tillfällig licens för att utforska alla funktioner utan begränsningar.
-2. **Hur hanterar jag bilagor när jag skapar MSG-filer?**
-   - Använd `Attachments` egendom av `MailMessage` att lägga till nödvändiga bilagor innan du konverterar den till `MapiMessage`.
-3. **Är Aspose.Email kompatibelt med .NET Core och .NET 5/6?**
-   - Ja, Aspose.Email är helt kompatibel med moderna .NET-versioner.
-4. **Vilka är filstorleksbegränsningarna för MSG-filer?**
-   - MSG-filer kan vara ganska stora, men praktiska begränsningar beror på e-postmeddelandets innehåll och bilagor.
-5. **Kan jag konvertera MSG-filer tillbaka till HTML?**
-   - Ja, du kan använda Aspose.Emails metoder för att läsa MSG-filer och extrahera deras HTML-innehåll.
+
+**Kan jag använda Aspose.Email gratis?**  
+Ja, du kan ladda ner en tillfällig licens för att utforska alla funktioner utan begränsningar.
+
+**Hur hanterar jag bilagor när jag skapar MSG-filer?**  
+Använd `Attachments` egendom av `MailMessage` att lägga till nödvändiga bilagor innan du konverterar den till `MapiMessage`.
+
+**Är Aspose.Email kompatibelt med .NET Core och .NET 5/6?**  
+Ja, Aspose.Email är helt kompatibel med moderna .NET-versioner.
+
+**Vilka är filstorleksbegränsningarna för MSG-filer?**  
+MSG-filer kan vara ganska stora, men praktiska begränsningar beror på e-postmeddelandets innehåll och bilagor.
+
+**Kan jag konvertera MSG-filer tillbaka till HTML?**  
+Ja, du kan använda Aspose.Emails metoder för att läsa MSG-filer och extrahera deras HTML-innehåll.
+
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
 - [Ladda ner Aspose.Email för .NET](https://releases.aspose.com/email/net/)

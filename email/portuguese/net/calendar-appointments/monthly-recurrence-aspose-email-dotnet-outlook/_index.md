@@ -168,16 +168,21 @@ Abordamos como configurar padrões de recorrência mensal para tarefas do Outloo
 Explore recursos adicionais do Aspose.Email ou experimente diferentes regras de recorrência para adaptar ainda mais a solução às suas necessidades.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca abrangente usada para processamento de e-mail em aplicativos .NET.
-2. **Como configuro uma versão de teste do Aspose.Email?**
-   - Visita [Página de teste gratuito do Aspose](https://releases.aspose.com/email/net/) para começar a testar todos os recursos sem limitações.
-3. **Posso personalizar padrões de recorrência além dos intervalos mensais?**
-   - Sim, o Aspose.Email suporta várias regras de recorrência, incluindo padrões diários, semanais e anuais.
-4. **E se minhas tarefas precisarem de ajustes após configurar uma recorrência?**
-   - Você pode modificar os detalhes da tarefa diretamente no Outlook ou ajustar a lógica do código para refletir as alterações no seu agendamento.
-5. **Como o Aspose.Email lida com diferentes fusos horários?**
-   - Ele permite que você especifique compensações de fuso horário local, garantindo que suas tarefas estejam alinhadas com as configurações regionais.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca abrangente usada para processamento de e-mail em aplicativos .NET.
+
+**Como configuro uma versão de teste do Aspose.Email?**  
+Visita [Página de teste gratuito do Aspose](https://releases.aspose.com/email/net/) para começar a testar todos os recursos sem limitações.
+
+**Posso personalizar padrões de recorrência além dos intervalos mensais?**  
+Sim, o Aspose.Email suporta várias regras de recorrência, incluindo padrões diários, semanais e anuais.
+
+**E se minhas tarefas precisarem de ajustes após configurar uma recorrência?**  
+Você pode modificar os detalhes da tarefa diretamente no Outlook ou ajustar a lógica do código para refletir as alterações no seu agendamento.
+
+**Como o Aspose.Email lida com diferentes fusos horários?**  
+Ele permite que você especifique compensações de fuso horário local, garantindo que suas tarefas estejam alinhadas com as configurações regionais.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)

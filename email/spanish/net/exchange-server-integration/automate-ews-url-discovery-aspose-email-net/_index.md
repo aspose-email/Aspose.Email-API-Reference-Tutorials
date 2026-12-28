@@ -143,17 +143,20 @@ Los próximos pasos podrían incluir explorar otras características de la bibli
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una URL EWS?**
-   - Es un localizador uniforme de recursos (URL) que se utiliza para conectar aplicaciones a servidores Microsoft Exchange a través de servicios web de Exchange.
-   
-2. **¿Cómo mejora Autodiscover la gestión del correo electrónico?**
-   - Automatiza la recuperación de detalles de conexión del servidor, minimizando la configuración manual y los errores.
-3. **¿Puedo utilizar Aspose.Email para varias cuentas simultáneamente?**
-   - Sí, puedes inicializar instancias separadas de `AutodiscoverService` para diferentes cuentas.
-4. **¿Qué pasa si mis credenciales de red son incorrectas?**
-   - Asegúrese de que su dirección de correo electrónico y contraseña sean correctas y que tengan los permisos necesarios para acceder a los servicios de Exchange.
-5. **¿Hay alguna manera de manejar excepciones durante el descubrimiento automático?**
-   - Implemente bloques try-catch alrededor de su lógica de descubrimiento automático para manejar posibles excepciones con elegancia.
+**¿Qué es una URL EWS?**  
+Es un localizador uniforme de recursos (URL) que se utiliza para conectar aplicaciones a servidores Microsoft Exchange a través de servicios web de Exchange.
+
+**¿Cómo mejora Autodiscover la gestión del correo electrónico?**  
+Automatiza la recuperación de detalles de conexión del servidor, minimizando la configuración manual y los errores.
+
+**¿Puedo utilizar Aspose.Email para varias cuentas simultáneamente?**  
+Sí, puedes inicializar instancias separadas de `AutodiscoverService` para diferentes cuentas.
+
+**¿Qué pasa si mis credenciales de red son incorrectas?**  
+Asegúrese de que su dirección de correo electrónico y contraseña sean correctas y que tengan los permisos necesarios para acceder a los servicios de Exchange.
+
+**¿Hay alguna manera de manejar excepciones durante el descubrimiento automático?**  
+Implemente bloques try-catch alrededor de su lógica de descubrimiento automático para manejar posibles excepciones con elegancia.
 
 ## Recursos
 

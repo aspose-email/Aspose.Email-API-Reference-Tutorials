@@ -166,16 +166,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 Bước tiếp theo, hãy cân nhắc khám phá thêm các tính năng của thư viện Aspose.Email hoặc tích hợp nó với các hệ thống khác như CRM hoặc nền tảng bán vé. Nếu bạn đã sẵn sàng, tại sao không thử triển khai các giải pháp này vào dự án của mình?
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Email?**
-   - Thăm nom [Aspose phát hành](https://releases.aspose.com/email/java/) để tải xuống thư viện và bắt đầu dùng thử miễn phí.
-2. **Aspose.Email hỗ trợ những giao thức mã hóa nào?**
-   - Nó hỗ trợ TLS và SSLImplicit, cùng nhiều giao thức khác, đảm bảo liên lạc qua email an toàn.
-3. **Tôi có thể tích hợp Aspose.Email với các thư viện hoặc khung Java khác không?**
-   - Có, nó tích hợp liền mạch với các framework Java phổ biến như Spring Boot để phát triển ứng dụng mạnh mẽ.
-4. **Làm thế nào để tôi có thể khắc phục sự cố kết nối với máy khách IMAP?**
-   - Kiểm tra cài đặt mạng, xác minh thông tin chi tiết máy chủ và đảm bảo cấu hình SSL chính xác.
-5. **Một số trường hợp sử dụng phổ biến để tạo nhiều tin nhắn email theo chương trình là gì?**
-   - Thông báo hàng loạt, chiến dịch tiếp thị, tự động hóa hỗ trợ khách hàng và cá nhân hóa email dựa trên dữ liệu.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Email?**  
+Thăm nom [Aspose phát hành](https://releases.aspose.com/email/java/) để tải xuống thư viện và bắt đầu dùng thử miễn phí.
+
+**Aspose.Email hỗ trợ những giao thức mã hóa nào?**  
+Nó hỗ trợ TLS và SSLImplicit, cùng nhiều giao thức khác, đảm bảo liên lạc qua email an toàn.
+
+**Tôi có thể tích hợp Aspose.Email với các thư viện hoặc khung Java khác không?**  
+Có, nó tích hợp liền mạch với các framework Java phổ biến như Spring Boot để phát triển ứng dụng mạnh mẽ.
+
+**Làm thế nào để tôi có thể khắc phục sự cố kết nối với máy khách IMAP?**  
+Kiểm tra cài đặt mạng, xác minh thông tin chi tiết máy chủ và đảm bảo cấu hình SSL chính xác.
+
+**Một số trường hợp sử dụng phổ biến để tạo nhiều tin nhắn email theo chương trình là gì?**  
+Thông báo hàng loạt, chiến dịch tiếp thị, tự động hóa hỗ trợ khách hàng và cá nhân hóa email dựa trên dữ liệu.
 
 ## Tài nguyên
 Để được hỗ trợ thêm và biết thêm thông tin chi tiết:

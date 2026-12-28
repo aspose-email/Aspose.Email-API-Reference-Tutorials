@@ -177,20 +177,20 @@ Készen állsz a megoldások bevezetésére? Merülj el az Aspose.Email könyvt�
 
 ## GYIK szekció
 
-1. **Mi az a MAPI melléklet?**
-   - MAPI-melléklet egy e-mail üzenet része, amely különféle típusú adatokat tartalmazhat, beleértve a beágyazott üzeneteket vagy dokumentumokat.
-  
-2. **Hogyan kezelhetek nagyszámú e-mailt hatékonyan az Aspose.Email segítségével?**
-   - Kötegelt feldolgozási technikák használata és a fájlkezelés optimalizálása az erőforrások hatékony kezelése érdekében.
+**Mi az a MAPI melléklet?**  
+MAPI-melléklet egy e-mail üzenet része, amely különféle típusú adatokat tartalmazhat, beleértve a beágyazott üzeneteket vagy dokumentumokat.
 
-3. **Elolvashatom a nem beágyazott mellékleteket az Aspose.Email használatával?**
-   - Igen, az Aspose.Email támogatja a MAPI üzenetekben található összes melléklettípus olvasását.
-  
-4. **Milyen korlátozásai vannak az Aspose.Email ingyenes próbaverziójának?**
-   - Az ingyenes próbaverzió használati korlátozásokat szabhat az API-hívásokra és az adott időszakban elérhető funkciókra.
+**Hogyan kezelhetek nagyszámú e-mailt hatékonyan az Aspose.Email segítségével?**  
+Kötegelt feldolgozási technikák használata és a fájlkezelés optimalizálása az erőforrások hatékony kezelése érdekében.
 
-5. **Hogyan integrálhatom az Aspose.Emailt más rendszerekkel?**
-   - Használja az Aspose robusztus .NET API-jait integrációk kiépítéséhez a meglévő e-mail-feldolgozó, CRM vagy adatkezelő rendszerekkel.
+**Elolvashatom a nem beágyazott mellékleteket az Aspose.Email használatával?**  
+Igen, az Aspose.Email támogatja a MAPI üzenetekben található összes melléklettípus olvasását.
+
+**Milyen korlátozásai vannak az Aspose.Email ingyenes próbaverziójának?**  
+Az ingyenes próbaverzió használati korlátozásokat szabhat az API-hívásokra és az adott időszakban elérhető funkciókra.
+
+**Hogyan integrálhatom az Aspose.Emailt más rendszerekkel?**  
+Használja az Aspose robusztus .NET API-jait integrációk kiépítéséhez a meglévő e-mail-feldolgozó, CRM vagy adatkezelő rendszerekkel.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

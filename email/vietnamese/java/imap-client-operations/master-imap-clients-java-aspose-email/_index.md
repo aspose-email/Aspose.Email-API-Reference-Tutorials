@@ -193,11 +193,11 @@ Bạn đã sẵn sàng đưa tự động hóa email Java của mình lên một
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Email trong một dự án không phải Maven?**
-   Bạn có thể tải xuống thủ công các tệp JAR từ trang web Aspose và thêm chúng vào đường dẫn xây dựng của dự án.
+**Làm thế nào để thiết lập Aspose.Email trong một dự án không phải Maven?**  
+Bạn có thể tải xuống thủ công các tệp JAR từ trang web Aspose và thêm chúng vào đường dẫn xây dựng của dự án.
 
-2. **Nếu máy chủ IMAP của tôi sử dụng cổng khác với cổng 993 thì sao?**
-   Sửa đổi `setPort` phương pháp với số cổng thích hợp do nhà cung cấp dịch vụ email của bạn cung cấp.
+**Nếu máy chủ IMAP của tôi sử dụng cổng khác với cổng 993 thì sao?**  
+Sửa đổi `setPort` phương pháp với số cổng thích hợp do nhà cung cấp dịch vụ email của bạn cung cấp.
 
-3. **Tôi có thể sử dụng thiết lập này cho tài khoản Gmail không?**
-   Có, nhưng hãy đảm bảo rằng bạn bật tùy chọn "Cho phép ứng dụng kém an toàn" trong cài đặt tài khoản Google hoặc sử dụng xác thực OAuth 2.0.
+**Tôi có thể sử dụng thiết lập này cho tài khoản Gmail không?**  
+Có, nhưng hãy đảm bảo rằng bạn bật tùy chọn "Cho phép ứng dụng kém an toàn" trong cài đặt tài khoản Google hoặc sử dụng xác thực OAuth 2.0.

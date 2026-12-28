@@ -156,20 +156,20 @@ Wypróbuj to rozwiązanie już dziś, aby usprawnić proces zarządzania pocztą
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Email dla .NET?**
-   - Użyj interfejsu użytkownika .NET CLI, Menedżera pakietów lub Menedżera pakietów NuGet, jak opisano powyżej.
+**Jak zainstalować Aspose.Email dla .NET?**  
+Użyj interfejsu użytkownika .NET CLI, Menedżera pakietów lub Menedżera pakietów NuGet, jak opisano powyżej.
 
-2. **Do czego służą identyfikatory wiadomości MIME?**
-   - Umożliwiają one jednoznaczną identyfikację każdej wiadomości na serwerze IMAP, co jest przydatne przy przetwarzaniu poczty elektronicznej.
+**Do czego służą identyfikatory wiadomości MIME?**  
+Umożliwiają one jednoznaczną identyfikację każdej wiadomości na serwerze IMAP, co jest przydatne przy przetwarzaniu poczty elektronicznej.
 
-3. **Czy mogę używać Aspose.Email bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach ewaluacyjnych.
+**Czy mogę używać Aspose.Email bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach ewaluacyjnych.
 
-4. **Jakie są najczęstsze problemy przy tworzeniu listy identyfikatorów MIME?**
-   - Do najczęstszych problemów zaliczają się nieprawidłowe dane uwierzytelniające lub błędy sieciowe; upewnij się, że dane serwera są prawidłowe.
+**Jakie są najczęstsze problemy przy tworzeniu listy identyfikatorów MIME?**  
+Do najczęstszych problemów zaliczają się nieprawidłowe dane uwierzytelniające lub błędy sieciowe; upewnij się, że dane serwera są prawidłowe.
 
-5. **W jaki sposób Aspose.Email usprawnia zarządzanie pocztą e-mail w aplikacjach .NET?**
-   - Zapewnia solidne i wydajne narzędzia do obsługi wiadomości e-mail w ramach różnych protokołów, usprawniając zadania integracji i przetwarzania.
+**W jaki sposób Aspose.Email usprawnia zarządzanie pocztą e-mail w aplikacjach .NET?**  
+Zapewnia solidne i wydajne narzędzia do obsługi wiadomości e-mail w ramach różnych protokołów, usprawniając zadania integracji i przetwarzania.
 
 ## Zasoby
 

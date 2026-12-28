@@ -122,16 +122,20 @@ Utforska ytterligare funktioner i Aspose.Email för .NET för att utöka din app
 
 ## FAQ-sektion
 
-1. **Vad är en OFT-fil?**
-   - En Outlook-mallfil som används för att skapa standardiserade e-postmallar.
-2. **Kan jag ändra den inlästa mallen programmatiskt?**
-   - Ja, när den väl är laddad i en `MailMessage`, kan du redigera fält och egenskaper efter behov.
-3. **Hur hanterar jag fel när jag laddar mallar?**
-   - Använd try-catch-block för att hantera undantag relaterade till filåtkomst eller formatproblem.
-4. **Är Aspose.Email för .NET kompatibelt med alla Outlook-versioner?**
-   - Den stöder olika e-postformat, men kompatibiliteten kan variera beroende på de specifika funktioner som används i dina OFT-filer.
-5. **Var kan jag hitta fler resurser om Aspose.Email?**
-   - Besök deras [dokumentationssida](https://reference.aspose.com/email/net/) för omfattande guider och API-referenser.
+**Vad är en OFT-fil?**  
+En Outlook-mallfil som används för att skapa standardiserade e-postmallar.
+
+**Kan jag ändra den inlästa mallen programmatiskt?**  
+Ja, när den väl är laddad i en `MailMessage`, kan du redigera fält och egenskaper efter behov.
+
+**Hur hanterar jag fel när jag laddar mallar?**  
+Använd try-catch-block för att hantera undantag relaterade till filåtkomst eller formatproblem.
+
+**Är Aspose.Email för .NET kompatibelt med alla Outlook-versioner?**  
+Den stöder olika e-postformat, men kompatibiliteten kan variera beroende på de specifika funktioner som används i dina OFT-filer.
+
+**Var kan jag hitta fler resurser om Aspose.Email?**  
+Besök deras [dokumentationssida](https://reference.aspose.com/email/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 

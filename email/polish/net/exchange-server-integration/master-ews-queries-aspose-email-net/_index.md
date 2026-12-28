@@ -152,16 +152,21 @@ Opanowałeś już łączenie się z EWS i tworzenie złożonych zapytań przy u�
 - Zintegruj swoje rozwiązanie z większymi aplikacjami.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami uwierzytelniania?**
-   - Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy posiadasz niezbędne uprawnienia dostępu do EWS.
-2. **Czy mogę używać tego do dużych skrzynek pocztowych?**
-   - Tak, ale warto rozważyć optymalizację zapytań w celu zwiększenia wydajności.
-3. **Co zrobić, jeśli moje zapytanie nie zwróci żadnych wyników?**
-   - Sprawdź dokładnie swoje warunki i upewnij się, że odpowiadają one wiadomościom e-mail, których szukasz.
-4. **Jak zarządzać limitami szybkości interfejsu API?**
-   - Wdroż logikę ponawiania prób i przestrzegaj wytycznych dotyczących limitów szybkości udostępnianych przez firmę Microsoft.
-5. **Czy mogę używać Aspose.Email z innymi dostawcami poczty e-mail?**
-   - Tak, Aspose.Email obsługuje wiele protokołów poza EWS.
+
+**Jak radzić sobie z błędami uwierzytelniania?**  
+Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy posiadasz niezbędne uprawnienia dostępu do EWS.
+
+**Czy mogę używać tego do dużych skrzynek pocztowych?**  
+Tak, ale warto rozważyć optymalizację zapytań w celu zwiększenia wydajności.
+
+**Co zrobić, jeśli moje zapytanie nie zwróci żadnych wyników?**  
+Sprawdź dokładnie swoje warunki i upewnij się, że odpowiadają one wiadomościom e-mail, których szukasz.
+
+**Jak zarządzać limitami szybkości interfejsu API?**  
+Wdroż logikę ponawiania prób i przestrzegaj wytycznych dotyczących limitów szybkości udostępnianych przez firmę Microsoft.
+
+**Czy mogę używać Aspose.Email z innymi dostawcami poczty e-mail?**  
+Tak, Aspose.Email obsługuje wiele protokołów poza EWS.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email dla .NET](https://reference.aspose.com/email/net/)

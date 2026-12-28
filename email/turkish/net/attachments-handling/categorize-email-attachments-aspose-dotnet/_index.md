@@ -128,11 +128,21 @@ Tebrikler! Aspose.Email .NET kullanarak e-posta eklerini nasıl tanımlayacağı
 Daha fazla araştırma için Aspose.Email'in sunduğu diğer özellikleri daha derinlemesine incelemeyi veya yeteneklerini tam olarak kullanabilmek için diğer sistemlerle ek entegrasyon olanaklarını keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Satır içi ekler ile normal ekler arasındaki fark nedir?**  Satır içi ekler, e-posta gövdesinin içine gömülür (örneğin, HTML e-postalarındaki resimler), normal ekler ise e-postaya eklenen ayrı dosyalardır.
-2. **Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?** E-postaları gruplar halinde işlemeyi ve mümkün olduğunda eşzamansız işlemleri kullanmayı düşünün.
-3. **Aspose.Email MSG dışındaki e-posta formatlarıyla çalışabilir mi?** Evet, Aspose.Email EML, MBOX ve daha fazlası dahil olmak üzere çeşitli e-posta formatlarını destekler.
-4. **Mesajları yüklerken bir hatayla karşılaşırsam ne olur?** Dosya yollarının doğru olduğundan ve dosyalara erişmek için uygun izinlere sahip olduğunuzdan emin olun.
-5. **Büyük eklerle çalışırken bellek kullanımını nasıl optimize edebilirim?** Nesneleri uygun şekilde elden çıkarın ve büyük verileri işlerken akış tekniklerini kullanın.
+
+**Satır içi ekler ile normal ekler arasındaki fark nedir?**  
+Satır içi ekler, e-posta gövdesinin içine gömülür (örneğin, HTML e-postalarındaki resimler), normal ekler ise e-postaya eklenen ayrı dosyalardır.
+
+**Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+E-postaları gruplar halinde işlemeyi ve mümkün olduğunda eşzamansız işlemleri kullanmayı düşünün.
+
+**Aspose.Email MSG dışındaki e-posta formatlarıyla çalışabilir mi?**  
+Evet, Aspose.Email EML, MBOX ve daha fazlası dahil olmak üzere çeşitli e-posta formatlarını destekler.
+
+**Mesajları yüklerken bir hatayla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan ve dosyalara erişmek için uygun izinlere sahip olduğunuzdan emin olun.
+
+**Büyük eklerle çalışırken bellek kullanımını nasıl optimize edebilirim?**  
+Nesneleri uygun şekilde elden çıkarın ve büyük verileri işlerken akış tekniklerini kullanın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

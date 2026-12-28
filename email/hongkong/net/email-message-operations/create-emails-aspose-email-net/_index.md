@@ -181,20 +181,20 @@ Aspose.Email for .NET 提供多種應用程式：
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Email for .NET？**
-   - 使用 Visual Studio 中的 NuGet 套件管理器或 .NET CLI 命令 `dotnet add package Aspose。Email`.
+**如何安裝 Aspose.Email for .NET？**  
+使用 Visual Studio 中的 NuGet 套件管理器或 .NET CLI 命令 `dotnet add package Aspose。Email`.
 
-2. **我可以將電子郵件儲存為 EML 以外的格式嗎？**
-   - 是的，Aspose.Email 支援 MSG 和 MHTML 等。
+**我可以將電子郵件儲存為 EML 以外的格式嗎？**  
+是的，Aspose.Email 支援 MSG 和 MHTML 等。
 
-3. **什麼是 EML 檔案格式？**
-   - EML 是一種儲存電子郵件資訊的格式，大多數電子郵件用戶端都可以讀取。
+**什麼是 EML 檔案格式？**  
+EML 是一種儲存電子郵件資訊的格式，大多數電子郵件用戶端都可以讀取。
 
-4. **如何有效率地處理大量電子郵件？**
-   - 考慮批次和高效的記憶體管理實踐。
+**如何有效率地處理大量電子郵件？**  
+考慮批次和高效的記憶體管理實踐。
 
-5. **Aspose.Email 需要許可證費用嗎？**
-   - 提供免費試用版；還提供購買選項以獲得完整功能。
+**Aspose.Email 需要許可證費用嗎？**  
+提供免費試用版；還提供購買選項以獲得完整功能。
 
 ## 資源
 

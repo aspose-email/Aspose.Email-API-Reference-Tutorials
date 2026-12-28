@@ -190,9 +190,11 @@ Miért ne próbálná ki? Ennek a megoldásnak a megvalósítása jelentősen ja
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagyméretű e-maileket az Aspose.Email segítségével?**
-   - Használjon streamelési API-kat a mellékletek feldolgozásához anélkül, hogy teljes fájlokat kellene betölteni a memóriába.
-2. **Olvashatok tulajdonságokat több mellékletből egyszerre?**
-   - Igen, menj végig a mellékletgyűjteményen, és alkalmazz hasonló tulajdonságkinyerési logikát minden elemre.
-3. **Mi van akkor, ha az alkalmazásomnak nem MSG vagy EML formátumú e-maileket kell kezelnie?**
-   - Az Aspose.Email különféle e-mail formátumokat támogat; lásd: [Az Aspose dokumentációja](https://docs.aspose.com/email/java/) a részletekért.
+**Hogyan kezelhetem hatékonyan a nagyméretű e-maileket az Aspose.Email segítségével?**  
+Használjon streamelési API-kat a mellékletek feldolgozásához anélkül, hogy teljes fájlokat kellene betölteni a memóriába.
+
+**Olvashatok tulajdonságokat több mellékletből egyszerre?**  
+Igen, menj végig a mellékletgyűjteményen, és alkalmazz hasonló tulajdonságkinyerési logikát minden elemre.
+
+**Mi van akkor, ha az alkalmazásomnak nem MSG vagy EML formátumú e-maileket kell kezelnie?**  
+Az Aspose.Email különféle e-mail formátumokat támogat; lásd: [Az Aspose dokumentációja](https://docs.aspose.com/email/java/) a részletekért.

@@ -143,16 +143,21 @@ Poznaj więcej funkcji Aspose.Email, zagłębiając się w jego obszerną dokume
 Gotowy, aby to wypróbować? Wdróż to, czego nauczyłeś się dzisiaj, w projekcie testowym i odkryj możliwości!
 
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Email dla Java, jeśli nie używam Mavena?**
-   - Pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/email/java/) i dodaj go do ścieżki klas swojego projektu.
-2. **Czy mogę używać Aspose.Email for Java z innymi protokołami pocztowymi, takimi jak SMTP lub POP3?**
-   - Tak, Aspose.Email obsługuje wiele protokołów, w tym SMTP, POP3 i inne.
-3. **Jaki jest najlepszy sposób na efektywne radzenie sobie z dużą liczbą wiadomości e-mail?**
-   - Wykorzystaj paginację i zoptymalizuj parametry sortowania, aby efektywnie zarządzać wykorzystaniem pamięci.
-4. **Jak mogę zabezpieczyć proces odzyskiwania poczty e-mail?**
-   - Użyj szyfrowania SSL/TLS i upewnij się, że ustawienia zabezpieczeń w Twoim komputerze są aktualne. `ImapClient`.
-5. **Co zrobić, jeśli wystąpią problemy z wydajnością Aspose.Email dla Java?**
-   - Przejrzyj wykorzystanie zasobów, zoptymalizuj konfiguracje i skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/email/10) o wsparcie.
+
+**Jak skonfigurować Aspose.Email dla Java, jeśli nie używam Mavena?**  
+Pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/email/java/) i dodaj go do ścieżki klas swojego projektu.
+
+**Czy mogę używać Aspose.Email for Java z innymi protokołami pocztowymi, takimi jak SMTP lub POP3?**  
+Tak, Aspose.Email obsługuje wiele protokołów, w tym SMTP, POP3 i inne.
+
+**Jaki jest najlepszy sposób na efektywne radzenie sobie z dużą liczbą wiadomości e-mail?**  
+Wykorzystaj paginację i zoptymalizuj parametry sortowania, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**Jak mogę zabezpieczyć proces odzyskiwania poczty e-mail?**  
+Użyj szyfrowania SSL/TLS i upewnij się, że ustawienia zabezpieczeń w Twoim komputerze są aktualne. `ImapClient`.
+
+**Co zrobić, jeśli wystąpią problemy z wydajnością Aspose.Email dla Java?**  
+Przejrzyj wykorzystanie zasobów, zoptymalizuj konfiguracje i skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/email/10) o wsparcie.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email Java](https://reference.aspose.com/email/java/)

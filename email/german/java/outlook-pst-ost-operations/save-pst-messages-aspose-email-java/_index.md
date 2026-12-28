@@ -180,20 +180,20 @@ Experimentieren Sie mit verschiedenen Konfigurationen und entdecken Sie zusätzl
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen PST-Dateien um?**
-   - Verwenden Sie Streaming-Techniken, um Nachrichten stapelweise zu verarbeiten und so den Speicheraufwand zu reduzieren.
+**Wie gehe ich effizient mit großen PST-Dateien um?**  
+Verwenden Sie Streaming-Techniken, um Nachrichten stapelweise zu verarbeiten und so den Speicheraufwand zu reduzieren.
 
-2. **Kann ich E-Mails aus anderen Ordnern als „MyInbox“ speichern?**
-   - Ja, passen Sie den Ordnerpfad in Ihrem Code an, um auf verschiedene Unterordner zuzugreifen.
+**Kann ich E-Mails aus anderen Ordnern als „MyInbox“ speichern?**  
+Ja, passen Sie den Ordnerpfad in Ihrem Code an, um auf verschiedene Unterordner zuzugreifen.
 
-3. **Was passiert, wenn ein Nachrichtenbetreff ungültige Dateinamenzeichen enthält?**
-   - Implementieren Sie eine Bereinigungslogik, um ungültige Zeichen zu ersetzen oder zu entfernen, bevor Sie sie als Dateinamen verwenden.
+**Was passiert, wenn ein Nachrichtenbetreff ungültige Dateinamenzeichen enthält?**  
+Implementieren Sie eine Bereinigungslogik, um ungültige Zeichen zu ersetzen oder zu entfernen, bevor Sie sie als Dateinamen verwenden.
 
-4. **Wie gehe ich mit Ausnahmen beim Speichern von Nachrichten um?**
-   - Verwenden Sie Try-Catch-Blöcke um Dateivorgänge und protokollieren Sie Fehler zur Fehlerbehebung.
+**Wie gehe ich mit Ausnahmen beim Speichern von Nachrichten um?**  
+Verwenden Sie Try-Catch-Blöcke um Dateivorgänge und protokollieren Sie Fehler zur Fehlerbehebung.
 
-5. **Ist Aspose.Email für Unternehmensanwendungen geeignet?**
-   - Auf jeden Fall, seine skalierbare Architektur macht es ideal für umfangreiche E-Mail-Verarbeitungsaufgaben.
+**Ist Aspose.Email für Unternehmensanwendungen geeignet?**  
+Auf jeden Fall, seine skalierbare Architektur macht es ideal für umfangreiche E-Mail-Verarbeitungsaufgaben.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

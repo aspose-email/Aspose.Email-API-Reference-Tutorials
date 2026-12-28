@@ -160,20 +160,20 @@ Tutorial ini memandu Anda untuk terhubung ke Exchange Server, membuat dan menamb
 
 ## Bagian FAQ
 
-1. **Apa itu Exchange Web Services (EWS)?**
-   - EWS menyediakan akses terprogram ke fungsionalitas Exchange Server, yang memungkinkan interaksi dengan email, kalender, kontak, dll.
+**Apa itu Exchange Web Services (EWS)?**  
+EWS menyediakan akses terprogram ke fungsionalitas Exchange Server, yang memungkinkan interaksi dengan email, kalender, kontak, dll.
 
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
 
-3. **Dapatkah saya menggunakan Aspose.Email dalam lingkungan multi-threaded?**
-   - Ya, tetapi kelola instansi dengan tepat untuk menghindari konflik antar-utas.
+**Dapatkah saya menggunakan Aspose.Email dalam lingkungan multi-threaded?**  
+Ya, tetapi kelola instansi dengan tepat untuk menghindari konflik antar-utas.
 
-4. **Apa masalah umum saat menghubungkan ke Exchange Server?**
-   - Masalah konektivitas jaringan, kredensial yang salah, atau waktu henti server dapat menyebabkan kegagalan koneksi.
+**Apa masalah umum saat menghubungkan ke Exchange Server?**  
+Masalah konektivitas jaringan, kredensial yang salah, atau waktu henti server dapat menyebabkan kegagalan koneksi.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja pemrosesan email dengan Aspose.Email?**
-   - Gunakan operasi asinkron dan teknik manajemen sumber daya yang tepat untuk meningkatkan efisiensi.
+**Bagaimana saya dapat mengoptimalkan kinerja pemrosesan email dengan Aspose.Email?**  
+Gunakan operasi asinkron dan teknik manajemen sumber daya yang tepat untuk meningkatkan efisiensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

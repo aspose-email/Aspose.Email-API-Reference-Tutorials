@@ -128,16 +128,20 @@ Hãy hành động ngay hôm nay bằng cách thử áp dụng phương pháp n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện hỗ trợ tương tác với các máy chủ email như Exchange thông qua nhiều giao thức khác nhau, bao gồm cả EWS.
-2. **Tôi phải xử lý lỗi xác thực như thế nào khi kết nối với máy chủ Exchange?**
-   - Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo URL máy chủ là chính xác.
-3. **Aspose.Email có thể hoạt động ngoại tuyến không?**
-   - Mặc dù chủ yếu tương tác với các dịch vụ trực tuyến, bạn vẫn có thể thao tác các tệp cục bộ như định dạng PST hoặc MSG ngoại tuyến.
-4. **Có giới hạn số lượng liên hệ tôi có thể lấy cùng một lúc không?**
-   - Giới hạn liên hệ phụ thuộc vào cấu hình máy chủ Exchange của bạn; hãy tham khảo ý kiến quản trị viên hệ thống nếu cần.
-5. **Làm thế nào để cập nhật thông tin liên hệ bằng Aspose.Email?**
-   - Sử dụng `UpdateContact` phương pháp sau khi sửa đổi các thuộc tính của một `MapiContact`.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện hỗ trợ tương tác với các máy chủ email như Exchange thông qua nhiều giao thức khác nhau, bao gồm cả EWS.
+
+**Tôi phải xử lý lỗi xác thực như thế nào khi kết nối với máy chủ Exchange?**  
+Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo URL máy chủ là chính xác.
+
+**Aspose.Email có thể hoạt động ngoại tuyến không?**  
+Mặc dù chủ yếu tương tác với các dịch vụ trực tuyến, bạn vẫn có thể thao tác các tệp cục bộ như định dạng PST hoặc MSG ngoại tuyến.
+
+**Có giới hạn số lượng liên hệ tôi có thể lấy cùng một lúc không?**  
+Giới hạn liên hệ phụ thuộc vào cấu hình máy chủ Exchange của bạn; hãy tham khảo ý kiến quản trị viên hệ thống nếu cần.
+
+**Làm thế nào để cập nhật thông tin liên hệ bằng Aspose.Email?**  
+Sử dụng `UpdateContact` phương pháp sau khi sửa đổi các thuộc tính của một `MapiContact`.
 
 ## Tài nguyên
 

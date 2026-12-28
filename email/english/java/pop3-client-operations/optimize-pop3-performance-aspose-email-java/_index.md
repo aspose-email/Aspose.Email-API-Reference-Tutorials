@@ -149,11 +149,21 @@ By understanding the differences between multi-connection and single-connection 
 Next steps could include integrating these optimizations into larger systems or exploring other features of Aspose.Email to further boost performance.
 
 ## FAQ Section
-1. **What is the difference between multi-connection and single-connection modes?** Multi-connection mode uses multiple connections simultaneously for faster data retrieval, while single-connection mode sticks with one connection at a time.
-2. **How do I set up Aspose.Email with Maven?** Add the specified dependency in your `pom.xml`.
-3. **Can I test Aspose.Email before purchasing it?** Yes, download a free trial from their releases page.
-4. **What performance gains can I expect with multi-connection mode?** It depends on server and network conditions but typically results in faster data access.
-5. **Are there any specific requirements for using multi-connection mode?** Your POP3 server must support multiple simultaneous connections.
+
+**What is the difference between multi-connection and single-connection modes?**  
+Multi-connection mode uses multiple connections simultaneously for faster data retrieval, while single-connection mode sticks with one connection at a time.
+
+**How do I set up Aspose.Email with Maven?**  
+Add the specified dependency in your `pom.xml`.
+
+**Can I test Aspose.Email before purchasing it?**  
+Yes, download a free trial from their releases page.
+
+**What performance gains can I expect with multi-connection mode?**  
+It depends on server and network conditions but typically results in faster data access.
+
+**Are there any specific requirements for using multi-connection mode?**  
+Your POP3 server must support multiple simultaneous connections.
 
 ## Resources
 - [Aspose.Email Java Documentation](https://reference.aspose.com/email/java/)

@@ -182,16 +182,20 @@ Aspose.Email .NET可以整合到各種系統中：
 
 ## 常見問題部分
 
-1. **如何處理 IMAP 伺服器身份驗證錯誤？**
-   - 確保憑證正確並檢查網路權限。
-2. **重命名資料夾時資料夾不存在怎麼辦？**
-   - 嘗試在重命名資料夾之前，請確認該資料夾名稱存在。
-3. **Aspose.Email 可以與其他電子郵件協議一起使用嗎？**
-   - 是的，Aspose.Email 也支援 POP3 和 SMTP。
-4. **如何在大型應用程式中優化 Aspose.Email 的效能？**
-   - 使用高效率的連線設定並妥善管理資源。
-5. **與 Aspose.Email .NET 相關的長尾關鍵字有哪些？**
-   - “Aspose.Email .NET IMAP 用戶端操作”、“使用 Aspose.Email 建立安全的 IMAP 連線”
+**如何處理 IMAP 伺服器身份驗證錯誤？**  
+確保憑證正確並檢查網路權限。
+
+**重命名資料夾時資料夾不存在怎麼辦？**  
+嘗試在重命名資料夾之前，請確認該資料夾名稱存在。
+
+**Aspose.Email 可以與其他電子郵件協議一起使用嗎？**  
+是的，Aspose.Email 也支援 POP3 和 SMTP。
+
+**如何在大型應用程式中優化 Aspose.Email 的效能？**  
+使用高效率的連線設定並妥善管理資源。
+
+**與 Aspose.Email .NET 相關的長尾關鍵字有哪些？**  
+“Aspose.Email .NET IMAP 用戶端操作”、“使用 Aspose.Email 建立安全的 IMAP 連線”
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

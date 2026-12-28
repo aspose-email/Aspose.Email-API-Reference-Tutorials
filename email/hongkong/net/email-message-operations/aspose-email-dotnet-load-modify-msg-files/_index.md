@@ -162,20 +162,20 @@ mapiMsg.Save(dataDir + "SavingMessageInDraftStatus_out.msg");
 
 ## 常見問題部分
 
-1. **如何處理載入 MSG 檔案時出現的錯誤？**
-   - 確保檔案路徑正確且檔案未損壞。使用 try-catch 區塊優雅地處理異常。
-   
-2. **Aspose.Email 可以以批次模式處理電子郵件嗎？**
-   - 是的，您可以透過遍歷訊息檔案集合來自動處理多封電子郵件。
+**如何處理載入 MSG 檔案時出現的錯誤？**  
+確保檔案路徑正確且檔案未損壞。使用 try-catch 區塊優雅地處理異常。
 
-3. **Aspose.Email 的授權模式是什麼？**
-   - Aspose 提供試用版和商業許可證，可根據您的使用需求靈活使用。
+**Aspose.Email 可以以批次模式處理電子郵件嗎？**  
+是的，您可以透過遍歷訊息檔案集合來自動處理多封電子郵件。
 
-4. **Aspose.Email 與其他程式語言相容嗎？**
-   - 雖然本教學重點介紹 .NET，但 Aspose 也提供了 Java、C++ 等函式庫。
+**Aspose.Email 的授權模式是什麼？**  
+Aspose 提供試用版和商業許可證，可根據您的使用需求靈活使用。
 
-5. **我如何為 Aspose 的開發社群做出貢獻？**
-   - 參與論壇，例如 [Aspose 論壇](https://forum.aspose.com/c/email/10) 或探索他們的 GitHub 儲存庫以獲取貢獻。
+**Aspose.Email 與其他程式語言相容嗎？**  
+雖然本教學重點介紹 .NET，但 Aspose 也提供了 Java、C++ 等函式庫。
+
+**我如何為 Aspose 的開發社群做出貢獻？**  
+參與論壇，例如 [Aspose 論壇](https://forum.aspose.com/c/email/10) 或探索他們的 GitHub 儲存庫以獲取貢獻。
 
 ## 資源
 - **文件**： [Aspose.Email文檔](https://reference.aspose.com/email/net/)

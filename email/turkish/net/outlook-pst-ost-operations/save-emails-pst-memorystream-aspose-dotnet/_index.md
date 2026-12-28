@@ -112,16 +112,21 @@ E-postaları PST dosyalarından nasıl kaydedeceğinizi öğrendiniz `MemoryStre
 - Bu işlevselliği mevcut e-posta yönetimi çözümlerinize entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Gelen Kutusu dışındaki klasörlerdeki e-postaları kaydedebilir miyim?**
-   - Evet, klasör yolunu değiştirin `GetSubFolder("Inbox")` İstediğiniz herhangi bir klasör adına.
-2. **PST dosyası parola korumalıysa ne olur?**
-   - İçeriğe erişmeden önce kimlik bilgilerinizi sağlamanız veya korumayı kaldırmanız gerekecektir.
-3. **E-posta çıkarma sırasında istisnaları nasıl ele alırım?**
-   - Kritik işlemler etrafında try-catch bloklarını uygulayın `FromFile` Ve `SaveMessageToStream`.
-4. **E-postaları MemoryStream'den diske kaydetmek mümkün müdür?**
-   - Evet, yazarak `MemoryStream` İçeriği standart .NET yöntemlerini kullanarak bir dosyaya aktarın.
-5. **Aspose.Email büyük PST dosyalarını etkili bir şekilde işleyebilir mi?**
-   - Evet, ancak daha önce tartışıldığı gibi kodunuzu performans ve bellek kullanımı açısından optimize etmeyi düşünün.
+
+**Gelen Kutusu dışındaki klasörlerdeki e-postaları kaydedebilir miyim?**  
+Evet, klasör yolunu değiştirin `GetSubFolder("Inbox")` İstediğiniz herhangi bir klasör adına.
+
+**PST dosyası parola korumalıysa ne olur?**  
+İçeriğe erişmeden önce kimlik bilgilerinizi sağlamanız veya korumayı kaldırmanız gerekecektir.
+
+**E-posta çıkarma sırasında istisnaları nasıl ele alırım?**  
+Kritik işlemler etrafında try-catch bloklarını uygulayın `FromFile` Ve `SaveMessageToStream`.
+
+**E-postaları MemoryStream'den diske kaydetmek mümkün müdür?**  
+Evet, yazarak `MemoryStream` İçeriği standart .NET yöntemlerini kullanarak bir dosyaya aktarın.
+
+**Aspose.Email büyük PST dosyalarını etkili bir şekilde işleyebilir mi?**  
+Evet, ancak daha önce tartışıldığı gibi kodunuzu performans ve bellek kullanımı açısından optimize etmeyi düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

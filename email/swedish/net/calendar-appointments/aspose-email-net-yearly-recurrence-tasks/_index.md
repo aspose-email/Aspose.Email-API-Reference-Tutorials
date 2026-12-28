@@ -144,16 +144,21 @@ Du har nu bemästrat hur man skapar årliga återkommande uppgifter med Aspose.E
 Redo att implementera den här lösningen? Testa den i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur hanterar jag olika tidszoner för återkommande uppgifter?**
-   - Justera uppgiftens startdatum med `TimeZone` metoder för att säkerställa att de är korrekt anpassade över regioner.
-2. **Kan jag skapa månatliga återkommande mönster med Aspose.Email?**
-   - Ja, använd `MapiCalendarMonthlyRecurrencePattern` för anpassade månadsscheman.
-3. **Vilka är vanliga fallgropar när man skapar årliga uppgifter?**
-   - Felaktig hantering av tidszoner och felaktig konfiguration av slutdatum eller intervall.
-4. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Ansök via Asposes webbplats för att utvärdera dess fulla kapacitet utan begränsningar.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Email för .NET?**
-   - Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/email/net/) och [Supportforum](https://forum.aspose.com/c/email/10) för detaljerade guider och hjälp från communityn.
+
+**Hur hanterar jag olika tidszoner för återkommande uppgifter?**  
+Justera uppgiftens startdatum med `TimeZone` metoder för att säkerställa att de är korrekt anpassade över regioner.
+
+**Kan jag skapa månatliga återkommande mönster med Aspose.Email?**  
+Ja, använd `MapiCalendarMonthlyRecurrencePattern` för anpassade månadsscheman.
+
+**Vilka är vanliga fallgropar när man skapar årliga uppgifter?**  
+Felaktig hantering av tidszoner och felaktig konfiguration av slutdatum eller intervall.
+
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Ansök via Asposes webbplats för att utvärdera dess fulla kapacitet utan begränsningar.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Email för .NET?**  
+Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/email/net/) och [Supportforum](https://forum.aspose.com/c/email/10) för detaljerade guider och hjälp från communityn.
 
 ## Resurser
 - **Dokumentation**Utforska på [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

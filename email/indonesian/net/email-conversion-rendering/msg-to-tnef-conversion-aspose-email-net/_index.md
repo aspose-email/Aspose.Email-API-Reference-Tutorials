@@ -131,16 +131,21 @@ Panduan ini membahas tentang konversi file MSG ke TNEF menggunakan Aspose.Email 
 **Siap untuk mencoba?** Terapkan solusi ini dalam proyek Anda dan rasakan konversi email yang lancar.
 
 ## Bagian FAQ
-1. **Apa itu TNEF, dan mengapa menggunakannya?**
-   - TNEF (Transport Neutral Encapsulation Format) merangkum semua konten kaya dalam email, memastikan tidak ada kehilangan data selama pengiriman.
-2. **Bagaimana cara menangani attachment berukuran besar saat mengkonversi ke TNEF?**
-   - Pastikan sistem Anda memiliki memori yang cukup dan kelola sumber daya secara efisien dengan membuang objek dengan benar.
-3. **Bisakah Aspose.Email mengonversi email dari format selain MSG?**
-   - Ya, mendukung berbagai format email untuk operasi pemuatan dan penyimpanan.
-4. **Apa saja pilihan lisensi untuk Aspose.Email?**
-   - Mulailah dengan uji coba gratis atau lisensi sementara; beli lisensi penuh untuk penggunaan jangka panjang.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Email Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas dan kiat pemecahan masalah.
+
+**Apa itu TNEF, dan mengapa menggunakannya?**  
+TNEF (Transport Neutral Encapsulation Format) merangkum semua konten kaya dalam email, memastikan tidak ada kehilangan data selama pengiriman.
+
+**Bagaimana cara menangani attachment berukuran besar saat mengkonversi ke TNEF?**  
+Pastikan sistem Anda memiliki memori yang cukup dan kelola sumber daya secara efisien dengan membuang objek dengan benar.
+
+**Bisakah Aspose.Email mengonversi email dari format selain MSG?**  
+Ya, mendukung berbagai format email untuk operasi pemuatan dan penyimpanan.
+
+**Apa saja pilihan lisensi untuk Aspose.Email?**  
+Mulailah dengan uji coba gratis atau lisensi sementara; beli lisensi penuh untuk penggunaan jangka panjang.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Email Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas dan kiat pemecahan masalah.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci di [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/).

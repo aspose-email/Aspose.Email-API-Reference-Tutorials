@@ -117,20 +117,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào cá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email xử lý các tập tin email lớn hiệu quả như thế nào?**
-   - Aspose.Email được thiết kế để quản lý các tập dữ liệu lớn với mức sử dụng tài nguyên được tối ưu hóa, đảm bảo dung lượng bộ nhớ ở mức tối thiểu.
+**Aspose.Email xử lý các tập tin email lớn hiệu quả như thế nào?**  
+Aspose.Email được thiết kế để quản lý các tập dữ liệu lớn với mức sử dụng tài nguyên được tối ưu hóa, đảm bảo dung lượng bộ nhớ ở mức tối thiểu.
 
-2. **Tôi có thể sử dụng Aspose.Email để xử lý hàng loạt email không?**
-   - Có, nó hỗ trợ các hoạt động hàng loạt có thể được lên lịch hoặc kích hoạt khi cần.
+**Tôi có thể sử dụng Aspose.Email để xử lý hàng loạt email không?**  
+Có, nó hỗ trợ các hoạt động hàng loạt có thể được lên lịch hoặc kích hoạt khi cần.
 
-3. **Có hỗ trợ các định dạng email khác ngoài MSG và EML không?**
-   - Chắc chắn rồi! Aspose.Email hỗ trợ nhiều định dạng khác nhau bao gồm PST, OST, v.v.
+**Có hỗ trợ các định dạng email khác ngoài MSG và EML không?**  
+Chắc chắn rồi! Aspose.Email hỗ trợ nhiều định dạng khác nhau bao gồm PST, OST, v.v.
 
-4. **Tôi phải làm sao nếu gặp phải sự cố liên quan đến việc lưu giữ tin nhắn nhúng?**
-   - Đảm bảo bạn đang sử dụng phiên bản mới nhất và kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) để được hướng dẫn.
+**Tôi phải làm sao nếu gặp phải sự cố liên quan đến việc lưu giữ tin nhắn nhúng?**  
+Đảm bảo bạn đang sử dụng phiên bản mới nhất và kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) để được hướng dẫn.
 
-5. **Aspose.Email có thể tích hợp với các thư viện hoặc khuôn khổ .NET khác không?**
-   - Có, nó tương thích cao với các thư viện .NET phổ biến và có thể tích hợp vào các kiến trúc hệ thống rộng hơn.
+**Aspose.Email có thể tích hợp với các thư viện hoặc khuôn khổ .NET khác không?**  
+Có, nó tương thích cao với các thư viện .NET phổ biến và có thể tích hợp vào các kiến trúc hệ thống rộng hơn.
 
 ## Tài nguyên
 

@@ -174,16 +174,21 @@ Anda kini telah mempelajari cara menyiapkan klien EWS dengan Aspose.Email untuk 
 Cobalah menerapkan solusi ini dalam proyek Anda hari ini, dan lihat bagaimana mereka menyederhanakan proses manajemen tugas Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**
-   - Pastikan kredensial yang diberikan benar dan memiliki izin yang diperlukan untuk mengakses EWS.
-2. **Bisakah saya mengambil tugas dari beberapa kotak surat menggunakan pengaturan ini?**
-   - Ya, dengan memodifikasi `mailboxUri` untuk menunjuk ke kotak surat yang berbeda.
-3. **Bagaimana jika server saya memerlukan koneksi SSL/TLS?**
-   - Konfigurasikan klien jaringan Anda untuk menerapkan koneksi aman sesuai kebutuhan.
-4. **Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Exchange?**
-   - Mendukung beberapa versi, tetapi selalu periksa kompatibilitas versi tertentu dalam dokumentasi.
-5. **Bagaimana cara memecahkan masalah koneksi dengan EWS?**
-   - Verifikasi ketersediaan server dan konfigurasi jaringan; tinjau log untuk pesan kesalahan terperinci.
+
+**Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**  
+Pastikan kredensial yang diberikan benar dan memiliki izin yang diperlukan untuk mengakses EWS.
+
+**Bisakah saya mengambil tugas dari beberapa kotak surat menggunakan pengaturan ini?**  
+Ya, dengan memodifikasi `mailboxUri` untuk menunjuk ke kotak surat yang berbeda.
+
+**Bagaimana jika server saya memerlukan koneksi SSL/TLS?**  
+Konfigurasikan klien jaringan Anda untuk menerapkan koneksi aman sesuai kebutuhan.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Exchange?**  
+Mendukung beberapa versi, tetapi selalu periksa kompatibilitas versi tertentu dalam dokumentasi.
+
+**Bagaimana cara memecahkan masalah koneksi dengan EWS?**  
+Verifikasi ketersediaan server dan konfigurasi jaringan; tinjau log untuk pesan kesalahan terperinci.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

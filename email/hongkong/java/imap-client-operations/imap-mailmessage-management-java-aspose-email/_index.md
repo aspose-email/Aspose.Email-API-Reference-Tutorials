@@ -201,13 +201,17 @@ for (ImapMessageInfo inf : messageInfos) {
 
 ## 常見問題部分
 
-1. **如何處理 IMAP 連線錯誤？**
-   - 確保伺服器憑證正確並檢查網路連線。
-2. **我可以將此庫與其他電子郵件協定（如 SMTP）一起使用嗎？**
-   - 是的，Aspose.Email 也支援 SMTP 和其他協定。
-3. **如果我的伺服器需要 OAuth 身份驗證怎麼辦？**
-   - 請參閱 [Aspose 文檔](https://reference.aspose.com/email/java/) 用於設定 OAuth。
-4. **如何才能有效管理大量電子郵件？**
-   - 實作批次處理並優化連線重用。
-5. **Aspose.Email 適合企業應用程式嗎？**
-   - 是的，它旨在根據業務需求進行擴展並支援各種高級功能。
+**如何處理 IMAP 連線錯誤？**  
+確保伺服器憑證正確並檢查網路連線。
+
+**我可以將此庫與其他電子郵件協定（如 SMTP）一起使用嗎？**  
+是的，Aspose.Email 也支援 SMTP 和其他協定。
+
+**如果我的伺服器需要 OAuth 身份驗證怎麼辦？**  
+請參閱 [Aspose 文檔](https://reference.aspose.com/email/java/) 用於設定 OAuth。
+
+**如何才能有效管理大量電子郵件？**  
+實作批次處理並優化連線重用。
+
+**Aspose.Email 適合企業應用程式嗎？**  
+是的，它旨在根據業務需求進行擴展並支援各種高級功能。

@@ -120,20 +120,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai các giải p
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for .NET là gì và tại sao tôi nên sử dụng nó?**
-   - Nó đơn giản hóa các tác vụ xử lý email như tải tệp PST, cho phép các nhà phát triển tích hợp các chức năng email nâng cao vào ứng dụng của họ.
+**Aspose.Email for .NET là gì và tại sao tôi nên sử dụng nó?**  
+Nó đơn giản hóa các tác vụ xử lý email như tải tệp PST, cho phép các nhà phát triển tích hợp các chức năng email nâng cao vào ứng dụng của họ.
 
-2. **Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**
-   - Thêm gói Aspose.Email bằng NuGet Package Manager hoặc bằng cách chạy `dotnet add package Aspose.Email` thông qua .NET CLI.
+**Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**  
+Thêm gói Aspose.Email bằng NuGet Package Manager hoặc bằng cách chạy `dotnet add package Aspose.Email` thông qua .NET CLI.
 
-3. **Tôi có thể tải các tệp PST được mã hóa bằng Aspose.Email không?**
-   - Có, Aspose.Email hỗ trợ tải các tệp PST được mã hóa nếu bạn cung cấp thông tin xác thực cần thiết.
+**Tôi có thể tải các tệp PST được mã hóa bằng Aspose.Email không?**  
+Có, Aspose.Email hỗ trợ tải các tệp PST được mã hóa nếu bạn cung cấp thông tin xác thực cần thiết.
 
-4. **Một số vấn đề thường gặp khi tải tệp PST là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc thiếu phụ thuộc. Đảm bảo thiết lập của bạn phù hợp với các điều kiện tiên quyết của hướng dẫn này.
+**Một số vấn đề thường gặp khi tải tệp PST là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc thiếu phụ thuộc. Đảm bảo thiết lập của bạn phù hợp với các điều kiện tiên quyết của hướng dẫn này.
 
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Email ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/email/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Email ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/email/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/email/net/).

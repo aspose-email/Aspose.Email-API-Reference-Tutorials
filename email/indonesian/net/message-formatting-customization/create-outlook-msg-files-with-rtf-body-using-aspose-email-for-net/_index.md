@@ -109,16 +109,22 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat file MSG Outlook dengan 
 Sebagai langkah selanjutnya, jelajahi fitur-fitur tambahan Aspose.Email, seperti membaca dan memodifikasi file MSG yang ada atau mengintegrasikan dengan sistem lain seperti SharePoint atau database.
 Cobalah menerapkan solusi ini dalam proyek Anda untuk menyederhanakan proses penanganan email!
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat mengunduh lisensi sementara untuk menjelajahi fitur lengkapnya tanpa batasan.
-2. **Bagaimana cara menangani lampiran saat membuat file MSG?**
-   - Gunakan `Attachments` milik `MailMessage` untuk menambahkan lampiran yang diperlukan sebelum mengonversinya ke `MapiMessage`.
-3. **Apakah Aspose.Email kompatibel dengan .NET Core dan .NET 5/6?**
-   - Ya, Aspose.Email sepenuhnya kompatibel dengan versi .NET modern.
-4. **Apa batasan ukuran file untuk file MSG?**
-   - File MSG bisa berukuran cukup besar, tetapi batasan praktisnya bergantung pada konten email dan lampirannya.
-5. **Bisakah saya mengonversi kembali file MSG ke HTML?**
-   - Ya, Anda dapat menggunakan metode Aspose.Email untuk membaca berkas MSG dan mengekstrak konten HTML-nya.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat mengunduh lisensi sementara untuk menjelajahi fitur lengkapnya tanpa batasan.
+
+**Bagaimana cara menangani lampiran saat membuat file MSG?**  
+Gunakan `Attachments` milik `MailMessage` untuk menambahkan lampiran yang diperlukan sebelum mengonversinya ke `MapiMessage`.
+
+**Apakah Aspose.Email kompatibel dengan .NET Core dan .NET 5/6?**  
+Ya, Aspose.Email sepenuhnya kompatibel dengan versi .NET modern.
+
+**Apa batasan ukuran file untuk file MSG?**  
+File MSG bisa berukuran cukup besar, tetapi batasan praktisnya bergantung pada konten email dan lampirannya.
+
+**Bisakah saya mengonversi kembali file MSG ke HTML?**  
+Ya, Anda dapat menggunakan metode Aspose.Email untuk membaca berkas MSG dan mengekstrak konten HTML-nya.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
 - [Unduh Aspose.Email untuk .NET](https://releases.aspose.com/email/net/)

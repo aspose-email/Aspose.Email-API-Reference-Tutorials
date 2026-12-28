@@ -140,16 +140,21 @@ Jetzt sollten Sie gut gerüstet sein, um eine `ImapClient` und stellen Sie E-Mai
 Sind Sie bereit, Ihre Fähigkeiten zur E-Mail-Automatisierung auf die nächste Stufe zu heben? Implementieren Sie diese Lösungen noch heute!
 
 ## FAQ-Bereich
-1. **Wie ändere ich die IMAP-Servereinstellungen in Aspose.Email für .NET?**
-   - Aktualisieren `Host`, `Username`, `Password`, Und `Port` Eigenschaften der `ImapClient`.
-2. **Kann ich E-Mails aus mehreren PST-Dateien gleichzeitig wiederherstellen?**
-   - Ja, durchlaufen Sie jede PST-Datei mithilfe einer Schleife und wenden Sie die Wiederherstellungsmethode an.
-3. **Was soll ich tun, wenn meine Verbindung zum IMAP-Server fehlschlägt?**
-   - Überprüfen Sie die Netzwerkkonnektivität, überprüfen Sie die Anmeldeinformationen und stellen Sie sicher, dass die Servereinstellungen korrekt sind.
-4. **Ist es möglich, Aspose.Email für .NET in einer Multithread-Umgebung zu verwenden?**
-   - Ja, aber stellen Sie beim Zugriff auf gemeinsam genutzte Ressourcen die Thread-Sicherheit sicher.
-5. **Wie kann ich mit Aspose.Email große Mengen an E-Mails effizient verarbeiten?**
-   - Verwenden Sie nach Möglichkeit asynchrone Methoden und Stapelverarbeitung, um die Speichernutzung effektiv zu verwalten.
+
+**Wie ändere ich die IMAP-Servereinstellungen in Aspose.Email für .NET?**  
+Aktualisieren `Host`, `Username`, `Password`, Und `Port` Eigenschaften der `ImapClient`.
+
+**Kann ich E-Mails aus mehreren PST-Dateien gleichzeitig wiederherstellen?**  
+Ja, durchlaufen Sie jede PST-Datei mithilfe einer Schleife und wenden Sie die Wiederherstellungsmethode an.
+
+**Was soll ich tun, wenn meine Verbindung zum IMAP-Server fehlschlägt?**  
+Überprüfen Sie die Netzwerkkonnektivität, überprüfen Sie die Anmeldeinformationen und stellen Sie sicher, dass die Servereinstellungen korrekt sind.
+
+**Ist es möglich, Aspose.Email für .NET in einer Multithread-Umgebung zu verwenden?**  
+Ja, aber stellen Sie beim Zugriff auf gemeinsam genutzte Ressourcen die Thread-Sicherheit sicher.
+
+**Wie kann ich mit Aspose.Email große Mengen an E-Mails effizient verarbeiten?**  
+Verwenden Sie nach Möglichkeit asynchrone Methoden und Stapelverarbeitung, um die Speichernutzung effektiv zu verwalten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email für .NET](https://reference.aspose.com/email/net/)

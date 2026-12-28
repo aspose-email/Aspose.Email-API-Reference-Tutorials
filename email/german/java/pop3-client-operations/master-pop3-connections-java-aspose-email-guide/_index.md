@@ -139,20 +139,21 @@ Zur weiteren Erkundung:
 Wenn Ihnen dieser Leitfaden gefallen hat, geben Sie ihn gerne an Kollegen weiter, die davon profitieren könnten!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für Java?**
-   - Eine umfassende Bibliothek zur E-Mail-Verwaltung in Java-Anwendungen, die verschiedene Protokolle wie POP3, IMAP und SMTP unterstützt.
 
-2. **Wie gehe ich mit Authentifizierungsfehlern bei Aspose.Email um?**
-   - Stellen Sie sicher, dass die angegebenen Anmeldeinformationen korrekt sind und dass Ihr Konto über die Berechtigung zum Zugriff auf den Server verfügt.
+**Was ist Aspose.Email für Java?**  
+Eine umfassende Bibliothek zur E-Mail-Verwaltung in Java-Anwendungen, die verschiedene Protokolle wie POP3, IMAP und SMTP unterstützt.
 
-3. **Kann ich Aspose.Email ohne Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um die Funktionen zu testen.
+**Wie gehe ich mit Authentifizierungsfehlern bei Aspose.Email um?**  
+Stellen Sie sicher, dass die angegebenen Anmeldeinformationen korrekt sind und dass Ihr Konto über die Berechtigung zum Zugriff auf den Server verfügt.
 
-4. **Gibt es in Aspose.Email Unterstützung für andere E-Mail-Protokolle?**
-   - Absolut! Neben POP3 unterstützt es auch IMAP und SMTP.
+**Kann ich Aspose.Email ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um die Funktionen zu testen.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Email in Java?**
-   - Entdecken Sie die [Aspose-Beispielseite](https://reference.aspose.com/email/java/) für eine Vielzahl von Anwendungsfällen und Codeausschnitten.
+**Gibt es in Aspose.Email Unterstützung für andere E-Mail-Protokolle?**  
+Absolut! Neben POP3 unterstützt es auch IMAP und SMTP.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Email in Java?**  
+Entdecken Sie die [Aspose-Beispielseite](https://reference.aspose.com/email/java/) für eine Vielzahl von Anwendungsfällen und Codeausschnitten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/)

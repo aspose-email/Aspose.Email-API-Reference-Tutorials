@@ -167,16 +167,20 @@ Sie sollten nun über fundierte Kenntnisse zur Verbindung mit EWS und zur Verwal
 
 ## FAQ-Bereich
 
-1. **Kann ich eine Testversion von Aspose.Email für Java verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion auf der Aspose-Website auf alle Funktionen zugreifen.
-2. **Was sind die wichtigsten Vorteile benutzerdefinierter E-Mail-Eigenschaften?**
-   - Sie ermöglichen Ihnen das Anhängen zusätzlicher Metadaten für eine bessere Datenverwaltung und -integration.
-3. **Ist es möglich, mit Aspose.Email E-Mails asynchron zu versenden?**
-   - Während die direkte asynchrone Unterstützung möglicherweise zusätzliche Verarbeitung erfordert, können Sie die Nachrichtenverarbeitung in nicht blockierenden Threads verwalten.
-4. **Wie behebe ich Verbindungsprobleme mit EWS?**
-   - Überprüfen Sie Ihre Server-URL und Anmeldeinformationen und stellen Sie die Netzwerkkonnektivität sicher.
-5. **Was muss ich bei der Leistungsoptimierung beachten?**
-   - Berücksichtigen Sie die Wiederverwendung von Verbindungen, effiziente Speicherverwaltung und asynchrone Verarbeitungstechniken.
+**Kann ich eine Testversion von Aspose.Email für Java verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion auf der Aspose-Website auf alle Funktionen zugreifen.
+
+**Was sind die wichtigsten Vorteile benutzerdefinierter E-Mail-Eigenschaften?**  
+Sie ermöglichen Ihnen das Anhängen zusätzlicher Metadaten für eine bessere Datenverwaltung und -integration.
+
+**Ist es möglich, mit Aspose.Email E-Mails asynchron zu versenden?**  
+Während die direkte asynchrone Unterstützung möglicherweise zusätzliche Verarbeitung erfordert, können Sie die Nachrichtenverarbeitung in nicht blockierenden Threads verwalten.
+
+**Wie behebe ich Verbindungsprobleme mit EWS?**  
+Überprüfen Sie Ihre Server-URL und Anmeldeinformationen und stellen Sie die Netzwerkkonnektivität sicher.
+
+**Was muss ich bei der Leistungsoptimierung beachten?**  
+Berücksichtigen Sie die Wiederverwendung von Verbindungen, effiziente Speicherverwaltung und asynchrone Verarbeitungstechniken.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

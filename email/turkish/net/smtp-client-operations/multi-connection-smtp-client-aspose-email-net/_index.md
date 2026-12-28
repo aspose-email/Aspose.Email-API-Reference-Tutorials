@@ -180,7 +180,8 @@ Yeni bilgilerinizi pratiğe dökmeye hazır mısınız? Daha karmaşık senaryol
 
 ## SSS Bölümü
 
-1. **Birden fazla SMTP bağlantısı kullanmanın faydası nedir?**
-   - Birden fazla bağlantı, eş zamanlı gönderimlere izin vererek büyük miktarda e-posta göndermek için gereken süreyi azaltabilir.
-2. **Aspose.Email'i .NET dışındaki uygulamalar için kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve diğer platformlar için benzer özelliklere sahip kütüphaneler sunuyor.
+**Birden fazla SMTP bağlantısı kullanmanın faydası nedir?**  
+Birden fazla bağlantı, eş zamanlı gönderimlere izin vererek büyük miktarda e-posta göndermek için gereken süreyi azaltabilir.
+
+**Aspose.Email'i .NET dışındaki uygulamalar için kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve diğer platformlar için benzer özelliklere sahip kütüphaneler sunuyor.

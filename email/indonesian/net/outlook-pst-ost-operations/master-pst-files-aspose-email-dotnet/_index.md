@@ -151,11 +151,15 @@ Mengikuti praktik terbaik ini akan membantu Anda mempertahankan penggunaan sumbe
 Dalam tutorial ini, kami mengeksplorasi cara memuat, menavigasi, dan memproses file PST dengan Aspose.Email untuk .NET. Dengan menguasai teknik-teknik ini, Anda dapat menangani data Outlook secara terprogram dengan cara yang tangguh, membuka kemungkinan-kemungkinan baru untuk pengelolaan dan pemrosesan email.
 Untuk meningkatkan keahlian Anda, pertimbangkan untuk menjelajahi fitur Aspose.Email yang lebih canggih atau mengintegrasikannya dengan alat bisnis lainnya.
 ## Bagian FAQ
-1. **Apa itu Aspose.Email?**
-   - Pustaka .NET yang menyediakan API untuk mengelola email dan berkas PST tanpa perlu menginstal Microsoft Outlook.
-2. **Bisakah saya memproses file PST besar secara efisien?**
-   - Ya, dengan memuat hanya bagian berkas yang diperlukan dan mengelola sumber daya secara hati-hati.
-3. **Bagaimana cara menangani kesalahan saat mengakses folder yang tidak ada dalam berkas PST?**
-   - Gunakan penanganan pengecualian untuk menangkap `FolderNotFoundException` dan mengelolanya dengan baik dalam aplikasi Anda.
-4. **Apakah Aspose.Email gratis untuk digunakan?**
-   - Aplikasi ini menawarkan uji coba gratis, tetapi pembelian lisensi diperlukan untuk penggunaan jangka panjang atau komersial.
+
+**Apa itu Aspose.Email?**  
+Pustaka .NET yang menyediakan API untuk mengelola email dan berkas PST tanpa perlu menginstal Microsoft Outlook.
+
+**Bisakah saya memproses file PST besar secara efisien?**  
+Ya, dengan memuat hanya bagian berkas yang diperlukan dan mengelola sumber daya secara hati-hati.
+
+**Bagaimana cara menangani kesalahan saat mengakses folder yang tidak ada dalam berkas PST?**  
+Gunakan penanganan pengecualian untuk menangkap `FolderNotFoundException` dan mengelolanya dengan baik dalam aplikasi Anda.
+
+**Apakah Aspose.Email gratis untuk digunakan?**  
+Aplikasi ini menawarkan uji coba gratis, tetapi pembelian lisensi diperlukan untuk penggunaan jangka panjang atau komersial.

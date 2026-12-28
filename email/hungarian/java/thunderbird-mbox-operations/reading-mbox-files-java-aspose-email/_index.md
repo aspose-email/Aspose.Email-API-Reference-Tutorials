@@ -114,16 +114,21 @@ Most már megtanultad, hogyan állíthatod be és használhatod az Aspose.Email 
 Érdemes lehet az Aspose.Email fejlettebb funkcióit is felfedezni, például az e-mailek konvertálását vagy a mellékletek kezelését, hogy továbbfejlessze projektjeit.
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/email/java/) és kövesse a megadott utasításokat.
-2. **Mi van, ha az MBOX fájlom túl nagy a feldolgozáshoz?**
-   - Fontolja meg a fájl felosztását vagy a Java memóriabeállítások optimalizálását.
-3. **Elolvashatom a titkosított MBOX fájlokat az Aspose.Email segítségével?**
-   - Igen, de a visszafejtés további lépéseket igényelhet a titkosítási módszertől függően.
-4. **Hogyan kezeljem az olvasás közbeni kivételeket?**
-   - Implementáljon try-catch blokkokat az olvasási logika köré a hibák hatékony kezelése és naplózása érdekében.
-5. **Vannak támogatások más e-mail formátumokhoz is az MBOX-on kívül?**
-   - Az Aspose.Email számos formátumot támogat, beleértve a PST-t, MSG-t, EML-t és egyebeket.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/email/java/) és kövesse a megadott utasításokat.
+
+**Mi van, ha az MBOX fájlom túl nagy a feldolgozáshoz?**  
+Fontolja meg a fájl felosztását vagy a Java memóriabeállítások optimalizálását.
+
+**Elolvashatom a titkosított MBOX fájlokat az Aspose.Email segítségével?**  
+Igen, de a visszafejtés további lépéseket igényelhet a titkosítási módszertől függően.
+
+**Hogyan kezeljem az olvasás közbeni kivételeket?**  
+Implementáljon try-catch blokkokat az olvasási logika köré a hibák hatékony kezelése és naplózása érdekében.
+
+**Vannak támogatások más e-mail formátumokhoz is az MBOX-on kívül?**  
+Az Aspose.Email számos formátumot támogat, beleértve a PST-t, MSG-t, EML-t és egyebeket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

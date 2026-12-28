@@ -136,16 +136,21 @@ Agora, você já deve ter uma sólida compreensão de como implementar a listage
 Explore outros recursos oferecidos pelo Aspose.Email e considere integrá-lo a fluxos de trabalho ou sistemas mais complexos. Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com erros durante a operação assíncrona?**
-   - Use blocos try-catch para capturar exceções e registrar mensagens de erro para solução de problemas.
-2. **Posso usar isso com outros provedores de e-mail além do Gmail?**
-   - Sim, ajuste o `Host`, `Username`, `Password`, e `Port` configurações de acordo.
-3. **O que devo fazer se minha conexão expirar?**
-   - Verifique a estabilidade da rede e considere implementar lógica de repetição no seu código.
-4. **O Aspose.Email .NET é compatível com todas as versões do .NET Core/5+?**
-   - Sim, ele suporta uma ampla variedade de frameworks e versões do .NET.
-5. **Como posso filtrar e-mails por data em vez de assunto?**
-   - Use o `builder.Date` propriedade para especificar intervalos de datas em sua consulta.
+
+**Como lidar com erros durante a operação assíncrona?**  
+Use blocos try-catch para capturar exceções e registrar mensagens de erro para solução de problemas.
+
+**Posso usar isso com outros provedores de e-mail além do Gmail?**  
+Sim, ajuste o `Host`, `Username`, `Password`, e `Port` configurações de acordo.
+
+**O que devo fazer se minha conexão expirar?**  
+Verifique a estabilidade da rede e considere implementar lógica de repetição no seu código.
+
+**O Aspose.Email .NET é compatível com todas as versões do .NET Core/5+?**  
+Sim, ele suporta uma ampla variedade de frameworks e versões do .NET.
+
+**Como posso filtrar e-mails por data em vez de assunto?**  
+Use o `builder.Date` propriedade para especificar intervalos de datas em sua consulta.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

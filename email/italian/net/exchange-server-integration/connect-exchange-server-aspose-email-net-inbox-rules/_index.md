@@ -146,16 +146,21 @@ A questo punto, dovresti essere pronto a connetterti a un server Exchange e crea
 **Invito all'azione:** Prova a implementare queste soluzioni nel tuo ambiente per vederne i vantaggi in prima persona!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria che consente di svolgere attività di gestione della posta elettronica, tra cui l'invio, la ricezione e l'organizzazione di messaggi di posta elettronica tramite server Exchange.
-2. **Posso connettermi a qualsiasi server Exchange utilizzando questo metodo?**
-   - Sì, a patto che tu abbia le credenziali e l'URL corretti.
-3. **Come gestisco gli errori di autenticazione durante la connessione al server?**
-   - Controlla attentamente il tuo nome utente, la password, il dominio e la connettività di rete.
-4. **Quali sono alcuni problemi comuni nella creazione delle regole?**
-   - Assicurarsi che gli ID delle cartelle esistano; verificare che le condizioni siano impostate correttamente in base al contenuto dell'email o al mittente.
-5. **C'è un limite al numero di regole che posso creare?**
-   - Sebbene Aspose.Email non imponga limiti, controlla i criteri del tuo server Exchange per eventuali restrizioni.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria che consente di svolgere attività di gestione della posta elettronica, tra cui l'invio, la ricezione e l'organizzazione di messaggi di posta elettronica tramite server Exchange.
+
+**Posso connettermi a qualsiasi server Exchange utilizzando questo metodo?**  
+Sì, a patto che tu abbia le credenziali e l'URL corretti.
+
+**Come gestisco gli errori di autenticazione durante la connessione al server?**  
+Controlla attentamente il tuo nome utente, la password, il dominio e la connettività di rete.
+
+**Quali sono alcuni problemi comuni nella creazione delle regole?**  
+Assicurarsi che gli ID delle cartelle esistano; verificare che le condizioni siano impostate correttamente in base al contenuto dell'email o al mittente.
+
+**C'è un limite al numero di regole che posso creare?**  
+Sebbene Aspose.Email non imponga limiti, controlla i criteri del tuo server Exchange per eventuali restrizioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

@@ -129,16 +129,20 @@ Ez az útmutató felvértezte Önt az Aspose.Email for .NET használatával tör
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Emailt ismétlődő találkozók ütemezéséhez?**
-   - Igen, ismétlődési minták beállításával a `Appointment` objektum.
-2. **Lehetséges ezt harmadik féltől származó naptárakkal integrálni?**
-   - Feltétlenül! A kompatibilitás érdekében használd a mentett ICS fájlformátumot.
-3. **Milyen gyakori buktatók vannak az időpontok programozott létrehozásakor?**
-   - Győződjön meg arról, hogy az időzónák és a dátumformátumok egységesek a rendszerek között.
-4. **Hogyan kezelhetem az időpont-frissítéseket egy többfelhasználós környezetben?**
-   - Logika alkalmazása a meglévő találkozók ellenőrzésére a frissítések vagy újak létrehozása előtt.
-5. **Az Aspose.Email képes kezelni a naptáreseményekben található mellékleteket?**
-   - A mellékletek kezelhetők, de további beavatkozást igényelnek a `Appointment` objektum.
+**Használhatom az Aspose.Emailt ismétlődő találkozók ütemezéséhez?**  
+Igen, ismétlődési minták beállításával a `Appointment` objektum.
+
+**Lehetséges ezt harmadik féltől származó naptárakkal integrálni?**  
+Feltétlenül! A kompatibilitás érdekében használd a mentett ICS fájlformátumot.
+
+**Milyen gyakori buktatók vannak az időpontok programozott létrehozásakor?**  
+Győződjön meg arról, hogy az időzónák és a dátumformátumok egységesek a rendszerek között.
+
+**Hogyan kezelhetem az időpont-frissítéseket egy többfelhasználós környezetben?**  
+Logika alkalmazása a meglévő találkozók ellenőrzésére a frissítések vagy újak létrehozása előtt.
+
+**Az Aspose.Email képes kezelni a naptáreseményekben található mellékleteket?**  
+A mellékletek kezelhetők, de további beavatkozást igényelnek a `Appointment` objektum.
 
 ## Erőforrás
 

@@ -127,16 +127,20 @@ Explore further features of Aspose.Email for .NET to expand your application's c
 
 ## FAQ Section
 
-1. **What is an OFT file?**
-   - An Outlook Template file used for creating standardized email templates.
-2. **Can I modify the loaded template programmatically?**
-   - Yes, once loaded into a `MailMessage`, you can edit fields and properties as needed.
-3. **How do I handle errors when loading templates?**
-   - Use try-catch blocks to manage exceptions related to file access or format issues.
-4. **Is Aspose.Email for .NET compatible with all Outlook versions?**
-   - It supports various email formats, but compatibility might vary based on the specific features used in your OFT files.
-5. **Where can I find more resources about Aspose.Email?**
-   - Visit their [documentation page](https://reference.aspose.com/email/net/) for comprehensive guides and API references.
+**What is an OFT file?**  
+An Outlook Template file used for creating standardized email templates.
+
+**Can I modify the loaded template programmatically?**  
+Yes, once loaded into a `MailMessage`, you can edit fields and properties as needed.
+
+**How do I handle errors when loading templates?**  
+Use try-catch blocks to manage exceptions related to file access or format issues.
+
+**Is Aspose.Email for .NET compatible with all Outlook versions?**  
+It supports various email formats, but compatibility might vary based on the specific features used in your OFT files.
+
+**Where can I find more resources about Aspose.Email?**  
+Visit their [documentation page](https://reference.aspose.com/email/net/) for comprehensive guides and API references.
 
 ## Resources
 

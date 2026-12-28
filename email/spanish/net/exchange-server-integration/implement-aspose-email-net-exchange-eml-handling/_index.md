@@ -165,16 +165,20 @@ Ya ha aprendido a inicializar un cliente Exchange, a listar los mensajes de la b
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación al inicializar el cliente Exchange?**
-   - Verifique nuevamente la URL de su servidor, el nombre de usuario, la contraseña y las credenciales del dominio.
-2. **¿Qué debo hacer si? `ListMessages` ¿devuelve una colección vacía?**
-   - Verifique que tenga acceso al buzón especificado y verifique si hay problemas de red.
-3. **¿Puedo guardar mensajes en formatos distintos a EML?**
-   - Sí, Aspose.Email admite guardar mensajes en varios formatos como MSG, MHTML, etc.
-4. **¿Cómo puedo mejorar el rendimiento al procesar una gran cantidad de correos electrónicos?**
-   - Implemente el procesamiento por lotes y considere operaciones asincrónicas para mejorar la eficiencia.
-5. **¿Dónde puedo encontrar recursos adicionales para solucionar problemas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para asistencia comunitaria y asesoramiento de expertos.
+**¿Cómo manejo los errores de autenticación al inicializar el cliente Exchange?**  
+Verifique nuevamente la URL de su servidor, el nombre de usuario, la contraseña y las credenciales del dominio.
+
+**¿Qué debo hacer si? `ListMessages` ¿devuelve una colección vacía?**  
+Verifique que tenga acceso al buzón especificado y verifique si hay problemas de red.
+
+**¿Puedo guardar mensajes en formatos distintos a EML?**  
+Sí, Aspose.Email admite guardar mensajes en varios formatos como MSG, MHTML, etc.
+
+**¿Cómo puedo mejorar el rendimiento al procesar una gran cantidad de correos electrónicos?**  
+Implemente el procesamiento por lotes y considere operaciones asincrónicas para mejorar la eficiencia.
+
+**¿Dónde puedo encontrar recursos adicionales para solucionar problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para asistencia comunitaria y asesoramiento de expertos.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)

@@ -185,20 +185,20 @@ Pronti a fare il passo successivo? Provate a implementare questa soluzione nel v
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria che facilita la gestione della posta elettronica attraverso vari protocolli come EWS.
-   
-2. **Come posso ottenere una licenza per Aspose.Email?**
-   - Puoi iniziare con una prova gratuita, richiedere una licenza temporanea o acquistare una licenza completa.
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria che facilita la gestione della posta elettronica attraverso vari protocolli come EWS.
 
-3. **Posso usare Aspose.Email senza un server Exchange?**
-   - Sì, supporta più protocolli e servizi di posta elettronica oltre ai soli server Exchange.
+**Come posso ottenere una licenza per Aspose.Email?**  
+Puoi iniziare con una prova gratuita, richiedere una licenza temporanea o acquistare una licenza completa.
 
-4. **Quali sono i vantaggi dell'utilizzo di EWS con Aspose.Email?**
-   - Fornisce un accesso dettagliato ai dati delle cassette postali di Exchange, consentendo funzionalità di gestione avanzate.
+**Posso usare Aspose.Email senza un server Exchange?**  
+Sì, supporta più protocolli e servizi di posta elettronica oltre ai soli server Exchange.
 
-5. **Come posso risolvere i problemi di connettività con il mio server Exchange?**
-   - Verifica le credenziali di rete, controlla la disponibilità del server e assicurati di utilizzare l'URI corretto per la tua configurazione.
+**Quali sono i vantaggi dell'utilizzo di EWS con Aspose.Email?**  
+Fornisce un accesso dettagliato ai dati delle cassette postali di Exchange, consentendo funzionalità di gestione avanzate.
+
+**Come posso risolvere i problemi di connettività con il mio server Exchange?**  
+Verifica le credenziali di rete, controlla la disponibilità del server e assicurati di utilizzare l'URI corretto per la tua configurazione.
 
 ## Risorse
 

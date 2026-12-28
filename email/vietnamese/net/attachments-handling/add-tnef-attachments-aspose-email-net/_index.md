@@ -119,16 +119,20 @@ Khám phá thêm về Aspose.Email bằng cách tham khảo [tài liệu toàn d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng thư viện này cho các định dạng email khác không?**
-   - Có, Aspose.Email hỗ trợ các định dạng như MSG, MHT, v.v.
-2. **Những vấn đề thường gặp khi lưu email có tệp đính kèm là gì?**
-   - Đảm bảo đường dẫn tệp và quyền là chính xác để tránh lỗi truy cập.
-3. **Làm thế nào để xử lý các tệp đính kèm lớn một cách hiệu quả?**
-   - Truyền trực tiếp tệp đính kèm để tiết kiệm bộ nhớ thay vì tải toàn bộ chúng vào bộ nhớ.
-4. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều loại khung .NET; hãy kiểm tra khả năng tương thích mới nhất trên [trang phát hành](https://releases.aspose.com/email/net/).
-5. **Tôi phải làm gì nếu tệp đính kèm TNEF của tôi không được lưu giữ?**
-   - Kiểm tra lại của bạn `EmlSaveOptions` cấu hình để đảm bảo bạn đã thiết lập `FileCompatibilityMode` một cách chính xác.
+**Tôi có thể sử dụng thư viện này cho các định dạng email khác không?**  
+Có, Aspose.Email hỗ trợ các định dạng như MSG, MHT, v.v.
+
+**Những vấn đề thường gặp khi lưu email có tệp đính kèm là gì?**  
+Đảm bảo đường dẫn tệp và quyền là chính xác để tránh lỗi truy cập.
+
+**Làm thế nào để xử lý các tệp đính kèm lớn một cách hiệu quả?**  
+Truyền trực tiếp tệp đính kèm để tiết kiệm bộ nhớ thay vì tải toàn bộ chúng vào bộ nhớ.
+
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều loại khung .NET; hãy kiểm tra khả năng tương thích mới nhất trên [trang phát hành](https://releases.aspose.com/email/net/).
+
+**Tôi phải làm gì nếu tệp đính kèm TNEF của tôi không được lưu giữ?**  
+Kiểm tra lại của bạn `EmlSaveOptions` cấu hình để đảm bảo bạn đã thiết lập `FileCompatibilityMode` một cách chính xác.
 
 ## Tài nguyên
 

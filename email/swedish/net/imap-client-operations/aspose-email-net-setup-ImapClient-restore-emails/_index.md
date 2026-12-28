@@ -140,16 +140,21 @@ Vid det här laget borde du vara väl rustad för att sätta upp en `ImapClient`
 Redo att ta dina kunskaper om e-postautomation till nästa nivå? Implementera dessa lösningar idag!
 
 ## FAQ-sektion
-1. **Hur ändrar jag IMAP-serverinställningarna i Aspose.Email för .NET?**
-   - Uppdatera `Host`, `Username`, `Password`och `Port` egenskaper hos `ImapClient`.
-2. **Kan jag återställa e-postmeddelanden från flera PST-filer samtidigt?**
-   - Ja, iterera igenom varje PST-fil med hjälp av en loop och tillämpa återställningsmetoden.
-3. **Vad ska jag göra om min anslutning till IMAP-servern misslyckas?**
-   - Kontrollera nätverksanslutningen, verifiera inloggningsuppgifter och se till att serverinställningarna är korrekta.
-4. **Är det möjligt att använda Aspose.Email för .NET i en flertrådad miljö?**
-   - Ja, men se till att trådsäkerheten är säker vid åtkomst till delade resurser.
-5. **Hur kan jag hantera stora volymer e-postmeddelanden effektivt med Aspose.Email?**
-   - Använd asynkrona metoder och batchbehandling där det är möjligt för att hantera minnesanvändningen effektivt.
+
+**Hur ändrar jag IMAP-serverinställningarna i Aspose.Email för .NET?**  
+Uppdatera `Host`, `Username`, `Password`och `Port` egenskaper hos `ImapClient`.
+
+**Kan jag återställa e-postmeddelanden från flera PST-filer samtidigt?**  
+Ja, iterera igenom varje PST-fil med hjälp av en loop och tillämpa återställningsmetoden.
+
+**Vad ska jag göra om min anslutning till IMAP-servern misslyckas?**  
+Kontrollera nätverksanslutningen, verifiera inloggningsuppgifter och se till att serverinställningarna är korrekta.
+
+**Är det möjligt att använda Aspose.Email för .NET i en flertrådad miljö?**  
+Ja, men se till att trådsäkerheten är säker vid åtkomst till delade resurser.
+
+**Hur kan jag hantera stora volymer e-postmeddelanden effektivt med Aspose.Email?**  
+Använd asynkrona metoder och batchbehandling där det är möjligt för att hantera minnesanvändningen effektivt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email för .NET](https://reference.aspose.com/email/net/)

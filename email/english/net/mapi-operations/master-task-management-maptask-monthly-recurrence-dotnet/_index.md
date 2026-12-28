@@ -167,16 +167,20 @@ By following this tutorial, you've learned how to leverage Aspose.Email for .NET
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - It's a library providing email-related functionalities, including task creation and scheduling in .NET applications.
-2. **How do I handle time zone differences when creating tasks?**
-   - Use `TimeZone.CurrentTimeZone.GetUtcOffset` to adjust dates based on local system settings.
-3. **Can I set different recurrence patterns with Aspose.Email?**
-   - Yes, aside from monthly recurrences, you can configure daily or yearly patterns as well.
-4. **What are the licensing options for Aspose.Email?**
-   - Start with a free trial, request a temporary license, or purchase a subscription for long-term use.
-5. **How do I troubleshoot common issues with task creation?**
-   - Verify time zone settings and recurrence parameters to ensure tasks behave as expected.
+**What is Aspose.Email for .NET?**  
+It's a library providing email-related functionalities, including task creation and scheduling in .NET applications.
+
+**How do I handle time zone differences when creating tasks?**  
+Use `TimeZone.CurrentTimeZone.GetUtcOffset` to adjust dates based on local system settings.
+
+**Can I set different recurrence patterns with Aspose.Email?**  
+Yes, aside from monthly recurrences, you can configure daily or yearly patterns as well.
+
+**What are the licensing options for Aspose.Email?**  
+Start with a free trial, request a temporary license, or purchase a subscription for long-term use.
+
+**How do I troubleshoot common issues with task creation?**  
+Verify time zone settings and recurrence parameters to ensure tasks behave as expected.
 
 ## Resources
 

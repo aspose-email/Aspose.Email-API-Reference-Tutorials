@@ -137,20 +137,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie i zwiększ swoje możliwoś
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica pomiędzy plikami OST i PST?**  
-   - Pliki OST (Offline Storage Table) służą do dostępu offline w programie Microsoft Outlook, natomiast pliki PST (Personal Storage Table) to standardowe formaty służące do przechowywania wiadomości e-mail i innych elementów.
+**Jaka jest różnica pomiędzy plikami OST i PST?**  
+Pliki OST (Offline Storage Table) służą do dostępu offline w programie Microsoft Outlook, natomiast pliki PST (Personal Storage Table) to standardowe formaty służące do przechowywania wiadomości e-mail i innych elementów.
 
-2. **Czy mogę konwertować duże pliki OST bez utraty wydajności?**  
-   - Tak, przy odpowiednim zarządzaniu pamięcią i ewentualnym przetwarzaniu pliku w segmentach, można wydajnie obsługiwać większe pliki OST.
+**Czy mogę konwertować duże pliki OST bez utraty wydajności?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i ewentualnym przetwarzaniu pliku w segmentach, można wydajnie obsługiwać większe pliki OST.
 
-3. **Czy potrzebuję licencji, aby korzystać z Aspose.Email?**  
-   - Dostępny jest bezpłatny okres próbny dla podstawowych funkcji, jednak w celu uzyskania pełnego dostępu zaleca się zakupienie licencji lub uzyskanie licencji tymczasowej.
+**Czy potrzebuję licencji, aby korzystać z Aspose.Email?**  
+Dostępny jest bezpłatny okres próbny dla podstawowych funkcji, jednak w celu uzyskania pełnego dostępu zaleca się zakupienie licencji lub uzyskanie licencji tymczasowej.
 
-4. **Jakie są najczęstsze błędy podczas konwersji?**  
-   - Typowe problemy obejmują uszkodzenie pliku i błędy uprawnień. Zawsze sprawdzaj integralność plików i uprawnienia katalogów.
+**Jakie są najczęstsze błędy podczas konwersji?**  
+Typowe problemy obejmują uszkodzenie pliku i błędy uprawnień. Zawsze sprawdzaj integralność plików i uprawnienia katalogów.
 
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**  
-   - Aktualizuj bibliotekę, efektywnie zarządzaj zasobami i rozważ przetwarzanie dużych plików w częściach, aby zwiększyć wydajność.
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**  
+Aktualizuj bibliotekę, efektywnie zarządzaj zasobami i rozważ przetwarzanie dużych plików w częściach, aby zwiększyć wydajność.
 
 ## Zasoby
 

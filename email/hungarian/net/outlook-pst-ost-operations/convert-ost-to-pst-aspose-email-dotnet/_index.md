@@ -137,20 +137,20 @@ Készen áll a kipróbálásra? Vezesse be ezt a megoldást, és fejlessze adatk
 
 ## GYIK szekció
 
-1. **Mi a különbség az OST és a PST fájlok között?**  
-   - Az OST (Offline Storage Table) fájlokat a Microsoft Outlook offline elérésére használják, míg a PST (Personal Storage Table) fájlok az e-mailek és egyéb elemek tárolására szolgáló szabványos formátumok.
+**Mi a különbség az OST és a PST fájlok között?**  
+Az OST (Offline Storage Table) fájlokat a Microsoft Outlook offline elérésére használják, míg a PST (Personal Storage Table) fájlok az e-mailek és egyéb elemek tárolására szolgáló szabványos formátumok.
 
-2. **Át tudok konvertálni nagy OST fájlokat teljesítményproblémák nélkül?**  
-   - Igen, megfelelő memóriakezeléssel és esetleg a fájl szegmensenkénti feldolgozásával hatékonyan kezelheti a nagyobb OST fájlokat.
+**Át tudok konvertálni nagy OST fájlokat teljesítményproblémák nélkül?**  
+Igen, megfelelő memóriakezeléssel és esetleg a fájl szegmensenkénti feldolgozásával hatékonyan kezelheti a nagyobb OST fájlokat.
 
-3. **Szükségem van licencre az Aspose.Email használatához?**  
-   - Az alapfunkciókhoz ingyenes próbaverzió áll rendelkezésre; a teljes hozzáféréshez azonban licenc vásárlása vagy ideiglenes licenc beszerzése ajánlott.
+**Szükségem van licencre az Aspose.Email használatához?**  
+Az alapfunkciókhoz ingyenes próbaverzió áll rendelkezésre; a teljes hozzáféréshez azonban licenc vásárlása vagy ideiglenes licenc beszerzése ajánlott.
 
-4. **Milyen gyakori hibák fordulnak elő az átalakítás során?**  
-   - Gyakori problémák közé tartoznak a fájlok sérülése és az engedélyezési hibák. Mindig ellenőrizze a fájlok integritását és a könyvtárengedélyeket.
+**Milyen gyakori hibák fordulnak elő az átalakítás során?**  
+Gyakori problémák közé tartoznak a fájlok sérülése és az engedélyezési hibák. Mindig ellenőrizze a fájlok integritását és a könyvtárengedélyeket.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatakor?**  
-   - Tartsa naprakészen könyvtárát, kezelje hatékonyan az erőforrásokat, és fontolja meg a nagy fájlok részletekben történő feldolgozását a teljesítmény javítása érdekében.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatakor?**  
+Tartsa naprakészen könyvtárát, kezelje hatékonyan az erőforrásokat, és fontolja meg a nagy fájlok részletekben történő feldolgozását a teljesítmény javítása érdekében.
 
 ## Erőforrás
 

@@ -139,20 +139,20 @@ Bu eğitimde, güvenli bir POP3 istemci bağlantısı oluşturmak ve e-postalar�
 
 ## SSS Bölümü
 
-1. **POP3 sunucusu nedir?**
-   - Posta Protokolü 3 (POP3) sunucusu, e-posta servis sağlayıcısından gelen e-postaların alınmasını yönetir.
+**POP3 sunucusu nedir?**  
+Posta Protokolü 3 (POP3) sunucusu, e-posta servis sağlayıcısından gelen e-postaların alınmasını yönetir.
 
-2. **Aspose.Email for .NET'te SSL bağlantılarını nasıl yönetirim?**
-   - Kullanmak `SecurityOptions.Auto` güvenlik protokollerinin otomatik olarak seçilmesine izin vermek veya belirtmek için `SecurityOptions.SSLExplicit`.
+**Aspose.Email for .NET'te SSL bağlantılarını nasıl yönetirim?**  
+Kullanmak `SecurityOptions.Auto` güvenlik protokollerinin otomatik olarak seçilmesine izin vermek veya belirtmek için `SecurityOptions.SSLExplicit`.
 
-3. **E-postalarla birlikte ekleri de indirebilir miyim?**
-   - Evet, kullanın `SaveMessage` E-posta öğelerinden ekleri çıkarma yöntemini kullanın.
+**E-postalarla birlikte ekleri de indirebilir miyim?**  
+Evet, kullanın `SaveMessage` E-posta öğelerinden ekleri çıkarma yöntemini kullanın.
 
-4. **Yanlış kimlik bilgilerim nedeniyle bağlantım başarısız olursa ne olur?**
-   - Kullanıcı adınızın ve şifrenizin doğru olduğundan ve e-posta servis sağlayıcınız tarafından sağlanan bilgilerle eşleştiğinden emin olun.
+**Yanlış kimlik bilgilerim nedeniyle bağlantım başarısız olursa ne olur?**  
+Kullanıcı adınızın ve şifrenizin doğru olduğundan ve e-posta servis sağlayıcınız tarafından sağlanan bilgilerle eşleştiğinden emin olun.
 
-5. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Mesajları alırken sayfalama veya toplu işleme tekniklerini uygulayın.
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Mesajları alırken sayfalama veya toplu işleme tekniklerini uygulayın.
 
 ## Kaynaklar
 

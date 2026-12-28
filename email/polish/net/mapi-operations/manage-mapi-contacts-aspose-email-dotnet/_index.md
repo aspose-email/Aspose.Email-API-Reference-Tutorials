@@ -199,20 +199,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ skorzystanie z bardziej zaawanso
 
 ## Sekcja FAQ
 
-1. **Czym jest MAPI?**
-   - MAPI (Messaging Application Programming Interface) to protokół umożliwiający aplikacjom wysyłanie i odbieranie wiadomości e-mail oraz zarządzanie kontaktami.
-   
-2. **Czy mogę używać Aspose.Email dla .NET w projektach komercyjnych?**
-   - Tak, ale musisz uzyskać licencję od Aspose.
+**Czym jest MAPI?**  
+MAPI (Messaging Application Programming Interface) to protokół umożliwiający aplikacjom wysyłanie i odbieranie wiadomości e-mail oraz zarządzanie kontaktami.
 
-3. **Jak radzić sobie z dużą ilością danych kontaktowych?**
-   - Stosuj efektywne techniki zarządzania pamięcią i rozważ operacje asynchroniczne.
+**Czy mogę używać Aspose.Email dla .NET w projektach komercyjnych?**  
+Tak, ale musisz uzyskać licencję od Aspose.
 
-4. **Czy jest dostępna pomoc techniczna dotycząca rozwiązywania problemów z Aspose.Email?**
-   - Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) po pomoc.
+**Jak radzić sobie z dużą ilością danych kontaktowych?**  
+Stosuj efektywne techniki zarządzania pamięcią i rozważ operacje asynchroniczne.
 
-5. **Czy mogę dostosować pola zdefiniowane przez użytkownika w kontakcie MAPI?**
-   - Oczywiście! Możesz dodać dowolne pole niestandardowe, jeśli jest to potrzebne, używając `OtherFields`.
+**Czy jest dostępna pomoc techniczna dotycząca rozwiązywania problemów z Aspose.Email?**  
+Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) po pomoc.
+
+**Czy mogę dostosować pola zdefiniowane przez użytkownika w kontakcie MAPI?**  
+Oczywiście! Możesz dodać dowolne pole niestandardowe, jeśli jest to potrzebne, używając `OtherFields`.
 
 ## Zasoby
 

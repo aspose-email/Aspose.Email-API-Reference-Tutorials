@@ -144,20 +144,20 @@ Ahora sabe cómo enviar correos electrónicos mediante Servicios Web de Exchange
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuál es la versión mínima de .NET necesaria para utilizar Aspose.Email?**
-- A1: Al menos .NET Framework 4.5 o .NET Core 2.0.
+**P1: ¿Cuál es la versión mínima de .NET necesaria para utilizar Aspose.Email?**  
+Al menos .NET Framework 4.5 o .NET Core 2.0.
 
-**P2: ¿Cómo puedo manejar errores de autenticación al conectarme a un servidor Exchange?**
-- A2: Verifique las credenciales y la precisión del dominio, y verifique la conectividad de la red.
+**P2: ¿Cómo puedo manejar errores de autenticación al conectarme a un servidor Exchange?**  
+Verifique las credenciales y la precisión del dominio, y verifique la conectividad de la red.
 
-**P3: ¿Puedo enviar correos electrónicos con archivos adjuntos usando Aspose.Email para .NET?**
-- A3: Sí, agregue archivos a la `Attachments` colección de una `MailMessage`.
+**P3: ¿Puedo enviar correos electrónicos con archivos adjuntos usando Aspose.Email para .NET?**  
+Sí, agregue archivos a la `Attachments` colección de una `MailMessage`.
 
-**P4: ¿Es posible integrar esta solución en una aplicación web ASP.NET Core?**
-- A4: ¡Por supuesto! Esta configuración funciona en cualquier entorno .NET, incluido ASP.NET Core.
+**P4: ¿Es posible integrar esta solución en una aplicación web ASP.NET Core?**  
+¡Por supuesto! Esta configuración funciona en cualquier entorno .NET, incluido ASP.NET Core.
 
-**P5: ¿Cómo puedo gestionar varios destinatarios al enviar correos electrónicos?**
-- A5: Utilice una cadena separada por punto y coma o agregue cada destinatario con `msg.To.Add()` método.
+**P5: ¿Cómo puedo gestionar varios destinatarios al enviar correos electrónicos?**  
+Utilice una cadena separada por punto y coma o agregue cada destinatario con `msg.To.Add()` método.
 
 ## Recursos
 

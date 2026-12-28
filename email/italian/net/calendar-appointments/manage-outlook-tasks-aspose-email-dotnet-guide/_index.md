@@ -153,16 +153,21 @@ Seguendo questa guida, hai imparato a creare e configurare attività MAPI utiliz
 Pronti a fare il passo successivo? Implementate questa soluzione nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso ottenere una licenza temporanea per Aspose.Email?**
-   - Visita [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/) e seguire le loro istruzioni per ottenere una licenza temporanea.
-2. **Posso integrare la gestione delle attività con altri sistemi software?**
-   - Sì, puoi utilizzare le API per connettere le funzionalità di Aspose.Email ai sistemi CRM o ERP per automatizzare la creazione e gli aggiornamenti delle attività.
-3. **Quali sono gli errori più comuni durante la creazione di file PST?**
-   - Problemi comuni includono errori di percorso dei file e problemi di autorizzazione. Assicurati che l'applicazione abbia accesso in scrittura alla directory specificata.
-4. **È possibile aggiornare un'attività MAPI esistente?**
-   - Sì, puoi recuperare e modificare le attività caricandole da un file PST utilizzando `MapiMessage.Load` e aggiornandone le proprietà.
-5. **Come posso gestire in modo efficiente grandi volumi di attività?**
-   - Prendi in considerazione l'elaborazione delle attività in batch e ottimizza il codice per le operazioni asincrone per migliorare le prestazioni.
+
+**Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/) e seguire le loro istruzioni per ottenere una licenza temporanea.
+
+**Posso integrare la gestione delle attività con altri sistemi software?**  
+Sì, puoi utilizzare le API per connettere le funzionalità di Aspose.Email ai sistemi CRM o ERP per automatizzare la creazione e gli aggiornamenti delle attività.
+
+**Quali sono gli errori più comuni durante la creazione di file PST?**  
+Problemi comuni includono errori di percorso dei file e problemi di autorizzazione. Assicurati che l'applicazione abbia accesso in scrittura alla directory specificata.
+
+**È possibile aggiornare un'attività MAPI esistente?**  
+Sì, puoi recuperare e modificare le attività caricandole da un file PST utilizzando `MapiMessage.Load` e aggiornandone le proprietà.
+
+**Come posso gestire in modo efficiente grandi volumi di attività?**  
+Prendi in considerazione l'elaborazione delle attività in batch e ottimizza il codice per le operazioni asincrone per migliorare le prestazioni.
 
 ## Risorse
 - [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)

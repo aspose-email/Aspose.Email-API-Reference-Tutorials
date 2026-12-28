@@ -173,16 +173,20 @@ Os próximos passos incluem explorar recursos mais avançados do Aspose.Email ou
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o objetivo principal de se conectar a um servidor EWS usando o Aspose.Email?**
-   - Para gerenciar e-mails e listas de distribuição programaticamente.
-2. **Posso listar todas as pastas de e-mail, não apenas as listas de distribuição?**
-   - Sim, métodos semelhantes estão disponíveis para listar diferentes tipos de dados de e-mail.
-3. **É possível excluir membros individuais de uma lista de distribuição?**
-   - Embora este tutorial aborde a exclusão de listas inteiras, o Aspose.Email também oferece suporte a operações de gerenciamento de membros.
-4. **O que devo fazer se a conexão com o servidor EWS falhar?**
-   - Verifique suas credenciais, conectividade de rede e quaisquer regras de firewall que possam interferir no acesso.
-5. **Há impactos no desempenho ao gerenciar grandes listas de distribuição?**
-   - O desempenho pode ser otimizado usando processamento em lote e métodos assíncronos.
+**Qual é o objetivo principal de se conectar a um servidor EWS usando o Aspose.Email?**  
+Para gerenciar e-mails e listas de distribuição programaticamente.
+
+**Posso listar todas as pastas de e-mail, não apenas as listas de distribuição?**  
+Sim, métodos semelhantes estão disponíveis para listar diferentes tipos de dados de e-mail.
+
+**É possível excluir membros individuais de uma lista de distribuição?**  
+Embora este tutorial aborde a exclusão de listas inteiras, o Aspose.Email também oferece suporte a operações de gerenciamento de membros.
+
+**O que devo fazer se a conexão com o servidor EWS falhar?**  
+Verifique suas credenciais, conectividade de rede e quaisquer regras de firewall que possam interferir no acesso.
+
+**Há impactos no desempenho ao gerenciar grandes listas de distribuição?**  
+O desempenho pode ser otimizado usando processamento em lote e métodos assíncronos.
 
 ## Recursos
 

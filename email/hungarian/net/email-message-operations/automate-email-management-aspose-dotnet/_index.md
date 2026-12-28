@@ -168,20 +168,20 @@ További kutatás céljából érdemes lehet ezeket a funkciókat integrálni CR
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan hitelesíthetem magam, ha a hitelesítő adataim helytelenek?**
-- Győződjön meg arról, hogy a helyes felhasználónévvel és jelszóval rendelkezik. Használjon biztonságos módszert a hitelesítő adatok tárolására és lekérésére.
+**1. kérdés: Hogyan hitelesíthetem magam, ha a hitelesítő adataim helytelenek?**  
+Győződjön meg arról, hogy a helyes felhasználónévvel és jelszóval rendelkezik. Használjon biztonságos módszert a hitelesítő adatok tárolására és lekérésére.
 
-**2. kérdés: Mit tegyek, ha `MoveMessageToFolder` kudarcot vall?**
-- Ellenőrizze, hogy mind a forrás-, mind a cél URI érvényes-e, és ellenőrizze a megfelelő jogosultságokat.
+**2. kérdés: Mit tegyek, ha `MoveMessageToFolder` kudarcot vall?**  
+Ellenőrizze, hogy mind a forrás-, mind a cél URI érvényes-e, és ellenőrizze a megfelelő jogosultságokat.
 
-**3. kérdés: Szűrhetek e-maileket dátum szerint az Aspose.Email segítségével?**
-- Igen, olyan tulajdonságokat használok, mint `ReceivedTime` üzenetek szűrése a beérkezés dátuma alapján.
+**3. kérdés: Szűrhetek e-maileket dátum szerint az Aspose.Email segítségével?**  
+Igen, olyan tulajdonságokat használok, mint `ReceivedTime` üzenetek szűrése a beérkezés dátuma alapján.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány e-mailt dolgozhatok fel egyszerre?**
-- Bár nincsenek szigorú korlátok, a kötegméretek optimalizálása segít a teljesítmény hatékony kezelésében.
+**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány e-mailt dolgozhatok fel egyszerre?**  
+Bár nincsenek szigorú korlátok, a kötegméretek optimalizálása segít a teljesítmény hatékony kezelésében.
 
-**5. kérdés: Hol találok további példákat az Aspose.Email képességeire?**
-- Látogatás [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
+**5. kérdés: Hol találok további példákat az Aspose.Email képességeire?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 Az Aspose.Email funkcióinak mélyebb megismeréséhez tekintse meg a következő forrásokat:

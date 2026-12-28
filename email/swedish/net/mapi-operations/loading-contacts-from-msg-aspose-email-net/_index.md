@@ -116,16 +116,21 @@ Vid det här laget bör du ha en god förståelse för hur man laddar kontakter 
 Redo att ta din applikations funktioner till nästa nivå? Testa att implementera den här lösningen idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Email för .NET till?**
-   - Det är ett kraftfullt bibliotek för att hantera e-postmeddelanden och relaterade objekt i .NET-applikationer.
-2. **Kan jag använda Aspose.Email gratis?**
-   - Du kan börja med en gratis provperiod för att testa dess funktioner, men du behöver en licens för fortsatt användning.
-3. **Hur hanterar jag stora MSG-filer effektivt?**
-   - Använd batchbearbetning och asynkrona operationer för att hantera prestanda effektivt.
-4. **Vilka är vanliga problem när man laddar MSG-filer?**
-   - Se till att filsökvägen är korrekt och att Aspose.Email för .NET är korrekt konfigurerad med en giltig licens.
-5. **Kan jag konvertera andra typer av e-postfiler med Aspose.Email?**
-   - Ja, Aspose.Email stöder olika format som EML, PST och mer.
+
+**Vad används Aspose.Email för .NET till?**  
+Det är ett kraftfullt bibliotek för att hantera e-postmeddelanden och relaterade objekt i .NET-applikationer.
+
+**Kan jag använda Aspose.Email gratis?**  
+Du kan börja med en gratis provperiod för att testa dess funktioner, men du behöver en licens för fortsatt användning.
+
+**Hur hanterar jag stora MSG-filer effektivt?**  
+Använd batchbearbetning och asynkrona operationer för att hantera prestanda effektivt.
+
+**Vilka är vanliga problem när man laddar MSG-filer?**  
+Se till att filsökvägen är korrekt och att Aspose.Email för .NET är korrekt konfigurerad med en giltig licens.
+
+**Kan jag konvertera andra typer av e-postfiler med Aspose.Email?**  
+Ja, Aspose.Email stöder olika format som EML, PST och mer.
 
 ## Resurser
 - [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

@@ -138,16 +138,21 @@ Zachęcamy do wypróbowania tego rozwiązania i przekonania się, jak usprawnia 
 ## Sekcja FAQ
 
 ### Często zadawane pytania
-1. **Jak radzić sobie z wyjątkami podczas procesu podziału?**
-   - Użyj bloków try-catch, aby sprawnie zarządzać nieoczekiwanymi błędami.
-2. **Czy mogę dynamicznie dostosowywać rozmiar fragmentu na podstawie zawartości pliku?**
-   - Tak, dostosuj `SplitInto` parametr metody, który jest potrzebny do spełnienia Twoich konkretnych wymagań.
-3. **Czy można śledzić postęp dzielenia pliku PST?**
-   - Zapisz się na wydarzenia takie jak `StorageProcessed` I `ItemMoved` aby monitorować postęp.
-4. **Co powinienem zrobić, jeśli w trakcie podziału mojej aplikacji zabraknie pamięci?**
-   - Zoptymalizuj swój kod, aby lepiej wykorzystać pamięć, potencjalnie poprzez stopniowe przetwarzanie mniejszych części.
-5. **Jak mogę zapewnić integralność danych po podzieleniu pliku PST?**
-   - Sprawdź każdy fragment, aby mieć pewność, że wszystkie wiadomości e-mail i załączniki zostały prawidłowo przeniesione.
+
+**Jak radzić sobie z wyjątkami podczas procesu podziału?**  
+Użyj bloków try-catch, aby sprawnie zarządzać nieoczekiwanymi błędami.
+
+**Czy mogę dynamicznie dostosowywać rozmiar fragmentu na podstawie zawartości pliku?**  
+Tak, dostosuj `SplitInto` parametr metody, który jest potrzebny do spełnienia Twoich konkretnych wymagań.
+
+**Czy można śledzić postęp dzielenia pliku PST?**  
+Zapisz się na wydarzenia takie jak `StorageProcessed` I `ItemMoved` aby monitorować postęp.
+
+**Co powinienem zrobić, jeśli w trakcie podziału mojej aplikacji zabraknie pamięci?**  
+Zoptymalizuj swój kod, aby lepiej wykorzystać pamięć, potencjalnie poprzez stopniowe przetwarzanie mniejszych części.
+
+**Jak mogę zapewnić integralność danych po podzieleniu pliku PST?**  
+Sprawdź każdy fragment, aby mieć pewność, że wszystkie wiadomości e-mail i załączniki zostały prawidłowo przeniesione.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

@@ -153,20 +153,20 @@ Gotowy do wdrożenia tego rozwiązania w swoim projekcie? Wypróbuj je już dzi�
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać licencję na Aspose.Email?**
-   - Możesz dokonać zakupu, złożyć wniosek o tymczasową wersję próbną lub poprosić o bezpłatną tymczasową licencję za pośrednictwem witryny Aspose.
+**Jak uzyskać licencję na Aspose.Email?**  
+Możesz dokonać zakupu, złożyć wniosek o tymczasową wersję próbną lub poprosić o bezpłatną tymczasową licencję za pośrednictwem witryny Aspose.
 
-2. **Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**
-   - Tak, poprzez utworzenie `AlternateView` z zawartością HTML i dodając ją do wiadomości e-mail.
+**Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**  
+Tak, poprzez utworzenie `AlternateView` z zawartością HTML i dodając ją do wiadomości e-mail.
 
-3. **Jakie są najczęstsze problemy podczas konfiguracji SmtpClient?**
-   - Nieprawidłowe dane serwera lub dane uwierzytelniające często powodują zerwanie połączenia.
+**Jakie są najczęstsze problemy podczas konfiguracji SmtpClient?**  
+Nieprawidłowe dane serwera lub dane uwierzytelniające często powodują zerwanie połączenia.
 
-4. **Czy Aspose.Email nadaje się do wysyłania dużej liczby wiadomości e-mail?**
-   - Tak, przy odpowiedniej konfiguracji i optymalizacji może wydajnie obsługiwać duże wolumeny.
+**Czy Aspose.Email nadaje się do wysyłania dużej liczby wiadomości e-mail?**  
+Tak, przy odpowiedniej konfiguracji i optymalizacji może wydajnie obsługiwać duże wolumeny.
 
-5. **Jak debugować nieudane wysyłanie wiadomości e-mail?**
-   - Sprawdź dzienniki wyjątków i upewnij się, że ustawienia SMTP są poprawne. Dostosuj konfiguracje w razie potrzeby.
+**Jak debugować nieudane wysyłanie wiadomości e-mail?**  
+Sprawdź dzienniki wyjątków i upewnij się, że ustawienia SMTP są poprawne. Dostosuj konfiguracje w razie potrzeby.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

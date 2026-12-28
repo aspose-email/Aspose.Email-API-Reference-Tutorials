@@ -140,20 +140,20 @@ Aspose.Email'in diğer işlevlerini keşfedin veya üretkenliği artırmak için
 
 ## SSS Bölümü
 
-1. **Tekrarlama sıklığını değiştirebilir miyim?**
-   Evet, ayarlayın `Period` Tekrarlama deseninde farklı frekanslar ayarlama özelliği.
+**Tekrarlama sıklığını değiştirebilir miyim?**  
+Evet, ayarlayın `Period` Tekrarlama deseninde farklı frekanslar ayarlama özelliği.
 
-2. **Ya saat dilimim değişirse?**
-   Güncelle `localZone` ve doğru tarih/saat ayarlarını yansıtacak şekilde zaman aralığını yeniden hesaplayın.
+**Ya saat dilimim değişirse?**  
+Güncelle `localZone` ve doğru tarih/saat ayarlarını yansıtacak şekilde zaman aralığını yeniden hesaplayın.
 
-3. **Tekrarlanan bir görevi nasıl durdurabilirim?**
-   Değiştir `EndType` Görevi depolama sisteminizden silin veya özelliği devre dışı bırakın.
+**Tekrarlanan bir görevi nasıl durdurabilirim?**  
+Değiştir `EndType` Görevi depolama sisteminizden silin veya özelliği devre dışı bırakın.
 
-4. **Aspose.Email .NET'i kullanmak ücretsiz mi?**
-   Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için lisans satın alınması gerekiyor.
+**Aspose.Email .NET'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için lisans satın alınması gerekiyor.
 
-5. **Bu diğer sistemlerle entegre edilebilir mi?**
-   Evet, kapsamlı görev planlaması için CRM ve proje yönetimi araçlarıyla birlikte kullanılabilir.
+**Bu diğer sistemlerle entegre edilebilir mi?**  
+Evet, kapsamlı görev planlaması için CRM ve proje yönetimi araçlarıyla birlikte kullanılabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

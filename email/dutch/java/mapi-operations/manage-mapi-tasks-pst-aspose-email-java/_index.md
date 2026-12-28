@@ -151,20 +151,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u MAPI-taken in een PST-best
 - Deel deze kennis met collega's om de teamefficiëntie te verhogen.
 
 ## FAQ-sectie
-1. **Wat is een MAPI-taak?**
-   Een MAPI-taak is een item in Microsoft Outlook waarmee u activiteiten en deadlines kunt bijhouden.
 
-2. **Hoe beheer ik grote PST-bestanden efficiënt?**
-   Archiveer oude taken regelmatig, optimaliseer mapstructuren en bewaak het geheugengebruik.
+**Wat is een MAPI-taak?**  
+Een MAPI-taak is een item in Microsoft Outlook waarmee u activiteiten en deadlines kunt bijhouden.
 
-3. **Kan Aspose.Email meerdere bestandsformaten verwerken?**
-   Ja, het ondersteunt verschillende e-mail- en opslagformaten, waaronder EML, MSG en PST.
+**Hoe beheer ik grote PST-bestanden efficiënt?**  
+Archiveer oude taken regelmatig, optimaliseer mapstructuren en bewaak het geheugengebruik.
 
-4. **Is er een limiet aan het aantal taken in een PST?**
-   De limieten zijn afhankelijk van de bronnen van uw systeem; het is essentieel dat u grote hoeveelheden data effectief beheert.
+**Kan Aspose.Email meerdere bestandsformaten verwerken?**  
+Ja, het ondersteunt verschillende e-mail- en opslagformaten, waaronder EML, MSG en PST.
 
-5. **Wat zijn veelvoorkomende fouten bij het instellen van taakeigenschappen?**
-   Veelvoorkomende problemen zijn onder meer onjuiste datumnotaties of null-waarden voor verplichte velden.
+**Is er een limiet aan het aantal taken in een PST?**  
+De limieten zijn afhankelijk van de bronnen van uw systeem; het is essentieel dat u grote hoeveelheden data effectief beheert.
+
+**Wat zijn veelvoorkomende fouten bij het instellen van taakeigenschappen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste datumnotaties of null-waarden voor verplichte velden.
 
 ## Bronnen
 - [Aspose.Email Java-documentatie](https://reference.aspose.com/email/java/)

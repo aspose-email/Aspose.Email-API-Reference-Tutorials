@@ -138,16 +138,20 @@ következő lépések közé tartozik az Aspose.Email által kínált egyéb fun
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email?**
-   Egy olyan könyvtár, amely széleskörű funkciókat biztosít az e-mailek feldolgozásához és .NET alkalmazásokba való integrációjához.
-2. **Hogyan kezeljem az IMAP-kiszolgálókkal kapcsolatos kapcsolódási hibákat?**
-   Ellenőrizze a szerver adatait, a hálózati kapcsolatot és a hitelesítési adatokat.
-3. **Ezt e-mailek küldésére is használhatom?**
-   Igen, az Aspose.Email támogatja az e-mailek küldését SMTP-n keresztül is.
-4. **Mit tegyek, ha üres az üzenetlista?**
-   Ellenőrizze, hogy a megfelelő mappát választotta-e ki, és hogy az üzeneteket tartalmaz-e.
-5. **Van támogatás más e-mail protokollokhoz?**
-   Az IMAP mellett az Aspose.Email támogatja a POP3-at és az SMTP-t is.
+**Mi az Aspose.Email?**  
+Egy olyan könyvtár, amely széleskörű funkciókat biztosít az e-mailek feldolgozásához és .NET alkalmazásokba való integrációjához.
+
+**Hogyan kezeljem az IMAP-kiszolgálókkal kapcsolatos kapcsolódási hibákat?**  
+Ellenőrizze a szerver adatait, a hálózati kapcsolatot és a hitelesítési adatokat.
+
+**Ezt e-mailek küldésére is használhatom?**  
+Igen, az Aspose.Email támogatja az e-mailek küldését SMTP-n keresztül is.
+
+**Mit tegyek, ha üres az üzenetlista?**  
+Ellenőrizze, hogy a megfelelő mappát választotta-e ki, és hogy az üzeneteket tartalmaz-e.
+
+**Van támogatás más e-mail protokollokhoz?**  
+Az IMAP mellett az Aspose.Email támogatja a POP3-at és az SMTP-t is.
 
 ## Erőforrás
 

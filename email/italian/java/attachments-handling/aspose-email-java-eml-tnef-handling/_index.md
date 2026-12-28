@@ -334,21 +334,19 @@ Inizia con una prova gratuita, poi scegli una licenza temporanea o commerciale c
 **Come risolvere i problemi comuni nella gestione dei file EML?**  
 Controlla i percorsi dei file, assicurati di avere la versione corretta della libreria e verifica che `FileCompatibilityMode` sia impostato per preservare TNEF.
 
-## Domande frequenti
-
-**D: Come posso determinare programmaticamente se un file EML contiene dati TNEF?**  
+**Come posso determinare programmaticamente se un file EML contiene dati TNEF?**  
 Ispeziona la collezione `MailMessage.getAttachments()` per un allegato il cui tipo di contenuto è `application/ms‑tnef`; la presenza di tale allegato indica che le informazioni specifiche di Outlook sono incorporate.
 
-**D: È possibile convertire un EML ricco di TNEF in un EML di testo semplice mantenendo gli allegati originali?**  
+**È possibile convertire un EML ricco di TNEF in un EML di testo semplice mantenendo gli allegati originali?**  
 Sì — imposta `FileCompatibilityMode.RemoveTnefAttachments` durante il salvataggio per rimuovere TNEF ma mantenere gli allegati regolari.
 
-**D: Aspose.Email supporta operazioni asincrone per il caricamento e il salvataggio di email di grandi dimensioni?**  
+**Aspose.Email supporta operazioni asincrone per il caricamento e il salvataggio di email di grandi dimensioni?**  
 La libreria fornisce API sincrone; puoi avvolgere le chiamate in `CompletableFuture` o usare il tuo pool di thread per un comportamento asincrono.
 
-**D: Posso aggiornare un'immagine incorporata senza alterare i confini MIME originali?**  
+**Posso aggiornare un'immagine incorporata senza alterare i confini MIME originali?**  
 Aggiornare il `ContentStream` di un `LinkedResource` preserva le intestazioni MIME e i confini originali.
 
-**D: Il file EML salvato sarà leggibile da client email standard come Thunderbird?**  
+**Il file EML salvato sarà leggibile da client email standard come Thunderbird?**  
 Sì — quando salvato con `PreserveTnefAttachments`, Outlook può leggere la parte TNEF, e gli altri client visualizzeranno correttamente le parti standard.
 
 ## Risorse

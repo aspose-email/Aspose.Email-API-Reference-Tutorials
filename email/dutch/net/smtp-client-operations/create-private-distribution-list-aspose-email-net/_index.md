@@ -126,16 +126,21 @@ In deze tutorial heb je geleerd hoe je een privédistributielijst maakt met Aspo
 Begin vandaag nog met de implementatie van deze oplossing in uw projecten en verbeter uw e-mailbeheermogelijkheden!
 
 ## FAQ-sectie
-1. **Wat is het belangrijkste gebruiksscenario voor Aspose.Email bij het maken van distributielijsten?**
-   - Automatiseren van het aanmaken en beheren van e-mailgroepen op Microsoft Exchange.
-2. **Kan ik een privédistributielijst maken zonder programmeerkennis?**
-   - Hoewel voor deze tutorial enige C#-codering vereist is, kunt u het proces aanzienlijk vereenvoudigen met behulp van vooraf gebouwde bibliotheken zoals Aspose.Email.
-3. **Wat zijn veelvoorkomende problemen bij het instellen van EWS-clientauthenticatie?**
-   - Onjuiste inloggegevens of URL-indelingen veroorzaken vaak authenticatiefouten. Controleer deze instellingen nogmaals.
-4. **Hoe kan ik mijn e-mailoplossingen schalen met Aspose.Email?**
-   - Maak gebruik van functies voor bulkbewerkingen en integreer ze in grotere automatiseringsframeworks.
-5. **Zit er een limiet aan het aantal distributielijsten dat ik kan maken?**
-   - Er kunnen limieten worden opgelegd door de configuratie van uw Exchange-server. Raadpleeg indien nodig uw beheerder.
+
+**Wat is het belangrijkste gebruiksscenario voor Aspose.Email bij het maken van distributielijsten?**  
+Automatiseren van het aanmaken en beheren van e-mailgroepen op Microsoft Exchange.
+
+**Kan ik een privédistributielijst maken zonder programmeerkennis?**  
+Hoewel voor deze tutorial enige C#-codering vereist is, kunt u het proces aanzienlijk vereenvoudigen met behulp van vooraf gebouwde bibliotheken zoals Aspose.Email.
+
+**Wat zijn veelvoorkomende problemen bij het instellen van EWS-clientauthenticatie?**  
+Onjuiste inloggegevens of URL-indelingen veroorzaken vaak authenticatiefouten. Controleer deze instellingen nogmaals.
+
+**Hoe kan ik mijn e-mailoplossingen schalen met Aspose.Email?**  
+Maak gebruik van functies voor bulkbewerkingen en integreer ze in grotere automatiseringsframeworks.
+
+**Zit er een limiet aan het aantal distributielijsten dat ik kan maken?**  
+Er kunnen limieten worden opgelegd door de configuratie van uw Exchange-server. Raadpleeg indien nodig uw beheerder.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

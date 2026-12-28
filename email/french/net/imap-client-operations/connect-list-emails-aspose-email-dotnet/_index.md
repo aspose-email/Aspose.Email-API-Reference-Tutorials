@@ -128,16 +128,21 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.E-mail :
 Ce guide aborde la connexion à Microsoft Exchange Server et l'affichage des messages de la boîte de réception avec Aspose.Email pour .NET. Nous avons expliqué la configuration de la bibliothèque, la connexion au serveur et la récupération programmatique des informations d'e-mail. Explorez d'autres fonctionnalités, telles que l'envoi d'e-mails ou la gestion des événements de calendrier avec Aspose.Email, pour approfondir votre compréhension.
 
 ## Section FAQ
-1. **Comment gérer les erreurs d’authentification ?**
-   - Assurez-vous que les informations d’identification sont correctes et que l’utilisateur dispose des autorisations nécessaires.
-2. **Que faire si je ne parviens pas à me connecter au serveur Exchange ?**
-   - Vérifiez votre connexion réseau et vérifiez que l’URL du serveur est accessible.
-3. **Aspose.Email peut-il être utilisé pour d’autres services de messagerie en plus d’Exchange ?**
-   - Oui, il prend en charge POP3, IMAP, SMTP et plus encore.
-4. **Existe-t-il une limite au nombre d’e-mails que je peux récupérer à la fois ?**
-   - La bibliothèque récupère les messages par lots gérables pour éviter les problèmes de performances.
-5. **Comment déboguer les problèmes de connexion avec Aspose.Email ?**
-   - Activez la journalisation détaillée dans votre application pour capturer les détails des erreurs à des fins de dépannage.
+
+**Comment gérer les erreurs d’authentification ?**  
+Assurez-vous que les informations d’identification sont correctes et que l’utilisateur dispose des autorisations nécessaires.
+
+**Que faire si je ne parviens pas à me connecter au serveur Exchange ?**  
+Vérifiez votre connexion réseau et vérifiez que l’URL du serveur est accessible.
+
+**Aspose.Email peut-il être utilisé pour d’autres services de messagerie en plus d’Exchange ?**  
+Oui, il prend en charge POP3, IMAP, SMTP et plus encore.
+
+**Existe-t-il une limite au nombre d’e-mails que je peux récupérer à la fois ?**  
+La bibliothèque récupère les messages par lots gérables pour éviter les problèmes de performances.
+
+**Comment déboguer les problèmes de connexion avec Aspose.Email ?**  
+Activez la journalisation détaillée dans votre application pour capturer les détails des erreurs à des fins de dépannage.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

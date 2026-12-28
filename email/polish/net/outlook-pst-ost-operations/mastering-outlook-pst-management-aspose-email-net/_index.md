@@ -156,20 +156,21 @@ Dzięki temu samouczkowi zdobyłeś cenne umiejętności w zakresie ładowania, 
 Zachęcamy Cię do wdrożenia zdobytej dziś wiedzy i odkrycia pełnego potencjału Aspose.Email w swoich projektach!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email?** 
-   Zainstaluj za pomocą .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, jak opisano wcześniej.
 
-2. **Czy mogę usuwać wiadomości nie ładując całego pliku PST?**
-   Chociaż ładowanie jest konieczne, aby uzyskać dostęp do treści wiadomości, operacje można zoptymalizować, koncentrując się na określonych folderach.
+**Jak zainstalować Aspose.Email?**  
+Zainstaluj za pomocą .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, jak opisano wcześniej.
 
-3. **Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas zarządzania dużymi plikami PST?**
-   Spróbuj przetwarzać w mniejszych partiach i upewnij się, że dostępne są wystarczające zasoby systemowe.
+**Czy mogę usuwać wiadomości nie ładując całego pliku PST?**  
+Chociaż ładowanie jest konieczne, aby uzyskać dostęp do treści wiadomości, operacje można zoptymalizować, koncentrując się na określonych folderach.
 
-4. **Czy istnieje sposób na obsługę zaszyfrowanych plików PST za pomocą Aspose.Email?**
-   Tak, ale w zależności od środowiska, odszyfrowanie lub uwierzytelnienie dostępu może wymagać wykonania dodatkowych kroków.
+**Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas zarządzania dużymi plikami PST?**  
+Spróbuj przetwarzać w mniejszych partiach i upewnij się, że dostępne są wystarczające zasoby systemowe.
 
-5. **Jak mogę zoptymalizować wydajność pracy z dużą liczbą wiadomości e-mail?**
-   Wykorzystuj wydajne techniki pętli i przetwarzania wsadowego, efektywnie zarządzając zasobami.
+**Czy istnieje sposób na obsługę zaszyfrowanych plików PST za pomocą Aspose.Email?**  
+Tak, ale w zależności od środowiska, odszyfrowanie lub uwierzytelnienie dostępu może wymagać wykonania dodatkowych kroków.
+
+**Jak mogę zoptymalizować wydajność pracy z dużą liczbą wiadomości e-mail?**  
+Wykorzystuj wydajne techniki pętli i przetwarzania wsadowego, efektywnie zarządzając zasobami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email dla .NET](https://reference.aspose.com/email/net/)

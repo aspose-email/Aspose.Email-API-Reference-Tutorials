@@ -142,20 +142,20 @@ Gotowy, aby wprowadzić swoje nowe umiejętności w życie? Spróbuj wdrożyć t
 
 ## Sekcja FAQ
 
-1. **Czym jest EWS i dlaczego warto go używać z Aspose.Email dla .NET?**
-   - Usługa EWS (Exchange Web Services) umożliwia programowy dostęp do serwerów Exchange, co czyni ją idealną do zadań automatyzacji.
+**Czym jest EWS i dlaczego warto go używać z Aspose.Email dla .NET?**  
+Usługa EWS (Exchange Web Services) umożliwia programowy dostęp do serwerów Exchange, co czyni ją idealną do zadań automatyzacji.
 
-2. **Czy mogę nawiązać połączenie z lokalnymi serwerami Exchange za pomocą tej metody?**
-   - Tak, o ile Twój serwer obsługuje EWS i masz prawidłowy adres URL i dane uwierzytelniające.
+**Czy mogę nawiązać połączenie z lokalnymi serwerami Exchange za pomocą tej metody?**  
+Tak, o ile Twój serwer obsługuje EWS i masz prawidłowy adres URL i dane uwierzytelniające.
 
-3. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z Exchange?**
-   - Upewnij się, że nazwa użytkownika, hasło i domena są poprawne. Sprawdź również, czy zasady sieciowe zezwalają na dostęp do serwera.
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z Exchange?**  
+Upewnij się, że nazwa użytkownika, hasło i domena są poprawne. Sprawdź również, czy zasady sieciowe zezwalają na dostęp do serwera.
 
-4. **Czy podczas wyświetlania wiadomości można filtrować je według określonych kryteriów?**
-   - Tak, Aspose.Email udostępnia metody stosowania filtrów na podstawie daty, nadawcy lub innych atrybutów.
+**Czy podczas wyświetlania wiadomości można filtrować je według określonych kryteriów?**  
+Tak, Aspose.Email udostępnia metody stosowania filtrów na podstawie daty, nadawcy lub innych atrybutów.
 
-5. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Warto rozważyć wdrożenie funkcji stronicowania i optymalizację połączeń sieciowych w celu efektywnego zarządzania wydajnością.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Warto rozważyć wdrożenie funkcji stronicowania i optymalizację połączeń sieciowych w celu efektywnego zarządzania wydajnością.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

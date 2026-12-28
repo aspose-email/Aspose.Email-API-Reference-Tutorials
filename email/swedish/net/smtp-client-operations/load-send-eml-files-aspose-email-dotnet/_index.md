@@ -160,20 +160,20 @@ Redo att omsätta den här kunskapen i praktiken? Försök att implementera en e
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag bilagor när jag laddar EML-filer?**
-   - Använd `MailMessage.Attachments` egenskap för att hantera filbilagor.
+**Hur hanterar jag bilagor när jag laddar EML-filer?**  
+Använd `MailMessage.Attachments` egenskap för att hantera filbilagor.
 
-2. **Kan Aspose.Email stödja andra e-postformat förutom EML?**
-   - Ja, den stöder olika format inklusive MSG och MHT.
+**Kan Aspose.Email stödja andra e-postformat förutom EML?**  
+Ja, den stöder olika format inklusive MSG och MHT.
 
-3. **Vad händer om min SMTP-server kräver SSL/TLS?**
-   - Konfigurera din `SmtpClient` med lämpliga säkerhetsinställningar med hjälp av `client.SecurityOptions`.
+**Vad händer om min SMTP-server kräver SSL/TLS?**  
+Konfigurera din `SmtpClient` med lämpliga säkerhetsinställningar med hjälp av `client.SecurityOptions`.
 
-4. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
 
-5. **Vilka är några vanliga fel när man skickar e-post och hur kan jag åtgärda dem?**
-   - Vanliga problem inkluderar felaktiga inloggningsuppgifter eller serverinställningar. Se till att alla konfigurationer matchar din SMTP-leverantörs krav.
+**Vilka är några vanliga fel när man skickar e-post och hur kan jag åtgärda dem?**  
+Vanliga problem inkluderar felaktiga inloggningsuppgifter eller serverinställningar. Se till att alla konfigurationer matchar din SMTP-leverantörs krav.
 
 ## Resurser
 

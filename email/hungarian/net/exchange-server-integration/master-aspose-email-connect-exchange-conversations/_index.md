@@ -135,16 +135,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Email for .
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a hitelesítő adatai helyesek, és ellenőrizze, hogy vannak-e hálózati problémák.
-2. **Ez a módszer használható az Office 365-höz való csatlakozáshoz?**
-   - Igen, ugyanez a megközelítés működik a Microsoft Office 365 Exchange Online-hoz való csatlakozáskor is.
-3. **Lehetséges dátum szerint szűrni a beszélgetéseket?**
-   - További szűrők implementálása az Aspose.Email API-metódusaival.
-4. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - Az ingyenes próbaverzió jellemzően funkciókorlátozásokkal jár, és egy bizonyos idő elteltével lejárhat.
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Használjon lapozást és kötegelt feldolgozást az erőforrás-felhasználás hatékony kezeléséhez.
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és ellenőrizze, hogy vannak-e hálózati problémák.
+
+**Ez a módszer használható az Office 365-höz való csatlakozáshoz?**  
+Igen, ugyanez a megközelítés működik a Microsoft Office 365 Exchange Online-hoz való csatlakozáskor is.
+
+**Lehetséges dátum szerint szűrni a beszélgetéseket?**  
+További szűrők implementálása az Aspose.Email API-metódusaival.
+
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbaverzió jellemzően funkciókorlátozásokkal jár, és egy bizonyos idő elteltével lejárhat.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Használjon lapozást és kötegelt feldolgozást az erőforrás-felhasználás hatékony kezeléséhez.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

@@ -160,20 +160,20 @@ Ready to enhance your emails? Start implementing these powerful features today!
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.Email in Java for polls?**  
-   Aspose.Email allows you to embed interactive polls within MAPI messages, enhancing engagement and decision-making processes.
+**What is the primary use of Aspose.Email in Java for polls?**  
+Aspose.Email allows you to embed interactive polls within MAPI messages, enhancing engagement and decision-making processes.
 
-2. **Can I customize polling options beyond basic choices?**  
-   Yes, you can specify any number of custom voting buttons by adjusting the `setVotingButtons` parameter.
+**Can I customize polling options beyond basic choices?**  
+Yes, you can specify any number of custom voting buttons by adjusting the `setVotingButtons` parameter.
 
-3. **Is it necessary to have a license for Aspose.Email?**  
-   While you can use the free trial for evaluation, obtaining a license removes limitations and unlocks full features.
+**Is it necessary to have a license for Aspose.Email?**  
+While you can use the free trial for evaluation, obtaining a license removes limitations and unlocks full features.
 
-4. **How do I troubleshoot issues with saving MAPI messages?**  
-   Ensure your output directory path is correct and that you have write permissions for the specified location.
+**How do I troubleshoot issues with saving MAPI messages?**  
+Ensure your output directory path is correct and that you have write permissions for the specified location.
 
-5. **Can I integrate polling with other systems using Aspose.Email?**  
-   Absolutely! Poll results can be extracted and integrated into CRM or analytics platforms for deeper insights.
+**Can I integrate polling with other systems using Aspose.Email?**  
+Absolutely! Poll results can be extracted and integrated into CRM or analytics platforms for deeper insights.
 
 ## Resources
 - **Documentation**: [Aspose Email Java Documentation](https://reference.aspose.com/email/java/)

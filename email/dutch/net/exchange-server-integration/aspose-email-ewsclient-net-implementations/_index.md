@@ -167,20 +167,20 @@ De volgende stappen zijn het verkennen van geavanceerde functies van de Aspose.E
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een krachtige bibliotheek voor het werken met e-mails, met ondersteuning voor diverse protocollen zoals EWS, IMAP en POP3.
+**Wat is Aspose.Email voor .NET?**  
+Een krachtige bibliotheek voor het werken met e-mails, met ondersteuning voor diverse protocollen zoals EWS, IMAP en POP3.
 
-2. **Kan ik een tijdelijke licentie gebruiken voor langdurige projecten?**
-   - Tijdelijke licenties zijn bedoeld voor evaluatie. Voor langetermijnprojecten kunt u overwegen een volledige licentie aan te schaffen.
+**Kan ik een tijdelijke licentie gebruiken voor langdurige projecten?**  
+Tijdelijke licenties zijn bedoeld voor evaluatie. Voor langetermijnprojecten kunt u overwegen een volledige licentie aan te schaffen.
 
-3. **Is Aspose.Email compatibel met alle .NET-versies?**
-   - Ja, het ondersteunt verschillende .NET-frameworks, waaronder .NET Core en .NET Framework.
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Ja, het ondersteunt verschillende .NET-frameworks, waaronder .NET Core en .NET Framework.
 
-4. **Hoe ga ik om met uitzonderingen in Aspose.Email-bewerkingen?**
-   - Gebruik try-catch-blokken in uw code om uitzonderingen effectief te beheren.
+**Hoe ga ik om met uitzonderingen in Aspose.Email-bewerkingen?**  
+Gebruik try-catch-blokken in uw code om uitzonderingen effectief te beheren.
 
-5. **Kan ik de inhoud van e-mails aanpassen wanneer ik berichten toevoeg?**
-   - Ja, u kunt onderwerpregels, hoofdtekstinhoud en andere eigenschappen opgeven met behulp van `MailMessage`.
+**Kan ik de inhoud van e-mails aanpassen wanneer ik berichten toevoeg?**  
+Ja, u kunt onderwerpregels, hoofdtekstinhoud en andere eigenschappen opgeven met behulp van `MailMessage`.
 
 ## Bronnen
 

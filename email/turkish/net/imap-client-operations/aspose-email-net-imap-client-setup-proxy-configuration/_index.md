@@ -154,20 +154,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak bir IMAP sunucusuna 
 - Aspose.Email'in e-posta işleme ve otomasyon yeteneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email ile SOCKS proxy kullanmanın temel faydası nedir?**  
-   SOCKS proxy'si, e-posta sunucularına güvenli ve dolaylı erişim sağlayarak farklı ağlar arasında gizliliği ve güvenliği artırır.
 
-2. **Proxy üzerinden klasörlere erişirken istisnaları nasıl ele alırım?**  
-   Ağ sorunları veya kimlik doğrulama hataları gibi hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+**Aspose.Email ile SOCKS proxy kullanmanın temel faydası nedir?**  
+SOCKS proxy'si, e-posta sunucularına güvenli ve dolaylı erişim sağlayarak farklı ağlar arasında gizliliği ve güvenliği artırır.
 
-3. **Aspose.Email e-posta otomasyon görevlerinde kullanılabilir mi?**  
-   Evet, e-posta gönderme, ekleri yönetme ve gelen kutusu içeriğini düzenleme gibi görevleri otomatikleştirmek için oldukça uygundur.
+**Proxy üzerinden klasörlere erişirken istisnaları nasıl ele alırım?**  
+Ağ sorunları veya kimlik doğrulama hataları gibi hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
-4. **Aspose.Email'i .NET ile kullanmanın ön koşulları nelerdir?**  
-   C# ve .NET hakkında temel bilgiye sahip olmanızın yanı sıra bir IMAP sunucusuna ve bir geliştirme ortamına erişiminiz olması gerekir.
+**Aspose.Email e-posta otomasyon görevlerinde kullanılabilir mi?**  
+Evet, e-posta gönderme, ekleri yönetme ve gelen kutusu içeriğini düzenleme gibi görevleri otomatikleştirmek için oldukça uygundur.
 
-5. **Aspose.Email hakkında daha fazla kaynağı nerede bulabilirim?**  
-   Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.Email'i .NET ile kullanmanın ön koşulları nelerdir?**  
+C# ve .NET hakkında temel bilgiye sahip olmanızın yanı sıra bir IMAP sunucusuna ve bir geliştirme ortamına erişiminiz olması gerekir.
+
+**Aspose.Email hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - Belgeler: [Aspose E-posta .NET Belgeleri](https://reference.aspose.com/email/net/)

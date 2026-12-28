@@ -157,16 +157,21 @@ By following this guide, you've learned how to manipulate PST file structures us
 Ready to dive deeper? Try implementing this solution in your projects!
 
 ## FAQ Section
-**Q1: What is Aspose.Email for Java?**
-A: It's a library that provides tools for email manipulation, including handling PST files.
-**Q2: How do I obtain a license for Aspose.Email?**
-A: You can get a free trial or purchase a full license from the [Aspose website](https://purchase.aspose.com/buy).
-**Q3: Can I use Aspose.Email with other Java IDEs besides IntelliJ IDEA?**
-A: Yes, it's compatible with any Java IDE that supports Maven dependencies.
-**Q4: What is the purpose of changing a folder’s container class?**
-A: It helps in organizing and managing email data more effectively within PST files.
-**Q5: How do I handle large PST files efficiently?**
-A: Process them in smaller batches and ensure proper resource management to optimize performance.
+
+**Q1: What is Aspose.Email for Java?**  
+A1: It's a library that provides tools for email manipulation, including handling PST files.
+
+**Q2: How do I obtain a license for Aspose.Email?**  
+A2: You can get a free trial or purchase a full license from the [Aspose website](https://purchase.aspose.com/buy).
+
+**Q3: Can I use Aspose.Email with other Java IDEs besides IntelliJ IDEA?**  
+A3: Yes, it's compatible with any Java IDE that supports Maven dependencies.
+
+**Q4: What is the purpose of changing a folder’s container class?**  
+A4: It helps in organizing and managing email data more effectively within PST files.
+
+**Q5: How do I handle large PST files efficiently?**  
+A5: Process them in smaller batches and ensure proper resource management to optimize performance.
 
 ## Resources
 - **Documentation**: [Aspose.Email for Java](https://reference.aspose.com/email/java/)

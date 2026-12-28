@@ -145,16 +145,21 @@ In questo tutorial, abbiamo esplorato come sfruttare le funzionalità di Aspose.
 Pronti ad approfondire? Provate ad applicare questi concetti in un progetto o esplorate [Documentazione di Aspose.Email](https://reference.aspose.com/email/java/) per ulteriori approfondimenti.
 
 ## Sezione FAQ
-1. **Che cos'è l'estensione ID IMAP4?**
-   - Viene utilizzato dai client per comunicare le proprie capacità e identità al server.
-2. **Come gestisco gli errori di connessione in Aspose.Email?**
-   - Implementare blocchi try-catch attorno alle chiamate di rete e verificare la presenza di eccezioni specifiche.
-3. **Posso utilizzare Aspose.Email con diversi provider di posta elettronica?**
-   - Sì, supporta un'ampia gamma di server IMAP, tra cui Gmail, Yahoo e altri.
-4. **Quali sono i vantaggi dell'utilizzo di comandi di elenco estesi in IMAP?**
-   - Consentono di recuperare attributi dettagliati delle cartelle, andando oltre i semplici nomi.
-5. **Aspose.Email Java è adatto alle applicazioni aziendali?**
-   - Certamente, il suo ampio set di funzionalità lo rende ideale per soluzioni di posta elettronica di livello aziendale.
+
+**Che cos'è l'estensione ID IMAP4?**  
+Viene utilizzato dai client per comunicare le proprie capacità e identità al server.
+
+**Come gestisco gli errori di connessione in Aspose.Email?**  
+Implementare blocchi try-catch attorno alle chiamate di rete e verificare la presenza di eccezioni specifiche.
+
+**Posso utilizzare Aspose.Email con diversi provider di posta elettronica?**  
+Sì, supporta un'ampia gamma di server IMAP, tra cui Gmail, Yahoo e altri.
+
+**Quali sono i vantaggi dell'utilizzo di comandi di elenco estesi in IMAP?**  
+Consentono di recuperare attributi dettagliati delle cartelle, andando oltre i semplici nomi.
+
+**Aspose.Email Java è adatto alle applicazioni aziendali?**  
+Certamente, il suo ampio set di funzionalità lo rende ideale per soluzioni di posta elettronica di livello aziendale.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)

@@ -178,12 +178,15 @@ Som nästa steg, överväg att utforska ytterligare funktioner som att filtrera 
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag anslutningsproblem med Exchange Server?**
-   - Kontrollera att serverns URL, användarnamn, lösenord och domän är korrekta.
-   - Kontrollera nätverksanslutningen till Exchange-servern.
-2. **Kan Aspose.Email hantera stora volymer e-postmeddelanden effektivt?**
-   - Ja, genom att använda batchbehandling och asynkrona operationer kan den hantera stora datamängder effektivt.
-3. **I vilka format kan jag spara meddelanden?**
-   - Förutom EML stöder Aspose.Email olika format som MSG, MHTML, etc.
-4. **Finns det stöd för olika versioner av Exchange Server?**
-   - Ja, Aspose.Email är kompatibel med flera versioner av Microsoft Exchange Server.
+**Hur felsöker jag anslutningsproblem med Exchange Server?**  
+Kontrollera att serverns URL, användarnamn, lösenord och domän är korrekta.
+- Kontrollera nätverksanslutningen till Exchange-servern.
+
+**Kan Aspose.Email hantera stora volymer e-postmeddelanden effektivt?**  
+Ja, genom att använda batchbehandling och asynkrona operationer kan den hantera stora datamängder effektivt.
+
+**I vilka format kan jag spara meddelanden?**  
+Förutom EML stöder Aspose.Email olika format som MSG, MHTML, etc.
+
+**Finns det stöd för olika versioner av Exchange Server?**  
+Ja, Aspose.Email är kompatibel med flera versioner av Microsoft Exchange Server.

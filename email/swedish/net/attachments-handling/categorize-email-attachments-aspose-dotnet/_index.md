@@ -128,11 +128,21 @@ Grattis! Du har nu lärt dig att identifiera och kategorisera e-postbilagor med 
 För ytterligare utforskning, överväg att fördjupa dig i andra funktioner som erbjuds av Aspose.Email eller utforska ytterligare integrationsmöjligheter med andra system för att fullt utnyttja dess möjligheter.
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan inline-bilagor och vanliga bilagor?**  Inbäddade bilagor är inbäddade i e-postmeddelandets brödtext (t.ex. bilder i HTML-e-postmeddelanden), medan vanliga bilagor är separata filer som bifogas e-postmeddelandet.
-2. **Hur hanterar jag stora volymer e-postmeddelanden effektivt med Aspose.Email?** Överväg att bearbeta e-postmeddelanden i omgångar och använda asynkrona operationer där det är möjligt.
-3. **Kan Aspose.Email fungera med andra e-postformat än MSG?** Ja, Aspose.Email stöder olika e-postformat inklusive EML, MBOX och fler.
-4. **Vad händer om jag stöter på ett fel när jag laddar meddelanden?** Se till att filsökvägarna är korrekta och att du har rätt behörighet för att komma åt filerna.
-5. **Hur kan jag optimera minnesanvändningen när jag arbetar med stora bilagor?** Kassera föremål på lämpligt sätt och använd strömningstekniker för hantering av stora mängder data.
+
+**Vad är skillnaden mellan inline-bilagor och vanliga bilagor?**  
+Inbäddade bilagor är inbäddade i e-postmeddelandets brödtext (t.ex. bilder i HTML-e-postmeddelanden), medan vanliga bilagor är separata filer som bifogas e-postmeddelandet.
+
+**Hur hanterar jag stora volymer e-postmeddelanden effektivt med Aspose.Email?**  
+Överväg att bearbeta e-postmeddelanden i omgångar och använda asynkrona operationer där det är möjligt.
+
+**Kan Aspose.Email fungera med andra e-postformat än MSG?**  
+Ja, Aspose.Email stöder olika e-postformat inklusive EML, MBOX och fler.
+
+**Vad händer om jag stöter på ett fel när jag laddar meddelanden?**  
+Se till att filsökvägarna är korrekta och att du har rätt behörighet för att komma åt filerna.
+
+**Hur kan jag optimera minnesanvändningen när jag arbetar med stora bilagor?**  
+Kassera föremål på lämpligt sätt och använd strömningstekniker för hantering av stora mängder data.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

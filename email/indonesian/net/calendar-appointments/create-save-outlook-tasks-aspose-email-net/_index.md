@@ -147,16 +147,21 @@ Dalam panduan ini, kami telah menjelajahi cara membuat dan menyimpan tugas Outlo
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini pada proyek Anda hari ini dan rasakan otomatisasi tugas yang efisien!
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Email untuk .NET?**
-   - Instal perpustakaan melalui NuGet, inisialisasikan di proyek Anda, dan jelajahi [dokumentasi](https://reference.aspose.com/email/net/).
-2. **Apa saja pilihan lisensi untuk Aspose.Email?**
-   - Pilihannya berkisar dari uji coba gratis hingga lisensi dan langganan sementara. Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk rinciannya.
-3. **Bisakah saya mengintegrasikan Aspose.Email dengan sistem lain?**
-   - Ya, ia menawarkan dukungan luas untuk integrasi dengan berbagai klien dan sistem email.
-4. **Bagaimana cara menangani kesalahan saat menyimpan tugas?**
-   - Pastikan jalur sudah benar dan periksa izin berkas. Lihat [forum dukungan](https://forum.aspose.com/c/email/10) untuk bantuan.
-5. **Apa yang harus saya pertimbangkan untuk kinerja optimal?**
-   - Kelola sumber daya secara efisien, gunakan metode asinkron, dan ikuti praktik manajemen memori .NET.
+
+**Bagaimana cara memulai dengan Aspose.Email untuk .NET?**  
+Instal perpustakaan melalui NuGet, inisialisasikan di proyek Anda, dan jelajahi [dokumentasi](https://reference.aspose.com/email/net/).
+
+**Apa saja pilihan lisensi untuk Aspose.Email?**  
+Pilihannya berkisar dari uji coba gratis hingga lisensi dan langganan sementara. Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk rinciannya.
+
+**Bisakah saya mengintegrasikan Aspose.Email dengan sistem lain?**  
+Ya, ia menawarkan dukungan luas untuk integrasi dengan berbagai klien dan sistem email.
+
+**Bagaimana cara menangani kesalahan saat menyimpan tugas?**  
+Pastikan jalur sudah benar dan periksa izin berkas. Lihat [forum dukungan](https://forum.aspose.com/c/email/10) untuk bantuan.
+
+**Apa yang harus saya pertimbangkan untuk kinerja optimal?**  
+Kelola sumber daya secara efisien, gunakan metode asinkron, dan ikuti praktik manajemen memori .NET.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)

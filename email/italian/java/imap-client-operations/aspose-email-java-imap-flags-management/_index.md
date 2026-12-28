@@ -108,20 +108,21 @@ Per garantire prestazioni ottimali:
 Integrando Aspose.Email per Java nei tuoi progetti, puoi gestire in modo efficiente i flag email in una casella di posta IMAP. Questo tutorial ha illustrato come impostare e rimuovere i flag dei messaggi con esempi pratici e ha fornito spunti per ottimizzare le prestazioni. I passaggi successivi includono l'esplorazione di ulteriori funzionalità della libreria o la valutazione dell'integrazione con altri sistemi per migliorarne le funzionalità.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per Java?**
-   - Una potente API di elaborazione della posta elettronica che supporta vari protocolli, tra cui IMAP.
 
-2. **Come posso gestire in modo efficiente grandi volumi di email?**
-   - Utilizzare l'elaborazione batch e ottimizzare le impostazioni di connessione.
+**Che cos'è Aspose.Email per Java?**  
+Una potente API di elaborazione della posta elettronica che supporta vari protocolli, tra cui IMAP.
 
-3. **Posso usare Aspose.Email con altri linguaggi di programmazione?**
-   - Sì, è disponibile anche per .NET e altre piattaforme.
+**Come posso gestire in modo efficiente grandi volumi di email?**  
+Utilizzare l'elaborazione batch e ottimizzare le impostazioni di connessione.
 
-4. **Quali sono le implicazioni per la sicurezza derivanti dall'utilizzo di IMAP nelle applicazioni Java?**
-   - Utilizzare sempre connessioni sicure (SSL/TLS) e gestire le credenziali in modo sicuro.
+**Posso usare Aspose.Email con altri linguaggi di programmazione?**  
+Sì, è disponibile anche per .NET e altre piattaforme.
 
-5. **Come posso gestire le licenze per Aspose.Email?**
-   - Visita il loro sito web per richiedere una prova o acquistare un abbonamento.
+**Quali sono le implicazioni per la sicurezza derivanti dall'utilizzo di IMAP nelle applicazioni Java?**  
+Utilizzare sempre connessioni sicure (SSL/TLS) e gestire le credenziali in modo sicuro.
+
+**Come posso gestire le licenze per Aspose.Email?**  
+Visita il loro sito web per richiedere una prova o acquistare un abbonamento.
 
 ## Risorse
 - **Documentazione**: [Documentazione e-mail di Aspose](https://reference.aspose.com/email/java/)

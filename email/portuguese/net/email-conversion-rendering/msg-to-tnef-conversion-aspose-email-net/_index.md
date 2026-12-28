@@ -131,16 +131,21 @@ Este guia explorou a conversão de arquivos MSG para TNEF usando o Aspose.Email 
 **Pronto para tentar?** Implemente essas soluções em seus projetos e experimente conversões de e-mail perfeitas.
 
 ## Seção de perguntas frequentes
-1. **O que é TNEF e por que usá-lo?**
-   - O TNEF (Transport Neutral Encapsulation Format) encapsula todo o conteúdo rico em um e-mail, garantindo que não haja perda de dados durante o transporte.
-2. **Como lidar com anexos grandes ao converter para TNEF?**
-   - Garanta que seu sistema tenha memória adequada e gerencie os recursos de forma eficiente descartando os objetos corretamente.
-3. **O Aspose.Email pode converter e-mails de outros formatos além do MSG?**
-   - Sim, ele suporta uma ampla variedade de formatos de e-mail para operações de carregamento e salvamento.
-4. **Quais são as opções de licenciamento para o Aspose.Email?**
-   - Comece com uma avaliação gratuita ou uma licença temporária; adquira uma licença completa para uso prolongado.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade e dicas de solução de problemas.
+
+**O que é TNEF e por que usá-lo?**  
+O TNEF (Transport Neutral Encapsulation Format) encapsula todo o conteúdo rico em um e-mail, garantindo que não haja perda de dados durante o transporte.
+
+**Como lidar com anexos grandes ao converter para TNEF?**  
+Garanta que seu sistema tenha memória adequada e gerencie os recursos de forma eficiente descartando os objetos corretamente.
+
+**O Aspose.Email pode converter e-mails de outros formatos além do MSG?**  
+Sim, ele suporta uma ampla variedade de formatos de e-mail para operações de carregamento e salvamento.
+
+**Quais são as opções de licenciamento para o Aspose.Email?**  
+Comece com uma avaliação gratuita ou uma licença temporária; adquira uma licença completa para uso prolongado.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade e dicas de solução de problemas.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação do Aspose.Email](https://reference.aspose.com/email/net/).

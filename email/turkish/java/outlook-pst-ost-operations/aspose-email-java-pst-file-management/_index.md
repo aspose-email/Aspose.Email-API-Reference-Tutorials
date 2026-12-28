@@ -96,16 +96,22 @@ Bu en iyi uygulamalara uymak, uygulamanızın verimliliğini ve yanıt verme hı
 Aspose.Email for Java kullanarak bir PST dosyasına nasıl erişeceğinizi, alt klasörlerinde nasıl gezineceğinizi ve belirli mesajları nasıl çıkaracağınızı ele aldık. Bu bilgiyle, artık bu işlevleri basit veri alma işlemlerinden karmaşık e-posta işleme görevlerine kadar çeşitli iş ihtiyaçlarını karşılayacak şekilde genişletebilirsiniz.
 Aspose.Email'in yeteneklerini daha fazla keşfetmek için, mesaj dönüştürme veya klasör düzenleme gibi ek özelliklerle denemeler yapmayı düşünün. Herhangi bir sorunuz varsa, aşağıdaki SSS bölümüne bakın veya şu adresi ziyaret edin: [Aspose destek forumu](https://forum.aspose.com/c/email/10).
 ## SSS Bölümü
-**S: Aspose.Email'i ücretsiz kullanabilir miyim?**
-C: Evet, bazı kısıtlamalarla tüm özellikleri test etmenize olanak tanıyan bir deneme sürümü mevcuttur.
-**S: Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-A: Performans sorunlarını önlemek için verileri parçalar halinde işleyin ve uygun bellek yönetimini sağlayın.
-**S: Aspose.Email kullanarak PST dosyalarını diğer formatlara dönüştürmek mümkün mü?**
-C: Evet, Aspose.Email EML, MSG ve daha birçok formata dönüştürmeyi destekler.
-**S: Aspose.Email for Java ile hangi Java sürümleri uyumludur?**
-A: JDK 16 veya üzeri gereklidir. Ortamınızın bu gereksinime uyduğundan emin olun.
-**S: Aspose.Email kullanarak e-postalardan ekleri çıkarabilir miyim?**
-A: Kesinlikle! Kütüphane, e-posta eklerini kolayca almak ve kaydetmek için yöntemler sağlar.
+
+**S: Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, bazı kısıtlamalarla tüm özellikleri test etmenize olanak tanıyan bir deneme sürümü mevcuttur.
+
+**S: Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Performans sorunlarını önlemek için verileri parçalar halinde işleyin ve uygun bellek yönetimini sağlayın.
+
+**S: Aspose.Email kullanarak PST dosyalarını diğer formatlara dönüştürmek mümkün mü?**  
+Evet, Aspose.Email EML, MSG ve daha birçok formata dönüştürmeyi destekler.
+
+**S: Aspose.Email for Java ile hangi Java sürümleri uyumludur?**  
+JDK 16 veya üzeri gereklidir. Ortamınızın bu gereksinime uyduğundan emin olun.
+
+**S: Aspose.Email kullanarak e-postalardan ekleri çıkarabilir miyim?**  
+Kesinlikle! Kütüphane, e-posta eklerini kolayca almak ve kaydetmek için yöntemler sağlar.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Java Belgeleri](https://reference.aspose.com/email/java/)
 - **İndirmeler**: [Son Sürümler](https://releases.aspose.com/email/java/)

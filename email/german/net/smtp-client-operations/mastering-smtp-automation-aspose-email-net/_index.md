@@ -157,16 +157,20 @@ Sie beherrschen nun die Einrichtung eines SMTP-Clients mit Aspose.Email .NET, di
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email .NET?**
-   - Eine umfassende Bibliothek zur Handhabung von E-Mail-Vorgängen, einschließlich Senden und Empfangen von E-Mails, innerhalb von .NET-Anwendungen.
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
-3. **Kann Aspose.Email zum Versenden von Massen-E-Mails verwendet werden?**
-   - Ja, es unterstützt Warteschlangenverwaltung und Stapelverarbeitung für effiziente Massen-E-Mail-Vorgänge.
-4. **Welche Verschlüsselungsprotokolle unterstützt Aspose.Email?**
-   - Es unterstützt TLS/SSL-Protokolle für die sichere E-Mail-Übertragung.
-5. **Wie gehe ich mit fehlgeschlagenen E-Mail-Sendungen mit Aspose.Email um?**
-   - Verwenden Sie Eventhandler wie `FailedQueueSending` um Fehler effektiv zu verwalten und zu protokollieren.
+**Was ist Aspose.Email .NET?**  
+Eine umfassende Bibliothek zur Handhabung von E-Mail-Vorgängen, einschließlich Senden und Empfangen von E-Mails, innerhalb von .NET-Anwendungen.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
+
+**Kann Aspose.Email zum Versenden von Massen-E-Mails verwendet werden?**  
+Ja, es unterstützt Warteschlangenverwaltung und Stapelverarbeitung für effiziente Massen-E-Mail-Vorgänge.
+
+**Welche Verschlüsselungsprotokolle unterstützt Aspose.Email?**  
+Es unterstützt TLS/SSL-Protokolle für die sichere E-Mail-Übertragung.
+
+**Wie gehe ich mit fehlgeschlagenen E-Mail-Sendungen mit Aspose.Email um?**  
+Verwenden Sie Eventhandler wie `FailedQueueSending` um Fehler effektiv zu verwalten und zu protokollieren.
 
 ## Ressourcen
 

@@ -146,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 探索 Aspose.Email 的更多功能，例如日曆整合或聯絡人管理，以充分利用其在您的應用程式中的潛力。
 
 ## 常見問題部分
-1. **如何為 Aspose.Email 設定臨時許可證？**
-   - 訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 頁面並按照提供的說明進行操作。
 
-2. **哪些版本的 .NET 與 Aspose.Email 相容？**
-   - Aspose.Email 支援 .NET Framework 4.0 或更高版本和 .NET Core。
+**如何為 Aspose.Email 設定臨時許可證？**  
+訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 頁面並按照提供的說明進行操作。
 
-3. **我可以使用 Aspose.Email 管理 Exchange Server 上的行事曆嗎？**
-   - 是的，Aspose.Email 為管理日曆事件提供了廣泛的支援。
+**哪些版本的 .NET 與 Aspose.Email 相容？**  
+Aspose.Email 支援 .NET Framework 4.0 或更高版本和 .NET Core。
 
-4. **如何使用 Aspose.Email 處理電子郵件操作期間的錯誤？**
-   - 在程式碼周圍實作 try-catch 區塊並參考 [文件](https://reference.aspose.com/email/net/) 以獲得特定的錯誤處理技術。
+**我可以使用 Aspose.Email 管理 Exchange Server 上的行事曆嗎？**  
+是的，Aspose.Email 為管理日曆事件提供了廣泛的支援。
 
-5. **是否可以將 Aspose.Email 整合到 Web 應用程式中？**
-   - 當然，Aspose.Email 可以無縫整合到 ASP.NET 應用程式中。
+**如何使用 Aspose.Email 處理電子郵件操作期間的錯誤？**  
+在程式碼周圍實作 try-catch 區塊並參考 [文件](https://reference.aspose.com/email/net/) 以獲得特定的錯誤處理技術。
+
+**是否可以將 Aspose.Email 整合到 Web 應用程式中？**  
+當然，Aspose.Email 可以無縫整合到 ASP.NET 應用程式中。
 
 ## 資源
 - **文件:** 探索詳細指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/email/net/).

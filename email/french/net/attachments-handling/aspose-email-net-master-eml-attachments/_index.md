@@ -135,16 +135,21 @@ Dans ce tutoriel, vous avez appris à charger et gérer efficacement les pièces
 **Prochaines étapes**: Expérimentez différents types de fichiers de courrier électronique ou explorez les fonctionnalités supplémentaires offertes par Aspose.Email pour améliorer davantage vos applications.
 
 ## Section FAQ
-1. **Comment gérer les pièces jointes volumineuses ?**
-   - Envisagez d’utiliser des techniques de streaming et de surveiller l’utilisation de la mémoire.
-2. **Puis-je utiliser Aspose.Email pour .NET dans des projets commerciaux ?**
-   - Oui, mais assurez-vous d’avoir la licence appropriée.
-3. **Quels sont les problèmes courants lors du chargement de fichiers EML ?**
-   - Des erreurs de chemin de fichier ou des spécifications de format incorrectes peuvent entraîner des échecs.
-4. **Existe-t-il un support pour d’autres formats de courrier électronique en plus d’EML ?**
-   - Aspose.Email prend en charge divers formats, notamment MSG et MHTML.
-5. **Comment puis-je obtenir de l’aide pour le dépannage ?**
-   - Visitez le [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10) pour l'aide communautaire.
+
+**Comment gérer les pièces jointes volumineuses ?**  
+Envisagez d’utiliser des techniques de streaming et de surveiller l’utilisation de la mémoire.
+
+**Puis-je utiliser Aspose.Email pour .NET dans des projets commerciaux ?**  
+Oui, mais assurez-vous d’avoir la licence appropriée.
+
+**Quels sont les problèmes courants lors du chargement de fichiers EML ?**  
+Des erreurs de chemin de fichier ou des spécifications de format incorrectes peuvent entraîner des échecs.
+
+**Existe-t-il un support pour d’autres formats de courrier électronique en plus d’EML ?**  
+Aspose.Email prend en charge divers formats, notamment MSG et MHTML.
+
+**Comment puis-je obtenir de l’aide pour le dépannage ?**  
+Visitez le [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10) pour l'aide communautaire.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation d'Aspose](https://reference.aspose.com/email/net/).

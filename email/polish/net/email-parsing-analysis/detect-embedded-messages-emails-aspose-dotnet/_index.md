@@ -143,16 +143,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie 
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Email dla .NET ze starszymi wersjami .NET Frameworks?**
-   - Tak, ale aby zapewnić zgodność, sprawdź dokumentację Aspose pod kątem obsługiwanych struktur.
-2. **Jak radzić sobie z wieloma wiadomościami osadzonymi w jednej wiadomości e-mail?**
-   - Przejrzyj kolekcję załączników i zastosuj logikę wykrywania do każdego załącznika.
-3. **Czy liczba wiadomości e-mail, które mogę przetworzyć za pomocą Aspose.Email, jest ograniczona?**
-   - Nie, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności wiadomości e-mail.
-4. **Co powinienem zrobić, jeśli sprawdzenie osadzonej wiadomości zwróci wartość false, a podejrzewam, że wiadomość e-mail jest zagnieżdżona?**
-   - Sprawdź, czy typ zawartości załącznika spełnia standardy oczekiwane dla osadzonych wiadomości.
-5. **Czy mogę używać Aspose.Email do zarządzania załącznikami poza wykrywaniem wiadomości?**
-   - Oczywiście! Aspose.Email oferuje szeroki zakres funkcji do obsługi różnych typów załączników i funkcjonalności poczty e-mail.
+**Czy mogę używać Aspose.Email dla .NET ze starszymi wersjami .NET Frameworks?**  
+Tak, ale aby zapewnić zgodność, sprawdź dokumentację Aspose pod kątem obsługiwanych struktur.
+
+**Jak radzić sobie z wieloma wiadomościami osadzonymi w jednej wiadomości e-mail?**  
+Przejrzyj kolekcję załączników i zastosuj logikę wykrywania do każdego załącznika.
+
+**Czy liczba wiadomości e-mail, które mogę przetworzyć za pomocą Aspose.Email, jest ograniczona?**  
+Nie, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności wiadomości e-mail.
+
+**Co powinienem zrobić, jeśli sprawdzenie osadzonej wiadomości zwróci wartość false, a podejrzewam, że wiadomość e-mail jest zagnieżdżona?**  
+Sprawdź, czy typ zawartości załącznika spełnia standardy oczekiwane dla osadzonych wiadomości.
+
+**Czy mogę używać Aspose.Email do zarządzania załącznikami poza wykrywaniem wiadomości?**  
+Oczywiście! Aspose.Email oferuje szeroki zakres funkcji do obsługi różnych typów załączników i funkcjonalności poczty e-mail.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

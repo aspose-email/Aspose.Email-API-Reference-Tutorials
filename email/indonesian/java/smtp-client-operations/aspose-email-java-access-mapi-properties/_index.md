@@ -189,13 +189,17 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengakses dan memanip
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah properti yang hilang?**
-   - Pastikan berkas MSG tidak rusak dan Anda menggunakan tag properti yang benar.
-2. **Bisakah Aspose.Email menangani lampiran besar secara efisien?**
-   - Ya, tetapi pertimbangkan pemrosesan dalam potongan-potongan untuk mengoptimalkan kinerja.
-3. **Apa saja masalah umum dengan otomatisasi email?**
-   - Menangani berbagai format email dan memastikan integritas data selama manipulasi.
-4. **Apakah ada dukungan untuk klien email non-Microsoft?**
-   - Aspose.Email terutama berfokus pada berkas Microsoft Outlook MSG.
-5. **Bagaimana saya dapat mengintegrasikan ini ke dalam sistem yang ada?**
-   - Gunakan API untuk terhubung dengan CRM atau platform lain, memanfaatkan kemampuan integrasi Java.
+**Bagaimana cara memecahkan masalah properti yang hilang?**  
+Pastikan berkas MSG tidak rusak dan Anda menggunakan tag properti yang benar.
+
+**Bisakah Aspose.Email menangani lampiran besar secara efisien?**  
+Ya, tetapi pertimbangkan pemrosesan dalam potongan-potongan untuk mengoptimalkan kinerja.
+
+**Apa saja masalah umum dengan otomatisasi email?**  
+Menangani berbagai format email dan memastikan integritas data selama manipulasi.
+
+**Apakah ada dukungan untuk klien email non-Microsoft?**  
+Aspose.Email terutama berfokus pada berkas Microsoft Outlook MSG.
+
+**Bagaimana saya dapat mengintegrasikan ini ke dalam sistem yang ada?**  
+Gunakan API untuk terhubung dengan CRM atau platform lain, memanfaatkan kemampuan integrasi Java.

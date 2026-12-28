@@ -168,16 +168,21 @@ Agora você domina a criação e a configuração de propriedades no MapiMessage
 **Chamada para ação:** Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com vários destinatários?**
-   - Adicione cada destinatário usando `mapiMsg.Recipients.Add()` com diferentes `MapiRecipientType` valores.
-2. **Propriedades personalizadas podem ser modificadas posteriormente?**
-   - Sim, use `mapiMsg.SetProperty()` para atualizar ou adicionar novas propriedades.
-3. **E se eu tiver problemas de memória?**
-   - Garanta o descarte adequado de objetos e considere usar métodos assíncronos para melhor gerenciamento de recursos.
-4. **O Aspose.Email é adequado para processamento de e-mails de alto volume?**
-   - Com certeza! Ele foi projetado para eficiência, mas sempre monitore o desempenho em ambientes de produção.
-5. **Como faço para solucionar problemas de integração com outros sistemas?**
-   - Consulte os registros detalhados e utilize os recursos de suporte disponíveis se tiver problemas durante a integração.
+
+**Como lidar com vários destinatários?**  
+Adicione cada destinatário usando `mapiMsg.Recipients.Add()` com diferentes `MapiRecipientType` valores.
+
+**Propriedades personalizadas podem ser modificadas posteriormente?**  
+Sim, use `mapiMsg.SetProperty()` para atualizar ou adicionar novas propriedades.
+
+**E se eu tiver problemas de memória?**  
+Garanta o descarte adequado de objetos e considere usar métodos assíncronos para melhor gerenciamento de recursos.
+
+**O Aspose.Email é adequado para processamento de e-mails de alto volume?**  
+Com certeza! Ele foi projetado para eficiência, mas sempre monitore o desempenho em ambientes de produção.
+
+**Como faço para solucionar problemas de integração com outros sistemas?**  
+Consulte os registros detalhados e utilize os recursos de suporte disponíveis se tiver problemas durante a integração.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Email .NET](https://reference.aspose.com/email/net/)

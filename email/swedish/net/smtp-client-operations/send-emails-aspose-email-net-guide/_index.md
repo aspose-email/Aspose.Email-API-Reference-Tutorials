@@ -146,20 +146,20 @@ Som nästa steg, överväg att utforska mer avancerade funktioner i Aspose.Email
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan Skicka och Submit i Aspose.Email?**
-   - *Skicka* skickar omedelbart ett e-postmeddelande via servern; *Överlämna* köar den lokalt innan den skickas.
-   
-2. **Hur hanterar jag autentiseringsfel när jag använder EWSClient?**
-   - Kontrollera att inloggningsuppgifterna är korrekta och kontrollera nätverksanslutningen till din Exchange-server.
+**Vad är skillnaden mellan Skicka och Submit i Aspose.Email?**  
+*Skicka* skickar omedelbart ett e-postmeddelande via servern; *Överlämna* köar den lokalt innan den skickas.
 
-3. **Kan jag skicka HTML-e-postmeddelanden med Aspose.Email?**
-   - Ja, du kan bygga `MailMessage` objekt med HTML-innehåll i brödtexten.
+**Hur hanterar jag autentiseringsfel när jag använder EWSClient?**  
+Kontrollera att inloggningsuppgifterna är korrekta och kontrollera nätverksanslutningen till din Exchange-server.
 
-4. **Hur felsöker jag problem med händelsehantering?**
-   - Kontrollera händelseregistreringskoden för fel och se till att hanterare är korrekt definierade.
+**Kan jag skicka HTML-e-postmeddelanden med Aspose.Email?**  
+Ja, du kan bygga `MailMessage` objekt med HTML-innehåll i brödtexten.
 
-5. **Finns det en gräns för antalet e-postmeddelanden jag kan skicka med Aspose.Email?**
-   - Användningsgränserna beror på din servers konfiguration; kontakta din leverantör om det behövs.
+**Hur felsöker jag problem med händelsehantering?**  
+Kontrollera händelseregistreringskoden för fel och se till att hanterare är korrekt definierade.
+
+**Finns det en gräns för antalet e-postmeddelanden jag kan skicka med Aspose.Email?**  
+Användningsgränserna beror på din servers konfiguration; kontakta din leverantör om det behövs.
 
 ## Resurser
 

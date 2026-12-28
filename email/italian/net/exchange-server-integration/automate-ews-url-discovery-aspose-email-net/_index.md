@@ -143,17 +143,20 @@ I passaggi successivi potrebbero includere l'esplorazione di altre funzionalità
 
 ## Sezione FAQ
 
-1. **Che cos'è un URL EWS?**
-   - È un URL (Uniform Resource Locator) utilizzato per connettere le applicazioni ai server Microsoft Exchange tramite Exchange Web Services.
-   
-2. **In che modo Autodiscover migliora la gestione della posta elettronica?**
-   - Automatizza il recupero dei dettagli di connessione al server, riducendo al minimo la configurazione manuale e gli errori.
-3. **Posso usare Aspose.Email per più account contemporaneamente?**
-   - Sì, puoi inizializzare istanze separate di `AutodiscoverService` per account diversi.
-4. **Cosa succede se le mie credenziali di rete sono errate?**
-   - Assicurati che il tuo indirizzo email e la tua password siano corretti e che dispongano delle autorizzazioni necessarie per accedere ai servizi di Exchange.
-5. **Esiste un modo per gestire le eccezioni durante il rilevamento automatico?**
-   - Implementa blocchi try-catch attorno alla logica di individuazione automatica per gestire in modo efficiente le potenziali eccezioni.
+**Che cos'è un URL EWS?**  
+È un URL (Uniform Resource Locator) utilizzato per connettere le applicazioni ai server Microsoft Exchange tramite Exchange Web Services.
+
+**In che modo Autodiscover migliora la gestione della posta elettronica?**  
+Automatizza il recupero dei dettagli di connessione al server, riducendo al minimo la configurazione manuale e gli errori.
+
+**Posso usare Aspose.Email per più account contemporaneamente?**  
+Sì, puoi inizializzare istanze separate di `AutodiscoverService` per account diversi.
+
+**Cosa succede se le mie credenziali di rete sono errate?**  
+Assicurati che il tuo indirizzo email e la tua password siano corretti e che dispongano delle autorizzazioni necessarie per accedere ai servizi di Exchange.
+
+**Esiste un modo per gestire le eccezioni durante il rilevamento automatico?**  
+Implementa blocchi try-catch attorno alla logica di individuazione automatica per gestire in modo efficiente le potenziali eccezioni.
 
 ## Risorse
 

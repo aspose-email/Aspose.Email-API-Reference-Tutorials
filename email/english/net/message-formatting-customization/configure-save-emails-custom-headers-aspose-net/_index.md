@@ -148,11 +148,21 @@ Throughout this tutorial, you've learned how to initialize an email message usin
 Explore more features of Aspose.Email by diving into its [documentation](https://reference.aspose.com/email/net/). Try implementing different configurations to see how they affect email delivery and processing.
 
 ## FAQ Section
-1. **How do I add multiple custom headers?** Use the `Headers.Add` method for each header you wish to include, ensuring unique names.
-2. **Can Aspose.Email handle attachments?** Yes, it supports adding various types of attachments through its attachment management features.
-3. **Is there a limit on email size when saving with Aspose.Email?** While .msg files have inherent limits, generally around 20-25 MB, managing large emails efficiently may require splitting or compression techniques.
-4. **How do I handle exceptions in email processing?** Implement try-catch blocks to gracefully manage errors during email creation and saving processes.
-5. **What are some best practices for using Aspose.Email with custom headers?** Ensure headers comply with RFC standards where applicable, avoid sensitive data exposure, and test thoroughly across different email clients.
+
+**How do I add multiple custom headers?**  
+Use the `Headers.Add` method for each header you wish to include, ensuring unique names.
+
+**Can Aspose.Email handle attachments?**  
+Yes, it supports adding various types of attachments through its attachment management features.
+
+**Is there a limit on email size when saving with Aspose.Email?**  
+While .msg files have inherent limits, generally around 20-25 MB, managing large emails efficiently may require splitting or compression techniques.
+
+**How do I handle exceptions in email processing?**  
+Implement try-catch blocks to gracefully manage errors during email creation and saving processes.
+
+**What are some best practices for using Aspose.Email with custom headers?**  
+Ensure headers comply with RFC standards where applicable, avoid sensitive data exposure, and test thoroughly across different email clients.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

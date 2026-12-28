@@ -102,16 +102,22 @@ Pop3MessageInfoCollection messages = client.ListMessages(query);
 現在，您已經掌握了使用 .NET 中的 Aspose.Email 連接 POP3 伺服器並過濾郵件所需的基本技能。透過運用這些技巧，您可以顯著增強您的電子郵件管理流程。
 為了進一步探索 Aspose.Email 的功能，您可以嘗試其他功能，例如電子郵件解析或與 IMAP 等不同協定的整合。歡迎在測試環境中試用！
 ## 常見問題部分
-1. **什麼是 POP3？**
-   - POP3（郵局協定 3）是本機電子郵件用戶端用來從遠端伺服器檢索電子郵件的網際網路標準協定。
-2. **我可以將 Aspose.Email 同時用於 .NET Framework 和 .NET Core 嗎？**
-   - 是的，Aspose.Email 支援這兩個平台，為您的開發環境提供了靈活性。
-3. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
-4. **可以按寄件者過濾電子郵件嗎？**
-   - 是的，你可以使用 `builder.From.Contains("sender@example.com")` 過濾來自特定寄件者的消息。
-5. **使用 Aspose.Email 進行電子郵件管理有哪些好處？**
-   - Aspose.Email 提供強大的功能，例如伺服器連線、電子郵件過濾和解析功能，從而有效率地簡化您的電子郵件處理任務。
+
+**什麼是 POP3？**  
+POP3（郵局協定 3）是本機電子郵件用戶端用來從遠端伺服器檢索電子郵件的網際網路標準協定。
+
+**我可以將 Aspose.Email 同時用於 .NET Framework 和 .NET Core 嗎？**  
+是的，Aspose.Email 支援這兩個平台，為您的開發環境提供了靈活性。
+
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+
+**可以按寄件者過濾電子郵件嗎？**  
+是的，你可以使用 `builder.From.Contains("sender@example.com")` 過濾來自特定寄件者的消息。
+
+**使用 Aspose.Email 進行電子郵件管理有哪些好處？**  
+Aspose.Email 提供強大的功能，例如伺服器連線、電子郵件過濾和解析功能，從而有效率地簡化您的電子郵件處理任務。
+
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
 - [下載最新版本](https://releases.aspose.com/email/net/)

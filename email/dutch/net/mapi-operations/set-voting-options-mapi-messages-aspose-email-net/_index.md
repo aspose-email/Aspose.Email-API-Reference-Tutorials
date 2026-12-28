@@ -146,16 +146,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u stemopties in MAPI-bericht
 **Volgende stappen**: Experimenteer met verschillende configuraties en ontdek de extra functionaliteiten die Aspose.Email biedt.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de basisfuncties te testen.
-2. **Hoe verbeteren stemopties de communicatie-efficiëntie?**
-   - Ze maken het mogelijk om snel feedback te verzamelen, zonder dat er aparte vergaderingen of formulieren nodig zijn.
-3. **Wat zijn de licentiekosten voor Aspose.Email?**
-   - Licentiegegevens en prijzen variëren. Kijk op de officiële website van Aspose voor de huidige aanbiedingen.
-4. **Is Aspose.Email compatibel met alle e-mailclients?**
-   - Er wordt ondersteuning geboden voor een groot aantal MAPI-compatibele clients, maar de functies kunnen enigszins variëren.
-5. **Hoe los ik problemen met berichtbezorging op?**
-   - Controleer de netwerkinstellingen en zorg dat de configuraties in uw code correct zijn voor een naadloze berichtverwerking.
+
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de basisfuncties te testen.
+
+**Hoe verbeteren stemopties de communicatie-efficiëntie?**  
+Ze maken het mogelijk om snel feedback te verzamelen, zonder dat er aparte vergaderingen of formulieren nodig zijn.
+
+**Wat zijn de licentiekosten voor Aspose.Email?**  
+Licentiegegevens en prijzen variëren. Kijk op de officiële website van Aspose voor de huidige aanbiedingen.
+
+**Is Aspose.Email compatibel met alle e-mailclients?**  
+Er wordt ondersteuning geboden voor een groot aantal MAPI-compatibele clients, maar de functies kunnen enigszins variëren.
+
+**Hoe los ik problemen met berichtbezorging op?**  
+Controleer de netwerkinstellingen en zorg dat de configuraties in uw code correct zijn voor een naadloze berichtverwerking.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)

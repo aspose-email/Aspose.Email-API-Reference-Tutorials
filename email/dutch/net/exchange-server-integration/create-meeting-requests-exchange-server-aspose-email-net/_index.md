@@ -178,20 +178,20 @@ Wij moedigen u aan om deze oplossing in uw projecten te implementeren en te zien
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, er is een proefversie beschikbaar waarmee u de functies kunt uitproberen.
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, er is een proefversie beschikbaar waarmee u de functies kunt uitproberen.
 
-2. **Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange Server?**
-   - Zorg ervoor dat uw inloggegevens juist zijn en dat de server verbindingen vanaf uw netwerk toestaat.
+**Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange Server?**  
+Zorg ervoor dat uw inloggegevens juist zijn en dat de server verbindingen vanaf uw netwerk toestaat.
 
-3. **Wat moet ik doen als mijn afspraak niet in de agenda van de ontvanger staat?**
-   - Controleer of uw e-mail een geldige agenda-uitnodiging bevat als alternatieve weergave.
+**Wat moet ik doen als mijn afspraak niet in de agenda van de ontvanger staat?**  
+Controleer of uw e-mail een geldige agenda-uitnodiging bevat als alternatieve weergave.
 
-4. **Kan deze methode gebruikt worden voor verschillende soorten servers?**
-   - Deze tutorial richt zich op Exchange Servers, maar Aspose.Email ondersteunt verschillende protocollen.
+**Kan deze methode gebruikt worden voor verschillende soorten servers?**  
+Deze tutorial richt zich op Exchange Servers, maar Aspose.Email ondersteunt verschillende protocollen.
 
-5. **Hoe kan ik via de code vergaderingen annuleren?**
-   - Wijzig de afspraakgegevens en verstuur ze opnieuw met de bijgewerkte informatie om deelnemers op de hoogte te stellen.
+**Hoe kan ik via de code vergaderingen annuleren?**  
+Wijzig de afspraakgegevens en verstuur ze opnieuw met de bijgewerkte informatie om deelnemers op de hoogte te stellen.
 
 ## Bronnen
 

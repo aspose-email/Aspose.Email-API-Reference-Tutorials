@@ -153,20 +153,20 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp PST là gì?**
-   - Tệp PST là Bảng lưu trữ cá nhân của Microsoft Outlook, được sử dụng để lưu trữ các bản sao của tin nhắn, sự kiện lịch và các mục khác.
+**Tệp PST là gì?**  
+Tệp PST là Bảng lưu trữ cá nhân của Microsoft Outlook, được sử dụng để lưu trữ các bản sao của tin nhắn, sự kiện lịch và các mục khác.
 
-2. **Làm thế nào tôi có thể xử lý các tệp PST lớn một cách hiệu quả bằng Aspose.Email?**
-   - Hãy cân nhắc sử dụng xử lý hàng loạt và cấu trúc dữ liệu hiệu quả để tối ưu hóa hiệu suất.
+**Làm thế nào tôi có thể xử lý các tệp PST lớn một cách hiệu quả bằng Aspose.Email?**  
+Hãy cân nhắc sử dụng xử lý hàng loạt và cấu trúc dữ liệu hiệu quả để tối ưu hóa hiệu suất.
 
-3. **Tôi có thể thêm tệp đính kèm vào email trong tệp PST không?**
-   - Có, bạn có thể sử dụng `MapiMessage` phương pháp đính kèm tệp khi thêm tin nhắn.
+**Tôi có thể thêm tệp đính kèm vào email trong tệp PST không?**  
+Có, bạn có thể sử dụng `MapiMessage` phương pháp đính kèm tệp khi thêm tin nhắn.
 
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Tiếp tục thử nghiệm với phiên bản dùng thử miễn phí có giới hạn và cân nhắc mua giấy phép mở rộng để truy cập không bị gián đoạn.
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Tiếp tục thử nghiệm với phiên bản dùng thử miễn phí có giới hạn và cân nhắc mua giấy phép mở rộng để truy cập không bị gián đoạn.
 
-5. **Làm thế nào để di chuyển dữ liệu từ tệp PST này sang tệp PST khác?**
-   - Tải cả tệp PST nguồn và đích, sau đó chuyển các mục bằng phương pháp API của Aspose.Email.
+**Làm thế nào để di chuyển dữ liệu từ tệp PST này sang tệp PST khác?**  
+Tải cả tệp PST nguồn và đích, sau đó chuyển các mục bằng phương pháp API của Aspose.Email.
 
 ## Tài nguyên
 

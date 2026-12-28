@@ -120,16 +120,21 @@ Je hebt geleerd hoe je een functie implementeert die controleert op wachtwoordbe
 Om uw vaardigheden verder te verbeteren, kunt u de andere functies van Aspose.Email verkennen en deze in uw projecten integreren.
 
 ## FAQ-sectie
-1. **Wat is een PST-bestand?**
-   - In een PST-bestand (Personal Storage Table) worden alle items in Microsoft Outlook opgeslagen, inclusief e-mails, contactpersonen en agenda-items.
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik de .NET CLI of Package Manager om het Aspose.Email-pakket aan uw project toe te voegen.
-3. **Kan ik deze functionaliteit in een commerciële toepassing gebruiken?**
-   - Ja, u kunt de functies van Aspose.Email gebruiken in commerciële applicaties met de juiste licentie.
-4. **Wat moet ik doen als mijn PST-bestand niet wordt geopend?**
-   - Controleer of het bestandspad correct is en of er problemen zijn met leesmachtigingen op uw systeem.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek het forum van Aspose voor communityondersteuning of neem contact op met hun klantenservice voor hulp.
+
+**Wat is een PST-bestand?**  
+In een PST-bestand (Personal Storage Table) worden alle items in Microsoft Outlook opgeslagen, inclusief e-mails, contactpersonen en agenda-items.
+
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de .NET CLI of Package Manager om het Aspose.Email-pakket aan uw project toe te voegen.
+
+**Kan ik deze functionaliteit in een commerciële toepassing gebruiken?**  
+Ja, u kunt de functies van Aspose.Email gebruiken in commerciële applicaties met de juiste licentie.
+
+**Wat moet ik doen als mijn PST-bestand niet wordt geopend?**  
+Controleer of het bestandspad correct is en of er problemen zijn met leesmachtigingen op uw systeem.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek het forum van Aspose voor communityondersteuning of neem contact op met hun klantenservice voor hulp.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)

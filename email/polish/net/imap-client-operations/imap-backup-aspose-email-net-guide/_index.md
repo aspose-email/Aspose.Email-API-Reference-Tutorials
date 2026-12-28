@@ -188,20 +188,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak połączyć się
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób radzenia sobie z błędami uwierzytelniania w protokole IMAP?**
-   - Sprawdź, czy Twoje dane logowania są poprawne i czy ustawienia uwierzytelniania dwuskładnikowego są poprawnie skonfigurowane na Twoim koncie e-mail.
+**Jaki jest najlepszy sposób radzenia sobie z błędami uwierzytelniania w protokole IMAP?**  
+Sprawdź, czy Twoje dane logowania są poprawne i czy ustawienia uwierzytelniania dwuskładnikowego są poprawnie skonfigurowane na Twoim koncie e-mail.
 
-2. **Jak mogę zoptymalizować wydajność tworzenia kopii zapasowych dużych skrzynek pocztowych?**
-   - Użyj trybu wielokrotnego połączenia, dostosuj rozmiary partii, jeśli to możliwe, i weź pod uwagę ograniczenia przepustowości sieci.
+**Jak mogę zoptymalizować wydajność tworzenia kopii zapasowych dużych skrzynek pocztowych?**  
+Użyj trybu wielokrotnego połączenia, dostosuj rozmiary partii, jeśli to możliwe, i weź pod uwagę ograniczenia przepustowości sieci.
 
-3. **Czy Aspose.Email obsługuje różne konfiguracje serwera IMAP?**
-   - Tak, obsługuje różne opcje zabezpieczeń i ustawienia połączenia, aby spełnić różne wymagania serwera.
+**Czy Aspose.Email obsługuje różne konfiguracje serwera IMAP?**  
+Tak, obsługuje różne opcje zabezpieczeń i ustawienia połączenia, aby spełnić różne wymagania serwera.
 
-4. **Czy można tworzyć kopie zapasowe wiadomości e-mail z wielu kont jednocześnie?**
-   - Choć nie jest to bezpośrednio obsługiwane w pojedynczej operacji, można zaimplementować przetwarzanie równoległe dla każdego konta, korzystając z technik wielowątkowych.
+**Czy można tworzyć kopie zapasowe wiadomości e-mail z wielu kont jednocześnie?**  
+Choć nie jest to bezpośrednio obsługiwane w pojedynczej operacji, można zaimplementować przetwarzanie równoległe dla każdego konta, korzystając z technik wielowątkowych.
 
-5. **Co zrobić, jeśli proces tworzenia kopii zapasowej zakończy się niepowodzeniem?**
-   - Przejrzyj dzienniki błędów pod kątem konkretnych problemów i upewnij się, że na dysku jest wystarczająca ilość miejsca na wygenerowanie pliku PST.
+**Co zrobić, jeśli proces tworzenia kopii zapasowej zakończy się niepowodzeniem?**  
+Przejrzyj dzienniki błędów pod kątem konkretnych problemów i upewnij się, że na dysku jest wystarczająca ilość miejsca na wygenerowanie pliku PST.
 
 ## Zasoby
 

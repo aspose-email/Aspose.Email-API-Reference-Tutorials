@@ -180,7 +180,8 @@ Para mejorar aún más sus habilidades:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el beneficio de utilizar múltiples conexiones SMTP?**
-   - Varias conexiones pueden reducir el tiempo necesario para enviar grandes volúmenes de correos electrónicos al permitir envíos simultáneos.
-2. **¿Puedo utilizar Aspose.Email para aplicaciones más allá de .NET?**
-   - Sí, Aspose ofrece bibliotecas para Java, C++ y otras plataformas, cada una con características similares.
+**¿Cuál es el beneficio de utilizar múltiples conexiones SMTP?**  
+Varias conexiones pueden reducir el tiempo necesario para enviar grandes volúmenes de correos electrónicos al permitir envíos simultáneos.
+
+**¿Puedo utilizar Aspose.Email para aplicaciones más allá de .NET?**  
+Sí, Aspose ofrece bibliotecas para Java, C++ y otras plataformas, cada una con características similares.

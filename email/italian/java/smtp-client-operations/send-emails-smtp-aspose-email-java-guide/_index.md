@@ -150,16 +150,20 @@ Per compiere il passo successivo, esplora altre funzionalità offerte da Aspose.
 
 ## Sezione FAQ
 
-1. **Come posso gestire gli allegati nelle e-mail utilizzando Aspose.Email?**
-   - Utilizzo `MailMessage`'S `addAttachment()` Metodo per includere file nella tua email.
-2. **Posso usare OAuth 2.0 per l'autenticazione invece di una password?**
-   - Sì, configura il client SMTP con le credenziali OAuth seguendo le linee guida di Gmail.
-3. **Quali sono gli errori più comuni quando si inviano email tramite Aspose.Email?**
-   - Tra i problemi più comuni rientrano impostazioni errate del server e problemi di connettività di rete.
-4. **È possibile inviare e-mail in formato HTML?**
-   - Impostato `message.isBodyHtml(true);` per abilitare il contenuto HTML nel corpo della tua email.
-5. **Come posso gestire in modo efficiente grandi volumi di e-mail?**
-   - Si consideri l'implementazione di un sistema di code e l'invio di e-mail in modo asincrono.
+**Come posso gestire gli allegati nelle e-mail utilizzando Aspose.Email?**  
+Utilizzo `MailMessage`'S `addAttachment()` Metodo per includere file nella tua email.
+
+**Posso usare OAuth 2.0 per l'autenticazione invece di una password?**  
+Sì, configura il client SMTP con le credenziali OAuth seguendo le linee guida di Gmail.
+
+**Quali sono gli errori più comuni quando si inviano email tramite Aspose.Email?**  
+Tra i problemi più comuni rientrano impostazioni errate del server e problemi di connettività di rete.
+
+**È possibile inviare e-mail in formato HTML?**  
+Impostato `message.isBodyHtml(true);` per abilitare il contenuto HTML nel corpo della tua email.
+
+**Come posso gestire in modo efficiente grandi volumi di e-mail?**  
+Si consideri l'implementazione di un sistema di code e l'invio di e-mail in modo asincrono.
 
 ## Risorse
 

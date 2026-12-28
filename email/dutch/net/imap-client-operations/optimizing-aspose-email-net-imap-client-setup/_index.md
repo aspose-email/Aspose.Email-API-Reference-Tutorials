@@ -134,15 +134,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de Aspose.Email .NET IMAP-
 ### Volgende stappen
 Ontdek de aanvullende functionaliteiten van Aspose.Email voor .NET door de uitgebreide documentatie te raadplegen en te experimenteren met verschillende configuraties die zijn afgestemd op uw behoeften.
 ## FAQ-sectie
-1. **Hoe verkrijg ik een licentie voor Aspose.Email?**
-   - U kunt beginnen met een gratis proefperiode of een volledige licentie kopen via de [Aspose-website](https://purchase.aspose.com/buy).
-2. **Wat zijn veelvoorkomende problemen bij het instellen van IMAP-clients?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste servergegevens, niet-ondersteunde encryptieprotocollen en netwerkbeperkingen.
-3. **Kan ik Aspose.Email voor .NET gebruiken in commerciële applicaties?**
-   - Ja, maar voor productieomgevingen moet u een licentie aanschaffen.
-4. **Hoe verbetert de multi-verbindingsmodus de prestaties?**
-   - Hierdoor kunnen meerdere e-mailbewerkingen tegelijkertijd worden verwerkt, waardoor de tijd die nodig is voor bulktaken wordt verkort.
-5. **Wat moet ik doen als mijn IMAP-verbinding mislukt?**
-   - Controleer uw netwerkinstellingen en zorg ervoor dat de servergegevens correct zijn. Bekijk de logs voor specifieke foutmeldingen.
+
+**Hoe verkrijg ik een licentie voor Aspose.Email?**  
+U kunt beginnen met een gratis proefperiode of een volledige licentie kopen via de [Aspose-website](https://purchase.aspose.com/buy).
+
+**Wat zijn veelvoorkomende problemen bij het instellen van IMAP-clients?**  
+Veelvoorkomende problemen zijn onder meer onjuiste servergegevens, niet-ondersteunde encryptieprotocollen en netwerkbeperkingen.
+
+**Kan ik Aspose.Email voor .NET gebruiken in commerciële applicaties?**  
+Ja, maar voor productieomgevingen moet u een licentie aanschaffen.
+
+**Hoe verbetert de multi-verbindingsmodus de prestaties?**  
+Hierdoor kunnen meerdere e-mailbewerkingen tegelijkertijd worden verwerkt, waardoor de tijd die nodig is voor bulktaken wordt verkort.
+
+**Wat moet ik doen als mijn IMAP-verbinding mislukt?**  
+Controleer uw netwerkinstellingen en zorg ervoor dat de servergegevens correct zijn. Bekijk de logs voor specifieke foutmeldingen.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net)

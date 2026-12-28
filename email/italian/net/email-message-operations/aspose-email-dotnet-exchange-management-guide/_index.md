@@ -128,16 +128,21 @@ In questa guida, hai imparato come inizializzare un client Exchange, caricare em
 Pronti a fare il passo successivo? Implementate queste strategie nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso risolvere i problemi di autenticazione con i server Exchange?**
-   - Verificare che le credenziali e l'URL del server siano corretti.
-2. **Aspose.Email è in grado di gestire in modo efficiente allegati e-mail di grandi dimensioni?**
-   - Sì, utilizza l'elaborazione in streaming per gestire file di grandi dimensioni.
-3. **Quali sono i colli di bottiglia più comuni nelle prestazioni quando si utilizza Aspose.Email?**
-   - Una gestione non corretta della memoria e degli allegati di grandi dimensioni possono influire sulle prestazioni.
-4. **Aspose.Email è compatibile con tutte le versioni .NET?**
-   - Supporta un'ampia gamma di ambienti .NET, tra cui Core e Framework.
-5. **Come posso personalizzare ulteriormente le opzioni di caricamento delle email?**
-   - Esplora parametri aggiuntivi in `EmlLoadOptions` per la messa a punto fine.
+
+**Come posso risolvere i problemi di autenticazione con i server Exchange?**  
+Verificare che le credenziali e l'URL del server siano corretti.
+
+**Aspose.Email è in grado di gestire in modo efficiente allegati e-mail di grandi dimensioni?**  
+Sì, utilizza l'elaborazione in streaming per gestire file di grandi dimensioni.
+
+**Quali sono i colli di bottiglia più comuni nelle prestazioni quando si utilizza Aspose.Email?**  
+Una gestione non corretta della memoria e degli allegati di grandi dimensioni possono influire sulle prestazioni.
+
+**Aspose.Email è compatibile con tutte le versioni .NET?**  
+Supporta un'ampia gamma di ambienti .NET, tra cui Core e Framework.
+
+**Come posso personalizzare ulteriormente le opzioni di caricamento delle email?**  
+Esplora parametri aggiuntivi in `EmlLoadOptions` per la messa a punto fine.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

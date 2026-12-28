@@ -152,16 +152,21 @@ Throughout this guide, you’ve learned how to create and send emails using Aspo
 **Call-to-Action:** Try implementing these steps in your project to harness the power of programmatically sending emails with Java and Aspose.Email!
 
 ## FAQ Section
-1. **Can I send bulk emails using Aspose.Email?**
-   - Yes, by iterating over a list of recipients and configuring your SMTP client for high-volume dispatches.
-2. **What if I encounter authentication errors with my SMTP server?**
-   - Double-check your username and password settings, and ensure your SMTP server is configured to accept connections from your application's IP address.
-3. **How do I handle attachments in emails?**
-   - Use `message.getAttachments().add()` to attach files before sending the email.
-4. **Is it possible to send HTML formatted messages?**
-   - Absolutely! Set your message body using `setHtmlBody()` and include HTML tags as needed.
-5. **Where can I find support if I run into issues?**
-   - Visit the [Aspose Forum](https://forum.aspose.com/c/email/10) for community assistance or consult the official documentation for guidance.
+
+**Can I send bulk emails using Aspose.Email?**  
+Yes, by iterating over a list of recipients and configuring your SMTP client for high-volume dispatches.
+
+**What if I encounter authentication errors with my SMTP server?**  
+Double-check your username and password settings, and ensure your SMTP server is configured to accept connections from your application's IP address.
+
+**How do I handle attachments in emails?**  
+Use `message.getAttachments().add()` to attach files before sending the email.
+
+**Is it possible to send HTML formatted messages?**  
+Absolutely! Set your message body using `setHtmlBody()` and include HTML tags as needed.
+
+**Where can I find support if I run into issues?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/email/10) for community assistance or consult the official documentation for guidance.
 
 ## Resources
 - **Documentation:** [Official Documentation](https://reference.aspose.com/email/java/)

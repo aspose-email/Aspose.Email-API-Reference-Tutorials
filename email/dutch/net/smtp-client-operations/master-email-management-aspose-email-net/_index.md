@@ -181,13 +181,18 @@ Het optimaliseren van de prestaties is essentieel bij het werken met grote hoeve
 Door de ExchangeClient van Aspose.Email onder de knie te krijgen, kunt u uw e-mailbeheermogelijkheden aanzienlijk verbeteren. Deze handleiding heeft u de tools en technieken aangereikt die nodig zijn om e-mails effectief te filteren in diverse scenario's. Om verder te ontdekken wat Aspose.Email voor .NET te bieden heeft, kunt u de documentatie raadplegen of deze oplossingen in uw projecten implementeren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email?**
-   - Aspose.Email voor .NET is een bibliotheek waarmee u eenvoudig e-mailberichten en postvakken kunt maken en beheren met behulp van C#.
-2. **Hoe installeer ik Aspose.Email?**
-   - Gebruik NuGet Package Manager, CLI-opdrachten of directe IDE-installatie om het aan uw project toe te voegen.
-3. **Wat zijn enkele veelvoorkomende toepassingen voor ExchangeClient?**
-   - Automatiseer e-mailfiltering op basis van verschillende criteria, zoals datum, afzender en ontvanger.
-4. **Kan ik e-mails filteren op inhoudstype?**
-   - Ja, met behulp van querybouwers zoals `ExchangeQueryBuilder`kunt u inhoudstypen opgeven, inclusief bezorgmeldingen.
-5. **Wat moet ik doen als mijn applicatie crasht bij het benaderen van grote mailboxen?**
-   - Zorg voor efficiënt geheugenbeheer en verbindingsafhandeling zoals beschreven in het gedeelte over prestatieoverwegingen.
+
+**Wat is Aspose.Email?**  
+Aspose.Email voor .NET is een bibliotheek waarmee u eenvoudig e-mailberichten en postvakken kunt maken en beheren met behulp van C#.
+
+**Hoe installeer ik Aspose.Email?**  
+Gebruik NuGet Package Manager, CLI-opdrachten of directe IDE-installatie om het aan uw project toe te voegen.
+
+**Wat zijn enkele veelvoorkomende toepassingen voor ExchangeClient?**  
+Automatiseer e-mailfiltering op basis van verschillende criteria, zoals datum, afzender en ontvanger.
+
+**Kan ik e-mails filteren op inhoudstype?**  
+Ja, met behulp van querybouwers zoals `ExchangeQueryBuilder`kunt u inhoudstypen opgeven, inclusief bezorgmeldingen.
+
+**Wat moet ik doen als mijn applicatie crasht bij het benaderen van grote mailboxen?**  
+Zorg voor efficiënt geheugenbeheer en verbindingsafhandeling zoals beschreven in het gedeelte over prestatieoverwegingen.

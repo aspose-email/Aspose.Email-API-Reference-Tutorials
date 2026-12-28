@@ -158,16 +158,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Ema
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengirim email secara terprogram.
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, mulailah dengan lisensi sementara dari [Situs Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Bagaimana cara menyesuaikan badan HTML sebuah email?**
-   - Gunakan placeholder dalam konten HTML Anda dan gabungkan secara dinamis menggunakan mesin templat Aspose.Email.
-4. **Apa saja kesalahan SMTP yang umum, dan bagaimana cara mengatasinya?**
-   - Masalah sering kali mencakup kredensial atau konfigurasi server yang salah. Pastikan semua pengaturan akurat dan konsultasikan [Panduan pemecahan masalah SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Mungkinkah mengirim email secara asinkron?**
-   - Ya, terapkan pola asinkron untuk kinerja yang lebih baik selama operasi email massal.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengirim email secara terprogram.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, mulailah dengan lisensi sementara dari [Situs Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Bagaimana cara menyesuaikan badan HTML sebuah email?**  
+Gunakan placeholder dalam konten HTML Anda dan gabungkan secara dinamis menggunakan mesin templat Aspose.Email.
+
+**Apa saja kesalahan SMTP yang umum, dan bagaimana cara mengatasinya?**  
+Masalah sering kali mencakup kredensial atau konfigurasi server yang salah. Pastikan semua pengaturan akurat dan konsultasikan [Panduan pemecahan masalah SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Mungkinkah mengirim email secara asinkron?**  
+Ya, terapkan pola asinkron untuk kinerja yang lebih baik selama operasi email massal.
 
 ## Sumber daya
 

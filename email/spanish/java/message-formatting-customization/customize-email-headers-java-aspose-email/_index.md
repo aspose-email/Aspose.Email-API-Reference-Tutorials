@@ -138,20 +138,20 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo configurar 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Una biblioteca completa para crear, enviar y administrar correos electrónicos en aplicaciones Java.
+**¿Qué es Aspose.Email para Java?**  
+Una biblioteca completa para crear, enviar y administrar correos electrónicos en aplicaciones Java.
 
-2. **¿Cómo configuro encabezados personalizados en un correo electrónico?**
-   - Utilice el `addHeader` método de la `MailMessage` clase para incluir cualquier metadato adicional.
+**¿Cómo configuro encabezados personalizados en un correo electrónico?**  
+Utilice el `addHeader` método de la `MailMessage` clase para incluir cualquier metadato adicional.
 
-3. **¿Puedo utilizar Aspose.Email para operaciones de correo electrónico masivo?**
-   - Sí, pero asegúrese de optimizar el rendimiento y administrar los recursos de manera eficaz.
+**¿Puedo utilizar Aspose.Email para operaciones de correo electrónico masivo?**  
+Sí, pero asegúrese de optimizar el rendimiento y administrar los recursos de manera eficaz.
 
-4. **¿Dónde puedo encontrar más información sobre el uso de Aspose.Email?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y referencias API.
+**¿Dónde puedo encontrar más información sobre el uso de Aspose.Email?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y referencias API.
 
-5. **¿Qué pasa si mis correos electrónicos no se envían correctamente?**
-   - Verifique que todos los campos obligatorios estén configurados y sigan formatos válidos, especialmente las direcciones de correo electrónico y los encabezados.
+**¿Qué pasa si mis correos electrónicos no se envían correctamente?**  
+Verifique que todos los campos obligatorios estén configurados y sigan formatos válidos, especialmente las direcciones de correo electrónico y los encabezados.
 
 ## Recursos
 

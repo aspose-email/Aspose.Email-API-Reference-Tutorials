@@ -116,20 +116,21 @@ Anda sekarang telah mempelajari cara mengatur `ImapClient` menggunakan Aspose.Em
 Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan pada pustaka Aspose.Email atau mengintegrasikan fungsi ini ke dalam sistem yang lebih besar seperti platform CRM.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan koneksi server IMAP?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan memastikan pencatatan kesalahan yang tepat untuk debugging.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET dengan server non-Gmail?**
-   - Ya, konfigurasikan `ImapClient` pengaturan host, nama pengguna, kata sandi, dan port sesuai dengan spesifikasi penyedia email Anda.
+**Bagaimana cara menangani kesalahan koneksi server IMAP?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan memastikan pencatatan kesalahan yang tepat untuk debugging.
 
-3. **Apa saja pertimbangan keamanan saat menggunakan IMAP melalui SSL?**
-   - Selalu pastikan Anda terhubung melalui port aman (seperti 993) dan verifikasi sertifikat server jika memungkinkan.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dengan server non-Gmail?**  
+Ya, konfigurasikan `ImapClient` pengaturan host, nama pengguna, kata sandi, dan port sesuai dengan spesifikasi penyedia email Anda.
 
-4. **Bagaimana cara memilih folder lain di kotak surat?**
-   - Menggunakan `imapClient.SelectFolder("FolderName")` untuk beralih antar folder sebelum melakukan operasi.
+**Apa saja pertimbangan keamanan saat menggunakan IMAP melalui SSL?**  
+Selalu pastikan Anda terhubung melalui port aman (seperti 993) dan verifikasi sertifikat server jika memungkinkan.
 
-5. **Apa yang terjadi jika penghapusan bendera email gagal?**
-   - Terapkan penanganan kesalahan dan pencatatan yang tepat dalam blok try-catch Anda untuk mengelola kegagalan dengan baik.
+**Bagaimana cara memilih folder lain di kotak surat?**  
+Menggunakan `imapClient.SelectFolder("FolderName")` untuk beralih antar folder sebelum melakukan operasi.
+
+**Apa yang terjadi jika penghapusan bendera email gagal?**  
+Terapkan penanganan kesalahan dan pencatatan yang tepat dalam blok try-catch Anda untuk mengelola kegagalan dengan baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

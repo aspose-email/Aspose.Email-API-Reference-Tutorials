@@ -108,16 +108,21 @@ Tutorial ini memandu Anda mengekstrak header 'Content-Description' dari lampiran
 **Langkah Berikutnya**Jelajahi fitur tambahan Aspose.Email atau fungsi lain seperti menangani gambar yang disematkan dalam email.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email?**
-   - Pustaka lengkap untuk pemrosesan email dalam aplikasi .NET.
-2. **Bagaimana cara menangani lampiran tanpa 'Deskripsi Konten'?**
-   - Terapkan mekanisme cadangan, seperti pencatatan atau peninjauan manual.
-3. **Bisakah saya mengekstrak header lain menggunakan Aspose.Email?**
-   - Ya, akses berbagai header dengan menentukan nama mereka di `Headers` koleksi.
-4. **Apa yang harus saya lakukan jika lampiran hilang?**
-   - Sertakan penanganan kesalahan untuk mengelola email tanpa lampiran dengan baik.
-5. **Apakah Aspose.Email cocok untuk aplikasi berskala besar?**
-   - Tentu saja, tetapi pertimbangkan pengoptimalan kinerja dan praktik terbaik pengelolaan sumber daya.
+
+**Apa itu Aspose.Email?**  
+Pustaka lengkap untuk pemrosesan email dalam aplikasi .NET.
+
+**Bagaimana cara menangani lampiran tanpa 'Deskripsi Konten'?**  
+Terapkan mekanisme cadangan, seperti pencatatan atau peninjauan manual.
+
+**Bisakah saya mengekstrak header lain menggunakan Aspose.Email?**  
+Ya, akses berbagai header dengan menentukan nama mereka di `Headers` koleksi.
+
+**Apa yang harus saya lakukan jika lampiran hilang?**  
+Sertakan penanganan kesalahan untuk mengelola email tanpa lampiran dengan baik.
+
+**Apakah Aspose.Email cocok untuk aplikasi berskala besar?**  
+Tentu saja, tetapi pertimbangkan pengoptimalan kinerja dan praktik terbaik pengelolaan sumber daya.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Email .NET](https://reference.aspose.com/email/net/)

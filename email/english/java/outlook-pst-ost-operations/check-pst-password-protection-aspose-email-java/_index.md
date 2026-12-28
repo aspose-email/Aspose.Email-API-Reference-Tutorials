@@ -171,16 +171,20 @@ Ready to implement this solution? Try it out and see how Aspose.Email for Java c
 
 ## FAQ Section
 
-1. **What is the purpose of checking if a PST file is password protected?**
-   - To ensure data security and verify access control measures on email archives.
-2. **How do I handle multiple PST files in a directory?**
-   - Use Java's file handling capabilities to iterate through files and apply the same logic for each one.
-3. **Can Aspose.Email work with encrypted emails within PST files?**
-   - Yes, it can manage various aspects of email storage and encryption.
-4. **What should I do if `isPasswordValid()` returns false?**
-   - Verify the password input or check if the PST file is protected by a different mechanism.
-5. **Where can I find more documentation on Aspose.Email for Java?**
-   - Visit [Aspose's official documentation](https://reference.aspose.com/email/java/) for detailed guides and API references.
+**What is the purpose of checking if a PST file is password protected?**  
+To ensure data security and verify access control measures on email archives.
+
+**How do I handle multiple PST files in a directory?**  
+Use Java's file handling capabilities to iterate through files and apply the same logic for each one.
+
+**Can Aspose.Email work with encrypted emails within PST files?**  
+Yes, it can manage various aspects of email storage and encryption.
+
+**What should I do if `isPasswordValid()` returns false?**  
+Verify the password input or check if the PST file is protected by a different mechanism.
+
+**Where can I find more documentation on Aspose.Email for Java?**  
+Visit [Aspose's official documentation](https://reference.aspose.com/email/java/) for detailed guides and API references.
 
 ## Resources
 

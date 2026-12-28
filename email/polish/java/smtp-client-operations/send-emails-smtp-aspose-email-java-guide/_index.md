@@ -150,16 +150,20 @@ Aby przejść do następnego kroku, zapoznaj się z dodatkowymi funkcjami oferow
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać załączniki w wiadomościach e-mail za pomocą Aspose.Email?**
-   - Używać `MailMessage`'S `addAttachment()` metoda dołączania plików do wiadomości e-mail.
-2. **Czy mogę użyć OAuth 2.0 do uwierzytelniania zamiast hasła?**
-   - Tak, skonfiguruj klienta SMTP z danymi uwierzytelniającymi OAuth zgodnie z wytycznymi Gmaila.
-3. **Jakie są najczęstsze błędy występujące przy wysyłaniu wiadomości e-mail za pośrednictwem Aspose.Email?**
-   - Do najczęstszych problemów zaliczają się nieprawidłowe ustawienia serwera i problemy z łącznością sieciową.
-4. **Czy można wysyłać wiadomości e-mail w formacie HTML?**
-   - Ustawić `message.isBodyHtml(true);` aby włączyć zawartość HTML w treści wiadomości e-mail.
-5. **Jak mogę sprawnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Rozważ wdrożenie systemu kolejkowania i asynchroniczne wysyłanie wiadomości e-mail.
+**Jak obsługiwać załączniki w wiadomościach e-mail za pomocą Aspose.Email?**  
+Używać `MailMessage`'S `addAttachment()` metoda dołączania plików do wiadomości e-mail.
+
+**Czy mogę użyć OAuth 2.0 do uwierzytelniania zamiast hasła?**  
+Tak, skonfiguruj klienta SMTP z danymi uwierzytelniającymi OAuth zgodnie z wytycznymi Gmaila.
+
+**Jakie są najczęstsze błędy występujące przy wysyłaniu wiadomości e-mail za pośrednictwem Aspose.Email?**  
+Do najczęstszych problemów zaliczają się nieprawidłowe ustawienia serwera i problemy z łącznością sieciową.
+
+**Czy można wysyłać wiadomości e-mail w formacie HTML?**  
+Ustawić `message.isBodyHtml(true);` aby włączyć zawartość HTML w treści wiadomości e-mail.
+
+**Jak mogę sprawnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Rozważ wdrożenie systemu kolejkowania i asynchroniczne wysyłanie wiadomości e-mail.
 
 ## Zasoby
 

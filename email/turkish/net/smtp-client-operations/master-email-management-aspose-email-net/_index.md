@@ -181,13 +181,18 @@ Büyük miktarda e-posta verisiyle çalışırken performansı optimize etmek ç
 Aspose.Email'in ExchangeClient'ında ustalaşarak e-posta yönetimi yeteneklerinizi önemli ölçüde geliştirebilirsiniz. Bu kılavuz, çeşitli senaryolarda e-postaları etkili bir şekilde filtrelemek için gereken araç ve tekniklerle sizi donattı. Aspose.Email for .NET'in neler sunduğunu daha fazla keşfetmek için belgelerine göz atın veya bu çözümleri projelerinizde uygulamaya çalışın.
 
 ## SSS Bölümü
-1. **Aspose.Email nedir?**
-   - Aspose.Email for .NET, C# kullanarak e-postaların ve posta kutularının oluşturulmasını ve yönetilmesini kolaylaştıran bir kütüphanedir.
-2. **Aspose.Email'i nasıl yüklerim?**
-   - Projenize eklemek için NuGet Paket Yöneticisini, CLI komutlarını veya doğrudan IDE kurulumunu kullanın.
-3. **ExchangeClient'ın yaygın kullanımları nelerdir?**
-   - Tarih, gönderen ve alıcı gibi çeşitli kriterlere göre e-posta filtrelemesini otomatikleştirme.
-4. **E-postaları içerik türüne göre filtreleyebilir miyim?**
-   - Evet, şu sorgu oluşturucuları kullanarak: `ExchangeQueryBuilder`, teslimat bildirimleri de dahil olmak üzere içerik türlerini belirleyebilirsiniz.
-5. **Büyük posta kutularına erişirken uygulamam çökerse ne olur?**
-   - Performans değerlendirmeleri bölümünde belirtildiği gibi verimli bellek yönetimi ve bağlantı işlemeyi sağlayın.
+
+**Aspose.Email nedir?**  
+Aspose.Email for .NET, C# kullanarak e-postaların ve posta kutularının oluşturulmasını ve yönetilmesini kolaylaştıran bir kütüphanedir.
+
+**Aspose.Email'i nasıl yüklerim?**  
+Projenize eklemek için NuGet Paket Yöneticisini, CLI komutlarını veya doğrudan IDE kurulumunu kullanın.
+
+**ExchangeClient'ın yaygın kullanımları nelerdir?**  
+Tarih, gönderen ve alıcı gibi çeşitli kriterlere göre e-posta filtrelemesini otomatikleştirme.
+
+**E-postaları içerik türüne göre filtreleyebilir miyim?**  
+Evet, şu sorgu oluşturucuları kullanarak: `ExchangeQueryBuilder`, teslimat bildirimleri de dahil olmak üzere içerik türlerini belirleyebilirsiniz.
+
+**Büyük posta kutularına erişirken uygulamam çökerse ne olur?**  
+Performans değerlendirmeleri bölümünde belirtildiği gibi verimli bellek yönetimi ve bağlantı işlemeyi sağlayın.

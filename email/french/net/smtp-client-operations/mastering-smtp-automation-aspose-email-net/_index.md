@@ -157,16 +157,20 @@ Vous maîtrisez désormais la configuration d'un client SMTP avec Aspose.Email .
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email .NET ?**
-   - Une bibliothèque complète pour gérer les opérations de messagerie, y compris l'envoi et la réception de courriers électroniques, dans les applications .NET.
-2. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
-3. **Aspose.Email peut-il être utilisé pour l'envoi d'e-mails en masse ?**
-   - Oui, il prend en charge la gestion des files d'attente et le traitement par lots pour des opérations de courrier électronique en masse efficaces.
-4. **Quels protocoles de cryptage Aspose.Email prend-il en charge ?**
-   - Il prend en charge les protocoles TLS/SSL pour la transmission sécurisée des e-mails.
-5. **Comment gérer les envois d'e-mails échoués avec Aspose.Email ?**
-   - Utilisez des gestionnaires d’événements comme `FailedQueueSending` pour gérer et enregistrer efficacement les pannes.
+**Qu'est-ce qu'Aspose.Email .NET ?**  
+Une bibliothèque complète pour gérer les opérations de messagerie, y compris l'envoi et la réception de courriers électroniques, dans les applications .NET.
+
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
+
+**Aspose.Email peut-il être utilisé pour l'envoi d'e-mails en masse ?**  
+Oui, il prend en charge la gestion des files d'attente et le traitement par lots pour des opérations de courrier électronique en masse efficaces.
+
+**Quels protocoles de cryptage Aspose.Email prend-il en charge ?**  
+Il prend en charge les protocoles TLS/SSL pour la transmission sécurisée des e-mails.
+
+**Comment gérer les envois d'e-mails échoués avec Aspose.Email ?**  
+Utilisez des gestionnaires d’événements comme `FailedQueueSending` pour gérer et enregistrer efficacement les pannes.
 
 ## Ressources
 

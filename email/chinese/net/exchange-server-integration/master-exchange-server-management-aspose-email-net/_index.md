@@ -185,20 +185,20 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 一个通过 EWS 等各种协议促进电子邮件管理的库。
-   
-2. **如何获得 Aspose.Email 的许可证？**
-   - 您可以从免费试用开始，申请临时许可证，或购买完整许可证。
+**什么是 Aspose.Email for .NET？**  
+一个通过 EWS 等各种协议促进电子邮件管理的库。
 
-3. **我可以在没有 Exchange 服务器的情况下使用 Aspose.Email 吗？**
-   - 是的，它不仅支持 Exchange 服务器，还支持多种电子邮件协议和服务。
+**如何获得 Aspose.Email 的许可证？**  
+您可以从免费试用开始，申请临时许可证，或购买完整许可证。
 
-4. **将 EWS 与 Aspose.Email 结合使用有哪些好处？**
-   - 它提供对 Exchange 邮箱数据的详细访问，从而实现高级管理功能。
+**我可以在没有 Exchange 服务器的情况下使用 Aspose.Email 吗？**  
+是的，它不仅支持 Exchange 服务器，还支持多种电子邮件协议和服务。
 
-5. **如何解决 Exchange 服务器的连接问题？**
-   - 验证您的网络凭证，检查服务器可用性，并确保您使用的设置是正确的 URI。
+**将 EWS 与 Aspose.Email 结合使用有哪些好处？**  
+它提供对 Exchange 邮箱数据的详细访问，从而实现高级管理功能。
+
+**如何解决 Exchange 服务器的连接问题？**  
+验证您的网络凭证，检查服务器可用性，并确保您使用的设置是正确的 URI。
 
 ## 资源
 

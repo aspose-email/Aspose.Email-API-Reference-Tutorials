@@ -137,20 +137,20 @@ Ready to try it out? Experiment with different types of messages and see what el
 
 ## FAQ Section
 
-1. **What is a MAPI note?**  
-   A MAPI note is a part of an email message that stores user-defined information in the format used by Microsoft Outlook.
+**What is a MAPI note?**  
+A MAPI note is a part of an email message that stores user-defined information in the format used by Microsoft Outlook.
 
-2. **How do I handle errors when reading a MAPI note?**  
-   Use try-catch blocks to manage exceptions and ensure your application handles file access issues gracefully.
+**How do I handle errors when reading a MAPI note?**  
+Use try-catch blocks to manage exceptions and ensure your application handles file access issues gracefully.
 
-3. **Can Aspose.Email read other types of messages besides notes?**  
-   Yes, it supports various message types like emails, attachments, calendar entries, etc.
+**Can Aspose.Email read other types of messages besides notes?**  
+Yes, it supports various message types like emails, attachments, calendar entries, etc.
 
-4. **What are the system requirements for using Aspose.Email in .NET?**  
-   You need a compatible .NET environment and ensure that all dependencies are correctly installed.
+**What are the system requirements for using Aspose.Email in .NET?**  
+You need a compatible .NET environment and ensure that all dependencies are correctly installed.
 
-5. **Is there support available if I encounter issues with Aspose.Email?**  
-   Yes, you can access support through the Aspose forum or contact their support team directly.
+**Is there support available if I encounter issues with Aspose.Email?**  
+Yes, you can access support through the Aspose forum or contact their support team directly.
 
 ## Resources
 

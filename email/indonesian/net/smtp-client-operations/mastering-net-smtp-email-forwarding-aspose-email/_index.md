@@ -139,16 +139,21 @@ Anda kini telah menguasai cara menerapkan Penerusan Email SMTP menggunakan Aspos
 Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap yang memfasilitasi berbagai operasi terkait email, termasuk penerusan SMTP.
-2. **Bagaimana cara mengatur Aspose.Email untuk .NET?**
-   - Instal melalui NuGet Package Manager atau gunakan perintah CLI yang disediakan di bagian pengaturan.
-3. **Bisakah saya meneruskan email secara asinkron?**
-   - Ya, pertimbangkan untuk mengeksplorasi metode asinkron untuk meningkatkan kinerja aplikasi.
-4. **Apa yang harus saya lakukan jika koneksi SMTP saya gagal?**
-   - Periksa detail server, pengaturan jaringan, dan pastikan tidak ada firewall yang memblokir koneksi.
-5. **Apakah ada batasan ukuran email saat meneruskan dengan Aspose.Email?**
-   - Perhatikan batasan ukuran server SMTP Anda; email berukuran besar mungkin perlu ditangani secara berbeda.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap yang memfasilitasi berbagai operasi terkait email, termasuk penerusan SMTP.
+
+**Bagaimana cara mengatur Aspose.Email untuk .NET?**  
+Instal melalui NuGet Package Manager atau gunakan perintah CLI yang disediakan di bagian pengaturan.
+
+**Bisakah saya meneruskan email secara asinkron?**  
+Ya, pertimbangkan untuk mengeksplorasi metode asinkron untuk meningkatkan kinerja aplikasi.
+
+**Apa yang harus saya lakukan jika koneksi SMTP saya gagal?**  
+Periksa detail server, pengaturan jaringan, dan pastikan tidak ada firewall yang memblokir koneksi.
+
+**Apakah ada batasan ukuran email saat meneruskan dengan Aspose.Email?**  
+Perhatikan batasan ukuran server SMTP Anda; email berukuran besar mungkin perlu ditangani secara berbeda.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)

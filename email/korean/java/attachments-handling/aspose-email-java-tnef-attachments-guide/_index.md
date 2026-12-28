@@ -236,21 +236,19 @@ A2: 예, 무료 트라이얼로 시작할 수 있습니다. 다만 트라이얼 
 A3: Aspose.Email은 EML, MSG, MHTML 등 대부분의 주요 형식 간 변환을 지원하지만, 특정 형식 지원 여부는 [문서](https://reference.aspose.com/email/java/)에서 확인하시기 바랍니다.
 
 **Q4: Aspose.Email 사용 시 파일‑not‑found 오류를 어떻게 해결하나요?**  
-A5: API에 전달하는 파일 경로가 정확한지, 파일이 존재하는지, 실행 프로세스가 해당 디렉터리에 대한 읽기/쓰기 권한을 가지고 있는지 다시 확인하십시오.
+A4: API에 전달하는 파일 경로가 정확한지, 파일이 존재하는지, 실행 프로세스가 해당 디렉터리에 대한 읽기/쓰기 권한을 가지고 있는지 다시 확인하십시오.
 
 **Q5: Aspose.Email으로 대용량 첨부 파일을 처리하는 최선의 방법은?**  
 A5: 첨부 파일을 작은 스트림이나 청크로 처리하고, 항상 스트림을 즉시 닫아 메모리 압력을 줄이며 `OutOfMemoryError`를 방지하십시오.
 
-## 추가 FAQ
+**Q6: Aspose.Email이 EML로 변환할 때 자동으로 TNEF를 제거하나요?**  
+A6: 아니요. 기본적으로 TNEF 데이터는 보존됩니다. `MailConversionOptions.setConvertAsTnef`를 사용해 동작을 제어할 수 있습니다.
 
-**Q: Aspose.Email이 EML로 변환할 때 자동으로 TNEF를 제거하나요?**  
-A: 아니요. 기본적으로 TNEF 데이터는 보존됩니다. `MailConversionOptions.setConvertAsTnef`를 사용해 동작을 제어할 수 있습니다.
+**Q7: 로드된 메시지에서 모든 첨부 파일을 프로그래밍 방식으로 나열할 수 있나요?**  
+A7: 예—`mail.getAttachments()`를 사용하면 컬렉션을 반환받아 반복할 수 있습니다.
 
-**Q: 로드된 메시지에서 모든 첨부 파일을 프로그래밍 방식으로 나열할 수 있나요?**  
-A: 예—`mail.getAttachments()`를 사용하면 컬렉션을 반환받아 반복할 수 있습니다.
-
-**Q: 한 번에 여러 MSG 파일을 EML로 배치 변환할 방법이 있나요?**  
-A: 물론 가능합니다. 파일들을 순회하면서 위에 보여준 변환 단계를 적용하고 각 결과를 저장하면 됩니다.
+**Q8: 한 번에 여러 MSG 파일을 EML로 배치 변환할 방법이 있나요?**  
+A8: 물론 가능합니다. 파일들을 순회하면서 위에 보여준 변환 단계를 적용하고 각 결과를 저장하면 됩니다.
 
 **Related resources:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Download a temporary license from the Aspose.Email Java releases page: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 

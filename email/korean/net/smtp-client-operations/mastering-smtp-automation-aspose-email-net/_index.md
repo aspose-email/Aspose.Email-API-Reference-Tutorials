@@ -157,16 +157,20 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 
 ## FAQ 섹션
 
-1. **Aspose.Email .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 이메일 보내기 및 받기를 포함한 이메일 작업을 처리하는 포괄적인 라이브러리입니다.
-2. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 신청합니다.
-3. **Aspose.Email을 대량 이메일 전송에 사용할 수 있나요?**
-   - 네, 효율적인 대량 이메일 작업을 위해 대기열 관리와 일괄 처리를 지원합니다.
-4. **Aspose.Email은 어떤 암호화 프로토콜을 지원하나요?**
-   - 안전한 이메일 전송을 위해 TLS/SSL 프로토콜을 지원합니다.
-5. **Aspose.Email에서 실패한 이메일 전송을 어떻게 처리하나요?**
-   - 다음과 같은 이벤트 핸들러를 사용하세요. `FailedQueueSending` 효과적으로 실패를 관리하고 기록합니다.
+**Aspose.Email .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 이메일 보내기 및 받기를 포함한 이메일 작업을 처리하는 포괄적인 라이브러리입니다.
+
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 신청합니다.
+
+**Aspose.Email을 대량 이메일 전송에 사용할 수 있나요?**  
+네, 효율적인 대량 이메일 작업을 위해 대기열 관리와 일괄 처리를 지원합니다.
+
+**Aspose.Email은 어떤 암호화 프로토콜을 지원하나요?**  
+안전한 이메일 전송을 위해 TLS/SSL 프로토콜을 지원합니다.
+
+**Aspose.Email에서 실패한 이메일 전송을 어떻게 처리하나요?**  
+다음과 같은 이벤트 핸들러를 사용하세요. `FailedQueueSending` 효과적으로 실패를 관리하고 기록합니다.
 
 ## 자원
 

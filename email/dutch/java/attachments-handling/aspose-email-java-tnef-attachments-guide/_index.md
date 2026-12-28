@@ -237,21 +237,19 @@ A2: Ja, je kunt beginnen met een gratis proefversie. De proefversie legt echter 
 A3: Aspose.Email ondersteunt conversie tussen de meeste populaire formaten — waaronder EML, MSG en MHTML — maar controleer de specifieke formatondersteuning in de [documentation](https://reference.aspose.com/email/java/).
 
 **Q4: Hoe los ik file‑not‑found‑fouten op met Aspose.Email?**  
-A5: Controleer of de bestands‑paden die je aan de API doorgeeft correct zijn, of de bestanden bestaan, en of het uitvoerende proces lees‑/schrijfrechten heeft voor die mappen.
+A4: Controleer of de bestands‑paden die je aan de API doorgeeft correct zijn, of de bestanden bestaan, en of het uitvoerende proces lees‑/schrijfrechten heeft voor die mappen.
 
 **Q5: Wat is de beste manier om grote bijlagen te verwerken met Aspose.Email?**  
 A5: Verwerk bijlagen in kleinere streams of delen, en sluit streams altijd direct. Dit vermindert geheugenbelasting en voorkomt `OutOfMemoryError`.
 
-## Veelgestelde vragen (extra)
+**Q6: Verwijdert Aspose.Email automatisch TNEF bij conversie naar EML?**  
+A6: Nee. Standaard wordt TNEF‑data behouden. Je kunt dit gedrag regelen met `MailConversionOptions.setConvertAsTnef`.
 
-**Q: Verwijdert Aspose.Email automatisch TNEF bij conversie naar EML?**  
-A: Nee. Standaard wordt TNEF‑data behouden. Je kunt dit gedrag regelen met `MailConversionOptions.setConvertAsTnef`.
+**Q7: Kan ik programmatically alle bijlagen in een geladen bericht opsommen?**  
+A7: Ja — gebruik `mail.getAttachments()` dat een collectie retourneert die je kunt itereren.
 
-**Q: Kan ik programmatically alle bijlagen in een geladen bericht opsommen?**  
-A: Ja — gebruik `mail.getAttachments()` dat een collectie retourneert die je kunt itereren.
-
-**Q: Is er een manier om batch‑msg‑bestanden naar eml te converteren in één run?**  
-A: Absoluut. Loop door de bestanden, pas de bovenstaande conversiestappen toe, en sla elk resultaat op.
+**Q8: Is er een manier om batch‑msg‑bestanden naar eml te converteren in één run?**  
+A8: Absoluut. Loop door de bestanden, pas de bovenstaande conversiestappen toe, en sla elk resultaat op.
 
 **Gerelateerde bronnen:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Download een tijdelijke licentie van de Aspose.Email Java releases‑pagina: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 

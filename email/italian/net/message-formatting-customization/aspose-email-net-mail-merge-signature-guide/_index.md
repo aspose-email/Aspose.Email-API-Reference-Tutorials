@@ -153,20 +153,21 @@ Questo tutorial ha fornito una guida completa all'implementazione della funziona
 Pronti a portare l'automazione delle vostre email al livello successivo? Esplorate [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) per ulteriori approfondimenti e suggerimenti!
 
 ## Sezione FAQ
-1. **Come posso risolvere gli errori di connessione SMTP in Aspose.Email?**
-   - Verificare che le impostazioni del server, le credenziali e la connettività di rete siano corrette.
 
-2. **Posso usare Aspose.Email per inviare email con allegati?**
-   - Sì, puoi allegare file utilizzando `Attachments` proprietà di `MailMessage`.
+**Come posso risolvere gli errori di connessione SMTP in Aspose.Email?**  
+Verificare che le impostazioni del server, le credenziali e la connettività di rete siano corrette.
 
-3. **È possibile formattare il contenuto di un'e-mail utilizzando HTML in Aspose.Email?**
-   - Assolutamente! Usa il `HtmlBody` proprietà per includere contenuto HTML.
+**Posso usare Aspose.Email per inviare email con allegati?**  
+Sì, puoi allegare file utilizzando `Attachments` proprietà di `MailMessage`.
 
-4. **Quali sono alcuni problemi comuni nelle operazioni di unione di posta?**
-   - Associazioni di dati o sintassi dei modelli errate possono causare errori.
+**È possibile formattare il contenuto di un'e-mail utilizzando HTML in Aspose.Email?**  
+Assolutamente! Usa il `HtmlBody` proprietà per includere contenuto HTML.
 
-5. **Come posso gestire in modo efficiente grandi volumi di email?**
-   - Implementa l'elaborazione in batch e ottimizza le query sulle origini dati per ottenere prestazioni migliori.
+**Quali sono alcuni problemi comuni nelle operazioni di unione di posta?**  
+Associazioni di dati o sintassi dei modelli errate possono causare errori.
+
+**Come posso gestire in modo efficiente grandi volumi di email?**  
+Implementa l'elaborazione in batch e ottimizza le query sulle origini dati per ottenere prestazioni migliori.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

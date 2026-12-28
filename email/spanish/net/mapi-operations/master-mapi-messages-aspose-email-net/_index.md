@@ -167,16 +167,21 @@ Ahora ha explorado cómo crear y administrar mensajes MAPI con **Aspose.Correo e
 ¡Da el siguiente paso integrando estas soluciones en tus proyectos o explorando funciones más avanzadas disponibles en Aspose.Email!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un MapiMessage?**
-   - Un mensaje MAPI es un objeto que representa un correo electrónico, que permite configurar varias propiedades como banderas y opciones de votación.
-2. **¿Puedo utilizar Aspose.Email sin comprar una licencia inmediatamente?**
-   - Sí, comience con una prueba gratuita o una licencia temporal para explorar sus funciones primero.
-3. **¿Cómo elimino botones de votación específicos de un mensaje?**
-   - Usar `FollowUpManager.RemoveVotingButton()` método, pasando el objeto del mensaje y el texto del botón.
-4. **¿Es posible crear borradores de correos electrónicos utilizando esta biblioteca?**
-   - Sí, alternando el `MSGFLAG_UNSENT` bandera apropiadamente.
-5. **¿Cuáles son algunas consideraciones de rendimiento al utilizar Aspose.Email?**
-   - La gestión eficiente de la memoria es crucial; descarte los objetos que ya no sean necesarios y considere operaciones asincrónicas para una mejor capacidad de respuesta de la aplicación.
+
+**¿Qué es un MapiMessage?**  
+Un mensaje MAPI es un objeto que representa un correo electrónico, que permite configurar varias propiedades como banderas y opciones de votación.
+
+**¿Puedo utilizar Aspose.Email sin comprar una licencia inmediatamente?**  
+Sí, comience con una prueba gratuita o una licencia temporal para explorar sus funciones primero.
+
+**¿Cómo elimino botones de votación específicos de un mensaje?**  
+Usar `FollowUpManager.RemoveVotingButton()` método, pasando el objeto del mensaje y el texto del botón.
+
+**¿Es posible crear borradores de correos electrónicos utilizando esta biblioteca?**  
+Sí, alternando el `MSGFLAG_UNSENT` bandera apropiadamente.
+
+**¿Cuáles son algunas consideraciones de rendimiento al utilizar Aspose.Email?**  
+La gestión eficiente de la memoria es crucial; descarte los objetos que ya no sean necesarios y considere operaciones asincrónicas para una mejor capacidad de respuesta de la aplicación.
 
 ## Recursos
 - [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)

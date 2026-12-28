@@ -119,16 +119,21 @@ Az e-mail üzenetek TNEF mellékleteinek megőrzése létfontosságú az Outlook
 Fedezze fel az Aspose.Email for .NET által kínált további funkciókat, és fontolja meg azok integrálását a projektjeibe a funkcionalitás további bővítése érdekében.
 
 ## GYIK szekció
-1. **Mi az a TNEF?**
-   - A TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet elsősorban az Outlook e-mailekben használnak a mellékletek beágyazására.
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - Használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét a korábban leírtak szerint.
-3. **Használhatom az Aspose.Email ingyenes próbaverzióját?**
-   - Igen, tölts le és próbálj ki egy ingyenes próbaverziót az Aspose weboldaláról.
-4. **Mi a teendő, ha a PreserveTnefAttachments igaz értékre állítása után is hiányoznak a mellékletek?**
-   - Ellenőrizze a könyvtár elérési útját, és győződjön meg arról, hogy az összes konfiguráció helyesen van alkalmazva.
-5. **Vannak alternatívái az Aspose.Email használatának a TNEF mellékletek megőrzésére?**
-   - Míg más könyvtárak hasonló funkciókat kínálhatnak, az Aspose.Email átfogó megoldást kínál robusztus támogatással és dokumentációval.
+
+**Mi az a TNEF?**  
+A TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet elsősorban az Outlook e-mailekben használnak a mellékletek beágyazására.
+
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét a korábban leírtak szerint.
+
+**Használhatom az Aspose.Email ingyenes próbaverzióját?**  
+Igen, tölts le és próbálj ki egy ingyenes próbaverziót az Aspose weboldaláról.
+
+**Mi a teendő, ha a PreserveTnefAttachments igaz értékre állítása után is hiányoznak a mellékletek?**  
+Ellenőrizze a könyvtár elérési útját, és győződjön meg arról, hogy az összes konfiguráció helyesen van alkalmazva.
+
+**Vannak alternatívái az Aspose.Email használatának a TNEF mellékletek megőrzésére?**  
+Míg más könyvtárak hasonló funkciókat kínálhatnak, az Aspose.Email átfogó megoldást kínál robusztus támogatással és dokumentációval.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

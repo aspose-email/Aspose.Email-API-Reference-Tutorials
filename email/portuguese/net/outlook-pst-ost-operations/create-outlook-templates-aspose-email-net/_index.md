@@ -124,20 +124,20 @@ Explore mais integrando esses recursos em aplicativos maiores ou automatizando o
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que meus modelos do Outlook sejam compatíveis com diferentes versões do Outlook?**
-   - O Aspose.Email garante compatibilidade entre várias versões do Outlook aderindo aos formatos de e-mail padrão.
+**Como posso garantir que meus modelos do Outlook sejam compatíveis com diferentes versões do Outlook?**  
+O Aspose.Email garante compatibilidade entre várias versões do Outlook aderindo aos formatos de e-mail padrão.
 
-2. **Posso modificar um modelo existente depois de salvá-lo como OFT?**
-   - Sim, carregue o arquivo OFT de volta em um `MapiMessage` objeto e faça suas alterações antes de salvar novamente.
+**Posso modificar um modelo existente depois de salvá-lo como OFT?**  
+Sim, carregue o arquivo OFT de volta em um `MapiMessage` objeto e faça suas alterações antes de salvar novamente.
 
-3. **Quais são as armadilhas comuns ao usar o Aspose.Email para .NET com modelos do Outlook?**
-   - Garanta que os caminhos para os arquivos estejam especificados corretamente e trate exceções durante operações de arquivo.
+**Quais são as armadilhas comuns ao usar o Aspose.Email para .NET com modelos do Outlook?**  
+Garanta que os caminhos para os arquivos estejam especificados corretamente e trate exceções durante operações de arquivo.
 
-4. **É possível integrar esta solução com outros clientes de e-mail além do Outlook?**
-   - Embora o Aspose.Email seja otimizado para o Outlook, muitas funcionalidades podem ser adaptadas para uso com outros protocolos de e-mail, como SMTP ou IMAP.
+**É possível integrar esta solução com outros clientes de e-mail além do Outlook?**  
+Embora o Aspose.Email seja otimizado para o Outlook, muitas funcionalidades podem ser adaptadas para uso com outros protocolos de e-mail, como SMTP ou IMAP.
 
-5. **Como gerencio licenças para implantações em larga escala do Aspose.Email?**
-   - Para soluções empresariais, entre em contato com a Aspose para discutir opções de licenciamento em massa e suporte adaptadas às suas necessidades.
+**Como gerencio licenças para implantações em larga escala do Aspose.Email?**  
+Para soluções empresariais, entre em contato com a Aspose para discutir opções de licenciamento em massa e suporte adaptadas às suas necessidades.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

@@ -112,16 +112,21 @@ Vous maîtrisez désormais les bases du chargement et de l'accès aux fichiers P
 **Prochaines étapes**:Expérimentez différentes fonctionnalités offertes par Aspose.Email et intégrez-les dans vos applications pour résoudre des besoins commerciaux complexes.
 
 ## Section FAQ
-1. **Comment résoudre les problèmes d’accès aux fichiers ?**
-   - Vérifiez le chemin du fichier PST, les autorisations et assurez-vous qu'il n'est pas corrompu.
-2. **Aspose.Email peut-il gérer efficacement les fichiers PST volumineux ?**
-   - Oui, avec une gestion appropriée des ressources, vous pouvez traiter même des fichiers PST volumineux.
-3. **Existe-t-il un moyen de filtrer les e-mails par date lors de leur accès à partir d'un fichier PST ?**
-   - Implémenter une logique personnalisée à l'aide de `MailMessage` propriétés à filtrer en fonction des dates.
-4. **Que faire si je rencontre des erreurs lors de l'installation ?**
-   - Assurez-vous que votre environnement répond aux conditions préalables et vérifiez les problèmes de réseau ou les conflits de packages.
-5. **Comment puis-je obtenir de l'aide si je rencontre des difficultés avec Aspose.Email ?**
-   - Utilisez le [Forums Aspose](https://forum.aspose.com/c/email/10) pour le support de la communauté ou contactez directement leur équipe technique.
+
+**Comment résoudre les problèmes d’accès aux fichiers ?**  
+Vérifiez le chemin du fichier PST, les autorisations et assurez-vous qu'il n'est pas corrompu.
+
+**Aspose.Email peut-il gérer efficacement les fichiers PST volumineux ?**  
+Oui, avec une gestion appropriée des ressources, vous pouvez traiter même des fichiers PST volumineux.
+
+**Existe-t-il un moyen de filtrer les e-mails par date lors de leur accès à partir d'un fichier PST ?**  
+Implémenter une logique personnalisée à l'aide de `MailMessage` propriétés à filtrer en fonction des dates.
+
+**Que faire si je rencontre des erreurs lors de l'installation ?**  
+Assurez-vous que votre environnement répond aux conditions préalables et vérifiez les problèmes de réseau ou les conflits de packages.
+
+**Comment puis-je obtenir de l'aide si je rencontre des difficultés avec Aspose.Email ?**  
+Utilisez le [Forums Aspose](https://forum.aspose.com/c/email/10) pour le support de la communauté ou contactez directement leur équipe technique.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

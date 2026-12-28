@@ -149,11 +149,21 @@ En este tutorial, aprendió a implementar la función de envío de correo electr
 Los próximos pasos podrían incluir explorar funciones adicionales de Aspose.Email o integrar estas funciones de correo electrónico en aplicaciones más grandes. Le animamos a experimentar y ampliar lo aprendido aquí.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un certificado separado?** Una firma de certificado separada proporciona autenticidad sin incrustar la firma digital en el contenido del correo electrónico.
-2. **¿Cómo manejo las excepciones al enviar correos electrónicos?** Utilice bloques try-catch para capturar y registrar cualquier error durante la operación SMTP.
-3. **¿Puedo utilizar Aspose.Email con otros lenguajes de programación?** Sí, Aspose.Email está disponible para múltiples plataformas, incluidas Java y C++.
-4. **¿Cuáles son algunos problemas comunes al configurar los ajustes SMTP?** Las credenciales o configuraciones de puertos incorrectas a menudo provocan fallas de conexión.
-5. **¿Cómo obtengo una licencia temporal para Aspose.Email?** Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y solicitar una licencia temporal gratuita.
+
+**¿Qué es un certificado separado?**  
+Una firma de certificado separada proporciona autenticidad sin incrustar la firma digital en el contenido del correo electrónico.
+
+**¿Cómo manejo las excepciones al enviar correos electrónicos?**  
+Utilice bloques try-catch para capturar y registrar cualquier error durante la operación SMTP.
+
+**¿Puedo utilizar Aspose.Email con otros lenguajes de programación?**  
+Sí, Aspose.Email está disponible para múltiples plataformas, incluidas Java y C++.
+
+**¿Cuáles son algunos problemas comunes al configurar los ajustes SMTP?**  
+Las credenciales o configuraciones de puertos incorrectas a menudo provocan fallas de conexión.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y solicitar una licencia temporal gratuita.
 
 ## Recursos
 - **Documentación:** https://reference.aspose.com/email/net/

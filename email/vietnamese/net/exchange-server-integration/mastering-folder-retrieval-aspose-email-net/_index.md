@@ -104,16 +104,22 @@ Khi làm việc với Aspose.Email, điều quan trọng là phải cân nhắc 
 Trong hướng dẫn này, bạn đã học cách lấy thông tin thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET có hỗ trợ phân trang. Bạn đã khám phá cách thiết lập môi trường, kết nối với máy chủ và triển khai phân trang để có hiệu suất tối ưu. 
 **Các bước tiếp theo:** Hãy thử nghiệm thêm bằng cách tích hợp các tính năng này vào các ứng dụng lớn hơn hoặc khám phá các chức năng bổ sung trong thư viện Aspose.Email.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email xử lý các tập dữ liệu lớn như thế nào?**
-   - Bằng cách sử dụng hỗ trợ phân trang, nó quản lý hiệu quả các danh sách thư mục lớn để tránh tình trạng quá tải bộ nhớ.
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng web không?**
-   - Có, nó đủ linh hoạt cho cả ứng dụng máy tính để bàn và web.
-3. **Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**
-   - Yêu cầu .NET Framework 4.6 trở lên hoặc .NET Core/5+.
-4. **Có cách nào để dùng thử Aspose.Email mà không cần mua không?**
-   - Giấy phép tạm thời cho phép bạn đánh giá các tính năng trước khi quyết định mua.
-5. **Làm thế nào để tôi có thể khắc phục sự cố kết nối với Exchange Server?**
-   - Đảm bảo sử dụng đúng URL máy chủ, thông tin đăng nhập và cấu hình mạng.
+
+**Aspose.Email xử lý các tập dữ liệu lớn như thế nào?**  
+Bằng cách sử dụng hỗ trợ phân trang, nó quản lý hiệu quả các danh sách thư mục lớn để tránh tình trạng quá tải bộ nhớ.
+
+**Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng web không?**  
+Có, nó đủ linh hoạt cho cả ứng dụng máy tính để bàn và web.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**  
+Yêu cầu .NET Framework 4.6 trở lên hoặc .NET Core/5+.
+
+**Có cách nào để dùng thử Aspose.Email mà không cần mua không?**  
+Giấy phép tạm thời cho phép bạn đánh giá các tính năng trước khi quyết định mua.
+
+**Làm thế nào để tôi có thể khắc phục sự cố kết nối với Exchange Server?**  
+Đảm bảo sử dụng đúng URL máy chủ, thông tin đăng nhập và cấu hình mạng.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
 - [Tải xuống Aspose.Email cho .NET](https://releases.aspose.com/email/net/)

@@ -173,16 +173,20 @@ Langkah selanjutnya termasuk menjelajahi fitur Aspose.Email yang lebih canggih a
 
 ## Bagian FAQ
 
-1. **Apa tujuan utama menghubungkan ke server EWS menggunakan Aspose.Email?**
-   - Untuk mengelola email dan daftar distribusi secara terprogram.
-2. **Bisakah saya mencantumkan semua folder email, bukan hanya daftar distribusi?**
-   - Ya, metode serupa tersedia untuk mencantumkan berbagai jenis data email.
-3. **Apakah mungkin untuk menghapus anggota individual dari daftar distribusi?**
-   - Meskipun tutorial ini mencakup penghapusan seluruh daftar, Aspose.Email juga mendukung operasi manajemen anggota.
-4. **Apa yang harus saya lakukan jika koneksi ke server EWS gagal?**
-   - Periksa kredensial Anda, konektivitas jaringan, dan aturan firewall apa pun yang mungkin mengganggu akses.
-5. **Apakah ada dampak kinerja saat mengelola daftar distribusi yang besar?**
-   - Kinerja dapat dioptimalkan dengan menggunakan pemrosesan batch dan metode asinkron.
+**Apa tujuan utama menghubungkan ke server EWS menggunakan Aspose.Email?**  
+Untuk mengelola email dan daftar distribusi secara terprogram.
+
+**Bisakah saya mencantumkan semua folder email, bukan hanya daftar distribusi?**  
+Ya, metode serupa tersedia untuk mencantumkan berbagai jenis data email.
+
+**Apakah mungkin untuk menghapus anggota individual dari daftar distribusi?**  
+Meskipun tutorial ini mencakup penghapusan seluruh daftar, Aspose.Email juga mendukung operasi manajemen anggota.
+
+**Apa yang harus saya lakukan jika koneksi ke server EWS gagal?**  
+Periksa kredensial Anda, konektivitas jaringan, dan aturan firewall apa pun yang mungkin mengganggu akses.
+
+**Apakah ada dampak kinerja saat mengelola daftar distribusi yang besar?**  
+Kinerja dapat dioptimalkan dengan menggunakan pemrosesan batch dan metode asinkron.
 
 ## Sumber daya
 

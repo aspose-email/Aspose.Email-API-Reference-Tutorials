@@ -164,16 +164,20 @@ client.send(msg);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 一个全面的电子邮件管理库，支持使用不同的协议（包括 EWS）发送、接收和处理电子邮件。
-2. **如何获得 Aspose.Email 的试用许可证？**
-   - 访问 [Aspose 免费试用页面](https://releases.aspose.com/email/java/) 下载临时许可证。
-3. **我可以将此库与其他 Java 框架（如 Spring 或 Hibernate）一起使用吗？**
-   - 是的，您可以将 Aspose.Email 无缝集成到任何基于 Java 的应用程序框架中。
-4. **连接到 Exchange Server 时常见问题有哪些？**
-   - 不正确的服务器 URL、无效的凭据以及网络连接问题是遇到的典型问题。
-5. **如何解决电子邮件发送失败的问题？**
-   - 检查日志中的错误消息，验证服务器状态，并确保您的电子邮件内容符合标准格式。
+**什么是 Aspose.Email for Java？**  
+一个全面的电子邮件管理库，支持使用不同的协议（包括 EWS）发送、接收和处理电子邮件。
+
+**如何获得 Aspose.Email 的试用许可证？**  
+访问 [Aspose 免费试用页面](https://releases.aspose.com/email/java/) 下载临时许可证。
+
+**我可以将此库与其他 Java 框架（如 Spring 或 Hibernate）一起使用吗？**  
+是的，您可以将 Aspose.Email 无缝集成到任何基于 Java 的应用程序框架中。
+
+**连接到 Exchange Server 时常见问题有哪些？**  
+不正确的服务器 URL、无效的凭据以及网络连接问题是遇到的典型问题。
+
+**如何解决电子邮件发送失败的问题？**  
+检查日志中的错误消息，验证服务器状态，并确保您的电子邮件内容符合标准格式。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)

@@ -138,16 +138,21 @@ In deze tutorial heb je geleerd hoe je verbinding maakt met een IMAP-server met 
 Volgende stappen kunnen bestaan uit het verkennen van de aanvullende functies die Aspose.Email biedt, zoals het verwerken van bijlagen of het versturen van e-mails via SMTP.
 
 ## FAQ-sectie (H2)
-1. **Wat is het primaire doel van het gebruik van Aspose.Email voor .NET?**
-   - Het wordt gebruikt voor het programmatisch beheren van e-mailbewerkingen binnen .NET-toepassingen.
-2. **Hoe werk ik met meerdere IMAP-servers met Aspose.Email?**
-   - Je kunt aparte instanties maken `ImapClient` objecten voor elke serververbinding.
-3. **Kan ik Aspose.Email ook gebruiken om e-mails te versturen?**
-   - Ja, Aspose.Email ondersteunt SMTP ook voor het verzenden van e-mails.
-4. **Wat moet ik doen als mijn IMAP-verbinding mislukt?**
-   - Controleer uw inloggegevens en netwerkinstellingen; raadpleeg de [Aspose-forum](https://forum.aspose.com/c/email/10) voor ondersteuning.
-5. **Hoe kan ik deze tutorial uitbreiden om e-mailbijlagen te verwerken?**
-   - Ontdek de functies voor bijlageverwerking van Aspose.Email in hun documentatie.
+
+**Wat is het primaire doel van het gebruik van Aspose.Email voor .NET?**  
+Het wordt gebruikt voor het programmatisch beheren van e-mailbewerkingen binnen .NET-toepassingen.
+
+**Hoe werk ik met meerdere IMAP-servers met Aspose.Email?**  
+Je kunt aparte instanties maken `ImapClient` objecten voor elke serververbinding.
+
+**Kan ik Aspose.Email ook gebruiken om e-mails te versturen?**  
+Ja, Aspose.Email ondersteunt SMTP ook voor het verzenden van e-mails.
+
+**Wat moet ik doen als mijn IMAP-verbinding mislukt?**  
+Controleer uw inloggegevens en netwerkinstellingen; raadpleeg de [Aspose-forum](https://forum.aspose.com/c/email/10) voor ondersteuning.
+
+**Hoe kan ik deze tutorial uitbreiden om e-mailbijlagen te verwerken?**  
+Ontdek de functies voor bijlageverwerking van Aspose.Email in hun documentatie.
 
 ## Bronnen
 - **Documentatie**: [Aspose Email .NET-documentatie](https://reference.aspose.com/email/net/)

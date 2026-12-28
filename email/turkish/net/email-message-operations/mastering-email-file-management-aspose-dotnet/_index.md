@@ -172,16 +172,20 @@ Bu çözümleri projelerinizde uygulayın ve yarattığı farkı görün!
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET hangi formatları işleyebilir?**
-   - EML, MSG, MHTML ve daha fazlası dahil olmak üzere çok çeşitli e-posta formatlarını destekler.
-2. **Şifrelenmiş e-postalardan ekleri çıkarabilir miyim?**
-   - Evet, ancak e-postaları Aspose.Email ile işlemeden önce şifresini çözmeniz gerekecektir.
-3. **Ekleri kaydetmeden önce bir e-postayı değiştirmek mümkün müdür?**
-   - Kesinlikle! Şunu kullanın: `MailMessage` Gerektiğinde e-postaları düzenleme veya güncelleme nesnesi.
-4. **Büyük e-posta dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Dosyaları parçalar halinde işleyin ve akışları kullandıktan sonra imha etmek gibi bellek yönetimi tekniklerini kullanın.
-5. **Aspose.Email e-posta göndermek için kullanılabilir mi?**
-   - Evet, e-postaları programlı olarak göndermek için SMTP dahil olmak üzere çeşitli protokolleri destekler.
+**Aspose.Email for .NET hangi formatları işleyebilir?**  
+EML, MSG, MHTML ve daha fazlası dahil olmak üzere çok çeşitli e-posta formatlarını destekler.
+
+**Şifrelenmiş e-postalardan ekleri çıkarabilir miyim?**  
+Evet, ancak e-postaları Aspose.Email ile işlemeden önce şifresini çözmeniz gerekecektir.
+
+**Ekleri kaydetmeden önce bir e-postayı değiştirmek mümkün müdür?**  
+Kesinlikle! Şunu kullanın: `MailMessage` Gerektiğinde e-postaları düzenleme veya güncelleme nesnesi.
+
+**Büyük e-posta dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Dosyaları parçalar halinde işleyin ve akışları kullandıktan sonra imha etmek gibi bellek yönetimi tekniklerini kullanın.
+
+**Aspose.Email e-posta göndermek için kullanılabilir mi?**  
+Evet, e-postaları programlı olarak göndermek için SMTP dahil olmak üzere çeşitli protokolleri destekler.
 
 ## Kaynaklar
 

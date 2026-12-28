@@ -185,20 +185,20 @@ Redo att ta nästa steg? Försök att implementera den här lösningen i din mil
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek som underlättar e-posthantering genom olika protokoll som EWS.
-   
-2. **Hur får jag en licens för Aspose.Email?**
-   - Du kan börja med en gratis provperiod, ansöka om en tillfällig licens eller köpa en fullständig licens.
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek som underlättar e-posthantering genom olika protokoll som EWS.
 
-3. **Kan jag använda Aspose.Email utan en Exchange-server?**
-   - Ja, den stöder flera e-postprotokoll och tjänster utöver bara Exchange-servrar.
+**Hur får jag en licens för Aspose.Email?**  
+Du kan börja med en gratis provperiod, ansöka om en tillfällig licens eller köpa en fullständig licens.
 
-4. **Vilka är fördelarna med att använda EWS med Aspose.Email?**
-   - Den ger detaljerad åtkomst till Exchange-postlådedata, vilket möjliggör avancerade hanteringsfunktioner.
+**Kan jag använda Aspose.Email utan en Exchange-server?**  
+Ja, den stöder flera e-postprotokoll och tjänster utöver bara Exchange-servrar.
 
-5. **Hur felsöker jag anslutningsproblem med min Exchange-server?**
-   - Verifiera dina nätverksuppgifter, kontrollera serverns tillgänglighet och se till att du använder rätt URI för din installation.
+**Vilka är fördelarna med att använda EWS med Aspose.Email?**  
+Den ger detaljerad åtkomst till Exchange-postlådedata, vilket möjliggör avancerade hanteringsfunktioner.
+
+**Hur felsöker jag anslutningsproblem med min Exchange-server?**  
+Verifiera dina nätverksuppgifter, kontrollera serverns tillgänglighet och se till att du använder rätt URI för din installation.
 
 ## Resurser
 

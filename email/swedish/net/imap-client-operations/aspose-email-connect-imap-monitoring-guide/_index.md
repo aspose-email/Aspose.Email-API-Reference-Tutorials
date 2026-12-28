@@ -181,20 +181,20 @@ För vidare utforskning, överväg att integrera ytterligare funktioner som bila
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag anslutningsfel med Aspose.Email?**
-- Se till att din serveradress och dina inloggningsuppgifter är korrekta. Implementera try-catch-block runt anslutningslogiken för att hantera undantag på ett smidigt sätt.
+**F1: Hur hanterar jag anslutningsfel med Aspose.Email?**  
+Se till att din serveradress och dina inloggningsuppgifter är korrekta. Implementera try-catch-block runt anslutningslogiken för att hantera undantag på ett smidigt sätt.
 
-**F2: Kan jag övervaka flera IMAP-mappar samtidigt?**
-- Ja, du kan börja övervaka olika mappar genom att anropa `StartMonitoring` för varje mapp.
+**F2: Kan jag övervaka flera IMAP-mappar samtidigt?**  
+Ja, du kan börja övervaka olika mappar genom att anropa `StartMonitoring` för varje mapp.
 
-**F3: Vad händer om min applikation inte får e-postmeddelanden omedelbart?**
-- Kontrollera nätverksanslutningen och se till att din server stöder realtidsaviseringsprotokoll som IDLE.
+**F3: Vad händer om min applikation inte får e-postmeddelanden omedelbart?**  
+Kontrollera nätverksanslutningen och se till att din server stöder realtidsaviseringsprotokoll som IDLE.
 
-**F4: Hur säkrar jag SMTP-anslutningar med Aspose.Email?**
-- Använd SSL/TLS-inställningar som finns i `SmtpClient` konfiguration för att säkra kommunikationen.
+**F4: Hur säkrar jag SMTP-anslutningar med Aspose.Email?**  
+Använd SSL/TLS-inställningar som finns i `SmtpClient` konfiguration för att säkra kommunikationen.
 
-**F5: Finns det ett sätt att pausa e-postövervakning tillfälligt?**
-- Även om det inte direkt stöds kan du stoppa övervakningen och starta om den efter behov med hjälp av `StopMonitoring` och `StartMonitoring`.
+**F5: Finns det ett sätt att pausa e-postövervakning tillfälligt?**  
+Även om det inte direkt stöds kan du stoppa övervakningen och starta om den efter behov med hjälp av `StopMonitoring` och `StartMonitoring`.
 
 ## Resurser
 

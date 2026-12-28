@@ -96,16 +96,22 @@ Seguir estas prácticas recomendadas mejorará la eficiencia y la capacidad de r
 Hemos explicado cómo acceder a un archivo PST, navegar por sus subcarpetas y extraer mensajes específicos con Aspose.Email para Java. Con este conocimiento, ahora puede ampliar estas funcionalidades para satisfacer diversas necesidades empresariales, desde la recuperación sencilla de datos hasta tareas complejas de procesamiento de correo electrónico.
 Para explorar más a fondo las capacidades de Aspose.Email, considere experimentar con funciones adicionales como la conversión de mensajes o la manipulación de carpetas. Si tiene alguna pregunta, consulte la sección de preguntas frecuentes a continuación o visite [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10).
 ## Sección de preguntas frecuentes
-**P: ¿Puedo utilizar Aspose.Email gratis?**
-R: Sí, hay una versión de prueba disponible que permite probar todas las funciones con algunas limitaciones.
-**P: ¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-A: Procesar los datos en fragmentos y garantizar una gestión adecuada de la memoria para evitar problemas de rendimiento.
-**P: ¿Es posible convertir archivos PST a otros formatos usando Aspose.Email?**
-R: Sí, Aspose.Email admite la conversión a varios formatos como EML, MSG y más.
-**P: ¿Qué versiones de Java son compatibles con Aspose.Email para Java?**
-R: Se requiere JDK 16 o posterior. Asegúrese de que su entorno cumpla con este requisito.
-**P: ¿Puedo extraer archivos adjuntos de correos electrónicos usando Aspose.Email?**
-R: ¡Por supuesto! La biblioteca ofrece métodos para recuperar y guardar fácilmente archivos adjuntos de correo electrónico.
+
+**P: ¿Puedo utilizar Aspose.Email gratis?**  
+Sí, hay una versión de prueba disponible que permite probar todas las funciones con algunas limitaciones.
+
+**P: ¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Procesar los datos en fragmentos y garantizar una gestión adecuada de la memoria para evitar problemas de rendimiento.
+
+**P: ¿Es posible convertir archivos PST a otros formatos usando Aspose.Email?**  
+Sí, Aspose.Email admite la conversión a varios formatos como EML, MSG y más.
+
+**P: ¿Qué versiones de Java son compatibles con Aspose.Email para Java?**  
+Se requiere JDK 16 o posterior. Asegúrese de que su entorno cumpla con este requisito.
+
+**P: ¿Puedo extraer archivos adjuntos de correos electrónicos usando Aspose.Email?**  
+¡Por supuesto! La biblioteca ofrece métodos para recuperar y guardar fácilmente archivos adjuntos de correo electrónico.
+
 ## Recursos
 - **Documentación**: [Documentación de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)
 - **Descargas**: [Últimos lanzamientos](https://releases.aspose.com/email/java/)

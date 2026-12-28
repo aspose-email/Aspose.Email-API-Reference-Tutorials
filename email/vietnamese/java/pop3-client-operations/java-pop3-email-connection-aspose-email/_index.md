@@ -138,20 +138,20 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Đây là thư viện cung cấp khả năng xử lý email toàn diện, bao gồm hỗ trợ POP3.
+**Aspose.Email cho Java là gì?**  
+Đây là thư viện cung cấp khả năng xử lý email toàn diện, bao gồm hỗ trợ POP3.
 
-2. **Tôi phải xử lý lỗi như thế nào khi kết nối tới máy chủ POP3?**
-   - Triển khai xử lý lỗi bằng cách sử dụng khối try-catch và kiểm tra các ngoại lệ cụ thể liên quan đến sự cố mạng hoặc lỗi xác thực.
+**Tôi phải xử lý lỗi như thế nào khi kết nối tới máy chủ POP3?**  
+Triển khai xử lý lỗi bằng cách sử dụng khối try-catch và kiểm tra các ngoại lệ cụ thể liên quan đến sự cố mạng hoặc lỗi xác thực.
 
-3. **Aspose.Email có thể hoạt động với máy chủ IMAP không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP, SMTP và Exchange Web Services (EWS).
+**Aspose.Email có thể hoạt động với máy chủ IMAP không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP, SMTP và Exchange Web Services (EWS).
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Email?**
-   - Các tùy chọn bao gồm bản dùng thử miễn phí, giấy phép tạm thời để thử nghiệm mở rộng và giấy phép mua đầy đủ để sử dụng cho mục đích sản xuất.
+**Có những tùy chọn cấp phép nào cho Aspose.Email?**  
+Các tùy chọn bao gồm bản dùng thử miễn phí, giấy phép tạm thời để thử nghiệm mở rộng và giấy phép mua đầy đủ để sử dụng cho mục đích sản xuất.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất truy xuất email bằng Aspose.Email?**
-   - Sử dụng nhóm kết nối, giới hạn kích thước tải tin nhắn và quản lý tài nguyên hiệu quả để cải thiện hiệu suất.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất truy xuất email bằng Aspose.Email?**  
+Sử dụng nhóm kết nối, giới hạn kích thước tải tin nhắn và quản lý tài nguyên hiệu quả để cải thiện hiệu suất.
 
 ## Tài nguyên
 

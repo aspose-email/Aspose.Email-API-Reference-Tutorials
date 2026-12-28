@@ -174,16 +174,21 @@ Para garantir um desempenho ideal:
 Você configurou com sucesso o Aspose.Email para Java, conectou-se a um Exchange Server e criou solicitações de reunião. Essas habilidades abrem inúmeras possibilidades para aprimorar a eficiência da comunicação da sua organização. Continue explorando outros recursos do Aspose.Email consultando o [documentação](https://reference.aspose.com/email/java/).
 
 ## Seção de perguntas frequentes (H2)
-1. **O que é Aspose.Email para Java?**
-   - Uma biblioteca que simplifica a automação de e-mail e a integração com protocolos de servidor como o Exchange.
-2. **Como adquiro uma licença para o Aspose.Email?**
-   - Visita [Site de compras da Aspose](https://purchase.aspose.com/buy) ou obter uma licença temporária na mesma página.
-3. **Posso usar o Aspose.Email sem um servidor Exchange?**
-   - Sim, ele suporta vários protocolos de e-mail, incluindo SMTP e IMAP.
-4. **Quais são os problemas comuns ao configurar `ExchangeClient`?**
-   - Erros de conexão geralmente surgem devido a URLs ou credenciais de servidor incorretas.
-5. **Como posso otimizar o desempenho com o Aspose.Email?**
-   - Atualizações regulares e práticas de codificação eficientes ajudam a manter o desempenho ideal.
+
+**O que é Aspose.Email para Java?**  
+Uma biblioteca que simplifica a automação de e-mail e a integração com protocolos de servidor como o Exchange.
+
+**Como adquiro uma licença para o Aspose.Email?**  
+Visita [Site de compras da Aspose](https://purchase.aspose.com/buy) ou obter uma licença temporária na mesma página.
+
+**Posso usar o Aspose.Email sem um servidor Exchange?**  
+Sim, ele suporta vários protocolos de e-mail, incluindo SMTP e IMAP.
+
+**Quais são os problemas comuns ao configurar `ExchangeClient`?**  
+Erros de conexão geralmente surgem devido a URLs ou credenciais de servidor incorretas.
+
+**Como posso otimizar o desempenho com o Aspose.Email?**  
+Atualizações regulares e práticas de codificação eficientes ajudam a manter o desempenho ideal.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)

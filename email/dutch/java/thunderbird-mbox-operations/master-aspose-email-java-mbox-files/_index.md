@@ -172,20 +172,20 @@ Klaar om je Java-e-mailverwerking naar een hoger niveau te tillen? Begin vandaag
 
 ## FAQ-sectie
 
-1. **Wat is een MBOX-bestand?**
-   - Een MBOX-bestand is een standaardindeling die door sommige e-mailclients wordt gebruikt om berichten in één tekstbestand op te slaan.
+**Wat is een MBOX-bestand?**  
+Een MBOX-bestand is een standaardindeling die door sommige e-mailclients wordt gebruikt om berichten in één tekstbestand op te slaan.
 
-2. **Mag ik Aspose.Email gebruiken voor commerciële doeleinden?**
-   - Ja, u kunt een licentie voor commercieel gebruik aanschaffen nadat u de gratis proefperiode hebt geëvalueerd.
+**Mag ik Aspose.Email gebruiken voor commerciële doeleinden?**  
+Ja, u kunt een licentie voor commercieel gebruik aanschaffen nadat u de gratis proefperiode hebt geëvalueerd.
 
-3. **Hoe verwerk ik grote MBOX-bestanden efficiënt?**
-   - Verwerk e-mails in batches en beheer bronnen zorgvuldig om de prestaties te optimaliseren.
+**Hoe verwerk ik grote MBOX-bestanden efficiënt?**  
+Verwerk e-mails in batches en beheer bronnen zorgvuldig om de prestaties te optimaliseren.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het lezen van MBOX-bestanden?**
-   - Controleer of het bestandspad correct is en of u over voldoende rechten beschikt om het bestand te openen.
+**Wat zijn enkele veelvoorkomende problemen bij het lezen van MBOX-bestanden?**  
+Controleer of het bestandspad correct is en of u over voldoende rechten beschikt om het bestand te openen.
 
-5. **Kan Aspose.Email worden geïntegreerd met andere Java-bibliotheken?**
-   - Ja, het kan worden geïntegreerd met verschillende Java-frameworks en -bibliotheken voor verbeterde functionaliteit.
+**Kan Aspose.Email worden geïntegreerd met andere Java-bibliotheken?**  
+Ja, het kan worden geïntegreerd met verschillende Java-frameworks en -bibliotheken voor verbeterde functionaliteit.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

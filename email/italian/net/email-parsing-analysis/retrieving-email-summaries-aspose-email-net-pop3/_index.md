@@ -132,16 +132,21 @@ Hai imparato come recuperare i riepiloghi delle email utilizzando il client POP3
 - Implementa la soluzione nel tuo progetto per trasformare le capacità di gestione della posta elettronica!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?** 
-   Una potente libreria che semplifica la gestione della posta elettronica nelle applicazioni .NET, supportando i protocolli POP3, IMAP, SMTP.
-2. **Come posso ottenere una licenza temporanea per Aspose.Email?**
-   Applicare tramite il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per un maggiore accesso durante i test.
-3. **Posso recuperare gli allegati e-mail utilizzando questo metodo?**
-   No, recupera solo informazioni riassuntive come oggetto e data.
-4. **Cosa devo fare se la mia connessione POP3 non funziona?**
-   Verifica le credenziali del server e assicurati che sia accessibile dalla tua rete.
-5. **È possibile integrare Aspose.Email con altri protocolli di posta elettronica?**
-   Sì, Aspose.Email supporta IMAP e SMTP per soluzioni versatili di gestione della posta elettronica.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria che semplifica la gestione della posta elettronica nelle applicazioni .NET, supportando i protocolli POP3, IMAP, SMTP.
+
+**Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Applicare tramite il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per un maggiore accesso durante i test.
+
+**Posso recuperare gli allegati e-mail utilizzando questo metodo?**  
+No, recupera solo informazioni riassuntive come oggetto e data.
+
+**Cosa devo fare se la mia connessione POP3 non funziona?**  
+Verifica le credenziali del server e assicurati che sia accessibile dalla tua rete.
+
+**È possibile integrare Aspose.Email con altri protocolli di posta elettronica?**  
+Sì, Aspose.Email supporta IMAP e SMTP per soluzioni versatili di gestione della posta elettronica.
 
 ## Risorse
 - [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)

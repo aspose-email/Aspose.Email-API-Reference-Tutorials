@@ -153,20 +153,20 @@ Prêt à implémenter cette solution dans votre projet ? Essayez-la dès aujour
 
 ## Section FAQ
 
-1. **Comment obtenir une licence pour Aspose.Email ?**
-   - Vous pouvez acheter, demander un essai temporaire ou demander une licence temporaire gratuite via le site Web Aspose.
+**Comment obtenir une licence pour Aspose.Email ?**  
+Vous pouvez acheter, demander un essai temporaire ou demander une licence temporaire gratuite via le site Web Aspose.
 
-2. **Puis-je envoyer des e-mails HTML avec Aspose.Email ?**
-   - Oui, en créant un `AlternateView` avec du contenu HTML et en l'ajoutant à votre message électronique.
+**Puis-je envoyer des e-mails HTML avec Aspose.Email ?**  
+Oui, en créant un `AlternateView` avec du contenu HTML et en l'ajoutant à votre message électronique.
 
-3. **Quels sont les problèmes courants lors de la configuration de SmtpClient ?**
-   - Des informations de serveur ou des informations d'authentification incorrectes entraînent souvent des échecs de connexion.
+**Quels sont les problèmes courants lors de la configuration de SmtpClient ?**  
+Des informations de serveur ou des informations d'authentification incorrectes entraînent souvent des échecs de connexion.
 
-4. **Aspose.Email est-il adapté à l'envoi d'e-mails à volume élevé ?**
-   - Oui, avec une configuration et des optimisations appropriées, il peut gérer efficacement de gros volumes.
+**Aspose.Email est-il adapté à l'envoi d'e-mails à volume élevé ?**  
+Oui, avec une configuration et des optimisations appropriées, il peut gérer efficacement de gros volumes.
 
-5. **Comment déboguer les envois d’e-mails ayant échoué ?**
-   - Vérifiez les journaux d'exceptions et assurez-vous que vos paramètres SMTP sont corrects. Ajustez les configurations si nécessaire.
+**Comment déboguer les envois d’e-mails ayant échoué ?**  
+Vérifiez les journaux d'exceptions et assurez-vous que vos paramètres SMTP sont corrects. Ajustez les configurations si nécessaire.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

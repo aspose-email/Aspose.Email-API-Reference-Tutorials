@@ -163,20 +163,20 @@ Untuk lebih mengembangkan keterampilan Anda:
 
 ## Bagian FAQ
 
-1. **Berapa versi minimum .NET yang diperlukan untuk Aspose.Email?**
-   - Aspose.Email mendukung .NET Framework 4.6.1 dan yang lebih baru, termasuk .NET Core dan .NET Standard.
+**Berapa versi minimum .NET yang diperlukan untuk Aspose.Email?**  
+Aspose.Email mendukung .NET Framework 4.6.1 dan yang lebih baru, termasuk .NET Core dan .NET Standard.
 
-2. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke Exchange?**
-   - Pastikan kredensial Anda benar dan URI server dapat diakses dari jaringan Anda.
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke Exchange?**  
+Pastikan kredensial Anda benar dan URI server dapat diakses dari jaringan Anda.
 
-3. **Bisakah saya mencantumkan pesan dari kotak surat selain Kotak Masuk?**
-   - Ya, modifikasi `MailboxInfo` dengan URI folder yang diinginkan.
+**Bisakah saya mencantumkan pesan dari kotak surat selain Kotak Masuk?**  
+Ya, modifikasi `MailboxInfo` dengan URI folder yang diinginkan.
 
-4. **Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses email?**
-   - Pertimbangkan untuk memproses email dalam kelompok yang lebih kecil atau optimalkan kode Anda untuk menangani kumpulan data besar secara efisien.
+**Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses email?**  
+Pertimbangkan untuk memproses email dalam kelompok yang lebih kecil atau optimalkan kode Anda untuk menangani kumpulan data besar secara efisien.
 
-5. **Bagaimana cara mengintegrasikan Aspose.Email dengan layanan Microsoft lainnya seperti Azure Active Directory?**
-   - Gunakan konektor dan mekanisme autentikasi yang sesuai yang disediakan oleh Aspose.Email untuk integrasi dengan ekosistem Microsoft lainnya.
+**Bagaimana cara mengintegrasikan Aspose.Email dengan layanan Microsoft lainnya seperti Azure Active Directory?**  
+Gunakan konektor dan mekanisme autentikasi yang sesuai yang disediakan oleh Aspose.Email untuk integrasi dengan ekosistem Microsoft lainnya.
 
 ## Sumber daya
 

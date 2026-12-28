@@ -145,16 +145,21 @@ By now, you should be well-equipped to set up an `ImapClient` and restore emails
 Ready to take your email automation skills to the next level? Implement these solutions today!
 
 ## FAQ Section
-1. **How do I change the IMAP server settings in Aspose.Email for .NET?**
-   - Update `Host`, `Username`, `Password`, and `Port` properties of the `ImapClient`.
-2. **Can I restore emails from multiple PST files at once?**
-   - Yes, iterate through each PST file using a loop and apply the restore method.
-3. **What should I do if my connection to the IMAP server fails?**
-   - Check network connectivity, verify credentials, and ensure correct server settings.
-4. **Is it possible to use Aspose.Email for .NET in a multi-threaded environment?**
-   - Yes, but ensure thread safety when accessing shared resources.
-5. **How can I handle large volumes of emails efficiently with Aspose.Email?**
-   - Use asynchronous methods and batch processing where possible to manage memory usage effectively.
+
+**How do I change the IMAP server settings in Aspose.Email for .NET?**  
+Update `Host`, `Username`, `Password`, and `Port` properties of the `ImapClient`.
+
+**Can I restore emails from multiple PST files at once?**  
+Yes, iterate through each PST file using a loop and apply the restore method.
+
+**What should I do if my connection to the IMAP server fails?**  
+Check network connectivity, verify credentials, and ensure correct server settings.
+
+**Is it possible to use Aspose.Email for .NET in a multi-threaded environment?**  
+Yes, but ensure thread safety when accessing shared resources.
+
+**How can I handle large volumes of emails efficiently with Aspose.Email?**  
+Use asynchronous methods and batch processing where possible to manage memory usage effectively.
 
 ## Resources
 - **Documentation**: [Aspose.Email for .NET](https://reference.aspose.com/email/net/)

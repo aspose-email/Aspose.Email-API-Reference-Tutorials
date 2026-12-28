@@ -153,20 +153,21 @@ static object GetSignature(object[] args)
 準備好將你的電子郵件自動化提升到一個新的水平了嗎？探索 [Aspose.Email文檔](https://reference.aspose.com/email/net/) 獲得更多見解和提示！
 
 ## 常見問題部分
-1. **如何解決 Aspose.Email 中的 SMTP 連線錯誤？**
-   - 確保伺服器設定、憑證和網路連線正確。
 
-2. **我可以使用 Aspose.Email 發送帶有附件的電子郵件嗎？**
-   - 是的，您可以使用 `Attachments` 的財產 `MailMessage`。
+**如何解決 Aspose.Email 中的 SMTP 連線錯誤？**  
+確保伺服器設定、憑證和網路連線正確。
 
-3. **是否可以使用 Aspose.Email 中的 HTML 格式化電子郵件內容？**
-   - 當然！使用 `HtmlBody` 屬性來包含 HTML 內容。
+**我可以使用 Aspose.Email 發送帶有附件的電子郵件嗎？**  
+是的，您可以使用 `Attachments` 的財產 `MailMessage`。
 
-4. **郵件合併操作有哪些常見問題？**
-   - 不正確的資料綁定或模板語法可能會導致錯誤。
+**是否可以使用 Aspose.Email 中的 HTML 格式化電子郵件內容？**  
+當然！使用 `HtmlBody` 屬性來包含 HTML 內容。
 
-5. **如何有效管理大量電子郵件？**
-   - 實施批次處理並優化資料來源查詢以獲得更好的效能。
+**郵件合併操作有哪些常見問題？**  
+不正確的資料綁定或模板語法可能會導致錯誤。
+
+**如何有效管理大量電子郵件？**  
+實施批次處理並優化資料來源查詢以獲得更好的效能。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)

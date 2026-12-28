@@ -173,16 +173,20 @@ Seguindo este guia, você aprendeu a se conectar aos Serviços Web do Microsoft 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca projetada para funcionar com protocolos de e-mail como EWS, POP3 e IMAP.
-2. **Como lidar com erros de autenticação ao conectar ao EWS?**
-   - Verifique novamente suas credenciais e certifique-se de que elas tenham as permissões necessárias.
-3. **O Aspose.Email pode ser usado com servidores Exchange locais?**
-   - Sim, mas certifique-se de que o servidor suporta EWS e que você forneça detalhes de URI corretos.
-4. **Quais são alguns problemas comuns de desempenho ao usar o Aspose.Email?**
-   - Latência de rede, descarte inadequado de recursos e tratamento ineficiente de dados podem afetar o desempenho.
-5. **Onde posso encontrar suporte para o Aspose.Email?**
-   - Visite-os [fórum de suporte](https://forum.aspose.com/c/email/10) ou consulte a documentação oficial.
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca projetada para funcionar com protocolos de e-mail como EWS, POP3 e IMAP.
+
+**Como lidar com erros de autenticação ao conectar ao EWS?**  
+Verifique novamente suas credenciais e certifique-se de que elas tenham as permissões necessárias.
+
+**O Aspose.Email pode ser usado com servidores Exchange locais?**  
+Sim, mas certifique-se de que o servidor suporta EWS e que você forneça detalhes de URI corretos.
+
+**Quais são alguns problemas comuns de desempenho ao usar o Aspose.Email?**  
+Latência de rede, descarte inadequado de recursos e tratamento ineficiente de dados podem afetar o desempenho.
+
+**Onde posso encontrar suporte para o Aspose.Email?**  
+Visite-os [fórum de suporte](https://forum.aspose.com/c/email/10) ou consulte a documentação oficial.
 
 ## Recursos
 

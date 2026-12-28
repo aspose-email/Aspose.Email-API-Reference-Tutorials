@@ -190,9 +190,11 @@ Varför inte prova det? Implementeringen av den här lösningen kan avsevärt f�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora e-postmeddelanden effektivt med Aspose.Email?**
-   - Använd strömmande API:er för att bearbeta bilagor utan att ladda hela filer i minnet.
-2. **Kan jag läsa egenskaper från flera bilagor samtidigt?**
-   - Ja, iterera över samlingen av bilagor och tillämpa liknande logik för egenskapsextrahering för varje objekt.
-3. **Vad händer om mitt program behöver hantera e-postmeddelanden i andra format än MSG eller EML?**
-   - Aspose.Email stöder olika e-postformat; se [Asposes dokumentation](https://docs.aspose.com/email/java/) för detaljer.
+**Hur hanterar jag stora e-postmeddelanden effektivt med Aspose.Email?**  
+Använd strömmande API:er för att bearbeta bilagor utan att ladda hela filer i minnet.
+
+**Kan jag läsa egenskaper från flera bilagor samtidigt?**  
+Ja, iterera över samlingen av bilagor och tillämpa liknande logik för egenskapsextrahering för varje objekt.
+
+**Vad händer om mitt program behöver hantera e-postmeddelanden i andra format än MSG eller EML?**  
+Aspose.Email stöder olika e-postformat; se [Asposes dokumentation](https://docs.aspose.com/email/java/) för detaljer.

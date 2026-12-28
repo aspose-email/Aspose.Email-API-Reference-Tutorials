@@ -124,20 +124,21 @@ Nu har du bemästrat hur man sätter upp en `ImapClient` och byt namn på mappar
 Som nästa steg, överväg att utforska mer avancerade funktioner i Aspose.Email-biblioteket eller integrera dessa funktioner i större applikationer.
 
 ## FAQ-sektion
-**F1: Vad är Aspose.Email för .NET?**
-- **En**Det är ett omfattande bibliotek som förenklar arbetet med e-postprotokoll i .NET-miljöer.
 
-**F2: Hur hanterar jag undantag när jag byter namn på mappar?**
-- **En**Använd try-catch-block för att fånga och åtgärda eventuella problem under mappoperationer på ett smidigt sätt.
+**F1: Vad är Aspose.Email för .NET?**  
+**En**Det är ett omfattande bibliotek som förenklar arbetet med e-postprotokoll i .NET-miljöer.
 
-**F3: Kan Aspose.Email för .NET fungera med andra e-postleverantörer förutom Gmail?**
-- **En**Ja, den stöder olika IMAP-servrar; se bara till att du anger korrekt serverinformation.
+**F2: Hur hanterar jag undantag när jag byter namn på mappar?**  
+**En**Använd try-catch-block för att fånga och åtgärda eventuella problem under mappoperationer på ett smidigt sätt.
 
-**F4: Vad händer om jag får felmeddelandet "Mappen hittades inte" när jag byter namn?**
-- **En**Kontrollera att mappnamnet är korrekt stavat och finns i din inkorg innan du försöker byta namn på det.
+**F3: Kan Aspose.Email för .NET fungera med andra e-postleverantörer förutom Gmail?**  
+**En**Ja, den stöder olika IMAP-servrar; se bara till att du anger korrekt serverinformation.
 
-**F5: Finns det ett sätt att testa dessa funktioner utan att använda mina faktiska e-postadresser?**
-- **En**Överväg att skapa ett dedikerat testkonto på din IMAP-server eller använd simulerade tjänster för utvecklingsändamål.
+**F4: Vad händer om jag får felmeddelandet "Mappen hittades inte" när jag byter namn?**  
+**En**Kontrollera att mappnamnet är korrekt stavat och finns i din inkorg innan du försöker byta namn på det.
+
+**F5: Finns det ett sätt att testa dessa funktioner utan att använda mina faktiska e-postadresser?**  
+**En**Överväg att skapa ett dedikerat testkonto på din IMAP-server eller använd simulerade tjänster för utvecklingsändamål.
 
 ## Resurser
 För ytterligare läsning och resurser, se följande länkar:

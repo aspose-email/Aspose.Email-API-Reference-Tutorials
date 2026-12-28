@@ -187,9 +187,12 @@ Az oktatóanyag követésével megtanultad, hogyan valósíthatsz meg egyéni ki
 Készen áll a következő lépésre? Alkalmazza ezeket a stratégiákat projektjeiben, és tapasztalja meg a gördülékeny e-mail-kezelést!
 
 ## GYIK szekció
-1. **Mi az az egyéni kivétel a .NET-ben?**
-   - Egy felhasználó által definiált, adott forgatókönyvekhez igazított hibakezelési mechanizmus.
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - A csomag projekthez való hozzáadásához használd a NuGet csomagkezelőt vagy a .NET parancssori felületet.
-3. **Használhatom az Aspose.Emailt a .NET Framework régebbi verzióival?**
-   - Igen, de a kompatibilitást a könyvtár dokumentációjának ellenőrzésével kell biztosítani.
+
+**Mi az az egyéni kivétel a .NET-ben?**  
+Egy felhasználó által definiált, adott forgatókönyvekhez igazított hibakezelési mechanizmus.
+
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+A csomag projekthez való hozzáadásához használd a NuGet csomagkezelőt vagy a .NET parancssori felületet.
+
+**Használhatom az Aspose.Emailt a .NET Framework régebbi verzióival?**  
+Igen, de a kompatibilitást a könyvtár dokumentációjának ellenőrzésével kell biztosítani.

@@ -137,16 +137,21 @@ Seguendo questa guida, hai imparato a salvare un elemento del calendario come fi
 Pronti a implementarlo nei vostri progetti? Sperimentatelo e scoprite come può semplificare il vostro flusso di lavoro!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria che consente agli sviluppatori di lavorare con messaggi di posta elettronica, elementi del calendario e altro ancora in modo fluido.
-2. **Come gestire i permessi dei file quando salvo i file MSG?**
-   - Assicurarsi che la directory abbia i permessi di scrittura; se necessario, modificare i diritti di accesso.
-3. **Posso modificare un file MSG esistente con Aspose.Email?**
-   - Sì, usa `MapiMessage` metodi di classe per caricare e aggiornare i file MSG.
-4. **Quali sono alcuni problemi comuni quando si salvano gli elementi del calendario come MSG?**
-   - problemi includono percorsi errati o licenze non applicate che limitano la funzionalità.
-5. **Esiste un modo per automatizzare le esportazioni di MSG in blocco?**
-   - Sì, ripeti `MapiCalendar` raccolte di oggetti e salvarne ciascuna utilizzando una logica di codice simile.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria che consente agli sviluppatori di lavorare con messaggi di posta elettronica, elementi del calendario e altro ancora in modo fluido.
+
+**Come gestire i permessi dei file quando salvo i file MSG?**  
+Assicurarsi che la directory abbia i permessi di scrittura; se necessario, modificare i diritti di accesso.
+
+**Posso modificare un file MSG esistente con Aspose.Email?**  
+Sì, usa `MapiMessage` metodi di classe per caricare e aggiornare i file MSG.
+
+**Quali sono alcuni problemi comuni quando si salvano gli elementi del calendario come MSG?**  
+problemi includono percorsi errati o licenze non applicate che limitano la funzionalità.
+
+**Esiste un modo per automatizzare le esportazioni di MSG in blocco?**  
+Sì, ripeti `MapiCalendar` raccolte di oggetti e salvarne ciascuna utilizzando una logica di codice simile.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

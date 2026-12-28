@@ -122,15 +122,20 @@ Masz teraz solidne zrozumienie, jak paginować wiadomości za pomocą Aspose.Ema
 - Zintegruj się z innymi systemami, np. CRM lub narzędziami analitycznymi, aby uzyskać większą funkcjonalność.
 
 ## Sekcja FAQ
-1. **Jaka jest maksymalna liczba elementów, które mogę umieścić na stronie?**
+
+**Jaka jest maksymalna liczba elementów, które mogę umieścić na stronie?**  
 Limit ten zależy od konfiguracji serwera Exchange, jednak ustawienie rozsądnej liczby, np. 10–50, pomaga skutecznie zarządzać wydajnością.
-2. **Jak poradzić sobie z przerwami w działaniu sieci podczas wywoływania?**
+
+**Jak poradzić sobie z przerwami w działaniu sieci podczas wywoływania?**  
 Wprowadź logikę ponawiania prób i obsługę wyjątków, aby zapewnić niezawodność w przypadku tymczasowych problemów z łącznością.
-3. **Czy mogę używać Aspose.Email z innymi protokołami pocztowymi poza EWS?**
+
+**Czy mogę używać Aspose.Email z innymi protokołami pocztowymi poza EWS?**  
 Tak, Aspose.Email obsługuje protokoły IMAP, POP3 i inne, co zapewnia wszechstronne możliwości integracji.
-4. **Czy funkcja pagerowania jest konieczna, jeśli moja skrzynka pocztowa jest mała?**
+
+**Czy funkcja pagerowania jest konieczna, jeśli moja skrzynka pocztowa jest mała?**  
 Choć nie zawsze jest to konieczne, stronicowanie może przynieść korzyści w zakresie spójnego zarządzania wydajnością.
-5. **Co się stanie, jeśli adres URL serwera ulegnie zmianie po początkowej konfiguracji?**
+
+**Co się stanie, jeśli adres URL serwera ulegnie zmianie po początkowej konfiguracji?**  
 Zaktualizuj swój `IEWSClient` wystąpienie z nowym adresem URL w celu utrzymania łączności.
 
 ## Zasoby

@@ -144,11 +144,21 @@ Comprendendo le differenze tra le modalità multi-connessione e singola-connessi
 I prossimi passi potrebbero includere l'integrazione di queste ottimizzazioni in sistemi più grandi o l'esplorazione di altre funzionalità di Aspose.Email per migliorare ulteriormente le prestazioni.
 
 ## Sezione FAQ
-1. **Qual è la differenza tra le modalità multi-connessione e singola-connessione?** La modalità multi-connessione utilizza più connessioni contemporaneamente per un recupero più rapido dei dati, mentre la modalità a connessione singola utilizza una sola connessione alla volta.
-2. **Come posso configurare Aspose.Email con Maven?** Aggiungi la dipendenza specificata nel tuo `pom.xml`.
-3. **Posso provare Aspose.Email prima di acquistarlo?** Sì, scarica la versione di prova gratuita dalla pagina delle versioni.
-4. **Quali miglioramenti delle prestazioni posso aspettarmi con la modalità multi-connessione?** Dipende dalle condizioni del server e della rete, ma solitamente si traduce in un accesso ai dati più rapido.
-5. **Esistono requisiti specifici per utilizzare la modalità multi-connessione?** Il server POP3 deve supportare più connessioni simultanee.
+
+**Qual è la differenza tra le modalità multi-connessione e singola-connessione?**  
+La modalità multi-connessione utilizza più connessioni contemporaneamente per un recupero più rapido dei dati, mentre la modalità a connessione singola utilizza una sola connessione alla volta.
+
+**Come posso configurare Aspose.Email con Maven?**  
+Aggiungi la dipendenza specificata nel tuo `pom.xml`.
+
+**Posso provare Aspose.Email prima di acquistarlo?**  
+Sì, scarica la versione di prova gratuita dalla pagina delle versioni.
+
+**Quali miglioramenti delle prestazioni posso aspettarmi con la modalità multi-connessione?**  
+Dipende dalle condizioni del server e della rete, ma solitamente si traduce in un accesso ai dati più rapido.
+
+**Esistono requisiti specifici per utilizzare la modalità multi-connessione?**  
+Il server POP3 deve supportare più connessioni simultanee.
 
 ## Risorse
 - [Documentazione Java di Aspose.Email](https://reference.aspose.com/email/java/)

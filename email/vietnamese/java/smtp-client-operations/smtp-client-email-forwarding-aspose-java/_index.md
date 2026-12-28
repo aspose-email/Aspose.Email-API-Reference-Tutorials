@@ -142,16 +142,21 @@ Bây giờ bạn đã thành thạo việc cấu hình máy khách SMTP và chuy
 Sẵn sàng triển khai các giải pháp này? Hãy bắt đầu bằng cách thiết lập môi trường của bạn và khám phá các khả năng với Aspose.Email!
 
 ## Phần Câu hỏi thường gặp
-1. **SMTP được sử dụng để làm gì trong cấu hình email?**
-   - SMTP (Giao thức truyền thư đơn giản) được sử dụng để gửi email qua mạng, đảm bảo chuyển phát an toàn từ người gửi đến người nhận.
-2. **Làm thế nào để khắc phục sự cố xác thực với Aspose.Email?**
-   - Kiểm tra lại độ chính xác của tên người dùng và mật khẩu. Xác minh xem máy chủ có yêu cầu các tùy chọn bảo mật hoặc cổng cụ thể không.
-3. **Aspose.Email có thể xử lý tệp đính kèm trong tin nhắn được chuyển tiếp không?**
-   - Có, Aspose.Email hỗ trợ quản lý tệp đính kèm email một cách liền mạch trong quá trình chuyển tiếp.
-4. **Vai trò của SecurityOptions.SSLExplicit trong cấu hình SMTP là gì?**
-   - Nó chỉ rõ rằng mã hóa SSL phải được khởi tạo rõ ràng bởi máy khách, đảm bảo giao tiếp an toàn với máy chủ.
-5. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời cho quyền truy cập mở rộng mà không có giới hạn đánh giá.
+
+**SMTP được sử dụng để làm gì trong cấu hình email?**  
+SMTP (Giao thức truyền thư đơn giản) được sử dụng để gửi email qua mạng, đảm bảo chuyển phát an toàn từ người gửi đến người nhận.
+
+**Làm thế nào để khắc phục sự cố xác thực với Aspose.Email?**  
+Kiểm tra lại độ chính xác của tên người dùng và mật khẩu. Xác minh xem máy chủ có yêu cầu các tùy chọn bảo mật hoặc cổng cụ thể không.
+
+**Aspose.Email có thể xử lý tệp đính kèm trong tin nhắn được chuyển tiếp không?**  
+Có, Aspose.Email hỗ trợ quản lý tệp đính kèm email một cách liền mạch trong quá trình chuyển tiếp.
+
+**Vai trò của SecurityOptions.SSLExplicit trong cấu hình SMTP là gì?**  
+Nó chỉ rõ rằng mã hóa SSL phải được khởi tạo rõ ràng bởi máy khách, đảm bảo giao tiếp an toàn với máy chủ.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời cho quyền truy cập mở rộng mà không có giới hạn đánh giá.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Email Aspose](https://reference.aspose.com/email/java/)

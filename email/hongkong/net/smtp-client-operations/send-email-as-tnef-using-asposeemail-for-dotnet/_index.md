@@ -155,20 +155,20 @@ catch (Exception ex)
 
 ## 常見問題部分
 
-1. **什麼是 TNEF？**
-   - TNEF 代表傳輸中性封裝格式，Outlook 使用它來傳送富內容附件。
-   
-2. **我可以將 Aspose.Email 與其他 .NET 框架一起使用嗎？**
-   - 是的，確保與您的特定版本的 .NET 相容。
+**什麼是 TNEF？**  
+TNEF 代表傳輸中性封裝格式，Outlook 使用它來傳送富內容附件。
 
-3. **如何使用 TNEF 處理電子郵件加密？**
-   - 使用 `SecurityOptions` 財產 `SmtpClient` 配置安全設定。
+**我可以將 Aspose.Email 與其他 .NET 框架一起使用嗎？**  
+是的，確保與您的特定版本的 .NET 相容。
 
-4. **如果我的 SMTP 伺服器不支援 TNEF 怎麼辦？**
-   - 您可能需要選擇不同的伺服器或調整應用程式的功能。
+**如何使用 TNEF 處理電子郵件加密？**  
+使用 `SecurityOptions` 財產 `SmtpClient` 配置安全設定。
 
-5. **如何解決 Aspose.Email for .NET 的常見問題？**
-   - 請參閱 [Aspose 論壇](https://forum.aspose.com/c/email/10) 獲得社區支持和故障排除提示。
+**如果我的 SMTP 伺服器不支援 TNEF 怎麼辦？**  
+您可能需要選擇不同的伺服器或調整應用程式的功能。
+
+**如何解決 Aspose.Email for .NET 的常見問題？**  
+請參閱 [Aspose 論壇](https://forum.aspose.com/c/email/10) 獲得社區支持和故障排除提示。
 
 ## 資源
 

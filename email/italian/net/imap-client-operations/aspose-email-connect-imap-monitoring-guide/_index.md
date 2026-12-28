@@ -181,20 +181,20 @@ Per ulteriori approfondimenti, si consiglia di integrare funzionalità aggiuntiv
 
 ## Sezione FAQ
 
-**D1: Come gestisco gli errori di connessione con Aspose.Email?**
-- Assicurati che l'indirizzo del server e le credenziali siano corretti. Implementa blocchi try-catch attorno alla logica di connessione per gestire in modo efficiente le eccezioni.
+**D1: Come gestisco gli errori di connessione con Aspose.Email?**  
+Assicurati che l'indirizzo del server e le credenziali siano corretti. Implementa blocchi try-catch attorno alla logica di connessione per gestire in modo efficiente le eccezioni.
 
-**D2: Posso monitorare più cartelle IMAP contemporaneamente?**
-- Sì, puoi iniziare a monitorare diverse cartelle chiamando `StartMonitoring` per ogni cartella.
+**D2: Posso monitorare più cartelle IMAP contemporaneamente?**  
+Sì, puoi iniziare a monitorare diverse cartelle chiamando `StartMonitoring` per ogni cartella.
 
-**D3: Cosa succede se la mia candidatura non riceve immediatamente le notifiche via email?**
-- Controlla la connettività di rete e assicurati che il tuo server supporti protocolli di notifica in tempo reale come IDLE.
+**D3: Cosa succede se la mia candidatura non riceve immediatamente le notifiche via email?**  
+Controlla la connettività di rete e assicurati che il tuo server supporti protocolli di notifica in tempo reale come IDLE.
 
-**D4: Come posso proteggere le connessioni SMTP con Aspose.Email?**
-- Utilizzare le impostazioni SSL/TLS disponibili in `SmtpClient` configurazione per proteggere le comunicazioni.
+**D4: Come posso proteggere le connessioni SMTP con Aspose.Email?**  
+Utilizzare le impostazioni SSL/TLS disponibili in `SmtpClient` configurazione per proteggere le comunicazioni.
 
-**D5: Esiste un modo per sospendere temporaneamente il monitoraggio della posta elettronica?**
-- Sebbene non sia supportato direttamente, è possibile interrompere il monitoraggio e riavviarlo secondo necessità utilizzando `StopMonitoring` E `StartMonitoring`.
+**D5: Esiste un modo per sospendere temporaneamente il monitoraggio della posta elettronica?**  
+Sebbene non sia supportato direttamente, è possibile interrompere il monitoraggio e riavviarlo secondo necessità utilizzando `StopMonitoring` E `StartMonitoring`.
 
 ## Risorse
 

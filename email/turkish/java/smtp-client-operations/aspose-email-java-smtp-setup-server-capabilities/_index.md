@@ -128,20 +128,20 @@ Bu eğitimde, Aspose.Email for Java kullanarak bir SMTP istemcisi kurmayı ve su
 
 ## SSS Bölümü
 
-1. **Aspose.Email for Java ne için kullanılır?**
-   - SMTP istemci kurulumu ve sunucu yeteneklerinin alınması gibi özelliklerle e-postaları yönetmek için güçlü bir kütüphanedir.
+**Aspose.Email for Java ne için kullanılır?**  
+SMTP istemci kurulumu ve sunucu yeteneklerinin alınması gibi özelliklerle e-postaları yönetmek için güçlü bir kütüphanedir.
 
-2. **Aspose.Email ile güvenli e-posta iletimini nasıl sağlarım?**
-   - Kullanmak `SecurityOptions.Auto` Mevcut en iyi güvenlik protokolünü otomatik olarak seçmek için.
+**Aspose.Email ile güvenli e-posta iletimini nasıl sağlarım?**  
+Kullanmak `SecurityOptions.Auto` Mevcut en iyi güvenlik protokolünü otomatik olarak seçmek için.
 
-3. **Herhangi bir SMTP sunucusundan sunucu yeteneklerini alabilir miyim?**
-   - Evet, SMTP istemciniz doğru şekilde yapılandırılmış ve bağlanmış olduğu sürece.
+**Herhangi bir SMTP sunucusundan sunucu yeteneklerini alabilir miyim?**  
+Evet, SMTP istemciniz doğru şekilde yapılandırılmış ve bağlanmış olduğu sürece.
 
-4. **SMTP istemcim bağlanamazsa ne yapmalıyım?**
-   - Ağ ayarlarını kontrol edin, kimlik bilgilerinin doğru olduğundan emin olun ve bağlantı noktası erişilebilirliğini doğrulayın.
+**SMTP istemcim bağlanamazsa ne yapmalıyım?**  
+Ağ ayarlarını kontrol edin, kimlik bilgilerinin doğru olduğundan emin olun ve bağlantı noktası erişilebilirliğini doğrulayın.
 
-5. **Aspose.Email for Java kullanırken performansı nasıl optimize edebilirim?**
-   - Kaynak yönetimi konusunda en iyi uygulamaları takip edin ve SMTP istemcinizi etkili bir şekilde yapılandırın.
+**Aspose.Email for Java kullanırken performansı nasıl optimize edebilirim?**  
+Kaynak yönetimi konusunda en iyi uygulamaları takip edin ve SMTP istemcinizi etkili bir şekilde yapılandırın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

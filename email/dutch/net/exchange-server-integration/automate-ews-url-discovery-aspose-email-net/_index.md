@@ -143,17 +143,20 @@ Volgende stappen kunnen zijn dat u andere functies van de Aspose.Email-bibliothe
 
 ## FAQ-sectie
 
-1. **Wat is een EWS-URL?**
-   - Het is een Uniform Resource Locator (URL) die wordt gebruikt om applicaties te verbinden met Microsoft Exchange-servers via Exchange Web Services.
-   
-2. **Hoe verbetert Autodiscover e-mailbeheer?**
-   - Het haalt automatisch de verbindingsgegevens van de server op, waardoor handmatige instellingen en fouten tot een minimum worden beperkt.
-3. **Kan ik Aspose.Email voor meerdere accounts tegelijk gebruiken?**
-   - Ja, u kunt afzonderlijke exemplaren van initialiseren `AutodiscoverService` voor verschillende accounts.
-4. **Wat moet ik doen als mijn netwerkgegevens onjuist zijn?**
-   - Zorg ervoor dat uw e-mailadres en wachtwoord correct zijn en dat u over de vereiste machtigingen beschikt om toegang te krijgen tot Exchange-services.
-5. **Is er een manier om uitzonderingen tijdens automatische detectie af te handelen?**
-   - Implementeer try-catch-blokken rondom uw autodiscover-logica om potentiële uitzonderingen op een elegante manier af te handelen.
+**Wat is een EWS-URL?**  
+Het is een Uniform Resource Locator (URL) die wordt gebruikt om applicaties te verbinden met Microsoft Exchange-servers via Exchange Web Services.
+
+**Hoe verbetert Autodiscover e-mailbeheer?**  
+Het haalt automatisch de verbindingsgegevens van de server op, waardoor handmatige instellingen en fouten tot een minimum worden beperkt.
+
+**Kan ik Aspose.Email voor meerdere accounts tegelijk gebruiken?**  
+Ja, u kunt afzonderlijke exemplaren van initialiseren `AutodiscoverService` voor verschillende accounts.
+
+**Wat moet ik doen als mijn netwerkgegevens onjuist zijn?**  
+Zorg ervoor dat uw e-mailadres en wachtwoord correct zijn en dat u over de vereiste machtigingen beschikt om toegang te krijgen tot Exchange-services.
+
+**Is er een manier om uitzonderingen tijdens automatische detectie af te handelen?**  
+Implementeer try-catch-blokken rondom uw autodiscover-logica om potentiële uitzonderingen op een elegante manier af te handelen.
 
 ## Bronnen
 

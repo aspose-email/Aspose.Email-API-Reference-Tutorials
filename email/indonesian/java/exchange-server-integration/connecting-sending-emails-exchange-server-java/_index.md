@@ -164,16 +164,20 @@ Jelajahi lebih jauh fungsi yang ditawarkan oleh Aspose.Email, seperti menerima e
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka lengkap untuk manajemen email yang mendukung pengiriman, penerimaan, dan pemrosesan email menggunakan berbagai protokol, termasuk EWS.
-2. **Bagaimana cara mendapatkan lisensi uji coba untuk Aspose.Email?**
-   - Kunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/email/java/) untuk mengunduh lisensi sementara.
-3. **Dapatkah saya menggunakan pustaka ini dengan kerangka kerja Java lain seperti Spring atau Hibernate?**
-   - Ya, Anda dapat mengintegrasikan Aspose.Email dalam kerangka kerja aplikasi berbasis Java apa pun dengan mulus.
-4. **Apa saja masalah umum saat menghubungkan ke Exchange Server?**
-   - URL server yang salah, kredensial yang tidak valid, dan masalah konektivitas jaringan merupakan masalah umum yang dihadapi.
-5. **Bagaimana cara mengatasi masalah pengiriman email yang gagal?**
-   - Periksa log untuk pesan kesalahan, verifikasi status server, dan pastikan konten email Anda mematuhi format standar.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka lengkap untuk manajemen email yang mendukung pengiriman, penerimaan, dan pemrosesan email menggunakan berbagai protokol, termasuk EWS.
+
+**Bagaimana cara mendapatkan lisensi uji coba untuk Aspose.Email?**  
+Kunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/email/java/) untuk mengunduh lisensi sementara.
+
+**Dapatkah saya menggunakan pustaka ini dengan kerangka kerja Java lain seperti Spring atau Hibernate?**  
+Ya, Anda dapat mengintegrasikan Aspose.Email dalam kerangka kerja aplikasi berbasis Java apa pun dengan mulus.
+
+**Apa saja masalah umum saat menghubungkan ke Exchange Server?**  
+URL server yang salah, kredensial yang tidak valid, dan masalah konektivitas jaringan merupakan masalah umum yang dihadapi.
+
+**Bagaimana cara mengatasi masalah pengiriman email yang gagal?**  
+Periksa log untuk pesan kesalahan, verifikasi status server, dan pastikan konten email Anda mematuhi format standar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)

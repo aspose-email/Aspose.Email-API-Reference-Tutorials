@@ -128,16 +128,21 @@ En esta guía, ha aprendido a inicializar un cliente de Exchange, cargar correos
 ¿Listo para dar el siguiente paso? ¡Implementa estas estrategias en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar problemas de autenticación con servidores Exchange?**
-   - Asegúrese de que las credenciales y la URL del servidor sean correctas.
-2. **¿Puede Aspose.Email gestionar archivos adjuntos de correo electrónico de gran tamaño de manera eficiente?**
-   - Sí, utilice el procesamiento de flujo para manejar archivos grandes.
-3. **¿Cuáles son los cuellos de botella de rendimiento más comunes al utilizar Aspose.Email?**
-   - La gestión inadecuada de la memoria y el manejo de archivos adjuntos de gran tamaño pueden afectar el rendimiento.
-4. **¿Aspose.Email es compatible con todas las versiones .NET?**
-   - Admite una amplia gama de entornos .NET, incluidos Core y Framework.
-5. **¿Cómo puedo personalizar aún más las opciones de carga de correo electrónico?**
-   - Explorar parámetros adicionales en `EmlLoadOptions` para afinar.
+
+**¿Cómo puedo solucionar problemas de autenticación con servidores Exchange?**  
+Asegúrese de que las credenciales y la URL del servidor sean correctas.
+
+**¿Puede Aspose.Email gestionar archivos adjuntos de correo electrónico de gran tamaño de manera eficiente?**  
+Sí, utilice el procesamiento de flujo para manejar archivos grandes.
+
+**¿Cuáles son los cuellos de botella de rendimiento más comunes al utilizar Aspose.Email?**  
+La gestión inadecuada de la memoria y el manejo de archivos adjuntos de gran tamaño pueden afectar el rendimiento.
+
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Admite una amplia gama de entornos .NET, incluidos Core y Framework.
+
+**¿Cómo puedo personalizar aún más las opciones de carga de correo electrónico?**  
+Explorar parámetros adicionales en `EmlLoadOptions` para afinar.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

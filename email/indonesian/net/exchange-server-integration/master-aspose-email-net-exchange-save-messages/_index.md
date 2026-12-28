@@ -145,16 +145,21 @@ Dalam tutorial ini, kami mempelajari cara menyiapkan klien Exchange menggunakan 
 Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutnya? Cobalah menerapkan fitur-fitur ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   - Ini adalah pustaka yang dirancang untuk memfasilitasi penanganan dan pemrosesan email dalam aplikasi .NET.
-2. **Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**
-   - Pastikan kredensial benar; periksa konektivitas server dan pengaturan firewall.
-3. **Dapatkah saya menggunakan Aspose.Email untuk penerapan berskala besar?**
-   - Ya, ini dapat ditingkatkan skalanya, tetapi pastikan infrastruktur Anda dapat mendukung beban tersebut.
-4. **Format apa saja yang dapat digunakan untuk menyimpan email menggunakan Aspose.Email?**
-   - Terutama file MSG, dengan opsi untuk mengonversi ke format lain seperti EML atau PST.
-5. **Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk rincian tentang cara memperoleh lisensi sementara.
+
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka yang dirancang untuk memfasilitasi penanganan dan pemrosesan email dalam aplikasi .NET.
+
+**Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**  
+Pastikan kredensial benar; periksa konektivitas server dan pengaturan firewall.
+
+**Dapatkah saya menggunakan Aspose.Email untuk penerapan berskala besar?**  
+Ya, ini dapat ditingkatkan skalanya, tetapi pastikan infrastruktur Anda dapat mendukung beban tersebut.
+
+**Format apa saja yang dapat digunakan untuk menyimpan email menggunakan Aspose.Email?**  
+Terutama file MSG, dengan opsi untuk mengonversi ke format lain seperti EML atau PST.
+
+**Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk rincian tentang cara memperoleh lisensi sementara.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/email/net/)

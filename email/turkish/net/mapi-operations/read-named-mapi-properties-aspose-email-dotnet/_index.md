@@ -133,16 +133,21 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET ile adlandırılmış MAPI �
 Bu becerileri uygulamaya koymaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
-2. **MAPI özelliklerini okurken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve eksik özellik tanımlayıcıları yer alır.
-3. **Büyük miktardaki e-posta mesajlarını nasıl idare edebilirim?**
-   - İletileri gruplar halinde işleyin ve verimli bellek yönetim tekniklerini kullanın.
-4. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Geniş yelpazede .NET ortamlarını destekler; daima en son uyumluluk notlarını kontrol edin.
-5. **Aspose.Email kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Resmi dokümanlar kapsamlı örnekler ve kılavuzlar sunmaktadır.
+
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+
+**MAPI özelliklerini okurken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve eksik özellik tanımlayıcıları yer alır.
+
+**Büyük miktardaki e-posta mesajlarını nasıl idare edebilirim?**  
+İletileri gruplar halinde işleyin ve verimli bellek yönetim tekniklerini kullanın.
+
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Geniş yelpazede .NET ortamlarını destekler; daima en son uyumluluk notlarını kontrol edin.
+
+**Aspose.Email kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Resmi dokümanlar kapsamlı örnekler ve kılavuzlar sunmaktadır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

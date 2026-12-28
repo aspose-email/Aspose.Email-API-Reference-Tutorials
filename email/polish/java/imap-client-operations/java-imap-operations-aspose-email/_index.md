@@ -198,5 +198,6 @@ Opanowując te funkcjonalności IMAP za pomocą Aspose.Email for Java, możesz s
 Wypróbuj te rozwiązania już dziś i rozszerz możliwości zarządzania pocztą e-mail w swojej aplikacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email?**
-   - Biblioteka zapewniająca kompleksowe funkcje obsługi i zarządzania pocztą e-mail, obejmujące m.in. operacje IMAP.
+
+**Czym jest Aspose.Email?**  
+Biblioteka zapewniająca kompleksowe funkcje obsługi i zarządzania pocztą e-mail, obejmujące m.in. operacje IMAP.

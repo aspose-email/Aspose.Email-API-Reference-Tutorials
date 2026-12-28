@@ -147,16 +147,21 @@ Sepanjang panduan ini, Anda telah mempelajari cara membuat dan mengirim email me
 **Ajakan Bertindak:** Cobalah menerapkan langkah-langkah ini dalam proyek Anda untuk memanfaatkan kekuatan pengiriman email secara terprogram dengan Java dan Aspose.Email!
 
 ## Bagian FAQ
-1. **Bisakah saya mengirim email massal menggunakan Aspose.Email?**
-   - Ya, dengan mengulangi daftar penerima dan mengonfigurasi klien SMTP Anda untuk pengiriman bervolume tinggi.
-2. **Bagaimana jika saya menemukan kesalahan autentikasi dengan server SMTP saya?**
-   - Periksa kembali pengaturan nama pengguna dan kata sandi Anda, dan pastikan server SMTP Anda dikonfigurasi untuk menerima koneksi dari alamat IP aplikasi Anda.
-3. **Bagaimana cara menangani lampiran dalam email?**
-   - Menggunakan `message.getAttachments().add()` untuk melampirkan file sebelum mengirim email.
-4. **Bisakah saya mengirim pesan berformat HTML?**
-   - Tentu saja! Atur isi pesan Anda menggunakan `setHtmlBody()` dan sertakan tag HTML bila diperlukan.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat atau lihat dokumentasi resmi untuk panduan.
+
+**Bisakah saya mengirim email massal menggunakan Aspose.Email?**  
+Ya, dengan mengulangi daftar penerima dan mengonfigurasi klien SMTP Anda untuk pengiriman bervolume tinggi.
+
+**Bagaimana jika saya menemukan kesalahan autentikasi dengan server SMTP saya?**  
+Periksa kembali pengaturan nama pengguna dan kata sandi Anda, dan pastikan server SMTP Anda dikonfigurasi untuk menerima koneksi dari alamat IP aplikasi Anda.
+
+**Bagaimana cara menangani lampiran dalam email?**  
+Menggunakan `message.getAttachments().add()` untuk melampirkan file sebelum mengirim email.
+
+**Bisakah saya mengirim pesan berformat HTML?**  
+Tentu saja! Atur isi pesan Anda menggunakan `setHtmlBody()` dan sertakan tag HTML bila diperlukan.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat atau lihat dokumentasi resmi untuk panduan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Resmi](https://reference.aspose.com/email/java/)

@@ -146,20 +146,20 @@ Bu çözümü uygulamaya hazır mısınız? Bugün deneyin!
 
 ## SSS Bölümü
 
-1. **Özel e-posta başlığı nedir?**
-   - Özel e-posta başlığı, e-postanın gövdesinde görünmeyen ancak izleme veya uyumluluk gibi çeşitli amaçlar için kullanılabilen, e-postaya eklenen ek meta verilerdir.
+**Özel e-posta başlığı nedir?**  
+Özel e-posta başlığı, e-postanın gövdesinde görünmeyen ancak izleme veya uyumluluk gibi çeşitli amaçlar için kullanılabilen, e-postaya eklenen ek meta verilerdir.
 
-2. **Farklı e-posta istemcileriyle uyumluluğu nasıl sağlayabilirim?**
-   - Mümkün olduğunca standart başlıkları kullanın ve tutarlı davranışı garantilemek için popüler e-posta istemcilerinde test yapın.
+**Farklı e-posta istemcileriyle uyumluluğu nasıl sağlayabilirim?**  
+Mümkün olduğunca standart başlıkları kullanın ve tutarlı davranışı garantilemek için popüler e-posta istemcilerinde test yapın.
 
-3. **Özel başlıklar e-postanın iletilebilirliğini etkileyebilir mi?**
-   - Genel olarak hayır, ancak standart dışı başlıkları aşırı kullanmaktan kaçının, çünkü bazı spam filtreleri bunları işaretleyebilir.
+**Özel başlıklar e-postanın iletilebilirliğini etkileyebilir mi?**  
+Genel olarak hayır, ancak standart dışı başlıkları aşırı kullanmaktan kaçının, çünkü bazı spam filtreleri bunları işaretleyebilir.
 
-4. **Aspose.Email işlemlerinde oluşan hataları nasıl hallederim?**
-   - Kodunuzun etrafına try-catch blokları uygulayın ve sorun giderme için tüm istisnaları günlüğe kaydedin.
+**Aspose.Email işlemlerinde oluşan hataları nasıl hallederim?**  
+Kodunuzun etrafına try-catch blokları uygulayın ve sorun giderme için tüm istisnaları günlüğe kaydedin.
 
-5. **Yeni başlıklar eklemek yerine mevcut başlıkları değiştirebilir miyim?**
-   - Evet, kullanın `Headers["header-name"] = "new-value"` Mevcut başlıkları güncellemek için sözdizimi.
+**Yeni başlıklar eklemek yerine mevcut başlıkları değiştirebilir miyim?**  
+Evet, kullanın `Headers["header-name"] = "new-value"` Mevcut başlıkları güncellemek için sözdizimi.
 
 ## Kaynaklar
 

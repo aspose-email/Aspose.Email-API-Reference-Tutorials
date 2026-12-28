@@ -131,16 +131,21 @@ Esta guía exploró la conversión de archivos MSG a TNEF con Aspose.Email para 
 **¿Listo para probar?** Implemente estas soluciones en sus proyectos y experimente conversiones de correo electrónico fluidas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es TNEF y por qué utilizarlo?**
-   - TNEF (Transport Neutral Encapsulation Format) encapsula todo el contenido enriquecido dentro de un correo electrónico, lo que garantiza que no haya pérdida de datos durante el transporte.
-2. **¿Cómo manejo archivos adjuntos de gran tamaño al convertir a TNEF?**
-   - Asegúrese de que su sistema tenga memoria adecuada y administre los recursos de manera eficiente eliminando los objetos correctamente.
-3. **¿Puede Aspose.Email convertir correos electrónicos de formatos distintos a MSG?**
-   - Sí, admite una amplia gama de formatos de correo electrónico para operaciones de carga y guardado.
-4. **¿Cuáles son las opciones de licencia para Aspose.Email?**
-   - Comience con una prueba gratuita o una licencia temporal; compre una licencia completa para un uso extendido.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad y sugerencias para la solución de problemas.
+
+**¿Qué es TNEF y por qué utilizarlo?**  
+TNEF (Transport Neutral Encapsulation Format) encapsula todo el contenido enriquecido dentro de un correo electrónico, lo que garantiza que no haya pérdida de datos durante el transporte.
+
+**¿Cómo manejo archivos adjuntos de gran tamaño al convertir a TNEF?**  
+Asegúrese de que su sistema tenga memoria adecuada y administre los recursos de manera eficiente eliminando los objetos correctamente.
+
+**¿Puede Aspose.Email convertir correos electrónicos de formatos distintos a MSG?**  
+Sí, admite una amplia gama de formatos de correo electrónico para operaciones de carga y guardado.
+
+**¿Cuáles son las opciones de licencia para Aspose.Email?**  
+Comience con una prueba gratuita o una licencia temporal; compre una licencia completa para un uso extendido.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad y sugerencias para la solución de problemas.
 
 ## Recursos
 - **Documentación:** Explora guías detalladas en [Documentación de Aspose.Email](https://reference.aspose.com/email/net/).

@@ -131,16 +131,21 @@ Wdrożenie masowego usuwania wiadomości e-mail za pomocą Aspose.Email dla .NET
 Poznaj więcej funkcji Aspose.Email, takich jak konwersja wiadomości e-mail lub zaawansowane funkcje wyszukiwania, aby jeszcze bardziej udoskonalić rozwiązania do zarządzania pocztą e-mail.
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć wiadomości e-mail z folderów innych niż Skrzynka odbiorcza?**
-   - Tak, wystarczy zastąpić „Skrzynkę odbiorczą” dowolną prawidłową nazwą folderu w `GetSubFolder`.
-2. **Jak wydajnie obsługiwać duże pliki PST?**
-   - Przetwarzaj procesy usuwania w mniejszych fragmentach i monitoruj zasoby systemowe.
-3. **Co się dzieje z usuniętymi e-mailami? Czy można je odzyskać?**
-   - Usuniętych wiadomości e-mail nie da się odzyskać, jeśli nie wykona się ich wcześniej kopii zapasowej.
-4. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET Framework?**
-   - Jest zgodny z większością nowoczesnych wersji .NET Framework. Sprawdź zgodność w przypadku konkretnych zastosowań.
-5. **Jak postępować w przypadku błędów podczas usuwania?**
-   - Wdróż bloki try-catch, aby zarządzać wyjątkami i rejestrować wszelkie napotkane problemy.
+
+**Czy mogę usunąć wiadomości e-mail z folderów innych niż Skrzynka odbiorcza?**  
+Tak, wystarczy zastąpić „Skrzynkę odbiorczą” dowolną prawidłową nazwą folderu w `GetSubFolder`.
+
+**Jak wydajnie obsługiwać duże pliki PST?**  
+Przetwarzaj procesy usuwania w mniejszych fragmentach i monitoruj zasoby systemowe.
+
+**Co się dzieje z usuniętymi e-mailami? Czy można je odzyskać?**  
+Usuniętych wiadomości e-mail nie da się odzyskać, jeśli nie wykona się ich wcześniej kopii zapasowej.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET Framework?**  
+Jest zgodny z większością nowoczesnych wersji .NET Framework. Sprawdź zgodność w przypadku konkretnych zastosowań.
+
+**Jak postępować w przypadku błędów podczas usuwania?**  
+Wdróż bloki try-catch, aby zarządzać wyjątkami i rejestrować wszelkie napotkane problemy.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

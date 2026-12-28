@@ -140,16 +140,20 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezt a megoldást a projekte
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az időzónákat találkozók létrehozásakor?**
-   Állítsa be a `TimeZone` ingatlan használatával `TimeZoneInfo`.
-2. **Hozzáadhatok egyszerre több résztvevőt?**
-   Igen, használjon ciklust vagy gyűjteményt több hozzáadásához `MailAddress` tárgyak.
-3. **Mi van, ha a fájl elérési útja helytelen egy ICS fájl mentésekor?**
-   Mentés előtt győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel, és ellenőrizze, hogy a könyvtár létezik-e.
-4. **Hogyan biztosíthatom a kompatibilitást a különböző naptáralkalmazásokkal?**
-   Szigorúan kövesd az ICS szabványait, és ahol lehetséges, több platformon tesztelj.
-5. **Képes az Aspose.Email kezelni az ismétlődő találkozókat?**
-   Igen, fedezd fel `RecurrencePattern` ismétlődő események beállításához.
+**Hogyan kezeljem az időzónákat találkozók létrehozásakor?**  
+Állítsa be a `TimeZone` ingatlan használatával `TimeZoneInfo`.
+
+**Hozzáadhatok egyszerre több résztvevőt?**  
+Igen, használjon ciklust vagy gyűjteményt több hozzáadásához `MailAddress` tárgyak.
+
+**Mi van, ha a fájl elérési útja helytelen egy ICS fájl mentésekor?**  
+Mentés előtt győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel, és ellenőrizze, hogy a könyvtár létezik-e.
+
+**Hogyan biztosíthatom a kompatibilitást a különböző naptáralkalmazásokkal?**  
+Szigorúan kövesd az ICS szabványait, és ahol lehetséges, több platformon tesztelj.
+
+**Képes az Aspose.Email kezelni az ismétlődő találkozókat?**  
+Igen, fedezd fel `RecurrencePattern` ismétlődő események beállításához.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)

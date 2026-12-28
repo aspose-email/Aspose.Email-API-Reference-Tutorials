@@ -166,16 +166,20 @@ Sind Sie bereit, noch einen Schritt weiterzugehen? Versuchen Sie, diese Lösunge
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit dem Ablauf des Tokens um?**
-   - Verwenden Sie das Aktualisierungstoken, um bei Bedarf neue Zugriffstoken zu erhalten.
-2. **Kann ich Kontakte mit benutzerdefinierten Feldern erstellen?**
-   - Ja, Aspose.Email unterstützt eine breite Palette von Kontaktattributen.
-3. **Was passiert, wenn meine API-Aufrufe zeitweise fehlschlagen?**
-   - Implementieren Sie eine Wiederholungslogik und stellen Sie die Netzwerkstabilität sicher, bevor Sie Anforderungen ausführen.
-4. **Gibt es Unterstützung für mehrsprachige Umgebungen?**
-   - Aspose.Email ist so konzipiert, dass es auf verschiedenen Entwicklungsplattformen vielseitig einsetzbar ist.
-5. **Wie kann ich Client-Anmeldeinformationen sichern?**
-   - Speichern Sie sie sicher mithilfe von Umgebungsvariablen oder einem sicheren Tresorsystem.
+**Wie gehe ich mit dem Ablauf des Tokens um?**  
+Verwenden Sie das Aktualisierungstoken, um bei Bedarf neue Zugriffstoken zu erhalten.
+
+**Kann ich Kontakte mit benutzerdefinierten Feldern erstellen?**  
+Ja, Aspose.Email unterstützt eine breite Palette von Kontaktattributen.
+
+**Was passiert, wenn meine API-Aufrufe zeitweise fehlschlagen?**  
+Implementieren Sie eine Wiederholungslogik und stellen Sie die Netzwerkstabilität sicher, bevor Sie Anforderungen ausführen.
+
+**Gibt es Unterstützung für mehrsprachige Umgebungen?**  
+Aspose.Email ist so konzipiert, dass es auf verschiedenen Entwicklungsplattformen vielseitig einsetzbar ist.
+
+**Wie kann ich Client-Anmeldeinformationen sichern?**  
+Speichern Sie sie sicher mithilfe von Umgebungsvariablen oder einem sicheren Tresorsystem.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

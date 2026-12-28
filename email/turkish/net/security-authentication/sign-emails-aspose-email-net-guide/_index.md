@@ -119,16 +119,21 @@ Bu eğitimde, X.509 sertifikalarının nasıl yükleneceğini ve .NET için Aspo
 **Sonraki Adımlar**: Aspose.Email'in SMTP üzerinden imzalı e-posta gönderme veya diğer uygulamalarla entegrasyon gibi ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Dijital imza nedir?**
-   - Dijital imza, bir e-posta mesajının gerçekliğini ve bütünlüğünü doğrular.
-2. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, deneme sürümüyle başlayabilir; genişletilmiş özellikler için lisans satın alabilirsiniz.
-3. **Sertifika hatalarını nasıl giderebilirim?**
-   - Dosya yollarını, parolaları iki kez kontrol edin ve sertifikaların geçerli olduğundan emin olun.
-4. **E-postaları imzalarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında gönderme sırasında yanlış yapılandırmalar ve ağ sorunları yer almaktadır.
-5. **Aspose.Email diğer sistemlerle entegre olabilir mi?**
-   - Evet, gelişmiş işlevsellik için çeşitli platformlarla entegre edilebilir.
+
+**Dijital imza nedir?**  
+Dijital imza, bir e-posta mesajının gerçekliğini ve bütünlüğünü doğrular.
+
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, deneme sürümüyle başlayabilir; genişletilmiş özellikler için lisans satın alabilirsiniz.
+
+**Sertifika hatalarını nasıl giderebilirim?**  
+Dosya yollarını, parolaları iki kez kontrol edin ve sertifikaların geçerli olduğundan emin olun.
+
+**E-postaları imzalarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında gönderme sırasında yanlış yapılandırmalar ve ağ sorunları yer almaktadır.
+
+**Aspose.Email diğer sistemlerle entegre olabilir mi?**  
+Evet, gelişmiş işlevsellik için çeşitli platformlarla entegre edilebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

@@ -137,16 +137,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod hatékonyan az Aspose
 További felfedezéshez érdemes lehet az Aspose.Email fejlettebb funkcióit is megismerni, vagy integrálni más rendszerekkel, például adatbázisokkal az átfogó adatkezelési megoldások érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Email-t?**
-   - A Visual Studio NuGet csomagkezelőjével adhatja hozzá a függvénytárat.
-2. **Használhatom az Aspose.Emailt Windows és Linux rendszereken?**
-   - Igen, több, a .NET Core-ral kompatibilis platformot is támogat.
-3. **Mi a legjobb módja a memória kezelésének az Aspose.Email használatakor?**
-   - Használat után mindig megfelelően ártalmatlanítsa a tárgyakat az erőforrások felszabadítása érdekében.
-4. **Szükséges-e engedély a gyártási célú felhasználáshoz?**
-   - A próbaidőszakon túl megvásárolt vagy ideiglenes licenc szükséges.
-5. **Hogyan szűrhetem a mappákat más kritériumok alapján?**
-   - Módosítás `PersonalStorageQueryBuilder` feltételek az Ön igényei alapján.
+
+**Hogyan telepíthetem az Aspose.Email-t?**  
+A Visual Studio NuGet csomagkezelőjével adhatja hozzá a függvénytárat.
+
+**Használhatom az Aspose.Emailt Windows és Linux rendszereken?**  
+Igen, több, a .NET Core-ral kompatibilis platformot is támogat.
+
+**Mi a legjobb módja a memória kezelésének az Aspose.Email használatakor?**  
+Használat után mindig megfelelően ártalmatlanítsa a tárgyakat az erőforrások felszabadítása érdekében.
+
+**Szükséges-e engedély a gyártási célú felhasználáshoz?**  
+A próbaidőszakon túl megvásárolt vagy ideiglenes licenc szükséges.
+
+**Hogyan szűrhetem a mappákat más kritériumok alapján?**  
+Módosítás `PersonalStorageQueryBuilder` feltételek az Ön igényei alapján.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)

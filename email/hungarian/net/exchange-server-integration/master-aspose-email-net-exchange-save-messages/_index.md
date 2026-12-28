@@ -145,16 +145,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan állíthat be egy Exchange 
 Készen állsz arra, hogy e-mail automatizálási készségeidet a következő szintre emeld? Próbáld ki ezeket a funkciókat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Email for .NET-et?**
-   - Ez egy olyan könyvtár, amelyet az e-mailek kezelésének és feldolgozásának megkönnyítésére terveztek a .NET alkalmazásokon belül.
-2. **Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**
-   - Győződjön meg a hitelesítő adatok helyességéről; ellenőrizze a szerverkapcsolatot és a tűzfal beállításait.
-3. **Használhatom az Aspose.Emailt nagyméretű telepítésekhez?**
-   - Igen, skálázható, de győződjön meg arról, hogy az infrastruktúrája elbírja a terhelést.
-4. **Milyen formátumokban menthetők az e-mailek az Aspose.Email használatával?**
-   - Elsősorban MSG fájlok, lehetőséggel más formátumokba, például EML-be vagy PST-be konvertálásra.
-5. **Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) az ideiglenes jogosítvány megszerzésével kapcsolatos részletekért.
+
+**Mire használják az Aspose.Email for .NET-et?**  
+Ez egy olyan könyvtár, amelyet az e-mailek kezelésének és feldolgozásának megkönnyítésére terveztek a .NET alkalmazásokon belül.
+
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**  
+Győződjön meg a hitelesítő adatok helyességéről; ellenőrizze a szerverkapcsolatot és a tűzfal beállításait.
+
+**Használhatom az Aspose.Emailt nagyméretű telepítésekhez?**  
+Igen, skálázható, de győződjön meg arról, hogy az infrastruktúrája elbírja a terhelést.
+
+**Milyen formátumokban menthetők az e-mailek az Aspose.Email használatával?**  
+Elsősorban MSG fájlok, lehetőséggel más formátumokba, például EML-be vagy PST-be konvertálásra.
+
+**Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) az ideiglenes jogosítvány megszerzésével kapcsolatos részletekért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/email/net/)

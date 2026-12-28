@@ -152,16 +152,21 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 准备好深入研究了吗？尝试在你的项目中实现这个解决方案！
 
 ## 常见问题解答部分
-**问题1：什么是 Aspose.Email for Java？**
-答：它是一个提供电子邮件操作工具的库，包括处理 PST 文件。
-**问题2：如何获得Aspose.Email的许可证？**
-答：您可以免费试用或购买完整许可证 [Aspose 网站](https://purchase。aspose.com/buy).
-**问题 3：除了 IntelliJ IDEA 之外，我可以将 Aspose.Email 与其他 Java IDE 一起使用吗？**
-答：是的，它与任何支持 Maven 依赖项的 Java IDE 兼容。
-**Q4：更改文件夹的容器类别的目的是什么？**
-答：它有助于在 PST 文件中更有效地组织和管理电子邮件数据。
-**Q5：如何有效地处理大型 PST 文件？**
-答：以较小的批次处理它们并确保适当的资源管理以优化性能。
+
+**什么是 Aspose.Email for Java？**  
+答: 它是一个提供电子邮件操作工具的库，包括处理 PST 文件。
+
+**如何获得Aspose.Email的许可证？**  
+答: 您可以免费试用或购买完整许可证 [Aspose 网站](https://purchase。aspose.com/buy).
+
+**除了 IntelliJ IDEA 之外，我可以将 Aspose.Email 与其他 Java IDE 一起使用吗？**  
+答: 是的，它与任何支持 Maven 依赖项的 Java IDE 兼容。
+
+**更改文件夹的容器类别的目的是什么？**  
+答: 它有助于在 PST 文件中更有效地组织和管理电子邮件数据。
+
+**如何有效地处理大型 PST 文件？**  
+答: 以较小的批次处理它们并确保适当的资源管理以优化性能。
 
 ## 资源
 - **文档**： [Aspose.Email for Java](https://reference.aspose.com/email/java/)

@@ -139,20 +139,20 @@ Megtanultad, hogyan tölthetsz be és menthetsz el e-mail üzeneteket MHT fájlk
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Átfogó könyvtár e-mailek, naptárelemek és Outlook adatfájlok kezelésére .NET alkalmazásokban.
+**Mi az Aspose.Email .NET-hez?**  
+Átfogó könyvtár e-mailek, naptárelemek és Outlook adatfájlok kezelésére .NET alkalmazásokban.
 
-2. **Hogyan menthetek el egy e-mailt PDF formátumban az Aspose.Email használatával?**
-   - Használd a `SaveOptions.SaveFormat.Pdf` opció a `MailMessage.Save()` módszer.
+**Hogyan menthetek el egy e-mailt PDF formátumban az Aspose.Email használatával?**  
+Használd a `SaveOptions.SaveFormat.Pdf` opció a `MailMessage.Save()` módszer.
 
-3. **Testreszabhatom, hogy az e-mail mely részei kerüljenek mentésre?**
-   - Igen, a részletes konfiguráción keresztül `MhtSaveOptions`.
+**Testreszabhatom, hogy az e-mail mely részei kerüljenek mentésre?**  
+Igen, a részletes konfiguráción keresztül `MhtSaveOptions`.
 
-4. **Milyen típusú e-maileket lehet betölteni az Aspose.Email segítségével?**
-   - Különböző formátumokat támogat, beleértve `.msg`, `.eml`, és még sok más.
+**Milyen típusú e-maileket lehet betölteni az Aspose.Email segítségével?**  
+Különböző formátumokat támogat, beleértve `.msg`, `.eml`, és még sok más.
 
-5. **Van korlátozás a menthető e-mailek méretére?**
-   - A teljesítmény a rendszer erőforrásaitól függően változhat, de a nagyobb e-mailek általában támogatottak.
+**Van korlátozás a menthető e-mailek méretére?**  
+A teljesítmény a rendszer erőforrásaitól függően változhat, de a nagyobb e-mailek általában támogatottak.
 
 ## Erőforrás
 

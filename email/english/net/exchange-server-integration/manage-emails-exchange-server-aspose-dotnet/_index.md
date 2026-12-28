@@ -183,12 +183,15 @@ As next steps, consider exploring additional features like filtering emails base
 
 ## FAQ Section
 
-1. **How do I troubleshoot connection issues with Exchange Server?**
-   - Verify server URL, username, password, and domain are correct.
-   - Check network connectivity to the Exchange server.
-2. **Can Aspose.Email handle large volumes of emails efficiently?**
-   - Yes, by using batch processing and asynchronous operations, it can manage large datasets effectively.
-3. **What formats can I save messages in?**
-   - Besides EML, Aspose.Email supports various formats like MSG, MHTML, etc.
-4. **Is there support for different versions of Exchange Server?**
-   - Yes, Aspose.Email is compatible with multiple versions of Microsoft Exchange Server.
+**How do I troubleshoot connection issues with Exchange Server?**  
+Verify server URL, username, password, and domain are correct.
+- Check network connectivity to the Exchange server.
+
+**Can Aspose.Email handle large volumes of emails efficiently?**  
+Yes, by using batch processing and asynchronous operations, it can manage large datasets effectively.
+
+**What formats can I save messages in?**  
+Besides EML, Aspose.Email supports various formats like MSG, MHTML, etc.
+
+**Is there support for different versions of Exchange Server?**  
+Yes, Aspose.Email is compatible with multiple versions of Microsoft Exchange Server.

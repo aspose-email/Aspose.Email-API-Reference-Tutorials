@@ -119,16 +119,21 @@ MailMessage eml = MailMessage.Load(dataDir + "EmbeddedImage1.msg");
 探索 Aspose.Email for .NET 提供的其他功能，並考慮將它們整合到您的專案中以進一步增強功能。
 
 ## 常見問題部分
-1. **什麼是 TNEF？**
-   - TNEF 代表傳輸中性封裝格式，主要用於 Outlook 電子郵件中封裝附件。
-2. **如何安裝 Aspose.Email for .NET？**
-   - 使用前面所述的 .NET CLI、套件管理器控制台或 NuGet 套件管理器 UI。
-3. **我可以免費試用 Aspose.Email 嗎？**
-   - 是的，請從 Aspose 網站下載並測試免費試用版。
-4. **如果將 PreserveTnefAttachments 設為 true 後附件仍然遺失，該怎麼辦？**
-   - 仔細檢查您的目錄路徑並確保所有配置都已正確套用。
-5. **除了使用 Aspose.Email 保存 TNEF 附件之外，還有其他方法嗎？**
-   - 雖然其他庫可能提供類似的功能，但 Aspose.Email 提供了具有強大支援和文件的全面解決方案。
+
+**什麼是 TNEF？**  
+TNEF 代表傳輸中性封裝格式，主要用於 Outlook 電子郵件中封裝附件。
+
+**如何安裝 Aspose.Email for .NET？**  
+使用前面所述的 .NET CLI、套件管理器控制台或 NuGet 套件管理器 UI。
+
+**我可以免費試用 Aspose.Email 嗎？**  
+是的，請從 Aspose 網站下載並測試免費試用版。
+
+**如果將 PreserveTnefAttachments 設為 true 後附件仍然遺失，該怎麼辦？**  
+仔細檢查您的目錄路徑並確保所有配置都已正確套用。
+
+**除了使用 Aspose.Email 保存 TNEF 附件之外，還有其他方法嗎？**  
+雖然其他庫可能提供類似的功能，但 Aspose.Email 提供了具有強大支援和文件的全面解決方案。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)

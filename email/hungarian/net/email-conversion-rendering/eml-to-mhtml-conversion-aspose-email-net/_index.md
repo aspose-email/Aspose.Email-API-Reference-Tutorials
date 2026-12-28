@@ -118,16 +118,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz EML fájlokat M
 Következő lépések? Fedezze fel az Aspose.Email által kínált további funkciókat, például új e-mail üzenetek létrehozását vagy olyan rendszerekkel való integrációt, mint az Outlook és az Exchange.
 
 ## GYIK szekció
-1. **Konvertálhatok egyszerre több EML fájlt?** 
-   Igen, végigmehetsz egy EML fájlokból álló könyvtáron, és mindegyikre alkalmazhatod a konvertálási folyamatot.
-2. **Mi van, ha az e-mailjeim mellékleteket tartalmaznak?**
-   Az MHTML formátum a mellékleteket a HTML-tartalom részeként őrzi meg, így azok bekerülnek a kimeneti fájlba.
-3. **Vannak-e költségek az Aspose.Email .NET-hez való használatának?**
-   Bár ingyenes próbaverzió áll rendelkezésre, a további használathoz licenc vásárlása szükséges.
-4. **Átalakíthatom az EML-t az MHTML-en kívül más formátumba is?**
-   Igen, az Aspose.Email számos e-mail formátumot támogat, beleértve az MSG-t és az EMLX-et.
-5. **Milyen platformokat támogat az Aspose.Email?**
-   Kompatibilis a .NET Framework és a .NET Core rendszerekkel több operációs rendszeren.
+
+**Konvertálhatok egyszerre több EML fájlt?**  
+Igen, végigmehetsz egy EML fájlokból álló könyvtáron, és mindegyikre alkalmazhatod a konvertálási folyamatot.
+
+**Mi van, ha az e-mailjeim mellékleteket tartalmaznak?**  
+Az MHTML formátum a mellékleteket a HTML-tartalom részeként őrzi meg, így azok bekerülnek a kimeneti fájlba.
+
+**Vannak-e költségek az Aspose.Email .NET-hez való használatának?**  
+Bár ingyenes próbaverzió áll rendelkezésre, a további használathoz licenc vásárlása szükséges.
+
+**Átalakíthatom az EML-t az MHTML-en kívül más formátumba is?**  
+Igen, az Aspose.Email számos e-mail formátumot támogat, beleértve az MSG-t és az EMLX-et.
+
+**Milyen platformokat támogat az Aspose.Email?**  
+Kompatibilis a .NET Framework és a .NET Core rendszerekkel több operációs rendszeren.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email for .NET dokumentáció](https://reference.aspose.com/email/net/)

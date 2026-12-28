@@ -128,16 +128,20 @@ Onderneem vandaag nog actie en probeer deze implementatie in uw projecten!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Het is een bibliotheek die de interactie met e-mailservers zoals Exchange via verschillende protocollen, waaronder EWS, mogelijk maakt.
-2. **Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met een Exchange-server?**
-   - Controleer uw inloggegevens en zorg ervoor dat de server-URL correct is.
-3. **Kan Aspose.Email offline werken?**
-   - Hoewel het voornamelijk met onlinediensten communiceert, kunt u ook offline lokale bestanden bewerken, zoals PST- of MSG-indelingen.
-4. **Zit er een limiet aan het aantal contacten dat ik tegelijk kan ophalen?**
-   - Contactlimieten zijn afhankelijk van de configuratie van uw Exchange-server. Neem indien nodig contact op met uw systeembeheerder.
-5. **Hoe werk ik de gegevens van een contactpersoon bij met Aspose.Email?**
-   - Gebruik de `UpdateContact` methode na het wijzigen van eigenschappen van een `MapiContact`.
+**Wat is Aspose.Email voor .NET?**  
+Het is een bibliotheek die de interactie met e-mailservers zoals Exchange via verschillende protocollen, waaronder EWS, mogelijk maakt.
+
+**Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met een Exchange-server?**  
+Controleer uw inloggegevens en zorg ervoor dat de server-URL correct is.
+
+**Kan Aspose.Email offline werken?**  
+Hoewel het voornamelijk met onlinediensten communiceert, kunt u ook offline lokale bestanden bewerken, zoals PST- of MSG-indelingen.
+
+**Zit er een limiet aan het aantal contacten dat ik tegelijk kan ophalen?**  
+Contactlimieten zijn afhankelijk van de configuratie van uw Exchange-server. Neem indien nodig contact op met uw systeembeheerder.
+
+**Hoe werk ik de gegevens van een contactpersoon bij met Aspose.Email?**  
+Gebruik de `UpdateContact` methode na het wijzigen van eigenschappen van een `MapiContact`.
 
 ## Bronnen
 

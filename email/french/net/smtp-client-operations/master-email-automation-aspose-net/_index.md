@@ -159,20 +159,20 @@ Prêt à améliorer vos compétences en automatisation des e-mails ? Essayez ce
 
 ## Section FAQ
 
-1. **Comment gérer de gros volumes d'e-mails à l'aide d'Aspose.Email pour .NET ?**
-   - Utilisez le traitement par lots et le traitement asynchrone pour gérer efficacement les performances.
+**Comment gérer de gros volumes d'e-mails à l'aide d'Aspose.Email pour .NET ?**  
+Utilisez le traitement par lots et le traitement asynchrone pour gérer efficacement les performances.
 
-2. **Puis-je intégrer Aspose.Email avec d'autres applications ?**
-   - Oui, il prend en charge l’intégration avec divers systèmes grâce à son API complète.
+**Puis-je intégrer Aspose.Email avec d'autres applications ?**  
+Oui, il prend en charge l’intégration avec divers systèmes grâce à son API complète.
 
-3. **Quels sont les problèmes courants lors de l’envoi d’e-mails par programmation ?**
-   - Assurez-vous que vos identifiants et autorisations sont corrects. Vérifiez également la connectivité réseau.
+**Quels sont les problèmes courants lors de l’envoi d’e-mails par programmation ?**  
+Assurez-vous que vos identifiants et autorisations sont corrects. Vérifiez également la connectivité réseau.
 
-4. **Existe-t-il un moyen de personnaliser le contenu des e-mails de manière dynamique ?**
-   - Aspose.Email permet la génération de contenu dynamique à l'aide de modèles et de variables.
+**Existe-t-il un moyen de personnaliser le contenu des e-mails de manière dynamique ?**  
+Aspose.Email permet la génération de contenu dynamique à l'aide de modèles et de variables.
 
-5. **Comment puis-je résoudre les erreurs de synchronisation dans Exchange ?**
-   - Vérifiez les autorisations des utilisateurs, la stabilité du réseau et assurez-vous que la version de votre bibliothèque est à jour.
+**Comment puis-je résoudre les erreurs de synchronisation dans Exchange ?**  
+Vérifiez les autorisations des utilisateurs, la stabilité du réseau et assurez-vous que la version de votre bibliothèque est à jour.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

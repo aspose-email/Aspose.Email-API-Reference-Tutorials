@@ -144,20 +144,20 @@ Siguiendo esta guía, ha aprendido a crear y guardar tareas de Exchange con Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet para agregarlo a su proyecto.
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet para agregarlo a su proyecto.
 
-2. **¿Qué es una licencia temporal?**
-   - Una licencia temporal permite acceso completo a las funciones sin necesidad de compra, ideal para evaluación.
+**¿Qué es una licencia temporal?**  
+Una licencia temporal permite acceso completo a las funciones sin necesidad de compra, ideal para evaluación.
 
-3. **¿Puedo utilizar Aspose.Email en proyectos comerciales?**
-   - Sí, pero debes adquirir una licencia adecuada de Aspose.
+**¿Puedo utilizar Aspose.Email en proyectos comerciales?**  
+Sí, pero debes adquirir una licencia adecuada de Aspose.
 
-4. **¿Cómo guardo tareas como archivos .msg?**
-   - Utilice el `Save` método con una ruta de archivo válida en su sistema.
+**¿Cómo guardo tareas como archivos .msg?**  
+Utilice el `Save` método con una ruta de archivo válida en su sistema.
 
-5. **¿Cuáles son los problemas comunes al utilizar Aspose.Email?**
-   - Verifique la licencia correcta, asegúrese de que existan rutas para guardar archivos y verifique la compatibilidad de la API.
+**¿Cuáles son los problemas comunes al utilizar Aspose.Email?**  
+Verifique la licencia correcta, asegúrese de que existan rutas para guardar archivos y verifique la compatibilidad de la API.
 
 ## Recursos
 

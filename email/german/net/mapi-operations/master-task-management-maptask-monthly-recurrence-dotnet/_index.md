@@ -162,16 +162,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Email für .NET nutzen, um 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine Bibliothek, die E-Mail-bezogene Funktionen bereitstellt, darunter die Erstellung und Planung von Aufgaben in .NET-Anwendungen.
-2. **Wie gehe ich beim Erstellen von Aufgaben mit Zeitzonenunterschieden um?**
-   - Verwenden `TimeZone.CurrentTimeZone.GetUtcOffset` um Daten basierend auf den lokalen Systemeinstellungen anzupassen.
-3. **Kann ich mit Aspose.Email verschiedene Wiederholungsmuster festlegen?**
-   - Ja, neben monatlichen Wiederholungen können Sie auch tägliche oder jährliche Muster konfigurieren.
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Email?**
-   - Beginnen Sie mit einer kostenlosen Testversion, fordern Sie eine temporäre Lizenz an oder erwerben Sie ein Abonnement für die langfristige Nutzung.
-5. **Wie behebe ich häufige Probleme bei der Aufgabenerstellung?**
-   - Überprüfen Sie die Zeitzoneneinstellungen und Wiederholungsparameter, um sicherzustellen, dass sich die Aufgaben wie erwartet verhalten.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die E-Mail-bezogene Funktionen bereitstellt, darunter die Erstellung und Planung von Aufgaben in .NET-Anwendungen.
+
+**Wie gehe ich beim Erstellen von Aufgaben mit Zeitzonenunterschieden um?**  
+Verwenden `TimeZone.CurrentTimeZone.GetUtcOffset` um Daten basierend auf den lokalen Systemeinstellungen anzupassen.
+
+**Kann ich mit Aspose.Email verschiedene Wiederholungsmuster festlegen?**  
+Ja, neben monatlichen Wiederholungen können Sie auch tägliche oder jährliche Muster konfigurieren.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Email?**  
+Beginnen Sie mit einer kostenlosen Testversion, fordern Sie eine temporäre Lizenz an oder erwerben Sie ein Abonnement für die langfristige Nutzung.
+
+**Wie behebe ich häufige Probleme bei der Aufgabenerstellung?**  
+Überprüfen Sie die Zeitzoneneinstellungen und Wiederholungsparameter, um sicherzustellen, dass sich die Aufgaben wie erwartet verhalten.
 
 ## Ressourcen
 

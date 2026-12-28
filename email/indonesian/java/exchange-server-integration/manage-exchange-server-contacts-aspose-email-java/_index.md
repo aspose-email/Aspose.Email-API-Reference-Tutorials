@@ -232,16 +232,20 @@ Selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Email yang lebih cangg
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**
-   - Pastikan kredensial dan URI server Anda benar.
-2. **Dapatkah saya menggunakan Aspose.Email untuk Java dengan versi Exchange Server mana pun?**
-   - Ya, tetapi sebaiknya menguji kompatibilitas karena fiturnya mungkin bervariasi.
-3. **Bagaimana jika saya mengalami kebocoran memori saat menggunakan Aspose.Email?**
-   - Pantau penggunaan memori aplikasi Anda dan optimalkan praktik penanganan data.
-4. **Bagaimana cara mengotomatiskan pembaruan kontak di server?**
-   - Jadwalkan skrip rutin yang memanfaatkan metode pembaruan Aspose.Email.
-5. **Apakah ada cara untuk memvalidasi alamat email sebelum menambahkannya?**
-   - Terapkan logika validasi khusus atau gunakan pustaka pihak ketiga untuk pra-validasi.
+**Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**  
+Pastikan kredensial dan URI server Anda benar.
+
+**Dapatkah saya menggunakan Aspose.Email untuk Java dengan versi Exchange Server mana pun?**  
+Ya, tetapi sebaiknya menguji kompatibilitas karena fiturnya mungkin bervariasi.
+
+**Bagaimana jika saya mengalami kebocoran memori saat menggunakan Aspose.Email?**  
+Pantau penggunaan memori aplikasi Anda dan optimalkan praktik penanganan data.
+
+**Bagaimana cara mengotomatiskan pembaruan kontak di server?**  
+Jadwalkan skrip rutin yang memanfaatkan metode pembaruan Aspose.Email.
+
+**Apakah ada cara untuk memvalidasi alamat email sebelum menambahkannya?**  
+Terapkan logika validasi khusus atau gunakan pustaka pihak ketiga untuk pra-validasi.
 
 ## Sumber daya
 

@@ -109,16 +109,21 @@ Entdecken Sie weitere Funktionen von Aspose.Email, z. B. das Abrufen von E-Mails
 Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, und erleben Sie, wie einfach die programmgesteuerte E-Mail-Verarbeitung ist!
 
 ## FAQ-Bereich
-1. **Was ist ein IMAP-Server?**
-   - Ein IMAP-Server (Internet Message Access Protocol) speichert E-Mail-Nachrichten auf einem zentralen Server, sodass Clients ihre Postfächer remote anzeigen und verwalten können.
-2. **Wie behebe ich Verbindungsprobleme mit Aspose.Email?**
-   - Stellen Sie sicher, dass die richtige Serveradresse, der richtige Benutzername und das richtige Passwort verwendet werden. Überprüfen Sie, ob Netzwerkprobleme oder Firewall-Einschränkungen Verbindungen blockieren könnten.
-3. **Kann ich Aspose.Email für kommerzielle Anwendungen verwenden?**
-   - Ja, aber für die kommerzielle Nutzung nach Ablauf des Testzeitraums müssen Sie eine Lizenz erwerben.
-4. **Welche Sicherheitsfunktionen unterstützt Aspose.Email bei der Verbindung mit IMAP-Servern?**
-   - Es unterstützt SSL/TLS-Verschlüsselung zur Sicherung der Kommunikation mit dem Server.
-5. **Wie bewältige ich große Mengen an E-Mails effizient?**
-   - Nutzen Sie die Stapelverarbeitung und asynchronen Methoden von Aspose.Email, um Ressourcen effektiv zu verwalten.
+
+**Was ist ein IMAP-Server?**  
+Ein IMAP-Server (Internet Message Access Protocol) speichert E-Mail-Nachrichten auf einem zentralen Server, sodass Clients ihre Postfächer remote anzeigen und verwalten können.
+
+**Wie behebe ich Verbindungsprobleme mit Aspose.Email?**  
+Stellen Sie sicher, dass die richtige Serveradresse, der richtige Benutzername und das richtige Passwort verwendet werden. Überprüfen Sie, ob Netzwerkprobleme oder Firewall-Einschränkungen Verbindungen blockieren könnten.
+
+**Kann ich Aspose.Email für kommerzielle Anwendungen verwenden?**  
+Ja, aber für die kommerzielle Nutzung nach Ablauf des Testzeitraums müssen Sie eine Lizenz erwerben.
+
+**Welche Sicherheitsfunktionen unterstützt Aspose.Email bei der Verbindung mit IMAP-Servern?**  
+Es unterstützt SSL/TLS-Verschlüsselung zur Sicherung der Kommunikation mit dem Server.
+
+**Wie bewältige ich große Mengen an E-Mails effizient?**  
+Nutzen Sie die Stapelverarbeitung und asynchronen Methoden von Aspose.Email, um Ressourcen effektiv zu verwalten.
 
 ## Ressourcen
 - [Aspose.Email für .NET Dokumentation](https://reference.aspose.com/email/net/)

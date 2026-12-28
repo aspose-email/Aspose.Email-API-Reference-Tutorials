@@ -171,16 +171,20 @@ Jangan ragu untuk menghubungi [Forum dukungan Aspose](https://forum.aspose.com/c
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka komprehensif yang dirancang untuk mengelola operasi email dalam aplikasi .NET.
-2. **Bagaimana cara menangani email bervolume besar secara efisien dengan Aspose.Email?**
-   - Optimalkan dengan menggunakan pemrosesan batch dan penggunaan kembali `Pop3Client` contoh untuk meminimalkan konsumsi sumber daya.
-3. **Dapatkah saya menggunakan Aspose.Email untuk aplikasi tingkat perusahaan?**
-   - Ya, ini terukur dan cocok untuk proyek kecil dan solusi perusahaan berskala besar.
-4. **Fitur keamanan apa yang disediakan Aspose.Email?**
-   - Mendukung koneksi aman dengan SSL/TLS pada port 995 untuk melindungi data selama transmisi.
-5. **Bagaimana cara memecahkan masalah koneksi ke server POP3?**
-   - Pastikan kredensial, detail host, dan pengaturan jaringan sudah benar. Periksa konfigurasi firewall jika perlu.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka komprehensif yang dirancang untuk mengelola operasi email dalam aplikasi .NET.
+
+**Bagaimana cara menangani email bervolume besar secara efisien dengan Aspose.Email?**  
+Optimalkan dengan menggunakan pemrosesan batch dan penggunaan kembali `Pop3Client` contoh untuk meminimalkan konsumsi sumber daya.
+
+**Dapatkah saya menggunakan Aspose.Email untuk aplikasi tingkat perusahaan?**  
+Ya, ini terukur dan cocok untuk proyek kecil dan solusi perusahaan berskala besar.
+
+**Fitur keamanan apa yang disediakan Aspose.Email?**  
+Mendukung koneksi aman dengan SSL/TLS pada port 995 untuk melindungi data selama transmisi.
+
+**Bagaimana cara memecahkan masalah koneksi ke server POP3?**  
+Pastikan kredensial, detail host, dan pengaturan jaringan sudah benar. Periksa konfigurasi firewall jika perlu.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

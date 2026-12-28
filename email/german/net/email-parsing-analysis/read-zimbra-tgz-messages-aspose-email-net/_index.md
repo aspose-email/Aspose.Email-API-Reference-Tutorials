@@ -145,16 +145,21 @@ Bereit zur Implementierung? Beginnen Sie noch heute mit der Verbesserung Ihrer E
 ## FAQ-Bereich
 
 ### Häufige Fragen:
-1. **Was ist das Zimbra TGZ-Format?**
-   - Ein proprietäres Archivformat, das von Zimbra-Servern zum Speichern von E-Mails verwendet wird.
-2. **Wie gehe ich effizient mit großen TGZ-Dateien um?**
-   - Verarbeiten Sie Nachrichten stapelweise oder verwenden Sie asynchrone Methoden.
-3. **Kann Aspose.Email außer Zimbra TGZ auch andere E-Mail-Formate lesen?**
-   - Ja, es unterstützt eine Vielzahl von Formaten, darunter PST, OST und MSG.
-4. **Was passiert, wenn beim Lesen des Archivs Fehler auftreten?**
-   - Überprüfen Sie die Genauigkeit des Dateipfads, kontrollieren Sie die Zugriffsberechtigungen und prüfen Sie Ausnahmemeldungen, um Erkenntnisse zu gewinnen.
-5. **Gibt es Support für Aspose.Email-Benutzer?**
-   - Ja, Hilfe ist verfügbar auf [Asposes Forum](https://forum.aspose.com/c/email/10).
+
+**Was ist das Zimbra TGZ-Format?**  
+Ein proprietäres Archivformat, das von Zimbra-Servern zum Speichern von E-Mails verwendet wird.
+
+**Wie gehe ich effizient mit großen TGZ-Dateien um?**  
+Verarbeiten Sie Nachrichten stapelweise oder verwenden Sie asynchrone Methoden.
+
+**Kann Aspose.Email außer Zimbra TGZ auch andere E-Mail-Formate lesen?**  
+Ja, es unterstützt eine Vielzahl von Formaten, darunter PST, OST und MSG.
+
+**Was passiert, wenn beim Lesen des Archivs Fehler auftreten?**  
+Überprüfen Sie die Genauigkeit des Dateipfads, kontrollieren Sie die Zugriffsberechtigungen und prüfen Sie Ausnahmemeldungen, um Erkenntnisse zu gewinnen.
+
+**Gibt es Support für Aspose.Email-Benutzer?**  
+Ja, Hilfe ist verfügbar auf [Asposes Forum](https://forum.aspose.com/c/email/10).
 
 ## Ressourcen
 

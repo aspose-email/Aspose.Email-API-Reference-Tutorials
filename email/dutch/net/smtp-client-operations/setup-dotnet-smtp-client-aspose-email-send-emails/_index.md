@@ -151,20 +151,20 @@ Om uw applicatie verder te verbeteren, kunt u de extra functies van Aspose.Email
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om SMTP-authenticatiefouten af te handelen?**
-   - Controleer de inloggegevens en netwerktoegang. Gebruik logboekregistratie voor gedetailleerde inzichten in fouten.
+**Wat is de beste manier om SMTP-authenticatiefouten af te handelen?**  
+Controleer de inloggegevens en netwerktoegang. Gebruik logboekregistratie voor gedetailleerde inzichten in fouten.
 
-2. **Kan Aspose.Email e-mails met bijlagen versturen?**
-   - Ja, u kunt bestanden toevoegen met behulp van `MailMessage.Attachments.Add()` methode.
+**Kan Aspose.Email e-mails met bijlagen versturen?**  
+Ja, u kunt bestanden toevoegen met behulp van `MailMessage.Attachments.Add()` methode.
 
-3. **Hoe los ik problemen op met mislukte e-mailverzendingen?**
-   - Controleer de serverconfiguraties, zorg dat de SMTP-poort open is en controleer de uitzonderingslogboeken.
+**Hoe los ik problemen op met mislukte e-mailverzendingen?**  
+Controleer de serverconfiguraties, zorg dat de SMTP-poort open is en controleer de uitzonderingslogboeken.
 
-4. **Is er een manier om het verzenden van e-mails te testen zonder dat de productieserver hierdoor wordt geraakt?**
-   - Gebruik de testfuncties van Aspose.Email of configureer uw client voor een test-SMTP-server.
+**Is er een manier om het verzenden van e-mails te testen zonder dat de productieserver hierdoor wordt geraakt?**  
+Gebruik de testfuncties van Aspose.Email of configureer uw client voor een test-SMTP-server.
 
-5. **Welke beveiligingsprotocollen ondersteunt Aspose.Email?**
-   - Ondersteunt SSL/TLS via `SecurityOptions.SSLExplicit` en andere configuraties.
+**Welke beveiligingsprotocollen ondersteunt Aspose.Email?**  
+Ondersteunt SSL/TLS via `SecurityOptions.SSLExplicit` en andere configuraties.
 
 ## Bronnen
 

@@ -164,16 +164,20 @@ Fedezze fel az Aspose.Email által kínált további funkciókat, például az e
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Átfogó e-mail-kezelési könyvtár, amely támogatja az e-mailek küldését, fogadását és feldolgozását különböző protokollok, például az EWS használatával.
-2. **Hogyan szerezhetek próbalicencet az Aspose.Emailhez?**
-   - Látogassa meg a [Aspose ingyenes próbaoldal](https://releases.aspose.com/email/java/) ideiglenes licenc letöltéséhez.
-3. **Használhatom ezt a könyvtárat más Java keretrendszerekkel, például Spring-kel vagy Hibernate-tel?**
-   - Igen, az Aspose.Email zökkenőmentesen integrálható bármilyen Java-alapú alkalmazáskeretrendszerbe.
-4. **Milyen gyakori problémák merülnek fel Exchange Serverhez való csatlakozáskor?**
-   - A helytelen szerver URL-ek, az érvénytelen hitelesítő adatok és a hálózati kapcsolódási problémák tipikus problémák.
-5. **Hogyan oldhatom meg a sikertelen e-mail kézbesítések hibáit?**
-   - Ellenőrizze a naplókat hibaüzenetek után, ellenőrizze a szerver állapotát, és győződjön meg arról, hogy az e-mailek tartalma megfelel a szabványos formátumoknak.
+**Mi az Aspose.Email Java-hoz?**  
+Átfogó e-mail-kezelési könyvtár, amely támogatja az e-mailek küldését, fogadását és feldolgozását különböző protokollok, például az EWS használatával.
+
+**Hogyan szerezhetek próbalicencet az Aspose.Emailhez?**  
+Látogassa meg a [Aspose ingyenes próbaoldal](https://releases.aspose.com/email/java/) ideiglenes licenc letöltéséhez.
+
+**Használhatom ezt a könyvtárat más Java keretrendszerekkel, például Spring-kel vagy Hibernate-tel?**  
+Igen, az Aspose.Email zökkenőmentesen integrálható bármilyen Java-alapú alkalmazáskeretrendszerbe.
+
+**Milyen gyakori problémák merülnek fel Exchange Serverhez való csatlakozáskor?**  
+A helytelen szerver URL-ek, az érvénytelen hitelesítő adatok és a hálózati kapcsolódási problémák tipikus problémák.
+
+**Hogyan oldhatom meg a sikertelen e-mail kézbesítések hibáit?**  
+Ellenőrizze a naplókat hibaüzenetek után, ellenőrizze a szerver állapotát, és győződjön meg arról, hogy az e-mailek tartalma megfelel a szabványos formátumoknak.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

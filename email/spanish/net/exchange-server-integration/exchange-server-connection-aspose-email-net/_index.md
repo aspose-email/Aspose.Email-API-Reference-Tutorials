@@ -154,20 +154,20 @@ Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) P
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca que facilita la automatización del correo electrónico en servidores Exchange utilizando .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca que facilita la automatización del correo electrónico en servidores Exchange utilizando .NET.
 
-2. **¿Puedo utilizar Aspose.Email con diferentes versiones de .NET?**
-   - Sí, es compatible con .NET Framework y .NET Core/5+/6+.
+**¿Puedo utilizar Aspose.Email con diferentes versiones de .NET?**  
+Sí, es compatible con .NET Framework y .NET Core/5+/6+.
 
-3. **¿Necesito una conexión a Internet para conectarme a mi servidor Exchange local?**
-   - Una conexión a Internet sólo es necesaria si su servidor requiere autenticación a través de la web.
+**¿Necesito una conexión a Internet para conectarme a mi servidor Exchange local?**  
+Una conexión a Internet sólo es necesaria si su servidor requiere autenticación a través de la web.
 
-4. **¿Cómo manejo la expiración de la licencia de Aspose.Email?**
-   - Renueva tu licencia a través de [Página de compra de Aspose](https://purchase.aspose.com/buy) antes de que expire.
+**¿Cómo manejo la expiración de la licencia de Aspose.Email?**  
+Renueva tu licencia a través de [Página de compra de Aspose](https://purchase.aspose.com/buy) antes de que expire.
 
-5. **¿Cuáles son algunos problemas comunes al conectarse a Exchange Server?**
-   - Los problemas comunes incluyen URL de servidor incorrectas, credenciales no válidas y problemas de conectividad de red.
+**¿Cuáles son algunos problemas comunes al conectarse a Exchange Server?**  
+Los problemas comunes incluyen URL de servidor incorrectas, credenciales no válidas y problemas de conectividad de red.
 
 ## Recursos
 

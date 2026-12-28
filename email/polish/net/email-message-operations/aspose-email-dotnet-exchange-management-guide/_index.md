@@ -128,16 +128,21 @@ tym przewodniku nauczyłeś się, jak zainicjować klienta Exchange, ładować w
 Gotowy na kolejny krok? Wdrażaj te strategie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy z uwierzytelnianiem na serwerach Exchange?**
-   - Sprawdź poprawność danych uwierzytelniających i adresu URL serwera.
-2. **Czy Aspose.Email sprawnie obsługuje duże załączniki e-mail?**
-   - Tak, do obsługi dużych plików należy używać przetwarzania strumieniowego.
-3. **Jakie są typowe wąskie gardła wydajnościowe podczas korzystania z Aspose.Email?**
-   - Nieprawidłowe zarządzanie pamięcią i obsługa dużych załączników mogą mieć wpływ na wydajność.
-4. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje szeroką gamę środowisk .NET, w tym Core i Framework.
-5. **jaki sposób mogę jeszcze bardziej dostosować opcje ładowania wiadomości e-mail?**
-   - Przeglądaj dodatkowe parametry w `EmlLoadOptions` w celu dostrojenia.
+
+**Jak rozwiązywać problemy z uwierzytelnianiem na serwerach Exchange?**  
+Sprawdź poprawność danych uwierzytelniających i adresu URL serwera.
+
+**Czy Aspose.Email sprawnie obsługuje duże załączniki e-mail?**  
+Tak, do obsługi dużych plików należy używać przetwarzania strumieniowego.
+
+**Jakie są typowe wąskie gardła wydajnościowe podczas korzystania z Aspose.Email?**  
+Nieprawidłowe zarządzanie pamięcią i obsługa dużych załączników mogą mieć wpływ na wydajność.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje szeroką gamę środowisk .NET, w tym Core i Framework.
+
+**jaki sposób mogę jeszcze bardziej dostosować opcje ładowania wiadomości e-mail?**  
+Przeglądaj dodatkowe parametry w `EmlLoadOptions` w celu dostrojenia.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

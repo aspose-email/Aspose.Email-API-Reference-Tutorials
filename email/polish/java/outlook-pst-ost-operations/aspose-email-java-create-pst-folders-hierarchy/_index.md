@@ -128,16 +128,20 @@ W celu dalszego zgłębiania tematu, rozważ zintegrowanie dodatkowych funkcji A
 
 ## Sekcja FAQ
 
-1. **Jaka jest minimalna wersja Java wymagana dla Aspose.Email?**
-   - Zaleca się korzystanie z JDK w wersji 16 lub nowszej w celu zapewnienia zgodności z funkcjami Aspose.Email.
-2. **Jak mogę otrzymać bezpłatną licencję próbną?**
-   - Odwiedzać [Strona z bezpłatną wersją próbną Aspose](https://releases.aspose.com/email/java/) aby pobrać i przetestować bibliotekę.
-3. **Jakie są najczęstsze problemy występujące podczas tworzenia plików PST?**
-   - Nieprawidłowe ścieżki katalogów lub nielicencjonowane użytkowanie może spowodować błędy podczas tworzenia plików.
-4. **Czy mogę tworzyć zagnieżdżone foldery o głębokości większej niż trzy poziomy?**
-   - Tak, Aspose.Email obsługuje głęboko zagnieżdżone struktury folderów, zgodnie z potrzebami Twojej aplikacji.
-5. **Jak zintegrować to z innymi systemami?**
-   - Aspose.Email oferuje możliwość integracji z różnymi klientami poczty e-mail i platformami, co pozwala na bezproblemową wymianę danych.
+**Jaka jest minimalna wersja Java wymagana dla Aspose.Email?**  
+Zaleca się korzystanie z JDK w wersji 16 lub nowszej w celu zapewnienia zgodności z funkcjami Aspose.Email.
+
+**Jak mogę otrzymać bezpłatną licencję próbną?**  
+Odwiedzać [Strona z bezpłatną wersją próbną Aspose](https://releases.aspose.com/email/java/) aby pobrać i przetestować bibliotekę.
+
+**Jakie są najczęstsze problemy występujące podczas tworzenia plików PST?**  
+Nieprawidłowe ścieżki katalogów lub nielicencjonowane użytkowanie może spowodować błędy podczas tworzenia plików.
+
+**Czy mogę tworzyć zagnieżdżone foldery o głębokości większej niż trzy poziomy?**  
+Tak, Aspose.Email obsługuje głęboko zagnieżdżone struktury folderów, zgodnie z potrzebami Twojej aplikacji.
+
+**Jak zintegrować to z innymi systemami?**  
+Aspose.Email oferuje możliwość integracji z różnymi klientami poczty e-mail i platformami, co pozwala na bezproblemową wymianę danych.
 
 ## Zasoby
 

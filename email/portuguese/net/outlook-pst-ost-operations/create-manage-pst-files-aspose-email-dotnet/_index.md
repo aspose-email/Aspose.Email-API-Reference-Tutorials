@@ -156,20 +156,20 @@ Pronto para colocar seus novos conhecimentos em prática? Experimente implementa
 
 ## Seção de perguntas frequentes
 
-1. **Como posso lidar com arquivos PST grandes de forma eficiente usando o Aspose.Email para .NET?**
-   - Considere dividir as tarefas em partes menores e mais fáceis de gerenciar e use técnicas de processamento em lote.
+**Como posso lidar com arquivos PST grandes de forma eficiente usando o Aspose.Email para .NET?**  
+Considere dividir as tarefas em partes menores e mais fáceis de gerenciar e use técnicas de processamento em lote.
 
-2. **Posso criar subpastas aninhadas dentro de um arquivo PST?**
-   - Sim, você pode adicionar subpastas recursivamente para organizar melhor seus e-mails.
+**Posso criar subpastas aninhadas dentro de um arquivo PST?**  
+Sim, você pode adicionar subpastas recursivamente para organizar melhor seus e-mails.
 
-3. **Quais são as limitações da criação de arquivos PST com o Aspose.Email para .NET?**
-   - Embora seja poderoso, garanta a conformidade com as especificações de formato do Outlook ao usar formatos Unicode ou ANSI.
+**Quais são as limitações da criação de arquivos PST com o Aspose.Email para .NET?**  
+Embora seja poderoso, garanta a conformidade com as especificações de formato do Outlook ao usar formatos Unicode ou ANSI.
 
-4. **Como resolvo problemas de caminho de arquivo durante a criação do PST?**
-   - Verifique novamente as permissões de diretório e os caminhos para garantir a acessibilidade do seu aplicativo.
+**Como resolvo problemas de caminho de arquivo durante a criação do PST?**  
+Verifique novamente as permissões de diretório e os caminhos para garantir a acessibilidade do seu aplicativo.
 
-5. **O Aspose.Email pode ser usado em um ambiente multithread para processar vários arquivos PST simultaneamente?**
-   - Sim, mas gerencie a segurança de threads com cuidado para evitar conflitos ao acessar recursos compartilhados.
+**O Aspose.Email pode ser usado em um ambiente multithread para processar vários arquivos PST simultaneamente?**  
+Sim, mas gerencie a segurança de threads com cuidado para evitar conflitos ao acessar recursos compartilhados.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

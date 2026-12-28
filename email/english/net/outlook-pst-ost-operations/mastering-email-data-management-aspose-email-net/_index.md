@@ -157,16 +157,20 @@ In this guide, you've learned how to load and extract messages from OLM files us
 
 ## FAQ Section
 
-1. **Can I use Aspose.Email without a license?**
-   - Yes, but with limitations. Consider obtaining a temporary license for full access.
-2. **How do I handle large OLM files efficiently?**
-   - Use memory management techniques like disposing of objects promptly and processing data in chunks.
-3. **What is the best way to integrate Aspose.Email with other systems?**
-   - Utilize APIs and libraries that support .NET for seamless integration.
-4. **Are there any limitations when reading sub-folders?**
-   - Ensure proper permissions are set on the OLM files being accessed.
-5. **Can I modify email messages after extracting them?**
-   - Yes, use MapiMessage objects to edit and save changes back to storage if needed.
+**Can I use Aspose.Email without a license?**  
+Yes, but with limitations. Consider obtaining a temporary license for full access.
+
+**How do I handle large OLM files efficiently?**  
+Use memory management techniques like disposing of objects promptly and processing data in chunks.
+
+**What is the best way to integrate Aspose.Email with other systems?**  
+Utilize APIs and libraries that support .NET for seamless integration.
+
+**Are there any limitations when reading sub-folders?**  
+Ensure proper permissions are set on the OLM files being accessed.
+
+**Can I modify email messages after extracting them?**  
+Yes, use MapiMessage objects to edit and save changes back to storage if needed.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

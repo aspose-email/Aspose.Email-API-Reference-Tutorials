@@ -156,16 +156,21 @@ Het beheersen van aangepaste hyperlinkweergave in Java-e-mails met Aspose.Email 
 Klaar om je vaardigheden verder te ontwikkelen? Ontdek de extra functies van Aspose.Email en integreer ze in je projecten voor nog krachtigere e-mailverwerkingsmogelijkheden.
 
 ## FAQ-sectie
-1. **Hoe stel ik een tijdelijke licentie voor Aspose.Email in?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
-2. **Kan ik met Aspose.Email hyperlinks weergeven in e-mails die via SMTP worden verzonden?**
-   - Ja, u kunt de inhoud van e-mails verwerken en aanpassen voordat u ze via een SMTP-server verzendt met behulp van Aspose.Email.
-3. **Wat zijn de voordelen van het uitsluiten `href` kenmerken in e-mails?**
-   - Exclusief `href` Attributen verbeteren de beveiliging door te voorkomen dat gebruikers onbedoeld op mogelijk schadelijke links klikken.
-4. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt met Aspose.Email?**
-   - Implementeer efficiënte datastructuren en maak gebruik van de ingebouwde prestatie-optimalisatiefuncties van Aspose om het resourcegebruik effectief te beheren.
-5. **Waar kan ik meer voorbeelden en documentatie voor Aspose.Email vinden?**
-   - Ontdek de [Aspose E-maildocumentatie](https://reference.aspose.com/email/java/) voor uitgebreide handleidingen en codevoorbeelden.
+
+**Hoe stel ik een tijdelijke licentie voor Aspose.Email in?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
+
+**Kan ik met Aspose.Email hyperlinks weergeven in e-mails die via SMTP worden verzonden?**  
+Ja, u kunt de inhoud van e-mails verwerken en aanpassen voordat u ze via een SMTP-server verzendt met behulp van Aspose.Email.
+
+**Wat zijn de voordelen van het uitsluiten `href` kenmerken in e-mails?**  
+Exclusief `href` Attributen verbeteren de beveiliging door te voorkomen dat gebruikers onbedoeld op mogelijk schadelijke links klikken.
+
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt met Aspose.Email?**  
+Implementeer efficiënte datastructuren en maak gebruik van de ingebouwde prestatie-optimalisatiefuncties van Aspose om het resourcegebruik effectief te beheren.
+
+**Waar kan ik meer voorbeelden en documentatie voor Aspose.Email vinden?**  
+Ontdek de [Aspose E-maildocumentatie](https://reference.aspose.com/email/java/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose Email Java Referentie](https://reference.aspose.com/email/java/)

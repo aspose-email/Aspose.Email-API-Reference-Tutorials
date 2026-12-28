@@ -138,16 +138,21 @@ Aspose.Email for .NET 的電子郵件管理功能可應用於各種實際場景�
 下一步可能包括探索 Aspose.Email 提供的其他功能，例如處理附件或透過 SMTP 發送電子郵件。
 
 ## 常見問題部分（H2）
-1. **使用 Aspose.Email for .NET 的主要目的是什麼？**
-   - 它用於在 .NET 應用程式中以程式設計方式管理電子郵件操作。
-2. **如何使用 Aspose.Email 處理多個 IMAP 伺服器？**
-   - 您可以實例化單獨的 `ImapClient` 每個伺服器連接的對象。
-3. **我也可以使用 Aspose.Email 發送電子郵件嗎？**
-   - 是的，Aspose.Email 也支援 SMTP 發送電子郵件。
-4. **如果我的 IMAP 連線失敗，我該怎麼辦？**
-   - 驗證您的憑證和網路設定；查閱 [Aspose 論壇](https://forum.aspose.com/c/email/10) 以獲得支持。
-5. **我該如何擴展本教程來處理電子郵件附件？**
-   - 在其文件中探索 Aspose.Email 的附件處理功能。
+
+**使用 Aspose.Email for .NET 的主要目的是什麼？**  
+它用於在 .NET 應用程式中以程式設計方式管理電子郵件操作。
+
+**如何使用 Aspose.Email 處理多個 IMAP 伺服器？**  
+您可以實例化單獨的 `ImapClient` 每個伺服器連接的對象。
+
+**我也可以使用 Aspose.Email 發送電子郵件嗎？**  
+是的，Aspose.Email 也支援 SMTP 發送電子郵件。
+
+**如果我的 IMAP 連線失敗，我該怎麼辦？**  
+驗證您的憑證和網路設定；查閱 [Aspose 論壇](https://forum.aspose.com/c/email/10) 以獲得支持。
+
+**我該如何擴展本教程來處理電子郵件附件？**  
+在其文件中探索 Aspose.Email 的附件處理功能。
 
 ## 資源
 - **文件**： [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)

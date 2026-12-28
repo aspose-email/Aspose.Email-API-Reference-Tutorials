@@ -143,20 +143,20 @@ Cobalah dan terapkan apa yang Anda pelajari hari ini!
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**
-   - Ya, selama Anda memiliki lisensi yang sesuai dari Aspose.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**  
+Ya, selama Anda memiliki lisensi yang sesuai dari Aspose.
 
-2. **Format file apa yang dapat ditangani Aspose.Email?**
-   - Mendukung banyak format termasuk EML, MSG, dan MHTML antara lain.
+**Format file apa yang dapat ditangani Aspose.Email?**  
+Mendukung banyak format termasuk EML, MSG, dan MHTML antara lain.
 
-3. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Ya, kompatibel dengan sebagian besar kerangka kerja .NET terbaru.
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Ya, kompatibel dengan sebagian besar kerangka kerja .NET terbaru.
 
-4. **Bagaimana cara mengelola email bervolume besar?**
-   - Manfaatkan praktik manajemen memori yang efisien dan pemrosesan batch jika memungkinkan.
+**Bagaimana cara mengelola email bervolume besar?**  
+Manfaatkan praktik manajemen memori yang efisien dan pemrosesan batch jika memungkinkan.
 
-5. **Bagaimana jika saya mengalami kesalahan saat menyimpan email?**
-   - Pastikan jalur sudah benar dan izin berkas ditetapkan dengan tepat.
+**Bagaimana jika saya mengalami kesalahan saat menyimpan email?**  
+Pastikan jalur sudah benar dan izin berkas ditetapkan dengan tepat.
 
 ## Sumber daya
 

@@ -136,16 +136,21 @@ Artık, Aspose.Email for .NET kullanarak asenkron IMAP e-posta listelemenin nas�
 Aspose.Email tarafından sunulan diğer yetenekleri keşfedin ve daha karmaşık iş akışlarına veya sistemlere entegre etmeyi düşünün. Bu çözümü bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Asenkron işlem sırasında oluşan hataları nasıl çözerim?**
-   - Sorun giderme için istisnaları yakalamak ve hata mesajlarını günlüğe kaydetmek için try-catch bloklarını kullanın.
-2. **Bunu Gmail dışında başka e-posta sağlayıcılarıyla da kullanabilir miyim?**
-   - Evet, ayarlayın `Host`, `Username`, `Password`, Ve `Port` ayarlarını buna göre yapın.
-3. **Bağlantım zaman aşımına uğrarsa ne yapmalıyım?**
-   - Ağ kararlılığını kontrol edin ve kodunuzda yeniden deneme mantığını uygulamayı düşünün.
-4. **Aspose.Email .NET, .NET Core/5+'ın tüm sürümleriyle uyumlu mudur?**
-   - Evet, geniş yelpazede .NET framework ve sürümlerini destekler.
-5. **E-postaları konuya göre değil de tarihe göre nasıl filtreleyebilirim?**
-   - Kullanın `builder.Date` Sorgunuzda tarih aralıklarını belirtmek için özellik.
+
+**Asenkron işlem sırasında oluşan hataları nasıl çözerim?**  
+Sorun giderme için istisnaları yakalamak ve hata mesajlarını günlüğe kaydetmek için try-catch bloklarını kullanın.
+
+**Bunu Gmail dışında başka e-posta sağlayıcılarıyla da kullanabilir miyim?**  
+Evet, ayarlayın `Host`, `Username`, `Password`, Ve `Port` ayarlarını buna göre yapın.
+
+**Bağlantım zaman aşımına uğrarsa ne yapmalıyım?**  
+Ağ kararlılığını kontrol edin ve kodunuzda yeniden deneme mantığını uygulamayı düşünün.
+
+**Aspose.Email .NET, .NET Core/5+'ın tüm sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede .NET framework ve sürümlerini destekler.
+
+**E-postaları konuya göre değil de tarihe göre nasıl filtreleyebilirim?**  
+Kullanın `builder.Date` Sorgunuzda tarih aralıklarını belirtmek için özellik.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

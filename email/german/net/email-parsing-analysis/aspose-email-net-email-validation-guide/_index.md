@@ -132,20 +132,20 @@ Bereit, dies in die Praxis umzusetzen? Probieren Sie noch heute eine einfache Im
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine umfassende Bibliothek zum Verwalten von E-Mail-Vorgängen, einschließlich Validierung, innerhalb von .NET-Anwendungen.
+**Was ist Aspose.Email für .NET?**  
+Eine umfassende Bibliothek zum Verwalten von E-Mail-Vorgängen, einschließlich Validierung, innerhalb von .NET-Anwendungen.
 
-2. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, es steht eine kostenlose Testversion zur Verfügung, um die Funktionen vor dem Kauf oder dem Erwerb einer vorübergehenden Lizenz zu testen.
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, es steht eine kostenlose Testversion zur Verfügung, um die Funktionen vor dem Kauf oder dem Erwerb einer vorübergehenden Lizenz zu testen.
 
-3. **Wie gehe ich mit ungültigen E-Mail-Adressen um?**
-   - Verwenden Sie die `ValidationResult` Objekt, um detaillierte Fehlermeldungen zu erhalten und Probleme entsprechend zu beheben.
+**Wie gehe ich mit ungültigen E-Mail-Adressen um?**  
+Verwenden Sie die `ValidationResult` Objekt, um detaillierte Fehlermeldungen zu erhalten und Probleme entsprechend zu beheben.
 
-4. **Ist während der Validierung eine DNS-Suche erforderlich?**
-   - Zur gründlichen Validierung können als optionaler Schritt DNS-Lookups durchgeführt werden, um die Existenz der Domäne zu überprüfen.
+**Ist während der Validierung eine DNS-Suche erforderlich?**  
+Zur gründlichen Validierung können als optionaler Schritt DNS-Lookups durchgeführt werden, um die Existenz der Domäne zu überprüfen.
 
-5. **Was sind einige häufige Fallstricke bei der E-Mail-Validierung?**
-   - Typische Versäumnisse sind das Ignorieren internationalisierter Domänen oder das Nichtprüfen von Wegwerf-E-Mail-Adressen.
+**Was sind einige häufige Fallstricke bei der E-Mail-Validierung?**  
+Typische Versäumnisse sind das Ignorieren internationalisierter Domänen oder das Nichtprüfen von Wegwerf-E-Mail-Adressen.
 
 ## Ressourcen
 

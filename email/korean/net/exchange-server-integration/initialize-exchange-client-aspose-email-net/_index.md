@@ -151,20 +151,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## FAQ 섹션
 
-1. **Aspose.Email .NET을 사용하기 위한 전제 조건은 무엇입니까?**
-   - 호환되는 .NET 환경과 Exchange 서버에 대한 액세스 자격 증명이 필요합니다.
+**Aspose.Email .NET을 사용하기 위한 전제 조건은 무엇입니까?**  
+호환되는 .NET 환경과 Exchange 서버에 대한 액세스 자격 증명이 필요합니다.
 
-2. **ExchangeClient에서 인증 문제를 어떻게 처리하나요?**
-   - 올바른 자격 증명을 입력했는지 확인하고 액세스를 방해하는 네트워크 제한이 있는지 확인하세요.
+**ExchangeClient에서 인증 문제를 어떻게 처리하나요?**  
+올바른 자격 증명을 입력했는지 확인하고 액세스를 방해하는 네트워크 제한이 있는지 확인하세요.
 
-3. **Aspose.Email은 다양한 버전의 Exchange 서버에서 이메일을 관리할 수 있나요?**
-   - 네, Aspose.Email은 다양한 Microsoft Exchange 서버 버전을 지원합니다.
+**Aspose.Email은 다양한 버전의 Exchange 서버에서 이메일을 관리할 수 있나요?**  
+네, Aspose.Email은 다양한 Microsoft Exchange 서버 버전을 지원합니다.
 
-4. **ID 외의 기준으로 메시지를 필터링할 수 있나요?**
-   - 이 튜토리얼은 메시지 ID에 초점을 맞추지만, Aspose.Email은 날짜, 발신자 등을 기준으로 필터링하는 추가 방법을 제공합니다.
+**ID 외의 기준으로 메시지를 필터링할 수 있나요?**  
+이 튜토리얼은 메시지 ID에 초점을 맞추지만, Aspose.Email은 날짜, 발신자 등을 기준으로 필터링하는 추가 방법을 제공합니다.
 
-5. **ListMessagesById 메서드가 결과를 반환하지 않으면 어떻게 해야 합니까?**
-   - 메시지 ID가 올바른지 확인하고 받은 편지함 URI의 유효성을 확인하세요.
+**ListMessagesById 메서드가 결과를 반환하지 않으면 어떻게 해야 합니까?**  
+메시지 ID가 올바른지 확인하고 받은 편지함 URI의 유효성을 확인하세요.
 
 ## 자원
 

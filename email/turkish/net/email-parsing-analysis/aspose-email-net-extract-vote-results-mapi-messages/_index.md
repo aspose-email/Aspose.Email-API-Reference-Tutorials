@@ -117,16 +117,21 @@ Bu kılavuzu takip ederek artık Aspose.Email for .NET kullanarak MAPI mesajlar�
 Bir sonraki adım olarak, Aspose.Email'in programlı olarak e-posta oluşturma veya değiştirme gibi diğer işlevlerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **MAPI mesajlarından oylama sonuçlarını çıkarmak için birincil kullanım durumu nedir?**
-   - Anket ve geri bildirim toplama süreçlerinin otomasyonu için idealdir.
-2. **Bu yöntemi kullanarak oylamaya sunulmayan e-postalara gelen yanıtları okuyabilir miyim?**
-   - Bu özel işlevsellik MAPI mesajlarındaki oylama özelliklerini hedef alır.
-3. **Mesaj yükleme sırasında oluşan hataları nasıl çözebilirim?**
-   - Dosya bulunamadı veya erişim sorunları gibi istisnaları zarif bir şekilde ele almak için try-catch bloklarını uygulayın.
-4. **İşlenebilecek alıcı yanıtlarının sayısında bir sınırlama var mı?**
-   - Belirli bir sınır yok, ancak performans sistem kaynaklarına ve mesajın karmaşıklığına bağlı olarak değişebilir.
-5. **E-posta yanıtlarını işlerken veri gizliliğini nasıl sağlayabilirim?**
-   - GDPR gibi veri koruma düzenlemelerine her zaman uyun ve hassas bilgilerin uygun şekilde işlenmesini sağlayın.
+
+**MAPI mesajlarından oylama sonuçlarını çıkarmak için birincil kullanım durumu nedir?**  
+Anket ve geri bildirim toplama süreçlerinin otomasyonu için idealdir.
+
+**Bu yöntemi kullanarak oylamaya sunulmayan e-postalara gelen yanıtları okuyabilir miyim?**  
+Bu özel işlevsellik MAPI mesajlarındaki oylama özelliklerini hedef alır.
+
+**Mesaj yükleme sırasında oluşan hataları nasıl çözebilirim?**  
+Dosya bulunamadı veya erişim sorunları gibi istisnaları zarif bir şekilde ele almak için try-catch bloklarını uygulayın.
+
+**İşlenebilecek alıcı yanıtlarının sayısında bir sınırlama var mı?**  
+Belirli bir sınır yok, ancak performans sistem kaynaklarına ve mesajın karmaşıklığına bağlı olarak değişebilir.
+
+**E-posta yanıtlarını işlerken veri gizliliğini nasıl sağlayabilirim?**  
+GDPR gibi veri koruma düzenlemelerine her zaman uyun ve hassas bilgilerin uygun şekilde işlenmesini sağlayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net/)

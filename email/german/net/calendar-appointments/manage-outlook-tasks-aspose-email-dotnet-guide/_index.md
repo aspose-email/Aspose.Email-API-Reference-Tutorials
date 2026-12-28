@@ -153,16 +153,21 @@ In dieser Anleitung erfahren Sie, wie Sie MAPI-Aufgaben mit Aspose.Email für .N
 Bereit für den nächsten Schritt? Implementieren Sie diese Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**
-   - Besuchen [Asposes Website](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen zum Erhalt einer vorläufigen Lizenz.
-2. **Kann ich das Aufgabenmanagement in andere Softwaresysteme integrieren?**
-   - Ja, Sie können APIs verwenden, um Aspose.Email-Funktionen mit CRM- oder ERP-Systemen zu verbinden und so die Aufgabenerstellung und -aktualisierung zu automatisieren.
-3. **Welche Fehler treten häufig beim Erstellen von PST-Dateien auf?**
-   - Häufige Probleme sind Dateipfadfehler und Berechtigungsprobleme. Stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf das angegebene Verzeichnis hat.
-4. **Ist es möglich, eine vorhandene MAPI-Aufgabe zu aktualisieren?**
-   - Ja, Sie können Aufgaben abrufen und ändern, indem Sie sie aus einer PST-Datei laden mit `MapiMessage.Load` und Aktualisieren ihrer Eigenschaften.
-5. **Wie bewältige ich große Aufgabenmengen effizient?**
-   - Erwägen Sie die Verarbeitung von Aufgaben in Stapeln und optimieren Sie Ihren Code für asynchrone Vorgänge, um die Leistung zu verbessern.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**  
+Besuchen [Asposes Website](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen zum Erhalt einer vorläufigen Lizenz.
+
+**Kann ich das Aufgabenmanagement in andere Softwaresysteme integrieren?**  
+Ja, Sie können APIs verwenden, um Aspose.Email-Funktionen mit CRM- oder ERP-Systemen zu verbinden und so die Aufgabenerstellung und -aktualisierung zu automatisieren.
+
+**Welche Fehler treten häufig beim Erstellen von PST-Dateien auf?**  
+Häufige Probleme sind Dateipfadfehler und Berechtigungsprobleme. Stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf das angegebene Verzeichnis hat.
+
+**Ist es möglich, eine vorhandene MAPI-Aufgabe zu aktualisieren?**  
+Ja, Sie können Aufgaben abrufen und ändern, indem Sie sie aus einer PST-Datei laden mit `MapiMessage.Load` und Aktualisieren ihrer Eigenschaften.
+
+**Wie bewältige ich große Aufgabenmengen effizient?**  
+Erwägen Sie die Verarbeitung von Aufgaben in Stapeln und optimieren Sie Ihren Code für asynchrone Vorgänge, um die Leistung zu verbessern.
 
 ## Ressourcen
 - [Aspose.Email .NET Dokumentation](https://reference.aspose.com/email/net/)

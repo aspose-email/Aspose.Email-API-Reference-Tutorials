@@ -182,20 +182,20 @@ Bu eğitimi takip ederek, özel bir tasarım yapmayı öğrendiniz `TestUser` .N
 
 ## SSS Bölümü
 
-1. **C#’ta operatör aşırı yüklemesi nedir?**
-   - Operatör aşırı yüklemesi, standart operatörlerin davranışının özelleştirilmesine olanak tanır (örneğin, `==`) kendi dersleriniz için.
+**C#’ta operatör aşırı yüklemesi nedir?**  
+Operatör aşırı yüklemesi, standart operatörlerin davranışının özelleştirilmesine olanak tanır (örneğin, `==`) kendi dersleriniz için.
 
-2. **NuGet kullanarak Aspose.Email'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisi kullanıcı arayüzünü açın, "Aspose.Email"i arayın ve Yükle'ye tıklayın.
+**NuGet kullanarak Aspose.Email'i nasıl yüklerim?**  
+NuGet Paket Yöneticisi kullanıcı arayüzünü açın, "Aspose.Email"i arayın ve Yükle'ye tıklayın.
 
-3. **Aspose.Email'i ticari bir projede kullanabilir miyim?**
-   - Evet, ancak ücretsiz deneme süreniz bittikten sonra bir lisans satın almanız gerekir.
+**Aspose.Email'i ticari bir projede kullanabilir miyim?**  
+Evet, ancak ücretsiz deneme süreniz bittikten sonra bir lisans satın almanız gerekir.
 
-4. **C#’ta örtük dönüşüm nedir?**
-   - Kapalı dönüşüm, bir türdeki nesnenin açık bir dönüştürme işlemine gerek kalmadan başka bir türdeki nesne olarak kullanılmasına olanak tanır.
+**C#’ta örtük dönüşüm nedir?**  
+Kapalı dönüşüm, bir türdeki nesnenin açık bir dönüştürme işlemine gerek kalmadan başka bir türdeki nesne olarak kullanılmasına olanak tanır.
 
-5. **Kullanıcı karşılaştırmalarında boş değerleri nasıl idare ederim?**
-   - Sizin emin olun `Equals` yöntem, null kontrollerini zarif bir şekilde işler ve işlenenlerden herhangi biri null ise false döndürür.
+**Kullanıcı karşılaştırmalarında boş değerleri nasıl idare ederim?**  
+Sizin emin olun `Equals` yöntem, null kontrollerini zarif bir şekilde işler ve işlenenlerden herhangi biri null ise false döndürür.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net/)

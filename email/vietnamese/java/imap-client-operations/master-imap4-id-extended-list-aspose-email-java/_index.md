@@ -145,16 +145,21 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách tận dụng
 Sẵn sàng để đào sâu hơn? Hãy thử áp dụng các khái niệm này vào một dự án hoặc khám phá [Tài liệu Aspose.Email](https://reference.aspose.com/email/java/) để có thêm thông tin chi tiết.
 
 ## Phần Câu hỏi thường gặp
-1. **Phần mở rộng ID IMAP4 là gì?**
-   - Nó được khách hàng sử dụng để truyền đạt khả năng và danh tính của họ tới máy chủ.
-2. **Làm thế nào để xử lý lỗi kết nối trong Aspose.Email?**
-   - Triển khai các khối try-catch xung quanh các cuộc gọi mạng và kiểm tra các ngoại lệ cụ thể.
-3. **Tôi có thể sử dụng Aspose.Email với nhiều nhà cung cấp email khác nhau không?**
-   - Có, nó hỗ trợ nhiều loại máy chủ IMAP bao gồm Gmail, Yahoo và nhiều máy chủ khác.
-4. **Lợi ích của việc sử dụng lệnh danh sách mở rộng trong IMAP là gì?**
-   - Chúng cho phép bạn lấy các thuộc tính chi tiết của thư mục chứ không chỉ là tên.
-5. **Aspose.Email Java có phù hợp với các ứng dụng doanh nghiệp không?**
-   - Chắc chắn rồi, bộ tính năng mạnh mẽ của nó khiến nó trở nên lý tưởng cho các giải pháp email cấp doanh nghiệp.
+
+**Phần mở rộng ID IMAP4 là gì?**  
+Nó được khách hàng sử dụng để truyền đạt khả năng và danh tính của họ tới máy chủ.
+
+**Làm thế nào để xử lý lỗi kết nối trong Aspose.Email?**  
+Triển khai các khối try-catch xung quanh các cuộc gọi mạng và kiểm tra các ngoại lệ cụ thể.
+
+**Tôi có thể sử dụng Aspose.Email với nhiều nhà cung cấp email khác nhau không?**  
+Có, nó hỗ trợ nhiều loại máy chủ IMAP bao gồm Gmail, Yahoo và nhiều máy chủ khác.
+
+**Lợi ích của việc sử dụng lệnh danh sách mở rộng trong IMAP là gì?**  
+Chúng cho phép bạn lấy các thuộc tính chi tiết của thư mục chứ không chỉ là tên.
+
+**Aspose.Email Java có phù hợp với các ứng dụng doanh nghiệp không?**  
+Chắc chắn rồi, bộ tính năng mạnh mẽ của nó khiến nó trở nên lý tưởng cho các giải pháp email cấp doanh nghiệp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

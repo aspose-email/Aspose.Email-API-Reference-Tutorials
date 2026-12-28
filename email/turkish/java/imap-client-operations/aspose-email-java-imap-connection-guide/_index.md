@@ -141,16 +141,21 @@ Artık Aspose.Email for Java kullanarak bir IMAP sunucusuna nasıl bağlanacağ�
 
 ## SSS Bölümü
 ### Java ile IMAP Sunucusuna Bağlanma Hakkında Genel Sorular
-1. **Bağlantı hatalarıyla baş etmenin en iyi yolu nedir?**
-   - Yeniden deneme mantığını uygulayın ve sorun giderme için ayrıntılı hata mesajlarını günlüğe kaydedin.
-2. **Aspose.Email for Java'yı ticari bir uygulamada kullanabilir miyim?**
-   - Evet, ancak geçerli bir lisans almanız gerekir. [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
-3. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Yükü etkili bir şekilde yönetmek için toplu işleme ve asenkron işlemleri kullanın.
-4. **IMAP sunucusuna bağlanırken hangi güvenlik önlemlerini göz önünde bulundurmalıyım?**
-   - Şifreleme için her zaman SSL/TLS kullanın ve kimlik bilgisi yönetimi için en iyi uygulamaları izleyin.
-5. **Aspose.Email'i diğer Java framework'leriyle entegre etmek mümkün müdür?**
-   - Evet, gelişmiş işlevsellik için Spring veya Hibernate gibi çerçevelerle sorunsuz bir şekilde entegre edebilirsiniz.
+
+**Bağlantı hatalarıyla baş etmenin en iyi yolu nedir?**  
+Yeniden deneme mantığını uygulayın ve sorun giderme için ayrıntılı hata mesajlarını günlüğe kaydedin.
+
+**Aspose.Email for Java'yı ticari bir uygulamada kullanabilir miyim?**  
+Evet, ancak geçerli bir lisans almanız gerekir. [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
+
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Yükü etkili bir şekilde yönetmek için toplu işleme ve asenkron işlemleri kullanın.
+
+**IMAP sunucusuna bağlanırken hangi güvenlik önlemlerini göz önünde bulundurmalıyım?**  
+Şifreleme için her zaman SSL/TLS kullanın ve kimlik bilgisi yönetimi için en iyi uygulamaları izleyin.
+
+**Aspose.Email'i diğer Java framework'leriyle entegre etmek mümkün müdür?**  
+Evet, gelişmiş işlevsellik için Spring veya Hibernate gibi çerçevelerle sorunsuz bir şekilde entegre edebilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

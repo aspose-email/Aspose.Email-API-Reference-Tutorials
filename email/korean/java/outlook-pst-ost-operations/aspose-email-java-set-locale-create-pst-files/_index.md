@@ -130,16 +130,21 @@ Aspose.Email Java는 다재다능합니다. 실제 사용 사례는 다음과 �
 이러한 솔루션을 구현할 준비가 되셨나요? 위에 설명된 단계를 시도해 보고 프로젝트에 통합해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email을 사용하여 Java 애플리케이션에 대한 특정 로캘을 설정하려면 어떻게 해야 합니까?**
-   - 사용 `CurrentThreadSettings.setLocale()` "en-US"와 같이 원하는 로케일 문자열을 사용합니다.
-2. **Aspose.Email을 사용해 이메일을 일괄 처리할 수 있나요?**
-   - 네, 대량 작업을 효율적으로 처리하도록 설계되었습니다.
-3. **권한이 부족하여 PST 파일 생성에 실패하면 어떻게 되나요?**
-   - 애플리케이션에 지정된 디렉토리 경로에 대한 쓰기 액세스 권한이 있는지 확인하세요.
-4. **Aspose.Email Java에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
-5. **Aspose.Email 기능에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 포괄적인 내용을 확인하세요 [Aspose 이메일 문서](https://reference.aspose.com/email/java/).
+
+**Aspose.Email을 사용하여 Java 애플리케이션에 대한 특정 로캘을 설정하려면 어떻게 해야 합니까?**  
+사용 `CurrentThreadSettings.setLocale()` "en-US"와 같이 원하는 로케일 문자열을 사용합니다.
+
+**Aspose.Email을 사용해 이메일을 일괄 처리할 수 있나요?**  
+네, 대량 작업을 효율적으로 처리하도록 설계되었습니다.
+
+**권한이 부족하여 PST 파일 생성에 실패하면 어떻게 되나요?**  
+애플리케이션에 지정된 디렉토리 경로에 대한 쓰기 액세스 권한이 있는지 확인하세요.
+
+**Aspose.Email Java에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
+
+**Aspose.Email 기능에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+포괄적인 내용을 확인하세요 [Aspose 이메일 문서](https://reference.aspose.com/email/java/).
 
 ## 자원
 - **선적 서류 비치**: 모든 기능 탐색 [여기](https://reference.aspose.com/email/java/).

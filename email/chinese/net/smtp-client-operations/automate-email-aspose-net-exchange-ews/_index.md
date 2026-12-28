@@ -144,20 +144,20 @@ client.Send(msg);
 
 ## 常见问题解答部分
 
-**问题1：使用 Aspose.Email 所需的最低 .NET 版本是多少？**
-- A1：至少 .NET Framework 4.5 或 .NET Core 2.0。
+**使用 Aspose.Email 所需的最低 .NET 版本是多少？**  
+至少 .NET Framework 4.5 或 .NET Core 2.0。
 
-**问题 2：连接到 Exchange 服务器时如何处理身份验证失败？**
-- A2：验证凭证和域的准确性，并检查网络连接。
+**连接到 Exchange 服务器时如何处理身份验证失败？**  
+验证凭证和域的准确性，并检查网络连接。
 
-**问题3：我可以使用 Aspose.Email for .NET 发送带有附件的电子邮件吗？**
-- A3：是的，将文件添加到 `Attachments` 收集 `MailMessage`。
+**我可以使用 Aspose.Email for .NET 发送带有附件的电子邮件吗？**  
+是的，将文件添加到 `Attachments` 收集 `MailMessage`。
 
-**Q4：是否可以将此解决方案集成到 ASP.NET Core Web 应用程序中？**
-- A4：当然！此设置适用于任何 .NET 环境，包括 ASP.NET Core。
+**是否可以将此解决方案集成到 ASP.NET Core Web 应用程序中？**  
+当然！此设置适用于任何 .NET 环境，包括 ASP.NET Core。
 
-**Q5：发送电子邮件时如何处理多个收件人？**
-- A5：使用分号分隔的字符串或使用 `msg.To.Add()` 方法。
+**发送电子邮件时如何处理多个收件人？**  
+使用分号分隔的字符串或使用 `msg.To.Add()` 方法。
 
 ## 资源
 

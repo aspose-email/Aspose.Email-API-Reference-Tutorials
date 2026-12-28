@@ -173,11 +173,15 @@ Langkah Berikutnya:
 - Integrasikan fungsi-fungsi ini ke dalam aplikasi atau alur kerja yang lebih besar.
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah koneksi dengan server POP3?**
-   - Pastikan pengaturan jaringan Anda mengizinkan koneksi keluar ke port yang ditentukan (biasanya 110 untuk yang tidak terenkripsi). Periksa apakah kredensial sudah benar dan verifikasi ketersediaan server.
-2. **Bisakah Aspose.Email menangani koneksi terenkripsi?**
-   - Ya, konfigurasikan Pop3Client Anda untuk menggunakan SSL/TLS dengan menetapkan properti yang sesuai.
-3. **Optimasi kinerja apa yang dapat saya terapkan saat mengambil email?**
-   - Gunakan kriteria kueri yang efisien dan proses pesan secara berkelompok. Buang objek dengan tepat untuk mengelola sumber daya secara efektif.
-4. **Bagaimana cara menangani pengambilan email dalam jumlah besar?**
-   - Terapkan pemrosesan asinkron dan bagi hasil menjadi beberapa bagian jika memungkinkan untuk menjaga respons aplikasi.
+
+**Bagaimana cara memecahkan masalah koneksi dengan server POP3?**  
+Pastikan pengaturan jaringan Anda mengizinkan koneksi keluar ke port yang ditentukan (biasanya 110 untuk yang tidak terenkripsi). Periksa apakah kredensial sudah benar dan verifikasi ketersediaan server.
+
+**Bisakah Aspose.Email menangani koneksi terenkripsi?**  
+Ya, konfigurasikan Pop3Client Anda untuk menggunakan SSL/TLS dengan menetapkan properti yang sesuai.
+
+**Optimasi kinerja apa yang dapat saya terapkan saat mengambil email?**  
+Gunakan kriteria kueri yang efisien dan proses pesan secara berkelompok. Buang objek dengan tepat untuk mengelola sumber daya secara efektif.
+
+**Bagaimana cara menangani pengambilan email dalam jumlah besar?**  
+Terapkan pemrosesan asinkron dan bagi hasil menjadi beberapa bagian jika memungkinkan untuk menjaga respons aplikasi.

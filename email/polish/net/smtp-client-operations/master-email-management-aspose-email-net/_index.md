@@ -181,13 +181,18 @@ Optymalizacja wydajności jest kluczowa podczas pracy z dużymi wolumenami danyc
 Opanowując Aspose.Email's ExchangeClient, możesz znacznie zwiększyć swoje możliwości zarządzania pocztą e-mail. Ten przewodnik wyposażył Cię w narzędzia i techniki potrzebne do skutecznego filtrowania wiadomości e-mail w różnych scenariuszach. Aby lepiej poznać ofertę Aspose.Email for .NET, zajrzyj do dokumentacji lub spróbuj wdrożyć te rozwiązania w swoich projektach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email?**
-   - Aspose.Email for .NET to biblioteka upraszczająca tworzenie i zarządzanie wiadomościami e-mail i skrzynkami pocztowymi za pomocą języka C#.
-2. **Jak zainstalować Aspose.Email?**
-   - Aby dodać go do projektu, należy użyć Menedżera pakietów NuGet, poleceń CLI lub bezpośredniej instalacji IDE.
-3. **Jakie są najczęstsze zastosowania ExchangeClient?**
-   - Automatyzacja filtrowania wiadomości e-mail na podstawie różnych kryteriów, takich jak data, nadawca i odbiorca.
-4. **Czy mogę filtrować wiadomości e-mail według typu zawartości?**
-   - Tak, korzystając z kreatorów zapytań, takich jak `ExchangeQueryBuilder`, możesz określić typy treści, w tym powiadomienia o dostarczeniu.
-5. **Co się stanie, jeśli moja aplikacja ulegnie awarii podczas próby dostępu do dużych skrzynek pocztowych?**
-   - Należy zapewnić efektywne zarządzanie pamięcią i obsługą połączeń, zgodnie z wytycznymi podanymi w sekcji poświęconej wydajności.
+
+**Czym jest Aspose.Email?**  
+Aspose.Email for .NET to biblioteka upraszczająca tworzenie i zarządzanie wiadomościami e-mail i skrzynkami pocztowymi za pomocą języka C#.
+
+**Jak zainstalować Aspose.Email?**  
+Aby dodać go do projektu, należy użyć Menedżera pakietów NuGet, poleceń CLI lub bezpośredniej instalacji IDE.
+
+**Jakie są najczęstsze zastosowania ExchangeClient?**  
+Automatyzacja filtrowania wiadomości e-mail na podstawie różnych kryteriów, takich jak data, nadawca i odbiorca.
+
+**Czy mogę filtrować wiadomości e-mail według typu zawartości?**  
+Tak, korzystając z kreatorów zapytań, takich jak `ExchangeQueryBuilder`, możesz określić typy treści, w tym powiadomienia o dostarczeniu.
+
+**Co się stanie, jeśli moja aplikacja ulegnie awarii podczas próby dostępu do dużych skrzynek pocztowych?**  
+Należy zapewnić efektywne zarządzanie pamięcią i obsługą połączeń, zgodnie z wytycznymi podanymi w sekcji poświęconej wydajności.

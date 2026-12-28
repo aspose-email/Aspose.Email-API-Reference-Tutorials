@@ -201,13 +201,17 @@ Bu kılavuz, IMAP posta iletilerini etkili bir şekilde yönetmek için Aspose.E
 
 ## SSS Bölümü
 
-1. **IMAP bağlantı hatalarını nasıl halledebilirim?**
-   - Doğru sunucu kimlik bilgilerini sağlayın ve ağ bağlantısını kontrol edin.
-2. **Bu kütüphaneyi SMTP gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Email diğer protokollerin yanı sıra SMTP'yi de destekliyor.
-3. **Sunucum OAuth kimlik doğrulaması gerektiriyorsa ne yapmalıyım?**
-   - Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/email/java/) OAuth kurulumu için.
-4. **Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**
-   - Toplu işlemeyi uygulayın ve bağlantının yeniden kullanımını optimize edin.
-5. **Aspose.Email kurumsal uygulamalar için uygun mudur?**
-   - Evet, iş ihtiyaçlarına göre ölçeklenebilecek şekilde tasarlanmıştır ve çeşitli gelişmiş özellikleri destekler.
+**IMAP bağlantı hatalarını nasıl halledebilirim?**  
+Doğru sunucu kimlik bilgilerini sağlayın ve ağ bağlantısını kontrol edin.
+
+**Bu kütüphaneyi SMTP gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Email diğer protokollerin yanı sıra SMTP'yi de destekliyor.
+
+**Sunucum OAuth kimlik doğrulaması gerektiriyorsa ne yapmalıyım?**  
+Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/email/java/) OAuth kurulumu için.
+
+**Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**  
+Toplu işlemeyi uygulayın ve bağlantının yeniden kullanımını optimize edin.
+
+**Aspose.Email kurumsal uygulamalar için uygun mudur?**  
+Evet, iş ihtiyaçlarına göre ölçeklenebilecek şekilde tasarlanmıştır ve çeşitli gelişmiş özellikleri destekler.

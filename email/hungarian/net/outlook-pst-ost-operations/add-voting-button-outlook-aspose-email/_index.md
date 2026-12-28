@@ -139,16 +139,21 @@ Az útmutató követésével megtanulta, hogyan adhat hozzá szavazógombokat Ou
 Készen állsz arra, hogy ezt bevezesd a projektjeidbe? Próbáld ki, és tapasztald meg a termelékenység növekedését!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a nagyméretű mellékleteket szavazógombok hozzáadásakor?** 
-   Gondoskodjon a fájlkezelés optimalizálásáról, és fontolja meg a feladatok kisebb műveletekre bontását.
-2. **Testreszabhatom a szavazógomb megjelenését?** 
-   A testreszabási lehetőségek szövegre korlátozódnak; győződjön meg arról, hogy az e-mail kliense támogatja ezeket a funkciókat.
-3. **Lehetséges több szavazógombot hozzáadni?**
-   Igen, hívj `AddVotingButton` minden egyes opcióhoz, amelyet bele szeretne foglalni az üzenetébe.
-4. **Mi van, ha az üzenet mentése a módosítás után sem sikerül?**
-   Ellenőrizze a fájlengedélyeket és a lemezterületet. Győződjön meg arról, hogy nincsenek párhuzamos írási műveletek.
-5. **Hogyan tudom elhárítani a teljesítménybeli problémákat?**
-   Figyelje az erőforrás-felhasználást és optimalizálja a kódútvonalakat; fontolja meg az alkalmazás profilalkotását a szűk keresztmetszetek szempontjából.
+
+**Hogyan kezelhetem a nagyméretű mellékleteket szavazógombok hozzáadásakor?**  
+Gondoskodjon a fájlkezelés optimalizálásáról, és fontolja meg a feladatok kisebb műveletekre bontását.
+
+**Testreszabhatom a szavazógomb megjelenését?**  
+A testreszabási lehetőségek szövegre korlátozódnak; győződjön meg arról, hogy az e-mail kliense támogatja ezeket a funkciókat.
+
+**Lehetséges több szavazógombot hozzáadni?**  
+Igen, hívj `AddVotingButton` minden egyes opcióhoz, amelyet bele szeretne foglalni az üzenetébe.
+
+**Mi van, ha az üzenet mentése a módosítás után sem sikerül?**  
+Ellenőrizze a fájlengedélyeket és a lemezterületet. Győződjön meg arról, hogy nincsenek párhuzamos írási műveletek.
+
+**Hogyan tudom elhárítani a teljesítménybeli problémákat?**  
+Figyelje az erőforrás-felhasználást és optimalizálja a kódútvonalakat; fontolja meg az alkalmazás profilalkotását a szűk keresztmetszetek szempontjából.
 
 ## Erőforrás
 További olvasmányokért és eszközökért látogassa meg a következő weboldalt:

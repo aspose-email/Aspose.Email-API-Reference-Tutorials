@@ -143,16 +143,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email untuk .NET dengan versi .NET Frameworks yang lebih lama?**
-   - Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi Aspose untuk kerangka kerja yang didukung.
-2. **Bagaimana cara menangani beberapa pesan yang tertanam dalam satu email?**
-   - Ulangi koleksi lampiran dan terapkan logika deteksi ke setiap lampiran.
-3. **Apakah ada batasan jumlah email yang dapat saya proses dengan Aspose.Email?**
-   - Tidak, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas email.
-4. **Apa yang harus saya lakukan jika pemeriksaan pesan tertanam mengembalikan nilai salah, tetapi saya menduga ada email bersarang?**
-   - Verifikasi bahwa jenis konten lampiran sesuai dengan standar yang diharapkan untuk pesan yang disematkan.
-5. **Dapatkah saya menggunakan Aspose.Email untuk mengelola lampiran selain mendeteksi pesan?**
-   - Tentu saja! Aspose.Email menawarkan berbagai fitur untuk menangani berbagai jenis lampiran dan fungsi email.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dengan versi .NET Frameworks yang lebih lama?**  
+Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi Aspose untuk kerangka kerja yang didukung.
+
+**Bagaimana cara menangani beberapa pesan yang tertanam dalam satu email?**  
+Ulangi koleksi lampiran dan terapkan logika deteksi ke setiap lampiran.
+
+**Apakah ada batasan jumlah email yang dapat saya proses dengan Aspose.Email?**  
+Tidak, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas email.
+
+**Apa yang harus saya lakukan jika pemeriksaan pesan tertanam mengembalikan nilai salah, tetapi saya menduga ada email bersarang?**  
+Verifikasi bahwa jenis konten lampiran sesuai dengan standar yang diharapkan untuk pesan yang disematkan.
+
+**Dapatkah saya menggunakan Aspose.Email untuk mengelola lampiran selain mendeteksi pesan?**  
+Tentu saja! Aspose.Email menawarkan berbagai fitur untuk menangani berbagai jenis lampiran dan fungsi email.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

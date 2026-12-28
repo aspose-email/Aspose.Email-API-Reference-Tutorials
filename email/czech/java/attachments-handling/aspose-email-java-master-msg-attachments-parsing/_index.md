@@ -277,16 +277,21 @@ Pro optimalizaci výkonu při používání Aspose.Email:
   **Řešení:** Použijte nejnovější verzi Aspose.Email a neprovádějte úpravy objektu zprávy před voláním `save`.
 
 ## Sekce FAQ
-1. **Co je Aspose.Email pro Java?**  
-   - Knihovna, která vám umožní pracovat s e‑mailovými formáty jako MSG a EML v Java aplikacích.  
-2. **Jak nainstaluji Aspose.Email pomocí Maven?**  
-   - Přidejte uvedenou závislost do souboru `pom.xml`.  
-3. **Mohu parsovat přílohy z e‑mailů bez jejich lokálního ukládání?**  
-   - Ano, můžete zpracovávat přílohy přímo v paměti.  
-4. **Je možné vložit více zpráv do jednoho e‑mailu?**  
-   - Rozhodně! Můžete přidat tolik vložených zpráv, kolik potřebujete.  
-5. **Co mám dělat, pokud se moje vložená zpráva nezobrazuje správně?**  
-   - Ujistěte se, že příloha je přidána správně a zkontrolujte případné problémy s formátováním.
+
+**Co je Aspose.Email pro Java?**  
+Knihovna, která vám umožní pracovat s e‑mailovými formáty jako MSG a EML v Java aplikacích.  
+
+**Jak nainstaluji Aspose.Email pomocí Maven?**  
+Přidejte uvedenou závislost do souboru `pom.xml`.  
+
+**Mohu parsovat přílohy z e‑mailů bez jejich lokálního ukládání?**  
+Ano, můžete zpracovávat přílohy přímo v paměti.  
+
+**Je možné vložit více zpráv do jednoho e‑mailu?**  
+Rozhodně! Můžete přidat tolik vložených zpráv, kolik potřebujete.  
+
+**Co mám dělat, pokud se moje vložená zpráva nezobrazuje správně?**  
+Ujistěte se, že příloha je přidána správně a zkontrolujte případné problémy s formátováním.
 
 ## Často kladené otázky
 

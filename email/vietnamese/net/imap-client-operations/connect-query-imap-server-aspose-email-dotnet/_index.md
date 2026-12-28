@@ -208,20 +208,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý thời gian chờ của máy chủ IMAP như thế nào?**
-   - Đảm bảo rằng cài đặt mạng cho phép kết nối ổn định; điều chỉnh giá trị thời gian chờ nếu cần.
+**Tôi phải xử lý thời gian chờ của máy chủ IMAP như thế nào?**  
+Đảm bảo rằng cài đặt mạng cho phép kết nối ổn định; điều chỉnh giá trị thời gian chờ nếu cần.
 
-2. **Aspose.Email có thể sử dụng với máy chủ IMAP không chuẩn không?**
-   - Có, miễn là chúng hỗ trợ giao thức IMAP chuẩn.
+**Aspose.Email có thể sử dụng với máy chủ IMAP không chuẩn không?**  
+Có, miễn là chúng hỗ trợ giao thức IMAP chuẩn.
 
-3. **Lợi ích của việc sử dụng Aspose.Email so với thư viện .NET gốc là gì?**
-   - Nó cung cấp một bộ tính năng toàn diện hơn và dễ tích hợp hơn cho các tác vụ phức tạp như truy vấn.
+**Lợi ích của việc sử dụng Aspose.Email so với thư viện .NET gốc là gì?**  
+Nó cung cấp một bộ tính năng toàn diện hơn và dễ tích hợp hơn cho các tác vụ phức tạp như truy vấn.
 
-4. **Có hỗ trợ kết nối SSL/TLS không?**
-   - Có, bạn có thể cấu hình `ImapClient` để sử dụng kết nối an toàn.
+**Có hỗ trợ kết nối SSL/TLS không?**  
+Có, bạn có thể cấu hình `ImapClient` để sử dụng kết nối an toàn.
 
-5. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng phân trang và giới hạn số lượng tin nhắn được xử lý cho mỗi truy vấn.
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng phân trang và giới hạn số lượng tin nhắn được xử lý cho mỗi truy vấn.
 
 ## Tài nguyên
 

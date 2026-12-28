@@ -187,16 +187,20 @@ Vous maîtrisez désormais parfaitement l'utilisation d'Aspose.Email pour Java p
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs d’authentification ?**
-   - Vérifiez que les informations d'identification sont correctes et correspondent aux paramètres du serveur IMAP dans votre `ImapClient`.
-2. **Puis-je supprimer des messages d’autres dossiers que la boîte de réception ?**
-   - Oui, utilisez `client.selectFolder()` pour choisir n'importe quel dossier avant d'effectuer des suppressions.
-3. **Est-il possible d'annuler une suppression avec Aspose.Email ?**
-   - Une fois supprimés, les serveurs IMAP ne prennent généralement pas en charge la récupération des messages. Assurez-vous donc de toujours disposer de sauvegardes ou d'archives si nécessaire.
-4. **Que faire si je rencontre des délais d’expiration de connexion ?**
-   - Augmentez les paramètres de délai d'attente dans votre `ImapClient` configuration ou vérifier la stabilité du réseau.
-5. **Aspose.Email peut-il gérer les e-mails cryptés pour suppression ?**
-   - Oui, mais assurez-vous que votre client prend en charge les protocoles de cryptage utilisés par votre serveur IMAP.
+**Comment gérer les erreurs d’authentification ?**  
+Vérifiez que les informations d'identification sont correctes et correspondent aux paramètres du serveur IMAP dans votre `ImapClient`.
+
+**Puis-je supprimer des messages d’autres dossiers que la boîte de réception ?**  
+Oui, utilisez `client.selectFolder()` pour choisir n'importe quel dossier avant d'effectuer des suppressions.
+
+**Est-il possible d'annuler une suppression avec Aspose.Email ?**  
+Une fois supprimés, les serveurs IMAP ne prennent généralement pas en charge la récupération des messages. Assurez-vous donc de toujours disposer de sauvegardes ou d'archives si nécessaire.
+
+**Que faire si je rencontre des délais d’expiration de connexion ?**  
+Augmentez les paramètres de délai d'attente dans votre `ImapClient` configuration ou vérifier la stabilité du réseau.
+
+**Aspose.Email peut-il gérer les e-mails cryptés pour suppression ?**  
+Oui, mais assurez-vous que votre client prend en charge les protocoles de cryptage utilisés par votre serveur IMAP.
 
 ## Ressources
 

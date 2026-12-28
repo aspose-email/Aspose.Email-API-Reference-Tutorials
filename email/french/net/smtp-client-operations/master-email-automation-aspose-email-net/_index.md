@@ -119,20 +119,21 @@ En suivant ce guide, vous avez appris à vous connecter à EWS et à développer
 Prêt à améliorer vos compétences en intégration ? Implémentez cette solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment résoudre les problèmes de connexion avec EWS à l'aide d'Aspose.Email ?**
-   - Assurez-vous que les informations d’identification et les URI sont exacts et vérifiez la connectivité réseau.
 
-2. **Puis-je également étendre les listes de distribution privées ?**
-   - Oui, utilisez `ExpandDistributionList` pour les listes publiques et privées si vous disposez des autorisations nécessaires.
+**Comment résoudre les problèmes de connexion avec EWS à l'aide d'Aspose.Email ?**  
+Assurez-vous que les informations d’identification et les URI sont exacts et vérifiez la connectivité réseau.
 
-3. **Quelles sont les erreurs courantes lors de l’extension d’une liste ?**
-   - Les problèmes courants incluent des informations d’identification incorrectes ou des autorisations insuffisantes pour accéder à la liste.
+**Puis-je également étendre les listes de distribution privées ?**  
+Oui, utilisez `ExpandDistributionList` pour les listes publiques et privées si vous disposez des autorisations nécessaires.
 
-4. **Comment puis-je optimiser les performances lorsque je traite de grandes listes de distribution ?**
-   - Utilisez des structures de données efficaces, des requêtes par lots et supprimez rapidement les objets pour gérer efficacement les ressources.
+**Quelles sont les erreurs courantes lors de l’extension d’une liste ?**  
+Les problèmes courants incluent des informations d’identification incorrectes ou des autorisations insuffisantes pour accéder à la liste.
 
-5. **Aspose.Email pour .NET est-il compatible avec d’autres serveurs de messagerie en plus d’Exchange ?**
-   - Bien que principalement conçu pour EWS, Aspose.Email prend en charge divers protocoles tels qu'IMAP et POP3 pour une compatibilité plus large.
+**Comment puis-je optimiser les performances lorsque je traite de grandes listes de distribution ?**  
+Utilisez des structures de données efficaces, des requêtes par lots et supprimez rapidement les objets pour gérer efficacement les ressources.
+
+**Aspose.Email pour .NET est-il compatible avec d’autres serveurs de messagerie en plus d’Exchange ?**  
+Bien que principalement conçu pour EWS, Aspose.Email prend en charge divers protocoles tels qu'IMAP et POP3 pour une compatibilité plus large.
 
 ## Ressources
 - [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)

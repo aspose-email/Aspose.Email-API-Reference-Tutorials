@@ -165,20 +165,20 @@ Ready to put this knowledge into action? Try implementing a simple application t
 
 ## FAQ Section
 
-1. **How do I handle attachments when loading EML files?**
-   - Use the `MailMessage.Attachments` property to manage file attachments.
+**How do I handle attachments when loading EML files?**  
+Use the `MailMessage.Attachments` property to manage file attachments.
 
-2. **Can Aspose.Email support other email formats besides EML?**
-   - Yes, it supports various formats including MSG and MHT.
+**Can Aspose.Email support other email formats besides EML?**  
+Yes, it supports various formats including MSG and MHT.
 
-3. **What if my SMTP server requires SSL/TLS?**
-   - Configure your `SmtpClient` with the appropriate security settings using `client.SecurityOptions`.
+**What if my SMTP server requires SSL/TLS?**  
+Configure your `SmtpClient` with the appropriate security settings using `client.SecurityOptions`.
 
-4. **How do I obtain a temporary license for Aspose.Email?**
-   - Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
+**How do I obtain a temporary license for Aspose.Email?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
 
-5. **What are some common errors when sending emails and how can I fix them?**
-   - Common issues include incorrect credentials or server settings. Ensure all configurations match your SMTP provider’s requirements.
+**What are some common errors when sending emails and how can I fix them?**  
+Common issues include incorrect credentials or server settings. Ensure all configurations match your SMTP provider’s requirements.
 
 ## Resources
 

@@ -120,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email .NET ein MAPI-Journal erstellen. Diese funktionsreiche Bibliothek ermöglicht Ihnen die effiziente Verwaltung von E-Mail-Aufgaben durch einfache Integration und Automatisierung. Vertiefen Sie Ihr Wissen durch die Integration mit anderen Systemen oder die Anpassung Ihrer Journaleinträge an Ihre spezifischen Anforderungen.
 
 ## FAQ-Bereich
-1. **Was ist ein MapiJournal?**
-   - Ein MapiJournal-Objekt stellt einen strukturierten Eintrag dar, der in E-Mail-Systemen verwendet wird, ähnlich wie Kalenderereignisse mit zusätzlichen Informationen.
-2. **Wie gehe ich sicher mit Dateipfaden um?**
-   - Überprüfen und bereinigen Sie Eingabepfade immer, um Schwachstellen beim Directory Traversal zu vermeiden.
-3. **Kann ich mehrere Anhänge hinzufügen?**
-   - Ja, iterieren Sie über ein Array von Dateipfaden, um mehrere Dateien an Ihr MapiJournal anzuhängen.
-4. **Was passiert, wenn mein Tagebuch nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass das Ausgabeverzeichnis beschreibbar ist, und überprüfen Sie, ob alle Dateinamen gültig sind.
-5. **Gibt es Beschränkungen hinsichtlich der Anhangsgröße?**
-   - Prüfen Sie in der Dokumentation, ob es spezielle Einschränkungen in Bezug auf E-Mail-Dienstanbieter oder Systemkonfigurationen gibt.
+
+**Was ist ein MapiJournal?**  
+Ein MapiJournal-Objekt stellt einen strukturierten Eintrag dar, der in E-Mail-Systemen verwendet wird, ähnlich wie Kalenderereignisse mit zusätzlichen Informationen.
+
+**Wie gehe ich sicher mit Dateipfaden um?**  
+Überprüfen und bereinigen Sie Eingabepfade immer, um Schwachstellen beim Directory Traversal zu vermeiden.
+
+**Kann ich mehrere Anhänge hinzufügen?**  
+Ja, iterieren Sie über ein Array von Dateipfaden, um mehrere Dateien an Ihr MapiJournal anzuhängen.
+
+**Was passiert, wenn mein Tagebuch nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass das Ausgabeverzeichnis beschreibbar ist, und überprüfen Sie, ob alle Dateinamen gültig sind.
+
+**Gibt es Beschränkungen hinsichtlich der Anhangsgröße?**  
+Prüfen Sie in der Dokumentation, ob es spezielle Einschränkungen in Bezug auf E-Mail-Dienstanbieter oder Systemkonfigurationen gibt.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

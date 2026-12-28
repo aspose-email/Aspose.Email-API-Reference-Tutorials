@@ -187,9 +187,12 @@ Bu öğreticiyi takip ederek, belirli senaryoları ele almak için özel istisna
 Bir sonraki adımı atmaya hazır mısınız? Bu stratejileri projelerinize uygulayın ve e-posta yönetiminin sorunsuz bir şekilde gerçekleşmesini deneyimleyin!
 
 ## SSS Bölümü
-1. **.NET'te özel istisna nedir?**
-   - Belirli senaryolara göre uyarlanmış, kullanıcı tanımlı bir hata işleme mekanizması.
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
-3. **Aspose.Email'i .NET Framework'ün eski sürümleriyle kullanabilir miyim?**
-   - Evet, ancak kütüphanenin belgelerini kontrol ederek uyumluluğundan emin olun.
+
+**.NET'te özel istisna nedir?**  
+Belirli senaryolara göre uyarlanmış, kullanıcı tanımlı bir hata işleme mekanizması.
+
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
+
+**Aspose.Email'i .NET Framework'ün eski sürümleriyle kullanabilir miyim?**  
+Evet, ancak kütüphanenin belgelerini kontrol ederek uyumluluğundan emin olun.

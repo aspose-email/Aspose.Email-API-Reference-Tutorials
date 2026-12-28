@@ -183,9 +183,12 @@ Aspose.Email for .NET 功能多元。以下是一些實際用例：
 準備好實現這些概念了嗎？來試試一下，看看 Aspose.Email 如何增強您的應用程式！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 提供與 EWS、IMAP、SMTP 等電子郵件協定互動的功能的庫。
-2. **如何有效率地處理大量電子郵件？**
-   - 利用批次和非同步操作。
-3. **我可以連線到不同版本的 Exchange Server 嗎？**
-   - 是的，Aspose.Email 透過 EWS 支援各種 Exchange 伺服器版本。
+
+**什麼是 Aspose.Email for .NET？**  
+提供與 EWS、IMAP、SMTP 等電子郵件協定互動的功能的庫。
+
+**如何有效率地處理大量電子郵件？**  
+利用批次和非同步操作。
+
+**我可以連線到不同版本的 Exchange Server 嗎？**  
+是的，Aspose.Email 透過 EWS 支援各種 Exchange 伺服器版本。

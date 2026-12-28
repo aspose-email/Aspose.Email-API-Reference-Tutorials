@@ -149,11 +149,21 @@ Dans ce tutoriel, vous avez appris à implémenter la fonctionnalité d'envoi d'
 Les prochaines étapes pourraient inclure l'exploration de fonctionnalités supplémentaires d'Aspose.Email ou l'intégration de ces fonctionnalités de messagerie dans des applications plus vastes. Nous vous encourageons à expérimenter et à approfondir ce que vous avez appris ici.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un certificat détaché ?** Une signature de certificat détachée garantit l’authenticité sans intégrer la signature numérique dans le contenu de l’e-mail.
-2. **Comment gérer les exceptions lors de l'envoi d'e-mails ?** Utilisez les blocs try-catch pour capturer et enregistrer toutes les erreurs pendant l'opération SMTP.
-3. **Puis-je utiliser Aspose.Email avec d'autres langages de programmation ?** Oui, Aspose.Email est disponible pour plusieurs plates-formes, notamment Java et C++.
-4. **Quels sont les problèmes courants lors de la configuration des paramètres SMTP ?** Des informations d’identification ou des configurations de port incorrectes entraînent souvent des échecs de connexion.
-5. **Comment obtenir une licence temporaire pour Aspose.Email ?** Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et demandez une licence temporaire gratuite.
+
+**Qu'est-ce qu'un certificat détaché ?**  
+Une signature de certificat détachée garantit l’authenticité sans intégrer la signature numérique dans le contenu de l’e-mail.
+
+**Comment gérer les exceptions lors de l'envoi d'e-mails ?**  
+Utilisez les blocs try-catch pour capturer et enregistrer toutes les erreurs pendant l'opération SMTP.
+
+**Puis-je utiliser Aspose.Email avec d'autres langages de programmation ?**  
+Oui, Aspose.Email est disponible pour plusieurs plates-formes, notamment Java et C++.
+
+**Quels sont les problèmes courants lors de la configuration des paramètres SMTP ?**  
+Des informations d’identification ou des configurations de port incorrectes entraînent souvent des échecs de connexion.
+
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et demandez une licence temporaire gratuite.
 
 ## Ressources
 - **Documentation:** https://reference.aspose.com/email/net/

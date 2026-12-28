@@ -132,20 +132,20 @@ Gotowy, aby to wprowadzić w życie? Zacznij od wypróbowania prostej implementa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Kompleksowa biblioteka do zarządzania operacjami związanymi z pocztą e-mail, w tym jej walidacją, w aplikacjach .NET.
+**Czym jest Aspose.Email dla .NET?**  
+Kompleksowa biblioteka do zarządzania operacjami związanymi z pocztą e-mail, w tym jej walidacją, w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji przed zakupem lub nabyciem tymczasowej licencji.
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji przed zakupem lub nabyciem tymczasowej licencji.
 
-3. **Jak postępować z nieprawidłowymi adresami e-mail?**
-   - Użyj `ValidationResult` obiekt, aby uzyskać szczegółowe komunikaty o błędach i odpowiednio zająć się problemem.
+**Jak postępować z nieprawidłowymi adresami e-mail?**  
+Użyj `ValidationResult` obiekt, aby uzyskać szczegółowe komunikaty o błędach i odpowiednio zająć się problemem.
 
-4. **Czy wyszukiwanie DNS jest konieczne podczas walidacji?**
-   - Aby zapewnić dokładną walidację, można wykonać opcjonalne wyszukiwanie DNS w celu sprawdzenia istnienia domeny.
+**Czy wyszukiwanie DNS jest konieczne podczas walidacji?**  
+Aby zapewnić dokładną walidację, można wykonać opcjonalne wyszukiwanie DNS w celu sprawdzenia istnienia domeny.
 
-5. **Jakie są najczęstsze pułapki w walidacji adresów e-mail?**
-   - Typowymi przeoczeniami są ignorowanie domen zinternacjonalizowanych lub niesprawdzanie jednorazowych adresów e-mail.
+**Jakie są najczęstsze pułapki w walidacji adresów e-mail?**  
+Typowymi przeoczeniami są ignorowanie domen zinternacjonalizowanych lub niesprawdzanie jednorazowych adresów e-mail.
 
 ## Zasoby
 

@@ -250,8 +250,6 @@ A: Bao quanh mã của bạn bằng khối try‑catch, ghi lại stack trace c�
 **Q: Những thực hành bảo mật tốt nhất tôi nên tuân theo là gì?**  
 A: Xác thực tất cả địa chỉ email, làm sạch đường dẫn tệp, và không bao giờ nhúng dữ liệu do người dùng cung cấp trực tiếp vào nội dung email mà không escape.
 
-## FAQ (Bổ sung)
-
 **Q: Tôi có thể sử dụng cách này mà không có máy chủ SMTP không?**  
 A: Có—Aspose.Email cho phép bạn tạo và lưu các tin nhắn (ví dụ: MSG, EML) mà không cần gửi qua SMTP.
 

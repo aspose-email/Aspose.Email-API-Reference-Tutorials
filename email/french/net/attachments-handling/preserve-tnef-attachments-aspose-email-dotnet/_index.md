@@ -119,16 +119,21 @@ La préservation des pièces jointes TNEF dans les e-mails est essentielle pour 
 Explorez les fonctionnalités supplémentaires offertes par Aspose.Email pour .NET et envisagez de les intégrer à vos projets pour améliorer encore les fonctionnalités.
 
 ## Section FAQ
-1. **Qu'est-ce que le TNEF ?**
-   - TNEF signifie Transport Neutral Encapsulation Format, utilisé principalement dans les e-mails Outlook pour encapsuler les pièces jointes.
-2. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme décrit précédemment.
-3. **Puis-je utiliser un essai gratuit d'Aspose.Email ?**
-   - Oui, téléchargez et testez un essai gratuit depuis le site Web d'Aspose.
-4. **Que dois-je faire si des pièces jointes sont toujours manquantes après avoir défini PreserveTnefAttachments sur true ?**
-   - Vérifiez vos chemins de répertoire et assurez-vous que toutes les configurations sont correctement appliquées.
-5. **Existe-t-il des alternatives à l’utilisation d’Aspose.Email pour conserver les pièces jointes TNEF ?**
-   - Alors que d’autres bibliothèques peuvent offrir des fonctionnalités similaires, Aspose.Email fournit une solution complète avec un support et une documentation robustes.
+
+**Qu'est-ce que le TNEF ?**  
+TNEF signifie Transport Neutral Encapsulation Format, utilisé principalement dans les e-mails Outlook pour encapsuler les pièces jointes.
+
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme décrit précédemment.
+
+**Puis-je utiliser un essai gratuit d'Aspose.Email ?**  
+Oui, téléchargez et testez un essai gratuit depuis le site Web d'Aspose.
+
+**Que dois-je faire si des pièces jointes sont toujours manquantes après avoir défini PreserveTnefAttachments sur true ?**  
+Vérifiez vos chemins de répertoire et assurez-vous que toutes les configurations sont correctement appliquées.
+
+**Existe-t-il des alternatives à l’utilisation d’Aspose.Email pour conserver les pièces jointes TNEF ?**  
+Alors que d’autres bibliothèques peuvent offrir des fonctionnalités similaires, Aspose.Email fournit une solution complète avec un support et une documentation robustes.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

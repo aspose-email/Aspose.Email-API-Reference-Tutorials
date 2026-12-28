@@ -173,16 +173,21 @@ Most már megtanultad, hogyan használhatod az Aspose.Email for Java programot M
 Érdemes lehet megfontolni az Aspose.Email egyéb funkcióit is, például a naptári események kezelését vagy az Outlook szolgáltatásokkal való integrációt.
 
 ## GYIK szekció
-1. **Hogyan oldjam meg a csatolmányokkal kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a fájlok a megadott helyeken léteznek.
-2. **Mi van, ha a PST fájlom nagy?**
-   - A jobb teljesítmény érdekében érdemes lehet a bejegyzéseket több PST-re osztani.
-3. **Használhatom ezt más e-mail formátumokkal?**
-   - Igen, az Aspose.Email különféle formátumokat támogat; a részletekért tekintse meg a dokumentációt.
-4. **Van korlátozás a csatolmányok számára?**
-   - A gyakorlati korlát a rendszer memóriakapacitásától és a fájlméretektől függ.
-5. **Hogyan kezeljem a kivételeket az Aspose.Emailben?**
-   - A try-catch blokkok segítségével kezelheti a lehetséges IOException-öket vagy más kivételeket.
+
+**Hogyan oldjam meg a csatolmányokkal kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a fájlok a megadott helyeken léteznek.
+
+**Mi van, ha a PST fájlom nagy?**  
+A jobb teljesítmény érdekében érdemes lehet a bejegyzéseket több PST-re osztani.
+
+**Használhatom ezt más e-mail formátumokkal?**  
+Igen, az Aspose.Email különféle formátumokat támogat; a részletekért tekintse meg a dokumentációt.
+
+**Van korlátozás a csatolmányok számára?**  
+A gyakorlati korlát a rendszer memóriakapacitásától és a fájlméretektől függ.
+
+**Hogyan kezeljem a kivételeket az Aspose.Emailben?**  
+A try-catch blokkok segítségével kezelheti a lehetséges IOException-öket vagy más kivételeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email Java API](https://reference.aspose.com/email/java/)

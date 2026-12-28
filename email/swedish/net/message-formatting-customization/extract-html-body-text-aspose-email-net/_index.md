@@ -124,16 +124,20 @@ Redo att ta ditt projekt vidare? Utforska fler funktioner i [Aspose.Email-dokume
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Email .NET till?**
-   - Det är ett bibliotek för att hantera e-postfiler och meddelanden programmatiskt, inklusive att läsa, skriva och ändra.
-2. **Hur inkluderar jag webbadresser i extraherad text?**
-   - Sätt parametern till true vid anrop `GetHtmlBodyText`.
-3. **Kan jag extrahera vanlig text från flera e-postmeddelanden samtidigt?**
-   - Ja, bearbeta varje e-postfil individuellt eller använd parallella bearbetningstekniker för effektivitet.
-4. **Vad händer om mitt körkort är ogiltigt?**
-   - Du kommer att vara begränsad till testfunktioner tills en giltig licens har ansökts.
-5. **Var kan jag hitta fler exempel på användning av Aspose.Email?**
-   - Besök [Aspose.Email GitHub-arkivet](https://github.com/aspose-email/Aspose.Email-for-.NET) för kodexempel och handledningar.
+**Vad används Aspose.Email .NET till?**  
+Det är ett bibliotek för att hantera e-postfiler och meddelanden programmatiskt, inklusive att läsa, skriva och ändra.
+
+**Hur inkluderar jag webbadresser i extraherad text?**  
+Sätt parametern till true vid anrop `GetHtmlBodyText`.
+
+**Kan jag extrahera vanlig text från flera e-postmeddelanden samtidigt?**  
+Ja, bearbeta varje e-postfil individuellt eller använd parallella bearbetningstekniker för effektivitet.
+
+**Vad händer om mitt körkort är ogiltigt?**  
+Du kommer att vara begränsad till testfunktioner tills en giltig licens har ansökts.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Email?**  
+Besök [Aspose.Email GitHub-arkivet](https://github.com/aspose-email/Aspose.Email-for-.NET) för kodexempel och handledningar.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

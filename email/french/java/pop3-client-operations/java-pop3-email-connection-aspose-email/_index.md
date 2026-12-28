@@ -138,20 +138,20 @@ Prêt à améliorer vos compétences ? Essayez d'appliquer ces techniques à vo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Il s'agit d'une bibliothèque offrant des fonctionnalités complètes de manipulation des e-mails, y compris la prise en charge POP3.
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Il s'agit d'une bibliothèque offrant des fonctionnalités complètes de manipulation des e-mails, y compris la prise en charge POP3.
 
-2. **Comment gérer les erreurs lors de la connexion à un serveur POP3 ?**
-   - Implémentez la gestion des erreurs à l’aide de blocs try-catch et vérifiez les exceptions spécifiques liées aux problèmes de réseau ou aux échecs d’authentification.
+**Comment gérer les erreurs lors de la connexion à un serveur POP3 ?**  
+Implémentez la gestion des erreurs à l’aide de blocs try-catch et vérifiez les exceptions spécifiques liées aux problèmes de réseau ou aux échecs d’authentification.
 
-3. **Aspose.Email peut-il également fonctionner avec les serveurs IMAP ?**
-   - Oui, Aspose.Email prend en charge plusieurs protocoles, notamment IMAP, SMTP et Exchange Web Services (EWS).
+**Aspose.Email peut-il également fonctionner avec les serveurs IMAP ?**  
+Oui, Aspose.Email prend en charge plusieurs protocoles, notamment IMAP, SMTP et Exchange Web Services (EWS).
 
-4. **Quelles sont les options de licence pour Aspose.Email ?**
-   - Les options incluent un essai gratuit, des licences temporaires pour des tests prolongés et des licences d'achat complètes pour une utilisation en production.
+**Quelles sont les options de licence pour Aspose.Email ?**  
+Les options incluent un essai gratuit, des licences temporaires pour des tests prolongés et des licences d'achat complètes pour une utilisation en production.
 
-5. **Comment puis-je optimiser les performances de récupération des e-mails avec Aspose.Email ?**
-   - Utilisez le regroupement de connexions, limitez la taille des messages récupérés et gérez efficacement les ressources pour améliorer les performances.
+**Comment puis-je optimiser les performances de récupération des e-mails avec Aspose.Email ?**  
+Utilisez le regroupement de connexions, limitez la taille des messages récupérés et gérez efficacement les ressources pour améliorer les performances.
 
 ## Ressources
 

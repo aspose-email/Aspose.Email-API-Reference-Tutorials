@@ -150,20 +150,20 @@ Pronto para implementar esta solução no seu projeto? Comece a experimentar o A
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email for .NET?**  
-   É uma biblioteca poderosa para gerenciar e-mails, incluindo leitura, escrita e envio em vários formatos.
+**Para que é usado o Aspose.Email for .NET?**  
+É uma biblioteca poderosa para gerenciar e-mails, incluindo leitura, escrita e envio em vários formatos.
 
-2. **Posso enviar e-mails em HTML usando o Aspose.Email?**  
-   Sim, você pode criar e enviar e-mails em formato HTML configurando o `IsBodyHtml` propriedade para true.
+**Posso enviar e-mails em HTML usando o Aspose.Email?**  
+Sim, você pode criar e enviar e-mails em formato HTML configurando o `IsBodyHtml` propriedade para true.
 
-3. **Como lidar com erros de autenticação SMTP?**  
-   Certifique-se de que suas credenciais estejam corretas e que seu servidor permita conexões do seu endereço IP.
+**Como lidar com erros de autenticação SMTP?**  
+Certifique-se de que suas credenciais estejam corretas e que seu servidor permita conexões do seu endereço IP.
 
-4. **O Aspose.Email suporta anexos em arquivos EML?**  
-   Sim, você pode carregar e enviar e-mails com anexos usando o `MailMessage` aula.
+**O Aspose.Email suporta anexos em arquivos EML?**  
+Sim, você pode carregar e enviar e-mails com anexos usando o `MailMessage` aula.
 
-5. **Posso usar esta biblioteca para processamento de e-mails em lote?**  
-   Com certeza! Você pode otimizar o desempenho enviando vários e-mails em sequência e, ao mesmo tempo, gerenciando recursos com eficiência.
+**Posso usar esta biblioteca para processamento de e-mails em lote?**  
+Com certeza! Você pode otimizar o desempenho enviando vários e-mails em sequência e, ao mesmo tempo, gerenciando recursos com eficiência.
 
 ## Recursos
 

@@ -144,16 +144,21 @@ Utforska andra funktioner i Aspose.Email för att ytterligare förbättra dina e
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora bilagor med Aspose.Email?**
-   - Överväg att använda streaming-API:er och komprimera filer innan du bifogar.
-2. **Kan Aspose.Email hantera olika filformat?**
-   - Ja, den stöder ett brett utbud av MIME-typer för olika filformat.
-3. **Vilka är vanliga SMTP-fel med Aspose.Email?**
-   - Vanliga problem inkluderar autentiseringsfel och felaktiga serverkonfigurationer.
-4. **Finns det en gräns för hur många bilagor jag kan lägga till?**
-   - Gränsen beror på din e-postleverantör, men det är generellt lämpligt att hålla den under 20.
-5. **Hur felsöker jag fel med bilagor?**
-   - Kontrollera att filsökvägarna är korrekta, kontrollera att behörigheterna är tillräckliga och verifiera SMTP-inställningarna.
+
+**Hur hanterar jag stora bilagor med Aspose.Email?**  
+Överväg att använda streaming-API:er och komprimera filer innan du bifogar.
+
+**Kan Aspose.Email hantera olika filformat?**  
+Ja, den stöder ett brett utbud av MIME-typer för olika filformat.
+
+**Vilka är vanliga SMTP-fel med Aspose.Email?**  
+Vanliga problem inkluderar autentiseringsfel och felaktiga serverkonfigurationer.
+
+**Finns det en gräns för hur många bilagor jag kan lägga till?**  
+Gränsen beror på din e-postleverantör, men det är generellt lämpligt att hålla den under 20.
+
+**Hur felsöker jag fel med bilagor?**  
+Kontrollera att filsökvägarna är korrekta, kontrollera att behörigheterna är tillräckliga och verifiera SMTP-inställningarna.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

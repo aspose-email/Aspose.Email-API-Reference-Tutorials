@@ -115,16 +115,21 @@ Khi xử lý dữ liệu email bằng Aspose.Email cho .NET, hãy cân nhắc nh
 Sẵn sàng triển khai điều này trong các dự án của bạn? Hãy bắt đầu bằng cách thử nghiệm với một tệp mẫu và khám phá các khả năng bổ sung do Aspose.Email cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **MAPI là gì?**  
-   MAPI (Giao diện lập trình ứng dụng nhắn tin) là một giao thức được sử dụng để xử lý email, đặc biệt là trong Microsoft Outlook.
-2. **Tôi phải xử lý các giá trị trạng thái người nhận khác nhau như thế nào?**  
-   Kiểm tra `RecipientTrackStatus` thuộc tính so với các enum đã xác định để xác định xem chúng có chấp nhận, từ chối hay không phản hồi.
-3. **Có thể tích hợp nó với các nền tảng khác không?**  
-   Có, Aspose.Email có thể tích hợp với nhiều hệ thống khác nhau, bao gồm CRM và các công cụ quản lý dự án.
-4. **Thực hành tốt nhất để quản lý bộ nhớ trong .NET khi sử dụng Aspose.Email là gì?**  
-   Xử lý các đối tượng đúng cách và xử lý các trường hợp ngoại lệ để đảm bảo sử dụng tài nguyên hiệu quả.
-5. **Làm thế nào để khắc phục sự cố đường dẫn tệp?**  
-   Xác minh rằng thư mục được chỉ định tồn tại và ứng dụng của bạn có quyền đọc/ghi.
+
+**MAPI là gì?**  
+MAPI (Giao diện lập trình ứng dụng nhắn tin) là một giao thức được sử dụng để xử lý email, đặc biệt là trong Microsoft Outlook.
+
+**Tôi phải xử lý các giá trị trạng thái người nhận khác nhau như thế nào?**  
+Kiểm tra `RecipientTrackStatus` thuộc tính so với các enum đã xác định để xác định xem chúng có chấp nhận, từ chối hay không phản hồi.
+
+**Có thể tích hợp nó với các nền tảng khác không?**  
+Có, Aspose.Email có thể tích hợp với nhiều hệ thống khác nhau, bao gồm CRM và các công cụ quản lý dự án.
+
+**Thực hành tốt nhất để quản lý bộ nhớ trong .NET khi sử dụng Aspose.Email là gì?**  
+Xử lý các đối tượng đúng cách và xử lý các trường hợp ngoại lệ để đảm bảo sử dụng tài nguyên hiệu quả.
+
+**Làm thế nào để khắc phục sự cố đường dẫn tệp?**  
+Xác minh rằng thư mục được chỉ định tồn tại và ứng dụng của bạn có quyền đọc/ghi.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

@@ -163,11 +163,15 @@ Als u de mogelijkheden van Aspose.Email verder wilt verkennen, kunt u de uitgebr
 Klaar om het uit te proberen? Implementeer deze technieken in uw volgende project en stroomlijn uw e-mailbeheerprocessen!
 
 ## FAQ-sectie
-1. **Wat is IMAP en hoe verschilt het van POP3?**
-   - Met IMAP (Internet Message Access Protocol) hebt u rechtstreeks toegang tot uw e-mail op de server en kunnen meerdere apparaten toegang krijgen tot hetzelfde account. POP3 (Post Office Protocol 3) daarentegen downloadt berichten voor lokale opslag en verwijdert ze doorgaans van de server.
-2. **Hoe kan ik e-mails filteren op afzender met Aspose.Email?**
-   - Gebruik maken `builder.From.Contains("sender@example.com")` in jouw `ImapQueryBuilder` om e-mails te filteren die van een specifiek adres zijn verzonden.
-3. **Wat moet ik doen als mijn IMAP-verbinding herhaaldelijk mislukt?**
-   - Controleer de netwerkconnectiviteit, controleer de servergegevens en -inloggegevens en zorg ervoor dat er geen firewallbeperkingen de poort blokkeren (meestal 143 voor IMAP).
-4. **Kan Aspose.Email grote hoeveelheden e-mails efficiënt verwerken?**
-   - Ja, door gebruik te maken van efficiënte queryopbouw- en resourcebeheertechnieken.
+
+**Wat is IMAP en hoe verschilt het van POP3?**  
+Met IMAP (Internet Message Access Protocol) hebt u rechtstreeks toegang tot uw e-mail op de server en kunnen meerdere apparaten toegang krijgen tot hetzelfde account. POP3 (Post Office Protocol 3) daarentegen downloadt berichten voor lokale opslag en verwijdert ze doorgaans van de server.
+
+**Hoe kan ik e-mails filteren op afzender met Aspose.Email?**  
+Gebruik maken `builder.From.Contains("sender@example.com")` in jouw `ImapQueryBuilder` om e-mails te filteren die van een specifiek adres zijn verzonden.
+
+**Wat moet ik doen als mijn IMAP-verbinding herhaaldelijk mislukt?**  
+Controleer de netwerkconnectiviteit, controleer de servergegevens en -inloggegevens en zorg ervoor dat er geen firewallbeperkingen de poort blokkeren (meestal 143 voor IMAP).
+
+**Kan Aspose.Email grote hoeveelheden e-mails efficiënt verwerken?**  
+Ja, door gebruik te maken van efficiënte queryopbouw- en resourcebeheertechnieken.

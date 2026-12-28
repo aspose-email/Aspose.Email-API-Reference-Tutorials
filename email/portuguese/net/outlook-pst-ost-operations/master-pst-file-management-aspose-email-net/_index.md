@@ -141,20 +141,20 @@ Agora, você já deve ter uma sólida compreensão de como gerenciar arquivos PS
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo PST?**
-   - Um arquivo de Tabela de Armazenamento Pessoal (PST) armazena e-mails, contatos e eventos de calendário para o Microsoft Outlook.
+**O que é um arquivo PST?**  
+Um arquivo de Tabela de Armazenamento Pessoal (PST) armazena e-mails, contatos e eventos de calendário para o Microsoft Outlook.
 
-2. **O Aspose.Email pode lidar com arquivos PST grandes?**
-   - Sim, ele gerencia arquivos grandes com eficiência e uso de memória otimizado.
+**O Aspose.Email pode lidar com arquivos PST grandes?**  
+Sim, ele gerencia arquivos grandes com eficiência e uso de memória otimizado.
 
-3. **Há suporte para outros formatos de e-mail?**
-   - Com certeza! O Aspose.Email suporta vários formatos, como EML, MSG e muito mais.
+**Há suporte para outros formatos de e-mail?**  
+Com certeza! O Aspose.Email suporta vários formatos, como EML, MSG e muito mais.
 
-4. **Como posso solucionar problemas durante o carregamento do PST?**
-   - Certifique-se de que o caminho do arquivo esteja correto e que seu sistema tenha permissões suficientes para acessar o arquivo.
+**Como posso solucionar problemas durante o carregamento do PST?**  
+Certifique-se de que o caminho do arquivo esteja correto e que seu sistema tenha permissões suficientes para acessar o arquivo.
 
-5. **As atualizações podem ser desfeitas?**
-   - Embora as atualizações sejam normalmente permanentes, manter backups antes de fazer alterações pode ajudar a reverter, se necessário.
+**As atualizações podem ser desfeitas?**  
+Embora as atualizações sejam normalmente permanentes, manter backups antes de fazer alterações pode ajudar a reverter, se necessário.
 
 ## Recursos
 

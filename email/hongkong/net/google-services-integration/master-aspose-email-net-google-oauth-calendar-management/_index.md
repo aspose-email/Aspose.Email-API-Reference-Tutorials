@@ -174,16 +174,21 @@ Appointment fetchedAppointment = client.FetchAppointment(calendarId, insertedApp
 為了進一步探索，考慮深入研究 [Aspose.Email文檔](https://reference.aspose.com/email/net/) 或探索處理附件和電子郵件等進階功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email？**
-   - 一個簡化電子郵件建立、操作和管理的 .NET 程式庫。
-2. **如何取得 Google 的 OAuth 憑證？**
-   - 在 Google Cloud Console 中建立一個專案以取得客戶端 ID 和金鑰。
-3. **我可以使用 Aspose.Email 管理多個行事曆嗎？**
-   - 是的，您可以為每個使用者建立、取得和更新多個日曆。
-4. **使用 Aspose.Email 進行 OAuth 時常見問題有哪些？**
-   - 確保憑證正確；令牌必須定期刷新。
-5. **如何使用 Aspose.Email 處理電子郵件附件？**
-   - 使用庫的附件處理方法來有效地新增或檢索附件。
+
+**什麼是 Aspose.Email？**  
+一個簡化電子郵件建立、操作和管理的 .NET 程式庫。
+
+**如何取得 Google 的 OAuth 憑證？**  
+在 Google Cloud Console 中建立一個專案以取得客戶端 ID 和金鑰。
+
+**我可以使用 Aspose.Email 管理多個行事曆嗎？**  
+是的，您可以為每個使用者建立、取得和更新多個日曆。
+
+**使用 Aspose.Email 進行 OAuth 時常見問題有哪些？**  
+確保憑證正確；令牌必須定期刷新。
+
+**如何使用 Aspose.Email 處理電子郵件附件？**  
+使用庫的附件處理方法來有效地新增或檢索附件。
 
 ## 資源
 - **文件:** [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)

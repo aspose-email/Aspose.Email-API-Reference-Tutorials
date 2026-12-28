@@ -164,20 +164,20 @@ Vous maîtrisez désormais parfaitement l'utilisation d'Aspose.Email pour .NET p
 
 ## Section FAQ
 
-1. **Comment résoudre les problèmes de formatage des e-mails en HTML ?**
-   - Assurez-vous que votre code HTML est bien formé et testez-le sur différents clients de messagerie pour vérifier la compatibilité.
+**Comment résoudre les problèmes de formatage des e-mails en HTML ?**  
+Assurez-vous que votre code HTML est bien formé et testez-le sur différents clients de messagerie pour vérifier la compatibilité.
 
-2. **Puis-je convertir des e-mails à partir de formats autres qu'EML à l'aide d'Aspose.Email ?**
-   - Oui, Aspose.Email prend en charge divers formats tels que MSG, MHTML, etc.
+**Puis-je convertir des e-mails à partir de formats autres qu'EML à l'aide d'Aspose.Email ?**  
+Oui, Aspose.Email prend en charge divers formats tels que MSG, MHTML, etc.
 
-3. **Quels sont les coûts de licence pour Aspose.Email ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour vérifier les prix et les options actuels.
+**Quels sont les coûts de licence pour Aspose.Email ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour vérifier les prix et les options actuels.
 
-4. **Est-il possible d'utiliser Aspose.Email dans une application Web ?**
-   - Absolument ! Il s'intègre parfaitement aux applications de bureau et web.
+**Est-il possible d'utiliser Aspose.Email dans une application Web ?**  
+Absolument ! Il s'intègre parfaitement aux applications de bureau et web.
 
-5. **Comment gérer les pièces jointes volumineuses des e-mails avec Aspose.Email ?**
-   - Utilisez les capacités de streaming pour gérer efficacement la mémoire lors du traitement de fichiers volumineux.
+**Comment gérer les pièces jointes volumineuses des e-mails avec Aspose.Email ?**  
+Utilisez les capacités de streaming pour gérer efficacement la mémoire lors du traitement de fichiers volumineux.
 
 ## Ressources
 

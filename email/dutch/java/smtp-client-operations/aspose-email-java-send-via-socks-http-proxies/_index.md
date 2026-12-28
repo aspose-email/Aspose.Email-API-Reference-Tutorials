@@ -155,20 +155,20 @@ Overweeg om de andere functies van Aspose.Email te verkennen of integreer het me
 
 ## FAQ-sectie
 
-1. **Wat is een SOCKS-proxy?**
-   - Een SOCKS-proxy is een type netwerkproxy dat verkeer routeert op de transportlaag en verschillende protocollen ondersteunt, zoals HTTP en FTP.
+**Wat is een SOCKS-proxy?**  
+Een SOCKS-proxy is een type netwerkproxy dat verkeer routeert op de transportlaag en verschillende protocollen ondersteunt, zoals HTTP en FTP.
 
-2. **Hoe krijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek [deze link](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
+**Hoe krijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek [deze link](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
 
-3. **Kunnen proxyservers de bezorgtijd van e-mail beïnvloeden?**
-   - Ja, het gebruik van een proxy kan latentie veroorzaken vanwege de extra routeringsstap.
+**Kunnen proxyservers de bezorgtijd van e-mail beïnvloeden?**  
+Ja, het gebruik van een proxy kan latentie veroorzaken vanwege de extra routeringsstap.
 
-4. **Is SOCKS5 beter dan HTTP voor het verzenden van e-mails?**
-   - Het hangt af van uw gebruiksscenario. SOCKS5 ondersteunt meer protocollen en authenticatiemethoden dan HTTP.
+**Is SOCKS5 beter dan HTTP voor het verzenden van e-mails?**  
+Het hangt af van uw gebruiksscenario. SOCKS5 ondersteunt meer protocollen en authenticatiemethoden dan HTTP.
 
-5. **Hoe los ik verbindingsproblemen met proxyservers op?**
-   - Zorg dat de proxy-instellingen correct zijn, controleer de netwerkconnectiviteit en controleer de logboeken op fouten.
+**Hoe los ik verbindingsproblemen met proxyservers op?**  
+Zorg dat de proxy-instellingen correct zijn, controleer de netwerkconnectiviteit en controleer de logboeken op fouten.
 
 ## Bronnen
 

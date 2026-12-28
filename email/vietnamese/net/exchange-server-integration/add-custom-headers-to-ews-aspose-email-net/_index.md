@@ -151,20 +151,20 @@ Sẵn sàng áp dụng giải pháp này vào thực tế chưa? Hãy thử tri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Điều kiện tiên quyết để sử dụng Aspose.Email cho .NET là gì?**
-   - Kiến thức cơ bản về C# và quen thuộc với Exchange Web Services (EWS).
+**Điều kiện tiên quyết để sử dụng Aspose.Email cho .NET là gì?**  
+Kiến thức cơ bản về C# và quen thuộc với Exchange Web Services (EWS).
 
-2. **Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**
-   - Sử dụng NuGet, .NET CLI hoặc Package Manager Console như đã trình bày ở trên.
+**Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**  
+Sử dụng NuGet, .NET CLI hoặc Package Manager Console như đã trình bày ở trên.
 
-3. **Tôi có thể thêm nhiều tiêu đề tùy chỉnh vào một yêu cầu không?**
-   - Có, chỉ cần thêm từng tiêu đề vào bộ sưu tập của bạn trước khi gửi yêu cầu.
+**Tôi có thể thêm nhiều tiêu đề tùy chỉnh vào một yêu cầu không?**  
+Có, chỉ cần thêm từng tiêu đề vào bộ sưu tập của bạn trước khi gửi yêu cầu.
 
-4. **Tôi phải làm gì nếu gặp phải vấn đề xác thực?**
-   - Xác minh thông tin đăng nhập của bạn là chính xác và có quyền phù hợp để truy cập máy chủ EWS.
+**Tôi phải làm gì nếu gặp phải vấn đề xác thực?**  
+Xác minh thông tin đăng nhập của bạn là chính xác và có quyền phù hợp để truy cập máy chủ EWS.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**
-   - Sử dụng các phương pháp không đồng bộ, quản lý bộ nhớ hiệu quả và hạn chế các yêu cầu không cần thiết.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**  
+Sử dụng các phương pháp không đồng bộ, quản lý bộ nhớ hiệu quả và hạn chế các yêu cầu không cần thiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

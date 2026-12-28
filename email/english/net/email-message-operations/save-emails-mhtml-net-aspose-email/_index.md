@@ -144,20 +144,20 @@ You've learned how to load and save email messages as MHT files using Aspose.Ema
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - A comprehensive library to handle emails, calendar items, and Outlook data files in .NET applications.
+**What is Aspose.Email for .NET?**  
+A comprehensive library to handle emails, calendar items, and Outlook data files in .NET applications.
 
-2. **How do I save an email as a PDF using Aspose.Email?**
-   - Use the `SaveOptions.SaveFormat.Pdf` option with the `MailMessage.Save()` method.
+**How do I save an email as a PDF using Aspose.Email?**  
+Use the `SaveOptions.SaveFormat.Pdf` option with the `MailMessage.Save()` method.
 
-3. **Can I customize which parts of the email are saved?**
-   - Yes, through detailed configuration in `MhtSaveOptions`.
+**Can I customize which parts of the email are saved?**  
+Yes, through detailed configuration in `MhtSaveOptions`.
 
-4. **What types of emails can be loaded with Aspose.Email?**
-   - It supports various formats including `.msg`, `.eml`, and more.
+**What types of emails can be loaded with Aspose.Email?**  
+It supports various formats including `.msg`, `.eml`, and more.
 
-5. **Is there a limit to the size of emails I can save?**
-   - Performance may vary based on system resources, but larger emails are generally supported.
+**Is there a limit to the size of emails I can save?**  
+Performance may vary based on system resources, but larger emails are generally supported.
 
 ## Resources
 

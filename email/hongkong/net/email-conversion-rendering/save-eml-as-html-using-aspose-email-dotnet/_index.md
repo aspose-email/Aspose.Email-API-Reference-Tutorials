@@ -187,5 +187,5 @@ license.SetLicense("Path to your license file");
 
 ## 常見問題部分
 
-**1.什麼是Aspose.Email for .NET？**
-- 它是一個庫，使開發人員能夠在 .NET 應用程式中處理電子郵件格式，提供閱讀、建立和轉換電子郵件等功能。
+**1.什麼是Aspose.Email for .NET？**  
+它是一個庫，使開發人員能夠在 .NET 應用程式中處理電子郵件格式，提供閱讀、建立和轉換電子郵件等功能。

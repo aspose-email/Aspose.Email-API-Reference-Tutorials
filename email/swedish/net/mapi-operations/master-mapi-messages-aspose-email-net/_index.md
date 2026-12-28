@@ -167,16 +167,21 @@ Du har nu utforskat hur man skapar och hanterar MAPI-meddelanden med **Aspose.E-
 Ta nästa steg genom att integrera dessa lösningar i dina projekt eller utforska mer avancerade funktioner som finns i Aspose.Email!
 
 ## FAQ-sektion
-1. **Vad är ett MapiMessage?**
-   - Ett MAPI-meddelande är ett objekt som representerar ett e-postmeddelande, vilket gör det möjligt att ställa in olika egenskaper som flaggor och röstningsalternativ.
-2. **Kan jag använda Aspose.Email utan att köpa en licens omedelbart?**
-   - Ja, börja med en gratis provperiod eller tillfällig licens för att utforska dess funktioner först.
-3. **Hur tar jag bort specifika röstningsknappar från ett meddelande?**
-   - Använda `FollowUpManager.RemoveVotingButton()` metod, som skickar meddelandeobjektet och knapptexten.
-4. **Är det möjligt att skapa utkast till e-postmeddelanden med hjälp av det här biblioteket?**
-   - Ja, genom att slå på `MSGFLAG_UNSENT` flagga på lämpligt sätt.
-5. **Vilka prestandaaspekter finns det när man använder Aspose.Email?**
-   - Effektiv minneshantering är avgörande; kassera objekt som inte längre behövs och överväg asynkrona operationer för bättre applikationsrespons.
+
+**Vad är ett MapiMessage?**  
+Ett MAPI-meddelande är ett objekt som representerar ett e-postmeddelande, vilket gör det möjligt att ställa in olika egenskaper som flaggor och röstningsalternativ.
+
+**Kan jag använda Aspose.Email utan att köpa en licens omedelbart?**  
+Ja, börja med en gratis provperiod eller tillfällig licens för att utforska dess funktioner först.
+
+**Hur tar jag bort specifika röstningsknappar från ett meddelande?**  
+Använda `FollowUpManager.RemoveVotingButton()` metod, som skickar meddelandeobjektet och knapptexten.
+
+**Är det möjligt att skapa utkast till e-postmeddelanden med hjälp av det här biblioteket?**  
+Ja, genom att slå på `MSGFLAG_UNSENT` flagga på lämpligt sätt.
+
+**Vilka prestandaaspekter finns det när man använder Aspose.Email?**  
+Effektiv minneshantering är avgörande; kassera objekt som inte längre behövs och överväg asynkrona operationer för bättre applikationsrespons.
 
 ## Resurser
 - [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

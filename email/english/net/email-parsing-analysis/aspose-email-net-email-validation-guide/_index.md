@@ -137,20 +137,20 @@ Ready to put this into practice? Start by trying out a simple implementation tod
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - A comprehensive library for managing email operations, including validation, within .NET applications.
+**What is Aspose.Email for .NET?**  
+A comprehensive library for managing email operations, including validation, within .NET applications.
 
-2. **Can I use Aspose.Email for free?**
-   - Yes, there's a free trial available to test features before purchase or temporary license acquisition.
+**Can I use Aspose.Email for free?**  
+Yes, there's a free trial available to test features before purchase or temporary license acquisition.
 
-3. **How do I handle invalid email addresses?**
-   - Use the `ValidationResult` object to get detailed error messages and address issues accordingly.
+**How do I handle invalid email addresses?**  
+Use the `ValidationResult` object to get detailed error messages and address issues accordingly.
 
-4. **Is DNS lookup necessary during validation?**
-   - For thorough validation, DNS lookups can be performed as an optional step to verify domain existence.
+**Is DNS lookup necessary during validation?**  
+For thorough validation, DNS lookups can be performed as an optional step to verify domain existence.
 
-5. **What are some common pitfalls in email validation?**
-   - Ignoring internationalized domains or not checking for disposable email addresses are typical oversights.
+**What are some common pitfalls in email validation?**  
+Ignoring internationalized domains or not checking for disposable email addresses are typical oversights.
 
 ## Resources
 

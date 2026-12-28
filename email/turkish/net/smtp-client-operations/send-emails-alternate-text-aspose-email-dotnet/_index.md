@@ -153,20 +153,20 @@ Bu çözümü projenizde uygulamaya hazır mısınız? Bugün deneyin!
 
 ## SSS Bölümü
 
-1. **Aspose.Email için lisans nasıl alabilirim?**
-   - Aspose web sitesi üzerinden satın alabilir, geçici deneme başvurusunda bulunabilir veya ücretsiz geçici lisans talebinde bulunabilirsiniz.
+**Aspose.Email için lisans nasıl alabilirim?**  
+Aspose web sitesi üzerinden satın alabilir, geçici deneme başvurusunda bulunabilir veya ücretsiz geçici lisans talebinde bulunabilirsiniz.
 
-2. **Aspose.Email ile HTML e-posta gönderebilir miyim?**
-   - Evet, bir tane oluşturarak `AlternateView` HTML içerikle birlikte e-posta mesajınıza ekleyin.
+**Aspose.Email ile HTML e-posta gönderebilir miyim?**  
+Evet, bir tane oluşturarak `AlternateView` HTML içerikle birlikte e-posta mesajınıza ekleyin.
 
-3. **SmtpClient'ı yapılandırırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı sunucu bilgileri veya kimlik doğrulama bilgileri sıklıkla bağlantı hatalarına yol açar.
+**SmtpClient'ı yapılandırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı sunucu bilgileri veya kimlik doğrulama bilgileri sıklıkla bağlantı hatalarına yol açar.
 
-4. **Aspose.Email yüksek hacimli e-posta gönderimi için uygun mudur?**
-   - Evet, doğru yapılandırma ve optimizasyonlarla büyük hacimleri verimli bir şekilde yönetebilir.
+**Aspose.Email yüksek hacimli e-posta gönderimi için uygun mudur?**  
+Evet, doğru yapılandırma ve optimizasyonlarla büyük hacimleri verimli bir şekilde yönetebilir.
 
-5. **Başarısız e-posta gönderimlerini nasıl ayıklayabilirim?**
-   - İstisna günlüklerini kontrol edin ve SMTP ayarlarınızın doğru olduğundan emin olun. Gerektiğinde yapılandırmaları ayarlayın.
+**Başarısız e-posta gönderimlerini nasıl ayıklayabilirim?**  
+İstisna günlüklerini kontrol edin ve SMTP ayarlarınızın doğru olduğundan emin olun. Gerektiğinde yapılandırmaları ayarlayın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

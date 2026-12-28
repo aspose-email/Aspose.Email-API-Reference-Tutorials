@@ -139,16 +139,21 @@ Anda kini telah mempelajari cara mengakses kotak surat lain menggunakan EWS dan 
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini dalam proyek .NET Anda berikutnya dan lihat bagaimana solusi ini dapat meningkatkan kemampuan aplikasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk manajemen email yang mendukung berbagai protokol termasuk EWS.
-2. **Bisakah saya mengakses kotak surat selain kotak surat saya sendiri?**
-   - Ya, dengan menggunakan `EWSClient` dengan kredensial dan izin yang sesuai.
-3. **Bagaimana cara menangani lingkungan yang berbeda dengan jalur file?**
-   - Gunakan placeholder dalam kode Anda untuk direktori agar mudah beralih antar lingkungan.
-4. **Apakah ada batasan dalam mengakses kotak surat pengguna lain?**
-   - Akses bergantung pada konfigurasi server Exchange dan pengaturan izin.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk manajemen email yang mendukung berbagai protokol termasuk EWS.
+
+**Bisakah saya mengakses kotak surat selain kotak surat saya sendiri?**  
+Ya, dengan menggunakan `EWSClient` dengan kredensial dan izin yang sesuai.
+
+**Bagaimana cara menangani lingkungan yang berbeda dengan jalur file?**  
+Gunakan placeholder dalam kode Anda untuk direktori agar mudah beralih antar lingkungan.
+
+**Apakah ada batasan dalam mengakses kotak surat pengguna lain?**  
+Akses bergantung pada konfigurasi server Exchange dan pengaturan izin.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose Email .NET Dokumen](https://reference.aspose.com/email/net/)

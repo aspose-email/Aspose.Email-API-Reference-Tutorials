@@ -144,16 +144,21 @@ Opanowałeś już tworzenie corocznych zadań cyklicznych za pomocą Aspose.Emai
 Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z różnymi strefami czasowymi w przypadku zadań cyklicznych?**
-   - Dostosuj daty rozpoczęcia zadań za pomocą `TimeZone` metody zapewniające ich prawidłowe dopasowanie do poszczególnych regionów.
-2. **Czy mogę utworzyć miesięczne wzorce powtarzania za pomocą Aspose.Email?**
-   - Tak, użyj `MapiCalendarMonthlyRecurrencePattern` dla niestandardowych harmonogramów miesięcznych.
-3. **Jakie pułapki można najczęściej napotkać przy ustalaniu zadań rocznych?**
-   - Nieprawidłowa obsługa stref czasowych i nieprawidłowa konfiguracja dat końcowych lub interwałów.
-4. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Złóż wniosek za pośrednictwem strony internetowej Aspose, aby ocenić jego pełne możliwości bez ograniczeń.
-5. **Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Email dla .NET?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) I [Forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać szczegółowe przewodniki i pomoc społeczności.
+
+**Jak radzić sobie z różnymi strefami czasowymi w przypadku zadań cyklicznych?**  
+Dostosuj daty rozpoczęcia zadań za pomocą `TimeZone` metody zapewniające ich prawidłowe dopasowanie do poszczególnych regionów.
+
+**Czy mogę utworzyć miesięczne wzorce powtarzania za pomocą Aspose.Email?**  
+Tak, użyj `MapiCalendarMonthlyRecurrencePattern` dla niestandardowych harmonogramów miesięcznych.
+
+**Jakie pułapki można najczęściej napotkać przy ustalaniu zadań rocznych?**  
+Nieprawidłowa obsługa stref czasowych i nieprawidłowa konfiguracja dat końcowych lub interwałów.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Złóż wniosek za pośrednictwem strony internetowej Aspose, aby ocenić jego pełne możliwości bez ograniczeń.
+
+**Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Email dla .NET?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) I [Forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać szczegółowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 - **Dokumentacja**:Odkryj w [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

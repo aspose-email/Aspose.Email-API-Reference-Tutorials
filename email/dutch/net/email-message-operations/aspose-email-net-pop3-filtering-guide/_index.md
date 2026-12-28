@@ -102,16 +102,22 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.E-mail:
 U beheerst nu de essentiële vaardigheden om verbinding te maken met een POP3-server en e-mails te filteren met Aspose.Email in .NET. Door deze technieken te implementeren, kunt u uw e-mailbeheerprocessen aanzienlijk verbeteren.
 Om de mogelijkheden van Aspose.Email verder te verkennen, kunt u experimenteren met andere functies, zoals e-mailparsing of integratie met verschillende protocollen zoals IMAP. Aarzel niet om de implementatie in een testomgeving uit te proberen!
 ## FAQ-sectie
-1. **Wat is POP3?**
-   - POP3 (Post Office Protocol 3) is een internetstandaardprotocol dat door lokale e-mailclients wordt gebruikt om e-mails op te halen van een externe server.
-2. **Kan ik Aspose.Email gebruiken voor zowel .NET Framework als .NET Core?**
-   - Ja, Aspose.Email ondersteunt beide platforms, wat flexibiliteit in uw ontwikkelomgeving mogelijk maakt.
-3. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
-4. **Is het mogelijk om e-mails te filteren op afzender?**
-   - Ja, je kunt gebruiken `builder.From.Contains("sender@example.com")` om berichten van specifieke afzenders te filteren.
-5. **Wat zijn de voordelen van het gebruik van Aspose.Email voor e-mailbeheer?**
-   - Aspose.Email biedt robuuste functies zoals serververbinding, e-mailfiltering en parsingmogelijkheden, waardoor u uw e-mailverwerkingstaken efficiënt kunt stroomlijnen.
+
+**Wat is POP3?**  
+POP3 (Post Office Protocol 3) is een internetstandaardprotocol dat door lokale e-mailclients wordt gebruikt om e-mails op te halen van een externe server.
+
+**Kan ik Aspose.Email gebruiken voor zowel .NET Framework als .NET Core?**  
+Ja, Aspose.Email ondersteunt beide platforms, wat flexibiliteit in uw ontwikkelomgeving mogelijk maakt.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+
+**Is het mogelijk om e-mails te filteren op afzender?**  
+Ja, je kunt gebruiken `builder.From.Contains("sender@example.com")` om berichten van specifieke afzenders te filteren.
+
+**Wat zijn de voordelen van het gebruik van Aspose.Email voor e-mailbeheer?**  
+Aspose.Email biedt robuuste functies zoals serververbinding, e-mailfiltering en parsingmogelijkheden, waardoor u uw e-mailverwerkingstaken efficiënt kunt stroomlijnen.
+
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
 - [Download nieuwste versie](https://releases.aspose.com/email/net/)

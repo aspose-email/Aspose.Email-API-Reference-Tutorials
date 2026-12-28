@@ -155,20 +155,20 @@ Je beheerst nu het verzenden van e-mails als TNEF met Aspose.Email voor .NET. De
 
 ## FAQ-sectie
 
-1. **Wat is TNEF?**
-   - TNEF staat voor Transport Neutral Encapsulation Format en wordt door Outlook gebruikt om bijlagen met rijke inhoud te versturen.
-   
-2. **Kan ik Aspose.Email gebruiken met andere .NET-frameworks?**
-   - Ja, zorg voor compatibiliteit met uw specifieke versie van .NET.
+**Wat is TNEF?**  
+TNEF staat voor Transport Neutral Encapsulation Format en wordt door Outlook gebruikt om bijlagen met rijke inhoud te versturen.
 
-3. **Hoe ga ik om met e-mailversleuteling met TNEF?**
-   - Gebruik de `SecurityOptions` eigendom in de `SmtpClient` om beveiligingsinstellingen te configureren.
+**Kan ik Aspose.Email gebruiken met andere .NET-frameworks?**  
+Ja, zorg voor compatibiliteit met uw specifieke versie van .NET.
 
-4. **Wat als mijn SMTP-server TNEF niet ondersteunt?**
-   - Mogelijk moet u een andere server kiezen of de functionaliteit van uw toepassing aanpassen.
+**Hoe ga ik om met e-mailversleuteling met TNEF?**  
+Gebruik de `SecurityOptions` eigendom in de `SmtpClient` om beveiligingsinstellingen te configureren.
 
-5. **Hoe kan ik veelvoorkomende problemen met Aspose.Email voor .NET oplossen?**
-   - Raadpleeg de [Aspose Forum](https://forum.aspose.com/c/email/10) voor communityondersteuning en tips voor probleemoplossing.
+**Wat als mijn SMTP-server TNEF niet ondersteunt?**  
+Mogelijk moet u een andere server kiezen of de functionaliteit van uw toepassing aanpassen.
+
+**Hoe kan ik veelvoorkomende problemen met Aspose.Email voor .NET oplossen?**  
+Raadpleeg de [Aspose Forum](https://forum.aspose.com/c/email/10) voor communityondersteuning en tips voor probleemoplossing.
 
 ## Bronnen
 

@@ -151,11 +151,15 @@ Việc thực hiện các biện pháp tốt nhất này sẽ giúp bạn duy tr
 Trong hướng dẫn này, chúng tôi đã khám phá cách tải, điều hướng và xử lý tệp PST bằng Aspose.Email cho .NET. Bằng cách thành thạo các kỹ thuật này, bạn có thể xử lý dữ liệu Outlook theo chương trình một cách mạnh mẽ, mở ra những khả năng mới cho việc quản lý và xử lý email.
 Để nâng cao chuyên môn của mình, hãy cân nhắc khám phá thêm các tính năng nâng cao của Aspose.Email hoặc tích hợp nó với các công cụ kinh doanh khác.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email là gì?**
-   - Thư viện .NET cung cấp API để quản lý email và tệp PST mà không cần cài đặt Microsoft Outlook.
-2. **Tôi có thể xử lý các tệp PST lớn một cách hiệu quả không?**
-   - Có, bằng cách chỉ tải những phần cần thiết của tệp và quản lý tài nguyên cẩn thận.
-3. **Tôi phải xử lý lỗi như thế nào khi truy cập vào một thư mục không tồn tại trong tệp PST?**
-   - Sử dụng xử lý ngoại lệ để bắt `FolderNotFoundException` và quản lý nó một cách khéo léo trong ứng dụng của bạn.
-4. **Aspose.Email có miễn phí sử dụng không?**
-   - Phần mềm này cung cấp bản dùng thử miễn phí, nhưng bạn phải mua giấy phép nếu muốn sử dụng lâu dài hoặc cho mục đích thương mại.
+
+**Aspose.Email là gì?**  
+Thư viện .NET cung cấp API để quản lý email và tệp PST mà không cần cài đặt Microsoft Outlook.
+
+**Tôi có thể xử lý các tệp PST lớn một cách hiệu quả không?**  
+Có, bằng cách chỉ tải những phần cần thiết của tệp và quản lý tài nguyên cẩn thận.
+
+**Tôi phải xử lý lỗi như thế nào khi truy cập vào một thư mục không tồn tại trong tệp PST?**  
+Sử dụng xử lý ngoại lệ để bắt `FolderNotFoundException` và quản lý nó một cách khéo léo trong ứng dụng của bạn.
+
+**Aspose.Email có miễn phí sử dụng không?**  
+Phần mềm này cung cấp bản dùng thử miễn phí, nhưng bạn phải mua giấy phép nếu muốn sử dụng lâu dài hoặc cho mục đích thương mại.

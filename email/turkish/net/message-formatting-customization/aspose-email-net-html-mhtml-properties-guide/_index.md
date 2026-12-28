@@ -164,20 +164,20 @@ Artık HTML gövdelerini ayarlama, e-postaları MHTML'ye dönüştürme ve özel
 
 ## SSS Bölümü
 
-1. **HTML'deki e-posta biçimlendirme sorunlarını nasıl giderebilirim?**
-   - HTML kodunuzun düzgün biçimlendirildiğinden emin olun ve uyumluluğu doğrulamak için farklı e-posta istemcilerinde test edin.
+**HTML'deki e-posta biçimlendirme sorunlarını nasıl giderebilirim?**  
+HTML kodunuzun düzgün biçimlendirildiğinden emin olun ve uyumluluğu doğrulamak için farklı e-posta istemcilerinde test edin.
 
-2. **Aspose.Email kullanarak EML dışındaki formatlardaki e-postaları dönüştürebilir miyim?**
-   - Evet, Aspose.Email MSG, MHTML vb. gibi çeşitli formatları destekler.
+**Aspose.Email kullanarak EML dışındaki formatlardaki e-postaları dönüştürebilir miyim?**  
+Evet, Aspose.Email MSG, MHTML vb. gibi çeşitli formatları destekler.
 
-3. **Aspose.Email için lisanslama maliyetleri nelerdir?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Güncel fiyatlandırma ve seçenekleri kontrol etmek için.
+**Aspose.Email için lisanslama maliyetleri nelerdir?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Güncel fiyatlandırma ve seçenekleri kontrol etmek için.
 
-4. **Aspose.Email'i bir web uygulamasında kullanmak mümkün müdür?**
-   - Kesinlikle! Hem masaüstü hem de web uygulamalarına sorunsuz bir şekilde entegre edilebilir.
+**Aspose.Email'i bir web uygulamasında kullanmak mümkün müdür?**  
+Kesinlikle! Hem masaüstü hem de web uygulamalarına sorunsuz bir şekilde entegre edilebilir.
 
-5. **Aspose.Email ile büyük e-posta eklerini nasıl işlerim?**
-   - Büyük dosyalarla uğraşırken belleği verimli bir şekilde yönetmek için akış yeteneklerini kullanın.
+**Aspose.Email ile büyük e-posta eklerini nasıl işlerim?**  
+Büyük dosyalarla uğraşırken belleği verimli bir şekilde yönetmek için akış yeteneklerini kullanın.
 
 ## Kaynaklar
 

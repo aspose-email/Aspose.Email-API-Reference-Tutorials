@@ -144,20 +144,20 @@ Cifrar correos electrónicos con Aspose.Email es un proceso sencillo que mejora 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Email para .NET?**
-   - Es una biblioteca integral para administrar operaciones de correo electrónico, incluido el envío, la recepción y el cifrado de correos electrónicos en aplicaciones .NET.
+**¿Para qué se utiliza Aspose.Email para .NET?**  
+Es una biblioteca integral para administrar operaciones de correo electrónico, incluido el envío, la recepción y el cifrado de correos electrónicos en aplicaciones .NET.
 
-2. **¿Puedo utilizar Aspose.Email tanto en Windows como en Linux?**
-   - Sí, Aspose.Email admite el desarrollo multiplataforma con .NET Core.
+**¿Puedo utilizar Aspose.Email tanto en Windows como en Linux?**  
+Sí, Aspose.Email admite el desarrollo multiplataforma con .NET Core.
 
-3. **¿Cómo manejo los errores durante el cifrado?**
-   - Compruebe si hay excepciones relacionadas con la carga de certificados o problemas de formato de mensajes.
+**¿Cómo manejo los errores durante el cifrado?**  
+Compruebe si hay excepciones relacionadas con la carga de certificados o problemas de formato de mensajes.
 
-4. **¿Existe algún costo asociado con el uso de Aspose.Email?**
-   - Hay una prueba gratuita disponible; más allá de eso, es posible que necesite comprar una licencia.
+**¿Existe algún costo asociado con el uso de Aspose.Email?**  
+Hay una prueba gratuita disponible; más allá de eso, es posible que necesite comprar una licencia.
 
-5. **¿Dónde puedo encontrar más información sobre los estándares de cifrado de correo electrónico?**
-   - Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías y especificaciones detalladas.
+**¿Dónde puedo encontrar más información sobre los estándares de cifrado de correo electrónico?**  
+Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías y especificaciones detalladas.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose Email .NET](https://reference.aspose.com/email/net/)

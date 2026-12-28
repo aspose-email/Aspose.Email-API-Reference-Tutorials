@@ -124,16 +124,21 @@ Preserving TNEF attachments in email messages is vital for developers dealing wi
 Explore additional features offered by Aspose.Email for .NET and consider integrating them into your projects to enhance functionality further.
 
 ## FAQ Section
-1. **What is TNEF?**
-   - TNEF stands for Transport Neutral Encapsulation Format, used primarily in Outlook emails to encapsulate attachments.
-2. **How do I install Aspose.Email for .NET?**
-   - Use the .NET CLI, Package Manager Console, or NuGet Package Manager UI as described earlier.
-3. **Can I use a free trial of Aspose.Email?**
-   - Yes, download and test a free trial from the Aspose website.
-4. **What should I do if attachments are still missing after setting PreserveTnefAttachments to true?**
-   - Double-check your directory paths and ensure all configurations are correctly applied.
-5. **Are there alternatives to using Aspose.Email for preserving TNEF attachments?**
-   - While other libraries may offer similar functionality, Aspose.Email provides a comprehensive solution with robust support and documentation.
+
+**What is TNEF?**  
+TNEF stands for Transport Neutral Encapsulation Format, used primarily in Outlook emails to encapsulate attachments.
+
+**How do I install Aspose.Email for .NET?**  
+Use the .NET CLI, Package Manager Console, or NuGet Package Manager UI as described earlier.
+
+**Can I use a free trial of Aspose.Email?**  
+Yes, download and test a free trial from the Aspose website.
+
+**What should I do if attachments are still missing after setting PreserveTnefAttachments to true?**  
+Double-check your directory paths and ensure all configurations are correctly applied.
+
+**Are there alternatives to using Aspose.Email for preserving TNEF attachments?**  
+While other libraries may offer similar functionality, Aspose.Email provides a comprehensive solution with robust support and documentation.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

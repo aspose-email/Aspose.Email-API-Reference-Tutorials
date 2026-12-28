@@ -134,16 +134,20 @@ dlist.save(outputDir + "/distlist_out.msg");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for Java？**
-   - 用於 Java 應用程式中電子郵件處理任務的綜合庫。
-2. **如何使用 Maven 安裝 Aspose.Email for Java？**
-   - 將依賴項新增至您的 `pom.xml` 如上所示。
-3. **我可以使用 Aspose.Email 進行大規模電子郵件管理嗎？**
-   - 是的，它旨在有效地處理批量操作。
-4. **我應該考慮什麼來優化效能？**
-   - 管理記憶體使用情況並保持清單大小合理。
-5. **在哪裡可以找到有關使用 Aspose.Email for Java 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 並下載頁面以獲取詳細指南和更新。
+**什麼是 Aspose.Email for Java？**  
+用於 Java 應用程式中電子郵件處理任務的綜合庫。
+
+**如何使用 Maven 安裝 Aspose.Email for Java？**  
+將依賴項新增至您的 `pom.xml` 如上所示。
+
+**我可以使用 Aspose.Email 進行大規模電子郵件管理嗎？**  
+是的，它旨在有效地處理批量操作。
+
+**我應該考慮什麼來優化效能？**  
+管理記憶體使用情況並保持清單大小合理。
+
+**在哪裡可以找到有關使用 Aspose.Email for Java 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 並下載頁面以獲取詳細指南和更新。
 
 ## 資源
 - **文件**：探索綜合指南 [Aspose Email Java 文檔](https://reference。aspose.com/email/java/).

@@ -140,16 +140,21 @@ A questo punto dovresti essere ben equipaggiato per impostare un `ImapClient` e 
 Pronti a portare le vostre competenze di automazione delle email a un livello superiore? Implementate queste soluzioni oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso modificare le impostazioni del server IMAP in Aspose.Email per .NET?**
-   - Aggiornamento `Host`, `Username`, `Password`, E `Port` proprietà del `ImapClient`.
-2. **Posso ripristinare le email da più file PST contemporaneamente?**
-   - Sì, esegui un'iterazione su ogni file PST utilizzando un ciclo e applica il metodo di ripristino.
-3. **Cosa devo fare se la connessione al server IMAP fallisce?**
-   - Controllare la connettività di rete, verificare le credenziali e assicurarsi che le impostazioni del server siano corrette.
-4. **È possibile utilizzare Aspose.Email per .NET in un ambiente multi-thread?**
-   - Sì, ma assicurati che i thread siano sicuri quando accedi alle risorse condivise.
-5. **Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?**
-   - Ove possibile, utilizzare metodi asincroni ed elaborazione batch per gestire in modo efficace l'utilizzo della memoria.
+
+**Come posso modificare le impostazioni del server IMAP in Aspose.Email per .NET?**  
+Aggiornamento `Host`, `Username`, `Password`, E `Port` proprietà del `ImapClient`.
+
+**Posso ripristinare le email da più file PST contemporaneamente?**  
+Sì, esegui un'iterazione su ogni file PST utilizzando un ciclo e applica il metodo di ripristino.
+
+**Cosa devo fare se la connessione al server IMAP fallisce?**  
+Controllare la connettività di rete, verificare le credenziali e assicurarsi che le impostazioni del server siano corrette.
+
+**È possibile utilizzare Aspose.Email per .NET in un ambiente multi-thread?**  
+Sì, ma assicurati che i thread siano sicuri quando accedi alle risorse condivise.
+
+**Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?**  
+Ove possibile, utilizzare metodi asincroni ed elaborazione batch per gestire in modo efficace l'utilizzo della memoria.
 
 ## Risorse
 - **Documentazione**: [Aspose.Email per .NET](https://reference.aspose.com/email/net/)

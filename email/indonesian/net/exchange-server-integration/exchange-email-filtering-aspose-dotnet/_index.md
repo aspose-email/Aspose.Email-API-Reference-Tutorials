@@ -145,20 +145,20 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur-fitur tambahan yang d
 
 ## Bagian FAQ
 
-**1. Bagaimana cara menginstal Aspose.Email untuk .NET?**
-- Gunakan perintah .NET CLI `dotnet add package Aspose.Email`, atau melalui Manajer Paket dengan `Install-Package Aspose.Email`.
+**1. Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan perintah .NET CLI `dotnet add package Aspose.Email`, atau melalui Manajer Paket dengan `Install-Package Aspose.Email`.
 
-**2. Apa itu penyaringan email peka huruf besar/kecil?**
-- Istilah ini merujuk pada pencarian email yang subjek atau kontennya memiliki kapitalisasi yang tepat dan sesuai dengan kriteria pencarian.
+**2. Apa itu penyaringan email peka huruf besar/kecil?**  
+Istilah ini merujuk pada pencarian email yang subjek atau kontennya memiliki kapitalisasi yang tepat dan sesuai dengan kriteria pencarian.
 
-**3. Dapatkah saya menggunakan Aspose.Email secara gratis?**
-- Ya, Anda dapat memulai dengan uji coba gratis. Untuk evaluasi lebih lanjut, dapatkan lisensi sementara.
+**3. Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis. Untuk evaluasi lebih lanjut, dapatkan lisensi sementara.
 
-**4. Apa saja masalah umum saat menghubungkan ke server Exchange?**
-- Pastikan kredensial dan URL server Anda sudah benar. Periksa konektivitas jaringan dan pengaturan firewall yang mungkin memblokir koneksi.
+**4. Apa saja masalah umum saat menghubungkan ke server Exchange?**  
+Pastikan kredensial dan URL server Anda sudah benar. Periksa konektivitas jaringan dan pengaturan firewall yang mungkin memblokir koneksi.
 
-**5. Bagaimana cara menangani penyaringan email dalam jumlah besar?**
-- Optimalkan kueri dengan menggunakan kondisi tertentu dan bagi hasil menjadi beberapa bagian jika perlu untuk mengelola penggunaan memori secara efektif.
+**5. Bagaimana cara menangani penyaringan email dalam jumlah besar?**  
+Optimalkan kueri dengan menggunakan kondisi tertentu dan bagi hasil menjadi beberapa bagian jika perlu untuk mengelola penggunaan memori secara efektif.
 
 ## Sumber daya
 

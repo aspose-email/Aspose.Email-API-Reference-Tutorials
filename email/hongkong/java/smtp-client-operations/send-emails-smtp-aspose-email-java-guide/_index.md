@@ -150,16 +150,20 @@ public class EmailSetup {
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Email 處理電子郵件中的附件？**
-   - 使用 `MailMessage`的 `addAttachment()` 將文件包含到電子郵件中的方法。
-2. **我可以使用 OAuth 2.0 代替密碼進行身份驗證嗎？**
-   - 是的，按照 Gmail 的指南使用 OAuth 憑證來設定 SMTP 用戶端。
-3. **透過 Aspose.Email 發送電子郵件時常見錯誤有哪些？**
-   - 常見問題包括不正確的伺服器設定和網路連線問題。
-4. **可以傳送 HTML 格式的電子郵件嗎？**
-   - 放 `message.isBodyHtml(true);` 在電子郵件正文中啟用 HTML 內容。
-5. **如何有效率地處理大量電子郵件？**
-   - 考慮實施佇列系統並非同步發送電子郵件。
+**如何使用 Aspose.Email 處理電子郵件中的附件？**  
+使用 `MailMessage`的 `addAttachment()` 將文件包含到電子郵件中的方法。
+
+**我可以使用 OAuth 2.0 代替密碼進行身份驗證嗎？**  
+是的，按照 Gmail 的指南使用 OAuth 憑證來設定 SMTP 用戶端。
+
+**透過 Aspose.Email 發送電子郵件時常見錯誤有哪些？**  
+常見問題包括不正確的伺服器設定和網路連線問題。
+
+**可以傳送 HTML 格式的電子郵件嗎？**  
+放 `message.isBodyHtml(true);` 在電子郵件正文中啟用 HTML 內容。
+
+**如何有效率地處理大量電子郵件？**  
+考慮實施佇列系統並非同步發送電子郵件。
 
 ## 資源
 

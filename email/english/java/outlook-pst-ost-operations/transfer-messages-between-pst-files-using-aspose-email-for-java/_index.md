@@ -169,16 +169,21 @@ In this tutorial, you've learned how to transfer messages between PST files usin
 We encourage you to implement this solution in your projects and explore further possibilities with Aspose.Email for Java!
 
 ## FAQ Section
-1. **Can I transfer messages between PST files on different machines?**
-   - Yes, as long as the PST files are accessible from your application's environment.
-2. **What should I do if a message fails to transfer?**
-   - Check for errors in your code and ensure the source message is not corrupted.
-3. **How can I handle large PST files efficiently?**
-   - Use batch processing and monitor memory usage closely to prevent resource exhaustion.
-4. **Is it possible to filter messages before transferring them?**
-   - Yes, implement custom logic to filter messages based on criteria like date or sender.
-5. **Can I use Aspose.Email for Java in a commercial application?**
-   - Absolutely, but make sure to obtain the appropriate license from Aspose.
+
+**Can I transfer messages between PST files on different machines?**  
+Yes, as long as the PST files are accessible from your application's environment.
+
+**What should I do if a message fails to transfer?**  
+Check for errors in your code and ensure the source message is not corrupted.
+
+**How can I handle large PST files efficiently?**  
+Use batch processing and monitor memory usage closely to prevent resource exhaustion.
+
+**Is it possible to filter messages before transferring them?**  
+Yes, implement custom logic to filter messages based on criteria like date or sender.
+
+**Can I use Aspose.Email for Java in a commercial application?**  
+Absolutely, but make sure to obtain the appropriate license from Aspose.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

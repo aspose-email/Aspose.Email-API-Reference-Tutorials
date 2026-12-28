@@ -174,14 +174,17 @@ Aspose.Email kütüphanesinin diğer işlevlerini keşfetmek için şu adresi zi
 
 ## SSS Bölümü
 
-1. **OLM dosyası nedir?**
-   - OLM dosyası, Mac Outlook tarafından e-postaları, kişileri, takvimleri vb. depolamak için kullanılan bir veri dosyasıdır.
-   
-2. **Büyük OLM dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük veri kümelerini yönetmek için toplu işleme ve verimli bellek yönetimi tekniklerini kullanın.
-3. **Aspose.Email diğer e-posta istemcileriyle entegre edilebilir mi?**
-   - Evet, Aspose.Email çeşitli sistemlerle entegrasyon için geniş bir format yelpazesini destekler.
-4. **Uygulamam işlem sırasında çökerse ne olur?**
-   - Uygun istisna işleme ve kullanımını sağlayın `try-finally` Kaynakları etkin bir şekilde yönetmek için bloklar.
-5. **Maven'da kütüphane sürümünü nasıl güncellerim?**
-   - Değiştir `<version>` etiketini ekle `pom.xml` Aspose'un en son mevcut sürüm numarasına sahip dosya [Maven deposu](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**OLM dosyası nedir?**  
+OLM dosyası, Mac Outlook tarafından e-postaları, kişileri, takvimleri vb. depolamak için kullanılan bir veri dosyasıdır.
+
+**Büyük OLM dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Büyük veri kümelerini yönetmek için toplu işleme ve verimli bellek yönetimi tekniklerini kullanın.
+
+**Aspose.Email diğer e-posta istemcileriyle entegre edilebilir mi?**  
+Evet, Aspose.Email çeşitli sistemlerle entegrasyon için geniş bir format yelpazesini destekler.
+
+**Uygulamam işlem sırasında çökerse ne olur?**  
+Uygun istisna işleme ve kullanımını sağlayın `try-finally` Kaynakları etkin bir şekilde yönetmek için bloklar.
+
+**Maven'da kütüphane sürümünü nasıl güncellerim?**  
+Değiştir `<version>` etiketini ekle `pom.xml` Aspose'un en son mevcut sürüm numarasına sahip dosya [Maven deposu](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

@@ -137,16 +137,21 @@ In deze tutorial hebt u geleerd hoe u Aspose.Email voor .NET effectief kunt gebr
 Voor verdere verkenning kunt u de geavanceerdere functies van Aspose.Email verkennen of deze integreren met andere systemen, zoals databases, voor uitgebreide oplossingen voor gegevensbeheer.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Email?**
-   - Gebruik NuGet Package Manager in Visual Studio om de bibliotheek toe te voegen.
-2. **Kan ik Aspose.Email gebruiken op Windows en Linux?**
-   - Ja, het ondersteunt meerdere platforms die compatibel zijn met .NET Core.
-3. **Wat is de beste manier om geheugen te beheren bij gebruik van Aspose.Email?**
-   - Gooi voorwerpen na gebruik altijd op de juiste manier weg om grondstoffen vrij te maken.
-4. **Is er een licentie vereist voor productiegebruik?**
-   - Na de proefperiode is een aangeschafte of tijdelijke licentie nodig.
-5. **Hoe kan ik mappen filteren op andere criteria?**
-   - Bewerken `PersonalStorageQueryBuilder` voorwaarden op basis van uw behoeften.
+
+**Hoe installeer ik Aspose.Email?**  
+Gebruik NuGet Package Manager in Visual Studio om de bibliotheek toe te voegen.
+
+**Kan ik Aspose.Email gebruiken op Windows en Linux?**  
+Ja, het ondersteunt meerdere platforms die compatibel zijn met .NET Core.
+
+**Wat is de beste manier om geheugen te beheren bij gebruik van Aspose.Email?**  
+Gooi voorwerpen na gebruik altijd op de juiste manier weg om grondstoffen vrij te maken.
+
+**Is er een licentie vereist voor productiegebruik?**  
+Na de proefperiode is een aangeschafte of tijdelijke licentie nodig.
+
+**Hoe kan ik mappen filteren op andere criteria?**  
+Bewerken `PersonalStorageQueryBuilder` voorwaarden op basis van uw behoeften.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)

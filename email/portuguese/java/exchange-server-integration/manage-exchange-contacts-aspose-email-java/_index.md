@@ -138,16 +138,21 @@ Parabéns! Você aprendeu a se conectar a um Exchange Server, criar subpastas no
 **Próximos passos:** Experimente funcionalidades adicionais, como enviar e-mails ou gerenciar eventos de calendário usando o Aspose.Email para aumentar a produtividade.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para Java?**
-   - É uma biblioteca que permite que desenvolvedores interajam com protocolos e formatos de e-mail, incluindo o Exchange Server.
-2. **Como obtenho uma licença para o Aspose.Email?**
-   - Você pode obter uma avaliação temporária gratuita ou comprar uma licença completa pelo site oficial.
-3. **Posso gerenciar outros serviços de e-mail usando o Aspose.Email?**
-   - Sim, ele suporta vários protocolos e formatos além do Microsoft Exchange.
-4. **Quais são os benefícios de usar subpastas em Contatos?**
-   - Subpastas ajudam a organizar contatos por categorias, como departamentos ou projetos, melhorando a acessibilidade e a eficiência do gerenciamento.
-5. **Como soluciono problemas de conexão com o Exchange Server?**
-   - Verifique a URL do seu servidor, as credenciais e as configurações de rede; consulte a documentação do Aspose.Email para erros comuns.
+
+**O que é Aspose.Email para Java?**  
+É uma biblioteca que permite que desenvolvedores interajam com protocolos e formatos de e-mail, incluindo o Exchange Server.
+
+**Como obtenho uma licença para o Aspose.Email?**  
+Você pode obter uma avaliação temporária gratuita ou comprar uma licença completa pelo site oficial.
+
+**Posso gerenciar outros serviços de e-mail usando o Aspose.Email?**  
+Sim, ele suporta vários protocolos e formatos além do Microsoft Exchange.
+
+**Quais são os benefícios de usar subpastas em Contatos?**  
+Subpastas ajudam a organizar contatos por categorias, como departamentos ou projetos, melhorando a acessibilidade e a eficiência do gerenciamento.
+
+**Como soluciono problemas de conexão com o Exchange Server?**  
+Verifique a URL do seu servidor, as credenciais e as configurações de rede; consulte a documentação do Aspose.Email para erros comuns.
 
 ## Recursos
 - **Documentação:** [Referência Java do Aspose Email](https://reference.aspose.com/email/java/)

@@ -160,20 +160,20 @@ Kolejne kroki mogą obejmować zapoznanie się z dodatkowymi funkcjami oferowany
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi plikami MBOX?**
-   - Należy rozważyć przetwarzanie wiadomości w mniejszych partiach i zadbać o efektywne zarządzanie zasobami, aby zarządzać wykorzystaniem pamięci.
+**Jak radzić sobie z dużymi plikami MBOX?**  
+Należy rozważyć przetwarzanie wiadomości w mniejszych partiach i zadbać o efektywne zarządzanie zasobami, aby zarządzać wykorzystaniem pamięci.
 
-2. **Czy mogę używać tego rozwiązania w systemach poczty e-mail?**
-   - Tak, ale należy pamiętać o przestrzeganiu przepisów dotyczących bezpieczeństwa i prywatności podczas programowego dostępu do wiadomości e-mail i manipulowania nimi.
+**Czy mogę używać tego rozwiązania w systemach poczty e-mail?**  
+Tak, ale należy pamiętać o przestrzeganiu przepisów dotyczących bezpieczeństwa i prywatności podczas programowego dostępu do wiadomości e-mail i manipulowania nimi.
 
-3. **Co zrobić, jeśli temat mojej wiadomości zawiera znaki specjalne?**
-   - Użyj `Replace` metoda umożliwiająca podstawienie dowolnych znaków, które nie są prawidłowe w nazwach plików.
+**Co zrobić, jeśli temat mojej wiadomości zawiera znaki specjalne?**  
+Użyj `Replace` metoda umożliwiająca podstawienie dowolnych znaków, które nie są prawidłowe w nazwach plików.
 
-4. **Jak rozwiązywać problemy występujące podczas czytania lub zapisywania wiadomości?**
-   - Sprawdź, czy metody Aspose.Email zgłaszają wyjątki i upewnij się, że ścieżki są poprawnie skonfigurowane.
+**Jak rozwiązywać problemy występujące podczas czytania lub zapisywania wiadomości?**  
+Sprawdź, czy metody Aspose.Email zgłaszają wyjątki i upewnij się, że ścieżki są poprawnie skonfigurowane.
 
-5. **Czy można filtrować wiadomości e-mail przed ich zapisaniem?**
-   - Tak, zastosuj warunki w pętli, aby przetwarzać tylko określone wiadomości e-mail na podstawie kryteriów, takich jak nadawca lub data.
+**Czy można filtrować wiadomości e-mail przed ich zapisaniem?**  
+Tak, zastosuj warunki w pętli, aby przetwarzać tylko określone wiadomości e-mail na podstawie kryteriów, takich jak nadawca lub data.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

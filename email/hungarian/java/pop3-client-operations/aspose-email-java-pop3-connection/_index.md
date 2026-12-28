@@ -97,16 +97,22 @@ Most már tudja, hogyan csatlakozhat POP3-kiszolgálókhoz különféle konfigur
 - Fontolja meg ennek a beállításnak a nagyobb alkalmazásokba való integrálását az automatizált e-mail-kezelés érdekében.
 **Cselekvésre ösztönzés:** Vezesse be ezeket a megoldásokat projektjeibe még ma, és egyszerűsítse e-mail-kapcsolatát!
 ## GYIK szekció
-1. **Hogyan kezeljem a POP3 szerverek hitelesítési hibáit?**
-   - Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel.
-2. **Mi van, ha a szerverem nem szabványos portot használ SSL-kapcsolatokhoz?**
-   - Adja meg a helyes portot a következővel: `client.setPort(portNumber);`.
-3. **Használható az Aspose.Email webes alkalmazásokban?**
-   - Igen, integrálható szervletekbe vagy bármilyen Java alapú webes alkalmazásba.
-4. **Hogyan oldhatom meg a proxy hitelesítési problémákat az Aspose.Email használatával?**
-   - Konfigurálja a proxybeállításokat úgy, hogy tartalmazzák a hitelesítő adatokat, ha a hálózati beállítás megköveteli.
-5. **Milyen alternatívái vannak az e-mailek kezelésének Javában?**
-   - Fontold meg a JavaMail API vagy más könyvtárak, például az Apache Commons Email használatát, bár az Aspose.Email fejlett funkciókat és támogatást is kínál.
+
+**Hogyan kezeljem a POP3 szerverek hitelesítési hibáit?**  
+Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel.
+
+**Mi van, ha a szerverem nem szabványos portot használ SSL-kapcsolatokhoz?**  
+Adja meg a helyes portot a következővel: `client.setPort(portNumber);`.
+
+**Használható az Aspose.Email webes alkalmazásokban?**  
+Igen, integrálható szervletekbe vagy bármilyen Java alapú webes alkalmazásba.
+
+**Hogyan oldhatom meg a proxy hitelesítési problémákat az Aspose.Email használatával?**  
+Konfigurálja a proxybeállításokat úgy, hogy tartalmazzák a hitelesítő adatokat, ha a hálózati beállítás megköveteli.
+
+**Milyen alternatívái vannak az e-mailek kezelésének Javában?**  
+Fontold meg a JavaMail API vagy más könyvtárak, például az Apache Commons Email használatát, bár az Aspose.Email fejlett funkciókat és támogatást is kínál.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)
 - **Letöltés:** [Aspose.Email Java kiadások](https://releases.aspose.com/email/java/)

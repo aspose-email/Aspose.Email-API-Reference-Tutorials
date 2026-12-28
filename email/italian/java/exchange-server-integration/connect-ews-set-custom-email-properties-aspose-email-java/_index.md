@@ -167,16 +167,20 @@ A questo punto, dovresti avere una solida conoscenza della connessione a EWS e d
 
 ## Sezione FAQ
 
-1. **Posso utilizzare una versione di prova di Aspose.Email per Java?**
-   - Sì, puoi accedere a tutte le funzionalità utilizzando la versione di prova gratuita disponibile sul sito web di Aspose.
-2. **Quali sono i principali vantaggi delle proprietà email personalizzate?**
-   - Consentono di allegare metadati aggiuntivi per una migliore gestione e integrazione dei dati.
-3. **È possibile inviare email in modo asincrono con Aspose.Email?**
-   - Sebbene il supporto asincrono diretto possa richiedere una gestione aggiuntiva, è possibile gestire l'elaborazione dei messaggi in thread non bloccanti.
-4. **Come posso risolvere i problemi di connessione con EWS?**
-   - Verifica l'URL del server, le credenziali e assicurati la connettività di rete.
-5. **Cosa dovrei prendere in considerazione per ottimizzare le prestazioni?**
-   - Si considerino il riutilizzo delle connessioni, la gestione efficiente della memoria e le tecniche di elaborazione asincrona.
+**Posso utilizzare una versione di prova di Aspose.Email per Java?**  
+Sì, puoi accedere a tutte le funzionalità utilizzando la versione di prova gratuita disponibile sul sito web di Aspose.
+
+**Quali sono i principali vantaggi delle proprietà email personalizzate?**  
+Consentono di allegare metadati aggiuntivi per una migliore gestione e integrazione dei dati.
+
+**È possibile inviare email in modo asincrono con Aspose.Email?**  
+Sebbene il supporto asincrono diretto possa richiedere una gestione aggiuntiva, è possibile gestire l'elaborazione dei messaggi in thread non bloccanti.
+
+**Come posso risolvere i problemi di connessione con EWS?**  
+Verifica l'URL del server, le credenziali e assicurati la connettività di rete.
+
+**Cosa dovrei prendere in considerazione per ottimizzare le prestazioni?**  
+Si considerino il riutilizzo delle connessioni, la gestione efficiente della memoria e le tecniche di elaborazione asincrona.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)

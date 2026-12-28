@@ -144,8 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 다음 단계에서는 Aspose.Email의 고급 기능을 더 자세히 살펴보거나 프로젝트의 특정 요구 사항을 충족하도록 POP3 클라이언트 설정을 맞춤화하는 것이 포함됩니다.
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET의 다중 연결 모드란 무엇입니까?**
-   - 다중 연결 모드를 사용하면 POP3 서버에 여러 개의 동시 연결이 가능해져 데이터 검색 속도와 효율성이 향상됩니다.
-   
-2. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - .NET CLI나 패키지 관리자를 통해 제공된 설치 명령을 사용하여 프로젝트에 Aspose.Email을 추가합니다.
+
+**Aspose.Email for .NET의 다중 연결 모드란 무엇입니까?**  
+다중 연결 모드를 사용하면 POP3 서버에 여러 개의 동시 연결이 가능해져 데이터 검색 속도와 효율성이 향상됩니다.
+
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+.NET CLI나 패키지 관리자를 통해 제공된 설치 명령을 사용하여 프로젝트에 Aspose.Email을 추가합니다.

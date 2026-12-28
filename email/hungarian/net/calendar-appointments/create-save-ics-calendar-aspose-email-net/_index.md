@@ -132,20 +132,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és menthetsz napt�
 
 ## GYIK szekció
 
-1. **Mi az az ICS fájl?**
-   - Az ICS fájl egy univerzális naptárformátum, amelyet események részleteinek, például kezdési/befejezési időnek és helyszínnek a tárolására használnak, és a legtöbb naptáralkalmazással kompatibilis.
+**Mi az az ICS fájl?**  
+Az ICS fájl egy univerzális naptárformátum, amelyet események részleteinek, például kezdési/befejezési időnek és helyszínnek a tárolására használnak, és a legtöbb naptáralkalmazással kompatibilis.
 
-2. **Hogyan oldhatom meg az Aspose.Email for .NET telepítési problémáit?**
-   - Győződjön meg arról, hogy a megfelelő verzió van telepítve a NuGet vagy a Package Manager Console segítségével, és ellenőrizze a projekt függőségeit.
+**Hogyan oldhatom meg az Aspose.Email for .NET telepítési problémáit?**  
+Győződjön meg arról, hogy a megfelelő verzió van telepítve a NuGet vagy a Package Manager Console segítségével, és ellenőrizze a projekt függőségeit.
 
-3. **Használhatom az Aspose.Email for .NET-et kereskedelmi projektekben?**
-   - Igen, de győződjön meg róla, hogy érvényes licencet szerez be, ha a próbaidőszakon túl használja.
+**Használhatom az Aspose.Email for .NET-et kereskedelmi projektekben?**  
+Igen, de győződjön meg róla, hogy érvényes licencet szerez be, ha a próbaidőszakon túl használja.
 
-4. **Milyen gyakori hibák fordulhatnak elő ICS fájlok mentésekor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a fájlok írásához nem megfelelő jogosultságok.
+**Milyen gyakori hibák fordulhatnak elő ICS fájlok mentésekor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a fájlok írásához nem megfelelő jogosultságok.
 
-5. **Hogyan bővíthetem az ismétlődő események funkcionalitását?**
-   - Ismerd meg az Aspose.Email dokumentációját az ismétlődő találkozók kezeléséről, kihasználva a könyvtár által biztosított további metódusokat és tulajdonságokat.
+**Hogyan bővíthetem az ismétlődő események funkcionalitását?**  
+Ismerd meg az Aspose.Email dokumentációját az ismétlődő találkozók kezeléséről, kihasználva a könyvtár által biztosított további metódusokat és tulajdonságokat.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

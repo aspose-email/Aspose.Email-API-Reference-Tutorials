@@ -224,26 +224,26 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 
 ## 常见问答
 
-**Q1：在日期过滤器中处理 ParseException 的最佳方法是什么？**  
-- **A：** 始终在 try‑catch 块中包装 `sdf.parse()` 调用，以优雅地处理解析异常。
+**Q1: 在日期过滤器中处理 ParseException 的最佳方法是什么？**  
+始终在 try‑catch 块中包装 `sdf.parse()` 调用，以优雅地处理解析异常。
 
-**Q2：我可以将 Aspose.Email for Java 与除 Exchange 之外的其他电子邮件协议一起使用吗？**  
-- **A：** 可以，Aspose.Email 支持包括 IMAP 和 POP3 在内的多种协议。详情请参阅文档。
+**Q2: 我可以将 Aspose.Email for Java 与除 Exchange 之外的其他电子邮件协议一起使用吗？**  
+可以，Aspose.Email 支持包括 IMAP 和 POP3 在内的多种协议。详情请参阅文档。
 
-**Q3：如何在大型邮箱中优化查询性能？**  
-- **A：** 尽可能缩小过滤条件范围，并考虑使用分页机制。
+**Q3: 如何在大型邮箱中优化查询性能？**  
+尽可能缩小过滤条件范围，并考虑使用分页机制。
 
-**Q4：在试用免费版后是否必须立即购买许可证？**  
-- **A：** 虽然免费试用非常适合评估，但购买许可证可解锁所有功能且无限制。
+**Q4: 在试用免费版后是否必须立即购买许可证？**  
+虽然免费试用非常适合评估，但购买许可证可解锁所有功能且无限制。
 
-**Q5：如何将 Aspose.Email 与其他 Java 应用程序集成？**  
-- **A：** 在 Java 项目中将 Aspose.Email 作为库使用，提供了直接的集成方式。
+**Q5: 如何将 Aspose.Email 与其他 Java 应用程序集成？**  
+在 Java 项目中将 Aspose.Email 作为库使用，提供了直接的集成方式。
 
-**Q6：我可以使用 AND/OR 逻辑组合超过两个条件吗？**  
-- **A：** 可以——在同一个 `MailQueryBuilder` 上链式添加更多条件，或根据需要嵌套 OR 调用。
+**Q6: 我可以使用 AND/OR 逻辑组合超过两个条件吗？**  
+可以——在同一个 `MailQueryBuilder` 上链式添加更多条件，或根据需要嵌套 OR 调用。
 
-**Q7：大小写敏感过滤也适用于主题行吗？**  
-- **A：** 当然。对任何需要大小写敏感匹配的字段，将 `true` 传入 `contains` 方法。
+**Q7: 大小写敏感过滤也适用于主题行吗？**  
+当然。对任何需要大小写敏感匹配的字段，将 `true` 传入 `contains` 方法。
 
 ---
 

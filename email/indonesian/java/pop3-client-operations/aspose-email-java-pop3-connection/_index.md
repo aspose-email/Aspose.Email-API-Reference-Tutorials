@@ -97,16 +97,22 @@ Kini Anda tahu cara terhubung ke server POP3 menggunakan berbagai konfigurasi de
 - Pertimbangkan untuk mengintegrasikan pengaturan ini ke dalam aplikasi yang lebih besar untuk manajemen email otomatis.
 **Ajakan Bertindak:** Terapkan solusi ini dalam proyek Anda hari ini dan sederhanakan konektivitas email Anda!
 ## Bagian FAQ
-1. **Bagaimana cara menangani kegagalan autentikasi dengan server POP3?**
-   - Pastikan kredensial yang diberikan benar dan memiliki izin yang diperlukan.
-2. **Bagaimana jika server saya menggunakan port nonstandar untuk koneksi SSL?**
-   - Tentukan port yang benar menggunakan `client.setPort(portNumber);`.
-3. **Bisakah Aspose.Email digunakan dalam aplikasi web?**
-   - Ya, dapat diintegrasikan ke servlet atau aplikasi web berbasis Java apa pun.
-4. **Bagaimana cara mengatasi masalah autentikasi proksi dengan Aspose.Email?**
-   - Konfigurasikan pengaturan proksi untuk menyertakan kredensial jika diperlukan oleh pengaturan jaringan Anda.
-5. **Apa sajakah alternatif untuk menangani email di Java?**
-   - Pertimbangkan untuk menggunakan JavaMail API atau pustaka lain seperti Apache Commons Email, meskipun Aspose.Email menawarkan fitur dan dukungan tingkat lanjut.
+
+**Bagaimana cara menangani kegagalan autentikasi dengan server POP3?**  
+Pastikan kredensial yang diberikan benar dan memiliki izin yang diperlukan.
+
+**Bagaimana jika server saya menggunakan port nonstandar untuk koneksi SSL?**  
+Tentukan port yang benar menggunakan `client.setPort(portNumber);`.
+
+**Bisakah Aspose.Email digunakan dalam aplikasi web?**  
+Ya, dapat diintegrasikan ke servlet atau aplikasi web berbasis Java apa pun.
+
+**Bagaimana cara mengatasi masalah autentikasi proksi dengan Aspose.Email?**  
+Konfigurasikan pengaturan proksi untuk menyertakan kredensial jika diperlukan oleh pengaturan jaringan Anda.
+
+**Apa sajakah alternatif untuk menangani email di Java?**  
+Pertimbangkan untuk menggunakan JavaMail API atau pustaka lain seperti Apache Commons Email, meskipun Aspose.Email menawarkan fitur dan dukungan tingkat lanjut.
+
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Java Aspose.Email](https://reference.aspose.com/email/java/)
 - **Unduh:** [Rilis Java Aspose.Email](https://releases.aspose.com/email/java/)

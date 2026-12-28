@@ -139,16 +139,21 @@ Genom att följa den här guiden har du lärt dig hur du lägger till röstnings
 Redo att implementera detta i dina projekt? Testa det och upplev produktivitetsökningen!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora bilagor när jag lägger till röstknappar?** 
-   Se till att du optimerar filhanteringen och överväg att dela upp uppgifter i mindre operationer.
-2. **Kan jag anpassa utseendet på röstningsknappen?** 
-   Anpassningsalternativen är begränsade till text; se till att din e-postklient stöder dessa funktioner.
-3. **Är det möjligt att lägga till flera röstningsknappar?**
-   Ja, ring `AddVotingButton` för varje alternativ du vill inkludera i ditt meddelande.
-4. **Vad händer om meddelandet inte sparas efter ändring?**
-   Kontrollera filbehörigheter och diskutrymme. Se till att inga samtidiga skrivåtgärder pågår.
-5. **Hur kan jag felsöka prestandaproblem?**
-   Övervaka resursanvändningen och optimera kodsökvägar; överväg att profilera din applikation för flaskhalsar.
+
+**Hur hanterar jag stora bilagor när jag lägger till röstknappar?**  
+Se till att du optimerar filhanteringen och överväg att dela upp uppgifter i mindre operationer.
+
+**Kan jag anpassa utseendet på röstningsknappen?**  
+Anpassningsalternativen är begränsade till text; se till att din e-postklient stöder dessa funktioner.
+
+**Är det möjligt att lägga till flera röstningsknappar?**  
+Ja, ring `AddVotingButton` för varje alternativ du vill inkludera i ditt meddelande.
+
+**Vad händer om meddelandet inte sparas efter ändring?**  
+Kontrollera filbehörigheter och diskutrymme. Se till att inga samtidiga skrivåtgärder pågår.
+
+**Hur kan jag felsöka prestandaproblem?**  
+Övervaka resursanvändningen och optimera kodsökvägar; överväg att profilera din applikation för flaskhalsar.
 
 ## Resurser
 För ytterligare läsning och verktyg, besök:

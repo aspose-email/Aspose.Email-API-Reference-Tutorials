@@ -124,20 +124,20 @@ Jelajahi lebih jauh dengan mengintegrasikan fitur-fitur ini ke dalam aplikasi ya
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan templat Outlook saya kompatibel dengan berbagai versi Outlook?**
-   - Aspose.Email memastikan kompatibilitas di berbagai versi Outlook dengan mematuhi format email standar.
+**Bagaimana cara memastikan templat Outlook saya kompatibel dengan berbagai versi Outlook?**  
+Aspose.Email memastikan kompatibilitas di berbagai versi Outlook dengan mematuhi format email standar.
 
-2. **Bisakah saya mengubah templat yang ada setelah menyimpannya sebagai OFT?**
-   - Ya, muat kembali file OFT ke dalam `MapiMessage` keberatan dan buat perubahan sebelum menyimpan ulang.
+**Bisakah saya mengubah templat yang ada setelah menyimpannya sebagai OFT?**  
+Ya, muat kembali file OFT ke dalam `MapiMessage` keberatan dan buat perubahan sebelum menyimpan ulang.
 
-3. **Apa saja kendala umum saat menggunakan Aspose.Email untuk .NET dengan templat Outlook?**
-   - Pastikan jalur ke file ditentukan dengan benar dan tangani pengecualian selama operasi file.
+**Apa saja kendala umum saat menggunakan Aspose.Email untuk .NET dengan templat Outlook?**  
+Pastikan jalur ke file ditentukan dengan benar dan tangani pengecualian selama operasi file.
 
-4. **Apakah mungkin untuk mengintegrasikan solusi ini dengan klien email lain selain Outlook?**
-   - Sementara Aspose.Email dioptimalkan untuk Outlook, banyak fungsi dapat disesuaikan untuk digunakan dengan protokol email lain seperti SMTP atau IMAP.
+**Apakah mungkin untuk mengintegrasikan solusi ini dengan klien email lain selain Outlook?**  
+Sementara Aspose.Email dioptimalkan untuk Outlook, banyak fungsi dapat disesuaikan untuk digunakan dengan protokol email lain seperti SMTP atau IMAP.
 
-5. **Bagaimana cara mengelola lisensi untuk penerapan Aspose.Email berskala besar?**
-   - Untuk solusi perusahaan, hubungi Aspose untuk mendiskusikan lisensi massal dan opsi dukungan yang disesuaikan dengan kebutuhan Anda.
+**Bagaimana cara mengelola lisensi untuk penerapan Aspose.Email berskala besar?**  
+Untuk solusi perusahaan, hubungi Aspose untuk mendiskusikan lisensi massal dan opsi dukungan yang disesuaikan dengan kebutuhan Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

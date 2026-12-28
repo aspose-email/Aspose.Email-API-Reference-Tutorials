@@ -232,16 +232,20 @@ Successivamente, valuta la possibilità di esplorare funzionalità più avanzate
 
 ## Sezione FAQ
 
-1. **Come posso risolvere i problemi di connessione con il server Exchange?**
-   - Assicurati che le tue credenziali e l'URI del server siano corretti.
-2. **Posso utilizzare Aspose.Email per Java con qualsiasi versione di Exchange Server?**
-   - Sì, ma è meglio testare la compatibilità poiché le funzionalità potrebbero variare.
-3. **Cosa succede se riscontro perdite di memoria durante l'utilizzo di Aspose.Email?**
-   - Monitora l'utilizzo della memoria della tua applicazione e ottimizza le pratiche di gestione dei dati.
-4. **Come posso automatizzare gli aggiornamenti dei contatti sul server?**
-   - Pianifica script regolari che utilizzano i metodi di aggiornamento di Aspose.Email.
-5. **Esiste un modo per convalidare gli indirizzi email prima di aggiungerli?**
-   - Implementare una logica di convalida personalizzata o utilizzare librerie di terze parti per la pre-convalida.
+**Come posso risolvere i problemi di connessione con il server Exchange?**  
+Assicurati che le tue credenziali e l'URI del server siano corretti.
+
+**Posso utilizzare Aspose.Email per Java con qualsiasi versione di Exchange Server?**  
+Sì, ma è meglio testare la compatibilità poiché le funzionalità potrebbero variare.
+
+**Cosa succede se riscontro perdite di memoria durante l'utilizzo di Aspose.Email?**  
+Monitora l'utilizzo della memoria della tua applicazione e ottimizza le pratiche di gestione dei dati.
+
+**Come posso automatizzare gli aggiornamenti dei contatti sul server?**  
+Pianifica script regolari che utilizzano i metodi di aggiornamento di Aspose.Email.
+
+**Esiste un modo per convalidare gli indirizzi email prima di aggiungerli?**  
+Implementare una logica di convalida personalizzata o utilizzare librerie di terze parti per la pre-convalida.
 
 ## Risorse
 

@@ -163,20 +163,20 @@ Bây giờ bạn đã biết cách liệt kê các tin nhắn từ máy chủ Ex
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản .NET tối thiểu cần có cho Aspose.Email là bao nhiêu?**
-   - Aspose.Email hỗ trợ .NET Framework 4.6.1 trở lên, bao gồm .NET Core và .NET Standard.
+**Phiên bản .NET tối thiểu cần có cho Aspose.Email là bao nhiêu?**  
+Aspose.Email hỗ trợ .NET Framework 4.6.1 trở lên, bao gồm .NET Core và .NET Standard.
 
-2. **Tôi phải xử lý lỗi xác thực khi kết nối với Exchange như thế nào?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác và URI máy chủ có thể truy cập được từ mạng của bạn.
+**Tôi phải xử lý lỗi xác thực khi kết nối với Exchange như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và URI máy chủ có thể truy cập được từ mạng của bạn.
 
-3. **Tôi có thể liệt kê tin nhắn từ các hộp thư khác ngoài Hộp thư đến không?**
-   - Có, sửa đổi `MailboxInfo` với URI của thư mục mong muốn.
+**Tôi có thể liệt kê tin nhắn từ các hộp thư khác ngoài Hộp thư đến không?**  
+Có, sửa đổi `MailboxInfo` với URI của thư mục mong muốn.
 
-4. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý email?**
-   - Hãy cân nhắc xử lý email theo từng đợt nhỏ hơn hoặc tối ưu hóa mã của bạn để xử lý hiệu quả các tập dữ liệu lớn.
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý email?**  
+Hãy cân nhắc xử lý email theo từng đợt nhỏ hơn hoặc tối ưu hóa mã của bạn để xử lý hiệu quả các tập dữ liệu lớn.
 
-5. **Làm thế nào tôi có thể tích hợp Aspose.Email với các dịch vụ Microsoft khác như Azure Active Directory?**
-   - Sử dụng các trình kết nối và cơ chế xác thực phù hợp do Aspose.Email cung cấp để tích hợp với các hệ sinh thái Microsoft khác.
+**Làm thế nào tôi có thể tích hợp Aspose.Email với các dịch vụ Microsoft khác như Azure Active Directory?**  
+Sử dụng các trình kết nối và cơ chế xác thực phù hợp do Aspose.Email cung cấp để tích hợp với các hệ sinh thái Microsoft khác.
 
 ## Tài nguyên
 

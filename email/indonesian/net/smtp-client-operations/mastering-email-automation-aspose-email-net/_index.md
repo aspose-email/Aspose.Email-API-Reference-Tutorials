@@ -140,16 +140,21 @@ Anda kini telah menguasai dasar-dasar penerapan Aspose.Email untuk .NET. Dengan 
 Siap membawa aplikasi Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Platform apa yang didukung Aspose.Email .NET?**
-   - Mendukung semua kerangka kerja .NET utama, termasuk .NET Core dan .NET 5+.
-2. **Dapatkah saya menggunakan Aspose.Email untuk operasi email berskala besar?**
-   - Ya, dirancang untuk menangani pemrosesan email bervolume tinggi secara efisien.
-3. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Email?**
-   - Tersedia pilihan uji coba gratis; namun, fitur lengkap memerlukan pembelian lisensi.
-4. **Bagaimana cara memecahkan masalah koneksi SMTP?**
-   - Pastikan detail dan kredensial server Anda benar. Periksa pengaturan firewall jaringan.
-5. **Bisakah saya mengurai email dari beberapa akun secara bersamaan?**
-   - Ya, dengan menginisialisasi terpisah `ImapClient` atau `Pop3Client` contoh untuk setiap akun.
+
+**Platform apa yang didukung Aspose.Email .NET?**  
+Mendukung semua kerangka kerja .NET utama, termasuk .NET Core dan .NET 5+.
+
+**Dapatkah saya menggunakan Aspose.Email untuk operasi email berskala besar?**  
+Ya, dirancang untuk menangani pemrosesan email bervolume tinggi secara efisien.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Email?**  
+Tersedia pilihan uji coba gratis; namun, fitur lengkap memerlukan pembelian lisensi.
+
+**Bagaimana cara memecahkan masalah koneksi SMTP?**  
+Pastikan detail dan kredensial server Anda benar. Periksa pengaturan firewall jaringan.
+
+**Bisakah saya mengurai email dari beberapa akun secara bersamaan?**  
+Ya, dengan menginisialisasi terpisah `ImapClient` atau `Pop3Client` contoh untuk setiap akun.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

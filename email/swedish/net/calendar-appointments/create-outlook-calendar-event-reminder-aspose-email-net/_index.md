@@ -141,16 +141,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man skapar Outloo
 Redo att ta dina kalenderhanteringsfärdigheter till nästa nivå? Testa att implementera den här lösningen i dina projekt!
 
 ## FAQ-sektion
-1. **Vilka systemkrav finns för att använda Aspose.Email .NET?**
-   - Du behöver en .NET-miljö (t.ex. Visual Studio) och tillgång till Aspose.Email-biblioteket.
-2. **Hur hanterar jag fel när jag ställer in påminnelser?**
-   - Se till att dina indata är giltiga, särskilt datum och tider, för att undvika vanliga fel.
-3. **Kan jag skapa återkommande händelser med den här metoden?**
-   - Ja, genom att modifiera `Appointment` objektegenskaper innan det konverteras till ett `MapiMessage`.
-4. **Är det möjligt att integrera den här funktionen i en befintlig applikation?**
-   - Absolut! Aspose.Email kan integreras med olika .NET-applikationer.
-5. **Vad händer om jag stöter på licensproblem?**
-   - Se den officiella Aspose-webbplatsen för vägledning om hur du skaffar och felsöker licenser.
+
+**Vilka systemkrav finns för att använda Aspose.Email .NET?**  
+Du behöver en .NET-miljö (t.ex. Visual Studio) och tillgång till Aspose.Email-biblioteket.
+
+**Hur hanterar jag fel när jag ställer in påminnelser?**  
+Se till att dina indata är giltiga, särskilt datum och tider, för att undvika vanliga fel.
+
+**Kan jag skapa återkommande händelser med den här metoden?**  
+Ja, genom att modifiera `Appointment` objektegenskaper innan det konverteras till ett `MapiMessage`.
+
+**Är det möjligt att integrera den här funktionen i en befintlig applikation?**  
+Absolut! Aspose.Email kan integreras med olika .NET-applikationer.
+
+**Vad händer om jag stöter på licensproblem?**  
+Se den officiella Aspose-webbplatsen för vägledning om hur du skaffar och felsöker licenser.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

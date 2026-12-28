@@ -164,16 +164,20 @@ Ontdek de verdere functionaliteiten van Aspose.Email, zoals het ontvangen van e-
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor Java?**
-   - Een uitgebreide bibliotheek voor e-mailbeheer die het verzenden, ontvangen en verwerken van e-mails ondersteunt via verschillende protocollen, waaronder EWS.
-2. **Hoe kan ik een proeflicentie voor Aspose.Email krijgen?**
-   - Bezoek de [Aspose gratis proefpagina](https://releases.aspose.com/email/java/) om een tijdelijke licentie te downloaden.
-3. **Kan ik deze bibliotheek gebruiken met andere Java-frameworks, zoals Spring of Hibernate?**
-   - Ja, u kunt Aspose.Email naadloos integreren in elk Java-gebaseerd toepassingsframework.
-4. **Wat zijn de meest voorkomende problemen bij het verbinden met een Exchange Server?**
-   - Typische problemen die zich kunnen voordoen zijn onjuiste server-URL's, ongeldige inloggegevens en problemen met de netwerkconnectiviteit.
-5. **Hoe los ik problemen op als e-mails niet worden afgeleverd?**
-   - Controleer logboeken op foutmeldingen, controleer de serverstatus en zorg dat de inhoud van uw e-mails voldoet aan de standaardindeling.
+**Wat is Aspose.Email voor Java?**  
+Een uitgebreide bibliotheek voor e-mailbeheer die het verzenden, ontvangen en verwerken van e-mails ondersteunt via verschillende protocollen, waaronder EWS.
+
+**Hoe kan ik een proeflicentie voor Aspose.Email krijgen?**  
+Bezoek de [Aspose gratis proefpagina](https://releases.aspose.com/email/java/) om een tijdelijke licentie te downloaden.
+
+**Kan ik deze bibliotheek gebruiken met andere Java-frameworks, zoals Spring of Hibernate?**  
+Ja, u kunt Aspose.Email naadloos integreren in elk Java-gebaseerd toepassingsframework.
+
+**Wat zijn de meest voorkomende problemen bij het verbinden met een Exchange Server?**  
+Typische problemen die zich kunnen voordoen zijn onjuiste server-URL's, ongeldige inloggegevens en problemen met de netwerkconnectiviteit.
+
+**Hoe los ik problemen op als e-mails niet worden afgeleverd?**  
+Controleer logboeken op foutmeldingen, controleer de serverstatus en zorg dat de inhoud van uw e-mails voldoet aan de standaardindeling.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

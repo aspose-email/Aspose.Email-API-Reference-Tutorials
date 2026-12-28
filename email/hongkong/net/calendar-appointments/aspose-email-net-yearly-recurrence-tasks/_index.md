@@ -144,16 +144,21 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 準備好實施這個解決方案了嗎？快在下一個專案中試試看吧！
 
 ## 常見問題部分
-1. **我如何處理重複任務的不同時區？**
-   - 調整任務開始日期 `TimeZone` 方法來確保它們在各個區域之間正確對齊。
-2. **我可以使用 Aspose.Email 建立每月重複模式嗎？**
-   - 是的，使用 `MapiCalendarMonthlyRecurrencePattern` 用於自訂每月計劃。
-3. **制定年度任務時常見的陷阱有哪些？**
-   - 時區處理不正確，結束日期或間隔配置不當。
-4. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 透過 Aspose 網站申請以評估其全部功能，不受限制。
-5. **在哪裡可以找到有關使用 Aspose.Email for .NET 的更多資源？**
-   - 訪問官方 [Aspose 文檔](https://reference.aspose.com/email/net/) 和 [支援論壇](https://forum.aspose.com/c/email/10) 以獲得詳細指南和社區協助。
+
+**我如何處理重複任務的不同時區？**  
+調整任務開始日期 `TimeZone` 方法來確保它們在各個區域之間正確對齊。
+
+**我可以使用 Aspose.Email 建立每月重複模式嗎？**  
+是的，使用 `MapiCalendarMonthlyRecurrencePattern` 用於自訂每月計劃。
+
+**制定年度任務時常見的陷阱有哪些？**  
+時區處理不正確，結束日期或間隔配置不當。
+
+**如何獲得 Aspose.Email 的臨時許可證？**  
+透過 Aspose 網站申請以評估其全部功能，不受限制。
+
+**在哪裡可以找到有關使用 Aspose.Email for .NET 的更多資源？**  
+訪問官方 [Aspose 文檔](https://reference.aspose.com/email/net/) 和 [支援論壇](https://forum.aspose.com/c/email/10) 以獲得詳細指南和社區協助。
 
 ## 資源
 - **文件**：探索 [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)

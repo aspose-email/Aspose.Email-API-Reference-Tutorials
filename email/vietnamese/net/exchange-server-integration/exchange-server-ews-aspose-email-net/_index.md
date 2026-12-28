@@ -149,20 +149,20 @@ Hướng dẫn này hướng dẫn bạn cách kết nối đến máy chủ Exc
 
 ## Phần Câu hỏi thường gặp
 
-1. **EWS in Exchange là gì?**
-   - Dịch vụ web trao đổi (EWS) là một API cho phép truy cập vào email, lịch và thông tin liên hệ trên máy chủ Microsoft Exchange.
+**EWS in Exchange là gì?**  
+Dịch vụ web trao đổi (EWS) là một API cho phép truy cập vào email, lịch và thông tin liên hệ trên máy chủ Microsoft Exchange.
 
-2. **Làm thế nào để xử lý lỗi xác thực với Aspose.Email cho .NET?**
-   - Xác minh thông tin đăng nhập và URL máy chủ của bạn. Đảm bảo bạn có đủ quyền cần thiết để thực hiện các hoạt động EWS.
+**Làm thế nào để xử lý lỗi xác thực với Aspose.Email cho .NET?**  
+Xác minh thông tin đăng nhập và URL máy chủ của bạn. Đảm bảo bạn có đủ quyền cần thiết để thực hiện các hoạt động EWS.
 
-3. **Tôi có thể sử dụng Aspose.Email trong ứng dụng web không?**
-   - Có, Aspose.Email có thể được tích hợp vào các ứng dụng ASP.NET.
+**Tôi có thể sử dụng Aspose.Email trong ứng dụng web không?**  
+Có, Aspose.Email có thể được tích hợp vào các ứng dụng ASP.NET.
 
-4. **Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**
-   - Triển khai phân trang hoặc xử lý hàng loạt để xử lý các tập dữ liệu lớn mà không làm quá tải tài nguyên hệ thống.
+**Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**  
+Triển khai phân trang hoặc xử lý hàng loạt để xử lý các tập dữ liệu lớn mà không làm quá tải tài nguyên hệ thống.
 
-5. **Lưu trữ tại chỗ là gì?**
-   - Lưu trữ tại chỗ cho phép bạn lưu trữ các tin nhắn cũ hơn mà không cần xóa chúng khỏi hộp thư, giúp sắp xếp và tuân thủ tốt hơn.
+**Lưu trữ tại chỗ là gì?**  
+Lưu trữ tại chỗ cho phép bạn lưu trữ các tin nhắn cũ hơn mà không cần xóa chúng khỏi hộp thư, giúp sắp xếp và tuân thủ tốt hơn.
 
 ## Tài nguyên
 

@@ -138,20 +138,20 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a megoldásokat a követ
 
 ## GYIK szekció
 
-1. **Mi az a PST fájl?** 
-   A Microsoft Outlook egy PST (személyes tárolótábla) fájlt használ e-mailek, névjegyek és egyéb elemek helyi tárolására a számítógépen.
+**Mi az a PST fájl?**  
+A Microsoft Outlook egy PST (személyes tárolótábla) fájlt használ e-mailek, névjegyek és egyéb elemek helyi tárolására a számítógépen.
 
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   Használja a .NET CLI-t vagy a csomagkezelőt a jelen útmutató korábbi részében bemutatott módon.
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a jelen útmutató korábbi részében bemutatott módon.
 
-3. **Hozzáférhetek egy PST fájl almappáihoz az Aspose.Email használatával?**
-   Igen, a PST fájlban található összes almappával lekérhet és kommunikálhat a következővel: `GetSubFolders()` módszer.
+**Hozzáférhetek egy PST fájl almappáihoz az Aspose.Email használatával?**  
+Igen, a PST fájlban található összes almappával lekérhet és kommunikálhat a következővel: `GetSubFolders()` módszer.
 
-4. **Milyen információkat lehet kinyerni egy PST mappából?**
-   Kinyerhet olyan részleteket, mint a mappa neve, az összes elem száma és az olvasatlan elemek száma.
+**Milyen információkat lehet kinyerni egy PST mappából?**  
+Kinyerhet olyan részleteket, mint a mappa neve, az összes elem száma és az olvasatlan elemek száma.
 
-5. **Vannak-e korlátozások a nagy PST fájlok elérésénél?**
-   A nagyméretű PST-fájlok hatékony memóriakezelést igényelhetnek a teljesítményproblémák elkerülése érdekében.
+**Vannak-e korlátozások a nagy PST fájlok elérésénél?**  
+A nagyméretű PST-fájlok hatékony memóriakezelést igényelhetnek a teljesítményproblémák elkerülése érdekében.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

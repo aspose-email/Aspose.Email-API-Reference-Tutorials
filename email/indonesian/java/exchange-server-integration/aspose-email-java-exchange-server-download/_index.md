@@ -152,16 +152,21 @@ Anda sekarang telah menguasai cara mengunduh pesan dari folder Exchange Server m
 Untuk informasi dan dukungan lebih rinci, lihat sumber daya di bawah ini.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani email dalam jumlah besar?**
-   - Pertimbangkan untuk membagi permintaan menjadi beberapa halaman atau menggunakan filter untuk mengelola data secara efisien.
-2. **Bisakah skrip ini berjalan sesuai jadwal?**
-   - Ya, integrasikan dengan penjadwal tugas seperti pekerjaan cron untuk eksekusi rutin.
-3. **Bagaimana jika server Exchange saya berada di belakang VPN?**
-   - Pastikan konfigurasi jaringan Anda memungkinkan konektivitas melalui VPN.
-4. **Bagaimana saya dapat menyesuaikan format penyimpanan pesan?**
-   - Ubah `save` parameter metode agar sesuai dengan persyaratan format file yang berbeda.
-5. **Apakah Aspose.Email Java gratis untuk digunakan untuk tujuan komersial?**
-   - Ini memerlukan lisensi; namun, Anda dapat memulai dengan uji coba dan membeli lisensi penuh sesuai kebutuhan.
+
+**Bagaimana cara menangani email dalam jumlah besar?**  
+Pertimbangkan untuk membagi permintaan menjadi beberapa halaman atau menggunakan filter untuk mengelola data secara efisien.
+
+**Bisakah skrip ini berjalan sesuai jadwal?**  
+Ya, integrasikan dengan penjadwal tugas seperti pekerjaan cron untuk eksekusi rutin.
+
+**Bagaimana jika server Exchange saya berada di belakang VPN?**  
+Pastikan konfigurasi jaringan Anda memungkinkan konektivitas melalui VPN.
+
+**Bagaimana saya dapat menyesuaikan format penyimpanan pesan?**  
+Ubah `save` parameter metode agar sesuai dengan persyaratan format file yang berbeda.
+
+**Apakah Aspose.Email Java gratis untuk digunakan untuk tujuan komersial?**  
+Ini memerlukan lisensi; namun, Anda dapat memulai dengan uji coba dan membeli lisensi penuh sesuai kebutuhan.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/)

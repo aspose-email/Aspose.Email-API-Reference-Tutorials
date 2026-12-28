@@ -163,20 +163,20 @@ Yeni kazandığınız becerilerinizi uygulamaya koymaya hazır mısınız? Farkl
 
 ## SSS Bölümü
 
-1. **PST dosyalarını bulut depolama alanından yükleyebilir miyim?**
-   - Evet, dosyayı yüklemeden önce yerel olarak indirmek için ek adımlara ihtiyacınız olacak.
+**PST dosyalarını bulut depolama alanından yükleyebilir miyim?**  
+Evet, dosyayı yüklemeden önce yerel olarak indirmek için ek adımlara ihtiyacınız olacak.
 
-2. **PST dosyam şifrelenmişse ne olur?**
-   - Aspose.Email kullanarak PST dosyasına erişirken doğru parolayı ayarladığınızdan emin olun.
+**PST dosyam şifrelenmişse ne olur?**  
+Aspose.Email kullanarak PST dosyasına erişirken doğru parolayı ayarladığınızdan emin olun.
 
-3. **Bellek tükenmeden büyük PST dosyalarını nasıl işleyebilirim?**
-   - Temasları daha küçük gruplar halinde işlemeyi ve nesneleri derhal elden çıkarmayı düşünün.
+**Bellek tükenmeden büyük PST dosyalarını nasıl işleyebilirim?**  
+Temasları daha küçük gruplar halinde işlemeyi ve nesneleri derhal elden çıkarmayı düşünün.
 
-4. **Bu yöntem Outlook'un eski sürümlerinde kullanılabilir mi?**
-   - Evet, PST formatı bu sürümler tarafından desteklendiği sürece.
+**Bu yöntem Outlook'un eski sürümlerinde kullanılabilir mi?**  
+Evet, PST formatı bu sürümler tarafından desteklendiği sürece.
 
-5. **Karşılaşabileceğim yaygın hatalar nelerdir?**
-   - Eksik klasörler veya hatalı dosya yolları istisnalara yol açabilir; dizin yapılarınızın doğru olduğundan emin olun.
+**Karşılaşabileceğim yaygın hatalar nelerdir?**  
+Eksik klasörler veya hatalı dosya yolları istisnalara yol açabilir; dizin yapılarınızın doğru olduğundan emin olun.
 
 ## Kaynaklar
 

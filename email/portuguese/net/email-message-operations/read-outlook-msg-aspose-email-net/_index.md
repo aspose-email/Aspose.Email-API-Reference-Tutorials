@@ -127,16 +127,21 @@ Pronto para começar? Experimente os passos deste guia e veja como o Aspose.Emai
 ## Seção de perguntas frequentes
 
 ### Perguntas frequentes
-1. **Como instalo o Aspose.Email para .NET se estou usando um IDE diferente?**
-   - Você pode usar o Gerenciador de Pacotes NuGet em qualquer ambiente de desenvolvimento compatível pesquisando "Aspose.Email".
-2. **Qual é a melhor maneira de lidar com erros ao ler arquivos de mensagens?**
-   - Implemente blocos try-catch e registre exceções para melhor gerenciamento de erros.
-3. **Posso extrair anexos de arquivos .msg usando o Aspose.Email?**
-   - Sim, use `MapiMessage.Attachments` para acessar anexos de e-mail.
-4. **Há taxas de licenciamento para o Aspose.Email?**
-   - Há testes gratuitos disponíveis; no entanto, o uso contínuo normalmente requer a compra de uma licença.
-5. **Como posso contribuir ou fornecer feedback no Aspose.Email?**
-   - Participe do fórum da comunidade Aspose [aqui](https://forum.aspose.com/c/email/10) para compartilhar seus pensamentos e fazer perguntas.
+
+**Como instalo o Aspose.Email para .NET se estou usando um IDE diferente?**  
+Você pode usar o Gerenciador de Pacotes NuGet em qualquer ambiente de desenvolvimento compatível pesquisando "Aspose.Email".
+
+**Qual é a melhor maneira de lidar com erros ao ler arquivos de mensagens?**  
+Implemente blocos try-catch e registre exceções para melhor gerenciamento de erros.
+
+**Posso extrair anexos de arquivos .msg usando o Aspose.Email?**  
+Sim, use `MapiMessage.Attachments` para acessar anexos de e-mail.
+
+**Há taxas de licenciamento para o Aspose.Email?**  
+Há testes gratuitos disponíveis; no entanto, o uso contínuo normalmente requer a compra de uma licença.
+
+**Como posso contribuir ou fornecer feedback no Aspose.Email?**  
+Participe do fórum da comunidade Aspose [aqui](https://forum.aspose.com/c/email/10) para compartilhar seus pensamentos e fazer perguntas.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

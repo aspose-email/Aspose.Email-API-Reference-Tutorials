@@ -137,20 +137,20 @@ Ya ha implementado correctamente la conversión de archivos OST a PST con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre archivos OST y PST?**  
-   - Los archivos OST (tabla de almacenamiento sin conexión) se utilizan para el acceso sin conexión en Microsoft Outlook, mientras que los archivos PST (tabla de almacenamiento personal) son formatos estándar para almacenar mensajes de correo electrónico y otros elementos.
+**¿Cuál es la diferencia entre archivos OST y PST?**  
+Los archivos OST (tabla de almacenamiento sin conexión) se utilizan para el acceso sin conexión en Microsoft Outlook, mientras que los archivos PST (tabla de almacenamiento personal) son formatos estándar para almacenar mensajes de correo electrónico y otros elementos.
 
-2. **¿Puedo convertir archivos OST grandes sin problemas de rendimiento?**  
-   - Sí, con una gestión de memoria adecuada y posiblemente procesando el archivo en segmentos, puedes manejar archivos OST más grandes de manera eficiente.
+**¿Puedo convertir archivos OST grandes sin problemas de rendimiento?**  
+Sí, con una gestión de memoria adecuada y posiblemente procesando el archivo en segmentos, puedes manejar archivos OST más grandes de manera eficiente.
 
-3. **¿Necesito una licencia para utilizar Aspose.Email?**  
-   - Hay una prueba gratuita disponible para las funciones básicas; sin embargo, para tener acceso completo, se recomienda comprar una licencia u obtener una temporal.
+**¿Necesito una licencia para utilizar Aspose.Email?**  
+Hay una prueba gratuita disponible para las funciones básicas; sin embargo, para tener acceso completo, se recomienda comprar una licencia u obtener una temporal.
 
-4. **¿Cuáles son los errores comunes durante la conversión?**  
-   - Los problemas comunes incluyen la corrupción de archivos y errores de permisos. Compruebe siempre la integridad de sus archivos y los permisos de directorio.
+**¿Cuáles son los errores comunes durante la conversión?**  
+Los problemas comunes incluyen la corrupción de archivos y errores de permisos. Compruebe siempre la integridad de sus archivos y los permisos de directorio.
 
-5. **¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email?**  
-   - Mantenga su biblioteca actualizada, administre los recursos de manera eficaz y considere procesar archivos grandes en partes para mejorar el rendimiento.
+**¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email?**  
+Mantenga su biblioteca actualizada, administre los recursos de manera eficaz y considere procesar archivos grandes en partes para mejorar el rendimiento.
 
 ## Recursos
 

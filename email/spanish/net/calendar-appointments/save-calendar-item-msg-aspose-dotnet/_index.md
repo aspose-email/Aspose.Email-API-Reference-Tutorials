@@ -137,16 +137,21 @@ Siguiendo esta guía, ha aprendido a guardar un elemento del calendario como arc
 ¿Listo para implementar esto en tus proyectos? ¡Experimenta y descubre cómo puede optimizar tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca que permite a los desarrolladores trabajar con mensajes de correo electrónico, elementos de calendario y más sin problemas.
-2. **¿Cómo manejo los permisos de archivos al guardar archivos MSG?**
-   - Asegúrese de que el directorio tenga permisos de escritura; ajuste los derechos de acceso si es necesario.
-3. **¿Puedo modificar un archivo MSG existente con Aspose.Email?**
-   - Sí, usar `MapiMessage` Métodos de clase para cargar y actualizar archivos MSG.
-4. **¿Cuáles son algunos problemas comunes al guardar elementos del calendario como MSG?**
-   - Los problemas incluyen rutas incorrectas o licencias no aplicadas que limitan la funcionalidad.
-5. **¿Hay alguna manera de automatizar las exportaciones de MSG en masa?**
-   - Sí, iterar sobre `MapiCalendar` colecciones de objetos y guardar cada uno usando una lógica de código similar.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca que permite a los desarrolladores trabajar con mensajes de correo electrónico, elementos de calendario y más sin problemas.
+
+**¿Cómo manejo los permisos de archivos al guardar archivos MSG?**  
+Asegúrese de que el directorio tenga permisos de escritura; ajuste los derechos de acceso si es necesario.
+
+**¿Puedo modificar un archivo MSG existente con Aspose.Email?**  
+Sí, usar `MapiMessage` Métodos de clase para cargar y actualizar archivos MSG.
+
+**¿Cuáles son algunos problemas comunes al guardar elementos del calendario como MSG?**  
+Los problemas incluyen rutas incorrectas o licencias no aplicadas que limitan la funcionalidad.
+
+**¿Hay alguna manera de automatizar las exportaciones de MSG en masa?**  
+Sí, iterar sobre `MapiCalendar` colecciones de objetos y guardar cada uno usando una lógica de código similar.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

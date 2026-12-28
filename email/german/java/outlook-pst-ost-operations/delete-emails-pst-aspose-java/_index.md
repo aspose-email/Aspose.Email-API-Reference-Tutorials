@@ -134,16 +134,22 @@ Integrieren Sie Aspose.Email mit anderen Systemen wie Datenbanken oder Cloud-Spe
 In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für Java Elemente aus PST-Dateien sowohl einzeln als auch in großen Mengen löschen. Experimentieren Sie mit verschiedenen Bedingungen und Abfragen, um die Lösung an Ihre Bedürfnisse anzupassen. Integrieren Sie diese Funktionen in größere E-Mail-Verwaltungssysteme, um weitere Einblicke zu erhalten.
 Sind Sie bereit, Ihr E-Mail-Management auf die nächste Stufe zu heben? Probieren Sie diese Lösung noch heute aus!
 ## FAQ-Bereich
-**F: Was ist Aspose.Email für Java?**
+
+**F: Was ist Aspose.Email für Java?**  
 A: Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, E-Mails in verschiedenen Formaten, einschließlich PST-Dateien, zu bearbeiten und zu verarbeiten.
-**F: Wie richte ich meine Umgebung für die Verwendung von Aspose.Email ein?**
+
+**F: Wie richte ich meine Umgebung für die Verwendung von Aspose.Email ein?**  
 A: Installieren Sie JDK 16 oder höher, fügen Sie Aspose.Email als Maven-Abhängigkeit hinzu und konfigurieren Sie Ihre IDE.
-**F: Kann ich Elemente anhand anderer Kriterien als dem E-Mail-Betreff löschen?**
+
+**F: Kann ich Elemente anhand anderer Kriterien als dem E-Mail-Betreff löschen?**  
 A: Ja, Sie können Abfragen ändern, um nach Absender, Datum oder anderen Attributen zu filtern.
-**F: Welche Probleme treten häufig beim Löschen von E-Mails aus PST-Dateien auf?**
+
+**F: Welche Probleme treten häufig beim Löschen von E-Mails aus PST-Dateien auf?**  
 A: Stellen Sie korrekte Pfaddefinitionen sicher und behandeln Sie Ausnahmen für Dateizugriffsfehler.
-**F: Wie erhalte ich eine Lizenz für Aspose.Email?**
+
+**F: Wie erhalte ich eine Lizenz für Aspose.Email?**  
 A: Besuchen Sie die Aspose-Website, um eine Lizenz zu erwerben oder eine temporäre Lizenz zu Evaluierungszwecken anzufordern.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose Email Java-Dokumentation](https://reference.aspose.com/email/java/)
 - **Herunterladen:** [Aspose Email Java-Versionen](https://releases.aspose.com/email/java/)

@@ -151,16 +151,21 @@ Mostanra már alaposan ismerned kell a felhasználók hitelesítését a Google 
 Mi a következő lépés? Fedezze fel a további funkciókat a következőben: [Aspose dokumentáció](https://reference.aspose.com/email/net/) vagy fontolja meg a fejlettebb funkciók, például a naptármegosztás vagy az eseményértesítések integrálását.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem az OAuth token lejáratát?**
-   - A frissítési token használatával felhasználói beavatkozás nélkül szerezhet be új hozzáférési tokent.
-2. **Frissíthetek egyszerre több időpontot?**
-   - Igen, végigmehetsz az időpont-azonosítókon, és ennek megfelelően alkalmazhatsz frissítéseket, de vedd figyelembe az API-sebességkorlátokat.
-3. **Mi van, ha az alkalmazásomnak különböző naptárszolgáltatásokat kell kezelnie?**
-   - Az Aspose.Email számos e-mail klienst támogat; a konkrét megvalósításokat lásd a dokumentációban.
-4. **Mennyire biztonságos az OAuth használata az Aspose.Email-lel?**
-   - A Google OAuth robusztus biztonságot nyújt, az Aspose pedig a könyvtármetódusaiban biztosítja a biztonságos adatkezelést.
-5. **Milyen gyakori problémák merülnek fel a Gmail API-k integrálásakor?**
-   - A gyakori buktatók közé tartoznak a helytelen hatókör-definíciók vagy a hiányzó engedélyek; győződjön meg arról, hogy az API-beállítása összhangban van a műveletekhez szükséges hatókörökkel.
+
+**Hogyan kezelhetem az OAuth token lejáratát?**  
+A frissítési token használatával felhasználói beavatkozás nélkül szerezhet be új hozzáférési tokent.
+
+**Frissíthetek egyszerre több időpontot?**  
+Igen, végigmehetsz az időpont-azonosítókon, és ennek megfelelően alkalmazhatsz frissítéseket, de vedd figyelembe az API-sebességkorlátokat.
+
+**Mi van, ha az alkalmazásomnak különböző naptárszolgáltatásokat kell kezelnie?**  
+Az Aspose.Email számos e-mail klienst támogat; a konkrét megvalósításokat lásd a dokumentációban.
+
+**Mennyire biztonságos az OAuth használata az Aspose.Email-lel?**  
+A Google OAuth robusztus biztonságot nyújt, az Aspose pedig a könyvtármetódusaiban biztosítja a biztonságos adatkezelést.
+
+**Milyen gyakori problémák merülnek fel a Gmail API-k integrálásakor?**  
+A gyakori buktatók közé tartoznak a helytelen hatókör-definíciók vagy a hiányzó engedélyek; győződjön meg arról, hogy az API-beállítása összhangban van a műveletekhez szükséges hatókörökkel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

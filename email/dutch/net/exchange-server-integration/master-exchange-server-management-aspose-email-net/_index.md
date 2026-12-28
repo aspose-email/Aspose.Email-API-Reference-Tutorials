@@ -185,20 +185,20 @@ Klaar voor de volgende stap? Implementeer deze oplossing in uw omgeving en zie h
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek die e-mailbeheer via verschillende protocollen, zoals EWS, faciliteert.
-   
-2. **Hoe verkrijg ik een licentie voor Aspose.Email?**
-   - U kunt beginnen met een gratis proefversie, een tijdelijke licentie aanvragen of een volledige licentie kopen.
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek die e-mailbeheer via verschillende protocollen, zoals EWS, faciliteert.
 
-3. **Kan ik Aspose.Email gebruiken zonder Exchange-server?**
-   - Ja, er zijn meerdere e-mailprotocollen en -services beschikbaar, naast alleen Exchange-servers.
+**Hoe verkrijg ik een licentie voor Aspose.Email?**  
+U kunt beginnen met een gratis proefversie, een tijdelijke licentie aanvragen of een volledige licentie kopen.
 
-4. **Wat zijn de voordelen van het gebruik van EWS met Aspose.Email?**
-   - Het biedt gedetailleerde toegang tot Exchange-mailboxgegevens, waardoor geavanceerde beheermogelijkheden mogelijk worden.
+**Kan ik Aspose.Email gebruiken zonder Exchange-server?**  
+Ja, er zijn meerdere e-mailprotocollen en -services beschikbaar, naast alleen Exchange-servers.
 
-5. **Hoe los ik verbindingsproblemen met mijn Exchange-server op?**
-   - Controleer uw netwerkreferenties, controleer de beschikbaarheid van de server en zorg dat u de juiste URI voor uw installatie gebruikt.
+**Wat zijn de voordelen van het gebruik van EWS met Aspose.Email?**  
+Het biedt gedetailleerde toegang tot Exchange-mailboxgegevens, waardoor geavanceerde beheermogelijkheden mogelijk worden.
+
+**Hoe los ik verbindingsproblemen met mijn Exchange-server op?**  
+Controleer uw netwerkreferenties, controleer de beschikbaarheid van de server en zorg dat u de juiste URI voor uw installatie gebruikt.
 
 ## Bronnen
 

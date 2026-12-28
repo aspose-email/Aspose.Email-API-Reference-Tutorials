@@ -149,9 +149,12 @@ In this tutorial, we've explored how to send emails through an Exchange server u
 - Explore additional functionalities like calendar management using Aspose.Email.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - It's a robust library designed to handle email operations, including sending and receiving via various protocols.
-2. **How do I troubleshoot connection issues with the Exchange server?**
-   - Ensure your network settings allow connections to the server URL. Verify authentication credentials are correct.
-3. **Can I use Aspose.Email for .NET in a commercial application?**
-   - Yes, but ensure you have an appropriate license from Aspose.
+
+**What is Aspose.Email for .NET?**  
+It's a robust library designed to handle email operations, including sending and receiving via various protocols.
+
+**How do I troubleshoot connection issues with the Exchange server?**  
+Ensure your network settings allow connections to the server URL. Verify authentication credentials are correct.
+
+**Can I use Aspose.Email for .NET in a commercial application?**  
+Yes, but ensure you have an appropriate license from Aspose.

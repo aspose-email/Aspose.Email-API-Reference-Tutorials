@@ -180,20 +180,20 @@ Farklı yapılandırmaları deneyin ve Aspose.Email'in ek özelliklerini keşfed
 
 ## SSS Bölümü
 
-1. **Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-   - Bellek yükünü azaltmak için mesajları toplu halde işlemek amacıyla akış tekniklerini kullanın.
+**Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Bellek yükünü azaltmak için mesajları toplu halde işlemek amacıyla akış tekniklerini kullanın.
 
-2. **'GelenKutum' klasörü dışındaki klasörlerdeki e-postaları kaydedebilir miyim?**
-   - Evet, farklı alt klasörlere erişmek için kodunuzda klasör yolunu ayarlayın.
+**'GelenKutum' klasörü dışındaki klasörlerdeki e-postaları kaydedebilir miyim?**  
+Evet, farklı alt klasörlere erişmek için kodunuzda klasör yolunu ayarlayın.
 
-3. **Bir ileti konusu geçersiz dosya adı karakterleri içeriyorsa ne olur?**
-   - Geçersiz karakterleri dosya adı olarak kullanmadan önce değiştirmek veya kaldırmak için temizleme mantığını uygulayın.
+**Bir ileti konusu geçersiz dosya adı karakterleri içeriyorsa ne olur?**  
+Geçersiz karakterleri dosya adı olarak kullanmadan önce değiştirmek veya kaldırmak için temizleme mantığını uygulayın.
 
-4. **Mesajları kaydederken istisnaları nasıl ele alabilirim?**
-   - Sorun giderme için dosya işlemleri ve günlük hataları etrafında try-catch bloklarını kullanın.
+**Mesajları kaydederken istisnaları nasıl ele alabilirim?**  
+Sorun giderme için dosya işlemleri ve günlük hataları etrafında try-catch bloklarını kullanın.
 
-5. **Aspose.Email kurumsal uygulamalar için uygun mudur?**
-   - Kesinlikle, ölçeklenebilir mimarisi onu büyük ölçekli e-posta işleme görevleri için ideal hale getiriyor.
+**Aspose.Email kurumsal uygulamalar için uygun mudur?**  
+Kesinlikle, ölçeklenebilir mimarisi onu büyük ölçekli e-posta işleme görevleri için ideal hale getiriyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

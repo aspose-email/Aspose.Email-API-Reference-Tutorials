@@ -115,16 +115,21 @@ foreach (MapiRecipient recipient in message.Recipients)
 準備好在您的專案中實現它了嗎？首先使用範例檔案進行測試，並探索 Aspose.Email 提供的其他功能。
 
 ## 常見問題部分
-1. **什麼是 MAPI？**  
-   MAPI（訊息應用程式介面）是一種用於處理電子郵件的協議，尤其是在 Microsoft Outlook 中。
-2. **如何處理不同的收件者狀態值？**  
-   檢查 `RecipientTrackStatus` 針對定義的枚舉的屬性來確定他們是否接受、拒絕或未回應。
-3. **這可以與其他平台整合嗎？**  
-   是的，Aspose.Email 可以與各種系統集成，包括 CRM 和專案管理工具。
-4. **使用 Aspose.Email 時，.NET 中記憶體管理的最佳實務是什麼？**  
-   正確處置物件並處理異常以確保有效利用資源。
-5. **如何解決檔案路徑問題？**  
-   驗證指定目錄是否存在以及您的應用程式是否具有讀取/寫入權限。
+
+**什麼是 MAPI？**  
+MAPI（訊息應用程式介面）是一種用於處理電子郵件的協議，尤其是在 Microsoft Outlook 中。
+
+**如何處理不同的收件者狀態值？**  
+檢查 `RecipientTrackStatus` 針對定義的枚舉的屬性來確定他們是否接受、拒絕或未回應。
+
+**這可以與其他平台整合嗎？**  
+是的，Aspose.Email 可以與各種系統集成，包括 CRM 和專案管理工具。
+
+**使用 Aspose.Email 時，.NET 中記憶體管理的最佳實務是什麼？**  
+正確處置物件並處理異常以確保有效利用資源。
+
+**如何解決檔案路徑問題？**  
+驗證指定目錄是否存在以及您的應用程式是否具有讀取/寫入權限。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)

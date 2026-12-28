@@ -136,16 +136,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menera
 Jelajahi lebih jauh kemampuan yang ditawarkan oleh Aspose.Email dan pertimbangkan untuk mengintegrasikannya ke dalam alur kerja atau sistem yang lebih kompleks. Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan selama operasi asinkron?**
-   - Gunakan blok try-catch untuk menangkap pengecualian dan mencatat pesan kesalahan untuk pemecahan masalah.
-2. **Bisakah saya menggunakan ini dengan penyedia email lain selain Gmail?**
-   - Ya, sesuaikan `Host`Bahasa Indonesia: `Username`Bahasa Indonesia: `Password`, Dan `Port` pengaturan yang sesuai.
-3. **Apa yang harus saya lakukan jika koneksi saya terputus?**
-   - Periksa stabilitas jaringan, dan pertimbangkan untuk menerapkan logika coba lagi dalam kode Anda.
-4. **Apakah Aspose.Email .NET kompatibel dengan semua versi .NET Core/5+?**
-   - Ya, ia mendukung berbagai macam kerangka kerja dan versi .NET.
-5. **Bagaimana cara memfilter email berdasarkan tanggal, bukan subjek?**
-   - Gunakan `builder.Date` properti untuk menentukan rentang tanggal dalam kueri Anda.
+
+**Bagaimana cara menangani kesalahan selama operasi asinkron?**  
+Gunakan blok try-catch untuk menangkap pengecualian dan mencatat pesan kesalahan untuk pemecahan masalah.
+
+**Bisakah saya menggunakan ini dengan penyedia email lain selain Gmail?**  
+Ya, sesuaikan `Host`Bahasa Indonesia: `Username`Bahasa Indonesia: `Password`, Dan `Port` pengaturan yang sesuai.
+
+**Apa yang harus saya lakukan jika koneksi saya terputus?**  
+Periksa stabilitas jaringan, dan pertimbangkan untuk menerapkan logika coba lagi dalam kode Anda.
+
+**Apakah Aspose.Email .NET kompatibel dengan semua versi .NET Core/5+?**  
+Ya, ia mendukung berbagai macam kerangka kerja dan versi .NET.
+
+**Bagaimana cara memfilter email berdasarkan tanggal, bukan subjek?**  
+Gunakan `builder.Date` properti untuk menentukan rentang tanggal dalam kueri Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

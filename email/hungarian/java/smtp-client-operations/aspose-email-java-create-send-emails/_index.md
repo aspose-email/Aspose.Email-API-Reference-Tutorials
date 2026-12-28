@@ -147,16 +147,21 @@ Ebben az útmutatóban megtanultad, hogyan hozhatsz létre és küldhetsz e-mail
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezeket a lépéseket a projektedben, hogy kihasználd a Java és az Aspose.Email segítségével programozottan küldött e-mailek erejét!
 
 ## GYIK szekció
-1. **Küldhetek tömeges e-maileket az Aspose.Email segítségével?**
-   - Igen, a címzettek listájának iterációjával és az SMTP-kliens nagy mennyiségű küldeményhez való konfigurálásával.
-2. **Mi van, ha hitelesítési hibákat tapasztalok az SMTP-kiszolgálómmal?**
-   - Ellenőrizze a felhasználónév és jelszó beállításait, és győződjön meg arról, hogy az SMTP-kiszolgáló úgy van konfigurálva, hogy fogadja az alkalmazás IP-címéről érkező kapcsolatokat.
-3. **Hogyan kezeljem az e-mailekben található mellékleteket?**
-   - Használat `message.getAttachments().add()` fájlok csatolása az e-mail elküldése előtt.
-4. **Lehetséges HTML formátumú üzeneteket küldeni?**
-   - Természetesen! Az üzenet törzsét a következővel állíthatod be: `setHtmlBody()` és szükség szerint HTML-címkéket is beilleszthet.
-5. **Hol találok támogatást, ha problémáim vannak?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy útmutatásért tekintse meg a hivatalos dokumentációt.
+
+**Küldhetek tömeges e-maileket az Aspose.Email segítségével?**  
+Igen, a címzettek listájának iterációjával és az SMTP-kliens nagy mennyiségű küldeményhez való konfigurálásával.
+
+**Mi van, ha hitelesítési hibákat tapasztalok az SMTP-kiszolgálómmal?**  
+Ellenőrizze a felhasználónév és jelszó beállításait, és győződjön meg arról, hogy az SMTP-kiszolgáló úgy van konfigurálva, hogy fogadja az alkalmazás IP-címéről érkező kapcsolatokat.
+
+**Hogyan kezeljem az e-mailekben található mellékleteket?**  
+Használat `message.getAttachments().add()` fájlok csatolása az e-mail elküldése előtt.
+
+**Lehetséges HTML formátumú üzeneteket küldeni?**  
+Természetesen! Az üzenet törzsét a következővel állíthatod be: `setHtmlBody()` és szükség szerint HTML-címkéket is beilleszthet.
+
+**Hol találok támogatást, ha problémáim vannak?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy útmutatásért tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció:** [Hivatalos dokumentáció](https://reference.aspose.com/email/java/)

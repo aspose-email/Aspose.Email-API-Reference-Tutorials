@@ -160,20 +160,20 @@ Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan aplikasi sederhana yan
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani lampiran saat memuat file EML?**
-   - Gunakan `MailMessage.Attachments` properti untuk mengelola lampiran file.
+**Bagaimana cara menangani lampiran saat memuat file EML?**  
+Gunakan `MailMessage.Attachments` properti untuk mengelola lampiran file.
 
-2. **Bisakah Aspose.Email mendukung format email lain selain EML?**
-   - Ya, ini mendukung berbagai format termasuk MSG dan MHT.
+**Bisakah Aspose.Email mendukung format email lain selain EML?**  
+Ya, ini mendukung berbagai format termasuk MSG dan MHT.
 
-3. **Bagaimana jika server SMTP saya memerlukan SSL/TLS?**
-   - Konfigurasikan Anda `SmtpClient` dengan pengaturan keamanan yang sesuai menggunakan `client.SecurityOptions`.
+**Bagaimana jika server SMTP saya memerlukan SSL/TLS?**  
+Konfigurasikan Anda `SmtpClient` dengan pengaturan keamanan yang sesuai menggunakan `client.SecurityOptions`.
 
-4. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
-5. **Apa saja kesalahan umum saat mengirim email dan bagaimana cara memperbaikinya?**
-   - Masalah umum meliputi kredensial atau pengaturan server yang salah. Pastikan semua konfigurasi sesuai dengan persyaratan penyedia SMTP Anda.
+**Apa saja kesalahan umum saat mengirim email dan bagaimana cara memperbaikinya?**  
+Masalah umum meliputi kredensial atau pengaturan server yang salah. Pastikan semua konfigurasi sesuai dengan persyaratan penyedia SMTP Anda.
 
 ## Sumber daya
 

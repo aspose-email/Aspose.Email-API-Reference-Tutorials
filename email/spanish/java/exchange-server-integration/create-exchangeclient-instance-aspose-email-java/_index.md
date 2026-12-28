@@ -137,20 +137,20 @@ En este tutorial, hemos explicado cómo crear una instancia de `ExchangeClient` 
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Es una biblioteca que permite que las aplicaciones Java interactúen con varios servidores de correo electrónico, incluido Microsoft Exchange.
+**¿Qué es Aspose.Email para Java?**  
+Es una biblioteca que permite que las aplicaciones Java interactúen con varios servidores de correo electrónico, incluido Microsoft Exchange.
 
-2. **¿Cómo manejo los errores de autenticación al crear un `ExchangeClient` ¿instancia?**
-   - Verifique sus credenciales y asegúrese de que la URL del servidor sea correcta.
+**¿Cómo manejo los errores de autenticación al crear un `ExchangeClient` ¿instancia?**  
+Verifique sus credenciales y asegúrese de que la URL del servidor sea correcta.
 
-3. **¿Puedo utilizar Aspose.Email para Java en proyectos comerciales?**
-   - Sí, pero necesitas una licencia válida. Puedes empezar con una prueba gratuita o comprar una licencia.
+**¿Puedo utilizar Aspose.Email para Java en proyectos comerciales?**  
+Sí, pero necesitas una licencia válida. Puedes empezar con una prueba gratuita o comprar una licencia.
 
-4. **¿Cuáles son algunos problemas de rendimiento comunes al utilizar Aspose.Email?**
-   - La latencia de la red y el uso ineficiente de la memoria son preocupaciones habituales. Optimice las operaciones mediante la agrupación de operaciones y la gestión eficaz de los recursos.
+**¿Cuáles son algunos problemas de rendimiento comunes al utilizar Aspose.Email?**  
+La latencia de la red y el uso ineficiente de la memoria son preocupaciones habituales. Optimice las operaciones mediante la agrupación de operaciones y la gestión eficaz de los recursos.
 
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) Para obtener apoyo de la comunidad o contactar directamente a Aspose.
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) Para obtener apoyo de la comunidad o contactar directamente a Aspose.
 
 ## Recursos (H2)
 

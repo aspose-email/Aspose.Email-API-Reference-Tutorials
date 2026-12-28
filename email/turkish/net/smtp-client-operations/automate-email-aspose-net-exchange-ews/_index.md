@@ -144,20 +144,20 @@ Bu çözümleri projenizde uygulamaya hazır mısınız? Aspose.Email for .NET'i
 
 ## SSS Bölümü
 
-**S1: Aspose.Email'i kullanmak için gereken minimum .NET sürümü nedir?**
-- C1: En az .NET Framework 4.5 veya .NET Core 2.0.
+**S1: Aspose.Email'i kullanmak için gereken minimum .NET sürümü nedir?**  
+En az .NET Framework 4.5 veya .NET Core 2.0.
 
-**S2: Exchange sunucusuna bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-- A2: Kimlik bilgilerini ve alan adının doğruluğunu doğrulayın ve ağ bağlantısını kontrol edin.
+**S2: Exchange sunucusuna bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerini ve alan adının doğruluğunu doğrulayın ve ağ bağlantısını kontrol edin.
 
-**S3: Aspose.Email for .NET kullanarak ekli e-postalar gönderebilir miyim?**
-- A3: Evet, dosyaları ekleyin `Attachments` bir koleksiyonun `MailMessage`.
+**S3: Aspose.Email for .NET kullanarak ekli e-postalar gönderebilir miyim?**  
+Evet, dosyaları ekleyin `Attachments` bir koleksiyonun `MailMessage`.
 
-**S4: Bu çözümü bir ASP.NET Core web uygulamasına entegre etmek mümkün müdür?**
-- A4: Kesinlikle! Bu kurulum ASP.NET Core dahil olmak üzere herhangi bir .NET ortamında çalışır.
+**S4: Bu çözümü bir ASP.NET Core web uygulamasına entegre etmek mümkün müdür?**  
+Kesinlikle! Bu kurulum ASP.NET Core dahil olmak üzere herhangi bir .NET ortamında çalışır.
 
-**S5: E-posta gönderirken birden fazla alıcıyı nasıl idare edebilirim?**
-- A5: Noktalı virgülle ayrılmış bir dize kullanın veya her alıcıyı şu şekilde ekleyin: `msg.To.Add()` yöntem.
+**S5: E-posta gönderirken birden fazla alıcıyı nasıl idare edebilirim?**  
+Noktalı virgülle ayrılmış bir dize kullanın veya her alıcıyı şu şekilde ekleyin: `msg.To.Add()` yöntem.
 
 ## Kaynaklar
 

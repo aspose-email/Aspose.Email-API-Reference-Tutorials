@@ -128,16 +128,20 @@ Pour une exploration plus approfondie, envisagez d'intégrer des fonctionnalité
 
 ## Section FAQ
 
-1. **Quelle est la version minimale de Java requise pour Aspose.Email ?**
-   - JDK 16 ou supérieur est recommandé pour garantir la compatibilité avec les fonctionnalités d'Aspose.Email.
-2. **Comment puis-je obtenir une licence d’essai gratuite ?**
-   - Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/java/) pour télécharger et tester la bibliothèque.
-3. **Quels sont les problèmes courants lors de la création de fichiers PST ?**
-   - Des chemins de répertoire incorrects ou une utilisation sans licence peuvent entraîner des erreurs lors de la création de fichiers.
-4. **Puis-je créer des dossiers imbriqués au-delà de trois niveaux de profondeur ?**
-   - Oui, Aspose.Email prend en charge les structures de dossiers profondément imbriquées selon les besoins de votre application.
-5. **Comment puis-je intégrer cela avec d’autres systèmes ?**
-   - Aspose.Email offre des capacités d'intégration avec divers clients et plates-formes de messagerie, permettant un échange de données transparent.
+**Quelle est la version minimale de Java requise pour Aspose.Email ?**  
+JDK 16 ou supérieur est recommandé pour garantir la compatibilité avec les fonctionnalités d'Aspose.Email.
+
+**Comment puis-je obtenir une licence d’essai gratuite ?**  
+Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/java/) pour télécharger et tester la bibliothèque.
+
+**Quels sont les problèmes courants lors de la création de fichiers PST ?**  
+Des chemins de répertoire incorrects ou une utilisation sans licence peuvent entraîner des erreurs lors de la création de fichiers.
+
+**Puis-je créer des dossiers imbriqués au-delà de trois niveaux de profondeur ?**  
+Oui, Aspose.Email prend en charge les structures de dossiers profondément imbriquées selon les besoins de votre application.
+
+**Comment puis-je intégrer cela avec d’autres systèmes ?**  
+Aspose.Email offre des capacités d'intégration avec divers clients et plates-formes de messagerie, permettant un échange de données transparent.
 
 ## Ressources
 

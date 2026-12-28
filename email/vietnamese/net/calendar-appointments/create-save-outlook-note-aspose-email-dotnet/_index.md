@@ -127,16 +127,21 @@ Bây giờ bạn đã biết cách tạo và tùy chỉnh ghi chú Outlook bằn
 Hãy thoải mái khám phá thêm các tính năng khác của thư viện Aspose.Email, chẳng hạn như xử lý email hoặc tích hợp lịch, để khai thác nhiều tiềm năng hơn nữa cho các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Ghi chú MAPI là gì?**
-   Ghi chú MAPI là một loại mục trong Outlook cho phép ghi chú nhanh với các thuộc tính có thể tùy chỉnh.
-2. **Tôi có thể thay đổi màu ghi chú một cách linh hoạt không?**
-   Có, bạn có thể cài đặt nhiều màu khác nhau tùy theo điều kiện hoặc yêu cầu cụ thể.
-3. **Có thể lưu ghi chú ở định dạng khác ngoài MSG không?**
-   Hiện tại, tiết kiệm như một `.msg` tập tin được thực hiện đơn giản với Aspose.Email cho .NET.
-4. **Tôi phải xử lý lỗi như thế nào khi lưu ghi chú?**
-   Triển khai các khối try-catch xung quanh `Save` phương pháp quản lý các trường hợp ngoại lệ tiềm ẩn một cách khéo léo.
-5. **Phương pháp này có thể sử dụng trong các ứng dụng web không?**
-   Có, nhưng hãy đảm bảo môi trường máy chủ của bạn hỗ trợ phiên bản .NET framework và các phụ thuộc cần thiết.
+
+**Ghi chú MAPI là gì?**  
+Ghi chú MAPI là một loại mục trong Outlook cho phép ghi chú nhanh với các thuộc tính có thể tùy chỉnh.
+
+**Tôi có thể thay đổi màu ghi chú một cách linh hoạt không?**  
+Có, bạn có thể cài đặt nhiều màu khác nhau tùy theo điều kiện hoặc yêu cầu cụ thể.
+
+**Có thể lưu ghi chú ở định dạng khác ngoài MSG không?**  
+Hiện tại, tiết kiệm như một `.msg` tập tin được thực hiện đơn giản với Aspose.Email cho .NET.
+
+**Tôi phải xử lý lỗi như thế nào khi lưu ghi chú?**  
+Triển khai các khối try-catch xung quanh `Save` phương pháp quản lý các trường hợp ngoại lệ tiềm ẩn một cách khéo léo.
+
+**Phương pháp này có thể sử dụng trong các ứng dụng web không?**  
+Có, nhưng hãy đảm bảo môi trường máy chủ của bạn hỗ trợ phiên bản .NET framework và các phụ thuộc cần thiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

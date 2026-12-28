@@ -156,20 +156,20 @@ Yeni bilginizi eyleme geçirmeye hazır mısınız? Bu çözümleri bir sonraki 
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET kullanarak büyük PST dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Görevleri daha küçük, yönetilebilir parçalara bölmeyi ve toplu işleme tekniklerini kullanmayı düşünün.
+**Aspose.Email for .NET kullanarak büyük PST dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Görevleri daha küçük, yönetilebilir parçalara bölmeyi ve toplu işleme tekniklerini kullanmayı düşünün.
 
-2. **PST dosyasının içinde iç içe alt klasörler oluşturabilir miyim?**
-   - Evet, e-postalarınızı daha iyi organize etmek için alt klasörler ekleyebilirsiniz.
+**PST dosyasının içinde iç içe alt klasörler oluşturabilir miyim?**  
+Evet, e-postalarınızı daha iyi organize etmek için alt klasörler ekleyebilirsiniz.
 
-3. **Aspose.Email for .NET ile PST dosyası oluşturmanın sınırlamaları nelerdir?**
-   - Güçlü olmasına rağmen, Unicode veya ANSI biçimlerini kullanırken Outlook'un biçim özelliklerine uyduğunuzdan emin olun.
+**Aspose.Email for .NET ile PST dosyası oluşturmanın sınırlamaları nelerdir?**  
+Güçlü olmasına rağmen, Unicode veya ANSI biçimlerini kullanırken Outlook'un biçim özelliklerine uyduğunuzdan emin olun.
 
-4. **PST oluşturma sırasında dosya yolu sorunlarını nasıl çözebilirim?**
-   - Uygulamanızın erişilebilirliğini sağlamak için dizin izinlerini ve yollarını iki kez kontrol edin.
+**PST oluşturma sırasında dosya yolu sorunlarını nasıl çözebilirim?**  
+Uygulamanızın erişilebilirliğini sağlamak için dizin izinlerini ve yollarını iki kez kontrol edin.
 
-5. **Aspose.Email, birden fazla PST dosyasını aynı anda işlemek için çok iş parçacıklı bir ortamda kullanılabilir mi?**
-   - Evet, ancak paylaşımlı kaynaklara erişirken çakışmaları önlemek için iş parçacığı güvenliğini dikkatli bir şekilde yönetin.
+**Aspose.Email, birden fazla PST dosyasını aynı anda işlemek için çok iş parçacıklı bir ortamda kullanılabilir mi?**  
+Evet, ancak paylaşımlı kaynaklara erişirken çakışmaları önlemek için iş parçacığı güvenliğini dikkatli bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

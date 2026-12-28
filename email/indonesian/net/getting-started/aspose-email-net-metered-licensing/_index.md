@@ -146,20 +146,20 @@ Selanjutnya, pertimbangkan untuk menjelajahi fitur yang lebih canggih seperti ko
 
 ## Bagian FAQ
 
-1. **Apa itu lisensi terukur?**
-   - Lisensi terukur memungkinkan Anda melacak dan mengontrol penggunaan API dalam aplikasi Anda.
+**Apa itu lisensi terukur?**  
+Lisensi terukur memungkinkan Anda melacak dan mengontrol penggunaan API dalam aplikasi Anda.
 
-2. **Bagaimana cara memulai dengan Aspose.Email untuk .NET?**
-   - Mulailah dengan menginstalnya melalui NuGet, memperoleh lisensi, dan melakukan inisialisasi dalam proyek Anda.
+**Bagaimana cara memulai dengan Aspose.Email untuk .NET?**  
+Mulailah dengan menginstalnya melalui NuGet, memperoleh lisensi, dan melakukan inisialisasi dalam proyek Anda.
 
-3. **Bisakah saya memproses lampiran menggunakan Aspose.Email?**
-   - Ya, Anda dapat mengakses dan memanipulasi lampiran email dengan mudah.
+**Bisakah saya memproses lampiran menggunakan Aspose.Email?**  
+Ya, Anda dapat mengakses dan memanipulasi lampiran email dengan mudah.
 
-4. **Apa yang terjadi jika penggunaan API saya melampaui batas terukur?**
-   - Anda perlu memperoleh lisensi tambahan atau menyesuaikan batas penggunaan sebagaimana mestinya.
+**Apa yang terjadi jika penggunaan API saya melampaui batas terukur?**  
+Anda perlu memperoleh lisensi tambahan atau menyesuaikan batas penggunaan sebagaimana mestinya.
 
-5. **Di mana saya mendapatkan dukungan untuk masalah Aspose.Email?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan dari para ahli dan anggota masyarakat.
+**Di mana saya mendapatkan dukungan untuk masalah Aspose.Email?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan dari para ahli dan anggota masyarakat.
 
 ## Sumber daya
 

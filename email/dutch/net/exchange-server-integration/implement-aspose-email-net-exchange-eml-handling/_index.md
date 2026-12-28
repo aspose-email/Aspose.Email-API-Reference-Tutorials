@@ -165,16 +165,20 @@ Klaar om de uitdaging aan te gaan? Ga naar [Aspose's documentatie](https://refer
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met authenticatiefouten bij het initialiseren van de Exchange-client?**
-   - Controleer nogmaals de URL van uw server, gebruikersnaam, wachtwoord en domeingegevens.
-2. **Wat moet ik doen als `ListMessages` een lege verzameling retourneert?**
-   - Controleer of u toegang hebt tot de opgegeven mailbox en controleer of er netwerkproblemen zijn.
-3. **Kan ik berichten in andere formaten dan EML opslaan?**
-   - Ja, Aspose.Email ondersteunt het opslaan van berichten in verschillende formaten, zoals MSG, MHTML, etc.
-4. **Hoe kan ik de prestaties verbeteren bij het verwerken van een groot aantal e-mails?**
-   - Implementeer batchverwerking en overweeg asynchrone bewerkingen om de efficiëntie te verbeteren.
-5. **Waar vind ik aanvullende informatiebronnen voor probleemoplossing?**
-   - Bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp en deskundig advies van de gemeenschap.
+**Hoe ga ik om met authenticatiefouten bij het initialiseren van de Exchange-client?**  
+Controleer nogmaals de URL van uw server, gebruikersnaam, wachtwoord en domeingegevens.
+
+**Wat moet ik doen als `ListMessages` een lege verzameling retourneert?**  
+Controleer of u toegang hebt tot de opgegeven mailbox en controleer of er netwerkproblemen zijn.
+
+**Kan ik berichten in andere formaten dan EML opslaan?**  
+Ja, Aspose.Email ondersteunt het opslaan van berichten in verschillende formaten, zoals MSG, MHTML, etc.
+
+**Hoe kan ik de prestaties verbeteren bij het verwerken van een groot aantal e-mails?**  
+Implementeer batchverwerking en overweeg asynchrone bewerkingen om de efficiëntie te verbeteren.
+
+**Waar vind ik aanvullende informatiebronnen voor probleemoplossing?**  
+Bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp en deskundig advies van de gemeenschap.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)

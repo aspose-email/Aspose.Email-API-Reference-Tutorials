@@ -122,16 +122,20 @@ Khám phá thêm các tính năng của Aspose.Email cho .NET để mở rộng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp OFT là gì?**
-   - Tệp mẫu Outlook được sử dụng để tạo mẫu email chuẩn hóa.
-2. **Tôi có thể sửa đổi mẫu đã tải theo chương trình không?**
-   - Có, một khi đã được tải vào `MailMessage`, bạn có thể chỉnh sửa các trường và thuộc tính khi cần.
-3. **Tôi phải xử lý lỗi như thế nào khi tải mẫu?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ liên quan đến vấn đề truy cập tệp hoặc định dạng.
-4. **Aspose.Email for .NET có tương thích với tất cả các phiên bản Outlook không?**
-   - Nó hỗ trợ nhiều định dạng email khác nhau, nhưng khả năng tương thích có thể khác nhau tùy theo các tính năng cụ thể được sử dụng trong tệp OFT của bạn.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**
-   - Ghé thăm họ [trang tài liệu](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tệp OFT là gì?**  
+Tệp mẫu Outlook được sử dụng để tạo mẫu email chuẩn hóa.
+
+**Tôi có thể sửa đổi mẫu đã tải theo chương trình không?**  
+Có, một khi đã được tải vào `MailMessage`, bạn có thể chỉnh sửa các trường và thuộc tính khi cần.
+
+**Tôi phải xử lý lỗi như thế nào khi tải mẫu?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ liên quan đến vấn đề truy cập tệp hoặc định dạng.
+
+**Aspose.Email for .NET có tương thích với tất cả các phiên bản Outlook không?**  
+Nó hỗ trợ nhiều định dạng email khác nhau, nhưng khả năng tương thích có thể khác nhau tùy theo các tính năng cụ thể được sử dụng trong tệp OFT của bạn.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**  
+Ghé thăm họ [trang tài liệu](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

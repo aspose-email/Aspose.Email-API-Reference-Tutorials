@@ -133,20 +133,20 @@ En este tutorial, exploramos cómo se puede aprovechar Aspose.Email para Java pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo gestionar grandes volúmenes de correo electrónico de manera eficiente?**
-   - Utilice técnicas de procesamiento por lotes y optimice la configuración de memoria de Java.
+**¿Cómo puedo gestionar grandes volúmenes de correo electrónico de manera eficiente?**  
+Utilice técnicas de procesamiento por lotes y optimice la configuración de memoria de Java.
 
-2. **¿Aspose.Email también puede extraer cuerpos de texto sin formato?**
-   - Sí, usar `getHtmlBodyText(false)` para convertir HTML a texto plano sin enlaces.
+**¿Aspose.Email también puede extraer cuerpos de texto sin formato?**  
+Sí, usar `getHtmlBodyText(false)` para convertir HTML a texto plano sin enlaces.
 
-3. **¿Qué pasa si el contenido extraído incluye HTML mal formado?**
-   - Considere usar bibliotecas adicionales como Jsoup para una mayor desinfección del HTML.
+**¿Qué pasa si el contenido extraído incluye HTML mal formado?**  
+Considere usar bibliotecas adicionales como Jsoup para una mayor desinfección del HTML.
 
-4. **¿Es posible personalizar el comportamiento de extracción de URL?**
-   - Actualmente, Aspose.Email proporciona inclusión/exclusión básica a través de parámetros booleanos; la personalización avanzada puede requerir procesamiento posterior.
+**¿Es posible personalizar el comportamiento de extracción de URL?**  
+Actualmente, Aspose.Email proporciona inclusión/exclusión básica a través de parámetros booleanos; la personalización avanzada puede requerir procesamiento posterior.
 
-5. **¿Cómo puedo solucionar problemas de licencia con Aspose.Email?**
-   - Asegúrese de que su archivo de licencia esté correctamente colocado y cargado en el contexto de su aplicación.
+**¿Cómo puedo solucionar problemas de licencia con Aspose.Email?**  
+Asegúrese de que su archivo de licencia esté correctamente colocado y cargado en el contexto de su aplicación.
 
 ## Recursos
 

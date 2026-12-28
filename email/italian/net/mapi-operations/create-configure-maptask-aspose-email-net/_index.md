@@ -130,20 +130,21 @@ Creare e configurare MapiTask con Aspose.Email per .NET è semplice una volta co
 **Prossimi passi:** Esplora le funzionalità più avanzate di Aspose.Email, come gli allegati e-mail o l'integrazione del calendario, per ampliare il tuo kit di strumenti di automazione.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Email per .NET?**
-   - Eseguire l'installazione tramite .NET CLI, Package Manager Console o NuGet UI, come descritto nella sezione di installazione.
-   
-2. **Posso usare Aspose.Email senza licenza?**
-   - Sì, ma con limitazioni. Acquista una licenza temporanea per testare tutte le funzionalità.
 
-3. **Come posso adattare le attività ai diversi fusi orari?**
-   - Utilizzo `TimeZone.CurrentTimeZone.GetUtcOffset` per applicare offset locali alle date delle attività.
+**Come faccio a installare Aspose.Email per .NET?**  
+Eseguire l'installazione tramite .NET CLI, Package Manager Console o NuGet UI, come descritto nella sezione di installazione.
 
-4. **Quali sono i vantaggi dell'utilizzo di MapiTask per la gestione dei progetti?**
-   - Automatizza le pianificazioni ricorrenti, garantendo promemoria e scadenze coerenti.
+**Posso usare Aspose.Email senza licenza?**  
+Sì, ma con limitazioni. Acquista una licenza temporanea per testare tutte le funzionalità.
 
-5. **Aspose.Email è compatibile con tutte le versioni .NET?**
-   - Controlla la compatibilità sul loro [pagina di documentazione ufficiale](https://reference.aspose.com/email/net/).
+**Come posso adattare le attività ai diversi fusi orari?**  
+Utilizzo `TimeZone.CurrentTimeZone.GetUtcOffset` per applicare offset locali alle date delle attività.
+
+**Quali sono i vantaggi dell'utilizzo di MapiTask per la gestione dei progetti?**  
+Automatizza le pianificazioni ricorrenti, garantendo promemoria e scadenze coerenti.
+
+**Aspose.Email è compatibile con tutte le versioni .NET?**  
+Controlla la compatibilità sul loro [pagina di documentazione ufficiale](https://reference.aspose.com/email/net/).
 
 ## Risorse
 - **Documentazione:** Esplora guide complete su [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/)

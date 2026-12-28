@@ -114,16 +114,21 @@ Bây giờ bạn đã biết cách thiết lập và sử dụng thư viện Asp
 Hãy cân nhắc khám phá thêm các tính năng nâng cao hơn của Aspose.Email, chẳng hạn như chuyển đổi email hoặc quản lý tệp đính kèm, để cải thiện hơn nữa các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**
-   - Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/email/java/) và làm theo hướng dẫn được cung cấp.
-2. **Phải làm sao nếu tệp MBOX của tôi quá lớn để xử lý?**
-   - Hãy cân nhắc việc chia nhỏ tệp hoặc tối ưu hóa cài đặt bộ nhớ Java.
-3. **Tôi có thể đọc các tệp MBOX được mã hóa bằng Aspose.Email không?**
-   - Có, nhưng việc giải mã có thể yêu cầu các bước bổ sung tùy thuộc vào phương pháp mã hóa của bạn.
-4. **Tôi xử lý các trường hợp ngoại lệ trong khi đọc như thế nào?**
-   - Triển khai các khối try-catch xung quanh logic đọc để quản lý và ghi lại lỗi một cách hiệu quả.
-5. **Có hỗ trợ các định dạng email khác ngoài MBOX không?**
-   - Aspose.Email hỗ trợ nhiều định dạng, bao gồm PST, MSG, EML, v.v.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**  
+Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/email/java/) và làm theo hướng dẫn được cung cấp.
+
+**Phải làm sao nếu tệp MBOX của tôi quá lớn để xử lý?**  
+Hãy cân nhắc việc chia nhỏ tệp hoặc tối ưu hóa cài đặt bộ nhớ Java.
+
+**Tôi có thể đọc các tệp MBOX được mã hóa bằng Aspose.Email không?**  
+Có, nhưng việc giải mã có thể yêu cầu các bước bổ sung tùy thuộc vào phương pháp mã hóa của bạn.
+
+**Tôi xử lý các trường hợp ngoại lệ trong khi đọc như thế nào?**  
+Triển khai các khối try-catch xung quanh logic đọc để quản lý và ghi lại lỗi một cách hiệu quả.
+
+**Có hỗ trợ các định dạng email khác ngoài MBOX không?**  
+Aspose.Email hỗ trợ nhiều định dạng, bao gồm PST, MSG, EML, v.v.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

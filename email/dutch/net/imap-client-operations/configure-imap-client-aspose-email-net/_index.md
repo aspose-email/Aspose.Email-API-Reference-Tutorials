@@ -141,20 +141,21 @@ Hier zijn enkele use cases voor het configureren van een IMAP-client met Aspose.
 In deze handleiding hebt u geleerd hoe u een IMAP-client configureert met Aspose.Email voor .NET en hoe u e-mails efficiënt kunt weergeven met pagina-instellingen. Deze vaardigheden zijn cruciaal bij het ontwikkelen van robuuste e-mailverwerkingsapplicaties. Om de mogelijkheden van Aspose.Email verder te verkennen, kunt u de uitgebreide documentatie doornemen of experimenteren met verschillende configuraties.
 
 ## FAQ-sectie (H2)
-**1. Hoe ga ik om met verbindingstime-outs?**
-- Zorg ervoor dat het serveradres correct is en controleer de netwerkconnectiviteit.
 
-**2. Wat als mijn gegevens onjuist zijn?**
-- Controleer de gebruikersnaam en het wachtwoord op typefouten.
+**1. Hoe ga ik om met verbindingstime-outs?**  
+Zorg ervoor dat het serveradres correct is en controleer de netwerkconnectiviteit.
 
-**3. Kan ik IMAP gebruiken via niet-standaardpoorten?**
-- Ja, maar controleer wel of uw e-mailprovider dit ondersteunt.
+**2. Wat als mijn gegevens onjuist zijn?**  
+Controleer de gebruikersnaam en het wachtwoord op typefouten.
 
-**4. Hoe implementeer ik paginering bij het ophalen van e-mails?**
-- Gebruik `PageSettings` om aan te geven hoeveel berichten er per pagina moeten worden opgehaald.
+**3. Kan ik IMAP gebruiken via niet-standaardpoorten?**  
+Ja, maar controleer wel of uw e-mailprovider dit ondersteunt.
 
-**5. Welke encryptieprotocollen worden door Aspose.Email ondersteund?**
-- Aspose.Email ondersteunt TLS/SSL voor veilige communicatie.
+**4. Hoe implementeer ik paginering bij het ophalen van e-mails?**  
+Gebruik `PageSettings` om aan te geven hoeveel berichten er per pagina moeten worden opgehaald.
+
+**5. Welke encryptieprotocollen worden door Aspose.Email ondersteund?**  
+Aspose.Email ondersteunt TLS/SSL voor veilige communicatie.
 
 ## Bronnen
 - **Documentatie**: [Aspose E-mail .NET](https://reference.aspose.com/email/net/)

@@ -181,20 +181,20 @@ Para uma exploração mais aprofundada, considere integrar recursos adicionais, 
 
 ## Seção de perguntas frequentes
 
-**P1: Como lidar com erros de conexão com o Aspose.Email?**
-- Certifique-se de que o endereço do servidor e as credenciais estejam corretos. Implemente blocos try-catch na lógica de conexão para lidar com exceções com eficiência.
+**Como lidar com erros de conexão com o Aspose.Email?**  
+Certifique-se de que o endereço do servidor e as credenciais estejam corretos. Implemente blocos try-catch na lógica de conexão para lidar com exceções com eficiência.
 
-**P2: Posso monitorar várias pastas IMAP simultaneamente?**
-- Sim, você pode começar a monitorar diferentes pastas chamando `StartMonitoring` para cada pasta.
+**Posso monitorar várias pastas IMAP simultaneamente?**  
+Sim, você pode começar a monitorar diferentes pastas chamando `StartMonitoring` para cada pasta.
 
-**P3: E se meu aplicativo não receber notificações por e-mail imediatamente?**
-- Verifique a conectividade de rede e certifique-se de que seu servidor suporta protocolos de notificação em tempo real, como o IDLE.
+**E se meu aplicativo não receber notificações por e-mail imediatamente?**  
+Verifique a conectividade de rede e certifique-se de que seu servidor suporta protocolos de notificação em tempo real, como o IDLE.
 
-**T4: Como posso proteger conexões SMTP com o Aspose.Email?**
-- Use as configurações SSL/TLS disponíveis no `SmtpClient` configuração para proteger as comunicações.
+**Como posso proteger conexões SMTP com o Aspose.Email?**  
+Use as configurações SSL/TLS disponíveis no `SmtpClient` configuração para proteger as comunicações.
 
-**P5: Existe uma maneira de pausar temporariamente o monitoramento de e-mail?**
-- Embora não seja diretamente suportado, você pode parar o monitoramento e reiniciá-lo conforme necessário usando `StopMonitoring` e `StartMonitoring`.
+**Existe uma maneira de pausar temporariamente o monitoramento de e-mail?**  
+Embora não seja diretamente suportado, você pode parar o monitoramento e reiniciá-lo conforme necessário usando `StopMonitoring` e `StartMonitoring`.
 
 ## Recursos
 

@@ -139,20 +139,20 @@ Dalam tutorial ini, kami membahas cara menggunakan Aspose.Email untuk .NET guna 
 
 ## Bagian FAQ
 
-1. **Apa itu server POP3?**
-   - Server Post Office Protocol 3 (POP3) mengelola pengambilan email dari penyedia layanan email.
+**Apa itu server POP3?**  
+Server Post Office Protocol 3 (POP3) mengelola pengambilan email dari penyedia layanan email.
 
-2. **Bagaimana cara menangani koneksi SSL di Aspose.Email untuk .NET?**
-   - Menggunakan `SecurityOptions.Auto` untuk mengizinkan pemilihan protokol keamanan secara otomatis, atau menentukan `SecurityOptions.SSLExplicit`.
+**Bagaimana cara menangani koneksi SSL di Aspose.Email untuk .NET?**  
+Menggunakan `SecurityOptions.Auto` untuk mengizinkan pemilihan protokol keamanan secara otomatis, atau menentukan `SecurityOptions.SSLExplicit`.
 
-3. **Bisakah saya mengunduh lampiran bersama email?**
-   - Ya, gunakan `SaveMessage` metode dan mengekstrak lampiran dari item email.
+**Bisakah saya mengunduh lampiran bersama email?**  
+Ya, gunakan `SaveMessage` metode dan mengekstrak lampiran dari item email.
 
-4. **Bagaimana jika koneksi saya gagal karena kredensial yang salah?**
-   - Pastikan nama pengguna dan kata sandi Anda benar dan sesuai dengan yang diberikan oleh penyedia layanan email Anda.
+**Bagaimana jika koneksi saya gagal karena kredensial yang salah?**  
+Pastikan nama pengguna dan kata sandi Anda benar dan sesuai dengan yang diberikan oleh penyedia layanan email Anda.
 
-5. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Terapkan teknik pemrosesan pagination atau batch saat mengambil pesan.
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Terapkan teknik pemrosesan pagination atau batch saat mengambil pesan.
 
 ## Sumber daya
 

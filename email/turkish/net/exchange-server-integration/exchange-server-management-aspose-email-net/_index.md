@@ -144,20 +144,20 @@ Harekete geçmeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygula
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - Exchange Server gibi çeşitli e-posta servisleriyle kusursuz entegrasyon sunan, e-postalarınızı yönetmek için güçlü bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+Exchange Server gibi çeşitli e-posta servisleriyle kusursuz entegrasyon sunan, e-postalarınızı yönetmek için güçlü bir kütüphane.
 
-2. **Sunucuya bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Exchange hesabınızda kimlik bilgilerinizin doğru olduğundan ve izinlerin doğru şekilde ayarlandığından emin olun.
+**Sunucuya bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Exchange hesabınızda kimlik bilgilerinizin doğru olduğundan ve izinlerin doğru şekilde ayarlandığından emin olun.
 
-3. **Birden fazla konuşmayı aynı anda taşıyabilir miyim?**
-   - Evet, bir dizi ileti üzerinde yineleme yapın ve verimlilik için toplu işlemler uygulayın.
+**Birden fazla konuşmayı aynı anda taşıyabilir miyim?**  
+Evet, bir dizi ileti üzerinde yineleme yapın ve verimlilik için toplu işlemler uygulayın.
 
-4. **Hangi performans sorunlarının farkında olmalıyım?**
-   - Büyük miktarda e-posta işlerken ağ kullanımına ve bellek yönetimine dikkat edin.
+**Hangi performans sorunlarının farkında olmalıyım?**  
+Büyük miktarda e-posta işlerken ağ kullanımına ve bellek yönetimine dikkat edin.
 
-5. **Aspose.Email hakkında daha fazla bilgi edinmek için nereden kaynak bulabilirim?**
-   - Ziyaret edin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Aspose.Email hakkında daha fazla bilgi edinmek için nereden kaynak bulabilirim?**  
+Ziyaret edin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/e-posta/net/

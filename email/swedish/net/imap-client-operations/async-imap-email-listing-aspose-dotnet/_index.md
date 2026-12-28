@@ -136,16 +136,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man implementerar
 Utforska ytterligare funktioner som Aspose.Email erbjuder och överväg att integrera det i mer komplexa arbetsflöden eller system. Försök att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur hanterar jag fel under den asynkrona operationen?**
-   - Använd try-catch-block för att fånga undantag och logga felmeddelanden för felsökning.
-2. **Kan jag använda detta med andra e-postleverantörer förutom Gmail?**
-   - Ja, justera `Host`, `Username`, `Password`och `Port` inställningarna därefter.
-3. **Vad ska jag göra om min anslutning tar slut?**
-   - Kontrollera nätverksstabiliteten och överväg att implementera återförsökslogik i din kod.
-4. **Är Aspose.Email .NET kompatibelt med alla versioner av .NET Core/5+?**
-   - Ja, det stöder ett brett utbud av .NET-ramverk och versioner.
-5. **Hur kan jag filtrera e-postmeddelanden efter datum istället för ämne?**
-   - Använd `builder.Date` egenskap för att ange datumintervall i din fråga.
+
+**Hur hanterar jag fel under den asynkrona operationen?**  
+Använd try-catch-block för att fånga undantag och logga felmeddelanden för felsökning.
+
+**Kan jag använda detta med andra e-postleverantörer förutom Gmail?**  
+Ja, justera `Host`, `Username`, `Password`och `Port` inställningarna därefter.
+
+**Vad ska jag göra om min anslutning tar slut?**  
+Kontrollera nätverksstabiliteten och överväg att implementera återförsökslogik i din kod.
+
+**Är Aspose.Email .NET kompatibelt med alla versioner av .NET Core/5+?**  
+Ja, det stöder ett brett utbud av .NET-ramverk och versioner.
+
+**Hur kan jag filtrera e-postmeddelanden efter datum istället för ämne?**  
+Använd `builder.Date` egenskap för att ange datumintervall i din fråga.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

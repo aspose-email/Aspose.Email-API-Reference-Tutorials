@@ -138,16 +138,21 @@ Exploramos como se conectar a um servidor IMAP usando o Aspose.Email para Java, 
 Dê o próximo passo aplicando esta solução em um cenário do mundo real ou explorando recursos mais avançados oferecidos pelo Aspose.Email para Java!
 
 ## Seção de perguntas frequentes
-1. **Como faço para me conectar a um servidor IMAP usando o Aspose.Email?**
-   - Configure seu `ImapClient` com host, porta, nome de usuário e senha.
-2. **Quais são as opções de segurança disponíveis no Aspose.Email?**
-   - Use protocolos de criptografia TLS e segurança implícita SSL para conexões seguras.
-3. **Posso buscar e-mails de várias pastas usando esta configuração?**
-   - Sim, use métodos como `selectFolder` para alternar entre pastas antes de buscar mensagens.
-4. **Como lidar com grandes volumes de e-mail de forma eficiente?**
-   - Busque em lotes e gerencie o uso de memória descartando recursos após o processamento.
-5. **Onde posso encontrar mais informações sobre o Aspose.Email para Java?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) para guias e exemplos detalhados.
+
+**Como faço para me conectar a um servidor IMAP usando o Aspose.Email?**  
+Configure seu `ImapClient` com host, porta, nome de usuário e senha.
+
+**Quais são as opções de segurança disponíveis no Aspose.Email?**  
+Use protocolos de criptografia TLS e segurança implícita SSL para conexões seguras.
+
+**Posso buscar e-mails de várias pastas usando esta configuração?**  
+Sim, use métodos como `selectFolder` para alternar entre pastas antes de buscar mensagens.
+
+**Como lidar com grandes volumes de e-mail de forma eficiente?**  
+Busque em lotes e gerencie o uso de memória descartando recursos após o processamento.
+
+**Onde posso encontrar mais informações sobre o Aspose.Email para Java?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) para guias e exemplos detalhados.
 
 ## Recursos
 - **Documentação**: [Documentação de e-mail Aspose](https://reference.aspose.com/email/java/)

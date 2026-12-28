@@ -137,20 +137,21 @@ Voor verdere verkenning, duik in de [Aspose-documentatie](https://reference.aspo
 - Integreer deze oplossing in grotere applicaties om uw workflow te automatiseren.
 
 ## FAQ-sectie
-**V1: Kan ik verbinding maken met andere IMAP-servers dan Gmail?**
-- Ja, dat kan. Verander gewoon de `Host` parameter in de `ImapClient` configuratie.
 
-**V2: Wat als mijn verbinding wegvalt vanwege netwerkproblemen?**
-- Zorg ervoor dat je internetverbinding stabiel is. Controleer de beschikbaarheid van de server als de problemen aanhouden.
+**V1: Kan ik verbinding maken met andere IMAP-servers dan Gmail?**  
+Ja, dat kan. Verander gewoon de `Host` parameter in de `ImapClient` configuratie.
 
-**V3: Hoe beheer ik SSL/TLS-verbindingen handmatig?**
-- Gebruik `SecurityOptions.SSLImplicit` of `SecurityOptions.SSLOnConnect` voor handmatige controle over de beveiligingsinstellingen.
+**V2: Wat als mijn verbinding wegvalt vanwege netwerkproblemen?**  
+Zorg ervoor dat je internetverbinding stabiel is. Controleer de beschikbaarheid van de server als de problemen aanhouden.
 
-**V4: Is er een limiet aan het aantal mappen dat ik tegelijk kan verwijderen?**
-- Er is geen specifieke limiet, maar houd rekening met de serverbelasting en responstijden bij het uitvoeren van bulkbewerkingen.
+**V3: Hoe beheer ik SSL/TLS-verbindingen handmatig?**  
+Gebruik `SecurityOptions.SSLImplicit` of `SecurityOptions.SSLOnConnect` voor handmatige controle over de beveiligingsinstellingen.
 
-**V5: Kan ik Aspose.Email gebruiken in commerciële projecten?**
-- Ja. Verkrijg een geschikte licentie van [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
+**V4: Is er een limiet aan het aantal mappen dat ik tegelijk kan verwijderen?**  
+Er is geen specifieke limiet, maar houd rekening met de serverbelasting en responstijden bij het uitvoeren van bulkbewerkingen.
+
+**V5: Kan ik Aspose.Email gebruiken in commerciële projecten?**  
+Ja. Verkrijg een geschikte licentie van [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

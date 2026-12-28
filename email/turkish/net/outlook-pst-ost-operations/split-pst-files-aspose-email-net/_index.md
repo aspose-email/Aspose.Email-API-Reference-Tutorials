@@ -138,16 +138,21 @@ Bu çözümü uygulamayı deneyip veri yönetimi iş akışlarınızı nasıl ge
 ## SSS Bölümü
 
 ### Sık Sorulan Sorular
-1. **Bölme işlemi sırasında istisnaları nasıl ele alırım?**
-   - Beklenmeyen hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
-2. **Dosya içeriğine göre parça boyutunu dinamik olarak özelleştirebilir miyim?**
-   - Evet, ayarlayın `SplitInto` Özel gereksinimleriniz için ihtiyaç duyduğunuz yöntem parametresini belirtin.
-3. **PST dosyasını bölerken ilerlemeyi takip etmek mümkün müdür?**
-   - Şu gibi etkinliklere abone olun: `StorageProcessed` Ve `ItemMoved` ilerlemeyi izlemek için.
-4. **Bölme sırasında uygulamamın belleği dolarsa ne yapmalıyım?**
-   - Kodunuzu daha iyi bellek kullanımı için optimize edin; bunun için daha küçük parçaları artımlı olarak işleyebilirsiniz.
-5. **PST dosyasını böldükten sonra veri bütünlüğünü nasıl sağlayabilirim?**
-   - Tüm e-postaların ve eklerin doğru şekilde aktarıldığını onaylamak için her parçayı doğrulayın.
+
+**Bölme işlemi sırasında istisnaları nasıl ele alırım?**  
+Beklenmeyen hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+
+**Dosya içeriğine göre parça boyutunu dinamik olarak özelleştirebilir miyim?**  
+Evet, ayarlayın `SplitInto` Özel gereksinimleriniz için ihtiyaç duyduğunuz yöntem parametresini belirtin.
+
+**PST dosyasını bölerken ilerlemeyi takip etmek mümkün müdür?**  
+Şu gibi etkinliklere abone olun: `StorageProcessed` Ve `ItemMoved` ilerlemeyi izlemek için.
+
+**Bölme sırasında uygulamamın belleği dolarsa ne yapmalıyım?**  
+Kodunuzu daha iyi bellek kullanımı için optimize edin; bunun için daha küçük parçaları artımlı olarak işleyebilirsiniz.
+
+**PST dosyasını böldükten sonra veri bütünlüğünü nasıl sağlayabilirim?**  
+Tüm e-postaların ve eklerin doğru şekilde aktarıldığını onaylamak için her parçayı doğrulayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

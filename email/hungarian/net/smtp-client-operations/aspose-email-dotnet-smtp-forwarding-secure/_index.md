@@ -148,16 +148,21 @@ Készen állsz a tanultak alkalmazására? Próbálj ki egy automatizált e-mail
 ## GYIK szekció
 
 Íme néhány gyakori kérdés és válasz az Aspose.Email .NET-hez való használatával kapcsolatban:
-1. **Hogyan kezeljem a kivételeket az SMTP műveletek során?**
-   - Használj try-catch blokkokat a környező területeken `SmtpClient` módszerek a hálózattal kapcsolatos hibák szabályos kezelésére.
-2. **Mi van, ha az SMTP-kiszolgálóm más portot használ?**
-   - Állítsa be a `Port` ingatlan az Öné `SmtpClient` konfiguráció ennek megfelelően.
-3. **Továbbíthatok e-maileket mellékletekkel?**
-   - Igen, töltsd fel az e-mailt mellékletekkel, és használd ugyanazt a továbbítási módszert, mint fentebb látható.
-4. **Hogyan tudom biztonságossá tenni az SMTP hitelesítő adataimat?**
-   - Kerüld a közvetlen forráskódba fix kódolást; érdemes környezeti változók vagy biztonságos tárhelyszolgáltatás használatát fontolóra venni.
-5. **Milyen alternatívái vannak az SSLExplicitnek a biztonsági lehetőségek tekintetében?**
-   - Egyéb lehetőségek közé tartozik `Auto`, `SSLImplicit`, és `None`, a szerver képességeitől és igényeitől függően.
+
+**Hogyan kezeljem a kivételeket az SMTP műveletek során?**  
+Használj try-catch blokkokat a környező területeken `SmtpClient` módszerek a hálózattal kapcsolatos hibák szabályos kezelésére.
+
+**Mi van, ha az SMTP-kiszolgálóm más portot használ?**  
+Állítsa be a `Port` ingatlan az Öné `SmtpClient` konfiguráció ennek megfelelően.
+
+**Továbbíthatok e-maileket mellékletekkel?**  
+Igen, töltsd fel az e-mailt mellékletekkel, és használd ugyanazt a továbbítási módszert, mint fentebb látható.
+
+**Hogyan tudom biztonságossá tenni az SMTP hitelesítő adataimat?**  
+Kerüld a közvetlen forráskódba fix kódolást; érdemes környezeti változók vagy biztonságos tárhelyszolgáltatás használatát fontolóra venni.
+
+**Milyen alternatívái vannak az SSLExplicitnek a biztonsági lehetőségek tekintetében?**  
+Egyéb lehetőségek közé tartozik `Auto`, `SSLImplicit`, és `None`, a szerver képességeitől és igényeitől függően.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET referencia](https://reference.aspose.com/email/net/)

@@ -177,20 +177,20 @@ Siap menerapkan solusi ini? Pelajari pustaka Aspose.Email hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu lampiran MAPI?**
-   - Lampiran MAPI adalah bagian dari pesan email yang dapat berisi berbagai jenis data, termasuk pesan atau dokumen yang disematkan.
-  
-2. **Bagaimana cara menangani sejumlah besar email secara efisien dengan Aspose.Email?**
-   - Gunakan teknik pemrosesan batch dan optimalkan penanganan berkas untuk mengelola sumber daya secara efektif.
+**Apa itu lampiran MAPI?**  
+Lampiran MAPI adalah bagian dari pesan email yang dapat berisi berbagai jenis data, termasuk pesan atau dokumen yang disematkan.
 
-3. **Bisakah saya membaca lampiran yang tidak tertanam menggunakan Aspose.Email?**
-   - Ya, Aspose.Email mendukung pembacaan semua jenis lampiran dalam pesan MAPI.
-  
-4. **Apa batasan lisensi uji coba gratis untuk Aspose.Email?**
-   - Uji coba gratis dapat memberlakukan batasan penggunaan pada panggilan API dan fitur yang dapat diakses dalam periode tersebut.
+**Bagaimana cara menangani sejumlah besar email secara efisien dengan Aspose.Email?**  
+Gunakan teknik pemrosesan batch dan optimalkan penanganan berkas untuk mengelola sumber daya secara efektif.
 
-5. **Bagaimana saya dapat mengintegrasikan Aspose.Email dengan sistem lain?**
-   - Gunakan API .NET Aspose yang tangguh untuk membangun integrasi dengan pemrosesan email, CRM, atau sistem manajemen data yang ada.
+**Bisakah saya membaca lampiran yang tidak tertanam menggunakan Aspose.Email?**  
+Ya, Aspose.Email mendukung pembacaan semua jenis lampiran dalam pesan MAPI.
+
+**Apa batasan lisensi uji coba gratis untuk Aspose.Email?**  
+Uji coba gratis dapat memberlakukan batasan penggunaan pada panggilan API dan fitur yang dapat diakses dalam periode tersebut.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.Email dengan sistem lain?**  
+Gunakan API .NET Aspose yang tangguh untuk membangun integrasi dengan pemrosesan email, CRM, atau sistem manajemen data yang ada.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

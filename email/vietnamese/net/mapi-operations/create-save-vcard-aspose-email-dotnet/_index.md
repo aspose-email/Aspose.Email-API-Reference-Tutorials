@@ -189,17 +189,17 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách tạo và l�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện cung cấp khả năng xử lý email và quản lý danh bạ toàn diện.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện cung cấp khả năng xử lý email và quản lý danh bạ toàn diện.
 
-2. **Tôi có thể lưu danh bạ ở định dạng khác ngoài vCard 3.0 không?**
-   - Có, Aspose.Email hỗ trợ nhiều phiên bản vCard; điều chỉnh `VCardSaveOptions` theo đó.
+**Tôi có thể lưu danh bạ ở định dạng khác ngoài vCard 3.0 không?**  
+Có, Aspose.Email hỗ trợ nhiều phiên bản vCard; điều chỉnh `VCardSaveOptions` theo đó.
 
-3. **Làm thế nào để xử lý số lượng lớn liên lạc một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và cấu trúc dữ liệu hiệu quả để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+**Làm thế nào để xử lý số lượng lớn liên lạc một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và cấu trúc dữ liệu hiệu quả để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
-4. **Aspose.Email cho .NET có tương thích với tất cả các nền tảng .NET không?**
-   - Có, nó được thiết kế để hoạt động liền mạch trên nhiều nền tảng .NET khác nhau, bao gồm cả phiên bản Core và Framework.
+**Aspose.Email cho .NET có tương thích với tất cả các nền tảng .NET không?**  
+Có, nó được thiết kế để hoạt động liền mạch trên nhiều nền tảng .NET khác nhau, bao gồm cả phiên bản Core và Framework.
 
-5. **Tôi phải làm gì nếu gặp lỗi trong quá trình thiết lập?**
-   - Đảm bảo bạn đã cài đặt đúng phiên bản .NET và Aspose.Email đã được thêm đúng vào các phụ thuộc của dự án.
+**Tôi phải làm gì nếu gặp lỗi trong quá trình thiết lập?**  
+Đảm bảo bạn đã cài đặt đúng phiên bản .NET và Aspose.Email đã được thêm đúng vào các phụ thuộc của dự án.

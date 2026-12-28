@@ -151,20 +151,20 @@ Aby poszerzyć swoją wiedzę, zapoznaj się z dodatkowymi funkcjami udostępnia
 
 ## Sekcja FAQ
 
-1. **Czym jest MHTML?**
-   - MHTML (MIME HTML) to format archiwum stron internetowych używany do łączenia zasobów powiązanych ze stroną w jeden plik.
+**Czym jest MHTML?**  
+MHTML (MIME HTML) to format archiwum stron internetowych używany do łączenia zasobów powiązanych ze stroną w jeden plik.
 
-2. **Czy mogę ładować wiadomości e-mail bezpośrednio z serwera za pomocą Aspose.Email dla .NET?**
-   - Tak, Aspose.Email obsługuje ładowanie wiadomości e-mail z różnych źródeł, w tym serwerów IMAP i POP3.
+**Czy mogę ładować wiadomości e-mail bezpośrednio z serwera za pomocą Aspose.Email dla .NET?**  
+Tak, Aspose.Email obsługuje ładowanie wiadomości e-mail z różnych źródeł, w tym serwerów IMAP i POP3.
 
-3. **Jak postępować z dużymi załącznikami do wiadomości e-mail podczas zapisywania ich w formacie MHTML?**
-   - Aby efektywnie zarządzać wykorzystaniem zasobów, warto rozważyć oddzielne przetwarzanie załączników.
+**Jak postępować z dużymi załącznikami do wiadomości e-mail podczas zapisywania ich w formacie MHTML?**  
+Aby efektywnie zarządzać wykorzystaniem zasobów, warto rozważyć oddzielne przetwarzanie załączników.
 
-4. **Czy można dodatkowo dostosować wygląd plików MHT?**
-   - Tak, możesz stylizować swoje wiadomości e-mail za pomocą stylów CSS w pliku MHT, aby uzyskać indywidualny wygląd.
+**Czy można dodatkowo dostosować wygląd plików MHT?**  
+Tak, możesz stylizować swoje wiadomości e-mail za pomocą stylów CSS w pliku MHT, aby uzyskać indywidualny wygląd.
 
-5. **Jakie typowe problemy występują przy zapisywaniu wiadomości e-mail w formacie MHTML?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki i niewystarczające uprawnienia; należy upewnić się, że te aspekty są poprawnie skonfigurowane.
+**Jakie typowe problemy występują przy zapisywaniu wiadomości e-mail w formacie MHTML?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki i niewystarczające uprawnienia; należy upewnić się, że te aspekty są poprawnie skonfigurowane.
 
 ## Zasoby
 

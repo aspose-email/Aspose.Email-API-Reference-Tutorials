@@ -146,20 +146,21 @@ Dengan mengikuti tutorial ini, Anda kini memiliki alat untuk membuat, memverifik
 Jelajahi lebih jauh fitur-fitur Aspose.Email seperti integrasi kalender atau manajemen kontak untuk memanfaatkan sepenuhnya potensinya dalam aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**
-   - Kunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) halaman dan ikuti petunjuk yang diberikan.
 
-2. **Versi .NET apa yang kompatibel dengan Aspose.Email?**
-   - Aspose.Email mendukung .NET Framework 4.0 atau yang lebih baru dan .NET Core.
+**Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**  
+Kunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) halaman dan ikuti petunjuk yang diberikan.
 
-3. **Dapatkah saya menggunakan Aspose.Email untuk mengelola kalender di Exchange Server?**
-   - Ya, Aspose.Email menawarkan dukungan luas untuk mengelola acara kalender.
+**Versi .NET apa yang kompatibel dengan Aspose.Email?**  
+Aspose.Email mendukung .NET Framework 4.0 atau yang lebih baru dan .NET Core.
 
-4. **Bagaimana saya dapat menangani kesalahan selama operasi email dengan Aspose.Email?**
-   - Terapkan blok try-catch di sekitar kode Anda dan rujuk ke [dokumentasi](https://reference.aspose.com/email/net/) untuk teknik penanganan kesalahan tertentu.
+**Dapatkah saya menggunakan Aspose.Email untuk mengelola kalender di Exchange Server?**  
+Ya, Aspose.Email menawarkan dukungan luas untuk mengelola acara kalender.
 
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Email ke dalam aplikasi web?**
-   - Tentu saja, Aspose.Email dapat diintegrasikan dengan mulus ke dalam aplikasi ASP.NET.
+**Bagaimana saya dapat menangani kesalahan selama operasi email dengan Aspose.Email?**  
+Terapkan blok try-catch di sekitar kode Anda dan rujuk ke [dokumentasi](https://reference.aspose.com/email/net/) untuk teknik penanganan kesalahan tertentu.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Email ke dalam aplikasi web?**  
+Tentu saja, Aspose.Email dapat diintegrasikan dengan mulus ke dalam aplikasi ASP.NET.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose](https://reference.aspose.com/email/net/).

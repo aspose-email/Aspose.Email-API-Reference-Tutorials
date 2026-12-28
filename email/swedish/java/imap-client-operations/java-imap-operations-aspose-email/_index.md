@@ -198,5 +198,6 @@ Genom att bemästra dessa IMAP-funktioner med Aspose.Email för Java kan du effe
 Försök att implementera dessa lösningar idag för att förbättra din applikations e-posthanteringsfunktioner!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email?**
-   - Ett bibliotek som tillhandahåller omfattande funktioner för e-posthantering och -hantering, inklusive IMAP-åtgärder.
+
+**Vad är Aspose.Email?**  
+Ett bibliotek som tillhandahåller omfattande funktioner för e-posthantering och -hantering, inklusive IMAP-åtgärder.

@@ -166,16 +166,20 @@ Pronti a migliorare la vostra applicazione? Provate a implementare questa soluzi
 
 ## Sezione FAQ
 
-1. **Cosa succede se riscontro un errore di timeout durante la connessione al server SMTP?**
-   - Assicurarsi che le impostazioni di rete consentano connessioni in uscita sulla porta specificata e che non vi siano restrizioni del firewall.
-2. **Aspose.Email per .NET può essere utilizzato in applicazioni commerciali?**
-   - Sì, ma sarà necessario acquistare una licenza per l'uso in produzione dopo aver effettuato una valutazione con una prova gratuita.
-3. **Come gestisco gli errori di convalida del certificato SSL durante la connessione?**
-   - Assicuratevi che la data e l'ora del vostro sistema siano corrette e, se necessario, valutate l'implementazione di una logica di convalida del certificato personalizzata.
-4. **Quali versioni di .NET Framework o Core supporta Aspose.Email?**
-   - Aspose.Email per .NET supporta un'ampia gamma di versioni di .NET; fare riferimento a [documentazione](https://reference.aspose.com/email/net/) per dettagli specifici.
-5. **È disponibile assistenza se riscontro problemi con Aspose.Email per .NET?**
-   - Sì, puoi chiedere assistenza sul loro [forum di supporto](https://forum.aspose.com/c/email/10).
+**Cosa succede se riscontro un errore di timeout durante la connessione al server SMTP?**  
+Assicurarsi che le impostazioni di rete consentano connessioni in uscita sulla porta specificata e che non vi siano restrizioni del firewall.
+
+**Aspose.Email per .NET può essere utilizzato in applicazioni commerciali?**  
+Sì, ma sarà necessario acquistare una licenza per l'uso in produzione dopo aver effettuato una valutazione con una prova gratuita.
+
+**Come gestisco gli errori di convalida del certificato SSL durante la connessione?**  
+Assicuratevi che la data e l'ora del vostro sistema siano corrette e, se necessario, valutate l'implementazione di una logica di convalida del certificato personalizzata.
+
+**Quali versioni di .NET Framework o Core supporta Aspose.Email?**  
+Aspose.Email per .NET supporta un'ampia gamma di versioni di .NET; fare riferimento a [documentazione](https://reference.aspose.com/email/net/) per dettagli specifici.
+
+**È disponibile assistenza se riscontro problemi con Aspose.Email per .NET?**  
+Sì, puoi chiedere assistenza sul loro [forum di supporto](https://forum.aspose.com/c/email/10).
 
 ## Risorse
 

@@ -157,16 +157,21 @@ Kísérletezz különböző HTML struktúrákkal, vagy bővítsd a funkcionalit�
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezeket a megoldásokat a projektjeidben, hogy első kézből tapasztald meg az előnyöket!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy hatékony könyvtár e-mailek feldolgozásához és elemzéséhez, beleértve a HTML tartalom kinyerését is.
-2. **Használhatom ezt a módszert összetett HTML struktúrákkal?**
-   - Igen, de biztosítson további logikát a beágyazott címkékhez vagy attribútumokhoz.
-3. **Hogyan kezeljem a helytelenül formázott HTML-t?**
-   - Hibakezelés implementálása a váratlan címkezárások vagy hiányzó elemek kezelésére.
-4. **Van-e korlátozás a feldolgozott horgonycímkék számára?**
-   - Nincs inherens korlát, de nagy adathalmazok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
-5. **Használhatók ezek a metódusok webes alkalmazásokban?**
-   - Abszolút! Zökkenőmentesen integrálhatók ASP.NET projektekbe szerveroldali feldolgozás céljából.
+
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy hatékony könyvtár e-mailek feldolgozásához és elemzéséhez, beleértve a HTML tartalom kinyerését is.
+
+**Használhatom ezt a módszert összetett HTML struktúrákkal?**  
+Igen, de biztosítson további logikát a beágyazott címkékhez vagy attribútumokhoz.
+
+**Hogyan kezeljem a helytelenül formázott HTML-t?**  
+Hibakezelés implementálása a váratlan címkezárások vagy hiányzó elemek kezelésére.
+
+**Van-e korlátozás a feldolgozott horgonycímkék számára?**  
+Nincs inherens korlát, de nagy adathalmazok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+
+**Használhatók ezek a metódusok webes alkalmazásokban?**  
+Abszolút! Zökkenőmentesen integrálhatók ASP.NET projektekbe szerveroldali feldolgozás céljából.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

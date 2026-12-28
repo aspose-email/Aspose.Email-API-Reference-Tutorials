@@ -192,9 +192,12 @@ By following this tutorial, you've learned how to implement custom exceptions fo
 Ready to take the next step? Implement these strategies in your projects and experience streamlined email management!
 
 ## FAQ Section
-1. **What is a custom exception in .NET?**
-   - A user-defined error handling mechanism tailored for specific scenarios.
-2. **How do I install Aspose.Email for .NET?**
-   - Use NuGet Package Manager or the .NET CLI to add the package to your project.
-3. **Can I use Aspose.Email with older versions of .NET Framework?**
-   - Yes, but ensure compatibility by checking the library’s documentation.
+
+**What is a custom exception in .NET?**  
+A user-defined error handling mechanism tailored for specific scenarios.
+
+**How do I install Aspose.Email for .NET?**  
+Use NuGet Package Manager or the .NET CLI to add the package to your project.
+
+**Can I use Aspose.Email with older versions of .NET Framework?**  
+Yes, but ensure compatibility by checking the library’s documentation.

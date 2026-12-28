@@ -122,16 +122,21 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 準備好付諸實踐了嗎？嘗試實施這些解決方案，看看它們如何增強您的電子郵件管理流程！
 
 ## 常見問題部分
-1. **什麼是 TNEF，為什麼要保留它？**
-   *TNEF 代表傳輸中性封裝格式，主要用於 Microsoft Outlook。保留此格式可確保附件中豐富的內容保持完整。*
-2. **我可以將 Aspose.Email 與 .NET Core 或 .NET 5/6+ 一起使用嗎？**
-   *是的，Aspose.Email 支援最新版本的 .NET。*
-3. **如何解決 TNEF 附件保存問題？**
-   *確保 `PreserveTnefAttachments` 設定為 true 並驗證您的檔案路徑是否正確。*
-4. **如果我的 EML 檔案轉換後仍然損壞，我該怎麼辦？**
-   *檢查 Aspose.Email 的更新，因為新版本可能包含修復。此外，請考慮調整載入和儲存選項。*
-5. **有沒有辦法讓大量電子郵件的這一過程自動化？**
-   *是的，您可以透過在應用程式邏輯中迭代電子郵件檔案來實現批次處理。*
+
+**什麼是 TNEF，為什麼要保留它？**  
+*TNEF 代表傳輸中性封裝格式，主要用於 Microsoft Outlook。保留此格式可確保附件中豐富的內容保持完整。*
+
+**我可以將 Aspose.Email 與 .NET Core 或 .NET 5/6+ 一起使用嗎？**  
+*是的，Aspose.Email 支援最新版本的 .NET。*
+
+**如何解決 TNEF 附件保存問題？**  
+*確保 `PreserveTnefAttachments` 設定為 true 並驗證您的檔案路徑是否正確。*
+
+**如果我的 EML 檔案轉換後仍然損壞，我該怎麼辦？**  
+*檢查 Aspose.Email 的更新，因為新版本可能包含修復。此外，請考慮調整載入和儲存選項。*
+
+**有沒有辦法讓大量電子郵件的這一過程自動化？**  
+*是的，您可以透過在應用程式邏輯中迭代電子郵件檔案來實現批次處理。*
 
 ## 資源
 - **文件**： [Aspose.Email文檔](https://reference.aspose.com/email/net/)

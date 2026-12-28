@@ -130,20 +130,20 @@ En este tutorial, aprendió a configurar un cliente SMTP con una dirección IP e
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo puedo probar la configuración de mi cliente SMTP sin enviar correos electrónicos reales?**
-- Utilice un entorno de prueba o un servidor alternativo para verificar la configuración antes de entrar en funcionamiento.
+**P1: ¿Cómo puedo probar la configuración de mi cliente SMTP sin enviar correos electrónicos reales?**  
+Utilice un entorno de prueba o un servidor alternativo para verificar la configuración antes de entrar en funcionamiento.
 
-**P2: ¿Cuáles son las implicaciones de seguridad de vincularse a una dirección IP específica?**
-- La vinculación a una IP específica garantiza rutas de red predecibles y reduce los riesgos asociados con los cambios dinámicos de IP.
+**P2: ¿Cuáles son las implicaciones de seguridad de vincularse a una dirección IP específica?**  
+La vinculación a una IP específica garantiza rutas de red predecibles y reduce los riesgos asociados con los cambios dinámicos de IP.
 
-**P3: ¿Puede Aspose.Email gestionar múltiples protocolos de correo electrónico además de SMTP?**
-- Sí, es compatible con POP3, IMAP4 y otros. Verificar [Documentación de Aspose](https://reference.aspose.com/email/net/) Para más detalles.
+**P3: ¿Puede Aspose.Email gestionar múltiples protocolos de correo electrónico además de SMTP?**  
+Sí, es compatible con POP3, IMAP4 y otros. Verificar [Documentación de Aspose](https://reference.aspose.com/email/net/) Para más detalles.
 
-**P4: ¿Hay alguna forma de administrar los archivos adjuntos de correo electrónico con Aspose.Email?**
-- Aspose.Email ofrece métodos robustos para gestionar archivos adjuntos. Explora la API para ver las funciones de gestión de archivos adjuntos.
+**P4: ¿Hay alguna forma de administrar los archivos adjuntos de correo electrónico con Aspose.Email?**  
+Aspose.Email ofrece métodos robustos para gestionar archivos adjuntos. Explora la API para ver las funciones de gestión de archivos adjuntos.
 
-**P5: ¿Cómo manejo los errores al enviar correos electrónicos a través de Aspose.Email?**
-- Implemente el manejo de errores utilizando bloques try-catch y registre mensajes detallados para la resolución de problemas.
+**P5: ¿Cómo manejo los errores al enviar correos electrónicos a través de Aspose.Email?**  
+Implemente el manejo de errores utilizando bloques try-catch y registre mensajes detallados para la resolución de problemas.
 
 ## Recursos
 

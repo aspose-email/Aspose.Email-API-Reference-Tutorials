@@ -127,16 +127,21 @@ Sie haben nun gelernt, wie Sie Outlook-Notizen mit Aspose.Email für .NET erstel
 Erkunden Sie gerne weitere Funktionen der Aspose.Email-Bibliothek, wie z. B. E-Mail-Verarbeitung oder Kalenderintegration, um noch mehr Potenzial in Ihren Projekten freizusetzen.
 
 ## FAQ-Bereich
-1. **Was ist eine MAPI-Notiz?**
-   Eine MAPI-Notiz ist ein Elementtyp in Outlook, der ein schnelles Notieren mit anpassbaren Eigenschaften ermöglicht.
-2. **Kann ich die Notizfarbe dynamisch ändern?**
-   Ja, Sie können je nach bestimmten Bedingungen oder Anforderungen unterschiedliche Farben festlegen.
-3. **Ist es möglich, Notizen in anderen Formaten als MSG zu speichern?**
-   Derzeit ist das Speichern als `.msg` Datei ist mit Aspose.Email für .NET unkompliziert.
-4. **Wie gehe ich mit Fehlern beim Speichern von Notizen um?**
-   Implementieren Sie Try-Catch-Blöcke um die `Save` Methode zum ordnungsgemäßen Verwalten potenzieller Ausnahmen.
-5. **Kann dieser Ansatz in Webanwendungen verwendet werden?**
-   Ja, aber stellen Sie sicher, dass Ihre Serverumgebung die erforderliche .NET-Framework-Version und die erforderlichen Abhängigkeiten unterstützt.
+
+**Was ist eine MAPI-Notiz?**  
+Eine MAPI-Notiz ist ein Elementtyp in Outlook, der ein schnelles Notieren mit anpassbaren Eigenschaften ermöglicht.
+
+**Kann ich die Notizfarbe dynamisch ändern?**  
+Ja, Sie können je nach bestimmten Bedingungen oder Anforderungen unterschiedliche Farben festlegen.
+
+**Ist es möglich, Notizen in anderen Formaten als MSG zu speichern?**  
+Derzeit ist das Speichern als `.msg` Datei ist mit Aspose.Email für .NET unkompliziert.
+
+**Wie gehe ich mit Fehlern beim Speichern von Notizen um?**  
+Implementieren Sie Try-Catch-Blöcke um die `Save` Methode zum ordnungsgemäßen Verwalten potenzieller Ausnahmen.
+
+**Kann dieser Ansatz in Webanwendungen verwendet werden?**  
+Ja, aber stellen Sie sicher, dass Ihre Serverumgebung die erforderliche .NET-Framework-Version und die erforderlichen Abhängigkeiten unterstützt.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

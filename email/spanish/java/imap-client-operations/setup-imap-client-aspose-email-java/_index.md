@@ -139,20 +139,20 @@ Los próximos pasos incluyen explorar las características avanzadas de Aspose.E
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Email?**
-   - Se requiere Java Development Kit 16 o posterior para ejecutar Aspose.Email de manera eficiente.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Email?**  
+Se requiere Java Development Kit 16 o posterior para ejecutar Aspose.Email de manera eficiente.
 
-2. **¿Cómo puedo solucionar problemas de conexión con mi servidor IMAP?**
-   - Verifique los detalles de su host, sus credenciales y asegúrese de que el puerto 993 esté abierto en la configuración de su firewall.
+**¿Cómo puedo solucionar problemas de conexión con mi servidor IMAP?**  
+Verifique los detalles de su host, sus credenciales y asegúrese de que el puerto 993 esté abierto en la configuración de su firewall.
 
-3. **¿Puedo restaurar contenido no recursivo de un archivo PST?**
-   - Sí, ajusta el `ImapRestoreSettings` para deshabilitar la restauración recursiva si es necesario.
+**¿Puedo restaurar contenido no recursivo de un archivo PST?**  
+Sí, ajusta el `ImapRestoreSettings` para deshabilitar la restauración recursiva si es necesario.
 
-4. **¿Cuáles son los beneficios de utilizar TLS para la comunicación IMAP?**
-   - El uso de TLS garantiza que todos los datos intercambiados entre el cliente y el servidor estén encriptados, lo que mejora la seguridad.
+**¿Cuáles son los beneficios de utilizar TLS para la comunicación IMAP?**  
+El uso de TLS garantiza que todos los datos intercambiados entre el cliente y el servidor estén encriptados, lo que mejora la seguridad.
 
-5. **¿Cómo puedo obtener una licencia temporal para Aspose.Email?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+**¿Cómo puedo obtener una licencia temporal para Aspose.Email?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
 ## Recursos
 

@@ -137,20 +137,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 Sẵn sàng để tiến xa hơn? Hãy thử triển khai các giải pháp này vào dự án của bạn và xem chúng hợp lý hóa quy trình quản lý email của bạn như thế nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý email, hỗ trợ nhiều giao thức khác nhau bao gồm IMAP, SMTP, POP3, v.v.
 
-2. **Tôi có thể sử dụng Aspose.Email với bất kỳ ngôn ngữ lập trình nào không?**
-   - Mặc dù hướng dẫn này tập trung vào C#, Aspose.Email cũng hỗ trợ Java và các ngôn ngữ khác thông qua API tương ứng của chúng.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện để quản lý email, hỗ trợ nhiều giao thức khác nhau bao gồm IMAP, SMTP, POP3, v.v.
 
-3. **Làm thế nào để khắc phục sự cố kết nối với máy chủ IMAP?**
-   - Kiểm tra thông tin đăng nhập của bạn, đảm bảo cổng 993 đang mở và xác minh xem cài đặt mã hóa TLS đã được cấu hình đúng chưa.
+**Tôi có thể sử dụng Aspose.Email với bất kỳ ngôn ngữ lập trình nào không?**  
+Mặc dù hướng dẫn này tập trung vào C#, Aspose.Email cũng hỗ trợ Java và các ngôn ngữ khác thông qua API tương ứng của chúng.
 
-4. **Có thể lấy email từ các thư mục khác ngoài Inbox bằng Aspose.Email không?**
-   - Có, bạn có thể truy cập và quản lý email trong bất kỳ thư mục hộp thư nào có sẵn trên máy chủ IMAP.
+**Làm thế nào để khắc phục sự cố kết nối với máy chủ IMAP?**  
+Kiểm tra thông tin đăng nhập của bạn, đảm bảo cổng 993 đang mở và xác minh xem cài đặt mã hóa TLS đã được cấu hình đúng chưa.
 
-5. **Aspose.Email xử lý bảo mật như thế nào khi kết nối với máy chủ IMAP?**
-   - Nó hỗ trợ mã hóa TLS và cho phép cấu hình các tùy chọn bảo mật khác nhau để liên lạc qua email an toàn.
+**Có thể lấy email từ các thư mục khác ngoài Inbox bằng Aspose.Email không?**  
+Có, bạn có thể truy cập và quản lý email trong bất kỳ thư mục hộp thư nào có sẵn trên máy chủ IMAP.
+
+**Aspose.Email xử lý bảo mật như thế nào khi kết nối với máy chủ IMAP?**  
+Nó hỗ trợ mã hóa TLS và cho phép cấu hình các tùy chọn bảo mật khác nhau để liên lạc qua email an toàn.
 
 ## Tài nguyên
 - [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)

@@ -167,16 +167,21 @@ Vous avez maintenant exploré comment créer et gérer des messages MAPI avec **
 Passez à l’étape suivante en intégrant ces solutions dans vos projets ou en explorant des fonctionnalités plus avancées disponibles dans Aspose.Email !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un MapiMessage ?**
-   - Un message MAPI est un objet représentant un e-mail, qui permet de définir diverses propriétés telles que des indicateurs et des options de vote.
-2. **Puis-je utiliser Aspose.Email sans acheter immédiatement une licence ?**
-   - Oui, commencez par un essai gratuit ou une licence temporaire pour explorer d'abord ses fonctionnalités.
-3. **Comment supprimer des boutons de vote spécifiques d’un message ?**
-   - Utiliser `FollowUpManager.RemoveVotingButton()` méthode, passant l'objet message et le texte du bouton.
-4. **Est-il possible de créer des brouillons d’e-mails à l’aide de cette bibliothèque ?**
-   - Oui, en activant le `MSGFLAG_UNSENT` drapeau de manière appropriée.
-5. **Quelles sont les considérations de performances lors de l’utilisation d’Aspose.Email ?**
-   - Une gestion efficace de la mémoire est cruciale ; éliminez les objets qui ne sont plus nécessaires et envisagez des opérations asynchrones pour une meilleure réactivité des applications.
+
+**Qu'est-ce qu'un MapiMessage ?**  
+Un message MAPI est un objet représentant un e-mail, qui permet de définir diverses propriétés telles que des indicateurs et des options de vote.
+
+**Puis-je utiliser Aspose.Email sans acheter immédiatement une licence ?**  
+Oui, commencez par un essai gratuit ou une licence temporaire pour explorer d'abord ses fonctionnalités.
+
+**Comment supprimer des boutons de vote spécifiques d’un message ?**  
+Utiliser `FollowUpManager.RemoveVotingButton()` méthode, passant l'objet message et le texte du bouton.
+
+**Est-il possible de créer des brouillons d’e-mails à l’aide de cette bibliothèque ?**  
+Oui, en activant le `MSGFLAG_UNSENT` drapeau de manière appropriée.
+
+**Quelles sont les considérations de performances lors de l’utilisation d’Aspose.Email ?**  
+Une gestion efficace de la mémoire est cruciale ; éliminez les objets qui ne sont plus nécessaires et envisagez des opérations asynchrones pour une meilleure réactivité des applications.
 
 ## Ressources
 - [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)

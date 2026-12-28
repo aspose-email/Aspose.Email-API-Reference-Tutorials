@@ -144,20 +144,20 @@ En suivant ce guide, vous avez appris à créer et enregistrer des tâches Excha
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet pour l’ajouter à votre projet.
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet pour l’ajouter à votre projet.
 
-2. **Qu'est-ce qu'un permis temporaire ?**
-   - Une licence temporaire permet un accès complet aux fonctionnalités sans achat, idéale pour l'évaluation.
+**Qu'est-ce qu'un permis temporaire ?**  
+Une licence temporaire permet un accès complet aux fonctionnalités sans achat, idéale pour l'évaluation.
 
-3. **Puis-je utiliser Aspose.Email dans des projets commerciaux ?**
-   - Oui, mais vous devez acquérir une licence appropriée auprès d'Aspose.
+**Puis-je utiliser Aspose.Email dans des projets commerciaux ?**  
+Oui, mais vous devez acquérir une licence appropriée auprès d'Aspose.
 
-4. **Comment enregistrer des tâches sous forme de fichiers .msg ?**
-   - Utilisez le `Save` méthode avec un chemin de fichier valide sur votre système.
+**Comment enregistrer des tâches sous forme de fichiers .msg ?**  
+Utilisez le `Save` méthode avec un chemin de fichier valide sur votre système.
 
-5. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Email ?**
-   - Vérifiez que la licence est correcte, assurez-vous que les chemins d'accès existent pour enregistrer les fichiers et vérifiez la compatibilité de l'API.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Email ?**  
+Vérifiez que la licence est correcte, assurez-vous que les chemins d'accès existent pour enregistrer les fichiers et vérifiez la compatibilité de l'API.
 
 ## Ressources
 

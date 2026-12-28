@@ -170,20 +170,20 @@ Aspose.Email을 사용할 때 다음 팁을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Google 테스트 사용자에 대한 OAuth2 자격 증명을 얻으려면 어떻게 해야 하나요?**
-   - 프로젝트를 생성하세요 [Google 개발자 콘솔](https://console.developers.google.com/)Gmail API를 활성화하고 OAuth 2.0 자격 증명을 만듭니다.
+**Google 테스트 사용자에 대한 OAuth2 자격 증명을 얻으려면 어떻게 해야 하나요?**  
+프로젝트를 생성하세요 [Google 개발자 콘솔](https://console.developers.google.com/)Gmail API를 활성화하고 OAuth 2.0 자격 증명을 만듭니다.
 
-2. **Aspose.Email을 Google 외의 다른 이메일 제공자와도 함께 사용할 수 있나요?**
-   - 네, 다양한 이메일 서비스를 위한 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
+**Aspose.Email을 Google 외의 다른 이메일 제공자와도 함께 사용할 수 있나요?**  
+네, 다양한 이메일 서비스를 위한 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
 
-3. **이 맥락에서 새로 고침 토큰의 의미는 무엇입니까?**
-   - 새로 고침 토큰을 사용하면 애플리케이션이 반복적인 로그인 없이 사용자 데이터에 액세스할 수 있으므로 더욱 원활한 테스트 환경이 조성됩니다.
+**이 맥락에서 새로 고침 토큰의 의미는 무엇입니까?**  
+새로 고침 토큰을 사용하면 애플리케이션이 반복적인 로그인 없이 사용자 데이터에 액세스할 수 있으므로 더욱 원활한 테스트 환경이 조성됩니다.
 
-4. **Aspose.Email 초기화와 관련된 일반적인 문제는 어떻게 해결할 수 있나요?**
-   - 네트워크 연결을 확인하고 API 키와 토큰을 확인하고 다음을 참조하세요. [Aspose 문서](https://reference.aspose.com/email/net/) 자세한 문제 해결 단계는 다음을 참조하세요.
+**Aspose.Email 초기화와 관련된 일반적인 문제는 어떻게 해결할 수 있나요?**  
+네트워크 연결을 확인하고 API 키와 토큰을 확인하고 다음을 참조하세요. [Aspose 문서](https://reference.aspose.com/email/net/) 자세한 문제 해결 단계는 다음을 참조하세요.
 
-5. **Aspose.Email을 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose.Email GitHub 저장소](https://github.com/aspose-email/Aspose.Email-for-.NET) 다양한 코드 샘플을 살펴보세요.
+**Aspose.Email을 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose.Email GitHub 저장소](https://github.com/aspose-email/Aspose.Email-for-.NET) 다양한 코드 샘플을 살펴보세요.
 
 ## 자원
 

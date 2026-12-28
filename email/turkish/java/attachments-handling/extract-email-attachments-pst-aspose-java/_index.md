@@ -217,18 +217,16 @@ PST eklerini çıkarırken sorun yaşarsanız şu hızlı çözümleri deneyin:
 **S:** *Geliştirme için lisans gerekir mi?*  
 **C:** Test için geçici bir lisans yeterlidir. Üretim ortamında değerlendirme sınırlamalarını kaldırmak için tam lisans satın alın.
 
-## Ek FAQ (AI‑friendly)
-
-**S:** *Sadece PDF eklerini nasıl çıkarırım (java extract pdf attachments)?*  
+**S: *Sadece PDF eklerini nasıl çıkarırım (java extract pdf attachments)?***  
 **C:** Her `MapiAttachment` alındıktan sonra `attachment.getLongFileName().endsWith(".pdf")` kontrolü yapıp sadece PDF’leri kaydedin.
 
-**S:** *aspose email java tutorial için daha detaylı kod örneklerini nereden bulabilirim?*  
+**S: *aspose email java tutorial için daha detaylı kod örneklerini nereden bulabilirim?***  
 **C:** Resmi dokümantasyon ve örnek deposu kapsamlı örnekler sunar—aşağıdaki linklere bakın.
 
-**S:** *Kütüphane yeni Java sürümleriyle (ör. JDK 21) uyumlu mu?*  
+**S: *Kütüphane yeni Java sürümleriyle (ör. JDK 21) uyumlu mu?***  
 **C:** Evet, Aspose.Email for Java ileri‑uyumludur; sadece uygun sınıflandırıcıyı (ör. `jdk21`) kullandığınızdan emin olun.
 
-**S:** *Bu çıkarma işlemini Linux sunucusunda zamanlanmış bir iş olarak çalıştırabilir miyim?*  
+**S: *Bu çıkarma işlemini Linux sunucusunda zamanlanmış bir iş olarak çalıştırabilir miyim?***  
 **C:** Kesinlikle. Kodu bir JAR’a paketleyin, bir cron işi oluşturun ve sunucunun gerekli JDK ve Maven ortamına sahip olduğundan emin olun.
 
 ## Kaynaklar

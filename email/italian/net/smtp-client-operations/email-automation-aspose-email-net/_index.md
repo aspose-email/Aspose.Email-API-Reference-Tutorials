@@ -138,16 +138,21 @@ In questo tutorial, hai imparato come connetterti a un server IMAP utilizzando A
 I passaggi successivi potrebbero includere l'esplorazione di funzionalità aggiuntive offerte da Aspose.Email, come la gestione degli allegati o l'invio di e-mail tramite SMTP.
 
 ## Sezione FAQ (H2)
-1. **Qual è lo scopo principale dell'utilizzo di Aspose.Email per .NET?**
-   - Viene utilizzato per gestire le operazioni di posta elettronica a livello di programmazione all'interno delle applicazioni .NET.
-2. **Come gestire più server IMAP con Aspose.Email?**
-   - È possibile creare istanze separate `ImapClient` oggetti per ogni connessione al server.
-3. **Posso usare Aspose.Email anche per inviare email?**
-   - Sì, Aspose.Email supporta anche SMTP per l'invio di email.
-4. **Cosa devo fare se la mia connessione IMAP non funziona?**
-   - Verifica le tue credenziali e le impostazioni di rete; consulta il [Forum di Aspose](https://forum.aspose.com/c/email/10) per supporto.
-5. **Come posso estendere questo tutorial per gestire gli allegati e-mail?**
-   - Esplora le funzionalità di gestione degli allegati di Aspose.Email nella relativa documentazione.
+
+**Qual è lo scopo principale dell'utilizzo di Aspose.Email per .NET?**  
+Viene utilizzato per gestire le operazioni di posta elettronica a livello di programmazione all'interno delle applicazioni .NET.
+
+**Come gestire più server IMAP con Aspose.Email?**  
+È possibile creare istanze separate `ImapClient` oggetti per ogni connessione al server.
+
+**Posso usare Aspose.Email anche per inviare email?**  
+Sì, Aspose.Email supporta anche SMTP per l'invio di email.
+
+**Cosa devo fare se la mia connessione IMAP non funziona?**  
+Verifica le tue credenziali e le impostazioni di rete; consulta il [Forum di Aspose](https://forum.aspose.com/c/email/10) per supporto.
+
+**Come posso estendere questo tutorial per gestire gli allegati e-mail?**  
+Esplora le funzionalità di gestione degli allegati di Aspose.Email nella relativa documentazione.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Email .NET](https://reference.aspose.com/email/net/)

@@ -143,16 +143,21 @@ Aspose.Email の豊富なドキュメントを詳しくご覧になり、その�
 試してみませんか？今日学んだことをテスト プロジェクトに実装し、可能性を探ってみましょう。
 
 ## FAQセクション
-1. **Maven を使用しない場合、Aspose.Email for Java をどのように設定すればよいですか?**
-   - JARファイルをダウンロードするには [Aspose ダウンロード](https://releases.aspose.com/email/java/) それをプロジェクトのクラスパスに追加します。
-2. **Aspose.Email for Java を SMTP や POP3 などの他の電子メール プロトコルで使用できますか?**
-   - はい、Aspose.Email は SMTP、POP3 など複数のプロトコルをサポートしています。
-3. **大量の電子メールを効率的に処理する最善の方法は何ですか?**
-   - ページ区切りを活用し、ソートパラメータを最適化して、メモリ使用量を効率的に管理します。
-4. **電子メールの取得プロセスを安全に保つにはどうすればよいですか?**
-   - SSL/TLS暗号化を使用し、セキュリティ設定が最新であることを確認してください。 `ImapClient`。
-5. **Aspose.Email for Java でパフォーマンスの問題が発生した場合はどうすればよいですか?**
-   - リソースの使用率を確認し、構成を最適化し、 [Asposeフォーラム](https://forum.aspose.com/c/email/10) サポートのため。
+
+**Maven を使用しない場合、Aspose.Email for Java をどのように設定すればよいですか?**  
+JARファイルをダウンロードするには [Aspose ダウンロード](https://releases.aspose.com/email/java/) それをプロジェクトのクラスパスに追加します。
+
+**Aspose.Email for Java を SMTP や POP3 などの他の電子メール プロトコルで使用できますか?**  
+はい、Aspose.Email は SMTP、POP3 など複数のプロトコルをサポートしています。
+
+**大量の電子メールを効率的に処理する最善の方法は何ですか?**  
+ページ区切りを活用し、ソートパラメータを最適化して、メモリ使用量を効率的に管理します。
+
+**電子メールの取得プロセスを安全に保つにはどうすればよいですか?**  
+SSL/TLS暗号化を使用し、セキュリティ設定が最新であることを確認してください。 `ImapClient`。
+
+**Aspose.Email for Java でパフォーマンスの問題が発生した場合はどうすればよいですか?**  
+リソースの使用率を確認し、構成を最適化し、 [Asposeフォーラム](https://forum.aspose.com/c/email/10) サポートのため。
 
 ## リソース
 - **ドキュメント**： [Aspose Email Java ドキュメント](https://reference.aspose.com/email/java/)

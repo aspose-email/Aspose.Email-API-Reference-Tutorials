@@ -165,20 +165,20 @@ Klaar om je vaardigheden in de praktijk te brengen? Duik dieper in de [Aspose-do
 
 ## FAQ-sectie
 
-1. **Wat is OLM-opslag in Outlook?**
-   - OLM-bestanden zijn offline opslagbestanden die door Microsoft Outlook worden gebruikt voor het archiveren van e-mailgegevens.
+**Wat is OLM-opslag in Outlook?**  
+OLM-bestanden zijn offline opslagbestanden die door Microsoft Outlook worden gebruikt voor het archiveren van e-mailgegevens.
 
-2. **Kan ik Aspose.Email Java gebruiken met andere bestandsformaten?**
-   - Ja, Aspose.Email ondersteunt een breed scala aan e-mail- en agendaformaten naast OLM.
+**Kan ik Aspose.Email Java gebruiken met andere bestandsformaten?**  
+Ja, Aspose.Email ondersteunt een breed scala aan e-mail- en agendaformaten naast OLM.
 
-3. **Hoe kan ik grote OLM-bestanden efficiënt verwerken?**
-   - Overweeg om e-mails in batches te verwerken om het geheugengebruik effectief te beheren.
+**Hoe kan ik grote OLM-bestanden efficiënt verwerken?**  
+Overweeg om e-mails in batches te verwerken om het geheugengebruik effectief te beheren.
 
-4. **Is er ondersteuning voor multi-threaded toegang met Aspose.Email Java?**
-   - Hoewel Aspose.Email zelf thread-safe is, moet u gelijktijdige toegang tot gedeelde bronnen op de juiste manier beheren.
+**Is er ondersteuning voor multi-threaded toegang met Aspose.Email Java?**  
+Hoewel Aspose.Email zelf thread-safe is, moet u gelijktijdige toegang tot gedeelde bronnen op de juiste manier beheren.
 
-5. **Kan ik het proces voor het ophalen van de mappenhiërarchie aanpassen?**
-   - Ja, breid uit en wijzig de `OlmFolder` klasse indien nodig om aan specifieke vereisten te voldoen.
+**Kan ik het proces voor het ophalen van de mappenhiërarchie aanpassen?**  
+Ja, breid uit en wijzig de `OlmFolder` klasse indien nodig om aan specifieke vereisten te voldoen.
 
 ## Bronnen
 

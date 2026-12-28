@@ -140,16 +140,21 @@ Artık bir şirket kurmak için yeterince donanımlı olmalısınız `ImapClient
 E-posta otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'te IMAP sunucu ayarlarını nasıl değiştirebilirim?**
-   - Güncelleme `Host`, `Username`, `Password`, Ve `Port` özellikleri `ImapClient`.
-2. **Birden fazla PST dosyasındaki e-postaları aynı anda geri yükleyebilir miyim?**
-   - Evet, her PST dosyasını bir döngü kullanarak yineleyin ve geri yükleme yöntemini uygulayın.
-3. **IMAP sunucusuna bağlantım kesilirse ne yapmalıyım?**
-   - Ağ bağlantısını kontrol edin, kimlik bilgilerini doğrulayın ve doğru sunucu ayarlarının yapıldığından emin olun.
-4. **Aspose.Email for .NET'i çok iş parçacıklı bir ortamda kullanmak mümkün müdür?**
-   - Evet, ancak paylaşımlı kaynaklara erişirken iş parçacığı güvenliğini sağlayın.
-5. **Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için mümkün olduğunca asenkron yöntemleri ve toplu işlemleri kullanın.
+
+**Aspose.Email for .NET'te IMAP sunucu ayarlarını nasıl değiştirebilirim?**  
+Güncelleme `Host`, `Username`, `Password`, Ve `Port` özellikleri `ImapClient`.
+
+**Birden fazla PST dosyasındaki e-postaları aynı anda geri yükleyebilir miyim?**  
+Evet, her PST dosyasını bir döngü kullanarak yineleyin ve geri yükleme yöntemini uygulayın.
+
+**IMAP sunucusuna bağlantım kesilirse ne yapmalıyım?**  
+Ağ bağlantısını kontrol edin, kimlik bilgilerini doğrulayın ve doğru sunucu ayarlarının yapıldığından emin olun.
+
+**Aspose.Email for .NET'i çok iş parçacıklı bir ortamda kullanmak mümkün müdür?**  
+Evet, ancak paylaşımlı kaynaklara erişirken iş parçacığı güvenliğini sağlayın.
+
+**Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için mümkün olduğunca asenkron yöntemleri ve toplu işlemleri kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.Email](https://reference.aspose.com/email/net/)

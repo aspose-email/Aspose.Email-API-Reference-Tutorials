@@ -151,20 +151,20 @@ Next, consider exploring more advanced features like email conversion or attachm
 
 ## FAQ Section
 
-1. **What is a metered license?**
-   - A metered license allows you to track and control API usage within your application.
+**What is a metered license?**  
+A metered license allows you to track and control API usage within your application.
 
-2. **How do I get started with Aspose.Email for .NET?**
-   - Begin by installing it via NuGet, acquiring a license, and initializing in your project.
+**How do I get started with Aspose.Email for .NET?**  
+Begin by installing it via NuGet, acquiring a license, and initializing in your project.
 
-3. **Can I process attachments using Aspose.Email?**
-   - Yes, you can access and manipulate email attachments easily.
+**Can I process attachments using Aspose.Email?**  
+Yes, you can access and manipulate email attachments easily.
 
-4. **What happens if my API usage exceeds the metered limit?**
-   - You'll need to acquire additional licenses or adjust your usage limits accordingly.
+**What happens if my API usage exceeds the metered limit?**  
+You'll need to acquire additional licenses or adjust your usage limits accordingly.
 
-5. **Where do I get support for Aspose.Email issues?**
-   - Visit [Aspose Support Forum](https://forum.aspose.com/c/email/10) for assistance from experts and community members.
+**Where do I get support for Aspose.Email issues?**  
+Visit [Aspose Support Forum](https://forum.aspose.com/c/email/10) for assistance from experts and community members.
 
 ## Resources
 

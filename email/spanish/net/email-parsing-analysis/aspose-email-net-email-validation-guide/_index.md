@@ -132,20 +132,20 @@ Los próximos pasos incluyen explorar funcionalidades adicionales de la API de A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca integral para administrar operaciones de correo electrónico, incluida la validación, dentro de aplicaciones .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca integral para administrar operaciones de correo electrónico, incluida la validación, dentro de aplicaciones .NET.
 
-2. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, hay una prueba gratuita disponible para probar las funciones antes de la compra o la adquisición de una licencia temporal.
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, hay una prueba gratuita disponible para probar las funciones antes de la compra o la adquisición de una licencia temporal.
 
-3. **¿Cómo manejo las direcciones de correo electrónico no válidas?**
-   - Utilice el `ValidationResult` objeto para obtener mensajes de error detallados y abordar los problemas en consecuencia.
+**¿Cómo manejo las direcciones de correo electrónico no válidas?**  
+Utilice el `ValidationResult` objeto para obtener mensajes de error detallados y abordar los problemas en consecuencia.
 
-4. **¿Es necesaria la búsqueda de DNS durante la validación?**
-   - Para una validación exhaustiva, se pueden realizar búsquedas de DNS como un paso opcional para verificar la existencia del dominio.
+**¿Es necesaria la búsqueda de DNS durante la validación?**  
+Para una validación exhaustiva, se pueden realizar búsquedas de DNS como un paso opcional para verificar la existencia del dominio.
 
-5. **¿Cuáles son algunos errores comunes en la validación de correo electrónico?**
-   - Ignorar los dominios internacionalizados o no verificar las direcciones de correo electrónico descartables son descuidos típicos.
+**¿Cuáles son algunos errores comunes en la validación de correo electrónico?**  
+Ignorar los dominios internacionalizados o no verificar las direcciones de correo electrónico descartables son descuidos típicos.
 
 ## Recursos
 

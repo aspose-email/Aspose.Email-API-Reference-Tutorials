@@ -135,20 +135,20 @@ Gotowy, aby to wdrożyć? Przejdź do sekcji zasobów poniżej i zacznij wdraża
 
 ## Sekcja FAQ
 
-1. **Czym jest certyfikat SSL?**
-   - Certyfikat SSL zapewnia bezpieczną komunikację pomiędzy klientem a serwerem poprzez szyfrowanie danych.
+**Czym jest certyfikat SSL?**  
+Certyfikat SSL zapewnia bezpieczną komunikację pomiędzy klientem a serwerem poprzez szyfrowanie danych.
 
-2. **Kiedy należy ignorować certyfikaty SSL?**
-   - Rozważ zignorowanie ich wyłącznie w środowiskach nieprodukcyjnych, w celach testowych lub rozwojowych.
+**Kiedy należy ignorować certyfikaty SSL?**  
+Rozważ zignorowanie ich wyłącznie w środowiskach nieprodukcyjnych, w celach testowych lub rozwojowych.
 
-3. **Czy ominięcie weryfikacji SSL w środowisku produkcyjnym jest bezpieczne?**
-   - Nie, w celu zachowania bezpieczeństwa należy zawsze egzekwować rygorystyczną walidację SSL w aplikacjach na żywo.
+**Czy ominięcie weryfikacji SSL w środowisku produkcyjnym jest bezpieczne?**  
+Nie, w celu zachowania bezpieczeństwa należy zawsze egzekwować rygorystyczną walidację SSL w aplikacjach na żywo.
 
-4. **Jak mogę nabyć licencję Aspose.Email?**
-   - Odwiedź oficjalną stronę Aspose, aby zapoznać się z opcjami wersji próbnej i zakupu.
+**Jak mogę nabyć licencję Aspose.Email?**  
+Odwiedź oficjalną stronę Aspose, aby zapoznać się z opcjami wersji próbnej i zakupu.
 
-5. **Co zrobić, jeśli wystąpią inne problemy z siecią?**
-   - Sprawdź konfigurację sieci i skontaktuj się z działem wsparcia Aspose, aby uzyskać dalszą pomoc.
+**Co zrobić, jeśli wystąpią inne problemy z siecią?**  
+Sprawdź konfigurację sieci i skontaktuj się z działem wsparcia Aspose, aby uzyskać dalszą pomoc.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

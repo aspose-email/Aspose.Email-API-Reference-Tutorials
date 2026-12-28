@@ -151,20 +151,20 @@ Sonraki adımlar, uygulamanızın yeteneklerini geliştirmek için ekler veya g�
 
 ## SSS Bölümü
 
-**S1: MailMessage'ı yapılandırırken istisnaları nasıl ele alırım?**
-- Kritik işlemlerde try-catch bloklarını kullanın ve analiz için hataları kaydedin.
+**S1: MailMessage'ı yapılandırırken istisnaları nasıl ele alırım?**  
+Kritik işlemlerde try-catch bloklarını kullanın ve analiz için hataları kaydedin.
 
-**S2: Aspose.Email çok iş parçacıklı bir ortamda kullanılabilir mi?**
-- Evet, paylaşımlı kaynakları düzgün bir şekilde yöneterek iş parçacığı güvenliğini sağlayın.
+**S2: Aspose.Email çok iş parçacıklı bir ortamda kullanılabilir mi?**  
+Evet, paylaşımlı kaynakları düzgün bir şekilde yöneterek iş parçacığı güvenliğini sağlayın.
 
-**S3: E-posta adreslerim dinamik olarak oluşturulursa ne olur?**
-- MailMessage özelliklerine eklemeden önce dinamik olarak alınan adresleri doğrulayın.
+**S3: E-posta adreslerim dinamik olarak oluşturulursa ne olur?**  
+MailMessage özelliklerine eklemeden önce dinamik olarak alınan adresleri doğrulayın.
 
-**S4: Bir e-postanın konu satırını veya gövdesini nasıl özelleştirebilirim?**
-- Kullanmak `message.Subject` Ve `message.Body` özel içerik ayarlamak için özellikler.
+**S4: Bir e-postanın konu satırını veya gövdesini nasıl özelleştirebilirim?**  
+Kullanmak `message.Subject` Ve `message.Body` özel içerik ayarlamak için özellikler.
 
-**S5: Kime, CC veya BCC alanlarındaki alıcı sayısında bir sınırlama var mı?**
-- Aspose.Email katı sınırlamalar getirmese de toplu e-posta gönderirken sunucu kısıtlamalarını göz önünde bulundurun.
+**S5: Kime, CC veya BCC alanlarındaki alıcı sayısında bir sınırlama var mı?**  
+Aspose.Email katı sınırlamalar getirmese de toplu e-posta gönderirken sunucu kısıtlamalarını göz önünde bulundurun.
 
 ## Kaynaklar
 

@@ -157,16 +157,21 @@ Ten samouczek pokazał, jak tworzyć i wysyłać wiadomości e-mail z powtarzaj�
 Odkryj więcej funkcji Aspose.Email, sprawdzając ich [dokumentacja](https://reference.aspose.com/email/net/)Zintegruj to rozwiązanie ze swoimi projektami, aby skutecznie usprawnić procesy planowania.
 
 ## Sekcja FAQ (H2)
-1. **Jak rozwiązać problemy z uwierzytelnianiem w protokole SMTP?**
-   - Sprawdź dane uwierzytelniające i upewnij się, że dla kont Gmail włączony jest dostęp do aplikacji mniej bezpiecznych.
-2. **Czy mogę dodatkowo dostosować treść wiadomości e-mail?**
-   - Tak, używaj treści HTML lub załączników, aby uatrakcyjnić swoje wiadomości e-mail.
-3. **Co zrobić, jeśli moje wizyty muszą się powtarzać codziennie, a nie co tydzień?**
-   - Używać `DailyRecurrencePattern` o podobnych parametrach jak `WeeklyRecurrencePattern`.
-4. **Jak rozwiązywać problemy z nieudanymi wysyłkami wiadomości e-mail?**
-   - Sprawdź łączność sieciową, ustawienia serwera SMTP i filtry antyspamowe odbiorcy.
-5. **Czy można zintegrować Aspose.Email z systemami CRM?**
-   - Tak, użyj interfejsów API Aspose.Email do pobrania danych kontaktowych z CRM przed wysłaniem wiadomości e-mail.
+
+**Jak rozwiązać problemy z uwierzytelnianiem w protokole SMTP?**  
+Sprawdź dane uwierzytelniające i upewnij się, że dla kont Gmail włączony jest dostęp do aplikacji mniej bezpiecznych.
+
+**Czy mogę dodatkowo dostosować treść wiadomości e-mail?**  
+Tak, używaj treści HTML lub załączników, aby uatrakcyjnić swoje wiadomości e-mail.
+
+**Co zrobić, jeśli moje wizyty muszą się powtarzać codziennie, a nie co tydzień?**  
+Używać `DailyRecurrencePattern` o podobnych parametrach jak `WeeklyRecurrencePattern`.
+
+**Jak rozwiązywać problemy z nieudanymi wysyłkami wiadomości e-mail?**  
+Sprawdź łączność sieciową, ustawienia serwera SMTP i filtry antyspamowe odbiorcy.
+
+**Czy można zintegrować Aspose.Email z systemami CRM?**  
+Tak, użyj interfejsów API Aspose.Email do pobrania danych kontaktowych z CRM przed wysłaniem wiadomości e-mail.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

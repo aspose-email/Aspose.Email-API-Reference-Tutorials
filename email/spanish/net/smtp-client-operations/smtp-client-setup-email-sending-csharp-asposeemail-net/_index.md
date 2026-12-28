@@ -161,16 +161,20 @@ Experimente con funciones adicionales de Aspose.Email, como archivos adjuntos, c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre? `SmtpClient` y `MailMessage`?**
-   - `SmtpClient` maneja la conexión y transmisión a través de SMTP, mientras que `MailMessage` construye el contenido del correo electrónico.
-2. **¿Puedo utilizar Aspose.Email para proyectos comerciales?**
-   - Sí, Aspose.Email admite pruebas gratuitas y licencias pagas para uso comercial.
-3. **¿Cómo puedo gestionar el envío masivo de correos electrónicos de manera eficiente?**
-   - Considere utilizar el procesamiento por lotes y métodos asincrónicos para administrar grandes volúmenes de correos electrónicos.
-4. **¿Qué pasa si mi servidor SMTP requiere autenticación de dos factores (2FA)?**
-   - Es posible que necesites generar y usar una contraseña específica de la aplicación en lugar de tu contraseña de cuenta habitual.
-5. **¿Cómo puedo solucionar errores de envío de correo electrónico?**
-   - Verifique los registros para detectar excepciones, verifique la conectividad de la red y asegúrese de que la configuración SMTP sea correcta.
+**¿Cuál es la diferencia entre? `SmtpClient` y `MailMessage`?**  
+`SmtpClient` maneja la conexión y transmisión a través de SMTP, mientras que `MailMessage` construye el contenido del correo electrónico.
+
+**¿Puedo utilizar Aspose.Email para proyectos comerciales?**  
+Sí, Aspose.Email admite pruebas gratuitas y licencias pagas para uso comercial.
+
+**¿Cómo puedo gestionar el envío masivo de correos electrónicos de manera eficiente?**  
+Considere utilizar el procesamiento por lotes y métodos asincrónicos para administrar grandes volúmenes de correos electrónicos.
+
+**¿Qué pasa si mi servidor SMTP requiere autenticación de dos factores (2FA)?**  
+Es posible que necesites generar y usar una contraseña específica de la aplicación en lugar de tu contraseña de cuenta habitual.
+
+**¿Cómo puedo solucionar errores de envío de correo electrónico?**  
+Verifique los registros para detectar excepciones, verifique la conectividad de la red y asegúrese de que la configuración SMTP sea correcta.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

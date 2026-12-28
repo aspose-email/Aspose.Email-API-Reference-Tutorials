@@ -205,11 +205,15 @@ Sie haben nun die leistungsstarken Funktionen von Aspose.Email für .NET zum Abr
 Erkunden Sie die Möglichkeiten noch weiter, indem Sie andere Aspose.Email-Funktionen integrieren oder sich in erweiterte Abfragetechniken vertiefen.
 
 ## FAQ-Bereich
-1. **Was ist die Hauptverwendung von Aspose.Email für .NET?**
-   - Es ermöglicht den nahtlosen Abruf und die Verwaltung von E-Mails über die Protokolle IMAP, POP3 und SMTP.
-2. **Kann ich mit Aspose.Email eine Verbindung zu einem gesicherten IMAP-Server herstellen?**
-   - Ja, konfigurieren Sie Ihre `ImapClient` mit SSL/TLS-Optionen nach Bedarf.
-3. **Wie bewältige ich große Mengen an E-Mails effizient?**
-   - Verwenden Sie Stapelverarbeitung und effiziente Abfragestrukturen, um Ressourcen effektiv zu verwalten.
-4. **Welche Alternativen zu Aspose.Email gibt es für den E-Mail-Abruf in .NET?**
-   - Ziehen Sie Bibliotheken wie MailKit oder System.Net.Mail in Betracht, aber Aspose.Email bietet umfassendere Funktionen.
+
+**Was ist die Hauptverwendung von Aspose.Email für .NET?**  
+Es ermöglicht den nahtlosen Abruf und die Verwaltung von E-Mails über die Protokolle IMAP, POP3 und SMTP.
+
+**Kann ich mit Aspose.Email eine Verbindung zu einem gesicherten IMAP-Server herstellen?**  
+Ja, konfigurieren Sie Ihre `ImapClient` mit SSL/TLS-Optionen nach Bedarf.
+
+**Wie bewältige ich große Mengen an E-Mails effizient?**  
+Verwenden Sie Stapelverarbeitung und effiziente Abfragestrukturen, um Ressourcen effektiv zu verwalten.
+
+**Welche Alternativen zu Aspose.Email gibt es für den E-Mail-Abruf in .NET?**  
+Ziehen Sie Bibliotheken wie MailKit oder System.Net.Mail in Betracht, aber Aspose.Email bietet umfassendere Funktionen.

@@ -119,16 +119,21 @@ In diesem Tutorial haben wir das Laden von X.509-Zertifikaten und Signieren von 
 **Nächste Schritte**: Entdecken Sie zusätzliche Funktionen von Aspose.Email, z. B. das Senden signierter E-Mails über SMTP oder die Integration in andere Anwendungen.
 
 ## FAQ-Bereich
-1. **Was ist eine digitale Signatur?**
-   - Eine digitale Signatur überprüft die Authentizität und Integrität einer E-Mail-Nachricht.
-2. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, Sie können mit einer Testversion beginnen und Lizenzen für erweiterte Funktionen erwerben.
-3. **Wie behebe ich Zertifikatsfehler?**
-   - Überprüfen Sie Dateipfade und Passwörter doppelt und stellen Sie sicher, dass die Zertifikate gültig sind.
-4. **Welche Probleme treten häufig beim Signieren von E-Mails auf?**
-   - Zu den häufigsten Problemen zählen falsche Konfigurationen und Netzwerkprobleme während des Sendens.
-5. **Kann Aspose.Email in andere Systeme integriert werden?**
-   - Ja, es kann zur Erweiterung der Funktionalität in verschiedene Plattformen integriert werden.
+
+**Was ist eine digitale Signatur?**  
+Eine digitale Signatur überprüft die Authentizität und Integrität einer E-Mail-Nachricht.
+
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, Sie können mit einer Testversion beginnen und Lizenzen für erweiterte Funktionen erwerben.
+
+**Wie behebe ich Zertifikatsfehler?**  
+Überprüfen Sie Dateipfade und Passwörter doppelt und stellen Sie sicher, dass die Zertifikate gültig sind.
+
+**Welche Probleme treten häufig beim Signieren von E-Mails auf?**  
+Zu den häufigsten Problemen zählen falsche Konfigurationen und Netzwerkprobleme während des Sendens.
+
+**Kann Aspose.Email in andere Systeme integriert werden?**  
+Ja, es kann zur Erweiterung der Funktionalität in verschiedene Plattformen integriert werden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

@@ -170,20 +170,20 @@ Ready to put your skills into practice? Dive deeper into the [Aspose documentati
 
 ## FAQ Section
 
-1. **What is OLM storage in Outlook?**
-   - OLM files are Offline Storage Files used by Microsoft Outlook for archiving email data.
+**What is OLM storage in Outlook?**  
+OLM files are Offline Storage Files used by Microsoft Outlook for archiving email data.
 
-2. **Can I use Aspose.Email Java with other file formats?**
-   - Yes, Aspose.Email supports a wide range of email and calendaring formats beyond OLM.
+**Can I use Aspose.Email Java with other file formats?**  
+Yes, Aspose.Email supports a wide range of email and calendaring formats beyond OLM.
 
-3. **How do I handle large OLM files efficiently?**
-   - Consider processing emails in batches to manage memory usage effectively.
+**How do I handle large OLM files efficiently?**  
+Consider processing emails in batches to manage memory usage effectively.
 
-4. **Is there support for multi-threaded access with Aspose.Email Java?**
-   - While Aspose.Email itself is thread-safe, you should manage concurrent access to shared resources appropriately.
+**Is there support for multi-threaded access with Aspose.Email Java?**  
+While Aspose.Email itself is thread-safe, you should manage concurrent access to shared resources appropriately.
 
-5. **Can I customize the folder hierarchy retrieval process?**
-   - Yes, extend and modify the `OlmFolder` class as needed to suit specific requirements.
+**Can I customize the folder hierarchy retrieval process?**  
+Yes, extend and modify the `OlmFolder` class as needed to suit specific requirements.
 
 ## Resources
 

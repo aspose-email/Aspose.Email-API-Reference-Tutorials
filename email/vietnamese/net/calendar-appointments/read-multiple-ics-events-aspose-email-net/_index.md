@@ -120,16 +120,20 @@ Hướng dẫn này đã đề cập đến cách đọc nhiều sự kiện t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp ICS là gì?**
-   - MỘT `.ics` tệp lưu trữ thông tin sự kiện theo định dạng chuẩn cho lịch kỹ thuật số.
-2. **Làm thế nào để xử lý các tệp .ics lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý các sự kiện theo từng đợt nhỏ hơn và sử dụng các phương pháp không đồng bộ.
-3. **Aspose.Email có thể đọc các định dạng lịch khác không?**
-   - Có, nó hỗ trợ nhiều chức năng liên quan đến lịch khác nhau `.ics` tập tin.
-4. **Tôi phải làm gì nếu đường dẫn tệp của tôi không đúng?**
-   - Kiểm tra lại đường dẫn thư mục và đảm bảo ứng dụng có đủ quyền cần thiết.
-5. **Có bất kỳ hạn chế nào khi sử dụng bản dùng thử miễn phí của Aspose.Email không?**
-   - Bản dùng thử miễn phí có thể có giới hạn sử dụng; hãy cân nhắc nâng cấp để có đầy đủ tính năng.
+**Tệp ICS là gì?**  
+MỘT `.ics` tệp lưu trữ thông tin sự kiện theo định dạng chuẩn cho lịch kỹ thuật số.
+
+**Làm thế nào để xử lý các tệp .ics lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các sự kiện theo từng đợt nhỏ hơn và sử dụng các phương pháp không đồng bộ.
+
+**Aspose.Email có thể đọc các định dạng lịch khác không?**  
+Có, nó hỗ trợ nhiều chức năng liên quan đến lịch khác nhau `.ics` tập tin.
+
+**Tôi phải làm gì nếu đường dẫn tệp của tôi không đúng?**  
+Kiểm tra lại đường dẫn thư mục và đảm bảo ứng dụng có đủ quyền cần thiết.
+
+**Có bất kỳ hạn chế nào khi sử dụng bản dùng thử miễn phí của Aspose.Email không?**  
+Bản dùng thử miễn phí có thể có giới hạn sử dụng; hãy cân nhắc nâng cấp để có đầy đủ tính năng.
 
 ## Tài nguyên
 

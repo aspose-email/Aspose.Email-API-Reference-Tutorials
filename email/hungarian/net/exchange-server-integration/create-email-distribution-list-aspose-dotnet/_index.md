@@ -129,20 +129,20 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Email for .NET tová
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy átfogó könyvtár, amelyet a .NET alkalmazásokban lévő e-mailek kezelésére terveztek.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy átfogó könyvtár, amelyet a .NET alkalmazásokban lévő e-mailek kezelésére terveztek.
 
-2. **Létrehozhatok terjesztési listákat programozottan?**
-   - Igen, a fent leírt lépések segítségével.
+**Létrehozhatok terjesztési listákat programozottan?**  
+Igen, a fent leírt lépések segítségével.
 
-3. **Hogyan kezeljem a nagy e-mail listákat?**
-   - Kötegelt feldolgozás és hatékony memóriakezelési technikák megvalósítása.
+**Hogyan kezeljem a nagy e-mail listákat?**  
+Kötegelt feldolgozás és hatékony memóriakezelési technikák megvalósítása.
 
-4. **Hol találok további forrásokat az Aspose.Email for .NET-tel kapcsolatban?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/email/net/).
+**Hol találok további forrásokat az Aspose.Email for .NET-tel kapcsolatban?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/email/net/).
 
-5. **Mit tegyek, ha lejár a jogosítványom?**
-   - Fontolja meg új licenc vásárlását vagy a meglévő megújítását a [Aspose oldal](https://purchase.aspose.com/buy).
+**Mit tegyek, ha lejár a jogosítványom?**  
+Fontolja meg új licenc vásárlását vagy a meglévő megújítását a [Aspose oldal](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 - **Dokumentáció**: [Tudjon meg többet az Aspose.Email .NET-hez való használatáról](https://reference.aspose.com/email/net/)

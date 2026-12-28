@@ -138,16 +138,21 @@ Gratulálunk! Megtanulta, hogyan csatlakozhat egy Exchange Serverhez, hogyan hoz
 **Következő lépések:** Kísérletezzen további funkciókkal, például e-mailek küldésével vagy naptári események kezelésével az Aspose.Email segítségével a nagyobb termelékenység érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy e-mail protokollokkal és formátumokkal, beleértve az Exchange Servert is, interakcióba lépjenek.
-2. **Hogyan szerezhetek licencet az Aspose.Emailhez?**
-   - Ideiglenes ingyenes próbaverziót igényelhet, vagy teljes licencet vásárolhat a hivatalos weboldalukon keresztül.
-3. **Kezelhetek más e-mail szolgáltatásokat az Aspose.Email segítségével?**
-   - Igen, a Microsoft Exchange-en kívül számos protokollt és formátumot támogat.
-4. **Milyen előnyei vannak az almappák használatának a Névjegyekben?**
-   - Az almappák segítenek a névjegyek kategóriák, például részlegek vagy projektek szerinti rendszerezésében, javítva az akadálymentességet és a kezelés hatékonyságát.
-5. **Hogyan oldhatom meg az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizd a szerver URL-címét, hitelesítő adatait és hálózati beállításait; az Aspose.Email dokumentációjában találsz gyakori hibákat.
+
+**Mi az Aspose.Email Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy e-mail protokollokkal és formátumokkal, beleértve az Exchange Servert is, interakcióba lépjenek.
+
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Ideiglenes ingyenes próbaverziót igényelhet, vagy teljes licencet vásárolhat a hivatalos weboldalukon keresztül.
+
+**Kezelhetek más e-mail szolgáltatásokat az Aspose.Email segítségével?**  
+Igen, a Microsoft Exchange-en kívül számos protokollt és formátumot támogat.
+
+**Milyen előnyei vannak az almappák használatának a Névjegyekben?**  
+Az almappák segítenek a névjegyek kategóriák, például részlegek vagy projektek szerinti rendszerezésében, javítva az akadálymentességet és a kezelés hatékonyságát.
+
+**Hogyan oldhatom meg az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizd a szerver URL-címét, hitelesítő adatait és hálózati beállításait; az Aspose.Email dokumentációjában találsz gyakori hibákat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email Java referencia](https://reference.aspose.com/email/java/)

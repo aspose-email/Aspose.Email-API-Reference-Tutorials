@@ -139,16 +139,21 @@ Dengan mengikuti panduan ini, Anda kini memiliki dasar yang kuat untuk mengakses
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami dokumentasi Aspose.Email dan bereksperimen dengan fungsionalitas tambahan seperti integrasi SMTP atau IMAP.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka canggih yang dirancang untuk menangani protokol email dalam aplikasi .NET.
-2. **Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**
-   - Minta lisensi sementara melalui [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Dapatkah saya menggunakan pengaturan ini dengan server email yang berbeda?**
-   - Ya, pastikan Anda memperbarui rincian dan kredensial server sebagaimana mestinya.
-4. **Apa yang harus saya lakukan jika aplikasi saya gagal terhubung melalui proxy?**
-   - Periksa kembali pengaturan proksi dan izin jaringan Anda; periksa log untuk pesan kesalahan terperinci.
-5. **Bagaimana cara meningkatkan kinerja pengambilan email?**
-   - Gunakan metode asinkron jika memungkinkan dan optimalkan konfigurasi proksi Anda.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang dirancang untuk menangani protokol email dalam aplikasi .NET.
+
+**Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**  
+Minta lisensi sementara melalui [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Dapatkah saya menggunakan pengaturan ini dengan server email yang berbeda?**  
+Ya, pastikan Anda memperbarui rincian dan kredensial server sebagaimana mestinya.
+
+**Apa yang harus saya lakukan jika aplikasi saya gagal terhubung melalui proxy?**  
+Periksa kembali pengaturan proksi dan izin jaringan Anda; periksa log untuk pesan kesalahan terperinci.
+
+**Bagaimana cara meningkatkan kinerja pengambilan email?**  
+Gunakan metode asinkron jika memungkinkan dan optimalkan konfigurasi proksi Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

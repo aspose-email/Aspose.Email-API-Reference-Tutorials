@@ -172,20 +172,20 @@ Uygulamaya hazır mısınız? Aşağıdaki kaynaklara göz atın ve bugün inşa
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET ne için kullanılır?**
-   - Microsoft Exchange sunucuları da dahil olmak üzere e-posta istemcilerini programlı olarak yönetmek için tasarlanmış güçlü bir kütüphanedir.
+**Aspose.Email for .NET ne için kullanılır?**  
+Microsoft Exchange sunucuları da dahil olmak üzere e-posta istemcilerini programlı olarak yönetmek için tasarlanmış güçlü bir kütüphanedir.
 
-2. **IEWSClient ile bağlantı hatalarını nasıl hallederim?**
-   - Sunucu URL'nizi ve kimlik bilgilerinizi doğrulayın; ağ bağlantısını sağlayın; Exchange sunucusundaki kullanıcı izinlerini kontrol edin.
+**IEWSClient ile bağlantı hatalarını nasıl hallederim?**  
+Sunucu URL'nizi ve kimlik bilgilerinizi doğrulayın; ağ bağlantısını sağlayın; Exchange sunucusundaki kullanıcı izinlerini kontrol edin.
 
-3. **Aspose.Email, Exchange dışında diğer e-posta servisleri için de kullanılabilir mi?**
-   - Evet, IMAP, POP3 ve SMTP dahil olmak üzere birden fazla protokolü destekler.
+**Aspose.Email, Exchange dışında diğer e-posta servisleri için de kullanılabilir mi?**  
+Evet, IMAP, POP3 ve SMTP dahil olmak üzere birden fazla protokolü destekler.
 
-4. **Aspose.Email'i .NET uygulamasında kullanmak için en iyi uygulamalar nelerdir?**
-   - Nesneleri uygun şekilde bertaraf ederek kaynakları verimli bir şekilde yönetin; sunucu isteklerini azaltmak için mümkün olduğunda verileri önbelleğe alın.
+**Aspose.Email'i .NET uygulamasında kullanmak için en iyi uygulamalar nelerdir?**  
+Nesneleri uygun şekilde bertaraf ederek kaynakları verimli bir şekilde yönetin; sunucu isteklerini azaltmak için mümkün olduğunda verileri önbelleğe alın.
 
-5. **E-posta istemcisi yönetiminde yeniyim, Aspose.Email'i nasıl kullanmaya başlayabilirim?**
-   - Ücretsiz denemeyle başlayın, belgeleri inceleyin ve bu eğitim gibi temel örneklerle deneyler yapın.
+**E-posta istemcisi yönetiminde yeniyim, Aspose.Email'i nasıl kullanmaya başlayabilirim?**  
+Ücretsiz denemeyle başlayın, belgeleri inceleyin ve bu eğitim gibi temel örneklerle deneyler yapın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

@@ -148,20 +148,20 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn có thể tạo v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ để quản lý khối lượng lớn một cách hiệu quả.
+**Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ để quản lý khối lượng lớn một cách hiệu quả.
 
-2. **Tôi có thể sửa đổi email hiện có trong tệp PST không?**
-   - Có, hãy sử dụng các tính năng của Aspose.Email để cập nhật hoặc xử lý tin nhắn trong PST.
+**Tôi có thể sửa đổi email hiện có trong tệp PST không?**  
+Có, hãy sử dụng các tính năng của Aspose.Email để cập nhật hoặc xử lý tin nhắn trong PST.
 
-3. **Có những tùy chọn cấp phép nào cho Aspose.Email?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua toàn bộ từ [Đặt ra](https://purchase.aspose.com/buy).
+**Có những tùy chọn cấp phép nào cho Aspose.Email?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua toàn bộ từ [Đặt ra](https://purchase.aspose.com/buy).
 
-4. **Làm thế nào tôi có thể tích hợp quản lý PST với các ứng dụng Java khác?**
-   - Tận dụng API của Aspose.Email để tích hợp các tính năng xử lý email một cách liền mạch.
+**Làm thế nào tôi có thể tích hợp quản lý PST với các ứng dụng Java khác?**  
+Tận dụng API của Aspose.Email để tích hợp các tính năng xử lý email một cách liền mạch.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Email cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) Và [trang tải xuống](https://releases.aspose.com/email/java/).
+**Tôi có thể tìm thêm tài nguyên về Aspose.Email cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) Và [trang tải xuống](https://releases.aspose.com/email/java/).
 
 Bằng cách thành thạo các kỹ thuật này, bạn có thể nâng cao khả năng quản lý email của ứng dụng Java bằng Aspose.Email for Java. Chúc bạn viết mã vui vẻ!
 

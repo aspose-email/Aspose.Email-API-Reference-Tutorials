@@ -132,20 +132,21 @@ további felfedezéshez érdemes lehet a könyvtár speciális funkcióit is meg
 Készen áll a megvalósításra? [Aspose.Email letöltése](https://releases.aspose.com/email/net/) és kezdje el alkalmazásai fejlesztését még ma!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Email for .NET-et az Exchange Online-nal (Office 365)?**
-   - Igen, támogatja mind a helyszíni Exchange-kiszolgálókat, mind az Office 365-öt.
 
-2. **Milyen gyakori problémák merülhetnek fel Exchange szerverhez való csatlakozáskor?**
-   - Győződjön meg arról, hogy a hitelesítő adatai megfelelő engedélyekkel rendelkeznek; ellenőrizze, hogy a postaláda URI-ja pontos-e.
+**Használhatom az Aspose.Email for .NET-et az Exchange Online-nal (Office 365)?**  
+Igen, támogatja mind a helyszíni Exchange-kiszolgálókat, mind az Office 365-öt.
 
-3. **Van-e korlátozás arra vonatkozóan, hogy hány e-mailt dolgozhatok fel egyszerre az Aspose.Email for .NET segítségével?**
-   - Bár nincsenek szigorú korlátok, a nagy mennyiségű adat kötegelt feldolgozása javítja a teljesítményt és a megbízhatóságot.
+**Milyen gyakori problémák merülhetnek fel Exchange szerverhez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai megfelelő engedélyekkel rendelkeznek; ellenőrizze, hogy a postaláda URI-ja pontos-e.
 
-4. **Hogyan kezeljem a kivételeket az Aspose.Email használatakor?**
-   - A try-catch blokkok segítségével kezelheti a lehetséges hibákat olyan műveletek során, mint a csatlakozási vagy törlési feladatok.
+**Van-e korlátozás arra vonatkozóan, hogy hány e-mailt dolgozhatok fel egyszerre az Aspose.Email for .NET segítségével?**  
+Bár nincsenek szigorú korlátok, a nagy mennyiségű adat kötegelt feldolgozása javítja a teljesítményt és a megbízhatóságot.
 
-5. **Testreszabhatom az Aspose.Email for .NET által feldolgozott e-mail formátumokat?**
-   - Igen, támogatja a különféle formátumokat, beleértve az EML-t, az MSG-t és egyebeket, így szükség szerint testreszabható.
+**Hogyan kezeljem a kivételeket az Aspose.Email használatakor?**  
+A try-catch blokkok segítségével kezelheti a lehetséges hibákat olyan műveletek során, mint a csatlakozási vagy törlési feladatok.
+
+**Testreszabhatom az Aspose.Email for .NET által feldolgozott e-mail formátumokat?**  
+Igen, támogatja a különféle formátumokat, beleértve az EML-t, az MSG-t és egyebeket, így szükség szerint testreszabható.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

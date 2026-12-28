@@ -144,20 +144,20 @@ Genom att följa den här guiden har du lärt dig hur du skapar och sparar Excha
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet för att lägga till det i ditt projekt.
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet för att lägga till det i ditt projekt.
 
-2. **Vad är en tillfällig licens?**
-   - En tillfällig licens ger fullständig åtkomst till funktioner utan köp, perfekt för utvärdering.
+**Vad är en tillfällig licens?**  
+En tillfällig licens ger fullständig åtkomst till funktioner utan köp, perfekt för utvärdering.
 
-3. **Kan jag använda Aspose.Email i kommersiella projekt?**
-   - Ja, men du måste skaffa en lämplig licens från Aspose.
+**Kan jag använda Aspose.Email i kommersiella projekt?**  
+Ja, men du måste skaffa en lämplig licens från Aspose.
 
-4. **Hur sparar jag uppgifter som .msg-filer?**
-   - Använd `Save` metod med en giltig filsökväg på ditt system.
+**Hur sparar jag uppgifter som .msg-filer?**  
+Använd `Save` metod med en giltig filsökväg på ditt system.
 
-5. **Vilka är vanliga problem när man använder Aspose.Email?**
-   - Kontrollera korrekt licensering, se till att det finns sökvägar för att spara filer och verifiera API-kompatibilitet.
+**Vilka är vanliga problem när man använder Aspose.Email?**  
+Kontrollera korrekt licensering, se till att det finns sökvägar för att spara filer och verifiera API-kompatibilitet.
 
 ## Resurser
 

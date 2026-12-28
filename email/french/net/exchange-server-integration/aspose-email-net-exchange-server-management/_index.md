@@ -121,20 +121,21 @@ L'optimisation des performances lors de la gestion d'un grand nombre d'e-mails e
 En exploitant Aspose.Email .NET avec le client EWS, vous avez appris à gérer efficacement les listes de distribution sur Exchange Server. Ces compétences vous permettent de rationaliser les processus de communication au sein de votre organisation. Envisagez d'explorer d'autres intégrations ou d'automatiser d'autres tâches liées aux e-mails !
 
 ## Section FAQ
-**Q1 : Comment résoudre les problèmes de connexion avec le serveur Exchange ?**
-- Assurez-vous que les informations d’identification et les URL sont correctes et vérifiez la connectivité réseau.
 
-**Q2 : Aspose.Email peut-il gérer d’autres aspects d’un serveur Exchange ?**
-- Oui, il prend en charge diverses opérations telles que la gestion des messages et l'accès au calendrier.
+**Q1: Comment résoudre les problèmes de connexion avec le serveur Exchange ?**  
+Assurez-vous que les informations d’identification et les URL sont correctes et vérifiez la connectivité réseau.
 
-**Q3 : Est-il possible d'intégrer cette solution avec des applications tierces ?**
-- Absolument, tant qu’ils peuvent interagir via des API ou des services Web.
+**Q2: Aspose.Email peut-il gérer d’autres aspects d’un serveur Exchange ?**  
+Oui, il prend en charge diverses opérations telles que la gestion des messages et l'accès au calendrier.
 
-**Q4 : Quelles sont les limites d’une licence d’essai gratuite ?**
-- Les essais gratuits peuvent comporter des restrictions de fonctionnalités ou des limites d'utilisation.
+**Q3: Est-il possible d'intégrer cette solution avec des applications tierces ?**  
+Absolument, tant qu’ils peuvent interagir via des API ou des services Web.
 
-**Q5 : Comment gérer efficacement de grandes listes de distribution ?**
-- Implémentez la pagination et le traitement par lots pour mieux gérer les ressources.
+**Q4: Quelles sont les limites d’une licence d’essai gratuite ?**  
+Les essais gratuits peuvent comporter des restrictions de fonctionnalités ou des limites d'utilisation.
+
+**Q5: Comment gérer efficacement de grandes listes de distribution ?**  
+Implémentez la pagination et le traitement par lots pour mieux gérer les ressources.
 
 ## Ressources
 Pour plus de lectures et d'outils, reportez-vous à ces liens :

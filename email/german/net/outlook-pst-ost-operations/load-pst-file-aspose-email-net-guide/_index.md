@@ -120,20 +120,20 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET und warum sollte ich es verwenden?**
-   - Es vereinfacht E-Mail-Verarbeitungsaufgaben wie das Laden von PST-Dateien und ermöglicht Entwicklern, erweiterte E-Mail-Funktionen in ihre Anwendungen zu integrieren.
+**Was ist Aspose.Email für .NET und warum sollte ich es verwenden?**  
+Es vereinfacht E-Mail-Verarbeitungsaufgaben wie das Laden von PST-Dateien und ermöglicht Entwicklern, erweiterte E-Mail-Funktionen in ihre Anwendungen zu integrieren.
 
-2. **Wie installiere ich Aspose.Email in meinem Projekt?**
-   - Fügen Sie das Aspose.Email-Paket mit dem NuGet-Paketmanager oder durch Ausführen hinzu `dotnet add package Aspose.Email` über .NET CLI.
+**Wie installiere ich Aspose.Email in meinem Projekt?**  
+Fügen Sie das Aspose.Email-Paket mit dem NuGet-Paketmanager oder durch Ausführen hinzu `dotnet add package Aspose.Email` über .NET CLI.
 
-3. **Kann ich mit Aspose.Email verschlüsselte PST-Dateien laden?**
-   - Ja, Aspose.Email unterstützt das Laden verschlüsselter PST-Dateien, wenn Sie die erforderlichen Anmeldeinformationen angeben.
+**Kann ich mit Aspose.Email verschlüsselte PST-Dateien laden?**  
+Ja, Aspose.Email unterstützt das Laden verschlüsselter PST-Dateien, wenn Sie die erforderlichen Anmeldeinformationen angeben.
 
-4. **Welche häufigen Probleme treten beim Laden einer PST-Datei auf?**
-   - Häufige Probleme sind falsche Dateipfade oder fehlende Abhängigkeiten. Stellen Sie sicher, dass Ihr Setup den Voraussetzungen dieses Handbuchs entspricht.
+**Welche häufigen Probleme treten beim Laden einer PST-Datei auf?**  
+Häufige Probleme sind falsche Dateipfade oder fehlende Abhängigkeiten. Stellen Sie sicher, dass Ihr Setup den Voraussetzungen dieses Handbuchs entspricht.
 
-5. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.Email?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/email/net/) für ausführliche Anleitungen und API-Referenzen.
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.Email?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/email/net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/email/net/).

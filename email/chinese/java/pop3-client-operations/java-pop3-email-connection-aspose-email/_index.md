@@ -138,20 +138,20 @@ public class RetrieveEmailHeaders {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 它是一个提供全面电子邮件处理功能的库，包括 POP3 支持。
+**什么是 Aspose.Email for Java？**  
+它是一个提供全面电子邮件处理功能的库，包括 POP3 支持。
 
-2. **连接到 POP3 服务器时如何处理错误？**
-   - 使用 try-catch 块实现错误处理并检查与网络问题或身份验证失败相关的特定异常。
+**连接到 POP3 服务器时如何处理错误？**  
+使用 try-catch 块实现错误处理并检查与网络问题或身份验证失败相关的特定异常。
 
-3. **Aspose.Email 也可以与 IMAP 服务器一起使用吗？**
-   - 是的，Aspose.Email 支持多种协议，包括 IMAP、SMTP 和 Exchange Web Services (EWS)。
+**Aspose.Email 也可以与 IMAP 服务器一起使用吗？**  
+是的，Aspose.Email 支持多种协议，包括 IMAP、SMTP 和 Exchange Web Services (EWS)。
 
-4. **Aspose.Email 有哪些许可选项？**
-   - 选项包括免费试用、用于延长测试的临时许可证以及用于生产用途的完整购买许可证。
+**Aspose.Email 有哪些许可选项？**  
+选项包括免费试用、用于延长测试的临时许可证以及用于生产用途的完整购买许可证。
 
-5. **如何使用 Aspose.Email 优化电子邮件检索性能？**
-   - 使用连接池、限制消息提取大小并有效管理资源以提高性能。
+**如何使用 Aspose.Email 优化电子邮件检索性能？**  
+使用连接池、限制消息提取大小并有效管理资源以提高性能。
 
 ## 资源
 

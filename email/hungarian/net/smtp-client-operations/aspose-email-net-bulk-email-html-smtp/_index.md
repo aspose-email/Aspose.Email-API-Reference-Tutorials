@@ -158,16 +158,20 @@ Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az As
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és küldjenek e-maileket.
-2. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, kezdje egy ideiglenes jogosítvánnyal [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
-3. **Hogyan szabhatom testre egy e-mail HTML törzsét?**
-   - Használj helyőrzőket a HTML tartalmaidban, és egyesítsd őket dinamikusan az Aspose.Email sablonmotorjával.
-4. **Mik a gyakori SMTP-hibák, és hogyan oldhatom meg őket?**
-   - A problémák gyakran helytelen hitelesítő adatokat vagy szerverkonfigurációkat tartalmaznak. Győződjön meg arról, hogy minden beállítás pontos, és konzultáljon [SMTP hibaelhárítási útmutatók](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Lehetséges aszinkron módon e-maileket küldeni?**
-   - Igen, aszinkron mintákat kell megvalósítani a tömeges e-mail-műveletek jobb teljesítménye érdekében.
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és küldjenek e-maileket.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, kezdje egy ideiglenes jogosítvánnyal [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
+
+**Hogyan szabhatom testre egy e-mail HTML törzsét?**  
+Használj helyőrzőket a HTML tartalmaidban, és egyesítsd őket dinamikusan az Aspose.Email sablonmotorjával.
+
+**Mik a gyakori SMTP-hibák, és hogyan oldhatom meg őket?**  
+A problémák gyakran helytelen hitelesítő adatokat vagy szerverkonfigurációkat tartalmaznak. Győződjön meg arról, hogy minden beállítás pontos, és konzultáljon [SMTP hibaelhárítási útmutatók](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Lehetséges aszinkron módon e-maileket küldeni?**  
+Igen, aszinkron mintákat kell megvalósítani a tömeges e-mail-műveletek jobb teljesítménye érdekében.
 
 ## Erőforrás
 

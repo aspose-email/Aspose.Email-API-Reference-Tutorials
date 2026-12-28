@@ -174,16 +174,21 @@ Tutorial ini membahas cara menyiapkan Aspose.Email untuk .NET, menerapkan autent
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk menyelami lebih dalam [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) atau menjelajahi fitur-fitur lanjutan seperti menangani lampiran dan email.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email?**
-   - Pustaka .NET yang menyederhanakan pembuatan, manipulasi, dan pengelolaan email.
-2. **Bagaimana cara memperoleh kredensial OAuth untuk Google?**
-   - Buat proyek di Google Cloud Console untuk mendapatkan ID klien dan rahasia.
-3. **Bisakah saya mengelola beberapa kalender dengan Aspose.Email?**
-   - Ya, Anda dapat membuat, mengambil, dan memperbarui beberapa kalender per pengguna.
-4. **Apa masalah umum saat menggunakan Aspose.Email untuk OAuth?**
-   - Pastikan kredensial benar; token harus diperbarui secara berkala.
-5. **Bagaimana cara menangani lampiran email dengan Aspose.Email?**
-   - Gunakan metode penanganan lampiran perpustakaan untuk menambahkan atau mengambil lampiran secara efisien.
+
+**Apa itu Aspose.Email?**  
+Pustaka .NET yang menyederhanakan pembuatan, manipulasi, dan pengelolaan email.
+
+**Bagaimana cara memperoleh kredensial OAuth untuk Google?**  
+Buat proyek di Google Cloud Console untuk mendapatkan ID klien dan rahasia.
+
+**Bisakah saya mengelola beberapa kalender dengan Aspose.Email?**  
+Ya, Anda dapat membuat, mengambil, dan memperbarui beberapa kalender per pengguna.
+
+**Apa masalah umum saat menggunakan Aspose.Email untuk OAuth?**  
+Pastikan kredensial benar; token harus diperbarui secara berkala.
+
+**Bagaimana cara menangani lampiran email dengan Aspose.Email?**  
+Gunakan metode penanganan lampiran perpustakaan untuk menambahkan atau mengambil lampiran secara efisien.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

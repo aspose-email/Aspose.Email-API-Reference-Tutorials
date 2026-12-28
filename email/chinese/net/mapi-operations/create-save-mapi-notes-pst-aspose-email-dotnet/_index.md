@@ -143,20 +143,21 @@ notesFolder.AddMapiMessageItem(note3);
 准备好进一步提升你的技能了吗？在一个小项目中实施此解决方案，并实时见证其优势！
 
 ## 常见问题解答部分
-**问题1：我可以在Linux上使用Aspose.Email for .NET吗？**
-- 是的，Aspose.Email 与 .NET Core 等跨平台环境兼容。
 
-**Q2：是否可以根据内容动态更改笔记颜色？**
-- 当然！您可以实现逻辑，根据笔记内容或其他条件设置其颜色属性。
+**我可以在Linux上使用Aspose.Email for .NET吗？**  
+是的，Aspose.Email 与 .NET Core 等跨平台环境兼容。
 
-**Q3：如何有效地处理大型 PST 文件？**
-- 考虑分块操作并使用流技术来有效地管理内存使用。
+**是否可以根据内容动态更改笔记颜色？**  
+当然！您可以实现逻辑，根据笔记内容或其他条件设置其颜色属性。
 
-**Q4：Aspose.Email 可以同时创建多个 PST 文件吗？**
-- 是的，但建议为每个文件使用单独的线程或进程，以防止资源争用。
+**如何有效地处理大型 PST 文件？**  
+考虑分块操作并使用流技术来有效地管理内存使用。
 
-**问题5：在哪里可以找到有关 Aspose.Email 的更多资源？**
-- 探索 [Aspose 文档](https://reference.aspose.com/email/net/) 和 [社区论坛](https://forum.aspose.com/c/email/10) 提供广泛的指导和支持。
+**Aspose.Email 可以同时创建多个 PST 文件吗？**  
+是的，但建议为每个文件使用单独的线程或进程，以防止资源争用。
+
+**在哪里可以找到有关 Aspose.Email 的更多资源？**  
+探索 [Aspose 文档](https://reference.aspose.com/email/net/) 和 [社区论坛](https://forum.aspose.com/c/email/10) 提供广泛的指导和支持。
 
 ## 资源
 - **文档**： [访问这里](https://reference.aspose.com/email/net/)

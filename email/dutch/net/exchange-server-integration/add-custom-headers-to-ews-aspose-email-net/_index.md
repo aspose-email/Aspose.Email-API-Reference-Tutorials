@@ -151,20 +151,20 @@ Klaar om dit in de praktijk te brengen? Probeer vandaag nog een aangepaste heade
 
 ## FAQ-sectie
 
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Email voor .NET?**
-   - Basiskennis van C# en vertrouwdheid met Exchange Web Services (EWS).
+**Wat zijn de vereisten voor het gebruik van Aspose.Email voor .NET?**  
+Basiskennis van C# en vertrouwdheid met Exchange Web Services (EWS).
 
-2. **Hoe installeer ik Aspose.Email in mijn project?**
-   - Gebruik NuGet, .NET CLI of de Package Manager Console zoals hierboven gedemonstreerd.
+**Hoe installeer ik Aspose.Email in mijn project?**  
+Gebruik NuGet, .NET CLI of de Package Manager Console zoals hierboven gedemonstreerd.
 
-3. **Kan ik meerdere aangepaste headers aan één aanvraag toevoegen?**
-   - Ja, u kunt eenvoudig elke header aan uw verzameling toevoegen voordat u de aanvraag verzendt.
+**Kan ik meerdere aangepaste headers aan één aanvraag toevoegen?**  
+Ja, u kunt eenvoudig elke header aan uw verzameling toevoegen voordat u de aanvraag verzendt.
 
-4. **Wat moet ik doen als ik authenticatieproblemen heb?**
-   - Controleer of uw inloggegevens correct zijn en of u over de juiste machtigingen beschikt om toegang te krijgen tot de EWS-server.
+**Wat moet ik doen als ik authenticatieproblemen heb?**  
+Controleer of uw inloggegevens correct zijn en of u over de juiste machtigingen beschikt om toegang te krijgen tot de EWS-server.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**
-   - Gebruik asynchrone methoden, beheer het geheugen efficiënt en beperk onnodige verzoeken.
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**  
+Gebruik asynchrone methoden, beheer het geheugen efficiënt en beperk onnodige verzoeken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

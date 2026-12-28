@@ -108,16 +108,22 @@ Khi làm việc với Aspose.Email trong các ứng dụng .NET, hãy cân nhắ
 Trong suốt hướng dẫn này, bạn đã học cách tải một tin nhắn email bằng Aspose.Email và hiển thị thông tin người nhận. Kiến thức cơ bản này có thể được mở rộng để xây dựng các ứng dụng xử lý email phức tạp hơn hoặc tích hợp với các hệ thống khác.
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Email cho .NET, chẳng hạn như gửi email hoặc chuyển đổi giữa các định dạng email khác nhau. Thử nghiệm với thư viện để khám phá cách nó có thể phù hợp với các dự án của bạn.
 ## Phần Câu hỏi thường gặp
-1. **MapiMessage là gì?**
-   - Đây là lớp trong Aspose.Email được sử dụng để xử lý các tin nhắn định dạng MAPI.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Email cho .NET?**
-   - Cài đặt thư viện thông qua NuGet và thiết lập giấy phép của bạn.
-3. **Tôi có thể xử lý email ở các định dạng khác ngoài MSG không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng email như EML, MBOX, v.v.
-4. **Những vấn đề thường gặp khi sử dụng Aspose.Email cho .NET là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và giới hạn tính năng không được cấp phép; đảm bảo thiết lập đúng cách để tránh những vấn đề này.
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất với bộ dữ liệu email lớn?**
-   - Sử dụng xử lý không đồng bộ và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng sau khi sử dụng.
+
+**MapiMessage là gì?**  
+Đây là lớp trong Aspose.Email được sử dụng để xử lý các tin nhắn định dạng MAPI.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Email cho .NET?**  
+Cài đặt thư viện thông qua NuGet và thiết lập giấy phép của bạn.
+
+**Tôi có thể xử lý email ở các định dạng khác ngoài MSG không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng email như EML, MBOX, v.v.
+
+**Những vấn đề thường gặp khi sử dụng Aspose.Email cho .NET là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và giới hạn tính năng không được cấp phép; đảm bảo thiết lập đúng cách để tránh những vấn đề này.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất với bộ dữ liệu email lớn?**  
+Sử dụng xử lý không đồng bộ và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng sau khi sử dụng.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Tải về**: [Bản phát hành Email Aspose](https://releases.aspose.com/email/net/)

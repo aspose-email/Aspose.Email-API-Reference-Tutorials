@@ -183,9 +183,12 @@ Artık Aspose.Email for .NET kullanarak Exchange Web Service'e nasıl bağlanaca
 Bu kavramları uygulamaya hazır mısınız? Deneyin ve Aspose.Email'in uygulamanızı nasıl geliştirebileceğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - EWS, IMAP, SMTP vb. e-posta protokolleriyle etkileşim kurmanızı sağlayan işlevler sağlayan bir kütüphane.
-2. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Toplu işleme ve asenkron işlemleri kullanın.
-3. **Exchange Server'ın farklı sürümlerine bağlanabilir miyim?**
-   - Evet, Aspose.Email EWS aracılığıyla çeşitli Exchange sunucu sürümlerini destekler.
+
+**Aspose.Email for .NET nedir?**  
+EWS, IMAP, SMTP vb. e-posta protokolleriyle etkileşim kurmanızı sağlayan işlevler sağlayan bir kütüphane.
+
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Toplu işleme ve asenkron işlemleri kullanın.
+
+**Exchange Server'ın farklı sürümlerine bağlanabilir miyim?**  
+Evet, Aspose.Email EWS aracılığıyla çeşitli Exchange sunucu sürümlerini destekler.

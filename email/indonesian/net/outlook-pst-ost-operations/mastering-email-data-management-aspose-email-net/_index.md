@@ -152,16 +152,20 @@ Dalam panduan ini, Anda telah mempelajari cara memuat dan mengekstrak pesan dari
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.Email tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh.
-2. **Bagaimana cara menangani berkas OLM berukuran besar secara efisien?**
-   - Gunakan teknik manajemen memori seperti membuang objek segera dan memproses data dalam potongan-potongan.
-3. **Apa cara terbaik untuk mengintegrasikan Aspose.Email dengan sistem lain?**
-   - Memanfaatkan API dan pustaka yang mendukung .NET untuk integrasi yang mulus.
-4. **Apakah ada batasan saat membaca sub-folder?**
-   - Pastikan izin yang tepat ditetapkan pada file OLM yang diakses.
-5. **Bisakah saya mengubah pesan email setelah mengekstraknya?**
-   - Ya, gunakan objek MapiMessage untuk mengedit dan menyimpan perubahan kembali ke penyimpanan jika diperlukan.
+**Bisakah saya menggunakan Aspose.Email tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh.
+
+**Bagaimana cara menangani berkas OLM berukuran besar secara efisien?**  
+Gunakan teknik manajemen memori seperti membuang objek segera dan memproses data dalam potongan-potongan.
+
+**Apa cara terbaik untuk mengintegrasikan Aspose.Email dengan sistem lain?**  
+Memanfaatkan API dan pustaka yang mendukung .NET untuk integrasi yang mulus.
+
+**Apakah ada batasan saat membaca sub-folder?**  
+Pastikan izin yang tepat ditetapkan pada file OLM yang diakses.
+
+**Bisakah saya mengubah pesan email setelah mengekstraknya?**  
+Ya, gunakan objek MapiMessage untuk mengedit dan menyimpan perubahan kembali ke penyimpanan jika diperlukan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

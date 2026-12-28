@@ -141,20 +141,21 @@ Aspose.Email ile bir IMAP istemcisini yapılandırmaya yönelik birkaç kullanı
 Bu kılavuzda, Aspose.Email for .NET kullanarak bir IMAP istemcisini nasıl yapılandıracağınızı ve sayfa ayarlarıyla e-postaları nasıl etkili bir şekilde listeleyeceğinizi öğrendiniz. Bu beceriler, sağlam e-posta işleme uygulamaları geliştirmede çok önemlidir. Aspose.Email'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini incelemeyi veya farklı yapılandırmaları denemeyi düşünün.
 
 ## SSS Bölümü (H2)
-**1. Bağlantı zaman aşımlarını nasıl yönetebilirim?**
-- Sunucu adresinizin doğru olduğundan emin olun ve ağ bağlantısını kontrol edin.
 
-**2. Kimlik bilgilerim yanlışsa ne olur?**
-- Kullanıcı adınızı ve şifrenizi yazım hatalarına karşı tekrar kontrol edin.
+**1. Bağlantı zaman aşımlarını nasıl yönetebilirim?**  
+Sunucu adresinizin doğru olduğundan emin olun ve ağ bağlantısını kontrol edin.
 
-**3. Standart dışı portlar üzerinden IMAP kullanabilir miyim?**
-- Evet, ancak e-posta sağlayıcınızın bunu desteklediğinden emin olun.
+**2. Kimlik bilgilerim yanlışsa ne olur?**  
+Kullanıcı adınızı ve şifrenizi yazım hatalarına karşı tekrar kontrol edin.
 
-**4. E-posta alımında sayfalandırmayı nasıl uygularım?**
-- Kullanmak `PageSettings` Sayfa başına kaç mesaj alınacağını belirtmek için.
+**3. Standart dışı portlar üzerinden IMAP kullanabilir miyim?**  
+Evet, ancak e-posta sağlayıcınızın bunu desteklediğinden emin olun.
 
-**5. Aspose.Email hangi şifreleme protokollerini destekliyor?**
-- Aspose.Email güvenli iletişim için TLS/SSL'yi destekler.
+**4. E-posta alımında sayfalandırmayı nasıl uygularım?**  
+Kullanmak `PageSettings` Sayfa başına kaç mesaj alınacağını belirtmek için.
+
+**5. Aspose.Email hangi şifreleme protokollerini destekliyor?**  
+Aspose.Email güvenli iletişim için TLS/SSL'yi destekler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta .NET](https://reference.aspose.com/email/net/)

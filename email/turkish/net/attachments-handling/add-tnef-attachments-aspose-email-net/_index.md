@@ -119,16 +119,20 @@ Aspose.Email hakkında daha fazla bilgi edinmek için Aspose.Email'e danışın 
 
 ## SSS Bölümü
 
-1. **Bu kütüphaneyi diğer e-posta formatları için de kullanabilir miyim?**
-   - Evet, Aspose.Email MSG, MHT vb. formatları destekler.
-2. **Ekli e-postaları kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Erişim hatalarını önlemek için dosya yollarının ve izinlerinin doğru olduğundan emin olun.
-3. **Büyük ekleri verimli bir şekilde nasıl idare edebilirim?**
-   - Ekleri tamamen belleğe yüklemek yerine, doğrudan bellekten tasarruf etmek için akışa alın.
-4. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Geniş bir .NET framework yelpazesini destekler; en son uyumluluğu kontrol edin [yayın sayfası](https://releases.aspose.com/email/net/).
-5. **TNEF eklerim saklanmıyorsa ne yapmalıyım?**
-   - İki kez kontrol edin `EmlSaveOptions` ayarladığınızdan emin olmak için yapılandırma `FileCompatibilityMode` Doğru bir şekilde.
+**Bu kütüphaneyi diğer e-posta formatları için de kullanabilir miyim?**  
+Evet, Aspose.Email MSG, MHT vb. formatları destekler.
+
+**Ekli e-postaları kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Erişim hatalarını önlemek için dosya yollarının ve izinlerinin doğru olduğundan emin olun.
+
+**Büyük ekleri verimli bir şekilde nasıl idare edebilirim?**  
+Ekleri tamamen belleğe yüklemek yerine, doğrudan bellekten tasarruf etmek için akışa alın.
+
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Geniş bir .NET framework yelpazesini destekler; en son uyumluluğu kontrol edin [yayın sayfası](https://releases.aspose.com/email/net/).
+
+**TNEF eklerim saklanmıyorsa ne yapmalıyım?**  
+İki kez kontrol edin `EmlSaveOptions` ayarladığınızdan emin olmak için yapılandırma `FileCompatibilityMode` Doğru bir şekilde.
 
 ## Kaynaklar
 

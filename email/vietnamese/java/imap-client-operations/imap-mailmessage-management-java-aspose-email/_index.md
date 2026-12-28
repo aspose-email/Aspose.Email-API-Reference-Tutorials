@@ -201,13 +201,17 @@ Hướng dẫn này khám phá cách sử dụng Aspose.Email for Java để qu�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi kết nối IMAP như thế nào?**
-   - Đảm bảo thông tin đăng nhập máy chủ chính xác và kiểm tra kết nối mạng.
-2. **Tôi có thể sử dụng thư viện này với các giao thức email khác như SMTP không?**
-   - Có, Aspose.Email cũng hỗ trợ SMTP cùng nhiều giao thức khác.
-3. **Nếu máy chủ của tôi yêu cầu xác thực OAuth thì sao?**
-   - Tham khảo [Tài liệu Aspose](https://reference.aspose.com/email/java/) để thiết lập OAuth.
-4. **Làm thế nào tôi có thể quản lý khối lượng email lớn một cách hiệu quả?**
-   - Triển khai xử lý hàng loạt và tối ưu hóa việc tái sử dụng kết nối.
-5. **Aspose.Email có phù hợp với các ứng dụng doanh nghiệp không?**
-   - Có, nó được thiết kế để phù hợp với nhu cầu kinh doanh và hỗ trợ nhiều tính năng nâng cao.
+**Tôi phải xử lý lỗi kết nối IMAP như thế nào?**  
+Đảm bảo thông tin đăng nhập máy chủ chính xác và kiểm tra kết nối mạng.
+
+**Tôi có thể sử dụng thư viện này với các giao thức email khác như SMTP không?**  
+Có, Aspose.Email cũng hỗ trợ SMTP cùng nhiều giao thức khác.
+
+**Nếu máy chủ của tôi yêu cầu xác thực OAuth thì sao?**  
+Tham khảo [Tài liệu Aspose](https://reference.aspose.com/email/java/) để thiết lập OAuth.
+
+**Làm thế nào tôi có thể quản lý khối lượng email lớn một cách hiệu quả?**  
+Triển khai xử lý hàng loạt và tối ưu hóa việc tái sử dụng kết nối.
+
+**Aspose.Email có phù hợp với các ứng dụng doanh nghiệp không?**  
+Có, nó được thiết kế để phù hợp với nhu cầu kinh doanh và hỗ trợ nhiều tính năng nâng cao.

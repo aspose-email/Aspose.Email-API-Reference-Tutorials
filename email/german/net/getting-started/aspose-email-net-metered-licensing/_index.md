@@ -146,20 +146,20 @@ Als Nächstes sollten Sie erweiterte Funktionen wie E-Mail-Konvertierung oder An
 
 ## FAQ-Bereich
 
-1. **Was ist eine gebührenpflichtige Lizenz?**
-   - Mit einer mengengeregelten Lizenz können Sie die API-Nutzung innerhalb Ihrer Anwendung verfolgen und steuern.
+**Was ist eine gebührenpflichtige Lizenz?**  
+Mit einer mengengeregelten Lizenz können Sie die API-Nutzung innerhalb Ihrer Anwendung verfolgen und steuern.
 
-2. **Wie beginne ich mit Aspose.Email für .NET?**
-   - Beginnen Sie mit der Installation über NuGet, erwerben Sie eine Lizenz und initialisieren Sie es in Ihrem Projekt.
+**Wie beginne ich mit Aspose.Email für .NET?**  
+Beginnen Sie mit der Installation über NuGet, erwerben Sie eine Lizenz und initialisieren Sie es in Ihrem Projekt.
 
-3. **Kann ich mit Aspose.Email Anhänge verarbeiten?**
-   - Ja, Sie können problemlos auf E-Mail-Anhänge zugreifen und diese bearbeiten.
+**Kann ich mit Aspose.Email Anhänge verarbeiten?**  
+Ja, Sie können problemlos auf E-Mail-Anhänge zugreifen und diese bearbeiten.
 
-4. **Was passiert, wenn meine API-Nutzung das Messlimit überschreitet?**
-   - Sie müssen zusätzliche Lizenzen erwerben oder Ihre Nutzungslimits entsprechend anpassen.
+**Was passiert, wenn meine API-Nutzung das Messlimit überschreitet?**  
+Sie müssen zusätzliche Lizenzen erwerben oder Ihre Nutzungslimits entsprechend anpassen.
 
-5. **Wo erhalte ich Unterstützung bei Aspose.Email-Problemen?**
-   - Besuchen [Aspose Support Forum](https://forum.aspose.com/c/email/10) für die Unterstützung von Experten und Community-Mitgliedern.
+**Wo erhalte ich Unterstützung bei Aspose.Email-Problemen?**  
+Besuchen [Aspose Support Forum](https://forum.aspose.com/c/email/10) für die Unterstützung von Experten und Community-Mitgliedern.
 
 ## Ressourcen
 

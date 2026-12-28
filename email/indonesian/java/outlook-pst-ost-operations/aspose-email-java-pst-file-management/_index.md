@@ -96,16 +96,22 @@ Mematuhi praktik terbaik ini akan meningkatkan efisiensi dan responsivitas aplik
 Kami telah membahas cara mengakses file PST, menavigasi subfoldernya, dan mengekstrak pesan tertentu menggunakan Aspose.Email untuk Java. Dengan pengetahuan ini, Anda sekarang dapat memperluas fungsionalitas ini untuk memenuhi berbagai kebutuhan bisnis, mulai dari pengambilan data sederhana hingga tugas pemrosesan email yang rumit.
 Untuk lebih mengeksplorasi kemampuan Aspose.Email, pertimbangkan untuk bereksperimen dengan fitur tambahan seperti konversi pesan atau manipulasi folder. Jika Anda memiliki pertanyaan, lihat bagian FAQ di bawah ini atau kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/email/10).
 ## Bagian FAQ
-**T: Dapatkah saya menggunakan Aspose.Email secara gratis?**
-A: Ya, versi uji coba tersedia yang memungkinkan pengujian semua fitur dengan beberapa batasan.
-**T: Bagaimana cara menangani file PST berukuran besar secara efisien?**
-A: Memproses data dalam potongan-potongan dan memastikan manajemen memori yang tepat untuk menghindari masalah kinerja.
-**T: Apakah mungkin untuk mengonversi file PST ke format lain menggunakan Aspose.Email?**
-A: Ya, Aspose.Email mendukung konversi ke berbagai format seperti EML, MSG, dan banyak lagi.
-**T: Versi Java apa yang kompatibel dengan Aspose.Email untuk Java?**
-J: Diperlukan JDK 16 atau yang lebih baru. Pastikan lingkungan Anda sesuai dengan persyaratan ini.
-**T: Dapatkah saya mengekstrak lampiran dari email menggunakan Aspose.Email?**
-A: Tentu saja! Pustaka menyediakan metode untuk mengambil dan menyimpan lampiran email dengan mudah.
+
+**T: Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, versi uji coba tersedia yang memungkinkan pengujian semua fitur dengan beberapa batasan.
+
+**T: Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+Memproses data dalam potongan-potongan dan memastikan manajemen memori yang tepat untuk menghindari masalah kinerja.
+
+**T: Apakah mungkin untuk mengonversi file PST ke format lain menggunakan Aspose.Email?**  
+Ya, Aspose.Email mendukung konversi ke berbagai format seperti EML, MSG, dan banyak lagi.
+
+**T: Versi Java apa yang kompatibel dengan Aspose.Email untuk Java?**  
+Diperlukan JDK 16 atau yang lebih baru. Pastikan lingkungan Anda sesuai dengan persyaratan ini.
+
+**T: Dapatkah saya mengekstrak lampiran dari email menggunakan Aspose.Email?**  
+Tentu saja! Pustaka menyediakan metode untuk mengambil dan menyimpan lampiran email dengan mudah.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Java Aspose Email](https://reference.aspose.com/email/java/)
 - **Unduhan**: [Rilis Terbaru](https://releases.aspose.com/email/java/)

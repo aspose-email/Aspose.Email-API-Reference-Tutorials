@@ -167,11 +167,15 @@ Automatiseer de organisatie van berichten door ze te verplaatsen op basis van sp
 Deze uitgebreide handleiding heeft u de stappen uitgelegd om verbinding te maken met en een Exchange Server te beheren met Aspose.Email voor Java. Door deze instructies te volgen, kunt u de e-mailbeheermogelijkheden van uw applicatie aanzienlijk verbeteren.
 De volgende stappen omvatten het verkennen van meer geavanceerde functies van de Aspose.Email-bibliotheek en het integreren ervan met andere systemen in uw workflow. Klaar om dieper te duiken? Ontdek de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor meer inzichten!
 ## FAQ-sectie
-1. **Hoe los ik verbindingsproblemen op?**
-   - Zorg ervoor dat de server-URI, gebruikersnaam, wachtwoord en domein correct zijn.
-2. **Kan Aspose.Email grote mailboxen verwerken?**
-   - Ja, maar overweeg prestatie-optimalisaties voor grote datasets.
-3. **Wat zijn de licentievereisten voor productiegebruik?**
-   - Voor volledige functionaliteit zonder beperkingen is een geldige aankoop of tijdelijke licentie nodig.
-4. **Is Java 16 een strikte vereiste?**
-   - Hoewel dit wordt aanbevolen, controleer de compatibiliteit met uw JDK-versie.
+
+**Hoe los ik verbindingsproblemen op?**  
+Zorg ervoor dat de server-URI, gebruikersnaam, wachtwoord en domein correct zijn.
+
+**Kan Aspose.Email grote mailboxen verwerken?**  
+Ja, maar overweeg prestatie-optimalisaties voor grote datasets.
+
+**Wat zijn de licentievereisten voor productiegebruik?**  
+Voor volledige functionaliteit zonder beperkingen is een geldige aankoop of tijdelijke licentie nodig.
+
+**Is Java 16 een strikte vereiste?**  
+Hoewel dit wordt aanbevolen, controleer de compatibiliteit met uw JDK-versie.

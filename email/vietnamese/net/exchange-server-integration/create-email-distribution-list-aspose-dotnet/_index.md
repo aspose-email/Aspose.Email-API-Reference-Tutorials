@@ -129,20 +129,20 @@ Tạo và lưu danh sách phân phối email với **Aspose.Email cho .NET** là
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện toàn diện được thiết kế để hoạt động với email trong các ứng dụng .NET.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện toàn diện được thiết kế để hoạt động với email trong các ứng dụng .NET.
 
-2. **Tôi có thể tạo danh sách phân phối theo chương trình không?**
-   - Có, hãy làm theo các bước nêu trên.
+**Tôi có thể tạo danh sách phân phối theo chương trình không?**  
+Có, hãy làm theo các bước nêu trên.
 
-3. **Tôi phải xử lý danh sách email lớn như thế nào?**
-   - Triển khai kỹ thuật xử lý hàng loạt và quản lý bộ nhớ hiệu quả.
+**Tôi phải xử lý danh sách email lớn như thế nào?**  
+Triển khai kỹ thuật xử lý hàng loạt và quản lý bộ nhớ hiệu quả.
 
-4. **Tôi có thể tìm thêm tài nguyên về Aspose.Email cho .NET ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/email/net/).
+**Tôi có thể tìm thêm tài nguyên về Aspose.Email cho .NET ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/email/net/).
 
-5. **Tôi phải làm gì nếu giấy phép của tôi hết hạn?**
-   - Hãy cân nhắc việc mua giấy phép mới hoặc gia hạn giấy phép hiện tại của bạn thông qua [Trang web Aspose](https://purchase.aspose.com/buy).
+**Tôi phải làm gì nếu giấy phép của tôi hết hạn?**  
+Hãy cân nhắc việc mua giấy phép mới hoặc gia hạn giấy phép hiện tại của bạn thông qua [Trang web Aspose](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 - **Tài liệu**: [Tìm hiểu thêm về Aspose.Email cho .NET](https://reference.aspose.com/email/net/)

@@ -173,16 +173,20 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個旨在與 EWS、POP3 和 IMAP 等電子郵件協議協同工作的庫。
-2. **連接到 EWS 時如何處理身份驗證錯誤？**
-   - 仔細檢查您的憑證並確保它們具有必要的權限。
-3. **Aspose.Email 可以與本機 Exchange 伺服器一起使用嗎？**
-   - 是的，但請確保伺服器支援 EWS 並且您提供正確的 URI 詳細資訊。
-4. **使用 Aspose.Email 時有哪些常見的效能問題？**
-   - 網路延遲、不當的資源處置以及低效率的資料處理都會影響效能。
-5. **在哪裡可以找到對 Aspose.Email 的支援？**
-   - 參觀他們的 [支援論壇](https://forum.aspose.com/c/email/10) 或查閱官方文件。
+**什麼是 Aspose.Email for .NET？**  
+它是一個旨在與 EWS、POP3 和 IMAP 等電子郵件協議協同工作的庫。
+
+**連接到 EWS 時如何處理身份驗證錯誤？**  
+仔細檢查您的憑證並確保它們具有必要的權限。
+
+**Aspose.Email 可以與本機 Exchange 伺服器一起使用嗎？**  
+是的，但請確保伺服器支援 EWS 並且您提供正確的 URI 詳細資訊。
+
+**使用 Aspose.Email 時有哪些常見的效能問題？**  
+網路延遲、不當的資源處置以及低效率的資料處理都會影響效能。
+
+**在哪裡可以找到對 Aspose.Email 的支援？**  
+參觀他們的 [支援論壇](https://forum.aspose.com/c/email/10) 或查閱官方文件。
 
 ## 資源
 

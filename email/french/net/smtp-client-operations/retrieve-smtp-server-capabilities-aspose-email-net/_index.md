@@ -166,16 +166,20 @@ Prêt à améliorer votre application ? Essayez cette solution dès aujourd'hui
 
 ## Section FAQ
 
-1. **Que faire si je rencontre une erreur de délai d’attente lors de la connexion au serveur SMTP ?**
-   - Assurez-vous que les paramètres réseau autorisent les connexions sortantes sur le port spécifié et qu'il n'y a aucune restriction de pare-feu.
-2. **Aspose.Email pour .NET peut-il être utilisé dans des applications commerciales ?**
-   - Oui, mais vous devrez acheter une licence pour une utilisation en production après une évaluation avec un essai gratuit.
-3. **Comment gérer les erreurs de validation du certificat SSL lors de la connexion ?**
-   - Assurez-vous que la date et l'heure de votre système sont exactes et envisagez d'implémenter une logique de validation de certificat personnalisée si nécessaire.
-4. **Quelles versions de .NET Framework ou Core Aspose.Email prend-il en charge ?**
-   - Aspose.Email pour .NET prend en charge une large gamme de versions .NET ; reportez-vous à la [documentation](https://reference.aspose.com/email/net/) pour plus de détails.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Email pour .NET ?**
-   - Oui, vous pouvez demander de l'aide sur leur [forum d'assistance](https://forum.aspose.com/c/email/10).
+**Que faire si je rencontre une erreur de délai d’attente lors de la connexion au serveur SMTP ?**  
+Assurez-vous que les paramètres réseau autorisent les connexions sortantes sur le port spécifié et qu'il n'y a aucune restriction de pare-feu.
+
+**Aspose.Email pour .NET peut-il être utilisé dans des applications commerciales ?**  
+Oui, mais vous devrez acheter une licence pour une utilisation en production après une évaluation avec un essai gratuit.
+
+**Comment gérer les erreurs de validation du certificat SSL lors de la connexion ?**  
+Assurez-vous que la date et l'heure de votre système sont exactes et envisagez d'implémenter une logique de validation de certificat personnalisée si nécessaire.
+
+**Quelles versions de .NET Framework ou Core Aspose.Email prend-il en charge ?**  
+Aspose.Email pour .NET prend en charge une large gamme de versions .NET ; reportez-vous à la [documentation](https://reference.aspose.com/email/net/) pour plus de détails.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Email pour .NET ?**  
+Oui, vous pouvez demander de l'aide sur leur [forum d'assistance](https://forum.aspose.com/c/email/10).
 
 ## Ressources
 

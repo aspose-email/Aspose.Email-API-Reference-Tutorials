@@ -341,8 +341,6 @@ TNEF（Transport Neutral Encapsulation Format）是 Microsoft Outlook 的專屬�
 **如何排除 EML 檔案處理的常見問題？**  
 檢查檔案路徑、確保使用正確的函式庫版本，並確認 `FileCompatibilityMode` 已設定為保留 TNEF。
 
-## 常見問題
-
 **如何以程式方式判斷 EML 檔案是否包含 TNEF 資料？**  
 檢查 `MailMessage.getAttachments()` 集合中是否有 content type 為 `application/ms‑tnef` 的附件；若存在，即表示已嵌入 Outlook 專屬資訊。
 

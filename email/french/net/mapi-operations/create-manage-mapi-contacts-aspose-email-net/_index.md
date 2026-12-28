@@ -138,20 +138,20 @@ N'hésitez pas à explorer davantage et à mettre en œuvre ces solutions dans v
 
 ## Section FAQ
 
-1. **Qu'est-ce que MAPI ?**
-   - MAPI signifie Messaging Application Programming Interface, qui facilite l'intégration des applications de messagerie avec d'autres services.
+**Qu'est-ce que MAPI ?**  
+MAPI signifie Messaging Application Programming Interface, qui facilite l'intégration des applications de messagerie avec d'autres services.
 
-2. **Comment gérer de grands ensembles de données de contacts ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et optimisez les opérations d’E/S pour gérer efficacement de grands ensembles de données.
+**Comment gérer de grands ensembles de données de contacts ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et optimisez les opérations d’E/S pour gérer efficacement de grands ensembles de données.
 
-3. **Puis-je intégrer les contacts Aspose.Email avec Outlook ?**
-   - Oui, Aspose.Email prend en charge l'exportation de contacts dans des formats compatibles avec Microsoft Outlook, permettant une intégration transparente.
+**Puis-je intégrer les contacts Aspose.Email avec Outlook ?**  
+Oui, Aspose.Email prend en charge l'exportation de contacts dans des formats compatibles avec Microsoft Outlook, permettant une intégration transparente.
 
-4. **Quels sont les problèmes courants lors de la création de contacts MAPI ?**
-   - Les chemins incorrects et les références de bibliothèque manquantes sont des problèmes fréquents ; assurez-vous que votre environnement est correctement configuré.
+**Quels sont les problèmes courants lors de la création de contacts MAPI ?**  
+Les chemins incorrects et les références de bibliothèque manquantes sont des problèmes fréquents ; assurez-vous que votre environnement est correctement configuré.
 
-5. **Existe-t-il un support pour les mises à jour des contacts ?**
-   - Oui, vous pouvez modifier les contacts existants en les chargeant dans un `MapiContact` objet et mettre à jour ses propriétés avant de l'enregistrer.
+**Existe-t-il un support pour les mises à jour des contacts ?**  
+Oui, vous pouvez modifier les contacts existants en les chargeant dans un `MapiContact` objet et mettre à jour ses propriétés avant de l'enregistrer.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

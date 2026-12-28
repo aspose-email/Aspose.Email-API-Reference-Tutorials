@@ -146,20 +146,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Email fejlettebb f
 
 ## GYIK szekció
 
-1. **Mi a különbség a Küldés és a Küldés között az Aspose.Email-ben?**
-   - *Elküld* azonnal elküld egy e-mailt a szerveren keresztül; *Küldés* küldés előtt helyben sorba állítja.
-   
-2. **Hogyan kezeljem a hitelesítési hibákat az EWSClient használatakor?**
-   - Győződjön meg arról, hogy a hitelesítő adatok helyesek, és ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
+**Mi a különbség a Küldés és a Küldés között az Aspose.Email-ben?**  
+*Elküld* azonnal elküld egy e-mailt a szerveren keresztül; *Küldés* küldés előtt helyben sorba állítja.
 
-3. **Küldhetek HTML e-maileket az Aspose.Email segítségével?**
-   - Igen, építhetsz `MailMessage` HTML tartalmú objektumok a törzsükben.
+**Hogyan kezeljem a hitelesítési hibákat az EWSClient használatakor?**  
+Győződjön meg arról, hogy a hitelesítő adatok helyesek, és ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
 
-4. **Hogyan oldhatom meg az eseménykezeléssel kapcsolatos problémákat?**
-   - Ellenőrizze az eseményregisztrációs kódot hibák szempontjából, és győződjön meg arról, hogy a kezelők megfelelően vannak definiálva.
+**Küldhetek HTML e-maileket az Aspose.Email segítségével?**  
+Igen, építhetsz `MailMessage` HTML tartalmú objektumok a törzsükben.
 
-5. **Van-e korlátozás az Aspose.Email segítségével küldhető e-mailek számára?**
-   - A használati korlátok a szerver konfigurációjától függenek; szükség esetén forduljon a szolgáltatóhoz.
+**Hogyan oldhatom meg az eseménykezeléssel kapcsolatos problémákat?**  
+Ellenőrizze az eseményregisztrációs kódot hibák szempontjából, és győződjön meg arról, hogy a kezelők megfelelően vannak definiálva.
+
+**Van-e korlátozás az Aspose.Email segítségével küldhető e-mailek számára?**  
+A használati korlátok a szerver konfigurációjától függenek; szükség esetén forduljon a szolgáltatóhoz.
 
 ## Erőforrás
 

@@ -133,20 +133,20 @@ Klaar om verder te gaan? Bekijk de officiële documentatie om dieper in te gaan 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor .NET voornamelijk gebruikt?**
-   - Om e-mails, agenda's en contactpersonen op Exchange-servers programmatisch te beheren.
+**Waarvoor wordt Aspose.Email voor .NET voornamelijk gebruikt?**  
+Om e-mails, agenda's en contactpersonen op Exchange-servers programmatisch te beheren.
 
-2. **Kan ik meerdere contactpersonen tegelijk ophalen met Aspose.Email?**
-   - Ja, u kunt een lijst met contactpersonen ophalen en eroverheen itereren om bulkbewerkingen uit te voeren.
+**Kan ik meerdere contactpersonen tegelijk ophalen met Aspose.Email?**  
+Ja, u kunt een lijst met contactpersonen ophalen en eroverheen itereren om bulkbewerkingen uit te voeren.
 
-3. **Is het mogelijk om contacten te filteren tijdens het ophalen?**
-   - Hoewel directe filtering niet wordt ondersteund in de basis-API-aanroep, kunt u logica in uw toepassing implementeren nadat u alle contacten hebt opgehaald.
+**Is het mogelijk om contacten te filteren tijdens het ophalen?**  
+Hoewel directe filtering niet wordt ondersteund in de basis-API-aanroep, kunt u logica in uw toepassing implementeren nadat u alle contacten hebt opgehaald.
 
-4. **Hoe ga ik om met fouten bij het gebruik van Aspose.Email voor .NET?**
-   - Implementeer uitzonderingsverwerking met behulp van try-catch-blokken en registreer foutdetails voor probleemoplossing.
+**Hoe ga ik om met fouten bij het gebruik van Aspose.Email voor .NET?**  
+Implementeer uitzonderingsverwerking met behulp van try-catch-blokken en registreer foutdetails voor probleemoplossing.
 
-5. **Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Email?**
-   - Veelvoorkomende problemen zijn onder meer overmatige API-aanroepen, onjuist beheer van bronnen en inefficiënte methoden voor gegevensverwerking.
+**Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Email?**  
+Veelvoorkomende problemen zijn onder meer overmatige API-aanroepen, onjuist beheer van bronnen en inefficiënte methoden voor gegevensverwerking.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

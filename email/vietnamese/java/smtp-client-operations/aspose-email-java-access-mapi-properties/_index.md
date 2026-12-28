@@ -189,13 +189,17 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách truy cập v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục sự cố thiếu thuộc tính?**
-   - Đảm bảo tệp MSG không bị hỏng và bạn đang sử dụng đúng thẻ thuộc tính.
-2. **Aspose.Email có thể xử lý tệp đính kèm lớn một cách hiệu quả không?**
-   - Có, nhưng hãy cân nhắc xử lý theo từng phần để tối ưu hóa hiệu suất.
-3. **Một số vấn đề thường gặp với tự động hóa email là gì?**
-   - Xử lý các định dạng email khác nhau và đảm bảo tính toàn vẹn của dữ liệu trong quá trình thao tác.
-4. **Có hỗ trợ cho các ứng dụng email không phải của Microsoft không?**
-   - Aspose.Email chủ yếu tập trung vào các tệp MSG của Microsoft Outlook.
-5. **Tôi có thể tích hợp điều này vào các hệ thống hiện có như thế nào?**
-   - Sử dụng API để kết nối với CRM hoặc các nền tảng khác, tận dụng khả năng tích hợp của Java.
+**Làm thế nào để khắc phục sự cố thiếu thuộc tính?**  
+Đảm bảo tệp MSG không bị hỏng và bạn đang sử dụng đúng thẻ thuộc tính.
+
+**Aspose.Email có thể xử lý tệp đính kèm lớn một cách hiệu quả không?**  
+Có, nhưng hãy cân nhắc xử lý theo từng phần để tối ưu hóa hiệu suất.
+
+**Một số vấn đề thường gặp với tự động hóa email là gì?**  
+Xử lý các định dạng email khác nhau và đảm bảo tính toàn vẹn của dữ liệu trong quá trình thao tác.
+
+**Có hỗ trợ cho các ứng dụng email không phải của Microsoft không?**  
+Aspose.Email chủ yếu tập trung vào các tệp MSG của Microsoft Outlook.
+
+**Tôi có thể tích hợp điều này vào các hệ thống hiện có như thế nào?**  
+Sử dụng API để kết nối với CRM hoặc các nền tảng khác, tận dụng khả năng tích hợp của Java.

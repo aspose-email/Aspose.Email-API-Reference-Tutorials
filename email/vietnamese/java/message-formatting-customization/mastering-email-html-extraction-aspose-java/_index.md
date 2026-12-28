@@ -133,20 +133,20 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa cài đặt bộ nhớ Java.
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa cài đặt bộ nhớ Java.
 
-2. **Aspose.Email có thể trích xuất nội dung văn bản thuần túy không?**
-   - Có, sử dụng `getHtmlBodyText(false)` để chuyển đổi HTML thành văn bản thuần túy không có liên kết.
+**Aspose.Email có thể trích xuất nội dung văn bản thuần túy không?**  
+Có, sử dụng `getHtmlBodyText(false)` để chuyển đổi HTML thành văn bản thuần túy không có liên kết.
 
-3. **Nếu nội dung trích xuất có chứa HTML không đúng định dạng thì sao?**
-   - Hãy cân nhắc sử dụng các thư viện bổ sung như Jsoup để khử trùng HTML tốt hơn.
+**Nếu nội dung trích xuất có chứa HTML không đúng định dạng thì sao?**  
+Hãy cân nhắc sử dụng các thư viện bổ sung như Jsoup để khử trùng HTML tốt hơn.
 
-4. **Có thể tùy chỉnh hành vi trích xuất URL không?**
-   - Hiện tại, Aspose.Email cung cấp tính năng bao gồm/loại trừ cơ bản thông qua các tham số boolean; tùy chỉnh nâng cao có thể yêu cầu xử lý hậu kỳ.
+**Có thể tùy chỉnh hành vi trích xuất URL không?**  
+Hiện tại, Aspose.Email cung cấp tính năng bao gồm/loại trừ cơ bản thông qua các tham số boolean; tùy chỉnh nâng cao có thể yêu cầu xử lý hậu kỳ.
 
-5. **Làm thế nào để khắc phục sự cố cấp phép với Aspose.Email?**
-   - Đảm bảo tệp giấy phép của bạn được đặt và tải đúng cách trong ngữ cảnh ứng dụng.
+**Làm thế nào để khắc phục sự cố cấp phép với Aspose.Email?**  
+Đảm bảo tệp giấy phép của bạn được đặt và tải đúng cách trong ngữ cảnh ứng dụng.
 
 ## Tài nguyên
 

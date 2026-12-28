@@ -173,16 +173,21 @@ Genom att följa den här guiden har du lärt dig hur du analyserar OST-filer oc
 Redo att implementera den här lösningen i dina projekt? Testa den idag!
 
 ## FAQ-sektion
-1. **Vad är en OST-fil?**
-   - En OST-fil (Offline Storage Table) lagrar en kopia av Exchange-e-postmeddelanden lokalt på din enhet.
-2. **Kan jag bearbeta kapslade mappar i en OST-fil?**
-   - Ja, den rekursiva metoden `WalkFolders` hanterar kapslade mappstrukturer effektivt.
-3. **Hur hanterar jag stora OST-filer effektivt?**
-   - Använd effektiva parsningstekniker och övervaka resursanvändningen för att optimera prestandan.
-4. **Krävs en licens för Aspose.Email?**
-   - En gratis provperiod eller tillfällig licens räcker initialt, men överväg att köpa för längre tids användning.
-5. **Vilka är några vanliga problem när man arbetar med Aspose.Email?**
-   - Vanliga problem inkluderar sökvägsfel och minnesläckor; säkerställ korrekt undantagshantering och resurshantering.
+
+**Vad är en OST-fil?**  
+En OST-fil (Offline Storage Table) lagrar en kopia av Exchange-e-postmeddelanden lokalt på din enhet.
+
+**Kan jag bearbeta kapslade mappar i en OST-fil?**  
+Ja, den rekursiva metoden `WalkFolders` hanterar kapslade mappstrukturer effektivt.
+
+**Hur hanterar jag stora OST-filer effektivt?**  
+Använd effektiva parsningstekniker och övervaka resursanvändningen för att optimera prestandan.
+
+**Krävs en licens för Aspose.Email?**  
+En gratis provperiod eller tillfällig licens räcker initialt, men överväg att köpa för längre tids användning.
+
+**Vilka är några vanliga problem när man arbetar med Aspose.Email?**  
+Vanliga problem inkluderar sökvägsfel och minnesläckor; säkerställ korrekt undantagshantering och resurshantering.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

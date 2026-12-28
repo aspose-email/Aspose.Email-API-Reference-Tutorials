@@ -148,16 +148,21 @@ Siap menerapkan apa yang telah Anda pelajari? Cobalah menyiapkan sistem penerusa
 ## Bagian FAQ
 
 Berikut beberapa pertanyaan dan jawaban umum terkait penggunaan Aspose.Email untuk .NET:
-1. **Bagaimana cara menangani pengecualian selama operasi SMTP?**
-   - Gunakan blok try-catch di sekitar `SmtpClient` metode untuk mengelola kesalahan terkait jaringan dengan baik.
-2. **Bagaimana jika server SMTP saya menggunakan port yang berbeda?**
-   - Sesuaikan `Port` properti di Anda `SmtpClient` konfigurasi yang sesuai.
-3. **Bisakah saya meneruskan email dengan lampiran?**
-   - Ya, muat email dengan lampiran dan gunakan metode penerusan yang sama seperti yang ditunjukkan di atas.
-4. **Bagaimana cara mengamankan kredensial SMTP saya?**
-   - Hindari hardcoding langsung ke dalam kode sumber Anda; pertimbangkan untuk menggunakan variabel lingkungan atau layanan brankas aman.
-5. **Apa sajakah alternatif SSLExplicit untuk pilihan keamanan?**
-   - Pilihan lainnya termasuk `Auto`Bahasa Indonesia: `SSLImplicit`, Dan `None`, tergantung pada kemampuan dan persyaratan server.
+
+**Bagaimana cara menangani pengecualian selama operasi SMTP?**  
+Gunakan blok try-catch di sekitar `SmtpClient` metode untuk mengelola kesalahan terkait jaringan dengan baik.
+
+**Bagaimana jika server SMTP saya menggunakan port yang berbeda?**  
+Sesuaikan `Port` properti di Anda `SmtpClient` konfigurasi yang sesuai.
+
+**Bisakah saya meneruskan email dengan lampiran?**  
+Ya, muat email dengan lampiran dan gunakan metode penerusan yang sama seperti yang ditunjukkan di atas.
+
+**Bagaimana cara mengamankan kredensial SMTP saya?**  
+Hindari hardcoding langsung ke dalam kode sumber Anda; pertimbangkan untuk menggunakan variabel lingkungan atau layanan brankas aman.
+
+**Apa sajakah alternatif SSLExplicit untuk pilihan keamanan?**  
+Pilihan lainnya termasuk `Auto`Bahasa Indonesia: `SSLImplicit`, Dan `None`, tergantung pada kemampuan dan persyaratan server.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Email .NET](https://reference.aspose.com/email/net/)

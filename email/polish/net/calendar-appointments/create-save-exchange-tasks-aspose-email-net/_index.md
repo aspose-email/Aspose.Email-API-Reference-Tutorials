@@ -144,20 +144,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć i zapisywać zadania E
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Email dla .NET?**
-   - Aby dodać go do projektu, należy użyć interfejsu wiersza poleceń .NET, Menedżera pakietów lub interfejsu użytkownika NuGet.
+**Jak zainstalować Aspose.Email dla .NET?**  
+Aby dodać go do projektu, należy użyć interfejsu wiersza poleceń .NET, Menedżera pakietów lub interfejsu użytkownika NuGet.
 
-2. **Czym jest licencja tymczasowa?**
-   - Tymczasowa licencja umożliwia pełny dostęp do funkcji bez konieczności zakupu, idealna do celów ewaluacyjnych.
+**Czym jest licencja tymczasowa?**  
+Tymczasowa licencja umożliwia pełny dostęp do funkcji bez konieczności zakupu, idealna do celów ewaluacyjnych.
 
-3. **Czy mogę używać Aspose.Email w projektach komercyjnych?**
-   - Tak, ale musisz uzyskać odpowiednią licencję od Aspose.
+**Czy mogę używać Aspose.Email w projektach komercyjnych?**  
+Tak, ale musisz uzyskać odpowiednią licencję od Aspose.
 
-4. **Jak zapisywać zadania jako pliki .msg?**
-   - Użyj `Save` metodę z prawidłową ścieżką pliku w swoim systemie.
+**Jak zapisywać zadania jako pliki .msg?**  
+Użyj `Save` metodę z prawidłową ścieżką pliku w swoim systemie.
 
-5. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Email?**
-   - Sprawdź poprawność licencji, upewnij się, że istnieją ścieżki do zapisywania plików i zweryfikuj zgodność interfejsu API.
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Email?**  
+Sprawdź poprawność licencji, upewnij się, że istnieją ścieżki do zapisywania plików i zweryfikuj zgodność interfejsu API.
 
 ## Zasoby
 

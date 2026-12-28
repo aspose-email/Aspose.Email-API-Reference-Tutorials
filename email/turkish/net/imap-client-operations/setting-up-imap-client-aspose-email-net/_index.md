@@ -145,16 +145,21 @@ Uygulamanızın performansını şu şekilde optimize edin:
 Bu kılavuzda, Aspose.Email for .NET kullanarak bir IMAP istemcisinin nasıl kurulacağını ve ListUnsubscribe başlıklarının nasıl alınacağını inceledik. Bu adımları izleyerek, uygulamanızın e-posta yönetim yeteneklerini verimli ve güvenli bir şekilde geliştirebilirsiniz. Projelerinizde potansiyelinden tam olarak yararlanmak için Aspose.Email tarafından sunulan diğer işlevleri keşfetmenizi öneririz.
 
 ## SSS Bölümü
-1. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme mevcuttur. Genişletilmiş erişim için geçici veya tam lisans edinmeyi düşünün.
-2. **Aspose.Email hangi şifreleme protokollerini destekliyor?**
-   - Güvenli e-posta iletişimini sağlamak için TLS ve SSL şifreleme protokollerini destekler.
-3. **Aspose.Email ile birden fazla posta kutusunu yönetmek mümkün müdür?**
-   - Evet, ayrı ayrı başlatarak birden fazla posta kutusunu yönetebilirsiniz. `ImapClient` her posta kutusu için örnekler.
-4. **Bağlantı hatalarını nasıl giderebilirim?**
-   - Sunucu ayrıntılarınızı ve ağ ayarlarınızı doğrulayın. Sorunlar devam ederse belgeleri veya destek forumlarını kontrol edin.
-5. **Üretim ortamlarında Aspose.Email'i kullanmak için en iyi uygulamalar nelerdir?**
-   - Hata yönetimini uygulayın, kaynak kullanımını optimize edin ve güvenlik yönergelerine uyun.
+
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme mevcuttur. Genişletilmiş erişim için geçici veya tam lisans edinmeyi düşünün.
+
+**Aspose.Email hangi şifreleme protokollerini destekliyor?**  
+Güvenli e-posta iletişimini sağlamak için TLS ve SSL şifreleme protokollerini destekler.
+
+**Aspose.Email ile birden fazla posta kutusunu yönetmek mümkün müdür?**  
+Evet, ayrı ayrı başlatarak birden fazla posta kutusunu yönetebilirsiniz. `ImapClient` her posta kutusu için örnekler.
+
+**Bağlantı hatalarını nasıl giderebilirim?**  
+Sunucu ayrıntılarınızı ve ağ ayarlarınızı doğrulayın. Sorunlar devam ederse belgeleri veya destek forumlarını kontrol edin.
+
+**Üretim ortamlarında Aspose.Email'i kullanmak için en iyi uygulamalar nelerdir?**  
+Hata yönetimini uygulayın, kaynak kullanımını optimize edin ve güvenlik yönergelerine uyun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)

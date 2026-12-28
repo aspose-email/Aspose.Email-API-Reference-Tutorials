@@ -164,16 +164,21 @@ W tym samouczku dowiedziałeś się, jak przesyłać wiadomości między plikami
 Zachęcamy do wdrożenia tego rozwiązania w swoich projektach i zapoznania się z dalszymi możliwościami Aspose.Email dla Java!
 
 ## Sekcja FAQ
-1. **Czy mogę przenosić wiadomości między plikami PST na różnych komputerach?**
-   - Tak, pod warunkiem, że pliki PST są dostępne w środowisku Twojej aplikacji.
-2. **Co zrobić, jeśli nie uda się przesłać wiadomości?**
-   - Sprawdź, czy w kodzie nie ma błędów i upewnij się, że komunikat źródłowy nie jest uszkodzony.
-3. **Jak mogę wydajnie obsługiwać duże pliki PST?**
-   - Stosuj przetwarzanie wsadowe i uważnie monitoruj wykorzystanie pamięci, aby zapobiegać wyczerpaniu zasobów.
-4. **Czy można filtrować wiadomości przed ich przesłaniem?**
-   - Tak, zaimplementuj niestandardową logikę filtrowania wiadomości na podstawie kryteriów takich jak data lub nadawca.
-5. **Czy mogę używać Aspose.Email for Java w aplikacji komercyjnej?**
-   - Oczywiście, ale pamiętaj o uzyskaniu odpowiedniej licencji od Aspose.
+
+**Czy mogę przenosić wiadomości między plikami PST na różnych komputerach?**  
+Tak, pod warunkiem, że pliki PST są dostępne w środowisku Twojej aplikacji.
+
+**Co zrobić, jeśli nie uda się przesłać wiadomości?**  
+Sprawdź, czy w kodzie nie ma błędów i upewnij się, że komunikat źródłowy nie jest uszkodzony.
+
+**Jak mogę wydajnie obsługiwać duże pliki PST?**  
+Stosuj przetwarzanie wsadowe i uważnie monitoruj wykorzystanie pamięci, aby zapobiegać wyczerpaniu zasobów.
+
+**Czy można filtrować wiadomości przed ich przesłaniem?**  
+Tak, zaimplementuj niestandardową logikę filtrowania wiadomości na podstawie kryteriów takich jak data lub nadawca.
+
+**Czy mogę używać Aspose.Email for Java w aplikacji komercyjnej?**  
+Oczywiście, ale pamiętaj o uzyskaniu odpowiedniej licencji od Aspose.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)

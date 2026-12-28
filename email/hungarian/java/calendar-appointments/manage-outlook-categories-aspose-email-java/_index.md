@@ -190,18 +190,17 @@ A4: Alkalmazzon hatékony memória-kezelést és kötegelt műveleteket az optim
 **Q5: Hol találok további dokumentációt az Aspose.Email funkcióiról?**  
 A5: Látogassa meg a [Aspose Email Documentation](https://reference.aspose.com/email/java/) oldalt a részletes útmutatók és API hivatkozásokért.
 
-## További gyakran ismételt kérdések
-**Q: Támogatja az Aspose.Email más e‑mail formátumokat, például EML vagy PST?**  
-A: Igen, a könyvtár képes olvasni és írni EML, MSG, PST és más gyakori formátumokat.
+**Q6: Támogatja az Aspose.Email más e‑mail formátumokat, például EML vagy PST?**  
+A6: Igen, a könyvtár képes olvasni és írni EML, MSG, PST és más gyakori formátumokat.
 
-**Q: Programozottan hozzárendelhetek színeket a kategóriákhoz?**  
-A: A kategória színeket az Outlook kezeli; beállíthatja a kategória nevét, és az Outlook alkalmazza a hozzá tartozó színt, ha létezik.
+**Q7: Programozottan hozzárendelhetek színeket a kategóriákhoz?**  
+A7: A kategória színeket az Outlook kezeli; beállíthatja a kategória nevét, és az Outlook alkalmazza a hozzá tartozó színt, ha létezik.
 
-**Q: Hogyan dolgozhatok a kategóriákkal több szálú környezetben?**  
-A: Hozzon létre külön `MapiMessage` példányokat szálanként, vagy szinkronizálja a közös objektumok hozzáférését a versenyhelyzetek elkerülése érdekében.
+**Q8: Hogyan dolgozhatok a kategóriákkal több szálú környezetben?**  
+A8: Hozzon létre külön `MapiMessage` példányokat szálanként, vagy szinkronizálja a közös objektumok hozzáférését a versenyhelyzetek elkerülése érdekében.
 
-**Q: Van mód a rendelkezésre álló összes kategória listázására az Outlook profilban?**  
-A: A `FollowUpManager.getAllCategories()` metódussal lekérheti az alapértelmezett kategória listát (újabb verziókban elérhető).
+**Q9: Van mód a rendelkezésre álló összes kategória listázására az Outlook profilban?**  
+A9: A `FollowUpManager.getAllCategories()` metódussal lekérheti az alapértelmezett kategória listát (újabb verziókban elérhető).
 
 ---
 

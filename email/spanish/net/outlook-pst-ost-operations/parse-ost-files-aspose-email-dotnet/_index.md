@@ -173,16 +173,21 @@ Siguiendo esta guía, ha aprendido a analizar archivos OST y recuperar nombres d
 ¿Listo para implementar esta solución en tus proyectos? ¡Pruébala hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo OST?**
-   - Un archivo OST (tabla de almacenamiento sin conexión) almacena una copia de los correos electrónicos de Exchange localmente en su dispositivo.
-2. **¿Puedo procesar carpetas anidadas dentro de un archivo OST?**
-   - Sí, el método recursivo `WalkFolders` Maneja estructuras de carpetas anidadas de manera efectiva.
-3. **¿Cómo manejo archivos OST grandes de manera eficiente?**
-   - Utilice técnicas de análisis eficientes y supervise el uso de recursos para optimizar el rendimiento.
-4. **¿Se requiere una licencia para Aspose.Email?**
-   - Al principio es suficiente una prueba gratuita o una licencia temporal, pero puedes considerar comprarla para un uso prolongado.
-5. **¿Cuáles son algunos problemas comunes al trabajar con Aspose.Email?**
-   - Los problemas comunes incluyen errores de ruta de archivo y pérdidas de memoria; asegúrese de que el manejo de excepciones y la gestión de recursos sean adecuados.
+
+**¿Qué es un archivo OST?**  
+Un archivo OST (tabla de almacenamiento sin conexión) almacena una copia de los correos electrónicos de Exchange localmente en su dispositivo.
+
+**¿Puedo procesar carpetas anidadas dentro de un archivo OST?**  
+Sí, el método recursivo `WalkFolders` Maneja estructuras de carpetas anidadas de manera efectiva.
+
+**¿Cómo manejo archivos OST grandes de manera eficiente?**  
+Utilice técnicas de análisis eficientes y supervise el uso de recursos para optimizar el rendimiento.
+
+**¿Se requiere una licencia para Aspose.Email?**  
+Al principio es suficiente una prueba gratuita o una licencia temporal, pero puedes considerar comprarla para un uso prolongado.
+
+**¿Cuáles son algunos problemas comunes al trabajar con Aspose.Email?**  
+Los problemas comunes incluyen errores de ruta de archivo y pérdidas de memoria; asegúrese de que el manejo de excepciones y la gestión de recursos sean adecuados.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

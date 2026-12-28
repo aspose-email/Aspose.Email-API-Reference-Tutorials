@@ -155,20 +155,20 @@ Denemeye hazır mısınız? Şuraya gidin: [Aspose.E-posta Belgeleri](https://re
 
 ## SSS Bölümü
 
-1. **Aspose.Email'i projeme nasıl kurarım?**
-   - Daha önce ayrıntılı olarak açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
+**Aspose.Email'i projeme nasıl kurarım?**  
+Daha önce ayrıntılı olarak açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
 
-2. **Bu kurulumu herhangi bir e-posta sunucusuyla kullanabilir miyim?**
-   - Evet, ancak güvenli bağlantılar için sunucunuzun 993 numaralı portta SSL'i desteklediğinden emin olun.
+**Bu kurulumu herhangi bir e-posta sunucusuyla kullanabilir miyim?**  
+Evet, ancak güvenli bağlantılar için sunucunuzun 993 numaralı portta SSL'i desteklediğinden emin olun.
 
-3. **Çoklu Bağlantı Modu Nedir?**
-   - Toplu işlemler sırasında performansı artıran, aynı anda birden fazla IMAP bağlantısına izin veren bir yapılandırma.
+**Çoklu Bağlantı Modu Nedir?**  
+Toplu işlemler sırasında performansı artıran, aynı anda birden fazla IMAP bağlantısına izin veren bir yapılandırma.
 
-4. **Bağlantı hatalarını nasıl çözerim?**
-   - Sorunları etkili bir şekilde gidermek için try-catch bloklarını uygulayın ve ayrıntılı hata mesajlarını günlüğe kaydedin.
+**Bağlantı hatalarını nasıl çözerim?**  
+Sorunları etkili bir şekilde gidermek için try-catch bloklarını uygulayın ve ayrıntılı hata mesajlarını günlüğe kaydedin.
 
-5. **Aspose.Email ticari uygulamalar için uygun mudur?**
-   - Evet, ancak uzun vadeli kullanım için uygun lisansa sahip olduğunuzdan emin olun.
+**Aspose.Email ticari uygulamalar için uygun mudur?**  
+Evet, ancak uzun vadeli kullanım için uygun lisansa sahip olduğunuzdan emin olun.
 
 Daha fazlasını keşfedin [Aspose'un Ücretsiz Denemesi](https://releases.aspose.com/email/net/) veya bir tane al [Geçici Lisans](https://purchase.aspose.com/temporary-license/)Sorularınız varsa, şu adresleri ziyaret edin: [Destek Forumu](https://forum.aspose.com/c/email/10).
 

@@ -181,20 +181,20 @@ Pour une exploration plus approfondie, envisagez d’intégrer des fonctionnalit
 
 ## Section FAQ
 
-**Q1 : Comment gérer les erreurs de connexion avec Aspose.Email ?**
-- Assurez-vous que l'adresse et les identifiants de votre serveur sont corrects. Implémentez des blocs try-catch autour de la logique de connexion pour gérer efficacement les exceptions.
+**Q1: Comment gérer les erreurs de connexion avec Aspose.Email ?**  
+Assurez-vous que l'adresse et les identifiants de votre serveur sont corrects. Implémentez des blocs try-catch autour de la logique de connexion pour gérer efficacement les exceptions.
 
-**Q2 : Puis-je surveiller plusieurs dossiers IMAP simultanément ?**
-- Oui, vous pouvez commencer à surveiller différents dossiers en appelant `StartMonitoring` pour chaque dossier.
+**Q2: Puis-je surveiller plusieurs dossiers IMAP simultanément ?**  
+Oui, vous pouvez commencer à surveiller différents dossiers en appelant `StartMonitoring` pour chaque dossier.
 
-**Q3 : Que se passe-t-il si ma candidature ne reçoit pas immédiatement de notifications par e-mail ?**
-- Vérifiez la connectivité réseau et assurez-vous que votre serveur prend en charge les protocoles de notification en temps réel comme IDLE.
+**Q3: Que se passe-t-il si ma candidature ne reçoit pas immédiatement de notifications par e-mail ?**  
+Vérifiez la connectivité réseau et assurez-vous que votre serveur prend en charge les protocoles de notification en temps réel comme IDLE.
 
-**Q4 : Comment sécuriser les connexions SMTP avec Aspose.Email ?**
-- Utilisez les paramètres SSL/TLS disponibles dans le `SmtpClient` configuration pour sécuriser les communications.
+**Q4: Comment sécuriser les connexions SMTP avec Aspose.Email ?**  
+Utilisez les paramètres SSL/TLS disponibles dans le `SmtpClient` configuration pour sécuriser les communications.
 
-**Q5 : Existe-t-il un moyen de suspendre temporairement la surveillance des e-mails ?**
-- Bien que cela ne soit pas directement pris en charge, vous pouvez arrêter la surveillance et la redémarrer si nécessaire en utilisant `StopMonitoring` et `StartMonitoring`.
+**Q5: Existe-t-il un moyen de suspendre temporairement la surveillance des e-mails ?**  
+Bien que cela ne soit pas directement pris en charge, vous pouvez arrêter la surveillance et la redémarrer si nécessaire en utilisant `StopMonitoring` et `StartMonitoring`.
 
 ## Ressources
 

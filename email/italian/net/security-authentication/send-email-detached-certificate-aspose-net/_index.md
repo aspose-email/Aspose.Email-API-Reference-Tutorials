@@ -149,11 +149,21 @@ In questo tutorial, hai imparato come implementare la funzionalità di invio di 
 I prossimi passi potrebbero includere l'esplorazione di funzionalità aggiuntive di Aspose.Email o l'integrazione di queste funzionalità di posta elettronica in applicazioni più ampie. Ti invitiamo a sperimentare e ad approfondire quanto appreso qui.
 
 ## Sezione FAQ
-1. **Che cosa è un certificato staccato?** Una firma con certificato separato garantisce l'autenticità senza incorporare la firma digitale nel contenuto dell'e-mail.
-2. **Come gestisco le eccezioni quando invio email?** Utilizzare blocchi try-catch per catturare e registrare eventuali errori durante l'operazione SMTP.
-3. **Posso usare Aspose.Email con altri linguaggi di programmazione?** Sì, Aspose.Email è disponibile per più piattaforme, tra cui Java e C++.
-4. **Quali sono alcuni problemi comuni durante la configurazione delle impostazioni SMTP?** Credenziali o configurazioni delle porte errate causano spesso errori di connessione.
-5. **Come posso ottenere una licenza temporanea per Aspose.Email?** Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e richiedi una licenza temporanea gratuita.
+
+**Che cosa è un certificato staccato?**  
+Una firma con certificato separato garantisce l'autenticità senza incorporare la firma digitale nel contenuto dell'e-mail.
+
+**Come gestisco le eccezioni quando invio email?**  
+Utilizzare blocchi try-catch per catturare e registrare eventuali errori durante l'operazione SMTP.
+
+**Posso usare Aspose.Email con altri linguaggi di programmazione?**  
+Sì, Aspose.Email è disponibile per più piattaforme, tra cui Java e C++.
+
+**Quali sono alcuni problemi comuni durante la configurazione delle impostazioni SMTP?**  
+Credenziali o configurazioni delle porte errate causano spesso errori di connessione.
+
+**Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e richiedi una licenza temporanea gratuita.
 
 ## Risorse
 - **Documentazione:** https://reference.aspose.com/email/net/

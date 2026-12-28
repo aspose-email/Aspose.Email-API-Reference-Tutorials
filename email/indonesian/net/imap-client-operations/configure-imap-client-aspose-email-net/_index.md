@@ -141,20 +141,21 @@ Berikut adalah beberapa kasus penggunaan untuk mengonfigurasi klien IMAP dengan 
 Dalam panduan ini, Anda telah mempelajari cara mengonfigurasi klien IMAP menggunakan Aspose.Email untuk .NET dan mencantumkan email dengan pengaturan halaman secara efisien. Keterampilan ini penting dalam mengembangkan aplikasi penanganan email yang tangguh. Untuk lebih mengeksplorasi kemampuan Aspose.Email, pertimbangkan untuk mempelajari dokumentasinya yang lengkap atau bereksperimen dengan konfigurasi yang berbeda.
 
 ## Bagian FAQ (H2)
-**1. Bagaimana cara menangani batas waktu koneksi?**
-- Pastikan alamat server Anda benar dan periksa konektivitas jaringan.
 
-**2. Bagaimana jika kredensial saya salah?**
-- Periksa kembali nama pengguna dan kata sandi untuk memeriksa kesalahan ketik.
+**1. Bagaimana cara menangani batas waktu koneksi?**  
+Pastikan alamat server Anda benar dan periksa konektivitas jaringan.
 
-**3. Dapatkah saya menggunakan IMAP melalui port non-standar?**
-- Ya, tetapi pastikan penyedia email Anda mendukungnya.
+**2. Bagaimana jika kredensial saya salah?**  
+Periksa kembali nama pengguna dan kata sandi untuk memeriksa kesalahan ketik.
 
-**4. Bagaimana cara menerapkan pagination dalam pengambilan email?**
-- Menggunakan `PageSettings` untuk menentukan berapa banyak pesan yang akan diambil per halaman.
+**3. Dapatkah saya menggunakan IMAP melalui port non-standar?**  
+Ya, tetapi pastikan penyedia email Anda mendukungnya.
 
-**5. Protokol enkripsi apa yang didukung oleh Aspose.Email?**
-- Aspose.Email mendukung TLS/SSL untuk komunikasi yang aman.
+**4. Bagaimana cara menerapkan pagination dalam pengambilan email?**  
+Menggunakan `PageSettings` untuk menentukan berapa banyak pesan yang akan diambil per halaman.
+
+**5. Protokol enkripsi apa yang didukung oleh Aspose.Email?**  
+Aspose.Email mendukung TLS/SSL untuk komunikasi yang aman.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose Email .NET](https://reference.aspose.com/email/net/)

@@ -121,16 +121,21 @@ Ya domina la configuración de un cliente IMAP con Aspose.Email para Java. Sigui
 **Próximos pasos**:Experimente con diferentes configuraciones y explore las funcionalidades avanzadas que ofrece Aspose.Email para Java.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para Java?**
-   - Es una biblioteca integral para administrar correos electrónicos en aplicaciones Java, compatible con varios protocolos, incluido IMAP.
-2. **¿Cómo manejo los errores de conexión en mi cliente IMAP?**
-   - Asegúrese de que los detalles de su servidor sean correctos y verifique la conectividad de la red.
-3. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, hay una prueba gratuita disponible para realizar pruebas iniciales.
-4. **¿Qué protocolos de cifrado admite Aspose.Email?**
-   - Admite TLS entre otros protocolos de comunicación segura.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Email?**
-   - Visita la documentación oficial y los foros para obtener guías detalladas y soporte de la comunidad.
+
+**¿Qué es Aspose.Email para Java?**  
+Es una biblioteca integral para administrar correos electrónicos en aplicaciones Java, compatible con varios protocolos, incluido IMAP.
+
+**¿Cómo manejo los errores de conexión en mi cliente IMAP?**  
+Asegúrese de que los detalles de su servidor sean correctos y verifique la conectividad de la red.
+
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, hay una prueba gratuita disponible para realizar pruebas iniciales.
+
+**¿Qué protocolos de cifrado admite Aspose.Email?**  
+Admite TLS entre otros protocolos de comunicación segura.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Email?**  
+Visita la documentación oficial y los foros para obtener guías detalladas y soporte de la comunidad.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

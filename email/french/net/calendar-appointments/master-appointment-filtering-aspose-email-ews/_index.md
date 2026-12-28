@@ -148,20 +148,20 @@ Vous savez maintenant comment vous connecter à EWS avec Aspose.Email pour .NET,
 
 ## Section FAQ
 
-1. **Comment gérer les différents fuseaux horaires lors du filtrage des rendez-vous ?**
-   Assurez-vous que le `DateTime` les objets utilisés dans les requêtes tiennent compte des différences de fuseau horaire en utilisant les formats UTC ou en convertissant les heures locales en conséquence.
+**Comment gérer les différents fuseaux horaires lors du filtrage des rendez-vous ?**  
+Assurez-vous que le `DateTime` les objets utilisés dans les requêtes tiennent compte des différences de fuseau horaire en utilisant les formats UTC ou en convertissant les heures locales en conséquence.
 
-2. **Que dois-je faire si je rencontre des erreurs d’authentification avec EWS ?**
-   Vérifiez vos informations d’identification et assurez-vous qu’ils disposent des autorisations nécessaires pour accéder à la boîte aux lettres et aux données du calendrier.
+**Que dois-je faire si je rencontre des erreurs d’authentification avec EWS ?**  
+Vérifiez vos informations d’identification et assurez-vous qu’ils disposent des autorisations nécessaires pour accéder à la boîte aux lettres et aux données du calendrier.
 
-3. **Aspose.Email peut-il être utilisé avec d’autres services de messagerie en plus d’Exchange ?**
-   Bien que principalement conçu pour les EWS, vérifiez [Documentation Aspose](https://reference.aspose.com/email/net/) pour obtenir de l'aide sur d'autres services.
+**Aspose.Email peut-il être utilisé avec d’autres services de messagerie en plus d’Exchange ?**  
+Bien que principalement conçu pour les EWS, vérifiez [Documentation Aspose](https://reference.aspose.com/email/net/) pour obtenir de l'aide sur d'autres services.
 
-4. **Comment gérer efficacement de gros volumes de données de rendez-vous ?**
-   Mettez en œuvre des techniques de pagination ou de traitement par lots pour gérer les ressources et améliorer les performances.
+**Comment gérer efficacement de gros volumes de données de rendez-vous ?**  
+Mettez en œuvre des techniques de pagination ou de traitement par lots pour gérer les ressources et améliorer les performances.
 
-5. **Existe-t-il un moyen de tester le filtrage sans affecter les données en direct ?**
-   Envisagez d’utiliser une boîte aux lettres de développement avec des exemples de rendez-vous à des fins de test.
+**Existe-t-il un moyen de tester le filtrage sans affecter les données en direct ?**  
+Envisagez d’utiliser une boîte aux lettres de développement avec des exemples de rendez-vous à des fins de test.
 
 ## Ressources
 

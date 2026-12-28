@@ -150,16 +150,20 @@ Para dar el siguiente paso, explore más funciones que ofrece Aspose.Email para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los archivos adjuntos en los correos electrónicos usando Aspose.Email?**
-   - Usar `MailMessage`'s `addAttachment()` Método para incluir archivos en su correo electrónico.
-2. **¿Puedo utilizar OAuth 2.0 para la autenticación en lugar de una contraseña?**
-   - Sí, configure el cliente SMTP con credenciales OAuth siguiendo las pautas de Gmail.
-3. **¿Cuáles son los errores comunes al enviar correos electrónicos a través de Aspose.Email?**
-   - Los problemas comunes incluyen configuraciones incorrectas del servidor y problemas de conectividad de red.
-4. **¿Es posible enviar correos electrónicos con formato HTML?**
-   - Colocar `message.isBodyHtml(true);` para habilitar contenido HTML en el cuerpo de su correo electrónico.
-5. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Considere implementar un sistema de cola y enviar correos electrónicos de forma asincrónica.
+**¿Cómo manejo los archivos adjuntos en los correos electrónicos usando Aspose.Email?**  
+Usar `MailMessage`'s `addAttachment()` Método para incluir archivos en su correo electrónico.
+
+**¿Puedo utilizar OAuth 2.0 para la autenticación en lugar de una contraseña?**  
+Sí, configure el cliente SMTP con credenciales OAuth siguiendo las pautas de Gmail.
+
+**¿Cuáles son los errores comunes al enviar correos electrónicos a través de Aspose.Email?**  
+Los problemas comunes incluyen configuraciones incorrectas del servidor y problemas de conectividad de red.
+
+**¿Es posible enviar correos electrónicos con formato HTML?**  
+Colocar `message.isBodyHtml(true);` para habilitar contenido HTML en el cuerpo de su correo electrónico.
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Considere implementar un sistema de cola y enviar correos electrónicos de forma asincrónica.
 
 ## Recursos
 

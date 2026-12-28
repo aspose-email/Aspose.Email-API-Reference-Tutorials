@@ -162,20 +162,20 @@ En este tutorial, aprendió a cargar, modificar y guardar archivos MSG con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores al cargar archivos MSG?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que no estén dañados. Utilice bloques try-catch para gestionar las excepciones correctamente.
-   
-2. **¿Puede Aspose.Email procesar correos electrónicos en modo por lotes?**
-   - Sí, puede automatizar el procesamiento de múltiples correos electrónicos iterando sobre colecciones de archivos de mensajes.
+**¿Cómo manejo los errores al cargar archivos MSG?**  
+Asegúrese de que las rutas de los archivos sean correctas y que no estén dañados. Utilice bloques try-catch para gestionar las excepciones correctamente.
 
-3. **¿Cuál es el modelo de licencia para Aspose.Email?**
-   - Aspose ofrece licencias de prueba y comerciales, lo que permite flexibilidad según sus necesidades de uso.
+**¿Puede Aspose.Email procesar correos electrónicos en modo por lotes?**  
+Sí, puede automatizar el procesamiento de múltiples correos electrónicos iterando sobre colecciones de archivos de mensajes.
 
-4. **¿Aspose.Email es compatible con otros lenguajes de programación?**
-   - Si bien este tutorial se centra en .NET, Aspose también proporciona bibliotecas para Java, C++ y más.
+**¿Cuál es el modelo de licencia para Aspose.Email?**  
+Aspose ofrece licencias de prueba y comerciales, lo que permite flexibilidad según sus necesidades de uso.
 
-5. **¿Cómo puedo contribuir a la comunidad de desarrollo de Aspose?**
-   - Participe en foros como [Foro de Aspose](https://forum.aspose.com/c/email/10) o explorar sus repositorios de GitHub para obtener contribuciones.
+**¿Aspose.Email es compatible con otros lenguajes de programación?**  
+Si bien este tutorial se centra en .NET, Aspose también proporciona bibliotecas para Java, C++ y más.
+
+**¿Cómo puedo contribuir a la comunidad de desarrollo de Aspose?**  
+Participe en foros como [Foro de Aspose](https://forum.aspose.com/c/email/10) o explorar sus repositorios de GitHub para obtener contribuciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

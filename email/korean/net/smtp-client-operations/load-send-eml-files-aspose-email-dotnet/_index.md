@@ -160,20 +160,20 @@ Aspose.Email을 사용할 때 다음과 같은 최적화 전략을 고려하세�
 
 ## FAQ 섹션
 
-1. **EML 파일을 로드할 때 첨부 파일을 어떻게 처리하나요?**
-   - 사용하세요 `MailMessage.Attachments` 파일 첨부를 관리하는 속성입니다.
+**EML 파일을 로드할 때 첨부 파일을 어떻게 처리하나요?**  
+사용하세요 `MailMessage.Attachments` 파일 첨부를 관리하는 속성입니다.
 
-2. **Aspose.Email은 EML 외에 다른 이메일 형식을 지원할 수 있나요?**
-   - 네, MSG, MHT 등 다양한 형식을 지원합니다.
+**Aspose.Email은 EML 외에 다른 이메일 형식을 지원할 수 있나요?**  
+네, MSG, MHT 등 다양한 형식을 지원합니다.
 
-3. **SMTP 서버에 SSL/TLS가 필요한 경우는 어떻게 되나요?**
-   - 구성하세요 `SmtpClient` 적절한 보안 설정을 사용하여 `client.SecurityOptions`.
+**SMTP 서버에 SSL/TLS가 필요한 경우는 어떻게 되나요?**  
+구성하세요 `SmtpClient` 적절한 보안 설정을 사용하여 `client.SecurityOptions`.
 
-4. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
 
-5. **이메일을 보낼 때 흔히 발생하는 오류는 무엇이며, 어떻게 해결할 수 있나요?**
-   - 일반적인 문제로는 잘못된 자격 증명이나 서버 설정이 있습니다. 모든 구성이 SMTP 제공업체의 요구 사항을 충족하는지 확인하세요.
+**이메일을 보낼 때 흔히 발생하는 오류는 무엇이며, 어떻게 해결할 수 있나요?**  
+일반적인 문제로는 잘못된 자격 증명이나 서버 설정이 있습니다. 모든 구성이 SMTP 제공업체의 요구 사항을 충족하는지 확인하세요.
 
 ## 자원
 

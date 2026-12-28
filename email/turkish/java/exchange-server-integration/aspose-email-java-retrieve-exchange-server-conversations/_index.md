@@ -135,16 +135,20 @@ Java için Aspose.Email kullanarak bir Exchange Server'a nasıl bağlanacağın�
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Email nedir?**
-   - Java uygulamalarında e-posta sunucularıyla çalışmayı kolaylaştıran bir kütüphane.
-2. **Çok sayıda görüşmeyi nasıl idare edebilirim?**
-   - Bellek sorunlarından kaçınmak için verileri yönetilebilir parçalar halinde işleyin.
-3. **Lisans satın almadan bu özelliği kullanabilir miyim?**
-   - Değerlendirme amaçlı ücretsiz deneme veya geçici lisansla başlayın.
-4. **Exchange sunucusuna bağlantım kesilirse ne olur?**
-   - Ağ ayarlarını kontrol edin ve sunucu kimlik bilgilerini doğrulayın.
-5. **Aspose.Email'i diğer Java çerçeveleriyle nasıl entegre edebilirim?**
-   - Mevcut projelerinizde API'sini kullanarak Maven gibi yapı sisteminizle uyumluluğu garantileyin.
+**Java için Aspose.Email nedir?**  
+Java uygulamalarında e-posta sunucularıyla çalışmayı kolaylaştıran bir kütüphane.
+
+**Çok sayıda görüşmeyi nasıl idare edebilirim?**  
+Bellek sorunlarından kaçınmak için verileri yönetilebilir parçalar halinde işleyin.
+
+**Lisans satın almadan bu özelliği kullanabilir miyim?**  
+Değerlendirme amaçlı ücretsiz deneme veya geçici lisansla başlayın.
+
+**Exchange sunucusuna bağlantım kesilirse ne olur?**  
+Ağ ayarlarını kontrol edin ve sunucu kimlik bilgilerini doğrulayın.
+
+**Aspose.Email'i diğer Java çerçeveleriyle nasıl entegre edebilirim?**  
+Mevcut projelerinizde API'sini kullanarak Maven gibi yapı sisteminizle uyumluluğu garantileyin.
 
 ## Kaynaklar
 

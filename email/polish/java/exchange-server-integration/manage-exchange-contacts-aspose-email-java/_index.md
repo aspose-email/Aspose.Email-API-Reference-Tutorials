@@ -138,16 +138,21 @@ Gratulacje! Nauczyłeś się, jak połączyć się z serwerem Exchange, tworzyć
 **Następne kroki:** Eksperymentuj z dodatkowymi funkcjami, takimi jak wysyłanie wiadomości e-mail lub zarządzanie wydarzeniami w kalendarzu za pomocą Aspose.Email, aby zwiększyć swoją produktywność.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla Java?**
-   - Jest to biblioteka umożliwiająca programistom interakcję z protokołami i formatami poczty e-mail, w tym z serwerem Exchange Server.
-2. **Jak uzyskać licencję na Aspose.Email?**
-   - Możesz skorzystać z tymczasowego bezpłatnego okresu próbnego lub zakupić pełną licencję na oficjalnej stronie internetowej.
-3. **Czy mogę zarządzać innymi usługami pocztowymi za pomocą Aspose.Email?**
-   - Tak, obsługuje wiele protokołów i formatów poza Microsoft Exchange.
-4. **Jakie są korzyści z używania podfolderów w Kontaktach?**
-   - Podfoldery pomagają organizować kontakty według kategorii, takich jak działy lub projekty, co zwiększa dostępność i efektywność zarządzania.
-5. **Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**
-   - Sprawdź adres URL serwera, dane uwierzytelniające i ustawienia sieciowe; przejrzyj dokumentację Aspose.Email pod kątem typowych błędów.
+
+**Czym jest Aspose.Email dla Java?**  
+Jest to biblioteka umożliwiająca programistom interakcję z protokołami i formatami poczty e-mail, w tym z serwerem Exchange Server.
+
+**Jak uzyskać licencję na Aspose.Email?**  
+Możesz skorzystać z tymczasowego bezpłatnego okresu próbnego lub zakupić pełną licencję na oficjalnej stronie internetowej.
+
+**Czy mogę zarządzać innymi usługami pocztowymi za pomocą Aspose.Email?**  
+Tak, obsługuje wiele protokołów i formatów poza Microsoft Exchange.
+
+**Jakie są korzyści z używania podfolderów w Kontaktach?**  
+Podfoldery pomagają organizować kontakty według kategorii, takich jak działy lub projekty, co zwiększa dostępność i efektywność zarządzania.
+
+**Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**  
+Sprawdź adres URL serwera, dane uwierzytelniające i ustawienia sieciowe; przejrzyj dokumentację Aspose.Email pod kątem typowych błędów.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Email Java Reference](https://reference.aspose.com/email/java/)

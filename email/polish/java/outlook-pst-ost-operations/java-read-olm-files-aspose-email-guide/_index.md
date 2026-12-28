@@ -174,14 +174,17 @@ Poznaj dalsze funkcjonalności biblioteki Aspose.Email, odwiedzając jej stronę
 
 ## Sekcja FAQ
 
-1. **Czym jest plik OLM?**
-   - Plik OLM to plik danych używany przez program Mac Outlook do przechowywania wiadomości e-mail, kontaktów, kalendarzy itp.
-   
-2. **Jak wydajnie obsługiwać duże pliki OLM?**
-   - Wykorzystuj przetwarzanie wsadowe i efektywne techniki zarządzania pamięcią do obsługi dużych zbiorów danych.
-3. **Czy Aspose.Email można zintegrować z innymi klientami poczty e-mail?**
-   - Tak, Aspose.Email obsługuje szeroką gamę formatów umożliwiających integrację z różnymi systemami.
-4. **Co się stanie, jeśli moja aplikacja ulegnie awarii w trakcie przetwarzania?**
-   - Zapewnij właściwą obsługę wyjątków i ich wykorzystanie `try-finally` bloki umożliwiające efektywne zarządzanie zasobami.
-5. **Jak zaktualizować wersję biblioteki w Maven?**
-   - Modyfikuj `<version>` oznacz w swoim `pom.xml` plik z najnowszym dostępnym numerem wersji od Aspose [Repozytorium Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**Czym jest plik OLM?**  
+Plik OLM to plik danych używany przez program Mac Outlook do przechowywania wiadomości e-mail, kontaktów, kalendarzy itp.
+
+**Jak wydajnie obsługiwać duże pliki OLM?**  
+Wykorzystuj przetwarzanie wsadowe i efektywne techniki zarządzania pamięcią do obsługi dużych zbiorów danych.
+
+**Czy Aspose.Email można zintegrować z innymi klientami poczty e-mail?**  
+Tak, Aspose.Email obsługuje szeroką gamę formatów umożliwiających integrację z różnymi systemami.
+
+**Co się stanie, jeśli moja aplikacja ulegnie awarii w trakcie przetwarzania?**  
+Zapewnij właściwą obsługę wyjątków i ich wykorzystanie `try-finally` bloki umożliwiające efektywne zarządzanie zasobami.
+
+**Jak zaktualizować wersję biblioteki w Maven?**  
+Modyfikuj `<version>` oznacz w swoim `pom.xml` plik z najnowszym dostępnym numerem wersji od Aspose [Repozytorium Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

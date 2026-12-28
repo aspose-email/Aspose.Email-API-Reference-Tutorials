@@ -132,20 +132,20 @@ Készen állsz a gyakorlatba ültetni? Kezdd egy egyszerű megvalósítás kipr�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az érvényesítést is, .NET alkalmazásokon belül.
+**Mi az Aspose.Email .NET-hez?**  
+Átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az érvényesítést is, .NET alkalmazásokon belül.
 
-2. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, van egy ingyenes próbaverzió, amellyel a vásárlás vagy az ideiglenes licenc megszerzése előtt tesztelheti a funkciókat.
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, van egy ingyenes próbaverzió, amellyel a vásárlás vagy az ideiglenes licenc megszerzése előtt tesztelheti a funkciókat.
 
-3. **Hogyan kezeljem az érvénytelen e-mail címeket?**
-   - Használd a `ValidationResult` objektum részletes hibaüzeneteket kapjon, és ennek megfelelően kezelje a problémákat.
+**Hogyan kezeljem az érvénytelen e-mail címeket?**  
+Használd a `ValidationResult` objektum részletes hibaüzeneteket kapjon, és ennek megfelelően kezelje a problémákat.
 
-4. **Szükséges a DNS-keresés az ellenőrzés során?**
-   - Az alapos ellenőrzés érdekében opcionális lépésként DNS-kereséseket is végezhet a domain létezésének ellenőrzésére.
+**Szükséges a DNS-keresés az ellenőrzés során?**  
+Az alapos ellenőrzés érdekében opcionális lépésként DNS-kereséseket is végezhet a domain létezésének ellenőrzésére.
 
-5. **Milyen gyakori buktatók vannak az e-mail-érvényesítés során?**
-   - nemzetközi domainek figyelmen kívül hagyása vagy az eldobható e-mail címek ellenőrzésének elmaradása tipikus hibák.
+**Milyen gyakori buktatók vannak az e-mail-érvényesítés során?**  
+nemzetközi domainek figyelmen kívül hagyása vagy az eldobható e-mail címek ellenőrzésének elmaradása tipikus hibák.
 
 ## Erőforrás
 

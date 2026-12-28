@@ -144,20 +144,20 @@ Pronto para proteger seus e-mails? Experimente implementar a solução hoje mesm
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email for .NET?**
-   - É uma biblioteca abrangente para gerenciar operações de e-mail, incluindo envio, recebimento e criptografia de e-mails em aplicativos .NET.
+**Para que é usado o Aspose.Email for .NET?**  
+É uma biblioteca abrangente para gerenciar operações de e-mail, incluindo envio, recebimento e criptografia de e-mails em aplicativos .NET.
 
-2. **Posso usar o Aspose.Email no Windows e no Linux?**
-   - Sim, o Aspose.Email suporta desenvolvimento multiplataforma com .NET Core.
+**Posso usar o Aspose.Email no Windows e no Linux?**  
+Sim, o Aspose.Email suporta desenvolvimento multiplataforma com .NET Core.
 
-3. **Como lidar com erros durante a criptografia?**
-   - Verifique se há exceções relacionadas ao carregamento de certificados ou problemas de formatação de mensagens.
+**Como lidar com erros durante a criptografia?**  
+Verifique se há exceções relacionadas ao carregamento de certificados ou problemas de formatação de mensagens.
 
-4. **Existe algum custo associado ao uso do Aspose.Email?**
-   - Uma avaliação gratuita está disponível; além disso, talvez seja necessário comprar uma licença.
+**Existe algum custo associado ao uso do Aspose.Email?**  
+Uma avaliação gratuita está disponível; além disso, talvez seja necessário comprar uma licença.
 
-5. **Onde posso encontrar mais informações sobre padrões de criptografia de e-mail?**
-   - Visite o site oficial [Documentação Aspose](https://reference.aspose.com/email/net/) para guias e especificações detalhadas.
+**Onde posso encontrar mais informações sobre padrões de criptografia de e-mail?**  
+Visite o site oficial [Documentação Aspose](https://reference.aspose.com/email/net/) para guias e especificações detalhadas.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose Email .NET](https://reference.aspose.com/email/net/)

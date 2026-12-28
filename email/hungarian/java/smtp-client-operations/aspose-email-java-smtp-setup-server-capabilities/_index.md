@@ -128,20 +128,20 @@ Készen állsz arra, hogy a tanultakat a gyakorlatba is átültesd? Alkalmazd ez
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Emailt Java-ban?**
-   - Ez egy hatékony könyvtár e-mailek kezeléséhez, olyan funkciókkal, mint az SMTP kliens beállítása és a szerver képességeinek lekérése.
+**Mire használják az Aspose.Emailt Java-ban?**  
+Ez egy hatékony könyvtár e-mailek kezeléséhez, olyan funkciókkal, mint az SMTP kliens beállítása és a szerver képességeinek lekérése.
 
-2. **Hogyan biztosíthatom a biztonságos e-mail-átvitelt az Aspose.Email segítségével?**
-   - Használat `SecurityOptions.Auto` hogy automatikusan kiválassza a legjobb elérhető biztonsági protokollt.
+**Hogyan biztosíthatom a biztonságos e-mail-átvitelt az Aspose.Email segítségével?**  
+Használat `SecurityOptions.Auto` hogy automatikusan kiválassza a legjobb elérhető biztonsági protokollt.
 
-3. **Lekérhetem a szerver képességeit bármelyik SMTP szerverről?**
-   - Igen, feltéve, hogy az SMTP kliens megfelelően van konfigurálva és csatlakoztatva.
+**Lekérhetem a szerver képességeit bármelyik SMTP szerverről?**  
+Igen, feltéve, hogy az SMTP kliens megfelelően van konfigurálva és csatlakoztatva.
 
-4. **Mit tegyek, ha az SMTP kliensem nem tud csatlakozni?**
-   - Ellenőrizze a hálózati beállításokat, győződjön meg a hitelesítő adatok helyességéről, és ellenőrizze a portok elérhetőségét.
+**Mit tegyek, ha az SMTP kliensem nem tud csatlakozni?**  
+Ellenőrizze a hálózati beállításokat, győződjön meg a hitelesítő adatok helyességéről, és ellenőrizze a portok elérhetőségét.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Email Java-ban való használatakor?**
-   - Kövesse az erőforrás-kezelés legjobb gyakorlatait, és konfigurálja hatékonyan az SMTP-kliensét.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Email Java-ban való használatakor?**  
+Kövesse az erőforrás-kezelés legjobb gyakorlatait, és konfigurálja hatékonyan az SMTP-kliensét.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

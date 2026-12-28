@@ -174,16 +174,21 @@ Este tutorial abordou a configuração do Aspose.Email para .NET, a implementaç
 Para uma exploração mais aprofundada, considere mergulhar mais profundamente no [Documentação do Aspose.Email](https://reference.aspose.com/email/net/) ou explorar recursos avançados, como lidar com anexos e e-mails.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email?**
-   - Uma biblioteca .NET que simplifica a criação, manipulação e gerenciamento de e-mails.
-2. **Como obtenho credenciais OAuth para o Google?**
-   - Crie um projeto no Google Cloud Console para obter o ID do cliente e o segredo.
-3. **Posso gerenciar vários calendários com o Aspose.Email?**
-   - Sim, você pode criar, buscar e atualizar vários calendários por usuário.
-4. **Quais são os problemas comuns ao usar o Aspose.Email para OAuth?**
-   - Certifique-se de que as credenciais estejam corretas; os tokens devem ser atualizados periodicamente.
-5. **Como lidar com anexos de e-mail com o Aspose.Email?**
-   - Use os métodos de tratamento de anexos da biblioteca para adicionar ou recuperar anexos com eficiência.
+
+**O que é Aspose.Email?**  
+Uma biblioteca .NET que simplifica a criação, manipulação e gerenciamento de e-mails.
+
+**Como obtenho credenciais OAuth para o Google?**  
+Crie um projeto no Google Cloud Console para obter o ID do cliente e o segredo.
+
+**Posso gerenciar vários calendários com o Aspose.Email?**  
+Sim, você pode criar, buscar e atualizar vários calendários por usuário.
+
+**Quais são os problemas comuns ao usar o Aspose.Email para OAuth?**  
+Certifique-se de que as credenciais estejam corretas; os tokens devem ser atualizados periodicamente.
+
+**Como lidar com anexos de e-mail com o Aspose.Email?**  
+Use os métodos de tratamento de anexos da biblioteca para adicionar ou recuperar anexos com eficiência.
 
 ## Recursos
 - **Documentação:** [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)

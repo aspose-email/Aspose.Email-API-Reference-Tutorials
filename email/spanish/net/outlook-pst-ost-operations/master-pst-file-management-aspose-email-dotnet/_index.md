@@ -137,20 +137,21 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo usar Aspose
 Para ampliar sus conocimientos, explore la documentación de Aspose.Email o intente integrar estas funciones en proyectos más complejos.
 
 ## Sección de preguntas frecuentes
-**Pregunta 1:** ¿Cómo manejo archivos PST grandes con Aspose.Email?
-- **A1:** Considere procesarlos en fragmentos y asegúrese de que haya suficientes recursos del sistema disponibles.
 
-**Pregunta 2:** ¿Puedo usar Aspose.Email para .NET para leer archivos PST sin crear uno nuevo?
-- **A2:** Sí, puedes abrir archivos PST existentes usando `FromFile` método sin modificar su contenido.
+**Pregunta 1: ¿Cómo manejo archivos PST grandes con Aspose.Email?**  
+Considere procesarlos en fragmentos y asegúrese de que haya suficientes recursos del sistema disponibles.
 
-**Pregunta 3:** ¿Existe un límite en la cantidad de contraseñas que puedo establecer o eliminar en operaciones masivas?
-- **A3:** Cada operación se realiza individualmente por archivo; para operaciones en masa, repita el proceso a través de su lista de archivos.
+**Pregunta 2: ¿Puedo usar Aspose.Email para .NET para leer archivos PST sin crear uno nuevo?**  
+Sí, puedes abrir archivos PST existentes usando `FromFile` método sin modificar su contenido.
 
-**Pregunta 4:** ¿Existen limitaciones al establecer contraseñas en archivos PST?
-- **A4:** Asegúrese de utilizar versiones compatibles de Aspose.Email y .NET para evitar problemas de compatibilidad.
+**Pregunta 3: ¿Existe un límite en la cantidad de contraseñas que puedo establecer o eliminar en operaciones masivas?**  
+Cada operación se realiza individualmente por archivo; para operaciones en masa, repita el proceso a través de su lista de archivos.
 
-**Pregunta 5:** ¿Cómo puedo garantizar la seguridad de mis archivos PST en entornos de nube?
-- **A5:** Utilice contraseñas seguras y únicas y considere métodos de cifrado adicionales proporcionados por su proveedor de almacenamiento en la nube.
+**Pregunta 4: ¿Existen limitaciones al establecer contraseñas en archivos PST?**  
+Asegúrese de utilizar versiones compatibles de Aspose.Email y .NET para evitar problemas de compatibilidad.
+
+**Pregunta 5: ¿Cómo puedo garantizar la seguridad de mis archivos PST en entornos de nube?**  
+Utilice contraseñas seguras y únicas y considere métodos de cifrado adicionales proporcionados por su proveedor de almacenamiento en la nube.
 
 ## Recursos
 Para obtener más información y recursos, explora:

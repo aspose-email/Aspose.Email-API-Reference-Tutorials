@@ -153,20 +153,20 @@ You've now learned how to connect to EWS using Aspose.Email for .NET, filter app
 
 ## FAQ Section
 
-1. **How do I manage different time zones when filtering appointments?**
-   Ensure that the `DateTime` objects used in queries account for time zone differences by using UTC formats or converting local times accordingly.
+**How do I manage different time zones when filtering appointments?**  
+Ensure that the `DateTime` objects used in queries account for time zone differences by using UTC formats or converting local times accordingly.
 
-2. **What should I do if I encounter authentication errors with EWS?**
-   Double-check your credentials and ensure they have the necessary permissions to access the mailbox and calendar data.
+**What should I do if I encounter authentication errors with EWS?**  
+Double-check your credentials and ensure they have the necessary permissions to access the mailbox and calendar data.
 
-3. **Can Aspose.Email be used with other email services besides Exchange?**
-   While primarily designed for EWS, check [Aspose documentation](https://reference.aspose.com/email/net/) for support on other services.
+**Can Aspose.Email be used with other email services besides Exchange?**  
+While primarily designed for EWS, check [Aspose documentation](https://reference.aspose.com/email/net/) for support on other services.
 
-4. **How do I handle large volumes of appointment data efficiently?**
-   Implement pagination or batch processing techniques to manage resources and improve performance.
+**How do I handle large volumes of appointment data efficiently?**  
+Implement pagination or batch processing techniques to manage resources and improve performance.
 
-5. **Is there a way to test the filtering without affecting live data?**
-   Consider using a development mailbox with sample appointments for testing purposes.
+**Is there a way to test the filtering without affecting live data?**  
+Consider using a development mailbox with sample appointments for testing purposes.
 
 ## Resources
 

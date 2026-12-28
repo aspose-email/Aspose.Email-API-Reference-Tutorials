@@ -171,16 +171,20 @@ Neem gerust contact op met de [Aspose-ondersteuningsforum](https://forum.aspose.
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Het is een uitgebreide bibliotheek die is ontworpen voor het beheren van e-mailbewerkingen in .NET-toepassingen.
-2. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt met Aspose.Email?**
-   - Optimaliseer door batchverwerking en hergebruik `Pop3Client` instanties om het verbruik van hulpbronnen te minimaliseren.
-3. **Kan ik Aspose.Email gebruiken voor toepassingen op ondernemingsniveau?**
-   - Ja, het is schaalbaar en geschikt voor zowel kleine projecten als grootschalige bedrijfsoplossingen.
-4. **Welke beveiligingsfuncties biedt Aspose.Email?**
-   - Het ondersteunt beveiligde verbindingen met SSL/TLS op poort 995 om gegevens tijdens de overdracht te beschermen.
-5. **Hoe los ik verbindingsproblemen met de POP3-server op?**
-   - Zorg ervoor dat de inloggegevens, hostgegevens en netwerkinstellingen correct zijn. Controleer indien nodig de firewallconfiguratie.
+**Wat is Aspose.Email voor .NET?**  
+Het is een uitgebreide bibliotheek die is ontworpen voor het beheren van e-mailbewerkingen in .NET-toepassingen.
+
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt met Aspose.Email?**  
+Optimaliseer door batchverwerking en hergebruik `Pop3Client` instanties om het verbruik van hulpbronnen te minimaliseren.
+
+**Kan ik Aspose.Email gebruiken voor toepassingen op ondernemingsniveau?**  
+Ja, het is schaalbaar en geschikt voor zowel kleine projecten als grootschalige bedrijfsoplossingen.
+
+**Welke beveiligingsfuncties biedt Aspose.Email?**  
+Het ondersteunt beveiligde verbindingen met SSL/TLS op poort 995 om gegevens tijdens de overdracht te beschermen.
+
+**Hoe los ik verbindingsproblemen met de POP3-server op?**  
+Zorg ervoor dat de inloggegevens, hostgegevens en netwerkinstellingen correct zijn. Controleer indien nodig de firewallconfiguratie.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

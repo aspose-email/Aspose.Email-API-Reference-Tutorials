@@ -154,20 +154,20 @@ Hãy thử triển khai kết nối này vào dự án của bạn ngay hôm nay
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện hỗ trợ tự động hóa email trên máy chủ Exchange bằng .NET.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện hỗ trợ tự động hóa email trên máy chủ Exchange bằng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Email với các phiên bản .NET khác nhau không?**
-   - Có, nó hỗ trợ .NET Framework và .NET Core/5+/6+.
+**Tôi có thể sử dụng Aspose.Email với các phiên bản .NET khác nhau không?**  
+Có, nó hỗ trợ .NET Framework và .NET Core/5+/6+.
 
-3. **Tôi có cần kết nối Internet để kết nối với máy chủ Exchange cục bộ của mình không?**
-   - Bạn chỉ cần kết nối Internet nếu máy chủ của bạn yêu cầu xác thực qua web.
+**Tôi có cần kết nối Internet để kết nối với máy chủ Exchange cục bộ của mình không?**  
+Bạn chỉ cần kết nối Internet nếu máy chủ của bạn yêu cầu xác thực qua web.
 
-4. **Tôi phải xử lý thế nào khi giấy phép Aspose.Email hết hạn?**
-   - Gia hạn giấy phép của bạn thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy) trước khi hết hạn.
+**Tôi phải xử lý thế nào khi giấy phép Aspose.Email hết hạn?**  
+Gia hạn giấy phép của bạn thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy) trước khi hết hạn.
 
-5. **Một số vấn đề thường gặp khi kết nối với Exchange Server là gì?**
-   - Các vấn đề thường gặp bao gồm URL máy chủ không chính xác, thông tin đăng nhập không hợp lệ và sự cố kết nối mạng.
+**Một số vấn đề thường gặp khi kết nối với Exchange Server là gì?**  
+Các vấn đề thường gặp bao gồm URL máy chủ không chính xác, thông tin đăng nhập không hợp lệ và sự cố kết nối mạng.
 
 ## Tài nguyên
 

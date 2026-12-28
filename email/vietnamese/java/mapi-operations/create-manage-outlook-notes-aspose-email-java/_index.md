@@ -165,20 +165,20 @@ Bây giờ, bạn đã hiểu rõ cách tạo và đọc Outlook Notes bằng As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ghi chú MAPI là gì?**
-   - Ghi chú MAPI là loại tin nhắn được sử dụng trong Microsoft Outlook để lưu trữ ghi chú có định dạng văn bản phong phú.
+**Ghi chú MAPI là gì?**  
+Ghi chú MAPI là loại tin nhắn được sử dụng trong Microsoft Outlook để lưu trữ ghi chú có định dạng văn bản phong phú.
 
-2. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu ghi chú như thế nào?**
-   - Sử dụng khối try-catch để quản lý các lỗi IOException tiềm ẩn trong quá trình xử lý tệp.
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu ghi chú như thế nào?**  
+Sử dụng khối try-catch để quản lý các lỗi IOException tiềm ẩn trong quá trình xử lý tệp.
 
-3. **Tôi có thể tùy chỉnh thêm giao diện ghi chú của mình không?**
-   - Có, hãy khám phá các thuộc tính và phương pháp bổ sung có sẵn trong `MapiNote` để tùy chỉnh.
+**Tôi có thể tùy chỉnh thêm giao diện ghi chú của mình không?**  
+Có, hãy khám phá các thuộc tính và phương pháp bổ sung có sẵn trong `MapiNote` để tùy chỉnh.
 
-4. **Một số vấn đề thường gặp khi tích hợp Aspose.Email là gì?**
-   - Đảm bảo tất cả các phụ thuộc được cấu hình chính xác trong đường dẫn xây dựng của bạn để tránh lỗi thời gian chạy.
+**Một số vấn đề thường gặp khi tích hợp Aspose.Email là gì?**  
+Đảm bảo tất cả các phụ thuộc được cấu hình chính xác trong đường dẫn xây dựng của bạn để tránh lỗi thời gian chạy.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc liên hệ với dịch vụ khách hàng của họ.
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc liên hệ với dịch vụ khách hàng của họ.
 
 ## Tài nguyên
 

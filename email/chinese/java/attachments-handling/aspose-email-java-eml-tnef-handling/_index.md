@@ -330,22 +330,20 @@ TNEF（传输中立封装格式）是 Microsoft Outlook 的专有容器，用于
 **如何排查 EML 文件处理的常见问题？**  
 检查文件路径，确保使用正确的库版本，并验证 `FileCompatibilityMode` 已设置为保留 TNEF。
 
-## 常见问答
+**如何以编程方式判断 EML 文件是否包含 TNEF 数据？**  
+检查 `MailMessage.getAttachments()` 集合中是否有内容类型为 `application/ms‑tnef` 的附件；如果存在此类附件，则表明嵌入了 Outlook 特有的信息。
 
-**问：如何以编程方式判断 EML 文件是否包含 TNEF 数据？**  
-**答：** 检查 `MailMessage.getAttachments()` 集合中是否有内容类型为 `application/ms‑tnef` 的附件；如果存在此类附件，则表明嵌入了 Outlook 特有的信息。
+**是否可以在保留原始附件的情况下，将包含 TNEF 的 EML 转换为纯文本 EML？**  
+可以——在保存时设置 `FileCompatibilityMode.RemoveTnefAttachments`，即可去除 TNEF 而保留常规附件。
 
-**问：是否可以在保留原始附件的情况下，将包含 TNEF 的 EML 转换为纯文本 EML？**  
-**答：** 可以——在保存时设置 `FileCompatibilityMode.RemoveTnefAttachments`，即可去除 TNEF 而保留常规附件。
+**Aspose.Email 是否支持异步操作以加载和保存大型电子邮件？**  
+该库提供同步 API；您可以将调用包装在 `CompletableFuture` 中或使用自己的线程池实现异步行为。
 
-**问：Aspose.Email 是否支持异步操作以加载和保存大型电子邮件？**  
-**答：** 该库提供同步 API；您可以将调用包装在 `CompletableFuture` 中或使用自己的线程池实现异步行为。
+**我能在不更改原始 MIME 边界的情况下更新嵌入图像吗？**  
+更新 `LinkedResource` 的 `ContentStream` 可保留原始 MIME 头和边界。
 
-**问：我能在不更改原始 MIME 边界的情况下更新嵌入图像吗？**  
-**答：** 更新 `LinkedResource` 的 `ContentStream` 可保留原始 MIME 头和边界。
-
-**问：保存的 EML 文件能被像 Thunderbird 这样的标准电子邮件客户端读取吗？**  
-**答：** 可以——使用 `PreserveTnefAttachments` 保存后，Outlook 能读取 TNEF 部分，其他客户端也能正确显示标准部分。
+**保存的 EML 文件能被像 Thunderbird 这样的标准电子邮件客户端读取吗？**  
+可以——使用 `PreserveTnefAttachments` 保存后，Outlook 能读取 TNEF 部分，其他客户端也能正确显示标准部分。
 
 ## 资源
 

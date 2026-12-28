@@ -132,16 +132,21 @@ if (messageInfo != null)
 - 在您的專案中實施該解決方案以轉變電子郵件處理能力！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？** 
-   一個強大的函式庫，簡化了 .NET 應用程式內的電子郵件管理，支援 POP3、IMAP、SMTP 協定。
-2. **如何獲得 Aspose.Email 的臨時許可證？**
-   透過申請 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 在測試期間獲得更多存取權限。
-3. **我可以使用此方法檢索電子郵件附件嗎？**
-   不，它僅檢索主題和日期等摘要資訊。
-4. **如果我的 POP3 連線失敗，我該怎麼辦？**
-   驗證伺服器憑證並確保伺服器可從您的網路存取。
-5. **是否可以將 Aspose.Email 與其他電子郵件協定整合？**
-   是的，Aspose.Email 支援 IMAP 和 SMTP，可提供多功能電子郵件管理解決方案。
+
+**什麼是 Aspose.Email for .NET？**  
+一個強大的函式庫，簡化了 .NET 應用程式內的電子郵件管理，支援 POP3、IMAP、SMTP 協定。
+
+**如何獲得 Aspose.Email 的臨時許可證？**  
+透過申請 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 在測試期間獲得更多存取權限。
+
+**我可以使用此方法檢索電子郵件附件嗎？**  
+不，它僅檢索主題和日期等摘要資訊。
+
+**如果我的 POP3 連線失敗，我該怎麼辦？**  
+驗證伺服器憑證並確保伺服器可從您的網路存取。
+
+**是否可以將 Aspose.Email 與其他電子郵件協定整合？**  
+是的，Aspose.Email 支援 IMAP 和 SMTP，可提供多功能電子郵件管理解決方案。
 
 ## 資源
 - [Aspose.Email .NET文檔](https://reference.aspose.com/email/net/)

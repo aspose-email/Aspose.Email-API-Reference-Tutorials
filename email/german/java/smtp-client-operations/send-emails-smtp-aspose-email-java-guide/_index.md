@@ -150,16 +150,20 @@ Um den nächsten Schritt zu machen, erkunden Sie weitere Funktionen von Aspose.E
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Anhängen in E-Mails mit Aspose.Email um?**
-   - Verwenden `MailMessage`'S `addAttachment()` Methode zum Einfügen von Dateien in Ihre E-Mail.
-2. **Kann ich OAuth 2.0 anstelle eines Passworts zur Authentifizierung verwenden?**
-   - Ja, konfigurieren Sie den SMTP-Client mit OAuth-Anmeldeinformationen gemäß den Richtlinien von Gmail.
-3. **Welche Fehler treten häufig beim Senden von E-Mails über Aspose.Email auf?**
-   - Zu den häufigsten Problemen zählen falsche Servereinstellungen und Probleme mit der Netzwerkverbindung.
-4. **Ist es möglich, E-Mails im HTML-Format zu versenden?**
-   - Satz `message.isBodyHtml(true);` um HTML-Inhalte in Ihrem E-Mail-Text zu aktivieren.
-5. **Wie kann ich große Mengen an E-Mails effizient verarbeiten?**
-   - Erwägen Sie die Implementierung eines Warteschlangensystems und das asynchrone Senden von E-Mails.
+**Wie gehe ich mit Anhängen in E-Mails mit Aspose.Email um?**  
+Verwenden `MailMessage`'S `addAttachment()` Methode zum Einfügen von Dateien in Ihre E-Mail.
+
+**Kann ich OAuth 2.0 anstelle eines Passworts zur Authentifizierung verwenden?**  
+Ja, konfigurieren Sie den SMTP-Client mit OAuth-Anmeldeinformationen gemäß den Richtlinien von Gmail.
+
+**Welche Fehler treten häufig beim Senden von E-Mails über Aspose.Email auf?**  
+Zu den häufigsten Problemen zählen falsche Servereinstellungen und Probleme mit der Netzwerkverbindung.
+
+**Ist es möglich, E-Mails im HTML-Format zu versenden?**  
+Satz `message.isBodyHtml(true);` um HTML-Inhalte in Ihrem E-Mail-Text zu aktivieren.
+
+**Wie kann ich große Mengen an E-Mails effizient verarbeiten?**  
+Erwägen Sie die Implementierung eines Warteschlangensystems und das asynchrone Senden von E-Mails.
 
 ## Ressourcen
 

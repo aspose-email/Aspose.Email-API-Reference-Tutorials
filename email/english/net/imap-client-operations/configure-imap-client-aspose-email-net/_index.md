@@ -146,20 +146,21 @@ Here are a few use cases for configuring an IMAP client with Aspose.Email:
 In this guide, you've learned how to configure an IMAP client using Aspose.Email for .NET and efficiently list emails with page settings. These skills are crucial in developing robust email handling applications. To further explore Aspose.Email's capabilities, consider delving into its extensive documentation or experimenting with different configurations.
 
 ## FAQ Section (H2)
-**1. How do I handle connection timeouts?**
-- Ensure your server address is correct and check network connectivity.
 
-**2. What if my credentials are incorrect?**
-- Double-check the username and password for typos.
+**1. How do I handle connection timeouts?**  
+Ensure your server address is correct and check network connectivity.
 
-**3. Can I use IMAP over non-standard ports?**
-- Yes, but ensure your email provider supports it.
+**2. What if my credentials are incorrect?**  
+Double-check the username and password for typos.
 
-**4. How do I implement pagination in email retrieval?**
-- Use `PageSettings` to specify how many messages to fetch per page.
+**3. Can I use IMAP over non-standard ports?**  
+Yes, but ensure your email provider supports it.
 
-**5. What encryption protocols are supported by Aspose.Email?**
-- Aspose.Email supports TLS/SSL for secure communication.
+**4. How do I implement pagination in email retrieval?**  
+Use `PageSettings` to specify how many messages to fetch per page.
+
+**5. What encryption protocols are supported by Aspose.Email?**  
+Aspose.Email supports TLS/SSL for secure communication.
 
 ## Resources
 - **Documentation**: [Aspose Email .NET](https://reference.aspose.com/email/net/)

@@ -153,16 +153,21 @@ Az útmutató követésével megtanulta, hogyan kezelheti a feladatokat egy Exch
 Készen állsz a megoldások bevezetésére? Látogass el ide: [Az Aspose dokumentációja](https://reference.aspose.com/email/net/) hogy többet megtudj és elkezdhesd az utazásodat még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email fő célja .NET-ben?**
-   - Megkönnyíti az e-mailek kezelését, beleértve a feladatok Exchange szervereken történő kezelését is.
-2. **Hogyan kezeljem a hitelesítési problémákat Exchange-kiszolgálóhoz való csatlakozáskor?**
-   - Győződjön meg róla, hogy helyes hitelesítő adatokat használ, és ellenőrizze a hálózati kapcsolatot a szerverrel.
-3. **Használható ez a módszer más e-mail szolgáltatásokkal is a Microsoft Exchange-en kívül?**
-   - Elsősorban Exchange-hez tervezték, de az Aspose.Email különféle protokollokat támogat, amelyek különböző szolgáltatásokkal működhetnek.
-4. **Mit tegyek, ha a feladataim nem frissülnek megfelelően?**
-   - Ellenőrizd a hálózati kapcsolatot, és győződj meg arról, hogy a feladat URI-jai helyesek.
-5. **Hol találok további példákat az Aspose.Email használatára?**
-   - Látogatás [Aspose példaoldala](https://reference.aspose.com/email/net/) átfogó oktatóanyagokért.
+
+**Mi az Aspose.Email fő célja .NET-ben?**  
+Megkönnyíti az e-mailek kezelését, beleértve a feladatok Exchange szervereken történő kezelését is.
+
+**Hogyan kezeljem a hitelesítési problémákat Exchange-kiszolgálóhoz való csatlakozáskor?**  
+Győződjön meg róla, hogy helyes hitelesítő adatokat használ, és ellenőrizze a hálózati kapcsolatot a szerverrel.
+
+**Használható ez a módszer más e-mail szolgáltatásokkal is a Microsoft Exchange-en kívül?**  
+Elsősorban Exchange-hez tervezték, de az Aspose.Email különféle protokollokat támogat, amelyek különböző szolgáltatásokkal működhetnek.
+
+**Mit tegyek, ha a feladataim nem frissülnek megfelelően?**  
+Ellenőrizd a hálózati kapcsolatot, és győződj meg arról, hogy a feladat URI-jai helyesek.
+
+**Hol találok további példákat az Aspose.Email használatára?**  
+Látogatás [Aspose példaoldala](https://reference.aspose.com/email/net/) átfogó oktatóanyagokért.
 
 ## Erőforrás
 - **Dokumentáció**Merüljön el mélyebben a képességekben a [Az Aspose e-mail dokumentációja](https://reference.aspose.com/email/net/).

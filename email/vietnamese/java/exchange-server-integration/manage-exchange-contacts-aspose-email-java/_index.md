@@ -138,16 +138,21 @@ Xin chúc mừng! Bạn đã học cách kết nối với Exchange Server, tạ
 **Các bước tiếp theo:** Thử nghiệm các chức năng bổ sung như gửi email hoặc quản lý sự kiện lịch bằng Aspose.Email để nâng cao năng suất.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho Java là gì?**
-   - Đây là thư viện cho phép các nhà phát triển tương tác với các giao thức và định dạng email, bao gồm cả Exchange Server.
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**
-   - Bạn có thể dùng thử miễn phí tạm thời hoặc mua giấy phép đầy đủ thông qua trang web chính thức của họ.
-3. **Tôi có thể quản lý các dịch vụ email khác bằng Aspose.Email không?**
-   - Có, nó hỗ trợ nhiều giao thức và định dạng khác ngoài Microsoft Exchange.
-4. **Lợi ích của việc sử dụng thư mục con trong Danh bạ là gì?**
-   - Các thư mục con giúp sắp xếp danh bạ theo danh mục như phòng ban hoặc dự án, cải thiện khả năng truy cập và hiệu quả quản lý.
-5. **Làm thế nào để khắc phục sự cố kết nối với Exchange Server?**
-   - Xác minh URL máy chủ, thông tin đăng nhập và cài đặt mạng của bạn; kiểm tra tài liệu Aspose.Email để biết các lỗi thường gặp.
+
+**Aspose.Email cho Java là gì?**  
+Đây là thư viện cho phép các nhà phát triển tương tác với các giao thức và định dạng email, bao gồm cả Exchange Server.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**  
+Bạn có thể dùng thử miễn phí tạm thời hoặc mua giấy phép đầy đủ thông qua trang web chính thức của họ.
+
+**Tôi có thể quản lý các dịch vụ email khác bằng Aspose.Email không?**  
+Có, nó hỗ trợ nhiều giao thức và định dạng khác ngoài Microsoft Exchange.
+
+**Lợi ích của việc sử dụng thư mục con trong Danh bạ là gì?**  
+Các thư mục con giúp sắp xếp danh bạ theo danh mục như phòng ban hoặc dự án, cải thiện khả năng truy cập và hiệu quả quản lý.
+
+**Làm thế nào để khắc phục sự cố kết nối với Exchange Server?**  
+Xác minh URL máy chủ, thông tin đăng nhập và cài đặt mạng của bạn; kiểm tra tài liệu Aspose.Email để biết các lỗi thường gặp.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Email Aspose](https://reference.aspose.com/email/java/)

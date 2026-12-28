@@ -127,16 +127,21 @@ Başlamaya hazır mısınız? Bu kılavuzdaki adımları deneyin ve Aspose.Email
 ## SSS Bölümü
 
 ### Sıkça Sorulan Sorular
-1. **Farklı bir IDE kullanıyorsam Aspose.Email for .NET'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisini, "Aspose.Email" araması yaparak desteklenen herhangi bir geliştirme ortamında kullanabilirsiniz.
-2. **Mesaj dosyalarını okurken hatalarla başa çıkmanın en iyi yolu nedir?**
-   - Daha iyi hata yönetimi için try-catch bloklarını uygulayın ve istisnaları kaydedin.
-3. **Aspose.Email kullanarak .msg dosyalarından ekleri çıkarabilir miyim?**
-   - Evet, kullan `MapiMessage.Attachments` e-posta eklerine erişmek için.
-4. **Aspose.Email için lisans ücreti var mı?**
-   - Ücretsiz deneme sürümleri mevcuttur; ancak, sürekli kullanım için genellikle bir lisans satın alınması gerekir.
-5. **Aspose.Email'e nasıl katkıda bulunabilirim veya geri bildirim sağlayabilirim?**
-   - Aspose topluluk forumuna katılın [Burada](https://forum.aspose.com/c/email/10) Düşüncelerinizi paylaşmak ve soru sormak için.
+
+**Farklı bir IDE kullanıyorsam Aspose.Email for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisini, "Aspose.Email" araması yaparak desteklenen herhangi bir geliştirme ortamında kullanabilirsiniz.
+
+**Mesaj dosyalarını okurken hatalarla başa çıkmanın en iyi yolu nedir?**  
+Daha iyi hata yönetimi için try-catch bloklarını uygulayın ve istisnaları kaydedin.
+
+**Aspose.Email kullanarak .msg dosyalarından ekleri çıkarabilir miyim?**  
+Evet, kullan `MapiMessage.Attachments` e-posta eklerine erişmek için.
+
+**Aspose.Email için lisans ücreti var mı?**  
+Ücretsiz deneme sürümleri mevcuttur; ancak, sürekli kullanım için genellikle bir lisans satın alınması gerekir.
+
+**Aspose.Email'e nasıl katkıda bulunabilirim veya geri bildirim sağlayabilirim?**  
+Aspose topluluk forumuna katılın [Burada](https://forum.aspose.com/c/email/10) Düşüncelerinizi paylaşmak ve soru sormak için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

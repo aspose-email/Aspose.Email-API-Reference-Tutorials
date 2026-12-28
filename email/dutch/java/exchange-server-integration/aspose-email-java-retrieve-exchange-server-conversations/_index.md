@@ -135,16 +135,20 @@ Je hebt geleerd hoe je verbinding kunt maken met een Exchange Server met Aspose.
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor Java?**
-   - Een bibliotheek die het werken met e-mailservers in Java-toepassingen vereenvoudigt.
-2. **Hoe ga ik om met grote aantallen gesprekken?**
-   - Verwerk gegevens in beheersbare stukken om geheugenproblemen te voorkomen.
-3. **Kan ik deze functie gebruiken zonder aangeschafte licentie?**
-   - Begin met een gratis proefversie of tijdelijke licentie voor evaluatiedoeleinden.
-4. **Wat moet ik doen als mijn verbinding met de Exchange-server mislukt?**
-   - Controleer de netwerkinstellingen en controleer de serverreferenties.
-5. **Hoe integreer ik Aspose.Email met andere Java-frameworks?**
-   - Maak gebruik van de API binnen uw bestaande projecten en zorg zo voor compatibiliteit met uw bouwsysteem, zoals Maven.
+**Wat is Aspose.Email voor Java?**  
+Een bibliotheek die het werken met e-mailservers in Java-toepassingen vereenvoudigt.
+
+**Hoe ga ik om met grote aantallen gesprekken?**  
+Verwerk gegevens in beheersbare stukken om geheugenproblemen te voorkomen.
+
+**Kan ik deze functie gebruiken zonder aangeschafte licentie?**  
+Begin met een gratis proefversie of tijdelijke licentie voor evaluatiedoeleinden.
+
+**Wat moet ik doen als mijn verbinding met de Exchange-server mislukt?**  
+Controleer de netwerkinstellingen en controleer de serverreferenties.
+
+**Hoe integreer ik Aspose.Email met andere Java-frameworks?**  
+Maak gebruik van de API binnen uw bestaande projecten en zorg zo voor compatibiliteit met uw bouwsysteem, zoals Maven.
 
 ## Bronnen
 

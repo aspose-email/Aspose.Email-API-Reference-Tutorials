@@ -148,17 +148,20 @@ Ready to implement? Start experimenting with the code snippets provided and tail
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - A library designed to manage email operations in .NET applications, including manipulation of Outlook messages.
-   
-2. **How do I install Aspose.Email for .NET?**
-   - Use NuGet package managers or the .NET CLI as described in the setup section.
-3. **Can I use a free trial of Aspose.Email?**
-   - Yes, you can download a temporary license to evaluate its features.
-4. **What are some common issues when setting categories?**
-   - Incorrect file paths and mismatched category names are typical problems; ensure accuracy to avoid errors.
-5. **How can I optimize performance using Aspose.Email?**
-   - Focus on efficient memory usage, especially when processing large volumes of messages.
+**What is Aspose.Email for .NET?**  
+A library designed to manage email operations in .NET applications, including manipulation of Outlook messages.
+
+**How do I install Aspose.Email for .NET?**  
+Use NuGet package managers or the .NET CLI as described in the setup section.
+
+**Can I use a free trial of Aspose.Email?**  
+Yes, you can download a temporary license to evaluate its features.
+
+**What are some common issues when setting categories?**  
+Incorrect file paths and mismatched category names are typical problems; ensure accuracy to avoid errors.
+
+**How can I optimize performance using Aspose.Email?**  
+Focus on efficient memory usage, especially when processing large volumes of messages.
 
 ## Resources
 

@@ -119,16 +119,21 @@ E-posta iletilerinde TNEF eklerini korumak, Outlook e-postalarıyla uğraşan ge
 Aspose.Email for .NET tarafından sunulan ek özellikleri keşfedin ve işlevselliği daha da artırmak için bunları projelerinize entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **TNEF nedir?**
-   - TNEF, esas olarak Outlook e-postalarında ekleri kapsüllemek için kullanılan Transport Neutral Encapsulation Format'ın kısaltmasıdır.
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Daha önce açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
-3. **Aspose.Email'in ücretsiz deneme sürümünü kullanabilir miyim?**
-   - Evet, Aspose web sitesinden ücretsiz deneme sürümünü indirin ve deneyin.
-4. **PreserveTnefAttachments'ı true olarak ayarladıktan sonra ekler hala eksikse ne yapmalıyım?**
-   - Dizin yollarınızı iki kez kontrol edin ve tüm yapılandırmaların doğru şekilde uygulandığından emin olun.
-5. **TNEF eklerini saklamak için Aspose.Email kullanmaya alternatifler var mı?**
-   - Diğer kütüphaneler benzer işlevler sunarken Aspose.Email, sağlam destek ve dokümantasyonla kapsamlı bir çözüm sunar.
+
+**TNEF nedir?**  
+TNEF, esas olarak Outlook e-postalarında ekleri kapsüllemek için kullanılan Transport Neutral Encapsulation Format'ın kısaltmasıdır.
+
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Daha önce açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
+
+**Aspose.Email'in ücretsiz deneme sürümünü kullanabilir miyim?**  
+Evet, Aspose web sitesinden ücretsiz deneme sürümünü indirin ve deneyin.
+
+**PreserveTnefAttachments'ı true olarak ayarladıktan sonra ekler hala eksikse ne yapmalıyım?**  
+Dizin yollarınızı iki kez kontrol edin ve tüm yapılandırmaların doğru şekilde uygulandığından emin olun.
+
+**TNEF eklerini saklamak için Aspose.Email kullanmaya alternatifler var mı?**  
+Diğer kütüphaneler benzer işlevler sunarken Aspose.Email, sağlam destek ve dokümantasyonla kapsamlı bir çözüm sunar.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

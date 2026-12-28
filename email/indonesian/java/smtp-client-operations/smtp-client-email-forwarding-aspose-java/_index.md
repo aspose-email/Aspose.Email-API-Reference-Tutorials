@@ -142,16 +142,21 @@ Anda sekarang telah menguasai konfigurasi klien SMTP dan meneruskan email menggu
 Siap menerapkan solusi ini? Mulailah dengan menyiapkan lingkungan Anda dan selami berbagai kemungkinan dengan Aspose.Email!
 
 ## Bagian FAQ
-1. **Apa kegunaan SMTP dalam konfigurasi email?**
-   - SMTP (Simple Mail Transfer Protocol) digunakan untuk mengirim email lintas jaringan, memastikan pengiriman aman dari pengirim ke penerima.
-2. **Bagaimana cara memecahkan masalah autentikasi dengan Aspose.Email?**
-   - Periksa kembali keakuratan nama pengguna dan kata sandi Anda. Verifikasi apakah server memerlukan opsi keamanan atau port tertentu.
-3. **Bisakah Aspose.Email menangani lampiran dalam pesan yang diteruskan?**
-   - Ya, Aspose.Email mendukung pengelolaan lampiran email dengan lancar selama operasi penerusan.
-4. **Apa peran SecurityOptions.SSLExplicit dalam konfigurasi SMTP?**
-   - Ia menetapkan bahwa enkripsi SSL harus dimulai secara eksplisit oleh klien, memastikan komunikasi yang aman dengan server.
-5. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara untuk akses tambahan tanpa batasan evaluasi.
+
+**Apa kegunaan SMTP dalam konfigurasi email?**  
+SMTP (Simple Mail Transfer Protocol) digunakan untuk mengirim email lintas jaringan, memastikan pengiriman aman dari pengirim ke penerima.
+
+**Bagaimana cara memecahkan masalah autentikasi dengan Aspose.Email?**  
+Periksa kembali keakuratan nama pengguna dan kata sandi Anda. Verifikasi apakah server memerlukan opsi keamanan atau port tertentu.
+
+**Bisakah Aspose.Email menangani lampiran dalam pesan yang diteruskan?**  
+Ya, Aspose.Email mendukung pengelolaan lampiran email dengan lancar selama operasi penerusan.
+
+**Apa peran SecurityOptions.SSLExplicit dalam konfigurasi SMTP?**  
+Ia menetapkan bahwa enkripsi SSL harus dimulai secara eksplisit oleh klien, memastikan komunikasi yang aman dengan server.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara untuk akses tambahan tanpa batasan evaluasi.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose Email](https://reference.aspose.com/email/java/)

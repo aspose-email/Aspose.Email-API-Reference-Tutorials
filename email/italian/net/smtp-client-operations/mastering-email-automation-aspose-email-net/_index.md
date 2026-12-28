@@ -140,16 +140,21 @@ Ora hai acquisito le basi dell'implementazione di Aspose.Email per .NET. Seguend
 Pronti a portare la vostra applicazione al livello successivo? Provate a implementare queste soluzioni nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Quali piattaforme supporta Aspose.Email .NET?**
-   - Supporta tutti i principali framework .NET, inclusi .NET Core e .NET 5+.
-2. **Posso usare Aspose.Email per operazioni di posta elettronica su larga scala?**
-   - Sì, è progettato per gestire in modo efficiente l'elaborazione di grandi volumi di e-mail.
-3. **L'utilizzo di Aspose.Email ha un costo?**
-   - Sono disponibili versioni di prova gratuite; tuttavia, per usufruire di tutte le funzionalità è necessario acquistare una licenza.
-4. **Come posso risolvere i problemi di connessione SMTP?**
-   - Assicurati che i dettagli e le credenziali del server siano corretti. Controlla le impostazioni del firewall di rete.
-5. **Posso analizzare le email provenienti da più account contemporaneamente?**
-   - Sì, inizializzando separatamente `ImapClient` O `Pop3Client` istanze per ciascun account.
+
+**Quali piattaforme supporta Aspose.Email .NET?**  
+Supporta tutti i principali framework .NET, inclusi .NET Core e .NET 5+.
+
+**Posso usare Aspose.Email per operazioni di posta elettronica su larga scala?**  
+Sì, è progettato per gestire in modo efficiente l'elaborazione di grandi volumi di e-mail.
+
+**L'utilizzo di Aspose.Email ha un costo?**  
+Sono disponibili versioni di prova gratuite; tuttavia, per usufruire di tutte le funzionalità è necessario acquistare una licenza.
+
+**Come posso risolvere i problemi di connessione SMTP?**  
+Assicurati che i dettagli e le credenziali del server siano corretti. Controlla le impostazioni del firewall di rete.
+
+**Posso analizzare le email provenienti da più account contemporaneamente?**  
+Sì, inizializzando separatamente `ImapClient` O `Pop3Client` istanze per ciascun account.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

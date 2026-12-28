@@ -166,16 +166,20 @@ Para uma exploração mais aprofundada, considere experimentar critérios de con
 
 ## Seção de perguntas frequentes
 
-1. **Posso dividir arquivos PST por outros critérios além da data?**
-   - Sim, o Aspose.Email suporta várias opções de filtragem além de datas, como remetente e assunto.
-2. **Como lidar com intervalos de datas sobrepostos em minhas consultas?**
-   - Certifique-se de que seus intervalos de datas sejam mutuamente exclusivos, a menos que seja necessária sobreposição intencional para casos de uso específicos.
-3. **E se o caminho do diretório de saída estiver incorreto?**
-   - Verifique novamente a sintaxe do caminho e certifique-se de que ela existe ou crie-a antes de executar a operação de divisão.
-4. **Existe um limite para quantos arquivos PST podem ser gerados a partir de uma única divisão?**
-   - O número de arquivos resultantes depende dos seus critérios; no entanto, certifique-se de que os recursos do sistema sejam suficientes para lidar com múltiplas saídas.
-5. **Posso aplicar esse método a arquivos PST maiores que 2 GB?**
-   - Sim, o Aspose.Email lida com eficiência com arquivos PST grandes, mas considere dividi-los em segmentos menores se surgirem problemas de desempenho.
+**Posso dividir arquivos PST por outros critérios além da data?**  
+Sim, o Aspose.Email suporta várias opções de filtragem além de datas, como remetente e assunto.
+
+**Como lidar com intervalos de datas sobrepostos em minhas consultas?**  
+Certifique-se de que seus intervalos de datas sejam mutuamente exclusivos, a menos que seja necessária sobreposição intencional para casos de uso específicos.
+
+**E se o caminho do diretório de saída estiver incorreto?**  
+Verifique novamente a sintaxe do caminho e certifique-se de que ela existe ou crie-a antes de executar a operação de divisão.
+
+**Existe um limite para quantos arquivos PST podem ser gerados a partir de uma única divisão?**  
+O número de arquivos resultantes depende dos seus critérios; no entanto, certifique-se de que os recursos do sistema sejam suficientes para lidar com múltiplas saídas.
+
+**Posso aplicar esse método a arquivos PST maiores que 2 GB?**  
+Sim, o Aspose.Email lida com eficiência com arquivos PST grandes, mas considere dividi-los em segmentos menores se surgirem problemas de desempenho.
 
 ## Recursos
 

@@ -120,16 +120,21 @@ Aprendió a implementar una función que verifica la protección con contraseña
 Para mejorar aún más sus habilidades, explore más funciones que ofrece Aspose.Email e intégrelas en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo PST?**
-   - Un archivo de tabla de almacenamiento personal (PST) almacena todos los elementos dentro de Microsoft Outlook, incluidos correos electrónicos, contactos y eventos del calendario.
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes para agregar el paquete Aspose.Email a su proyecto.
-3. **¿Puedo utilizar esta función en una aplicación comercial?**
-   - Sí, puede utilizar las funciones de Aspose.Email en aplicaciones comerciales con la licencia adecuada.
-4. **¿Qué debo hacer si mi archivo PST no se abre?**
-   - Asegúrese de que la ruta del archivo sea correcta y verifique si hay problemas de permisos de lectura en su sistema.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visite el foro de Aspose para obtener soporte de la comunidad o comuníquese con su servicio de atención al cliente para obtener ayuda.
+
+**¿Qué es un archivo PST?**  
+Un archivo de tabla de almacenamiento personal (PST) almacena todos los elementos dentro de Microsoft Outlook, incluidos correos electrónicos, contactos y eventos del calendario.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes para agregar el paquete Aspose.Email a su proyecto.
+
+**¿Puedo utilizar esta función en una aplicación comercial?**  
+Sí, puede utilizar las funciones de Aspose.Email en aplicaciones comerciales con la licencia adecuada.
+
+**¿Qué debo hacer si mi archivo PST no se abre?**  
+Asegúrese de que la ruta del archivo sea correcta y verifique si hay problemas de permisos de lectura en su sistema.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visite el foro de Aspose para obtener soporte de la comunidad o comuníquese con su servicio de atención al cliente para obtener ayuda.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)

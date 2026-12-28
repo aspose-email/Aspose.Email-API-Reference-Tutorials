@@ -142,20 +142,20 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **EWS là gì và tại sao nên sử dụng nó với Aspose.Email cho .NET?**
-   - EWS (Dịch vụ web trao đổi) cho phép truy cập theo chương trình vào máy chủ Exchange, rất lý tưởng cho các tác vụ tự động hóa.
+**EWS là gì và tại sao nên sử dụng nó với Aspose.Email cho .NET?**  
+EWS (Dịch vụ web trao đổi) cho phép truy cập theo chương trình vào máy chủ Exchange, rất lý tưởng cho các tác vụ tự động hóa.
 
-2. **Tôi có thể kết nối tới máy chủ Exchange tại chỗ bằng phương pháp này không?**
-   - Có, miễn là máy chủ của bạn hỗ trợ EWS và bạn có URL và thông tin đăng nhập chính xác.
+**Tôi có thể kết nối tới máy chủ Exchange tại chỗ bằng phương pháp này không?**  
+Có, miễn là máy chủ của bạn hỗ trợ EWS và bạn có URL và thông tin đăng nhập chính xác.
 
-3. **Tôi phải xử lý lỗi xác thực khi kết nối với Exchange như thế nào?**
-   - Đảm bảo tên người dùng, mật khẩu và tên miền của bạn là chính xác. Ngoài ra, hãy xác minh rằng chính sách mạng cho phép truy cập vào máy chủ.
+**Tôi phải xử lý lỗi xác thực khi kết nối với Exchange như thế nào?**  
+Đảm bảo tên người dùng, mật khẩu và tên miền của bạn là chính xác. Ngoài ra, hãy xác minh rằng chính sách mạng cho phép truy cập vào máy chủ.
 
-4. **Có thể lọc email theo các tiêu chí cụ thể khi liệt kê tin nhắn không?**
-   - Có, Aspose.Email cung cấp các phương pháp áp dụng bộ lọc dựa trên ngày, người gửi hoặc các thuộc tính khác.
+**Có thể lọc email theo các tiêu chí cụ thể khi liệt kê tin nhắn không?**  
+Có, Aspose.Email cung cấp các phương pháp áp dụng bộ lọc dựa trên ngày, người gửi hoặc các thuộc tính khác.
 
-5. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc triển khai phân trang và tối ưu hóa các cuộc gọi mạng để quản lý hiệu suất một cách hiệu quả.
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Hãy cân nhắc việc triển khai phân trang và tối ưu hóa các cuộc gọi mạng để quản lý hiệu suất một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

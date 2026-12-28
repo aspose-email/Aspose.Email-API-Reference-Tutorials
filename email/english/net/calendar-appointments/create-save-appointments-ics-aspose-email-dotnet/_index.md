@@ -145,16 +145,20 @@ Ready to dive deeper? Implement this solution in your project today!
 
 ## FAQ Section
 
-1. **How do I handle time zones when creating appointments?**
-   Set the `TimeZone` property using `TimeZoneInfo`.
-2. **Can I add multiple attendees at once?**
-   Yes, use a loop or collection to add multiple `MailAddress` objects.
-3. **What if my file path is incorrect while saving an ICS file?**
-   Ensure your application has necessary permissions and verify the directory exists before saving.
-4. **How do I ensure compatibility with different calendar apps?**
-   Follow ICS standards closely, testing on multiple platforms where possible.
-5. **Can Aspose.Email handle recurring appointments?**
-   Yes, explore `RecurrencePattern` for setting up repeating events.
+**How do I handle time zones when creating appointments?**  
+Set the `TimeZone` property using `TimeZoneInfo`.
+
+**Can I add multiple attendees at once?**  
+Yes, use a loop or collection to add multiple `MailAddress` objects.
+
+**What if my file path is incorrect while saving an ICS file?**  
+Ensure your application has necessary permissions and verify the directory exists before saving.
+
+**How do I ensure compatibility with different calendar apps?**  
+Follow ICS standards closely, testing on multiple platforms where possible.
+
+**Can Aspose.Email handle recurring appointments?**  
+Yes, explore `RecurrencePattern` for setting up repeating events.
 
 ## Resources
 - **Documentation:** [Aspose Email .NET Documentation](https://reference.aspose.com/email/net/)

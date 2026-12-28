@@ -117,20 +117,20 @@ Készen áll a mélyebb elmélyülésre? Implementálja ezt a megoldást a proje
 
 ## GYIK szekció
 
-1. **Hogyan kezeli hatékonyan az Aspose.Email a nagyméretű e-mail fájlokat?**
-   - Az Aspose.Email nagy adathalmazok kezelésére szolgál optimalizált erőforrás-felhasználással, minimális memóriaigényt biztosítva.
+**Hogyan kezeli hatékonyan az Aspose.Email a nagyméretű e-mail fájlokat?**  
+Az Aspose.Email nagy adathalmazok kezelésére szolgál optimalizált erőforrás-felhasználással, minimális memóriaigényt biztosítva.
 
-2. **Használhatom az Aspose.Emailt e-mailek kötegelt feldolgozására?**
-   - Igen, támogatja a kötegelt műveleteket, amelyek szükség szerint ütemezhetők vagy indíthatók.
+**Használhatom az Aspose.Emailt e-mailek kötegelt feldolgozására?**  
+Igen, támogatja a kötegelt műveleteket, amelyek szükség szerint ütemezhetők vagy indíthatók.
 
-3. **Az MSG és az EML mellett más e-mail formátumokat is támogatnak?**
-   - Abszolút! Az Aspose.Email számos formátumot támogat, beleértve a PST-t, az OST-t és egyebeket.
+**Az MSG és az EML mellett más e-mail formátumokat is támogatnak?**  
+Abszolút! Az Aspose.Email számos formátumot támogat, beleértve a PST-t, az OST-t és egyebeket.
 
-4. **Mi a teendő, ha problémákba ütközöm a beágyazott üzenetek megőrzésével?**
-   - Győződjön meg róla, hogy a legújabb verziót használja, és ellenőrizze a [támogatási fórum](https://forum.aspose.com/c/email/10) útmutatásért.
+**Mi a teendő, ha problémákba ütközöm a beágyazott üzenetek megőrzésével?**  
+Győződjön meg róla, hogy a legújabb verziót használja, és ellenőrizze a [támogatási fórum](https://forum.aspose.com/c/email/10) útmutatásért.
 
-5. **Integrálható-e az Aspose.Email más .NET könyvtárakkal vagy keretrendszerekkel?**
-   - Igen, nagymértékben kompatibilis a népszerű .NET könyvtárakkal, és integrálható szélesebb rendszerarchitektúrákba.
+**Integrálható-e az Aspose.Email más .NET könyvtárakkal vagy keretrendszerekkel?**  
+Igen, nagymértékben kompatibilis a népszerű .NET könyvtárakkal, és integrálható szélesebb rendszerarchitektúrákba.
 
 ## Erőforrás
 

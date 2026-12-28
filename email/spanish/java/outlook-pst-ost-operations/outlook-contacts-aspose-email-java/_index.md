@@ -152,11 +152,15 @@ Ya ha aprendido a crear y administrar contactos de Outlook con Aspose.Email para
 ¿Listo para empezar? ¡Prueba a implementar estas soluciones en tus proyectos y descubre cómo pueden optimizar tus procesos de gestión de contactos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Email para Java usando Maven?**
-   - Agregue el fragmento de dependencia proporcionado anteriormente en su `pom.xml` archivo y ejecutar una actualización de Maven.
-2. **¿Puedo crear contactos VCard 4.0 con esta biblioteca?**
-   - Sí, ajusta el `VCardSaveOptions.setVersion()` método a utilizar `VCardVersion.V40`.
-3. **¿Qué pasa si mi licencia no es reconocida?**
-   - Asegúrese de que la ruta del archivo de licencia sea correcta y que se haya aplicado antes de crear cualquier objeto.
-4. **¿Cómo manejo las excepciones al guardar contactos?**
-   - Envuelva su operación de guardado en un bloque try-catch para administrar `IOException` u otras excepciones relacionadas.
+
+**¿Cómo instalo Aspose.Email para Java usando Maven?**  
+Agregue el fragmento de dependencia proporcionado anteriormente en su `pom.xml` archivo y ejecutar una actualización de Maven.
+
+**¿Puedo crear contactos VCard 4.0 con esta biblioteca?**  
+Sí, ajusta el `VCardSaveOptions.setVersion()` método a utilizar `VCardVersion.V40`.
+
+**¿Qué pasa si mi licencia no es reconocida?**  
+Asegúrese de que la ruta del archivo de licencia sea correcta y que se haya aplicado antes de crear cualquier objeto.
+
+**¿Cómo manejo las excepciones al guardar contactos?**  
+Envuelva su operación de guardado en un bloque try-catch para administrar `IOException` u otras excepciones relacionadas.

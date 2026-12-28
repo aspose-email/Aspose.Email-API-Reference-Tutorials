@@ -164,16 +164,21 @@ Trong hướng dẫn này, bạn đã học cách chuyển tin nhắn giữa cá
 Chúng tôi khuyến khích bạn triển khai giải pháp này vào các dự án của mình và khám phá thêm nhiều khả năng với Aspose.Email for Java!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển tin nhắn giữa các tệp PST trên các máy khác nhau không?**
-   - Có, miễn là các tệp PST có thể truy cập được từ môi trường ứng dụng của bạn.
-2. **Tôi phải làm gì nếu tin nhắn không chuyển được?**
-   - Kiểm tra lỗi trong mã của bạn và đảm bảo tin nhắn nguồn không bị hỏng.
-3. **Làm thế nào tôi có thể xử lý các tập tin PST lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và theo dõi chặt chẽ việc sử dụng bộ nhớ để tránh cạn kiệt tài nguyên.
-4. **Có thể lọc tin nhắn trước khi chuyển chúng không?**
-   - Có, triển khai logic tùy chỉnh để lọc tin nhắn dựa trên các tiêu chí như ngày tháng hoặc người gửi.
-5. **Tôi có thể sử dụng Aspose.Email cho Java trong ứng dụng thương mại không?**
-   - Hoàn toàn có thể, nhưng hãy đảm bảo lấy được giấy phép phù hợp từ Aspose.
+
+**Tôi có thể chuyển tin nhắn giữa các tệp PST trên các máy khác nhau không?**  
+Có, miễn là các tệp PST có thể truy cập được từ môi trường ứng dụng của bạn.
+
+**Tôi phải làm gì nếu tin nhắn không chuyển được?**  
+Kiểm tra lỗi trong mã của bạn và đảm bảo tin nhắn nguồn không bị hỏng.
+
+**Làm thế nào tôi có thể xử lý các tập tin PST lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và theo dõi chặt chẽ việc sử dụng bộ nhớ để tránh cạn kiệt tài nguyên.
+
+**Có thể lọc tin nhắn trước khi chuyển chúng không?**  
+Có, triển khai logic tùy chỉnh để lọc tin nhắn dựa trên các tiêu chí như ngày tháng hoặc người gửi.
+
+**Tôi có thể sử dụng Aspose.Email cho Java trong ứng dụng thương mại không?**  
+Hoàn toàn có thể, nhưng hãy đảm bảo lấy được giấy phép phù hợp từ Aspose.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

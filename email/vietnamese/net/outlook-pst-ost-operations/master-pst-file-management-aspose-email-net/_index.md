@@ -141,20 +141,20 @@ Bây giờ, bạn đã hiểu rõ cách quản lý tệp PST bằng Aspose.Email
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp PST là gì?**
-   - Tệp Bảng lưu trữ cá nhân (PST) lưu trữ email, danh bạ và sự kiện lịch cho Microsoft Outlook.
+**Tệp PST là gì?**  
+Tệp Bảng lưu trữ cá nhân (PST) lưu trữ email, danh bạ và sự kiện lịch cho Microsoft Outlook.
 
-2. **Aspose.Email có thể xử lý các tệp PST lớn không?**
-   - Có, nó quản lý hiệu quả các tệp lớn với khả năng sử dụng bộ nhớ được tối ưu hóa.
+**Aspose.Email có thể xử lý các tệp PST lớn không?**  
+Có, nó quản lý hiệu quả các tệp lớn với khả năng sử dụng bộ nhớ được tối ưu hóa.
 
-3. **Có hỗ trợ các định dạng email khác không?**
-   - Chắc chắn rồi! Aspose.Email hỗ trợ nhiều định dạng khác nhau như EML, MSG, v.v.
+**Có hỗ trợ các định dạng email khác không?**  
+Chắc chắn rồi! Aspose.Email hỗ trợ nhiều định dạng khác nhau như EML, MSG, v.v.
 
-4. **Làm thế nào để khắc phục sự cố trong quá trình tải PST?**
-   - Đảm bảo đường dẫn tệp chính xác và hệ thống của bạn có đủ quyền để truy cập tệp.
+**Làm thế nào để khắc phục sự cố trong quá trình tải PST?**  
+Đảm bảo đường dẫn tệp chính xác và hệ thống của bạn có đủ quyền để truy cập tệp.
 
-5. **Có thể hoàn tác các bản cập nhật không?**
-   - Mặc dù các bản cập nhật thường mang tính vĩnh viễn, việc sao lưu trước khi thực hiện thay đổi có thể giúp khôi phục lại nếu cần.
+**Có thể hoàn tác các bản cập nhật không?**  
+Mặc dù các bản cập nhật thường mang tính vĩnh viễn, việc sao lưu trước khi thực hiện thay đổi có thể giúp khôi phục lại nếu cần.
 
 ## Tài nguyên
 

@@ -148,16 +148,21 @@ private static void SetupSecurityOptions(SmtpClient client)
 ## 常见问题解答部分
 
 以下是有关使用 Aspose.Email for .NET 的一些常见问题和解答：
-1. **如何处理 SMTP 操作期间的异常？**
-   - 使用 try-catch 块 `SmtpClient` 优雅地管理与网络相关的错误的方法。
-2. **如果我的 SMTP 服务器使用不同的端口怎么办？**
-   - 调整 `Port` 您的财产 `SmtpClient` 进行相应的配置。
-3. **我可以转发带有附件的电子邮件吗？**
-   - 是的，加载带有附件的电子邮件并使用与上面相同的转发方法。
-4. **如何保护我的 SMTP 凭证？**
-   - 避免将它们直接硬编码到源代码中；考虑使用环境变量或安全的保险库服务。
-5. **有哪些安全选项可以替代 SSLExplicit？**
-   - 其他选项包括 `Auto`， `SSLImplicit`， 和 `None`，取决于服务器的功能和要求。
+
+**如何处理 SMTP 操作期间的异常？**  
+使用 try-catch 块 `SmtpClient` 优雅地管理与网络相关的错误的方法。
+
+**如果我的 SMTP 服务器使用不同的端口怎么办？**  
+调整 `Port` 您的财产 `SmtpClient` 进行相应的配置。
+
+**我可以转发带有附件的电子邮件吗？**  
+是的，加载带有附件的电子邮件并使用与上面相同的转发方法。
+
+**如何保护我的 SMTP 凭证？**  
+避免将它们直接硬编码到源代码中；考虑使用环境变量或安全的保险库服务。
+
+**有哪些安全选项可以替代 SSLExplicit？**  
+其他选项包括 `Auto`， `SSLImplicit`， 和 `None`，取决于服务器的功能和要求。
 
 ## 资源
 - **文档**： [Aspose.Email .NET 参考](https://reference.aspose.com/email/net/)

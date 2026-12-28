@@ -156,20 +156,20 @@ estas alturas, deberías saber crear nuevos archivos PST y agregar subcarpetas c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PST grandes de manera eficiente usando Aspose.Email para .NET?**
-   - Considere dividir las tareas en partes más pequeñas y manejables y utilizar técnicas de procesamiento por lotes.
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente usando Aspose.Email para .NET?**  
+Considere dividir las tareas en partes más pequeñas y manejables y utilizar técnicas de procesamiento por lotes.
 
-2. **¿Puedo crear subcarpetas anidadas dentro de un archivo PST?**
-   - Sí, puedes agregar subcarpetas de forma recursiva para organizar mejor tus correos electrónicos.
+**¿Puedo crear subcarpetas anidadas dentro de un archivo PST?**  
+Sí, puedes agregar subcarpetas de forma recursiva para organizar mejor tus correos electrónicos.
 
-3. **¿Cuáles son las limitaciones de la creación de archivos PST con Aspose.Email para .NET?**
-   - Si bien es potente, garantiza el cumplimiento de las especificaciones de formato de Outlook al utilizar formatos Unicode o ANSI.
+**¿Cuáles son las limitaciones de la creación de archivos PST con Aspose.Email para .NET?**  
+Si bien es potente, garantiza el cumplimiento de las especificaciones de formato de Outlook al utilizar formatos Unicode o ANSI.
 
-4. **¿Cómo resuelvo problemas de ruta de archivo durante la creación de PST?**
-   - Verifique nuevamente los permisos y rutas del directorio para garantizar la accesibilidad por parte de su aplicación.
+**¿Cómo resuelvo problemas de ruta de archivo durante la creación de PST?**  
+Verifique nuevamente los permisos y rutas del directorio para garantizar la accesibilidad por parte de su aplicación.
 
-5. **¿Se puede utilizar Aspose.Email en un entorno multiproceso para procesar varios archivos PST simultáneamente?**
-   - Sí, pero gestione la seguridad de los subprocesos con cuidado para evitar conflictos al acceder a recursos compartidos.
+**¿Se puede utilizar Aspose.Email en un entorno multiproceso para procesar varios archivos PST simultáneamente?**  
+Sí, pero gestione la seguridad de los subprocesos con cuidado para evitar conflictos al acceder a recursos compartidos.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

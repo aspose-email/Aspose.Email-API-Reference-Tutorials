@@ -129,20 +129,20 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie zusätzliche Funktionen 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine umfassende Bibliothek, die für die Arbeit mit E-Mails in .NET-Anwendungen entwickelt wurde.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine umfassende Bibliothek, die für die Arbeit mit E-Mails in .NET-Anwendungen entwickelt wurde.
 
-2. **Kann ich Verteilerlisten programmgesteuert erstellen?**
-   - Ja, verwenden Sie die oben beschriebenen Schritte.
+**Kann ich Verteilerlisten programmgesteuert erstellen?**  
+Ja, verwenden Sie die oben beschriebenen Schritte.
 
-3. **Wie gehe ich mit großen E-Mail-Listen um?**
-   - Implementieren Sie Stapelverarbeitung und effiziente Speicherverwaltungstechniken.
+**Wie gehe ich mit großen E-Mail-Listen um?**  
+Implementieren Sie Stapelverarbeitung und effiziente Speicherverwaltungstechniken.
 
-4. **Wo finde ich weitere Ressourcen zu Aspose.Email für .NET?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/email/net/).
+**Wo finde ich weitere Ressourcen zu Aspose.Email für .NET?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/email/net/).
 
-5. **Was soll ich tun, wenn meine Lizenz abläuft?**
-   - Erwägen Sie den Kauf einer neuen Lizenz oder die Verlängerung Ihrer bestehenden Lizenz über die [Aspose-Site](https://purchase.aspose.com/buy).
+**Was soll ich tun, wenn meine Lizenz abläuft?**  
+Erwägen Sie den Kauf einer neuen Lizenz oder die Verlängerung Ihrer bestehenden Lizenz über die [Aspose-Site](https://purchase.aspose.com/buy).
 
 ## Ressourcen
 - **Dokumentation**: [Erfahren Sie mehr über Aspose.Email für .NET](https://reference.aspose.com/email/net/)

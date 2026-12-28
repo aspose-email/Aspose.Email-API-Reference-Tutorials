@@ -124,20 +124,21 @@ Vous maîtrisez désormais la configuration d'un `ImapClient` et renommer des do
 Dans les prochaines étapes, envisagez d’explorer des fonctionnalités plus avancées de la bibliothèque Aspose.Email ou d’intégrer ces fonctionnalités dans des applications plus volumineuses.
 
 ## Section FAQ
-**Q1 : Qu'est-ce qu'Aspose.Email pour .NET ?**
-- **UN**:Il s'agit d'une bibliothèque complète qui simplifie le travail avec les protocoles de messagerie dans les environnements .NET.
 
-**Q2 : Comment gérer les exceptions lors du changement de nom des dossiers ?**
-- **UN**: Utilisez des blocs try-catch pour capturer et résoudre tous les problèmes lors des opérations de dossier avec élégance.
+**Q1: Qu'est-ce qu'Aspose.Email pour .NET ?**  
+**UN**:Il s'agit d'une bibliothèque complète qui simplifie le travail avec les protocoles de messagerie dans les environnements .NET.
 
-**Q3 : Aspose.Email pour .NET peut-il fonctionner avec d’autres fournisseurs de messagerie en plus de Gmail ?**
-- **UN**:Oui, il prend en charge divers serveurs IMAP ; assurez-vous simplement de fournir les détails corrects du serveur.
+**Q2: Comment gérer les exceptions lors du changement de nom des dossiers ?**  
+**UN**: Utilisez des blocs try-catch pour capturer et résoudre tous les problèmes lors des opérations de dossier avec élégance.
 
-**Q4 : Que se passe-t-il si je rencontre une erreur « Dossier introuvable » lors du changement de nom ?**
-- **UN**: Vérifiez que le nom du dossier est correctement orthographié et existe dans votre boîte aux lettres avant de tenter de le renommer.
+**Q3: Aspose.Email pour .NET peut-il fonctionner avec d’autres fournisseurs de messagerie en plus de Gmail ?**  
+**UN**:Oui, il prend en charge divers serveurs IMAP ; assurez-vous simplement de fournir les détails corrects du serveur.
 
-**Q5 : Existe-t-il un moyen de tester ces fonctionnalités sans utiliser mes identifiants de messagerie réels ?**
-- **UN**:Envisagez de configurer un compte de test dédié sur votre serveur IMAP ou d'utiliser des services fictifs à des fins de développement.
+**Q4: Que se passe-t-il si je rencontre une erreur « Dossier introuvable » lors du changement de nom ?**  
+**UN**: Vérifiez que le nom du dossier est correctement orthographié et existe dans votre boîte aux lettres avant de tenter de le renommer.
+
+**Q5: Existe-t-il un moyen de tester ces fonctionnalités sans utiliser mes identifiants de messagerie réels ?**  
+**UN**:Envisagez de configurer un compte de test dédié sur votre serveur IMAP ou d'utiliser des services fictifs à des fins de développement.
 
 ## Ressources
 Pour plus de lectures et de ressources, consultez les liens suivants :

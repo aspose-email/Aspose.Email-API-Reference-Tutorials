@@ -144,16 +144,21 @@ Entdecken Sie weitere Funktionen von Aspose.Email, um Ihre E-Mail-Verarbeitungsf
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Anhängen mit Aspose.Email um?**
-   - Erwägen Sie die Verwendung von Streaming-APIs und das Komprimieren von Dateien vor dem Anhängen.
-2. **Kann Aspose.Email verschiedene Dateiformate verarbeiten?**
-   - Ja, es unterstützt eine große Bandbreite an MIME-Typen für verschiedene Dateiformate.
-3. **Was sind häufige SMTP-Fehler bei Aspose.Email?**
-   - Zu den häufigsten Problemen zählen Authentifizierungsfehler und falsche Serverkonfigurationen.
-4. **Gibt es eine Begrenzung für die Anzahl der Anhänge, die ich hinzufügen kann?**
-   - Das Limit hängt von Ihrem E-Mail-Anbieter ab, es ist jedoch im Allgemeinen ratsam, es unter 20 zu halten.
-5. **Wie behebe ich Fehler bei Anhängen?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, prüfen Sie, ob ausreichende Berechtigungen vorhanden sind, und überprüfen Sie die SMTP-Einstellungen.
+
+**Wie gehe ich mit großen Anhängen mit Aspose.Email um?**  
+Erwägen Sie die Verwendung von Streaming-APIs und das Komprimieren von Dateien vor dem Anhängen.
+
+**Kann Aspose.Email verschiedene Dateiformate verarbeiten?**  
+Ja, es unterstützt eine große Bandbreite an MIME-Typen für verschiedene Dateiformate.
+
+**Was sind häufige SMTP-Fehler bei Aspose.Email?**  
+Zu den häufigsten Problemen zählen Authentifizierungsfehler und falsche Serverkonfigurationen.
+
+**Gibt es eine Begrenzung für die Anzahl der Anhänge, die ich hinzufügen kann?**  
+Das Limit hängt von Ihrem E-Mail-Anbieter ab, es ist jedoch im Allgemeinen ratsam, es unter 20 zu halten.
+
+**Wie behebe ich Fehler bei Anhängen?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, prüfen Sie, ob ausreichende Berechtigungen vorhanden sind, und überprüfen Sie die SMTP-Einstellungen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

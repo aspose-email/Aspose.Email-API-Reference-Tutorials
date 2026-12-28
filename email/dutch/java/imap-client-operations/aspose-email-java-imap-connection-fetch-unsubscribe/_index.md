@@ -138,16 +138,21 @@ We hebben besproken hoe je verbinding kunt maken met een IMAP-server met Aspose.
 Zet de volgende stap door deze oplossing toe te passen in een praktijkscenario of verken de geavanceerdere functies van Aspose.Email voor Java!
 
 ## FAQ-sectie
-1. **Hoe maak ik verbinding met een IMAP-server via Aspose.Email?**
-   - Stel uw `ImapClient` met host, poort, gebruikersnaam en wachtwoord.
-2. **Welke beveiligingsopties zijn beschikbaar in Aspose.Email?**
-   - Gebruik TLS-encryptieprotocollen en impliciete SSL-beveiliging voor beveiligde verbindingen.
-3. **Kan ik met deze configuratie e-mails uit meerdere mappen ophalen?**
-   - Ja, gebruik methoden zoals `selectFolder` om tussen mappen te schakelen voordat berichten worden opgehaald.
-4. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Haal gegevens in batches op en beheer het geheugengebruik door bronnen na verwerking te verwijderen.
-5. **Waar kan ik meer informatie vinden over Aspose.Email voor Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en voorbeelden.
+
+**Hoe maak ik verbinding met een IMAP-server via Aspose.Email?**  
+Stel uw `ImapClient` met host, poort, gebruikersnaam en wachtwoord.
+
+**Welke beveiligingsopties zijn beschikbaar in Aspose.Email?**  
+Gebruik TLS-encryptieprotocollen en impliciete SSL-beveiliging voor beveiligde verbindingen.
+
+**Kan ik met deze configuratie e-mails uit meerdere mappen ophalen?**  
+Ja, gebruik methoden zoals `selectFolder` om tussen mappen te schakelen voordat berichten worden opgehaald.
+
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Haal gegevens in batches op en beheer het geheugengebruik door bronnen na verwerking te verwijderen.
+
+**Waar kan ik meer informatie vinden over Aspose.Email voor Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose E-maildocumentatie](https://reference.aspose.com/email/java/)

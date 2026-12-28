@@ -153,20 +153,20 @@ Bu kılavuzu takip ederek artık Aspose.Email for .NET kullanarak PST dosyaları
 
 ## SSS Bölümü
 
-1. **PST dosyası nedir?**
-   - PST dosyası, Microsoft Outlook'un Kişisel Depolama Tablosu'dur ve mesajların, takvim etkinliklerinin ve diğer öğelerin kopyalarını depolamak için kullanılır.
+**PST dosyası nedir?**  
+PST dosyası, Microsoft Outlook'un Kişisel Depolama Tablosu'dur ve mesajların, takvim etkinliklerinin ve diğer öğelerin kopyalarını depolamak için kullanılır.
 
-2. **Aspose.Email ile büyük PST dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için toplu işleme ve verimli veri yapılarını kullanmayı düşünün.
+**Aspose.Email ile büyük PST dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için toplu işleme ve verimli veri yapılarını kullanmayı düşünün.
 
-3. **PST dosyasındaki e-postalara ek ekleyebilir miyim?**
-   - Evet, kullanabilirsiniz `MapiMessage` Mesaj eklerken ekleri dahil etme yöntemleri.
+**PST dosyasındaki e-postalara ek ekleyebilir miyim?**  
+Evet, kullanabilirsiniz `MapiMessage` Mesaj eklerken ekleri dahil etme yöntemleri.
 
-4. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   - Sınırlı ücretsiz deneme sürümünü kullanarak test etmeye devam edin ve kesintisiz erişim için genişletilmiş lisans satın almayı düşünün.
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Sınırlı ücretsiz deneme sürümünü kullanarak test etmeye devam edin ve kesintisiz erişim için genişletilmiş lisans satın almayı düşünün.
 
-5. **Verilerimi bir PST dosyasından diğerine nasıl aktarabilirim?**
-   - Hem kaynak hem de hedef PST dosyalarını yükleyin, ardından öğeleri Aspose.Email'in API yöntemlerini kullanarak aktarın.
+**Verilerimi bir PST dosyasından diğerine nasıl aktarabilirim?**  
+Hem kaynak hem de hedef PST dosyalarını yükleyin, ardından öğeleri Aspose.Email'in API yöntemlerini kullanarak aktarın.
 
 ## Kaynaklar
 

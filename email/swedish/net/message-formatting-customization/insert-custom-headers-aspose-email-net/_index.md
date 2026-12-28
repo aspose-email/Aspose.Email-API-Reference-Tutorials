@@ -146,20 +146,20 @@ Redo att implementera den här lösningen? Testa den idag!
 
 ## FAQ-sektion
 
-1. **Vad är en anpassad e-postrubrik?**
-   - En anpassad e-postrubrik är ytterligare metadata som infogas i ett e-postmeddelande. Metadata syns inte i brödtexten men kan användas för olika ändamål, som spårning eller efterlevnad.
+**Vad är en anpassad e-postrubrik?**  
+En anpassad e-postrubrik är ytterligare metadata som infogas i ett e-postmeddelande. Metadata syns inte i brödtexten men kan användas för olika ändamål, som spårning eller efterlevnad.
 
-2. **Hur säkerställer jag kompatibilitet med olika e-postklienter?**
-   - Använd standardrubriker där det är möjligt och testa med populära e-postklienter för att säkerställa konsekvent beteende.
+**Hur säkerställer jag kompatibilitet med olika e-postklienter?**  
+Använd standardrubriker där det är möjligt och testa med populära e-postklienter för att säkerställa konsekvent beteende.
 
-3. **Kan anpassade rubriker påverka e-postleveransen?**
-   - Generellt sett nej, men undvik att använda icke-standardiserade rubriker i överdrivet hög grad, eftersom vissa spamfilter kan flagga dem.
+**Kan anpassade rubriker påverka e-postleveransen?**  
+Generellt sett nej, men undvik att använda icke-standardiserade rubriker i överdrivet hög grad, eftersom vissa spamfilter kan flagga dem.
 
-4. **Hur hanterar jag fel i Aspose.Email-åtgärder?**
-   - Implementera try-catch-block runt din kod och logga eventuella undantag för felsökning.
+**Hur hanterar jag fel i Aspose.Email-åtgärder?**  
+Implementera try-catch-block runt din kod och logga eventuella undantag för felsökning.
 
-5. **Kan jag ändra befintliga rubriker istället för att lägga till nya?**
-   - Ja, använd `Headers["header-name"] = "new-value"` syntax för att uppdatera befintliga rubriker.
+**Kan jag ändra befintliga rubriker istället för att lägga till nya?**  
+Ja, använd `Headers["header-name"] = "new-value"` syntax för att uppdatera befintliga rubriker.
 
 ## Resurser
 

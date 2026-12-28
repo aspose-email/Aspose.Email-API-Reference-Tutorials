@@ -144,16 +144,21 @@ Poznaj inne funkcje Aspose.Email, aby jeszcze bardziej zwiększyć możliwości 
 **Wezwanie do działania:** Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże załączniki w Aspose.Email?**
-   - Przed dołączeniem plików należy rozważyć użycie interfejsów API do przesyłania strumieniowego i ich skompresowanie.
-2. **Czy Aspose.Email obsługuje różne formaty plików?**
-   - Tak, obsługuje szeroką gamę typów MIME dla różnych formatów plików.
-3. **Jakie są najczęstsze błędy SMTP w Aspose.Email?**
-   - Do typowych problemów zaliczają się błędy uwierzytelniania i nieprawidłowa konfiguracja serwera.
-4. **Czy liczba załączników, które mogę dodać, jest ograniczona?**
-   - Limit ten zależy od dostawcy poczty e-mail, ale generalnie zaleca się, aby nie przekraczał 20.
-5. **Jak rozwiązywać problemy z załącznikami?**
-   - Sprawdź, czy ścieżki plików są poprawne, sprawdź, czy uprawnienia są wystarczające i zweryfikuj ustawienia SMTP.
+
+**Jak obsługiwać duże załączniki w Aspose.Email?**  
+Przed dołączeniem plików należy rozważyć użycie interfejsów API do przesyłania strumieniowego i ich skompresowanie.
+
+**Czy Aspose.Email obsługuje różne formaty plików?**  
+Tak, obsługuje szeroką gamę typów MIME dla różnych formatów plików.
+
+**Jakie są najczęstsze błędy SMTP w Aspose.Email?**  
+Do typowych problemów zaliczają się błędy uwierzytelniania i nieprawidłowa konfiguracja serwera.
+
+**Czy liczba załączników, które mogę dodać, jest ograniczona?**  
+Limit ten zależy od dostawcy poczty e-mail, ale generalnie zaleca się, aby nie przekraczał 20.
+
+**Jak rozwiązywać problemy z załącznikami?**  
+Sprawdź, czy ścieżki plików są poprawne, sprawdź, czy uprawnienia są wystarczające i zweryfikuj ustawienia SMTP.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

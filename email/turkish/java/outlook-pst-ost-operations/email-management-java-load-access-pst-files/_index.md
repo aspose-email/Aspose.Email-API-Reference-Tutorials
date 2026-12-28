@@ -136,9 +136,12 @@ Bu eğitimde, Aspose.Email for Java kullanarak Outlook PST dosyalarını nasıl 
 **Sonraki Adımlar**:Bu çözümü kendi projelerinize uygulayın veya Aspose.Email for Java tarafından sunulan gelişmiş işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **PST dosyası nedir?**
-   - PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-postaları, ekleri ve diğer öğeleri yerel olarak bilgisayarınızda depolamak için kullanılan bir veri biçimidir.
-2. **Aspose.Email for Java kullanarak birden fazla PST dosyasını aynı anda işleyebilir miyim?**
-   - Evet, ayrı PST dosyaları oluşturarak birden fazla PST dosyasını yönetin `PersonalStorage` Her dosya için örnekler ve bunların bağımsız olarak işlenmesi.
-3. **Bellek tükenmeden büyük PST dosyalarını nasıl işleyebilirim?**
-   - Her şeyi aynı anda belleğe yüklemek yerine, tembel yükleme stratejileri uygulayın ve kodunuzu verileri daha küçük parçalar halinde işleyecek şekilde optimize edin.
+
+**PST dosyası nedir?**  
+PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-postaları, ekleri ve diğer öğeleri yerel olarak bilgisayarınızda depolamak için kullanılan bir veri biçimidir.
+
+**Aspose.Email for Java kullanarak birden fazla PST dosyasını aynı anda işleyebilir miyim?**  
+Evet, ayrı PST dosyaları oluşturarak birden fazla PST dosyasını yönetin `PersonalStorage` Her dosya için örnekler ve bunların bağımsız olarak işlenmesi.
+
+**Bellek tükenmeden büyük PST dosyalarını nasıl işleyebilirim?**  
+Her şeyi aynı anda belleğe yüklemek yerine, tembel yükleme stratejileri uygulayın ve kodunuzu verileri daha küçük parçalar halinde işleyecek şekilde optimize edin.

@@ -143,17 +143,20 @@ Készen áll a megvalósításra? Kísérletezz a megadott kódrészletekkel, é
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy könyvtár, amelyet .NET alkalmazásokban végzett e-mail műveletek kezelésére terveztek, beleértve az Outlook-üzenetek kezelését is.
-   
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - Használja a NuGet csomagkezelőket vagy a .NET CLI-t a beállítási szakaszban leírtak szerint.
-3. **Használhatom az Aspose.Email ingyenes próbaverzióját?**
-   - Igen, letölthet egy ideiglenes licencet a funkcióinak kipróbálásához.
-4. **Milyen gyakori problémák merülnek fel a kategóriák beállításakor?**
-   - A helytelen fájlelérési utak és az eltérő kategórianevek tipikus problémák; a hibák elkerülése érdekében ügyeljen a pontosságra.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatával?**
-   - Összpontosítson a hatékony memóriahasználatra, különösen nagy mennyiségű üzenet feldolgozásakor.
+**Mi az Aspose.Email .NET-hez?**  
+Egy könyvtár, amelyet .NET alkalmazásokban végzett e-mail műveletek kezelésére terveztek, beleértve az Outlook-üzenetek kezelését is.
+
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Használja a NuGet csomagkezelőket vagy a .NET CLI-t a beállítási szakaszban leírtak szerint.
+
+**Használhatom az Aspose.Email ingyenes próbaverzióját?**  
+Igen, letölthet egy ideiglenes licencet a funkcióinak kipróbálásához.
+
+**Milyen gyakori problémák merülnek fel a kategóriák beállításakor?**  
+A helytelen fájlelérési utak és az eltérő kategórianevek tipikus problémák; a hibák elkerülése érdekében ügyeljen a pontosságra.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatával?**  
+Összpontosítson a hatékony memóriahasználatra, különösen nagy mennyiségű üzenet feldolgozásakor.
 
 ## Erőforrás
 

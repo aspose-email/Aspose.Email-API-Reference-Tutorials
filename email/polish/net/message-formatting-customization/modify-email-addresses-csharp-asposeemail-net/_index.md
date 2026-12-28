@@ -138,20 +138,20 @@ Aby rozwinąć tę wiedzę, zapoznaj się z dodatkowymi funkcjami Aspose.Email, 
 
 ## Sekcja FAQ
 
-1. **Jaka jest główna zaleta korzystania z Aspose.Email dla .NET?**
-   - Dzięki rozbudowanemu interfejsowi API upraszcza złożone operacje związane z pocztą e-mail, sprawiając, że zadania takie jak modyfikacja adresu stają się proste i wydajne.
+**Jaka jest główna zaleta korzystania z Aspose.Email dla .NET?**  
+Dzięki rozbudowanemu interfejsowi API upraszcza złożone operacje związane z pocztą e-mail, sprawiając, że zadania takie jak modyfikacja adresu stają się proste i wydajne.
 
-2. **Czy mogę używać Aspose.Email dla .NET w aplikacji komercyjnej?**
-   - Tak, możesz kupić licencję, aby używać jej komercyjnie. Odwiedź [strona zakupu](https://purchase.aspose.com/buy) Więcej szczegółów.
+**Czy mogę używać Aspose.Email dla .NET w aplikacji komercyjnej?**  
+Tak, możesz kupić licencję, aby używać jej komercyjnie. Odwiedź [strona zakupu](https://purchase.aspose.com/buy) Więcej szczegółów.
 
-3. **Jak postępować w przypadku błędów podczas modyfikowania adresów e-mail?**
-   - Zaimplementuj obsługę wyjątków w blokach kodu i sprawdź dokumentację Aspose.Email pod kątem konkretnych kodów błędów.
+**Jak postępować w przypadku błędów podczas modyfikowania adresów e-mail?**  
+Zaimplementuj obsługę wyjątków w blokach kodu i sprawdź dokumentację Aspose.Email pod kątem konkretnych kodów błędów.
 
-4. **Czy w nazwach znajomych są obsługiwane znaki spoza języka angielskiego?**
-   - Tak, Aspose.Email obsługuje kodowanie UTF-8, co pozwala na stosowanie znaków międzynarodowych w nagłówkach wiadomości e-mail.
+**Czy w nazwach znajomych są obsługiwane znaki spoza języka angielskiego?**  
+Tak, Aspose.Email obsługuje kodowanie UTF-8, co pozwala na stosowanie znaków międzynarodowych w nagłówkach wiadomości e-mail.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email .NET?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email .NET?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose](https://reference.aspose.com/email/net/)

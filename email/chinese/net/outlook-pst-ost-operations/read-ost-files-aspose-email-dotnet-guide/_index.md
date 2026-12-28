@@ -135,20 +135,20 @@ task<PersonalStorage> personalStorage = PersonalStorage.FromFileAsync(dataDir + 
 
 ## 常见问题解答部分
 
-1. **如何在我的项目中安装 Aspose.Email for .NET？**
-   - 使用前面描述的 .NET CLI 或包管理器将其添加到您的项目中。
+**如何在我的项目中安装 Aspose.Email for .NET？**  
+使用前面描述的 .NET CLI 或包管理器将其添加到您的项目中。
 
-2. **除了 OST 之外，我还可以将 Aspose.Email for .NET 用于其他文件格式吗？**
-   - 是的，Aspose.Email 支持多种电子邮件和数据存储格式，包括 PST 和 MSG。
+**除了 OST 之外，我还可以将 Aspose.Email for .NET 用于其他文件格式吗？**  
+是的，Aspose.Email 支持多种电子邮件和数据存储格式，包括 PST 和 MSG。
 
-3. **如果我的应用程序在读取大型 OST 文件时崩溃，我该怎么办？**
-   - 通过正确处置对象来确保适当的内存管理，并考虑以较小的块进行处理。
+**如果我的应用程序在读取大型 OST 文件时崩溃，我该怎么办？**  
+通过正确处置对象来确保适当的内存管理，并考虑以较小的块进行处理。
 
-4. **Aspose.Email 是否支持异步操作？**
-   - 是的，Aspose.Email 提供异步方法来提高性能。
+**Aspose.Email 是否支持异步操作？**  
+是的，Aspose.Email 提供异步方法来提高性能。
 
-5. **在哪里可以找到有关 Aspose.Email 故障排除的更多信息？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 获得社区和官方支持。
+**在哪里可以找到有关 Aspose.Email 故障排除的更多信息？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 获得社区和官方支持。
 
 ## 资源
 - **文档：** [Aspose Email .NET API 参考](https://reference.aspose.com/email/net/)

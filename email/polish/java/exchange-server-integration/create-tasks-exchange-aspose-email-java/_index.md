@@ -139,16 +139,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak wykorzystać **Aspose.Email dla J
 Gotowy, aby rozwinąć swój projekt? Wdróż te koncepcje już dziś i zobacz wzrost wydajności na własne oczy!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Email for Java?**
-   - To potężna biblioteka przeznaczona do interakcji z klientami poczty e-mail, np. Microsoft Exchange, za pośrednictwem EWS.
-2. **Czy mogę używać Aspose.Email bez konieczności natychmiastowego zakupu?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję.
-3. **Jakie są najczęstsze błędy występujące przy łączeniu się z Exchange?**
-   - Częstymi przyczynami są nieprawidłowe dane uwierzytelniające, nieprawidłowe adresy URL serwerów i problemy sieciowe.
-4. **Jak rozwiązywać problemy z wydajnością Aspose.Email?**
-   - Zapewnij efektywne zarządzanie pamięcią i rozważ optymalizację procesów tworzenia zadań poprzez grupowanie żądań.
-5. **Czy Aspose.Email można zintegrować z innymi aplikacjami Java?**
-   - Oczywiście! Jest bardzo wszechstronny i można go łatwo zintegrować z różnymi systemami opartymi na Javie.
+
+**Do czego służy Aspose.Email for Java?**  
+To potężna biblioteka przeznaczona do interakcji z klientami poczty e-mail, np. Microsoft Exchange, za pośrednictwem EWS.
+
+**Czy mogę używać Aspose.Email bez konieczności natychmiastowego zakupu?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję.
+
+**Jakie są najczęstsze błędy występujące przy łączeniu się z Exchange?**  
+Częstymi przyczynami są nieprawidłowe dane uwierzytelniające, nieprawidłowe adresy URL serwerów i problemy sieciowe.
+
+**Jak rozwiązywać problemy z wydajnością Aspose.Email?**  
+Zapewnij efektywne zarządzanie pamięcią i rozważ optymalizację procesów tworzenia zadań poprzez grupowanie żądań.
+
+**Czy Aspose.Email można zintegrować z innymi aplikacjami Java?**  
+Oczywiście! Jest bardzo wszechstronny i można go łatwo zintegrować z różnymi systemami opartymi na Javie.
 
 ## Zasoby
 - [Aspose.Email dla dokumentacji Java](https://reference.aspose.com/email/java/)

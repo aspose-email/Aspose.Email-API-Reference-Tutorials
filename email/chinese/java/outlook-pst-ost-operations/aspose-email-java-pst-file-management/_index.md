@@ -96,16 +96,22 @@ MessageInfoCollection messages = contactsFolder.getContents(1, 5);
 我们已经介绍了如何使用 Aspose.Email for Java 访问 PST 文件、浏览其子文件夹以及提取特定邮件。掌握这些知识后，您现在可以扩展这些功能以满足各种业务需求，从简单的数据检索到复杂的电子邮件处理任务。
 要进一步探索 Aspose.Email 的功能，您可以尝试其他功能，例如邮件转换或文件夹操作。如有任何疑问，请查看下方的常见问题解答部分或访问 [Aspose 支持论坛](https://forum。aspose.com/c/email/10).
 ## 常见问题解答部分
-**问：我可以免费使用 Aspose.Email 吗？**
-答：是的，有一个试用版可供测试所有功能，但有一些限制。
-**问：如何有效地处理大型 PST 文件？**
-答：分块处理数据并确保适当的内存管理以避免性能问题。
-**问：可以使用 Aspose.Email 将 PST 文件转换为其他格式吗？**
-答：是的，Aspose.Email 支持转换为各种格式，如 EML、MSG 等。
-**问：哪些 Java 版本与 Aspose.Email for Java 兼容？**
-答：需要 JDK 16 或更高版本。请确保您的环境符合此要求。
-**问：我可以使用 Aspose.Email 从电子邮件中提取附件吗？**
-答：当然！该库提供了轻松检索和保存电子邮件附件的方法。
+
+**问: 我可以免费使用 Aspose.Email 吗？**  
+答: 是的，有一个试用版可供测试所有功能，但有一些限制。
+
+**问: 如何有效地处理大型 PST 文件？**  
+答: 分块处理数据并确保适当的内存管理以避免性能问题。
+
+**问: 可以使用 Aspose.Email 将 PST 文件转换为其他格式吗？**  
+答: 是的，Aspose.Email 支持转换为各种格式，如 EML、MSG 等。
+
+**问: 哪些 Java 版本与 Aspose.Email for Java 兼容？**  
+答: 需要 JDK 16 或更高版本。请确保您的环境符合此要求。
+
+**问: 我可以使用 Aspose.Email 从电子邮件中提取附件吗？**  
+答: 当然！该库提供了轻松检索和保存电子邮件附件的方法。
+
 ## 资源
 - **文档**： [Aspose Email Java 文档](https://reference.aspose.com/email/java/)
 - **下载**： [最新发布](https://releases.aspose.com/email/java/)

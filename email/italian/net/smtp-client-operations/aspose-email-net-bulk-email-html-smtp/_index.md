@@ -158,16 +158,20 @@ Seguendo questa guida, hai imparato a utilizzare in modo efficiente Aspose.Email
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una potente libreria che consente agli sviluppatori di creare, manipolare e inviare e-mail a livello di programmazione.
-2. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, inizia con una licenza temporanea da [Il sito di Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Come posso personalizzare il corpo HTML di un'e-mail?**
-   - Utilizza i segnaposto all'interno del tuo contenuto HTML e uniscili dinamicamente utilizzando il motore di template di Aspose.Email.
-4. **Quali sono gli errori SMTP più comuni e come posso risolverli?**
-   - I problemi spesso includono credenziali o configurazioni del server errate. Assicurati che tutte le impostazioni siano corrette e consulta [Guide alla risoluzione dei problemi SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **È possibile inviare email in modo asincrono?**
-   - Sì, implementare modelli asincroni per ottenere prestazioni migliori durante le operazioni di invio di e-mail in blocco.
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria che consente agli sviluppatori di creare, manipolare e inviare e-mail a livello di programmazione.
+
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, inizia con una licenza temporanea da [Il sito di Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Come posso personalizzare il corpo HTML di un'e-mail?**  
+Utilizza i segnaposto all'interno del tuo contenuto HTML e uniscili dinamicamente utilizzando il motore di template di Aspose.Email.
+
+**Quali sono gli errori SMTP più comuni e come posso risolverli?**  
+I problemi spesso includono credenziali o configurazioni del server errate. Assicurati che tutte le impostazioni siano corrette e consulta [Guide alla risoluzione dei problemi SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**È possibile inviare email in modo asincrono?**  
+Sì, implementare modelli asincroni per ottenere prestazioni migliori durante le operazioni di invio di e-mail in blocco.
 
 ## Risorse
 

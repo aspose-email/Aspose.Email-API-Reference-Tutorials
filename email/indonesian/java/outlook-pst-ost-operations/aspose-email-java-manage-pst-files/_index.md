@@ -148,20 +148,20 @@ Dengan mengikuti panduan ini, Anda sekarang dapat membuat dan mengelola file PST
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file PST berukuran besar secara efisien?**
-   - Gunakan pemrosesan batch dan optimalkan penggunaan memori untuk mengelola volume besar secara efektif.
+**Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+Gunakan pemrosesan batch dan optimalkan penggunaan memori untuk mengelola volume besar secara efektif.
 
-2. **Bisakah saya mengubah email yang ada dalam berkas PST?**
-   - Ya, gunakan fitur Aspose.Email untuk memperbarui atau memanipulasi pesan dalam PST.
+**Bisakah saya mengubah email yang ada dalam berkas PST?**  
+Ya, gunakan fitur Aspose.Email untuk memperbarui atau memanipulasi pesan dalam PST.
 
-3. **Apa saja pilihan lisensi untuk Aspose.Email?**
-   - Opsi termasuk uji coba gratis, lisensi sementara, dan pembelian penuh dari [Asumsikan](https://purchase.aspose.com/buy).
+**Apa saja pilihan lisensi untuk Aspose.Email?**  
+Opsi termasuk uji coba gratis, lisensi sementara, dan pembelian penuh dari [Asumsikan](https://purchase.aspose.com/buy).
 
-4. **Bagaimana saya dapat mengintegrasikan manajemen PST dengan aplikasi Java lainnya?**
-   - Manfaatkan API Aspose.Email untuk menggabungkan fitur penanganan email secara mulus.
+**Bagaimana saya dapat mengintegrasikan manajemen PST dengan aplikasi Java lainnya?**  
+Manfaatkan API Aspose.Email untuk menggabungkan fitur penanganan email secara mulus.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) Dan [halaman unduhan](https://releases.aspose.com/email/java/).
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) Dan [halaman unduhan](https://releases.aspose.com/email/java/).
 
 Dengan menguasai teknik-teknik ini, Anda dapat meningkatkan kemampuan manajemen email aplikasi Java Anda menggunakan Aspose.Email untuk Java. Selamat membuat kode!
 

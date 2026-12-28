@@ -122,16 +122,21 @@ By following this guide, you now possess the skills to extract voting results fr
 As a next step, consider exploring other functionalities of Aspose.Email, such as creating or modifying emails programmatically.
 
 ## FAQ Section
-1. **What is the primary use case for extracting vote results from MAPI messages?**
-   - It's ideal for automating survey and feedback collection processes.
-2. **Can I read responses from non-voting emails using this method?**
-   - This specific functionality targets voting properties in MAPI messages.
-3. **How do I handle errors during message loading?**
-   - Implement try-catch blocks to gracefully handle exceptions like file not found or access issues.
-4. **Is there a limit on the number of recipients' responses that can be processed?**
-   - No specific limit, but performance may vary based on system resources and message complexity.
-5. **How do I ensure data privacy when handling email responses?**
-   - Always adhere to data protection regulations like GDPR, ensuring sensitive information is handled appropriately.
+
+**What is the primary use case for extracting vote results from MAPI messages?**  
+It's ideal for automating survey and feedback collection processes.
+
+**Can I read responses from non-voting emails using this method?**  
+This specific functionality targets voting properties in MAPI messages.
+
+**How do I handle errors during message loading?**  
+Implement try-catch blocks to gracefully handle exceptions like file not found or access issues.
+
+**Is there a limit on the number of recipients' responses that can be processed?**  
+No specific limit, but performance may vary based on system resources and message complexity.
+
+**How do I ensure data privacy when handling email responses?**  
+Always adhere to data protection regulations like GDPR, ensuring sensitive information is handled appropriately.
 
 ## Resources
 - **Documentation**: [Aspose.Email for .NET Documentation](https://reference.aspose.com/email/net/)

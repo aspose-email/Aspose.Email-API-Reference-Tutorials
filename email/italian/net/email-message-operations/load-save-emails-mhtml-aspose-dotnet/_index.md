@@ -151,20 +151,20 @@ Per ampliare ulteriormente le tue conoscenze, esplora le funzionalità aggiuntiv
 
 ## Sezione FAQ
 
-1. **Che cosa è MHTML?**
-   - MHTML (MIME HTML) è un formato di archivio di pagine web utilizzato per combinare le risorse collegate dalla pagina in un unico file.
+**Che cosa è MHTML?**  
+MHTML (MIME HTML) è un formato di archivio di pagine web utilizzato per combinare le risorse collegate dalla pagina in un unico file.
 
-2. **Posso caricare le email direttamente da un server utilizzando Aspose.Email per .NET?**
-   - Sì, Aspose.Email supporta il caricamento di email da varie fonti, inclusi i server IMAP e POP3.
+**Posso caricare le email direttamente da un server utilizzando Aspose.Email per .NET?**  
+Sì, Aspose.Email supporta il caricamento di email da varie fonti, inclusi i server IMAP e POP3.
 
-3. **Come posso gestire gli allegati e-mail di grandi dimensioni quando salvo in formato MHTML?**
-   - Per gestire in modo efficiente l'utilizzo delle risorse, si consiglia di elaborare gli allegati separatamente.
+**Come posso gestire gli allegati e-mail di grandi dimensioni quando salvo in formato MHTML?**  
+Per gestire in modo efficiente l'utilizzo delle risorse, si consiglia di elaborare gli allegati separatamente.
 
-4. **È possibile personalizzare ulteriormente l'aspetto dei file MHT?**
-   - Sì, puoi personalizzare lo stile delle tue email utilizzando il codice CSS all'interno del file MHT.
+**È possibile personalizzare ulteriormente l'aspetto dei file MHT?**  
+Sì, puoi personalizzare lo stile delle tue email utilizzando il codice CSS all'interno del file MHT.
 
-5. **Quali sono alcuni problemi comuni quando si salvano le email come MHTML?**
-   - Tra i problemi più comuni rientrano percorsi errati e autorizzazioni insufficienti; assicurarsi che questi aspetti siano configurati correttamente.
+**Quali sono alcuni problemi comuni quando si salvano le email come MHTML?**  
+Tra i problemi più comuni rientrano percorsi errati e autorizzazioni insufficienti; assicurarsi che questi aspetti siano configurati correttamente.
 
 ## Risorse
 

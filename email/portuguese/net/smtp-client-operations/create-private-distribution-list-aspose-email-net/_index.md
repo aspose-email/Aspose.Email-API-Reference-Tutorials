@@ -126,16 +126,21 @@ Neste tutorial, você aprendeu a criar uma lista de distribuição privada usand
 Comece a implementar esta solução em seus projetos e melhore seus recursos de gerenciamento de e-mail hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal caso de uso do Aspose.Email na criação de listas de distribuição?**
-   - Automatizando a criação e o gerenciamento de grupos de e-mail no Microsoft Exchange.
-2. **Posso criar uma lista de distribuição privada sem conhecimento de programação?**
-   - Embora este tutorial exija alguma codificação em C#, usar bibliotecas pré-criadas como Aspose.Email simplifica significativamente o processo.
-3. **Quais são os problemas comuns ao configurar a autenticação do cliente EWS?**
-   - Credenciais ou formatos de URL incorretos geralmente causam falhas de autenticação; verifique novamente essas configurações.
-4. **Como posso dimensionar minhas soluções de e-mail com o Aspose.Email?**
-   - Utilize recursos para operações em massa e integre-os em estruturas de automação maiores.
-5. **Existe um limite para o número de listas de distribuição que posso criar?**
-   - Limites podem ser impostos pela configuração do seu servidor Exchange; consulte seu administrador, se necessário.
+
+**Qual é o principal caso de uso do Aspose.Email na criação de listas de distribuição?**  
+Automatizando a criação e o gerenciamento de grupos de e-mail no Microsoft Exchange.
+
+**Posso criar uma lista de distribuição privada sem conhecimento de programação?**  
+Embora este tutorial exija alguma codificação em C#, usar bibliotecas pré-criadas como Aspose.Email simplifica significativamente o processo.
+
+**Quais são os problemas comuns ao configurar a autenticação do cliente EWS?**  
+Credenciais ou formatos de URL incorretos geralmente causam falhas de autenticação; verifique novamente essas configurações.
+
+**Como posso dimensionar minhas soluções de e-mail com o Aspose.Email?**  
+Utilize recursos para operações em massa e integre-os em estruturas de automação maiores.
+
+**Existe um limite para o número de listas de distribuição que posso criar?**  
+Limites podem ser impostos pela configuração do seu servidor Exchange; consulte seu administrador, se necessário.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

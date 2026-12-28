@@ -173,16 +173,20 @@ De volgende stappen zijn het verkennen van geavanceerdere functies van Aspose.Em
 
 ## FAQ-sectie
 
-1. **Wat is het primaire doel van het verbinden met een EWS-server met Aspose.Email?**
-   - Om e-mails en distributielijsten programmatisch te beheren.
-2. **Kan ik alle e-mailmappen weergeven, niet alleen distributielijsten?**
-   - Ja, er zijn vergelijkbare methoden beschikbaar om verschillende soorten e-mailgegevens te vermelden.
-3. **Is het mogelijk om individuele leden van een distributielijst te verwijderen?**
-   - Hoewel deze tutorial het verwijderen van hele lijsten behandelt, ondersteunt Aspose.Email ook ledenbeheer.
-4. **Wat moet ik doen als de verbinding met de EWS-server mislukt?**
-   - Controleer uw inloggegevens, netwerkverbinding en eventuele firewallregels die de toegang kunnen belemmeren.
-5. **Heeft het beheer van grote distributielijsten invloed op de prestaties?**
-   - Prestaties kunnen worden geoptimaliseerd door batchverwerking en asynchrone methoden te gebruiken.
+**Wat is het primaire doel van het verbinden met een EWS-server met Aspose.Email?**  
+Om e-mails en distributielijsten programmatisch te beheren.
+
+**Kan ik alle e-mailmappen weergeven, niet alleen distributielijsten?**  
+Ja, er zijn vergelijkbare methoden beschikbaar om verschillende soorten e-mailgegevens te vermelden.
+
+**Is het mogelijk om individuele leden van een distributielijst te verwijderen?**  
+Hoewel deze tutorial het verwijderen van hele lijsten behandelt, ondersteunt Aspose.Email ook ledenbeheer.
+
+**Wat moet ik doen als de verbinding met de EWS-server mislukt?**  
+Controleer uw inloggegevens, netwerkverbinding en eventuele firewallregels die de toegang kunnen belemmeren.
+
+**Heeft het beheer van grote distributielijsten invloed op de prestaties?**  
+Prestaties kunnen worden geoptimaliseerd door batchverwerking en asynchrone methoden te gebruiken.
 
 ## Bronnen
 

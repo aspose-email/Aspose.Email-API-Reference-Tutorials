@@ -137,20 +137,20 @@ Redo att implementera den här lösningen? Testa den och se hur den kan effektiv
 
 ## Vanliga frågor (H2)
 
-1. **Vad är Aspose.Email för Java?**
-   - Det är ett bibliotek som gör det möjligt för Java-applikationer att interagera med olika e-postservrar, inklusive Microsoft Exchange.
+**Vad är Aspose.Email för Java?**  
+Det är ett bibliotek som gör det möjligt för Java-applikationer att interagera med olika e-postservrar, inklusive Microsoft Exchange.
 
-2. **Hur hanterar jag autentiseringsfel när jag skapar en `ExchangeClient` exempel?**
-   - Verifiera dina inloggningsuppgifter och se till att serverns URL är korrekt.
+**Hur hanterar jag autentiseringsfel när jag skapar en `ExchangeClient` exempel?**  
+Verifiera dina inloggningsuppgifter och se till att serverns URL är korrekt.
 
-3. **Kan jag använda Aspose.Email för Java i kommersiella projekt?**
-   - Ja, men du behöver en giltig licens. Du kan börja med en gratis provperiod eller köpa en licens.
+**Kan jag använda Aspose.Email för Java i kommersiella projekt?**  
+Ja, men du behöver en giltig licens. Du kan börja med en gratis provperiod eller köpa en licens.
 
-4. **Vilka är några vanliga prestandaproblem när man använder Aspose.Email?**
-   - Nätverkslatens och ineffektiv minnesanvändning är vanliga problem. Optimera genom att batcha upp åtgärder och hantera resurser effektivt.
+**Vilka är några vanliga prestandaproblem när man använder Aspose.Email?**  
+Nätverkslatens och ineffektiv minnesanvändning är vanliga problem. Optimera genom att batcha upp åtgärder och hantera resurser effektivt.
 
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd från samhället eller kontakta Aspose direkt.
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd från samhället eller kontakta Aspose direkt.
 
 ## Resurser (H2)
 

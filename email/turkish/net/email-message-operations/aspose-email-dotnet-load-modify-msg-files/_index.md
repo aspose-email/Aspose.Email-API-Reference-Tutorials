@@ -162,20 +162,20 @@ Bu eğitimde, Aspose.Email for .NET kullanarak MSG dosyalarını nasıl yükleye
 
 ## SSS Bölümü
 
-1. **MSG dosyalarını yüklerken oluşan hataları nasıl çözebilirim?**
-   - Dosya yollarının doğru olduğundan ve dosyaların bozulmadığından emin olun. İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
-   
-2. **Aspose.Email e-postaları toplu olarak işleyebilir mi?**
-   - Evet, mesaj dosyaları koleksiyonları üzerinde yineleme yaparak birden fazla e-postanın işlenmesini otomatikleştirebilirsiniz.
+**MSG dosyalarını yüklerken oluşan hataları nasıl çözebilirim?**  
+Dosya yollarının doğru olduğundan ve dosyaların bozulmadığından emin olun. İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
-3. **Aspose.Email için lisanslama modeli nedir?**
-   - Aspose, kullanım ihtiyaçlarınıza göre esneklik sağlayan hem deneme hem de ticari lisanslar sunar.
+**Aspose.Email e-postaları toplu olarak işleyebilir mi?**  
+Evet, mesaj dosyaları koleksiyonları üzerinde yineleme yaparak birden fazla e-postanın işlenmesini otomatikleştirebilirsiniz.
 
-4. **Aspose.Email diğer programlama dilleriyle uyumlu mudur?**
-   - Bu eğitim .NET'e odaklansa da Aspose ayrıca Java, C++ ve daha fazlası için kütüphaneler de sağlar.
+**Aspose.Email için lisanslama modeli nedir?**  
+Aspose, kullanım ihtiyaçlarınıza göre esneklik sağlayan hem deneme hem de ticari lisanslar sunar.
 
-5. **Aspose'un geliştirme topluluğuna nasıl katkıda bulunabilirim?**
-   - Şu forumlara katılın: [Aspose Forum](https://forum.aspose.com/c/email/10) veya katkılarınız için GitHub depolarını inceleyin.
+**Aspose.Email diğer programlama dilleriyle uyumlu mudur?**  
+Bu eğitim .NET'e odaklansa da Aspose ayrıca Java, C++ ve daha fazlası için kütüphaneler de sağlar.
+
+**Aspose'un geliştirme topluluğuna nasıl katkıda bulunabilirim?**  
+Şu forumlara katılın: [Aspose Forum](https://forum.aspose.com/c/email/10) veya katkılarınız için GitHub depolarını inceleyin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

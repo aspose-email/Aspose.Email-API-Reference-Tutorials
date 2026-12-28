@@ -149,20 +149,20 @@ Deze tutorial leidde je door het proces van het verbinden met een Exchange-serve
 
 ## FAQ-sectie
 
-1. **Wat is EWS in Exchange?**
-   - Exchange Web Services (EWS) is een API waarmee u toegang krijgt tot e-mail-, agenda- en contactgegevens op Microsoft Exchange-servers.
+**Wat is EWS in Exchange?**  
+Exchange Web Services (EWS) is een API waarmee u toegang krijgt tot e-mail-, agenda- en contactgegevens op Microsoft Exchange-servers.
 
-2. **Hoe ga ik om met authenticatiefouten met Aspose.Email voor .NET?**
-   - Controleer uw inloggegevens en server-URL. Zorg ervoor dat u de benodigde machtigingen hebt om EWS-bewerkingen uit te voeren.
+**Hoe ga ik om met authenticatiefouten met Aspose.Email voor .NET?**  
+Controleer uw inloggegevens en server-URL. Zorg ervoor dat u de benodigde machtigingen hebt om EWS-bewerkingen uit te voeren.
 
-3. **Kan ik Aspose.Email gebruiken in een webapplicatie?**
-   - Ja, Aspose.Email kan worden geïntegreerd in ASP.NET-toepassingen.
+**Kan ik Aspose.Email gebruiken in een webapplicatie?**  
+Ja, Aspose.Email kan worden geïntegreerd in ASP.NET-toepassingen.
 
-4. **Hoe beheer ik efficiënt grote hoeveelheden e-mails?**
-   - Implementeer paginering of batchverwerking om grote datasets te verwerken zonder de systeembronnen te overbelasten.
+**Hoe beheer ik efficiënt grote hoeveelheden e-mails?**  
+Implementeer paginering of batchverwerking om grote datasets te verwerken zonder de systeembronnen te overbelasten.
 
-5. **Wat is een in-place archief?**
-   - Met een in-place archief kunt u oudere berichten opslaan zonder ze uit uw mailbox te verwijderen. Dit helpt bij de organisatie en naleving van wet- en regelgeving.
+**Wat is een in-place archief?**  
+Met een in-place archief kunt u oudere berichten opslaan zonder ze uit uw mailbox te verwijderen. Dit helpt bij de organisatie en naleving van wet- en regelgeving.
 
 ## Bronnen
 

@@ -139,16 +139,21 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für .NET Abstimmungs
 Sind Sie bereit, dies in Ihren Projekten umzusetzen? Probieren Sie es aus und erleben Sie die Produktivitätssteigerung!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Anhängen um, wenn ich Abstimmungsschaltflächen hinzufüge?** 
-   Stellen Sie sicher, dass Sie die Dateiverwaltung optimieren, und erwägen Sie, Aufgaben in kleinere Vorgänge aufzuteilen.
-2. **Kann ich das Erscheinungsbild der Abstimmungsschaltfläche anpassen?** 
-   Die Anpassungsoptionen sind auf Text beschränkt. Stellen Sie sicher, dass Ihr E-Mail-Client diese Funktionen unterstützt.
-3. **Ist es möglich, mehrere Abstimmungsschaltflächen hinzuzufügen?**
-   Ja, anrufen `AddVotingButton` für jede Option, die Sie in Ihre Nachricht aufnehmen möchten.
-4. **Was passiert, wenn die Nachricht nach der Änderung nicht gespeichert werden kann?**
-   Überprüfen Sie die Dateiberechtigungen und den Speicherplatz. Stellen Sie sicher, dass keine gleichzeitigen Schreibvorgänge stattfinden.
-5. **Wie kann ich Leistungsprobleme beheben?**
-   Überwachen Sie die Ressourcennutzung und optimieren Sie die Codepfade. Erwägen Sie die Profilierung Ihrer Anwendung auf Engpässe.
+
+**Wie gehe ich mit großen Anhängen um, wenn ich Abstimmungsschaltflächen hinzufüge?**  
+Stellen Sie sicher, dass Sie die Dateiverwaltung optimieren, und erwägen Sie, Aufgaben in kleinere Vorgänge aufzuteilen.
+
+**Kann ich das Erscheinungsbild der Abstimmungsschaltfläche anpassen?**  
+Die Anpassungsoptionen sind auf Text beschränkt. Stellen Sie sicher, dass Ihr E-Mail-Client diese Funktionen unterstützt.
+
+**Ist es möglich, mehrere Abstimmungsschaltflächen hinzuzufügen?**  
+Ja, anrufen `AddVotingButton` für jede Option, die Sie in Ihre Nachricht aufnehmen möchten.
+
+**Was passiert, wenn die Nachricht nach der Änderung nicht gespeichert werden kann?**  
+Überprüfen Sie die Dateiberechtigungen und den Speicherplatz. Stellen Sie sicher, dass keine gleichzeitigen Schreibvorgänge stattfinden.
+
+**Wie kann ich Leistungsprobleme beheben?**  
+Überwachen Sie die Ressourcennutzung und optimieren Sie die Codepfade. Erwägen Sie die Profilierung Ihrer Anwendung auf Engpässe.
 
 ## Ressourcen
 Weitere Informationen und Tools finden Sie unter:

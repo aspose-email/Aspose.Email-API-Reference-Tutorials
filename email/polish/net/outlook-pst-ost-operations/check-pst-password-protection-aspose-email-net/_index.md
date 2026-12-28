@@ -120,16 +120,21 @@ Dowiedziałeś się, jak wdrożyć funkcję sprawdzającą ochronę hasłem plik
 Aby jeszcze bardziej rozwinąć swoje umiejętności, poznaj więcej funkcji oferowanych przez Aspose.Email i zintegruj je ze swoimi projektami.
 
 ## Sekcja FAQ
-1. **Czym jest plik PST?**
-   - Plik PST (Personal Storage Table) przechowuje wszystkie elementy w programie Microsoft Outlook, łącznie z wiadomościami e-mail, kontaktami i wydarzeniami w kalendarzu.
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   - Za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów dodaj pakiet Aspose.Email do swojego projektu.
-3. **Czy mogę używać tej funkcji w zastosowaniach komercyjnych?**
-   - Tak, możesz wykorzystywać funkcje Aspose.Email w aplikacjach komercyjnych po uzyskaniu odpowiedniej licencji.
-4. **Co zrobić, jeśli nie mogę otworzyć pliku PST?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy na Twoim komputerze nie występują problemy z uprawnieniami do odczytu.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź forum Aspose, aby uzyskać wsparcie społeczności, lub skontaktuj się z działem obsługi klienta, aby uzyskać pomoc.
+
+**Czym jest plik PST?**  
+Plik PST (Personal Storage Table) przechowuje wszystkie elementy w programie Microsoft Outlook, łącznie z wiadomościami e-mail, kontaktami i wydarzeniami w kalendarzu.
+
+**Jak zainstalować Aspose.Email dla .NET?**  
+Za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów dodaj pakiet Aspose.Email do swojego projektu.
+
+**Czy mogę używać tej funkcji w zastosowaniach komercyjnych?**  
+Tak, możesz wykorzystywać funkcje Aspose.Email w aplikacjach komercyjnych po uzyskaniu odpowiedniej licencji.
+
+**Co zrobić, jeśli nie mogę otworzyć pliku PST?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy na Twoim komputerze nie występują problemy z uprawnieniami do odczytu.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź forum Aspose, aby uzyskać wsparcie społeczności, lub skontaktuj się z działem obsługi klienta, aby uzyskać pomoc.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)

@@ -178,20 +178,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, versi uji coba tersedia untuk menjelajahi fitur-fiturnya.
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, versi uji coba tersedia untuk menjelajahi fitur-fiturnya.
 
-2. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke Exchange Server?**
-   - Pastikan kredensial Anda benar dan server mengizinkan koneksi dari jaringan Anda.
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke Exchange Server?**  
+Pastikan kredensial Anda benar dan server mengizinkan koneksi dari jaringan Anda.
 
-3. **Apa yang harus saya lakukan jika janji temu saya tidak muncul di kalender penerima?**
-   - Verifikasi bahwa email Anda menyertakan undangan kalender yang valid sebagai tampilan alternatif.
+**Apa yang harus saya lakukan jika janji temu saya tidak muncul di kalender penerima?**  
+Verifikasi bahwa email Anda menyertakan undangan kalender yang valid sebagai tampilan alternatif.
 
-4. **Bisakah metode ini digunakan untuk berbagai jenis server?**
-   - Tutorial ini berfokus pada Exchange Server, tetapi Aspose.Email mendukung berbagai protokol.
+**Bisakah metode ini digunakan untuk berbagai jenis server?**  
+Tutorial ini berfokus pada Exchange Server, tetapi Aspose.Email mendukung berbagai protokol.
 
-5. **Bagaimana saya dapat mengelola pembatalan rapat melalui kode?**
-   - Ubah rincian janji temu dan kirim ulang dengan informasi terkini untuk memberi tahu peserta.
+**Bagaimana saya dapat mengelola pembatalan rapat melalui kode?**  
+Ubah rincian janji temu dan kirim ulang dengan informasi terkini untuk memberi tahu peserta.
 
 ## Sumber daya
 

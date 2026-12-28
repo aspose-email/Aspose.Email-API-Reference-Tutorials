@@ -109,16 +109,22 @@ Aspose.Email을 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 다음 단계에서는 기존 MSG 파일을 읽고 수정하거나 SharePoint나 데이터베이스와 같은 다른 시스템과 통합하는 등 Aspose.Email의 추가 기능을 살펴보겠습니다.
 이 솔루션을 프로젝트에 구현하여 이메일 처리 프로세스를 간소화해보세요!
 ## FAQ 섹션
-1. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 임시 라이선스를 다운로드하여 제한 없이 모든 기능을 사용할 수 있습니다.
-2. **MSG 파일을 만들 때 첨부 파일을 어떻게 처리하나요?**
-   - 사용하세요 `Attachments` 의 속성 `MailMessage` 변환하기 전에 필요한 첨부 파일을 추가하세요. `MapiMessage`.
-3. **Aspose.Email은 .NET Core 및 .NET 5/6과 호환됩니까?**
-   - 네, Aspose.Email은 최신 .NET 버전과 완벽하게 호환됩니다.
-4. **MSG 파일의 파일 크기 제한은 무엇입니까?**
-   - MSG 파일은 상당히 클 수 있지만, 실질적인 제한은 이메일 내용과 첨부 파일에 따라 달라집니다.
-5. **MSG 파일을 다시 HTML로 변환할 수 있나요?**
-   - 네, Aspose.Email의 메서드를 사용하여 MSG 파일을 읽고 HTML 본문 내용을 추출할 수 있습니다.
+
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 임시 라이선스를 다운로드하여 제한 없이 모든 기능을 사용할 수 있습니다.
+
+**MSG 파일을 만들 때 첨부 파일을 어떻게 처리하나요?**  
+사용하세요 `Attachments` 의 속성 `MailMessage` 변환하기 전에 필요한 첨부 파일을 추가하세요. `MapiMessage`.
+
+**Aspose.Email은 .NET Core 및 .NET 5/6과 호환됩니까?**  
+네, Aspose.Email은 최신 .NET 버전과 완벽하게 호환됩니다.
+
+**MSG 파일의 파일 크기 제한은 무엇입니까?**  
+MSG 파일은 상당히 클 수 있지만, 실질적인 제한은 이메일 내용과 첨부 파일에 따라 달라집니다.
+
+**MSG 파일을 다시 HTML로 변환할 수 있나요?**  
+네, Aspose.Email의 메서드를 사용하여 MSG 파일을 읽고 HTML 본문 내용을 추출할 수 있습니다.
+
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
 - [Aspose.Email for .NET 다운로드](https://releases.aspose.com/email/net/)

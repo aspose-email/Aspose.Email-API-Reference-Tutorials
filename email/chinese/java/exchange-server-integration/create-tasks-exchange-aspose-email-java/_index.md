@@ -139,16 +139,21 @@ client.createTask("Tasks", task);
 准备好进一步推进您的项目了吗？立即实施这些理念，亲眼见证效率的提升！
 
 ## 常见问题解答部分
-1. **Aspose.Email for Java 用于什么？**
-   - 它是一个功能强大的库，旨在通过 EWS 与 Microsoft Exchange 等电子邮件客户端进行交互。
-2. **我可以不立即购买就使用 Aspose.Email 吗？**
-   - 是的，您可以先免费试用，或者获得临时许可证。
-3. **连接到 Exchange 时有哪些常见错误？**
-   - 不正确的凭证、无效的服务器 URL 和网络问题是常见的罪魁祸首。
-4. **如何解决 Aspose.Email 的性能问题？**
-   - 确保高效的内存管理，并考虑通过批处理请求来优化任务创建过程。
-5. **Aspose.Email 可以与其他 Java 应用程序集成吗？**
-   - 当然！它功能强大，可以轻松集成到各种基于 Java 的系统中。
+
+**Aspose.Email for Java 用于什么？**  
+它是一个功能强大的库，旨在通过 EWS 与 Microsoft Exchange 等电子邮件客户端进行交互。
+
+**我可以不立即购买就使用 Aspose.Email 吗？**  
+是的，您可以先免费试用，或者获得临时许可证。
+
+**连接到 Exchange 时有哪些常见错误？**  
+不正确的凭证、无效的服务器 URL 和网络问题是常见的罪魁祸首。
+
+**如何解决 Aspose.Email 的性能问题？**  
+确保高效的内存管理，并考虑通过批处理请求来优化任务创建过程。
+
+**Aspose.Email 可以与其他 Java 应用程序集成吗？**  
+当然！它功能强大，可以轻松集成到各种基于 Java 的系统中。
 
 ## 资源
 - [Aspose.Email for Java 文档](https://reference.aspose.com/email/java/)

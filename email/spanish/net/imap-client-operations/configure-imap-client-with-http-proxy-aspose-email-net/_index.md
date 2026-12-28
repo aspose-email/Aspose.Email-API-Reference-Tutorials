@@ -128,16 +128,21 @@ Considere explorar características adicionales de Aspose.Email, como análisis 
 ¿Listo para aplicar estos conocimientos? ¡Implementa estas soluciones en tus proyectos y experimenta una gestión de correo electrónico fluida!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un proxy HTTP y por qué lo necesitaría para acceder a IMAP?**
-   - Un proxy HTTP actúa como intermediario entre un cliente y un servidor, proporcionando seguridad adicional y control de red.
-2. **¿Puede Aspose.Email manejar otros protocolos de correo electrónico además de IMAP?**
-   - Sí, es compatible con POP3, SMTP y más, lo que permite soluciones de gestión de correo electrónico versátiles.
-3. **¿Cómo puedo solucionar problemas de conexión con el proxy configurado?**
-   - Verifique que la configuración de su proxy coincida con la proporcionada por su administrador de red y asegúrese de que no haya restricciones de firewall.
-4. **¿Qué debo hacer si mi aplicación consume demasiada memoria?**
-   - Revise el uso de recursos, especialmente al procesar buzones de correo grandes, y optimice el código para gestionar los recursos de manera eficiente.
-5. **¿Dónde puedo encontrar documentación más detallada sobre Aspose.Email para .NET?**
-   - Visita el [documentación oficial](https://reference.aspose.com/email/net/) para guías completas y referencias API.
+
+**¿Qué es un proxy HTTP y por qué lo necesitaría para acceder a IMAP?**  
+Un proxy HTTP actúa como intermediario entre un cliente y un servidor, proporcionando seguridad adicional y control de red.
+
+**¿Puede Aspose.Email manejar otros protocolos de correo electrónico además de IMAP?**  
+Sí, es compatible con POP3, SMTP y más, lo que permite soluciones de gestión de correo electrónico versátiles.
+
+**¿Cómo puedo solucionar problemas de conexión con el proxy configurado?**  
+Verifique que la configuración de su proxy coincida con la proporcionada por su administrador de red y asegúrese de que no haya restricciones de firewall.
+
+**¿Qué debo hacer si mi aplicación consume demasiada memoria?**  
+Revise el uso de recursos, especialmente al procesar buzones de correo grandes, y optimice el código para gestionar los recursos de manera eficiente.
+
+**¿Dónde puedo encontrar documentación más detallada sobre Aspose.Email para .NET?**  
+Visita el [documentación oficial](https://reference.aspose.com/email/net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

@@ -139,16 +139,21 @@ Teraz wiesz, jak uzyskać dostęp do innej skrzynki pocztowej za pomocą EWS i s
 **Wezwanie do działania:** Spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie .NET i zobacz, jak mogą one zwiększyć możliwości Twojej aplikacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Kompleksowa biblioteka do zarządzania pocztą e-mail, która obsługuje różne protokoły, w tym EWS.
-2. **Czy mogę uzyskać dostęp do skrzynek pocztowych innych niż moja?**
-   - Tak, korzystając z `EWSClient` z odpowiednimi uprawnieniami i uprawnieniami.
-3. **Jak radzić sobie z różnymi środowiskami i ścieżkami plików?**
-   - Użyj symboli zastępczych w kodzie dla katalogów, aby łatwo przełączać się między środowiskami.
-4. **Czy istnieją ograniczenia w dostępie do skrzynki pocztowej innego użytkownika?**
-   - Dostęp zależy od konfiguracji serwera Exchange i ustawień uprawnień.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czym jest Aspose.Email dla .NET?**  
+Kompleksowa biblioteka do zarządzania pocztą e-mail, która obsługuje różne protokoły, w tym EWS.
+
+**Czy mogę uzyskać dostęp do skrzynek pocztowych innych niż moja?**  
+Tak, korzystając z `EWSClient` z odpowiednimi uprawnieniami i uprawnieniami.
+
+**Jak radzić sobie z różnymi środowiskami i ścieżkami plików?**  
+Użyj symboli zastępczych w kodzie dla katalogów, aby łatwo przełączać się między środowiskami.
+
+**Czy istnieją ograniczenia w dostępie do skrzynki pocztowej innego użytkownika?**  
+Dostęp zależy od konfiguracji serwera Exchange i ustawień uprawnień.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)

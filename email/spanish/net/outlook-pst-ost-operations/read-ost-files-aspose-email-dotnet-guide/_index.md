@@ -135,20 +135,20 @@ En esta guía, explicamos cómo configurar y usar Aspose.Email para .NET para le
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Email para .NET en mi proyecto?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se describió anteriormente para agregarlo a su proyecto.
+**¿Cómo instalo Aspose.Email para .NET en mi proyecto?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se describió anteriormente para agregarlo a su proyecto.
 
-2. **¿Puedo usar Aspose.Email para .NET con otros formatos de archivo además de OST?**
-   - Sí, Aspose.Email admite una amplia gama de formatos de correo electrónico y almacenamiento de datos, incluidos PST y MSG.
+**¿Puedo usar Aspose.Email para .NET con otros formatos de archivo además de OST?**  
+Sí, Aspose.Email admite una amplia gama de formatos de correo electrónico y almacenamiento de datos, incluidos PST y MSG.
 
-3. **¿Qué debo hacer si mi aplicación falla al leer archivos OST grandes?**
-   - Asegúrese de administrar adecuadamente la memoria desechando los objetos correctamente y considere procesarlos en fragmentos más pequeños.
+**¿Qué debo hacer si mi aplicación falla al leer archivos OST grandes?**  
+Asegúrese de administrar adecuadamente la memoria desechando los objetos correctamente y considere procesarlos en fragmentos más pequeños.
 
-4. **¿Existe soporte para operaciones asincrónicas con Aspose.Email?**
-   - Sí, Aspose.Email ofrece métodos asincrónicos para mejorar el rendimiento.
+**¿Existe soporte para operaciones asincrónicas con Aspose.Email?**  
+Sí, Aspose.Email ofrece métodos asincrónicos para mejorar el rendimiento.
 
-5. **¿Dónde puedo encontrar más información sobre cómo solucionar problemas con Aspose.Email?**
-   - Visita el [Foros de Aspose](https://forum.aspose.com/c/email/10) para apoyo comunitario y oficial.
+**¿Dónde puedo encontrar más información sobre cómo solucionar problemas con Aspose.Email?**  
+Visita el [Foros de Aspose](https://forum.aspose.com/c/email/10) para apoyo comunitario y oficial.
 
 ## Recursos
 - **Documentación:** [Referencia de la API de Aspose Email .NET](https://reference.aspose.com/email/net/)

@@ -189,17 +189,17 @@ Tout au long de ce tutoriel, nous avons exploré comment créer et enregistrer u
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque qui fournit des fonctionnalités complètes de traitement des e-mails et de gestion des contacts.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque qui fournit des fonctionnalités complètes de traitement des e-mails et de gestion des contacts.
 
-2. **Puis-je enregistrer des contacts dans des formats autres que vCard 3.0 ?**
-   - Oui, Aspose.Email prend en charge plusieurs versions de vCards ; ajustez le `VCardSaveOptions` par conséquent.
+**Puis-je enregistrer des contacts dans des formats autres que vCard 3.0 ?**  
+Oui, Aspose.Email prend en charge plusieurs versions de vCards ; ajustez le `VCardSaveOptions` par conséquent.
 
-3. **Comment gérer efficacement un grand nombre de contacts ?**
-   - Utilisez le traitement par lots et des structures de données efficaces pour gérer efficacement l’utilisation de la mémoire.
+**Comment gérer efficacement un grand nombre de contacts ?**  
+Utilisez le traitement par lots et des structures de données efficaces pour gérer efficacement l’utilisation de la mémoire.
 
-4. **Aspose.Email pour .NET est-il compatible avec tous les frameworks .NET ?**
-   - Oui, il est conçu pour fonctionner de manière transparente sur différentes plates-formes .NET, y compris les versions Core et Framework.
+**Aspose.Email pour .NET est-il compatible avec tous les frameworks .NET ?**  
+Oui, il est conçu pour fonctionner de manière transparente sur différentes plates-formes .NET, y compris les versions Core et Framework.
 
-5. **Que dois-je faire si je rencontre des erreurs lors de l’installation ?**
-   - Assurez-vous que la bonne version de .NET est installée et qu'Aspose.Email est correctement ajouté aux dépendances de votre projet.
+**Que dois-je faire si je rencontre des erreurs lors de l’installation ?**  
+Assurez-vous que la bonne version de .NET est installée et qu'Aspose.Email est correctement ajouté aux dépendances de votre projet.

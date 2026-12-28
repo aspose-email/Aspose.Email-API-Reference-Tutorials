@@ -154,11 +154,21 @@ In this tutorial, you've learned how to implement the send email with detached c
 Next steps could include exploring additional features of Aspose.Email or integrating these email capabilities into larger applications. We encourage you to experiment and expand upon what you’ve learned here.
 
 ## FAQ Section
-1. **What is a detached certificate?** A detached certificate signature provides authenticity without embedding the digital signature in the email content.
-2. **How do I handle exceptions when sending emails?** Use try-catch blocks to capture and log any errors during the SMTP operation.
-3. **Can I use Aspose.Email with other programming languages?** Yes, Aspose.Email is available for multiple platforms, including Java and C++.
-4. **What are some common issues when configuring SMTP settings?** Incorrect credentials or port configurations often lead to connection failures.
-5. **How do I obtain a temporary license for Aspose.Email?** Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) and request a free temporary license.
+
+**What is a detached certificate?**  
+A detached certificate signature provides authenticity without embedding the digital signature in the email content.
+
+**How do I handle exceptions when sending emails?**  
+Use try-catch blocks to capture and log any errors during the SMTP operation.
+
+**Can I use Aspose.Email with other programming languages?**  
+Yes, Aspose.Email is available for multiple platforms, including Java and C++.
+
+**What are some common issues when configuring SMTP settings?**  
+Incorrect credentials or port configurations often lead to connection failures.
+
+**How do I obtain a temporary license for Aspose.Email?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) and request a free temporary license.
 
 ## Resources
 - **Documentation:** https://reference.aspose.com/email/net/

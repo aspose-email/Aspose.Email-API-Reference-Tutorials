@@ -138,20 +138,20 @@ Daha fazlasını keşfetmekten ve bu çözümleri projelerinize uygulamaktan çe
 
 ## SSS Bölümü
 
-1. **MAPI Nedir?**
-   - MAPI, mesajlaşma uygulamalarının diğer servislerle entegrasyonunu kolaylaştıran Messaging Application Programming Interface (Mesajlaşma Uygulama Programlama Arayüzü) anlamına gelir.
+**MAPI Nedir?**  
+MAPI, mesajlaşma uygulamalarının diğer servislerle entegrasyonunu kolaylaştıran Messaging Application Programming Interface (Mesajlaşma Uygulama Programlama Arayüzü) anlamına gelir.
 
-2. **Büyük iletişim veri kümelerini nasıl işlerim?**
-   - Büyük veri kümelerini etkili bir şekilde yönetmek için verimli bellek yönetim tekniklerini kullanın ve G/Ç işlemlerini optimize edin.
+**Büyük iletişim veri kümelerini nasıl işlerim?**  
+Büyük veri kümelerini etkili bir şekilde yönetmek için verimli bellek yönetim tekniklerini kullanın ve G/Ç işlemlerini optimize edin.
 
-3. **Aspose.Email kişilerini Outlook ile entegre edebilir miyim?**
-   - Evet, Aspose.Email kişileri Microsoft Outlook ile uyumlu formatlarda dışa aktarmayı destekleyerek sorunsuz entegrasyon sağlar.
+**Aspose.Email kişilerini Outlook ile entegre edebilir miyim?**  
+Evet, Aspose.Email kişileri Microsoft Outlook ile uyumlu formatlarda dışa aktarmayı destekleyerek sorunsuz entegrasyon sağlar.
 
-4. **MAPI kişileri oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı yollar ve eksik kütüphane referansları sık karşılaşılan sorunlardır; ortamınızın doğru şekilde ayarlandığından emin olun.
+**MAPI kişileri oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı yollar ve eksik kütüphane referansları sık karşılaşılan sorunlardır; ortamınızın doğru şekilde ayarlandığından emin olun.
 
-5. **İletişim bilgileri güncellemeleri için destek var mı?**
-   - Evet, mevcut kişileri bir klasöre yükleyerek değiştirebilirsiniz. `MapiContact` kaydetmeden önce nesne ve özelliklerini güncelleme.
+**İletişim bilgileri güncellemeleri için destek var mı?**  
+Evet, mevcut kişileri bir klasöre yükleyerek değiştirebilirsiniz. `MapiContact` kaydetmeden önce nesne ve özelliklerini güncelleme.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

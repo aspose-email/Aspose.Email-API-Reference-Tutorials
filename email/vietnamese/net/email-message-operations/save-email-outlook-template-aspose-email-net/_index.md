@@ -129,20 +129,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp OFT là gì?**
-   - Tệp OFT là định dạng mẫu được Microsoft Outlook sử dụng để lưu email có thể sử dụng lại.
+**Tệp OFT là gì?**  
+Tệp OFT là định dạng mẫu được Microsoft Outlook sử dụng để lưu email có thể sử dụng lại.
 
-2. **Tôi có thể lưu các định dạng khác bằng Aspose.Email không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng email như MSG và EML.
+**Tôi có thể lưu các định dạng khác bằng Aspose.Email không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng email như MSG và EML.
 
-3. **Có giới hạn về kích thước của mẫu email không?**
-   - Mặc dù Aspose.Email xử lý tốt các tệp lớn, hãy luôn đảm bảo ứng dụng của bạn có thể quản lý bộ nhớ hiệu quả.
+**Có giới hạn về kích thước của mẫu email không?**  
+Mặc dù Aspose.Email xử lý tốt các tệp lớn, hãy luôn đảm bảo ứng dụng của bạn có thể quản lý bộ nhớ hiệu quả.
 
-4. **Tôi phải làm sao để khắc phục sự cố nếu tệp OFT của tôi không lưu đúng cách?**
-   - Kiểm tra quyền thư mục, xác thực đường dẫn và xác nhận tất cả các cấu hình cần thiết đã được thực hiện.
+**Tôi phải làm sao để khắc phục sự cố nếu tệp OFT của tôi không lưu đúng cách?**  
+Kiểm tra quyền thư mục, xác thực đường dẫn và xác nhận tất cả các cấu hình cần thiết đã được thực hiện.
 
-5. **Có thể tích hợp hệ thống này với các hệ thống khác không?**
-   - Chắc chắn rồi! Aspose.Email hoạt động tốt trong các khuôn khổ tự động hóa rộng hơn hoặc các ứng dụng yêu cầu chức năng email.
+**Có thể tích hợp hệ thống này với các hệ thống khác không?**  
+Chắc chắn rồi! Aspose.Email hoạt động tốt trong các khuôn khổ tự động hóa rộng hơn hoặc các ứng dụng yêu cầu chức năng email.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

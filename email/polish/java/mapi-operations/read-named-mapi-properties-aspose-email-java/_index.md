@@ -190,9 +190,11 @@ Dlaczego nie spróbować? Implementacja tego rozwiązania może znacznie usprawn
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże wiadomości e-mail za pomocą Aspose.Email?**
-   - Wykorzystaj interfejsy API przesyłania strumieniowego do przetwarzania załączników bez konieczności ładowania całych plików do pamięci.
-2. **Czy mogę odczytywać właściwości z wielu załączników jednocześnie?**
-   - Tak, przejrzyj kolekcję załączników i zastosuj podobną logikę wyodrębniania właściwości dla każdego elementu.
-3. **Co zrobić, jeśli moja aplikacja musi obsługiwać wiadomości e-mail w formatach innych niż MSG lub EML?**
-   - Aspose.Email obsługuje różne formaty wiadomości e-mail; zapoznaj się z [Dokumentacja Aspose'a](https://docs.aspose.com/email/java/) Więcej szczegółów.
+**Jak efektywnie obsługiwać duże wiadomości e-mail za pomocą Aspose.Email?**  
+Wykorzystaj interfejsy API przesyłania strumieniowego do przetwarzania załączników bez konieczności ładowania całych plików do pamięci.
+
+**Czy mogę odczytywać właściwości z wielu załączników jednocześnie?**  
+Tak, przejrzyj kolekcję załączników i zastosuj podobną logikę wyodrębniania właściwości dla każdego elementu.
+
+**Co zrobić, jeśli moja aplikacja musi obsługiwać wiadomości e-mail w formatach innych niż MSG lub EML?**  
+Aspose.Email obsługuje różne formaty wiadomości e-mail; zapoznaj się z [Dokumentacja Aspose'a](https://docs.aspose.com/email/java/) Więcej szczegółów.

@@ -181,20 +181,20 @@ Bu eğitimde, Aspose.Email for .NET kullanarak e-posta mesajlarının nasıl olu
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Visual Studio'da NuGet Paket Yöneticisi'ni veya .NET CLI komutunu kullanın `dotnet add package Aspose.Email`.
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Visual Studio'da NuGet Paket Yöneticisi'ni veya .NET CLI komutunu kullanın `dotnet add package Aspose.Email`.
 
-2. **E-postaları EML dışındaki formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Email aralarında MSG ve MHTML'in de bulunduğu birçok dili destekliyor.
+**E-postaları EML dışındaki formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Email aralarında MSG ve MHTML'in de bulunduğu birçok dili destekliyor.
 
-3. **EML dosya formatı nedir?**
-   - EML, çoğu e-posta istemcisi tarafından okunabilen, e-posta mesajlarını saklamak için kullanılan bir formattır.
+**EML dosya formatı nedir?**  
+EML, çoğu e-posta istemcisi tarafından okunabilen, e-posta mesajlarını saklamak için kullanılan bir formattır.
 
-4. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Toplu işleme ve verimli bellek yönetimi uygulamalarını göz önünde bulundurun.
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Toplu işleme ve verimli bellek yönetimi uygulamalarını göz önünde bulundurun.
 
-5. **Aspose.Email için lisans ücreti var mı?**
-   - Ücretsiz deneme sürümü mevcut; ayrıca tüm işlevlerden faydalanmak için satın alma seçenekleri de sunuluyor.
+**Aspose.Email için lisans ücreti var mı?**  
+Ücretsiz deneme sürümü mevcut; ayrıca tüm işlevlerden faydalanmak için satın alma seçenekleri de sunuluyor.
 
 ## Kaynaklar
 

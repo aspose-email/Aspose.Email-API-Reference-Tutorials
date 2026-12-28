@@ -159,20 +159,21 @@ By following this guide, you've learned how to connect to an IMAP server using A
 - Explore Aspose.Email's capabilities for email processing and automation.
 
 ## FAQ Section
-1. **What is the primary benefit of using a SOCKS proxy with Aspose.Email?**  
-   A SOCKS proxy allows secure, indirect access to email servers, enhancing privacy and security across different networks.
 
-2. **How do I handle exceptions when accessing folders via a proxy?**  
-   Use try-catch blocks to gracefully manage errors like network issues or authentication failures.
+**What is the primary benefit of using a SOCKS proxy with Aspose.Email?**  
+A SOCKS proxy allows secure, indirect access to email servers, enhancing privacy and security across different networks.
 
-3. **Can Aspose.Email be used for email automation tasks?**  
-   Yes, it's highly suitable for automating tasks such as sending emails, managing attachments, and organizing inbox content.
+**How do I handle exceptions when accessing folders via a proxy?**  
+Use try-catch blocks to gracefully manage errors like network issues or authentication failures.
 
-4. **What are the prerequisites for using Aspose.Email with .NET?**  
-   You'll need a basic understanding of C# and .NET, along with access to an IMAP server and a development environment.
+**Can Aspose.Email be used for email automation tasks?**  
+Yes, it's highly suitable for automating tasks such as sending emails, managing attachments, and organizing inbox content.
 
-5. **Where can I find more resources on Aspose.Email?**  
-   Visit the [Aspose documentation](https://reference.aspose.com/email/net/) for comprehensive guides and API references.
+**What are the prerequisites for using Aspose.Email with .NET?**  
+You'll need a basic understanding of C# and .NET, along with access to an IMAP server and a development environment.
+
+**Where can I find more resources on Aspose.Email?**  
+Visit the [Aspose documentation](https://reference.aspose.com/email/net/) for comprehensive guides and API references.
 
 ## Resources
 - Documentation: [Aspose Email .NET Documentation](https://reference.aspose.com/email/net/)

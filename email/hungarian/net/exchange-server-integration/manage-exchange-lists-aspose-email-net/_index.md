@@ -155,25 +155,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást egy tes
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email for .NET-et?**
-   
-   Az Aspose.Email for .NET robusztus eszközöket biztosít az e-mailek feldolgozásához és kezeléséhez, beleértve a Microsoft Exchange szerverekhez való csatlakozást is.
+**Mire használják az Aspose.Email for .NET-et?**  
+Az Aspose.Email for .NET robusztus eszközöket biztosít az e-mailek feldolgozásához és kezeléséhez, beleértve a Microsoft Exchange szerverekhez való csatlakozást is.
 
-2. **Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**
-   
-   Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a kiszolgáló URL-címe megegyezik a környezeti beállításokkal.
+**Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a kiszolgáló URL-címe megegyezik a környezeti beállításokkal.
 
-3. **Használhatom ezt az oktatóanyagot a .NET bármely verziójával?**
-   
-   Igen, amennyiben kompatibilis verziót használ (pl. .NET Framework 4.x vagy újabb, .NET Core/5+/6+).
+**Használhatom ezt az oktatóanyagot a .NET bármely verziójával?**  
+Igen, amennyiben kompatibilis verziót használ (pl. .NET Framework 4.x vagy újabb, .NET Core/5+/6+).
 
-4. **Mit tegyek, ha a terjesztési lista frissítése sikertelen?**
-   
-   Ellenőrizd, hogy a `ChangeKey` aktuális és érvényes a változtatások elvégzése előtt.
+**Mit tegyek, ha a terjesztési lista frissítése sikertelen?**  
+Ellenőrizd, hogy a `ChangeKey` aktuális és érvényes a változtatások elvégzése előtt.
 
-5. **Hogyan kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**
-   
-   Látogassa meg a [támogatási fórum](https://forum.aspose.com/c/email/10) segítségért bármilyen felmerülő problémával kapcsolatban.
+**Hogyan kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**  
+Látogassa meg a [támogatási fórum](https://forum.aspose.com/c/email/10) segítségért bármilyen felmerülő problémával kapcsolatban.
 
 ## Erőforrás
 

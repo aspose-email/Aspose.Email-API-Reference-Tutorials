@@ -145,16 +145,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Ema
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a koncepciókat egy projektben, vagy fedezd fel a [Aspose.Email dokumentáció](https://reference.aspose.com/email/java/) további információkért.
 
 ## GYIK szekció
-1. **Mi az IMAP4 azonosító kiterjesztése?**
-   - Az ügyfelek használják, hogy közöljék képességeiket és identitásukat a szerverrel.
-2. **Hogyan kezelhetem a csatlakozási hibákat az Aspose.Emailben?**
-   - Implementáljon try-catch blokkokat a hálózati hívások köré, és ellenőrizze a konkrét kivételeket.
-3. **Használhatom az Aspose.Email-t különböző e-mail szolgáltatókkal?**
-   - Igen, számos IMAP-kiszolgálót támogat, beleértve a Gmailt, a Yahoo-t és másokat.
-4. **Milyen előnyei vannak a kiterjesztett listaparancsok használatának IMAP-ban?**
-   - Lehetővé teszik a mappák részletes attribútumainak lekérését a neveken túl.
-5. **Alkalmas-e az Aspose.Email Java vállalati alkalmazásokhoz?**
-   - Abszolút, robusztus funkciókészlete ideálissá teszi vállalati szintű e-mail megoldásokhoz.
+
+**Mi az IMAP4 azonosító kiterjesztése?**  
+Az ügyfelek használják, hogy közöljék képességeiket és identitásukat a szerverrel.
+
+**Hogyan kezelhetem a csatlakozási hibákat az Aspose.Emailben?**  
+Implementáljon try-catch blokkokat a hálózati hívások köré, és ellenőrizze a konkrét kivételeket.
+
+**Használhatom az Aspose.Email-t különböző e-mail szolgáltatókkal?**  
+Igen, számos IMAP-kiszolgálót támogat, beleértve a Gmailt, a Yahoo-t és másokat.
+
+**Milyen előnyei vannak a kiterjesztett listaparancsok használatának IMAP-ban?**  
+Lehetővé teszik a mappák részletes attribútumainak lekérését a neveken túl.
+
+**Alkalmas-e az Aspose.Email Java vállalati alkalmazásokhoz?**  
+Abszolút, robusztus funkciókészlete ideálissá teszi vállalati szintű e-mail megoldásokhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

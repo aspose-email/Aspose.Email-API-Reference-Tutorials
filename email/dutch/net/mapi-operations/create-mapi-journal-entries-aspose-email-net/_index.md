@@ -120,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Door deze tutorial te volgen, hebt u geleerd hoe u een MAPI-journaal maakt met Aspose.Email .NET. Deze bibliotheek met uitgebreide functionaliteit stelt u in staat om e-mailtaken efficiënt te beheren met eenvoudige integratie en automatisering. Ontdek de mogelijkheden door te integreren met andere systemen of uw journaalposten aan te passen aan specifieke behoeften.
 
 ## FAQ-sectie
-1. **Wat is een MapiJournal?**
-   - Een MapiJournal-object vertegenwoordigt een gestructureerde vermelding die wordt gebruikt in e-mailsystemen, vergelijkbaar met agenda-afspraken met aanvullende informatie.
-2. **Hoe ga ik veilig om met bestandspaden?**
-   - Valideer en reinig invoerpaden altijd om kwetsbaarheden met betrekking tot directory traversal te voorkomen.
-3. **Kan ik meerdere bijlagen toevoegen?**
-   - Ja, u kunt over een reeks bestandspaden itereren om meerdere bestanden aan uw MapiJournal toe te voegen.
-4. **Wat als mijn dagboek niet correct wordt opgeslagen?**
-   - Zorg ervoor dat de uitvoermap schrijfbaar is en controleer of alle bestandsnamen geldig zijn.
-5. **Zijn er beperkingen aan de grootte van de bijlagen?**
-   - Controleer de documentatie op specifieke beperkingen met betrekking tot e-mail serviceproviders of systeemconfiguraties.
+
+**Wat is een MapiJournal?**  
+Een MapiJournal-object vertegenwoordigt een gestructureerde vermelding die wordt gebruikt in e-mailsystemen, vergelijkbaar met agenda-afspraken met aanvullende informatie.
+
+**Hoe ga ik veilig om met bestandspaden?**  
+Valideer en reinig invoerpaden altijd om kwetsbaarheden met betrekking tot directory traversal te voorkomen.
+
+**Kan ik meerdere bijlagen toevoegen?**  
+Ja, u kunt over een reeks bestandspaden itereren om meerdere bestanden aan uw MapiJournal toe te voegen.
+
+**Wat als mijn dagboek niet correct wordt opgeslagen?**  
+Zorg ervoor dat de uitvoermap schrijfbaar is en controleer of alle bestandsnamen geldig zijn.
+
+**Zijn er beperkingen aan de grootte van de bijlagen?**  
+Controleer de documentatie op specifieke beperkingen met betrekking tot e-mail serviceproviders of systeemconfiguraties.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

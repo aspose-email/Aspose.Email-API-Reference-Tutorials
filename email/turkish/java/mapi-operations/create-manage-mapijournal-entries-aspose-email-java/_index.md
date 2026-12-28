@@ -173,16 +173,21 @@ Artık MAPI günlük girişleri oluşturmak, bunları bir PST'ye eklemek ve ekle
 Aspose.Email'in takvim etkinliklerini düzenleme veya Outlook hizmetleriyle entegrasyon gibi diğer özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Ek sorunlarını nasıl giderebilirim?**
-   - Dosya yollarının doğru olduğundan ve dosyaların belirtilen konumlarda bulunduğundan emin olun.
-2. **PST dosyam büyükse ne olur?**
-   - Daha iyi performans için girdileri birden fazla PST'ye bölmeyi düşünün.
-3. **Bunu diğer e-posta formatlarıyla birlikte kullanabilir miyim?**
-   - Evet, Aspose.Email çeşitli formatları destekler; ayrıntılar için belgeleri inceleyin.
-4. **Ek sayısında bir sınırlama var mı?**
-   - Pratik sınır, sisteminizin bellek kapasitesine ve dosya boyutlarına bağlıdır.
-5. **Aspose.Email'de istisnaları nasıl ele alırım?**
-   - Potansiyel IOException'ları veya diğer istisnaları yönetmek için try-catch bloklarını kullanın.
+
+**Ek sorunlarını nasıl giderebilirim?**  
+Dosya yollarının doğru olduğundan ve dosyaların belirtilen konumlarda bulunduğundan emin olun.
+
+**PST dosyam büyükse ne olur?**  
+Daha iyi performans için girdileri birden fazla PST'ye bölmeyi düşünün.
+
+**Bunu diğer e-posta formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Email çeşitli formatları destekler; ayrıntılar için belgeleri inceleyin.
+
+**Ek sayısında bir sınırlama var mı?**  
+Pratik sınır, sisteminizin bellek kapasitesine ve dosya boyutlarına bağlıdır.
+
+**Aspose.Email'de istisnaları nasıl ele alırım?**  
+Potansiyel IOException'ları veya diğer istisnaları yönetmek için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Java API'si](https://reference.aspose.com/email/java/)

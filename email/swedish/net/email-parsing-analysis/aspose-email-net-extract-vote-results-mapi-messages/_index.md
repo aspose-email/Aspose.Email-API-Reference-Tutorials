@@ -117,16 +117,21 @@ Genom att följa den här guiden har du nu kunskaperna att extrahera röstningsr
 Som nästa steg, överväg att utforska andra funktioner i Aspose.Email, som att skapa eller modifiera e-postmeddelanden programmatiskt.
 
 ## FAQ-sektion
-1. **Vad är det primära användningsfallet för att extrahera röstresultat från MAPI-meddelanden?**
-   - Den är idealisk för att automatisera undersökningar och feedbackinsamlingsprocesser.
-2. **Kan jag läsa svar från e-postmeddelanden som inte avser röstning med den här metoden?**
-   - Den här specifika funktionen riktar sig till röstningsegenskaper i MAPI-meddelanden.
-3. **Hur hanterar jag fel vid inläsning av meddelanden?**
-   - Implementera try-catch-block för att hantera undantag som att filen inte hittades eller åtkomstproblem på ett smidigt sätt.
-4. **Finns det en gräns för antalet mottagares svar som kan bearbetas?**
-   - Ingen specifik gräns, men prestandan kan variera beroende på systemresurser och meddelandets komplexitet.
-5. **Hur säkerställer jag datasekretess när jag hanterar e-postsvar?**
-   - Följ alltid dataskyddsföreskrifter som GDPR och se till att känslig information hanteras på rätt sätt.
+
+**Vad är det primära användningsfallet för att extrahera röstresultat från MAPI-meddelanden?**  
+Den är idealisk för att automatisera undersökningar och feedbackinsamlingsprocesser.
+
+**Kan jag läsa svar från e-postmeddelanden som inte avser röstning med den här metoden?**  
+Den här specifika funktionen riktar sig till röstningsegenskaper i MAPI-meddelanden.
+
+**Hur hanterar jag fel vid inläsning av meddelanden?**  
+Implementera try-catch-block för att hantera undantag som att filen inte hittades eller åtkomstproblem på ett smidigt sätt.
+
+**Finns det en gräns för antalet mottagares svar som kan bearbetas?**  
+Ingen specifik gräns, men prestandan kan variera beroende på systemresurser och meddelandets komplexitet.
+
+**Hur säkerställer jag datasekretess när jag hanterar e-postsvar?**  
+Följ alltid dataskyddsföreskrifter som GDPR och se till att känslig information hanteras på rätt sätt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email för .NET-dokumentation](https://reference.aspose.com/email/net/)

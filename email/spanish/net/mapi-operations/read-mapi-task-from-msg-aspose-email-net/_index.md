@@ -128,20 +128,20 @@ Explora otras funciones de Aspose.Email, como el envío de correos electrónicos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una tarea MAPI?** 
-   Una tarea MAPI representa tareas programadas o recordatorios dentro de clientes de correo electrónico que admiten protocolos MAPI, a menudo almacenados en archivos MSG.
+**¿Qué es una tarea MAPI?**  
+Una tarea MAPI representa tareas programadas o recordatorios dentro de clientes de correo electrónico que admiten protocolos MAPI, a menudo almacenados en archivos MSG.
 
-2. **¿Puede Aspose.Email manejar grandes volúmenes de archivos .msg de manera eficiente?**
-   Sí, con una gestión adecuada de los recursos y las optimizaciones descritas anteriormente.
+**¿Puede Aspose.Email manejar grandes volúmenes de archivos .msg de manera eficiente?**  
+Sí, con una gestión adecuada de los recursos y las optimizaciones descritas anteriormente.
 
-3. **¿Necesito una licencia comercial para utilizar Aspose.Email en producción?**
-   Se requiere una licencia comercial para entornos de producción más allá del período de prueba.
+**¿Necesito una licencia comercial para utilizar Aspose.Email en producción?**  
+Se requiere una licencia comercial para entornos de producción más allá del período de prueba.
 
-4. **¿Cómo puedo solucionar el problema si mi archivo .msg no se carga correctamente?**
-   Verifique la ruta del archivo y asegúrese de que sea un archivo de mensaje MAPI válido.
+**¿Cómo puedo solucionar el problema si mi archivo .msg no se carga correctamente?**  
+Verifique la ruta del archivo y asegúrese de que sea un archivo de mensaje MAPI válido.
 
-5. **¿Cuáles son algunas integraciones comunes con Aspose.Email?**
-   Integración con sistemas CRM, programadores de tareas o aplicaciones personalizadas para una mejor automatización del flujo de trabajo.
+**¿Cuáles son algunas integraciones comunes con Aspose.Email?**  
+Integración con sistemas CRM, programadores de tareas o aplicaciones personalizadas para una mejor automatización del flujo de trabajo.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

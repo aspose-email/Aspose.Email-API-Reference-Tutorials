@@ -152,16 +152,21 @@ Artık Exchange Server klasörlerinden mesajların nasıl indirileceğini öğre
 Daha detaylı bilgi ve destek için aşağıdaki kaynaklara bakabilirsiniz.
 
 ## SSS Bölümü
-1. **Çok sayıda e-postayı nasıl idare edebilirim?**
-   - İstekleri sayfalandırmayı veya verileri verimli bir şekilde yönetmek için filtreler kullanmayı düşünün.
-2. **Bu betik planlı bir şekilde çalıştırılabilir mi?**
-   - Evet, düzenli yürütme için cron işleri gibi görev zamanlayıcılarıyla entegre edin.
-3. **Exchange sunucum bir VPN'in arkasındaysa ne olur?**
-   - Ağ yapılandırmalarınızın VPN üzerinden bağlantıya izin verdiğinden emin olun.
-4. **Mesaj kaydetme biçimlerini nasıl özelleştirebilirim?**
-   - Değiştir `save` Farklı dosya formatı gereksinimlerine uyacak şekilde yöntem parametreleri.
-5. **Aspose.Email Java'yı ticari amaçlarla kullanmak ücretsiz midir?**
-   - Lisans gerektirir; ancak deneme sürümüyle başlayıp ihtiyaç halinde tam lisans satın alabilirsiniz.
+
+**Çok sayıda e-postayı nasıl idare edebilirim?**  
+İstekleri sayfalandırmayı veya verileri verimli bir şekilde yönetmek için filtreler kullanmayı düşünün.
+
+**Bu betik planlı bir şekilde çalıştırılabilir mi?**  
+Evet, düzenli yürütme için cron işleri gibi görev zamanlayıcılarıyla entegre edin.
+
+**Exchange sunucum bir VPN'in arkasındaysa ne olur?**  
+Ağ yapılandırmalarınızın VPN üzerinden bağlantıya izin verdiğinden emin olun.
+
+**Mesaj kaydetme biçimlerini nasıl özelleştirebilirim?**  
+Değiştir `save` Farklı dosya formatı gereksinimlerine uyacak şekilde yöntem parametreleri.
+
+**Aspose.Email Java'yı ticari amaçlarla kullanmak ücretsiz midir?**  
+Lisans gerektirir; ancak deneme sürümüyle başlayıp ihtiyaç halinde tam lisans satın alabilirsiniz.
 
 ## Kaynaklar
 - [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/)

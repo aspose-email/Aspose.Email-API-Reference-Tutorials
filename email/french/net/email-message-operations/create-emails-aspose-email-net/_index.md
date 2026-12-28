@@ -181,20 +181,20 @@ Dans ce tutoriel, vous avez appris à créer et configurer des e-mails avec Aspo
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet dans Visual Studio ou la commande CLI .NET `dotnet add package Aspose.Email`.
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet dans Visual Studio ou la commande CLI .NET `dotnet add package Aspose.Email`.
 
-2. **Puis-je enregistrer des e-mails dans des formats autres que EML ?**
-   - Oui, Aspose.Email prend en charge MSG et MHTML entre autres.
+**Puis-je enregistrer des e-mails dans des formats autres que EML ?**  
+Oui, Aspose.Email prend en charge MSG et MHTML entre autres.
 
-3. **Qu'est-ce qu'un format de fichier EML ?**
-   - EML est un format de stockage de messages électroniques, lisible par la plupart des clients de messagerie.
+**Qu'est-ce qu'un format de fichier EML ?**  
+EML est un format de stockage de messages électroniques, lisible par la plupart des clients de messagerie.
 
-4. **Comment gérer efficacement de gros volumes d’e-mails ?**
-   - Envisagez le traitement par lots et les pratiques efficaces de gestion de la mémoire.
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
+Envisagez le traitement par lots et les pratiques efficaces de gestion de la mémoire.
 
-5. **Y a-t-il des frais de licence pour Aspose.Email ?**
-   - Une version d'essai gratuite est disponible ; des options d'achat sont également proposées pour une fonctionnalité complète.
+**Y a-t-il des frais de licence pour Aspose.Email ?**  
+Une version d'essai gratuite est disponible ; des options d'achat sont également proposées pour une fonctionnalité complète.
 
 ## Ressources
 

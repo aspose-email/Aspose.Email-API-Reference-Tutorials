@@ -138,20 +138,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoim kolej
 
 ## Sekcja FAQ
 
-1. **Czym jest plik PST?** 
-   Plik PST (Personal Storage Table) jest używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, kontaktów i innych elementów lokalnie na komputerze.
+**Czym jest plik PST?**  
+Plik PST (Personal Storage Table) jest używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, kontaktów i innych elementów lokalnie na komputerze.
 
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano wcześniej w tym przewodniku.
+**Jak zainstalować Aspose.Email dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano wcześniej w tym przewodniku.
 
-3. **Czy mogę uzyskać dostęp do podfolderów w pliku PST za pomocą Aspose.Email?**
-   Tak, możesz pobrać i obsługiwać wszystkie podfoldery w pliku PST za pomocą `GetSubFolders()` metoda.
+**Czy mogę uzyskać dostęp do podfolderów w pliku PST za pomocą Aspose.Email?**  
+Tak, możesz pobrać i obsługiwać wszystkie podfoldery w pliku PST za pomocą `GetSubFolders()` metoda.
 
-4. **Jakie informacje można wyodrębnić z folderu PST?**
-   Można wyodrębnić szczegóły takie jak nazwa folderu, łączna liczba elementów oraz liczba nieprzeczytanych elementów.
+**Jakie informacje można wyodrębnić z folderu PST?**  
+Można wyodrębnić szczegóły takie jak nazwa folderu, łączna liczba elementów oraz liczba nieprzeczytanych elementów.
 
-5. **Czy istnieją jakieś ograniczenia w dostępie do dużych plików PST?**
-   Duże pliki PST mogą wymagać efektywnego zarządzania pamięcią, aby zapobiec problemom z wydajnością.
+**Czy istnieją jakieś ograniczenia w dostępie do dużych plików PST?**  
+Duże pliki PST mogą wymagać efektywnego zarządzania pamięcią, aby zapobiec problemom z wydajnością.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

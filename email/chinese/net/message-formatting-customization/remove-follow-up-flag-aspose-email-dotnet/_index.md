@@ -149,16 +149,20 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 用于在 .NET 应用程序中以编程方式处理电子邮件的综合库。
-2. **我可以将 Aspose.Email 与其他编程语言一起使用吗？**
-   - 是的，它适用于包括 Java 和 C++ 在内的多个平台。
-3. **使用 Aspose.Email 需要许可证吗？**
-   - 需要全功能许可证；从免费试用或临时许可证开始。
-4. **如何解决 Aspose.Email 中的常见问题？**
-   - 咨询 [Aspose 论坛](https://forum.aspose.com/c/email/10) 以及支持文档。
-5. **Aspose.Email 还提供哪些其他电子邮件功能？**
-   - 支持创建、阅读、发送电子邮件等。
+**什么是 Aspose.Email for .NET？**  
+用于在 .NET 应用程序中以编程方式处理电子邮件的综合库。
+
+**我可以将 Aspose.Email 与其他编程语言一起使用吗？**  
+是的，它适用于包括 Java 和 C++ 在内的多个平台。
+
+**使用 Aspose.Email 需要许可证吗？**  
+需要全功能许可证；从免费试用或临时许可证开始。
+
+**如何解决 Aspose.Email 中的常见问题？**  
+咨询 [Aspose 论坛](https://forum.aspose.com/c/email/10) 以及支持文档。
+
+**Aspose.Email 还提供哪些其他电子邮件功能？**  
+支持创建、阅读、发送电子邮件等。
 
 ## 资源
 - **文档**：了解更多信息 [Aspose 电子邮件文档](https://reference。aspose.com/email/net/).

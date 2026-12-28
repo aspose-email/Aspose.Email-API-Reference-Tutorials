@@ -128,16 +128,21 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Email
 Diese Anleitung behandelt die Verbindung zum Microsoft Exchange Server und das Auflisten von Posteingangsnachrichten mit Aspose.Email für .NET. Wir haben die Einrichtung der Bibliothek, die Verbindung zum Server und das programmgesteuerte Abrufen von E-Mail-Details erläutert. Entdecken Sie zusätzliche Funktionen wie das Senden von E-Mails oder die Verwaltung von Kalenderereignissen mit Aspose.Email, um Ihr Verständnis zu vertiefen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Authentifizierungsfehlern um?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und der Benutzer über die erforderlichen Berechtigungen verfügt.
-2. **Was passiert, wenn ich keine Verbindung zum Exchange-Server herstellen kann?**
-   - Überprüfen Sie Ihre Netzwerkverbindung und stellen Sie sicher, dass auf die Server-URL zugegriffen werden kann.
-3. **Kann Aspose.Email neben Exchange auch für andere E-Mail-Dienste verwendet werden?**
-   - Ja, es unterstützt POP3, IMAP, SMTP und mehr.
-4. **Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich gleichzeitig abrufen kann?**
-   - Die Bibliothek ruft Nachrichten in überschaubaren Stapeln ab, um Leistungsprobleme zu vermeiden.
-5. **Wie debugge ich Verbindungsprobleme mit Aspose.Email?**
-   - Aktivieren Sie die detaillierte Protokollierung in Ihrer Anwendung, um Fehlerdetails zur Fehlerbehebung zu erfassen.
+
+**Wie gehe ich mit Authentifizierungsfehlern um?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind und der Benutzer über die erforderlichen Berechtigungen verfügt.
+
+**Was passiert, wenn ich keine Verbindung zum Exchange-Server herstellen kann?**  
+Überprüfen Sie Ihre Netzwerkverbindung und stellen Sie sicher, dass auf die Server-URL zugegriffen werden kann.
+
+**Kann Aspose.Email neben Exchange auch für andere E-Mail-Dienste verwendet werden?**  
+Ja, es unterstützt POP3, IMAP, SMTP und mehr.
+
+**Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich gleichzeitig abrufen kann?**  
+Die Bibliothek ruft Nachrichten in überschaubaren Stapeln ab, um Leistungsprobleme zu vermeiden.
+
+**Wie debugge ich Verbindungsprobleme mit Aspose.Email?**  
+Aktivieren Sie die detaillierte Protokollierung in Ihrer Anwendung, um Fehlerdetails zur Fehlerbehebung zu erfassen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

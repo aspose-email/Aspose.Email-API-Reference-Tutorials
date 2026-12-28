@@ -230,19 +230,6 @@ Al seguir este tutorial, has aprendido a aprovechar Aspose.Email para Java para 
 
 ¡Intenta implementar estas soluciones en tus proyectos hoy y experimenta una mayor productividad!
 
-## Sección de preguntas frecuentes
-
-1. **¿Qué es Aspose.Email para Java?**
-   - Una biblioteca potente que permite a los desarrolladores gestionar mensajes de correo electrónicamente, incluyendo crear, modificar y enviar correos.
-2. **¿Cómo manejo los archivos adjuntos al responder o reenviar mensajes?**
-   - La clase `MapiMessage` proporciona métodos para acceder y manipular los archivos adjuntos del mensaje. Usa estos métodos para incluir o modificar adjuntos según sea necesario.
-3. **¿Puedo personalizar aún más el texto de la respuesta?**
-   - Sí, puedes usar etiquetas HTML dentro del método `setResponseText` para formatear tus respuestas creativamente.
-4. **¿Qué pasa si mi versión de Java es diferente a JDK 16?**
-   - Asegúrate de especificar el `<classifier>` correcto en tu dependencia Maven o descarga un JAR compatible con tu versión de Java.
-5. **¿Existen limitaciones con la licencia de prueba gratuita?**
-   - La prueba gratuita brinda acceso completo a todas las funciones, pero puede incluir marcas de agua o restricciones de tiempo sin compra.
-
 ## Preguntas frecuentes
 
 **P: ¿Aspose.Email admite el análisis de archivos MSG mayores a 200 MB?**  
@@ -259,6 +246,21 @@ R: Sí, Aspose.Email para Java es totalmente compatible con Docker, Kubernetes y
 
 **P: ¿Cómo registro el tiempo de procesamiento de cada archivo MSG?**  
 R: Envuelve la secuencia cargar‑procesar‑guardar con `System.nanoTime()` o un framework de registro como SLF4J.
+
+**P: ¿Qué es Aspose.Email para Java?**  
+R: Una biblioteca potente que permite a los desarrolladores gestionar mensajes de correo electrónicamente, incluyendo crear, modificar y enviar correos.
+
+**P: ¿Cómo manejo los archivos adjuntos al responder o reenviar mensajes?**  
+R: La clase `MapiMessage` proporciona métodos para acceder y manipular los archivos adjuntos del mensaje. Usa estos métodos para incluir o modificar adjuntos según sea necesario.
+
+**P: ¿Puedo personalizar aún más el texto de la respuesta?**  
+R: Sí, puedes usar etiquetas HTML dentro del método `setResponseText` para formatear tus respuestas creativamente.
+
+**P: ¿Qué pasa si mi versión de Java es diferente a JDK 16?**  
+R: Asegúrate de especificar el `<classifier>` correcto en tu dependencia Maven o descarga un JAR compatible con tu versión de Java.
+
+**P: ¿Existen limitaciones con la licencia de prueba gratuita?**  
+R: La prueba gratuita brinda acceso completo a todas las funciones, pero puede incluir marcas de agua o restricciones de tiempo sin compra.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/java/)

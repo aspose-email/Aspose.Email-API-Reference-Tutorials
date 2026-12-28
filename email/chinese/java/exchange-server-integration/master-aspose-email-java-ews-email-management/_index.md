@@ -157,20 +157,20 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose 的许可页面](https://purchase.aspose.com/temporary-license/) 申请免费试用许可证。
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose 的许可页面](https://purchase.aspose.com/temporary-license/) 申请免费试用许可证。
 
-2. **我可以将 Aspose.Email 与 Exchange 以外的其他电子邮件服务器一起使用吗？**
-   - 是的，除了 EWS 之外，Aspose.Email 还支持各种协议，包括 IMAP、POP3 和 SMTP。
+**我可以将 Aspose.Email 与 Exchange 以外的其他电子邮件服务器一起使用吗？**  
+是的，除了 EWS 之外，Aspose.Email 还支持各种协议，包括 IMAP、POP3 和 SMTP。
 
-3. **如果遇到连接问题该怎么办？**
-   - 验证网络设置，确保使用正确的凭据，并检查可能阻止访问服务器 URL 的防火墙配置。
+**如果遇到连接问题该怎么办？**  
+验证网络设置，确保使用正确的凭据，并检查可能阻止访问服务器 URL 的防火墙配置。
 
-4. **如何高效地处理大量电子邮件？**
-   - 使用 Aspose.Email 提供的分页或批处理技术有效地管理内存使用情况。
+**如何高效地处理大量电子邮件？**  
+使用 Aspose.Email 提供的分页或批处理技术有效地管理内存使用情况。
 
-5. **在哪里可以找到有关使用 Aspose.Email for Java 的更多资源？**
-   - 探索全面 [文档](https://reference.aspose.com/email/java/) 以及社区论坛以获取更多指导。
+**在哪里可以找到有关使用 Aspose.Email for Java 的更多资源？**  
+探索全面 [文档](https://reference.aspose.com/email/java/) 以及社区论坛以获取更多指导。
 
 ## 资源
 - 文档： [Aspose Email Java 参考](https://reference.aspose.com/email/java/)

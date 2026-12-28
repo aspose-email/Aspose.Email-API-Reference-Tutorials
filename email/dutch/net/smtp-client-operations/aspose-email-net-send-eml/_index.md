@@ -150,20 +150,20 @@ Klaar om deze oplossing in uw project te implementeren? Experimenteer vandaag no
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
-   Het is een krachtige bibliotheek voor het beheren van e-mails, waaronder het lezen, schrijven en verzenden ervan in verschillende formaten.
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Het is een krachtige bibliotheek voor het beheren van e-mails, waaronder het lezen, schrijven en verzenden ervan in verschillende formaten.
 
-2. **Kan ik HTML-e-mails versturen met Aspose.Email?**  
-   Ja, u kunt HTML-geformatteerde e-mails maken en verzenden door de `IsBodyHtml` eigenschap naar waar.
+**Kan ik HTML-e-mails versturen met Aspose.Email?**  
+Ja, u kunt HTML-geformatteerde e-mails maken en verzenden door de `IsBodyHtml` eigenschap naar waar.
 
-3. **Hoe ga ik om met SMTP-authenticatiefouten?**  
-   Zorg ervoor dat uw inloggegevens juist zijn en dat uw server verbindingen vanaf uw IP-adres toestaat.
+**Hoe ga ik om met SMTP-authenticatiefouten?**  
+Zorg ervoor dat uw inloggegevens juist zijn en dat uw server verbindingen vanaf uw IP-adres toestaat.
 
-4. **Ondersteunt Aspose.Email bijlagen in EML-bestanden?**  
-   Ja, u kunt e-mails met bijlagen laden en verzenden met behulp van de `MailMessage` klas.
+**Ondersteunt Aspose.Email bijlagen in EML-bestanden?**  
+Ja, u kunt e-mails met bijlagen laden en verzenden met behulp van de `MailMessage` klas.
 
-5. **Kan ik deze bibliotheek gebruiken voor batchverwerking van e-mails?**  
-   Absoluut! U kunt de prestaties optimaliseren door meerdere e-mails achter elkaar te versturen en tegelijkertijd resources efficiënt te beheren.
+**Kan ik deze bibliotheek gebruiken voor batchverwerking van e-mails?**  
+Absoluut! U kunt de prestaties optimaliseren door meerdere e-mails achter elkaar te versturen en tegelijkertijd resources efficiënt te beheren.
 
 ## Bronnen
 

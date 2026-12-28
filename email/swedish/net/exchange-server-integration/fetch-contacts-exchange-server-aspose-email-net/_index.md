@@ -133,20 +133,20 @@ Redo att ta det vidare? Utforska den officiella dokumentationen för att fördju
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Email för .NET?**
-   - För att hantera e-postmeddelanden, kalendrar och kontakter på Exchange-servrar programmatiskt.
+**Vad är den primära användningen av Aspose.Email för .NET?**  
+För att hantera e-postmeddelanden, kalendrar och kontakter på Exchange-servrar programmatiskt.
 
-2. **Kan jag hämta flera kontakter samtidigt med Aspose.Email?**
-   - Ja, du kan hämta en lista med kontakter och iterera över dem för att utföra massåtgärder.
+**Kan jag hämta flera kontakter samtidigt med Aspose.Email?**  
+Ja, du kan hämta en lista med kontakter och iterera över dem för att utföra massåtgärder.
 
-3. **Är det möjligt att filtrera kontakter under hämtning?**
-   - Även om direkt filtrering inte stöds i det grundläggande API-anropet, kan du implementera logik i din applikation efter att du har hämtat alla kontakter.
+**Är det möjligt att filtrera kontakter under hämtning?**  
+Även om direkt filtrering inte stöds i det grundläggande API-anropet, kan du implementera logik i din applikation efter att du har hämtat alla kontakter.
 
-4. **Hur hanterar jag fel när jag använder Aspose.Email för .NET?**
-   - Implementera undantagshantering med hjälp av try-catch-block och loggfelinformation för felsökning.
+**Hur hanterar jag fel när jag använder Aspose.Email för .NET?**  
+Implementera undantagshantering med hjälp av try-catch-block och loggfelinformation för felsökning.
 
-5. **Vilka är några vanliga prestandaproblem med Aspose.Email?**
-   - Vanliga problem inkluderar överdrivna API-anrop, felaktig resurshantering och ineffektiva databehandlingsmetoder.
+**Vilka är några vanliga prestandaproblem med Aspose.Email?**  
+Vanliga problem inkluderar överdrivna API-anrop, felaktig resurshantering och ineffektiva databehandlingsmetoder.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

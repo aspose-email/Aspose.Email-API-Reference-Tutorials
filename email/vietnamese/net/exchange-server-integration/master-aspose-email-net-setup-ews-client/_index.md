@@ -181,16 +181,20 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử triển khai
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email cho .NET mà không cần giấy phép không?** 
-   Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng sẽ gặp phải một số hạn chế sau 30 ngày.
-2. **Những phương pháp chính để cài đặt Aspose.Email là gì?**
-   Sử dụng .NET CLI hoặc Package Manager Console để thêm nó vào dự án của bạn.
-3. **Làm thế nào để thiết lập múi giờ cho máy khách EWS của tôi?**
-   Chỉ định một giá trị hợp lệ `TimezoneId` chuỗi đến `client.TimezoneId` tài sản.
-4. **Tôi phải làm gì nếu kết nối của tôi không thành công?**
-   Xác minh thông tin mạng, URL máy chủ và kết nối internet của bạn.
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**
-   Hoạt động hàng loạt, quản lý tài nguyên hiệu quả và lọc truy vấn hiệu quả.
+**Tôi có thể sử dụng Aspose.Email cho .NET mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng sẽ gặp phải một số hạn chế sau 30 ngày.
+
+**Những phương pháp chính để cài đặt Aspose.Email là gì?**  
+Sử dụng .NET CLI hoặc Package Manager Console để thêm nó vào dự án của bạn.
+
+**Làm thế nào để thiết lập múi giờ cho máy khách EWS của tôi?**  
+Chỉ định một giá trị hợp lệ `TimezoneId` chuỗi đến `client.TimezoneId` tài sản.
+
+**Tôi phải làm gì nếu kết nối của tôi không thành công?**  
+Xác minh thông tin mạng, URL máy chủ và kết nối internet của bạn.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**  
+Hoạt động hàng loạt, quản lý tài nguyên hiệu quả và lọc truy vấn hiệu quả.
 
 ## Tài nguyên
 

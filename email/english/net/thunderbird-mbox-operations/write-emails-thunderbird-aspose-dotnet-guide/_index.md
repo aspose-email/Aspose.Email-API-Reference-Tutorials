@@ -146,20 +146,20 @@ Next steps include exploring more features of Aspose.Email and integrating them 
 
 ## FAQ Section
 
-**Q1: How do I handle large mbox files?**
-- Use pagination techniques to process emails in chunks rather than loading the entire file at once.
+**Q1: How do I handle large mbox files?**  
+Use pagination techniques to process emails in chunks rather than loading the entire file at once.
 
-**Q2: Can I integrate this with other email clients besides Thunderbird?**
-- Yes, Aspose.Email supports various storage formats and clients, making it highly versatile.
+**Q2: Can I integrate this with other email clients besides Thunderbird?**  
+Yes, Aspose.Email supports various storage formats and clients, making it highly versatile.
 
-**Q3: What should I do if my mbox file is corrupted?**
-- Use Aspose.Email's repair functionalities to attempt recovery of the mbox file.
+**Q3: What should I do if my mbox file is corrupted?**  
+Use Aspose.Email's repair functionalities to attempt recovery of the mbox file.
 
-**Q4: Is there a limit to how many emails can be written in one go?**
-- No specific limit, but consider performance impacts when writing large volumes at once.
+**Q4: Is there a limit to how many emails can be written in one go?**  
+No specific limit, but consider performance impacts when writing large volumes at once.
 
-**Q5: How do I ensure thread safety while writing emails?**
-- Use synchronization mechanisms like locks to manage concurrent access to the mbox file.
+**Q5: How do I ensure thread safety while writing emails?**  
+Use synchronization mechanisms like locks to manage concurrent access to the mbox file.
 
 ## Resources
 

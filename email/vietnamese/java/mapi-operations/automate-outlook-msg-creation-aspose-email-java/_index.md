@@ -137,16 +137,22 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và quản l�
 - Khám phá các khả năng khác của Aspose.Email để tự động hóa hơn nữa.
 Sẵn sàng hành động chưa? Hãy bắt đầu thực hiện những gì bạn đã học được ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**
-   - Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
-2. **Nén cơ thể trong tệp MSG là gì và tại sao lại sử dụng nó?**
-   - Nén nội dung làm giảm kích thước tệp bằng cách nén nội dung RTF, giúp lưu trữ hiệu quả hơn.
-3. **Tôi có thể chuyển đổi bất kỳ tin nhắn Outlook nào sang định dạng MIME không?**
-   - Có, Aspose.Email hỗ trợ chuyển đổi tin nhắn Outlook sang MIME để có khả năng tương thích rộng hơn.
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Sử dụng giấy phép tạm thời để tránh gián đoạn quá trình phát triển của bạn.
-5. **Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**
-   - Thăm nom [Tài liệu Email Aspose](https://reference.aspose.com/email/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+
+**Nén cơ thể trong tệp MSG là gì và tại sao lại sử dụng nó?**  
+Nén nội dung làm giảm kích thước tệp bằng cách nén nội dung RTF, giúp lưu trữ hiệu quả hơn.
+
+**Tôi có thể chuyển đổi bất kỳ tin nhắn Outlook nào sang định dạng MIME không?**  
+Có, Aspose.Email hỗ trợ chuyển đổi tin nhắn Outlook sang MIME để có khả năng tương thích rộng hơn.
+
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Sử dụng giấy phép tạm thời để tránh gián đoạn quá trình phát triển của bạn.
+
+**Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**  
+Thăm nom [Tài liệu Email Aspose](https://reference.aspose.com/email/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Email Aspose](https://reference.aspose.com/email/java/)
 - **Tải xuống Aspose.Email:** [Aspose phát hành](https://releases.aspose.com/email/java/)

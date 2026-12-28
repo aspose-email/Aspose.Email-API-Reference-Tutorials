@@ -124,20 +124,20 @@ Fedezze fel a további lehetőségeket ezen funkciók nagyobb alkalmazásokba in
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy az Outlook-sablonjaim kompatibilisek legyenek az Outlook különböző verzióival?**
-   - Az Aspose.Email a szabványos e-mail formátumok betartásával biztosítja a kompatibilitást a különböző Outlook verziók között.
+**Hogyan biztosíthatom, hogy az Outlook-sablonjaim kompatibilisek legyenek az Outlook különböző verzióival?**  
+Az Aspose.Email a szabványos e-mail formátumok betartásával biztosítja a kompatibilitást a különböző Outlook verziók között.
 
-2. **Módosíthatok egy meglévő sablont az OFT-ként mentés után?**
-   - Igen, töltse vissza az OFT fájlt egy `MapiMessage` objektumot, és végezze el a módosításokat az újbóli mentés előtt.
+**Módosíthatok egy meglévő sablont az OFT-ként mentés után?**  
+Igen, töltse vissza az OFT fájlt egy `MapiMessage` objektumot, és végezze el a módosításokat az újbóli mentés előtt.
 
-3. **Milyen gyakori buktatók vannak az Aspose.Email for .NET Outlook-sablonokkal való használatakor?**
-   - Győződjön meg arról, hogy a fájlok elérési útja helyesen van megadva, és kezelje a kivételeket a fájlműveletek során.
+**Milyen gyakori buktatók vannak az Aspose.Email for .NET Outlook-sablonokkal való használatakor?**  
+Győződjön meg arról, hogy a fájlok elérési útja helyesen van megadva, és kezelje a kivételeket a fájlműveletek során.
 
-4. **Lehetséges ezt a megoldást az Outlookon kívül más levelezőprogramokkal is integrálni?**
-   - Bár az Aspose.Email az Outlookra van optimalizálva, számos funkció adaptálható más e-mail protokollokkal, például SMTP-vel vagy IMAP-pal való használatra.
+**Lehetséges ezt a megoldást az Outlookon kívül más levelezőprogramokkal is integrálni?**  
+Bár az Aspose.Email az Outlookra van optimalizálva, számos funkció adaptálható más e-mail protokollokkal, például SMTP-vel vagy IMAP-pal való használatra.
 
-5. **Hogyan kezelhetem az Aspose.Email nagyméretű telepítéséhez szükséges licenceket?**
-   - Vállalati megoldások esetén vegye fel a kapcsolatot az Aspose-szal, hogy megbeszélhessük az Ön igényeire szabott tömeges licencelési és támogatási lehetőségeket.
+**Hogyan kezelhetem az Aspose.Email nagyméretű telepítéséhez szükséges licenceket?**  
+Vállalati megoldások esetén vegye fel a kapcsolatot az Aspose-szal, hogy megbeszélhessük az Ön igényeire szabott tömeges licencelési és támogatási lehetőségeket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

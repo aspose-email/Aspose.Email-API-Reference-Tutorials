@@ -151,20 +151,20 @@ Pronto para colocar isso em prática? Experimente implementar uma solução de c
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os pré-requisitos para usar o Aspose.Email para .NET?**
-   - Conhecimento básico de C# e familiaridade com o Exchange Web Services (EWS).
+**Quais são os pré-requisitos para usar o Aspose.Email para .NET?**  
+Conhecimento básico de C# e familiaridade com o Exchange Web Services (EWS).
 
-2. **Como instalo o Aspose.Email no meu projeto?**
-   - Use o NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme demonstrado acima.
+**Como instalo o Aspose.Email no meu projeto?**  
+Use o NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme demonstrado acima.
 
-3. **Posso adicionar vários cabeçalhos personalizados a uma única solicitação?**
-   - Sim, basta adicionar cada cabeçalho à sua coleção antes de enviar a solicitação.
+**Posso adicionar vários cabeçalhos personalizados a uma única solicitação?**  
+Sim, basta adicionar cada cabeçalho à sua coleção antes de enviar a solicitação.
 
-4. **O que devo fazer se tiver problemas de autenticação?**
-   - Verifique se suas credenciais estão corretas e têm permissões apropriadas para acessar o servidor EWS.
+**O que devo fazer se tiver problemas de autenticação?**  
+Verifique se suas credenciais estão corretas e têm permissões apropriadas para acessar o servidor EWS.
 
-5. **Como posso otimizar o desempenho ao usar o Aspose.Email?**
-   - Use métodos assíncronos, gerencie a memória com eficiência e limite solicitações desnecessárias.
+**Como posso otimizar o desempenho ao usar o Aspose.Email?**  
+Use métodos assíncronos, gerencie a memória com eficiência e limite solicitações desnecessárias.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

@@ -155,20 +155,20 @@ Prêt à l'essayer ? Rendez-vous sur [Documentation Aspose.Email](https://refer
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Email dans mon projet ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme détaillé précédemment.
+**Comment installer Aspose.Email dans mon projet ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme détaillé précédemment.
 
-2. **Puis-je utiliser cette configuration avec n’importe quel serveur de messagerie ?**
-   - Oui, mais assurez-vous que votre serveur prend en charge SSL sur le port 993 pour des connexions sécurisées.
+**Puis-je utiliser cette configuration avec n’importe quel serveur de messagerie ?**  
+Oui, mais assurez-vous que votre serveur prend en charge SSL sur le port 993 pour des connexions sécurisées.
 
-3. **Qu'est-ce que le mode multi-connexion ?**
-   - Une configuration qui permet plusieurs connexions IMAP simultanées, améliorant ainsi les performances lors des opérations en masse.
+**Qu'est-ce que le mode multi-connexion ?**  
+Une configuration qui permet plusieurs connexions IMAP simultanées, améliorant ainsi les performances lors des opérations en masse.
 
-4. **Comment gérer les erreurs de connexion ?**
-   - Implémentez des blocs try-catch et enregistrez des messages d’erreur détaillés pour résoudre efficacement les problèmes.
+**Comment gérer les erreurs de connexion ?**  
+Implémentez des blocs try-catch et enregistrez des messages d’erreur détaillés pour résoudre efficacement les problèmes.
 
-5. **Aspose.Email est-il adapté aux applications commerciales ?**
-   - Oui, mais assurez-vous de disposer de la licence appropriée pour une utilisation à long terme.
+**Aspose.Email est-il adapté aux applications commerciales ?**  
+Oui, mais assurez-vous de disposer de la licence appropriée pour une utilisation à long terme.
 
 Explorez davantage avec [Essai gratuit d'Aspose](https://releases.aspose.com/email/net/) ou obtenir un [Licence temporaire](https://purchase.aspose.com/temporary-license/). Si vous avez des questions, visitez leur [Forum d'assistance](https://forum.aspose.com/c/email/10).
 

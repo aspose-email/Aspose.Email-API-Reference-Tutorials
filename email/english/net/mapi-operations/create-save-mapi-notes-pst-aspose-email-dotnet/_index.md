@@ -148,20 +148,21 @@ You’ve now mastered how to create and save MAPI notes into a PST file using As
 Ready to take your skills further? Implement this solution in a small project and see the benefits in real-time!
 
 ## FAQ Section
-**Q1: Can I use Aspose.Email for .NET on Linux?**
-- Yes, Aspose.Email is compatible with cross-platform environments like .NET Core.
 
-**Q2: Is it possible to change note colors dynamically based on content?**
-- Absolutely! You can implement logic to set the color property of notes based on their content or other criteria.
+**Q1: Can I use Aspose.Email for .NET on Linux?**  
+Yes, Aspose.Email is compatible with cross-platform environments like .NET Core.
 
-**Q3: How do I handle large PST files efficiently?**
-- Consider chunking operations and using streaming techniques to manage memory usage effectively.
+**Q2: Is it possible to change note colors dynamically based on content?**  
+Absolutely! You can implement logic to set the color property of notes based on their content or other criteria.
 
-**Q4: Can Aspose.Email create multiple PST files simultaneously?**
-- Yes, but it's recommended to use separate threads or processes for each file to prevent resource contention.
+**Q3: How do I handle large PST files efficiently?**  
+Consider chunking operations and using streaming techniques to manage memory usage effectively.
 
-**Q5: Where can I find additional resources on Aspose.Email?**
-- Explore the [Aspose Documentation](https://reference.aspose.com/email/net/) and [Community Forum](https://forum.aspose.com/c/email/10) for extensive guides and support.
+**Q4: Can Aspose.Email create multiple PST files simultaneously?**  
+Yes, but it's recommended to use separate threads or processes for each file to prevent resource contention.
+
+**Q5: Where can I find additional resources on Aspose.Email?**  
+Explore the [Aspose Documentation](https://reference.aspose.com/email/net/) and [Community Forum](https://forum.aspose.com/c/email/10) for extensive guides and support.
 
 ## Resources
 - **Documentation**: [Visit Here](https://reference.aspose.com/email/net/)

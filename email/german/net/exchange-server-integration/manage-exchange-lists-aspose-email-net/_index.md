@@ -155,25 +155,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösung in einer Te
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Email für .NET verwendet?**
-   
-   Aspose.Email für .NET bietet robuste Tools für die E-Mail-Verarbeitung und -Verwaltung, einschließlich der Verbindung mit Microsoft Exchange-Servern.
+**Wofür wird Aspose.Email für .NET verwendet?**  
+Aspose.Email für .NET bietet robuste Tools für die E-Mail-Verarbeitung und -Verwaltung, einschließlich der Verbindung mit Microsoft Exchange-Servern.
 
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**
-   
-   Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass die Server-URL mit Ihren Umgebungseinstellungen übereinstimmt.
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass die Server-URL mit Ihren Umgebungseinstellungen übereinstimmt.
 
-3. **Kann ich dieses Tutorial mit jeder Version von .NET verwenden?**
-   
-   Ja, solange Sie eine kompatible Version verwenden (z. B. .NET Framework 4.x oder höher, .NET Core/5+/6+).
+**Kann ich dieses Tutorial mit jeder Version von .NET verwenden?**  
+Ja, solange Sie eine kompatible Version verwenden (z. B. .NET Framework 4.x oder höher, .NET Core/5+/6+).
 
-4. **Was soll ich tun, wenn die Aktualisierung der Verteilerliste fehlschlägt?**
-   
-   Überprüfen Sie, ob die `ChangeKey` vor der Durchführung von Änderungen aktuell und gültig ist.
+**Was soll ich tun, wenn die Aktualisierung der Verteilerliste fehlschlägt?**  
+Überprüfen Sie, ob die `ChangeKey` vor der Durchführung von Änderungen aktuell und gültig ist.
 
-5. **Wie erhalte ich Support bei Aspose.Email-Problemen?**
-   
-   Besuchen Sie ihre [Support-Forum](https://forum.aspose.com/c/email/10) für die Unterstützung bei auftretenden Problemen.
+**Wie erhalte ich Support bei Aspose.Email-Problemen?**  
+Besuchen Sie ihre [Support-Forum](https://forum.aspose.com/c/email/10) für die Unterstützung bei auftretenden Problemen.
 
 ## Ressourcen
 

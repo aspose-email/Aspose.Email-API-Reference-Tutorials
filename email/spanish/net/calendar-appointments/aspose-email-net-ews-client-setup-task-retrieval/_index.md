@@ -174,16 +174,21 @@ Ya aprendió a configurar un cliente EWS con Aspose.Email para .NET y a recupera
 ¡Pruebe implementar estas soluciones en sus proyectos hoy mismo y vea cómo agilizan sus procesos de gestión de tareas!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores de autenticación con Aspose.Email?**
-   - Asegúrese de que las credenciales proporcionadas sean correctas y tengan los permisos necesarios para acceder a EWS.
-2. **¿Puedo recuperar tareas de varios buzones usando esta configuración?**
-   - Sí, modificando el `mailboxUri` para señalar diferentes buzones de correo.
-3. **¿Qué pasa si mi servidor requiere conexiones SSL/TLS?**
-   - Configure su cliente de red para imponer conexiones seguras según sea necesario.
-4. **¿Aspose.Email para .NET es compatible con todas las versiones de Exchange?**
-   - Admite varias versiones, pero verifique siempre la compatibilidad de la versión específica en la documentación.
-5. **¿Cómo puedo solucionar problemas de conexión con EWS?**
-   - Verificar la disponibilidad del servidor y las configuraciones de red; revisar los registros para obtener mensajes de error detallados.
+
+**¿Cómo manejo los errores de autenticación con Aspose.Email?**  
+Asegúrese de que las credenciales proporcionadas sean correctas y tengan los permisos necesarios para acceder a EWS.
+
+**¿Puedo recuperar tareas de varios buzones usando esta configuración?**  
+Sí, modificando el `mailboxUri` para señalar diferentes buzones de correo.
+
+**¿Qué pasa si mi servidor requiere conexiones SSL/TLS?**  
+Configure su cliente de red para imponer conexiones seguras según sea necesario.
+
+**¿Aspose.Email para .NET es compatible con todas las versiones de Exchange?**  
+Admite varias versiones, pero verifique siempre la compatibilidad de la versión específica en la documentación.
+
+**¿Cómo puedo solucionar problemas de conexión con EWS?**  
+Verificar la disponibilidad del servidor y las configuraciones de red; revisar los registros para obtener mensajes de error detallados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

@@ -108,16 +108,21 @@ Ten samouczek poprowadził Cię przez proces wyodrębniania nagłówka „Conten
 **Następne kroki**Poznaj dodatkowe funkcje Aspose.Email i inne funkcjonalności, takie jak obsługa osadzonych obrazów w wiadomościach e-mail.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email?**
-   - Kompleksowa biblioteka do przetwarzania wiadomości e-mail w aplikacjach .NET.
-2. **Jak obsługiwać załączniki bez „Opisu zawartości”?**
-   - Wdrożyć mechanizmy zapasowe, takie jak rejestrowanie zdarzeń lub ręczne ustawianie flag przeglądu.
-3. **Czy mogę wyodrębnić inne nagłówki używając Aspose.Email?**
-   - Tak, uzyskaj dostęp do różnych nagłówków, określając ich nazwy w `Headers` kolekcja.
-4. **Co zrobić, jeśli brakuje załącznika?**
-   - Dodaj obsługę błędów, aby sprawnie zarządzać wiadomościami e-mail bez załączników.
-5. **Czy Aspose.Email nadaje się do zastosowań na dużą skalę?**
-   - Oczywiście, ale weź pod uwagę optymalizację wydajności i najlepsze praktyki zarządzania zasobami.
+
+**Czym jest Aspose.Email?**  
+Kompleksowa biblioteka do przetwarzania wiadomości e-mail w aplikacjach .NET.
+
+**Jak obsługiwać załączniki bez „Opisu zawartości”?**  
+Wdrożyć mechanizmy zapasowe, takie jak rejestrowanie zdarzeń lub ręczne ustawianie flag przeglądu.
+
+**Czy mogę wyodrębnić inne nagłówki używając Aspose.Email?**  
+Tak, uzyskaj dostęp do różnych nagłówków, określając ich nazwy w `Headers` kolekcja.
+
+**Co zrobić, jeśli brakuje załącznika?**  
+Dodaj obsługę błędów, aby sprawnie zarządzać wiadomościami e-mail bez załączników.
+
+**Czy Aspose.Email nadaje się do zastosowań na dużą skalę?**  
+Oczywiście, ale weź pod uwagę optymalizację wydajności i najlepsze praktyki zarządzania zasobami.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Email .NET Dokumentacja](https://reference.aspose.com/email/net/)

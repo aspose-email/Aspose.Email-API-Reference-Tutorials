@@ -172,20 +172,20 @@ Prêt à améliorer votre gestion des e-mails Java ? Commencez à mettre en œu
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier MBOX ?**
-   - Un fichier MBOX est un format standard utilisé par certains clients de messagerie pour stocker des messages dans un seul fichier texte.
+**Qu'est-ce qu'un fichier MBOX ?**  
+Un fichier MBOX est un format standard utilisé par certains clients de messagerie pour stocker des messages dans un seul fichier texte.
 
-2. **Puis-je utiliser Aspose.Email à des fins commerciales ?**
-   - Oui, vous pouvez acheter une licence pour une utilisation commerciale après avoir évalué l'essai gratuit.
+**Puis-je utiliser Aspose.Email à des fins commerciales ?**  
+Oui, vous pouvez acheter une licence pour une utilisation commerciale après avoir évalué l'essai gratuit.
 
-3. **Comment gérer efficacement les fichiers MBOX volumineux ?**
-   - Traitez les e-mails par lots et gérez soigneusement les ressources pour optimiser les performances.
+**Comment gérer efficacement les fichiers MBOX volumineux ?**  
+Traitez les e-mails par lots et gérez soigneusement les ressources pour optimiser les performances.
 
-4. **Quels sont les problèmes courants lors de la lecture de fichiers MBOX ?**
-   - Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations suffisantes pour y accéder.
+**Quels sont les problèmes courants lors de la lecture de fichiers MBOX ?**  
+Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations suffisantes pour y accéder.
 
-5. **Aspose.Email peut-il s'intégrer à d'autres bibliothèques Java ?**
-   - Oui, il peut être intégré à divers frameworks et bibliothèques Java pour des fonctionnalités améliorées.
+**Aspose.Email peut-il s'intégrer à d'autres bibliothèques Java ?**  
+Oui, il peut être intégré à divers frameworks et bibliothèques Java pour des fonctionnalités améliorées.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)

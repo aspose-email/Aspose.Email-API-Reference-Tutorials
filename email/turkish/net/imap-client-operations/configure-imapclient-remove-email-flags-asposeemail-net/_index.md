@@ -116,20 +116,21 @@ Artık bir kurulumun nasıl yapılacağını öğrendiniz `ImapClient` Aspose.Em
 Sonraki adımlar arasında Aspose.Email kütüphanesinin ek özelliklerini keşfetmek veya bu işlevselliği CRM platformları gibi daha büyük sistemlere entegre etmek yer alabilir.
 
 ## SSS Bölümü
-1. **IMAP sunucusu bağlantı hatalarını nasıl halledebilirim?**
-   - İstisnaları yönetmek ve hata ayıklama için uygun hata günlüğünün tutulmasını sağlamak amacıyla try-catch bloklarını kullanın.
 
-2. **Aspose.Email for .NET'i Gmail dışındaki sunucularda kullanabilir miyim?**
-   - Evet, yapılandırın `ImapClient` E-posta sağlayıcınızın belirlediği ayarlar doğrultusunda host, kullanıcı adı, şifre ve port ayarlarını yapın.
+**IMAP sunucusu bağlantı hatalarını nasıl halledebilirim?**  
+İstisnaları yönetmek ve hata ayıklama için uygun hata günlüğünün tutulmasını sağlamak amacıyla try-catch bloklarını kullanın.
 
-3. **SSL üzerinden IMAP kullanırken dikkat edilmesi gereken güvenlik hususları nelerdir?**
-   - Her zaman güvenli bir port (örneğin 993) üzerinden bağlandığınızdan emin olun ve mümkünse sunucu sertifikalarını doğrulayın.
+**Aspose.Email for .NET'i Gmail dışındaki sunucularda kullanabilir miyim?**  
+Evet, yapılandırın `ImapClient` E-posta sağlayıcınızın belirlediği ayarlar doğrultusunda host, kullanıcı adı, şifre ve port ayarlarını yapın.
 
-4. **Posta kutusunda farklı bir klasör nasıl seçerim?**
-   - Kullanmak `imapClient.SelectFolder("FolderName")` İşlem yapmadan önce klasörler arasında geçiş yapmak için.
+**SSL üzerinden IMAP kullanırken dikkat edilmesi gereken güvenlik hususları nelerdir?**  
+Her zaman güvenli bir port (örneğin 993) üzerinden bağlandığınızdan emin olun ve mümkünse sunucu sertifikalarını doğrulayın.
 
-5. **E-posta bayrağı kaldırma işlemi başarısız olursa ne olur?**
-   - Hataları zarif bir şekilde yönetmek için try-catch bloklarınızda uygun hata işleme ve günlük kaydı uygulayın.
+**Posta kutusunda farklı bir klasör nasıl seçerim?**  
+Kullanmak `imapClient.SelectFolder("FolderName")` İşlem yapmadan önce klasörler arasında geçiş yapmak için.
+
+**E-posta bayrağı kaldırma işlemi başarısız olursa ne olur?**  
+Hataları zarif bir şekilde yönetmek için try-catch bloklarınızda uygun hata işleme ve günlük kaydı uygulayın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

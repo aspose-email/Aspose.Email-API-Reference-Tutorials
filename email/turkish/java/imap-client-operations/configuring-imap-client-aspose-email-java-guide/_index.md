@@ -121,16 +121,21 @@ Artık Aspose.Email for Java kullanarak bir IMAP istemcisi kurma konusunda ustal
 **Sonraki Adımlar**: Farklı yapılandırmaları deneyin ve Aspose.Email for Java tarafından sunulan gelişmiş işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Email nedir?**
-   - IMAP dahil çeşitli protokolleri destekleyen, Java uygulamalarında e-postaları yönetmek için kapsamlı bir kütüphanedir.
-2. **IMAP istemcimdeki bağlantı hatalarını nasıl hallederim?**
-   - Sunucu bilgilerinizin doğru olduğundan emin olun ve ağ bağlantısını kontrol edin.
-3. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, ilk test için ücretsiz deneme sürümü mevcut.
-4. **Aspose.Email hangi şifreleme protokollerini destekliyor?**
-   - Diğer güvenli iletişim protokollerinin yanı sıra TLS'yi de destekler.
-5. **Aspose.Email kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ayrıntılı kılavuzlar ve topluluk desteği için resmi belgeleri ve forumları ziyaret edin.
+
+**Java için Aspose.Email nedir?**  
+IMAP dahil çeşitli protokolleri destekleyen, Java uygulamalarında e-postaları yönetmek için kapsamlı bir kütüphanedir.
+
+**IMAP istemcimdeki bağlantı hatalarını nasıl hallederim?**  
+Sunucu bilgilerinizin doğru olduğundan emin olun ve ağ bağlantısını kontrol edin.
+
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, ilk test için ücretsiz deneme sürümü mevcut.
+
+**Aspose.Email hangi şifreleme protokollerini destekliyor?**  
+Diğer güvenli iletişim protokollerinin yanı sıra TLS'yi de destekler.
+
+**Aspose.Email kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ayrıntılı kılavuzlar ve topluluk desteği için resmi belgeleri ve forumları ziyaret edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

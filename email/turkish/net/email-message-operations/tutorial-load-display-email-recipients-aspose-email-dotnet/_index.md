@@ -108,16 +108,22 @@ E-posta alıcılarının nasıl yüklenip görüntüleneceğini anlamak çeşitl
 Bu eğitim boyunca, Aspose.Email kullanarak bir e-posta mesajının nasıl yükleneceğini ve alıcı bilgilerinin nasıl görüntüleneceğini öğrendiniz. Bu temel bilgi, daha karmaşık e-posta işleme uygulamaları oluşturmak veya diğer sistemlerle entegre etmek için genişletilebilir.
 Sonraki adımlar olarak, Aspose.Email for .NET'in e-posta gönderme veya farklı e-posta biçimleri arasında dönüştürme gibi ek özelliklerini keşfetmeyi düşünün. Projelerinize nasıl uyabileceğini keşfetmek için kütüphaneyle denemeler yapın.
 ## SSS Bölümü
-1. **MapiMessage nedir?**
-   - MAPI biçimli mesajları işlemek için kullanılan Aspose.Email'deki bir sınıftır.
-2. **Aspose.Email for .NET'i kullanmaya nasıl başlarım?**
-   - Kütüphaneyi NuGet aracılığıyla yükleyin ve lisansınızı ayarlayın.
-3. **MSG dışında başka formatlardaki e-postaları da işleyebilir miyim?**
-   - Evet, Aspose.Email EML, MBOX vb. gibi çeşitli e-posta formatlarını destekler.
-4. **Aspose.Email for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında dosya yolu hataları ve lisanssız özellik sınırlamaları bulunur; bunlardan kaçınmak için doğru kurulumu yaptığınızdan emin olun.
-5. **Büyük e-posta veri kümeleriyle performansı nasıl optimize edebilirim?**
-   - Asenkron işlemeyi kullanın ve nesneleri kullanımdan sonra atarak belleği verimli bir şekilde yönetin.
+
+**MapiMessage nedir?**  
+MAPI biçimli mesajları işlemek için kullanılan Aspose.Email'deki bir sınıftır.
+
+**Aspose.Email for .NET'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi NuGet aracılığıyla yükleyin ve lisansınızı ayarlayın.
+
+**MSG dışında başka formatlardaki e-postaları da işleyebilir miyim?**  
+Evet, Aspose.Email EML, MBOX vb. gibi çeşitli e-posta formatlarını destekler.
+
+**Aspose.Email for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında dosya yolu hataları ve lisanssız özellik sınırlamaları bulunur; bunlardan kaçınmak için doğru kurulumu yaptığınızdan emin olun.
+
+**Büyük e-posta veri kümeleriyle performansı nasıl optimize edebilirim?**  
+Asenkron işlemeyi kullanın ve nesneleri kullanımdan sonra atarak belleği verimli bir şekilde yönetin.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek**: [Aspose E-posta Bültenleri](https://releases.aspose.com/email/net/)

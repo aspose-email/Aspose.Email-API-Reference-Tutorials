@@ -139,20 +139,21 @@ További kutatáshoz:
 Ha tetszett ez az útmutató, nyugodtan oszd meg azokkal, akiknek hasznos lehet!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email Java-hoz?**
-   - Átfogó könyvtár Java alkalmazásokban történő e-mail-kezeléshez, amely különféle protokollokat támogat, például a POP3-at, az IMAP-ot és az SMTP-t.
 
-2. **Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**
-   - Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és hogy a fiókja rendelkezik a szerver eléréséhez szükséges engedéllyel.
+**Mi az Aspose.Email Java-hoz?**  
+Átfogó könyvtár Java alkalmazásokban történő e-mail-kezeléshez, amely különféle protokollokat támogat, például a POP3-at, az IMAP-ot és az SMTP-t.
 
-3. **Használhatom az Aspose.Emailt licenc nélkül?**
-   - Igen, elkezdheti egy ingyenes próbalicenccel, hogy kiértékelje a képességeit.
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**  
+Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és hogy a fiókja rendelkezik a szerver eléréséhez szükséges engedéllyel.
 
-4. **Támogat más e-mail protokollokat az Aspose.Email?**
-   - Abszolút! A POP3 mellett az IMAP-ot és az SMTP-t is támogatja.
+**Használhatom az Aspose.Emailt licenc nélkül?**  
+Igen, elkezdheti egy ingyenes próbalicenccel, hogy kiértékelje a képességeit.
 
-5. **Hol találok további példákat az Aspose.Email használatára Java-ban?**
-   - Fedezze fel a [Aspose példák oldal](https://reference.aspose.com/email/java/) különféle használati esetekhez és kódrészletekhez.
+**Támogat más e-mail protokollokat az Aspose.Email?**  
+Abszolút! A POP3 mellett az IMAP-ot és az SMTP-t is támogatja.
+
+**Hol találok további példákat az Aspose.Email használatára Java-ban?**  
+Fedezze fel a [Aspose példák oldal](https://reference.aspose.com/email/java/) különféle használati esetekhez és kódrészletekhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/)

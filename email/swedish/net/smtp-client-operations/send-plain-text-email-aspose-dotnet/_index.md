@@ -144,20 +144,20 @@ Testa gärna att implementera dessa steg i dina projekt och se hur Aspose.Email 
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag SMTP-autentiseringsfel?**
-   - Se till att användarnamn, lösenord och värd är korrekta. Kontrollera om det finns några särskilda krav från din SMTP-leverantör.
+**Hur hanterar jag SMTP-autentiseringsfel?**  
+Se till att användarnamn, lösenord och värd är korrekta. Kontrollera om det finns några särskilda krav från din SMTP-leverantör.
 
-2. **Kan jag skicka e-postmeddelanden asynkront med Aspose.Email för .NET?**
-   - Ja, utforska asynkrona metoder som tillhandahålls av biblioteket för att förbättra prestandan i skalbara applikationer.
+**Kan jag skicka e-postmeddelanden asynkront med Aspose.Email för .NET?**  
+Ja, utforska asynkrona metoder som tillhandahålls av biblioteket för att förbättra prestandan i skalbara applikationer.
 
-3. **Är det möjligt att integrera med andra e-postleverantörer som Gmail eller Outlook?**
-   - Absolut. Konfigurera `SmtpClient` exempel med specifika inställningar som krävs av din valda leverantör.
+**Är det möjligt att integrera med andra e-postleverantörer som Gmail eller Outlook?**  
+Absolut. Konfigurera `SmtpClient` exempel med specifika inställningar som krävs av din valda leverantör.
 
-4. **Vad händer om jag behöver lägga till bilagor i mina e-postmeddelanden?**
-   - Använd `Attachments` samling i `MailMessage` för att inkludera filer i din e-postadress.
+**Vad händer om jag behöver lägga till bilagor i mina e-postmeddelanden?**  
+Använd `Attachments` samling i `MailMessage` för att inkludera filer i din e-postadress.
 
-5. **Hur felsöker jag problem när e-postmeddelanden inte skickas?**
-   - Kontrollera loggarna för undantag som upptäckts under sändningsåtgärden och verifiera nätverksanslutning och SMTP-inställningar.
+**Hur felsöker jag problem när e-postmeddelanden inte skickas?**  
+Kontrollera loggarna för undantag som upptäckts under sändningsåtgärden och verifiera nätverksanslutning och SMTP-inställningar.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

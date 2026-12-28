@@ -150,16 +150,20 @@ Bu çözümü projelerinizde uygulamaya çalışmanızı öneririz. Herhangi bir
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?** 
-   .NET ortamında e-posta işleme ve yönetimi için güçlü bir kütüphanedir.
-2. **Aspose.Email'i projeme nasıl kurarım?**
-   Daha önce gösterildiği gibi NuGet Paket Yöneticisi'ni veya CLI komutlarını kullanın.
-3. **Aspose.Email'i herhangi bir Exchange Server sürümüyle kullanabilir miyim?**
-   Evet, çeşitli sürümleri destekliyor ancak belirli özellikler için uyumluluğu her zaman kontrol edin.
-4. **Sunucuya bağlanırken kimlik doğrulama hatalarıyla karşılaşırsam ne olur?**
-   Kimlik bilgilerinizi doğrulayın ve kullanıcı hesabının yeterli izinlere sahip olduğundan emin olun.
-5. **Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**
-   Toplu işlemeyi, asenkron işlemleri ve etkili bellek yönetim tekniklerini göz önünde bulundurun.
+**Aspose.Email for .NET nedir?**  
+.NET ortamında e-posta işleme ve yönetimi için güçlü bir kütüphanedir.
+
+**Aspose.Email'i projeme nasıl kurarım?**  
+Daha önce gösterildiği gibi NuGet Paket Yöneticisi'ni veya CLI komutlarını kullanın.
+
+**Aspose.Email'i herhangi bir Exchange Server sürümüyle kullanabilir miyim?**  
+Evet, çeşitli sürümleri destekliyor ancak belirli özellikler için uyumluluğu her zaman kontrol edin.
+
+**Sunucuya bağlanırken kimlik doğrulama hatalarıyla karşılaşırsam ne olur?**  
+Kimlik bilgilerinizi doğrulayın ve kullanıcı hesabının yeterli izinlere sahip olduğundan emin olun.
+
+**Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**  
+Toplu işlemeyi, asenkron işlemleri ve etkili bellek yönetim tekniklerini göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

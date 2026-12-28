@@ -187,16 +187,20 @@ U begrijpt nu goed hoe u Aspose.Email voor Java kunt gebruiken voor efficiënt I
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met authenticatiefouten?**
-   - Controleer of de inloggegevens correct zijn en overeenkomen met de IMAP-serverinstellingen in uw `ImapClient`.
-2. **Kan ik berichten uit andere mappen dan Postvak IN verwijderen?**
-   - Ja, gebruik `client.selectFolder()` om een map te selecteren voordat u verwijderingen uitvoert.
-3. **Is het mogelijk om een verwijdering met Aspose.Email ongedaan te maken?**
-   - Eenmaal verwijderd, ondersteunen IMAP-servers doorgaans geen berichtherstel. Zorg er altijd voor dat u back-ups of archieven hebt indien nodig.
-4. **Wat moet ik doen als er een time-out optreedt bij de verbinding?**
-   - Verhoog de time-outinstellingen in uw `ImapClient` configuratie of controleer de netwerkstabiliteit.
-5. **Kan Aspose.Email versleutelde e-mails verwijderen?**
-   - Ja, maar controleer wel of uw client de encryptieprotocollen ondersteunt die uw IMAP-server gebruikt.
+**Hoe ga ik om met authenticatiefouten?**  
+Controleer of de inloggegevens correct zijn en overeenkomen met de IMAP-serverinstellingen in uw `ImapClient`.
+
+**Kan ik berichten uit andere mappen dan Postvak IN verwijderen?**  
+Ja, gebruik `client.selectFolder()` om een map te selecteren voordat u verwijderingen uitvoert.
+
+**Is het mogelijk om een verwijdering met Aspose.Email ongedaan te maken?**  
+Eenmaal verwijderd, ondersteunen IMAP-servers doorgaans geen berichtherstel. Zorg er altijd voor dat u back-ups of archieven hebt indien nodig.
+
+**Wat moet ik doen als er een time-out optreedt bij de verbinding?**  
+Verhoog de time-outinstellingen in uw `ImapClient` configuratie of controleer de netwerkstabiliteit.
+
+**Kan Aspose.Email versleutelde e-mails verwijderen?**  
+Ja, maar controleer wel of uw client de encryptieprotocollen ondersteunt die uw IMAP-server gebruikt.
 
 ## Bronnen
 

@@ -187,16 +187,20 @@ Du har nu en gedigen förståelse för hur man använder Aspose.Email för Java 
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag autentiseringsfel?**
-   - Kontrollera att inloggningsuppgifterna är korrekta och matchar IMAP-serverinställningarna i din `ImapClient`.
-2. **Kan jag ta bort meddelanden från andra mappar än Inkorgen?**
-   - Ja, använd `client.selectFolder()` för att välja valfri mapp innan du utför raderingar.
-3. **Är det möjligt att ångra en borttagning med Aspose.Email?**
-   - När IMAP-servrar har tagits bort stöder de vanligtvis inte återställning av meddelanden. Se alltid till att du har säkerhetskopior eller arkiv efter behov.
-4. **Vad händer om jag får timeouts för anslutningen?**
-   - Öka timeout-inställningarna i din `ImapClient` konfiguration eller kontrollera nätverksstabilitet.
-5. **Kan Aspose.Email hantera krypterade e-postmeddelanden för radering?**
-   - Ja, men se till att din klient stöder de krypteringsprotokoll som används av din IMAP-server.
+**Hur hanterar jag autentiseringsfel?**  
+Kontrollera att inloggningsuppgifterna är korrekta och matchar IMAP-serverinställningarna i din `ImapClient`.
+
+**Kan jag ta bort meddelanden från andra mappar än Inkorgen?**  
+Ja, använd `client.selectFolder()` för att välja valfri mapp innan du utför raderingar.
+
+**Är det möjligt att ångra en borttagning med Aspose.Email?**  
+När IMAP-servrar har tagits bort stöder de vanligtvis inte återställning av meddelanden. Se alltid till att du har säkerhetskopior eller arkiv efter behov.
+
+**Vad händer om jag får timeouts för anslutningen?**  
+Öka timeout-inställningarna i din `ImapClient` konfiguration eller kontrollera nätverksstabilitet.
+
+**Kan Aspose.Email hantera krypterade e-postmeddelanden för radering?**  
+Ja, men se till att din klient stöder de krypteringsprotokoll som används av din IMAP-server.
 
 ## Resurser
 

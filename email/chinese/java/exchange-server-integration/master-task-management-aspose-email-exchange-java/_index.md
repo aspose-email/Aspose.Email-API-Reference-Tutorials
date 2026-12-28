@@ -189,8 +189,8 @@ ExchangeMessageInfoCollection messageInfoCol = client.listMessages(client.getMai
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email Java？**  
-   Aspose.Email for Java 是一个使用 Java 实现与 Microsoft Exchange 服务器电子邮件通信的库。
+**什么是 Aspose.Email Java？**  
+Aspose.Email for Java 是一个使用 Java 实现与 Microsoft Exchange 服务器电子邮件通信的库。
 
-2. **如何在我的项目中设置 Aspose.Email？**  
-   将 Maven 依赖项添加到您的 `pom.xml` 并按照上述说明配置您的环境。
+**如何在我的项目中设置 Aspose.Email？**  
+将 Maven 依赖项添加到您的 `pom.xml` 并按照上述说明配置您的环境。

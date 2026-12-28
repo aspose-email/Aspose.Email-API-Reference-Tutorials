@@ -139,16 +139,21 @@ Bây giờ bạn đã thành thạo cách triển khai Chuyển tiếp Email SMT
 Sẵn sàng đưa kỹ năng tự động hóa email của bạn lên một tầm cao mới? Hãy thử triển khai giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện toàn diện hỗ trợ nhiều hoạt động liên quan đến email, bao gồm chuyển tiếp SMTP.
-2. **Làm thế nào để thiết lập Aspose.Email cho .NET?**
-   - Cài đặt thông qua NuGet Package Manager hoặc sử dụng lệnh CLI được cung cấp trong phần thiết lập.
-3. **Tôi có thể chuyển tiếp email theo cách không đồng bộ không?**
-   - Có, hãy cân nhắc khám phá các phương pháp không đồng bộ để cải thiện hiệu suất ứng dụng.
-4. **Tôi phải làm gì nếu kết nối SMTP của tôi không thành công?**
-   - Kiểm tra thông tin chi tiết về máy chủ, cài đặt mạng và đảm bảo không có tường lửa nào chặn kết nối.
-5. **Có giới hạn về kích thước email khi chuyển tiếp bằng Aspose.Email không?**
-   - Hãy lưu ý đến những hạn chế về kích thước của máy chủ SMTP; những email lớn có thể cần được xử lý theo cách khác.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện hỗ trợ nhiều hoạt động liên quan đến email, bao gồm chuyển tiếp SMTP.
+
+**Làm thế nào để thiết lập Aspose.Email cho .NET?**  
+Cài đặt thông qua NuGet Package Manager hoặc sử dụng lệnh CLI được cung cấp trong phần thiết lập.
+
+**Tôi có thể chuyển tiếp email theo cách không đồng bộ không?**  
+Có, hãy cân nhắc khám phá các phương pháp không đồng bộ để cải thiện hiệu suất ứng dụng.
+
+**Tôi phải làm gì nếu kết nối SMTP của tôi không thành công?**  
+Kiểm tra thông tin chi tiết về máy chủ, cài đặt mạng và đảm bảo không có tường lửa nào chặn kết nối.
+
+**Có giới hạn về kích thước email khi chuyển tiếp bằng Aspose.Email không?**  
+Hãy lưu ý đến những hạn chế về kích thước của máy chủ SMTP; những email lớn có thể cần được xử lý theo cách khác.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net/)

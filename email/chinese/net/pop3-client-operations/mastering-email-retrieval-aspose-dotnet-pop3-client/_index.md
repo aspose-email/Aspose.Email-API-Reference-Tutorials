@@ -172,20 +172,20 @@ long nOccupiedSize = info.OccupiedSize;
 
 ## 常见问题解答部分
 
-1. **如何处理 POP3 服务器的身份验证错误？**
-   - 仔细检查您的用户名、密码和服务器设置。如果您使用 Gmail，请确保您的帐户允许安全性较低的应用程序。
+**如何处理 POP3 服务器的身份验证错误？**  
+仔细检查您的用户名、密码和服务器设置。如果您使用 Gmail，请确保您的帐户允许安全性较低的应用程序。
 
-2. **我可以在任何平台上使用 Aspose.Email for .NET 吗？**
-   - 是的，它支持包括 Windows、Linux 和 macOS 在内的各种平台。
+**我可以在任何平台上使用 Aspose.Email for .NET 吗？**  
+是的，它支持包括 Windows、Linux 和 macOS 在内的各种平台。
 
-3. **使用 POP3 而非 IMAP 会带来哪些安全隐患？**
-   - POP3 通常将电子邮件下载到本地设备，如果管理不当，与将电子邮件保存在服务器上的 IMAP 相比，其安全性会降低。
+**使用 POP3 而非 IMAP 会带来哪些安全隐患？**  
+POP3 通常将电子邮件下载到本地设备，如果管理不当，与将电子邮件保存在服务器上的 IMAP 相比，其安全性会降低。
 
-4. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
 
-5. **配置 Pop3Client 时有哪些常见问题？**
-   - 常见问题包括服务器设置不正确、防火墙限制或使用过时的凭据。
+**配置 Pop3Client 时有哪些常见问题？**  
+常见问题包括服务器设置不正确、防火墙限制或使用过时的凭据。
 
 ## 资源
 

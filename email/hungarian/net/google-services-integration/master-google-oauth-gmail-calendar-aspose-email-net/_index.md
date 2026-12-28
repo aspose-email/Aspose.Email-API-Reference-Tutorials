@@ -152,20 +152,21 @@ Megtanultad, hogyan valósíthatod meg a Google OAuth hitelesítést és hogyan 
 **Következő lépések**Fedezze fel az Aspose.Email további funkcióit, vagy integrálja olyan rendszerekkel, mint a Microsoft Outlook vagy az egyéni CRM-megoldások.
 
 ## GYIK szekció
-1. **Mi a különbség a hozzáférési tokenek és a frissítési tokenek között az OAuth-ban?**
-   - A hozzáférési tokeneket API-kérésekhez használják, míg a frissítési tokenek felhasználói beavatkozás nélkül megújítják a lejárt hozzáférési tokeneket.
 
-2. **Használhatom az Aspose.Emailt a Gmailen kívüli e-mailek kezelésére is?**
-   - Igen, támogatja a különféle e-mail szolgáltatásokat, mint például az Outlook, a Yahoo Mail és egyebek.
+**Mi a különbség a hozzáférési tokenek és a frissítési tokenek között az OAuth-ban?**  
+A hozzáférési tokeneket API-kérésekhez használják, míg a frissítési tokenek felhasználói beavatkozás nélkül megújítják a lejárt hozzáférési tokeneket.
 
-3. **Hogyan kezeljem az OAuth hibákat a Google API-kkal?**
-   - Győződjön meg arról, hogy hitelesítő adatai érvényesek, és hogy a szükséges engedélyek engedélyezve vannak a Google Developer Console-ban.
+**Használhatom az Aspose.Emailt a Gmailen kívüli e-mailek kezelésére is?**  
+Igen, támogatja a különféle e-mail szolgáltatásokat, mint például az Outlook, a Yahoo Mail és egyebek.
 
-4. **Mit tegyek, ha teljesítményproblémákat tapasztalok az Aspose.Email használatával?**
-   - Optimalizálja az API-használatot és kezelje hatékonyan az erőforrásokat a Teljesítményszempontok részben tárgyaltak szerint.
+**Hogyan kezeljem az OAuth hibákat a Google API-kkal?**  
+Győződjön meg arról, hogy hitelesítő adatai érvényesek, és hogy a szükséges engedélyek engedélyezve vannak a Google Developer Console-ban.
 
-5. **Lehetséges ismétlődő találkozókat ütemezni az Aspose.Email segítségével?**
-   - Igen, ismétlődési szabályokat kell meghatározni egy találkozó objektum létrehozásakor.
+**Mit tegyek, ha teljesítményproblémákat tapasztalok az Aspose.Email használatával?**  
+Optimalizálja az API-használatot és kezelje hatékonyan az erőforrásokat a Teljesítményszempontok részben tárgyaltak szerint.
+
+**Lehetséges ismétlődő találkozókat ütemezni az Aspose.Email segítségével?**  
+Igen, ismétlődési szabályokat kell meghatározni egy találkozó objektum létrehozásakor.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

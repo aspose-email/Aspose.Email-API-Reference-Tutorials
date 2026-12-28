@@ -156,16 +156,21 @@ private static String renderHyperlinkWithoutHref(String source) {
 準備好進一步提升您的技能了嗎？探索 Aspose.Email 提供的其他功能，並將其整合到您的專案中，以獲得更強大的電子郵件處理功能。
 
 ## 常見問題部分
-1. **如何為 Aspose.Email 設定臨時許可證？**
-   - 訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請免費臨時駕照。
-2. **我可以使用 Aspose.Email 在透過 SMTP 發送的電子郵件中呈現超連結嗎？**
-   - 是的，您可以在使用 Aspose.Email 透過 SMTP 伺服器傳送電子郵件之前處理和自訂電子郵件內容。
-3. **排除有什麼好處 `href` 電子郵件中的屬性？**
-   - 排除 `href` 屬性透過阻止使用者在沒有明確意圖的情況下點擊潛在有害的連結來增強安全性。
-4. **如何使用 Aspose.Email 有效處理大量電子郵件？**
-   - 實施高效的資料結構並利用 Aspose 的內建效能最佳化功能來有效管理資源使用情況。
-5. **在哪裡可以找到 Aspose.Email 的更多範例和文件？**
-   - 探索 [Aspose 電子郵件文檔](https://reference.aspose.com/email/java/) 以獲得全面的指南和程式碼範例。
+
+**如何為 Aspose.Email 設定臨時許可證？**  
+訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請免費臨時駕照。
+
+**我可以使用 Aspose.Email 在透過 SMTP 發送的電子郵件中呈現超連結嗎？**  
+是的，您可以在使用 Aspose.Email 透過 SMTP 伺服器傳送電子郵件之前處理和自訂電子郵件內容。
+
+**排除有什麼好處 `href` 電子郵件中的屬性？**  
+排除 `href` 屬性透過阻止使用者在沒有明確意圖的情況下點擊潛在有害的連結來增強安全性。
+
+**如何使用 Aspose.Email 有效處理大量電子郵件？**  
+實施高效的資料結構並利用 Aspose 的內建效能最佳化功能來有效管理資源使用情況。
+
+**在哪裡可以找到 Aspose.Email 的更多範例和文件？**  
+探索 [Aspose 電子郵件文檔](https://reference.aspose.com/email/java/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 - **文件**： [Aspose Email Java 參考](https://reference.aspose.com/email/java/)

@@ -146,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 カレンダー統合や連絡先管理などの Aspose.Email のさらなる機能を調べて、アプリケーションでその可能性を最大限に活用してください。
 
 ## FAQセクション
-1. **Aspose.Email の一時ライセンスを設定するにはどうすればよいですか?**
-   - 訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) ページにアクセスし、表示される指示に従ってください。
 
-2. **Aspose.Email と互換性のある .NET のバージョンは何ですか?**
-   - Aspose.Email は、.NET Framework 4.0 以降および .NET Core をサポートしています。
+**Aspose.Email の一時ライセンスを設定するにはどうすればよいですか?**  
+訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) ページにアクセスし、表示される指示に従ってください。
 
-3. **Aspose.Email を使用して Exchange Server 上のカレンダーを管理できますか?**
-   - はい、Aspose.Email はカレンダー イベントの管理を幅広くサポートしています。
+**Aspose.Email と互換性のある .NET のバージョンは何ですか?**  
+Aspose.Email は、.NET Framework 4.0 以降および .NET Core をサポートしています。
 
-4. **Aspose.Email で電子メール操作中にエラーを処理するにはどうすればよいですか?**
-   - コードの周囲にtry-catchブロックを実装し、 [ドキュメント](https://reference.aspose.com/email/net/) 特定のエラー処理手法について。
+**Aspose.Email を使用して Exchange Server 上のカレンダーを管理できますか?**  
+はい、Aspose.Email はカレンダー イベントの管理を幅広くサポートしています。
 
-5. **Aspose.Email を Web アプリケーションに統合することは可能ですか?**
-   - はい、Aspose.Email は ASP.NET アプリケーションにシームレスに統合できます。
+**Aspose.Email で電子メール操作中にエラーを処理するにはどうすればよいですか?**  
+コードの周囲にtry-catchブロックを実装し、 [ドキュメント](https://reference.aspose.com/email/net/) 特定のエラー処理手法について。
+
+**Aspose.Email を Web アプリケーションに統合することは可能ですか?**  
+はい、Aspose.Email は ASP.NET アプリケーションにシームレスに統合できます。
 
 ## リソース
 - **ドキュメント:** 詳細なガイドとAPIリファレンスについては、 [Aspose ドキュメント](https://reference。aspose.com/email/net/).

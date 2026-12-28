@@ -160,16 +160,21 @@ In questo tutorial abbiamo illustrato come connettersi ai Servizi Web di Exchang
 Per continuare il tuo percorso con Aspose.Email, esplora altre funzionalità come l'integrazione del calendario o la gestione degli allegati. Ti invitiamo a implementare queste soluzioni nei tuoi progetti e a scoprire come migliorano l'efficienza.
 
 ## Sezione FAQ
-1. **Come posso configurare l'ambiente per utilizzare Aspose.Email?**
-   - Installare la libreria tramite .NET CLI o Package Manager Console come mostrato in precedenza e assicurarsi di avere accesso a un server Exchange con EWS abilitato.
-2. **Posso connettermi a qualsiasi versione di Exchange Server?**
-   - Sì, ma assicurati che il tuo server supporti EWS e soddisfi tutti i requisiti specifici per l'autenticazione e la connettività.
-3. **Quali sono alcuni problemi comuni durante la connessione a EWS?**
-   - Credenziali errate o restrizioni di rete possono impedire la connessione. Assicurati che tutti i dati siano corretti e, se necessario, consulta il tuo reparto IT.
-4. **Come posso risolvere i problemi di query non riuscite in ExchangeQueryBuilder?**
-   - Ricontrollare i criteri impostati in `ExchangeQueryBuilder` per eventuali errori di sintassi o problemi logici che potrebbero causare risultati imprevisti.
-5. **È disponibile supporto per gli utenti di Aspose.Email?**
-   - Sì, visita [Supporto Aspose](https://forum.aspose.com/c/email/10) per ricevere assistenza per domande specifiche o per la risoluzione dei problemi.
+
+**Come posso configurare l'ambiente per utilizzare Aspose.Email?**  
+Installare la libreria tramite .NET CLI o Package Manager Console come mostrato in precedenza e assicurarsi di avere accesso a un server Exchange con EWS abilitato.
+
+**Posso connettermi a qualsiasi versione di Exchange Server?**  
+Sì, ma assicurati che il tuo server supporti EWS e soddisfi tutti i requisiti specifici per l'autenticazione e la connettività.
+
+**Quali sono alcuni problemi comuni durante la connessione a EWS?**  
+Credenziali errate o restrizioni di rete possono impedire la connessione. Assicurati che tutti i dati siano corretti e, se necessario, consulta il tuo reparto IT.
+
+**Come posso risolvere i problemi di query non riuscite in ExchangeQueryBuilder?**  
+Ricontrollare i criteri impostati in `ExchangeQueryBuilder` per eventuali errori di sintassi o problemi logici che potrebbero causare risultati imprevisti.
+
+**È disponibile supporto per gli utenti di Aspose.Email?**  
+Sì, visita [Supporto Aspose](https://forum.aspose.com/c/email/10) per ricevere assistenza per domande specifiche o per la risoluzione dei problemi.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

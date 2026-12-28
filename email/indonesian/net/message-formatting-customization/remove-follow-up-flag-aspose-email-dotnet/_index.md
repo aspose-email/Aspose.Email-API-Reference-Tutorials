@@ -149,16 +149,20 @@ Sebagai langkah berikutnya, integrasikan keterampilan ini ke dalam proyek Anda a
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk menangani email secara terprogram dalam aplikasi .NET.
-2. **Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**
-   - Ya, tersedia untuk berbagai platform termasuk Java dan C++.
-3. **Apakah diperlukan lisensi untuk menggunakan Aspose.Email?**
-   - Lisensi berfitur lengkap diperlukan; mulailah dengan uji coba gratis atau lisensi sementara.
-4. **Bagaimana cara memecahkan masalah umum di Aspose.Email?**
-   - Konsultasikan dengan [Forum Aspose](https://forum.aspose.com/c/email/10) dan dokumentasi untuk dukungan.
-5. **Apa saja fitur email lain yang ditawarkan oleh Aspose.Email?**
-   - Mendukung pembuatan, pembacaan, pengiriman email, dan lain-lain.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk menangani email secara terprogram dalam aplikasi .NET.
+
+**Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**  
+Ya, tersedia untuk berbagai platform termasuk Java dan C++.
+
+**Apakah diperlukan lisensi untuk menggunakan Aspose.Email?**  
+Lisensi berfitur lengkap diperlukan; mulailah dengan uji coba gratis atau lisensi sementara.
+
+**Bagaimana cara memecahkan masalah umum di Aspose.Email?**  
+Konsultasikan dengan [Forum Aspose](https://forum.aspose.com/c/email/10) dan dokumentasi untuk dukungan.
+
+**Apa saja fitur email lain yang ditawarkan oleh Aspose.Email?**  
+Mendukung pembuatan, pembacaan, pengiriman email, dan lain-lain.
 
 ## Sumber daya
 - **Dokumentasi**:Pelajari lebih lanjut di [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/).

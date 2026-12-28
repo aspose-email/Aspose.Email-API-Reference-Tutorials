@@ -144,8 +144,9 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang jelas tentang cara menyi
 Langkah berikutnya termasuk mendalami lebih jauh fitur-fitur lanjutan Aspose.Email atau menyesuaikan pengaturan klien POP3 untuk memenuhi kebutuhan spesifik dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu mode multi-koneksi di Aspose.Email untuk .NET?**
-   - Mode multikoneksi memungkinkan beberapa koneksi simultan ke server POP3, meningkatkan kecepatan dan efisiensi pengambilan data.
-   
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Package Manager untuk menambahkan Aspose.Email ke proyek Anda.
+
+**Apa itu mode multi-koneksi di Aspose.Email untuk .NET?**  
+Mode multikoneksi memungkinkan beberapa koneksi simultan ke server POP3, meningkatkan kecepatan dan efisiensi pengambilan data.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Package Manager untuk menambahkan Aspose.Email ke proyek Anda.

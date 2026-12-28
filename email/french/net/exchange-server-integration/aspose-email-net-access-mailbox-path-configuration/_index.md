@@ -139,16 +139,21 @@ Vous savez maintenant comment accéder à une autre boîte aux lettres via EWS e
 **Appel à l'action :** Essayez d’implémenter ces solutions dans votre prochain projet .NET et voyez comment elles peuvent améliorer les capacités de votre application !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète pour la gestion des e-mails qui prend en charge divers protocoles, notamment EWS.
-2. **Puis-je accéder à d’autres boîtes mail que la mienne ?**
-   - Oui, en utilisant le `EWSClient` avec les informations d'identification et les autorisations appropriées.
-3. **Comment gérer différents environnements avec des chemins de fichiers ?**
-   - Utilisez des espaces réservés dans votre code pour les répertoires afin de basculer facilement entre les environnements.
-4. **Existe-t-il des limitations pour accéder à la boîte aux lettres d'un autre utilisateur ?**
-   - L'accès est soumis aux configurations du serveur Exchange et aux paramètres d'autorisation.
-5. **Où puis-je trouver plus de ressources sur Aspose.Email ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète pour la gestion des e-mails qui prend en charge divers protocoles, notamment EWS.
+
+**Puis-je accéder à d’autres boîtes mail que la mienne ?**  
+Oui, en utilisant le `EWSClient` avec les informations d'identification et les autorisations appropriées.
+
+**Comment gérer différents environnements avec des chemins de fichiers ?**  
+Utilisez des espaces réservés dans votre code pour les répertoires afin de basculer facilement entre les environnements.
+
+**Existe-t-il des limitations pour accéder à la boîte aux lettres d'un autre utilisateur ?**  
+L'accès est soumis aux configurations du serveur Exchange et aux paramètres d'autorisation.
+
+**Où puis-je trouver plus de ressources sur Aspose.Email ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose Email](https://reference.aspose.com/email/net/)

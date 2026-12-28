@@ -139,16 +139,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách tậ
 Sẵn sàng đưa dự án của bạn tiến xa hơn? Hãy triển khai các khái niệm này ngay hôm nay và tận mắt chứng kiến hiệu quả tăng lên!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ được thiết kế để tương tác với các ứng dụng email như Microsoft Exchange thông qua EWS.
-2. **Tôi có thể sử dụng Aspose.Email mà không cần mua ngay không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời.
-3. **Một số lỗi thường gặp khi kết nối với Exchange là gì?**
-   - Nguyên nhân thường gặp là thông tin đăng nhập không chính xác, URL máy chủ không hợp lệ và sự cố mạng.
-4. **Làm thế nào để khắc phục sự cố hiệu suất với Aspose.Email?**
-   - Đảm bảo quản lý bộ nhớ hiệu quả và cân nhắc tối ưu hóa quy trình tạo tác vụ bằng cách xử lý hàng loạt yêu cầu.
-5. **Aspose.Email có thể tích hợp với các ứng dụng Java khác không?**
-   - Hoàn toàn đúng! Nó rất linh hoạt và có thể dễ dàng tích hợp vào nhiều hệ thống dựa trên Java.
+
+**Aspose.Email for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ được thiết kế để tương tác với các ứng dụng email như Microsoft Exchange thông qua EWS.
+
+**Tôi có thể sử dụng Aspose.Email mà không cần mua ngay không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời.
+
+**Một số lỗi thường gặp khi kết nối với Exchange là gì?**  
+Nguyên nhân thường gặp là thông tin đăng nhập không chính xác, URL máy chủ không hợp lệ và sự cố mạng.
+
+**Làm thế nào để khắc phục sự cố hiệu suất với Aspose.Email?**  
+Đảm bảo quản lý bộ nhớ hiệu quả và cân nhắc tối ưu hóa quy trình tạo tác vụ bằng cách xử lý hàng loạt yêu cầu.
+
+**Aspose.Email có thể tích hợp với các ứng dụng Java khác không?**  
+Hoàn toàn đúng! Nó rất linh hoạt và có thể dễ dàng tích hợp vào nhiều hệ thống dựa trên Java.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email cho Java](https://reference.aspose.com/email/java/)

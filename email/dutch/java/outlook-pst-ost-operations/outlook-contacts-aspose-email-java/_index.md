@@ -152,11 +152,15 @@ U hebt nu geleerd hoe u Outlook-contacten kunt aanmaken en beheren met Aspose.Em
 Klaar om aan de slag te gaan? Implementeer deze oplossingen in uw projecten en ontdek hoe ze uw contactbeheerprocessen kunnen stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Email voor Java met Maven?**
-   - Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml` bestand en voer een Maven-update uit.
-2. **Kan ik VCard 4.0-contacten aanmaken met deze bibliotheek?**
-   - Ja, pas de `VCardSaveOptions.setVersion()` methode om te gebruiken `VCardVersion.V40`.
-3. **Wat als mijn rijbewijs niet wordt herkend?**
-   - Zorg ervoor dat het pad naar uw licentiebestand correct is en dat het is toegepast voordat u objecten aanmaakt.
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van contacten?**
-   - Wikkel uw opslagbewerking in een try-catch-blok om `IOException` of andere gerelateerde uitzonderingen.
+
+**Hoe installeer ik Aspose.Email voor Java met Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml` bestand en voer een Maven-update uit.
+
+**Kan ik VCard 4.0-contacten aanmaken met deze bibliotheek?**  
+Ja, pas de `VCardSaveOptions.setVersion()` methode om te gebruiken `VCardVersion.V40`.
+
+**Wat als mijn rijbewijs niet wordt herkend?**  
+Zorg ervoor dat het pad naar uw licentiebestand correct is en dat het is toegepast voordat u objecten aanmaakt.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van contacten?**  
+Wikkel uw opslagbewerking in een try-catch-blok om `IOException` of andere gerelateerde uitzonderingen.

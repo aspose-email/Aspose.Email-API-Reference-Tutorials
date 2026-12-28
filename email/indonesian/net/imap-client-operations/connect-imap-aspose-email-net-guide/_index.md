@@ -138,16 +138,20 @@ Langkah selanjutnya termasuk menjelajahi fitur lain yang ditawarkan oleh Aspose.
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email?**
-   Pustaka yang menyediakan berbagai fungsi untuk pemrosesan dan integrasi email dalam aplikasi .NET.
-2. **Bagaimana cara menangani kesalahan koneksi dengan server IMAP?**
-   Periksa detail server, konektivitas jaringan, dan kredensial autentikasi.
-3. **Bisakah saya menggunakan ini untuk mengirim email juga?**
-   Ya, Aspose.Email juga mendukung pengiriman email melalui SMTP.
-4. **Apa yang harus saya lakukan jika daftar pesan kosong?**
-   Verifikasi bahwa Anda telah memilih folder yang benar dan folder tersebut berisi pesan.
-5. **Apakah ada dukungan untuk protokol email lainnya?**
-   Selain IMAP, Aspose.Email juga mendukung POP3 dan SMTP.
+**Apa itu Aspose.Email?**  
+Pustaka yang menyediakan berbagai fungsi untuk pemrosesan dan integrasi email dalam aplikasi .NET.
+
+**Bagaimana cara menangani kesalahan koneksi dengan server IMAP?**  
+Periksa detail server, konektivitas jaringan, dan kredensial autentikasi.
+
+**Bisakah saya menggunakan ini untuk mengirim email juga?**  
+Ya, Aspose.Email juga mendukung pengiriman email melalui SMTP.
+
+**Apa yang harus saya lakukan jika daftar pesan kosong?**  
+Verifikasi bahwa Anda telah memilih folder yang benar dan folder tersebut berisi pesan.
+
+**Apakah ada dukungan untuk protokol email lainnya?**  
+Selain IMAP, Aspose.Email juga mendukung POP3 dan SMTP.
 
 ## Sumber daya
 

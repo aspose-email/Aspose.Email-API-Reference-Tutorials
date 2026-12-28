@@ -142,16 +142,21 @@ Throughout this tutorial, you've learned how to effectively use Aspose.Email for
 For further exploration, consider diving into more advanced features of Aspose.Email or integrating it with other systems like databases for comprehensive data management solutions.
 
 ## FAQ Section
-1. **How do I install Aspose.Email?**
-   - Use NuGet Package Manager in Visual Studio to add the library.
-2. **Can I use Aspose.Email on Windows and Linux?**
-   - Yes, it supports multiple platforms compatible with .NET Core.
-3. **What is the best way to manage memory when using Aspose.Email?**
-   - Always dispose of objects properly after usage to free resources.
-4. **Is a license required for production use?**
-   - A purchased or temporary license is necessary beyond the trial period.
-5. **How can I filter folders by other criteria?**
-   - Modify `PersonalStorageQueryBuilder` conditions based on your needs.
+
+**How do I install Aspose.Email?**  
+Use NuGet Package Manager in Visual Studio to add the library.
+
+**Can I use Aspose.Email on Windows and Linux?**  
+Yes, it supports multiple platforms compatible with .NET Core.
+
+**What is the best way to manage memory when using Aspose.Email?**  
+Always dispose of objects properly after usage to free resources.
+
+**Is a license required for production use?**  
+A purchased or temporary license is necessary beyond the trial period.
+
+**How can I filter folders by other criteria?**  
+Modify `PersonalStorageQueryBuilder` conditions based on your needs.
 
 ## Resources
 - **Documentation**: [Aspose.Email .NET Documentation](https://reference.aspose.com/email/net/)

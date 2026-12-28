@@ -120,16 +120,21 @@ Hai imparato come implementare una funzionalità che controlla la protezione tra
 Per migliorare ulteriormente le tue competenze, esplora altre funzionalità offerte da Aspose.Email e integralo nei tuoi progetti.
 
 ## Sezione FAQ
-1. **Che cos'è un file PST?**
-   - Un file PST (Personal Storage Table) archivia tutti gli elementi presenti in Microsoft Outlook, tra cui e-mail, contatti ed eventi del calendario.
-2. **Come faccio a installare Aspose.Email per .NET?**
-   - Utilizzare .NET CLI o Package Manager per aggiungere il pacchetto Aspose.Email al progetto.
-3. **Posso utilizzare questa funzionalità in un'applicazione commerciale?**
-   - Sì, è possibile utilizzare le funzionalità di Aspose.Email nelle applicazioni commerciali con la licenza appropriata.
-4. **Cosa devo fare se il mio file PST non si apre?**
-   - Assicurati che il percorso del file sia corretto e controlla eventuali problemi di autorizzazione di lettura sul tuo sistema.
-5. **Dove posso ottenere supporto se riscontro problemi?**
-   - Visita il forum di Aspose per ricevere supporto dalla community o contatta il servizio clienti per ricevere assistenza.
+
+**Che cos'è un file PST?**  
+Un file PST (Personal Storage Table) archivia tutti gli elementi presenti in Microsoft Outlook, tra cui e-mail, contatti ed eventi del calendario.
+
+**Come faccio a installare Aspose.Email per .NET?**  
+Utilizzare .NET CLI o Package Manager per aggiungere il pacchetto Aspose.Email al progetto.
+
+**Posso utilizzare questa funzionalità in un'applicazione commerciale?**  
+Sì, è possibile utilizzare le funzionalità di Aspose.Email nelle applicazioni commerciali con la licenza appropriata.
+
+**Cosa devo fare se il mio file PST non si apre?**  
+Assicurati che il percorso del file sia corretto e controlla eventuali problemi di autorizzazione di lettura sul tuo sistema.
+
+**Dove posso ottenere supporto se riscontro problemi?**  
+Visita il forum di Aspose per ricevere supporto dalla community o contatta il servizio clienti per ricevere assistenza.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)

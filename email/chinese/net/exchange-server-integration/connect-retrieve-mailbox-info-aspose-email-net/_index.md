@@ -131,16 +131,21 @@ string draftsUri = mailboxInfo.DraftsUri;
 为了进一步探索，请考虑深入了解 Aspose.Email 提供的其他功能，例如发送电子邮件或与日历项目交互。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 用于管理电子邮件功能的库，包括在 C# 应用程序中连接到 EWS。
-2. **我可以在 Windows 和 Linux 上使用它吗？**
-   - 是的，Aspose.Email 支持这两个平台，因为它可以与 .NET 协同工作。
-3. **使用 Aspose.Email 的系统要求是什么？**
-   - 需要兼容版本的 .NET Framework 或 Core，以及可以访问受支持的 IDE（如 Visual Studio）。
-4. **使用 Aspose.Email 是否需要付费？**
-   - 从免费试用开始，但需要购买许可证才能继续使用。
-5. **连接到 EWS 时如何处理身份验证错误？**
-   - 确保您的凭据正确并且该帐户在 Exchange 服务器上具有足够的权限。
+
+**什么是 Aspose.Email for .NET？**  
+用于管理电子邮件功能的库，包括在 C# 应用程序中连接到 EWS。
+
+**我可以在 Windows 和 Linux 上使用它吗？**  
+是的，Aspose.Email 支持这两个平台，因为它可以与 .NET 协同工作。
+
+**使用 Aspose.Email 的系统要求是什么？**  
+需要兼容版本的 .NET Framework 或 Core，以及可以访问受支持的 IDE（如 Visual Studio）。
+
+**使用 Aspose.Email 是否需要付费？**  
+从免费试用开始，但需要购买许可证才能继续使用。
+
+**连接到 EWS 时如何处理身份验证错误？**  
+确保您的凭据正确并且该帐户在 Exchange 服务器上具有足够的权限。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)

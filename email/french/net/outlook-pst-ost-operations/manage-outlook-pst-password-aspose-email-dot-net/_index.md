@@ -144,20 +144,20 @@ Prêt à l'essayer ? Mettez en œuvre ces solutions dans vos projets dès aujou
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, commencez par un essai gratuit de 30 jours et demandez une licence temporaire pour une évaluation prolongée.
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, commencez par un essai gratuit de 30 jours et demandez une licence temporaire pour une évaluation prolongée.
 
-2. **Comment gérer efficacement les fichiers PST volumineux ?**
-   - Utilisez des méthodes asynchrones et un traitement par lots pour optimiser les performances.
+**Comment gérer efficacement les fichiers PST volumineux ?**  
+Utilisez des méthodes asynchrones et un traitement par lots pour optimiser les performances.
 
-3. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge .NET Core et la version complète de .NET Framework. Vérifiez la compatibilité avec les versions plus récentes sur le site officiel.
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge .NET Core et la version complète de .NET Framework. Vérifiez la compatibilité avec les versions plus récentes sur le site officiel.
 
-4. **Que faire si je rencontre une erreur de licence ?**
-   - Assurez-vous que votre fichier de licence est correctement placé dans le répertoire de votre projet et correctement référencé.
+**Que faire si je rencontre une erreur de licence ?**  
+Assurez-vous que votre fichier de licence est correctement placé dans le répertoire de votre projet et correctement référencé.
 
-5. **Puis-je supprimer les mots de passe des fichiers PST sans Aspose.Email ?**
-   - Bien que possible à l'aide d'outils tiers, Aspose.Email propose une approche programmatique adaptée aux applications .NET.
+**Puis-je supprimer les mots de passe des fichiers PST sans Aspose.Email ?**  
+Bien que possible à l'aide d'outils tiers, Aspose.Email propose une approche programmatique adaptée aux applications .NET.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

@@ -130,20 +130,21 @@ Tworzenie i konfigurowanie MapiTasks z Aspose.Email dla .NET jest proste, gdy zr
 **Następne kroki:** Poznaj bardziej zaawansowane funkcje Aspose.Email, takie jak załączniki do wiadomości e-mail lub integracja z kalendarzem, aby rozszerzyć zestaw narzędzi automatyzacji.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email dla .NET?**
-   - Zainstaluj za pomocą interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet, zgodnie z opisem w sekcji dotyczącej instalacji.
-   
-2. **Czy mogę używać Aspose.Email bez licencji?**
-   - Tak, ale z ograniczeniami. Uzyskaj tymczasową licencję do pełnego testowania funkcjonalności.
 
-3. **Jak dostosować zadania do różnych stref czasowych?**
-   - Używać `TimeZone.CurrentTimeZone.GetUtcOffset` aby zastosować lokalne przesunięcia do dat zadań.
+**Jak zainstalować Aspose.Email dla .NET?**  
+Zainstaluj za pomocą interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet, zgodnie z opisem w sekcji dotyczącej instalacji.
 
-4. **Jakie są korzyści ze stosowania MapiTask do zarządzania projektami?**
-   - Automatyzuje powtarzające się harmonogramy, zapewniając spójne przypomnienia i terminy.
+**Czy mogę używać Aspose.Email bez licencji?**  
+Tak, ale z ograniczeniami. Uzyskaj tymczasową licencję do pełnego testowania funkcjonalności.
 
-5. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Sprawdź ich zgodność [oficjalna strona dokumentacji](https://reference.aspose.com/email/net/).
+**Jak dostosować zadania do różnych stref czasowych?**  
+Używać `TimeZone.CurrentTimeZone.GetUtcOffset` aby zastosować lokalne przesunięcia do dat zadań.
+
+**Jakie są korzyści ze stosowania MapiTask do zarządzania projektami?**  
+Automatyzuje powtarzające się harmonogramy, zapewniając spójne przypomnienia i terminy.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Sprawdź ich zgodność [oficjalna strona dokumentacji](https://reference.aspose.com/email/net/).
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj kompleksowe przewodniki na stronie [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

@@ -177,20 +177,20 @@ Ya aprendió a leer mensajes incrustados de archivos adjuntos MAPI y a administr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo adjunto MAPI?**
-   - Un archivo adjunto MAPI es parte de un mensaje de correo electrónico que puede contener varios tipos de datos, incluidos mensajes o documentos incrustados.
-  
-2. **¿Cómo puedo gestionar grandes cantidades de correos electrónicos de manera eficiente con Aspose.Email?**
-   - Utilice técnicas de procesamiento por lotes y optimice el manejo de archivos para administrar los recursos de manera eficaz.
+**¿Qué es un archivo adjunto MAPI?**  
+Un archivo adjunto MAPI es parte de un mensaje de correo electrónico que puede contener varios tipos de datos, incluidos mensajes o documentos incrustados.
 
-3. **¿Puedo leer archivos adjuntos no integrados usando Aspose.Email?**
-   - Sí, Aspose.Email admite la lectura de todo tipo de archivos adjuntos en mensajes MAPI.
-  
-4. **¿Cuáles son las limitaciones de una licencia de prueba gratuita para Aspose.Email?**
-   - La prueba gratuita puede imponer límites de uso en las llamadas API y las funciones accesibles durante ese período.
+**¿Cómo puedo gestionar grandes cantidades de correos electrónicos de manera eficiente con Aspose.Email?**  
+Utilice técnicas de procesamiento por lotes y optimice el manejo de archivos para administrar los recursos de manera eficaz.
 
-5. **¿Cómo puedo integrar Aspose.Email con otros sistemas?**
-   - Utilice las sólidas API .NET de Aspose para crear integraciones con sistemas existentes de procesamiento de correo electrónico, CRM o gestión de datos.
+**¿Puedo leer archivos adjuntos no integrados usando Aspose.Email?**  
+Sí, Aspose.Email admite la lectura de todo tipo de archivos adjuntos en mensajes MAPI.
+
+**¿Cuáles son las limitaciones de una licencia de prueba gratuita para Aspose.Email?**  
+La prueba gratuita puede imponer límites de uso en las llamadas API y las funciones accesibles durante ese período.
+
+**¿Cómo puedo integrar Aspose.Email con otros sistemas?**  
+Utilice las sólidas API .NET de Aspose para crear integraciones con sistemas existentes de procesamiento de correo electrónico, CRM o gestión de datos.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

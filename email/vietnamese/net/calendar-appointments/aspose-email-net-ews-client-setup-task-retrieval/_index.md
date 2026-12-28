@@ -174,16 +174,21 @@ Bây giờ bạn đã biết cách thiết lập máy khách EWS với Aspose.Em
 Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay và xem chúng hợp lý hóa quy trình quản lý tác vụ như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**
-   - Đảm bảo thông tin đăng nhập được cung cấp là chính xác và có đủ quyền cần thiết để truy cập EWS.
-2. **Tôi có thể truy xuất tác vụ từ nhiều hộp thư bằng cách sử dụng thiết lập này không?**
-   - Có, bằng cách sửa đổi `mailboxUri` để trỏ tới các hộp thư khác nhau.
-3. **Nếu máy chủ của tôi yêu cầu kết nối SSL/TLS thì sao?**
-   - Cấu hình máy khách mạng của bạn để thực thi các kết nối an toàn khi cần.
-4. **Aspose.Email for .NET có tương thích với tất cả các phiên bản Exchange không?**
-   - Nó hỗ trợ nhiều phiên bản, nhưng hãy luôn kiểm tra khả năng tương thích của phiên bản cụ thể trong tài liệu.
-5. **Làm thế nào để khắc phục sự cố kết nối với EWS?**
-   - Xác minh tính khả dụng của máy chủ và cấu hình mạng; xem lại nhật ký để biết thông báo lỗi chi tiết.
+
+**Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**  
+Đảm bảo thông tin đăng nhập được cung cấp là chính xác và có đủ quyền cần thiết để truy cập EWS.
+
+**Tôi có thể truy xuất tác vụ từ nhiều hộp thư bằng cách sử dụng thiết lập này không?**  
+Có, bằng cách sửa đổi `mailboxUri` để trỏ tới các hộp thư khác nhau.
+
+**Nếu máy chủ của tôi yêu cầu kết nối SSL/TLS thì sao?**  
+Cấu hình máy khách mạng của bạn để thực thi các kết nối an toàn khi cần.
+
+**Aspose.Email for .NET có tương thích với tất cả các phiên bản Exchange không?**  
+Nó hỗ trợ nhiều phiên bản, nhưng hãy luôn kiểm tra khả năng tương thích của phiên bản cụ thể trong tài liệu.
+
+**Làm thế nào để khắc phục sự cố kết nối với EWS?**  
+Xác minh tính khả dụng của máy chủ và cấu hình mạng; xem lại nhật ký để biết thông báo lỗi chi tiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

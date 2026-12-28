@@ -133,20 +133,20 @@ Gotowy, aby pójść dalej? Przeglądaj oficjalną dokumentację, aby zagłębi�
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Email w środowisku .NET?**
-   - Do programowego zarządzania wiadomościami e-mail, kalendarzami i kontaktami na serwerach Exchange.
+**Jakie jest główne zastosowanie Aspose.Email w środowisku .NET?**  
+Do programowego zarządzania wiadomościami e-mail, kalendarzami i kontaktami na serwerach Exchange.
 
-2. **Czy mogę pobrać wiele kontaktów jednocześnie korzystając z Aspose.Email?**
-   - Tak, można pobrać listę kontaktów i przeglądać ją, aby wykonywać operacje zbiorcze.
+**Czy mogę pobrać wiele kontaktów jednocześnie korzystając z Aspose.Email?**  
+Tak, można pobrać listę kontaktów i przeglądać ją, aby wykonywać operacje zbiorcze.
 
-3. **Czy można filtrować kontakty podczas wyszukiwania?**
-   - Choć podstawowe wywołanie API nie obsługuje filtrowania bezpośredniego, możesz zaimplementować logikę w swojej aplikacji po pobraniu wszystkich kontaktów.
+**Czy można filtrować kontakty podczas wyszukiwania?**  
+Choć podstawowe wywołanie API nie obsługuje filtrowania bezpośredniego, możesz zaimplementować logikę w swojej aplikacji po pobraniu wszystkich kontaktów.
 
-4. **Jak radzić sobie z błędami podczas korzystania z Aspose.Email dla .NET?**
-   - Wdrożenie obsługi wyjątków za pomocą bloków try-catch i rejestrowanie szczegółów błędów w celu rozwiązywania problemów.
+**Jak radzić sobie z błędami podczas korzystania z Aspose.Email dla .NET?**  
+Wdrożenie obsługi wyjątków za pomocą bloków try-catch i rejestrowanie szczegółów błędów w celu rozwiązywania problemów.
 
-5. **Jakie są najczęstsze problemy z wydajnością Aspose.Email?**
-   - Do typowych problemów zalicza się nadmierną liczbę wywołań API, niewłaściwe zarządzanie zasobami i nieefektywne metody przetwarzania danych.
+**Jakie są najczęstsze problemy z wydajnością Aspose.Email?**  
+Do typowych problemów zalicza się nadmierną liczbę wywołań API, niewłaściwe zarządzanie zasobami i nieefektywne metody przetwarzania danych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

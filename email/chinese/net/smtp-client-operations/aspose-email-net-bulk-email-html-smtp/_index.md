@@ -158,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的库，允许开发人员以编程方式创建、操作和发送电子邮件。
-2. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，从临时驾照开始 [Aspose 的网站](https://purchase。aspose.com/temporary-license/).
-3. **如何自定义电子邮件的 HTML 正文？**
-   - 在您的 HTML 内容中使用占位符，并使用 Aspose.Email 的模板引擎动态合并它们。
-4. **常见的 SMTP 错误有哪些？如何解决？**
-   - 问题通常包括凭证或服务器配置不正确。请确保所有设置准确无误，并咨询 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **可以异步发送电子邮件吗？**
-   - 是的，实施异步模式可以在批量电子邮件操作期间获得更好的性能。
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，允许开发人员以编程方式创建、操作和发送电子邮件。
+
+**我可以免费使用 Aspose.Email 吗？**  
+是的，从临时驾照开始 [Aspose 的网站](https://purchase。aspose.com/temporary-license/).
+
+**如何自定义电子邮件的 HTML 正文？**  
+在您的 HTML 内容中使用占位符，并使用 Aspose.Email 的模板引擎动态合并它们。
+
+**常见的 SMTP 错误有哪些？如何解决？**  
+问题通常包括凭证或服务器配置不正确。请确保所有设置准确无误，并咨询 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**可以异步发送电子邮件吗？**  
+是的，实施异步模式可以在批量电子邮件操作期间获得更好的性能。
 
 ## 资源
 

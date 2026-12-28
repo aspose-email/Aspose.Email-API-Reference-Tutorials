@@ -120,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre MAPI naplót az Aspose.Email .NET használatával. Ez a funkciókban gazdag könyvtár lehetővé teszi az e-mail feladatok hatékony kezelését egyszerű integrációval és automatizálással. Fedezz fel többet más rendszerekkel való integrációval vagy a naplóbejegyzések testreszabásával az adott igényeknek megfelelően.
 
 ## GYIK szekció
-1. **Mi az a MapiJournal?**
-   - A MapiJournal objektum egy strukturált bejegyzést jelöl, amelyet az e-mail rendszerekben használnak, hasonlóan a naptári eseményekhez, kiegészítő információkkal.
-2. **Hogyan kezelhetem biztonságosan a fájlelérési utakat?**
-   - A könyvtárbejárási sebezhetőségek megelőzése érdekében mindig ellenőrizze és fertőtlenítse a bemeneti útvonalakat.
-3. **Több mellékletet is csatolhatok?**
-   - Igen, fájlelérési utak tömbjén keresztül iterálhat, hogy több fájlt csatolhasson a MapiJournal-hoz.
-4. **Mi van, ha a naplóm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár írható, és ellenőrizze, hogy minden fájlnév érvényes-e.
-5. **Vannak korlátozások a csatolmányok méretére vonatkozóan?**
-   - Ellenőrizze a dokumentációt az e-mail szolgáltatókkal vagy rendszerkonfigurációkkal kapcsolatos esetleges konkrét korlátozásokkal kapcsolatban.
+
+**Mi az a MapiJournal?**  
+A MapiJournal objektum egy strukturált bejegyzést jelöl, amelyet az e-mail rendszerekben használnak, hasonlóan a naptári eseményekhez, kiegészítő információkkal.
+
+**Hogyan kezelhetem biztonságosan a fájlelérési utakat?**  
+A könyvtárbejárási sebezhetőségek megelőzése érdekében mindig ellenőrizze és fertőtlenítse a bemeneti útvonalakat.
+
+**Több mellékletet is csatolhatok?**  
+Igen, fájlelérési utak tömbjén keresztül iterálhat, hogy több fájlt csatolhasson a MapiJournal-hoz.
+
+**Mi van, ha a naplóm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti könyvtár írható, és ellenőrizze, hogy minden fájlnév érvényes-e.
+
+**Vannak korlátozások a csatolmányok méretére vonatkozóan?**  
+Ellenőrizze a dokumentációt az e-mail szolgáltatókkal vagy rendszerkonfigurációkkal kapcsolatos esetleges konkrét korlátozásokkal kapcsolatban.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

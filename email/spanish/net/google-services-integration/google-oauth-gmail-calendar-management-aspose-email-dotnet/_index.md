@@ -151,16 +151,21 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo autenticar 
 ¿Qué sigue? Explora más funciones en [Documentación de Aspose](https://reference.aspose.com/email/net/) o considere integrar funcionalidades más avanzadas como compartir calendario o notificaciones de eventos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo la expiración del token OAuth?**
-   - Utilice el token de actualización para obtener un nuevo token de acceso sin intervención del usuario.
-2. **¿Puedo actualizar varias citas a la vez?**
-   - Sí, puedes recorrer las identificaciones de citas y aplicar actualizaciones según corresponda, aunque ten en cuenta los límites de velocidad de la API.
-3. **¿Qué pasa si mi aplicación necesita gestionar diferentes servicios de calendario?**
-   - Aspose.Email admite varios clientes de correo electrónico; consulte la documentación para implementaciones específicas.
-4. **¿Qué tan seguro es utilizar OAuth con Aspose.Email?**
-   - Google OAuth proporciona una seguridad sólida y Aspose garantiza el manejo seguro de los datos en sus métodos de biblioteca.
-5. **¿Cuáles son algunos problemas comunes al integrar las API de Gmail?**
-   - Los errores más comunes incluyen definiciones de alcance incorrectas o permisos faltantes; asegúrese de que la configuración de su API se alinee con los alcances requeridos para las operaciones.
+
+**¿Cómo manejo la expiración del token OAuth?**  
+Utilice el token de actualización para obtener un nuevo token de acceso sin intervención del usuario.
+
+**¿Puedo actualizar varias citas a la vez?**  
+Sí, puedes recorrer las identificaciones de citas y aplicar actualizaciones según corresponda, aunque ten en cuenta los límites de velocidad de la API.
+
+**¿Qué pasa si mi aplicación necesita gestionar diferentes servicios de calendario?**  
+Aspose.Email admite varios clientes de correo electrónico; consulte la documentación para implementaciones específicas.
+
+**¿Qué tan seguro es utilizar OAuth con Aspose.Email?**  
+Google OAuth proporciona una seguridad sólida y Aspose garantiza el manejo seguro de los datos en sus métodos de biblioteca.
+
+**¿Cuáles son algunos problemas comunes al integrar las API de Gmail?**  
+Los errores más comunes incluyen definiciones de alcance incorrectas o permisos faltantes; asegúrese de que la configuración de su API se alinee con los alcances requeridos para las operaciones.
 
 ## Recursos
 - **Documentación**: [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)

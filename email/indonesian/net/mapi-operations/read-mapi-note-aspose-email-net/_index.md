@@ -132,20 +132,20 @@ Siap untuk mencobanya? Bereksperimenlah dengan berbagai jenis pesan dan lihat ap
 
 ## Bagian FAQ
 
-1. **Apa itu catatan MAPI?**  
-   Catatan MAPI adalah bagian dari pesan email yang menyimpan informasi yang ditentukan pengguna dalam format yang digunakan oleh Microsoft Outlook.
+**Apa itu catatan MAPI?**  
+Catatan MAPI adalah bagian dari pesan email yang menyimpan informasi yang ditentukan pengguna dalam format yang digunakan oleh Microsoft Outlook.
 
-2. **Bagaimana cara menangani kesalahan saat membaca catatan MAPI?**  
-   Gunakan blok try-catch untuk mengelola pengecualian dan memastikan aplikasi Anda menangani masalah akses file dengan baik.
+**Bagaimana cara menangani kesalahan saat membaca catatan MAPI?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan memastikan aplikasi Anda menangani masalah akses file dengan baik.
 
-3. **Bisakah Aspose.Email membaca jenis pesan lain selain catatan?**  
-   Ya, mendukung berbagai jenis pesan seperti email, lampiran, entri kalender, dll.
+**Bisakah Aspose.Email membaca jenis pesan lain selain catatan?**  
+Ya, mendukung berbagai jenis pesan seperti email, lampiran, entri kalender, dll.
 
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Email di .NET?**  
-   Anda memerlukan lingkungan .NET yang kompatibel dan memastikan semua dependensi terpasang dengan benar.
+**Apa persyaratan sistem untuk menggunakan Aspose.Email di .NET?**  
+Anda memerlukan lingkungan .NET yang kompatibel dan memastikan semua dependensi terpasang dengan benar.
 
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Email?**  
-   Ya, Anda dapat mengakses dukungan melalui forum Aspose atau menghubungi tim dukungan mereka secara langsung.
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Email?**  
+Ya, Anda dapat mengakses dukungan melalui forum Aspose atau menghubungi tim dukungan mereka secara langsung.
 
 ## Sumber daya
 

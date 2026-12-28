@@ -144,20 +144,20 @@ Pronto para agir? Implemente essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca poderosa para gerenciar e-mails, oferecendo integração perfeita com vários serviços de e-mail, como o Exchange Server.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca poderosa para gerenciar e-mails, oferecendo integração perfeita com vários serviços de e-mail, como o Exchange Server.
 
-2. **Como lidar com erros de autenticação ao conectar ao servidor?**
-   - Certifique-se de que as credenciais estejam corretas e que as permissões estejam definidas corretamente na sua conta do Exchange.
+**Como lidar com erros de autenticação ao conectar ao servidor?**  
+Certifique-se de que as credenciais estejam corretas e que as permissões estejam definidas corretamente na sua conta do Exchange.
 
-3. **Posso mover várias conversas de uma vez?**
-   - Sim, itere sobre uma coleção de mensagens e aplique operações em lote para eficiência.
+**Posso mover várias conversas de uma vez?**  
+Sim, itere sobre uma coleção de mensagens e aplique operações em lote para eficiência.
 
-4. **Quais problemas de desempenho devo conhecer?**
-   - Tenha cuidado com o uso da rede e o gerenciamento de memória ao processar grandes volumes de e-mails.
+**Quais problemas de desempenho devo conhecer?**  
+Tenha cuidado com o uso da rede e o gerenciamento de memória ao processar grandes volumes de e-mails.
 
-5. **Onde posso encontrar mais recursos para aprender sobre o Aspose.Email?**
-   - Visite o [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/) para guias e exemplos detalhados.
+**Onde posso encontrar mais recursos para aprender sobre o Aspose.Email?**  
+Visite o [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/) para guias e exemplos detalhados.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/email/net/

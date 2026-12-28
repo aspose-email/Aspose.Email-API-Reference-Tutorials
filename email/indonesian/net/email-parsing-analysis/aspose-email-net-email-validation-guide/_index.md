@@ -132,20 +132,20 @@ Siap untuk mempraktikkannya? Mulailah dengan mencoba penerapan sederhana hari in
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk mengelola operasi email, termasuk validasi, dalam aplikasi .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk mengelola operasi email, termasuk validasi, dalam aplikasi .NET.
 
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, ada uji coba gratis yang tersedia untuk menguji fitur sebelum pembelian atau perolehan lisensi sementara.
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, ada uji coba gratis yang tersedia untuk menguji fitur sebelum pembelian atau perolehan lisensi sementara.
 
-3. **Bagaimana cara menangani alamat email yang tidak valid?**
-   - Gunakan `ValidationResult` objek untuk mendapatkan pesan kesalahan terperinci dan mengatasi masalah sebagaimana mestinya.
+**Bagaimana cara menangani alamat email yang tidak valid?**  
+Gunakan `ValidationResult` objek untuk mendapatkan pesan kesalahan terperinci dan mengatasi masalah sebagaimana mestinya.
 
-4. **Apakah pencarian DNS diperlukan selama validasi?**
-   - Untuk validasi menyeluruh, pencarian DNS dapat dilakukan sebagai langkah opsional untuk memverifikasi keberadaan domain.
+**Apakah pencarian DNS diperlukan selama validasi?**  
+Untuk validasi menyeluruh, pencarian DNS dapat dilakukan sebagai langkah opsional untuk memverifikasi keberadaan domain.
 
-5. **Apa saja kendala umum dalam validasi email?**
-   - Mengabaikan domain internasional atau tidak memeriksa alamat email sekali pakai adalah kelalaian yang umum.
+**Apa saja kendala umum dalam validasi email?**  
+Mengabaikan domain internasional atau tidak memeriksa alamat email sekali pakai adalah kelalaian yang umum.
 
 ## Sumber daya
 

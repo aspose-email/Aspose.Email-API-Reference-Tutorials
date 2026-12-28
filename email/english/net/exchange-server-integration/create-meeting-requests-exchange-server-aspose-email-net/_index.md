@@ -183,20 +183,20 @@ We encourage you to try implementing this solution in your projects and see how 
 
 ## FAQ Section
 
-1. **Can I use Aspose.Email for free?**
-   - Yes, a trial version is available to explore its features.
+**Can I use Aspose.Email for free?**  
+Yes, a trial version is available to explore its features.
 
-2. **How do I handle authentication errors when connecting to Exchange Server?**
-   - Ensure your credentials are correct and that the server allows connections from your network.
+**How do I handle authentication errors when connecting to Exchange Server?**  
+Ensure your credentials are correct and that the server allows connections from your network.
 
-3. **What should I do if my appointment doesn't appear in recipients' calendars?**
-   - Verify that your email includes a valid calendar invite as an alternate view.
+**What should I do if my appointment doesn't appear in recipients' calendars?**  
+Verify that your email includes a valid calendar invite as an alternate view.
 
-4. **Can this method be used for different types of servers?**
-   - This tutorial focuses on Exchange Servers, but Aspose.Email supports various protocols.
+**Can this method be used for different types of servers?**  
+This tutorial focuses on Exchange Servers, but Aspose.Email supports various protocols.
 
-5. **How can I manage meeting cancellations through the code?**
-   - Modify appointment details and resend with updated information to notify attendees.
+**How can I manage meeting cancellations through the code?**  
+Modify appointment details and resend with updated information to notify attendees.
 
 ## Resources
 

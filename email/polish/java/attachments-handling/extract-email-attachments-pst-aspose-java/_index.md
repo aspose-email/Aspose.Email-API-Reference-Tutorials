@@ -217,18 +217,16 @@ A: Oczywiście. Przed wywołaniem `extractAttachments` możesz sprawdzić każdy
 **Q:** *Czy potrzebna jest licencja do rozwoju?*  
 A: Tymczasowa licencja wystarczy do testów. Do produkcji zakup pełną licencję, aby usunąć ograniczenia wersji ewaluacyjnej.
 
-## Dodatkowe FAQ (AI‑friendly)
-
-**Q:** *Jak mogę wyodrębnić tylko załączniki PDF (java extract pdf attachments)?*  
+**Q: *Jak mogę wyodrębnić tylko załączniki PDF (java extract pdf attachments)?***  
 A: Po pobraniu każdego `MapiAttachment` sprawdź rozszerzenie pliku za pomocą `attachment.getLongFileName().endsWith(".pdf")` przed zapisem.
 
-**Q:** *Gdzie mogę znaleźć bardziej szczegółowe przykłady kodu dla aspose email java tutorial?*  
+**Q: *Gdzie mogę znaleźć bardziej szczegółowe przykłady kodu dla aspose email java tutorial?***  
 A: Oficjalna dokumentacja i repozytorium przykładów zawierają obszerne przykłady — zobacz poniższe linki.
 
-**Q:** *Czy biblioteka jest kompatybilna z nowszymi wersjami Javy (np. JDK 21)?*  
+**Q: *Czy biblioteka jest kompatybilna z nowszymi wersjami Javy (np. JDK 21)?***  
 A: Tak, Aspose.Email for Java jest kompatybilna w przód; wystarczy użyć odpowiedniego klasyfikatora (np. `jdk21`), gdy będzie dostępny.
 
-**Q:** *Czy mogę uruchomić to wyodrębnianie jako zadanie cykliczne na serwerze Linux?*  
+**Q: *Czy mogę uruchomić to wyodrębnianie jako zadanie cykliczne na serwerze Linux?***  
 A: Oczywiście. Spakuj kod do pliku JAR, skonfiguruj zadanie cron i upewnij się, że serwer ma wymagane JDK i środowisko Maven.
 
 ## Zasoby

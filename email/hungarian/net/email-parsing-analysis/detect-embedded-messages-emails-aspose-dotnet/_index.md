@@ -143,16 +143,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a 
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Email for .NET-et a .NET keretrendszerek régebbi verzióival?**
-   - Igen, de a kompatibilitás érdekében ellenőrizze az Aspose dokumentációjában a támogatott keretrendszereket.
-2. **Hogyan kezelhetek több beágyazott üzenetet egy e-mailben?**
-   - Menjen végig a mellékletgyűjteményen, és alkalmazza az észlelési logikát minden mellékletre.
-3. **Van-e korlátozás az Aspose.Email által feldolgozható e-mailek számára?**
-   - Nem, de a teljesítmény a rendszer erőforrásaitól és az e-mailek összetettségétől függően változhat.
-4. **Mit tegyek, ha a beágyazott üzenet ellenőrzése hamis értéket ad vissza, de gyanítom, hogy egy e-mail beágyazott?**
-   - Ellenőrizze, hogy a melléklet tartalomtípusa megfelel-e a beágyazott üzenetekre vonatkozó elvárt szabványoknak.
-5. **Használhatom az Aspose.Emailt mellékletek kezelésére az üzenetek észlelésén kívül?**
-   - Abszolút! Az Aspose.Email számos funkciót kínál a különféle melléklettípusok és e-mail funkciók kezeléséhez.
+**Használhatom az Aspose.Email for .NET-et a .NET keretrendszerek régebbi verzióival?**  
+Igen, de a kompatibilitás érdekében ellenőrizze az Aspose dokumentációjában a támogatott keretrendszereket.
+
+**Hogyan kezelhetek több beágyazott üzenetet egy e-mailben?**  
+Menjen végig a mellékletgyűjteményen, és alkalmazza az észlelési logikát minden mellékletre.
+
+**Van-e korlátozás az Aspose.Email által feldolgozható e-mailek számára?**  
+Nem, de a teljesítmény a rendszer erőforrásaitól és az e-mailek összetettségétől függően változhat.
+
+**Mit tegyek, ha a beágyazott üzenet ellenőrzése hamis értéket ad vissza, de gyanítom, hogy egy e-mail beágyazott?**  
+Ellenőrizze, hogy a melléklet tartalomtípusa megfelel-e a beágyazott üzenetekre vonatkozó elvárt szabványoknak.
+
+**Használhatom az Aspose.Emailt mellékletek kezelésére az üzenetek észlelésén kívül?**  
+Abszolút! Az Aspose.Email számos funkciót kínál a különféle melléklettípusok és e-mail funkciók kezeléséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

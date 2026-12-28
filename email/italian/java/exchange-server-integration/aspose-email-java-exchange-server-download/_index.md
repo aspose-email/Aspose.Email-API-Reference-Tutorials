@@ -152,16 +152,21 @@ Ora hai imparato come scaricare i messaggi dalle cartelle di Exchange Server uti
 Per informazioni più dettagliate e supporto, fare riferimento alle risorse indicate di seguito.
 
 ## Sezione FAQ
-1. **Come posso gestire grandi volumi di email?**
-   - Prendi in considerazione la possibilità di suddividere le richieste in pagine o di utilizzare filtri per gestire i dati in modo efficiente.
-2. **Questo script può essere eseguito in base a una pianificazione?**
-   - Sì, integralo con i task scheduler come i cron job per l'esecuzione regolare.
-3. **Cosa succede se il mio server Exchange è protetto da una VPN?**
-   - Assicurati che le configurazioni di rete consentano la connettività tramite VPN.
-4. **Come posso personalizzare i formati di salvataggio dei messaggi?**
-   - Modificare il `save` parametri del metodo per soddisfare i diversi requisiti del formato file.
-5. **Aspose.Email Java è gratuito per scopi commerciali?**
-   - Richiede una licenza; tuttavia, è possibile iniziare con una versione di prova e acquistare una licenza completa in base alle proprie esigenze.
+
+**Come posso gestire grandi volumi di email?**  
+Prendi in considerazione la possibilità di suddividere le richieste in pagine o di utilizzare filtri per gestire i dati in modo efficiente.
+
+**Questo script può essere eseguito in base a una pianificazione?**  
+Sì, integralo con i task scheduler come i cron job per l'esecuzione regolare.
+
+**Cosa succede se il mio server Exchange è protetto da una VPN?**  
+Assicurati che le configurazioni di rete consentano la connettività tramite VPN.
+
+**Come posso personalizzare i formati di salvataggio dei messaggi?**  
+Modificare il `save` parametri del metodo per soddisfare i diversi requisiti del formato file.
+
+**Aspose.Email Java è gratuito per scopi commerciali?**  
+Richiede una licenza; tuttavia, è possibile iniziare con una versione di prova e acquistare una licenza completa in base alle proprie esigenze.
 
 ## Risorse
 - [Documentazione e-mail di Aspose](https://reference.aspose.com/email/java/)

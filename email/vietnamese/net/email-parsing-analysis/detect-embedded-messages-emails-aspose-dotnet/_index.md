@@ -143,16 +143,20 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử triển khai
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email cho .NET với các phiên bản .NET Framework cũ hơn không?**
-   - Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu của Aspose để biết các khung được hỗ trợ.
-2. **Làm thế nào để xử lý nhiều tin nhắn nhúng trong một email?**
-   - Lặp lại bộ sưu tập tệp đính kèm và áp dụng logic phát hiện cho từng tệp đính kèm.
-3. **Có giới hạn số lượng email tôi có thể xử lý bằng Aspose.Email không?**
-   - Không, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và mức độ phức tạp của email.
-4. **Tôi phải làm gì nếu kiểm tra tin nhắn nhúng trả về giá trị sai nhưng tôi nghi ngờ có email lồng nhau?**
-   - Xác minh rằng loại nội dung của tệp đính kèm phù hợp với các tiêu chuẩn dự kiến cho tin nhắn được nhúng.
-5. **Tôi có thể sử dụng Aspose.Email để quản lý tệp đính kèm ngoài việc phát hiện tin nhắn không?**
-   - Chắc chắn rồi! Aspose.Email cung cấp nhiều tính năng để xử lý nhiều loại tệp đính kèm và chức năng email khác nhau.
+**Tôi có thể sử dụng Aspose.Email cho .NET với các phiên bản .NET Framework cũ hơn không?**  
+Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu của Aspose để biết các khung được hỗ trợ.
+
+**Làm thế nào để xử lý nhiều tin nhắn nhúng trong một email?**  
+Lặp lại bộ sưu tập tệp đính kèm và áp dụng logic phát hiện cho từng tệp đính kèm.
+
+**Có giới hạn số lượng email tôi có thể xử lý bằng Aspose.Email không?**  
+Không, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và mức độ phức tạp của email.
+
+**Tôi phải làm gì nếu kiểm tra tin nhắn nhúng trả về giá trị sai nhưng tôi nghi ngờ có email lồng nhau?**  
+Xác minh rằng loại nội dung của tệp đính kèm phù hợp với các tiêu chuẩn dự kiến cho tin nhắn được nhúng.
+
+**Tôi có thể sử dụng Aspose.Email để quản lý tệp đính kèm ngoài việc phát hiện tin nhắn không?**  
+Chắc chắn rồi! Aspose.Email cung cấp nhiều tính năng để xử lý nhiều loại tệp đính kèm và chức năng email khác nhau.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)

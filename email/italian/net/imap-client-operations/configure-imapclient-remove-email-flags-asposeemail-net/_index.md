@@ -116,20 +116,21 @@ Ora hai imparato come impostare un `ImapClient` Utilizzando Aspose.Email per .NE
 I passaggi successivi potrebbero includere l'esplorazione di funzionalità aggiuntive della libreria Aspose.Email o l'integrazione di questa funzionalità in sistemi più grandi come le piattaforme CRM.
 
 ## Sezione FAQ
-1. **Come gestisco gli errori di connessione al server IMAP?**
-   - Utilizzare blocchi try-catch per gestire le eccezioni e garantire la corretta registrazione degli errori per il debug.
 
-2. **Posso utilizzare Aspose.Email per .NET con server non Gmail?**
-   - Sì, configura il `ImapClient` impostazioni host, nome utente, password e porta in base alle specifiche del tuo provider di posta elettronica.
+**Come gestisco gli errori di connessione al server IMAP?**  
+Utilizzare blocchi try-catch per gestire le eccezioni e garantire la corretta registrazione degli errori per il debug.
 
-3. **Quali sono alcune considerazioni sulla sicurezza quando si utilizza IMAP su SSL?**
-   - Assicurati sempre di connetterti tramite una porta sicura (ad esempio 993) e, se possibile, verifica i certificati del server.
+**Posso utilizzare Aspose.Email per .NET con server non Gmail?**  
+Sì, configura il `ImapClient` impostazioni host, nome utente, password e porta in base alle specifiche del tuo provider di posta elettronica.
 
-4. **Come faccio a selezionare una cartella diversa nella casella di posta?**
-   - Utilizzo `imapClient.SelectFolder("FolderName")` per passare da una cartella all'altra prima di eseguire operazioni.
+**Quali sono alcune considerazioni sulla sicurezza quando si utilizza IMAP su SSL?**  
+Assicurati sempre di connetterti tramite una porta sicura (ad esempio 993) e, se possibile, verifica i certificati del server.
 
-5. **Cosa succede se la rimozione del contrassegno di un'email non riesce?**
-   - Implementa una corretta gestione degli errori e la registrazione all'interno dei blocchi try-catch per gestire gli errori in modo efficiente.
+**Come faccio a selezionare una cartella diversa nella casella di posta?**  
+Utilizzo `imapClient.SelectFolder("FolderName")` per passare da una cartella all'altra prima di eseguire operazioni.
+
+**Cosa succede se la rimozione del contrassegno di un'email non riesce?**  
+Implementa una corretta gestione degli errori e la registrazione all'interno dei blocchi try-catch per gestire gli errori in modo efficiente.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

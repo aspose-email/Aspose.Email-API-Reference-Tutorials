@@ -138,20 +138,20 @@ Vous devriez maintenant maîtriser parfaitement la définition et la personnalis
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Une bibliothèque complète pour créer, envoyer et gérer des e-mails dans des applications Java.
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Une bibliothèque complète pour créer, envoyer et gérer des e-mails dans des applications Java.
 
-2. **Comment définir des en-têtes personnalisés dans un e-mail ?**
-   - Utilisez le `addHeader` méthode de la `MailMessage` classe pour inclure toutes les métadonnées supplémentaires.
+**Comment définir des en-têtes personnalisés dans un e-mail ?**  
+Utilisez le `addHeader` méthode de la `MailMessage` classe pour inclure toutes les métadonnées supplémentaires.
 
-3. **Puis-je utiliser Aspose.Email pour les opérations d'envoi de courrier électronique en masse ?**
-   - Oui, mais assurez-vous d’optimiser les performances et de gérer efficacement les ressources.
+**Puis-je utiliser Aspose.Email pour les opérations d'envoi de courrier électronique en masse ?**  
+Oui, mais assurez-vous d’optimiser les performances et de gérer efficacement les ressources.
 
-4. **Où puis-je trouver plus d'informations sur l'utilisation d'Aspose.Email ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/email/java/) pour des guides détaillés et des références API.
+**Où puis-je trouver plus d'informations sur l'utilisation d'Aspose.Email ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/email/java/) pour des guides détaillés et des références API.
 
-5. **Que faire si mes e-mails ne s'envoient pas correctement ?**
-   - Vérifiez que tous les champs obligatoires sont définis et respectent des formats valides, en particulier les adresses e-mail et les en-têtes.
+**Que faire si mes e-mails ne s'envoient pas correctement ?**  
+Vérifiez que tous les champs obligatoires sont définis et respectent des formats valides, en particulier les adresses e-mail et les en-têtes.
 
 ## Ressources
 

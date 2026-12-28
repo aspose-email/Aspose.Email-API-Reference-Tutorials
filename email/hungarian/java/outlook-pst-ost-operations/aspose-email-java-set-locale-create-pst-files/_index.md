@@ -130,16 +130,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be területi beállít
 Készen állsz a megoldások megvalósítására? Próbáld ki a fent vázolt lépéseket, és integráld őket a projektjeidbe!
 
 ## GYIK szekció
-1. **Hogyan állíthatok be egy adott területi beállítást a Java alkalmazásomhoz az Aspose.Email használatával?**
-   - Használat `CurrentThreadSettings.setLocale()` a kívánt területi beállítási karakterlánccal, például: „en-US”.
-2. **Használhatom az Aspose.Emailt e-mailek kötegelt feldolgozására?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
-3. **Mi van, ha a PST fájl létrehozása nem sikerül a nem megfelelő jogosultságok miatt?**
-   - Győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtár elérési útjához.
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Email Java-hoz?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
-5. **Hol találok részletesebb dokumentációt az Aspose.Email funkcióiról?**
-   - Tekintse meg az átfogó [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/).
+
+**Hogyan állíthatok be egy adott területi beállítást a Java alkalmazásomhoz az Aspose.Email használatával?**  
+Használat `CurrentThreadSettings.setLocale()` a kívánt területi beállítási karakterlánccal, például: „en-US”.
+
+**Használhatom az Aspose.Emailt e-mailek kötegelt feldolgozására?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
+
+**Mi van, ha a PST fájl létrehozása nem sikerül a nem megfelelő jogosultságok miatt?**  
+Győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtár elérési útjához.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Email Java-hoz?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+
+**Hol találok részletesebb dokumentációt az Aspose.Email funkcióiról?**  
+Tekintse meg az átfogó [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/).
 
 ## Erőforrás
 - **Dokumentáció**: Fedezze fel az összes funkciót [itt](https://reference.aspose.com/email/java/).

@@ -151,16 +151,21 @@ Mit dieser Anleitung haben Sie das Wissen erworben, den OAuth-Gmail-Zugriff und 
 **Nächste Schritte**Experimentieren Sie mit zusätzlichen Funktionen von Aspose.Email und erkunden Sie weitere Integrationen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, plattformübergreifend mit E-Mails zu arbeiten.
-2. **Wie gehe ich mit abgelaufenen OAuth-Token um?**
-   - Verwenden Sie das Aktualisierungstoken, um bei Bedarf ein neues Zugriffstoken zu erhalten.
-3. **Kann ich Kontakte aus mehreren Gmail-Konten gleichzeitig abrufen?**
-   - Ja, durch Initialisierung separater `IGmailClient` Instanzen für jedes Konto.
-4. **In welchen Formaten kann ich Kontakte speichern?**
-   - MSG und VCF sind häufig verwendete Formate, die von Aspose.Email unterstützt werden.
-5. **Gibt es eine Begrenzung für die Anzahl der Kontakte, die ich abrufen kann?**
-   - Für Google-APIs gelten Nutzungsbeschränkungen. Einzelheiten finden Sie in der Dokumentation.
+
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, plattformübergreifend mit E-Mails zu arbeiten.
+
+**Wie gehe ich mit abgelaufenen OAuth-Token um?**  
+Verwenden Sie das Aktualisierungstoken, um bei Bedarf ein neues Zugriffstoken zu erhalten.
+
+**Kann ich Kontakte aus mehreren Gmail-Konten gleichzeitig abrufen?**  
+Ja, durch Initialisierung separater `IGmailClient` Instanzen für jedes Konto.
+
+**In welchen Formaten kann ich Kontakte speichern?**  
+MSG und VCF sind häufig verwendete Formate, die von Aspose.Email unterstützt werden.
+
+**Gibt es eine Begrenzung für die Anzahl der Kontakte, die ich abrufen kann?**  
+Für Google-APIs gelten Nutzungsbeschränkungen. Einzelheiten finden Sie in der Dokumentation.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

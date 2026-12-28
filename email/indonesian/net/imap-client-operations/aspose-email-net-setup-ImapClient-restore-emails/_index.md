@@ -140,16 +140,21 @@ Sekarang, Anda harus diperlengkapi dengan baik untuk menyiapkan `ImapClient` dan
 Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutnya? Terapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah pengaturan server IMAP di Aspose.Email untuk .NET?**
-   - Memperbarui `Host`Bahasa Indonesia: `Username`Bahasa Indonesia: `Password`, Dan `Port` properti dari `ImapClient`.
-2. **Bisakah saya memulihkan email dari beberapa file PST sekaligus?**
-   - Ya, ulangi setiap file PST menggunakan loop dan terapkan metode pemulihan.
-3. **Apa yang harus saya lakukan jika koneksi saya ke server IMAP gagal?**
-   - Periksa konektivitas jaringan, verifikasi kredensial, dan pastikan pengaturan server benar.
-4. **Apakah mungkin menggunakan Aspose.Email untuk .NET dalam lingkungan multi-threaded?**
-   - Ya, tetapi pastikan keamanan utas saat mengakses sumber daya bersama.
-5. **Bagaimana saya dapat menangani email bervolume besar secara efisien dengan Aspose.Email?**
-   - Gunakan metode asinkron dan pemrosesan batch jika memungkinkan untuk mengelola penggunaan memori secara efektif.
+
+**Bagaimana cara mengubah pengaturan server IMAP di Aspose.Email untuk .NET?**  
+Memperbarui `Host`Bahasa Indonesia: `Username`Bahasa Indonesia: `Password`, Dan `Port` properti dari `ImapClient`.
+
+**Bisakah saya memulihkan email dari beberapa file PST sekaligus?**  
+Ya, ulangi setiap file PST menggunakan loop dan terapkan metode pemulihan.
+
+**Apa yang harus saya lakukan jika koneksi saya ke server IMAP gagal?**  
+Periksa konektivitas jaringan, verifikasi kredensial, dan pastikan pengaturan server benar.
+
+**Apakah mungkin menggunakan Aspose.Email untuk .NET dalam lingkungan multi-threaded?**  
+Ya, tetapi pastikan keamanan utas saat mengakses sumber daya bersama.
+
+**Bagaimana saya dapat menangani email bervolume besar secara efisien dengan Aspose.Email?**  
+Gunakan metode asinkron dan pemrosesan batch jika memungkinkan untuk mengelola penggunaan memori secara efektif.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)

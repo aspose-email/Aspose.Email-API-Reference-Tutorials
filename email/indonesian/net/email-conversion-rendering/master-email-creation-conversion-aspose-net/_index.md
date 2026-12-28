@@ -100,16 +100,22 @@ Untuk mengeksplorasi lebih lanjut kemampuan Aspose.Email, pertimbangkan untuk me
 - Cobalah integrasikan solusi ini ke dalam aplikasi .NET Anda yang sudah ada.
 - Jelajahi fungsionalitas tambahan yang ditawarkan oleh Aspose.Email untuk meningkatkan kemampuan penanganan email Anda.
 ## Bagian FAQ
-1. **Bagaimana cara menangani lampiran berukuran besar?**
-   - Gunakan `Attachment` kelas dan mengelola sumber daya secara bijak.
-2. **Bisakah Aspose.Email bekerja dengan email HTML?**
-   - Ya, sudah diatur `IsBodyHtml = true` pada `MailMessage`.
-3. **Bagaimana dengan masalah pengkodean email?**
-   - Tentukan pengkodean karakter jika Anda mengalami masalah dengan karakter nonstandar.
-4. **Bagaimana cara memecahkan masalah kesalahan konversi?**
-   - Periksa apakah ada dependensi yang hilang atau jalur berkas yang salah.
-5. **Bisakah Aspose.Email menangani operasi email massal?**
-   - Ya, dioptimalkan untuk menangani email bervolume besar secara efisien.
+
+**Bagaimana cara menangani lampiran berukuran besar?**  
+Gunakan `Attachment` kelas dan mengelola sumber daya secara bijak.
+
+**Bisakah Aspose.Email bekerja dengan email HTML?**  
+Ya, sudah diatur `IsBodyHtml = true` pada `MailMessage`.
+
+**Bagaimana dengan masalah pengkodean email?**  
+Tentukan pengkodean karakter jika Anda mengalami masalah dengan karakter nonstandar.
+
+**Bagaimana cara memecahkan masalah kesalahan konversi?**  
+Periksa apakah ada dependensi yang hilang atau jalur berkas yang salah.
+
+**Bisakah Aspose.Email menangani operasi email massal?**  
+Ya, dioptimalkan untuk menangani email bervolume besar secara efisien.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
 - [Unduh Aspose.Email](https://releases.aspose.com/email/net/)

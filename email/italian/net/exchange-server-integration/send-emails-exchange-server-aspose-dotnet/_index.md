@@ -144,9 +144,12 @@ In questo tutorial abbiamo illustrato come inviare email tramite un server Excha
 - Esplora funzionalità aggiuntive come la gestione del calendario utilizzando Aspose.Email.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Si tratta di una libreria robusta progettata per gestire le operazioni di posta elettronica, tra cui l'invio e la ricezione tramite vari protocolli.
-2. **Come posso risolvere i problemi di connessione con il server Exchange?**
-   - Assicurati che le impostazioni di rete consentano le connessioni all'URL del server. Verifica che le credenziali di autenticazione siano corrette.
-3. **Posso utilizzare Aspose.Email per .NET in un'applicazione commerciale?**
-   - Sì, ma assicurati di avere una licenza appropriata da Aspose.
+
+**Che cos'è Aspose.Email per .NET?**  
+Si tratta di una libreria robusta progettata per gestire le operazioni di posta elettronica, tra cui l'invio e la ricezione tramite vari protocolli.
+
+**Come posso risolvere i problemi di connessione con il server Exchange?**  
+Assicurati che le impostazioni di rete consentano le connessioni all'URL del server. Verifica che le credenziali di autenticazione siano corrette.
+
+**Posso utilizzare Aspose.Email per .NET in un'applicazione commerciale?**  
+Sì, ma assicurati di avere una licenza appropriata da Aspose.

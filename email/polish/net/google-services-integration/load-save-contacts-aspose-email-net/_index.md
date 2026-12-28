@@ -134,16 +134,20 @@ W kolejnym kroku rozważ zapoznanie się z większą liczbą funkcji pakietu Asp
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób obsługi dużych plików VCF za pomocą Aspose.Email?**
-   - Przetwarzaj w mniejszych partiach i szybko pozbywaj się zasobów.
-2. **Czy mogę przekonwertować kontakty VCF bezpośrednio do formatu MSG bez konieczności wykonywania kroków pośrednich?**
-   - Tak, poprzez załadowanie pliku VCF i natychmiastowe zapisanie go jako MSG.
-3. **Co się stanie, jeśli moja licencja straci ważność w trakcie użytkowania?**
-   - Przed rozpoczęciem pracy upewnij się, że aplikacja sprawdza ważność licencji.
-4. **Jak rozwiązywać problemy z konwersją kontaktów?**
-   - Aby poznać typowe problemy i rozwiązania, przejrzyj dokumentację Aspose lub fora.
-5. **Czy Aspose.Email obsługuje wiele formatów VCF?**
-   - Tak, obsługuje różne wersje specyfikacji vCard.
+**Jaki jest najlepszy sposób obsługi dużych plików VCF za pomocą Aspose.Email?**  
+Przetwarzaj w mniejszych partiach i szybko pozbywaj się zasobów.
+
+**Czy mogę przekonwertować kontakty VCF bezpośrednio do formatu MSG bez konieczności wykonywania kroków pośrednich?**  
+Tak, poprzez załadowanie pliku VCF i natychmiastowe zapisanie go jako MSG.
+
+**Co się stanie, jeśli moja licencja straci ważność w trakcie użytkowania?**  
+Przed rozpoczęciem pracy upewnij się, że aplikacja sprawdza ważność licencji.
+
+**Jak rozwiązywać problemy z konwersją kontaktów?**  
+Aby poznać typowe problemy i rozwiązania, przejrzyj dokumentację Aspose lub fora.
+
+**Czy Aspose.Email obsługuje wiele formatów VCF?**  
+Tak, obsługuje różne wersje specyfikacji vCard.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

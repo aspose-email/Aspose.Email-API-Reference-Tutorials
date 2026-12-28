@@ -167,11 +167,15 @@ Otomatisasi pengorganisasian pesan dengan memindahkannya berdasarkan kriteria te
 Panduan lengkap ini menyediakan langkah-langkah untuk menghubungkan dan mengelola Exchange Server menggunakan Aspose.Email untuk Java. Dengan mengikuti petunjuk ini, Anda dapat meningkatkan kemampuan manajemen email aplikasi Anda secara signifikan.
 Langkah selanjutnya termasuk menjelajahi fitur-fitur yang lebih canggih dari pustaka Aspose.Email dan mengintegrasikannya dengan sistem lain dalam alur kerja Anda. Siap untuk menyelami lebih dalam? Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk wawasan lebih jauh!
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah koneksi?**
-   - Pastikan URI server, nama pengguna, kata sandi, dan domain yang benar.
-2. **Bisakah Aspose.Email menangani kotak surat yang besar?**
-   - Ya, tetapi pertimbangkan optimasi kinerja untuk kumpulan data besar.
-3. **Apa persyaratan lisensi untuk penggunaan produksi?**
-   - Pembelian yang valid atau lisensi sementara diperlukan untuk fungsionalitas penuh tanpa batasan.
-4. **Apakah Java 16 merupakan persyaratan yang ketat?**
-   - Meskipun disarankan, periksa kompatibilitas dengan versi JDK Anda.
+
+**Bagaimana cara memecahkan masalah koneksi?**  
+Pastikan URI server, nama pengguna, kata sandi, dan domain yang benar.
+
+**Bisakah Aspose.Email menangani kotak surat yang besar?**  
+Ya, tetapi pertimbangkan optimasi kinerja untuk kumpulan data besar.
+
+**Apa persyaratan lisensi untuk penggunaan produksi?**  
+Pembelian yang valid atau lisensi sementara diperlukan untuk fungsionalitas penuh tanpa batasan.
+
+**Apakah Java 16 merupakan persyaratan yang ketat?**  
+Meskipun disarankan, periksa kompatibilitas dengan versi JDK Anda.

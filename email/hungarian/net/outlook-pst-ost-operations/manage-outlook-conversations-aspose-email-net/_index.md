@@ -154,17 +154,21 @@ Következő lépésként érdemes lehet az Aspose.Email for .NET további funkci
 
 ## GYIK szekció
 
-1. **Milyen előnyei vannak az Aspose.Email .NET-hez való használatának?**
-   - Robusztus e-mail-kezelési lehetőségeket kínál.
-   - Zökkenőmentesen integrálható az EWS-sel, átfogó vezérlést biztosítva az Exchange postaládák felett.
-2. **Használhatom ezt a könyvtárat az Outlook 365-höz?**
-   - Igen, az Aspose.Email támogatja az Outlook különböző verzióihoz való csatlakozást, beleértve az Outlook 365-öt is.
-3. **Milyen rendszerkövetelményekkel rendelkezik az Aspose.Email .NET?**
-   - Kompatibilis bármely .NET Framework vagy .NET Core rendszert támogató környezettel.
-4. **Hogyan kezeljem a hitelesítési hibákat az EWS klienskapcsolatok beállításakor?**
-   - Győződjön meg arról, hogy a hitelesítő adatai és a tartománya megfelelően van konfigurálva, és ellenőrizze az Exchange-kiszolgálóhoz való hálózati hozzáférést.
-5. **Van támogatás a többszálú e-mail-feldolgozáshoz?**
-   - Igen, az Aspose.Email támogatja az aszinkron műveleteket, lehetővé téve több e-mail feladat hatékony egyidejű kezelését.
+**Milyen előnyei vannak az Aspose.Email .NET-hez való használatának?**  
+Robusztus e-mail-kezelési lehetőségeket kínál.
+- Zökkenőmentesen integrálható az EWS-sel, átfogó vezérlést biztosítva az Exchange postaládák felett.
+
+**Használhatom ezt a könyvtárat az Outlook 365-höz?**  
+Igen, az Aspose.Email támogatja az Outlook különböző verzióihoz való csatlakozást, beleértve az Outlook 365-öt is.
+
+**Milyen rendszerkövetelményekkel rendelkezik az Aspose.Email .NET?**  
+Kompatibilis bármely .NET Framework vagy .NET Core rendszert támogató környezettel.
+
+**Hogyan kezeljem a hitelesítési hibákat az EWS klienskapcsolatok beállításakor?**  
+Győződjön meg arról, hogy a hitelesítő adatai és a tartománya megfelelően van konfigurálva, és ellenőrizze az Exchange-kiszolgálóhoz való hálózati hozzáférést.
+
+**Van támogatás a többszálú e-mail-feldolgozáshoz?**  
+Igen, az Aspose.Email támogatja az aszinkron műveleteket, lehetővé téve több e-mail feladat hatékony egyidejű kezelését.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

@@ -155,16 +155,20 @@ Bây giờ bạn đã học cách đọc và xuất các tệp TGZ bằng Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp TGZ là gì?**
-   - Tệp TGZ là tệp tarball được nén bằng GZIP, thường được sử dụng trong các hệ thống chạy trên Unix.
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trên Windows không?**
-   - Có, Aspose.Email hoàn toàn tương thích với môi trường Windows.
-3. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý tệp theo từng phần.
-4. **Tôi có cần giấy phép để sử dụng Aspose.Email không?**
-   - Ban đầu, bạn có thể dùng thử miễn phí; tuy nhiên, để sử dụng chính thức, bạn cần phải mua giấy phép.
-5. **Yêu cầu hệ thống để sử dụng thư viện này là gì?**
-   - Đảm bảo môi trường của bạn hỗ trợ .NET Framework hoặc .NET Core.
+**Tệp TGZ là gì?**  
+Tệp TGZ là tệp tarball được nén bằng GZIP, thường được sử dụng trong các hệ thống chạy trên Unix.
+
+**Tôi có thể sử dụng Aspose.Email cho .NET trên Windows không?**  
+Có, Aspose.Email hoàn toàn tương thích với môi trường Windows.
+
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý tệp theo từng phần.
+
+**Tôi có cần giấy phép để sử dụng Aspose.Email không?**  
+Ban đầu, bạn có thể dùng thử miễn phí; tuy nhiên, để sử dụng chính thức, bạn cần phải mua giấy phép.
+
+**Yêu cầu hệ thống để sử dụng thư viện này là gì?**  
+Đảm bảo môi trường của bạn hỗ trợ .NET Framework hoặc .NET Core.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/email/net/)

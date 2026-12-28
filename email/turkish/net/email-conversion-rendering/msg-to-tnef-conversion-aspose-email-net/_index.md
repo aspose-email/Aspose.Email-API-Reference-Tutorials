@@ -131,16 +131,21 @@ Bu kılavuz, MSG dosyalarını Aspose.Email for .NET kullanarak TNEF'e dönüşt
 **Denemeye hazır mısınız?** Bu çözümleri projelerinize uygulayın ve sorunsuz e-posta dönüşümleri yaşayın.
 
 ## SSS Bölümü
-1. **TNEF nedir ve neden kullanılır?**
-   - TNEF (Taşıma Tarafsız Kapsülleme Biçimi), bir e-postadaki tüm zengin içeriği kapsülleyerek, taşıma sırasında veri kaybının yaşanmamasını sağlar.
-2. **TNEF'e dönüştürürken büyük ekleri nasıl idare edebilirim?**
-   - Sisteminizin yeterli belleğe sahip olduğundan emin olun ve nesneleri doğru şekilde imha ederek kaynakları verimli bir şekilde yönetin.
-3. **Aspose.Email, MSG dışındaki formatlardaki e-postaları dönüştürebilir mi?**
-   - Evet, yükleme ve kaydetme işlemleri için geniş yelpazede e-posta formatlarını destekler.
-4. **Aspose.Email için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz deneme veya geçici lisansla başlayın; genişletilmiş kullanım için tam lisans satın alın.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10) Topluluk desteği ve sorun giderme ipuçları için.
+
+**TNEF nedir ve neden kullanılır?**  
+TNEF (Taşıma Tarafsız Kapsülleme Biçimi), bir e-postadaki tüm zengin içeriği kapsülleyerek, taşıma sırasında veri kaybının yaşanmamasını sağlar.
+
+**TNEF'e dönüştürürken büyük ekleri nasıl idare edebilirim?**  
+Sisteminizin yeterli belleğe sahip olduğundan emin olun ve nesneleri doğru şekilde imha ederek kaynakları verimli bir şekilde yönetin.
+
+**Aspose.Email, MSG dışındaki formatlardaki e-postaları dönüştürebilir mi?**  
+Evet, yükleme ve kaydetme işlemleri için geniş yelpazede e-posta formatlarını destekler.
+
+**Aspose.Email için lisanslama seçenekleri nelerdir?**  
+Ücretsiz deneme veya geçici lisansla başlayın; genişletilmiş kullanım için tam lisans satın alın.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10) Topluluk desteği ve sorun giderme ipuçları için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/).

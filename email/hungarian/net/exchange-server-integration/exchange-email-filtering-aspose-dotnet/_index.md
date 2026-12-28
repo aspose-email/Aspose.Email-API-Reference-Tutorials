@@ -145,20 +145,20 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Email által kínál
 
 ## GYIK szekció
 
-**1. Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-- Használja a .NET CLI parancsot `dotnet add package Aspose.Email`, vagy a Csomagkezelőn keresztül a következővel: `Install-Package Aspose.Email`.
+**1. Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Használja a .NET CLI parancsot `dotnet add package Aspose.Email`, vagy a Csomagkezelőn keresztül a következővel: `Install-Package Aspose.Email`.
 
-**2. Mi a kis- és nagybetűérzékeny e-mail szűrés?**
-- Ez olyan e-mailek keresésére utal, amelyek tárgyában vagy tartalmában a nagybetűs írásmód pontosan megegyezik a keresési feltételekkel.
+**2. Mi a kis- és nagybetűérzékeny e-mail szűrés?**  
+Ez olyan e-mailek keresésére utal, amelyek tárgyában vagy tartalmában a nagybetűs írásmód pontosan megegyezik a keresési feltételekkel.
 
-**3. Ingyenesen használhatom az Aspose.Emailt?**
-- Igen, ingyenes próbaverzióval kezdheti. Hosszabbított kiértékeléshez szerezzen be ideiglenes licencet.
+**3. Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, ingyenes próbaverzióval kezdheti. Hosszabbított kiértékeléshez szerezzen be ideiglenes licencet.
 
-**4. Milyen gyakori problémák merülhetnek fel Exchange szerverhez való csatlakozáskor?**
-- Győződjön meg arról, hogy a hitelesítő adatai és a szerver URL-címe helyes. Ellenőrizze a hálózati kapcsolatot és a tűzfal beállításait, amelyek blokkolhatják a kapcsolatot.
+**4. Milyen gyakori problémák merülhetnek fel Exchange szerverhez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai és a szerver URL-címe helyes. Ellenőrizze a hálózati kapcsolatot és a tűzfal beállításait, amelyek blokkolhatják a kapcsolatot.
 
-**5. Hogyan kezeljem a nagy mennyiségű e-mail szűrést?**
-- Optimalizálja a lekérdezéseket adott feltételek használatával, és szükség esetén oldalszámozással rendezze az eredményeket a memóriahasználat hatékony kezelése érdekében.
+**5. Hogyan kezeljem a nagy mennyiségű e-mail szűrést?**  
+Optimalizálja a lekérdezéseket adott feltételek használatával, és szükség esetén oldalszámozással rendezze az eredményeket a memóriahasználat hatékony kezelése érdekében.
 
 ## Erőforrás
 

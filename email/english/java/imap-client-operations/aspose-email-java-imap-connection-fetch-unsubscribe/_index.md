@@ -144,16 +144,21 @@ We've explored how to connect to an IMAP server using Aspose.Email for Java, ret
 Take the next step by applying this solution in a real-world scenario or exploring more advanced features offered by Aspose.Email for Java!
 
 ## FAQ Section
-1. **How do I connect to an IMAP server using Aspose.Email?**
-   - Set up your `ImapClient` with host, port, username, and password.
-2. **What are the security options available in Aspose.Email?**
-   - Use TLS encryption protocols and SSL implicit security for secure connections.
-3. **Can I fetch emails from multiple folders using this setup?**
-   - Yes, use methods like `selectFolder` to switch between folders before fetching messages.
-4. **How do I handle large volumes of email efficiently?**
-   - Fetch in batches and manage memory usage by disposing of resources after processing.
-5. **Where can I find more information on Aspose.Email for Java?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/email/java/) for detailed guides and examples.
+
+**How do I connect to an IMAP server using Aspose.Email?**  
+Set up your `ImapClient` with host, port, username, and password.
+
+**What are the security options available in Aspose.Email?**  
+Use TLS encryption protocols and SSL implicit security for secure connections.
+
+**Can I fetch emails from multiple folders using this setup?**  
+Yes, use methods like `selectFolder` to switch between folders before fetching messages.
+
+**How do I handle large volumes of email efficiently?**  
+Fetch in batches and manage memory usage by disposing of resources after processing.
+
+**Where can I find more information on Aspose.Email for Java?**  
+Visit the [Aspose documentation](https://reference.aspose.com/email/java/) for detailed guides and examples.
 
 ## Resources
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

@@ -146,20 +146,20 @@ Pronto para implementar esta solução? Comece configurando seu ambiente hoje me
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email para Java?**
-   - Ele facilita o gerenciamento de e-mail, a sincronização de calendário e o tratamento de contatos por meio do Exchange Web Services (EWS).
+**Para que é usado o Aspose.Email para Java?**  
+Ele facilita o gerenciamento de e-mail, a sincronização de calendário e o tratamento de contatos por meio do Exchange Web Services (EWS).
 
-2. **Como soluciono problemas de conexão com o EWS?**
-   - Verifique a conectividade de rede, a URL correta e as credenciais de autenticação.
+**Como soluciono problemas de conexão com o EWS?**  
+Verifique a conectividade de rede, a URL correta e as credenciais de autenticação.
 
-3. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar recursos sem comprar.
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar recursos sem comprar.
 
-4. **Quais são as melhores práticas para gerenciar memória Java com Aspose.Email?**
-   - Descarte objetos imediatamente e garanta o manuseio eficiente dos dados para otimizar o desempenho.
+**Quais são as melhores práticas para gerenciar memória Java com Aspose.Email?**  
+Descarte objetos imediatamente e garanta o manuseio eficiente dos dados para otimizar o desempenho.
 
-5. **Como posso estender a funcionalidade usando a API EWS?**
-   - Utilize os métodos abrangentes oferecidos por `IEWSClient` para interagir com vários recursos do Exchange.
+**Como posso estender a funcionalidade usando a API EWS?**  
+Utilize os métodos abrangentes oferecidos por `IEWSClient` para interagir com vários recursos do Exchange.
 
 ## Recursos
 

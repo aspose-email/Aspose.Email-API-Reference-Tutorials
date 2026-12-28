@@ -122,13 +122,18 @@ Agora você aprendeu a criar e salvar tarefas MAPI com recorrência anual usando
 - Explore outras funcionalidades fornecidas pelo Aspose.Email para .NET no gerenciamento de tarefas e muito mais.
 **Chamada para ação**: Experimente implementar esta solução em seu próximo projeto para simplificar o agendamento de tarefas!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca poderosa que permite a manipulação de mensagens de e-mail, calendários e tarefas em aplicativos .NET.
-2. **Como lidar com problemas de licença com o Aspose.Email?**
-   - Comece com uma avaliação gratuita ou adquira uma licença temporária para obter funcionalidade completa durante as fases de teste.
-3. **Posso usar isso em ambientes que não sejam Windows?**
-   - Sim, o Aspose.Email é multiplataforma e funciona tanto no Linux quanto no Windows.
-4. **se meu padrão de recorrência não se aplicar conforme o esperado?**
-   - Verifique novamente o seu `DayOfMonth` e `MonthOfYear` configurações para garantir que elas correspondam à sua programação pretendida.
-5. **Onde posso encontrar mais recursos no MapiTasks?**
-   - Visite o [Documentação do Aspose.Email](https://reference.aspose.com/email/net/) para guias abrangentes e referências de API.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca poderosa que permite a manipulação de mensagens de e-mail, calendários e tarefas em aplicativos .NET.
+
+**Como lidar com problemas de licença com o Aspose.Email?**  
+Comece com uma avaliação gratuita ou adquira uma licença temporária para obter funcionalidade completa durante as fases de teste.
+
+**Posso usar isso em ambientes que não sejam Windows?**  
+Sim, o Aspose.Email é multiplataforma e funciona tanto no Linux quanto no Windows.
+
+**se meu padrão de recorrência não se aplicar conforme o esperado?**  
+Verifique novamente o seu `DayOfMonth` e `MonthOfYear` configurações para garantir que elas correspondam à sua programação pretendida.
+
+**Onde posso encontrar mais recursos no MapiTasks?**  
+Visite o [Documentação do Aspose.Email](https://reference.aspose.com/email/net/) para guias abrangentes e referências de API.

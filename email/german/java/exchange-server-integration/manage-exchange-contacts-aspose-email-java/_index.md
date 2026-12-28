@@ -138,16 +138,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie eine Verbindung zu einem Exc
 **Nächste Schritte:** Experimentieren Sie mit zusätzlichen Funktionen wie dem Senden von E-Mails oder der Verwaltung von Kalenderereignissen mit Aspose.Email, um die Produktivität zu steigern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für Java?**
-   - Es handelt sich um eine Bibliothek, die Entwicklern die Interaktion mit E-Mail-Protokollen und -Formaten, einschließlich Exchange Server, ermöglicht.
-2. **Wie erhalte ich eine Lizenz für Aspose.Email?**
-   - Sie können eine vorübergehende kostenlose Testversion erhalten oder über die offizielle Website eine Volllizenz erwerben.
-3. **Kann ich mit Aspose.Email andere E-Mail-Dienste verwalten?**
-   - Ja, es unterstützt mehrere Protokolle und Formate über Microsoft Exchange hinaus.
-4. **Welche Vorteile bietet die Verwendung von Unterordnern in Kontakten?**
-   - Unterordner helfen dabei, Kontakte nach Kategorien wie Abteilungen oder Projekten zu organisieren und verbessern so die Zugänglichkeit und Verwaltungseffizienz.
-5. **Wie behebe ich Verbindungsprobleme mit Exchange Server?**
-   - Überprüfen Sie Ihre Server-URL, Anmeldeinformationen und Netzwerkeinstellungen. Suchen Sie in der Aspose.Email-Dokumentation nach häufigen Fehlern.
+
+**Was ist Aspose.Email für Java?**  
+Es handelt sich um eine Bibliothek, die Entwicklern die Interaktion mit E-Mail-Protokollen und -Formaten, einschließlich Exchange Server, ermöglicht.
+
+**Wie erhalte ich eine Lizenz für Aspose.Email?**  
+Sie können eine vorübergehende kostenlose Testversion erhalten oder über die offizielle Website eine Volllizenz erwerben.
+
+**Kann ich mit Aspose.Email andere E-Mail-Dienste verwalten?**  
+Ja, es unterstützt mehrere Protokolle und Formate über Microsoft Exchange hinaus.
+
+**Welche Vorteile bietet die Verwendung von Unterordnern in Kontakten?**  
+Unterordner helfen dabei, Kontakte nach Kategorien wie Abteilungen oder Projekten zu organisieren und verbessern so die Zugänglichkeit und Verwaltungseffizienz.
+
+**Wie behebe ich Verbindungsprobleme mit Exchange Server?**  
+Überprüfen Sie Ihre Server-URL, Anmeldeinformationen und Netzwerkeinstellungen. Suchen Sie in der Aspose.Email-Dokumentation nach häufigen Fehlern.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Email Java-Referenz](https://reference.aspose.com/email/java/)

@@ -108,20 +108,21 @@ Bu kılavuzda, Aspose.Email for .NET kullanarak EML dosyalarını HTML gövdeli 
 Daha fazla keşif için Aspose.Email'in diğer özelliklerini incelemeyi veya mevcut sistemlerinizle entegre etmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-**S1: EML ve MSG formatları arasındaki fark nedir?**
-- **A:** EML dosyaları genellikle bireysel e-posta mesajları için kullanılırken, MSG formatı Microsoft Outlook'a özgüdür ve ek meta veriler içerir.
 
-**S2: Dönüştürme sırasında HTML biçimlendirmesinin korunduğundan nasıl emin olabilirim?**
-- **A:** Ayarlamak `ForcedRtfBodyForAppointment` senin içinde yanlış `MapiConversionOptions`.
+**S1: EML ve MSG formatları arasındaki fark nedir?**  
+EML dosyaları genellikle bireysel e-posta mesajları için kullanılırken, MSG formatı Microsoft Outlook'a özgüdür ve ek meta veriler içerir.
 
-**S3: Aspose.Email, EML'den MSG'ye dönüştürme sırasında ekleri işleyebilir mi?**
-- **A:** Evet, e-posta eklerinin dönüştürülmesini sorunsuz bir şekilde destekler.
+**S2: Dönüştürme sırasında HTML biçimlendirmesinin korunduğundan nasıl emin olabilirim?**  
+Ayarlamak `ForcedRtfBodyForAppointment` senin içinde yanlış `MapiConversionOptions`.
 
-**S4: Dönüştürülen e-postalarım bozuk görünüyorsa ne olur?**
-- **A:** Doğru dosya yollarını kullandığınızı ve seçeneklerinizi doğru şekilde ayarladığınızdan emin olun.
+**S3: Aspose.Email, EML'den MSG'ye dönüştürme sırasında ekleri işleyebilir mi?**  
+Evet, e-posta eklerinin dönüştürülmesini sorunsuz bir şekilde destekler.
 
-**S5: Aspose.Email için geçici lisansı nasıl alabilirim?**
-- **A:** Ziyaret edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Bir tane talep etmek için sayfaya gidin.
+**S4: Dönüştürülen e-postalarım bozuk görünüyorsa ne olur?**  
+Doğru dosya yollarını kullandığınızı ve seçeneklerinizi doğru şekilde ayarladığınızdan emin olun.
+
+**S5: Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Bir tane talep etmek için sayfaya gidin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)

@@ -147,16 +147,21 @@ task.Save(outputPath, TaskSaveFormat.Msg);
 **号召性用语：** 立即尝试在您的项目中实施该解决方案并体验简化的任务自动化！
 
 ## 常见问题解答部分
-1. **如何开始使用 Aspose.Email for .NET？**
-   - 通过 NuGet 安装库，在项目中初始化它，并探索它们的 [文档](https://reference。aspose.com/email/net/).
-2. **Aspose.Email 有哪些许可选项？**
-   - 选项包括免费试用、临时许可证和订阅。访问 [购买页面](https://purchase.aspose.com/buy) 了解详情。
-3. **我可以将 Aspose.Email 与其他系统集成吗？**
-   - 是的，它为与各种电子邮件客户端和系统的集成提供了广泛的支持。
-4. **保存任务时如何处理错误？**
-   - 确保路径正确并检查文件权限。请参阅 [支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
-5. **为了获得最佳性能我应该考虑什么？**
-   - 有效管理资源，使用异步方法，并遵循.NET 内存管理实践。
+
+**如何开始使用 Aspose.Email for .NET？**  
+通过 NuGet 安装库，在项目中初始化它，并探索它们的 [文档](https://reference。aspose.com/email/net/).
+
+**Aspose.Email 有哪些许可选项？**  
+选项包括免费试用、临时许可证和订阅。访问 [购买页面](https://purchase.aspose.com/buy) 了解详情。
+
+**我可以将 Aspose.Email 与其他系统集成吗？**  
+是的，它为与各种电子邮件客户端和系统的集成提供了广泛的支持。
+
+**保存任务时如何处理错误？**  
+确保路径正确并检查文件权限。请参阅 [支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
+
+**为了获得最佳性能我应该考虑什么？**  
+有效管理资源，使用异步方法，并遵循.NET 内存管理实践。
 
 ## 资源
 - **文档：** [Aspose.Email for .NET 文档](https://reference.aspose.com/email/net/)

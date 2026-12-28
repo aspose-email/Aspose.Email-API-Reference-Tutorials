@@ -162,16 +162,20 @@ En suivant ce tutoriel, vous avez appris à exploiter Aspose.Email pour .NET pou
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque fournissant des fonctionnalités liées à la messagerie électronique, notamment la création et la planification de tâches dans les applications .NET.
-2. **Comment gérer les différences de fuseau horaire lors de la création de tâches ?**
-   - Utiliser `TimeZone.CurrentTimeZone.GetUtcOffset` pour ajuster les dates en fonction des paramètres du système local.
-3. **Puis-je définir différents modèles de récurrence avec Aspose.Email ?**
-   - Oui, en plus des récurrences mensuelles, vous pouvez également configurer des modèles quotidiens ou annuels.
-4. **Quelles sont les options de licence pour Aspose.Email ?**
-   - Commencez par un essai gratuit, demandez une licence temporaire ou achetez un abonnement pour une utilisation à long terme.
-5. **Comment résoudre les problèmes courants liés à la création de tâches ?**
-   - Vérifiez les paramètres de fuseau horaire et les paramètres de récurrence pour garantir que les tâches se comportent comme prévu.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque fournissant des fonctionnalités liées à la messagerie électronique, notamment la création et la planification de tâches dans les applications .NET.
+
+**Comment gérer les différences de fuseau horaire lors de la création de tâches ?**  
+Utiliser `TimeZone.CurrentTimeZone.GetUtcOffset` pour ajuster les dates en fonction des paramètres du système local.
+
+**Puis-je définir différents modèles de récurrence avec Aspose.Email ?**  
+Oui, en plus des récurrences mensuelles, vous pouvez également configurer des modèles quotidiens ou annuels.
+
+**Quelles sont les options de licence pour Aspose.Email ?**  
+Commencez par un essai gratuit, demandez une licence temporaire ou achetez un abonnement pour une utilisation à long terme.
+
+**Comment résoudre les problèmes courants liés à la création de tâches ?**  
+Vérifiez les paramètres de fuseau horaire et les paramètres de récurrence pour garantir que les tâches se comportent comme prévu.
 
 ## Ressources
 

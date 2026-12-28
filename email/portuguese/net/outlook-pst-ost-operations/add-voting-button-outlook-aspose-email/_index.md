@@ -139,16 +139,21 @@ Seguindo este guia, você aprendeu a adicionar botões de votação às mensagen
 Pronto para implementar isso em seus projetos? Experimente e sinta o aumento na produtividade!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com anexos grandes ao adicionar botões de votação?** 
-   Certifique-se de otimizar o manuseio de arquivos e considere dividir as tarefas em operações menores.
-2. **Posso personalizar a aparência do botão de votação?** 
-   As opções de personalização são limitadas ao texto; certifique-se de que seu cliente de e-mail seja compatível com esses recursos.
-3. **É possível adicionar vários botões de votação?**
-   Sim, ligue `AddVotingButton` para cada opção que você deseja incluir em sua mensagem.
-4. **E se a mensagem não for salva após a modificação?**
-   Verifique as permissões dos arquivos e o espaço em disco. Certifique-se de que não haja operações de gravação simultâneas.
-5. **Como posso solucionar problemas de desempenho?**
-   Monitore o uso de recursos e otimize caminhos de código; considere criar um perfil do seu aplicativo para detectar gargalos.
+
+**Como lidar com anexos grandes ao adicionar botões de votação?**  
+Certifique-se de otimizar o manuseio de arquivos e considere dividir as tarefas em operações menores.
+
+**Posso personalizar a aparência do botão de votação?**  
+As opções de personalização são limitadas ao texto; certifique-se de que seu cliente de e-mail seja compatível com esses recursos.
+
+**É possível adicionar vários botões de votação?**  
+Sim, ligue `AddVotingButton` para cada opção que você deseja incluir em sua mensagem.
+
+**E se a mensagem não for salva após a modificação?**  
+Verifique as permissões dos arquivos e o espaço em disco. Certifique-se de que não haja operações de gravação simultâneas.
+
+**Como posso solucionar problemas de desempenho?**  
+Monitore o uso de recursos e otimize caminhos de código; considere criar um perfil do seu aplicativo para detectar gargalos.
 
 ## Recursos
 Para leitura adicional e ferramentas, visite:

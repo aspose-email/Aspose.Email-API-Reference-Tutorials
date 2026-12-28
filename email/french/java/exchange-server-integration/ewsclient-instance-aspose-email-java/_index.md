@@ -83,16 +83,22 @@ Dans ce tutoriel, vous avez appris à configurer et à créer une instance EWSCl
 **Prochaines étapes :**
 Découvrez les fonctionnalités supplémentaires de la bibliothèque Aspose.Email, telles que la gestion des événements de calendrier ou des pièces jointes. Pensez à intégrer ces fonctionnalités à vos projets pour étendre les capacités de votre application.
 ## Section FAQ
-1. **Qu'est-ce que l'EWS ?**
-   - Exchange Web Services (EWS) permet un accès programmatique aux boîtes aux lettres Microsoft Exchange et aux services associés.
-2. **Puis-je utiliser Aspose.Email pour Java dans un projet commercial ?**
-   - Oui, mais vous devrez acquérir la licence appropriée.
-3. **Quels sont les problèmes courants lors de la connexion à EWS ?**
-   - Des informations d’identification ou des URL de serveur incorrectes sont des coupables courants.
-4. **Comment gérer les exceptions dans mon code ?**
-   - Utilisez des blocs try-catch autour de vos opérations réseau pour gérer les exceptions avec élégance.
-5. **Aspose.Email est-il compatible avec toutes les versions de Java ?**
-   - Il est recommandé d'utiliser JDK 16 ou supérieur pour la compatibilité avec les dernières fonctionnalités de la bibliothèque.
+
+**Qu'est-ce que l'EWS ?**  
+Exchange Web Services (EWS) permet un accès programmatique aux boîtes aux lettres Microsoft Exchange et aux services associés.
+
+**Puis-je utiliser Aspose.Email pour Java dans un projet commercial ?**  
+Oui, mais vous devrez acquérir la licence appropriée.
+
+**Quels sont les problèmes courants lors de la connexion à EWS ?**  
+Des informations d’identification ou des URL de serveur incorrectes sont des coupables courants.
+
+**Comment gérer les exceptions dans mon code ?**  
+Utilisez des blocs try-catch autour de vos opérations réseau pour gérer les exceptions avec élégance.
+
+**Aspose.Email est-il compatible avec toutes les versions de Java ?**  
+Il est recommandé d'utiliser JDK 16 ou supérieur pour la compatibilité avec les dernières fonctionnalités de la bibliothèque.
+
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/java/)
 - [Télécharger Aspose.Email pour Java](https://releases.aspose.com/email/java/)

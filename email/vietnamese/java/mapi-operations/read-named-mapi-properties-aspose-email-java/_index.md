@@ -190,9 +190,11 @@ Tại sao không thử? Việc triển khai giải pháp này có thể cải th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý email lớn một cách hiệu quả bằng Aspose.Email?**
-   - Sử dụng API phát trực tuyến để xử lý tệp đính kèm mà không cần tải toàn bộ tệp vào bộ nhớ.
-2. **Tôi có thể đọc thuộc tính từ nhiều tệp đính kèm cùng lúc không?**
-   - Có, lặp lại bộ sưu tập tệp đính kèm và áp dụng logic trích xuất thuộc tính tương tự cho từng mục.
-3. **Nếu ứng dụng của tôi cần xử lý email ở định dạng khác ngoài MSG hoặc EML thì sao?**
-   - Aspose.Email hỗ trợ nhiều định dạng email khác nhau; tham khảo [Tài liệu của Aspose](https://docs.aspose.com/email/java/) để biết thêm chi tiết.
+**Làm thế nào để xử lý email lớn một cách hiệu quả bằng Aspose.Email?**  
+Sử dụng API phát trực tuyến để xử lý tệp đính kèm mà không cần tải toàn bộ tệp vào bộ nhớ.
+
+**Tôi có thể đọc thuộc tính từ nhiều tệp đính kèm cùng lúc không?**  
+Có, lặp lại bộ sưu tập tệp đính kèm và áp dụng logic trích xuất thuộc tính tương tự cho từng mục.
+
+**Nếu ứng dụng của tôi cần xử lý email ở định dạng khác ngoài MSG hoặc EML thì sao?**  
+Aspose.Email hỗ trợ nhiều định dạng email khác nhau; tham khảo [Tài liệu của Aspose](https://docs.aspose.com/email/java/) để biết thêm chi tiết.

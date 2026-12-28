@@ -144,20 +144,20 @@ Bạn đã sẵn sàng bảo mật email của mình chưa? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   - Đây là thư viện toàn diện để quản lý các hoạt động email, bao gồm gửi, nhận và mã hóa email trong các ứng dụng .NET.
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là thư viện toàn diện để quản lý các hoạt động email, bao gồm gửi, nhận và mã hóa email trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Email trên cả Windows và Linux không?**
-   - Có, Aspose.Email hỗ trợ phát triển đa nền tảng với .NET Core.
+**Tôi có thể sử dụng Aspose.Email trên cả Windows và Linux không?**  
+Có, Aspose.Email hỗ trợ phát triển đa nền tảng với .NET Core.
 
-3. **Tôi phải xử lý lỗi trong quá trình mã hóa như thế nào?**
-   - Kiểm tra các ngoại lệ liên quan đến việc tải chứng chỉ hoặc vấn đề định dạng tin nhắn.
+**Tôi phải xử lý lỗi trong quá trình mã hóa như thế nào?**  
+Kiểm tra các ngoại lệ liên quan đến việc tải chứng chỉ hoặc vấn đề định dạng tin nhắn.
 
-4. **Có mất phí khi sử dụng Aspose.Email không?**
-   - Có bản dùng thử miễn phí; sau đó, bạn có thể cần phải mua giấy phép.
+**Có mất phí khi sử dụng Aspose.Email không?**  
+Có bản dùng thử miễn phí; sau đó, bạn có thể cần phải mua giấy phép.
 
-5. **Tôi có thể tìm thêm thông tin về tiêu chuẩn mã hóa email ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/email/net/) để biết hướng dẫn và thông số kỹ thuật chi tiết.
+**Tôi có thể tìm thêm thông tin về tiêu chuẩn mã hóa email ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/email/net/) để biết hướng dẫn và thông số kỹ thuật chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose Email .NET](https://reference.aspose.com/email/net/)

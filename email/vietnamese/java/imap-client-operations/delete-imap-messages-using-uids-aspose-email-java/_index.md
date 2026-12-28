@@ -187,16 +187,20 @@ Bây giờ bạn đã hiểu rõ cách sử dụng Aspose.Email for Java để q
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Xác minh rằng thông tin đăng nhập là chính xác và khớp với cài đặt máy chủ IMAP trong `ImapClient`.
-2. **Tôi có thể xóa tin nhắn khỏi các thư mục khác ngoài Hộp thư đến không?**
-   - Có, sử dụng `client.selectFolder()` để chọn bất kỳ thư mục nào trước khi thực hiện xóa.
-3. **Có thể hoàn tác thao tác xóa bằng Aspose.Email không?**
-   - Sau khi xóa, máy chủ IMAP thường không hỗ trợ khôi phục tin nhắn. Luôn đảm bảo bạn có bản sao lưu hoặc lưu trữ khi cần.
-4. **Tôi phải làm sao nếu gặp phải tình trạng hết thời gian kết nối?**
-   - Tăng cài đặt thời gian chờ trong `ImapClient` cấu hình hoặc kiểm tra tính ổn định của mạng.
-5. **Aspose.Email có thể xử lý email được mã hóa để xóa không?**
-   - Có, nhưng hãy đảm bảo máy khách của bạn hỗ trợ các giao thức mã hóa mà máy chủ IMAP của bạn sử dụng.
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Xác minh rằng thông tin đăng nhập là chính xác và khớp với cài đặt máy chủ IMAP trong `ImapClient`.
+
+**Tôi có thể xóa tin nhắn khỏi các thư mục khác ngoài Hộp thư đến không?**  
+Có, sử dụng `client.selectFolder()` để chọn bất kỳ thư mục nào trước khi thực hiện xóa.
+
+**Có thể hoàn tác thao tác xóa bằng Aspose.Email không?**  
+Sau khi xóa, máy chủ IMAP thường không hỗ trợ khôi phục tin nhắn. Luôn đảm bảo bạn có bản sao lưu hoặc lưu trữ khi cần.
+
+**Tôi phải làm sao nếu gặp phải tình trạng hết thời gian kết nối?**  
+Tăng cài đặt thời gian chờ trong `ImapClient` cấu hình hoặc kiểm tra tính ổn định của mạng.
+
+**Aspose.Email có thể xử lý email được mã hóa để xóa không?**  
+Có, nhưng hãy đảm bảo máy khách của bạn hỗ trợ các giao thức mã hóa mà máy chủ IMAP của bạn sử dụng.
 
 ## Tài nguyên
 

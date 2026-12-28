@@ -97,16 +97,22 @@ Untuk kinerja optimal saat menggunakan Aspose.Email:
 Dalam tutorial ini, kami menjelajahi cara menghubungkan ke server IMAP menggunakan Aspose.Email untuk .NET. Dengan menyiapkan `ImapClient` dan mengelola koneksi secara efektif, Anda dapat mengintegrasikan fungsionalitas email yang tangguh ke dalam aplikasi Anda. Pertimbangkan untuk menjelajahi lebih banyak fitur yang disediakan oleh Aspose.Email untuk meningkatkan kemampuan manajemen email Anda.
 Langkah selanjutnya mungkin termasuk mendalami pemrosesan email atau mengintegrasikan dengan sistem lain untuk mendapatkan solusi komprehensif.
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah koneksi?**
-   - Verifikasi detail server, konektivitas jaringan, dan pengaturan firewall.
-2. **Bisakah Aspose.Email menangani beberapa akun secara bersamaan?**
-   - Ya, buat terpisah `ImapClient` contoh untuk setiap akun.
-3. **Apa keuntungan menggunakan lisensi sementara?**
-   - Memungkinkan akses fitur lengkap selama pengembangan tanpa harus langsung melakukan pembelian.
-4. **Bagaimana cara mengelola email bervolume besar secara efisien?**
-   - Menerapkan teknik pemrosesan batch dan manajemen sumber daya.
-5. **Apakah Aspose.Email cocok untuk aplikasi perusahaan?**
-   - Ya, ia mendukung solusi berskala dengan fitur-fitur tangguh yang disesuaikan dengan kebutuhan perusahaan.
+
+**Bagaimana cara memecahkan masalah koneksi?**  
+Verifikasi detail server, konektivitas jaringan, dan pengaturan firewall.
+
+**Bisakah Aspose.Email menangani beberapa akun secara bersamaan?**  
+Ya, buat terpisah `ImapClient` contoh untuk setiap akun.
+
+**Apa keuntungan menggunakan lisensi sementara?**  
+Memungkinkan akses fitur lengkap selama pengembangan tanpa harus langsung melakukan pembelian.
+
+**Bagaimana cara mengelola email bervolume besar secara efisien?**  
+Menerapkan teknik pemrosesan batch dan manajemen sumber daya.
+
+**Apakah Aspose.Email cocok untuk aplikasi perusahaan?**  
+Ya, ia mendukung solusi berskala dengan fitur-fitur tangguh yang disesuaikan dengan kebutuhan perusahaan.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
 - **Unduh**: [Rilis Aspose.Email](https://releases.aspose.com/email/net/)

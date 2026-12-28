@@ -143,17 +143,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur lain dari pustaka Aspose.E
 
 ## Bagian FAQ
 
-1. **Apa itu URL EWS?**
-   - Ini adalah Uniform Resource Locator (URL) yang digunakan untuk menghubungkan aplikasi ke server Microsoft Exchange melalui Exchange Web Services.
-   
-2. **Bagaimana Autodiscover meningkatkan manajemen email?**
-   - Ini mengotomatiskan pengambilan rincian koneksi server, meminimalkan pengaturan manual dan kesalahan.
-3. **Bisakah saya menggunakan Aspose.Email untuk beberapa akun secara bersamaan?**
-   - Ya, Anda dapat menginisialisasi instance terpisah dari `AutodiscoverService` untuk akun yang berbeda.
-4. **Bagaimana jika kredensial jaringan saya salah?**
-   - Pastikan alamat email dan kata sandi Anda benar dan memiliki izin yang diperlukan untuk mengakses layanan Exchange.
-5. **Apakah ada cara untuk menangani pengecualian selama penemuan otomatis?**
-   - Terapkan blok try-catch di sekitar logika penemuan otomatis Anda untuk menangani potensi pengecualian dengan baik.
+**Apa itu URL EWS?**  
+Ini adalah Uniform Resource Locator (URL) yang digunakan untuk menghubungkan aplikasi ke server Microsoft Exchange melalui Exchange Web Services.
+
+**Bagaimana Autodiscover meningkatkan manajemen email?**  
+Ini mengotomatiskan pengambilan rincian koneksi server, meminimalkan pengaturan manual dan kesalahan.
+
+**Bisakah saya menggunakan Aspose.Email untuk beberapa akun secara bersamaan?**  
+Ya, Anda dapat menginisialisasi instance terpisah dari `AutodiscoverService` untuk akun yang berbeda.
+
+**Bagaimana jika kredensial jaringan saya salah?**  
+Pastikan alamat email dan kata sandi Anda benar dan memiliki izin yang diperlukan untuk mengakses layanan Exchange.
+
+**Apakah ada cara untuk menangani pengecualian selama penemuan otomatis?**  
+Terapkan blok try-catch di sekitar logika penemuan otomatis Anda untuk menangani potensi pengecualian dengan baik.
 
 ## Sumber daya
 

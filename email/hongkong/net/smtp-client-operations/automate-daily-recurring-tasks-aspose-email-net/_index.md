@@ -189,14 +189,14 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 ## 常見問題部分
 
-1. **Aspose.Email for .NET 用於什麼？** 
-   它用於以程式設計方式在各種平台上建立、發送和管理電子郵件和任務。
+**Aspose.Email for .NET 用於什麼？**  
+它用於以程式設計方式在各種平台上建立、發送和管理電子郵件和任務。
 
-2. **如何安裝 Aspose.Email for .NET？**
-   使用提供的命令或透過 Visual Studio 的套件管理器 UI 透過 NuGet 安裝它。
+**如何安裝 Aspose.Email for .NET？**  
+使用提供的命令或透過 Visual Studio 的套件管理器 UI 透過 NuGet 安裝它。
 
-3. **我可以將任務設定為每週重複而不是每天重複嗎？**
-   是的，您可以根據需要修改重複模式類型和間隔。
+**我可以將任務設定為每週重複而不是每天重複嗎？**  
+是的，您可以根據需要修改重複模式類型和間隔。
 
-4. **如果我的任務無法在 Outlook 中正確保存，我該怎麼辦？**
-   確保您的 Outlook 用戶端支援 MAPI 任務，並在儲存時驗證檔案路徑是否正確。
+**如果我的任務無法在 Outlook 中正確保存，我該怎麼辦？**  
+確保您的 Outlook 用戶端支援 MAPI 任務，並在儲存時驗證檔案路徑是否正確。

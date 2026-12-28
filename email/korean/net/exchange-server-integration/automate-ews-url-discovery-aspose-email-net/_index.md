@@ -143,17 +143,20 @@ string ewsUrl = (string)userSettings[UserSettingName.ExternalEwsUrl];
 
 ## FAQ 섹션
 
-1. **EWS URL이란 무엇인가요?**
-   - Exchange Web Services를 통해 애플리케이션을 Microsoft Exchange 서버에 연결하는 데 사용되는 URL(Uniform Resource Locator)입니다.
-   
-2. **Autodiscover는 어떻게 이메일 관리를 개선하나요?**
-   - 서버 연결 세부 정보 검색을 자동화하여 수동 설정과 오류를 최소화합니다.
-3. **Aspose.Email을 여러 계정에서 동시에 사용할 수 있나요?**
-   - 예, 별도의 인스턴스를 초기화할 수 있습니다. `AutodiscoverService` 다른 계정용.
-4. **네트워크 자격 증명이 올바르지 않으면 어떻게 되나요?**
-   - 이메일 주소와 비밀번호가 정확하고 Exchange 서비스에 액세스하는 데 필요한 권한이 있는지 확인하세요.
-5. **자동 검색 중에 예외를 처리할 방법이 있나요?**
-   - 자동 검색 논리를 중심으로 try-catch 블록을 구현하여 잠재적인 예외를 우아하게 처리합니다.
+**EWS URL이란 무엇인가요?**  
+Exchange Web Services를 통해 애플리케이션을 Microsoft Exchange 서버에 연결하는 데 사용되는 URL(Uniform Resource Locator)입니다.
+
+**Autodiscover는 어떻게 이메일 관리를 개선하나요?**  
+서버 연결 세부 정보 검색을 자동화하여 수동 설정과 오류를 최소화합니다.
+
+**Aspose.Email을 여러 계정에서 동시에 사용할 수 있나요?**  
+예, 별도의 인스턴스를 초기화할 수 있습니다. `AutodiscoverService` 다른 계정용.
+
+**네트워크 자격 증명이 올바르지 않으면 어떻게 되나요?**  
+이메일 주소와 비밀번호가 정확하고 Exchange 서비스에 액세스하는 데 필요한 권한이 있는지 확인하세요.
+
+**자동 검색 중에 예외를 처리할 방법이 있나요?**  
+자동 검색 논리를 중심으로 try-catch 블록을 구현하여 잠재적인 예외를 우아하게 처리합니다.
 
 ## 자원
 

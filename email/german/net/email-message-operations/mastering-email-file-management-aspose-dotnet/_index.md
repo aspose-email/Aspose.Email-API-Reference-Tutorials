@@ -172,16 +172,20 @@ Implementieren Sie diese Lösungen in Ihren Projekten und sehen Sie, welchen Unt
 
 ## FAQ-Bereich
 
-1. **Welche Formate kann Aspose.Email für .NET verarbeiten?**
-   - Es unterstützt eine breite Palette von E-Mail-Formaten, darunter EML, MSG, MHTML und mehr.
-2. **Kann ich Anhänge aus verschlüsselten E-Mails extrahieren?**
-   - Ja, aber Sie müssen die E-Mails zuerst entschlüsseln, bevor Sie sie mit Aspose.Email verarbeiten können.
-3. **Ist es möglich, eine E-Mail zu ändern, bevor Anhänge gespeichert werden?**
-   - Absolut! Nutzen Sie die `MailMessage` Einspruch erheben, um E-Mails nach Bedarf zu bearbeiten oder zu aktualisieren.
-4. **Wie gehe ich effizient mit großen E-Mail-Dateien um?**
-   - Verarbeiten Sie Dateien in Blöcken und verwenden Sie Speicherverwaltungstechniken wie das Entsorgen von Streams nach der Verwendung.
-5. **Kann Aspose.Email zum Senden von E-Mails verwendet werden?**
-   - Ja, es unterstützt verschiedene Protokolle, einschließlich SMTP zum programmgesteuerten Senden von E-Mails.
+**Welche Formate kann Aspose.Email für .NET verarbeiten?**  
+Es unterstützt eine breite Palette von E-Mail-Formaten, darunter EML, MSG, MHTML und mehr.
+
+**Kann ich Anhänge aus verschlüsselten E-Mails extrahieren?**  
+Ja, aber Sie müssen die E-Mails zuerst entschlüsseln, bevor Sie sie mit Aspose.Email verarbeiten können.
+
+**Ist es möglich, eine E-Mail zu ändern, bevor Anhänge gespeichert werden?**  
+Absolut! Nutzen Sie die `MailMessage` Einspruch erheben, um E-Mails nach Bedarf zu bearbeiten oder zu aktualisieren.
+
+**Wie gehe ich effizient mit großen E-Mail-Dateien um?**  
+Verarbeiten Sie Dateien in Blöcken und verwenden Sie Speicherverwaltungstechniken wie das Entsorgen von Streams nach der Verwendung.
+
+**Kann Aspose.Email zum Senden von E-Mails verwendet werden?**  
+Ja, es unterstützt verschiedene Protokolle, einschließlich SMTP zum programmgesteuerten Senden von E-Mails.
 
 ## Ressourcen
 

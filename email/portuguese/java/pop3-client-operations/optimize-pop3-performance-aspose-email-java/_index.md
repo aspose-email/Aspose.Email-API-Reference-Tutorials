@@ -144,11 +144,21 @@ Ao entender as diferenças entre os modos de conexão múltipla e conexão únic
 Os próximos passos podem incluir a integração dessas otimizações em sistemas maiores ou a exploração de outros recursos do Aspose.Email para aumentar ainda mais o desempenho.
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre os modos de conexão múltipla e conexão única?** O modo de conexão múltipla usa várias conexões simultaneamente para recuperação de dados mais rápida, enquanto o modo de conexão única usa apenas uma conexão por vez.
-2. **Como configuro o Aspose.Email com o Maven?** Adicione a dependência especificada em seu `pom.xml`.
-3. **Posso testar o Aspose.Email antes de comprá-lo?** Sim, baixe uma versão de avaliação gratuita na página de lançamentos.
-4. **Que ganhos de desempenho posso esperar com o modo de conexão múltipla?** Depende das condições do servidor e da rede, mas normalmente resulta em acesso mais rápido aos dados.
-5. **Existem requisitos específicos para usar o modo de conexão múltipla?** Seu servidor POP3 deve suportar múltiplas conexões simultâneas.
+
+**Qual é a diferença entre os modos de conexão múltipla e conexão única?**  
+O modo de conexão múltipla usa várias conexões simultaneamente para recuperação de dados mais rápida, enquanto o modo de conexão única usa apenas uma conexão por vez.
+
+**Como configuro o Aspose.Email com o Maven?**  
+Adicione a dependência especificada em seu `pom.xml`.
+
+**Posso testar o Aspose.Email antes de comprá-lo?**  
+Sim, baixe uma versão de avaliação gratuita na página de lançamentos.
+
+**Que ganhos de desempenho posso esperar com o modo de conexão múltipla?**  
+Depende das condições do servidor e da rede, mas normalmente resulta em acesso mais rápido aos dados.
+
+**Existem requisitos específicos para usar o modo de conexão múltipla?**  
+Seu servidor POP3 deve suportar múltiplas conexões simultâneas.
 
 ## Recursos
 - [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)

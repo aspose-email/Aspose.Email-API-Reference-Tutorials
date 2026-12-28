@@ -165,11 +165,15 @@ A continuación se muestran algunas aplicaciones reales para esta configuración
 ¡Felicitaciones! Ha configurado correctamente una conexión de cliente POP3 y ha aprendido a obtener y guardar correos electrónicos con Aspose.Email para .NET. Esta biblioteca optimiza la gestión del correo electrónico en sus aplicaciones, facilitando la integración de funciones avanzadas. Para ampliar sus conocimientos, considere explorar las funciones adicionales de Aspose.Email o integrar esta funcionalidad con otros sistemas, como plataformas CRM.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca integral para gestionar operaciones de correo electrónico en aplicaciones .NET, compatible con varios protocolos, incluido POP3.
-2. **¿Cómo configuro mi entorno de desarrollo para utilizar Aspose.Email?**
-   - Instale el paquete Aspose.Email a través de NuGet y asegúrese de que su entorno .NET esté configurado correctamente.
-3. **¿Puedo utilizar esta configuración con otros proveedores de correo electrónico además de Gmail?**
-   - Sí, solo actualiza el `host` variable para que coincida con la dirección del servidor POP3 de su proveedor.
-4. **¿Qué medidas de seguridad debo tener en cuenta al utilizar Aspose.Email para obtener correos electrónicos?**
-   - Asegúrese siempre de tener conexiones seguras y maneje datos confidenciales como contraseñas de manera responsable.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca integral para gestionar operaciones de correo electrónico en aplicaciones .NET, compatible con varios protocolos, incluido POP3.
+
+**¿Cómo configuro mi entorno de desarrollo para utilizar Aspose.Email?**  
+Instale el paquete Aspose.Email a través de NuGet y asegúrese de que su entorno .NET esté configurado correctamente.
+
+**¿Puedo utilizar esta configuración con otros proveedores de correo electrónico además de Gmail?**  
+Sí, solo actualiza el `host` variable para que coincida con la dirección del servidor POP3 de su proveedor.
+
+**¿Qué medidas de seguridad debo tener en cuenta al utilizar Aspose.Email para obtener correos electrónicos?**  
+Asegúrese siempre de tener conexiones seguras y maneje datos confidenciales como contraseñas de manera responsable.

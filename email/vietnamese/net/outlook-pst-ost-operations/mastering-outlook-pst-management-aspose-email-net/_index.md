@@ -156,20 +156,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã có được các kỹ n�
 Chúng tôi khuyến khích bạn áp dụng những gì đã học hôm nay và khám phá toàn bộ tiềm năng của Aspose.Email vào các dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email?** 
-   Cài đặt thông qua .NET CLI, Package Manager hoặc NuGet Package Manager UI như đã mô tả trước đó.
 
-2. **Tôi có thể xóa tin nhắn mà không tải toàn bộ tệp PST không?**
-   Mặc dù việc tải là cần thiết để truy cập nội dung tin nhắn, các thao tác có thể được tối ưu hóa bằng cách tập trung vào các thư mục cụ thể.
+**Làm thế nào để cài đặt Aspose.Email?**  
+Cài đặt thông qua .NET CLI, Package Manager hoặc NuGet Package Manager UI như đã mô tả trước đó.
 
-3. **Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố khi quản lý các tệp PST lớn?**
-   Hãy thử xử lý theo từng đợt nhỏ hơn và đảm bảo có đủ tài nguyên hệ thống.
+**Tôi có thể xóa tin nhắn mà không tải toàn bộ tệp PST không?**  
+Mặc dù việc tải là cần thiết để truy cập nội dung tin nhắn, các thao tác có thể được tối ưu hóa bằng cách tập trung vào các thư mục cụ thể.
 
-4. **Có cách nào để xử lý các tệp PST được mã hóa bằng Aspose.Email không?**
-   Có, nhưng có thể cần thêm các bước để giải mã hoặc xác thực quyền truy cập dựa trên môi trường của bạn.
+**Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố khi quản lý các tệp PST lớn?**  
+Hãy thử xử lý theo từng đợt nhỏ hơn và đảm bảo có đủ tài nguyên hệ thống.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi làm việc với khối lượng email lớn?**
-   Sử dụng các kỹ thuật xử lý hàng loạt và lặp hiệu quả trong khi quản lý tài nguyên một cách hiệu quả.
+**Có cách nào để xử lý các tệp PST được mã hóa bằng Aspose.Email không?**  
+Có, nhưng có thể cần thêm các bước để giải mã hoặc xác thực quyền truy cập dựa trên môi trường của bạn.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi làm việc với khối lượng email lớn?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và lặp hiệu quả trong khi quản lý tài nguyên một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net/)

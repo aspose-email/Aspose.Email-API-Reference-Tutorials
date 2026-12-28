@@ -138,20 +138,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka lengkap untuk membuat, mengirim, dan mengelola email dalam aplikasi Java.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka lengkap untuk membuat, mengirim, dan mengelola email dalam aplikasi Java.
 
-2. **Bagaimana cara mengatur header khusus dalam email?**
-   - Gunakan `addHeader` metode dari `MailMessage` kelas untuk menyertakan metadata tambahan apa pun.
+**Bagaimana cara mengatur header khusus dalam email?**  
+Gunakan `addHeader` metode dari `MailMessage` kelas untuk menyertakan metadata tambahan apa pun.
 
-3. **Dapatkah saya menggunakan Aspose.Email untuk operasi email massal?**
-   - Ya, tetapi pastikan Anda mengoptimalkan kinerja dan mengelola sumber daya secara efektif.
+**Dapatkah saya menggunakan Aspose.Email untuk operasi email massal?**  
+Ya, tetapi pastikan Anda mengoptimalkan kinerja dan mengelola sumber daya secara efektif.
 
-4. **Di mana saya dapat menemukan informasi lebih lanjut tentang penggunaan Aspose.Email?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang penggunaan Aspose.Email?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk panduan terperinci dan referensi API.
 
-5. **Bagaimana jika email saya tidak terkirim dengan benar?**
-   - Pastikan semua bidang yang diperlukan telah diisi dan ikuti format yang valid, terutama alamat email dan header.
+**Bagaimana jika email saya tidak terkirim dengan benar?**  
+Pastikan semua bidang yang diperlukan telah diisi dan ikuti format yang valid, terutama alamat email dan header.
 
 ## Sumber daya
 

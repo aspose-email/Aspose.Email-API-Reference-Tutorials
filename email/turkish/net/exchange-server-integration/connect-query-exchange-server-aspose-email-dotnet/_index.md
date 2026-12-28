@@ -160,16 +160,21 @@ Bu eğitimde, .NET için Aspose.Email kullanarak Exchange Web Hizmetlerine nası
 Aspose.Email ile yolculuğunuza devam etmek için takvim entegrasyonu veya ek işleme gibi diğer özellikleri keşfedin. Bu çözümleri projelerinizde uygulamanızı ve verimliliği nasıl artırdıklarını görmenizi öneririz.
 
 ## SSS Bölümü
-1. **Aspose.Email'i kullanmak için ortamımı nasıl ayarlarım?**
-   - Daha önce gösterildiği gibi kütüphaneyi .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla yükleyin ve EWS'nin etkinleştirildiği bir Exchange sunucusuna erişiminiz olduğundan emin olun.
-2. **Herhangi bir Exchange Server sürümüne bağlanabilir miyim?**
-   - Evet, ancak sunucunuzun EWS'yi desteklediğinden ve kimlik doğrulama ve bağlantı için özel gereksinimleri karşıladığından emin olun.
-3. **EWS'ye bağlanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış kimlik bilgileri veya ağ kısıtlamaları başarılı bir bağlantıyı engelleyebilir. Tüm ayrıntıların doğru olduğundan emin olun ve gerekirse BT departmanınıza danışın.
-4. **ExchangeQueryBuilder'da sorgu hatalarını nasıl giderebilirim?**
-   - Belirlenen kriterleri iki kez kontrol edin `ExchangeQueryBuilder` Beklenmeyen sonuçlara yol açabilecek herhangi bir sözdizimi hatası veya mantıksal sorun için.
-5. **Aspose.Email kullanıcıları için destek mevcut mu?**
-   - Evet, ziyaret edin [Aspose Desteği](https://forum.aspose.com/c/email/10) Belirli sorularınız veya sorun giderme konusunda yardım için.
+
+**Aspose.Email'i kullanmak için ortamımı nasıl ayarlarım?**  
+Daha önce gösterildiği gibi kütüphaneyi .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla yükleyin ve EWS'nin etkinleştirildiği bir Exchange sunucusuna erişiminiz olduğundan emin olun.
+
+**Herhangi bir Exchange Server sürümüne bağlanabilir miyim?**  
+Evet, ancak sunucunuzun EWS'yi desteklediğinden ve kimlik doğrulama ve bağlantı için özel gereksinimleri karşıladığından emin olun.
+
+**EWS'ye bağlanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış kimlik bilgileri veya ağ kısıtlamaları başarılı bir bağlantıyı engelleyebilir. Tüm ayrıntıların doğru olduğundan emin olun ve gerekirse BT departmanınıza danışın.
+
+**ExchangeQueryBuilder'da sorgu hatalarını nasıl giderebilirim?**  
+Belirlenen kriterleri iki kez kontrol edin `ExchangeQueryBuilder` Beklenmeyen sonuçlara yol açabilecek herhangi bir sözdizimi hatası veya mantıksal sorun için.
+
+**Aspose.Email kullanıcıları için destek mevcut mu?**  
+Evet, ziyaret edin [Aspose Desteği](https://forum.aspose.com/c/email/10) Belirli sorularınız veya sorun giderme konusunda yardım için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

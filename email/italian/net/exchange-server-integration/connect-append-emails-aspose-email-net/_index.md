@@ -164,16 +164,21 @@ In questo tutorial, hai imparato come connetterti a un server IMAP utilizzando A
 Per continuare a esplorare le funzionalità di Aspose.Email, potresti provare ad approfondire funzionalità aggiuntive, come il recupero e l'elaborazione delle email dai server.
 
 ## Sezione FAQ
-1. **Quali sono i prerequisiti per utilizzare Aspose.Email?**
-   - È richiesta una conoscenza di base del linguaggio C# e di un ambiente di sviluppo .NET.
-2. **Come posso ottenere una licenza per Aspose.Email?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per acquistare o richiedere una licenza temporanea.
-3. **Posso usare Aspose.Email con altri protocolli di posta elettronica come POP3?**
-   - Sì, Aspose.Email supporta vari protocolli, tra cui POP3 e SMTP.
-4. **Cosa devo fare se riscontro problemi di connessione?**
-   - Verifica le impostazioni di rete e assicurati che il server IMAP sia accessibile sulla porta 993.
-5. **Come posso gestire grandi volumi di posta elettronica con Aspose.Email?**
-   - Per prestazioni ottimali, si consiglia l'elaborazione in batch e una gestione efficiente delle risorse.
+
+**Quali sono i prerequisiti per utilizzare Aspose.Email?**  
+È richiesta una conoscenza di base del linguaggio C# e di un ambiente di sviluppo .NET.
+
+**Come posso ottenere una licenza per Aspose.Email?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per acquistare o richiedere una licenza temporanea.
+
+**Posso usare Aspose.Email con altri protocolli di posta elettronica come POP3?**  
+Sì, Aspose.Email supporta vari protocolli, tra cui POP3 e SMTP.
+
+**Cosa devo fare se riscontro problemi di connessione?**  
+Verifica le impostazioni di rete e assicurati che il server IMAP sia accessibile sulla porta 993.
+
+**Come posso gestire grandi volumi di posta elettronica con Aspose.Email?**  
+Per prestazioni ottimali, si consiglia l'elaborazione in batch e una gestione efficiente delle risorse.
 
 ## Risorse
 - [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/)

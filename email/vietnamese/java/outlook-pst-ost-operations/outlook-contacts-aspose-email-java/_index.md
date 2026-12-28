@@ -152,11 +152,15 @@ Bây giờ bạn đã biết cách tạo và quản lý danh bạ Outlook bằng
 Sẵn sàng bắt đầu chưa? Hãy thử triển khai các giải pháp này vào dự án của bạn và xem chúng có thể hợp lý hóa quy trình quản lý liên hệ của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**
-   - Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml` tập tin và chạy bản cập nhật Maven.
-2. **Tôi có thể tạo danh bạ VCard 4.0 bằng thư viện này không?**
-   - Vâng, điều chỉnh `VCardSaveOptions.setVersion()` phương pháp sử dụng `VCardVersion.V40`.
-3. **Nếu giấy phép của tôi không được công nhận thì sao?**
-   - Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và đã được áp dụng trước khi tạo bất kỳ đối tượng nào.
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu danh bạ như thế nào?**
-   - Gói hoạt động lưu của bạn trong một khối try-catch để quản lý `IOException` hoặc các trường hợp ngoại lệ liên quan khác.
+
+**Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml` tập tin và chạy bản cập nhật Maven.
+
+**Tôi có thể tạo danh bạ VCard 4.0 bằng thư viện này không?**  
+Vâng, điều chỉnh `VCardSaveOptions.setVersion()` phương pháp sử dụng `VCardVersion.V40`.
+
+**Nếu giấy phép của tôi không được công nhận thì sao?**  
+Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và đã được áp dụng trước khi tạo bất kỳ đối tượng nào.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu danh bạ như thế nào?**  
+Gói hoạt động lưu của bạn trong một khối try-catch để quản lý `IOException` hoặc các trường hợp ngoại lệ liên quan khác.

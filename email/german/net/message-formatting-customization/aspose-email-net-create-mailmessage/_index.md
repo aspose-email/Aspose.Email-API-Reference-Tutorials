@@ -151,20 +151,20 @@ Zu den nächsten Schritten könnte die Erkundung erweiterter E-Mail-Nachrichtenk
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit Ausnahmen bei der Konfiguration von MailMessage um?**
-- Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge und protokollieren Sie Fehler zur Analyse.
+**F1: Wie gehe ich mit Ausnahmen bei der Konfiguration von MailMessage um?**  
+Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge und protokollieren Sie Fehler zur Analyse.
 
-**F2: Kann Aspose.Email in einer Multithread-Umgebung verwendet werden?**
-- Ja, gewährleisten Sie die Thread-Sicherheit, indem Sie gemeinsam genutzte Ressourcen ordnungsgemäß verwalten.
+**F2: Kann Aspose.Email in einer Multithread-Umgebung verwendet werden?**  
+Ja, gewährleisten Sie die Thread-Sicherheit, indem Sie gemeinsam genutzte Ressourcen ordnungsgemäß verwalten.
 
-**F3: Was ist, wenn meine E-Mail-Adressen dynamisch generiert werden?**
-- Validieren Sie dynamisch abgerufene Adressen, bevor Sie sie zu den MailMessage-Eigenschaften hinzufügen.
+**F3: Was ist, wenn meine E-Mail-Adressen dynamisch generiert werden?**  
+Validieren Sie dynamisch abgerufene Adressen, bevor Sie sie zu den MailMessage-Eigenschaften hinzufügen.
 
-**F4: Wie passe ich die Betreffzeile oder den Text einer E-Mail an?**
-- Verwenden `message.Subject` Und `message.Body` Eigenschaften zum Festlegen benutzerdefinierter Inhalte.
+**F4: Wie passe ich die Betreffzeile oder den Text einer E-Mail an?**  
+Verwenden `message.Subject` Und `message.Body` Eigenschaften zum Festlegen benutzerdefinierter Inhalte.
 
-**F5: Gibt es eine Begrenzung für die Anzahl der Empfänger in den Feldern „An“, „CC“ oder „BCC“?**
-- Obwohl Aspose.Email keine festen Grenzen setzt, sollten Sie beim Versenden von Massen-E-Mails Serverbeschränkungen berücksichtigen.
+**F5: Gibt es eine Begrenzung für die Anzahl der Empfänger in den Feldern „An“, „CC“ oder „BCC“?**  
+Obwohl Aspose.Email keine festen Grenzen setzt, sollten Sie beim Versenden von Massen-E-Mails Serverbeschränkungen berücksichtigen.
 
 ## Ressourcen
 

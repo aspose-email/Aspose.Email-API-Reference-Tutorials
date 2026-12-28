@@ -173,5 +173,6 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke Exchange Server men
 Pertimbangkan untuk mengintegrasikan kemampuan ini ke dalam proyek yang lebih besar untuk meningkatkan produktivitas dan menyederhanakan alur kerja. Siap untuk menerapkan? Kunjungi [Sumber daya resmi Aspose](https://reference.aspose.com/email/net/) untuk memulai!
 
 ## Bagian FAQ
-**1. Apa itu Aspose.Email .NET, dan mengapa saya harus menggunakannya?**
-- *Menjawab*: Aspose.Email .NET adalah pustaka untuk menangani tugas email secara terprogram dalam aplikasi .NET. Pustaka ini mendukung berbagai protokol termasuk IMAP untuk menghubungkan ke Exchange Server.
+
+**1. Apa itu Aspose.Email .NET, dan mengapa saya harus menggunakannya?**  
+*Menjawab*: Aspose.Email .NET adalah pustaka untuk menangani tugas email secara terprogram dalam aplikasi .NET. Pustaka ini mendukung berbagai protokol termasuk IMAP untuk menghubungkan ke Exchange Server.

@@ -173,5 +173,6 @@ imapClient.Dispose(); // 리소스를 해제합니다.
 생산성 향상과 워크플로 간소화를 위해 이러한 기능을 대규모 프로젝트에 통합하는 것을 고려해 보세요. 구현할 준비가 되셨나요? [Aspose 공식 리소스](https://reference.aspose.com/email/net/) 시작하려면!
 
 ## FAQ 섹션
-**1. Aspose.Email .NET이란 무엇이고, 왜 사용해야 합니까?**
-- *답변*: Aspose.Email .NET은 .NET 애플리케이션에서 이메일 작업을 프로그래밍 방식으로 처리하는 라이브러리입니다. Exchange 서버 연결을 위한 IMAP을 포함한 다양한 프로토콜을 지원합니다.
+
+**1. Aspose.Email .NET이란 무엇이고, 왜 사용해야 합니까?**  
+*답변*: Aspose.Email .NET은 .NET 애플리케이션에서 이메일 작업을 프로그래밍 방식으로 처리하는 라이브러리입니다. Exchange 서버 연결을 위한 IMAP을 포함한 다양한 프로토콜을 지원합니다.

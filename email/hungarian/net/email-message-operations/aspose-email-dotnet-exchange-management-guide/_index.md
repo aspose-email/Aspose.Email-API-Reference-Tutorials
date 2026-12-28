@@ -128,16 +128,21 @@ Ebben az útmutatóban megtanultad, hogyan inicializálhatsz egy Exchange kliens
 Készen állsz a következő lépésre? Alkalmazd ezeket a stratégiákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg az Exchange-kiszolgálók hitelesítési problémáit?**
-   - Győződjön meg a hitelesítő adatok és a szerver URL-címének helyességéről.
-2. **Hatékonyan tudja az Aspose.Email kezelni a nagyméretű e-mail mellékleteket?**
-   - Igen, nagy fájlok kezeléséhez streamfeldolgozást kell használni.
-3. **Milyen gyakori teljesítménybeli szűk keresztmetszetek vannak az Aspose.Email használatakor?**
-   - A nem megfelelő memóriakezelés és a nagyméretű mellékletek kezelése befolyásolhatja a teljesítményt.
-4. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Számos .NET környezetet támogat, beleértve a Core-t és a Framework-öt is.
-5. **Hogyan szabhatom testre az e-mail betöltési beállításait?**
-   - További paraméterek felfedezése itt: `EmlLoadOptions` finomhangoláshoz.
+
+**Hogyan oldhatom meg az Exchange-kiszolgálók hitelesítési problémáit?**  
+Győződjön meg a hitelesítő adatok és a szerver URL-címének helyességéről.
+
+**Hatékonyan tudja az Aspose.Email kezelni a nagyméretű e-mail mellékleteket?**  
+Igen, nagy fájlok kezeléséhez streamfeldolgozást kell használni.
+
+**Milyen gyakori teljesítménybeli szűk keresztmetszetek vannak az Aspose.Email használatakor?**  
+A nem megfelelő memóriakezelés és a nagyméretű mellékletek kezelése befolyásolhatja a teljesítményt.
+
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Számos .NET környezetet támogat, beleértve a Core-t és a Framework-öt is.
+
+**Hogyan szabhatom testre az e-mail betöltési beállításait?**  
+További paraméterek felfedezése itt: `EmlLoadOptions` finomhangoláshoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

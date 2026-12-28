@@ -140,16 +140,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Exchange-Aufgaben mit Aspose.Emai
 Erwägen Sie, die erweiterten Funktionen von Aspose.Email zu erkunden oder es in andere Unternehmenslösungen zu integrieren, um Ihre Möglichkeiten weiter zu erweitern.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Email für .NET?**
-   - Installieren Sie die Installation über NuGet mithilfe der zuvor bereitgestellten Befehle.
-2. **Kann ich Aspose.Email mit anderen E-Mail-Diensten verwenden?**
-   - Ja, es unterstützt mehrere Protokolle, darunter IMAP, POP3 und SMTP.
-3. **Welche Probleme treten häufig beim Löschen von Aufgaben auf?**
-   - Stellen Sie sicher, dass Sie über die entsprechenden Berechtigungen verfügen; überprüfen Sie die Serverkonnektivität.
-4. **Gibt es eine Möglichkeit, Aufgaben nach Datumsbereich zu filtern?**
-   - Verwenden Sie zusätzliche Filterbedingungen in der `FilterAndDeleteTasks` Methode für Datumskriterien.
-5. **Wie kann ich große Aufgabenmengen effizient bewältigen?**
-   - Optimieren Sie Ihren Code für die Stapelverarbeitung und berücksichtigen Sie die Paginierung für den Aufgabenabruf.
+
+**Wie installiere ich Aspose.Email für .NET?**  
+Installieren Sie die Installation über NuGet mithilfe der zuvor bereitgestellten Befehle.
+
+**Kann ich Aspose.Email mit anderen E-Mail-Diensten verwenden?**  
+Ja, es unterstützt mehrere Protokolle, darunter IMAP, POP3 und SMTP.
+
+**Welche Probleme treten häufig beim Löschen von Aufgaben auf?**  
+Stellen Sie sicher, dass Sie über die entsprechenden Berechtigungen verfügen; überprüfen Sie die Serverkonnektivität.
+
+**Gibt es eine Möglichkeit, Aufgaben nach Datumsbereich zu filtern?**  
+Verwenden Sie zusätzliche Filterbedingungen in der `FilterAndDeleteTasks` Methode für Datumskriterien.
+
+**Wie kann ich große Aufgabenmengen effizient bewältigen?**  
+Optimieren Sie Ihren Code für die Stapelverarbeitung und berücksichtigen Sie die Paginierung für den Aufgabenabruf.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

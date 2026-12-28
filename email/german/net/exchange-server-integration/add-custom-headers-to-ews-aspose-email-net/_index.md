@@ -151,20 +151,20 @@ Bereit, dies in die Tat umzusetzen? Versuchen Sie noch heute, eine benutzerdefin
 
 ## FAQ-Bereich
 
-1. **Was sind die Voraussetzungen für die Verwendung von Aspose.Email für .NET?**
-   - Grundkenntnisse in C# und Vertrautheit mit Exchange Web Services (EWS).
+**Was sind die Voraussetzungen für die Verwendung von Aspose.Email für .NET?**  
+Grundkenntnisse in C# und Vertrautheit mit Exchange Web Services (EWS).
 
-2. **Wie installiere ich Aspose.Email in meinem Projekt?**
-   - Verwenden Sie NuGet, .NET CLI oder die Package Manager-Konsole wie oben gezeigt.
+**Wie installiere ich Aspose.Email in meinem Projekt?**  
+Verwenden Sie NuGet, .NET CLI oder die Package Manager-Konsole wie oben gezeigt.
 
-3. **Kann ich einer einzelnen Anfrage mehrere benutzerdefinierte Header hinzufügen?**
-   - Ja, fügen Sie einfach jeden Header zu Ihrer Sammlung hinzu, bevor Sie die Anfrage senden.
+**Kann ich einer einzelnen Anfrage mehrere benutzerdefinierte Header hinzufügen?**  
+Ja, fügen Sie einfach jeden Header zu Ihrer Sammlung hinzu, bevor Sie die Anfrage senden.
 
-4. **Was soll ich tun, wenn bei der Authentifizierung Probleme auftreten?**
-   - Überprüfen Sie, ob Ihre Anmeldeinformationen korrekt sind und Sie über die entsprechenden Berechtigungen für den Zugriff auf den EWS-Server verfügen.
+**Was soll ich tun, wenn bei der Authentifizierung Probleme auftreten?**  
+Überprüfen Sie, ob Ihre Anmeldeinformationen korrekt sind und Sie über die entsprechenden Berechtigungen für den Zugriff auf den EWS-Server verfügen.
 
-5. **Wie kann ich die Leistung bei der Verwendung von Aspose.Email optimieren?**
-   - Verwenden Sie asynchrone Methoden, verwalten Sie den Speicher effizient und begrenzen Sie unnötige Anfragen.
+**Wie kann ich die Leistung bei der Verwendung von Aspose.Email optimieren?**  
+Verwenden Sie asynchrone Methoden, verwalten Sie den Speicher effizient und begrenzen Sie unnötige Anfragen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

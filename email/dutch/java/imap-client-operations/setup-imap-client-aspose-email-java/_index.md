@@ -139,20 +139,20 @@ De volgende stappen zijn het verkennen van geavanceerde functies van Aspose.Emai
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email?**
-   - Om Aspose.Email efficiënt te kunnen uitvoeren, is Java Development Kit 16 of hoger vereist.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email?**  
+Om Aspose.Email efficiënt te kunnen uitvoeren, is Java Development Kit 16 of hoger vereist.
 
-2. **Hoe kan ik verbindingsproblemen met mijn IMAP-server oplossen?**
-   - Controleer uw hostgegevens, referenties en zorg dat poort 993 geopend is in uw firewallinstellingen.
+**Hoe kan ik verbindingsproblemen met mijn IMAP-server oplossen?**  
+Controleer uw hostgegevens, referenties en zorg dat poort 993 geopend is in uw firewallinstellingen.
 
-3. **Kan ik niet-recursieve inhoud uit een PST-bestand herstellen?**
-   - Ja, pas de `ImapRestoreSettings` om recursief herstellen indien nodig uit te schakelen.
+**Kan ik niet-recursieve inhoud uit een PST-bestand herstellen?**  
+Ja, pas de `ImapRestoreSettings` om recursief herstellen indien nodig uit te schakelen.
 
-4. **Wat zijn de voordelen van het gebruik van TLS voor IMAP-communicatie?**
-   - Met TLS bent u ervan verzekerd dat alle gegevens die tussen uw client en server worden uitgewisseld, worden gecodeerd, wat de beveiliging verbetert.
+**Wat zijn de voordelen van het gebruik van TLS voor IMAP-communicatie?**  
+Met TLS bent u ervan verzekerd dat alle gegevens die tussen uw client en server worden uitgewisseld, worden gecodeerd, wat de beveiliging verbetert.
 
-5. **Hoe kan ik een tijdelijke licentie voor Aspose.Email verkrijgen?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+**Hoe kan ik een tijdelijke licentie voor Aspose.Email verkrijgen?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
 ## Bronnen
 

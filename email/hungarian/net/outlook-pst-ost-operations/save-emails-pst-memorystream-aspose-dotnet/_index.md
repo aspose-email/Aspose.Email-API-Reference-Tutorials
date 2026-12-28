@@ -112,16 +112,21 @@ Megtanultad, hogyan menthetsz e-maileket PST fájlokból `MemoryStream` az Aspos
 - Fontolja meg ennek a funkciónak az integrálását a meglévő e-mail-kezelési megoldásaiba.
 
 ## GYIK szekció
-1. **Menthetek e-maileket a Beérkezett üzenetek mappán kívüli mappákból is?**
-   - Igen, módosítsa a mappa elérési útját a következőben: `GetSubFolder("Inbox")` bármely kívánt mappa nevére.
-2. **Mi történik, ha egy PST fájl jelszóval védett?**
-   - A tartalom elérése előtt meg kell adnia a hitelesítő adatokat, vagy el kell távolítania a védelmet.
-3. **Hogyan kezeljem a kivételeket az e-mailek kinyerése során?**
-   - Implementáljon try-catch blokkokat kritikus műveletek köré, mint például `FromFile` és `SaveMessageToStream`.
-4. **Lehetséges e-maileket lemezre menteni egy MemoryStream tárolóból?**
-   - Igen, azzal, hogy megírja `MemoryStream` tartalom fájlba másolásához szabványos .NET metódusokat használ.
-5. **Az Aspose.Email hatékonyan tudja kezelni a nagy PST fájlokat?**
-   - Igen, de érdemes lehet optimalizálni a kódot a teljesítmény és a memóriahasználat szempontjából, a korábban tárgyaltak szerint.
+
+**Menthetek e-maileket a Beérkezett üzenetek mappán kívüli mappákból is?**  
+Igen, módosítsa a mappa elérési útját a következőben: `GetSubFolder("Inbox")` bármely kívánt mappa nevére.
+
+**Mi történik, ha egy PST fájl jelszóval védett?**  
+A tartalom elérése előtt meg kell adnia a hitelesítő adatokat, vagy el kell távolítania a védelmet.
+
+**Hogyan kezeljem a kivételeket az e-mailek kinyerése során?**  
+Implementáljon try-catch blokkokat kritikus műveletek köré, mint például `FromFile` és `SaveMessageToStream`.
+
+**Lehetséges e-maileket lemezre menteni egy MemoryStream tárolóból?**  
+Igen, azzal, hogy megírja `MemoryStream` tartalom fájlba másolásához szabványos .NET metódusokat használ.
+
+**Az Aspose.Email hatékonyan tudja kezelni a nagy PST fájlokat?**  
+Igen, de érdemes lehet optimalizálni a kódot a teljesítmény és a memóriahasználat szempontjából, a korábban tárgyaltak szerint.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

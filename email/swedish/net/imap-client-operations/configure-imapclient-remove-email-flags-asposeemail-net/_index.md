@@ -116,20 +116,21 @@ Nu har du lärt dig hur man sätter upp en `ImapClient` använda Aspose.Email f�
 Nästa steg kan innefatta att utforska ytterligare funktioner i Aspose.Email-biblioteket eller integrera denna funktionalitet i större system som CRM-plattformar.
 
 ## FAQ-sektion
-1. **Hur hanterar jag anslutningsfel för IMAP-servern?**
-   - Använd try-catch-block för att hantera undantag och säkerställa korrekt felloggning för felsökning.
 
-2. **Kan jag använda Aspose.Email för .NET med servrar som inte är Gmail?**
-   - Ja, konfigurera `ImapClient` värd, användarnamn, lösenord och portinställningar enligt din e-postleverantörs specifikationer.
+**Hur hanterar jag anslutningsfel för IMAP-servern?**  
+Använd try-catch-block för att hantera undantag och säkerställa korrekt felloggning för felsökning.
 
-3. **Vilka säkerhetsaspekter finns det när man använder IMAP över SSL?**
-   - Se alltid till att du ansluter via en säker port (som 993) och verifiera servercertifikat om möjligt.
+**Kan jag använda Aspose.Email för .NET med servrar som inte är Gmail?**  
+Ja, konfigurera `ImapClient` värd, användarnamn, lösenord och portinställningar enligt din e-postleverantörs specifikationer.
 
-4. **Hur väljer jag en annan mapp i brevlådan?**
-   - Använda `imapClient.SelectFolder("FolderName")` för att växla mellan mappar innan du utför åtgärder.
+**Vilka säkerhetsaspekter finns det när man använder IMAP över SSL?**  
+Se alltid till att du ansluter via en säker port (som 993) och verifiera servercertifikat om möjligt.
 
-5. **Vad händer om en borttagning av e-postflagga misslyckas?**
-   - Implementera korrekt felhantering och loggning i dina try-catch-block för att hantera fel på ett smidigt sätt.
+**Hur väljer jag en annan mapp i brevlådan?**  
+Använda `imapClient.SelectFolder("FolderName")` för att växla mellan mappar innan du utför åtgärder.
+
+**Vad händer om en borttagning av e-postflagga misslyckas?**  
+Implementera korrekt felhantering och loggning i dina try-catch-block för att hantera fel på ett smidigt sätt.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

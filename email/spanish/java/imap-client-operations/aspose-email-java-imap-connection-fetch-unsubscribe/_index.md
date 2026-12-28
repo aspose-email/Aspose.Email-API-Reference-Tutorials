@@ -138,16 +138,21 @@ Hemos explorado cómo conectarse a un servidor IMAP usando Aspose.Email para Jav
 ¡Da el siguiente paso aplicando esta solución en un escenario del mundo real o explorando funciones más avanzadas que ofrece Aspose.Email para Java!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo me conecto a un servidor IMAP usando Aspose.Email?**
-   - Configura tu `ImapClient` con host, puerto, nombre de usuario y contraseña.
-2. **¿Cuáles son las opciones de seguridad disponibles en Aspose.Email?**
-   - Utilice protocolos de cifrado TLS y seguridad implícita SSL para conexiones seguras.
-3. **¿Puedo recuperar correos electrónicos de varias carpetas usando esta configuración?**
-   - Sí, utiliza métodos como `selectFolder` para cambiar entre carpetas antes de recuperar mensajes.
-4. **¿Cómo puedo gestionar grandes volúmenes de correo electrónico de manera eficiente?**
-   - Obtenga información en lotes y administre el uso de la memoria eliminando recursos después del procesamiento.
-5. **¿Dónde puedo encontrar más información sobre Aspose.Email para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y ejemplos.
+
+**¿Cómo me conecto a un servidor IMAP usando Aspose.Email?**  
+Configura tu `ImapClient` con host, puerto, nombre de usuario y contraseña.
+
+**¿Cuáles son las opciones de seguridad disponibles en Aspose.Email?**  
+Utilice protocolos de cifrado TLS y seguridad implícita SSL para conexiones seguras.
+
+**¿Puedo recuperar correos electrónicos de varias carpetas usando esta configuración?**  
+Sí, utiliza métodos como `selectFolder` para cambiar entre carpetas antes de recuperar mensajes.
+
+**¿Cómo puedo gestionar grandes volúmenes de correo electrónico de manera eficiente?**  
+Obtenga información en lotes y administre el uso de la memoria eliminando recursos después del procesamiento.
+
+**¿Dónde puedo encontrar más información sobre Aspose.Email para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y ejemplos.
 
 ## Recursos
 - **Documentación**: [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/)

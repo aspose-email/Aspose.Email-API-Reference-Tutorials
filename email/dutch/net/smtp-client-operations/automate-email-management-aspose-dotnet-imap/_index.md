@@ -129,15 +129,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u verbinding kunt maken met een
 Klaar om verder te gaan? Ontdek hoe u deze functies kunt integreren in grotere applicaties of complexere taken kunt automatiseren met extra Aspose.Email-functionaliteiten.
 
 ## FAQ-sectie
-1. **Wat is het standaardpoortnummer voor IMAP?**
+
+**Wat is het standaardpoortnummer voor IMAP?**  
 De standaardpoort is 143, maar beveiligde verbindingen gebruiken doorgaans poort 993.
-2. **Hoe ga ik om met SSL/TLS met Aspose.Email?**
+
+**Hoe ga ik om met SSL/TLS met Aspose.Email?**  
 Configureer uw `ImapClient` om SSL indien nodig in te schakelen: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Kan ik zoeken naar e-mails die ouder zijn dan vandaag?**
+
+**Kan ik zoeken naar e-mails die ouder zijn dan vandaag?**  
 Ja, pas de `InternalDate.On` methode of gebruik datumbereiken in `ImapQueryBuilder`.
-4. **Wat als mijn IMAP-server authenticatie via OAuth2 vereist?**
+
+**Wat als mijn IMAP-server authenticatie via OAuth2 vereist?**  
 Aspose.Email ondersteunt OAuth2. Implementeer de benodigde stappen voor authenticatie met OAuth-tokens.
-5. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
+
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
 Gebruik batching en optimaliseer uw query's om e-mails in beheersbare delen te verwerken.
 
 ## Bronnen

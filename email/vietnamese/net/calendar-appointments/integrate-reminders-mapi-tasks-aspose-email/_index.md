@@ -109,20 +109,21 @@ Trong hướng dẫn này, bạn đã học cách thêm thông tin nhắc nhở 
 Khám phá thêm các tính năng của Aspose.Email cho .NET và cân nhắc tích hợp nó với các hệ thống khác để có giải pháp tự động hóa email toàn diện.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để đặt lời nhắc vào một thời điểm cụ thể?**
-- Đặt `ReminderTime` thuộc tính theo thời gian thông báo mong muốn của bạn.
 
-**Câu hỏi 2: Tôi có thể tắt lời nhắc sau khi cài đặt không?**
-- Vâng, chỉ cần thiết lập `ReminderSet` thành sai.
+**Câu hỏi 1: Làm thế nào để đặt lời nhắc vào một thời điểm cụ thể?**  
+Đặt `ReminderTime` thuộc tính theo thời gian thông báo mong muốn của bạn.
 
-**Câu hỏi 3: Một số lỗi thường gặp khi sử dụng Aspose.Email là gì?**
-- Các vấn đề thường gặp bao gồm đường dẫn thư mục không đúng và phiên bản thư viện không tương thích.
+**Câu hỏi 2: Tôi có thể tắt lời nhắc sau khi cài đặt không?**  
+Vâng, chỉ cần thiết lập `ReminderSet` thành sai.
 
-**Câu hỏi 4: Làm thế nào để tích hợp hệ thống này với các hệ thống khác?**
-- Sử dụng API của Aspose.Email để kết nối với nhiều dịch vụ và ứng dụng email khác nhau.
+**Câu hỏi 3: Một số lỗi thường gặp khi sử dụng Aspose.Email là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn thư mục không đúng và phiên bản thư viện không tương thích.
 
-**Câu hỏi 5: Có giới hạn nào về số lần nhắc nhở không?**
-- Không có giới hạn cụ thể nhưng đảm bảo quản lý bộ nhớ hiệu quả.
+**Câu hỏi 4: Làm thế nào để tích hợp hệ thống này với các hệ thống khác?**  
+Sử dụng API của Aspose.Email để kết nối với nhiều dịch vụ và ứng dụng email khác nhau.
+
+**Câu hỏi 5: Có giới hạn nào về số lần nhắc nhở không?**  
+Không có giới hạn cụ thể nhưng đảm bảo quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài nguyên, hãy truy cập:

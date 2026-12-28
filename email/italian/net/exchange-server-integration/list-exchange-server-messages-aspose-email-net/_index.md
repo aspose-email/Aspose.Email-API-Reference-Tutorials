@@ -163,20 +163,20 @@ Per ampliare ulteriormente le tue competenze:
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima di .NET richiesta per Aspose.Email?**
-   - Aspose.Email supporta .NET Framework 4.6.1 e versioni successive, inclusi .NET Core e .NET Standard.
+**Qual è la versione minima di .NET richiesta per Aspose.Email?**  
+Aspose.Email supporta .NET Framework 4.6.1 e versioni successive, inclusi .NET Core e .NET Standard.
 
-2. **Come gestire gli errori di autenticazione durante la connessione a Exchange?**
-   - Assicurati che le tue credenziali siano corrette e che l'URI del server sia accessibile dalla tua rete.
+**Come gestire gli errori di autenticazione durante la connessione a Exchange?**  
+Assicurati che le tue credenziali siano corrette e che l'URI del server sia accessibile dalla tua rete.
 
-3. **Posso elencare i messaggi provenienti da caselle di posta diverse dalla Posta in arrivo?**
-   - Sì, modifica `MailboxInfo` con l'URI della cartella desiderata.
+**Posso elencare i messaggi provenienti da caselle di posta diverse dalla Posta in arrivo?**  
+Sì, modifica `MailboxInfo` con l'URI della cartella desiderata.
 
-4. **Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle email?**
-   - Prendi in considerazione l'elaborazione delle email in batch più piccoli oppure ottimizza il tuo codice per gestire in modo efficiente grandi set di dati.
+**Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle email?**  
+Prendi in considerazione l'elaborazione delle email in batch più piccoli oppure ottimizza il tuo codice per gestire in modo efficiente grandi set di dati.
 
-5. **Come posso integrare Aspose.Email con altri servizi Microsoft come Azure Active Directory?**
-   - Utilizzare i connettori e i meccanismi di autenticazione appropriati forniti da Aspose.Email per l'integrazione con altri ecosistemi Microsoft.
+**Come posso integrare Aspose.Email con altri servizi Microsoft come Azure Active Directory?**  
+Utilizzare i connettori e i meccanismi di autenticazione appropriati forniti da Aspose.Email per l'integrazione con altri ecosistemi Microsoft.
 
 ## Risorse
 

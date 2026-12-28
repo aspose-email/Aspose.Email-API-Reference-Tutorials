@@ -156,20 +156,21 @@ Dengan mengikuti tutorial ini, Anda telah memperoleh keterampilan berharga dalam
 Kami mendorong Anda untuk menerapkan apa yang telah Anda pelajari hari ini dan mengeksplorasi potensi penuh Aspose.Email dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email?** 
-   Instal melalui .NET CLI, Package Manager, atau NuGet Package Manager UI seperti yang dijelaskan sebelumnya.
 
-2. **Bisakah saya menghapus pesan tanpa memuat seluruh berkas PST?**
-   Meskipun pemuatan diperlukan untuk mengakses konten pesan, operasi dapat dioptimalkan dengan berfokus pada folder tertentu.
+**Bagaimana cara menginstal Aspose.Email?**  
+Instal melalui .NET CLI, Package Manager, atau NuGet Package Manager UI seperti yang dijelaskan sebelumnya.
 
-3. **Apa yang harus saya lakukan jika aplikasi saya mogok saat mengelola file PST berukuran besar?**
-   Cobalah memproses dalam kelompok yang lebih kecil dan pastikan sumber daya sistem tersedia cukup.
+**Bisakah saya menghapus pesan tanpa memuat seluruh berkas PST?**  
+Meskipun pemuatan diperlukan untuk mengakses konten pesan, operasi dapat dioptimalkan dengan berfokus pada folder tertentu.
 
-4. **Apakah ada cara untuk menangani file PST terenkripsi dengan Aspose.Email?**
-   Ya, tetapi langkah tambahan mungkin diperlukan untuk mendekripsi atau mengautentikasi akses berdasarkan lingkungan Anda.
+**Apa yang harus saya lakukan jika aplikasi saya mogok saat mengelola file PST berukuran besar?**  
+Cobalah memproses dalam kelompok yang lebih kecil dan pastikan sumber daya sistem tersedia cukup.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan email dalam jumlah besar?**
-   Memanfaatkan teknik perulangan dan pemrosesan batch yang efisien sambil mengelola sumber daya secara efektif.
+**Apakah ada cara untuk menangani file PST terenkripsi dengan Aspose.Email?**  
+Ya, tetapi langkah tambahan mungkin diperlukan untuk mendekripsi atau mengautentikasi akses berdasarkan lingkungan Anda.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan email dalam jumlah besar?**  
+Memanfaatkan teknik perulangan dan pemrosesan batch yang efisien sambil mengelola sumber daya secara efektif.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)

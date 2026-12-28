@@ -139,16 +139,21 @@ Siguiendo este tutorial, has aprendido a aprovechar **Aspose.Email para Java** P
 ¿Listo para llevar tu proyecto al siguiente nivel? ¡Implementa estos conceptos hoy mismo y comprueba de primera mano las mejoras en la eficiencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Email para Java?**
-   - Es una potente biblioteca diseñada para interactuar con clientes de correo electrónico como Microsoft Exchange a través de EWS.
-2. **¿Puedo utilizar Aspose.Email sin comprarlo inmediatamente?**
-   - Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal.
-3. **¿Cuáles son algunos errores comunes al conectarse a Exchange?**
-   - Las credenciales incorrectas, las URL de servidor no válidas y los problemas de red son los culpables más frecuentes.
-4. **¿Cómo puedo solucionar problemas de rendimiento con Aspose.Email?**
-   - Asegúrese de gestionar la memoria de manera eficiente y considere optimizar los procesos de creación de tareas mediante la agrupación de solicitudes.
-5. **¿Puede Aspose.Email integrarse con otras aplicaciones Java?**
-   - ¡Por supuesto! Es muy versátil y se integra fácilmente con diversos sistemas basados en Java.
+
+**¿Para qué se utiliza Aspose.Email para Java?**  
+Es una potente biblioteca diseñada para interactuar con clientes de correo electrónico como Microsoft Exchange a través de EWS.
+
+**¿Puedo utilizar Aspose.Email sin comprarlo inmediatamente?**  
+Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal.
+
+**¿Cuáles son algunos errores comunes al conectarse a Exchange?**  
+Las credenciales incorrectas, las URL de servidor no válidas y los problemas de red son los culpables más frecuentes.
+
+**¿Cómo puedo solucionar problemas de rendimiento con Aspose.Email?**  
+Asegúrese de gestionar la memoria de manera eficiente y considere optimizar los procesos de creación de tareas mediante la agrupación de solicitudes.
+
+**¿Puede Aspose.Email integrarse con otras aplicaciones Java?**  
+¡Por supuesto! Es muy versátil y se integra fácilmente con diversos sistemas basados en Java.
 
 ## Recursos
 - [Documentación de Aspose.Email para Java](https://reference.aspose.com/email/java/)

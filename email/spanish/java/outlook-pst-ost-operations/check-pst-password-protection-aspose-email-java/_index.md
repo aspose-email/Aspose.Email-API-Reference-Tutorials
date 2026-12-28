@@ -166,16 +166,20 @@ Considere explorar otras funciones que ofrece Aspose.Email, como crear o modific
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de comprobar si un archivo PST está protegido con contraseña?**
-   - Para garantizar la seguridad de los datos y verificar las medidas de control de acceso a los archivos de correo electrónico.
-2. **¿Cómo manejo varios archivos PST en un directorio?**
-   - Utilice las capacidades de manejo de archivos de Java para iterar a través de los archivos y aplicar la misma lógica para cada uno.
-3. **¿Puede Aspose.Email funcionar con correos electrónicos cifrados dentro de archivos PST?**
-   - Sí, puede administrar varios aspectos del almacenamiento y cifrado del correo electrónico.
-4. **¿Qué debo hacer si? `isPasswordValid()` devuelve falso?**
-   - Verifique la contraseña ingresada o verifique si el archivo PST está protegido por un mecanismo diferente.
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Email para Java?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y referencias API.
+**¿Cuál es el propósito de comprobar si un archivo PST está protegido con contraseña?**  
+Para garantizar la seguridad de los datos y verificar las medidas de control de acceso a los archivos de correo electrónico.
+
+**¿Cómo manejo varios archivos PST en un directorio?**  
+Utilice las capacidades de manejo de archivos de Java para iterar a través de los archivos y aplicar la misma lógica para cada uno.
+
+**¿Puede Aspose.Email funcionar con correos electrónicos cifrados dentro de archivos PST?**  
+Sí, puede administrar varios aspectos del almacenamiento y cifrado del correo electrónico.
+
+**¿Qué debo hacer si? `isPasswordValid()` devuelve falso?**  
+Verifique la contraseña ingresada o verifique si el archivo PST está protegido por un mecanismo diferente.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Email para Java?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y referencias API.
 
 ## Recursos
 

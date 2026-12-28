@@ -119,16 +119,21 @@ Neste tutorial, abordamos como carregar certificados X.509 e assinar e-mails usa
 **Próximos passos**: Explore recursos adicionais do Aspose.Email, como enviar e-mails assinados por SMTP ou integrar com outros aplicativos.
 
 ## Seção de perguntas frequentes
-1. **O que é uma assinatura digital?**
-   - Uma assinatura digital verifica a autenticidade e a integridade de uma mensagem de e-mail.
-2. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, você pode começar com uma versão de teste; comprar licenças para recursos estendidos.
-3. **Como soluciono erros de certificado?**
-   - Verifique novamente os caminhos dos arquivos, as senhas e certifique-se de que os certificados sejam válidos.
-4. **Quais são os problemas comuns ao assinar e-mails?**
-   - Problemas comuns incluem configurações incorretas e problemas de rede durante o envio.
-5. **O Aspose.Email pode ser integrado a outros sistemas?**
-   - Sim, ele pode ser integrado a diversas plataformas para melhorar a funcionalidade.
+
+**O que é uma assinatura digital?**  
+Uma assinatura digital verifica a autenticidade e a integridade de uma mensagem de e-mail.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, você pode começar com uma versão de teste; comprar licenças para recursos estendidos.
+
+**Como soluciono erros de certificado?**  
+Verifique novamente os caminhos dos arquivos, as senhas e certifique-se de que os certificados sejam válidos.
+
+**Quais são os problemas comuns ao assinar e-mails?**  
+Problemas comuns incluem configurações incorretas e problemas de rede durante o envio.
+
+**O Aspose.Email pode ser integrado a outros sistemas?**  
+Sim, ele pode ser integrado a diversas plataformas para melhorar a funcionalidade.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

@@ -168,16 +168,21 @@ Bây giờ bạn đã thành thạo việc tạo và thiết lập thuộc tính
 **Kêu gọi hành động:** Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý nhiều người nhận như thế nào?**
-   - Thêm mỗi người nhận bằng cách sử dụng `mapiMsg.Recipients.Add()` với khác nhau `MapiRecipientType` giá trị.
-2. **Thuộc tính tùy chỉnh có thể được sửa đổi sau này không?**
-   - Có, sử dụng `mapiMsg.SetProperty()` để cập nhật hoặc thêm thuộc tính mới.
-3. **Tôi phải làm sao nếu gặp vấn đề về trí nhớ?**
-   - Đảm bảo xử lý đúng cách các đối tượng và cân nhắc sử dụng các phương pháp không đồng bộ để quản lý tài nguyên tốt hơn.
-4. **Aspose.Email có phù hợp để xử lý email khối lượng lớn không?**
-   - Chắc chắn rồi! Nó được thiết kế để mang lại hiệu quả, nhưng luôn theo dõi hiệu suất trong môi trường sản xuất.
-5. **Làm thế nào để khắc phục sự cố tích hợp với các hệ thống khác?**
-   - Tham khảo nhật ký chi tiết và sử dụng các tài nguyên hỗ trợ có sẵn nếu bạn gặp sự cố trong quá trình tích hợp.
+
+**Tôi phải xử lý nhiều người nhận như thế nào?**  
+Thêm mỗi người nhận bằng cách sử dụng `mapiMsg.Recipients.Add()` với khác nhau `MapiRecipientType` giá trị.
+
+**Thuộc tính tùy chỉnh có thể được sửa đổi sau này không?**  
+Có, sử dụng `mapiMsg.SetProperty()` để cập nhật hoặc thêm thuộc tính mới.
+
+**Tôi phải làm sao nếu gặp vấn đề về trí nhớ?**  
+Đảm bảo xử lý đúng cách các đối tượng và cân nhắc sử dụng các phương pháp không đồng bộ để quản lý tài nguyên tốt hơn.
+
+**Aspose.Email có phù hợp để xử lý email khối lượng lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để mang lại hiệu quả, nhưng luôn theo dõi hiệu suất trong môi trường sản xuất.
+
+**Làm thế nào để khắc phục sự cố tích hợp với các hệ thống khác?**  
+Tham khảo nhật ký chi tiết và sử dụng các tài nguyên hỗ trợ có sẵn nếu bạn gặp sự cố trong quá trình tích hợp.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)

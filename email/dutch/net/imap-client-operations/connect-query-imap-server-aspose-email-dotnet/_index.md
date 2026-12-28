@@ -208,20 +208,20 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en event
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met IMAP-servertime-outs?**
-   - Zorg ervoor dat de netwerkinstellingen stabiele verbindingen mogelijk maken. Pas indien nodig de time-outwaarden aan.
+**Hoe ga ik om met IMAP-servertime-outs?**  
+Zorg ervoor dat de netwerkinstellingen stabiele verbindingen mogelijk maken. Pas indien nodig de time-outwaarden aan.
 
-2. **Kan Aspose.Email gebruikt worden met niet-standaard IMAP-servers?**
-   - Ja, zolang ze standaard IMAP-protocollen ondersteunen.
+**Kan Aspose.Email gebruikt worden met niet-standaard IMAP-servers?**  
+Ja, zolang ze standaard IMAP-protocollen ondersteunen.
 
-3. **Wat zijn de voordelen van Aspose.Email ten opzichte van native .NET-bibliotheken?**
-   - Het biedt een uitgebreider scala aan functies en is eenvoudiger te integreren voor complexe taken zoals query's.
+**Wat zijn de voordelen van Aspose.Email ten opzichte van native .NET-bibliotheken?**  
+Het biedt een uitgebreider scala aan functies en is eenvoudiger te integreren voor complexe taken zoals query's.
 
-4. **Wordt SSL/TLS-verbindingen ondersteund?**
-   - Ja, u kunt configureren `ImapClient` om beveiligde verbindingen te gebruiken.
+**Wordt SSL/TLS-verbindingen ondersteund?**  
+Ja, u kunt configureren `ImapClient` om beveiligde verbindingen te gebruiken.
 
-5. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Gebruik paginering en beperk het aantal berichten dat per query wordt verwerkt.
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Gebruik paginering en beperk het aantal berichten dat per query wordt verwerkt.
 
 ## Bronnen
 

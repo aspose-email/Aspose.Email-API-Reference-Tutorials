@@ -172,16 +172,20 @@ Implementa queste soluzioni nei tuoi progetti e scopri la differenza che fanno!
 
 ## Sezione FAQ
 
-1. **Quali formati può gestire Aspose.Email per .NET?**
-   - Supporta un'ampia gamma di formati di posta elettronica, tra cui EML, MSG, MHTML e altri.
-2. **Posso estrarre gli allegati dalle email crittografate?**
-   - Sì, ma prima di poterle elaborare con Aspose.Email dovrai decrittografare le email.
-3. **È possibile modificare un'e-mail prima di salvare gli allegati?**
-   - Assolutamente! Usa il `MailMessage` opporsi alla modifica o all'aggiornamento delle email secondo necessità.
-4. **Come posso gestire in modo efficiente file di posta elettronica di grandi dimensioni?**
-   - Elaborare i file in blocchi e utilizzare tecniche di gestione della memoria come l'eliminazione dei flussi dopo l'uso.
-5. **Aspose.Email può essere utilizzato per inviare e-mail?**
-   - Sì, supporta vari protocolli, tra cui SMTP, per l'invio di email in modo programmatico.
+**Quali formati può gestire Aspose.Email per .NET?**  
+Supporta un'ampia gamma di formati di posta elettronica, tra cui EML, MSG, MHTML e altri.
+
+**Posso estrarre gli allegati dalle email crittografate?**  
+Sì, ma prima di poterle elaborare con Aspose.Email dovrai decrittografare le email.
+
+**È possibile modificare un'e-mail prima di salvare gli allegati?**  
+Assolutamente! Usa il `MailMessage` opporsi alla modifica o all'aggiornamento delle email secondo necessità.
+
+**Come posso gestire in modo efficiente file di posta elettronica di grandi dimensioni?**  
+Elaborare i file in blocchi e utilizzare tecniche di gestione della memoria come l'eliminazione dei flussi dopo l'uso.
+
+**Aspose.Email può essere utilizzato per inviare e-mail?**  
+Sì, supporta vari protocolli, tra cui SMTP, per l'invio di email in modo programmatico.
 
 ## Risorse
 

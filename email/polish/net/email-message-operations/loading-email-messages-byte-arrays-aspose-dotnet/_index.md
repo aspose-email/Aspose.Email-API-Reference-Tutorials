@@ -134,20 +134,20 @@ Zachęcamy do wypróbowania tych rozwiązań i eksploracji dalszych funkcjonalno
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom pracę z wiadomościami e-mail w aplikacjach .NET, oferująca funkcje takie jak tworzenie, parsowanie i konwersja wiadomości e-mail.
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka umożliwiająca programistom pracę z wiadomościami e-mail w aplikacjach .NET, oferująca funkcje takie jak tworzenie, parsowanie i konwersja wiadomości e-mail.
 
-2. **Jak poradzić sobie z błędami podczas ładowania wiadomości z tablic bajtów?**
-   - Zaimplementuj bloki try-catch w logice przetwarzania danych, aby skutecznie zarządzać wyjątkami.
+**Jak poradzić sobie z błędami podczas ładowania wiadomości z tablic bajtów?**  
+Zaimplementuj bloki try-catch w logice przetwarzania danych, aby skutecznie zarządzać wyjątkami.
 
-3. **Czy mogę ładować wiadomości e-mail w formatach innych niż .msg za pomocą Aspose.Email dla .NET?**
-   - Tak, możesz pracować z różnymi formatami, takimi jak EML i MSG, wykorzystując odpowiednie metody udostępniane przez bibliotekę.
+**Czy mogę ładować wiadomości e-mail w formatach innych niż .msg za pomocą Aspose.Email dla .NET?**  
+Tak, możesz pracować z różnymi formatami, takimi jak EML i MSG, wykorzystując odpowiednie metody udostępniane przez bibliotekę.
 
-4. **Czy Aspose.Email nadaje się do przetwarzania poczty elektronicznej na dużą skalę?**
-   - Zdecydowanie. Jest zaprojektowany do wydajnego obsługiwania operacji o dużej objętości, co czyni go idealnym do zastosowań korporacyjnych.
+**Czy Aspose.Email nadaje się do przetwarzania poczty elektronicznej na dużą skalę?**  
+Zdecydowanie. Jest zaprojektowany do wydajnego obsługiwania operacji o dużej objętości, co czyni go idealnym do zastosowań korporacyjnych.
 
-5. **Jak mogę zoptymalizować wydajność, korzystając z Aspose.Email w mojej aplikacji?**
-   - Skoncentruj się na efektywnym zarządzaniu pamięcią, wykorzystaj techniki programowania asynchronicznego i stwórz profil swojej aplikacji, aby zidentyfikować obszary optymalizacji.
+**Jak mogę zoptymalizować wydajność, korzystając z Aspose.Email w mojej aplikacji?**  
+Skoncentruj się na efektywnym zarządzaniu pamięcią, wykorzystaj techniki programowania asynchronicznego i stwórz profil swojej aplikacji, aby zidentyfikować obszary optymalizacji.
 
 ## Zasoby
 

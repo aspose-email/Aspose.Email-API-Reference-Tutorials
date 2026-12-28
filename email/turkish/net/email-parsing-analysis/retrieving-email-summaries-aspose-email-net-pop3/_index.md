@@ -132,16 +132,21 @@ Aspose.Email kullanırken performansı optimize edin:
 - E-posta işleme yeteneklerinizi dönüştürmek için çözümü projenize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?** 
-   .NET uygulamaları içerisinde e-posta yönetimini basitleştiren, POP3, IMAP, SMTP protokollerini destekleyen güçlü bir kütüphane.
-2. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   Başvuruda bulunun [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) test sırasında daha fazla erişim için.
-3. **Bu yöntemi kullanarak e-posta eklerini alabilir miyim?**
-   Hayır, sadece konu ve tarih gibi özet bilgileri alır.
-4. **POP3 bağlantım kesilirse ne yapmalıyım?**
-   Sunucu kimlik bilgilerini doğrulayın ve sunucunun ağınızdan erişilebilir olduğundan emin olun.
-5. **Aspose.Email'i diğer e-posta protokolleriyle entegre etmek mümkün müdür?**
-   Evet, Aspose.Email çok yönlü e-posta yönetim çözümleri için IMAP ve SMTP'yi destekler.
+
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içerisinde e-posta yönetimini basitleştiren, POP3, IMAP, SMTP protokollerini destekleyen güçlü bir kütüphane.
+
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Başvuruda bulunun [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) test sırasında daha fazla erişim için.
+
+**Bu yöntemi kullanarak e-posta eklerini alabilir miyim?**  
+Hayır, sadece konu ve tarih gibi özet bilgileri alır.
+
+**POP3 bağlantım kesilirse ne yapmalıyım?**  
+Sunucu kimlik bilgilerini doğrulayın ve sunucunun ağınızdan erişilebilir olduğundan emin olun.
+
+**Aspose.Email'i diğer e-posta protokolleriyle entegre etmek mümkün müdür?**  
+Evet, Aspose.Email çok yönlü e-posta yönetim çözümleri için IMAP ve SMTP'yi destekler.
 
 ## Kaynaklar
 - [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)

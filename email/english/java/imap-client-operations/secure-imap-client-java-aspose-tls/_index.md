@@ -138,20 +138,20 @@ Try implementing these solutions in your project today!
 
 ## FAQ Section
 
-1. **How do I verify if my server supports TLS?**
-   - Check with your email provider or server documentation for supported protocols and ports.
+**How do I verify if my server supports TLS?**  
+Check with your email provider or server documentation for supported protocols and ports.
 
-2. **What should I do if I encounter authentication errors?**
-   - Ensure that the credentials are correct and match those used by other IMAP clients like Thunderbird or Outlook.
+**What should I do if I encounter authentication errors?**  
+Ensure that the credentials are correct and match those used by other IMAP clients like Thunderbird or Outlook.
 
-3. **Can I customize security options further?**
-   - Yes, explore `SecurityOptions` to fine-tune your connection settings based on specific server requirements.
+**Can I customize security options further?**  
+Yes, explore `SecurityOptions` to fine-tune your connection settings based on specific server requirements.
 
-4. **Why is multi-connection mode important for performance?**
-   - It allows fetching multiple emails concurrently, reducing wait times and improving throughput in applications that process large volumes of email data.
+**Why is multi-connection mode important for performance?**  
+It allows fetching multiple emails concurrently, reducing wait times and improving throughput in applications that process large volumes of email data.
 
-5. **What if I need a different version of Aspose.Email?**
-   - Visit the [Aspose Downloads](https://releases.aspose.com/email/java/) page to find other versions or check for updates on their [Purchase Page](https://purchase.aspose.com/buy).
+**What if I need a different version of Aspose.Email?**  
+Visit the [Aspose Downloads](https://releases.aspose.com/email/java/) page to find other versions or check for updates on their [Purchase Page](https://purchase.aspose.com/buy).
 
 ## Resources
 

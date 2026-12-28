@@ -165,20 +165,20 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie Outlook-Notizen m
 
 ## FAQ-Bereich
 
-1. **Was ist eine MAPI-Notiz?**
-   - Eine MAPI-Notiz ist ein Nachrichtentyp, der in Microsoft Outlook zum Speichern von Notizen mit Rich-Text-Formatierung verwendet wird.
+**Was ist eine MAPI-Notiz?**  
+Eine MAPI-Notiz ist ein Nachrichtentyp, der in Microsoft Outlook zum Speichern von Notizen mit Rich-Text-Formatierung verwendet wird.
 
-2. **Wie gehe ich mit Ausnahmen beim Speichern einer Notiz um?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle IOExceptions während Dateivorgängen zu verwalten.
+**Wie gehe ich mit Ausnahmen beim Speichern einer Notiz um?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle IOExceptions während Dateivorgängen zu verwalten.
 
-3. **Kann ich das Erscheinungsbild meiner Notizen weiter anpassen?**
-   - Ja, erkunden Sie zusätzliche Eigenschaften und Methoden, die in `MapiNote` zur individuellen Anpassung.
+**Kann ich das Erscheinungsbild meiner Notizen weiter anpassen?**  
+Ja, erkunden Sie zusätzliche Eigenschaften und Methoden, die in `MapiNote` zur individuellen Anpassung.
 
-4. **Welche häufigen Probleme treten bei der Aspose.Email-Integration auf?**
-   - Stellen Sie sicher, dass alle Abhängigkeiten in Ihrem Build-Pfad richtig konfiguriert sind, um Laufzeitfehler zu vermeiden.
+**Welche häufigen Probleme treten bei der Aspose.Email-Integration auf?**  
+Stellen Sie sicher, dass alle Abhängigkeiten in Ihrem Build-Pfad richtig konfiguriert sind, um Laufzeitfehler zu vermeiden.
 
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/email/10) für Community-Support oder wenden Sie sich an den Kundendienst.
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/email/10) für Community-Support oder wenden Sie sich an den Kundendienst.
 
 ## Ressourcen
 

@@ -163,11 +163,15 @@ Per esplorare ulteriormente le funzionalità di Aspose.Email, ti consigliamo di 
 Pronti a provarlo? Implementate queste tecniche nel vostro prossimo progetto e semplificate i vostri processi di gestione delle email!
 
 ## Sezione FAQ
-1. **Cos'è IMAP e in che cosa differisce da POP3?**
-   - IMAP (Internet Message Access Protocol) consente di accedere alle email direttamente sul server, supportando l'accesso di più dispositivi allo stesso account. POP3 (Post Office Protocol 3), al contrario, scarica i messaggi per l'archiviazione locale e in genere li elimina dal server.
-2. **Come posso filtrare le email in base al mittente utilizzando Aspose.Email?**
-   - Utilizzare `builder.From.Contains("sender@example.com")` nel tuo `ImapQueryBuilder` per filtrare le email inviate da un indirizzo specifico.
-3. **Cosa devo fare se la mia connessione IMAP si interrompe ripetutamente?**
-   - Controllare la connettività di rete, verificare i dettagli e le credenziali del server e assicurarsi che nessuna restrizione del firewall blocchi la porta (solitamente 143 per IMAP).
-4. **Aspose.Email è in grado di gestire in modo efficiente grandi volumi di email?**
-   - Sì, utilizzando tecniche efficienti di creazione di query e di gestione delle risorse.
+
+**Cos'è IMAP e in che cosa differisce da POP3?**  
+IMAP (Internet Message Access Protocol) consente di accedere alle email direttamente sul server, supportando l'accesso di più dispositivi allo stesso account. POP3 (Post Office Protocol 3), al contrario, scarica i messaggi per l'archiviazione locale e in genere li elimina dal server.
+
+**Come posso filtrare le email in base al mittente utilizzando Aspose.Email?**  
+Utilizzare `builder.From.Contains("sender@example.com")` nel tuo `ImapQueryBuilder` per filtrare le email inviate da un indirizzo specifico.
+
+**Cosa devo fare se la mia connessione IMAP si interrompe ripetutamente?**  
+Controllare la connettività di rete, verificare i dettagli e le credenziali del server e assicurarsi che nessuna restrizione del firewall blocchi la porta (solitamente 143 per IMAP).
+
+**Aspose.Email è in grado di gestire in modo efficiente grandi volumi di email?**  
+Sì, utilizzando tecniche efficienti di creazione di query e di gestione delle risorse.

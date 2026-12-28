@@ -129,16 +129,20 @@ Ready to take your project further? Explore more features in the [Aspose.Email d
 
 ## FAQ Section
 
-1. **What is Aspose.Email .NET used for?**
-   - It's a library for managing email files and messages programmatically, including reading, writing, and modifying.
-2. **How do I include URLs in extracted text?**
-   - Set the parameter to true when calling `GetHtmlBodyText`.
-3. **Can I extract plain text from multiple emails at once?**
-   - Yes, process each email file individually or use parallel processing techniques for efficiency.
-4. **What happens if my license is invalid?**
-   - You will be limited to trial functionalities until a valid license is applied.
-5. **Where can I find more examples of Aspose.Email usage?**
-   - Visit the [Aspose.Email GitHub repository](https://github.com/aspose-email/Aspose.Email-for-.NET) for code samples and tutorials.
+**What is Aspose.Email .NET used for?**  
+It's a library for managing email files and messages programmatically, including reading, writing, and modifying.
+
+**How do I include URLs in extracted text?**  
+Set the parameter to true when calling `GetHtmlBodyText`.
+
+**Can I extract plain text from multiple emails at once?**  
+Yes, process each email file individually or use parallel processing techniques for efficiency.
+
+**What happens if my license is invalid?**  
+You will be limited to trial functionalities until a valid license is applied.
+
+**Where can I find more examples of Aspose.Email usage?**  
+Visit the [Aspose.Email GitHub repository](https://github.com/aspose-email/Aspose.Email-for-.NET) for code samples and tutorials.
 
 ## Resources
 - **Documentation:** [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

@@ -151,20 +151,21 @@ Bu kılavuzu takip ederek, Aspose.Email for Java kullanarak bir PST dosyasında 
 - Bu bilgiyi meslektaşlarınızla paylaşarak ekip verimliliğini artırın.
 
 ## SSS Bölümü
-1. **MAPI Görevi Nedir?**
-   MAPI görevi, Microsoft Outlook'ta etkinlikleri ve son tarihleri izlemek için kullanılan bir öğedir.
 
-2. **Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-   Eski görevleri düzenli olarak arşivleyin, klasör yapılarını optimize edin ve bellek kullanımını izleyin.
+**MAPI Görevi Nedir?**  
+MAPI görevi, Microsoft Outlook'ta etkinlikleri ve son tarihleri izlemek için kullanılan bir öğedir.
 
-3. **Aspose.Email birden fazla dosya formatını işleyebilir mi?**
-   Evet, EML, MSG ve PST dahil olmak üzere çeşitli e-posta ve depolama formatlarını destekler.
+**Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Eski görevleri düzenli olarak arşivleyin, klasör yapılarını optimize edin ve bellek kullanımını izleyin.
 
-4. **PST'deki görev sayısının bir sınırı var mı?**
-   Limitler sistem kaynaklarınıza bağlıdır; büyük verileri etkili bir şekilde yönetmek esastır.
+**Aspose.Email birden fazla dosya formatını işleyebilir mi?**  
+Evet, EML, MSG ve PST dahil olmak üzere çeşitli e-posta ve depolama formatlarını destekler.
 
-5. **Görev özelliklerini ayarlarken sık karşılaşılan hatalar nelerdir?**
-   Yaygın sorunlar arasında yanlış tarih biçimleri veya zorunlu alanlar için boş değerler yer alır.
+**PST'deki görev sayısının bir sınırı var mı?**  
+Limitler sistem kaynaklarınıza bağlıdır; büyük verileri etkili bir şekilde yönetmek esastır.
+
+**Görev özelliklerini ayarlarken sık karşılaşılan hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış tarih biçimleri veya zorunlu alanlar için boş değerler yer alır.
 
 ## Kaynaklar
 - [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)

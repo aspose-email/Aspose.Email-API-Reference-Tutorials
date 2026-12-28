@@ -171,16 +171,20 @@ Ready to take this a step further? Try implementing these solutions in your proj
 
 ## FAQ Section
 
-1. **How do I handle token expiration?**
-   - Use the refresh token to obtain new access tokens as needed.
-2. **Can I create contacts with custom fields?**
-   - Yes, Aspose.Email supports a wide range of contact attributes.
-3. **What if my API calls fail intermittently?**
-   - Implement retry logic and ensure network stability before executing requests.
-4. **Is there support for multi-language environments?**
-   - Aspose.Email is designed to be versatile across different development platforms.
-5. **How can I secure client credentials?**
-   - Store them securely using environment variables or a secure vault system.
+**How do I handle token expiration?**  
+Use the refresh token to obtain new access tokens as needed.
+
+**Can I create contacts with custom fields?**  
+Yes, Aspose.Email supports a wide range of contact attributes.
+
+**What if my API calls fail intermittently?**  
+Implement retry logic and ensure network stability before executing requests.
+
+**Is there support for multi-language environments?**  
+Aspose.Email is designed to be versatile across different development platforms.
+
+**How can I secure client credentials?**  
+Store them securely using environment variables or a secure vault system.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

@@ -136,16 +136,21 @@ Vous devriez maintenant maîtriser parfaitement la mise en œuvre d'une liste d'
 Explorez les fonctionnalités supplémentaires d'Aspose.Email et envisagez de l'intégrer à des workflows ou systèmes plus complexes. Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer les erreurs lors de l'opération asynchrone ?**
-   - Utilisez les blocs try-catch pour intercepter les exceptions et consigner les messages d’erreur à des fins de dépannage.
-2. **Puis-je l'utiliser avec d'autres fournisseurs de messagerie en plus de Gmail ?**
-   - Oui, ajustez le `Host`, `Username`, `Password`, et `Port` paramètres en conséquence.
-3. **Que dois-je faire si ma connexion expire ?**
-   - Vérifiez la stabilité du réseau et envisagez d’implémenter une logique de nouvelle tentative dans votre code.
-4. **Aspose.Email .NET est-il compatible avec toutes les versions de .NET Core/5+ ?**
-   - Oui, il prend en charge une large gamme de frameworks et de versions .NET.
-5. **Comment puis-je filtrer les e-mails par date plutôt que par objet ?**
-   - Utilisez le `builder.Date` propriété pour spécifier les plages de dates dans votre requête.
+
+**Comment gérer les erreurs lors de l'opération asynchrone ?**  
+Utilisez les blocs try-catch pour intercepter les exceptions et consigner les messages d’erreur à des fins de dépannage.
+
+**Puis-je l'utiliser avec d'autres fournisseurs de messagerie en plus de Gmail ?**  
+Oui, ajustez le `Host`, `Username`, `Password`, et `Port` paramètres en conséquence.
+
+**Que dois-je faire si ma connexion expire ?**  
+Vérifiez la stabilité du réseau et envisagez d’implémenter une logique de nouvelle tentative dans votre code.
+
+**Aspose.Email .NET est-il compatible avec toutes les versions de .NET Core/5+ ?**  
+Oui, il prend en charge une large gamme de frameworks et de versions .NET.
+
+**Comment puis-je filtrer les e-mails par date plutôt que par objet ?**  
+Utilisez le `builder.Date` propriété pour spécifier les plages de dates dans votre requête.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

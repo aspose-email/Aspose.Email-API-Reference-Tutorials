@@ -140,16 +140,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak Exchange görevlerin
 Yeteneklerinizi daha da artırmak için Aspose.Email'in sunduğu daha gelişmiş özellikleri keşfetmeyi veya diğer kurumsal çözümlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Daha önce verilen komutları kullanarak NuGet üzerinden kurulum yapın.
-2. **Aspose.Email'i diğer e-posta servisleriyle birlikte kullanabilir miyim?**
-   - Evet, IMAP, POP3 ve SMTP dahil olmak üzere birden fazla protokolü destekler.
-3. **Görev silmeyle ilgili yaygın sorunlar nelerdir?**
-   - Uygun izinlere sahip olduğunuzdan emin olun; sunucu bağlantısını kontrol edin.
-4. **Görevleri tarih aralığına göre filtrelemenin bir yolu var mı?**
-   - Ek filtreleme koşullarını kullanın `FilterAndDeleteTasks` Tarih kriteri için yöntem.
-5. **Büyük hacimli görevleri verimli bir şekilde nasıl yönetebilirim?**
-   - Kodunuzu toplu işleme uygun hale getirin ve görev alımı için sayfalandırmayı göz önünde bulundurun.
+
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Daha önce verilen komutları kullanarak NuGet üzerinden kurulum yapın.
+
+**Aspose.Email'i diğer e-posta servisleriyle birlikte kullanabilir miyim?**  
+Evet, IMAP, POP3 ve SMTP dahil olmak üzere birden fazla protokolü destekler.
+
+**Görev silmeyle ilgili yaygın sorunlar nelerdir?**  
+Uygun izinlere sahip olduğunuzdan emin olun; sunucu bağlantısını kontrol edin.
+
+**Görevleri tarih aralığına göre filtrelemenin bir yolu var mı?**  
+Ek filtreleme koşullarını kullanın `FilterAndDeleteTasks` Tarih kriteri için yöntem.
+
+**Büyük hacimli görevleri verimli bir şekilde nasıl yönetebilirim?**  
+Kodunuzu toplu işleme uygun hale getirin ve görev alımı için sayfalandırmayı göz önünde bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

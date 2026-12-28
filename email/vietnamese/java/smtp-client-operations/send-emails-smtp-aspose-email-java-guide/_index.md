@@ -150,16 +150,20 @@ Chúng tôi đã hướng dẫn thiết lập Aspose.Email cho Java, cấu hình
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi xử lý tệp đính kèm trong email bằng Aspose.Email như thế nào?**
-   - Sử dụng `MailMessage`'S `addAttachment()` phương pháp đưa tập tin vào email của bạn.
-2. **Tôi có thể sử dụng OAuth 2.0 để xác thực thay vì mật khẩu không?**
-   - Có, hãy cấu hình máy khách SMTP với thông tin xác thực OAuth theo hướng dẫn của Gmail.
-3. **Những lỗi thường gặp khi gửi email qua Aspose.Email là gì?**
-   - Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng và sự cố kết nối mạng.
-4. **Có thể gửi email định dạng HTML không?**
-   - Bộ `message.isBodyHtml(true);` để bật nội dung HTML trong nội dung email của bạn.
-5. **Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả?**
-   - Hãy cân nhắc triển khai hệ thống hàng đợi và gửi email không đồng bộ.
+**Tôi xử lý tệp đính kèm trong email bằng Aspose.Email như thế nào?**  
+Sử dụng `MailMessage`'S `addAttachment()` phương pháp đưa tập tin vào email của bạn.
+
+**Tôi có thể sử dụng OAuth 2.0 để xác thực thay vì mật khẩu không?**  
+Có, hãy cấu hình máy khách SMTP với thông tin xác thực OAuth theo hướng dẫn của Gmail.
+
+**Những lỗi thường gặp khi gửi email qua Aspose.Email là gì?**  
+Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng và sự cố kết nối mạng.
+
+**Có thể gửi email định dạng HTML không?**  
+Bộ `message.isBodyHtml(true);` để bật nội dung HTML trong nội dung email của bạn.
+
+**Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả?**  
+Hãy cân nhắc triển khai hệ thống hàng đợi và gửi email không đồng bộ.
 
 ## Tài nguyên
 

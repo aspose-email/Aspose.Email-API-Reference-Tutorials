@@ -164,20 +164,20 @@ Kini Anda memiliki pemahaman yang mendalam tentang cara menggunakan Aspose.Email
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah format email dalam HTML?**
-   - Pastikan HTML Anda terbentuk dengan baik dan ujilah di berbagai klien email untuk memverifikasi kompatibilitas.
+**Bagaimana cara memecahkan masalah format email dalam HTML?**  
+Pastikan HTML Anda terbentuk dengan baik dan ujilah di berbagai klien email untuk memverifikasi kompatibilitas.
 
-2. **Bisakah saya mengonversi email dari format selain EML menggunakan Aspose.Email?**
-   - Ya, Aspose.Email mendukung berbagai format seperti MSG, MHTML, dll.
+**Bisakah saya mengonversi email dari format selain EML menggunakan Aspose.Email?**  
+Ya, Aspose.Email mendukung berbagai format seperti MSG, MHTML, dll.
 
-3. **Berapa biaya lisensi untuk Aspose.Email?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk memeriksa harga dan pilihan terkini.
+**Berapa biaya lisensi untuk Aspose.Email?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk memeriksa harga dan pilihan terkini.
 
-4. **Apakah mungkin untuk menggunakan Aspose.Email dalam aplikasi web?**
-   - Tentu saja! Aplikasi ini dapat diintegrasikan ke dalam aplikasi desktop dan web dengan mudah.
+**Apakah mungkin untuk menggunakan Aspose.Email dalam aplikasi web?**  
+Tentu saja! Aplikasi ini dapat diintegrasikan ke dalam aplikasi desktop dan web dengan mudah.
 
-5. **Bagaimana cara menangani lampiran email besar dengan Aspose.Email?**
-   - Memanfaatkan kemampuan streaming untuk mengelola memori secara efisien saat menangani file besar.
+**Bagaimana cara menangani lampiran email besar dengan Aspose.Email?**  
+Memanfaatkan kemampuan streaming untuk mengelola memori secara efisien saat menangani file besar.
 
 ## Sumber daya
 

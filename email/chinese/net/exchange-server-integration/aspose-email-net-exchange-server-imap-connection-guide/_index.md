@@ -173,5 +173,6 @@ imapClient.Dispose(); // 释放资源。
 考虑将这些功能集成到更大的项目中，以提高生产力并简化工作流程。准备好实施了吗？前往 [Aspose 的官方资源](https://reference.aspose.com/email/net/) 开始吧！
 
 ## 常见问题解答部分
-**1. 什么是 Aspose.Email .NET，为什么要使用它？**
-- *回答*：Aspose.Email .NET 是一个用于在 .NET 应用程序中以编程方式处理电子邮件任务的库。它支持各种协议，包括用于连接到 Exchange 服务器的 IMAP。
+
+**1. 什么是 Aspose.Email .NET，为什么要使用它？**  
+*回答*：Aspose.Email .NET 是一个用于在 .NET 应用程序中以编程方式处理电子邮件任务的库。它支持各种协议，包括用于连接到 Exchange 服务器的 IMAP。

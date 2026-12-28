@@ -182,16 +182,20 @@ Teraz wiesz, jak łączyć, usuwać i zmieniać nazwy folderów za pomocą bibli
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami uwierzytelniania serwera IMAP?**
-   - Upewnij się, że dane uwierzytelniające są prawidłowe i sprawdź uprawnienia sieciowe.
-2. **Co zrobić, jeśli podczas zmiany nazwy folder nie istnieje?**
-   - Przed próbą zmiany nazwy folderu sprawdź, czy ona istnieje.
-3. **Czy Aspose.Email można używać z innymi protokołami poczty elektronicznej?**
-   - Tak, Aspose.Email obsługuje również protokoły POP3 i SMTP.
-4. **Jak mogę zoptymalizować wydajność Aspose.Email w aplikacjach na dużą skalę?**
-   - Używaj wydajnych ustawień połączenia i prawidłowo zarządzaj zasobami.
-5. **Jakie są długie słowa kluczowe związane z Aspose.Email .NET?**
-   - „Operacje klienta IMAP .NET Aspose.Email”, „bezpieczne połączenia IMAP z Aspose.Email”
+**Jak radzić sobie z błędami uwierzytelniania serwera IMAP?**  
+Upewnij się, że dane uwierzytelniające są prawidłowe i sprawdź uprawnienia sieciowe.
+
+**Co zrobić, jeśli podczas zmiany nazwy folder nie istnieje?**  
+Przed próbą zmiany nazwy folderu sprawdź, czy ona istnieje.
+
+**Czy Aspose.Email można używać z innymi protokołami poczty elektronicznej?**  
+Tak, Aspose.Email obsługuje również protokoły POP3 i SMTP.
+
+**Jak mogę zoptymalizować wydajność Aspose.Email w aplikacjach na dużą skalę?**  
+Używaj wydajnych ustawień połączenia i prawidłowo zarządzaj zasobami.
+
+**Jakie są długie słowa kluczowe związane z Aspose.Email .NET?**  
+„Operacje klienta IMAP .NET Aspose.Email”, „bezpieczne połączenia IMAP z Aspose.Email”
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

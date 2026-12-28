@@ -334,22 +334,20 @@ Bắt đầu với bản dùng thử miễn phí, sau đó chọn giấy phép t
 **Làm sao tôi khắc phục các vấn đề thường gặp khi xử lý tệp EML?**  
 Kiểm tra đường dẫn tệp, đảm bảo bạn có phiên bản thư viện đúng, và xác nhận rằng `FileCompatibilityMode` được đặt để bảo tồn TNEF.
 
-## Câu hỏi thường gặp
+**Làm sao tôi có thể lập trình xác định một tệp EML có chứa dữ liệu TNEF không?**  
+Kiểm tra bộ sưu tập `MailMessage.getAttachments()` để tìm tệp đính kèm có kiểu nội dung bằng `application/ms‑tnef`; sự hiện diện của tệp đính kèm này cho thấy thông tin đặc thù của Outlook đã được nhúng.
 
-**Q: Làm sao tôi có thể lập trình xác định một tệp EML có chứa dữ liệu TNEF không?**  
-A: Kiểm tra bộ sưu tập `MailMessage.getAttachments()` để tìm tệp đính kèm có kiểu nội dung bằng `application/ms‑tnef`; sự hiện diện của tệp đính kèm này cho thấy thông tin đặc thù của Outlook đã được nhúng.
+**Có thể chuyển đổi một EML giàu TNEF sang EML dạng văn bản thuần trong khi giữ nguyên các tệp đính kèm gốc không?**  
+Có — đặt `FileCompatibilityMode.RemoveTnefAttachments` khi lưu để loại bỏ TNEF nhưng vẫn giữ các tệp đính kèm thông thường.
 
-**Q: Có thể chuyển đổi một EML giàu TNEF sang EML dạng văn bản thuần trong khi giữ nguyên các tệp đính kèm gốc không?**  
-A: Có — đặt `FileCompatibilityMode.RemoveTnefAttachments` khi lưu để loại bỏ TNEF nhưng vẫn giữ các tệp đính kèm thông thường.
+**Aspose.Email có hỗ trợ các thao tác bất đồng bộ để tải và lưu email lớn không?**  
+Thư viện cung cấp API đồng bộ; bạn có thể bọc các lời gọi trong `CompletableFuture` hoặc sử dụng pool thread của riêng mình để thực hiện bất đồng bộ.
 
-**Q: Aspose.Email có hỗ trợ các thao tác bất đồng bộ để tải và lưu email lớn không?**  
-A: Thư viện cung cấp API đồng bộ; bạn có thể bọc các lời gọi trong `CompletableFuture` hoặc sử dụng pool thread của riêng mình để thực hiện bất đồng bộ.
+**Tôi có thể cập nhật một hình ảnh nhúng mà không thay đổi ranh giới MIME gốc không?**  
+Cập nhật `ContentStream` của một `LinkedResource` sẽ giữ nguyên tiêu đề và ranh giới MIME ban đầu.
 
-**Q: Tôi có thể cập nhật một hình ảnh nhúng mà không thay đổi ranh giới MIME gốc không?**  
-A: Cập nhật `ContentStream` của một `LinkedResource` sẽ giữ nguyên tiêu đề và ranh giới MIME ban đầu.
-
-**Q: Tệp EML đã lưu có thể đọc được bởi các client email tiêu chuẩn như Thunderbird không?**  
-A: Có — khi lưu với `PreserveTnefAttachments`, Outlook có thể đọc phần TNEF, và các client khác sẽ hiển thị các phần chuẩn một cách chính xác.
+**Tệp EML đã lưu có thể đọc được bởi các client email tiêu chuẩn như Thunderbird không?**  
+Có — khi lưu với `PreserveTnefAttachments`, Outlook có thể đọc phần TNEF, và các client khác sẽ hiển thị các phần chuẩn một cách chính xác.
 
 ## Tài nguyên
 - [tài liệu Aspose.Email](https://reference.aspose.com/email/java/)

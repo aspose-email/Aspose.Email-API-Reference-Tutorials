@@ -157,20 +157,20 @@ Overweeg vervolgens om de aanvullende functies van Aspose.Email te verkennen of 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek met functionaliteiten voor e-mailverwerking, waaronder OAuth-verificatie en Google Agenda-beheer.
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek met functionaliteiten voor e-mailverwerking, waaronder OAuth-verificatie en Google Agenda-beheer.
 
-2. **Hoe krijg ik een vernieuwingstoken?**
-   - Gebruik de `GoogleOAuthHelper.GetAccessToken` Methode om zowel toegang- als vernieuwingstokens op te halen.
+**Hoe krijg ik een vernieuwingstoken?**  
+Gebruik de `GoogleOAuthHelper.GetAccessToken` Methode om zowel toegang- als vernieuwingstokens op te halen.
 
-3. **Kan ik meerdere agenda's tegelijk bijwerken?**
-   - Hoewel Aspose.Email één agenda per bewerking verwerkt, kunt u via agenda-ID's een lus maken voor batchupdates.
+**Kan ik meerdere agenda's tegelijk bijwerken?**  
+Hoewel Aspose.Email één agenda per bewerking verwerkt, kunt u via agenda-ID's een lus maken voor batchupdates.
 
-4. **Wat moet ik doen als mijn toegangstoken verloopt?**
-   - Gebruik het vernieuwingstoken om een nieuw toegangstoken te verkrijgen door `GoogleOAuthHelper.GetAccessToken` opnieuw.
+**Wat moet ik doen als mijn toegangstoken verloopt?**  
+Gebruik het vernieuwingstoken om een nieuw toegangstoken te verkrijgen door `GoogleOAuthHelper.GetAccessToken` opnieuw.
 
-5. **Waar kan ik meer voorbeelden van Aspose.Email-functies vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden van Aspose.Email-functies vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 

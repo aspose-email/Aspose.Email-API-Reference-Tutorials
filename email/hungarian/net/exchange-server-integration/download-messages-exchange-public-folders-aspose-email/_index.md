@@ -150,16 +150,22 @@ A legjobb gyakorlatok betartása segít a zökkenőmentes működés fenntartás
 Most már megtanulta, hogyan tölthet le üzeneteket az Exchange nyilvános mappáiból az Aspose.Email for .NET használatával. Ez a funkció jelentősen javíthatja az e-mail-kezelési stratégiáját, hatékonyabbá és automatizáltabbá téve azt. 
 Következő lépésként érdemes lehet megfontolni az Aspose.Email által biztosított egyéb funkciók feltárását, vagy a megoldás integrálását egy nagyobb munkafolyamatba.
 ## GYIK szekció
-1. **Mi a különbség az EWS és az IMAP/POP3 között?**
-   - Az EWS az IMAP-hoz és a POP3-hoz képest mélyebb integrációt biztosít az Exchange-specifikus funkciókkal.
-2. **Hogyan kezelhetem hatékonyan a nagyméretű nyilvános mappákat?**
-   - A memóriahasználat hatékony kezeléséhez kötegelt feldolgozást és lapozást használjon.
-3. **Az Aspose.Email .NET kompatibilis az Exchange Server összes verziójával?**
-   - Igen, az Exchange szerver verziók széles skáláját támogatja; azonban az egyes funkciók kompatibilitását ellenőrizni kell.
-4. **Mit tegyek, ha a hitelesítés sikertelen?**
-   - Ellenőrizze a hitelesítő adatait és az Exchange-kiszolgálóhoz való hálózati hozzáférését.
-5. **Alkalmazható ez a megoldás más e-mail szolgáltatásokhoz is?**
-   - Bár az Aspose.Email elsősorban a Microsoft szolgáltatásokat célozza meg, támogatást nyújt különféle platformokhoz, némi testreszabással.
+
+**Mi a különbség az EWS és az IMAP/POP3 között?**  
+Az EWS az IMAP-hoz és a POP3-hoz képest mélyebb integrációt biztosít az Exchange-specifikus funkciókkal.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű nyilvános mappákat?**  
+A memóriahasználat hatékony kezeléséhez kötegelt feldolgozást és lapozást használjon.
+
+**Az Aspose.Email .NET kompatibilis az Exchange Server összes verziójával?**  
+Igen, az Exchange szerver verziók széles skáláját támogatja; azonban az egyes funkciók kompatibilitását ellenőrizni kell.
+
+**Mit tegyek, ha a hitelesítés sikertelen?**  
+Ellenőrizze a hitelesítő adatait és az Exchange-kiszolgálóhoz való hálózati hozzáférését.
+
+**Alkalmazható ez a megoldás más e-mail szolgáltatásokhoz is?**  
+Bár az Aspose.Email elsősorban a Microsoft szolgáltatásokat célozza meg, támogatást nyújt különféle platformokhoz, némi testreszabással.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)
 - **Letöltés**: [Aspose e-mailes közlemények](https://releases.aspose.com/email/net/)

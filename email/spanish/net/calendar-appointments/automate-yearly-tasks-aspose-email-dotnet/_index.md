@@ -140,20 +140,20 @@ Explore más funcionalidades de Aspose.Email o intente integrarlo con otros sist
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cambiar la frecuencia de recurrencia?**
-   Sí, ajusta el `Period` propiedad en el patrón de recurrencia para establecer diferentes frecuencias.
+**¿Puedo cambiar la frecuencia de recurrencia?**  
+Sí, ajusta el `Period` propiedad en el patrón de recurrencia para establecer diferentes frecuencias.
 
-2. **¿Qué pasa si cambia mi zona horaria?**
-   Actualizar el `localZone` y recalcular el lapso de tiempo para reflejar configuraciones de fecha y hora precisas.
+**¿Qué pasa si cambia mi zona horaria?**  
+Actualizar el `localZone` y recalcular el lapso de tiempo para reflejar configuraciones de fecha y hora precisas.
 
-3. **¿Cómo detengo una tarea recurrente?**
-   Modificar el `EndType` propiedad o elimine la tarea de su sistema de almacenamiento.
+**¿Cómo detengo una tarea recurrente?**  
+Modificar el `EndType` propiedad o elimine la tarea de su sistema de almacenamiento.
 
-4. **¿Aspose.Email .NET es de uso gratuito?**
-   Está disponible para una prueba gratuita, pero para uso comercial es necesario comprar una licencia.
+**¿Aspose.Email .NET es de uso gratuito?**  
+Está disponible para una prueba gratuita, pero para uso comercial es necesario comprar una licencia.
 
-5. **¿Puede esto integrarse con otros sistemas?**
-   Sí, se puede utilizar junto con herramientas de CRM y gestión de proyectos para una programación integral de tareas.
+**¿Puede esto integrarse con otros sistemas?**  
+Sí, se puede utilizar junto con herramientas de CRM y gestión de proyectos para una programación integral de tareas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

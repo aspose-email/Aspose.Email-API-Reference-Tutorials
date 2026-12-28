@@ -157,16 +157,21 @@ Este tutorial demostró cómo crear y enviar correos electrónicos con citas rec
 Explora más funciones de Aspose.Email consultando su [documentación](https://reference.aspose.com/email/net/)Integre esta solución en sus proyectos para agilizar los procesos de programación de manera efectiva.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo los problemas de autenticación con SMTP?**
-   - Verifique las credenciales y asegúrese de que el acceso a aplicaciones menos seguras esté habilitado para las cuentas de Gmail.
-2. **¿Puedo personalizar aún más el contenido del correo electrónico?**
-   - Sí, utilice cuerpos o archivos adjuntos HTML para mejorar sus correos electrónicos.
-3. **¿Qué pasa si mi cita necesita una recurrencia diaria en lugar de semanal?**
-   - Usar `DailyRecurrencePattern` con parámetros similares a `WeeklyRecurrencePattern`.
-4. **¿Cómo puedo solucionar problemas de envíos de correo electrónico fallidos?**
-   - Verifique la conectividad de la red, la configuración del servidor SMTP y los filtros de spam del destinatario.
-5. **¿Es posible integrar Aspose.Email con sistemas CRM?**
-   - Sí, utilice las API de Aspose.Email para obtener detalles de contacto de su CRM antes de enviar correos electrónicos.
+
+**¿Cómo manejo los problemas de autenticación con SMTP?**  
+Verifique las credenciales y asegúrese de que el acceso a aplicaciones menos seguras esté habilitado para las cuentas de Gmail.
+
+**¿Puedo personalizar aún más el contenido del correo electrónico?**  
+Sí, utilice cuerpos o archivos adjuntos HTML para mejorar sus correos electrónicos.
+
+**¿Qué pasa si mi cita necesita una recurrencia diaria en lugar de semanal?**  
+Usar `DailyRecurrencePattern` con parámetros similares a `WeeklyRecurrencePattern`.
+
+**¿Cómo puedo solucionar problemas de envíos de correo electrónico fallidos?**  
+Verifique la conectividad de la red, la configuración del servidor SMTP y los filtros de spam del destinatario.
+
+**¿Es posible integrar Aspose.Email con sistemas CRM?**  
+Sí, utilice las API de Aspose.Email para obtener detalles de contacto de su CRM antes de enviar correos electrónicos.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

@@ -181,20 +181,20 @@ Erwägen Sie für weitere Erkundungen die Integration zusätzlicher Funktionen w
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit Verbindungsfehlern bei Aspose.Email um?**
-- Stellen Sie sicher, dass Ihre Serveradresse und Anmeldeinformationen korrekt sind. Implementieren Sie Try-Catch-Blöcke um die Verbindungslogik, um Ausnahmen ordnungsgemäß zu behandeln.
+**F1: Wie gehe ich mit Verbindungsfehlern bei Aspose.Email um?**  
+Stellen Sie sicher, dass Ihre Serveradresse und Anmeldeinformationen korrekt sind. Implementieren Sie Try-Catch-Blöcke um die Verbindungslogik, um Ausnahmen ordnungsgemäß zu behandeln.
 
-**F2: Kann ich mehrere IMAP-Ordner gleichzeitig überwachen?**
-- Ja, Sie können die Überwachung verschiedener Ordner starten, indem Sie `StartMonitoring` für jeden Ordner.
+**F2: Kann ich mehrere IMAP-Ordner gleichzeitig überwachen?**  
+Ja, Sie können die Überwachung verschiedener Ordner starten, indem Sie `StartMonitoring` für jeden Ordner.
 
-**F3: Was passiert, wenn meine Anwendung nicht sofort E-Mail-Benachrichtigungen erhält?**
-- Überprüfen Sie die Netzwerkkonnektivität und stellen Sie sicher, dass Ihr Server Echtzeitbenachrichtigungsprotokolle wie IDLE unterstützt.
+**F3: Was passiert, wenn meine Anwendung nicht sofort E-Mail-Benachrichtigungen erhält?**  
+Überprüfen Sie die Netzwerkkonnektivität und stellen Sie sicher, dass Ihr Server Echtzeitbenachrichtigungsprotokolle wie IDLE unterstützt.
 
-**F4: Wie sichere ich SMTP-Verbindungen mit Aspose.Email?**
-- Verwenden Sie die SSL/TLS-Einstellungen in `SmtpClient` Konfiguration zur Sicherung der Kommunikation.
+**F4: Wie sichere ich SMTP-Verbindungen mit Aspose.Email?**  
+Verwenden Sie die SSL/TLS-Einstellungen in `SmtpClient` Konfiguration zur Sicherung der Kommunikation.
 
-**F5: Gibt es eine Möglichkeit, die E-Mail-Überwachung vorübergehend anzuhalten?**
-- Obwohl dies nicht direkt unterstützt wird, können Sie die Überwachung beenden und bei Bedarf neu starten, indem Sie `StopMonitoring` Und `StartMonitoring`.
+**F5: Gibt es eine Möglichkeit, die E-Mail-Überwachung vorübergehend anzuhalten?**  
+Obwohl dies nicht direkt unterstützt wird, können Sie die Überwachung beenden und bei Bedarf neu starten, indem Sie `StopMonitoring` Und `StartMonitoring`.
 
 ## Ressourcen
 

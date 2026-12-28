@@ -120,16 +120,21 @@ További kutatás céljából érdemes lehet ezeket a gyakorlatokat nagyobb alka
 - Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/) haladóbb felhasználási esetekhez.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára az e-mail formátumok feldolgozását és kezelését .NET alkalmazásokban.
-2. **Csak bizonyos típusú mellékleteket távolíthatok el?**
-   - Igen, a mellékleteket típus szerint szűrheti eltávolítás előtt.
-3. **Hogyan kezelhetem a csatolt források nélküli e-maileket?**
-   - A kód problémamentesen lefut; egyszerűen nem talál semmilyen eltávolítható erőforrást.
-4. **Ingyenesen használható az Aspose.Email kereskedelmi célokra?**
-   - Létezik próbaverzió, de kereskedelmi használatra licencet kell vásárolni.
-5. **Milyen rendszerkövetelmények vonatkoznak az Aspose.Email .NET-en történő használatához?**
-   - Bármely .NET környezet, amely támogatja a NuGet csomagokat, használhatja az Aspose.Email-t.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára az e-mail formátumok feldolgozását és kezelését .NET alkalmazásokban.
+
+**Csak bizonyos típusú mellékleteket távolíthatok el?**  
+Igen, a mellékleteket típus szerint szűrheti eltávolítás előtt.
+
+**Hogyan kezelhetem a csatolt források nélküli e-maileket?**  
+A kód problémamentesen lefut; egyszerűen nem talál semmilyen eltávolítható erőforrást.
+
+**Ingyenesen használható az Aspose.Email kereskedelmi célokra?**  
+Létezik próbaverzió, de kereskedelmi használatra licencet kell vásárolni.
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Email .NET-en történő használatához?**  
+Bármely .NET környezet, amely támogatja a NuGet csomagokat, használhatja az Aspose.Email-t.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/email/net/)

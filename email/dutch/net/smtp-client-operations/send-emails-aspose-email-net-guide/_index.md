@@ -146,20 +146,20 @@ Als volgende stap kunt u overwegen om meer geavanceerde functies van Aspose.Emai
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen Send en Submit in Aspose.Email?**
-   - *Versturen* stuurt onmiddellijk een e-mail via de server; *Indienen* zet het lokaal in de wachtrij voordat het wordt verzonden.
-   
-2. **Hoe ga ik om met authenticatiefouten bij gebruik van EWSClient?**
-   - Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkconnectiviteit met uw Exchange-server.
+**Wat is het verschil tussen Send en Submit in Aspose.Email?**  
+*Versturen* stuurt onmiddellijk een e-mail via de server; *Indienen* zet het lokaal in de wachtrij voordat het wordt verzonden.
 
-3. **Kan ik HTML-e-mails versturen met Aspose.Email?**
-   - Ja, je kunt bouwen `MailMessage` objecten met HTML-inhoud in de hoofdtekst.
+**Hoe ga ik om met authenticatiefouten bij gebruik van EWSClient?**  
+Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkconnectiviteit met uw Exchange-server.
 
-4. **Hoe los ik problemen met gebeurtenisafhandeling op?**
-   - Controleer de gebeurtenisregistratiecode op fouten en zorg dat handlers correct zijn gedefinieerd.
+**Kan ik HTML-e-mails versturen met Aspose.Email?**  
+Ja, je kunt bouwen `MailMessage` objecten met HTML-inhoud in de hoofdtekst.
 
-5. **Zit er een limiet aan het aantal e-mails dat ik met Aspose.Email kan versturen?**
-   - Gebruikslimieten zijn afhankelijk van de configuratie van uw server. Neem indien nodig contact op met uw provider.
+**Hoe los ik problemen met gebeurtenisafhandeling op?**  
+Controleer de gebeurtenisregistratiecode op fouten en zorg dat handlers correct zijn gedefinieerd.
+
+**Zit er een limiet aan het aantal e-mails dat ik met Aspose.Email kan versturen?**  
+Gebruikslimieten zijn afhankelijk van de configuratie van uw server. Neem indien nodig contact op met uw provider.
 
 ## Bronnen
 

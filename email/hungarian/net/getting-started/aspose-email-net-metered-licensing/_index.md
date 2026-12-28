@@ -146,20 +146,20 @@ Ezután érdemes lehet olyan fejlettebb funkciókat is felfedezni, mint az e-mai
 
 ## GYIK szekció
 
-1. **Mi az a mért licenc?**
-   - A mért licenc lehetővé teszi az API-használat nyomon követését és szabályozását az alkalmazáson belül.
+**Mi az a mért licenc?**  
+A mért licenc lehetővé teszi az API-használat nyomon követését és szabályozását az alkalmazáson belül.
 
-2. **Hogyan kezdhetem el az Aspose.Email használatát .NET-hez?**
-   - Kezdje a NuGet-en keresztüli telepítéssel, licenc beszerzésével és a projekt inicializálásával.
+**Hogyan kezdhetem el az Aspose.Email használatát .NET-hez?**  
+Kezdje a NuGet-en keresztüli telepítéssel, licenc beszerzésével és a projekt inicializálásával.
 
-3. **Feldolgozhatok mellékleteket az Aspose.Email segítségével?**
-   - Igen, könnyen hozzáférhetsz és kezelheted az e-mail mellékleteket.
+**Feldolgozhatok mellékleteket az Aspose.Email segítségével?**  
+Igen, könnyen hozzáférhetsz és kezelheted az e-mail mellékleteket.
 
-4. **Mi történik, ha az API-használatom meghaladja a mért korlátot?**
-   - További licenceket kell beszereznie, vagy ennek megfelelően módosítania kell a használati korlátait.
+**Mi történik, ha az API-használatom meghaladja a mért korlátot?**  
+További licenceket kell beszereznie, vagy ennek megfelelően módosítania kell a használati korlátait.
 
-5. **Hol kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) szakértők és a közösség tagjainak segítségét kérni.
+**Hol kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) szakértők és a közösség tagjainak segítségét kérni.
 
 ## Erőforrás
 

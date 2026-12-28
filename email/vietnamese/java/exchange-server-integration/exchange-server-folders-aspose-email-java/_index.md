@@ -149,16 +149,20 @@ Khám phá thêm nhiều tính năng bằng cách truy cập [Tài liệu Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **EWS là gì?**
-   - Dịch vụ Web Exchange (EWS) là một giao thức cho phép tương tác theo chương trình với máy chủ Microsoft Exchange.
-2. **Tôi có thể sử dụng Aspose.Email cho Java mà không cần mua giấy phép không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-3. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Đảm bảo URL máy chủ và thông tin đăng nhập của bạn là chính xác. Kiểm tra kết nối mạng nếu sự cố vẫn tiếp diễn.
-4. **Có hỗ trợ các giao thức khác ngoài EWS không?**
-   - Ngoài EWS, Aspose.Email còn hỗ trợ nhiều giao thức như IMAP, POP3 và SMTP.
-5. **Tôi có thể tích hợp Aspose.Email với các framework Java khác không?**
-   - Có, nó có thể được tích hợp liền mạch vào các ứng dụng Spring Boot hoặc bất kỳ dự án nào dựa trên Java.
+**EWS là gì?**  
+Dịch vụ Web Exchange (EWS) là một giao thức cho phép tương tác theo chương trình với máy chủ Microsoft Exchange.
+
+**Tôi có thể sử dụng Aspose.Email cho Java mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Đảm bảo URL máy chủ và thông tin đăng nhập của bạn là chính xác. Kiểm tra kết nối mạng nếu sự cố vẫn tiếp diễn.
+
+**Có hỗ trợ các giao thức khác ngoài EWS không?**  
+Ngoài EWS, Aspose.Email còn hỗ trợ nhiều giao thức như IMAP, POP3 và SMTP.
+
+**Tôi có thể tích hợp Aspose.Email với các framework Java khác không?**  
+Có, nó có thể được tích hợp liền mạch vào các ứng dụng Spring Boot hoặc bất kỳ dự án nào dựa trên Java.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Email cho Java](https://reference.aspose.com/email/java/)

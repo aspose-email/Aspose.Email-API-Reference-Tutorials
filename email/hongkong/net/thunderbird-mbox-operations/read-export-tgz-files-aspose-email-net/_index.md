@@ -155,16 +155,20 @@ if (!Directory.Exists(outputDirectory))
 
 ## 常見問題部分
 
-1. **什麼是 TGZ 檔？**
-   - TGZ 檔案是使用 GZIP 壓縮的 tarball，常用於基於 Unix 的系統。
-2. **我可以在 Windows 上使用 Aspose.Email for .NET 嗎？**
-   - 是的，Aspose.Email 與 Windows 環境完全相容。
-3. **如何有效率地處理大文件？**
-   - 優化記憶體使用並考慮分塊處理檔案。
-4. **我需要許可證才能使用 Aspose.Email 嗎？**
-   - 最初可以使用免費試用版；但是，對於生產，需要購買許可證。
-5. **使用此庫的系統需求是什麼？**
-   - 確保您的環境支援 .NET Framework 或 .NET Core。
+**什麼是 TGZ 檔？**  
+TGZ 檔案是使用 GZIP 壓縮的 tarball，常用於基於 Unix 的系統。
+
+**我可以在 Windows 上使用 Aspose.Email for .NET 嗎？**  
+是的，Aspose.Email 與 Windows 環境完全相容。
+
+**如何有效率地處理大文件？**  
+優化記憶體使用並考慮分塊處理檔案。
+
+**我需要許可證才能使用 Aspose.Email 嗎？**  
+最初可以使用免費試用版；但是，對於生產，需要購買許可證。
+
+**使用此庫的系統需求是什麼？**  
+確保您的環境支援 .NET Framework 或 .NET Core。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/email/net/)

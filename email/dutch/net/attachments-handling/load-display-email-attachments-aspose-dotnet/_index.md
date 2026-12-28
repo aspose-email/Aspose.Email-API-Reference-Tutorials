@@ -111,16 +111,21 @@ In deze tutorial hebt u geleerd hoe u e-mailberichten laadt en de bijlagen ervan
 Om de mogelijkheden van Aspose.Email verder te verkennen, kunt u zich verdiepen in geavanceerdere functies, zoals het verzenden van e-mails met bijlagen of het parsen van complexe MIME-typen. Implementeer deze oplossing vandaag nog en stroomlijn uw e-mailverwerkingsprocessen!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik de .NET CLI, Package Manager of NuGet UI om de bibliotheek aan uw project toe te voegen.
-2. **Kan ik Aspose.Email gebruiken zonder volledige licentie?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
-3. **Welke bestandsformaten kan Aspose.Email verwerken?**
-   - Het ondersteunt verschillende e-mailformaten, zoals EML, MSG en MHTML.
-4. **Hoe los ik problemen met ontbrekende bijlagen op?**
-   - Controleer of de bron-e-mails bijlagen bevatten voordat u ze verwerkt.
-5. **Is Aspose.Email compatibel met alle .NET-versies?**
-   - Ja, het is compatibel met .NET Framework en .NET Core/5+.
+
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de .NET CLI, Package Manager of NuGet UI om de bibliotheek aan uw project toe te voegen.
+
+**Kan ik Aspose.Email gebruiken zonder volledige licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
+
+**Welke bestandsformaten kan Aspose.Email verwerken?**  
+Het ondersteunt verschillende e-mailformaten, zoals EML, MSG en MHTML.
+
+**Hoe los ik problemen met ontbrekende bijlagen op?**  
+Controleer of de bron-e-mails bijlagen bevatten voordat u ze verwerkt.
+
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Ja, het is compatibel met .NET Framework en .NET Core/5+.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

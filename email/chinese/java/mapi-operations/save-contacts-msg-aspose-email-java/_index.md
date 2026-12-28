@@ -130,20 +130,20 @@ for (int i = 0; i < messageInfoCollection.size(); i++) {
 
 ## 常见问题解答部分
 
-1. **Aspose.Email for Java 用于什么？**
-   - 它是一个功能强大的库，用于处理电子邮件格式和管理 Java 应用程序中的联系信息。
+**Aspose.Email for Java 用于什么？**  
+它是一个功能强大的库，用于处理电子邮件格式和管理 Java 应用程序中的联系信息。
 
-2. **我可以将 Aspose.Email 与其他编程语言一起使用吗？**
-   - 是的，Aspose 为 .NET、C++ 等提供了类似的库。
+**我可以将 Aspose.Email 与其他编程语言一起使用吗？**  
+是的，Aspose 为 .NET、C++ 等提供了类似的库。
 
-3. **如何有效地处理大型 PST 文件？**
-   - 利用异步处理并优化内存管理来保持性能。
+**如何有效地处理大型 PST 文件？**  
+利用异步处理并优化内存管理来保持性能。
 
-4. **Aspose.Email 有哪些许可选项？**
-   - 提供免费试用、评估临时许可证以及完整购买选项。
+**Aspose.Email 有哪些许可选项？**  
+提供免费试用、评估临时许可证以及完整购买选项。
 
-5. **在哪里可以找到有关处理 MSG 格式的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/email/java/) 以获得详细的指南和示例。
+**在哪里可以找到有关处理 MSG 格式的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/java/) 以获得详细的指南和示例。
 
 ## 资源
 

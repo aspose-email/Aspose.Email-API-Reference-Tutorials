@@ -118,11 +118,21 @@ U hebt geleerd hoe u Aspose.Email voor .NET kunt gebruiken om berichten in een M
 - Integreer deze oplossing in grotere e-mailbeheersystemen.
 
 ## FAQ-sectie
-1. **Wat is een MBOX-bestand?** Een MBOX-bestand is een standaardformaat voor het opslaan van e-mailberichten in één bestand, dat door veel e-mailclients wordt gebruikt.
-2. **Kan ik Aspose.Email voor .NET gebruiken om individuele e-mails te parseren?** Ja, u kunt de functionaliteit uitbreiden om elk bericht afzonderlijk in het archief te lezen en verwerken.
-3. **Hoe kan ik zeer grote MBOX-bestanden efficiënt verwerken?** Overweeg om berichten in batches te verwerken of asynchrone methoden te gebruiken om het geheugengebruik effectief te beheren.
-4. **Is Aspose.Email voor .NET compatibel met alle versies van .NET?** Ja, het ondersteunt verschillende omgevingen, waaronder .NET Core en .NET Framework.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Email?** Bezoek de [Aspose.Email Documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Wat is een MBOX-bestand?**  
+Een MBOX-bestand is een standaardformaat voor het opslaan van e-mailberichten in één bestand, dat door veel e-mailclients wordt gebruikt.
+
+**Kan ik Aspose.Email voor .NET gebruiken om individuele e-mails te parseren?**  
+Ja, u kunt de functionaliteit uitbreiden om elk bericht afzonderlijk in het archief te lezen en verwerken.
+
+**Hoe kan ik zeer grote MBOX-bestanden efficiënt verwerken?**  
+Overweeg om berichten in batches te verwerken of asynchrone methoden te gebruiken om het geheugengebruik effectief te beheren.
+
+**Is Aspose.Email voor .NET compatibel met alle versies van .NET?**  
+Ja, het ondersteunt verschillende omgevingen, waaronder .NET Core en .NET Framework.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Email?**  
+Bezoek de [Aspose.Email Documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

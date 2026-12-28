@@ -168,16 +168,21 @@ Aspose.Email .NET kullanarak Outlook görevleri için aylık tekrarlama desenler
 Aspose.Email'in ek özelliklerini keşfedin veya çözümü gereksinimlerinize göre daha da uyarlamak için farklı yineleme kurallarını deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-posta işleme için kullanılan kapsamlı bir kütüphane.
-2. **Aspose.Email'in deneme sürümünü nasıl kurarım?**
-   - Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/email/net/) Sınırlama olmaksızın tüm özellikleri test etmeye başlamak için.
-3. **Tekrarlama desenlerini aylık aralıkların ötesinde özelleştirebilir miyim?**
-   - Evet, Aspose.Email günlük, haftalık ve yıllık kalıplar dahil olmak üzere çeşitli tekrarlama kurallarını destekler.
-4. **Tekrarlama ayarladıktan sonra görevlerimde ayarlamaya ihtiyaç olursa ne olur?**
-   - Görev ayrıntılarını doğrudan Outlook'ta değiştirebilir veya zamanlamanızdaki değişiklikleri yansıtacak şekilde kod mantığını ayarlayabilirsiniz.
-5. **Aspose.Email farklı zaman dilimlerini nasıl ele alıyor?**
-   - Görevlerinizin bölgesel ayarlarla uyumlu olmasını sağlayarak yerel saat dilimi farklarını belirlemenize olanak tanır.
+
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-posta işleme için kullanılan kapsamlı bir kütüphane.
+
+**Aspose.Email'in deneme sürümünü nasıl kurarım?**  
+Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/email/net/) Sınırlama olmaksızın tüm özellikleri test etmeye başlamak için.
+
+**Tekrarlama desenlerini aylık aralıkların ötesinde özelleştirebilir miyim?**  
+Evet, Aspose.Email günlük, haftalık ve yıllık kalıplar dahil olmak üzere çeşitli tekrarlama kurallarını destekler.
+
+**Tekrarlama ayarladıktan sonra görevlerimde ayarlamaya ihtiyaç olursa ne olur?**  
+Görev ayrıntılarını doğrudan Outlook'ta değiştirebilir veya zamanlamanızdaki değişiklikleri yansıtacak şekilde kod mantığını ayarlayabilirsiniz.
+
+**Aspose.Email farklı zaman dilimlerini nasıl ele alıyor?**  
+Görevlerinizin bölgesel ayarlarla uyumlu olmasını sağlayarak yerel saat dilimi farklarını belirlemenize olanak tanır.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta .NET Belgeleri](https://reference.aspose.com/email/net/)

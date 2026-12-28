@@ -255,18 +255,6 @@ Om de prestaties te optimaliseren bij het gebruik van Aspose.Email:
 - **Probleem:** Bij het converteren van MSG naar EML gaat opmaak verloren.  
   **Oplossing:** Gebruik de nieuwste Aspose.Email‑versie en vermijd het wijzigen van het berichtobject vóór het aanroepen van `save`.
 
-## FAQ‑sectie
-1. **Wat is Aspose.Email voor Java?**  
-   - Een bibliotheek die je in staat stelt om met e‑mailformaten zoals MSG en EML te werken in Java‑applicaties.  
-2. **Hoe installeer ik Aspose.Email met Maven?**  
-   - Voeg de opgegeven afhankelijkheid toe aan je `pom.xml`.  
-3. **Kan ik bijlagen uit e‑mails parseren zonder ze lokaal op te slaan?**  
-   - Ja, je kunt bijlagen direct in het geheugen verwerken.  
-4. **Is het mogelijk om meerdere berichten in één e‑mail in te sluiten?**  
-   - Absoluut! Je kunt zoveel ingesloten berichten toevoegen als nodig.  
-5. **Wat moet ik doen als mijn ingesloten bericht niet correct wordt weergegeven?**  
-   - Zorg ervoor dat de bijlage correct is toegevoegd en controleer op eventuele opmaakproblemen.
-
 ## Veelgestelde vragen
 
 **Q: Hoe laad ik een MSG‑bestand met Aspose.Email for Java?**  
@@ -283,6 +271,21 @@ A: Een geldige licentie is vereist voor productiegebruik; een gratis proefversie
 
 **Q: Zijn er veelvoorkomende valkuilen bij het lezen van ingesloten berichten?**  
 A: Zorg ervoor dat je de juiste bijlage‑index gebruikt en verifieer dat de ingesloten inhoud een geldig MSG‑bestand is.
+
+**Q: Wat is Aspose.Email voor Java?**  
+A: Een bibliotheek die je in staat stelt om met e‑mailformaten zoals MSG en EML te werken in Java‑applicaties.  
+
+**Q: Hoe installeer ik Aspose.Email met Maven?**  
+A: Voeg de opgegeven afhankelijkheid toe aan je `pom.xml`.  
+
+**Q: Kan ik bijlagen uit e‑mails parseren zonder ze lokaal op te slaan?**  
+A: Ja, je kunt bijlagen direct in het geheugen verwerken.  
+
+**Q: Is het mogelijk om meerdere berichten in één e‑mail in te sluiten?**  
+A: Absoluut! Je kunt zoveel ingesloten berichten toevoegen als nodig.  
+
+**Q: Wat moet ik doen als mijn ingesloten bericht niet correct wordt weergegeven?**  
+A: Zorg ervoor dat de bijlage correct is toegevoegd en controleer op eventuele opmaakproblemen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/java/)  

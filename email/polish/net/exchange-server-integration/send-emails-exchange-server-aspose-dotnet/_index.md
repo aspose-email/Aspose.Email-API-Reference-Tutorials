@@ -144,9 +144,12 @@ W tym samouczku zbadaliśmy, jak wysyłać wiadomości e-mail przez serwer Excha
 - Poznaj dodatkowe funkcjonalności, takie jak zarządzanie kalendarzem za pomocą Aspose.Email.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Jest to solidna biblioteka przeznaczona do obsługi operacji związanych z pocztą elektroniczną, w tym wysyłania i odbierania jej za pośrednictwem różnych protokołów.
-2. **Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**
-   - Upewnij się, że ustawienia sieciowe zezwalają na połączenia z adresem URL serwera. Sprawdź, czy poświadczenia uwierzytelniania są poprawne.
-3. **Czy mogę używać Aspose.Email dla .NET w aplikacji komercyjnej?**
-   - Tak, ale upewnij się, że posiadasz odpowiednią licencję od Aspose.
+
+**Czym jest Aspose.Email dla .NET?**  
+Jest to solidna biblioteka przeznaczona do obsługi operacji związanych z pocztą elektroniczną, w tym wysyłania i odbierania jej za pośrednictwem różnych protokołów.
+
+**Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**  
+Upewnij się, że ustawienia sieciowe zezwalają na połączenia z adresem URL serwera. Sprawdź, czy poświadczenia uwierzytelniania są poprawne.
+
+**Czy mogę używać Aspose.Email dla .NET w aplikacji komercyjnej?**  
+Tak, ale upewnij się, że posiadasz odpowiednią licencję od Aspose.

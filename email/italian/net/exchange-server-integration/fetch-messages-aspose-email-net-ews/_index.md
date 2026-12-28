@@ -171,20 +171,20 @@ Seguendo questo tutorial, hai imparato come connetterti efficacemente a un serve
 
 ## Sezione FAQ
 
-1. **Come gestisco gli errori di autenticazione?**  
-   Assicurati che le tue credenziali siano corrette e che il tuo account abbia accesso a EWS.
+**Come gestisco gli errori di autenticazione?**  
+Assicurati che le tue credenziali siano corrette e che il tuo account abbia accesso a EWS.
 
-2. **Posso recuperare i messaggi dalle sottocartelle?**  
-   Sì, specifica l'URI della cartella in `ListMessages` metodo.
+**Posso recuperare i messaggi dalle sottocartelle?**  
+Sì, specifica l'URI della cartella in `ListMessages` metodo.
 
-3. **Cosa succede se la mia connessione si interrompe?**  
-   Controllare la connettività di rete e valutare di aumentare le impostazioni di timeout.
+**Cosa succede se la mia connessione si interrompe?**  
+Controllare la connettività di rete e valutare di aumentare le impostazioni di timeout.
 
-4. **Come faccio a filtrare le email in base alla data o al mittente?**  
-   Utilizzare le opzioni di filtraggio EWS per restringere l'elenco prima di recuperare i messaggi.
+**Come faccio a filtrare le email in base alla data o al mittente?**  
+Utilizzare le opzioni di filtraggio EWS per restringere l'elenco prima di recuperare i messaggi.
 
-5. **Aspose.Email è compatibile con tutte le versioni .NET?**  
-   Sì, supporta una vasta gamma di framework .NET dalla versione 2.0 in poi.
+**Aspose.Email è compatibile con tutte le versioni .NET?**  
+Sì, supporta una vasta gamma di framework .NET dalla versione 2.0 in poi.
 
 ## Risorse
 

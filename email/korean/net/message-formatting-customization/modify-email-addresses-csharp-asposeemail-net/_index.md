@@ -138,20 +138,20 @@ message.Save("path/to/MessageWithFriendlyName_out.eml", SaveOptions.DefaultEml);
 
 ## FAQ 섹션
 
-1. **.NET에서 Aspose.Email을 사용하는 주요 장점은 무엇입니까?**
-   - 강력한 API를 통해 복잡한 이메일 작업을 간소화하고, 주소 수정 등의 작업을 간단하고 효율적으로 수행할 수 있습니다.
+**.NET에서 Aspose.Email을 사용하는 주요 장점은 무엇입니까?**  
+강력한 API를 통해 복잡한 이메일 작업을 간소화하고, 주소 수정 등의 작업을 간단하고 효율적으로 수행할 수 있습니다.
 
-2. **상업용 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 상업적으로 사용할 수 있는 라이선스를 구매하실 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
+**상업용 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 상업적으로 사용할 수 있는 라이선스를 구매하실 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
 
-3. **이메일 주소를 수정할 때 오류를 어떻게 처리하나요?**
-   - 코드 블록 주변에 예외 처리를 구현하고 Aspose.Email 문서에서 특정 오류 코드를 확인하세요.
+**이메일 주소를 수정할 때 오류를 어떻게 처리하나요?**  
+코드 블록 주변에 예외 처리를 구현하고 Aspose.Email 문서에서 특정 오류 코드를 확인하세요.
 
-4. **친근한 이름에 영어가 아닌 문자를 사용할 수 있나요?**
-   - 네, Aspose.Email은 UTF-8 인코딩을 지원하므로 이메일 헤더에 국제 문자를 사용할 수 있습니다.
+**친근한 이름에 영어가 아닌 문자를 사용할 수 있나요?**  
+네, Aspose.Email은 UTF-8 인코딩을 지원하므로 이메일 헤더에 국제 문자를 사용할 수 있습니다.
 
-5. **Aspose.Email .NET을 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 확인해 보세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**Aspose.Email .NET을 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+확인해 보세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 내용은 여기에서 확인하세요. [Aspose 문서](https://reference.aspose.com/email/net/)

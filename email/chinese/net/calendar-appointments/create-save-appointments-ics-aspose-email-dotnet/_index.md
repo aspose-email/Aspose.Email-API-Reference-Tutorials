@@ -140,16 +140,20 @@ Console.WriteLine($"Appointment saved as {icsFileName}");
 
 ## 常见问题解答部分
 
-1. **创建约会时如何处理时区？**
-   设置 `TimeZone` 财产使用 `TimeZoneInfo`。
-2. **我可以一次添加多个与会者吗？**
-   是的，使用循环或集合来添加多个 `MailAddress` 对象。
-3. **如果保存 ICS 文件时文件路径不正确怎么办？**
-   确保您的应用程序具有必要的权限，并在保存之前验证目录存在。
-4. **如何确保与不同日历应用程序的兼容性？**
-   严格遵循 ICS 标准，尽可能在多个平台上进行测试。
-5. **Aspose.Email 可以处理重复的约会吗？**
-   是的，探索 `RecurrencePattern` 用于设置重复事件。
+**创建约会时如何处理时区？**  
+设置 `TimeZone` 财产使用 `TimeZoneInfo`。
+
+**我可以一次添加多个与会者吗？**  
+是的，使用循环或集合来添加多个 `MailAddress` 对象。
+
+**如果保存 ICS 文件时文件路径不正确怎么办？**  
+确保您的应用程序具有必要的权限，并在保存之前验证目录存在。
+
+**如何确保与不同日历应用程序的兼容性？**  
+严格遵循 ICS 标准，尽可能在多个平台上进行测试。
+
+**Aspose.Email 可以处理重复的约会吗？**  
+是的，探索 `RecurrencePattern` 用于设置重复事件。
 
 ## 资源
 - **文档：** [Aspose Email .NET 文档](https://reference.aspose.com/email/net/)

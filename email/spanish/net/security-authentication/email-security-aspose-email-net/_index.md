@@ -152,16 +152,20 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo cargar, cif
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca para administrar correos electrónicos, incluida la carga, el envío y la recepción de mensajes dentro de aplicaciones .NET.
-2. **¿Cómo puedo solucionar un error de cifrado?**
-   - Asegúrese de que los certificados sean válidos y no hayan caducado. Verifique las rutas de archivo y los permisos.
-3. **¿Puedo utilizar Aspose.Email con otros lenguajes de programación?**
-   - Sí, Aspose proporciona bibliotecas para múltiples plataformas, incluidas Java y Android.
-4. **¿Qué tipos de correos electrónicos puedo cifrar usando Aspose.Email?**
-   - Puede cifrar cualquier mensaje de correo electrónico compatible con MIME.
-5. **¿Es posible procesar por lotes varios correos electrónicos para cifrarlos o descifrarlos?**
-   - Sí, iterar sobre una colección de mensajes y aplicar la misma lógica en un bucle.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca para administrar correos electrónicos, incluida la carga, el envío y la recepción de mensajes dentro de aplicaciones .NET.
+
+**¿Cómo puedo solucionar un error de cifrado?**  
+Asegúrese de que los certificados sean válidos y no hayan caducado. Verifique las rutas de archivo y los permisos.
+
+**¿Puedo utilizar Aspose.Email con otros lenguajes de programación?**  
+Sí, Aspose proporciona bibliotecas para múltiples plataformas, incluidas Java y Android.
+
+**¿Qué tipos de correos electrónicos puedo cifrar usando Aspose.Email?**  
+Puede cifrar cualquier mensaje de correo electrónico compatible con MIME.
+
+**¿Es posible procesar por lotes varios correos electrónicos para cifrarlos o descifrarlos?**  
+Sí, iterar sobre una colección de mensajes y aplicar la misma lógica en un bucle.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

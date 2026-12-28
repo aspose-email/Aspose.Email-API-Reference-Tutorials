@@ -157,16 +157,21 @@ Ce tutoriel explique comment créer et envoyer des e-mails avec des rendez-vous 
 Découvrez plus de fonctionnalités d'Aspose.Email en consultant leur [documentation](https://reference.aspose.com/email/net/)Intégrez cette solution à vos projets pour rationaliser efficacement les processus de planification.
 
 ## Section FAQ (H2)
-1. **Comment gérer les problèmes d’authentification avec SMTP ?**
-   - Vérifiez les informations d'identification et assurez-vous que l'accès aux applications moins sécurisées est activé pour les comptes Gmail.
-2. **Puis-je personnaliser davantage le contenu de l’e-mail ?**
-   - Oui, utilisez des corps HTML ou des pièces jointes pour améliorer vos e-mails.
-3. **Que se passe-t-il si mon rendez-vous doit être quotidien au lieu d'être hebdomadaire ?**
-   - Utiliser `DailyRecurrencePattern` avec des paramètres similaires à ceux `WeeklyRecurrencePattern`.
-4. **Comment résoudre les problèmes d’envoi d’e-mails qui ont échoué ?**
-   - Vérifiez la connectivité réseau, les paramètres du serveur SMTP et les filtres anti-spam du destinataire.
-5. **Est-il possible d'intégrer Aspose.Email avec les systèmes CRM ?**
-   - Oui, utilisez les API Aspose.Email pour récupérer les coordonnées de votre CRM avant d'envoyer des e-mails.
+
+**Comment gérer les problèmes d’authentification avec SMTP ?**  
+Vérifiez les informations d'identification et assurez-vous que l'accès aux applications moins sécurisées est activé pour les comptes Gmail.
+
+**Puis-je personnaliser davantage le contenu de l’e-mail ?**  
+Oui, utilisez des corps HTML ou des pièces jointes pour améliorer vos e-mails.
+
+**Que se passe-t-il si mon rendez-vous doit être quotidien au lieu d'être hebdomadaire ?**  
+Utiliser `DailyRecurrencePattern` avec des paramètres similaires à ceux `WeeklyRecurrencePattern`.
+
+**Comment résoudre les problèmes d’envoi d’e-mails qui ont échoué ?**  
+Vérifiez la connectivité réseau, les paramètres du serveur SMTP et les filtres anti-spam du destinataire.
+
+**Est-il possible d'intégrer Aspose.Email avec les systèmes CRM ?**  
+Oui, utilisez les API Aspose.Email pour récupérer les coordonnées de votre CRM avant d'envoyer des e-mails.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

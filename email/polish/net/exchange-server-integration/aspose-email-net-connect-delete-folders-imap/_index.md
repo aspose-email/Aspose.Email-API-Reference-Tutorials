@@ -137,20 +137,21 @@ Aby uzyskać dalsze informacje, zanurkuj w [Dokumentacja Aspose](https://referen
 - Zintegruj to rozwiązanie z większymi aplikacjami, aby zautomatyzować swój przepływ pracy.
 
 ## Sekcja FAQ
-**P1: Czy mogę łączyć się z innymi serwerami IMAP niż Gmail?**
-- Tak, możesz. Wystarczy zmienić `Host` parametr w `ImapClient` konfiguracja.
 
-**P2: Co się stanie, jeśli połączenie zostanie zerwane z powodu problemów z siecią?**
-- Upewnij się, że Twoje połączenie internetowe jest stabilne. Jeśli problemy będą się powtarzać, sprawdź dostępność serwera.
+**P1: Czy mogę łączyć się z innymi serwerami IMAP niż Gmail?**  
+Tak, możesz. Wystarczy zmienić `Host` parametr w `ImapClient` konfiguracja.
 
-**P3: Jak ręcznie obsługiwać połączenia SSL/TLS?**
-- Używać `SecurityOptions.SSLImplicit` Lub `SecurityOptions.SSLOnConnect` do ręcznej kontroli ustawień zabezpieczeń.
+**P2: Co się stanie, jeśli połączenie zostanie zerwane z powodu problemów z siecią?**  
+Upewnij się, że Twoje połączenie internetowe jest stabilne. Jeśli problemy będą się powtarzać, sprawdź dostępność serwera.
 
-**P4: Czy istnieje limit liczby folderów, które mogę usunąć jednocześnie?**
-- Nie ma konkretnego limitu, ale wykonując operacje masowe, należy wziąć pod uwagę obciążenie serwera i czas reakcji.
+**P3: Jak ręcznie obsługiwać połączenia SSL/TLS?**  
+Używać `SecurityOptions.SSLImplicit` Lub `SecurityOptions.SSLOnConnect` do ręcznej kontroli ustawień zabezpieczeń.
 
-**P5: Czy mogę używać Aspose.Email w projektach komercyjnych?**
-- Tak. Uzyskaj odpowiednią licencję od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+**P4: Czy istnieje limit liczby folderów, które mogę usunąć jednocześnie?**  
+Nie ma konkretnego limitu, ale wykonując operacje masowe, należy wziąć pod uwagę obciążenie serwera i czas reakcji.
+
+**P5: Czy mogę używać Aspose.Email w projektach komercyjnych?**  
+Tak. Uzyskaj odpowiednią licencję od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

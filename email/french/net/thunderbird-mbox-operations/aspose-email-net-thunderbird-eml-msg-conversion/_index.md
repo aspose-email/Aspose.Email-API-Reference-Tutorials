@@ -160,20 +160,20 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités su
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers MBOX volumineux ?**
-   - Envisagez de traiter les messages en lots plus petits et assurez-vous d’une élimination efficace des ressources pour gérer l’utilisation de la mémoire.
+**Comment gérer les fichiers MBOX volumineux ?**  
+Envisagez de traiter les messages en lots plus petits et assurez-vous d’une élimination efficace des ressources pour gérer l’utilisation de la mémoire.
 
-2. **Puis-je utiliser cette solution pour les systèmes de messagerie en direct ?**
-   - Oui, mais assurez-vous de respecter les réglementations en matière de sécurité et de confidentialité lors de l'accès et de la manipulation des e-mails par programmation.
+**Puis-je utiliser cette solution pour les systèmes de messagerie en direct ?**  
+Oui, mais assurez-vous de respecter les réglementations en matière de sécurité et de confidentialité lors de l'accès et de la manipulation des e-mails par programmation.
 
-3. **Que faire si ma ligne d’objet contient des caractères spéciaux ?**
-   - Utilisez le `Replace` méthode pour remplacer tous les caractères qui peuvent ne pas être valides dans les noms de fichiers.
+**Que faire si ma ligne d’objet contient des caractères spéciaux ?**  
+Utilisez le `Replace` méthode pour remplacer tous les caractères qui peuvent ne pas être valides dans les noms de fichiers.
 
-4. **Comment résoudre les erreurs lors de la lecture ou de l’enregistrement des messages ?**
-   - Vérifiez les exceptions levées par les méthodes Aspose.Email et assurez-vous que vos chemins sont correctement configurés.
+**Comment résoudre les erreurs lors de la lecture ou de l’enregistrement des messages ?**  
+Vérifiez les exceptions levées par les méthodes Aspose.Email et assurez-vous que vos chemins sont correctement configurés.
 
-5. **Est-il possible de filtrer les e-mails avant de les enregistrer ?**
-   - Oui, appliquez des conditions dans la boucle pour traiter uniquement des e-mails spécifiques en fonction de critères tels que l'expéditeur ou la date.
+**Est-il possible de filtrer les e-mails avant de les enregistrer ?**  
+Oui, appliquez des conditions dans la boucle pour traiter uniquement des e-mails spécifiques en fonction de critères tels que l'expéditeur ou la date.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

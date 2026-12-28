@@ -138,16 +138,20 @@ Sonraki adımlar arasında Aspose.Email tarafından sunulan e-posta gönderme ve
 
 ## SSS Bölümü
 
-1. **Aspose.Email nedir?**
-   .NET uygulamalarına e-posta işleme ve entegrasyonu için geniş yelpazede işlevler sağlayan bir kütüphane.
-2. **IMAP sunucularındaki bağlantı hatalarını nasıl çözerim?**
-   Sunucu ayrıntılarını, ağ bağlantısını ve kimlik doğrulama bilgilerini kontrol edin.
-3. **Bunu e-posta göndermek için de kullanabilir miyim?**
-   Evet, Aspose.Email SMTP aracılığıyla e-posta göndermeyi de destekliyor.
-4. **Mesaj listesi boşsa ne yapmalıyım?**
-   Doğru klasörü seçtiğinizi ve mesajların bu klasörde bulunduğunu doğrulayın.
-5. **Diğer e-posta protokolleri için destek var mı?**
-   Aspose.Email IMAP'ın yanı sıra POP3 ve SMTP'yi de destekliyor.
+**Aspose.Email nedir?**  
+.NET uygulamalarına e-posta işleme ve entegrasyonu için geniş yelpazede işlevler sağlayan bir kütüphane.
+
+**IMAP sunucularındaki bağlantı hatalarını nasıl çözerim?**  
+Sunucu ayrıntılarını, ağ bağlantısını ve kimlik doğrulama bilgilerini kontrol edin.
+
+**Bunu e-posta göndermek için de kullanabilir miyim?**  
+Evet, Aspose.Email SMTP aracılığıyla e-posta göndermeyi de destekliyor.
+
+**Mesaj listesi boşsa ne yapmalıyım?**  
+Doğru klasörü seçtiğinizi ve mesajların bu klasörde bulunduğunu doğrulayın.
+
+**Diğer e-posta protokolleri için destek var mı?**  
+Aspose.Email IMAP'ın yanı sıra POP3 ve SMTP'yi de destekliyor.
 
 ## Kaynaklar
 

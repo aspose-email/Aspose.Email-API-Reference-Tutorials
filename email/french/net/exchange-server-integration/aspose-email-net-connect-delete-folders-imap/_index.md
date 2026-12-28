@@ -137,20 +137,21 @@ Pour une exploration plus approfondie, plongez dans le [Documentation Aspose](ht
 - Intégrez cette solution dans des applications plus grandes pour automatiser votre flux de travail.
 
 ## Section FAQ
-**Q1 : Puis-je me connecter à d’autres serveurs IMAP que Gmail ?**
-- Oui, vous pouvez. Il suffit de changer le `Host` paramètre dans le `ImapClient` configuration.
 
-**Q2 : Que se passe-t-il si ma connexion échoue en raison de problèmes de réseau ?**
-- Assurez-vous que votre connexion Internet est stable. Si les problèmes persistent, vérifiez la disponibilité du serveur.
+**Q1: Puis-je me connecter à d’autres serveurs IMAP que Gmail ?**  
+Oui, vous pouvez. Il suffit de changer le `Host` paramètre dans le `ImapClient` configuration.
 
-**Q3 : Comment gérer manuellement les connexions SSL/TLS ?**
-- Utiliser `SecurityOptions.SSLImplicit` ou `SecurityOptions.SSLOnConnect` pour le contrôle manuel des paramètres de sécurité.
+**Q2: Que se passe-t-il si ma connexion échoue en raison de problèmes de réseau ?**  
+Assurez-vous que votre connexion Internet est stable. Si les problèmes persistent, vérifiez la disponibilité du serveur.
 
-**Q4 : Y a-t-il une limite au nombre de dossiers que je peux supprimer à la fois ?**
-- Aucune limite spécifique, mais tenez compte de la charge du serveur et des temps de réponse lors de l'exécution d'opérations en masse.
+**Q3: Comment gérer manuellement les connexions SSL/TLS ?**  
+Utiliser `SecurityOptions.SSLImplicit` ou `SecurityOptions.SSLOnConnect` pour le contrôle manuel des paramètres de sécurité.
 
-**Q5 : Puis-je utiliser Aspose.Email dans des projets commerciaux ?**
-- Oui. Obtenez une licence appropriée auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
+**Q4: Y a-t-il une limite au nombre de dossiers que je peux supprimer à la fois ?**  
+Aucune limite spécifique, mais tenez compte de la charge du serveur et des temps de réponse lors de l'exécution d'opérations en masse.
+
+**Q5: Puis-je utiliser Aspose.Email dans des projets commerciaux ?**  
+Oui. Obtenez une licence appropriée auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

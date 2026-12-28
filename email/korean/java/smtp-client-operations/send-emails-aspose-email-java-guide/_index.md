@@ -136,16 +136,21 @@ try {
 다음 단계로는 Aspose.Email 라이브러리의 추가 기능을 탐색하거나 동적 이메일 콘텐츠 생성을 위해 데이터베이스와 같은 다른 시스템과 통합하는 것이 포함될 수 있습니다.
 
 ## FAQ 섹션
-1. **이메일에 첨부된 대용량 파일을 어떻게 처리하나요?**
-   - Aspose.Email의 첨부 파일 관리 기능을 사용하여 효율적으로 파일을 인코딩하고 첨부하세요.
-2. **HTML 형식의 이메일을 보낼 수 있나요?**
-   - 네, 설정하세요 `MailMessage.isBodyHtml` 재산에 `true` HTML 콘텐츠를 포함하세요.
-3. **SMTP 서버에 SSL/TLS가 필요한 경우는 어떻게 되나요?**
-   - 구성 `SmtpClient` ~와 함께 `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **이메일 할당량을 어떻게 관리하나요?**
-   - SMTP 사용량을 모니터링하고 한도 내로 유지하기 위한 검사를 구현하며, 알림을 위해 웹훅을 사용할 수도 있습니다.
-5. **Aspose.Email에서 이메일 템플릿을 처리할 수 있나요?**
-   - 네, 라이브러리의 기능을 활용하여 템플릿을 보내기 전에 동적 데이터로 로드하고 채울 수 있습니다.
+
+**이메일에 첨부된 대용량 파일을 어떻게 처리하나요?**  
+Aspose.Email의 첨부 파일 관리 기능을 사용하여 효율적으로 파일을 인코딩하고 첨부하세요.
+
+**HTML 형식의 이메일을 보낼 수 있나요?**  
+네, 설정하세요 `MailMessage.isBodyHtml` 재산에 `true` HTML 콘텐츠를 포함하세요.
+
+**SMTP 서버에 SSL/TLS가 필요한 경우는 어떻게 되나요?**  
+구성 `SmtpClient` ~와 함께 `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**이메일 할당량을 어떻게 관리하나요?**  
+SMTP 사용량을 모니터링하고 한도 내로 유지하기 위한 검사를 구현하며, 알림을 위해 웹훅을 사용할 수도 있습니다.
+
+**Aspose.Email에서 이메일 템플릿을 처리할 수 있나요?**  
+네, 라이브러리의 기능을 활용하여 템플릿을 보내기 전에 동적 데이터로 로드하고 채울 수 있습니다.
 
 ## 자원
 - [Aspose.Email Java 문서](https://reference.aspose.com/email/java/)

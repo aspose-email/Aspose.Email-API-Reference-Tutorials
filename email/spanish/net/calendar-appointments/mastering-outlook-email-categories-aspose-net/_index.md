@@ -143,17 +143,20 @@ En este tutorial, aprendiste a administrar las categorías de correo electrónic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca diseñada para administrar operaciones de correo electrónico en aplicaciones .NET, incluida la manipulación de mensajes de Outlook.
-   
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice los administradores de paquetes NuGet o la CLI de .NET como se describe en la sección de configuración.
-3. **¿Puedo utilizar una prueba gratuita de Aspose.Email?**
-   - Sí, puedes descargar una licencia temporal para evaluar sus funciones.
-4. **¿Cuáles son algunos problemas comunes al establecer categorías?**
-   - Las rutas de archivos incorrectas y los nombres de categorías no coincidentes son problemas típicos; asegúrese de ser preciso para evitar errores.
-5. **¿Cómo puedo optimizar el rendimiento utilizando Aspose.Email?**
-   - Concéntrese en el uso eficiente de la memoria, especialmente al procesar grandes volúmenes de mensajes.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca diseñada para administrar operaciones de correo electrónico en aplicaciones .NET, incluida la manipulación de mensajes de Outlook.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice los administradores de paquetes NuGet o la CLI de .NET como se describe en la sección de configuración.
+
+**¿Puedo utilizar una prueba gratuita de Aspose.Email?**  
+Sí, puedes descargar una licencia temporal para evaluar sus funciones.
+
+**¿Cuáles son algunos problemas comunes al establecer categorías?**  
+Las rutas de archivos incorrectas y los nombres de categorías no coincidentes son problemas típicos; asegúrese de ser preciso para evitar errores.
+
+**¿Cómo puedo optimizar el rendimiento utilizando Aspose.Email?**  
+Concéntrese en el uso eficiente de la memoria, especialmente al procesar grandes volúmenes de mensajes.
 
 ## Recursos
 

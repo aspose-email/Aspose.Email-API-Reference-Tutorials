@@ -156,16 +156,21 @@ Menguasai rendering hyperlink kustom dalam email Java menggunakan Aspose.Email m
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Jelajahi fitur-fitur tambahan yang ditawarkan oleh Aspose.Email dan integrasikan ke dalam proyek Anda untuk mendapatkan kemampuan pemrosesan email yang lebih canggih.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**
-   - Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara yang gratis.
-2. **Bisakah saya membuat hyperlink dalam email yang dikirim melalui SMTP dengan Aspose.Email?**
-   - Ya, Anda dapat memproses dan menyesuaikan konten email sebelum mengirimkannya melalui server SMTP menggunakan Aspose.Email.
-3. **Apa manfaat dari pengecualian? `href` atribut dalam email?**
-   - Tidak termasuk `href` Atribut meningkatkan keamanan dengan mencegah pengguna mengklik tautan yang berpotensi membahayakan tanpa maksud yang jelas.
-4. **Bagaimana cara menangani email bervolume besar secara efisien dengan Aspose.Email?**
-   - Terapkan struktur data yang efisien dan manfaatkan fitur pengoptimalan kinerja bawaan Aspose untuk mengelola penggunaan sumber daya secara efektif.
-5. **Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Email?**
-   - Jelajahi [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/) untuk panduan lengkap dan contoh kode.
+
+**Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**  
+Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara yang gratis.
+
+**Bisakah saya membuat hyperlink dalam email yang dikirim melalui SMTP dengan Aspose.Email?**  
+Ya, Anda dapat memproses dan menyesuaikan konten email sebelum mengirimkannya melalui server SMTP menggunakan Aspose.Email.
+
+**Apa manfaat dari pengecualian? `href` atribut dalam email?**  
+Tidak termasuk `href` Atribut meningkatkan keamanan dengan mencegah pengguna mengklik tautan yang berpotensi membahayakan tanpa maksud yang jelas.
+
+**Bagaimana cara menangani email bervolume besar secara efisien dengan Aspose.Email?**  
+Terapkan struktur data yang efisien dan manfaatkan fitur pengoptimalan kinerja bawaan Aspose untuk mengelola penggunaan sumber daya secara efektif.
+
+**Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Email?**  
+Jelajahi [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose Email](https://reference.aspose.com/email/java/)

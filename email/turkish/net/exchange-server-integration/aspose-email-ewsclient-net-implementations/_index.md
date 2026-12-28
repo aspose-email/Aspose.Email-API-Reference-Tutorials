@@ -167,20 +167,20 @@ Sonraki adımlar arasında Aspose.Email kütüphanesinin gelişmiş özellikleri
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - EWS, IMAP, POP3 gibi çeşitli protokolleri destekleyen, e-postalarla çalışmak için güçlü bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+EWS, IMAP, POP3 gibi çeşitli protokolleri destekleyen, e-postalarla çalışmak için güçlü bir kütüphane.
 
-2. **Uzun vadeli projelerde geçici lisans kullanabilir miyim?**
-   - Geçici lisanslar değerlendirme amaçlıdır. Uzun vadeli projeler için tam lisans satın almayı düşünün.
+**Uzun vadeli projelerde geçici lisans kullanabilir miyim?**  
+Geçici lisanslar değerlendirme amaçlıdır. Uzun vadeli projeler için tam lisans satın almayı düşünün.
 
-3. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, .NET Core ve .NET Framework dahil olmak üzere çeşitli .NET çerçevelerini destekler.
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, .NET Core ve .NET Framework dahil olmak üzere çeşitli .NET çerçevelerini destekler.
 
-4. **Aspose.Email işlemlerinde istisnaları nasıl ele alırım?**
-   - İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafında try-catch bloklarını kullanın.
+**Aspose.Email işlemlerinde istisnaları nasıl ele alırım?**  
+İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafında try-catch bloklarını kullanın.
 
-5. **Mesaj eklerken e-posta içeriğini özelleştirebilir miyim?**
-   - Evet, konu satırlarını, gövde içeriğini ve diğer özellikleri kullanarak belirtebilirsiniz `MailMessage`.
+**Mesaj eklerken e-posta içeriğini özelleştirebilir miyim?**  
+Evet, konu satırlarını, gövde içeriğini ve diğer özellikleri kullanarak belirtebilirsiniz `MailMessage`.
 
 ## Kaynaklar
 

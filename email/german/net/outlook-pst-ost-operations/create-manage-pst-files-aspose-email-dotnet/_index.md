@@ -156,20 +156,20 @@ Sind Sie bereit, Ihr neues Wissen in die Tat umzusetzen? Versuchen Sie, diese L�
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große PST-Dateien effizient mit Aspose.Email für .NET?**
-   - Erwägen Sie, Aufgaben in kleinere, überschaubare Teile aufzuteilen und Stapelverarbeitungstechniken zu verwenden.
+**Wie verarbeite ich große PST-Dateien effizient mit Aspose.Email für .NET?**  
+Erwägen Sie, Aufgaben in kleinere, überschaubare Teile aufzuteilen und Stapelverarbeitungstechniken zu verwenden.
 
-2. **Kann ich in einer PST-Datei verschachtelte Unterordner erstellen?**
-   - Ja, Sie können rekursiv Unterordner hinzufügen, um Ihre E-Mails weiter zu organisieren.
+**Kann ich in einer PST-Datei verschachtelte Unterordner erstellen?**  
+Ja, Sie können rekursiv Unterordner hinzufügen, um Ihre E-Mails weiter zu organisieren.
 
-3. **Welche Einschränkungen gibt es beim Erstellen von PST-Dateien mit Aspose.Email für .NET?**
-   - Obwohl leistungsstark, stellen Sie bei der Verwendung von Unicode- oder ANSI-Formaten die Einhaltung der Outlook-Formatspezifikationen sicher.
+**Welche Einschränkungen gibt es beim Erstellen von PST-Dateien mit Aspose.Email für .NET?**  
+Obwohl leistungsstark, stellen Sie bei der Verwendung von Unicode- oder ANSI-Formaten die Einhaltung der Outlook-Formatspezifikationen sicher.
 
-4. **Wie löse ich Dateipfadprobleme während der PST-Erstellung?**
-   - Überprüfen Sie die Verzeichnisberechtigungen und -pfade doppelt, um sicherzustellen, dass Ihre Anwendung darauf zugreifen kann.
+**Wie löse ich Dateipfadprobleme während der PST-Erstellung?**  
+Überprüfen Sie die Verzeichnisberechtigungen und -pfade doppelt, um sicherzustellen, dass Ihre Anwendung darauf zugreifen kann.
 
-5. **Kann Aspose.Email in einer Multithread-Umgebung zur gleichzeitigen Verarbeitung mehrerer PST-Dateien verwendet werden?**
-   - Ja, aber verwalten Sie die Thread-Sicherheit sorgfältig, um Konflikte beim Zugriff auf gemeinsam genutzte Ressourcen zu vermeiden.
+**Kann Aspose.Email in einer Multithread-Umgebung zur gleichzeitigen Verarbeitung mehrerer PST-Dateien verwendet werden?**  
+Ja, aber verwalten Sie die Thread-Sicherheit sorgfältig, um Konflikte beim Zugriff auf gemeinsam genutzte Ressourcen zu vermeiden.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

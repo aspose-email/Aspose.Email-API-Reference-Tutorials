@@ -150,20 +150,20 @@ Redo att implementera den här lösningen i ditt projekt? Börja experimentera m
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Email för .NET till?**  
-   Det är ett kraftfullt bibliotek för att hantera e-postmeddelanden, inklusive att läsa, skriva och skicka dem i olika format.
+**Vad används Aspose.Email för .NET till?**  
+Det är ett kraftfullt bibliotek för att hantera e-postmeddelanden, inklusive att läsa, skriva och skicka dem i olika format.
 
-2. **Kan jag skicka HTML-e-postmeddelanden med Aspose.Email?**  
-   Ja, du kan skapa och skicka e-postmeddelanden i HTML-format genom att ställa in `IsBodyHtml` egenskap till sant.
+**Kan jag skicka HTML-e-postmeddelanden med Aspose.Email?**  
+Ja, du kan skapa och skicka e-postmeddelanden i HTML-format genom att ställa in `IsBodyHtml` egenskap till sant.
 
-3. **Hur hanterar jag SMTP-autentiseringsfel?**  
-   Se till att dina inloggningsuppgifter är korrekta och att din server tillåter anslutningar från din IP-adress.
+**Hur hanterar jag SMTP-autentiseringsfel?**  
+Se till att dina inloggningsuppgifter är korrekta och att din server tillåter anslutningar från din IP-adress.
 
-4. **Stöder Aspose.Email bilagor i EML-filer?**  
-   Ja, du kan ladda och skicka e-postmeddelanden med bilagor med hjälp av `MailMessage` klass.
+**Stöder Aspose.Email bilagor i EML-filer?**  
+Ja, du kan ladda och skicka e-postmeddelanden med bilagor med hjälp av `MailMessage` klass.
 
-5. **Kan jag använda det här biblioteket för batchbehandling av e-postmeddelanden?**  
-   Absolut! Du kan optimera prestandan genom att skicka flera e-postmeddelanden i en loop samtidigt som du hanterar resurser effektivt.
+**Kan jag använda det här biblioteket för batchbehandling av e-postmeddelanden?**  
+Absolut! Du kan optimera prestandan genom att skicka flera e-postmeddelanden i en loop samtidigt som du hanterar resurser effektivt.
 
 ## Resurser
 

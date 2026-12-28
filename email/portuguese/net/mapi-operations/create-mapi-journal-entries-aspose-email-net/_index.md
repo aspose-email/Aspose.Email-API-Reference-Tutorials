@@ -120,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Seguindo este tutorial, você aprendeu a criar um Diário MAPI usando o Aspose.Email .NET. Esta biblioteca rica em recursos permite que você gerencie tarefas de e-mail com eficiência, com facilidade de integração e automação. Explore mais integrando-se a outros sistemas ou personalizando seus lançamentos de diário para necessidades específicas.
 
 ## Seção de perguntas frequentes
-1. **O que é um MapiJournal?**
-   - Um objeto MapiJournal representa uma entrada estruturada usada em sistemas de e-mail, semelhante a eventos de calendário com informações adicionais.
-2. **Como posso manipular caminhos de arquivos com segurança?**
-   - Sempre valide e higienize os caminhos de entrada para evitar vulnerabilidades de travessia de diretório.
-3. **Posso adicionar vários anexos?**
-   - Sim, itere sobre uma série de caminhos de arquivo para anexar vários arquivos ao seu MapiJournal.
-4. **E se meu diário não for salvo corretamente?**
-   - Certifique-se de que o diretório de saída seja gravável e verifique se todos os nomes de arquivo são válidos.
-5. **Existem limitações nos tamanhos dos anexos?**
-   - Verifique a documentação para quaisquer restrições específicas relacionadas aos provedores de serviços de e-mail ou configurações do sistema.
+
+**O que é um MapiJournal?**  
+Um objeto MapiJournal representa uma entrada estruturada usada em sistemas de e-mail, semelhante a eventos de calendário com informações adicionais.
+
+**Como posso manipular caminhos de arquivos com segurança?**  
+Sempre valide e higienize os caminhos de entrada para evitar vulnerabilidades de travessia de diretório.
+
+**Posso adicionar vários anexos?**  
+Sim, itere sobre uma série de caminhos de arquivo para anexar vários arquivos ao seu MapiJournal.
+
+**E se meu diário não for salvo corretamente?**  
+Certifique-se de que o diretório de saída seja gravável e verifique se todos os nomes de arquivo são válidos.
+
+**Existem limitações nos tamanhos dos anexos?**  
+Verifique a documentação para quaisquer restrições específicas relacionadas aos provedores de serviços de e-mail ou configurações do sistema.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

@@ -208,20 +208,20 @@ Vi invitiamo a provare a implementare queste soluzioni nei vostri progetti e a c
 
 ## Sezione FAQ
 
-1. **Come gestire i timeout del server IMAP?**
-   - Assicurarsi che le impostazioni di rete consentano connessioni stabili; regolare i valori di timeout se necessario.
+**Come gestire i timeout del server IMAP?**  
+Assicurarsi che le impostazioni di rete consentano connessioni stabili; regolare i valori di timeout se necessario.
 
-2. **Aspose.Email può essere utilizzato con server IMAP non standard?**
-   - Sì, purché supportino i protocolli IMAP standard.
+**Aspose.Email può essere utilizzato con server IMAP non standard?**  
+Sì, purché supportino i protocolli IMAP standard.
 
-3. **Quali sono i vantaggi dell'utilizzo di Aspose.Email rispetto alle librerie native .NET?**
-   - Offre una serie di funzionalità più completa ed è più facile da integrare per attività complesse come le query.
+**Quali sono i vantaggi dell'utilizzo di Aspose.Email rispetto alle librerie native .NET?**  
+Offre una serie di funzionalità più completa ed è più facile da integrare per attività complesse come le query.
 
-4. **Sono supportate le connessioni SSL/TLS?**
-   - Sì, puoi configurare `ImapClient` per utilizzare connessioni sicure.
+**Sono supportate le connessioni SSL/TLS?**  
+Sì, puoi configurare `ImapClient` per utilizzare connessioni sicure.
 
-5. **Come posso gestire in modo efficiente grandi volumi di email?**
-   - Utilizzare la paginazione e limitare il numero di messaggi elaborati per query.
+**Come posso gestire in modo efficiente grandi volumi di email?**  
+Utilizzare la paginazione e limitare il numero di messaggi elaborati per query.
 
 ## Risorse
 

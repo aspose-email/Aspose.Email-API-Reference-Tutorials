@@ -199,20 +199,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và quản lý danh bạ
 
 ## Phần Câu hỏi thường gặp
 
-1. **MAPI là gì?**
-   - MAPI (Giao diện lập trình ứng dụng nhắn tin) là một giao thức cho phép các ứng dụng gửi và nhận email cũng như quản lý danh bạ.
-   
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trong các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép từ Aspose.
+**MAPI là gì?**  
+MAPI (Giao diện lập trình ứng dụng nhắn tin) là một giao thức cho phép các ứng dụng gửi và nhận email cũng như quản lý danh bạ.
 
-3. **Tôi phải xử lý khối lượng lớn dữ liệu liên lạc như thế nào?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc các hoạt động không đồng bộ.
+**Tôi có thể sử dụng Aspose.Email cho .NET trong các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép từ Aspose.
 
-4. **Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Email không?**
-   - Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được giúp đỡ.
+**Tôi phải xử lý khối lượng lớn dữ liệu liên lạc như thế nào?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc các hoạt động không đồng bộ.
 
-5. **Tôi có thể tùy chỉnh các trường do người dùng xác định trong liên hệ MAPI không?**
-   - Chắc chắn rồi! Bạn có thể thêm bất kỳ trường tùy chỉnh nào khi cần bằng cách sử dụng `OtherFields`.
+**Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Email không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được giúp đỡ.
+
+**Tôi có thể tùy chỉnh các trường do người dùng xác định trong liên hệ MAPI không?**  
+Chắc chắn rồi! Bạn có thể thêm bất kỳ trường tùy chỉnh nào khi cần bằng cách sử dụng `OtherFields`.
 
 ## Tài nguyên
 

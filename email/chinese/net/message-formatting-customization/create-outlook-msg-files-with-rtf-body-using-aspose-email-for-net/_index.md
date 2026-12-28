@@ -109,16 +109,22 @@ outlookMsg.Save(outputFile);
 接下来，探索 Aspose.Email 的其他功能，例如读取和修改现有的 MSG 文件或与 SharePoint 或数据库等其他系统集成。
 尝试在您的项目中实施此解决方案以简化电子邮件处理流程！
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，您可以下载临时许可证以不受限制地探索其全部功能。
-2. **创建 MSG 文件时如何处理附件？**
-   - 使用 `Attachments` 的财产 `MailMessage` 在将其转换为 `MapiMessage`。
-3. **Aspose.Email 是否与 .NET Core 和 .NET 5/6 兼容？**
-   - 是的，Aspose.Email 与现代 .NET 版本完全兼容。
-4. **MSG 文件的文件大小限制是多少？**
-   - MSG 文件可能非常大，但实际限制取决于电子邮件内容和附件。
-5. **我可以将 MSG 文件转换回 HTML 吗？**
-   - 是的，您可以使用 Aspose.Email 的方法来读取 MSG 文件并提取其 HTML 正文内容。
+
+**我可以免费使用 Aspose.Email 吗？**  
+是的，您可以下载临时许可证以不受限制地探索其全部功能。
+
+**创建 MSG 文件时如何处理附件？**  
+使用 `Attachments` 的财产 `MailMessage` 在将其转换为 `MapiMessage`。
+
+**Aspose.Email 是否与 .NET Core 和 .NET 5/6 兼容？**  
+是的，Aspose.Email 与现代 .NET 版本完全兼容。
+
+**MSG 文件的文件大小限制是多少？**  
+MSG 文件可能非常大，但实际限制取决于电子邮件内容和附件。
+
+**我可以将 MSG 文件转换回 HTML 吗？**  
+是的，您可以使用 Aspose.Email 的方法来读取 MSG 文件并提取其 HTML 正文内容。
+
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
 - [下载 Aspose.Email for .NET](https://releases.aspose.com/email/net/)

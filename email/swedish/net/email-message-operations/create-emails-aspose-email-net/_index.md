@@ -181,20 +181,20 @@ I den här handledningen har du lärt dig hur du skapar och konfigurerar e-postm
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd NuGet Package Manager i Visual Studio eller .NET CLI-kommandot `dotnet add package Aspose.Email`.
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd NuGet Package Manager i Visual Studio eller .NET CLI-kommandot `dotnet add package Aspose.Email`.
 
-2. **Kan jag spara e-postmeddelanden i andra format än EML?**
-   - Ja, Aspose.Email stöder bland annat MSG och MHTML.
+**Kan jag spara e-postmeddelanden i andra format än EML?**  
+Ja, Aspose.Email stöder bland annat MSG och MHTML.
 
-3. **Vad är ett EML-filformat?**
-   - EML är ett format för att lagra e-postmeddelanden, läsbart av de flesta e-postklienter.
+**Vad är ett EML-filformat?**  
+EML är ett format för att lagra e-postmeddelanden, läsbart av de flesta e-postklienter.
 
-4. **Hur hanterar jag stora mängder e-postmeddelanden effektivt?**
-   - Överväg batchbearbetning och effektiva minneshanteringsmetoder.
+**Hur hanterar jag stora mängder e-postmeddelanden effektivt?**  
+Överväg batchbearbetning och effektiva minneshanteringsmetoder.
 
-5. **Finns det licensavgifter för Aspose.Email?**
-   - En gratis testversion finns tillgänglig; köpalternativ finns också för full funktionalitet.
+**Finns det licensavgifter för Aspose.Email?**  
+En gratis testversion finns tillgänglig; köpalternativ finns också för full funktionalitet.
 
 ## Resurser
 

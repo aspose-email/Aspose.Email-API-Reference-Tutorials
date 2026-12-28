@@ -127,16 +127,21 @@ Bạn đã sẵn sàng bắt đầu chưa? Hãy thử các bước trong hướn
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET nếu tôi đang sử dụng IDE khác?**
-   - Bạn có thể sử dụng NuGet Package Manager thông qua bất kỳ môi trường phát triển được hỗ trợ nào bằng cách tìm kiếm "Aspose.Email".
-2. **Cách tốt nhất để xử lý lỗi khi đọc tệp tin nhắn là gì?**
-   - Triển khai các khối try-catch và ghi nhật ký ngoại lệ để quản lý lỗi tốt hơn.
-3. **Tôi có thể trích xuất tệp đính kèm từ tệp .msg bằng Aspose.Email không?**
-   - Có, sử dụng `MapiMessage.Attachments` để truy cập tệp đính kèm trong email.
-4. **Có phải trả phí cấp phép cho Aspose.Email không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, để tiếp tục sử dụng thường phải mua giấy phép.
-5. **Làm thế nào để tôi đóng góp hoặc cung cấp phản hồi về Aspose.Email?**
-   - Tham gia diễn đàn cộng đồng Aspose [đây](https://forum.aspose.com/c/email/10) để chia sẻ suy nghĩ và đặt câu hỏi.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET nếu tôi đang sử dụng IDE khác?**  
+Bạn có thể sử dụng NuGet Package Manager thông qua bất kỳ môi trường phát triển được hỗ trợ nào bằng cách tìm kiếm "Aspose.Email".
+
+**Cách tốt nhất để xử lý lỗi khi đọc tệp tin nhắn là gì?**  
+Triển khai các khối try-catch và ghi nhật ký ngoại lệ để quản lý lỗi tốt hơn.
+
+**Tôi có thể trích xuất tệp đính kèm từ tệp .msg bằng Aspose.Email không?**  
+Có, sử dụng `MapiMessage.Attachments` để truy cập tệp đính kèm trong email.
+
+**Có phải trả phí cấp phép cho Aspose.Email không?**  
+Có bản dùng thử miễn phí; tuy nhiên, để tiếp tục sử dụng thường phải mua giấy phép.
+
+**Làm thế nào để tôi đóng góp hoặc cung cấp phản hồi về Aspose.Email?**  
+Tham gia diễn đàn cộng đồng Aspose [đây](https://forum.aspose.com/c/email/10) để chia sẻ suy nghĩ và đặt câu hỏi.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

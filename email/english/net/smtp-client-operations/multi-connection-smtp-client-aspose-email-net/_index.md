@@ -185,7 +185,8 @@ Ready to put your new knowledge into practice? Dive into more complex scenarios 
 
 ## FAQ Section
 
-1. **What is the benefit of using multiple SMTP connections?**
-   - Multiple connections can reduce the time needed to send large volumes of emails by allowing concurrent dispatches.
-2. **Can I use Aspose.Email for applications beyond .NET?**
-   - Yes, Aspose offers libraries for Java, C++, and other platforms, each with similar features.
+**What is the benefit of using multiple SMTP connections?**  
+Multiple connections can reduce the time needed to send large volumes of emails by allowing concurrent dispatches.
+
+**Can I use Aspose.Email for applications beyond .NET?**  
+Yes, Aspose offers libraries for Java, C++, and other platforms, each with similar features.

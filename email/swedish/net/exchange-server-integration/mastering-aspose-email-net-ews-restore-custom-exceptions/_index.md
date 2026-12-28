@@ -187,9 +187,12 @@ Genom att följa den här handledningen har du lärt dig hur du implementerar an
 Redo att ta nästa steg? Implementera dessa strategier i dina projekt och upplev effektiv e-posthantering!
 
 ## FAQ-sektion
-1. **Vad är ett anpassat undantag i .NET?**
-   - En användardefinierad felhanteringsmekanism skräddarsydd för specifika scenarier.
-2. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd NuGet Package Manager eller .NET CLI för att lägga till paketet i ditt projekt.
-3. **Kan jag använda Aspose.Email med äldre versioner av .NET Framework?**
-   - Ja, men säkerställ kompatibilitet genom att kontrollera bibliotekets dokumentation.
+
+**Vad är ett anpassat undantag i .NET?**  
+En användardefinierad felhanteringsmekanism skräddarsydd för specifika scenarier.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd NuGet Package Manager eller .NET CLI för att lägga till paketet i ditt projekt.
+
+**Kan jag använda Aspose.Email med äldre versioner av .NET Framework?**  
+Ja, men säkerställ kompatibilitet genom att kontrollera bibliotekets dokumentation.

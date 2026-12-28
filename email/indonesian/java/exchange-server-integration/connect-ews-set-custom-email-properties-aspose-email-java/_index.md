@@ -167,16 +167,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menghu
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan versi uji coba Aspose.Email untuk Java?**
-   - Ya, Anda dapat mengakses semua fitur menggunakan uji coba gratis yang tersedia di situs web Aspose.
-2. **Apa manfaat utama properti email kustom?**
-   - Mereka memungkinkan Anda melampirkan metadata tambahan untuk pengelolaan dan integrasi data yang lebih baik.
-3. **Apakah mungkin untuk mengirim email secara asinkron dengan Aspose.Email?**
-   - Meskipun dukungan asinkron langsung mungkin memerlukan penanganan tambahan, Anda dapat mengelola pemrosesan pesan di thread non-pemblokiran.
-4. **Bagaimana cara memecahkan masalah koneksi dengan EWS?**
-   - Verifikasi URL server, kredensial, dan pastikan konektivitas jaringan.
-5. **Apa yang harus saya pertimbangkan untuk optimasi kinerja?**
-   - Pertimbangkan penggunaan kembali koneksi, manajemen memori yang efisien, dan teknik pemrosesan asinkron.
+**Dapatkah saya menggunakan versi uji coba Aspose.Email untuk Java?**  
+Ya, Anda dapat mengakses semua fitur menggunakan uji coba gratis yang tersedia di situs web Aspose.
+
+**Apa manfaat utama properti email kustom?**  
+Mereka memungkinkan Anda melampirkan metadata tambahan untuk pengelolaan dan integrasi data yang lebih baik.
+
+**Apakah mungkin untuk mengirim email secara asinkron dengan Aspose.Email?**  
+Meskipun dukungan asinkron langsung mungkin memerlukan penanganan tambahan, Anda dapat mengelola pemrosesan pesan di thread non-pemblokiran.
+
+**Bagaimana cara memecahkan masalah koneksi dengan EWS?**  
+Verifikasi URL server, kredensial, dan pastikan konektivitas jaringan.
+
+**Apa yang harus saya pertimbangkan untuk optimasi kinerja?**  
+Pertimbangkan penggunaan kembali koneksi, manajemen memori yang efisien, dan teknik pemrosesan asinkron.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)

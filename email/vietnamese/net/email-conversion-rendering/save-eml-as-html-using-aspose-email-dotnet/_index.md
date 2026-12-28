@@ -187,5 +187,5 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-**1. Aspose.Email cho .NET là gì?**
-- Đây là thư viện cho phép các nhà phát triển làm việc với các định dạng email trong các ứng dụng .NET, cung cấp các tính năng như đọc, tạo và chuyển đổi email.
+**1. Aspose.Email cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với các định dạng email trong các ứng dụng .NET, cung cấp các tính năng như đọc, tạo và chuyển đổi email.

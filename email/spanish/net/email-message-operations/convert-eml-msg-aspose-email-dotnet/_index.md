@@ -141,20 +141,20 @@ Ya dominas la conversión de archivos EML al formato MSG con Aspose.Email para .
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir varios archivos EML a la vez?**
-   - Sí, puedes recorrer un directorio de archivos EML y aplicar la misma lógica de carga y guardado.
+**¿Puedo convertir varios archivos EML a la vez?**  
+Sí, puedes recorrer un directorio de archivos EML y aplicar la misma lógica de carga y guardado.
 
-2. **¿Es posible conservar los archivos adjuntos durante la conversión?**
-   - Por supuesto, Aspose.Email maneja los archivos adjuntos sin problemas durante las conversiones.
+**¿Es posible conservar los archivos adjuntos durante la conversión?**  
+Por supuesto, Aspose.Email maneja los archivos adjuntos sin problemas durante las conversiones.
 
-3. **¿Cómo manejo las excepciones en la conversión de correo electrónico?**
-   - Utilice bloques try-catch para gestionar posibles errores como archivos no encontrados o escenarios de acceso denegado.
+**¿Cómo manejo las excepciones en la conversión de correo electrónico?**  
+Utilice bloques try-catch para gestionar posibles errores como archivos no encontrados o escenarios de acceso denegado.
 
-4. **¿Se puede utilizar este método para procesar correos electrónicos por lotes?**
-   - Sí, automatice el proceso con scripts que iteren sobre grandes conjuntos de datos de archivos EML.
+**¿Se puede utilizar este método para procesar correos electrónicos por lotes?**  
+Sí, automatice el proceso con scripts que iteren sobre grandes conjuntos de datos de archivos EML.
 
-5. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Email?**
-   - Asegúrese de tener un marco .NET compatible y los permisos necesarios para leer/escribir archivos.
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Email?**  
+Asegúrese de tener un marco .NET compatible y los permisos necesarios para leer/escribir archivos.
 
 ## Recursos
 

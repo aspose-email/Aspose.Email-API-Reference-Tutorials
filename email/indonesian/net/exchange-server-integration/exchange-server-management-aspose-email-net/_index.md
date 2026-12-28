@@ -144,20 +144,20 @@ Siap untuk bertindak? Terapkan teknik-teknik ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka canggih untuk mengelola email, menawarkan integrasi mulus dengan berbagai layanan email seperti Exchange Server.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih untuk mengelola email, menawarkan integrasi mulus dengan berbagai layanan email seperti Exchange Server.
 
-2. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke server?**
-   - Pastikan kredensial akurat dan izin ditetapkan dengan benar pada akun Exchange Anda.
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke server?**  
+Pastikan kredensial akurat dan izin ditetapkan dengan benar pada akun Exchange Anda.
 
-3. **Bisakah saya memindahkan beberapa percakapan sekaligus?**
-   - Ya, ulangi kumpulan pesan dan terapkan operasi batch untuk efisiensi.
+**Bisakah saya memindahkan beberapa percakapan sekaligus?**  
+Ya, ulangi kumpulan pesan dan terapkan operasi batch untuk efisiensi.
 
-4. **Masalah kinerja apa yang perlu saya waspadai?**
-   - Perhatikan penggunaan jaringan dan manajemen memori saat memproses email dalam jumlah besar.
+**Masalah kinerja apa yang perlu saya waspadai?**  
+Perhatikan penggunaan jaringan dan manajemen memori saat memproses email dalam jumlah besar.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya untuk mempelajari Aspose.Email?**
-   - Kunjungi [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh terperinci.
+**Di mana saya dapat menemukan lebih banyak sumber daya untuk mempelajari Aspose.Email?**  
+Kunjungi [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh terperinci.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/email/net/

@@ -126,16 +126,21 @@ En suivant ce guide, vous avez appris à écrire plusieurs événements dans un 
 Envisagez d'explorer des fonctionnalités plus avancées d'Aspose.Email ou d'intégrer des fonctionnalités supplémentaires telles que les mises à jour ou les suppressions d'événements pour étendre davantage les capacités de votre application.
 
 ## Section FAQ
-1. **Comment puis-je m’assurer que mes événements tiennent compte du fuseau horaire ?**
-   - Utiliser `DateTimeOffset` au lieu de `DateTime` pour une gestion précise des fuseaux horaires dans vos rendez-vous.
-2. **Puis-je personnaliser les détails de l'événement plus spécifiquement ?**
-   - Aspose.Email permet une personnalisation comme la définition d'alarmes ou la spécification de participants avec des propriétés supplémentaires.
-3. **Existe-t-il une limite au nombre d'événements pouvant être écrits dans un fichier .ics ?**
-   - Bien qu’il n’existe pas de limite stricte, tenez compte des contraintes de performances et de ressources pour un très grand nombre d’événements.
-4. **Puis-je mettre à jour les rendez-vous existants dans le fichier .ics ?**
-   - Oui, modifiez ou supprimez des rendez-vous en les lisant, en les modifiant et en les réécrivant dans le `.ics` déposer.
-5. **Que faire si mon application plante pendant l’écriture du fichier ?**
-   - Implémentez la gestion des erreurs pour gérer les exceptions et garantir que votre application peut récupérer correctement après les interruptions.
+
+**Comment puis-je m’assurer que mes événements tiennent compte du fuseau horaire ?**  
+Utiliser `DateTimeOffset` au lieu de `DateTime` pour une gestion précise des fuseaux horaires dans vos rendez-vous.
+
+**Puis-je personnaliser les détails de l'événement plus spécifiquement ?**  
+Aspose.Email permet une personnalisation comme la définition d'alarmes ou la spécification de participants avec des propriétés supplémentaires.
+
+**Existe-t-il une limite au nombre d'événements pouvant être écrits dans un fichier .ics ?**  
+Bien qu’il n’existe pas de limite stricte, tenez compte des contraintes de performances et de ressources pour un très grand nombre d’événements.
+
+**Puis-je mettre à jour les rendez-vous existants dans le fichier .ics ?**  
+Oui, modifiez ou supprimez des rendez-vous en les lisant, en les modifiant et en les réécrivant dans le `.ics` déposer.
+
+**Que faire si mon application plante pendant l’écriture du fichier ?**  
+Implémentez la gestion des erreurs pour gérer les exceptions et garantir que votre application peut récupérer correctement après les interruptions.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Email pour .NET](https://reference.aspose.com/email/net/)

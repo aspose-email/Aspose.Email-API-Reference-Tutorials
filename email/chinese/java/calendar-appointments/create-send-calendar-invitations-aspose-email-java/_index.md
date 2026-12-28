@@ -87,7 +87,22 @@ weight: 1
 
 在深入之前，让我们确保您拥有所有必需的东西。
 
-## 常见问题快速解答
+## 常见问答
+**问：Aspose.Email for Java 用于什么？**  
+答：它是一个全面的库，用于在 Java 应用程序中处理电子邮件、日历和联系人，支持 Outlook、Exchange 以及其他协议。
+
+**问：如何为使用 Aspose.Email 设置环境？**  
+答：安装 JDK 16+、Maven，将 Aspose.Email 依赖添加到 `pom.xml`，并获取许可证（试用或正式）。
+
+**问：我可以将此代码用于其他版本的 Exchange Online 吗？**  
+答：可以，但请确认服务 URL 和权限级别与服务器配置匹配。
+
+**问：如果日历共享邀请发送失败，我该怎么办？**  
+答：检查网络连接、凭据以及委派用户是否具有有效权限。查看异常细节以获取线索。
+
+**问：是否可以添加编辑或完全访问等额外权限？**  
+答：当然——根据需要将 `ExchangeDelegateFolderPermissionLevel.Reviewer` 替换为 `Editor`、`Author` 或 `Owner`。
+
 - **本指南的主要目的是什么？** 展示如何使用 Aspose.Email for Java **创建日历共享邀请**。  
 - **需要哪个库版本？** Aspose.Email for Java 25.4（JDK 16 分类器）。  
 - **我需要许可证吗？** 是的——在生产环境中需要试用版或正式许可证。  
@@ -235,22 +250,6 @@ client.delegateAccess(delegateUser, "sharingfrom@domain.com");
 | 未收到邀请 | 垃圾邮件过滤器或电子邮件地址错误 | 验证收件人地址，并将发送域添加到安全发件人列表 |
 | 权限未生效 | 使用了错误的 `ExchangeDelegateFolderPermissionLevel` | 再次检查权限级别是否匹配所需访问 |
 | `createCalendarSharingInvitationMessage` 运行时异常 | 缺少许可证或库版本过旧 | 确保已加载有效许可证，并使用最新的 Aspose.Email 版本 |
-
-## 常见问答
-**问：Aspose.Email for Java 用于什么？**  
-答：它是一个全面的库，用于在 Java 应用程序中处理电子邮件、日历和联系人，支持 Outlook、Exchange 以及其他协议。
-
-**问：如何为使用 Aspose.Email 设置环境？**  
-答：安装 JDK 16+、Maven，将 Aspose.Email 依赖添加到 `pom.xml`，并获取许可证（试用或正式）。
-
-**问：我可以将此代码用于其他版本的 Exchange Online 吗？**  
-答：可以，但请确认服务 URL 和权限级别与服务器配置匹配。
-
-**问：如果日历共享邀请发送失败，我该怎么办？**  
-答：检查网络连接、凭据以及委派用户是否具有有效权限。查看异常细节以获取线索。
-
-**问：是否可以添加编辑或完全访问等额外权限？**  
-答：当然——根据需要将 `ExchangeDelegateFolderPermissionLevel.Reviewer` 替换为 `Editor`、`Author` 或 `Owner`。
 
 ## 结论
 您现在拥有使用 Aspose.Email for Java **创建日历共享邀请** 的完整端到端解决方案。通过初始化 EWS 客户端、**创建委派访问**、**设置委派权限**，以及发送 **日历共享电子邮件**，您可以实现组织内部的协作自动化。

@@ -135,16 +135,21 @@ tym samouczku nauczyłeś się, jak skutecznie ładować i zarządzać załączn
 **Następne kroki**:Eksperymentuj z różnymi typami plików e-mail lub zapoznaj się z dodatkowymi funkcjami oferowanymi przez Aspose.Email, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Jak postępować z dużymi załącznikami?**
-   - Rozważ wykorzystanie technik przesyłania strumieniowego i monitoruj wykorzystanie pamięci.
-2. **Czy mogę używać Aspose.Email dla .NET w projektach komercyjnych?**
-   - Tak, ale upewnij się, że masz odpowiednią licencję.
-3. **Jakie są najczęstsze problemy przy ładowaniu plików EML?**
-   - Błędy ścieżki pliku lub nieprawidłowe specyfikacje formatu mogą prowadzić do awarii.
-4. **Czy są obsługiwane inne formaty wiadomości e-mail oprócz EML?**
-   - Aspose.Email obsługuje różne formaty, w tym MSG i MHTML.
-5. **Gdzie mogę uzyskać pomoc w rozwiązywaniu problemów?**
-   - Odwiedź [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10) celu uzyskania pomocy społecznej.
+
+**Jak postępować z dużymi załącznikami?**  
+Rozważ wykorzystanie technik przesyłania strumieniowego i monitoruj wykorzystanie pamięci.
+
+**Czy mogę używać Aspose.Email dla .NET w projektach komercyjnych?**  
+Tak, ale upewnij się, że masz odpowiednią licencję.
+
+**Jakie są najczęstsze problemy przy ładowaniu plików EML?**  
+Błędy ścieżki pliku lub nieprawidłowe specyfikacje formatu mogą prowadzić do awarii.
+
+**Czy są obsługiwane inne formaty wiadomości e-mail oprócz EML?**  
+Aspose.Email obsługuje różne formaty, w tym MSG i MHTML.
+
+**Gdzie mogę uzyskać pomoc w rozwiązywaniu problemów?**  
+Odwiedź [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10) celu uzyskania pomocy społecznej.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/email/net/).

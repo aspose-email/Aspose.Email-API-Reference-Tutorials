@@ -138,16 +138,21 @@ MapiContact[] myfolderContacts = client.listContacts(folderInfo.getUri());
 **後續步驟：** 嘗試使用 Aspose.Email 發送電子郵件或管理行事曆事件等附加功能來提高工作效率。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for Java？**
-   - 它是一個使開發人員能夠與電子郵件協定和格式（包括 Exchange Server）進行互動的程式庫。
-2. **如何取得 Aspose.Email 的許可證？**
-   - 您可以透過他們的官方網站獲得臨時免費試用或購買完整許可證。
-3. **我可以使用 Aspose.Email 管理其他電子郵件服務嗎？**
-   - 是的，它支援 Microsoft Exchange 以外的多種協定和格式。
-4. **在聯絡人中使用子資料夾有哪些好處？**
-   - 子資料夾有助於按部門或專案等類別組織聯絡人，從而提高可存取性和管理效率。
-5. **如何解決 Exchange Server 的連線問題？**
-   - 驗證您的伺服器 URL、憑證和網路設定；檢查 Aspose.Email 文件以了解常見錯誤。
+
+**什麼是 Aspose.Email for Java？**  
+它是一個使開發人員能夠與電子郵件協定和格式（包括 Exchange Server）進行互動的程式庫。
+
+**如何取得 Aspose.Email 的許可證？**  
+您可以透過他們的官方網站獲得臨時免費試用或購買完整許可證。
+
+**我可以使用 Aspose.Email 管理其他電子郵件服務嗎？**  
+是的，它支援 Microsoft Exchange 以外的多種協定和格式。
+
+**在聯絡人中使用子資料夾有哪些好處？**  
+子資料夾有助於按部門或專案等類別組織聯絡人，從而提高可存取性和管理效率。
+
+**如何解決 Exchange Server 的連線問題？**  
+驗證您的伺服器 URL、憑證和網路設定；檢查 Aspose.Email 文件以了解常見錯誤。
 
 ## 資源
 - **文件:** [Aspose Email Java 參考](https://reference.aspose.com/email/java/)

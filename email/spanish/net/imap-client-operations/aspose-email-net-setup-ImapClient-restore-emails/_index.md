@@ -140,16 +140,21 @@ A estas alturas, ya deberías estar bien equipado para configurar una `ImapClien
 ¿Listo para llevar tus habilidades de automatización de correo electrónico al siguiente nivel? ¡Implementa estas soluciones hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio la configuración del servidor IMAP en Aspose.Email para .NET?**
-   - Actualizar `Host`, `Username`, `Password`, y `Port` propiedades de la `ImapClient`.
-2. **¿Puedo restaurar correos electrónicos de varios archivos PST a la vez?**
-   - Sí, itere a través de cada archivo PST utilizando un bucle y aplique el método de restauración.
-3. **¿Qué debo hacer si falla mi conexión al servidor IMAP?**
-   - Verifique la conectividad de la red, verifique las credenciales y asegúrese de que la configuración del servidor sea correcta.
-4. **¿Es posible utilizar Aspose.Email para .NET en un entorno multiproceso?**
-   - Sí, pero asegúrese de la seguridad del hilo al acceder a recursos compartidos.
-5. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente con Aspose.Email?**
-   - Utilice métodos asincrónicos y procesamiento por lotes siempre que sea posible para administrar el uso de memoria de manera eficaz.
+
+**¿Cómo cambio la configuración del servidor IMAP en Aspose.Email para .NET?**  
+Actualizar `Host`, `Username`, `Password`, y `Port` propiedades de la `ImapClient`.
+
+**¿Puedo restaurar correos electrónicos de varios archivos PST a la vez?**  
+Sí, itere a través de cada archivo PST utilizando un bucle y aplique el método de restauración.
+
+**¿Qué debo hacer si falla mi conexión al servidor IMAP?**  
+Verifique la conectividad de la red, verifique las credenciales y asegúrese de que la configuración del servidor sea correcta.
+
+**¿Es posible utilizar Aspose.Email para .NET en un entorno multiproceso?**  
+Sí, pero asegúrese de la seguridad del hilo al acceder a recursos compartidos.
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente con Aspose.Email?**  
+Utilice métodos asincrónicos y procesamiento por lotes siempre que sea posible para administrar el uso de memoria de manera eficaz.
 
 ## Recursos
 - **Documentación**: [Aspose.Email para .NET](https://reference.aspose.com/email/net/)

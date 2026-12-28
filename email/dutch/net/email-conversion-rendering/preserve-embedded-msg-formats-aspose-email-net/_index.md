@@ -117,20 +117,20 @@ Klaar om dieper te duiken? Implementeer deze oplossing in uw projecten en ontdek
 
 ## FAQ-sectie
 
-1. **Hoe verwerkt Aspose.Email grote e-mailbestanden efficiënt?**
-   - Aspose.Email is ontworpen om grote datasets te beheren met geoptimaliseerd resourcegebruik, waardoor het geheugengebruik minimaal is.
+**Hoe verwerkt Aspose.Email grote e-mailbestanden efficiënt?**  
+Aspose.Email is ontworpen om grote datasets te beheren met geoptimaliseerd resourcegebruik, waardoor het geheugengebruik minimaal is.
 
-2. **Kan ik Aspose.Email gebruiken voor batchverwerking van e-mails?**
-   - Ja, batchbewerkingen worden ondersteund en kunnen indien nodig worden gepland of geactiveerd.
+**Kan ik Aspose.Email gebruiken voor batchverwerking van e-mails?**  
+Ja, batchbewerkingen worden ondersteund en kunnen indien nodig worden gepland of geactiveerd.
 
-3. **Wordt er ondersteuning geboden voor andere e-mailformaten dan MSG en EML?**
-   - Absoluut! Aspose.Email ondersteunt een breed scala aan formaten, waaronder PST, OST en meer.
+**Wordt er ondersteuning geboden voor andere e-mailformaten dan MSG en EML?**  
+Absoluut! Aspose.Email ondersteunt een breed scala aan formaten, waaronder PST, OST en meer.
 
-4. **Wat moet ik doen als ik problemen ondervind met het bewaren van ingesloten berichten?**
-   - Zorg ervoor dat u de nieuwste versie gebruikt en controleer de [ondersteuningsforum](https://forum.aspose.com/c/email/10) voor begeleiding.
+**Wat moet ik doen als ik problemen ondervind met het bewaren van ingesloten berichten?**  
+Zorg ervoor dat u de nieuwste versie gebruikt en controleer de [ondersteuningsforum](https://forum.aspose.com/c/email/10) voor begeleiding.
 
-5. **Kan Aspose.Email worden geïntegreerd met andere .NET-bibliotheken of -frameworks?**
-   - Ja, het is zeer compatibel met populaire .NET-bibliotheken en kan worden geïntegreerd in bredere systeemarchitecturen.
+**Kan Aspose.Email worden geïntegreerd met andere .NET-bibliotheken of -frameworks?**  
+Ja, het is zeer compatibel met populaire .NET-bibliotheken en kan worden geïntegreerd in bredere systeemarchitecturen.
 
 ## Bronnen
 

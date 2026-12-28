@@ -108,16 +108,22 @@ Wanneer u met Aspose.Email in .NET-toepassingen werkt, kunt u het beste de volge
 In deze tutorial hebt u geleerd hoe u een e-mailbericht kunt laden met Aspose.Email en de ontvangersinformatie kunt weergeven. Deze basiskennis kan worden uitgebreid om complexere e-mailverwerkingsapplicaties te bouwen of te integreren met andere systemen.
 Overweeg als volgende stap de aanvullende functies van Aspose.Email voor .NET te verkennen, zoals het verzenden van e-mails of het converteren tussen verschillende e-mailformaten. Experimenteer met de bibliotheek om te ontdekken hoe deze in uw projecten past.
 ## FAQ-sectie
-1. **Wat is MapiMessage?**
-   - Het is een klasse in Aspose.Email die wordt gebruikt om MAPI-geformatteerde berichten te verwerken.
-2. **Hoe ga ik aan de slag met Aspose.Email voor .NET?**
-   - Installeer de bibliotheek via NuGet en stel uw licentie in.
-3. **Kan ik e-mails verwerken in andere formaten dan MSG?**
-   - Ja, Aspose.Email ondersteunt verschillende e-mailformaten zoals EML, MBOX, etc.
-4. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Email voor .NET?**
-   - Veelvoorkomende problemen zijn onder meer fouten in het bestandspad en beperkingen van functies zonder licentie. Zorg voor een juiste instelling om dit te voorkomen.
-5. **Hoe kan ik de prestaties van grote e-maildatasets optimaliseren?**
-   - Maak gebruik van asynchrone verwerking en beheer het geheugen efficiënt door objecten na gebruik weg te gooien.
+
+**Wat is MapiMessage?**  
+Het is een klasse in Aspose.Email die wordt gebruikt om MAPI-geformatteerde berichten te verwerken.
+
+**Hoe ga ik aan de slag met Aspose.Email voor .NET?**  
+Installeer de bibliotheek via NuGet en stel uw licentie in.
+
+**Kan ik e-mails verwerken in andere formaten dan MSG?**  
+Ja, Aspose.Email ondersteunt verschillende e-mailformaten zoals EML, MBOX, etc.
+
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Email voor .NET?**  
+Veelvoorkomende problemen zijn onder meer fouten in het bestandspad en beperkingen van functies zonder licentie. Zorg voor een juiste instelling om dit te voorkomen.
+
+**Hoe kan ik de prestaties van grote e-maildatasets optimaliseren?**  
+Maak gebruik van asynchrone verwerking en beheer het geheugen efficiënt door objecten na gebruik weg te gooien.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)
 - **Download**: [Aspose e-mailreleases](https://releases.aspose.com/email/net/)

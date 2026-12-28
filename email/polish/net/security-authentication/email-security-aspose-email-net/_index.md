@@ -152,16 +152,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak ładować, szyfrować i odszyfr
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka umożliwiająca zarządzanie wiadomościami e-mail, obejmująca ładowanie, wysyłanie i odbieranie wiadomości w aplikacjach .NET.
-2. **Jak rozwiązać problem błędu szyfrowania?**
-   - Upewnij się, że certyfikaty są ważne i nie wygasły. Sprawdź ścieżki plików i uprawnienia.
-3. **Czy mogę używać Aspose.Email z innymi językami programowania?**
-   - Tak, Aspose udostępnia biblioteki dla wielu platform, w tym Java i Android.
-4. **Jakie rodzaje wiadomości e-mail mogę szyfrować za pomocą Aspose.Email?**
-   - Możesz zaszyfrować dowolną wiadomość e-mail zgodną ze standardem MIME.
-5. **Czy możliwe jest przetwarzanie wsadowe wielu wiadomości e-mail w celu ich zaszyfrowania lub odszyfrowania?**
-   - Tak, przeanalizuj zbiór komunikatów i zastosuj tę samą logikę w pętli.
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka umożliwiająca zarządzanie wiadomościami e-mail, obejmująca ładowanie, wysyłanie i odbieranie wiadomości w aplikacjach .NET.
+
+**Jak rozwiązać problem błędu szyfrowania?**  
+Upewnij się, że certyfikaty są ważne i nie wygasły. Sprawdź ścieżki plików i uprawnienia.
+
+**Czy mogę używać Aspose.Email z innymi językami programowania?**  
+Tak, Aspose udostępnia biblioteki dla wielu platform, w tym Java i Android.
+
+**Jakie rodzaje wiadomości e-mail mogę szyfrować za pomocą Aspose.Email?**  
+Możesz zaszyfrować dowolną wiadomość e-mail zgodną ze standardem MIME.
+
+**Czy możliwe jest przetwarzanie wsadowe wielu wiadomości e-mail w celu ich zaszyfrowania lub odszyfrowania?**  
+Tak, przeanalizuj zbiór komunikatów i zastosuj tę samą logikę w pętli.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

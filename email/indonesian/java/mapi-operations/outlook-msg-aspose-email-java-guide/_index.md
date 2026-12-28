@@ -155,16 +155,20 @@ Siap untuk memulai? Coba terapkan solusi ini di proyek Anda berikutnya!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatur Aspose.Email dengan Maven?**
-   - Tambahkan blok dependensi yang ditunjukkan sebelumnya ke dalam `pom.xml`.
-2. **Bagaimana jika aplikasi saya perlu menangani beberapa file MSG secara bersamaan?**
-   - Pertimbangkan untuk menggunakan multi-threading atau pemrosesan asinkron untuk efisiensi.
-3. **Bisakah saya menggunakan Aspose.Email tanpa lisensi?**
-   - Ya, tetapi dengan batasan evaluasi kecuali Anda mengajukan permohonan lisensi sementara.
-4. **Bagaimana cara menangani pengecualian saat memuat berkas MSG?**
-   - Gunakan blok try-catch di sekitar kode pemuatan berkas Anda untuk mengelola potensi kesalahan secara efektif.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) Dan [Halaman Unduhan](https://releases.aspose.com/email/java/).
+**Bagaimana cara mengatur Aspose.Email dengan Maven?**  
+Tambahkan blok dependensi yang ditunjukkan sebelumnya ke dalam `pom.xml`.
+
+**Bagaimana jika aplikasi saya perlu menangani beberapa file MSG secara bersamaan?**  
+Pertimbangkan untuk menggunakan multi-threading atau pemrosesan asinkron untuk efisiensi.
+
+**Bisakah saya menggunakan Aspose.Email tanpa lisensi?**  
+Ya, tetapi dengan batasan evaluasi kecuali Anda mengajukan permohonan lisensi sementara.
+
+**Bagaimana cara menangani pengecualian saat memuat berkas MSG?**  
+Gunakan blok try-catch di sekitar kode pemuatan berkas Anda untuk mengelola potensi kesalahan secara efektif.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) Dan [Halaman Unduhan](https://releases.aspose.com/email/java/).
 
 ## Sumber daya
 

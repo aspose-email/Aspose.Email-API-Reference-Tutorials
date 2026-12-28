@@ -142,20 +142,20 @@ Ready to try it out? Implement this solution and enhance your data management ca
 
 ## FAQ Section
 
-1. **What is the difference between OST and PST files?**  
-   - OST (Offline Storage Table) files are used for offline access in Microsoft Outlook, while PST (Personal Storage Table) files are standard formats for storing email messages and other items.
+**What is the difference between OST and PST files?**  
+OST (Offline Storage Table) files are used for offline access in Microsoft Outlook, while PST (Personal Storage Table) files are standard formats for storing email messages and other items.
 
-2. **Can I convert large OST files without performance issues?**  
-   - Yes, with proper memory management and possibly processing the file in segments, you can handle larger OST files efficiently.
+**Can I convert large OST files without performance issues?**  
+Yes, with proper memory management and possibly processing the file in segments, you can handle larger OST files efficiently.
 
-3. **Do I need a license to use Aspose.Email?**  
-   - A free trial is available for basic features; however, for full access, purchasing a license or obtaining a temporary one is recommended.
+**Do I need a license to use Aspose.Email?**  
+A free trial is available for basic features; however, for full access, purchasing a license or obtaining a temporary one is recommended.
 
-4. **What are the common errors during conversion?**  
-   - Common issues include file corruption and permission errors. Always check your files' integrity and directory permissions.
+**What are the common errors during conversion?**  
+Common issues include file corruption and permission errors. Always check your files' integrity and directory permissions.
 
-5. **How can I optimize performance when using Aspose.Email?**  
-   - Keep your library updated, manage resources effectively, and consider processing large files in parts to enhance performance.
+**How can I optimize performance when using Aspose.Email?**  
+Keep your library updated, manage resources effectively, and consider processing large files in parts to enhance performance.
 
 ## Resources
 

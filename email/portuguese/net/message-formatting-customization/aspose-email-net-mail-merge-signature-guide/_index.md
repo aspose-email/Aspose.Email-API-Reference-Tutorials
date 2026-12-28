@@ -153,20 +153,21 @@ Este tutorial oferece um guia completo sobre como implementar a funcionalidade d
 Pronto para levar sua automação de e-mail para o próximo nível? Explore o [Documentação do Aspose.Email](https://reference.aspose.com/email/net/) para mais insights e dicas!
 
 ## Seção de perguntas frequentes
-1. **Como soluciono erros de conexão SMTP no Aspose.Email?**
-   - Garanta as configurações corretas do servidor, credenciais e conectividade de rede.
 
-2. **Posso usar o Aspose.Email para enviar e-mails com anexos?**
-   - Sim, você pode anexar arquivos usando o `Attachments` propriedade de `MailMessage`.
+**Como soluciono erros de conexão SMTP no Aspose.Email?**  
+Garanta as configurações corretas do servidor, credenciais e conectividade de rede.
 
-3. **É possível formatar conteúdo de e-mail usando HTML no Aspose.Email?**
-   - Com certeza! Use o `HtmlBody` propriedade para incluir conteúdo HTML.
+**Posso usar o Aspose.Email para enviar e-mails com anexos?**  
+Sim, você pode anexar arquivos usando o `Attachments` propriedade de `MailMessage`.
 
-4. **Quais são alguns problemas comuns com operações de mala direta?**
-   - Ligações de dados ou sintaxe de modelo incorretas podem levar a erros.
+**É possível formatar conteúdo de e-mail usando HTML no Aspose.Email?**  
+Com certeza! Use o `HtmlBody` propriedade para incluir conteúdo HTML.
 
-5. **Como gerenciar grandes volumes de e-mails com eficiência?**
-   - Implemente o processamento em lote e otimize suas consultas de fonte de dados para melhor desempenho.
+**Quais são alguns problemas comuns com operações de mala direta?**  
+Ligações de dados ou sintaxe de modelo incorretas podem levar a erros.
+
+**Como gerenciar grandes volumes de e-mails com eficiência?**  
+Implemente o processamento em lote e otimize suas consultas de fonte de dados para melhor desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

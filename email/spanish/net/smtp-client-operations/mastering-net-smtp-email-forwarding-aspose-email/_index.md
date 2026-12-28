@@ -139,16 +139,21 @@ Ya domina la implementación del reenvío de correo electrónico SMTP con Aspose
 ¿Listo para llevar tus habilidades de automatización de correo electrónico al siguiente nivel? ¡Prueba esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca completa que facilita diversas operaciones relacionadas con el correo electrónico, incluido el reenvío SMTP.
-2. **¿Cómo configuro Aspose.Email para .NET?**
-   - Instálelo a través del Administrador de paquetes NuGet o utilice los comandos CLI proporcionados en la sección de configuración.
-3. **¿Puedo reenviar correos electrónicos de forma asincrónica?**
-   - Sí, considere explorar métodos asincrónicos para mejorar el rendimiento de la aplicación.
-4. **¿Qué debo hacer si falla mi conexión SMTP?**
-   - Verifique los detalles de su servidor, la configuración de red y asegúrese de que ningún firewall esté bloqueando la conexión.
-5. **¿Existen limitaciones en el tamaño de los correos electrónicos al reenviarlos con Aspose.Email?**
-   - Tenga en cuenta las restricciones de tamaño de su servidor SMTP; es posible que los correos electrónicos grandes deban manejarse de manera diferente.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca completa que facilita diversas operaciones relacionadas con el correo electrónico, incluido el reenvío SMTP.
+
+**¿Cómo configuro Aspose.Email para .NET?**  
+Instálelo a través del Administrador de paquetes NuGet o utilice los comandos CLI proporcionados en la sección de configuración.
+
+**¿Puedo reenviar correos electrónicos de forma asincrónica?**  
+Sí, considere explorar métodos asincrónicos para mejorar el rendimiento de la aplicación.
+
+**¿Qué debo hacer si falla mi conexión SMTP?**  
+Verifique los detalles de su servidor, la configuración de red y asegúrese de que ningún firewall esté bloqueando la conexión.
+
+**¿Existen limitaciones en el tamaño de los correos electrónicos al reenviarlos con Aspose.Email?**  
+Tenga en cuenta las restricciones de tamaño de su servidor SMTP; es posible que los correos electrónicos grandes deban manejarse de manera diferente.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Email para .NET](https://reference.aspose.com/email/net/)

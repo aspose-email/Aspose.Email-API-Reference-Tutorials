@@ -140,16 +140,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać zadaniam
 Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami oferowanymi przez Aspose.Email lub zintegrowanie go z innymi rozwiązaniami dla przedsiębiorstw w celu dalszego zwiększenia możliwości.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email dla .NET?**
-   - Zainstaluj za pomocą NuGet, korzystając z poleceń podanych wcześniej.
-2. **Czy mogę używać Aspose.Email z innymi usługami pocztowymi?**
-   - Tak, obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
-3. **Jakie są najczęstsze problemy związane z usuwaniem zadań?**
-   - Upewnij się, że masz odpowiednie uprawnienia i sprawdź łączność z serwerem.
-4. **Czy istnieje możliwość filtrowania zadań według zakresu dat?**
-   - Użyj dodatkowych warunków filtrowania w `FilterAndDeleteTasks` metoda dla kryteriów daty.
-5. **Jak mogę wydajnie obsługiwać dużą liczbę zadań?**
-   - Zoptymalizuj swój kod pod kątem przetwarzania wsadowego i rozważ zastosowanie paginacji w celu pobierania zadań.
+
+**Jak zainstalować Aspose.Email dla .NET?**  
+Zainstaluj za pomocą NuGet, korzystając z poleceń podanych wcześniej.
+
+**Czy mogę używać Aspose.Email z innymi usługami pocztowymi?**  
+Tak, obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
+
+**Jakie są najczęstsze problemy związane z usuwaniem zadań?**  
+Upewnij się, że masz odpowiednie uprawnienia i sprawdź łączność z serwerem.
+
+**Czy istnieje możliwość filtrowania zadań według zakresu dat?**  
+Użyj dodatkowych warunków filtrowania w `FilterAndDeleteTasks` metoda dla kryteriów daty.
+
+**Jak mogę wydajnie obsługiwać dużą liczbę zadań?**  
+Zoptymalizuj swój kod pod kątem przetwarzania wsadowego i rozważ zastosowanie paginacji w celu pobierania zadań.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

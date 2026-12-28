@@ -154,20 +154,20 @@ Bu bağlantıyı bugün projenizde uygulamaya çalışın ve e-posta yönetim s�
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET kullanarak Exchange sunucularında e-posta otomasyonunu kolaylaştıran bir kütüphanedir.
+**Aspose.Email for .NET nedir?**  
+.NET kullanarak Exchange sunucularında e-posta otomasyonunu kolaylaştıran bir kütüphanedir.
 
-2. **Aspose.Email'i farklı .NET sürümleriyle kullanabilir miyim?**
-   - Evet, .NET Framework ve .NET Core/5+/6+'yı destekler.
+**Aspose.Email'i farklı .NET sürümleriyle kullanabilir miyim?**  
+Evet, .NET Framework ve .NET Core/5+/6+'yı destekler.
 
-3. **Yerel Exchange sunucuma bağlanmak için internet bağlantısına ihtiyacım var mı?**
-   - İnternet bağlantısı yalnızca sunucunuzun web üzerinden kimlik doğrulaması gerektirmesi durumunda gereklidir.
+**Yerel Exchange sunucuma bağlanmak için internet bağlantısına ihtiyacım var mı?**  
+İnternet bağlantısı yalnızca sunucunuzun web üzerinden kimlik doğrulaması gerektirmesi durumunda gereklidir.
 
-4. **Aspose.Email için lisans süresinin dolmasını nasıl yönetirim?**
-   - Lisansınızı şu şekilde yenileyin: [Aspose satın alma sayfası](https://purchase.aspose.com/buy) süresi dolmadan.
+**Aspose.Email için lisans süresinin dolmasını nasıl yönetirim?**  
+Lisansınızı şu şekilde yenileyin: [Aspose satın alma sayfası](https://purchase.aspose.com/buy) süresi dolmadan.
 
-5. **Exchange Server'a bağlanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında hatalı sunucu URL'leri, geçersiz kimlik bilgileri ve ağ bağlantı sorunları yer alır.
+**Exchange Server'a bağlanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında hatalı sunucu URL'leri, geçersiz kimlik bilgileri ve ağ bağlantı sorunları yer alır.
 
 ## Kaynaklar
 

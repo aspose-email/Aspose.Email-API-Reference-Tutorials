@@ -124,16 +124,20 @@ Siguiendo esta guía, ha aprendido a extraer texto sin formato del contenido HTM
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Email .NET?**
-   - Es una biblioteca para administrar archivos y mensajes de correo electrónico mediante programación, incluida la lectura, la escritura y la modificación.
-2. **¿Cómo incluyo URL en el texto extraído?**
-   - Establezca el parámetro en verdadero al llamar `GetHtmlBodyText`.
-3. **¿Puedo extraer texto sin formato de varios correos electrónicos a la vez?**
-   - Sí, procese cada archivo de correo electrónico individualmente o utilice técnicas de procesamiento paralelo para lograr una mayor eficiencia.
-4. **¿Qué pasa si mi licencia no es válida?**
-   - Estará limitado a funcionalidades de prueba hasta que se aplique una licencia válida.
-5. **¿Dónde puedo encontrar más ejemplos de uso de Aspose.Email?**
-   - Visita el [Repositorio de GitHub de Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) Para ejemplos de código y tutoriales.
+**¿Para qué se utiliza Aspose.Email .NET?**  
+Es una biblioteca para administrar archivos y mensajes de correo electrónico mediante programación, incluida la lectura, la escritura y la modificación.
+
+**¿Cómo incluyo URL en el texto extraído?**  
+Establezca el parámetro en verdadero al llamar `GetHtmlBodyText`.
+
+**¿Puedo extraer texto sin formato de varios correos electrónicos a la vez?**  
+Sí, procese cada archivo de correo electrónico individualmente o utilice técnicas de procesamiento paralelo para lograr una mayor eficiencia.
+
+**¿Qué pasa si mi licencia no es válida?**  
+Estará limitado a funcionalidades de prueba hasta que se aplique una licencia válida.
+
+**¿Dónde puedo encontrar más ejemplos de uso de Aspose.Email?**  
+Visita el [Repositorio de GitHub de Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) Para ejemplos de código y tutoriales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

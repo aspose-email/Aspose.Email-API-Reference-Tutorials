@@ -232,16 +232,20 @@ Erwägen Sie als Nächstes, erweiterte Funktionen von Aspose.Email zu erkunden o
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Verbindungsprobleme mit dem Exchange-Server?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen und die Server-URI korrekt sind.
-2. **Kann ich Aspose.Email für Java mit jeder Version von Exchange Server verwenden?**
-   - Ja, aber es empfiehlt sich, die Kompatibilität zu testen, da die Funktionen variieren können.
-3. **Was passiert, wenn bei der Verwendung von Aspose.Email Speicherlecks auftreten?**
-   - Überwachen Sie die Speichernutzung Ihrer Anwendung und optimieren Sie die Datenverarbeitung.
-4. **Wie kann ich Kontaktaktualisierungen auf dem Server automatisieren?**
-   - Planen Sie regelmäßige Skripte, die die Aktualisierungsmethoden von Aspose.Email nutzen.
-5. **Gibt es eine Möglichkeit, E-Mail-Adressen vor dem Hinzufügen zu validieren?**
-   - Implementieren Sie eine benutzerdefinierte Validierungslogik oder verwenden Sie Bibliotheken von Drittanbietern zur Vorvalidierung.
+**Wie behebe ich Verbindungsprobleme mit dem Exchange-Server?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen und die Server-URI korrekt sind.
+
+**Kann ich Aspose.Email für Java mit jeder Version von Exchange Server verwenden?**  
+Ja, aber es empfiehlt sich, die Kompatibilität zu testen, da die Funktionen variieren können.
+
+**Was passiert, wenn bei der Verwendung von Aspose.Email Speicherlecks auftreten?**  
+Überwachen Sie die Speichernutzung Ihrer Anwendung und optimieren Sie die Datenverarbeitung.
+
+**Wie kann ich Kontaktaktualisierungen auf dem Server automatisieren?**  
+Planen Sie regelmäßige Skripte, die die Aktualisierungsmethoden von Aspose.Email nutzen.
+
+**Gibt es eine Möglichkeit, E-Mail-Adressen vor dem Hinzufügen zu validieren?**  
+Implementieren Sie eine benutzerdefinierte Validierungslogik oder verwenden Sie Bibliotheken von Drittanbietern zur Vorvalidierung.
 
 ## Ressourcen
 

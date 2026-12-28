@@ -142,16 +142,20 @@ Inspirációt érzel? Próbáld ki ezeket a megoldásokat a projektjeidben még 
 
 ## GYIK szekció
 
-1. **Több e-mailt is beágyazhatok csatolmányként?**
-   - Igen, többet is hozzáadhatsz `MapiMessage` objektumok egyetlen fő üzenet mellékleteként.
-2. **Az Aspose.Email for .NET kompatibilis az összes e-mail formátummal?**
-   - Számos népszerű e-mail formátumot támogat, beleértve az MSG-t, az EML-t és az MHTML-t.
-3. **Hogyan kezeljem a licencelési problémákat a fejlesztés során?**
-   - Használd ki az ingyenes próbaverziót, vagy szerezz be egy ideiglenes licencet az Aspose-tól az alapos teszteléshez.
-4. **Milyen gyakori buktatók vannak az e-mailek beágyazásakor?**
-   - Gyakori problémák közé tartozik a helytelen fájlelérési út és az objektumok nem megfelelő megsemmisítése használat után.
-5. **Integrálható ez a funkció más rendszerekkel?**
-   - Igen, integrálható CRM rendszerekkel vagy egyéni alkalmazásokkal a továbbfejlesztett e-mail-kezelés érdekében.
+**Több e-mailt is beágyazhatok csatolmányként?**  
+Igen, többet is hozzáadhatsz `MapiMessage` objektumok egyetlen fő üzenet mellékleteként.
+
+**Az Aspose.Email for .NET kompatibilis az összes e-mail formátummal?**  
+Számos népszerű e-mail formátumot támogat, beleértve az MSG-t, az EML-t és az MHTML-t.
+
+**Hogyan kezeljem a licencelési problémákat a fejlesztés során?**  
+Használd ki az ingyenes próbaverziót, vagy szerezz be egy ideiglenes licencet az Aspose-tól az alapos teszteléshez.
+
+**Milyen gyakori buktatók vannak az e-mailek beágyazásakor?**  
+Gyakori problémák közé tartozik a helytelen fájlelérési út és az objektumok nem megfelelő megsemmisítése használat után.
+
+**Integrálható ez a funkció más rendszerekkel?**  
+Igen, integrálható CRM rendszerekkel vagy egyéni alkalmazásokkal a továbbfejlesztett e-mail-kezelés érdekében.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

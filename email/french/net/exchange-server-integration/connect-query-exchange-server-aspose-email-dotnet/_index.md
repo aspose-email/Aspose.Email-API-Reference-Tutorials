@@ -160,16 +160,21 @@ Dans ce tutoriel, nous avons découvert comment se connecter aux services Web Ex
 Pour poursuivre votre expérience avec Aspose.Email, découvrez d'autres fonctionnalités comme l'intégration du calendrier ou la gestion des pièces jointes. Nous vous encourageons à implémenter ces solutions dans vos projets et à constater leur efficacité.
 
 ## Section FAQ
-1. **Comment configurer mon environnement pour utiliser Aspose.Email ?**
-   - Installez la bibliothèque via .NET CLI ou la console du gestionnaire de packages comme indiqué précédemment et assurez-vous d’avoir accès à un serveur Exchange avec EWS activé.
-2. **Puis-je me connecter à n’importe quelle version d’Exchange Server ?**
-   - Oui, mais assurez-vous que votre serveur prend en charge EWS et répond à toutes les exigences spécifiques en matière d’authentification et de connectivité.
-3. **Quels sont les problèmes courants lors de la connexion à EWS ?**
-   - Des identifiants incorrects ou des restrictions réseau peuvent empêcher une connexion réussie. Assurez-vous que tous les détails sont corrects et contactez votre service informatique si nécessaire.
-4. **Comment résoudre les échecs de requête dans ExchangeQueryBuilder ?**
-   - Vérifiez à nouveau les critères définis dans `ExchangeQueryBuilder` pour toute erreur de syntaxe ou problème logique pouvant entraîner des résultats inattendus.
-5. **Existe-t-il un support disponible pour les utilisateurs d'Aspose.Email ?**
-   - Oui, visitez [Assistance Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide sur des questions spécifiques ou une assistance au dépannage.
+
+**Comment configurer mon environnement pour utiliser Aspose.Email ?**  
+Installez la bibliothèque via .NET CLI ou la console du gestionnaire de packages comme indiqué précédemment et assurez-vous d’avoir accès à un serveur Exchange avec EWS activé.
+
+**Puis-je me connecter à n’importe quelle version d’Exchange Server ?**  
+Oui, mais assurez-vous que votre serveur prend en charge EWS et répond à toutes les exigences spécifiques en matière d’authentification et de connectivité.
+
+**Quels sont les problèmes courants lors de la connexion à EWS ?**  
+Des identifiants incorrects ou des restrictions réseau peuvent empêcher une connexion réussie. Assurez-vous que tous les détails sont corrects et contactez votre service informatique si nécessaire.
+
+**Comment résoudre les échecs de requête dans ExchangeQueryBuilder ?**  
+Vérifiez à nouveau les critères définis dans `ExchangeQueryBuilder` pour toute erreur de syntaxe ou problème logique pouvant entraîner des résultats inattendus.
+
+**Existe-t-il un support disponible pour les utilisateurs d'Aspose.Email ?**  
+Oui, visitez [Assistance Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide sur des questions spécifiques ou une assistance au dépannage.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

@@ -182,16 +182,20 @@ Ya ha aprendido a conectar, eliminar y renombrar carpetas con la biblioteca Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación del servidor IMAP?**
-   - Asegúrese de que las credenciales sean correctas y verifique los permisos de red.
-2. **¿Qué debo hacer si una carpeta no existe al cambiarle el nombre?**
-   - Confirme que el nombre de la carpeta exista antes de intentar cambiarle el nombre.
-3. **¿Se puede utilizar Aspose.Email con otros protocolos de correo electrónico?**
-   - Sí, Aspose.Email también admite POP3 y SMTP.
-4. **¿Cómo puedo optimizar el rendimiento de Aspose.Email en aplicaciones de gran escala?**
-   - Utilice configuraciones de conexión eficientes y administre los recursos adecuadamente.
-5. **¿Cuáles son algunas palabras clave de cola larga relacionadas con Aspose.Email .NET?**
-   - Operaciones del cliente IMAP de Aspose.Email .NET. Conexiones IMAP seguras con Aspose.Email.
+**¿Cómo manejo los errores de autenticación del servidor IMAP?**  
+Asegúrese de que las credenciales sean correctas y verifique los permisos de red.
+
+**¿Qué debo hacer si una carpeta no existe al cambiarle el nombre?**  
+Confirme que el nombre de la carpeta exista antes de intentar cambiarle el nombre.
+
+**¿Se puede utilizar Aspose.Email con otros protocolos de correo electrónico?**  
+Sí, Aspose.Email también admite POP3 y SMTP.
+
+**¿Cómo puedo optimizar el rendimiento de Aspose.Email en aplicaciones de gran escala?**  
+Utilice configuraciones de conexión eficientes y administre los recursos adecuadamente.
+
+**¿Cuáles son algunas palabras clave de cola larga relacionadas con Aspose.Email .NET?**  
+Operaciones del cliente IMAP de Aspose.Email .NET. Conexiones IMAP seguras con Aspose.Email.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

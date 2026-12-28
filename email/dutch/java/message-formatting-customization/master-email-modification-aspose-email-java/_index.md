@@ -171,20 +171,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u verschillende eigenschappe
 
 ## FAQ-sectie (H2)
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email voor Java?**
-   - Zorg ervoor dat u JDK 16 of later gebruikt en neem de bibliotheekafhankelijkheid op in uw project.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email voor Java?**  
+Zorg ervoor dat u JDK 16 of later gebruikt en neem de bibliotheekafhankelijkheid op in uw project.
 
-2. **Hoe ga ik om met uitzonderingen bij het laden van een e-mailbestand?**
-   - Gebruik try-catch-blokken om potentiële IOExceptions tijdens bestandsbewerkingen te beheren.
+**Hoe ga ik om met uitzonderingen bij het laden van een e-mailbestand?**  
+Gebruik try-catch-blokken om potentiële IOExceptions tijdens bestandsbewerkingen te beheren.
 
-3. **Kan ik bijlagen wijzigen met Aspose.Email voor Java?**
-   - Ja, u kunt bijlagen bewerken met behulp van de methoden die de bibliotheek aanbiedt.
+**Kan ik bijlagen wijzigen met Aspose.Email voor Java?**  
+Ja, u kunt bijlagen bewerken met behulp van de methoden die de bibliotheek aanbiedt.
 
-4. **Is het mogelijk om rechtstreeks e-mails te versturen via Aspose.Email?**
-   - Terwijl Aspose.Email zich richt op manipulatie en parsing, is integratie met SMTP-clients mogelijk voor verzendfuncties.
+**Is het mogelijk om rechtstreeks e-mails te versturen via Aspose.Email?**  
+Terwijl Aspose.Email zich richt op manipulatie en parsing, is integratie met SMTP-clients mogelijk voor verzendfuncties.
 
-5. **Hoe los ik geheugenproblemen op bij het verwerken van grote e-mailbestanden?**
-   - Optimaliseer uw code door de levenscycli van objecten zorgvuldig te beheren en overweeg om e-mails in kleinere batches te verwerken.
+**Hoe los ik geheugenproblemen op bij het verwerken van grote e-mailbestanden?**  
+Optimaliseer uw code door de levenscycli van objecten zorgvuldig te beheren en overweeg om e-mails in kleinere batches te verwerken.
 
 ## Bronnen
 

@@ -104,16 +104,22 @@ Saat bekerja dengan Aspose.Email, penting untuk mempertimbangkan pengoptimalan k
 Dalam tutorial ini, Anda telah mempelajari cara mengambil informasi folder secara efisien dari Exchange Server menggunakan Aspose.Email for .NET dengan dukungan paging. Anda telah mempelajari cara menyiapkan lingkungan, menghubungkan ke server, dan menerapkan pagination untuk kinerja yang optimal. 
 **Langkah Berikutnya:** Bereksperimenlah lebih jauh dengan mengintegrasikan fitur-fitur ini ke dalam aplikasi yang lebih besar atau menjelajahi fungsionalitas tambahan dalam pustaka Aspose.Email.
 ## Bagian FAQ
-1. **Bagaimana Aspose.Email menangani kumpulan data besar?**
-   - Dengan memanfaatkan dukungan paging, ia secara efisien mengelola daftar folder besar untuk mencegah kelebihan memori.
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi web?**
-   - Ya, cukup serbaguna untuk aplikasi desktop dan web.
-3. **Apa persyaratan sistem untuk menggunakan Aspose.Email?**
-   - Memerlukan .NET Framework 4.6 atau lebih tinggi atau .NET Core/5+.
-4. **Apakah ada cara untuk menguji Aspose.Email tanpa membeli?**
-   - Lisensi sementara memungkinkan Anda mengevaluasi fitur-fiturnya sebelum melakukan pembelian.
-5. **Bagaimana saya bisa memecahkan masalah koneksi dengan Exchange Server?**
-   - Pastikan URL server, kredensial, dan konfigurasi jaringan yang benar digunakan.
+
+**Bagaimana Aspose.Email menangani kumpulan data besar?**  
+Dengan memanfaatkan dukungan paging, ia secara efisien mengelola daftar folder besar untuk mencegah kelebihan memori.
+
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi web?**  
+Ya, cukup serbaguna untuk aplikasi desktop dan web.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Email?**  
+Memerlukan .NET Framework 4.6 atau lebih tinggi atau .NET Core/5+.
+
+**Apakah ada cara untuk menguji Aspose.Email tanpa membeli?**  
+Lisensi sementara memungkinkan Anda mengevaluasi fitur-fiturnya sebelum melakukan pembelian.
+
+**Bagaimana saya bisa memecahkan masalah koneksi dengan Exchange Server?**  
+Pastikan URL server, kredensial, dan konfigurasi jaringan yang benar digunakan.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
 - [Unduh Aspose.Email untuk .NET](https://releases.aspose.com/email/net/)

@@ -183,9 +183,12 @@ Anda kini telah mempelajari cara terhubung ke Exchange Web Service menggunakan A
 Siap menerapkan konsep ini? Cobalah dan lihat bagaimana Aspose.Email dapat menyempurnakan aplikasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang menyediakan fungsionalitas untuk berinteraksi dengan protokol email seperti EWS, IMAP, SMTP, dll.
-2. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Memanfaatkan pemrosesan batch dan operasi asinkron.
-3. **Dapatkah saya terhubung ke versi Exchange Server yang berbeda?**
-   - Ya, Aspose.Email mendukung berbagai versi server Exchange melalui EWS.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang menyediakan fungsionalitas untuk berinteraksi dengan protokol email seperti EWS, IMAP, SMTP, dll.
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Memanfaatkan pemrosesan batch dan operasi asinkron.
+
+**Dapatkah saya terhubung ke versi Exchange Server yang berbeda?**  
+Ya, Aspose.Email mendukung berbagai versi server Exchange melalui EWS.

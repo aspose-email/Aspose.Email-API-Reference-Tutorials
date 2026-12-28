@@ -160,20 +160,20 @@ Klaar om deze kennis in de praktijk te brengen? Probeer eens een eenvoudige appl
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met bijlagen bij het laden van EML-bestanden?**
-   - Gebruik de `MailMessage.Attachments` eigenschap om bestandsbijlagen te beheren.
+**Hoe ga ik om met bijlagen bij het laden van EML-bestanden?**  
+Gebruik de `MailMessage.Attachments` eigenschap om bestandsbijlagen te beheren.
 
-2. **Kan Aspose.Email andere e-mailformaten ondersteunen dan EML?**
-   - Ja, het ondersteunt verschillende formaten, waaronder MSG en MHT.
+**Kan Aspose.Email andere e-mailformaten ondersteunen dan EML?**  
+Ja, het ondersteunt verschillende formaten, waaronder MSG en MHT.
 
-3. **Wat als mijn SMTP-server SSL/TLS vereist?**
-   - Configureer uw `SmtpClient` met de juiste beveiligingsinstellingen met behulp van `client.SecurityOptions`.
+**Wat als mijn SMTP-server SSL/TLS vereist?**  
+Configureer uw `SmtpClient` met de juiste beveiligingsinstellingen met behulp van `client.SecurityOptions`.
 
-4. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
-5. **Wat zijn enkele veelvoorkomende fouten bij het verzenden van e-mails en hoe kan ik deze oplossen?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste inloggegevens of serverinstellingen. Zorg ervoor dat alle configuraties voldoen aan de vereisten van uw SMTP-provider.
+**Wat zijn enkele veelvoorkomende fouten bij het verzenden van e-mails en hoe kan ik deze oplossen?**  
+Veelvoorkomende problemen zijn onder andere onjuiste inloggegevens of serverinstellingen. Zorg ervoor dat alle configuraties voldoen aan de vereisten van uw SMTP-provider.
 
 ## Bronnen
 

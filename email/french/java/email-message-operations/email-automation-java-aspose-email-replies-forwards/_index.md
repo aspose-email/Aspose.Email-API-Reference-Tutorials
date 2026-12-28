@@ -230,19 +230,6 @@ En suivant ce tutoriel, vous avez appris à exploiter Aspose.Email pour Java afi
 
 Essayez d'implémenter ces solutions dans vos projets dès aujourd'hui et constatez une productivité accrue !
 
-## Section FAQ
-
-1. **Qu'est‑ce qu'Aspose.Email pour Java ?**
-   - Une bibliothèque puissante qui permet aux développeurs de gérer les messages e‑mail de façon programmatique, y compris la création, la modification et l'envoi d'e‑mails.
-2. **Comment gérer les pièces jointes lors de la réponse ou du transfert de messages ?**
-   - La classe `MapiMessage` fournit des méthodes pour accéder aux pièces jointes du message et les manipuler. Utilisez ces méthodes pour inclure ou modifier les pièces jointes selon les besoins.
-3. **Puis‑je personnaliser davantage le texte de la réponse ?**
-   - Oui, vous pouvez utiliser des balises HTML dans la méthode `setResponseText` pour formater vos réponses de manière créative.
-4. **Et si ma version de Java diffère du JDK 16 ?**
-   - Assurez‑vous de spécifier le bon `<classifier>` dans votre dépendance Maven ou téléchargez un fichier JAR compatible avec votre version de Java.
-5. **Existe‑t‑il des limitations avec la licence d'essai gratuite ?**
-   - L'essai gratuit donne un accès complet à toutes les fonctionnalités mais peut inclure des filigranes ou des restrictions de temps sans achat.
-
 ## Questions fréquemment posées
 
 **Q : Aspose.Email prend‑il en charge l'analyse de fichiers MSG supérieurs à 200 Mo ?**  
@@ -259,6 +246,21 @@ R : Oui, Aspose.Email pour Java est entièrement compatible avec Docker, Kuber
 
 **Q : Comment enregistrer le temps de traitement de chaque fichier MSG ?**  
 R : Enveloppez la séquence load‑process‑save avec `System.nanoTime()` ou un framework de journalisation comme SLF4J.
+
+**Q: Qu'est‑ce qu'Aspose.Email pour Java ?**  
+R: Une bibliothèque puissante qui permet aux développeurs de gérer les messages e‑mail de façon programmatique, y compris la création, la modification et l'envoi d'e‑mails.
+
+**Q: Comment gérer les pièces jointes lors de la réponse ou du transfert de messages ?**  
+R: La classe `MapiMessage` fournit des méthodes pour accéder aux pièces jointes du message et les manipuler. Utilisez ces méthodes pour inclure ou modifier les pièces jointes selon les besoins.
+
+**Q: Puis‑je personnaliser davantage le texte de la réponse ?**  
+R: Oui, vous pouvez utiliser des balises HTML dans la méthode `setResponseText` pour formater vos réponses de manière créative.
+
+**Q: Et si ma version de Java diffère du JDK 16 ?**  
+R: Assurez‑vous de spécifier le bon `<classifier>` dans votre dépendance Maven ou téléchargez un fichier JAR compatible avec votre version de Java.
+
+**Q: Existe‑t‑il des limitations avec la licence d'essai gratuite ?**  
+R: L'essai gratuit donne un accès complet à toutes les fonctionnalités mais peut inclure des filigranes ou des restrictions de temps sans achat.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/java/)

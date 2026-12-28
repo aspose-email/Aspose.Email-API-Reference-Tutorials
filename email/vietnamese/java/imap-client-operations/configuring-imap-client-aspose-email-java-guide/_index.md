@@ -121,16 +121,21 @@ Bây giờ bạn đã thành thạo việc thiết lập máy khách IMAP bằng
 **Các bước tiếp theo**:Thử nghiệm các cấu hình khác nhau và khám phá các chức năng nâng cao do Aspose.Email for Java cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho Java là gì?**
-   - Đây là thư viện toàn diện để quản lý email trong các ứng dụng Java, hỗ trợ nhiều giao thức khác nhau bao gồm cả IMAP.
-2. **Tôi phải xử lý lỗi kết nối trong máy khách IMAP của mình như thế nào?**
-   - Đảm bảo thông tin máy chủ của bạn chính xác và kiểm tra kết nối mạng.
-3. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí để kiểm tra ban đầu.
-4. **Aspose.Email hỗ trợ những giao thức mã hóa nào?**
-   - Nó hỗ trợ TLS cùng với nhiều giao thức truyền thông an toàn khác.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email ở đâu?**
-   - Truy cập tài liệu chính thức và diễn đàn để biết hướng dẫn chi tiết và nhận được sự hỗ trợ của cộng đồng.
+
+**Aspose.Email cho Java là gì?**  
+Đây là thư viện toàn diện để quản lý email trong các ứng dụng Java, hỗ trợ nhiều giao thức khác nhau bao gồm cả IMAP.
+
+**Tôi phải xử lý lỗi kết nối trong máy khách IMAP của mình như thế nào?**  
+Đảm bảo thông tin máy chủ của bạn chính xác và kiểm tra kết nối mạng.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí để kiểm tra ban đầu.
+
+**Aspose.Email hỗ trợ những giao thức mã hóa nào?**  
+Nó hỗ trợ TLS cùng với nhiều giao thức truyền thông an toàn khác.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn để biết hướng dẫn chi tiết và nhận được sự hỗ trợ của cộng đồng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

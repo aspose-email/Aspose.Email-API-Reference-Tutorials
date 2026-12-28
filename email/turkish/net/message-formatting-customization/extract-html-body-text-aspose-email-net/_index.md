@@ -124,16 +124,20 @@ Projenizi daha ileriye taşımaya hazır mısınız? Daha fazla özelliği keşf
 
 ## SSS Bölümü
 
-1. **Aspose.Email .NET ne için kullanılır?**
-   - E-posta dosyalarını ve mesajlarını programlı olarak yönetmeye, okumaya, yazmaya ve değiştirmeye yarayan bir kütüphanedir.
-2. **Çıkarılan metne URL'leri nasıl eklerim?**
-   - Çağrı sırasında parametreyi true olarak ayarlayın `GetHtmlBodyText`.
-3. **Birden fazla e-postadan aynı anda düz metin çıkarabilir miyim?**
-   - Evet, her e-posta dosyasını ayrı ayrı işleyin veya verimlilik için paralel işleme tekniklerini kullanın.
-4. **Ehliyetim geçersiz olursa ne olur?**
-   - Geçerli bir lisans uygulanana kadar deneme işlevleriyle sınırlı kalacaksınız.
-5. **Aspose.Email kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Email GitHub deposu](https://github.com/aspose-email/Aspose.Email-for-.NET) Kod örnekleri ve eğitimler için.
+**Aspose.Email .NET ne için kullanılır?**  
+E-posta dosyalarını ve mesajlarını programlı olarak yönetmeye, okumaya, yazmaya ve değiştirmeye yarayan bir kütüphanedir.
+
+**Çıkarılan metne URL'leri nasıl eklerim?**  
+Çağrı sırasında parametreyi true olarak ayarlayın `GetHtmlBodyText`.
+
+**Birden fazla e-postadan aynı anda düz metin çıkarabilir miyim?**  
+Evet, her e-posta dosyasını ayrı ayrı işleyin veya verimlilik için paralel işleme tekniklerini kullanın.
+
+**Ehliyetim geçersiz olursa ne olur?**  
+Geçerli bir lisans uygulanana kadar deneme işlevleriyle sınırlı kalacaksınız.
+
+**Aspose.Email kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose.Email GitHub deposu](https://github.com/aspose-email/Aspose.Email-for-.NET) Kod örnekleri ve eğitimler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

@@ -149,16 +149,20 @@ Daha fazla özelliği keşfetmek için şu adresi ziyaret edin: [Java Belgeleri 
 
 ## SSS Bölümü
 
-1. **EWS Nedir?**
-   - Exchange Web Services (EWS), Microsoft Exchange sunucularıyla programlı etkileşime izin veren bir protokoldür.
-2. **Lisans satın almadan Aspose.Email for Java'yı kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
-3. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Sunucu URL'nizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Sorunlar devam ederse ağ bağlantısını kontrol edin.
-4. **EWS dışında başka protokoller için destek var mı?**
-   - Aspose.Email, EWS'nin yanı sıra IMAP, POP3 ve SMTP gibi birden fazla protokolü destekler.
-5. **Aspose.Email'i diğer Java framework'leriyle entegre edebilir miyim?**
-   - Evet, Spring Boot uygulamalarına veya herhangi bir Java tabanlı projeye sorunsuz bir şekilde entegre edilebilir.
+**EWS Nedir?**  
+Exchange Web Services (EWS), Microsoft Exchange sunucularıyla programlı etkileşime izin veren bir protokoldür.
+
+**Lisans satın almadan Aspose.Email for Java'yı kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
+
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Sunucu URL'nizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Sorunlar devam ederse ağ bağlantısını kontrol edin.
+
+**EWS dışında başka protokoller için destek var mı?**  
+Aspose.Email, EWS'nin yanı sıra IMAP, POP3 ve SMTP gibi birden fazla protokolü destekler.
+
+**Aspose.Email'i diğer Java framework'leriyle entegre edebilir miyim?**  
+Evet, Spring Boot uygulamalarına veya herhangi bir Java tabanlı projeye sorunsuz bir şekilde entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose E-posta](https://reference.aspose.com/email/java/)

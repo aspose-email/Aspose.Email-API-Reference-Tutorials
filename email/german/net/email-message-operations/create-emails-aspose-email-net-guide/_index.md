@@ -143,20 +143,20 @@ Probieren Sie es aus und setzen Sie das Gelernte heute um!
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email für .NET in kommerziellen Anwendungen verwenden?**
-   - Ja, sofern Sie über die entsprechende Lizenz von Aspose verfügen.
+**Kann ich Aspose.Email für .NET in kommerziellen Anwendungen verwenden?**  
+Ja, sofern Sie über die entsprechende Lizenz von Aspose verfügen.
 
-2. **Welche Dateiformate kann Aspose.Email verarbeiten?**
-   - Es unterstützt mehrere Formate, darunter EML, MSG und MHTML.
+**Welche Dateiformate kann Aspose.Email verarbeiten?**  
+Es unterstützt mehrere Formate, darunter EML, MSG und MHTML.
 
-3. **Ist Aspose.Email mit allen Versionen von .NET kompatibel?**
-   - Ja, es ist mit den meisten aktuellen .NET-Frameworks kompatibel.
+**Ist Aspose.Email mit allen Versionen von .NET kompatibel?**  
+Ja, es ist mit den meisten aktuellen .NET-Frameworks kompatibel.
 
-4. **Wie verwalte ich große E-Mail-Mengen?**
-   - Nutzen Sie, wenn möglich, effiziente Speicherverwaltungsverfahren und Stapelverarbeitung.
+**Wie verwalte ich große E-Mail-Mengen?**  
+Nutzen Sie, wenn möglich, effiziente Speicherverwaltungsverfahren und Stapelverarbeitung.
 
-5. **Was passiert, wenn beim Speichern von E-Mails ein Fehler auftritt?**
-   - Stellen Sie sicher, dass die Pfade korrekt sind und die Dateiberechtigungen entsprechend eingestellt sind.
+**Was passiert, wenn beim Speichern von E-Mails ein Fehler auftritt?**  
+Stellen Sie sicher, dass die Pfade korrekt sind und die Dateiberechtigungen entsprechend eingestellt sind.
 
 ## Ressourcen
 

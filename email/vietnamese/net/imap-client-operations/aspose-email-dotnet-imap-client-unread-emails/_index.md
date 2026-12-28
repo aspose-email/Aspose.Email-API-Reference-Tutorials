@@ -189,14 +189,14 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập máy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa TLS và SSL là gì?**
-   - Cả hai đều là giao thức mã hóa; tuy nhiên, TLS là phiên bản an toàn hơn của SSL.
+**Sự khác biệt giữa TLS và SSL là gì?**  
+Cả hai đều là giao thức mã hóa; tuy nhiên, TLS là phiên bản an toàn hơn của SSL.
 
-2. **Tôi có thể sử dụng Aspose.Email cho .NET với các giao thức email khác như POP3 không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm POP3, SMTP và Exchange Web Services (EWS).
+**Tôi có thể sử dụng Aspose.Email cho .NET với các giao thức email khác như POP3 không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm POP3, SMTP và Exchange Web Services (EWS).
 
-3. **Tôi phải xử lý lỗi như thế nào khi kết nối với máy chủ IMAP?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ và triển khai logic thử lại cho các sự cố liên quan đến mạng.
+**Tôi phải xử lý lỗi như thế nào khi kết nối với máy chủ IMAP?**  
+Sử dụng khối try-catch để quản lý ngoại lệ và triển khai logic thử lại cho các sự cố liên quan đến mạng.
 
-4. **Có thể tải xuống tệp đính kèm bằng Aspose.Email .NET không?**
-   - Hoàn toàn được! Bạn có thể tải và lưu tệp đính kèm email bằng API của Aspose.Email.
+**Có thể tải xuống tệp đính kèm bằng Aspose.Email .NET không?**  
+Hoàn toàn được! Bạn có thể tải và lưu tệp đính kèm email bằng API của Aspose.Email.

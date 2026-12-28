@@ -97,16 +97,22 @@ Az optimális teljesítmény érdekében az Aspose.Email használatakor:
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet IMAP-kiszolgálóhoz csatlakozni az Aspose.Email for .NET használatával. A beállítással `ImapClient` És a kapcsolatok hatékony kezelésével robusztus e-mail funkciókat integrálhat alkalmazásaiba. Érdemes lehet megfontolni az Aspose.Email által kínált további funkciók felfedezését az e-mail-kezelési képességek fejlesztése érdekében.
 A következő lépések magukban foglalhatják az e-mail-feldolgozásba való mélyebb belemerülést, vagy más rendszerekkel való integrációt egy átfogó megoldás érdekében.
 ## GYIK szekció
-1. **Hogyan oldhatom meg a csatlakozási problémákat?**
-   - Ellenőrizze a szerver adatait, a hálózati kapcsolatot és a tűzfal beállításait.
-2. **Az Aspose.Email képes egyszerre több fiókot kezelni?**
-   - Igen, hozz létre külön `ImapClient` példányok minden fiókhoz.
-3. **Milyen előnyei vannak az ideiglenes jogosítvány használatának?**
-   - Lehetővé teszi a teljes funkcionalitás elérését a fejlesztés során anélkül, hogy azonnal elköteleződne a vásárlás mellett.
-4. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Kötegelt feldolgozási és erőforrás-gazdálkodási technikák alkalmazása.
-5. **Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**
-   - Igen, támogatja a skálázható megoldásokat, robusztus, vállalati igényekre szabott funkciókkal.
+
+**Hogyan oldhatom meg a csatlakozási problémákat?**  
+Ellenőrizze a szerver adatait, a hálózati kapcsolatot és a tűzfal beállításait.
+
+**Az Aspose.Email képes egyszerre több fiókot kezelni?**  
+Igen, hozz létre külön `ImapClient` példányok minden fiókhoz.
+
+**Milyen előnyei vannak az ideiglenes jogosítvány használatának?**  
+Lehetővé teszi a teljes funkcionalitás elérését a fejlesztés során anélkül, hogy azonnal elköteleződne a vásárlás mellett.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Kötegelt feldolgozási és erőforrás-gazdálkodási technikák alkalmazása.
+
+**Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**  
+Igen, támogatja a skálázható megoldásokat, robusztus, vállalati igényekre szabott funkciókkal.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
 - **Letöltés**: [Aspose.Email kiadások](https://releases.aspose.com/email/net/)

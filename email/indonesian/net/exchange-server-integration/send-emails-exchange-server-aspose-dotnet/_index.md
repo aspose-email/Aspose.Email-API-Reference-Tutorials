@@ -144,9 +144,12 @@ Dalam tutorial ini, kami telah mempelajari cara mengirim email melalui server Ex
 - Jelajahi fungsionalitas tambahan seperti manajemen kalender menggunakan Aspose.Email.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka tangguh yang dirancang untuk menangani operasi email, termasuk mengirim dan menerima melalui berbagai protokol.
-2. **Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**
-   - Pastikan pengaturan jaringan Anda mengizinkan koneksi ke URL server. Verifikasi kredensial autentikasi sudah benar.
-3. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka tangguh yang dirancang untuk menangani operasi email, termasuk mengirim dan menerima melalui berbagai protokol.
+
+**Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**  
+Pastikan pengaturan jaringan Anda mengizinkan koneksi ke URL server. Verifikasi kredensial autentikasi sudah benar.
+
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.

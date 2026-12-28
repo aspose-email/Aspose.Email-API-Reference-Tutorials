@@ -155,25 +155,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w środowisku
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email dla .NET?**
-   
-   Aspose.Email for .NET udostępnia zaawansowane narzędzia do przetwarzania i zarządzania wiadomościami e-mail, w tym do łączenia się z serwerami Microsoft Exchange.
+**Do czego służy Aspose.Email dla .NET?**  
+Aspose.Email for .NET udostępnia zaawansowane narzędzia do przetwarzania i zarządzania wiadomościami e-mail, w tym do łączenia się z serwerami Microsoft Exchange.
 
-2. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**
-   
-   Sprawdź, czy Twoje dane uwierzytelniające są poprawne i czy adres URL serwera odpowiada ustawieniom środowiska.
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**  
+Sprawdź, czy Twoje dane uwierzytelniające są poprawne i czy adres URL serwera odpowiada ustawieniom środowiska.
 
-3. **Czy mogę używać tego samouczka w dowolnej wersji .NET?**
-   
-   Tak, o ile używasz zgodnej wersji (np. .NET Framework 4.x lub nowszej, .NET Core/5+/6+).
+**Czy mogę używać tego samouczka w dowolnej wersji .NET?**  
+Tak, o ile używasz zgodnej wersji (np. .NET Framework 4.x lub nowszej, .NET Core/5+/6+).
 
-4. **Co zrobić, jeśli aktualizacja listy dystrybucyjnej się nie powiedzie?**
-   
-   Sprawdź, czy `ChangeKey` jest aktualna i ważna przed wprowadzeniem zmian.
+**Co zrobić, jeśli aktualizacja listy dystrybucyjnej się nie powiedzie?**  
+Sprawdź, czy `ChangeKey` jest aktualna i ważna przed wprowadzeniem zmian.
 
-5. **Gdzie mogę uzyskać pomoc w rozwiązywaniu problemów z Aspose.Email?**
-   
-   Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać pomoc w rozwiązaniu jakichkolwiek problemów.
+**Gdzie mogę uzyskać pomoc w rozwiązywaniu problemów z Aspose.Email?**  
+Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać pomoc w rozwiązaniu jakichkolwiek problemów.
 
 ## Zasoby
 

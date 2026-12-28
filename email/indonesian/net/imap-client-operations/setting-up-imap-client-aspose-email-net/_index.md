@@ -145,16 +145,21 @@ Optimalkan kinerja aplikasi Anda dengan:
 Dalam panduan ini, kami mengeksplorasi cara menyiapkan klien IMAP dan mengambil header ListUnsubscribe menggunakan Aspose.Email untuk .NET. Dengan mengikuti langkah-langkah ini, Anda dapat meningkatkan kemampuan manajemen email aplikasi Anda secara efisien dan aman. Kami menganjurkan Anda untuk mengeksplorasi lebih lanjut fungsionalitas yang ditawarkan oleh Aspose.Email guna memanfaatkan sepenuhnya potensinya dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, uji coba gratis tersedia. Untuk akses lebih lama, pertimbangkan untuk mendapatkan lisensi sementara atau penuh.
-2. **Protokol enkripsi apa yang didukung Aspose.Email?**
-   - Mendukung protokol enkripsi TLS dan SSL untuk memastikan komunikasi email aman.
-3. **Apakah mungkin untuk mengelola beberapa kotak surat dengan Aspose.Email?**
-   - Ya, Anda dapat menangani beberapa kotak surat dengan menginisialisasi kotak surat terpisah `ImapClient` contoh untuk setiap kotak surat.
-4. **Bagaimana cara memecahkan masalah kesalahan koneksi?**
-   - Verifikasi detail server dan pengaturan jaringan Anda. Periksa dokumentasi atau forum dukungan jika masalah masih berlanjut.
-5. **Apa saja praktik terbaik untuk menggunakan Aspose.Email di lingkungan produksi?**
-   - Terapkan penanganan kesalahan, optimalkan penggunaan sumber daya, dan patuhi pedoman keamanan.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, uji coba gratis tersedia. Untuk akses lebih lama, pertimbangkan untuk mendapatkan lisensi sementara atau penuh.
+
+**Protokol enkripsi apa yang didukung Aspose.Email?**  
+Mendukung protokol enkripsi TLS dan SSL untuk memastikan komunikasi email aman.
+
+**Apakah mungkin untuk mengelola beberapa kotak surat dengan Aspose.Email?**  
+Ya, Anda dapat menangani beberapa kotak surat dengan menginisialisasi kotak surat terpisah `ImapClient` contoh untuk setiap kotak surat.
+
+**Bagaimana cara memecahkan masalah kesalahan koneksi?**  
+Verifikasi detail server dan pengaturan jaringan Anda. Periksa dokumentasi atau forum dukungan jika masalah masih berlanjut.
+
+**Apa saja praktik terbaik untuk menggunakan Aspose.Email di lingkungan produksi?**  
+Terapkan penanganan kesalahan, optimalkan penggunaan sumber daya, dan patuhi pedoman keamanan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)

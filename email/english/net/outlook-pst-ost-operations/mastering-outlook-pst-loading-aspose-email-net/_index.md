@@ -179,20 +179,20 @@ Ready to integrate PST file loading into your project? Try it out and experience
 
 ## FAQ Section
 
-1. **What if I encounter a "FileNotFoundException"?**
-   - Ensure the path to your PST file is correct and accessible.
+**What if I encounter a "FileNotFoundException"?**  
+Ensure the path to your PST file is correct and accessible.
 
-2. **Can I load multiple PST files simultaneously?**
-   - Yes, by creating separate `PersonalStorage` instances for each file.
+**Can I load multiple PST files simultaneously?**  
+Yes, by creating separate `PersonalStorage` instances for each file.
 
-3. **Is Aspose.Email compatible with all .NET versions?**
-   - Check the official documentation for compatibility details with specific .NET versions.
+**Is Aspose.Email compatible with all .NET versions?**  
+Check the official documentation for compatibility details with specific .NET versions.
 
-4. **How do I handle large PST files without running out of memory?**
-   - Consider processing emails in smaller batches and using asynchronous methods.
+**How do I handle large PST files without running out of memory?**  
+Consider processing emails in smaller batches and using asynchronous methods.
 
-5. **What are some common errors when loading PST files, and how can they be resolved?**
-   - Common issues include incorrect file paths or permissions; ensure paths are correct and accessible.
+**What are some common errors when loading PST files, and how can they be resolved?**  
+Common issues include incorrect file paths or permissions; ensure paths are correct and accessible.
 
 ## Resources
 

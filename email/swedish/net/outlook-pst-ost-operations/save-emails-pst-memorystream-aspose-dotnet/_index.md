@@ -112,16 +112,21 @@ Du har lärt dig hur man sparar e-postmeddelanden från PST-filer till `MemorySt
 - Överväg att integrera den här funktionen i dina befintliga e-posthanteringslösningar.
 
 ## FAQ-sektion
-1. **Kan jag spara e-postmeddelanden från andra mappar än Inkorgen?**
-   - Ja, ändra mappens sökväg i `GetSubFolder("Inbox")` till valfritt mappnamn.
-2. **Vad händer om en PST-fil är lösenordsskyddad?**
-   - Du måste ange inloggningsuppgifter eller ta bort skyddet innan du får åtkomst till innehållet.
-3. **Hur hanterar jag undantag vid e-postextrahering?**
-   - Implementera try-catch-block runt kritiska operationer som `FromFile` och `SaveMessageToStream`.
-4. **Är det möjligt att spara e-postmeddelanden till disk från en MemoryStream?**
-   - Ja, genom att skriva `MemoryStream` innehåll till en fil med hjälp av standardmetoder för .NET.
-5. **Kan Aspose.Email hantera stora PST-filer effektivt?**
-   - Ja, men överväg att optimera din kod för prestanda och minnesanvändning som diskuterats tidigare.
+
+**Kan jag spara e-postmeddelanden från andra mappar än Inkorgen?**  
+Ja, ändra mappens sökväg i `GetSubFolder("Inbox")` till valfritt mappnamn.
+
+**Vad händer om en PST-fil är lösenordsskyddad?**  
+Du måste ange inloggningsuppgifter eller ta bort skyddet innan du får åtkomst till innehållet.
+
+**Hur hanterar jag undantag vid e-postextrahering?**  
+Implementera try-catch-block runt kritiska operationer som `FromFile` och `SaveMessageToStream`.
+
+**Är det möjligt att spara e-postmeddelanden till disk från en MemoryStream?**  
+Ja, genom att skriva `MemoryStream` innehåll till en fil med hjälp av standardmetoder för .NET.
+
+**Kan Aspose.Email hantera stora PST-filer effektivt?**  
+Ja, men överväg att optimera din kod för prestanda och minnesanvändning som diskuterats tidigare.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

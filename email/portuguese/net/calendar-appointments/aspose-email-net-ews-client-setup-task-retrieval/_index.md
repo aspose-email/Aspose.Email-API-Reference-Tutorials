@@ -174,16 +174,21 @@ Agora você aprendeu a configurar um cliente EWS com o Aspose.Email para .NET e 
 Experimente implementar essas soluções em seus projetos hoje mesmo e veja como elas otimizam seus processos de gerenciamento de tarefas!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com erros de autenticação com o Aspose.Email?**
-   - Certifique-se de que as credenciais fornecidas estejam corretas e tenham as permissões necessárias para acessar o EWS.
-2. **Posso recuperar tarefas de várias caixas de correio usando esta configuração?**
-   - Sim, modificando o `mailboxUri` para apontar para diferentes caixas de correio.
-3. **E se meu servidor exigir conexões SSL/TLS?**
-   - Configure seu cliente de rede para impor conexões seguras conforme necessário.
-4. **O Aspose.Email for .NET é compatível com todas as versões do Exchange?**
-   - Ele suporta várias versões, mas sempre verifique a compatibilidade da versão específica na documentação.
-5. **Como soluciono problemas de conexão com o EWS?**
-   - Verifique a disponibilidade do servidor e as configurações de rede; revise os logs para obter mensagens de erro detalhadas.
+
+**Como lidar com erros de autenticação com o Aspose.Email?**  
+Certifique-se de que as credenciais fornecidas estejam corretas e tenham as permissões necessárias para acessar o EWS.
+
+**Posso recuperar tarefas de várias caixas de correio usando esta configuração?**  
+Sim, modificando o `mailboxUri` para apontar para diferentes caixas de correio.
+
+**E se meu servidor exigir conexões SSL/TLS?**  
+Configure seu cliente de rede para impor conexões seguras conforme necessário.
+
+**O Aspose.Email for .NET é compatível com todas as versões do Exchange?**  
+Ele suporta várias versões, mas sempre verifique a compatibilidade da versão específica na documentação.
+
+**Como soluciono problemas de conexão com o EWS?**  
+Verifique a disponibilidade do servidor e as configurações de rede; revise os logs para obter mensagens de erro detalhadas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

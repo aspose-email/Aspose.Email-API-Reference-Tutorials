@@ -145,16 +145,21 @@ Siap untuk menerapkannya? Mulailah meningkatkan solusi pengelolaan email Anda ha
 ## Bagian FAQ
 
 ### Pertanyaan Umum:
-1. **Apa format Zimbra TGZ?**
-   - Format arsip hak milik yang digunakan oleh server Zimbra untuk menyimpan email.
-2. **Bagaimana cara menangani file TGZ berukuran besar secara efisien?**
-   - Memproses pesan secara batch atau menggunakan metode asinkron.
-3. **Bisakah Aspose.Email membaca format email lain selain Zimbra TGZ?**
-   - Ya, ini mendukung berbagai format termasuk PST, OST, dan MSG.
-4. **Bagaimana jika saya menemukan kesalahan saat membaca arsip?**
-   - Verifikasi keakuratan jalur berkas, periksa izin akses, dan tinjau pesan pengecualian untuk mendapatkan wawasan.
-5. **Apakah ada dukungan yang tersedia untuk pengguna Aspose.Email?**
-   - Ya, bantuan tersedia di [Forum Aspose](https://forum.aspose.com/c/email/10).
+
+**Apa format Zimbra TGZ?**  
+Format arsip hak milik yang digunakan oleh server Zimbra untuk menyimpan email.
+
+**Bagaimana cara menangani file TGZ berukuran besar secara efisien?**  
+Memproses pesan secara batch atau menggunakan metode asinkron.
+
+**Bisakah Aspose.Email membaca format email lain selain Zimbra TGZ?**  
+Ya, ini mendukung berbagai format termasuk PST, OST, dan MSG.
+
+**Bagaimana jika saya menemukan kesalahan saat membaca arsip?**  
+Verifikasi keakuratan jalur berkas, periksa izin akses, dan tinjau pesan pengecualian untuk mendapatkan wawasan.
+
+**Apakah ada dukungan yang tersedia untuk pengguna Aspose.Email?**  
+Ya, bantuan tersedia di [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 ## Sumber daya
 

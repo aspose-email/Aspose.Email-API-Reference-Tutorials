@@ -146,20 +146,20 @@ Klaar om deze oplossing te implementeren? Begin vandaag nog met het opzetten van
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor Java gebruikt?**
-   - Het vergemakkelijkt e-mailbeheer, agendasynchronisatie en contactverwerking via Exchange Web Services (EWS).
+**Waarvoor wordt Aspose.Email voor Java gebruikt?**  
+Het vergemakkelijkt e-mailbeheer, agendasynchronisatie en contactverwerking via Exchange Web Services (EWS).
 
-2. **Hoe los ik verbindingsproblemen met EWS op?**
-   - Controleer de netwerkconnectiviteit, de juiste URL en de authenticatiegegevens.
+**Hoe los ik verbindingsproblemen met EWS op?**  
+Controleer de netwerkconnectiviteit, de juiste URL en de authenticatiegegevens.
 
-3. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen om de functies te verkennen zonder iets te kopen.
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen om de functies te verkennen zonder iets te kopen.
 
-4. **Wat zijn de beste werkwijzen voor het beheren van Java-geheugen met Aspose.Email?**
-   - Gooi objecten zo snel mogelijk weg en zorg voor efficiënte gegevensverwerking om de prestaties te optimaliseren.
+**Wat zijn de beste werkwijzen voor het beheren van Java-geheugen met Aspose.Email?**  
+Gooi objecten zo snel mogelijk weg en zorg voor efficiënte gegevensverwerking om de prestaties te optimaliseren.
 
-5. **Hoe breid ik functionaliteit uit met behulp van de EWS API?**
-   - Maak gebruik van de uitgebreide methoden die worden aangeboden door `IEWSClient` om te communiceren met verschillende Exchange-bronnen.
+**Hoe breid ik functionaliteit uit met behulp van de EWS API?**  
+Maak gebruik van de uitgebreide methoden die worden aangeboden door `IEWSClient` om te communiceren met verschillende Exchange-bronnen.
 
 ## Bronnen
 

@@ -208,20 +208,20 @@ Zachęcamy Was do wypróbowania tych rozwiązań w Waszych projektach i dzieleni
 
 ## Sekcja FAQ
 
-1. **Jak sobie radzić z przekroczeniem limitu czasu serwera IMAP?**
-   - Upewnij się, że ustawienia sieciowe umożliwiają stabilne połączenia; w razie potrzeby dostosuj wartości limitu czasu.
+**Jak sobie radzić z przekroczeniem limitu czasu serwera IMAP?**  
+Upewnij się, że ustawienia sieciowe umożliwiają stabilne połączenia; w razie potrzeby dostosuj wartości limitu czasu.
 
-2. **Czy Aspose.Email można używać z niestandardowymi serwerami IMAP?**
-   - Tak, pod warunkiem, że obsługują standardowe protokoły IMAP.
+**Czy Aspose.Email można używać z niestandardowymi serwerami IMAP?**  
+Tak, pod warunkiem, że obsługują standardowe protokoły IMAP.
 
-3. **Jakie są korzyści ze stosowania Aspose.Email zamiast natywnych bibliotek .NET?**
-   - Oferuje bardziej kompleksowy zestaw funkcji i jest łatwiejszy w integracji w przypadku złożonych zadań, takich jak tworzenie zapytań.
+**Jakie są korzyści ze stosowania Aspose.Email zamiast natywnych bibliotek .NET?**  
+Oferuje bardziej kompleksowy zestaw funkcji i jest łatwiejszy w integracji w przypadku złożonych zadań, takich jak tworzenie zapytań.
 
-4. **Czy są obsługiwane połączenia SSL/TLS?**
-   - Tak, możesz skonfigurować `ImapClient` aby korzystać z bezpiecznych połączeń.
+**Czy są obsługiwane połączenia SSL/TLS?**  
+Tak, możesz skonfigurować `ImapClient` aby korzystać z bezpiecznych połączeń.
 
-5. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Stosuj paginację i ograniczaj liczbę wiadomości przetwarzanych w jednym zapytaniu.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Stosuj paginację i ograniczaj liczbę wiadomości przetwarzanych w jednym zapytaniu.
 
 ## Zasoby
 

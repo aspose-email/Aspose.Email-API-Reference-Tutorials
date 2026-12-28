@@ -152,16 +152,20 @@ In deze handleiding hebt u geleerd hoe u berichten kunt laden en extraheren uit 
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Email gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke licentie aan te schaffen voor volledige toegang.
-2. **Hoe kan ik grote OLM-bestanden efficiënt verwerken?**
-   - Maak gebruik van geheugenbeheertechnieken zoals het snel weggooien van objecten en het in delen verwerken van gegevens.
-3. **Wat is de beste manier om Aspose.Email te integreren met andere systemen?**
-   - Maak gebruik van API's en bibliotheken die .NET ondersteunen voor naadloze integratie.
-4. **Zijn er beperkingen bij het lezen van submappen?**
-   - Zorg ervoor dat de juiste machtigingen zijn ingesteld voor de OLM-bestanden die u wilt openen.
-5. **Kan ik e-mailberichten nog wijzigen nadat ik ze heb uitgepakt?**
-   - Ja, u kunt MapiMessage-objecten gebruiken om wijzigingen te bewerken en indien nodig weer op te slaan in de opslag.
+**Kan ik Aspose.Email gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke licentie aan te schaffen voor volledige toegang.
+
+**Hoe kan ik grote OLM-bestanden efficiënt verwerken?**  
+Maak gebruik van geheugenbeheertechnieken zoals het snel weggooien van objecten en het in delen verwerken van gegevens.
+
+**Wat is de beste manier om Aspose.Email te integreren met andere systemen?**  
+Maak gebruik van API's en bibliotheken die .NET ondersteunen voor naadloze integratie.
+
+**Zijn er beperkingen bij het lezen van submappen?**  
+Zorg ervoor dat de juiste machtigingen zijn ingesteld voor de OLM-bestanden die u wilt openen.
+
+**Kan ik e-mailberichten nog wijzigen nadat ik ze heb uitgepakt?**  
+Ja, u kunt MapiMessage-objecten gebruiken om wijzigingen te bewerken en indien nodig weer op te slaan in de opslag.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

@@ -189,14 +189,14 @@ Becerilerinizi daha da geliştirmek için, Aspose.Email for .NET tarafından sun
 
 ## SSS Bölümü
 
-1. **TLS ile SSL arasındaki fark nedir?**
-   - Her ikisi de şifreleme protokolleridir; ancak TLS, SSL'in daha güvenli versiyonudur.
+**TLS ile SSL arasındaki fark nedir?**  
+Her ikisi de şifreleme protokolleridir; ancak TLS, SSL'in daha güvenli versiyonudur.
 
-2. **Aspose.Email for .NET'i POP3 gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Email POP3, SMTP ve Exchange Web Services (EWS) dahil olmak üzere çeşitli protokolleri destekler.
+**Aspose.Email for .NET'i POP3 gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Email POP3, SMTP ve Exchange Web Services (EWS) dahil olmak üzere çeşitli protokolleri destekler.
 
-3. **IMAP sunucusuna bağlanırken hatalarla nasıl başa çıkabilirim?**
-   - İstisnaları yönetmek ve ağla ilgili sorunlar için yeniden deneme mantığını uygulamak amacıyla try-catch bloklarını kullanın.
+**IMAP sunucusuna bağlanırken hatalarla nasıl başa çıkabilirim?**  
+İstisnaları yönetmek ve ağla ilgili sorunlar için yeniden deneme mantığını uygulamak amacıyla try-catch bloklarını kullanın.
 
-4. **Aspose.Email .NET ile ekleri indirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Email'in API'sini kullanarak e-posta eklerini alabilir ve kaydedebilirsiniz.
+**Aspose.Email .NET ile ekleri indirmek mümkün müdür?**  
+Kesinlikle! Aspose.Email'in API'sini kullanarak e-posta eklerini alabilir ve kaydedebilirsiniz.

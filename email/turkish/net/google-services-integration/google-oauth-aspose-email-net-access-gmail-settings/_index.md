@@ -167,11 +167,15 @@ Bu eğitimde, Gmail ayarlarına erişmek için Aspose.Email kullanarak .NET'te G
 Daha derinlere dalmak için ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/net/) daha fazla potansiyel kullanım ve gelişmiş özelliklerin kilidini açmak için. Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-posta yönetimini basitleştiren, çeşitli e-posta protokolleri ve hizmetleriyle kusursuz entegrasyon sağlayan bir kütüphanedir.
-2. **Süresi dolan erişim belirteçlerini nasıl idare edebilirim?**
-   - Kullanıcının yeniden kimlik doğrulaması yapmasını gerektirmeden yeni erişim belirteçleri elde etmek için yenileme belirtecini kullanın.
-3. **Bu kurulum Gmail dışı hesaplar için de kullanılabilir mi?**
-   - Evet, ancak diğer e-posta sağlayıcıları için OAuth kimlik bilgilerini uygun şekilde yapılandırarak uyumluluğu sağlamanız gerekir.
-4. **.NET'te Google OAuth ile ilgili yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış istemci yapılandırması ve belirteç son kullanma tarihi yönetimi yer alır.
+
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-posta yönetimini basitleştiren, çeşitli e-posta protokolleri ve hizmetleriyle kusursuz entegrasyon sağlayan bir kütüphanedir.
+
+**Süresi dolan erişim belirteçlerini nasıl idare edebilirim?**  
+Kullanıcının yeniden kimlik doğrulaması yapmasını gerektirmeden yeni erişim belirteçleri elde etmek için yenileme belirtecini kullanın.
+
+**Bu kurulum Gmail dışı hesaplar için de kullanılabilir mi?**  
+Evet, ancak diğer e-posta sağlayıcıları için OAuth kimlik bilgilerini uygun şekilde yapılandırarak uyumluluğu sağlamanız gerekir.
+
+**.NET'te Google OAuth ile ilgili yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış istemci yapılandırması ve belirteç son kullanma tarihi yönetimi yer alır.

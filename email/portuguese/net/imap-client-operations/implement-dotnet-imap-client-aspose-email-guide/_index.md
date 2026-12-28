@@ -176,16 +176,21 @@ Seguindo este guia, você adquiriu o conhecimento necessário para inicializar e
 Explore outros recursos do Aspose.Email ou integre-o a outros sistemas para obter funcionalidades aprimoradas. Confira [Documentação do Aspose](https://reference.aspose.com/email/net/) para guias e exemplos mais detalhados.
 
 ## Perguntas frequentes
-1. **Quais são os pré-requisitos para usar o Aspose.Email?**
-   - SDK do .NET Core, uma conta de e-mail habilitada para IMAP e conhecimento básico de C#.
-2. **Como lidar com as opções de segurança para conexões IMAP?**
-   - Usar `SecurityOptions.Auto` para negociação automática de SSL/TLS.
-3. **Esta configuração pode ser usada com outros provedores além do Gmail?**
-   - Sim, basta ajustar o host, a porta e as credenciais adequadamente.
-4. **Qual é uma boa prática para lidar com exceções em operações de e-mail?**
-   - Implemente blocos try-catch em torno de operações de rede para gerenciar potenciais problemas de conectividade.
-5. **Como posso otimizar o desempenho ao lidar com grandes volumes de e-mails?**
-   - Considere usar técnicas de streaming e gerenciar conexões de forma eficiente.
+
+**Quais são os pré-requisitos para usar o Aspose.Email?**  
+SDK do .NET Core, uma conta de e-mail habilitada para IMAP e conhecimento básico de C#.
+
+**Como lidar com as opções de segurança para conexões IMAP?**  
+Usar `SecurityOptions.Auto` para negociação automática de SSL/TLS.
+
+**Esta configuração pode ser usada com outros provedores além do Gmail?**  
+Sim, basta ajustar o host, a porta e as credenciais adequadamente.
+
+**Qual é uma boa prática para lidar com exceções em operações de e-mail?**  
+Implemente blocos try-catch em torno de operações de rede para gerenciar potenciais problemas de conectividade.
+
+**Como posso otimizar o desempenho ao lidar com grandes volumes de e-mails?**  
+Considere usar técnicas de streaming e gerenciar conexões de forma eficiente.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

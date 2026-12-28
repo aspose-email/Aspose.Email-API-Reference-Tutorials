@@ -174,14 +174,17 @@ Explorez d'autres fonctionnalités de la bibliothèque Aspose.Email en visitant 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier OLM ?**
-   - Un fichier OLM est un fichier de données utilisé par Mac Outlook pour stocker des e-mails, des contacts, des calendriers, etc.
-   
-2. **Comment gérer efficacement les fichiers OLM volumineux ?**
-   - Utilisez le traitement par lots et des techniques efficaces de gestion de la mémoire pour gérer de grands ensembles de données.
-3. **Aspose.Email peut-il être intégré à d'autres clients de messagerie ?**
-   - Oui, Aspose.Email prend en charge une large gamme de formats pour l'intégration avec divers systèmes.
-4. **Que se passe-t-il si mon application plante pendant le traitement ?**
-   - Assurer une gestion et une utilisation appropriées des exceptions `try-finally` blocs pour gérer efficacement les ressources.
-5. **Comment mettre à jour la version de la bibliothèque dans Maven ?**
-   - Modifier le `<version>` tag dans votre `pom.xml` fichier avec le dernier numéro de version disponible d'Aspose [Dépôt Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**Qu'est-ce qu'un fichier OLM ?**  
+Un fichier OLM est un fichier de données utilisé par Mac Outlook pour stocker des e-mails, des contacts, des calendriers, etc.
+
+**Comment gérer efficacement les fichiers OLM volumineux ?**  
+Utilisez le traitement par lots et des techniques efficaces de gestion de la mémoire pour gérer de grands ensembles de données.
+
+**Aspose.Email peut-il être intégré à d'autres clients de messagerie ?**  
+Oui, Aspose.Email prend en charge une large gamme de formats pour l'intégration avec divers systèmes.
+
+**Que se passe-t-il si mon application plante pendant le traitement ?**  
+Assurer une gestion et une utilisation appropriées des exceptions `try-finally` blocs pour gérer efficacement les ressources.
+
+**Comment mettre à jour la version de la bibliothèque dans Maven ?**  
+Modifier le `<version>` tag dans votre `pom.xml` fichier avec le dernier numéro de version disponible d'Aspose [Dépôt Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

@@ -129,16 +129,20 @@ Dieser Leitfaden vermittelt Ihnen das Wissen zum Erstellen und Konfigurieren von
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email zum Planen wiederkehrender Termine verwenden?**
-   - Ja, durch die Einrichtung von Wiederholungsmustern innerhalb der `Appointment` Objekt.
-2. **Ist es möglich, dies in Kalender von Drittanbietern zu integrieren?**
-   - Absolut! Verwenden Sie aus Kompatibilitätsgründen das gespeicherte ICS-Dateiformat.
-3. **Welche häufigen Fehler gibt es bei der programmgesteuerten Terminerstellung?**
-   - Stellen Sie sicher, dass Zeitzonen und Datumsformate systemübergreifend konsistent sind.
-4. **Wie gehe ich mit Terminaktualisierungen in einer Mehrbenutzerumgebung um?**
-   - Implementieren Sie eine Logik, um vorhandene Termine zu überprüfen, bevor Sie sie aktualisieren oder neue erstellen.
-5. **Kann Aspose.Email Anhänge in Kalenderereignissen verarbeiten?**
-   - Anhänge können verwaltet werden, erfordern aber zusätzliche Bearbeitung innerhalb der `Appointment` Objekt.
+**Kann ich Aspose.Email zum Planen wiederkehrender Termine verwenden?**  
+Ja, durch die Einrichtung von Wiederholungsmustern innerhalb der `Appointment` Objekt.
+
+**Ist es möglich, dies in Kalender von Drittanbietern zu integrieren?**  
+Absolut! Verwenden Sie aus Kompatibilitätsgründen das gespeicherte ICS-Dateiformat.
+
+**Welche häufigen Fehler gibt es bei der programmgesteuerten Terminerstellung?**  
+Stellen Sie sicher, dass Zeitzonen und Datumsformate systemübergreifend konsistent sind.
+
+**Wie gehe ich mit Terminaktualisierungen in einer Mehrbenutzerumgebung um?**  
+Implementieren Sie eine Logik, um vorhandene Termine zu überprüfen, bevor Sie sie aktualisieren oder neue erstellen.
+
+**Kann Aspose.Email Anhänge in Kalenderereignissen verarbeiten?**  
+Anhänge können verwaltet werden, erfordern aber zusätzliche Bearbeitung innerhalb der `Appointment` Objekt.
 
 ## Ressourcen
 

@@ -118,16 +118,21 @@ eml.Save(mhtmlOutputPath, SaveOptions.DefaultMhtml);
 下一步是什麼？探索 Aspose.Email 提供的更多功能，例如建立新電子郵件或與 Outlook 和 Exchange 等系統整合。
 
 ## 常見問題部分
-1. **我可以一次轉換多個 EML 檔案嗎？** 
-   是的，您可以遍歷 EML 檔案目錄並將轉換過程套用至每個檔案。
-2. **如果我的電子郵件包含附件怎麼辦？**
-   MHTML 格式將附件保留為 HTML 內容的一部分，因此它們將包含在您的輸出檔案中。
-3. **使用 Aspose.Email for .NET 是否需要付費？**
-   雖然可以免費試用，但繼續使用需要購買授權。
-4. **我可以將 EML 轉換為 MHTML 以外的其他格式嗎？**
-   是的，Aspose.Email 支援各種電子郵件格式，包括 MSG 和 EMLX。
-5. **Aspose.Email 支援哪些平台？**
-   它與多個作業系統中的 .NET Framework 和 .NET Core 相容。
+
+**我可以一次轉換多個 EML 檔案嗎？**  
+是的，您可以遍歷 EML 檔案目錄並將轉換過程套用至每個檔案。
+
+**如果我的電子郵件包含附件怎麼辦？**  
+MHTML 格式將附件保留為 HTML 內容的一部分，因此它們將包含在您的輸出檔案中。
+
+**使用 Aspose.Email for .NET 是否需要付費？**  
+雖然可以免費試用，但繼續使用需要購買授權。
+
+**我可以將 EML 轉換為 MHTML 以外的其他格式嗎？**  
+是的，Aspose.Email 支援各種電子郵件格式，包括 MSG 和 EMLX。
+
+**Aspose.Email 支援哪些平台？**  
+它與多個作業系統中的 .NET Framework 和 .NET Core 相容。
 
 ## 資源
 - **文件:** [Aspose Email for .NET 文檔](https://reference.aspose.com/email/net/)

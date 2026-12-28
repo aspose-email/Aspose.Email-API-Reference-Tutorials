@@ -156,17 +156,20 @@ Implementeer de oplossing vandaag nog in uw projecten en ervaar zelf de kracht v
 
 ## FAQ-sectie
 
-1. **Welke bestandsformaten ondersteunt Aspose.Email?**
-   - Het ondersteunt EML, HTML, MHTML, MSG en meer.
-   
-2. **Hoe kan ik een gratis proeflicentie krijgen?**
-   - Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-3. **Kan ik Aspose.Email gebruiken in commerciële applicaties?**
-   - Ja, na aanschaf van een licentie kan deze voor commerciële doeleinden gebruikt worden.
-4. **Wat zijn enkele veelvoorkomende problemen bij het laden van e-mails?**
-   - Onjuiste bestandspaden of ontbrekende afhankelijkheden veroorzaken vaak problemen.
-5. **Hoe integreer ik Aspose.Email met andere systemen?**
-   - Maak gebruik van de uitgebreide API om verbinding te maken en gegevens uit te wisselen tussen verschillende platforms.
+**Welke bestandsformaten ondersteunt Aspose.Email?**  
+Het ondersteunt EML, HTML, MHTML, MSG en meer.
+
+**Hoe kan ik een gratis proeflicentie krijgen?**  
+Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Kan ik Aspose.Email gebruiken in commerciële applicaties?**  
+Ja, na aanschaf van een licentie kan deze voor commerciële doeleinden gebruikt worden.
+
+**Wat zijn enkele veelvoorkomende problemen bij het laden van e-mails?**  
+Onjuiste bestandspaden of ontbrekende afhankelijkheden veroorzaken vaak problemen.
+
+**Hoe integreer ik Aspose.Email met andere systemen?**  
+Maak gebruik van de uitgebreide API om verbinding te maken en gegevens uit te wisselen tussen verschillende platforms.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

@@ -151,20 +151,20 @@ Para ampliar aún más sus conocimientos, explore las funciones adicionales que 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es MHTML?**
-   - MHTML (MIME HTML) es un formato de archivo de páginas web utilizado para combinar recursos vinculados desde la página en un solo archivo.
+**¿Qué es MHTML?**  
+MHTML (MIME HTML) es un formato de archivo de páginas web utilizado para combinar recursos vinculados desde la página en un solo archivo.
 
-2. **¿Puedo cargar correos electrónicos directamente desde un servidor usando Aspose.Email para .NET?**
-   - Sí, Aspose.Email admite la carga de correos electrónicos desde varias fuentes, incluidos servidores IMAP y POP3.
+**¿Puedo cargar correos electrónicos directamente desde un servidor usando Aspose.Email para .NET?**  
+Sí, Aspose.Email admite la carga de correos electrónicos desde varias fuentes, incluidos servidores IMAP y POP3.
 
-3. **¿Cómo puedo manejar archivos adjuntos de correo electrónico de gran tamaño al guardarlos como MHTML?**
-   - Considere procesar los archivos adjuntos por separado para administrar el uso de recursos de manera eficiente.
+**¿Cómo puedo manejar archivos adjuntos de correo electrónico de gran tamaño al guardarlos como MHTML?**  
+Considere procesar los archivos adjuntos por separado para administrar el uso de recursos de manera eficiente.
 
-4. **¿Es posible personalizar aún más la apariencia de los archivos MHT?**
-   - Sí, puedes diseñar tus correos electrónicos usando CSS dentro del archivo MHT para lograr una apariencia personalizada.
+**¿Es posible personalizar aún más la apariencia de los archivos MHT?**  
+Sí, puedes diseñar tus correos electrónicos usando CSS dentro del archivo MHT para lograr una apariencia personalizada.
 
-5. **¿Cuáles son algunos problemas comunes al guardar correos electrónicos como MHTML?**
-   - Los problemas comunes incluyen rutas incorrectas y permisos insuficientes; asegúrese de que estos aspectos estén configurados correctamente.
+**¿Cuáles son algunos problemas comunes al guardar correos electrónicos como MHTML?**  
+Los problemas comunes incluyen rutas incorrectas y permisos insuficientes; asegúrese de que estos aspectos estén configurados correctamente.
 
 ## Recursos
 

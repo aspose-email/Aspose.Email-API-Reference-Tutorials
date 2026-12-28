@@ -132,16 +132,21 @@ Aprendió a recuperar resúmenes de correo electrónico con el cliente POP3 de A
 - ¡Implemente la solución en su proyecto para transformar las capacidades de manejo de correo electrónico!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?** 
-   Una potente biblioteca que simplifica la gestión del correo electrónico dentro de aplicaciones .NET, compatible con los protocolos POP3, IMAP y SMTP.
-2. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   Presentar solicitud a través de [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para mayor acceso durante las pruebas.
-3. **¿Puedo recuperar archivos adjuntos de correo electrónico utilizando este método?**
-   No, solo recupera información resumida como asunto y fecha.
-4. **¿Qué debo hacer si falla mi conexión POP3?**
-   Verifique las credenciales del servidor y garantice la accesibilidad al servidor desde su red.
-5. **¿Es posible integrar Aspose.Email con otros protocolos de correo electrónico?**
-   Sí, Aspose.Email admite IMAP y SMTP para soluciones versátiles de gestión de correo electrónico.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca que simplifica la gestión del correo electrónico dentro de aplicaciones .NET, compatible con los protocolos POP3, IMAP y SMTP.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Presentar solicitud a través de [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para mayor acceso durante las pruebas.
+
+**¿Puedo recuperar archivos adjuntos de correo electrónico utilizando este método?**  
+No, solo recupera información resumida como asunto y fecha.
+
+**¿Qué debo hacer si falla mi conexión POP3?**  
+Verifique las credenciales del servidor y garantice la accesibilidad al servidor desde su red.
+
+**¿Es posible integrar Aspose.Email con otros protocolos de correo electrónico?**  
+Sí, Aspose.Email admite IMAP y SMTP para soluciones versátiles de gestión de correo electrónico.
 
 ## Recursos
 - [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)

@@ -173,5 +173,6 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email .NET und ImapClie
 Überlegen Sie, diese Funktionen in größere Projekte zu integrieren, um die Produktivität zu steigern und Arbeitsabläufe zu optimieren. Bereit zur Implementierung? Besuchen Sie [Offizielle Ressourcen von Aspose](https://reference.aspose.com/email/net/) um loszulegen!
 
 ## FAQ-Bereich
-**1. Was ist Aspose.Email .NET und warum sollte ich es verwenden?**
-- *Antwort*: Aspose.Email .NET ist eine Bibliothek zur programmgesteuerten Verarbeitung von E-Mail-Aufgaben in .NET-Anwendungen. Sie unterstützt verschiedene Protokolle, einschließlich IMAP, für die Verbindung mit Exchange-Servern.
+
+**1. Was ist Aspose.Email .NET und warum sollte ich es verwenden?**  
+*Antwort*: Aspose.Email .NET ist eine Bibliothek zur programmgesteuerten Verarbeitung von E-Mail-Aufgaben in .NET-Anwendungen. Sie unterstützt verschiedene Protokolle, einschließlich IMAP, für die Verbindung mit Exchange-Servern.

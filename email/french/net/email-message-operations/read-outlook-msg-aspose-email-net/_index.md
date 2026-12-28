@@ -127,16 +127,21 @@ Prêt à commencer ? Suivez les étapes de ce guide et découvrez comment Aspos
 ## Section FAQ
 
 ### Questions fréquemment posées
-1. **Comment installer Aspose.Email pour .NET si j'utilise un autre IDE ?**
-   - Vous pouvez utiliser NuGet Package Manager via n'importe quel environnement de développement pris en charge en recherchant « Aspose.Email ».
-2. **Quelle est la meilleure façon de gérer les erreurs lors de la lecture des fichiers de messages ?**
-   - Implémentez des blocs try-catch et enregistrez les exceptions pour une meilleure gestion des erreurs.
-3. **Puis-je extraire des pièces jointes de fichiers .msg à l'aide d'Aspose.Email ?**
-   - Oui, utilisez `MapiMessage.Attachments` pour accéder aux pièces jointes des e-mails.
-4. **Y a-t-il des frais de licence pour Aspose.Email ?**
-   - Des essais gratuits sont disponibles ; cependant, une utilisation continue nécessite généralement l'achat d'une licence.
-5. **Comment puis-je contribuer ou donner mon avis sur Aspose.Email ?**
-   - Rejoignez le forum communautaire Aspose [ici](https://forum.aspose.com/c/email/10) pour partager vos pensées et poser des questions.
+
+**Comment installer Aspose.Email pour .NET si j'utilise un autre IDE ?**  
+Vous pouvez utiliser NuGet Package Manager via n'importe quel environnement de développement pris en charge en recherchant « Aspose.Email ».
+
+**Quelle est la meilleure façon de gérer les erreurs lors de la lecture des fichiers de messages ?**  
+Implémentez des blocs try-catch et enregistrez les exceptions pour une meilleure gestion des erreurs.
+
+**Puis-je extraire des pièces jointes de fichiers .msg à l'aide d'Aspose.Email ?**  
+Oui, utilisez `MapiMessage.Attachments` pour accéder aux pièces jointes des e-mails.
+
+**Y a-t-il des frais de licence pour Aspose.Email ?**  
+Des essais gratuits sont disponibles ; cependant, une utilisation continue nécessite généralement l'achat d'une licence.
+
+**Comment puis-je contribuer ou donner mon avis sur Aspose.Email ?**  
+Rejoignez le forum communautaire Aspose [ici](https://forum.aspose.com/c/email/10) pour partager vos pensées et poser des questions.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

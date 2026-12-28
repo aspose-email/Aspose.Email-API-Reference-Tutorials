@@ -153,20 +153,21 @@ Hướng dẫn này cung cấp hướng dẫn toàn diện về việc triển k
 Sẵn sàng đưa tự động hóa email của bạn lên một tầm cao mới? Khám phá [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) để biết thêm thông tin chi tiết và mẹo hữu ích!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục lỗi kết nối SMTP trong Aspose.Email?**
-   - Đảm bảo cài đặt máy chủ, thông tin đăng nhập và kết nối mạng chính xác.
 
-2. **Tôi có thể sử dụng Aspose.Email để gửi email có tệp đính kèm không?**
-   - Có, bạn có thể đính kèm tệp bằng cách sử dụng `Attachments` tài sản của `MailMessage`.
+**Làm thế nào để khắc phục lỗi kết nối SMTP trong Aspose.Email?**  
+Đảm bảo cài đặt máy chủ, thông tin đăng nhập và kết nối mạng chính xác.
 
-3. **Có thể định dạng nội dung email bằng HTML trong Aspose.Email không?**
-   - Chắc chắn rồi! Sử dụng `HtmlBody` thuộc tính để bao gồm nội dung HTML.
+**Tôi có thể sử dụng Aspose.Email để gửi email có tệp đính kèm không?**  
+Có, bạn có thể đính kèm tệp bằng cách sử dụng `Attachments` tài sản của `MailMessage`.
 
-4. **Một số vấn đề thường gặp với hoạt động trộn thư là gì?**
-   - Liên kết dữ liệu hoặc cú pháp mẫu không chính xác có thể dẫn đến lỗi.
+**Có thể định dạng nội dung email bằng HTML trong Aspose.Email không?**  
+Chắc chắn rồi! Sử dụng `HtmlBody` thuộc tính để bao gồm nội dung HTML.
 
-5. **Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**
-   - Triển khai xử lý theo lô và tối ưu hóa truy vấn nguồn dữ liệu của bạn để có hiệu suất tốt hơn.
+**Một số vấn đề thường gặp với hoạt động trộn thư là gì?**  
+Liên kết dữ liệu hoặc cú pháp mẫu không chính xác có thể dẫn đến lỗi.
+
+**Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**  
+Triển khai xử lý theo lô và tối ưu hóa truy vấn nguồn dữ liệu của bạn để có hiệu suất tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

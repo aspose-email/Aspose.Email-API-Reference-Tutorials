@@ -143,20 +143,21 @@ Anda kini telah menguasai cara membuat dan menyimpan catatan MAPI ke dalam file 
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan solusi ini dalam proyek kecil dan lihat manfaatnya secara langsung!
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menggunakan Aspose.Email untuk .NET di Linux?**
-- Ya, Aspose.Email kompatibel dengan lingkungan lintas-platform seperti .NET Core.
 
-**Q2: Apakah mungkin untuk mengubah warna catatan secara dinamis berdasarkan konten?**
-- Tentu saja! Anda dapat menerapkan logika untuk mengatur properti warna catatan berdasarkan konten atau kriteria lainnya.
+**Q1: Dapatkah saya menggunakan Aspose.Email untuk .NET di Linux?**  
+Ya, Aspose.Email kompatibel dengan lingkungan lintas-platform seperti .NET Core.
 
-**Q3: Bagaimana cara menangani file PST berukuran besar secara efisien?**
-- Pertimbangkan operasi chunking dan gunakan teknik streaming untuk mengelola penggunaan memori secara efektif.
+**Q2: Apakah mungkin untuk mengubah warna catatan secara dinamis berdasarkan konten?**  
+Tentu saja! Anda dapat menerapkan logika untuk mengatur properti warna catatan berdasarkan konten atau kriteria lainnya.
 
-**Q4: Bisakah Aspose.Email membuat beberapa file PST secara bersamaan?**
-- Ya, tetapi direkomendasikan untuk menggunakan thread atau proses terpisah untuk setiap file guna mencegah perebutan sumber daya.
+**Q3: Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+Pertimbangkan operasi chunking dan gunakan teknik streaming untuk mengelola penggunaan memori secara efektif.
 
-**Q5: Di mana saya dapat menemukan sumber daya tambahan di Aspose.Email?**
-- Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Komunitas](https://forum.aspose.com/c/email/10) untuk panduan dan dukungan yang luas.
+**Q4: Bisakah Aspose.Email membuat beberapa file PST secara bersamaan?**  
+Ya, tetapi direkomendasikan untuk menggunakan thread atau proses terpisah untuk setiap file guna mencegah perebutan sumber daya.
+
+**Q5: Di mana saya dapat menemukan sumber daya tambahan di Aspose.Email?**  
+Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Komunitas](https://forum.aspose.com/c/email/10) untuk panduan dan dukungan yang luas.
 
 ## Sumber daya
 - **Dokumentasi**: [Kunjungi Disini](https://reference.aspose.com/email/net/)

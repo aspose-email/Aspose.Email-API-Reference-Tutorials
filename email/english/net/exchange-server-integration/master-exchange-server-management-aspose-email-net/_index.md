@@ -190,20 +190,20 @@ Ready to take the next step? Try implementing this solution in your environment,
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - A library that facilitates email management through various protocols like EWS.
-   
-2. **How do I obtain a license for Aspose.Email?**
-   - You can start with a free trial, apply for a temporary license, or purchase a full license.
+**What is Aspose.Email for .NET?**  
+A library that facilitates email management through various protocols like EWS.
 
-3. **Can I use Aspose.Email without an Exchange server?**
-   - Yes, it supports multiple email protocols and services beyond just Exchange servers.
+**How do I obtain a license for Aspose.Email?**  
+You can start with a free trial, apply for a temporary license, or purchase a full license.
 
-4. **What are the benefits of using EWS with Aspose.Email?**
-   - It provides detailed access to Exchange mailbox data, enabling advanced management capabilities.
+**Can I use Aspose.Email without an Exchange server?**  
+Yes, it supports multiple email protocols and services beyond just Exchange servers.
 
-5. **How do I troubleshoot connectivity issues with my Exchange server?**
-   - Verify your network credentials, check server availability, and ensure you're using the correct URI for your setup.
+**What are the benefits of using EWS with Aspose.Email?**  
+It provides detailed access to Exchange mailbox data, enabling advanced management capabilities.
+
+**How do I troubleshoot connectivity issues with my Exchange server?**  
+Verify your network credentials, check server availability, and ensure you're using the correct URI for your setup.
 
 ## Resources
 

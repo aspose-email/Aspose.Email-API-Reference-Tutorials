@@ -138,20 +138,20 @@ Klaar om er dieper in te duiken? Probeer deze oplossingen eens in je volgende pr
 
 ## FAQ-sectie
 
-1. **Wat is een PST-bestand?** 
-   Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mails, contactpersonen en andere items lokaal op uw computer op te slaan.
+**Wat is een PST-bestand?**  
+Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mails, contactpersonen en andere items lokaal op uw computer op te slaan.
 
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   Gebruik de .NET CLI of Package Manager zoals eerder in deze handleiding uitgelegd.
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals eerder in deze handleiding uitgelegd.
 
-3. **Kan ik met Aspose.Email toegang krijgen tot submappen in een PST-bestand?**
-   Ja, u kunt alle submappen in een PST-bestand ophalen en ermee werken met behulp van `GetSubFolders()` methode.
+**Kan ik met Aspose.Email toegang krijgen tot submappen in een PST-bestand?**  
+Ja, u kunt alle submappen in een PST-bestand ophalen en ermee werken met behulp van `GetSubFolders()` methode.
 
-4. **Welke informatie kan uit een PST-map worden gehaald?**
-   U kunt details ophalen, zoals de naam van de map, het totale aantal items en het aantal ongelezen items.
+**Welke informatie kan uit een PST-map worden gehaald?**  
+U kunt details ophalen, zoals de naam van de map, het totale aantal items en het aantal ongelezen items.
 
-5. **Zijn er beperkingen bij het openen van grote PST-bestanden?**
-   Grote PST-bestanden vereisen mogelijk efficiënt geheugenbeheer om prestatieproblemen te voorkomen.
+**Zijn er beperkingen bij het openen van grote PST-bestanden?**  
+Grote PST-bestanden vereisen mogelijk efficiënt geheugenbeheer om prestatieproblemen te voorkomen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

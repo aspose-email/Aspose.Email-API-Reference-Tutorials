@@ -133,20 +133,20 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa projektjeiben? További 
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Kötegelt feldolgozási technikák használata és a Java memóriabeállításainak optimalizálása.
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Kötegelt feldolgozási technikák használata és a Java memóriabeállításainak optimalizálása.
 
-2. **Az Aspose.Email képes sima szövegtörzsek kinyerésére is?**
-   - Igen, használom `getHtmlBodyText(false)` HTML konvertálása egyszerű szöveggé linkek nélkül.
+**Az Aspose.Email képes sima szövegtörzsek kinyerésére is?**  
+Igen, használom `getHtmlBodyText(false)` HTML konvertálása egyszerű szöveggé linkek nélkül.
 
-3. **Mi van, ha a kiolvasott tartalom helytelenül formázott HTML-t tartalmaz?**
-   - Fontold meg további könyvtárak, például a Jsoup használatát a HTML további tisztításához.
+**Mi van, ha a kiolvasott tartalom helytelenül formázott HTML-t tartalmaz?**  
+Fontold meg további könyvtárak, például a Jsoup használatát a HTML további tisztításához.
 
-4. **Lehetséges az URL-kinyerés viselkedésének testreszabása?**
-   - Jelenleg az Aspose.Email alapvető belefoglalást/kizárást biztosít logikai paramétereken keresztül; a speciális testreszabáshoz utófeldolgozásra lehet szükség.
+**Lehetséges az URL-kinyerés viselkedésének testreszabása?**  
+Jelenleg az Aspose.Email alapvető belefoglalást/kizárást biztosít logikai paramétereken keresztül; a speciális testreszabáshoz utófeldolgozásra lehet szükség.
 
-5. **Hogyan oldhatom meg a licencelési problémákat az Aspose.Email használatával?**
-   - Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve az alkalmazás kontextusában.
+**Hogyan oldhatom meg a licencelési problémákat az Aspose.Email használatával?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve az alkalmazás kontextusában.
 
 ## Erőforrás
 

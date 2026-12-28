@@ -119,16 +119,20 @@ Explora más sobre Aspose.Email consultando su [documentación completa](https:/
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar esta biblioteca para otros formatos de correo electrónico?**
-   - Sí, Aspose.Email admite formatos como MSG, MHT, etc.
-2. **¿Cuáles son los problemas comunes al guardar correos electrónicos con archivos adjuntos?**
-   - Asegúrese de que las rutas de archivos y los permisos sean correctos para evitar errores de acceso.
-3. **¿Cómo puedo manejar archivos adjuntos grandes de manera eficiente?**
-   - Transmita archivos adjuntos directamente para ahorrar memoria en lugar de cargarlos completamente en la memoria.
-4. **¿Aspose.Email es compatible con todas las versiones .NET?**
-   - Admite una amplia gama de marcos .NET; verifique la compatibilidad más reciente en sus [página de lanzamiento](https://releases.aspose.com/email/net/).
-5. **¿Qué debo hacer si mis archivos adjuntos TNEF no se conservan?**
-   - Vuelve a comprobar tu `EmlSaveOptions` configuración para asegurarse de que ha establecido `FileCompatibilityMode` correctamente.
+**¿Puedo utilizar esta biblioteca para otros formatos de correo electrónico?**  
+Sí, Aspose.Email admite formatos como MSG, MHT, etc.
+
+**¿Cuáles son los problemas comunes al guardar correos electrónicos con archivos adjuntos?**  
+Asegúrese de que las rutas de archivos y los permisos sean correctos para evitar errores de acceso.
+
+**¿Cómo puedo manejar archivos adjuntos grandes de manera eficiente?**  
+Transmita archivos adjuntos directamente para ahorrar memoria en lugar de cargarlos completamente en la memoria.
+
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Admite una amplia gama de marcos .NET; verifique la compatibilidad más reciente en sus [página de lanzamiento](https://releases.aspose.com/email/net/).
+
+**¿Qué debo hacer si mis archivos adjuntos TNEF no se conservan?**  
+Vuelve a comprobar tu `EmlSaveOptions` configuración para asegurarse de que ha establecido `FileCompatibilityMode` correctamente.
 
 ## Recursos
 

@@ -126,16 +126,21 @@ When working with Aspose.Email and Exchange Server, consider:
 You've now learned how to connect to an Exchange Server using Aspose.Email for .NET and retrieve contacts. This functionality can enhance applications such as CRM systems or email management tools. Explore further by checking the [Aspose.Email documentation](https://reference.aspose.com/email/net/) for additional features.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A library enabling email management, including connecting to Exchange Servers.
-2. **How do I handle authentication failures?**
-   - Double-check your credentials and domain settings. Ensure necessary permissions are granted.
-3. **Can I retrieve contacts from multiple accounts simultaneously?**
-   - Yes, initialize separate `ExchangeClient` instances for each account.
-4. **What are common performance issues with Aspose.Email?**
-   - Inefficient memory usage when processing large data volumes. Optimize by batching operations and using asynchronous methods.
-5. **Where can I find support if encountering issues?**
-   - Visit the [Aspose Forum](https://forum.aspose.com/c/email/10) for community support or check official documentation for troubleshooting guides.
+
+**What is Aspose.Email for .NET?**  
+A library enabling email management, including connecting to Exchange Servers.
+
+**How do I handle authentication failures?**  
+Double-check your credentials and domain settings. Ensure necessary permissions are granted.
+
+**Can I retrieve contacts from multiple accounts simultaneously?**  
+Yes, initialize separate `ExchangeClient` instances for each account.
+
+**What are common performance issues with Aspose.Email?**  
+Inefficient memory usage when processing large data volumes. Optimize by batching operations and using asynchronous methods.
+
+**Where can I find support if encountering issues?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/email/10) for community support or check official documentation for troubleshooting guides.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

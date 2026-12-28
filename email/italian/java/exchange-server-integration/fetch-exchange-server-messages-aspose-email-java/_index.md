@@ -155,20 +155,20 @@ I prossimi passi includono l'esplorazione di altre funzionalità all'interno di 
 
 ## Sezione FAQ
 
-**D1: Come posso configurare più connessioni di caselle di posta?**
-- Utilizzare istanze separate di `IEWSClient` per ogni casella di posta, fornendo credenziali univoche.
+**D1: Come posso configurare più connessioni di caselle di posta?**  
+Utilizzare istanze separate di `IEWSClient` per ogni casella di posta, fornendo credenziali univoche.
 
-**D2: Aspose.Email può gestire gli allegati in modo diverso in base al tipo di file?**
-- Sì, scorrere attraverso il `msg.getAttachments()` raccolta e applicazione della logica in base alle estensioni dei file o ai tipi MIME.
+**D2: Aspose.Email può gestire gli allegati in modo diverso in base al tipo di file?**  
+Sì, scorrere attraverso il `msg.getAttachments()` raccolta e applicazione della logica in base alle estensioni dei file o ai tipi MIME.
 
-**D3: Come posso risolvere i problemi di connessione con EWS?**
-- Assicurati che l'URL del server sia corretto. Verifica le credenziali e le impostazioni di rete.
+**D3: Come posso risolvere i problemi di connessione con EWS?**  
+Assicurati che l'URL del server sia corretto. Verifica le credenziali e le impostazioni di rete.
 
-**D4: Quali sono le best practice per gestire grandi set di dati tramite paging?**
-- Regolare il `itemsPerPage` parametro per bilanciare prestazioni e utilizzo della memoria.
+**D4: Quali sono le best practice per gestire grandi set di dati tramite paging?**  
+Regolare il `itemsPerPage` parametro per bilanciare prestazioni e utilizzo della memoria.
 
-**D5: Oltre a Exchange, sono supportati anche altri server di posta elettronica?**
-- Aspose.Email supporta anche i protocolli IMAP, POP3 e SMTP; per maggiori dettagli, fare riferimento alla relativa documentazione.
+**D5: Oltre a Exchange, sono supportati anche altri server di posta elettronica?**  
+Aspose.Email supporta anche i protocolli IMAP, POP3 e SMTP; per maggiori dettagli, fare riferimento alla relativa documentazione.
 
 ## Risorse
 

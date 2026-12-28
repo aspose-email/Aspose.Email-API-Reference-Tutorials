@@ -116,16 +116,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak ładować kontakty z plików MS
 Gotowy, aby rozwinąć możliwości swojej aplikacji? Spróbuj wdrożyć to rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Email dla .NET?**
-   - To potężna biblioteka do zarządzania wiadomościami e-mail i powiązanymi elementami w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Email za darmo?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje, jednak do dalszego użytkowania będziesz potrzebować licencji.
-3. **Jak wydajnie obsługiwać duże pliki MSG?**
-   - Skutecznie zarządzaj wydajnością, wykorzystując przetwarzanie wsadowe i operacje asynchroniczne.
-4. **Jakie są najczęstsze problemy przy wczytywaniu plików MSG?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy Aspose.Email dla .NET jest prawidłowo skonfigurowany i ma ważną licencję.
-5. **Czy mogę konwertować inne typy plików e-mail za pomocą Aspose.Email?**
-   - Tak, Aspose.Email obsługuje różne formaty, takie jak EML, PST i inne.
+
+**Do czego służy Aspose.Email dla .NET?**  
+To potężna biblioteka do zarządzania wiadomościami e-mail i powiązanymi elementami w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje, jednak do dalszego użytkowania będziesz potrzebować licencji.
+
+**Jak wydajnie obsługiwać duże pliki MSG?**  
+Skutecznie zarządzaj wydajnością, wykorzystując przetwarzanie wsadowe i operacje asynchroniczne.
+
+**Jakie są najczęstsze problemy przy wczytywaniu plików MSG?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy Aspose.Email dla .NET jest prawidłowo skonfigurowany i ma ważną licencję.
+
+**Czy mogę konwertować inne typy plików e-mail za pomocą Aspose.Email?**  
+Tak, Aspose.Email obsługuje różne formaty, takie jak EML, PST i inne.
 
 ## Zasoby
 - [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

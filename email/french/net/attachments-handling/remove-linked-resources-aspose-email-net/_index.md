@@ -120,16 +120,21 @@ Pour une exploration plus approfondie, envisagez d’intégrer ces pratiques dan
 - Explorez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des cas d'utilisation plus avancés.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de traiter et de manipuler les formats de courrier électronique dans les applications .NET.
-2. **Puis-je supprimer uniquement certains types de pièces jointes ?**
-   - Oui, vous pouvez filtrer les pièces jointes par type avant de les supprimer.
-3. **Comment gérer les e-mails sans ressources liées ?**
-   - Le code s'exécutera sans problème ; il ne trouvera simplement aucune ressource à supprimer.
-4. **Aspose.Email est-il gratuit à utiliser à des fins commerciales ?**
-   - Une version d'essai est disponible, mais une licence doit être achetée pour une utilisation commerciale.
-5. **Quelle est la configuration système requise pour utiliser Aspose.Email sur .NET ?**
-   - Tout environnement .NET prenant en charge les packages NuGet peut utiliser Aspose.Email.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de traiter et de manipuler les formats de courrier électronique dans les applications .NET.
+
+**Puis-je supprimer uniquement certains types de pièces jointes ?**  
+Oui, vous pouvez filtrer les pièces jointes par type avant de les supprimer.
+
+**Comment gérer les e-mails sans ressources liées ?**  
+Le code s'exécutera sans problème ; il ne trouvera simplement aucune ressource à supprimer.
+
+**Aspose.Email est-il gratuit à utiliser à des fins commerciales ?**  
+Une version d'essai est disponible, mais une licence doit être achetée pour une utilisation commerciale.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Email sur .NET ?**  
+Tout environnement .NET prenant en charge les packages NuGet peut utiliser Aspose.Email.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/email/net/)

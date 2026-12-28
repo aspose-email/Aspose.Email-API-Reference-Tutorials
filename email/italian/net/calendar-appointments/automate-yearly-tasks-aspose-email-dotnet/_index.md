@@ -140,20 +140,20 @@ Esplora ulteriori funzionalità di Aspose.Email o prova l'integrazione con altri
 
 ## Sezione FAQ
 
-1. **Posso modificare la frequenza di ricorrenza?**
-   Sì, regola il `Period` proprietà nel modello di ricorrenza per impostare frequenze diverse.
+**Posso modificare la frequenza di ricorrenza?**  
+Sì, regola il `Period` proprietà nel modello di ricorrenza per impostare frequenze diverse.
 
-2. **Cosa succede se cambia il mio fuso orario?**
-   Aggiornare il `localZone` e ricalcolare l'intervallo di tempo in modo che rifletta le impostazioni di data e ora precise.
+**Cosa succede se cambia il mio fuso orario?**  
+Aggiornare il `localZone` e ricalcolare l'intervallo di tempo in modo che rifletta le impostazioni di data e ora precise.
 
-3. **Come posso interrompere un'attività ricorrente?**
-   Modificare il `EndType` proprietà o eliminare l'attività dal sistema di archiviazione.
+**Come posso interrompere un'attività ricorrente?**  
+Modificare il `EndType` proprietà o eliminare l'attività dal sistema di archiviazione.
 
-4. **Aspose.Email .NET è gratuito?**
-   È disponibile per una prova gratuita, ma per l'uso commerciale è necessario acquistare una licenza.
+**Aspose.Email .NET è gratuito?**  
+È disponibile per una prova gratuita, ma per l'uso commerciale è necessario acquistare una licenza.
 
-5. **È possibile integrarlo con altri sistemi?**
-   Sì, può essere utilizzato insieme a CRM e strumenti di gestione dei progetti per una pianificazione completa delle attività.
+**È possibile integrarlo con altri sistemi?**  
+Sì, può essere utilizzato insieme a CRM e strumenti di gestione dei progetti per una pianificazione completa delle attività.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

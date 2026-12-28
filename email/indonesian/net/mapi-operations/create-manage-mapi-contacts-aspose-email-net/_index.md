@@ -138,20 +138,20 @@ Jangan ragu untuk menjelajah lebih jauh dan menerapkan solusi ini ke dalam proye
 
 ## Bagian FAQ
 
-1. **Apa itu MAPI?**
-   - MAPI adalah singkatan dari Messaging Application Programming Interface, yang memfasilitasi integrasi aplikasi perpesanan dengan layanan lain.
+**Apa itu MAPI?**  
+MAPI adalah singkatan dari Messaging Application Programming Interface, yang memfasilitasi integrasi aplikasi perpesanan dengan layanan lain.
 
-2. **Bagaimana cara menangani kumpulan data kontak yang besar?**
-   - Gunakan teknik manajemen memori yang efisien dan optimalkan operasi I/O untuk mengelola kumpulan data besar secara efektif.
+**Bagaimana cara menangani kumpulan data kontak yang besar?**  
+Gunakan teknik manajemen memori yang efisien dan optimalkan operasi I/O untuk mengelola kumpulan data besar secara efektif.
 
-3. **Dapatkah saya mengintegrasikan kontak Aspose.Email dengan Outlook?**
-   - Ya, Aspose.Email mendukung ekspor kontak dalam format yang kompatibel dengan Microsoft Outlook, memungkinkan integrasi yang lancar.
+**Dapatkah saya mengintegrasikan kontak Aspose.Email dengan Outlook?**  
+Ya, Aspose.Email mendukung ekspor kontak dalam format yang kompatibel dengan Microsoft Outlook, memungkinkan integrasi yang lancar.
 
-4. **Apa saja masalah umum saat membuat kontak MAPI?**
-   - Jalur yang salah dan referensi pustaka yang hilang merupakan masalah yang sering terjadi; pastikan lingkungan Anda disiapkan dengan benar.
+**Apa saja masalah umum saat membuat kontak MAPI?**  
+Jalur yang salah dan referensi pustaka yang hilang merupakan masalah yang sering terjadi; pastikan lingkungan Anda disiapkan dengan benar.
 
-5. **Apakah ada dukungan untuk pembaruan kontak?**
-   - Ya, Anda dapat mengubah kontak yang ada dengan memuatnya ke dalam `MapiContact` objek dan memperbarui propertinya sebelum menyimpan.
+**Apakah ada dukungan untuk pembaruan kontak?**  
+Ya, Anda dapat mengubah kontak yang ada dengan memuatnya ke dalam `MapiContact` objek dan memperbarui propertinya sebelum menyimpan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

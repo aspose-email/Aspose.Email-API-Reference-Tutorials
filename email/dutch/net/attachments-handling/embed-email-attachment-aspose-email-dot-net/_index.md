@@ -142,16 +142,20 @@ Geïnspireerd? Probeer deze oplossingen vandaag nog in uw projecten te implement
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere e-mails als bijlage toevoegen?**
-   - Ja, u kunt meerdere `MapiMessage` objecten als bijlagen bij één hoofdbericht.
-2. **Is Aspose.Email voor .NET compatibel met alle e-mailformaten?**
-   - Het ondersteunt veel populaire e-mailformaten, waaronder MSG, EML en MHTML.
-3. **Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**
-   - Maak gebruik van de gratis proefversie of schaf een tijdelijke licentie van Aspose aan om het programma grondig te testen.
-4. **Wat zijn enkele veelvoorkomende valkuilen bij het insluiten van e-mails?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en het niet op de juiste manier verwijderen van objecten na gebruik.
-5. **Kan deze functionaliteit worden geïntegreerd met andere systemen?**
-   - Ja, het kan worden geïntegreerd met CRM-systemen of aangepaste applicaties voor verbeterd e-mailbeheer.
+**Kan ik meerdere e-mails als bijlage toevoegen?**  
+Ja, u kunt meerdere `MapiMessage` objecten als bijlagen bij één hoofdbericht.
+
+**Is Aspose.Email voor .NET compatibel met alle e-mailformaten?**  
+Het ondersteunt veel populaire e-mailformaten, waaronder MSG, EML en MHTML.
+
+**Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**  
+Maak gebruik van de gratis proefversie of schaf een tijdelijke licentie van Aspose aan om het programma grondig te testen.
+
+**Wat zijn enkele veelvoorkomende valkuilen bij het insluiten van e-mails?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en het niet op de juiste manier verwijderen van objecten na gebruik.
+
+**Kan deze functionaliteit worden geïntegreerd met andere systemen?**  
+Ja, het kan worden geïntegreerd met CRM-systemen of aangepaste applicaties voor verbeterd e-mailbeheer.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

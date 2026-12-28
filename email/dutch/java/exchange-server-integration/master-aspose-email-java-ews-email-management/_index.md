@@ -157,20 +157,20 @@ In deze tutorial heb je geleerd hoe je verbinding kunt maken met Microsoft Excha
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek [De licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om een gratis proeflicentie aan te vragen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek [De licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om een gratis proeflicentie aan te vragen.
 
-2. **Kan ik Aspose.Email gebruiken met andere e-mailservers dan Exchange?**
-   - Ja, Aspose.Email ondersteunt verschillende protocollen, waaronder IMAP, POP3 en SMTP, naast EWS.
+**Kan ik Aspose.Email gebruiken met andere e-mailservers dan Exchange?**  
+Ja, Aspose.Email ondersteunt verschillende protocollen, waaronder IMAP, POP3 en SMTP, naast EWS.
 
-3. **Wat moet ik doen als ik verbindingsproblemen heb?**
-   - Controleer de netwerkinstellingen, zorg dat de juiste inloggegevens worden gebruikt en controleer firewallconfiguraties die de toegang tot de server-URL mogelijk blokkeren.
+**Wat moet ik doen als ik verbindingsproblemen heb?**  
+Controleer de netwerkinstellingen, zorg dat de juiste inloggegevens worden gebruikt en controleer firewallconfiguraties die de toegang tot de server-URL mogelijk blokkeren.
 
-4. **Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken?**
-   - Gebruik paging- of batchverwerkingstechnieken van Aspose.Email om het geheugengebruik effectief te beheren.
+**Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken?**  
+Gebruik paging- of batchverwerkingstechnieken van Aspose.Email om het geheugengebruik effectief te beheren.
 
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Email voor Java?**
-   - Ontdek uitgebreide [documentatie](https://reference.aspose.com/email/java/) en communityforums voor aanvullende begeleiding.
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Email voor Java?**  
+Ontdek uitgebreide [documentatie](https://reference.aspose.com/email/java/) en communityforums voor aanvullende begeleiding.
 
 ## Bronnen
 - Documentatie: [Aspose Email Java Referentie](https://reference.aspose.com/email/java/)

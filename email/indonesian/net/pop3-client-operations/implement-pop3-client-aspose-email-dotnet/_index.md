@@ -165,11 +165,15 @@ Berikut adalah beberapa aplikasi dunia nyata untuk pengaturan ini:
 Selamat! Anda telah berhasil menyiapkan koneksi klien POP3 dan mempelajari cara mengambil dan menyimpan email menggunakan Aspose.Email untuk .NET. Pustaka ini menyederhanakan penanganan email dalam aplikasi Anda, sehingga memudahkan pengintegrasian fungsionalitas email yang canggih. Untuk lebih mengembangkan keterampilan Anda, pertimbangkan untuk menjelajahi fitur tambahan pustaka Aspose.Email atau mengintegrasikan fungsionalitas ini dengan sistem lain seperti platform CRM.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk menangani operasi email dalam aplikasi .NET, mendukung berbagai protokol termasuk POP3.
-2. **Bagaimana cara mengatur lingkungan pengembangan saya untuk menggunakan Aspose.Email?**
-   - Instal paket Aspose.Email melalui NuGet dan pastikan lingkungan .NET Anda dikonfigurasi dengan benar.
-3. **Dapatkah saya menggunakan pengaturan ini dengan penyedia email selain Gmail?**
-   - Ya, cukup perbarui saja `host` variabel untuk mencocokkan alamat server POP3 penyedia Anda.
-4. **Tindakan keamanan apa yang harus saya pertimbangkan saat menggunakan Aspose.Email untuk mengambil email?**
-   - Selalu pastikan koneksi aman dan tangani data sensitif seperti kata sandi secara bertanggung jawab.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk menangani operasi email dalam aplikasi .NET, mendukung berbagai protokol termasuk POP3.
+
+**Bagaimana cara mengatur lingkungan pengembangan saya untuk menggunakan Aspose.Email?**  
+Instal paket Aspose.Email melalui NuGet dan pastikan lingkungan .NET Anda dikonfigurasi dengan benar.
+
+**Dapatkah saya menggunakan pengaturan ini dengan penyedia email selain Gmail?**  
+Ya, cukup perbarui saja `host` variabel untuk mencocokkan alamat server POP3 penyedia Anda.
+
+**Tindakan keamanan apa yang harus saya pertimbangkan saat menggunakan Aspose.Email untuk mengambil email?**  
+Selalu pastikan koneksi aman dan tangani data sensitif seperti kata sandi secara bertanggung jawab.

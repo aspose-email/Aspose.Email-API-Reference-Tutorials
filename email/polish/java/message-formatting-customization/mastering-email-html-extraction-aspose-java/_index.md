@@ -133,20 +133,20 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Przejdź do zasobów
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Użyj technik przetwarzania wsadowego i zoptymalizuj ustawienia pamięci Java.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Użyj technik przetwarzania wsadowego i zoptymalizuj ustawienia pamięci Java.
 
-2. **Czy Aspose.Email potrafi wyodrębnić również zwykły tekst?**
-   - Tak, użyj `getHtmlBodyText(false)` do konwersji HTML na zwykły tekst bez linków.
+**Czy Aspose.Email potrafi wyodrębnić również zwykły tekst?**  
+Tak, użyj `getHtmlBodyText(false)` do konwersji HTML na zwykły tekst bez linków.
 
-3. **Co się stanie, jeśli wyodrębniona zawartość będzie zawierać nieprawidłowo sformatowany kod HTML?**
-   - Rozważ użycie dodatkowych bibliotek, np. Jsoup, w celu dalszej dezynfekcji kodu HTML.
+**Co się stanie, jeśli wyodrębniona zawartość będzie zawierać nieprawidłowo sformatowany kod HTML?**  
+Rozważ użycie dodatkowych bibliotek, np. Jsoup, w celu dalszej dezynfekcji kodu HTML.
 
-4. **Czy można dostosować sposób wyodrębniania adresów URL?**
-   - Obecnie Aspose.Email zapewnia podstawowe uwzględnianie/wykluczanie za pomocą parametrów logicznych; zaawansowane dostosowywanie może wymagać przetwarzania końcowego.
+**Czy można dostosować sposób wyodrębniania adresów URL?**  
+Obecnie Aspose.Email zapewnia podstawowe uwzględnianie/wykluczanie za pomocą parametrów logicznych; zaawansowane dostosowywanie może wymagać przetwarzania końcowego.
 
-5. **Jak rozwiązywać problemy z licencjonowaniem Aspose.Email?**
-   - Upewnij się, że plik licencji jest prawidłowo umieszczony i załadowany w kontekście Twojej aplikacji.
+**Jak rozwiązywać problemy z licencjonowaniem Aspose.Email?**  
+Upewnij się, że plik licencji jest prawidłowo umieszczony i załadowany w kontekście Twojej aplikacji.
 
 ## Zasoby
 

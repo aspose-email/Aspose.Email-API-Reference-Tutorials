@@ -136,16 +136,21 @@ W tym samouczku dowiedziałeś się, jak skonfigurować Aspose.Email dla Java, s
 Kolejne kroki mogą obejmować eksplorację dodatkowych funkcji biblioteki Aspose.Email lub integrację z innymi systemami, takimi jak bazy danych, w celu dynamicznego generowania treści wiadomości e-mail.
 
 ## Sekcja FAQ
-1. **Jak postępować z dużymi załącznikami w wiadomościach e-mail?**
-   - Użyj funkcji zarządzania załącznikami Aspose.Email, aby efektywnie kodować i dołączać pliki.
-2. **Czy mogę wysyłać wiadomości e-mail w formacie HTML?**
-   - Tak, ustaw `MailMessage.isBodyHtml` nieruchomość do `true` dołącz swoją zawartość HTML.
-3. **Co zrobić, jeśli mój serwer SMTP wymaga protokołu SSL/TLS?**
-   - Konfiguruj `SmtpClient` z `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **Jak zarządzać limitami wiadomości e-mail?**
-   - Monitoruj wykorzystanie protokołu SMTP i wdrażaj kontrole, aby zachować limity, potencjalnie wykorzystując webhooki do generowania alertów.
-5. **Czy Aspose.Email obsługuje szablony wiadomości e-mail?**
-   - Tak, skorzystaj z funkcji biblioteki, aby załadować i wypełnić szablony dynamicznymi danymi przed wysłaniem.
+
+**Jak postępować z dużymi załącznikami w wiadomościach e-mail?**  
+Użyj funkcji zarządzania załącznikami Aspose.Email, aby efektywnie kodować i dołączać pliki.
+
+**Czy mogę wysyłać wiadomości e-mail w formacie HTML?**  
+Tak, ustaw `MailMessage.isBodyHtml` nieruchomość do `true` dołącz swoją zawartość HTML.
+
+**Co zrobić, jeśli mój serwer SMTP wymaga protokołu SSL/TLS?**  
+Konfiguruj `SmtpClient` z `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**Jak zarządzać limitami wiadomości e-mail?**  
+Monitoruj wykorzystanie protokołu SMTP i wdrażaj kontrole, aby zachować limity, potencjalnie wykorzystując webhooki do generowania alertów.
+
+**Czy Aspose.Email obsługuje szablony wiadomości e-mail?**  
+Tak, skorzystaj z funkcji biblioteki, aby załadować i wypełnić szablony dynamicznymi danymi przed wysłaniem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)

@@ -171,20 +171,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan csatlakozhatsz hatékonyan egy Exch
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hitelesítési hibákat?**  
-   Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy fiókja hozzáfér az EWS-hez.
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy fiókja hozzáfér az EWS-hez.
 
-2. **Letölthetek üzeneteket az almappákból?**  
-   Igen, adja meg a mappa URI-ját `ListMessages` módszer.
+**Letölthetek üzeneteket az almappákból?**  
+Igen, adja meg a mappa URI-ját `ListMessages` módszer.
 
-3. **Mi van, ha időtúllépés történik a kapcsolatomban?**  
-   Ellenőrizze a hálózati kapcsolatot, és fontolja meg az időtúllépési beállítások növelését.
+**Mi van, ha időtúllépés történik a kapcsolatomban?**  
+Ellenőrizze a hálózati kapcsolatot, és fontolja meg az időtúllépési beállítások növelését.
 
-4. **Hogyan szűrhetem az e-maileket dátum vagy feladó szerint?**  
-   Az EWS szűrési beállításainak használatával szűkítheti a listát az üzenetek lekérése előtt.
+**Hogyan szűrhetem az e-maileket dátum vagy feladó szerint?**  
+Az EWS szűrési beállításainak használatával szűkítheti a listát az üzenetek lekérése előtt.
 
-5. **Az Aspose.Email kompatibilis az összes .NET verzióval?**  
-   Igen, számos .NET keretrendszert támogat a 2.0-s verziótól kezdődően.
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Igen, számos .NET keretrendszert támogat a 2.0-s verziótól kezdődően.
 
 ## Erőforrás
 

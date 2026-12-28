@@ -157,16 +157,20 @@ Anda kini telah menguasai pengaturan klien SMTP menggunakan Aspose.Email .NET, m
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email .NET?**
-   - Pustaka lengkap untuk menangani operasi email, termasuk mengirim dan menerima email, dalam aplikasi .NET.
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
-3. **Bisakah Aspose.Email digunakan untuk pengiriman email massal?**
-   - Ya, mendukung manajemen antrean dan pemrosesan batch untuk operasi email massal yang efisien.
-4. **Protokol enkripsi apa yang didukung Aspose.Email?**
-   - Mendukung protokol TLS/SSL untuk transmisi email yang aman.
-5. **Bagaimana cara menangani pengiriman email yang gagal dengan Aspose.Email?**
-   - Gunakan event handler seperti `FailedQueueSending` untuk mengelola dan mencatat kegagalan secara efektif.
+**Apa itu Aspose.Email .NET?**  
+Pustaka lengkap untuk menangani operasi email, termasuk mengirim dan menerima email, dalam aplikasi .NET.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
+
+**Bisakah Aspose.Email digunakan untuk pengiriman email massal?**  
+Ya, mendukung manajemen antrean dan pemrosesan batch untuk operasi email massal yang efisien.
+
+**Protokol enkripsi apa yang didukung Aspose.Email?**  
+Mendukung protokol TLS/SSL untuk transmisi email yang aman.
+
+**Bagaimana cara menangani pengiriman email yang gagal dengan Aspose.Email?**  
+Gunakan event handler seperti `FailedQueueSending` untuk mengelola dan mencatat kegagalan secara efektif.
 
 ## Sumber daya
 

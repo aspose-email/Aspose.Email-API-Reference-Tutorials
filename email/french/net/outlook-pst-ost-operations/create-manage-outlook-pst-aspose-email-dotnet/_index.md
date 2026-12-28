@@ -153,20 +153,20 @@ En suivant ce guide, vous disposez désormais des outils nécessaires pour crée
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier PST ?**
-   - Un fichier PST est la table de stockage personnel de Microsoft Outlook, utilisée pour stocker des copies de messages, d'événements de calendrier et d'autres éléments.
+**Qu'est-ce qu'un fichier PST ?**  
+Un fichier PST est la table de stockage personnel de Microsoft Outlook, utilisée pour stocker des copies de messages, d'événements de calendrier et d'autres éléments.
 
-2. **Comment puis-je gérer efficacement les fichiers PST volumineux avec Aspose.Email ?**
-   - Envisagez d’utiliser le traitement par lots et des structures de données efficaces pour optimiser les performances.
+**Comment puis-je gérer efficacement les fichiers PST volumineux avec Aspose.Email ?**  
+Envisagez d’utiliser le traitement par lots et des structures de données efficaces pour optimiser les performances.
 
-3. **Puis-je ajouter des pièces jointes aux e-mails dans le fichier PST ?**
-   - Oui, vous pouvez utiliser `MapiMessage` méthodes pour inclure des pièces jointes lors de l'ajout de messages.
+**Puis-je ajouter des pièces jointes aux e-mails dans le fichier PST ?**  
+Oui, vous pouvez utiliser `MapiMessage` méthodes pour inclure des pièces jointes lors de l'ajout de messages.
 
-4. **Que se passe-t-il si ma licence expire pendant le développement ?**
-   - Continuez à tester avec une version d'essai gratuite limitée et envisagez d'acheter une licence étendue pour un accès ininterrompu.
+**Que se passe-t-il si ma licence expire pendant le développement ?**  
+Continuez à tester avec une version d'essai gratuite limitée et envisagez d'acheter une licence étendue pour un accès ininterrompu.
 
-5. **Comment migrer des données d’un fichier PST vers un autre ?**
-   - Chargez les fichiers PST source et de destination, puis transférez les éléments à l'aide des méthodes API d'Aspose.Email.
+**Comment migrer des données d’un fichier PST vers un autre ?**  
+Chargez les fichiers PST source et de destination, puis transférez les éléments à l'aide des méthodes API d'Aspose.Email.
 
 ## Ressources
 

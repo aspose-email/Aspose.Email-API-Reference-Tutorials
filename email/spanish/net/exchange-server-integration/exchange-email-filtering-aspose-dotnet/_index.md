@@ -145,20 +145,20 @@ Para mejorar aún más sus habilidades, explore las funciones adicionales que of
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo instalo Aspose.Email para .NET?**
-- Utilice el comando CLI .NET `dotnet add package Aspose.Email`, o a través del Administrador de paquetes con `Install-Package Aspose.Email`.
+**1. ¿Cómo instalo Aspose.Email para .NET?**  
+Utilice el comando CLI .NET `dotnet add package Aspose.Email`, o a través del Administrador de paquetes con `Install-Package Aspose.Email`.
 
-**2. ¿Qué es el filtrado de correo electrónico que distingue entre mayúsculas y minúsculas?**
-- Se refiere a la búsqueda de correos electrónicos donde la capitalización exacta en los asuntos o el contenido coincide con los criterios de búsqueda.
+**2. ¿Qué es el filtrado de correo electrónico que distingue entre mayúsculas y minúsculas?**  
+Se refiere a la búsqueda de correos electrónicos donde la capitalización exacta en los asuntos o el contenido coincide con los criterios de búsqueda.
 
-**3. ¿Puedo utilizar Aspose.Email gratis?**
-- Sí, puedes empezar con una prueba gratuita. Para una evaluación más extensa, obtén una licencia temporal.
+**3. ¿Puedo utilizar Aspose.Email gratis?**  
+Sí, puedes empezar con una prueba gratuita. Para una evaluación más extensa, obtén una licencia temporal.
 
-**4. ¿Cuáles son algunos problemas comunes al conectarse a un servidor Exchange?**
-- Asegúrese de que sus credenciales y la URL del servidor sean correctas. Compruebe la conectividad de red y la configuración del firewall que pueda bloquear la conexión.
+**4. ¿Cuáles son algunos problemas comunes al conectarse a un servidor Exchange?**  
+Asegúrese de que sus credenciales y la URL del servidor sean correctas. Compruebe la conectividad de red y la configuración del firewall que pueda bloquear la conexión.
 
-**5. ¿Cómo puedo gestionar grandes volúmenes de filtrado de correo electrónico?**
-- Optimice las consultas mediante el uso de condiciones específicas y paginar los resultados si es necesario para administrar el uso de memoria de manera eficaz.
+**5. ¿Cómo puedo gestionar grandes volúmenes de filtrado de correo electrónico?**  
+Optimice las consultas mediante el uso de condiciones específicas y paginar los resultados si es necesario para administrar el uso de memoria de manera eficaz.
 
 ## Recursos
 

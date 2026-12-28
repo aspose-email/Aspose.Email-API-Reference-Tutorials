@@ -146,20 +146,20 @@ Ya domina la inserción de encabezados personalizados en correos electrónicos c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un encabezado de correo electrónico personalizado?**
-   - Un encabezado de correo electrónico personalizado son metadatos adicionales insertados en un correo electrónico que no son visibles en el cuerpo, pero que se pueden usar para diversos fines, como seguimiento o cumplimiento.
+**¿Qué es un encabezado de correo electrónico personalizado?**  
+Un encabezado de correo electrónico personalizado son metadatos adicionales insertados en un correo electrónico que no son visibles en el cuerpo, pero que se pueden usar para diversos fines, como seguimiento o cumplimiento.
 
-2. **¿Cómo puedo garantizar la compatibilidad con diferentes clientes de correo electrónico?**
-   - Utilice encabezados estándar siempre que sea posible y realice pruebas en los clientes de correo electrónico más populares para garantizar un comportamiento consistente.
+**¿Cómo puedo garantizar la compatibilidad con diferentes clientes de correo electrónico?**  
+Utilice encabezados estándar siempre que sea posible y realice pruebas en los clientes de correo electrónico más populares para garantizar un comportamiento consistente.
 
-3. **¿Pueden los encabezados personalizados afectar la capacidad de entrega del correo electrónico?**
-   - En general, no, pero evite usar encabezados no estándar en exceso, ya que algunos filtros de spam podrían marcarlos.
+**¿Pueden los encabezados personalizados afectar la capacidad de entrega del correo electrónico?**  
+En general, no, pero evite usar encabezados no estándar en exceso, ya que algunos filtros de spam podrían marcarlos.
 
-4. **¿Cómo manejo los errores en las operaciones de Aspose.Email?**
-   - Implemente bloques try-catch alrededor de su código y registre cualquier excepción para solucionar problemas.
+**¿Cómo manejo los errores en las operaciones de Aspose.Email?**  
+Implemente bloques try-catch alrededor de su código y registre cualquier excepción para solucionar problemas.
 
-5. **¿Puedo modificar los encabezados existentes en lugar de agregar unos nuevos?**
-   - Sí, usa el `Headers["header-name"] = "new-value"` Sintaxis para actualizar encabezados existentes.
+**¿Puedo modificar los encabezados existentes en lugar de agregar unos nuevos?**  
+Sí, usa el `Headers["header-name"] = "new-value"` Sintaxis para actualizar encabezados existentes.
 
 ## Recursos
 

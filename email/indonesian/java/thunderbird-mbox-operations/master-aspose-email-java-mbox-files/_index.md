@@ -172,20 +172,20 @@ Siap membawa penanganan email Java Anda ke tingkat berikutnya? Mulailah menerapk
 
 ## Bagian FAQ
 
-1. **Apa itu berkas MBOX?**
-   - File MBOX adalah format standar yang digunakan oleh beberapa klien email untuk menyimpan pesan dalam satu file teks.
+**Apa itu berkas MBOX?**  
+File MBOX adalah format standar yang digunakan oleh beberapa klien email untuk menyimpan pesan dalam satu file teks.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk tujuan komersial?**
-   - Ya, Anda dapat membeli lisensi untuk penggunaan komersial setelah mengevaluasi uji coba gratis.
+**Dapatkah saya menggunakan Aspose.Email untuk tujuan komersial?**  
+Ya, Anda dapat membeli lisensi untuk penggunaan komersial setelah mengevaluasi uji coba gratis.
 
-3. **Bagaimana cara menangani file MBOX berukuran besar secara efisien?**
-   - Memproses email secara berkelompok dan mengelola sumber daya secara cermat untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani file MBOX berukuran besar secara efisien?**  
+Memproses email secara berkelompok dan mengelola sumber daya secara cermat untuk mengoptimalkan kinerja.
 
-4. **Apa saja masalah umum saat membaca file MBOX?**
-   - Pastikan jalur berkas benar dan Anda memiliki izin yang cukup untuk mengaksesnya.
+**Apa saja masalah umum saat membaca file MBOX?**  
+Pastikan jalur berkas benar dan Anda memiliki izin yang cukup untuk mengaksesnya.
 
-5. **Bisakah Aspose.Email terintegrasi dengan pustaka Java lainnya?**
-   - Ya, dapat diintegrasikan dengan berbagai kerangka kerja dan pustaka Java untuk meningkatkan fungsionalitas.
+**Bisakah Aspose.Email terintegrasi dengan pustaka Java lainnya?**  
+Ya, dapat diintegrasikan dengan berbagai kerangka kerja dan pustaka Java untuk meningkatkan fungsionalitas.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)

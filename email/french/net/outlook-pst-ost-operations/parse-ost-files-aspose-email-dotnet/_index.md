@@ -173,16 +173,21 @@ En suivant ce guide, vous avez appris à analyser les fichiers OST et à récup�
 Prêt à implémenter cette solution dans vos projets ? Essayez-la dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier OST ?**
-   - Un fichier OST (Offline Storage Table) stocke une copie des e-mails Exchange localement sur votre appareil.
-2. **Puis-je traiter des dossiers imbriqués dans un fichier OST ?**
-   - Oui, la méthode récursive `WalkFolders` gère efficacement les structures de dossiers imbriqués.
-3. **Comment gérer efficacement les fichiers OST volumineux ?**
-   - Utilisez des techniques d’analyse efficaces et surveillez l’utilisation des ressources pour optimiser les performances.
-4. **Une licence est-elle requise pour Aspose.Email ?**
-   - Un essai gratuit ou une licence temporaire est suffisant au départ, mais envisagez d'en acheter un pour une utilisation prolongée.
-5. **Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Email ?**
-   - Les problèmes courants incluent les erreurs de chemin de fichier et les fuites de mémoire ; assurez-vous d'une gestion appropriée des exceptions et des ressources.
+
+**Qu'est-ce qu'un fichier OST ?**  
+Un fichier OST (Offline Storage Table) stocke une copie des e-mails Exchange localement sur votre appareil.
+
+**Puis-je traiter des dossiers imbriqués dans un fichier OST ?**  
+Oui, la méthode récursive `WalkFolders` gère efficacement les structures de dossiers imbriqués.
+
+**Comment gérer efficacement les fichiers OST volumineux ?**  
+Utilisez des techniques d’analyse efficaces et surveillez l’utilisation des ressources pour optimiser les performances.
+
+**Une licence est-elle requise pour Aspose.Email ?**  
+Un essai gratuit ou une licence temporaire est suffisant au départ, mais envisagez d'en acheter un pour une utilisation prolongée.
+
+**Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Email ?**  
+Les problèmes courants incluent les erreurs de chemin de fichier et les fuites de mémoire ; assurez-vous d'une gestion appropriée des exceptions et des ressources.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

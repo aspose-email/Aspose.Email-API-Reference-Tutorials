@@ -140,20 +140,20 @@ Khám phá thêm các chức năng của Aspose.Email hoặc thử tích hợp v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thay đổi tần suất tái phát không?**
-   Vâng, điều chỉnh `Period` thuộc tính trong mẫu lặp lại để thiết lập các tần số khác nhau.
+**Tôi có thể thay đổi tần suất tái phát không?**  
+Vâng, điều chỉnh `Period` thuộc tính trong mẫu lặp lại để thiết lập các tần số khác nhau.
 
-2. **Nếu múi giờ của tôi thay đổi thì sao?**
-   Cập nhật `localZone` và tính toán lại khoảng thời gian để phản ánh cài đặt ngày giờ chính xác.
+**Nếu múi giờ của tôi thay đổi thì sao?**  
+Cập nhật `localZone` và tính toán lại khoảng thời gian để phản ánh cài đặt ngày giờ chính xác.
 
-3. **Làm thế nào để dừng một tác vụ lặp lại?**
-   Sửa đổi `EndType` thuộc tính hoặc xóa tác vụ khỏi hệ thống lưu trữ của bạn.
+**Làm thế nào để dừng một tác vụ lặp lại?**  
+Sửa đổi `EndType` thuộc tính hoặc xóa tác vụ khỏi hệ thống lưu trữ của bạn.
 
-4. **Aspose.Email .NET có miễn phí sử dụng không?**
-   Bạn có thể dùng thử miễn phí, nhưng nếu muốn sử dụng cho mục đích thương mại thì phải mua giấy phép.
+**Aspose.Email .NET có miễn phí sử dụng không?**  
+Bạn có thể dùng thử miễn phí, nhưng nếu muốn sử dụng cho mục đích thương mại thì phải mua giấy phép.
 
-5. **Có thể tích hợp hệ thống này với các hệ thống khác không?**
-   Có, bạn có thể sử dụng công cụ này cùng với CRM và các công cụ quản lý dự án để lập lịch trình công việc toàn diện.
+**Có thể tích hợp hệ thống này với các hệ thống khác không?**  
+Có, bạn có thể sử dụng công cụ này cùng với CRM và các công cụ quản lý dự án để lập lịch trình công việc toàn diện.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

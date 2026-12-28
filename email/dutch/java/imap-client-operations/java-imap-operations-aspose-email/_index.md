@@ -198,5 +198,6 @@ Door deze IMAP-functionaliteiten onder de knie te krijgen met Aspose.Email voor 
 Probeer deze oplossingen vandaag nog te implementeren om de e-mailbeheermogelijkheden van uw applicatie te verbeteren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email?**
-   - Een bibliotheek die uitgebreide functies voor e-mailmanipulatie en -beheer biedt, inclusief IMAP-bewerkingen.
+
+**Wat is Aspose.Email?**  
+Een bibliotheek die uitgebreide functies voor e-mailmanipulatie en -beheer biedt, inclusief IMAP-bewerkingen.

@@ -176,20 +176,20 @@ Bu kılavuz, ortamınızı kurma ve gelen kutusu mesajlarını yönetme dahil ol
 
 ## SSS Bölümü
 
-1. **Aspose.Email Java ne için kullanılır?**
-   - IMAP üzerinden sunuculara bağlanma ve e-postaları işleme gibi e-posta yönetim görevleri için kullanılır.
+**Aspose.Email Java ne için kullanılır?**  
+IMAP üzerinden sunuculara bağlanma ve e-postaları işleme gibi e-posta yönetim görevleri için kullanılır.
 
-2. **Bağlantı sırasında oluşan hataları nasıl çözebilirim?**
-   - Bağlantı kodunuzun etrafında try-catch bloklarını kullanarak istisnaları ve günlük sorunlarını zarif bir şekilde yönetin.
+**Bağlantı sırasında oluşan hataları nasıl çözebilirim?**  
+Bağlantı kodunuzun etrafında try-catch bloklarını kullanarak istisnaları ve günlük sorunlarını zarif bir şekilde yönetin.
 
-3. **Aspose.Email Java, IMAP dışındaki protokollerle de kullanılabilir mi?**
-   - Evet, farklı e-posta yönetim görevleri için POP3 ve SMTP'yi de destekliyor.
+**Aspose.Email Java, IMAP dışındaki protokollerle de kullanılabilir mi?**  
+Evet, farklı e-posta yönetim görevleri için POP3 ve SMTP'yi de destekliyor.
 
-4. **Aynı anda alabileceğim mesaj sayısında bir sınırlama var mı?**
-   - Kesin bir sınır olmamakla birlikte, büyük miktarda e-posta alırken sunucu performansını ve yükünü göz önünde bulundurun.
+**Aynı anda alabileceğim mesaj sayısında bir sınırlama var mı?**  
+Kesin bir sınır olmamakla birlikte, büyük miktarda e-posta alırken sunucu performansını ve yükünü göz önünde bulundurun.
 
-5. **Aspose.Email Java için lisansları nasıl yönetebilirim?**
-   - Ücretsiz deneme sürümünü edinin veya web sitelerinden bir lisans satın alın ve bunu kullanarak uygulayın `License` Uygulamanızda sınıf.
+**Aspose.Email Java için lisansları nasıl yönetebilirim?**  
+Ücretsiz deneme sürümünü edinin veya web sitelerinden bir lisans satın alın ve bunu kullanarak uygulayın `License` Uygulamanızda sınıf.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

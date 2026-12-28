@@ -119,16 +119,20 @@ Jelajahi lebih lanjut tentang Aspose.Email dengan berkonsultasi [dokumentasi kom
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan pustaka ini untuk format email lain?**
-   - Ya, Aspose.Email mendukung format seperti MSG, MHT, dll.
-2. **Apa masalah umum saat menyimpan email dengan lampiran?**
-   - Pastikan jalur berkas dan izin sudah benar untuk menghindari kesalahan akses.
-3. **Bagaimana cara menangani lampiran besar secara efisien?**
-   - Alirkan lampiran secara langsung untuk menghemat memori daripada memuatnya sepenuhnya ke dalam memori.
-4. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Mendukung berbagai macam framework .NET; periksa kompatibilitas terbaru di sana [halaman rilis](https://releases.aspose.com/email/net/).
-5. **Apa yang harus saya lakukan jika sambungan TNEF saya tidak terpelihara?**
-   - Periksa kembali `EmlSaveOptions` konfigurasi untuk memastikan Anda telah mengatur `FileCompatibilityMode` benar.
+**Bisakah saya menggunakan pustaka ini untuk format email lain?**  
+Ya, Aspose.Email mendukung format seperti MSG, MHT, dll.
+
+**Apa masalah umum saat menyimpan email dengan lampiran?**  
+Pastikan jalur berkas dan izin sudah benar untuk menghindari kesalahan akses.
+
+**Bagaimana cara menangani lampiran besar secara efisien?**  
+Alirkan lampiran secara langsung untuk menghemat memori daripada memuatnya sepenuhnya ke dalam memori.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Mendukung berbagai macam framework .NET; periksa kompatibilitas terbaru di sana [halaman rilis](https://releases.aspose.com/email/net/).
+
+**Apa yang harus saya lakukan jika sambungan TNEF saya tidak terpelihara?**  
+Periksa kembali `EmlSaveOptions` konfigurasi untuk memastikan Anda telah mengatur `FileCompatibilityMode` benar.
 
 ## Sumber daya
 

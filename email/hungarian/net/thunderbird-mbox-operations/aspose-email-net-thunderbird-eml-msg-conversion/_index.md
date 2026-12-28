@@ -160,20 +160,20 @@ A következő lépések magukban foglalhatják az Aspose.Email által kínált t
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a nagy MBOX fájlokat?**
-   - Fontolja meg az üzenetek kisebb kötegekben történő feldolgozását, és gondoskodjon az erőforrások hatékony elosztásáról a memóriahasználat kezelése érdekében.
+**Hogyan kezelhetem a nagy MBOX fájlokat?**  
+Fontolja meg az üzenetek kisebb kötegekben történő feldolgozását, és gondoskodjon az erőforrások hatékony elosztásáról a memóriahasználat kezelése érdekében.
 
-2. **Használhatom ezt a megoldást élő e-mail rendszerekhez?**
-   - Igen, de ügyeljen a biztonsági és adatvédelmi előírások betartására, amikor programozottan fér hozzá és kezeli az e-maileket.
+**Használhatom ezt a megoldást élő e-mail rendszerekhez?**  
+Igen, de ügyeljen a biztonsági és adatvédelmi előírások betartására, amikor programozottan fér hozzá és kezeli az e-maileket.
 
-3. **Mi van, ha a tárgymezőm speciális karaktereket tartalmaz?**
-   - Használd a `Replace` metódus a fájlnevekben esetlegesen érvénytelen karakterek helyettesítésére.
+**Mi van, ha a tárgymezőm speciális karaktereket tartalmaz?**  
+Használd a `Replace` metódus a fájlnevekben esetlegesen érvénytelen karakterek helyettesítésére.
 
-4. **Hogyan javíthatom ki az üzenetek olvasása vagy mentése során fellépő hibákat?**
-   - Ellenőrizd az Aspose.Email metódusok által generált kivételeket, és győződj meg arról, hogy az elérési utak megfelelően vannak beállítva.
+**Hogyan javíthatom ki az üzenetek olvasása vagy mentése során fellépő hibákat?**  
+Ellenőrizd az Aspose.Email metódusok által generált kivételeket, és győződj meg arról, hogy az elérési utak megfelelően vannak beállítva.
 
-5. **Lehetséges szűrni az e-maileket mentés előtt?**
-   - Igen, feltételek alkalmazása a cikluson belül, hogy csak bizonyos e-maileket dolgozzon fel olyan kritériumok alapján, mint a feladó vagy a dátum.
+**Lehetséges szűrni az e-maileket mentés előtt?**  
+Igen, feltételek alkalmazása a cikluson belül, hogy csak bizonyos e-maileket dolgozzon fel olyan kritériumok alapján, mint a feladó vagy a dátum.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

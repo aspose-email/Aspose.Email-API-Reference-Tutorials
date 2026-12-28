@@ -158,16 +158,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak efektywnie używać Aspose.Emai
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i wysyłanie wiadomości e-mail.
-2. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, zacznij od tymczasowej licencji od [Strona Aspose'a](https://purchase.aspose.com/temporary-license/).
-3. **Jak dostosować treść wiadomości e-mail w formacie HTML?**
-   - Użyj symboli zastępczych w treści HTML i scal je dynamicznie za pomocą silnika szablonów Aspose.Email.
-4. **Jakie są najczęstsze błędy SMTP i jak mogę je rozwiązać?**
-   - Problemy często obejmują nieprawidłowe poświadczenia lub konfiguracje serwera. Upewnij się, że wszystkie ustawienia są prawidłowe i skonsultuj się z [Przewodniki rozwiązywania problemów SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Czy możliwe jest asynchroniczne wysyłanie wiadomości e-mail?**
-   - Tak, wprowadź wzorce asynchroniczne w celu uzyskania lepszej wydajności podczas operacji masowego wysyłania wiadomości e-mail.
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i wysyłanie wiadomości e-mail.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, zacznij od tymczasowej licencji od [Strona Aspose'a](https://purchase.aspose.com/temporary-license/).
+
+**Jak dostosować treść wiadomości e-mail w formacie HTML?**  
+Użyj symboli zastępczych w treści HTML i scal je dynamicznie za pomocą silnika szablonów Aspose.Email.
+
+**Jakie są najczęstsze błędy SMTP i jak mogę je rozwiązać?**  
+Problemy często obejmują nieprawidłowe poświadczenia lub konfiguracje serwera. Upewnij się, że wszystkie ustawienia są prawidłowe i skonsultuj się z [Przewodniki rozwiązywania problemów SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Czy możliwe jest asynchroniczne wysyłanie wiadomości e-mail?**  
+Tak, wprowadź wzorce asynchroniczne w celu uzyskania lepszej wydajności podczas operacji masowego wysyłania wiadomości e-mail.
 
 ## Zasoby
 

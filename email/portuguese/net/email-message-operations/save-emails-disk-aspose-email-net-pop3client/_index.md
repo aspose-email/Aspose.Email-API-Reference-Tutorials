@@ -139,16 +139,21 @@ Neste tutorial, você aprendeu como salvar e-mails diretamente no disco sem aná
 - Explore outros recursos oferecidos pelo Aspose.Email para .NET, como análise e manipulação de e-mail.
 
 ## Seção de perguntas frequentes
-1. **Qual é o benefício de salvar e-mails sem analisá-los?**
-   - Ele preserva a estrutura completa e os metadados do e-mail.
-2. **Posso salvar vários e-mails de uma vez usando esse método?**
-   - Sim, iterando pelos números de sequência de mensagens.
-3. **Como lidar com exceções ao salvar e-mails?**
-   - Implemente blocos try-catch para gerenciar erros de forma eficaz.
-4. **E se meu servidor POP exigir métodos de autenticação diferentes?**
-   - Ajuste o `SecurityOptions` propriedade de acordo.
-5. **É possível salvar e-mails em formatos diferentes de .eml?**
-   - Embora este tutorial se concentre em salvar como `.eml`O Aspose.Email suporta vários formatos de e-mail para exportação e conversão.
+
+**Qual é o benefício de salvar e-mails sem analisá-los?**  
+Ele preserva a estrutura completa e os metadados do e-mail.
+
+**Posso salvar vários e-mails de uma vez usando esse método?**  
+Sim, iterando pelos números de sequência de mensagens.
+
+**Como lidar com exceções ao salvar e-mails?**  
+Implemente blocos try-catch para gerenciar erros de forma eficaz.
+
+**E se meu servidor POP exigir métodos de autenticação diferentes?**  
+Ajuste o `SecurityOptions` propriedade de acordo.
+
+**É possível salvar e-mails em formatos diferentes de .eml?**  
+Embora este tutorial se concentre em salvar como `.eml`O Aspose.Email suporta vários formatos de e-mail para exportação e conversão.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

@@ -173,16 +173,21 @@ Agora você aprendeu a usar o Aspose.Email para Java para criar entradas de diá
 Considere explorar outros recursos do Aspose.Email, como manipulação de eventos de calendário ou integração com serviços do Outlook.
 
 ## Seção de perguntas frequentes
-1. **Como soluciono problemas de anexo?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que os arquivos existam nos locais especificados.
-2. **E se meu arquivo PST for grande?**
-   - Considere dividir as entradas em vários PSTs para melhor desempenho.
-3. **Posso usar isso com outros formatos de e-mail?**
-   - Sim, o Aspose.Email suporta vários formatos; consulte a documentação para obter detalhes.
-4. **Existe um limite para o número de anexos?**
-   - O limite prático depende da capacidade de memória do seu sistema e do tamanho dos arquivos.
-5. **Como lidar com exceções no Aspose.Email?**
-   - Use blocos try-catch para gerenciar possíveis IOExceptions ou outras exceções.
+
+**Como soluciono problemas de anexo?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que os arquivos existam nos locais especificados.
+
+**E se meu arquivo PST for grande?**  
+Considere dividir as entradas em vários PSTs para melhor desempenho.
+
+**Posso usar isso com outros formatos de e-mail?**  
+Sim, o Aspose.Email suporta vários formatos; consulte a documentação para obter detalhes.
+
+**Existe um limite para o número de anexos?**  
+O limite prático depende da capacidade de memória do seu sistema e do tamanho dos arquivos.
+
+**Como lidar com exceções no Aspose.Email?**  
+Use blocos try-catch para gerenciar possíveis IOExceptions ou outras exceções.
 
 ## Recursos
 - **Documentação**: [API Java do Aspose Email](https://reference.aspose.com/email/java/)

@@ -172,20 +172,20 @@ En este tutorial, aprendiste a leer y escribir en archivos MBOX con Aspose.Email
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo MBOX?**
-   - Un archivo MBOX es un formato estándar utilizado por algunos clientes de correo electrónico para almacenar mensajes en un solo archivo de texto.
+**¿Qué es un archivo MBOX?**  
+Un archivo MBOX es un formato estándar utilizado por algunos clientes de correo electrónico para almacenar mensajes en un solo archivo de texto.
 
-2. **¿Puedo utilizar Aspose.Email para fines comerciales?**
-   - Sí, puedes comprar una licencia para uso comercial después de evaluar la prueba gratuita.
+**¿Puedo utilizar Aspose.Email para fines comerciales?**  
+Sí, puedes comprar una licencia para uso comercial después de evaluar la prueba gratuita.
 
-3. **¿Cómo puedo manejar archivos MBOX grandes de manera eficiente?**
-   - Procese correos electrónicos en lotes y administre los recursos con cuidado para optimizar el rendimiento.
+**¿Cómo puedo manejar archivos MBOX grandes de manera eficiente?**  
+Procese correos electrónicos en lotes y administre los recursos con cuidado para optimizar el rendimiento.
 
-4. **¿Cuáles son algunos problemas comunes al leer archivos MBOX?**
-   - Asegúrese de que la ruta del archivo sea correcta y de que tenga permisos suficientes para acceder a él.
+**¿Cuáles son algunos problemas comunes al leer archivos MBOX?**  
+Asegúrese de que la ruta del archivo sea correcta y de que tenga permisos suficientes para acceder a él.
 
-5. **¿Puede Aspose.Email integrarse con otras bibliotecas Java?**
-   - Sí, se puede integrar con varios marcos y bibliotecas de Java para mejorar la funcionalidad.
+**¿Puede Aspose.Email integrarse con otras bibliotecas Java?**  
+Sí, se puede integrar con varios marcos y bibliotecas de Java para mejorar la funcionalidad.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

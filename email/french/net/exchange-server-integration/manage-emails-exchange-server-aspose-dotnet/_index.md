@@ -178,12 +178,15 @@ Dans les prochaines étapes, envisagez d’explorer des fonctionnalités supplé
 
 ## Section FAQ
 
-1. **Comment résoudre les problèmes de connexion avec Exchange Server ?**
-   - Vérifiez que l’URL du serveur, le nom d’utilisateur, le mot de passe et le domaine sont corrects.
-   - Vérifiez la connectivité réseau au serveur Exchange.
-2. **Aspose.Email peut-il gérer efficacement de gros volumes d'e-mails ?**
-   - Oui, en utilisant le traitement par lots et les opérations asynchrones, il peut gérer efficacement de grands ensembles de données.
-3. **Dans quels formats puis-je enregistrer des messages ?**
-   - Outre EML, Aspose.Email prend en charge divers formats tels que MSG, MHTML, etc.
-4. **Existe-t-il un support pour différentes versions d’Exchange Server ?**
-   - Oui, Aspose.Email est compatible avec plusieurs versions de Microsoft Exchange Server.
+**Comment résoudre les problèmes de connexion avec Exchange Server ?**  
+Vérifiez que l’URL du serveur, le nom d’utilisateur, le mot de passe et le domaine sont corrects.
+- Vérifiez la connectivité réseau au serveur Exchange.
+
+**Aspose.Email peut-il gérer efficacement de gros volumes d'e-mails ?**  
+Oui, en utilisant le traitement par lots et les opérations asynchrones, il peut gérer efficacement de grands ensembles de données.
+
+**Dans quels formats puis-je enregistrer des messages ?**  
+Outre EML, Aspose.Email prend en charge divers formats tels que MSG, MHTML, etc.
+
+**Existe-t-il un support pour différentes versions d’Exchange Server ?**  
+Oui, Aspose.Email est compatible avec plusieurs versions de Microsoft Exchange Server.

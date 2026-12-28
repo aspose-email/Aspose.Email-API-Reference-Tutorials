@@ -139,16 +139,21 @@ Mit dieser Anleitung verfügen Sie nun über eine solide Grundlage für den Zugr
 Um weitere Informationen zu erhalten, können Sie tiefer in die Aspose.Email-Dokumentation eintauchen und mit zusätzlichen Funktionen wie der SMTP- oder IMAP-Integration experimentieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine leistungsstarke Bibliothek zur Verarbeitung von E-Mail-Protokollen in .NET-Anwendungen.
-2. **Wie richte ich eine temporäre Lizenz für Aspose.Email ein?**
-   - Fordern Sie eine temporäre Lizenz an über [Asposes Website](https://purchase.aspose.com/temporary-license/).
-3. **Kann ich dieses Setup mit verschiedenen E-Mail-Servern verwenden?**
-   - Ja, stellen Sie sicher, dass Sie die Serverdetails und Anmeldeinformationen entsprechend aktualisieren.
-4. **Was soll ich tun, wenn die Verbindung meiner Anwendung über den Proxy fehlschlägt?**
-   - Überprüfen Sie Ihre Proxy-Einstellungen und Netzwerkberechtigungen noch einmal. Ausführliche Fehlermeldungen finden Sie in den Protokollen.
-5. **Wie kann ich die Leistung beim Abrufen von E-Mails verbessern?**
-   - Verwenden Sie nach Möglichkeit asynchrone Methoden und optimieren Sie Ihre Proxy-Konfiguration.
+
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek zur Verarbeitung von E-Mail-Protokollen in .NET-Anwendungen.
+
+**Wie richte ich eine temporäre Lizenz für Aspose.Email ein?**  
+Fordern Sie eine temporäre Lizenz an über [Asposes Website](https://purchase.aspose.com/temporary-license/).
+
+**Kann ich dieses Setup mit verschiedenen E-Mail-Servern verwenden?**  
+Ja, stellen Sie sicher, dass Sie die Serverdetails und Anmeldeinformationen entsprechend aktualisieren.
+
+**Was soll ich tun, wenn die Verbindung meiner Anwendung über den Proxy fehlschlägt?**  
+Überprüfen Sie Ihre Proxy-Einstellungen und Netzwerkberechtigungen noch einmal. Ausführliche Fehlermeldungen finden Sie in den Protokollen.
+
+**Wie kann ich die Leistung beim Abrufen von E-Mails verbessern?**  
+Verwenden Sie nach Möglichkeit asynchrone Methoden und optimieren Sie Ihre Proxy-Konfiguration.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

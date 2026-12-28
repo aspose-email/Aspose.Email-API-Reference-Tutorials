@@ -172,20 +172,20 @@ Sind Sie bereit, Ihre Java-E-Mail-Verwaltung auf das nächste Level zu heben? Be
 
 ## FAQ-Bereich
 
-1. **Was ist eine MBOX-Datei?**
-   - Eine MBOX-Datei ist ein Standardformat, das von einigen E-Mail-Clients verwendet wird, um Nachrichten in einer einzigen Textdatei zu speichern.
+**Was ist eine MBOX-Datei?**  
+Eine MBOX-Datei ist ein Standardformat, das von einigen E-Mail-Clients verwendet wird, um Nachrichten in einer einzigen Textdatei zu speichern.
 
-2. **Kann ich Aspose.Email für kommerzielle Zwecke verwenden?**
-   - Ja, Sie können nach der Evaluierung der kostenlosen Testversion eine Lizenz für die kommerzielle Nutzung erwerben.
+**Kann ich Aspose.Email für kommerzielle Zwecke verwenden?**  
+Ja, Sie können nach der Evaluierung der kostenlosen Testversion eine Lizenz für die kommerzielle Nutzung erwerben.
 
-3. **Wie gehe ich effizient mit großen MBOX-Dateien um?**
-   - Verarbeiten Sie E-Mails stapelweise und verwalten Sie Ressourcen sorgfältig, um die Leistung zu optimieren.
+**Wie gehe ich effizient mit großen MBOX-Dateien um?**  
+Verarbeiten Sie E-Mails stapelweise und verwalten Sie Ressourcen sorgfältig, um die Leistung zu optimieren.
 
-4. **Welche häufigen Probleme treten beim Lesen von MBOX-Dateien auf?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und dass Sie über ausreichende Berechtigungen für den Zugriff darauf verfügen.
+**Welche häufigen Probleme treten beim Lesen von MBOX-Dateien auf?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und dass Sie über ausreichende Berechtigungen für den Zugriff darauf verfügen.
 
-5. **Kann Aspose.Email in andere Java-Bibliotheken integriert werden?**
-   - Ja, es kann zur Erweiterung der Funktionalität in verschiedene Java-Frameworks und -Bibliotheken integriert werden.
+**Kann Aspose.Email in andere Java-Bibliotheken integriert werden?**  
+Ja, es kann zur Erweiterung der Funktionalität in verschiedene Java-Frameworks und -Bibliotheken integriert werden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

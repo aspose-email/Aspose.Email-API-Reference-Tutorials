@@ -151,20 +151,20 @@ As a next step, consider exploring more advanced features of Aspose.Email or imp
 
 ## FAQ Section
 
-1. **What is the difference between Send and Submit in Aspose.Email?**
-   - *Send* immediately sends an email through the server; *Submit* queues it locally before sending.
-   
-2. **How do I handle authentication errors when using EWSClient?**
-   - Ensure credentials are correct, and check network connectivity to your Exchange server.
+**What is the difference between Send and Submit in Aspose.Email?**  
+*Send* immediately sends an email through the server; *Submit* queues it locally before sending.
 
-3. **Can I send HTML emails with Aspose.Email?**
-   - Yes, you can construct `MailMessage` objects with HTML content in the body.
+**How do I handle authentication errors when using EWSClient?**  
+Ensure credentials are correct, and check network connectivity to your Exchange server.
 
-4. **How do I troubleshoot issues with event handling?**
-   - Check event registration code for errors and ensure handlers are properly defined.
+**Can I send HTML emails with Aspose.Email?**  
+Yes, you can construct `MailMessage` objects with HTML content in the body.
 
-5. **Is there a limit to the number of emails I can send using Aspose.Email?**
-   - Usage limits depend on your server's configuration; consult your provider if needed.
+**How do I troubleshoot issues with event handling?**  
+Check event registration code for errors and ensure handlers are properly defined.
+
+**Is there a limit to the number of emails I can send using Aspose.Email?**  
+Usage limits depend on your server's configuration; consult your provider if needed.
 
 ## Resources
 

@@ -150,16 +150,20 @@ következő lépéshez fedezze fel az Aspose.Email for Java által kínált tov�
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem az e-mailekben található mellékleteket az Aspose.Email használatával?**
-   - Használat `MailMessage`'s `addAttachment()` Módszer fájlok beillesztésére az e-mailbe.
-2. **Használhatom az OAuth 2.0-t hitelesítéshez jelszó helyett?**
-   - Igen, a Gmail irányelveit követve konfigurálja az SMTP-klienst OAuth hitelesítő adatokkal.
-3. **Milyen gyakori hibák fordulnak elő az Aspose.Email-en keresztül küldött e-mailek során?**
-   - Gyakori problémák közé tartoznak a helytelen szerverbeállítások és a hálózati kapcsolódási problémák.
-4. **Lehet HTML formátumú e-maileket küldeni?**
-   - Készlet `message.isBodyHtml(true);` HTML tartalom engedélyezése az e-mail törzsében.
-5. **Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**
-   - Fontolja meg egy sorrendszer bevezetését és az e-mailek aszinkron küldését.
+**Hogyan kezelhetem az e-mailekben található mellékleteket az Aspose.Email használatával?**  
+Használat `MailMessage`'s `addAttachment()` Módszer fájlok beillesztésére az e-mailbe.
+
+**Használhatom az OAuth 2.0-t hitelesítéshez jelszó helyett?**  
+Igen, a Gmail irányelveit követve konfigurálja az SMTP-klienst OAuth hitelesítő adatokkal.
+
+**Milyen gyakori hibák fordulnak elő az Aspose.Email-en keresztül küldött e-mailek során?**  
+Gyakori problémák közé tartoznak a helytelen szerverbeállítások és a hálózati kapcsolódási problémák.
+
+**Lehet HTML formátumú e-maileket küldeni?**  
+Készlet `message.isBodyHtml(true);` HTML tartalom engedélyezése az e-mail törzsében.
+
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**  
+Fontolja meg egy sorrendszer bevezetését és az e-mailek aszinkron küldését.
 
 ## Erőforrás
 

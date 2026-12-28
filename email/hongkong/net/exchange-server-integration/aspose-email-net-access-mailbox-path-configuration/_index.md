@@ -139,16 +139,21 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 **行動呼籲：** 嘗試在您的下一個 .NET 專案中實作這些解決方案，看看它們如何增強您的應用程式的功能！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個全面的電子郵件管理庫，支援包括 EWS 在內的各種協定。
-2. **我可以存取我自己以外的郵箱嗎？**
-   - 是的，透過使用 `EWSClient` 具有適當的憑證和權限。
-3. **如何處理具有檔案路徑的不同環境？**
-   - 在程式碼中使用目錄的佔位符可以輕鬆地在環境之間切換。
-4. **存取其他使用者的郵箱是否有限制？**
-   - 存取受 Exchange 伺服器配置和權限設定約束。
-5. **在哪裡可以找到有關 Aspose.Email 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和範例。
+
+**什麼是 Aspose.Email for .NET？**  
+一個全面的電子郵件管理庫，支援包括 EWS 在內的各種協定。
+
+**我可以存取我自己以外的郵箱嗎？**  
+是的，透過使用 `EWSClient` 具有適當的憑證和權限。
+
+**如何處理具有檔案路徑的不同環境？**  
+在程式碼中使用目錄的佔位符可以輕鬆地在環境之間切換。
+
+**存取其他使用者的郵箱是否有限制？**  
+存取受 Exchange 伺服器配置和權限設定約束。
+
+**在哪裡可以找到有關 Aspose.Email 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件:** [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)

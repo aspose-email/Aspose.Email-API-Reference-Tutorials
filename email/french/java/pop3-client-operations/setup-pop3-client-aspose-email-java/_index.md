@@ -136,16 +136,21 @@ Expérimentez d’autres fonctionnalités fournies par Aspose.Email pour amélio
 Essayez d’implémenter la solution dans vos projets dès aujourd’hui et explorez tout le potentiel d’Aspose.Email pour Java !
 
 ## Section FAQ
-1. **Comment résoudre les problèmes de connexion ?**
-   - Vérifiez l'exactitude de l'adresse du serveur, du nom d'utilisateur et du mot de passe.
-2. **Puis-je utiliser Aspose.Email sans licence ?**
-   - Un essai gratuit est disponible à des fins d'évaluation.
-3. **Quels sont les avantages de la récupération des capacités du serveur ?**
-   - Il vous permet de comprendre et d’utiliser efficacement les fonctionnalités disponibles.
-4. **Aspose.Email est-il compatible avec toutes les versions de Java ?**
-   - Oui, il prend en charge différentes versions de JDK ; assurez la compatibilité en fonction de votre environnement.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour le soutien communautaire et officiel.
+
+**Comment résoudre les problèmes de connexion ?**  
+Vérifiez l'exactitude de l'adresse du serveur, du nom d'utilisateur et du mot de passe.
+
+**Puis-je utiliser Aspose.Email sans licence ?**  
+Un essai gratuit est disponible à des fins d'évaluation.
+
+**Quels sont les avantages de la récupération des capacités du serveur ?**  
+Il vous permet de comprendre et d’utiliser efficacement les fonctionnalités disponibles.
+
+**Aspose.Email est-il compatible avec toutes les versions de Java ?**  
+Oui, il prend en charge différentes versions de JDK ; assurez la compatibilité en fonction de votre environnement.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour le soutien communautaire et officiel.
 
 ## Ressources
 - **Documentation**: [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/)

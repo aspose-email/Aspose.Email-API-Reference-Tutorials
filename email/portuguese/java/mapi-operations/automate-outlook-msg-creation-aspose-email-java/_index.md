@@ -137,16 +137,22 @@ Neste tutorial, exploramos como criar e gerenciar arquivos MSG do Outlook usando
 - Explore outros recursos do Aspose.Email para maior automação.
 Pronto para agir? Comece a implementar o que você aprendeu hoje mesmo!
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Email para Java usando o Maven?**
-   - Adicione o snippet de dependência fornecido acima em seu `pom.xml`.
-2. **O que é compactação corporal em arquivos MSG e por que usá-la?**
-   - A compactação do corpo reduz o tamanho do arquivo compactando o conteúdo RTF, tornando o armazenamento mais eficiente.
-3. **Posso converter qualquer mensagem do Outlook para o formato MIME?**
-   - Sim, o Aspose.Email suporta a conversão de mensagens do Outlook para MIME para maior compatibilidade.
-4. **E se minha licença expirar durante o desenvolvimento?**
-   - Use uma licença temporária para evitar interrupções no seu processo de desenvolvimento.
-5. **Onde posso encontrar documentação mais detalhada?**
-   - Visita [Documentação de e-mail Aspose](https://reference.aspose.com/email/java/) para guias abrangentes e referências de API.
+
+**Como instalo o Aspose.Email para Java usando o Maven?**  
+Adicione o snippet de dependência fornecido acima em seu `pom.xml`.
+
+**O que é compactação corporal em arquivos MSG e por que usá-la?**  
+A compactação do corpo reduz o tamanho do arquivo compactando o conteúdo RTF, tornando o armazenamento mais eficiente.
+
+**Posso converter qualquer mensagem do Outlook para o formato MIME?**  
+Sim, o Aspose.Email suporta a conversão de mensagens do Outlook para MIME para maior compatibilidade.
+
+**E se minha licença expirar durante o desenvolvimento?**  
+Use uma licença temporária para evitar interrupções no seu processo de desenvolvimento.
+
+**Onde posso encontrar documentação mais detalhada?**  
+Visita [Documentação de e-mail Aspose](https://reference.aspose.com/email/java/) para guias abrangentes e referências de API.
+
 ## Recursos
 - **Documentação:** [Referência Java do Aspose Email](https://reference.aspose.com/email/java/)
 - **Baixe o Aspose.Email:** [Lançamentos Aspose](https://releases.aspose.com/email/java/)

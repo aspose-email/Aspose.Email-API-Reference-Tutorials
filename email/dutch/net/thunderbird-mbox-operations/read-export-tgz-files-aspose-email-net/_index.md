@@ -155,16 +155,20 @@ Je hebt nu geleerd hoe je TGZ-bestanden kunt lezen en exporteren met Aspose.Emai
 
 ## FAQ-sectie
 
-1. **Wat is een TGZ-bestand?**
-   - Een TGZ-bestand is een tarball die is gecomprimeerd met GZIP en wordt veel gebruikt in Unix-gebaseerde systemen.
-2. **Kan ik Aspose.Email voor .NET op Windows gebruiken?**
-   - Ja, Aspose.Email is volledig compatibel met Windows-omgevingen.
-3. **Hoe kan ik grote bestanden efficiënt verwerken?**
-   - Optimaliseer het geheugengebruik en overweeg om bestanden in delen te verwerken.
-4. **Heb ik een licentie nodig om Aspose.Email te gebruiken?**
-   - U kunt de app eerst gratis uitproberen, maar voor productie is een aangeschafte licentie vereist.
-5. **Wat zijn de systeemvereisten voor het gebruik van deze bibliotheek?**
-   - Zorg ervoor dat uw omgeving .NET Framework of .NET Core ondersteunt.
+**Wat is een TGZ-bestand?**  
+Een TGZ-bestand is een tarball die is gecomprimeerd met GZIP en wordt veel gebruikt in Unix-gebaseerde systemen.
+
+**Kan ik Aspose.Email voor .NET op Windows gebruiken?**  
+Ja, Aspose.Email is volledig compatibel met Windows-omgevingen.
+
+**Hoe kan ik grote bestanden efficiënt verwerken?**  
+Optimaliseer het geheugengebruik en overweeg om bestanden in delen te verwerken.
+
+**Heb ik een licentie nodig om Aspose.Email te gebruiken?**  
+U kunt de app eerst gratis uitproberen, maar voor productie is een aangeschafte licentie vereist.
+
+**Wat zijn de systeemvereisten voor het gebruik van deze bibliotheek?**  
+Zorg ervoor dat uw omgeving .NET Framework of .NET Core ondersteunt.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/email/net/)

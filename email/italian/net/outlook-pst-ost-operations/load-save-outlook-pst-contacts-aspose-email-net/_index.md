@@ -163,20 +163,20 @@ Pronti a mettere in pratica le vostre nuove competenze? Sperimentate con diversi
 
 ## Sezione FAQ
 
-1. **Posso caricare file PST dall'archiviazione cloud?**
-   - Sì, saranno necessari ulteriori passaggi per scaricare il file localmente prima di caricarlo.
+**Posso caricare file PST dall'archiviazione cloud?**  
+Sì, saranno necessari ulteriori passaggi per scaricare il file localmente prima di caricarlo.
 
-2. **Cosa succede se il mio file PST è crittografato?**
-   - Assicurati di aver impostato la password corretta quando accedi al file PST tramite Aspose.Email.
+**Cosa succede se il mio file PST è crittografato?**  
+Assicurati di aver impostato la password corretta quando accedi al file PST tramite Aspose.Email.
 
-3. **Come posso gestire file PST di grandi dimensioni senza esaurire la memoria?**
-   - Si consiglia di elaborare i contatti in lotti più piccoli e di smaltire tempestivamente gli oggetti.
+**Come posso gestire file PST di grandi dimensioni senza esaurire la memoria?**  
+Si consiglia di elaborare i contatti in lotti più piccoli e di smaltire tempestivamente gli oggetti.
 
-4. **Questo metodo può essere utilizzato con le versioni precedenti di Outlook?**
-   - Sì, a patto che il formato PST sia supportato da tali versioni.
+**Questo metodo può essere utilizzato con le versioni precedenti di Outlook?**  
+Sì, a patto che il formato PST sia supportato da tali versioni.
 
-5. **Quali sono gli errori più comuni che potrei riscontrare?**
-   - Cartelle mancanti o percorsi di file errati possono dare origine a eccezioni; assicurati che le strutture delle directory siano accurate.
+**Quali sono gli errori più comuni che potrei riscontrare?**  
+Cartelle mancanti o percorsi di file errati possono dare origine a eccezioni; assicurati che le strutture delle directory siano accurate.
 
 ## Risorse
 

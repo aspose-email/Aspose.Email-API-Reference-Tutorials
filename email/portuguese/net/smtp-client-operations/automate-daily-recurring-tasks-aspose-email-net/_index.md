@@ -189,14 +189,14 @@ Pronto para colocar isso em prática? Experimente implementar uma tarefa recorre
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email for .NET?** 
-   Ele é usado para criar, enviar e gerenciar e-mails e tarefas em várias plataformas programaticamente.
+**Para que é usado o Aspose.Email for .NET?**  
+Ele é usado para criar, enviar e gerenciar e-mails e tarefas em várias plataformas programaticamente.
 
-2. **Como instalo o Aspose.Email para .NET?**
-   Instale-o via NuGet usando os comandos fornecidos ou por meio da interface do Gerenciador de Pacotes do Visual Studio.
+**Como instalo o Aspose.Email para .NET?**  
+Instale-o via NuGet usando os comandos fornecidos ou por meio da interface do Gerenciador de Pacotes do Visual Studio.
 
-3. **Posso definir uma tarefa para ocorrer semanalmente em vez de diariamente?**
-   Sim, você pode modificar o tipo e o intervalo do padrão de recorrência conforme necessário.
+**Posso definir uma tarefa para ocorrer semanalmente em vez de diariamente?**  
+Sim, você pode modificar o tipo e o intervalo do padrão de recorrência conforme necessário.
 
-4. **que devo fazer se minhas tarefas não estiverem sendo salvas corretamente no Outlook?**
-   Certifique-se de que seu cliente Outlook suporta tarefas MAPI e verifique se o caminho do arquivo está correto ao salvar.
+**que devo fazer se minhas tarefas não estiverem sendo salvas corretamente no Outlook?**  
+Certifique-se de que seu cliente Outlook suporta tarefas MAPI e verifique se o caminho do arquivo está correto ao salvar.

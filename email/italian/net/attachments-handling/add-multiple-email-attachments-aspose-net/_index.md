@@ -144,16 +144,21 @@ Esplora altre funzionalità di Aspose.Email per migliorare ulteriormente le tue 
 **Invito all'azione:** Prova a implementare questa soluzione nel tuo prossimo progetto!
 
 ## Sezione FAQ
-1. **Come posso gestire allegati di grandi dimensioni con Aspose.Email?**
-   - Si consiglia di utilizzare API di streaming e di comprimere i file prima di allegarli.
-2. **Aspose.Email può gestire formati di file diversi?**
-   - Sì, supporta un'ampia gamma di tipi MIME per vari formati di file.
-3. **Quali sono gli errori SMTP più comuni con Aspose.Email?**
-   - Tra i problemi più comuni rientrano errori di autenticazione e configurazioni errate del server.
-4. **C'è un limite al numero di allegati che posso aggiungere?**
-   - Il limite dipende dal tuo provider di posta elettronica, ma in genere è consigliabile mantenerlo sotto i 20.
-5. **Come posso risolvere gli errori degli allegati?**
-   - Assicurarsi che i percorsi dei file siano corretti, controllare che le autorizzazioni siano sufficienti e verificare le impostazioni SMTP.
+
+**Come posso gestire allegati di grandi dimensioni con Aspose.Email?**  
+Si consiglia di utilizzare API di streaming e di comprimere i file prima di allegarli.
+
+**Aspose.Email può gestire formati di file diversi?**  
+Sì, supporta un'ampia gamma di tipi MIME per vari formati di file.
+
+**Quali sono gli errori SMTP più comuni con Aspose.Email?**  
+Tra i problemi più comuni rientrano errori di autenticazione e configurazioni errate del server.
+
+**C'è un limite al numero di allegati che posso aggiungere?**  
+Il limite dipende dal tuo provider di posta elettronica, ma in genere è consigliabile mantenerlo sotto i 20.
+
+**Come posso risolvere gli errori degli allegati?**  
+Assicurarsi che i percorsi dei file siano corretti, controllare che le autorizzazioni siano sufficienti e verificare le impostazioni SMTP.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

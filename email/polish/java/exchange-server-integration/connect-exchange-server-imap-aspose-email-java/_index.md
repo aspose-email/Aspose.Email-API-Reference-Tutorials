@@ -176,20 +176,20 @@ Ten przewodnik wyposażył Cię w wiedzę, jak połączyć się z serwerem Excha
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email Java?**
-   - Służy do zarządzania pocztą e-mail, np. łączenia się z serwerami za pomocą protokołu IMAP i przetwarzania wiadomości e-mail.
+**Do czego służy Aspose.Email Java?**  
+Służy do zarządzania pocztą e-mail, np. łączenia się z serwerami za pomocą protokołu IMAP i przetwarzania wiadomości e-mail.
 
-2. **Jak poradzić sobie z błędami występującymi podczas łączenia?**
-   - Użyj bloków try-catch w kodzie połączenia, aby sprawnie zarządzać wyjątkami i rejestrować problemy.
+**Jak poradzić sobie z błędami występującymi podczas łączenia?**  
+Użyj bloków try-catch w kodzie połączenia, aby sprawnie zarządzać wyjątkami i rejestrować problemy.
 
-3. **Czy Aspose.Email Java można używać z innymi protokołami poza IMAP?**
-   - Tak, obsługuje również protokoły POP3 i SMTP do różnych zadań zarządzania pocztą e-mail.
+**Czy Aspose.Email Java można używać z innymi protokołami poza IMAP?**  
+Tak, obsługuje również protokoły POP3 i SMTP do różnych zadań zarządzania pocztą e-mail.
 
-4. **Czy istnieje limit liczby wiadomości, które mogę pobrać jednocześnie?**
-   - Chociaż nie ma sztywnego limitu, należy wziąć pod uwagę wydajność i obciążenie serwera przy pobieraniu dużej liczby wiadomości e-mail.
+**Czy istnieje limit liczby wiadomości, które mogę pobrać jednocześnie?**  
+Chociaż nie ma sztywnego limitu, należy wziąć pod uwagę wydajność i obciążenie serwera przy pobieraniu dużej liczby wiadomości e-mail.
 
-5. **Jak zarządzać licencjami na Aspose.Email Java?**
-   - Uzyskaj bezpłatną wersję próbną lub kup licencję na ich stronie internetowej i zastosuj ją, korzystając z `License` klasa w Twojej aplikacji.
+**Jak zarządzać licencjami na Aspose.Email Java?**  
+Uzyskaj bezpłatną wersję próbną lub kup licencję na ich stronie internetowej i zastosuj ją, korzystając z `License` klasa w Twojej aplikacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)

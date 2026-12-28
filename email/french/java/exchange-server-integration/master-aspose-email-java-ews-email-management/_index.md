@@ -157,20 +157,20 @@ Dans ce tutoriel, vous avez appris à vous connecter aux services Web Microsoft 
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   - Visite [Page de licence d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'essai gratuite.
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visite [Page de licence d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'essai gratuite.
 
-2. **Puis-je utiliser Aspose.Email avec d’autres serveurs de messagerie en dehors d’Exchange ?**
-   - Oui, Aspose.Email prend en charge divers protocoles, notamment IMAP, POP3 et SMTP, en plus d'EWS.
+**Puis-je utiliser Aspose.Email avec d’autres serveurs de messagerie en dehors d’Exchange ?**  
+Oui, Aspose.Email prend en charge divers protocoles, notamment IMAP, POP3 et SMTP, en plus d'EWS.
 
-3. **Que dois-je faire si je rencontre des problèmes de connexion ?**
-   - Vérifiez les paramètres réseau, assurez-vous que les informations d’identification correctes sont utilisées et vérifiez les configurations de pare-feu qui peuvent bloquer l’accès à l’URL du serveur.
+**Que dois-je faire si je rencontre des problèmes de connexion ?**  
+Vérifiez les paramètres réseau, assurez-vous que les informations d’identification correctes sont utilisées et vérifiez les configurations de pare-feu qui peuvent bloquer l’accès à l’URL du serveur.
 
-4. **Comment puis-je gérer efficacement de gros volumes d’e-mails ?**
-   - Utilisez les techniques de pagination ou de traitement par lots fournies par Aspose.Email pour gérer efficacement l'utilisation de la mémoire.
+**Comment puis-je gérer efficacement de gros volumes d’e-mails ?**  
+Utilisez les techniques de pagination ou de traitement par lots fournies par Aspose.Email pour gérer efficacement l'utilisation de la mémoire.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Email pour Java ?**
-   - Explorez des informations complètes [documentation](https://reference.aspose.com/email/java/) et des forums communautaires pour des conseils supplémentaires.
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Email pour Java ?**  
+Explorez des informations complètes [documentation](https://reference.aspose.com/email/java/) et des forums communautaires pour des conseils supplémentaires.
 
 ## Ressources
 - Documentation: [Référence Java pour la messagerie Aspose](https://reference.aspose.com/email/java/)

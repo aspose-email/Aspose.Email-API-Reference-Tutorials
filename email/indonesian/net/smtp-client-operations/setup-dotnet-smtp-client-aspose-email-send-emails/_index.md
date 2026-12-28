@@ -151,20 +151,20 @@ Untuk lebih menyempurnakan aplikasi Anda, jelajahi fitur-fitur tambahan Aspose.E
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani kesalahan autentikasi SMTP?**
-   - Verifikasi kredensial dan akses jaringan. Gunakan pencatatan untuk wawasan kesalahan yang terperinci.
+**Apa cara terbaik untuk menangani kesalahan autentikasi SMTP?**  
+Verifikasi kredensial dan akses jaringan. Gunakan pencatatan untuk wawasan kesalahan yang terperinci.
 
-2. **Bisakah Aspose.Email mengirim email dengan lampiran?**
-   - Ya, Anda dapat melampirkan file menggunakan `MailMessage.Attachments.Add()` metode.
+**Bisakah Aspose.Email mengirim email dengan lampiran?**  
+Ya, Anda dapat melampirkan file menggunakan `MailMessage.Attachments.Add()` metode.
 
-3. **Bagaimana cara memecahkan masalah pengiriman email yang gagal?**
-   - Periksa konfigurasi server, pastikan port SMTP terbuka, dan tinjau log pengecualian.
+**Bagaimana cara memecahkan masalah pengiriman email yang gagal?**  
+Periksa konfigurasi server, pastikan port SMTP terbuka, dan tinjau log pengecualian.
 
-4. **Apakah ada cara untuk menguji pengiriman email tanpa masuk ke server produksi?**
-   - Gunakan fitur pengujian Aspose.Email atau konfigurasikan klien Anda untuk server SMTP pengujian.
+**Apakah ada cara untuk menguji pengiriman email tanpa masuk ke server produksi?**  
+Gunakan fitur pengujian Aspose.Email atau konfigurasikan klien Anda untuk server SMTP pengujian.
 
-5. **Protokol keamanan apa yang didukung Aspose.Email?**
-   - Mendukung SSL/TLS melalui `SecurityOptions.SSLExplicit` dan konfigurasi lainnya.
+**Protokol keamanan apa yang didukung Aspose.Email?**  
+Mendukung SSL/TLS melalui `SecurityOptions.SSLExplicit` dan konfigurasi lainnya.
 
 ## Sumber daya
 

@@ -124,20 +124,20 @@ Explorez davantage en intégrant ces fonctionnalités à des applications plus v
 
 ## Section FAQ
 
-1. **Comment puis-je m’assurer que mes modèles Outlook sont compatibles avec différentes versions d’Outlook ?**
-   - Aspose.Email assure la compatibilité entre différentes versions d'Outlook en adhérant aux formats de courrier électronique standard.
+**Comment puis-je m’assurer que mes modèles Outlook sont compatibles avec différentes versions d’Outlook ?**  
+Aspose.Email assure la compatibilité entre différentes versions d'Outlook en adhérant aux formats de courrier électronique standard.
 
-2. **Puis-je modifier un modèle existant après l'avoir enregistré au format OFT ?**
-   - Oui, rechargez le fichier OFT dans un `MapiMessage` objet et effectuez vos modifications avant de réenregistrer.
+**Puis-je modifier un modèle existant après l'avoir enregistré au format OFT ?**  
+Oui, rechargez le fichier OFT dans un `MapiMessage` objet et effectuez vos modifications avant de réenregistrer.
 
-3. **Quels sont les pièges courants lors de l’utilisation d’Aspose.Email pour .NET avec des modèles Outlook ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont correctement spécifiés et gérez les exceptions pendant les opérations sur les fichiers.
+**Quels sont les pièges courants lors de l’utilisation d’Aspose.Email pour .NET avec des modèles Outlook ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont correctement spécifiés et gérez les exceptions pendant les opérations sur les fichiers.
 
-4. **Est-il possible d'intégrer cette solution avec d'autres clients de messagerie en plus d'Outlook ?**
-   - Bien qu'Aspose.Email soit optimisé pour Outlook, de nombreuses fonctionnalités peuvent être adaptées pour être utilisées avec d'autres protocoles de messagerie comme SMTP ou IMAP.
+**Est-il possible d'intégrer cette solution avec d'autres clients de messagerie en plus d'Outlook ?**  
+Bien qu'Aspose.Email soit optimisé pour Outlook, de nombreuses fonctionnalités peuvent être adaptées pour être utilisées avec d'autres protocoles de messagerie comme SMTP ou IMAP.
 
-5. **Comment gérer les licences pour les déploiements à grande échelle d'Aspose.Email ?**
-   - Pour les solutions d'entreprise, contactez Aspose pour discuter des options de licence et de support en masse adaptées à vos besoins.
+**Comment gérer les licences pour les déploiements à grande échelle d'Aspose.Email ?**  
+Pour les solutions d'entreprise, contactez Aspose pour discuter des options de licence et de support en masse adaptées à vos besoins.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

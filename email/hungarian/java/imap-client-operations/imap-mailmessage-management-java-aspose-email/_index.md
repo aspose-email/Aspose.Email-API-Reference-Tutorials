@@ -201,13 +201,17 @@ Ez az útmutató azt mutatta be, hogyan használható az Aspose.Email Java-ban a
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az IMAP csatlakozási hibákat?**
-   - Győződjön meg a szerver hitelesítő adatainak helyességéről, és ellenőrizze a hálózati kapcsolatot.
-2. **Használhatom ezt a könyvtárat más e-mail protokollokkal, például SMTP-vel?**
-   - Igen, az Aspose.Email többek között az SMTP-t is támogatja.
-3. **Mi van, ha a szerverem OAuth hitelesítést igényel?**
-   - Lásd a [Aspose dokumentáció](https://reference.aspose.com/email/java/) az OAuth beállításához.
-4. **Hogyan tudom hatékonyan kezelni a nagy mennyiségű e-mailt?**
-   - Kötegelt feldolgozás implementálása és a kapcsolatok újrafelhasználásának optimalizálása.
-5. **Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**
-   - Igen, úgy tervezték, hogy az üzleti igényekhez igazodjon, és számos fejlett funkciót támogat.
+**Hogyan kezeljem az IMAP csatlakozási hibákat?**  
+Győződjön meg a szerver hitelesítő adatainak helyességéről, és ellenőrizze a hálózati kapcsolatot.
+
+**Használhatom ezt a könyvtárat más e-mail protokollokkal, például SMTP-vel?**  
+Igen, az Aspose.Email többek között az SMTP-t is támogatja.
+
+**Mi van, ha a szerverem OAuth hitelesítést igényel?**  
+Lásd a [Aspose dokumentáció](https://reference.aspose.com/email/java/) az OAuth beállításához.
+
+**Hogyan tudom hatékonyan kezelni a nagy mennyiségű e-mailt?**  
+Kötegelt feldolgozás implementálása és a kapcsolatok újrafelhasználásának optimalizálása.
+
+**Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**  
+Igen, úgy tervezték, hogy az üzleti igényekhez igazodjon, és számos fejlett funkciót támogat.

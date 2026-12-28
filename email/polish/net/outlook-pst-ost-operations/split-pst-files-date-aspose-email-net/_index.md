@@ -166,16 +166,20 @@ celu dalszej eksploracji rozważ eksperymentowanie z dodatkowymi kryteriami zapy
 
 ## Sekcja FAQ
 
-1. **Czy mogę dzielić pliki PST według innych kryteriów niż data?**
-   - Tak, Aspose.Email obsługuje różne opcje filtrowania oprócz dat, takie jak nadawca i temat.
-2. **Jak poradzić sobie z nakładającymi się zakresami dat w zapytaniach?**
-   - Upewnij się, że zakresy dat wykluczają się wzajemnie, chyba że w konkretnych przypadkach wymagane jest celowe nakładanie się dat.
-3. **Co się stanie, jeśli ścieżka do katalogu wyjściowego jest nieprawidłowa?**
-   - Przed uruchomieniem operacji podziału sprawdź dokładnie składnię ścieżki i upewnij się, że ona istnieje lub utwórz ją.
-4. **Czy istnieje limit liczby plików PST, które można wygenerować podczas jednego podziału?**
-   - Liczba plików wynikowych zależy od wybranych kryteriów, jednak należy się upewnić, że zasoby systemowe są wystarczające do obsłużenia wielu plików wyjściowych.
-5. **Czy mogę zastosować tę metodę do plików PST większych niż 2 GB?**
-   - Tak, Aspose.Email sprawnie obsługuje duże pliki PST, ale jeśli wystąpią problemy z wydajnością, warto rozważyć podzielenie ich na mniejsze segmenty.
+**Czy mogę dzielić pliki PST według innych kryteriów niż data?**  
+Tak, Aspose.Email obsługuje różne opcje filtrowania oprócz dat, takie jak nadawca i temat.
+
+**Jak poradzić sobie z nakładającymi się zakresami dat w zapytaniach?**  
+Upewnij się, że zakresy dat wykluczają się wzajemnie, chyba że w konkretnych przypadkach wymagane jest celowe nakładanie się dat.
+
+**Co się stanie, jeśli ścieżka do katalogu wyjściowego jest nieprawidłowa?**  
+Przed uruchomieniem operacji podziału sprawdź dokładnie składnię ścieżki i upewnij się, że ona istnieje lub utwórz ją.
+
+**Czy istnieje limit liczby plików PST, które można wygenerować podczas jednego podziału?**  
+Liczba plików wynikowych zależy od wybranych kryteriów, jednak należy się upewnić, że zasoby systemowe są wystarczające do obsłużenia wielu plików wyjściowych.
+
+**Czy mogę zastosować tę metodę do plików PST większych niż 2 GB?**  
+Tak, Aspose.Email sprawnie obsługuje duże pliki PST, ale jeśli wystąpią problemy z wydajnością, warto rozważyć podzielenie ich na mniejsze segmenty.
 
 ## Zasoby
 

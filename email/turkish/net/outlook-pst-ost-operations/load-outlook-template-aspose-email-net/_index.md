@@ -122,16 +122,20 @@ Uygulamanızın yeteneklerini genişletmek için Aspose.Email for .NET'in diğer
 
 ## SSS Bölümü
 
-1. **OFT dosyası nedir?**
-   - Standart e-posta şablonları oluşturmak için kullanılan bir Outlook Şablon dosyası.
-2. **Yüklenen şablonu programlı olarak değiştirebilir miyim?**
-   - Evet, bir kez yüklendiğinde `MailMessage`, alanları ve özellikleri ihtiyaç duyduğunuz şekilde düzenleyebilirsiniz.
-3. **Şablonları yüklerken oluşan hataları nasıl çözerim?**
-   - Dosya erişimi veya biçim sorunlarıyla ilgili istisnaları yönetmek için try-catch bloklarını kullanın.
-4. **Aspose.Email for .NET tüm Outlook sürümleriyle uyumlu mudur?**
-   - Çeşitli e-posta formatlarını destekler, ancak uyumluluk OFT dosyalarınızda kullanılan belirli özelliklere bağlı olarak değişebilir.
-5. **Aspose.Email hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Onları ziyaret edin [dokümantasyon sayfası](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.
+**OFT dosyası nedir?**  
+Standart e-posta şablonları oluşturmak için kullanılan bir Outlook Şablon dosyası.
+
+**Yüklenen şablonu programlı olarak değiştirebilir miyim?**  
+Evet, bir kez yüklendiğinde `MailMessage`, alanları ve özellikleri ihtiyaç duyduğunuz şekilde düzenleyebilirsiniz.
+
+**Şablonları yüklerken oluşan hataları nasıl çözerim?**  
+Dosya erişimi veya biçim sorunlarıyla ilgili istisnaları yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Email for .NET tüm Outlook sürümleriyle uyumlu mudur?**  
+Çeşitli e-posta formatlarını destekler, ancak uyumluluk OFT dosyalarınızda kullanılan belirli özelliklere bağlı olarak değişebilir.
+
+**Aspose.Email hakkında daha fazla kaynağı nerede bulabilirim?**  
+Onları ziyaret edin [dokümantasyon sayfası](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

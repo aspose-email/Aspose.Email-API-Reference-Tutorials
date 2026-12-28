@@ -189,14 +189,14 @@ Para mejorar aún más sus habilidades, considere explorar las funciones adicion
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre TLS y SSL?**
-   - Ambos son protocolos de cifrado; sin embargo, TLS es una versión más segura de SSL.
+**¿Cuál es la diferencia entre TLS y SSL?**  
+Ambos son protocolos de cifrado; sin embargo, TLS es una versión más segura de SSL.
 
-2. **¿Puedo utilizar Aspose.Email para .NET con otros protocolos de correo electrónico como POP3?**
-   - Sí, Aspose.Email admite varios protocolos, incluidos POP3, SMTP y Exchange Web Services (EWS).
+**¿Puedo utilizar Aspose.Email para .NET con otros protocolos de correo electrónico como POP3?**  
+Sí, Aspose.Email admite varios protocolos, incluidos POP3, SMTP y Exchange Web Services (EWS).
 
-3. **¿Cómo manejo los errores al conectarme a un servidor IMAP?**
-   - Utilice bloques try-catch para administrar excepciones e implementar lógica de reintento para problemas relacionados con la red.
+**¿Cómo manejo los errores al conectarme a un servidor IMAP?**  
+Utilice bloques try-catch para administrar excepciones e implementar lógica de reintento para problemas relacionados con la red.
 
-4. **¿Es posible descargar archivos adjuntos con Aspose.Email .NET?**
-   - ¡Por supuesto! Puedes obtener y guardar archivos adjuntos de correo electrónico usando la API de Aspose.Email.
+**¿Es posible descargar archivos adjuntos con Aspose.Email .NET?**  
+¡Por supuesto! Puedes obtener y guardar archivos adjuntos de correo electrónico usando la API de Aspose.Email.

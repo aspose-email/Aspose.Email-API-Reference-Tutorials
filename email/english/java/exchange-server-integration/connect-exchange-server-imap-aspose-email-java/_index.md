@@ -181,20 +181,20 @@ This guide has equipped you with the knowledge to connect to an Exchange Server 
 
 ## FAQ Section
 
-1. **What is Aspose.Email Java used for?**
-   - It's utilized for email management tasks, such as connecting to servers via IMAP and processing emails.
+**What is Aspose.Email Java used for?**  
+It's utilized for email management tasks, such as connecting to servers via IMAP and processing emails.
 
-2. **How do I handle errors during connection?**
-   - Use try-catch blocks around your connection code to gracefully manage exceptions and log issues.
+**How do I handle errors during connection?**  
+Use try-catch blocks around your connection code to gracefully manage exceptions and log issues.
 
-3. **Can Aspose.Email Java be used with other protocols besides IMAP?**
-   - Yes, it supports POP3 and SMTP as well for different email management tasks.
+**Can Aspose.Email Java be used with other protocols besides IMAP?**  
+Yes, it supports POP3 and SMTP as well for different email management tasks.
 
-4. **Is there a limit to the number of messages I can fetch at once?**
-   - While there is no hard limit, consider server performance and load when fetching large quantities of emails.
+**Is there a limit to the number of messages I can fetch at once?**  
+While there is no hard limit, consider server performance and load when fetching large quantities of emails.
 
-5. **How do I manage licenses for Aspose.Email Java?**
-   - Obtain a free trial or purchase a license from their website, and apply it using the `License` class in your application.
+**How do I manage licenses for Aspose.Email Java?**  
+Obtain a free trial or purchase a license from their website, and apply it using the `License` class in your application.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

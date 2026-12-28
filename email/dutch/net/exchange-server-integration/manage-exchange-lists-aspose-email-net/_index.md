@@ -155,25 +155,20 @@ Klaar om er dieper op in te gaan? Probeer deze oplossing vandaag nog in een test
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?**
-   
-   Aspose.Email voor .NET biedt robuuste hulpmiddelen voor e-mailverwerking en -beheer, inclusief verbinding maken met Microsoft Exchange-servers.
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Aspose.Email voor .NET biedt robuuste hulpmiddelen voor e-mailverwerking en -beheer, inclusief verbinding maken met Microsoft Exchange-servers.
 
-2. **Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**
-   
-   Zorg ervoor dat uw inloggegevens juist zijn en dat de server-URL overeenkomt met uw omgevingsinstellingen.
+**Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**  
+Zorg ervoor dat uw inloggegevens juist zijn en dat de server-URL overeenkomt met uw omgevingsinstellingen.
 
-3. **Kan ik deze tutorial gebruiken met elke versie van .NET?**
-   
-   Ja, zolang u een compatibele versie gebruikt (bijvoorbeeld .NET Framework 4.x of later, .NET Core/5+/6+).
+**Kan ik deze tutorial gebruiken met elke versie van .NET?**  
+Ja, zolang u een compatibele versie gebruikt (bijvoorbeeld .NET Framework 4.x of later, .NET Core/5+/6+).
 
-4. **Wat moet ik doen als het bijwerken van de distributielijst mislukt?**
-   
-   Controleer of de `ChangeKey` actueel en geldig is voordat u wijzigingen aanbrengt.
+**Wat moet ik doen als het bijwerken van de distributielijst mislukt?**  
+Controleer of de `ChangeKey` actueel en geldig is voordat u wijzigingen aanbrengt.
 
-5. **Hoe kan ik ondersteuning krijgen voor problemen met Aspose.Email?**
-   
-   Bezoek hun [ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp bij eventuele problemen die u ondervindt.
+**Hoe kan ik ondersteuning krijgen voor problemen met Aspose.Email?**  
+Bezoek hun [ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp bij eventuele problemen die u ondervindt.
 
 ## Bronnen
 

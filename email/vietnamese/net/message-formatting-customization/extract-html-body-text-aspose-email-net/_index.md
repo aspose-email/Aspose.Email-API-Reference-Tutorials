@@ -124,16 +124,20 @@ Sẵn sàng đưa dự án của bạn tiến xa hơn? Khám phá thêm nhiều 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý các tập tin và tin nhắn email theo chương trình, bao gồm đọc, viết và sửa đổi.
-2. **Làm thế nào để đưa URL vào văn bản trích xuất?**
-   - Đặt tham số thành true khi gọi `GetHtmlBodyText`.
-3. **Tôi có thể trích xuất văn bản thuần túy từ nhiều email cùng một lúc không?**
-   - Có, hãy xử lý từng tệp email riêng lẻ hoặc sử dụng các kỹ thuật xử lý song song để tăng hiệu quả.
-4. **Điều gì xảy ra nếu giấy phép của tôi không hợp lệ?**
-   - Bạn sẽ bị giới hạn ở các chức năng dùng thử cho đến khi giấy phép hợp lệ được áp dụng.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email ở đâu?**
-   - Ghé thăm [Kho lưu trữ GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) để có mã mẫu và hướng dẫn.
+**Aspose.Email .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý các tập tin và tin nhắn email theo chương trình, bao gồm đọc, viết và sửa đổi.
+
+**Làm thế nào để đưa URL vào văn bản trích xuất?**  
+Đặt tham số thành true khi gọi `GetHtmlBodyText`.
+
+**Tôi có thể trích xuất văn bản thuần túy từ nhiều email cùng một lúc không?**  
+Có, hãy xử lý từng tệp email riêng lẻ hoặc sử dụng các kỹ thuật xử lý song song để tăng hiệu quả.
+
+**Điều gì xảy ra nếu giấy phép của tôi không hợp lệ?**  
+Bạn sẽ bị giới hạn ở các chức năng dùng thử cho đến khi giấy phép hợp lệ được áp dụng.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email ở đâu?**  
+Ghé thăm [Kho lưu trữ GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) để có mã mẫu và hướng dẫn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

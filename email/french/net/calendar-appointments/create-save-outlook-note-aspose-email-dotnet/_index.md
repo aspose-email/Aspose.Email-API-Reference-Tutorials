@@ -127,16 +127,21 @@ Vous savez maintenant comment créer et personnaliser des notes Outlook avec Asp
 N'hésitez pas à explorer d'autres fonctionnalités de la bibliothèque Aspose.Email, telles que la gestion des e-mails ou l'intégration du calendrier, pour libérer encore plus de potentiel dans vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une note MAPI ?**
-   Une note MAPI est un type d’élément dans Outlook qui permet une prise de notes rapide avec des propriétés personnalisables.
-2. **Puis-je changer la couleur des notes de manière dynamique ?**
-   Oui, vous pouvez définir différentes couleurs en fonction de conditions ou d’exigences spécifiques.
-3. **Est-il possible d'enregistrer des notes dans d'autres formats que MSG ?**
-   Actuellement, l'enregistrement en tant que `.msg` le fichier est simple avec Aspose.Email pour .NET.
-4. **Comment gérer les erreurs lors de l’enregistrement des notes ?**
-   Implémentez des blocs try-catch autour du `Save` méthode pour gérer les exceptions potentielles avec élégance.
-5. **Cette approche peut-elle être utilisée dans les applications Web ?**
-   Oui, mais assurez-vous que votre environnement serveur prend en charge la version et les dépendances nécessaires du framework .NET.
+
+**Qu'est-ce qu'une note MAPI ?**  
+Une note MAPI est un type d’élément dans Outlook qui permet une prise de notes rapide avec des propriétés personnalisables.
+
+**Puis-je changer la couleur des notes de manière dynamique ?**  
+Oui, vous pouvez définir différentes couleurs en fonction de conditions ou d’exigences spécifiques.
+
+**Est-il possible d'enregistrer des notes dans d'autres formats que MSG ?**  
+Actuellement, l'enregistrement en tant que `.msg` le fichier est simple avec Aspose.Email pour .NET.
+
+**Comment gérer les erreurs lors de l’enregistrement des notes ?**  
+Implémentez des blocs try-catch autour du `Save` méthode pour gérer les exceptions potentielles avec élégance.
+
+**Cette approche peut-elle être utilisée dans les applications Web ?**  
+Oui, mais assurez-vous que votre environnement serveur prend en charge la version et les dépendances nécessaires du framework .NET.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

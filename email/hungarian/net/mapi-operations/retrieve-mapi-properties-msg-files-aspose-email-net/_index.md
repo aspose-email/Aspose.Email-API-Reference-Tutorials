@@ -118,11 +118,21 @@ Az Aspose.Email for .NET használatakor vegye figyelembe az alábbi teljesítmé
 Mostanra már alaposan ismernie kell a MAPI tulajdonságok MSG fájlokból való lekérését az Aspose.Email for .NET segítségével. Ez a hatékony függvénytár leegyszerűsíti az összetett feladatokat, és kiterjedt funkciókat kínál, amelyek az Ön igényeihez igazíthatók. Készségei további fejlesztéséhez fedezze fel a további funkciókat a következőben: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)Fontolja meg más funkciók integrálását vagy a teljesítmény további optimalizálását az alkalmazás igényei alapján.
 
 ## GYIK szekció
-1. **Mi van, ha nincs jogosítványom?** licenc megvásárlása előtt ingyenes próbaverzióval értékelheti az Aspose.Email képességeit.
-2. **Hogyan kezelhetem hatékonyan a nagyméretű MSG fájlokat?** Használjon kötegelt feldolgozást és aszinkron módszereket az erőforrások hatékony kezeléséhez.
-3. **Ki tudok nyerni más tulajdonságokat is a tárgyon kívül?** Igen, a megfelelő MAPI-tulajdonságokra hivatkozva lekérhet különféle MAPI-tulajdonságokat `MapiPropertyTag`.
-4. **Milyen operációs rendszereket támogat az Aspose.Email .NET?** Támogatja a Windows, Linux és MacOS környezeteket.
-5. **Hol találok támogatást, ha problémáim vannak?** A [Aspose Fórum](https://forum.aspose.com/c/email/10) nagyszerű hely kérdések feltevésére és közösségi, illetve hivatalos támogatás megszerzésére.
+
+**Mi van, ha nincs jogosítványom?**  
+licenc megvásárlása előtt ingyenes próbaverzióval értékelheti az Aspose.Email képességeit.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű MSG fájlokat?**  
+Használjon kötegelt feldolgozást és aszinkron módszereket az erőforrások hatékony kezeléséhez.
+
+**Ki tudok nyerni más tulajdonságokat is a tárgyon kívül?**  
+Igen, a megfelelő MAPI-tulajdonságokra hivatkozva lekérhet különféle MAPI-tulajdonságokat `MapiPropertyTag`.
+
+**Milyen operációs rendszereket támogat az Aspose.Email .NET?**  
+Támogatja a Windows, Linux és MacOS környezeteket.
+
+**Hol találok támogatást, ha problémáim vannak?**  
+A [Aspose Fórum](https://forum.aspose.com/c/email/10) nagyszerű hely kérdések feltevésére és közösségi, illetve hivatalos támogatás megszerzésére.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

@@ -139,20 +139,21 @@ W celu dalszych eksploracji:
 Jeśli podobał Ci się ten przewodnik, możesz podzielić się nim z innymi, którym może się przydać!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla Java?**
-   - Kompleksowa biblioteka do zarządzania pocztą e-mail w aplikacjach Java, obsługująca różne protokoły, takie jak POP3, IMAP i SMTP.
 
-2. **Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**
-   - Sprawdź, czy podane dane uwierzytelniające są prawidłowe i czy Twoje konto ma uprawnienia dostępu do serwera.
+**Czym jest Aspose.Email dla Java?**  
+Kompleksowa biblioteka do zarządzania pocztą e-mail w aplikacjach Java, obsługująca różne protokoły, takie jak POP3, IMAP i SMTP.
 
-3. **Czy mogę używać Aspose.Email bez licencji?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej, aby ocenić jej możliwości.
+**Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**  
+Sprawdź, czy podane dane uwierzytelniające są prawidłowe i czy Twoje konto ma uprawnienia dostępu do serwera.
 
-4. **Czy Aspose.Email obsługuje inne protokoły poczty elektronicznej?**
-   - Oczywiście! Oprócz POP3 obsługuje IMAP i SMTP.
+**Czy mogę używać Aspose.Email bez licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej, aby ocenić jej możliwości.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email w Javie?**
-   - Odkryj [Przykładowa strona Aspose](https://reference.aspose.com/email/java/) dla różnych przypadków użycia i fragmentów kodu.
+**Czy Aspose.Email obsługuje inne protokoły poczty elektronicznej?**  
+Oczywiście! Oprócz POP3 obsługuje IMAP i SMTP.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email w Javie?**  
+Odkryj [Przykładowa strona Aspose](https://reference.aspose.com/email/java/) dla różnych przypadków użycia i fragmentów kodu.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/)

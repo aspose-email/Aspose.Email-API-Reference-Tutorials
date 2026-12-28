@@ -151,11 +151,15 @@ Seguendo queste best practice potrai utilizzare in modo efficiente le risorse e 
 In questo tutorial abbiamo esplorato come caricare, esplorare ed elaborare file PST con Aspose.Email per .NET. Padroneggiando queste tecniche, è possibile gestire i dati di Outlook a livello di codice in modo affidabile, aprendo nuove possibilità per la gestione e l'elaborazione delle email.
 Per ampliare le tue competenze, valuta la possibilità di esplorare le funzionalità più avanzate di Aspose.Email o di integrarlo con altri strumenti aziendali.
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email?**
-   - Una libreria .NET che fornisce un'API per gestire e-mail e file PST senza dover installare Microsoft Outlook.
-2. **Posso elaborare in modo efficiente file PST di grandi dimensioni?**
-   - Sì, caricando solo le parti necessarie del file e gestendo attentamente le risorse.
-3. **Come gestisco gli errori quando accedo a una cartella inesistente in un file PST?**
-   - Utilizzare la gestione delle eccezioni per catturare `FolderNotFoundException` e gestirlo con eleganza all'interno della tua applicazione.
-4. **Aspose.Email è gratuito?**
-   - Offre una prova gratuita, ma per un utilizzo commerciale o a lungo termine è necessario acquistare una licenza.
+
+**Che cos'è Aspose.Email?**  
+Una libreria .NET che fornisce un'API per gestire e-mail e file PST senza dover installare Microsoft Outlook.
+
+**Posso elaborare in modo efficiente file PST di grandi dimensioni?**  
+Sì, caricando solo le parti necessarie del file e gestendo attentamente le risorse.
+
+**Come gestisco gli errori quando accedo a una cartella inesistente in un file PST?**  
+Utilizzare la gestione delle eccezioni per catturare `FolderNotFoundException` e gestirlo con eleganza all'interno della tua applicazione.
+
+**Aspose.Email è gratuito?**  
+Offre una prova gratuita, ma per un utilizzo commerciale o a lungo termine è necessario acquistare una licenza.

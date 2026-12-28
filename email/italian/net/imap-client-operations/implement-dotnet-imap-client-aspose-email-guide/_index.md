@@ -176,16 +176,21 @@ Seguendo questa guida, hai acquisito le competenze necessarie per inizializzare 
 Esplora ulteriori funzionalità di Aspose.Email o integralo con altri sistemi per funzionalità avanzate. Scopri [Documentazione di Aspose](https://reference.aspose.com/email/net/) per guide ed esempi più approfonditi.
 
 ## Domande frequenti
-1. **Quali sono i prerequisiti per utilizzare Aspose.Email?**
-   - .NET Core SDK, un account di posta elettronica abilitato per IMAP e conoscenze di base di C#.
-2. **Come posso gestire le opzioni di sicurezza per le connessioni IMAP?**
-   - Utilizzo `SecurityOptions.Auto` per la negoziazione automatica SSL/TLS.
-3. **Questa configurazione può essere utilizzata con provider diversi da Gmail?**
-   - Sì, basta semplicemente modificare l'host, la porta e le credenziali di conseguenza.
-4. **Qual è una buona pratica per gestire le eccezioni nelle operazioni di posta elettronica?**
-   - Implementare blocchi try-catch nelle operazioni di rete per gestire potenziali problemi di connettività.
-5. **Come posso ottimizzare le prestazioni quando gestisco grandi volumi di email?**
-   - Si consiglia di utilizzare tecniche di streaming e di gestire le connessioni in modo efficiente.
+
+**Quali sono i prerequisiti per utilizzare Aspose.Email?**  
+.NET Core SDK, un account di posta elettronica abilitato per IMAP e conoscenze di base di C#.
+
+**Come posso gestire le opzioni di sicurezza per le connessioni IMAP?**  
+Utilizzo `SecurityOptions.Auto` per la negoziazione automatica SSL/TLS.
+
+**Questa configurazione può essere utilizzata con provider diversi da Gmail?**  
+Sì, basta semplicemente modificare l'host, la porta e le credenziali di conseguenza.
+
+**Qual è una buona pratica per gestire le eccezioni nelle operazioni di posta elettronica?**  
+Implementare blocchi try-catch nelle operazioni di rete per gestire potenziali problemi di connettività.
+
+**Come posso ottimizzare le prestazioni quando gestisco grandi volumi di email?**  
+Si consiglia di utilizzare tecniche di streaming e di gestire le connessioni in modo efficiente.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

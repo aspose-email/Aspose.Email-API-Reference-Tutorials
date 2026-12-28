@@ -151,20 +151,21 @@ Seguindo este guia, você aprendeu a criar e gerenciar tarefas MAPI em um arquiv
 - Compartilhe esse conhecimento com colegas para aumentar a eficiência da equipe.
 
 ## Seção de perguntas frequentes
-1. **O que é uma tarefa MAPI?**
-   Uma tarefa MAPI é um item no Microsoft Outlook usado para rastrear atividades e prazos.
 
-2. **Como gerenciar arquivos PST grandes com eficiência?**
-   Arquive regularmente tarefas antigas, otimize estruturas de pastas e monitore o uso de memória.
+**O que é uma tarefa MAPI?**  
+Uma tarefa MAPI é um item no Microsoft Outlook usado para rastrear atividades e prazos.
 
-3. **O Aspose.Email pode lidar com vários formatos de arquivo?**
-   Sim, ele suporta vários formatos de e-mail e armazenamento, incluindo EML, MSG e PST.
+**Como gerenciar arquivos PST grandes com eficiência?**  
+Arquive regularmente tarefas antigas, otimize estruturas de pastas e monitore o uso de memória.
 
-4. **Existe um limite para o número de tarefas em um PST?**
-   Os limites dependem dos recursos do seu sistema; gerenciar grandes volumes de dados com eficiência é fundamental.
+**O Aspose.Email pode lidar com vários formatos de arquivo?**  
+Sim, ele suporta vários formatos de e-mail e armazenamento, incluindo EML, MSG e PST.
 
-5. **Quais são os erros comuns ao definir propriedades de tarefas?**
-   Problemas comuns incluem formatos de data incorretos ou valores nulos para campos obrigatórios.
+**Existe um limite para o número de tarefas em um PST?**  
+Os limites dependem dos recursos do seu sistema; gerenciar grandes volumes de dados com eficiência é fundamental.
+
+**Quais são os erros comuns ao definir propriedades de tarefas?**  
+Problemas comuns incluem formatos de data incorretos ou valores nulos para campos obrigatórios.
 
 ## Recursos
 - [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)

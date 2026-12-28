@@ -189,17 +189,17 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Email für .NET einen v
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine Bibliothek, die umfassende Funktionen zur E-Mail-Verarbeitung und Kontaktverwaltung bietet.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die umfassende Funktionen zur E-Mail-Verarbeitung und Kontaktverwaltung bietet.
 
-2. **Kann ich Kontakte in anderen Formaten als vCard 3.0 speichern?**
-   - Ja, Aspose.Email unterstützt mehrere Versionen von vCards; passen Sie die `VCardSaveOptions` entsprechend.
+**Kann ich Kontakte in anderen Formaten als vCard 3.0 speichern?**  
+Ja, Aspose.Email unterstützt mehrere Versionen von vCards; passen Sie die `VCardSaveOptions` entsprechend.
 
-3. **Wie bewältige ich eine große Anzahl von Kontakten effizient?**
-   - Verwenden Sie Stapelverarbeitung und effiziente Datenstrukturen, um die Speichernutzung effektiv zu verwalten.
+**Wie bewältige ich eine große Anzahl von Kontakten effizient?**  
+Verwenden Sie Stapelverarbeitung und effiziente Datenstrukturen, um die Speichernutzung effektiv zu verwalten.
 
-4. **Ist Aspose.Email für .NET mit allen .NET-Frameworks kompatibel?**
-   - Ja, es ist für den reibungslosen Betrieb auf verschiedenen .NET-Plattformen konzipiert, einschließlich Core- und Framework-Versionen.
+**Ist Aspose.Email für .NET mit allen .NET-Frameworks kompatibel?**  
+Ja, es ist für den reibungslosen Betrieb auf verschiedenen .NET-Plattformen konzipiert, einschließlich Core- und Framework-Versionen.
 
-5. **Was soll ich tun, wenn während der Einrichtung Fehler auftreten?**
-   - Stellen Sie sicher, dass Sie die richtige Version von .NET installiert haben und dass Aspose.Email ordnungsgemäß zu Ihren Projektabhängigkeiten hinzugefügt wurde.
+**Was soll ich tun, wenn während der Einrichtung Fehler auftreten?**  
+Stellen Sie sicher, dass Sie die richtige Version von .NET installiert haben und dass Aspose.Email ordnungsgemäß zu Ihren Projektabhängigkeiten hinzugefügt wurde.

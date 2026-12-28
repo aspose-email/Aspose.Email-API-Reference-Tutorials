@@ -117,20 +117,20 @@ MailMessage mail = MailMessage.Load(dataDir + "/tnefWithMsgInside.eml");
 
 ## 常见问题解答部分
 
-1. **Aspose.Email 如何高效处理大型电子邮件文件？**
-   - Aspose.Email 旨在通过优化资源使用来管理大型数据集，确保最小的内存占用。
+**Aspose.Email 如何高效处理大型电子邮件文件？**  
+Aspose.Email 旨在通过优化资源使用来管理大型数据集，确保最小的内存占用。
 
-2. **我可以使用 Aspose.Email 批量处理电子邮件吗？**
-   - 是的，它支持批量操作，可以根据需要安排或触发。
+**我可以使用 Aspose.Email 批量处理电子邮件吗？**  
+是的，它支持批量操作，可以根据需要安排或触发。
 
-3. **除了 MSG 和 EML 之外，是否还支持其他电子邮件格式？**
-   - 当然！Aspose.Email 支持多种格式，包括 PST、OST 等。
+**除了 MSG 和 EML 之外，是否还支持其他电子邮件格式？**  
+当然！Aspose.Email 支持多种格式，包括 PST、OST 等。
 
-4. **如果我遇到嵌入式消息保存问题怎么办？**
-   - 确保您使用的是最新版本，并检查 [支持论坛](https://forum.aspose.com/c/email/10) 寻求指导。
+**如果我遇到嵌入式消息保存问题怎么办？**  
+确保您使用的是最新版本，并检查 [支持论坛](https://forum.aspose.com/c/email/10) 寻求指导。
 
-5. **Aspose.Email 可以与其他 .NET 库或框架集成吗？**
-   - 是的，它与流行的 .NET 库高度兼容，并且可以集成到更广泛的系统架构中。
+**Aspose.Email 可以与其他 .NET 库或框架集成吗？**  
+是的，它与流行的 .NET 库高度兼容，并且可以集成到更广泛的系统架构中。
 
 ## 资源
 

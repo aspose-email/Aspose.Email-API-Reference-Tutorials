@@ -216,25 +216,25 @@ Die Optimierung der Leistung ist entscheidend beim Umgang mit großen Mengen an 
 ## FAQ‑Abschnitt
 
 **F1: Was ist der beste Weg, um ParseException bei Datumsfiltern zu behandeln?**  
-- **A:** Wickeln Sie `sdf.parse()`‑Aufrufe stets in try‑catch‑Blöcke, um Parsing‑Ausnahmen elegant zu behandeln.
+Wickeln Sie `sdf.parse()`‑Aufrufe stets in try‑catch‑Blöcke, um Parsing‑Ausnahmen elegant zu behandeln.
 
 **F2: Kann ich Aspose.Email für Java mit anderen E‑Mail‑Protokollen außer Exchange verwenden?**  
-- **A:** Ja, Aspose.Email unterstützt verschiedene Protokolle, darunter IMAP und POP3. Weitere Details finden Sie in der Dokumentation.
+Ja, Aspose.Email unterstützt verschiedene Protokolle, darunter IMAP und POP3. Weitere Details finden Sie in der Dokumentation.
 
 **F3: Wie kann ich die Abfrageleistung in großen Postfächern optimieren?**  
-- **A:** Optimieren Sie, indem Sie die Filterbedingungen so weit wie möglich eingrenzen und Paging‑Mechanismen in Betracht ziehen.
+Optimieren Sie, indem Sie die Filterbedingungen so weit wie möglich eingrenzen und Paging‑Mechanismen in Betracht ziehen.
 
 **F4: Ist es notwendig, sofort nach der kostenlosen Testphase eine Lizenz zu erwerben?**  
-- **A:** Obwohl die kostenlose Testphase für die Evaluierung hervorragend ist, schaltet der Kauf einer Lizenz alle Funktionen ohne Einschränkungen frei.
+Obwohl die kostenlose Testphase für die Evaluierung hervorragend ist, schaltet der Kauf einer Lizenz alle Funktionen ohne Einschränkungen frei.
 
 **F5: Wie integriere ich Aspose.Email in andere Java‑Anwendungen?**  
-- **A:** Verwenden Sie Aspose.Email als Bibliothek in Ihren Java‑Projekten. Es bietet eine unkomplizierte Integration.
+Verwenden Sie Aspose.Email als Bibliothek in Ihren Java‑Projekten. Es bietet eine unkomplizierte Integration.
 
 **F6: Kann ich mehr als zwei Bedingungen mit UND/ODER‑Logik kombinieren?**  
-- **A:** Ja – verketten Sie zusätzliche Bedingungen im selben `MailQueryBuilder` oder verschachteln Sie ODER‑Aufrufe nach Bedarf.
+Ja – verketten Sie zusätzliche Bedingungen im selben `MailQueryBuilder` oder verschachteln Sie ODER‑Aufrufe nach Bedarf.
 
 **F7: Funktioniert die Groß‑/Kleinschreibung‑sensible Filterung auch für die Betreffzeile?**  
-- **A:** Absolut. Übergeben Sie `true` an die `contains`‑Methode für jedes Feld, das Sie groß‑/kleinschreibungssensitiv abgleichen möchten.
+Absolut. Übergeben Sie `true` an die `contains`‑Methode für jedes Feld, das Sie groß‑/kleinschreibungssensitiv abgleichen möchten.
 
 ---
 

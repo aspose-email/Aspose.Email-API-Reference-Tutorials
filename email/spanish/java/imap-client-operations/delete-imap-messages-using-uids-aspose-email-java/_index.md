@@ -187,16 +187,20 @@ Ahora comprende a fondo cómo usar Aspose.Email para Java para una gestión efic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación?**
-   - Verifique que las credenciales sean correctas y coincidan con la configuración del servidor IMAP en su `ImapClient`.
-2. **¿Puedo eliminar mensajes de carpetas distintas a la Bandeja de entrada?**
-   - Sí, usar `client.selectFolder()` para elegir cualquier carpeta antes de realizar eliminaciones.
-3. **¿Es posible deshacer una eliminación con Aspose.Email?**
-   - Una vez eliminados, los servidores IMAP no suelen permitir la recuperación de mensajes. Asegúrese siempre de tener copias de seguridad o archivos comprimidos según sea necesario.
-4. **¿Qué pasa si encuentro tiempos de espera de conexión?**
-   - Aumente la configuración de tiempo de espera en su `ImapClient` configuración o comprobar la estabilidad de la red.
-5. **¿Puede Aspose.Email gestionar correos electrónicos cifrados para su eliminación?**
-   - Sí, pero asegúrese de que su cliente admita los protocolos de cifrado utilizados por su servidor IMAP.
+**¿Cómo manejo los errores de autenticación?**  
+Verifique que las credenciales sean correctas y coincidan con la configuración del servidor IMAP en su `ImapClient`.
+
+**¿Puedo eliminar mensajes de carpetas distintas a la Bandeja de entrada?**  
+Sí, usar `client.selectFolder()` para elegir cualquier carpeta antes de realizar eliminaciones.
+
+**¿Es posible deshacer una eliminación con Aspose.Email?**  
+Una vez eliminados, los servidores IMAP no suelen permitir la recuperación de mensajes. Asegúrese siempre de tener copias de seguridad o archivos comprimidos según sea necesario.
+
+**¿Qué pasa si encuentro tiempos de espera de conexión?**  
+Aumente la configuración de tiempo de espera en su `ImapClient` configuración o comprobar la estabilidad de la red.
+
+**¿Puede Aspose.Email gestionar correos electrónicos cifrados para su eliminación?**  
+Sí, pero asegúrese de que su cliente admita los protocolos de cifrado utilizados por su servidor IMAP.
 
 ## Recursos
 

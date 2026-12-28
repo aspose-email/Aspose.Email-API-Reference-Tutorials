@@ -144,20 +144,20 @@ Gotowy, aby zabezpieczyć swoje e-maile? Spróbuj wdrożyć rozwiązanie już dz
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email dla .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca zarządzanie operacjami związanymi z pocztą e-mail, w tym wysyłaniem, odbieraniem i szyfrowaniem wiadomości e-mail w aplikacjach .NET.
+**Do czego służy Aspose.Email dla .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca zarządzanie operacjami związanymi z pocztą e-mail, w tym wysyłaniem, odbieraniem i szyfrowaniem wiadomości e-mail w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Email zarówno w systemie Windows, jak i Linux?**
-   - Tak, Aspose.Email obsługuje tworzenie aplikacji międzyplatformowych z wykorzystaniem platformy .NET Core.
+**Czy mogę używać Aspose.Email zarówno w systemie Windows, jak i Linux?**  
+Tak, Aspose.Email obsługuje tworzenie aplikacji międzyplatformowych z wykorzystaniem platformy .NET Core.
 
-3. **Jak radzić sobie z błędami podczas szyfrowania?**
-   - Sprawdź, czy nie występują wyjątki związane z ładowaniem certyfikatu lub problemami z formatowaniem wiadomości.
+**Jak radzić sobie z błędami podczas szyfrowania?**  
+Sprawdź, czy nie występują wyjątki związane z ładowaniem certyfikatu lub problemami z formatowaniem wiadomości.
 
-4. **Czy korzystanie z Aspose.Email wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna; po jej upływie może być konieczny zakup licencji.
+**Czy korzystanie z Aspose.Email wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna; po jej upływie może być konieczny zakup licencji.
 
-5. **Gdzie mogę znaleźć więcej informacji o standardach szyfrowania wiadomości e-mail?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) Aby uzyskać szczegółowe wskazówki i specyfikacje.
+**Gdzie mogę znaleźć więcej informacji o standardach szyfrowania wiadomości e-mail?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) Aby uzyskać szczegółowe wskazówki i specyfikacje.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Email .NET Dokumentacja](https://reference.aspose.com/email/net/)

@@ -134,16 +134,22 @@ Integre Aspose.Email con otros sistemas como bases de datos o almacenamiento en 
 Siguiendo esta guía, ha aprendido a usar Aspose.Email para Java para eliminar elementos de archivos PST, tanto individualmente como en bloque. Experimente con diferentes condiciones y consultas para adaptar la solución a sus necesidades. Explore más integrando estas funciones en sistemas de gestión de correo electrónico más amplios.
 ¿Listo para llevar tus habilidades de gestión de correo electrónico al siguiente nivel? ¡Prueba esta solución hoy mismo!
 ## Sección de preguntas frecuentes
-**P: ¿Qué es Aspose.Email para Java?**
-R: Es una biblioteca que permite a los desarrolladores manipular y procesar correos electrónicos en varios formatos, incluidos archivos PST.
-**P: ¿Cómo configuro mi entorno para utilizar Aspose.Email?**
-R: Instale JDK 16 o posterior, agregue Aspose.Email como una dependencia de Maven y configure su IDE.
-**P: ¿Puedo eliminar elementos en función de otros criterios además del asunto del correo electrónico?**
-R: Sí, puede modificar las consultas para filtrar por remitente, fecha u otros atributos.
-**P: ¿Cuáles son algunos problemas comunes al eliminar correos electrónicos de archivos PST?**
-A: Asegúrese de que las definiciones de rutas sean correctas y gestione las excepciones para errores de acceso a archivos.
-**P: ¿Cómo obtengo una licencia para Aspose.Email?**
-R: Visite el sitio web de Aspose para comprar una licencia o solicitar una temporal para fines de evaluación.
+
+**P: ¿Qué es Aspose.Email para Java?**  
+Es una biblioteca que permite a los desarrolladores manipular y procesar correos electrónicos en varios formatos, incluidos archivos PST.
+
+**P: ¿Cómo configuro mi entorno para utilizar Aspose.Email?**  
+Instale JDK 16 o posterior, agregue Aspose.Email como una dependencia de Maven y configure su IDE.
+
+**P: ¿Puedo eliminar elementos en función de otros criterios además del asunto del correo electrónico?**  
+Sí, puede modificar las consultas para filtrar por remitente, fecha u otros atributos.
+
+**P: ¿Cuáles son algunos problemas comunes al eliminar correos electrónicos de archivos PST?**  
+Asegúrese de que las definiciones de rutas sean correctas y gestione las excepciones para errores de acceso a archivos.
+
+**P: ¿Cómo obtengo una licencia para Aspose.Email?**  
+Visite el sitio web de Aspose para comprar una licencia o solicitar una temporal para fines de evaluación.
+
 ## Recursos
 - **Documentación:** [Documentación de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)
 - **Descargar:** [Versiones de Java para correo electrónico de Aspose](https://releases.aspose.com/email/java/)

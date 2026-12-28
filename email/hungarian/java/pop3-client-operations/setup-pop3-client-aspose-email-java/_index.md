@@ -136,16 +136,21 @@ Kísérletezzen az Aspose.Email által biztosított egyéb funkciókkal az alkal
 Próbáld ki a megoldás megvalósítását a projektjeidben még ma, és fedezd fel az Aspose.Email for Java teljes potenciálját!
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg a csatlakozási problémákat?**
-   - Ellenőrizd a szerver címének, felhasználónevének és jelszavának helyességét.
-2. **Használhatom az Aspose.Emailt licenc nélkül?**
-   - Ingyenes próbaverzió áll rendelkezésre értékelési célokra.
-3. **Milyen előnyei vannak a szerver képességeinek lekérésének?**
-   - Lehetővé teszi a rendelkezésre álló funkciók hatékony megértését és kihasználását.
-4. **Az Aspose.Email kompatibilis az összes Java verzióval?**
-   - Igen, támogatja a különböző JDK verziókat; biztosítsa a kompatibilitást az Ön környezetének megfelelően.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) a közösségi és hivatalos támogatásért.
+
+**Hogyan oldhatom meg a csatlakozási problémákat?**  
+Ellenőrizd a szerver címének, felhasználónevének és jelszavának helyességét.
+
+**Használhatom az Aspose.Emailt licenc nélkül?**  
+Ingyenes próbaverzió áll rendelkezésre értékelési célokra.
+
+**Milyen előnyei vannak a szerver képességeinek lekérésének?**  
+Lehetővé teszi a rendelkezésre álló funkciók hatékony megértését és kihasználását.
+
+**Az Aspose.Email kompatibilis az összes Java verzióval?**  
+Igen, támogatja a különböző JDK verziókat; biztosítsa a kompatibilitást az Ön környezetének megfelelően.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/)

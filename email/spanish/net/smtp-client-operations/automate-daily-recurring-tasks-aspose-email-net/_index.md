@@ -189,14 +189,14 @@ Ya aprendió a configurar tareas recurrentes diarias con Aspose.Email para .NET,
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Email para .NET?** 
-   Se utiliza para crear, enviar y administrar correos electrónicos y tareas en varias plataformas mediante programación.
+**¿Para qué se utiliza Aspose.Email para .NET?**  
+Se utiliza para crear, enviar y administrar correos electrónicos y tareas en varias plataformas mediante programación.
 
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   Instálelo a través de NuGet usando los comandos proporcionados o mediante la interfaz de usuario del Administrador de paquetes de Visual Studio.
+**¿Cómo instalo Aspose.Email para .NET?**  
+Instálelo a través de NuGet usando los comandos proporcionados o mediante la interfaz de usuario del Administrador de paquetes de Visual Studio.
 
-3. **¿Puedo configurar una tarea para que se repita semanalmente en lugar de diariamente?**
-   Sí, puede modificar el tipo de patrón de recurrencia y el intervalo según sea necesario.
+**¿Puedo configurar una tarea para que se repita semanalmente en lugar de diariamente?**  
+Sí, puede modificar el tipo de patrón de recurrencia y el intervalo según sea necesario.
 
-4. **¿Qué debo hacer si mis tareas no se guardan correctamente en Outlook?**
-   Asegúrese de que su cliente Outlook admita tareas MAPI y verifique que la ruta del archivo sea correcta al guardar.
+**¿Qué debo hacer si mis tareas no se guardan correctamente en Outlook?**  
+Asegúrese de que su cliente Outlook admita tareas MAPI y verifique que la ruta del archivo sea correcta al guardar.

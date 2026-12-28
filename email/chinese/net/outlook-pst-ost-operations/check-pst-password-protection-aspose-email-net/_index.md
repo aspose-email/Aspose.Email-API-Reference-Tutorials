@@ -120,16 +120,21 @@ private static bool IsPasswordProtected(PersonalStorage pst)
 为了进一步提高您的技能，请探索 Aspose.Email 提供的更多功能并将其集成到您的项目中。
 
 ## 常见问题解答部分
-1. **什么是 PST 文件？**
-   - 个人存储表 (PST) 文件存储 Microsoft Outlook 中的所有项目，包括电子邮件、联系人和日历事件。
-2. **如何安装 Aspose.Email for .NET？**
-   - 使用 .NET CLI 或包管理器将 Aspose.Email 包添加到您的项目中。
-3. **我可以在商业应用程序中使用此功能吗？**
-   - 是的，您可以在获得适当许可的情况下在商业应用程序中使用 Aspose.Email 的功能。
-4. **如果我的 PST 文件无法打开，我该怎么办？**
-   - 确保文件路径正确并检查系统上是否存在任何读取权限问题。
-5. **如果遇到问题，我可以在哪里获得支持？**
-   - 访问 Aspose 的论坛以获得社区支持或联系他们的客户服务寻求帮助。
+
+**什么是 PST 文件？**  
+个人存储表 (PST) 文件存储 Microsoft Outlook 中的所有项目，包括电子邮件、联系人和日历事件。
+
+**如何安装 Aspose.Email for .NET？**  
+使用 .NET CLI 或包管理器将 Aspose.Email 包添加到您的项目中。
+
+**我可以在商业应用程序中使用此功能吗？**  
+是的，您可以在获得适当许可的情况下在商业应用程序中使用 Aspose.Email 的功能。
+
+**如果我的 PST 文件无法打开，我该怎么办？**  
+确保文件路径正确并检查系统上是否存在任何读取权限问题。
+
+**如果遇到问题，我可以在哪里获得支持？**  
+访问 Aspose 的论坛以获得社区支持或联系他们的客户服务寻求帮助。
 
 ## 资源
 - **文档：** [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)

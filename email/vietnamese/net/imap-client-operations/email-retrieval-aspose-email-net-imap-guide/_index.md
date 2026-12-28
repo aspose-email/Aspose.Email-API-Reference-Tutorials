@@ -205,11 +205,15 @@ Bây giờ bạn đã khám phá các tính năng mạnh mẽ của Aspose.Email
 Khám phá thêm bằng cách tích hợp các khả năng khác của Aspose.Email hoặc tìm hiểu sâu hơn về các kỹ thuật truy vấn nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Email cho .NET là gì?**
-   - Nó hỗ trợ việc quản lý và truy xuất email liền mạch thông qua các giao thức IMAP, POP3 và SMTP.
-2. **Tôi có thể kết nối tới máy chủ IMAP an toàn bằng Aspose.Email không?**
-   - Có, cấu hình của bạn `ImapClient` với các tùy chọn SSL/TLS khi cần thiết.
-3. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và cấu trúc truy vấn hiệu quả để quản lý tài nguyên hiệu quả.
-4. **Có giải pháp thay thế nào cho Aspose.Email để truy xuất email trong .NET không?**
-   - Hãy xem xét các thư viện như MailKit hoặc System.Net.Mail, nhưng Aspose.Email cung cấp chức năng rộng hơn.
+
+**Công dụng chính của Aspose.Email cho .NET là gì?**  
+Nó hỗ trợ việc quản lý và truy xuất email liền mạch thông qua các giao thức IMAP, POP3 và SMTP.
+
+**Tôi có thể kết nối tới máy chủ IMAP an toàn bằng Aspose.Email không?**  
+Có, cấu hình của bạn `ImapClient` với các tùy chọn SSL/TLS khi cần thiết.
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và cấu trúc truy vấn hiệu quả để quản lý tài nguyên hiệu quả.
+
+**Có giải pháp thay thế nào cho Aspose.Email để truy xuất email trong .NET không?**  
+Hãy xem xét các thư viện như MailKit hoặc System.Net.Mail, nhưng Aspose.Email cung cấp chức năng rộng hơn.

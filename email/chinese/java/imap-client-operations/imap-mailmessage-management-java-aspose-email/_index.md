@@ -201,13 +201,17 @@ for (ImapMessageInfo inf : messageInfos) {
 
 ## 常见问题解答部分
 
-1. **如何处理 IMAP 连接错误？**
-   - 确保服务器凭据正确并检查网络连接。
-2. **我可以将此库与其他电子邮件协议（如 SMTP）一起使用吗？**
-   - 是的，Aspose.Email 还支持 SMTP 和其他协议。
-3. **如果我的服务器需要 OAuth 身份验证怎么办？**
-   - 请参阅 [Aspose 文档](https://reference.aspose.com/email/java/) 用于设置 OAuth。
-4. **如何才能有效地管理大量电子邮件？**
-   - 实现批处理并优化连接重用。
-5. **Aspose.Email 适合企业应用吗？**
-   - 是的，它旨在根据业务需求进行扩展并支持各种高级功能。
+**如何处理 IMAP 连接错误？**  
+确保服务器凭据正确并检查网络连接。
+
+**我可以将此库与其他电子邮件协议（如 SMTP）一起使用吗？**  
+是的，Aspose.Email 还支持 SMTP 和其他协议。
+
+**如果我的服务器需要 OAuth 身份验证怎么办？**  
+请参阅 [Aspose 文档](https://reference.aspose.com/email/java/) 用于设置 OAuth。
+
+**如何才能有效地管理大量电子邮件？**  
+实现批处理并优化连接重用。
+
+**Aspose.Email 适合企业应用吗？**  
+是的，它旨在根据业务需求进行扩展并支持各种高级功能。

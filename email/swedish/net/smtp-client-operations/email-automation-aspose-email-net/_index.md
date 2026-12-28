@@ -138,16 +138,21 @@ I den här handledningen har du lärt dig hur du ansluter till en IMAP-server me
 Nästa steg kan innefatta att utforska ytterligare funktioner som erbjuds av Aspose.Email, till exempel hantering av bilagor eller att skicka e-postmeddelanden via SMTP.
 
 ## Vanliga frågor (H2)
-1. **Vad är det primära syftet med att använda Aspose.Email för .NET?**
-   - Den används för att hantera e-poståtgärder programmatiskt inom .NET-applikationer.
-2. **Hur hanterar jag flera IMAP-servrar med Aspose.Email?**
-   - Du kan instansiera separata `ImapClient` objekt för varje serveranslutning.
-3. **Kan jag använda Aspose.Email för att skicka e-postmeddelanden också?**
-   - Ja, Aspose.Email stöder SMTP för att skicka e-postmeddelanden också.
-4. **Vad ska jag göra om min IMAP-anslutning misslyckas?**
-   - Verifiera dina inloggningsuppgifter och nätverksinställningar; se [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd.
-5. **Hur kan jag utöka den här handledningen till att hantera e-postbilagor?**
-   - Utforska Aspose.Emails funktioner för hantering av bilagor i deras dokumentation.
+
+**Vad är det primära syftet med att använda Aspose.Email för .NET?**  
+Den används för att hantera e-poståtgärder programmatiskt inom .NET-applikationer.
+
+**Hur hanterar jag flera IMAP-servrar med Aspose.Email?**  
+Du kan instansiera separata `ImapClient` objekt för varje serveranslutning.
+
+**Kan jag använda Aspose.Email för att skicka e-postmeddelanden också?**  
+Ja, Aspose.Email stöder SMTP för att skicka e-postmeddelanden också.
+
+**Vad ska jag göra om min IMAP-anslutning misslyckas?**  
+Verifiera dina inloggningsuppgifter och nätverksinställningar; se [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd.
+
+**Hur kan jag utöka den här handledningen till att hantera e-postbilagor?**  
+Utforska Aspose.Emails funktioner för hantering av bilagor i deras dokumentation.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email .NET-dokumentation](https://reference.aspose.com/email/net/)

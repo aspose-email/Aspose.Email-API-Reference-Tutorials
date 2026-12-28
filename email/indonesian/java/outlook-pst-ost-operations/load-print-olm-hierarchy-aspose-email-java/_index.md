@@ -131,17 +131,20 @@ Jelajahi lebih jauh dengan bereksperimen dengan fitur-fitur Aspose.Email lainnya
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan metode ini untuk beberapa file OLM?**
-   - Ya, Anda dapat melakukan pengulangan melalui kumpulan jalur file OLM dan menerapkan logika yang sama.
-   
-2. **Bagaimana jika berkas OLM saya rusak?**
-   - Pastikan berkas Anda tidak rusak sebelum mencoba memuatnya. Aspose.Email dapat memunculkan pengecualian jika berkas tersebut tidak valid.
-3. **Bagaimana cara menangani berkas OLM berukuran besar secara efisien?**
-   - Pertimbangkan untuk memproses folder secara bertahap dan menggunakan teknik yang hemat memori.
-4. **Apakah ada batasan dengan fitur ini?**
-   - Waspadai keterbatasan sumber daya sistem Anda saat menangani kumpulan data yang sangat besar.
-5. **Bisakah ini digunakan dalam aplikasi web?**
-   - Tentu saja, pastikan saja bahwa lingkungan server memiliki akses ke dependensi yang diperlukan.
+**Bisakah saya menggunakan metode ini untuk beberapa file OLM?**  
+Ya, Anda dapat melakukan pengulangan melalui kumpulan jalur file OLM dan menerapkan logika yang sama.
+
+**Bagaimana jika berkas OLM saya rusak?**  
+Pastikan berkas Anda tidak rusak sebelum mencoba memuatnya. Aspose.Email dapat memunculkan pengecualian jika berkas tersebut tidak valid.
+
+**Bagaimana cara menangani berkas OLM berukuran besar secara efisien?**  
+Pertimbangkan untuk memproses folder secara bertahap dan menggunakan teknik yang hemat memori.
+
+**Apakah ada batasan dengan fitur ini?**  
+Waspadai keterbatasan sumber daya sistem Anda saat menangani kumpulan data yang sangat besar.
+
+**Bisakah ini digunakan dalam aplikasi web?**  
+Tentu saja, pastikan saja bahwa lingkungan server memiliki akses ke dependensi yang diperlukan.
 
 ## Sumber daya
 

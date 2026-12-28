@@ -139,16 +139,21 @@ Bu eğitimde, Aspose.Email for .NET'i kullanarak e-postaları ayrıştırmadan d
 - Aspose.Email for .NET'in sunduğu e-posta ayrıştırma ve düzenleme gibi diğer özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **E-postaları ayrıştırmadan kaydetmenin faydası nedir?**
-   - E-postanın tüm yapısını ve meta verilerini korur.
-2. **Bu yöntemi kullanarak birden fazla e-postayı aynı anda kaydedebilir miyim?**
-   - Evet, mesaj dizisi numaralarını yineleyerek.
-3. **E-posta kaydederken istisnaları nasıl ele alırım?**
-   - Hataları etkili bir şekilde yönetmek için try-catch bloklarını uygulayın.
-4. **POP sunucum farklı kimlik doğrulama yöntemleri gerektiriyorsa ne olur?**
-   - Ayarla `SecurityOptions` mülkiyet buna göre.
-5. **E-postaları .eml dışında bir formatta kaydetmek mümkün müdür?**
-   - Bu eğitim, kaydetmeye odaklanırken `.eml`, Aspose.Email, dışa aktarma ve dönüştürme için çeşitli e-posta formatlarını destekler.
+
+**E-postaları ayrıştırmadan kaydetmenin faydası nedir?**  
+E-postanın tüm yapısını ve meta verilerini korur.
+
+**Bu yöntemi kullanarak birden fazla e-postayı aynı anda kaydedebilir miyim?**  
+Evet, mesaj dizisi numaralarını yineleyerek.
+
+**E-posta kaydederken istisnaları nasıl ele alırım?**  
+Hataları etkili bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**POP sunucum farklı kimlik doğrulama yöntemleri gerektiriyorsa ne olur?**  
+Ayarla `SecurityOptions` mülkiyet buna göre.
+
+**E-postaları .eml dışında bir formatta kaydetmek mümkün müdür?**  
+Bu eğitim, kaydetmeye odaklanırken `.eml`, Aspose.Email, dışa aktarma ve dönüştürme için çeşitli e-posta formatlarını destekler.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

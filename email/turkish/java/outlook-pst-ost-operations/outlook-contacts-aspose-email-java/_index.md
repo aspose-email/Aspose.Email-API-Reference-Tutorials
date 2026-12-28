@@ -152,11 +152,15 @@ Artık Aspose.Email for Java kullanarak Outlook kişilerini nasıl oluşturacağ
 Başlamaya hazır mısınız? Bu çözümleri projelerinize uygulamaya çalışın ve iletişim yönetimi süreçlerinizi nasıl kolaylaştırabileceklerini görün!
 
 ## SSS Bölümü
-1. **Maven kullanarak Java için Aspose.Email'i nasıl yüklerim?**
-   - Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml` dosyasını açın ve bir Maven güncellemesi çalıştırın.
-2. **Bu kütüphane ile VCard 4.0 kişileri oluşturabilir miyim?**
-   - Evet, ayarlayın `VCardSaveOptions.setVersion()` kullanılacak yöntem `VCardVersion.V40`.
-3. **Ehliyetim tanınmazsa ne olur?**
-   - Herhangi bir nesne oluşturmadan önce lisans dosya yolunuzun doğru olduğundan ve uygulandığından emin olun.
-4. **Kişileri kaydederken istisnaları nasıl ele alabilirim?**
-   - Kaydetme işleminizi yönetmek için bir try-catch bloğuna sarın `IOException` veya diğer ilgili istisnalar.
+
+**Maven kullanarak Java için Aspose.Email'i nasıl yüklerim?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml` dosyasını açın ve bir Maven güncellemesi çalıştırın.
+
+**Bu kütüphane ile VCard 4.0 kişileri oluşturabilir miyim?**  
+Evet, ayarlayın `VCardSaveOptions.setVersion()` kullanılacak yöntem `VCardVersion.V40`.
+
+**Ehliyetim tanınmazsa ne olur?**  
+Herhangi bir nesne oluşturmadan önce lisans dosya yolunuzun doğru olduğundan ve uygulandığından emin olun.
+
+**Kişileri kaydederken istisnaları nasıl ele alabilirim?**  
+Kaydetme işleminizi yönetmek için bir try-catch bloğuna sarın `IOException` veya diğer ilgili istisnalar.

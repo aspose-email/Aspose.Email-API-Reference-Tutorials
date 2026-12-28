@@ -147,16 +147,21 @@ W tym przewodniku nauczysz się, jak tworzyć i wysyłać wiadomości e-mail za 
 **Wezwanie do działania:** Spróbuj wdrożyć te kroki w swoim projekcie, aby wykorzystać potencjał programowego wysyłania wiadomości e-mail za pomocą Javy i Aspose.Email!
 
 ## Sekcja FAQ
-1. **Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**
-   - Tak, poprzez przeglądanie listy odbiorców i skonfigurowanie klienta SMTP pod kątem wysyłki dużej liczby wiadomości.
-2. **Co zrobić, jeśli wystąpią błędy uwierzytelniania na serwerze SMTP?**
-   - Sprawdź dokładnie ustawienia nazwy użytkownika i hasła oraz upewnij się, że serwer SMTP jest skonfigurowany do akceptowania połączeń z adresu IP Twojej aplikacji.
-3. **Jak postępować z załącznikami w wiadomościach e-mail?**
-   - Używać `message.getAttachments().add()` aby załączyć pliki przed wysłaniem wiadomości e-mail.
-4. **Czy można wysyłać wiadomości w formacie HTML?**
-   - Oczywiście! Ustaw treść swojej wiadomości za pomocą `setHtmlBody()` i w razie potrzeby dołącz znaczniki HTML.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) Aby uzyskać pomoc społeczności lub zapoznać się z oficjalną dokumentacją, należy zapoznać się ze wskazówkami.
+
+**Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**  
+Tak, poprzez przeglądanie listy odbiorców i skonfigurowanie klienta SMTP pod kątem wysyłki dużej liczby wiadomości.
+
+**Co zrobić, jeśli wystąpią błędy uwierzytelniania na serwerze SMTP?**  
+Sprawdź dokładnie ustawienia nazwy użytkownika i hasła oraz upewnij się, że serwer SMTP jest skonfigurowany do akceptowania połączeń z adresu IP Twojej aplikacji.
+
+**Jak postępować z załącznikami w wiadomościach e-mail?**  
+Używać `message.getAttachments().add()` aby załączyć pliki przed wysłaniem wiadomości e-mail.
+
+**Czy można wysyłać wiadomości w formacie HTML?**  
+Oczywiście! Ustaw treść swojej wiadomości za pomocą `setHtmlBody()` i w razie potrzeby dołącz znaczniki HTML.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) Aby uzyskać pomoc społeczności lub zapoznać się z oficjalną dokumentacją, należy zapoznać się ze wskazówkami.
 
 ## Zasoby
 - **Dokumentacja:** [Oficjalna dokumentacja](https://reference.aspose.com/email/java/)

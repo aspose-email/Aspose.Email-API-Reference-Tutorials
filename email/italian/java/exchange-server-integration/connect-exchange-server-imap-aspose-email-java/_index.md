@@ -176,20 +176,20 @@ Questa guida ti ha fornito le conoscenze necessarie per connetterti a un server 
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Email Java?**
-   - Viene utilizzato per attività di gestione della posta elettronica, come la connessione ai server tramite IMAP e l'elaborazione delle email.
+**A cosa serve Aspose.Email Java?**  
+Viene utilizzato per attività di gestione della posta elettronica, come la connessione ai server tramite IMAP e l'elaborazione delle email.
 
-2. **Come gestisco gli errori durante la connessione?**
-   - Utilizza blocchi try-catch nel codice di connessione per gestire in modo efficiente le eccezioni e registrare i problemi.
+**Come gestisco gli errori durante la connessione?**  
+Utilizza blocchi try-catch nel codice di connessione per gestire in modo efficiente le eccezioni e registrare i problemi.
 
-3. **Aspose.Email Java può essere utilizzato con altri protocolli oltre a IMAP?**
-   - Sì, supporta anche POP3 e SMTP per diverse attività di gestione della posta elettronica.
+**Aspose.Email Java può essere utilizzato con altri protocolli oltre a IMAP?**  
+Sì, supporta anche POP3 e SMTP per diverse attività di gestione della posta elettronica.
 
-4. **C'è un limite al numero di messaggi che posso scaricare contemporaneamente?**
-   - Sebbene non vi siano limiti rigidi, quando si recuperano grandi quantità di email bisogna tenere in considerazione le prestazioni e il carico del server.
+**C'è un limite al numero di messaggi che posso scaricare contemporaneamente?**  
+Sebbene non vi siano limiti rigidi, quando si recuperano grandi quantità di email bisogna tenere in considerazione le prestazioni e il carico del server.
 
-5. **Come posso gestire le licenze per Aspose.Email Java?**
-   - Ottieni una prova gratuita o acquista una licenza dal loro sito Web e applicala utilizzando `License` classe nella tua applicazione.
+**Come posso gestire le licenze per Aspose.Email Java?**  
+Ottieni una prova gratuita o acquista una licenza dal loro sito Web e applicala utilizzando `License` classe nella tua applicazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)

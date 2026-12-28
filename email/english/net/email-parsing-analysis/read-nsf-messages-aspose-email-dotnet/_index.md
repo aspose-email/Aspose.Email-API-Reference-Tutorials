@@ -138,16 +138,21 @@ You now have a solid foundation for accessing and managing messages stored in NS
 - Experiment with integrating Aspose.Email into larger projects.
 
 ## FAQ Section
-1. **Can I use Aspose.Email for .NET on any operating system?**
-   - Yes, as long as you have a compatible .NET environment installed.
-2. **What is the best way to handle large NSF files?**
-   - Consider processing messages in chunks and optimizing memory usage.
-3. **How do I troubleshoot file path issues when accessing NSF files?**
-   - Double-check directory paths and ensure necessary permissions are set.
-4. **Is Aspose.Email for .NET free to use?**
-   - It offers a free trial, but you’ll need a license for extended use.
-5. **Can I access attachments within NSF messages using this library?**
-   - Yes, `MailMessage` provides methods to handle message attachments effectively.
+
+**Can I use Aspose.Email for .NET on any operating system?**  
+Yes, as long as you have a compatible .NET environment installed.
+
+**What is the best way to handle large NSF files?**  
+Consider processing messages in chunks and optimizing memory usage.
+
+**How do I troubleshoot file path issues when accessing NSF files?**  
+Double-check directory paths and ensure necessary permissions are set.
+
+**Is Aspose.Email for .NET free to use?**  
+It offers a free trial, but you’ll need a license for extended use.
+
+**Can I access attachments within NSF messages using this library?**  
+Yes, `MailMessage` provides methods to handle message attachments effectively.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/email/net/)

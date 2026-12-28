@@ -157,16 +157,20 @@ Ya aprendió a configurar y usar Aspose.Email para Java para conectarse a un ser
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los tiempos de espera de la conexión IMAP?**
-   - Aumentar la configuración de tiempo de espera en `ImapClient` Si es necesario.
-2. **¿Puedo utilizar Aspose.Email para el procesamiento de correo electrónico a gran escala?**
-   - Sí, pero considere optimizaciones de rendimiento y prácticas de gestión de memoria.
-3. **¿Hay alguna manera de filtrar correos electrónicos por asunto o remitente usando Aspose.Email?**
-   - Utilice los métodos de criterios de búsqueda disponibles en `ImapClient` para filtrar.
-4. **¿Cómo puedo manejar los errores de protocolo de enlace SSL/TLS?**
-   - Asegúrese de que su servidor admita los protocolos requeridos y verifique la validez de su certificado de seguridad.
-5. **¿Cuáles son algunas razones comunes de fallas de autenticación con servidores IMAP?**
-   - Las credenciales incorrectas o las configuraciones de cuenta que requieren contraseñas específicas de la aplicación pueden provocar fallas.
+**¿Cómo manejo los tiempos de espera de la conexión IMAP?**  
+Aumentar la configuración de tiempo de espera en `ImapClient` Si es necesario.
+
+**¿Puedo utilizar Aspose.Email para el procesamiento de correo electrónico a gran escala?**  
+Sí, pero considere optimizaciones de rendimiento y prácticas de gestión de memoria.
+
+**¿Hay alguna manera de filtrar correos electrónicos por asunto o remitente usando Aspose.Email?**  
+Utilice los métodos de criterios de búsqueda disponibles en `ImapClient` para filtrar.
+
+**¿Cómo puedo manejar los errores de protocolo de enlace SSL/TLS?**  
+Asegúrese de que su servidor admita los protocolos requeridos y verifique la validez de su certificado de seguridad.
+
+**¿Cuáles son algunas razones comunes de fallas de autenticación con servidores IMAP?**  
+Las credenciales incorrectas o las configuraciones de cuenta que requieren contraseñas específicas de la aplicación pueden provocar fallas.
 
 ## Recursos
 - [Documentación de Java de Aspose.Email](https://reference.aspose.com/email/java/)

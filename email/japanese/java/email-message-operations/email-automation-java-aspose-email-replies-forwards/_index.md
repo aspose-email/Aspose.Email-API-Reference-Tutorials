@@ -228,19 +228,6 @@ Aspose.Email for Java を使用する際は、以下のポイントに留意し�
 
 ぜひ今日からこれらのソリューションをプロジェクトに実装し、生産性の向上を実感してください！
 
-## FAQ セクション
-
-1. **What is Aspose.Email for Java?**  
-   - 開発者がメールメッセージをプログラムで管理できる強力なライブラリで、作成、変更、送信が可能です。
-2. **How do I handle attachments when replying or forwarding messages?**  
-   - `MapiMessage` クラスのメソッドを使用して添付ファイルにアクセス・操作し、必要に応じて添付または変更できます。
-3. **Can I customize the reply text further?**  
-   - はい、`setResponseText` メソッド内で HTML タグを使用して返信を自由に装飾できます。
-4. **What if my Java version is different from JDK 16?**  
-   - Maven の依存関係で正しい `<classifier>` を指定するか、使用している Java バージョンに対応した JAR をダウンロードしてください。
-5. **Are there any limitations with the free trial license?**  
-   - 無料トライアルはすべての機能にフルアクセスできますが、購入しない場合は透かしが入る、または使用期間に制限がある場合があります。
-
 ## よくある質問
 
 **Q: Does Aspose.Email support parsing MSG files larger than 200 MB?**  
@@ -257,6 +244,21 @@ A: はい、Aspose.Email for Java は Docker、Kubernetes などのコンテナ�
 
 **Q: How do I log the processing time for each MSG file?**  
 A: `System.nanoTime()` や SLF4J などのロギングフレームワークでロード‑処理‑保存のシーケンスをラップして計測できます。
+
+**Q: What is Aspose.Email for Java?**  
+A: 開発者がメールメッセージをプログラムで管理できる強力なライブラリで、作成、変更、送信が可能です。
+
+**Q: How do I handle attachments when replying or forwarding messages?**  
+A: `MapiMessage` クラスのメソッドを使用して添付ファイルにアクセス・操作し、必要に応じて添付または変更できます。
+
+**Q: Can I customize the reply text further?**  
+A: はい、`setResponseText` メソッド内で HTML タグを使用して返信を自由に装飾できます。
+
+**Q: What if my Java version is different from JDK 16?**  
+A: Maven の依存関係で正しい `<classifier>` を指定するか、使用している Java バージョンに対応した JAR をダウンロードしてください。
+
+**Q: Are there any limitations with the free trial license?**  
+A: 無料トライアルはすべての機能にフルアクセスできますが、購入しない場合は透かしが入る、または使用期間に制限がある場合があります。
 
 ## リソース
 - [Aspose.Email Documentation](https://reference.aspose.com/email/java/)

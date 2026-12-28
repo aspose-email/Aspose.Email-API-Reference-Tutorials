@@ -144,8 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 次のステップでは、Aspose.Email の高度な機能を詳しく調べたり、プロジェクトの特定のニーズに合わせて POP3 クライアント設定をカスタマイズしたりします。
 
 ## FAQセクション
-1. **Aspose.Email for .NET のマルチ接続モードとは何ですか?**
-   - マルチ接続モードでは、POP3 サーバーへの複数の同時接続が可能になり、データ取得の速度と効率が向上します。
-   
-2. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - .NET CLI またはパッケージ マネージャー経由で提供されたインストール コマンドを使用して、Aspose.Email をプロジェクトに追加します。
+
+**Aspose.Email for .NET のマルチ接続モードとは何ですか?**  
+マルチ接続モードでは、POP3 サーバーへの複数の同時接続が可能になり、データ取得の速度と効率が向上します。
+
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+.NET CLI またはパッケージ マネージャー経由で提供されたインストール コマンドを使用して、Aspose.Email をプロジェクトに追加します。

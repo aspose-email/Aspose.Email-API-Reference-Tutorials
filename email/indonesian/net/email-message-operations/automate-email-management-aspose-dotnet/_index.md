@@ -168,20 +168,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsi-fungs
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara mengautentikasi jika kredensial saya salah?**
-- Pastikan Anda memiliki nama pengguna dan kata sandi yang benar. Gunakan metode yang aman untuk menyimpan dan mengambil kredensial.
+**Q1: Bagaimana cara mengautentikasi jika kredensial saya salah?**  
+Pastikan Anda memiliki nama pengguna dan kata sandi yang benar. Gunakan metode yang aman untuk menyimpan dan mengambil kredensial.
 
-**Q2: Apa yang harus saya lakukan jika `MoveMessageToFolder` gagal?**
-- Verifikasi bahwa URI sumber dan tujuan valid, dan periksa apakah izin memadai.
+**Q2: Apa yang harus saya lakukan jika `MoveMessageToFolder` gagal?**  
+Verifikasi bahwa URI sumber dan tujuan valid, dan periksa apakah izin memadai.
 
-**Q3: Dapatkah saya memfilter email berdasarkan tanggal menggunakan Aspose.Email?**
-- Ya, gunakan properti seperti `ReceivedTime` untuk memfilter pesan berdasarkan tanggal diterima.
+**Q3: Dapatkah saya memfilter email berdasarkan tanggal menggunakan Aspose.Email?**  
+Ya, gunakan properti seperti `ReceivedTime` untuk memfilter pesan berdasarkan tanggal diterima.
 
-**Q4: Apakah ada batasan berapa banyak email yang dapat saya proses sekaligus?**
-- Meskipun tidak ada batasan yang tegas, mengoptimalkan ukuran batch membantu dalam mengelola kinerja secara efektif.
+**Q4: Apakah ada batasan berapa banyak email yang dapat saya proses sekaligus?**  
+Meskipun tidak ada batasan yang tegas, mengoptimalkan ukuran batch membantu dalam mengelola kinerja secara efektif.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh kemampuan Aspose.Email?**
-- Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
+**Q5: Di mana saya dapat menemukan lebih banyak contoh kemampuan Aspose.Email?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 Untuk mempelajari lebih dalam fungsionalitas Aspose.Email, jelajahi sumber daya berikut:

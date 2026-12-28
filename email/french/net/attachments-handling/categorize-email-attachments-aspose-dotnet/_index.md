@@ -128,11 +128,21 @@ Félicitations ! Vous avez appris à identifier et à catégoriser les pièces 
 Pour une exploration plus approfondie, envisagez d'approfondir les autres fonctionnalités offertes par Aspose.Email ou explorez des possibilités d'intégration supplémentaires avec d'autres systèmes pour exploiter pleinement ses capacités.
 
 ## Section FAQ
-1. **Quelle est la différence entre les pièces jointes en ligne et les pièces jointes régulières ?**  Les pièces jointes en ligne sont intégrées dans le corps de l'e-mail (par exemple, les images dans les e-mails HTML), tandis que les pièces jointes classiques sont des fichiers séparés joints à l'e-mail.
-2. **Comment gérer efficacement de gros volumes d'e-mails avec Aspose.Email ?** Envisagez de traiter les e-mails par lots et d’utiliser des opérations asynchrones lorsque cela est possible.
-3. **Aspose.Email peut-il fonctionner avec des formats de courrier électronique autres que MSG ?** Oui, Aspose.Email prend en charge divers formats de courrier électronique, notamment EML, MBOX, etc.
-4. **Que faire si je rencontre une erreur lors du chargement des messages ?** Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations appropriées pour accéder aux fichiers.
-5. **Comment puis-je optimiser l’utilisation de la mémoire lorsque je travaille avec des pièces jointes volumineuses ?** Éliminez les objets de manière appropriée et utilisez des techniques de streaming pour gérer des données volumineuses.
+
+**Quelle est la différence entre les pièces jointes en ligne et les pièces jointes régulières ?**  
+Les pièces jointes en ligne sont intégrées dans le corps de l'e-mail (par exemple, les images dans les e-mails HTML), tandis que les pièces jointes classiques sont des fichiers séparés joints à l'e-mail.
+
+**Comment gérer efficacement de gros volumes d'e-mails avec Aspose.Email ?**  
+Envisagez de traiter les e-mails par lots et d’utiliser des opérations asynchrones lorsque cela est possible.
+
+**Aspose.Email peut-il fonctionner avec des formats de courrier électronique autres que MSG ?**  
+Oui, Aspose.Email prend en charge divers formats de courrier électronique, notamment EML, MBOX, etc.
+
+**Que faire si je rencontre une erreur lors du chargement des messages ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations appropriées pour accéder aux fichiers.
+
+**Comment puis-je optimiser l’utilisation de la mémoire lorsque je travaille avec des pièces jointes volumineuses ?**  
+Éliminez les objets de manière appropriée et utilisez des techniques de streaming pour gérer des données volumineuses.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

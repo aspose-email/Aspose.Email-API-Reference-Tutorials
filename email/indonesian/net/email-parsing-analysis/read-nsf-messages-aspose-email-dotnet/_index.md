@@ -133,16 +133,21 @@ Kini Anda memiliki dasar yang kuat untuk mengakses dan mengelola pesan yang disi
 - Bereksperimenlah dengan mengintegrasikan Aspose.Email ke dalam proyek yang lebih besar.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email untuk .NET pada sistem operasi apa pun?**
-   - Ya, selama Anda menginstal lingkungan .NET yang kompatibel.
-2. **Apa cara terbaik untuk menangani file NSF berukuran besar?**
-   - Pertimbangkan untuk memproses pesan dalam beberapa bagian dan mengoptimalkan penggunaan memori.
-3. **Bagaimana cara memecahkan masalah jalur file saat mengakses file NSF?**
-   - Periksa ulang jalur direktori dan pastikan izin yang diperlukan telah ditetapkan.
-4. **Apakah Aspose.Email untuk .NET gratis untuk digunakan?**
-   - Aplikasi ini menawarkan uji coba gratis, tetapi Anda memerlukan lisensi untuk penggunaan jangka panjang.
-5. **Dapatkah saya mengakses lampiran dalam pesan NSF menggunakan pustaka ini?**
-   - Ya, `MailMessage` menyediakan metode untuk menangani lampiran pesan secara efektif.
+
+**Dapatkah saya menggunakan Aspose.Email untuk .NET pada sistem operasi apa pun?**  
+Ya, selama Anda menginstal lingkungan .NET yang kompatibel.
+
+**Apa cara terbaik untuk menangani file NSF berukuran besar?**  
+Pertimbangkan untuk memproses pesan dalam beberapa bagian dan mengoptimalkan penggunaan memori.
+
+**Bagaimana cara memecahkan masalah jalur file saat mengakses file NSF?**  
+Periksa ulang jalur direktori dan pastikan izin yang diperlukan telah ditetapkan.
+
+**Apakah Aspose.Email untuk .NET gratis untuk digunakan?**  
+Aplikasi ini menawarkan uji coba gratis, tetapi Anda memerlukan lisensi untuk penggunaan jangka panjang.
+
+**Dapatkah saya mengakses lampiran dalam pesan NSF menggunakan pustaka ini?**  
+Ya, `MailMessage` menyediakan metode untuk menangani lampiran pesan secara efektif.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/email/net/)

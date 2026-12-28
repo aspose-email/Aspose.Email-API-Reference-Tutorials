@@ -154,20 +154,21 @@ Az útmutató követésével megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolg
 - Fedezze fel az Aspose.Email e-mail-feldolgozási és -automatizálási képességeit.
 
 ## GYIK szekció
-1. **Mi a SOCKS proxy használatának fő előnye az Aspose.Email-lel?**  
-   A SOCKS proxy biztonságos, közvetett hozzáférést biztosít az e-mail szerverekhez, fokozva az adatvédelmet és a biztonságot a különböző hálózatokon.
 
-2. **Hogyan kezeljem a kivételeket, amikor proxyn keresztül férek hozzá a mappákhoz?**  
-   A try-catch blokkok segítségével szabályosan kezelheti a hálózati problémákat vagy a hitelesítési hibákat.
+**Mi a SOCKS proxy használatának fő előnye az Aspose.Email-lel?**  
+A SOCKS proxy biztonságos, közvetett hozzáférést biztosít az e-mail szerverekhez, fokozva az adatvédelmet és a biztonságot a különböző hálózatokon.
 
-3. **Használható az Aspose.Email e-mail automatizálási feladatokhoz?**  
-   Igen, kiválóan alkalmas olyan feladatok automatizálására, mint az e-mailek küldése, a mellékletek kezelése és a beérkező levelek tartalmának rendszerezése.
+**Hogyan kezeljem a kivételeket, amikor proxyn keresztül férek hozzá a mappákhoz?**  
+A try-catch blokkok segítségével szabályosan kezelheti a hálózati problémákat vagy a hitelesítési hibákat.
 
-4. **Milyen előfeltételei vannak az Aspose.Email .NET-tel való használatának?**  
-   Szükséged lesz C# és .NET alapismeretekre, valamint IMAP szerverhez és fejlesztői környezethez való hozzáférésre.
+**Használható az Aspose.Email e-mail automatizálási feladatokhoz?**  
+Igen, kiválóan alkalmas olyan feladatok automatizálására, mint az e-mailek küldése, a mellékletek kezelése és a beérkező levelek tartalmának rendszerezése.
 
-5. **Hol találok további forrásokat az Aspose.Email oldalon?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
+**Milyen előfeltételei vannak az Aspose.Email .NET-tel való használatának?**  
+Szükséged lesz C# és .NET alapismeretekre, valamint IMAP szerverhez és fejlesztői környezethez való hozzáférésre.
+
+**Hol találok további forrásokat az Aspose.Email oldalon?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)

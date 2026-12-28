@@ -141,20 +141,21 @@ Voici quelques cas d'utilisation pour configurer un client IMAP avec Aspose.Emai
 Dans ce guide, vous avez appris à configurer un client IMAP avec Aspose.Email pour .NET et à répertorier efficacement les e-mails avec les paramètres de page. Ces compétences sont essentielles au développement d'applications robustes de gestion des e-mails. Pour explorer davantage les fonctionnalités d'Aspose.Email, consultez sa documentation complète ou testez différentes configurations.
 
 ## Section FAQ (H2)
-**1. Comment gérer les délais d’expiration de connexion ?**
-- Assurez-vous que l’adresse de votre serveur est correcte et vérifiez la connectivité réseau.
 
-**2. Que faire si mes informations d’identification sont incorrectes ?**
-- Vérifiez le nom d'utilisateur et le mot de passe pour les fautes de frappe.
+**1. Comment gérer les délais d’expiration de connexion ?**  
+Assurez-vous que l’adresse de votre serveur est correcte et vérifiez la connectivité réseau.
 
-**3. Puis-je utiliser IMAP sur des ports non standard ?**
-- Oui, mais assurez-vous que votre fournisseur de messagerie le prend en charge.
+**2. Que faire si mes informations d’identification sont incorrectes ?**  
+Vérifiez le nom d'utilisateur et le mot de passe pour les fautes de frappe.
 
-**4. Comment implémenter la pagination dans la récupération des e-mails ?**
-- Utiliser `PageSettings` pour spécifier le nombre de messages à récupérer par page.
+**3. Puis-je utiliser IMAP sur des ports non standard ?**  
+Oui, mais assurez-vous que votre fournisseur de messagerie le prend en charge.
 
-**5. Quels protocoles de cryptage sont pris en charge par Aspose.Email ?**
-- Aspose.Email prend en charge TLS/SSL pour une communication sécurisée.
+**4. Comment implémenter la pagination dans la récupération des e-mails ?**  
+Utiliser `PageSettings` pour spécifier le nombre de messages à récupérer par page.
+
+**5. Quels protocoles de cryptage sont pris en charge par Aspose.Email ?**  
+Aspose.Email prend en charge TLS/SSL pour une communication sécurisée.
 
 ## Ressources
 - **Documentation**: [Aspose Email .NET](https://reference.aspose.com/email/net/)

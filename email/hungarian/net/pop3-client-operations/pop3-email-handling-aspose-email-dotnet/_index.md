@@ -171,16 +171,20 @@ Bátran forduljon a [Aspose támogatói fórum](https://forum.aspose.com/c/email
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy átfogó könyvtár, amelyet a .NET alkalmazásokban futó e-mail műveletek kezelésére terveztek.
-2. **Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?**
-   - Optimalizálás kötegelt feldolgozással és újrafelhasználással `Pop3Client` példányok az erőforrás-fogyasztás minimalizálása érdekében.
-3. **Használhatom az Aspose.Emailt vállalati szintű alkalmazásokhoz?**
-   - Igen, skálázható és alkalmas mind kis projektekhez, mind nagyvállalati megoldásokhoz.
-4. **Milyen biztonsági funkciókat kínál az Aspose.Email?**
-   - Biztonságos SSL/TLS kapcsolatokat támogat a 995-ös porton az adatok védelme érdekében az átvitel során.
-5. **Hogyan oldhatom meg a POP3-kiszolgálóval való kapcsolódási problémákat?**
-   - Győződjön meg a hitelesítő adatok, a gazdagép adatai és a hálózati beállítások helyességéről. Szükség esetén ellenőrizze a tűzfal konfigurációját.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy átfogó könyvtár, amelyet a .NET alkalmazásokban futó e-mail műveletek kezelésére terveztek.
+
+**Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?**  
+Optimalizálás kötegelt feldolgozással és újrafelhasználással `Pop3Client` példányok az erőforrás-fogyasztás minimalizálása érdekében.
+
+**Használhatom az Aspose.Emailt vállalati szintű alkalmazásokhoz?**  
+Igen, skálázható és alkalmas mind kis projektekhez, mind nagyvállalati megoldásokhoz.
+
+**Milyen biztonsági funkciókat kínál az Aspose.Email?**  
+Biztonságos SSL/TLS kapcsolatokat támogat a 995-ös porton az adatok védelme érdekében az átvitel során.
+
+**Hogyan oldhatom meg a POP3-kiszolgálóval való kapcsolódási problémákat?**  
+Győződjön meg a hitelesítő adatok, a gazdagép adatai és a hálózati beállítások helyességéről. Szükség esetén ellenőrizze a tűzfal konfigurációját.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

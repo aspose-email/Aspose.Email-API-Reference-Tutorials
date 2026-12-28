@@ -145,16 +145,21 @@ Teraz, gdy nauczyłeś się formatować spotkania e-mailowe za pomocą Aspose.Em
 Gotowy, aby pójść dalej? Zanurz się w poniższych zasobach, aby uzyskać więcej informacji i wsparcia!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z różnymi strefami czasowymi w przypadku spotkań?**
-   - Używać `Appointment` metody takie jak `setTimeZone()` aby skutecznie zarządzać różnicami stref czasowych.
-2. **Czy mogę formatować powtarzające się spotkania?**
-   - Tak, Aspose.Email obsługuje formatowanie szczegółów każdego wystąpienia w serii.
-3. **Co zrobić, jeśli formatowanie nie jest prawidłowo wyświetlane w wiadomościach e-mail?**
-   - Upewnij się, że klient poczty elektronicznej obsługuje HTML i przetestuj go pod kątem zgodności z różnymi klientami.
-4. **Czy istnieją rozwiązania wspierające inne języki lub zestawy znaków?**
-   - Tak, możesz zarządzać internacjonalizacją, ustawiając odpowiednie ustawienia regionalne w opcjach formatowania.
-5. **Jak rozwiązywać problemy z Aspose.Email?**
-   - Aby uzyskać szczegółowe wskazówki, zapoznaj się z treścią forów lub dokumentacji Aspose, ewentualnie skontaktuj się z ich zespołem wsparcia.
+
+**Jak radzić sobie z różnymi strefami czasowymi w przypadku spotkań?**  
+Używać `Appointment` metody takie jak `setTimeZone()` aby skutecznie zarządzać różnicami stref czasowych.
+
+**Czy mogę formatować powtarzające się spotkania?**  
+Tak, Aspose.Email obsługuje formatowanie szczegółów każdego wystąpienia w serii.
+
+**Co zrobić, jeśli formatowanie nie jest prawidłowo wyświetlane w wiadomościach e-mail?**  
+Upewnij się, że klient poczty elektronicznej obsługuje HTML i przetestuj go pod kątem zgodności z różnymi klientami.
+
+**Czy istnieją rozwiązania wspierające inne języki lub zestawy znaków?**  
+Tak, możesz zarządzać internacjonalizacją, ustawiając odpowiednie ustawienia regionalne w opcjach formatowania.
+
+**Jak rozwiązywać problemy z Aspose.Email?**  
+Aby uzyskać szczegółowe wskazówki, zapoznaj się z treścią forów lub dokumentacji Aspose, ewentualnie skontaktuj się z ich zespołem wsparcia.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)

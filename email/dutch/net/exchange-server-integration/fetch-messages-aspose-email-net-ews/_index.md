@@ -171,20 +171,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u effectief verbinding kunt mak
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met authenticatiefouten?**  
-   Zorg ervoor dat uw inloggegevens correct zijn en dat uw account toegang heeft tot EWS.
+**Hoe ga ik om met authenticatiefouten?**  
+Zorg ervoor dat uw inloggegevens correct zijn en dat uw account toegang heeft tot EWS.
 
-2. **Kan ik berichten uit submappen ophalen?**  
-   Ja, geef de map-URI op in `ListMessages` methode.
+**Kan ik berichten uit submappen ophalen?**  
+Ja, geef de map-URI op in `ListMessages` methode.
 
-3. **Wat als mijn verbinding verbroken wordt?**  
-   Controleer de netwerkverbinding en overweeg de time-outinstellingen te verhogen.
+**Wat als mijn verbinding verbroken wordt?**  
+Controleer de netwerkverbinding en overweeg de time-outinstellingen te verhogen.
 
-4. **Hoe filter ik e-mails op datum of afzender?**  
-   Gebruik EWS-filteropties om de lijst te verfijnen voordat u berichten ophaalt.
+**Hoe filter ik e-mails op datum of afzender?**  
+Gebruik EWS-filteropties om de lijst te verfijnen voordat u berichten ophaalt.
 
-5. **Is Aspose.Email compatibel met alle .NET-versies?**  
-   Ja, het ondersteunt een reeks .NET-frameworks vanaf versie 2.0.
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Ja, het ondersteunt een reeks .NET-frameworks vanaf versie 2.0.
 
 ## Bronnen
 

@@ -141,20 +141,20 @@ Les prochaines étapes incluent l’exploration de davantage de fonctionnalités
 
 ## Section FAQ
 
-**Q1 : Comment gérer les fichiers mbox volumineux ?**
-- Utilisez des techniques de pagination pour traiter les e-mails par morceaux plutôt que de charger le fichier entier en une seule fois.
+**Q1: Comment gérer les fichiers mbox volumineux ?**  
+Utilisez des techniques de pagination pour traiter les e-mails par morceaux plutôt que de charger le fichier entier en une seule fois.
 
-**Q2 : Puis-je l’intégrer à d’autres clients de messagerie en plus de Thunderbird ?**
-- Oui, Aspose.Email prend en charge divers formats de stockage et clients, ce qui le rend très polyvalent.
+**Q2: Puis-je l’intégrer à d’autres clients de messagerie en plus de Thunderbird ?**  
+Oui, Aspose.Email prend en charge divers formats de stockage et clients, ce qui le rend très polyvalent.
 
-**Q3 : Que dois-je faire si mon fichier mbox est corrompu ?**
-- Utilisez les fonctionnalités de réparation d'Aspose.Email pour tenter de récupérer le fichier mbox.
+**Q3: Que dois-je faire si mon fichier mbox est corrompu ?**  
+Utilisez les fonctionnalités de réparation d'Aspose.Email pour tenter de récupérer le fichier mbox.
 
-**Q4 : Existe-t-il une limite au nombre d'e-mails pouvant être rédigés en une seule fois ?**
-- Aucune limite spécifique, mais tenez compte des impacts sur les performances lors de l'écriture de gros volumes à la fois.
+**Q4: Existe-t-il une limite au nombre d'e-mails pouvant être rédigés en une seule fois ?**  
+Aucune limite spécifique, mais tenez compte des impacts sur les performances lors de l'écriture de gros volumes à la fois.
 
-**Q5 : Comment puis-je garantir la sécurité des threads lors de la rédaction d'e-mails ?**
-- Utilisez des mécanismes de synchronisation tels que des verrous pour gérer l’accès simultané au fichier mbox.
+**Q5: Comment puis-je garantir la sécurité des threads lors de la rédaction d'e-mails ?**  
+Utilisez des mécanismes de synchronisation tels que des verrous pour gérer l’accès simultané au fichier mbox.
 
 ## Ressources
 

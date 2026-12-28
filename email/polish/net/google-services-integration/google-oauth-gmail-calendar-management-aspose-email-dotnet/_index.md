@@ -151,16 +151,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak uwierzytelniać użytkowników 
 Co dalej? Poznaj dalsze funkcje w [Dokumentacja Aspose](https://reference.aspose.com/email/net/) lub rozważ integrację bardziej zaawansowanych funkcji, takich jak udostępnianie kalendarza lub powiadomienia o wydarzeniach.
 
 ## Sekcja FAQ
-1. **Jak postępować w przypadku wygaśnięcia tokenu OAuth?**
-   - Użyj tokena odświeżania, aby uzyskać nowy token dostępu bez ingerencji użytkownika.
-2. **Czy mogę zaktualizować wiele spotkań jednocześnie?**
-   - Tak, możesz przeglądać identyfikatory spotkań i odpowiednio stosować aktualizacje, pamiętaj jednak o limitach szybkości interfejsu API.
-3. **A co, jeśli moja aplikacja musi obsługiwać różne usługi kalendarzowe?**
-   - Aspose.Email obsługuje wiele klientów poczty e-mail. Aby poznać szczegóły dotyczące konkretnych implementacji, należy zapoznać się z dokumentacją.
-4. **Jak bezpieczne jest używanie protokołu OAuth z Aspose.Email?**
-   - Protokół Google OAuth gwarantuje solidne zabezpieczenia, a Aspose gwarantuje bezpieczne przetwarzanie danych w swoich metodach bibliotecznych.
-5. **Jakie są najczęstsze problemy podczas integracji interfejsów API Gmaila?**
-   - Do typowych pułapek zaliczają się nieprawidłowe definicje zakresów lub brakujące uprawnienia; upewnij się, że konfiguracja Twojego interfejsu API jest zgodna z wymaganymi zakresami operacji.
+
+**Jak postępować w przypadku wygaśnięcia tokenu OAuth?**  
+Użyj tokena odświeżania, aby uzyskać nowy token dostępu bez ingerencji użytkownika.
+
+**Czy mogę zaktualizować wiele spotkań jednocześnie?**  
+Tak, możesz przeglądać identyfikatory spotkań i odpowiednio stosować aktualizacje, pamiętaj jednak o limitach szybkości interfejsu API.
+
+**A co, jeśli moja aplikacja musi obsługiwać różne usługi kalendarzowe?**  
+Aspose.Email obsługuje wiele klientów poczty e-mail. Aby poznać szczegóły dotyczące konkretnych implementacji, należy zapoznać się z dokumentacją.
+
+**Jak bezpieczne jest używanie protokołu OAuth z Aspose.Email?**  
+Protokół Google OAuth gwarantuje solidne zabezpieczenia, a Aspose gwarantuje bezpieczne przetwarzanie danych w swoich metodach bibliotecznych.
+
+**Jakie są najczęstsze problemy podczas integracji interfejsów API Gmaila?**  
+Do typowych pułapek zaliczają się nieprawidłowe definicje zakresów lub brakujące uprawnienia; upewnij się, że konfiguracja Twojego interfejsu API jest zgodna z wymaganymi zakresami operacji.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

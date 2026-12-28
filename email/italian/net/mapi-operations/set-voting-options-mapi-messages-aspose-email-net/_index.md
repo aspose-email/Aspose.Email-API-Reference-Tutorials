@@ -146,16 +146,21 @@ Seguendo questa guida, hai imparato come impostare le opzioni di voto nei messag
 **Prossimi passi**: Sperimenta diverse configurazioni ed esplora le funzionalità aggiuntive offerte da Aspose.Email.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita per testarne le funzionalità di base.
-2. **In che modo le opzioni di voto migliorano l'efficacia della comunicazione?**
-   - Consentono di raccogliere feedback rapidamente, senza dover organizzare riunioni o compilare moduli separati.
-3. **Quali sono i costi di licenza per Aspose.Email?**
-   - I dettagli sulle licenze e i prezzi variano; consultare il sito Web ufficiale di Aspose per le offerte attuali.
-4. **Aspose.Email è compatibile con tutti i client di posta elettronica?**
-   - Supporta un'ampia gamma di client compatibili con MAPI, anche se le funzionalità potrebbero variare leggermente.
-5. **Come posso risolvere i problemi di recapito dei messaggi?**
-   - Controlla le impostazioni di rete e assicurati che le configurazioni all'interno del tuo codice siano corrette per un'elaborazione fluida dei messaggi.
+
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita per testarne le funzionalità di base.
+
+**In che modo le opzioni di voto migliorano l'efficacia della comunicazione?**  
+Consentono di raccogliere feedback rapidamente, senza dover organizzare riunioni o compilare moduli separati.
+
+**Quali sono i costi di licenza per Aspose.Email?**  
+I dettagli sulle licenze e i prezzi variano; consultare il sito Web ufficiale di Aspose per le offerte attuali.
+
+**Aspose.Email è compatibile con tutti i client di posta elettronica?**  
+Supporta un'ampia gamma di client compatibili con MAPI, anche se le funzionalità potrebbero variare leggermente.
+
+**Come posso risolvere i problemi di recapito dei messaggi?**  
+Controlla le impostazioni di rete e assicurati che le configurazioni all'interno del tuo codice siano corrette per un'elaborazione fluida dei messaggi.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)

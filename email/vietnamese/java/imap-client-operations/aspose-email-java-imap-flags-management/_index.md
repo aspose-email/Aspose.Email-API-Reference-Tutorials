@@ -108,20 +108,21 @@ client.removeMessageFlags(1, ImapMessageFlags.isRead());
 Bằng cách tích hợp Aspose.Email for Java vào các dự án của bạn, bạn có thể quản lý hiệu quả các cờ email trong hộp thư IMAP. Hướng dẫn này đề cập đến việc thiết lập và xóa cờ tin nhắn với các ví dụ thực tế và cung cấp thông tin chi tiết về cách tối ưu hóa hiệu suất. Các bước tiếp theo bao gồm khám phá thêm các tính năng của thư viện hoặc cân nhắc tích hợp với các hệ thống khác để nâng cao chức năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho Java là gì?**
-   - Một API xử lý email mạnh mẽ hỗ trợ nhiều giao thức khác nhau, bao gồm cả IMAP.
 
-2. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt kết nối.
+**Aspose.Email cho Java là gì?**  
+Một API xử lý email mạnh mẽ hỗ trợ nhiều giao thức khác nhau, bao gồm cả IMAP.
 
-3. **Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**
-   - Có, nó cũng khả dụng cho .NET và các nền tảng khác.
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt kết nối.
 
-4. **Việc sử dụng IMAP trong các ứng dụng Java có tác động gì đến bảo mật?**
-   - Luôn sử dụng kết nối an toàn (SSL/TLS) và xử lý thông tin đăng nhập một cách an toàn.
+**Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**  
+Có, nó cũng khả dụng cho .NET và các nền tảng khác.
 
-5. **Làm thế nào để quản lý giấy phép cho Aspose.Email?**
-   - Truy cập trang web của họ để đăng ký dùng thử hoặc mua gói đăng ký.
+**Việc sử dụng IMAP trong các ứng dụng Java có tác động gì đến bảo mật?**  
+Luôn sử dụng kết nối an toàn (SSL/TLS) và xử lý thông tin đăng nhập một cách an toàn.
+
+**Làm thế nào để quản lý giấy phép cho Aspose.Email?**  
+Truy cập trang web của họ để đăng ký dùng thử hoặc mua gói đăng ký.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Email Aspose](https://reference.aspose.com/email/java/)

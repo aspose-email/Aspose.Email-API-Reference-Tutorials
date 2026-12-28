@@ -144,16 +144,20 @@ Pour une exploration plus approfondie, envisagez d'explorer les fonctionnalités
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Email pour .NET ?**
-   - Il simplifie les processus de création, de conversion et de manipulation des e-mails.
-2. **Puis-je enregistrer des e-mails dans des formats autres que MSG ?**
-   - Oui, Aspose.Email prend en charge plusieurs formats tels que EML et MBOX.
-3. **Y a-t-il une limite au nombre d’e-mails que je peux traiter à la fois ?**
-   - La limite dépend des ressources de votre système ; testez toujours avec vos volumes de données.
-4. **Comment résoudre le problème si ma conversion par e-mail échoue ?**
-   - Vérifiez les exceptions dans les journaux, assurez-vous que les paramètres de propriété sont corrects et validez les chemins d'accès aux fichiers.
-5. **Quelles sont les meilleures pratiques pour intégrer Aspose.Email dans des applications plus volumineuses ?**
-   - Utilisez du code modulaire, gérez les exceptions avec élégance et surveillez les mesures de performances.
+**Quel est le principal avantage de l’utilisation d’Aspose.Email pour .NET ?**  
+Il simplifie les processus de création, de conversion et de manipulation des e-mails.
+
+**Puis-je enregistrer des e-mails dans des formats autres que MSG ?**  
+Oui, Aspose.Email prend en charge plusieurs formats tels que EML et MBOX.
+
+**Y a-t-il une limite au nombre d’e-mails que je peux traiter à la fois ?**  
+La limite dépend des ressources de votre système ; testez toujours avec vos volumes de données.
+
+**Comment résoudre le problème si ma conversion par e-mail échoue ?**  
+Vérifiez les exceptions dans les journaux, assurez-vous que les paramètres de propriété sont corrects et validez les chemins d'accès aux fichiers.
+
+**Quelles sont les meilleures pratiques pour intégrer Aspose.Email dans des applications plus volumineuses ?**  
+Utilisez du code modulaire, gérez les exceptions avec élégance et surveillez les mesures de performances.
 
 ## Ressources
 

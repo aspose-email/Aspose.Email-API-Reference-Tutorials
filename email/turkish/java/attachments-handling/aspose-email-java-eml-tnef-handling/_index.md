@@ -332,22 +332,20 @@ Mesaj içeriğini akış olarak işleyin ve tüm dosyayı belleğe yüklemekten 
 **EML dosya işleme ile ilgili yaygın sorunları nasıl gideririm?**  
 Dosya yollarını kontrol edin, doğru kütüphane sürümüne sahip olduğunuzdan emin olun ve `FileCompatibilityMode`'un TNEF'yi koruyacak şekilde ayarlandığını doğrulayın.
 
-## Sıkça Sorulan Sorular
+**Bir EML dosyasının TNEF verisi içerip içermediğini programatik olarak nasıl belirleyebilirim?**  
+`MailMessage.getAttachments()` koleksiyonunda içerik tipi `application/ms‑tnef` olan bir ek olup olmadığını kontrol edin; böyle bir ekin varlığı, Outlook‑özel bilgilerin gömülü olduğunu gösterir.
 
-**S: Bir EML dosyasının TNEF verisi içerip içermediğini programatik olarak nasıl belirleyebilirim?**  
-C: `MailMessage.getAttachments()` koleksiyonunda içerik tipi `application/ms‑tnef` olan bir ek olup olmadığını kontrol edin; böyle bir ekin varlığı, Outlook‑özel bilgilerin gömülü olduğunu gösterir.
+**TNEF‑zengin bir EML'yi orijinal ekleri koruyarak düz metin EML'ye dönüştürmek mümkün mü?**  
+Evet—kaydederken `FileCompatibilityMode.RemoveTnefAttachments` ayarlayarak TNEF'yi çıkarabilir, normal ekleri koruyabilirsiniz.
 
-**S: TNEF‑zengin bir EML'yi orijinal ekleri koruyarak düz metin EML'ye dönüştürmek mümkün mü?**  
-C: Evet—kaydederken `FileCompatibilityMode.RemoveTnefAttachments` ayarlayarak TNEF'yi çıkarabilir, normal ekleri koruyabilirsiniz.
+**Aspose.Email büyük e-postaları yükleme ve kaydetme için async (eşzamanlı) işlemleri destekliyor mu?**  
+Kütüphane senkron API'ler sunar; çağrıları `CompletableFuture` içinde sarmalayabilir veya kendi iş parçacığı havuzunuzu kullanarak eşzamanlı davranış elde edebilirsiniz.
 
-**S: Aspose.Email büyük e-postaları yükleme ve kaydetme için async (eşzamanlı) işlemleri destekliyor mu?**  
-C: Kütüphane senkron API'ler sunar; çağrıları `CompletableFuture` içinde sarmalayabilir veya kendi iş parçacığı havuzunuzu kullanarak eşzamanlı davranış elde edebilirsiniz.
+**Orijinal MIME sınırlarını değiştirmeden gömülü bir resmi güncelleyebilir miyim?**  
+`LinkedResource`'ın `ContentStream`'ini güncellemek, orijinal MIME başlıklarını ve sınırlarını korur.
 
-**S: Orijinal MIME sınırlarını değiştirmeden gömülü bir resmi güncelleyebilir miyim?**  
-C: `LinkedResource`'ın `ContentStream`'ini güncellemek, orijinal MIME başlıklarını ve sınırlarını korur.
-
-**S: Kaydedilen EML dosyası Thunderbird gibi standart e-posta istemcileri tarafından okunabilir mi?**  
-C: Evet—`PreserveTnefAttachments` ile kaydedildiğinde Outlook TNEF bölümünü okuyabilir ve diğer istemciler standart bölümleri doğru şekilde gösterir.
+**Kaydedilen EML dosyası Thunderbird gibi standart e-posta istemcileri tarafından okunabilir mi?**  
+Evet—`PreserveTnefAttachments` ile kaydedildiğinde Outlook TNEF bölümünü okuyabilir ve diğer istemciler standart bölümleri doğru şekilde gösterir.
 
 ## Kaynaklar
 

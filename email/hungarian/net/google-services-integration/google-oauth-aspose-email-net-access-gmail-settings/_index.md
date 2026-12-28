@@ -167,11 +167,15 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet a Google OAuth-ot .NE
 Merülj el mélyebben, látogass el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/email/net/) hogy további potenciális felhasználási módokat és fejlett funkciókat tárjon fel. Próbálja ki ezeket a megoldásokat a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy olyan könyvtár, amely leegyszerűsíti az e-mail-kezelést a .NET alkalmazásokban, zökkenőmentes integrációt kínálva a különféle e-mail protokollokkal és szolgáltatásokkal.
-2. **Hogyan kezeljem a lejárt hozzáférési tokeneket?**
-   - A frissítési token használatával új hozzáférési tokeneket szerezhet be anélkül, hogy újra kellene hitelesítenie a felhasználót.
-3. **Használható ez a beállítás nem Gmail fiókokhoz?**
-   - Igen, bár a kompatibilitást az OAuth hitelesítő adatok más e-mail-szolgáltatókhoz való megfelelő konfigurálásával kell biztosítania.
-4. **Milyen gyakori problémák vannak a Google OAuth használatával .NET-ben?**
-   - Gyakori kihívások közé tartozik a helytelen klienskonfiguráció és a token lejáratának kezelése.
+
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely leegyszerűsíti az e-mail-kezelést a .NET alkalmazásokban, zökkenőmentes integrációt kínálva a különféle e-mail protokollokkal és szolgáltatásokkal.
+
+**Hogyan kezeljem a lejárt hozzáférési tokeneket?**  
+A frissítési token használatával új hozzáférési tokeneket szerezhet be anélkül, hogy újra kellene hitelesítenie a felhasználót.
+
+**Használható ez a beállítás nem Gmail fiókokhoz?**  
+Igen, bár a kompatibilitást az OAuth hitelesítő adatok más e-mail-szolgáltatókhoz való megfelelő konfigurálásával kell biztosítania.
+
+**Milyen gyakori problémák vannak a Google OAuth használatával .NET-ben?**  
+Gyakori kihívások közé tartozik a helytelen klienskonfiguráció és a token lejáratának kezelése.

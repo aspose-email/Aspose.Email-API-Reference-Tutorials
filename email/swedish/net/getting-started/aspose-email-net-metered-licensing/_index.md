@@ -146,20 +146,20 @@ Du har nu lärt dig hur du tillämpar mätlicenser och laddar e-postdokument med
 
 ## FAQ-sektion
 
-1. **Vad är en mätlicens?**
-   - En mätad licens låter dig spåra och kontrollera API-användningen i din applikation.
+**Vad är en mätlicens?**  
+En mätad licens låter dig spåra och kontrollera API-användningen i din applikation.
 
-2. **Hur kommer jag igång med Aspose.Email för .NET?**
-   - Börja med att installera det via NuGet, skaffa en licens och initiera det i ditt projekt.
+**Hur kommer jag igång med Aspose.Email för .NET?**  
+Börja med att installera det via NuGet, skaffa en licens och initiera det i ditt projekt.
 
-3. **Kan jag bearbeta bilagor med Aspose.Email?**
-   - Ja, du kan enkelt komma åt och hantera e-postbilagor.
+**Kan jag bearbeta bilagor med Aspose.Email?**  
+Ja, du kan enkelt komma åt och hantera e-postbilagor.
 
-4. **Vad händer om min API-användning överskrider den uppmätta gränsen?**
-   - Du måste skaffa ytterligare licenser eller justera dina användningsgränser därefter.
+**Vad händer om min API-användning överskrider den uppmätta gränsen?**  
+Du måste skaffa ytterligare licenser eller justera dina användningsgränser därefter.
 
-5. **Var får jag support för Aspose.Email-problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/email/10) för hjälp från experter och samhällsmedlemmar.
+**Var får jag support för Aspose.Email-problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/email/10) för hjälp från experter och samhällsmedlemmar.
 
 ## Resurser
 

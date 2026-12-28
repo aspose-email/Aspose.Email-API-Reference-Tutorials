@@ -157,16 +157,20 @@ Du har nu bemästrat hur du konfigurerar en SMTP-klient med Aspose.Email .NET, f
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email .NET?**
-   - Ett omfattande bibliotek för att hantera e-poståtgärder, inklusive att skicka och ta emot e-postmeddelanden, inom .NET-applikationer.
-2. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
-3. **Kan Aspose.Email användas för massutskick av e-post?**
-   - Ja, den stöder köhantering och batchbehandling för effektiva massutskick av e-postmeddelanden.
-4. **Vilka krypteringsprotokoll stöder Aspose.Email?**
-   - Den stöder TLS/SSL-protokoll för säker e-postöverföring.
-5. **Hur hanterar jag misslyckade e-postmeddelanden med Aspose.Email?**
-   - Använd händelsehanterare som `FailedQueueSending` för att hantera och logga fel effektivt.
+**Vad är Aspose.Email .NET?**  
+Ett omfattande bibliotek för att hantera e-poståtgärder, inklusive att skicka och ta emot e-postmeddelanden, inom .NET-applikationer.
+
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
+
+**Kan Aspose.Email användas för massutskick av e-post?**  
+Ja, den stöder köhantering och batchbehandling för effektiva massutskick av e-postmeddelanden.
+
+**Vilka krypteringsprotokoll stöder Aspose.Email?**  
+Den stöder TLS/SSL-protokoll för säker e-postöverföring.
+
+**Hur hanterar jag misslyckade e-postmeddelanden med Aspose.Email?**  
+Använd händelsehanterare som `FailedQueueSending` för att hantera och logga fel effektivt.
 
 ## Resurser
 

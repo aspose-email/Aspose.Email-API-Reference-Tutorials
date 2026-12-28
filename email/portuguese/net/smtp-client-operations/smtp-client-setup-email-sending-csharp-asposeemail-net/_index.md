@@ -161,16 +161,20 @@ Experimente recursos adicionais do Aspose.Email, como anexos, conteúdo HTML em 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre `SmtpClient` e `MailMessage`?**
-   - `SmtpClient` lida com a conexão e transmissão via SMTP, enquanto `MailMessage` constrói o conteúdo do e-mail.
-2. **Posso usar o Aspose.Email para projetos comerciais?**
-   - Sim, o Aspose.Email oferece suporte a testes gratuitos e licenças pagas para uso comercial.
-3. **Como lidar com o envio de e-mails em massa de forma eficiente?**
-   - Considere usar processamento em lote e métodos assíncronos para gerenciar grandes volumes de e-mails.
-4. **E se meu servidor SMTP exigir autenticação de dois fatores (2FA)?**
-   - Pode ser necessário gerar e usar uma senha específica do aplicativo em vez da senha normal da sua conta.
-5. **Como soluciono falhas de envio de e-mails?**
-   - Verifique os logs em busca de exceções, verifique a conectividade de rede e garanta as configurações SMTP corretas.
+**Qual é a diferença entre `SmtpClient` e `MailMessage`?**  
+`SmtpClient` lida com a conexão e transmissão via SMTP, enquanto `MailMessage` constrói o conteúdo do e-mail.
+
+**Posso usar o Aspose.Email para projetos comerciais?**  
+Sim, o Aspose.Email oferece suporte a testes gratuitos e licenças pagas para uso comercial.
+
+**Como lidar com o envio de e-mails em massa de forma eficiente?**  
+Considere usar processamento em lote e métodos assíncronos para gerenciar grandes volumes de e-mails.
+
+**E se meu servidor SMTP exigir autenticação de dois fatores (2FA)?**  
+Pode ser necessário gerar e usar uma senha específica do aplicativo em vez da senha normal da sua conta.
+
+**Como soluciono falhas de envio de e-mails?**  
+Verifique os logs em busca de exceções, verifique a conectividade de rede e garanta as configurações SMTP corretas.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

@@ -164,20 +164,20 @@ Most már alaposan ismered az Aspose.Email for .NET használatát az olyan e-mai
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg az e-mailek HTML-formázási problémáit?**
-   - Győződjön meg arról, hogy a HTML-kódja megfelelően van formázva, és tesztelje különböző e-mail kliensekben a kompatibilitás ellenőrzése érdekében.
+**Hogyan oldhatom meg az e-mailek HTML-formázási problémáit?**  
+Győződjön meg arról, hogy a HTML-kódja megfelelően van formázva, és tesztelje különböző e-mail kliensekben a kompatibilitás ellenőrzése érdekében.
 
-2. **Konvertálhatok EML-től eltérő formátumú e-maileket az Aspose.Email használatával?**
-   - Igen, az Aspose.Email különféle formátumokat támogat, például MSG-t, MHTML-t stb.
+**Konvertálhatok EML-től eltérő formátumú e-maileket az Aspose.Email használatával?**  
+Igen, az Aspose.Email különféle formátumokat támogat, például MSG-t, MHTML-t stb.
 
-3. **Mennyibe kerül a licencelés az Aspose.Emailhez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy ellenőrizze az aktuális árakat és a lehetőségeket.
+**Mennyibe kerül a licencelés az Aspose.Emailhez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy ellenőrizze az aktuális árakat és a lehetőségeket.
 
-4. **Lehetséges az Aspose.Email használata webes alkalmazásban?**
-   - Abszolút! Zökkenőmentesen integrálható mind asztali, mind webes alkalmazásokba.
+**Lehetséges az Aspose.Email használata webes alkalmazásban?**  
+Abszolút! Zökkenőmentesen integrálható mind asztali, mind webes alkalmazásokba.
 
-5. **Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email segítségével?**
-   - Használja ki a streamelési képességeket a memória hatékony kezeléséhez nagy fájlok kezelésekor.
+**Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email segítségével?**  
+Használja ki a streamelési képességeket a memória hatékony kezeléséhez nagy fájlok kezelésekor.
 
 ## Erőforrás
 

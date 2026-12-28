@@ -128,20 +128,20 @@ N'hésitez pas à mettre en œuvre ces étapes dans vos projets et à explorer d
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une tâche MAPI ?** 
-   Une tâche MAPI représente des tâches planifiées ou des rappels dans les clients de messagerie qui prennent en charge les protocoles MAPI, souvent stockés dans des fichiers MSG.
+**Qu'est-ce qu'une tâche MAPI ?**  
+Une tâche MAPI représente des tâches planifiées ou des rappels dans les clients de messagerie qui prennent en charge les protocoles MAPI, souvent stockés dans des fichiers MSG.
 
-2. **Aspose.Email peut-il gérer efficacement de gros volumes de fichiers .msg ?**
-   Oui, avec une gestion des ressources et des optimisations appropriées comme décrit ci-dessus.
+**Aspose.Email peut-il gérer efficacement de gros volumes de fichiers .msg ?**  
+Oui, avec une gestion des ressources et des optimisations appropriées comme décrit ci-dessus.
 
-3. **Ai-je besoin d’une licence commerciale pour utiliser Aspose.Email en production ?**
-   Une licence commerciale est requise pour les environnements de production au-delà de la période d'essai.
+**Ai-je besoin d’une licence commerciale pour utiliser Aspose.Email en production ?**  
+Une licence commerciale est requise pour les environnements de production au-delà de la période d'essai.
 
-4. **Comment résoudre le problème si mon fichier .msg ne se charge pas correctement ?**
-   Vérifiez le chemin du fichier et assurez-vous qu’il s’agit d’un fichier de message MAPI valide.
+**Comment résoudre le problème si mon fichier .msg ne se charge pas correctement ?**  
+Vérifiez le chemin du fichier et assurez-vous qu’il s’agit d’un fichier de message MAPI valide.
 
-5. **Quelles sont les intégrations courantes avec Aspose.Email ?**
-   Intégration avec des systèmes CRM, des planificateurs de tâches ou des applications personnalisées pour une automatisation améliorée du flux de travail.
+**Quelles sont les intégrations courantes avec Aspose.Email ?**  
+Intégration avec des systèmes CRM, des planificateurs de tâches ou des applications personnalisées pour une automatisation améliorée du flux de travail.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

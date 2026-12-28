@@ -166,16 +166,20 @@ Redo att ta detta ett steg längre? Försök att implementera dessa lösningar i
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag tokenutgång?**
-   - Använd uppdateringstoken för att hämta nya åtkomsttokens efter behov.
-2. **Kan jag skapa kontakter med anpassade fält?**
-   - Ja, Aspose.Email stöder ett brett utbud av kontaktattribut.
-3. **Vad händer om mina API-anrop misslyckas intermittent?**
-   - Implementera logik för återförsök och säkerställ nätverksstabilitet innan begäranden körs.
-4. **Finns det stöd för flerspråkiga miljöer?**
-   - Aspose.Email är utformat för att vara mångsidigt över olika utvecklingsplattformar.
-5. **Hur kan jag säkra klientuppgifter?**
-   - Lagra dem säkert med hjälp av miljövariabler eller ett säkert valvsystem.
+**Hur hanterar jag tokenutgång?**  
+Använd uppdateringstoken för att hämta nya åtkomsttokens efter behov.
+
+**Kan jag skapa kontakter med anpassade fält?**  
+Ja, Aspose.Email stöder ett brett utbud av kontaktattribut.
+
+**Vad händer om mina API-anrop misslyckas intermittent?**  
+Implementera logik för återförsök och säkerställ nätverksstabilitet innan begäranden körs.
+
+**Finns det stöd för flerspråkiga miljöer?**  
+Aspose.Email är utformat för att vara mångsidigt över olika utvecklingsplattformar.
+
+**Hur kan jag säkra klientuppgifter?**  
+Lagra dem säkert med hjälp av miljövariabler eller ett säkert valvsystem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

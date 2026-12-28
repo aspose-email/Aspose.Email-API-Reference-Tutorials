@@ -102,16 +102,22 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 これで、.NETでAspose.Emailを使用してPOP3サーバーに接続し、メールをフィルタリングするために必要な基本的なスキルを習得できました。これらのテクニックを実装することで、メール管理プロセスを大幅に強化できます。
 Aspose.Email の機能をさらに詳しく知りたい方は、メール解析や IMAP などの様々なプロトコルとの統合といった他の機能もぜひお試しください。ぜひテスト環境で実装をお試しください。
 ## FAQセクション
-1. **POP3とは何ですか?**
-   - POP3 (Post Office Protocol 3) は、ローカルの電子メール クライアントがリモート サーバーから電子メールを取得するために使用するインターネット標準プロトコルです。
-2. **Aspose.Email を .NET Framework と .NET Core の両方で使用できますか?**
-   - はい、Aspose.Email は両方のプラットフォームをサポートしており、開発環境に柔軟性をもたらします。
-3. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) 一時ライセンスを申請します。
-4. **メールを送信者別にフィルタリングすることは可能ですか?**
-   - はい、使えます `builder.From.Contains("sender@example.com")` 特定の送信者からのメッセージをフィルタリングします。
-5. **電子メール管理に Aspose.Email を使用する利点は何ですか?**
-   - Aspose.Email は、サーバー接続、電子メール フィルタリング、解析機能などの強力な機能を提供し、電子メール処理タスクを効率的に合理化します。
+
+**POP3とは何ですか?**  
+POP3 (Post Office Protocol 3) は、ローカルの電子メール クライアントがリモート サーバーから電子メールを取得するために使用するインターネット標準プロトコルです。
+
+**Aspose.Email を .NET Framework と .NET Core の両方で使用できますか?**  
+はい、Aspose.Email は両方のプラットフォームをサポートしており、開発環境に柔軟性をもたらします。
+
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) 一時ライセンスを申請します。
+
+**メールを送信者別にフィルタリングすることは可能ですか?**  
+はい、使えます `builder.From.Contains("sender@example.com")` 特定の送信者からのメッセージをフィルタリングします。
+
+**電子メール管理に Aspose.Email を使用する利点は何ですか?**  
+Aspose.Email は、サーバー接続、電子メール フィルタリング、解析機能などの強力な機能を提供し、電子メール処理タスクを効率的に合理化します。
+
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
 - [最新バージョンをダウンロード](https://releases.aspose.com/email/net/)

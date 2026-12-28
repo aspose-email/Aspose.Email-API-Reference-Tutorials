@@ -142,17 +142,21 @@ Dans ce guide, vous avez appris à lire et à imprimer les chemins d'accès aux 
 Prêt à implémenter cette solution dans vos projets ? Commencez par tester les extraits de code fournis et adaptez-les à vos besoins. Bon codage !
 
 ## Section FAQ
-1. **Comment gérer efficacement les fichiers OLM volumineux ?**
-   - Utilisez des techniques de lecture en mémoire tampon et gérez soigneusement l’utilisation de la mémoire pour éviter les goulots d’étranglement des performances.
-   
-2. **Aspose.Email peut-il être utilisé pour d'autres formats que OLM ?**
-   - Oui, il prend en charge plusieurs formats de fichiers de courrier électronique tels que PST, MSG, EML, etc.
-3. **Quel est l’avantage d’utiliser une licence temporaire ?**
-   - Une licence temporaire vous permet d'évaluer toutes les fonctionnalités sans limitations pendant votre période d'évaluation.
-4. **Comment intégrer cette fonctionnalité à d’autres systèmes ?**
-   - Utilisez des points de terminaison API ou des mécanismes d'exportation de données pour connecter les informations de structure de dossiers aux systèmes CRM ou de base de données.
-5. **Quelle est la configuration système requise pour utiliser Aspose.Email ?**
-   - Assurez-vous que le SDK .NET Core est installé et que Visual Studio est configuré sur votre machine de développement.
+
+**Comment gérer efficacement les fichiers OLM volumineux ?**  
+Utilisez des techniques de lecture en mémoire tampon et gérez soigneusement l’utilisation de la mémoire pour éviter les goulots d’étranglement des performances.
+
+**Aspose.Email peut-il être utilisé pour d'autres formats que OLM ?**  
+Oui, il prend en charge plusieurs formats de fichiers de courrier électronique tels que PST, MSG, EML, etc.
+
+**Quel est l’avantage d’utiliser une licence temporaire ?**  
+Une licence temporaire vous permet d'évaluer toutes les fonctionnalités sans limitations pendant votre période d'évaluation.
+
+**Comment intégrer cette fonctionnalité à d’autres systèmes ?**  
+Utilisez des points de terminaison API ou des mécanismes d'exportation de données pour connecter les informations de structure de dossiers aux systèmes CRM ou de base de données.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Email ?**  
+Assurez-vous que le SDK .NET Core est installé et que Visual Studio est configuré sur votre machine de développement.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

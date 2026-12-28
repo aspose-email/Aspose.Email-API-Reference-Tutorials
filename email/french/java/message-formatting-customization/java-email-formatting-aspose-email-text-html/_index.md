@@ -145,16 +145,21 @@ Maintenant que vous savez mettre en forme vos rendez-vous par e-mail avec Aspose
 Prêt à aller plus loin ? Consultez les ressources ci-dessous pour plus d'informations et de soutien !
 
 ## Section FAQ
-1. **Comment gérer les différents fuseaux horaires avec les rendez-vous ?**
-   - Utiliser `Appointment` des méthodes comme `setTimeZone()` pour gérer efficacement les différences de fuseaux horaires.
-2. **Puis-je formater des rendez-vous récurrents ?**
-   - Oui, Aspose.Email prend en charge la mise en forme des détails de chaque occurrence au sein d'une série.
-3. **Que faire si ma mise en forme ne s'affiche pas correctement dans les e-mails ?**
-   - Assurez-vous que le client de messagerie prend en charge HTML et testez avec différents clients pour la compatibilité.
-4. **Existe-t-il un support pour d’autres langues ou jeux de caractères ?**
-   - Oui, gérez l’internationalisation en définissant des paramètres régionaux appropriés dans vos options de formatage.
-5. **Comment résoudre les problèmes avec Aspose.Email ?**
-   - Consultez les forums ou la documentation Aspose, ou contactez leur équipe d'assistance pour obtenir des conseils spécifiques.
+
+**Comment gérer les différents fuseaux horaires avec les rendez-vous ?**  
+Utiliser `Appointment` des méthodes comme `setTimeZone()` pour gérer efficacement les différences de fuseaux horaires.
+
+**Puis-je formater des rendez-vous récurrents ?**  
+Oui, Aspose.Email prend en charge la mise en forme des détails de chaque occurrence au sein d'une série.
+
+**Que faire si ma mise en forme ne s'affiche pas correctement dans les e-mails ?**  
+Assurez-vous que le client de messagerie prend en charge HTML et testez avec différents clients pour la compatibilité.
+
+**Existe-t-il un support pour d’autres langues ou jeux de caractères ?**  
+Oui, gérez l’internationalisation en définissant des paramètres régionaux appropriés dans vos options de formatage.
+
+**Comment résoudre les problèmes avec Aspose.Email ?**  
+Consultez les forums ou la documentation Aspose, ou contactez leur équipe d'assistance pour obtenir des conseils spécifiques.
 
 ## Ressources
 - [Documentation Java d'Aspose.Email](https://reference.aspose.com/email/java/)

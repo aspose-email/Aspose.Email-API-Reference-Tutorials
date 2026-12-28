@@ -153,20 +153,21 @@ Ez az oktatóanyag átfogó útmutatást nyújtott az aláírási funkcióval el
 Készen állsz arra, hogy az e-mail automatizálásodat a következő szintre emeld? Fedezd fel a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) további információkért és tippekért!
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg az SMTP-kapcsolati hibákat az Aspose.Emailben?**
-   - Győződjön meg a megfelelő szerverbeállításokról, hitelesítő adatokról és hálózati kapcsolatról.
 
-2. **Használhatom az Aspose.Emailt mellékletekkel ellátott e-mailek küldésére?**
-   - Igen, csatolhat fájlokat a következővel: `Attachments` tulajdona `MailMessage`.
+**Hogyan oldhatom meg az SMTP-kapcsolati hibákat az Aspose.Emailben?**  
+Győződjön meg a megfelelő szerverbeállításokról, hitelesítő adatokról és hálózati kapcsolatról.
 
-3. **Lehetséges HTML-lel formázni az e-mail tartalmat az Aspose.Email-ben?**
-   - Feltétlenül! Használd a `HtmlBody` tulajdonság HTML tartalom beillesztéséhez.
+**Használhatom az Aspose.Emailt mellékletekkel ellátott e-mailek küldésére?**  
+Igen, csatolhat fájlokat a következővel: `Attachments` tulajdona `MailMessage`.
 
-4. **Milyen gyakori problémák merülhetnek fel a körlevelezési műveletekkel kapcsolatban?**
-   - helytelen adatkötések vagy sablonszintaxis hibákhoz vezethet.
+**Lehetséges HTML-lel formázni az e-mail tartalmat az Aspose.Email-ben?**  
+Feltétlenül! Használd a `HtmlBody` tulajdonság HTML tartalom beillesztéséhez.
 
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Implementáljon kötegelt feldolgozást és optimalizálja az adatforrás-lekérdezéseit a jobb teljesítmény érdekében.
+**Milyen gyakori problémák merülhetnek fel a körlevelezési műveletekkel kapcsolatban?**  
+helytelen adatkötések vagy sablonszintaxis hibákhoz vezethet.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Implementáljon kötegelt feldolgozást és optimalizálja az adatforrás-lekérdezéseit a jobb teljesítmény érdekében.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

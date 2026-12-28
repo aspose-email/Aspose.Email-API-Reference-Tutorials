@@ -139,20 +139,20 @@ imapClient.restore(pst, settings);
 
 ## FAQ 섹션
 
-1. **Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - Aspose.Email을 효율적으로 실행하려면 Java Development Kit 16 이상이 필요합니다.
+**Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+Aspose.Email을 효율적으로 실행하려면 Java Development Kit 16 이상이 필요합니다.
 
-2. **IMAP 서버의 연결 문제를 어떻게 해결할 수 있나요?**
-   - 호스트 세부 정보, 자격 증명을 확인하고 방화벽 설정에서 포트 993이 열려 있는지 확인하세요.
+**IMAP 서버의 연결 문제를 어떻게 해결할 수 있나요?**  
+호스트 세부 정보, 자격 증명을 확인하고 방화벽 설정에서 포트 993이 열려 있는지 확인하세요.
 
-3. **PST 파일에서 비재귀적 콘텐츠를 복원할 수 있나요?**
-   - 네, 조정하세요 `ImapRestoreSettings` 필요한 경우 재귀적 복원을 비활성화합니다.
+**PST 파일에서 비재귀적 콘텐츠를 복원할 수 있나요?**  
+네, 조정하세요 `ImapRestoreSettings` 필요한 경우 재귀적 복원을 비활성화합니다.
 
-4. **IMAP 통신에 TLS를 사용하면 어떤 이점이 있나요?**
-   - TLS를 사용하면 클라이언트와 서버 간에 교환되는 모든 데이터가 암호화되어 보안이 강화됩니다.
+**IMAP 통신에 TLS를 사용하면 어떤 이점이 있나요?**  
+TLS를 사용하면 클라이언트와 서버 간에 교환되는 모든 데이터가 암호화되어 보안이 강화됩니다.
 
-5. **Aspose.Email에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 하나를 신청하세요.
+**Aspose.Email에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 하나를 신청하세요.
 
 ## 자원
 

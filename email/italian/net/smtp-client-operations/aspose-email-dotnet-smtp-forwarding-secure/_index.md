@@ -148,16 +148,21 @@ Pronto a mettere in pratica ciò che hai imparato? Prova a configurare un sistem
 ## Sezione FAQ
 
 Ecco alcune domande e risposte comuni relative all'utilizzo di Aspose.Email per .NET:
-1. **Come gestisco le eccezioni durante le operazioni SMTP?**
-   - Usa blocchi try-catch in giro `SmtpClient` metodi per gestire in modo efficiente gli errori legati alla rete.
-2. **Cosa succede se il mio server SMTP utilizza una porta diversa?**
-   - Regolare il `Port` proprietà nella tua `SmtpClient` configurazione di conseguenza.
-3. **Posso inoltrare email con allegati?**
-   - Sì, carica l'e-mail con gli allegati e utilizza lo stesso metodo di inoltro mostrato sopra.
-4. **Come posso proteggere le mie credenziali SMTP?**
-   - Evita di codificarli direttamente nel codice sorgente; prendi in considerazione l'utilizzo di variabili di ambiente o di un servizio di vault sicuro.
-5. **Quali sono alcune alternative a SSLExplicit per quanto riguarda le opzioni di sicurezza?**
-   - Altre opzioni includono `Auto`, `SSLImplicit`, E `None`, a seconda delle capacità e dei requisiti del server.
+
+**Come gestisco le eccezioni durante le operazioni SMTP?**  
+Usa blocchi try-catch in giro `SmtpClient` metodi per gestire in modo efficiente gli errori legati alla rete.
+
+**Cosa succede se il mio server SMTP utilizza una porta diversa?**  
+Regolare il `Port` proprietà nella tua `SmtpClient` configurazione di conseguenza.
+
+**Posso inoltrare email con allegati?**  
+Sì, carica l'e-mail con gli allegati e utilizza lo stesso metodo di inoltro mostrato sopra.
+
+**Come posso proteggere le mie credenziali SMTP?**  
+Evita di codificarli direttamente nel codice sorgente; prendi in considerazione l'utilizzo di variabili di ambiente o di un servizio di vault sicuro.
+
+**Quali sono alcune alternative a SSLExplicit per quanto riguarda le opzioni di sicurezza?**  
+Altre opzioni includono `Auto`, `SSLImplicit`, E `None`, a seconda delle capacità e dei requisiti del server.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Email .NET](https://reference.aspose.com/email/net/)

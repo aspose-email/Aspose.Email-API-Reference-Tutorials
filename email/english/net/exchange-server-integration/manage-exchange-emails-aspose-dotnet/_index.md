@@ -147,20 +147,20 @@ Ready to put your new skills into action? Try implementing this solution in your
 
 ## FAQ Section
 
-1. **What is EWS and why use it with Aspose.Email for .NET?**
-   - EWS (Exchange Web Services) allows programmatic access to Exchange servers, making it ideal for automation tasks.
+**What is EWS and why use it with Aspose.Email for .NET?**  
+EWS (Exchange Web Services) allows programmatic access to Exchange servers, making it ideal for automation tasks.
 
-2. **Can I connect to on-premises Exchange servers using this method?**
-   - Yes, as long as your server supports EWS and you have the correct URL and credentials.
+**Can I connect to on-premises Exchange servers using this method?**  
+Yes, as long as your server supports EWS and you have the correct URL and credentials.
 
-3. **How do I handle authentication errors when connecting to Exchange?**
-   - Ensure that your username, password, and domain are correct. Also, verify that network policies allow access to the server.
+**How do I handle authentication errors when connecting to Exchange?**  
+Ensure that your username, password, and domain are correct. Also, verify that network policies allow access to the server.
 
-4. **Is it possible to filter emails by specific criteria when listing messages?**
-   - Yes, Aspose.Email provides methods to apply filters based on date, sender, or other attributes.
+**Is it possible to filter emails by specific criteria when listing messages?**  
+Yes, Aspose.Email provides methods to apply filters based on date, sender, or other attributes.
 
-5. **How do I handle large volumes of email efficiently?**
-   - Consider implementing paging and optimizing network calls to manage performance effectively.
+**How do I handle large volumes of email efficiently?**  
+Consider implementing paging and optimizing network calls to manage performance effectively.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

@@ -173,11 +173,15 @@ Następne kroki:
 - Zintegruj te funkcjonalności z większymi aplikacjami lub przepływami pracy.
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy z połączeniem z serwerem POP3?**
-   - Upewnij się, że ustawienia sieciowe zezwalają na połączenia wychodzące do określonego portu (zwykle 110 dla połączeń niezaszyfrowanych). Sprawdź, czy poświadczenia są poprawne i zweryfikuj dostępność serwera.
-2. **Czy Aspose.Email obsługuje połączenia szyfrowane?**
-   - Tak, skonfiguruj Pop3Client tak, aby używał protokołu SSL/TLS, ustawiając odpowiednie właściwości.
-3. **Jakie optymalizacje wydajności mogę zastosować podczas pobierania wiadomości e-mail?**
-   - Używaj wydajnych kryteriów zapytań i przetwarzaj wiadomości partiami. Odpowiednio usuwaj obiekty, aby skutecznie zarządzać zasobami.
-4. **Jak poradzić sobie z pobieraniem dużej ilości wiadomości e-mail?**
-   - W miarę możliwości należy wdrożyć przetwarzanie asynchroniczne i dzielić wyniki na strony, aby zachować responsywność aplikacji.
+
+**Jak rozwiązywać problemy z połączeniem z serwerem POP3?**  
+Upewnij się, że ustawienia sieciowe zezwalają na połączenia wychodzące do określonego portu (zwykle 110 dla połączeń niezaszyfrowanych). Sprawdź, czy poświadczenia są poprawne i zweryfikuj dostępność serwera.
+
+**Czy Aspose.Email obsługuje połączenia szyfrowane?**  
+Tak, skonfiguruj Pop3Client tak, aby używał protokołu SSL/TLS, ustawiając odpowiednie właściwości.
+
+**Jakie optymalizacje wydajności mogę zastosować podczas pobierania wiadomości e-mail?**  
+Używaj wydajnych kryteriów zapytań i przetwarzaj wiadomości partiami. Odpowiednio usuwaj obiekty, aby skutecznie zarządzać zasobami.
+
+**Jak poradzić sobie z pobieraniem dużej ilości wiadomości e-mail?**  
+W miarę możliwości należy wdrożyć przetwarzanie asynchroniczne i dzielić wyniki na strony, aby zachować responsywność aplikacji.

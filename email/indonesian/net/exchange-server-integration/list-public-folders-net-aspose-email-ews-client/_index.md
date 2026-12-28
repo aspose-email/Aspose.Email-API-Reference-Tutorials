@@ -150,16 +150,21 @@ Siap menerapkan solusi ini? Coba kode pada sistem Anda dan jelajahi kemungkinan 
 ## Bagian FAQ
 
 ### Pertanyaan Umum
-1. **Apa itu EWS, dan mengapa menggunakannya dengan Aspose.Email?**
-   - Exchange Web Services (EWS) adalah protokol berbasis SOAP yang memungkinkan pengembang berinteraksi dengan kotak surat Microsoft Exchange.
-2. **Bisakah saya mencantumkan subfolder dalam folder publik?**
-   - Ya, jelajahi konten setiap folder menggunakan metode rekursif atau dengan menentukan URI folder induk.
-3. **Apa yang harus saya lakukan jika koneksi saya ke EWS gagal?**
-   - Verifikasi kredensial dan konektivitas jaringan. Periksa aturan firewall yang memengaruhi akses server Exchange.
-4. **Bagaimana saya dapat menangani sejumlah besar folder secara efisien?**
-   - Terapkan pagination dalam logika pengambilan Anda untuk manajemen sumber daya yang lebih baik.
-5. **Apakah ada cara lain untuk berinteraksi dengan email menggunakan Aspose.Email?**
-   - Ya, jelajahi fungsionalitas seperti pengiriman email, penerimaan, dan tugas manajemen kompleks yang tersedia melalui perpustakaan.
+
+**Apa itu EWS, dan mengapa menggunakannya dengan Aspose.Email?**  
+Exchange Web Services (EWS) adalah protokol berbasis SOAP yang memungkinkan pengembang berinteraksi dengan kotak surat Microsoft Exchange.
+
+**Bisakah saya mencantumkan subfolder dalam folder publik?**  
+Ya, jelajahi konten setiap folder menggunakan metode rekursif atau dengan menentukan URI folder induk.
+
+**Apa yang harus saya lakukan jika koneksi saya ke EWS gagal?**  
+Verifikasi kredensial dan konektivitas jaringan. Periksa aturan firewall yang memengaruhi akses server Exchange.
+
+**Bagaimana saya dapat menangani sejumlah besar folder secara efisien?**  
+Terapkan pagination dalam logika pengambilan Anda untuk manajemen sumber daya yang lebih baik.
+
+**Apakah ada cara lain untuk berinteraksi dengan email menggunakan Aspose.Email?**  
+Ya, jelajahi fungsionalitas seperti pengiriman email, penerimaan, dan tugas manajemen kompleks yang tersedia melalui perpustakaan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

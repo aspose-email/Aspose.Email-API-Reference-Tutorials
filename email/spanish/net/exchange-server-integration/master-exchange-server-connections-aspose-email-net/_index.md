@@ -132,20 +132,21 @@ Para explorar más a fondo, considere profundizar en las funciones más avanzada
 ¿Listo para implementar? [Descargar Aspose.Email](https://releases.aspose.com/email/net/) ¡Y empieza a mejorar tus aplicaciones hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.Email para .NET con Exchange Online (Office 365)?**
-   - Sí, es compatible con servidores Exchange locales y Office 365.
 
-2. **¿Cuáles son algunos problemas comunes al conectarse a un servidor Exchange?**
-   - Asegúrese de que sus credenciales tengan los permisos correctos; verifique que el URI del buzón sea preciso.
+**¿Puedo usar Aspose.Email para .NET con Exchange Online (Office 365)?**  
+Sí, es compatible con servidores Exchange locales y Office 365.
 
-3. **¿Existe un límite en la cantidad de correos electrónicos que puedo procesar a la vez con Aspose.Email para .NET?**
-   - Si bien no existe un límite estricto, procesar grandes volúmenes en lotes mejora el rendimiento y la confiabilidad.
+**¿Cuáles son algunos problemas comunes al conectarse a un servidor Exchange?**  
+Asegúrese de que sus credenciales tengan los permisos correctos; verifique que el URI del buzón sea preciso.
 
-4. **¿Cómo manejo las excepciones al utilizar Aspose.Email?**
-   - Utilice bloques try-catch para gestionar posibles errores durante operaciones como tareas de conexión o eliminación.
+**¿Existe un límite en la cantidad de correos electrónicos que puedo procesar a la vez con Aspose.Email para .NET?**  
+Si bien no existe un límite estricto, procesar grandes volúmenes en lotes mejora el rendimiento y la confiabilidad.
 
-5. **¿Puedo personalizar los formatos de correo electrónico procesados por Aspose.Email para .NET?**
-   - Sí, admite varios formatos, incluidos EML, MSG y más, lo que permite la personalización según sea necesario.
+**¿Cómo manejo las excepciones al utilizar Aspose.Email?**  
+Utilice bloques try-catch para gestionar posibles errores durante operaciones como tareas de conexión o eliminación.
+
+**¿Puedo personalizar los formatos de correo electrónico procesados por Aspose.Email para .NET?**  
+Sí, admite varios formatos, incluidos EML, MSG y más, lo que permite la personalización según sea necesario.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

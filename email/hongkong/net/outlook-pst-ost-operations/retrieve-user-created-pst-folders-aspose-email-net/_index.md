@@ -137,16 +137,21 @@ foreach (FolderInfo folder in subfolders)
 為了進一步探索，請考慮深入了解 Aspose.Email 的更多高級功能或將其與資料庫等其他系統集成，以獲得全面的資料管理解決方案。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Email？**
-   - 使用 Visual Studio 中的 NuGet 套件管理器新增庫。
-2. **我可以在 Windows 和 Linux 上使用 Aspose.Email 嗎？**
-   - 是的，它支援與 .NET Core 相容的多個平台。
-3. **使用 Aspose.Email 時管理記憶體的最佳方法是什麼？**
-   - 使用後請務必妥善處理物品以釋放資源。
-4. **生產使用是否需要許可證？**
-   - 試用期結束後，需要購買或臨時許可證。
-5. **如何根據其他標準過濾資料夾？**
-   - 調整 `PersonalStorageQueryBuilder` 根據您的需要。
+
+**如何安裝 Aspose.Email？**  
+使用 Visual Studio 中的 NuGet 套件管理器新增庫。
+
+**我可以在 Windows 和 Linux 上使用 Aspose.Email 嗎？**  
+是的，它支援與 .NET Core 相容的多個平台。
+
+**使用 Aspose.Email 時管理記憶體的最佳方法是什麼？**  
+使用後請務必妥善處理物品以釋放資源。
+
+**生產使用是否需要許可證？**  
+試用期結束後，需要購買或臨時許可證。
+
+**如何根據其他標準過濾資料夾？**  
+調整 `PersonalStorageQueryBuilder` 根據您的需要。
 
 ## 資源
 - **文件**： [Aspose.Email .NET文檔](https://reference.aspose.com/email/net/)

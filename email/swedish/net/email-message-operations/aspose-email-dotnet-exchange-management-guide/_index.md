@@ -128,16 +128,21 @@ den här guiden har du lärt dig hur du initierar en Exchange-klient, laddar e-p
 Redo att ta nästa steg? Implementera dessa strategier i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur felsöker jag autentiseringsproblem med Exchange-servrar?**
-   - Säkerställ korrekta inloggningsuppgifter och server-URL.
-2. **Kan Aspose.Email hantera stora e-postbilagor effektivt?**
-   - Ja, använd strömbehandling för att hantera stora filer.
-3. **Vilka är vanliga prestandaflaskhalsar när man använder Aspose.Email?**
-   - Felaktig minneshantering och hantering av stora bilagor kan påverka prestandan.
-4. **Är Aspose.Email kompatibelt med alla .NET-versioner?**
-   - Den stöder ett brett utbud av .NET-miljöer, inklusive Core och Framework.
-5. **Hur anpassar jag alternativen för e-postinläsning ytterligare?**
-   - Utforska ytterligare parametrar i `EmlLoadOptions` för finjustering.
+
+**Hur felsöker jag autentiseringsproblem med Exchange-servrar?**  
+Säkerställ korrekta inloggningsuppgifter och server-URL.
+
+**Kan Aspose.Email hantera stora e-postbilagor effektivt?**  
+Ja, använd strömbehandling för att hantera stora filer.
+
+**Vilka är vanliga prestandaflaskhalsar när man använder Aspose.Email?**  
+Felaktig minneshantering och hantering av stora bilagor kan påverka prestandan.
+
+**Är Aspose.Email kompatibelt med alla .NET-versioner?**  
+Den stöder ett brett utbud av .NET-miljöer, inklusive Core och Framework.
+
+**Hur anpassar jag alternativen för e-postinläsning ytterligare?**  
+Utforska ytterligare parametrar i `EmlLoadOptions` för finjustering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

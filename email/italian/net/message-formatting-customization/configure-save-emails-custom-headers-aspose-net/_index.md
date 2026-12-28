@@ -143,11 +143,21 @@ In questo tutorial, hai imparato come inizializzare un messaggio email utilizzan
 Esplora altre funzionalità di Aspose.Email immergendoti nelle sue [documentazione](https://reference.aspose.com/email/net/)Prova a implementare diverse configurazioni per vedere come influiscono sulla consegna e sull'elaborazione delle email.
 
 ## Sezione FAQ
-1. **Come faccio ad aggiungere più intestazioni personalizzate?** Utilizzare il `Headers.Add` metodo per ogni intestazione che si desidera includere, garantendo nomi univoci.
-2. **Aspose.Email può gestire gli allegati?** Sì, supporta l'aggiunta di vari tipi di allegati tramite le sue funzionalità di gestione degli allegati.
-3. **Esiste un limite per le dimensioni delle email quando si salva con Aspose.Email?** Sebbene i file .msg abbiano dei limiti intrinseci, generalmente intorno ai 20-25 MB, la gestione efficiente di e-mail di grandi dimensioni potrebbe richiedere tecniche di suddivisione o compressione.
-4. **Come gestisco le eccezioni nell'elaborazione delle email?** Implementare blocchi try-catch per gestire in modo efficiente gli errori durante i processi di creazione e salvataggio delle e-mail.
-5. **Quali sono le best practice per utilizzare Aspose.Email con intestazioni personalizzate?** Assicurarsi che le intestazioni siano conformi agli standard RFC ove applicabili, evitare l'esposizione di dati sensibili ed eseguire test approfonditi su diversi client di posta elettronica.
+
+**Come faccio ad aggiungere più intestazioni personalizzate?**  
+Utilizzare il `Headers.Add` metodo per ogni intestazione che si desidera includere, garantendo nomi univoci.
+
+**Aspose.Email può gestire gli allegati?**  
+Sì, supporta l'aggiunta di vari tipi di allegati tramite le sue funzionalità di gestione degli allegati.
+
+**Esiste un limite per le dimensioni delle email quando si salva con Aspose.Email?**  
+Sebbene i file .msg abbiano dei limiti intrinseci, generalmente intorno ai 20-25 MB, la gestione efficiente di e-mail di grandi dimensioni potrebbe richiedere tecniche di suddivisione o compressione.
+
+**Come gestisco le eccezioni nell'elaborazione delle email?**  
+Implementare blocchi try-catch per gestire in modo efficiente gli errori durante i processi di creazione e salvataggio delle e-mail.
+
+**Quali sono le best practice per utilizzare Aspose.Email con intestazioni personalizzate?**  
+Assicurarsi che le intestazioni siano conformi agli standard RFC ove applicabili, evitare l'esposizione di dati sensibili ed eseguire test approfonditi su diversi client di posta elettronica.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

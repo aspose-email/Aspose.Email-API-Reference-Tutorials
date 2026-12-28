@@ -122,13 +122,18 @@ Bây giờ bạn đã biết cách tạo và lưu các tác vụ MAPI với tầ
 - Khám phá thêm các chức năng do Aspose.Email cung cấp cho .NET trong quản lý tác vụ và hơn thế nữa.
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để đơn giản hóa việc lập lịch trình tác vụ!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép xử lý tin nhắn email, lịch và tác vụ trong các ứng dụng .NET.
-2. **Tôi phải xử lý các vấn đề về giấy phép với Aspose.Email như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để có đầy đủ chức năng trong giai đoạn thử nghiệm.
-3. **Tôi có thể sử dụng nó trong môi trường không phải Windows không?**
-   - Có, Aspose.Email là phần mềm đa nền tảng và hoạt động trên cả Linux và Windows.
-4. **Nếu mô hình tái phát của tôi không diễn ra như mong đợi thì sao?**
-   - Kiểm tra lại của bạn `DayOfMonth` Và `MonthOfYear` cài đặt để đảm bảo chúng phù hợp với lịch trình dự định của bạn.
-5. **Tôi có thể tìm thêm tài nguyên về MapiTasks ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép xử lý tin nhắn email, lịch và tác vụ trong các ứng dụng .NET.
+
+**Tôi phải xử lý các vấn đề về giấy phép với Aspose.Email như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để có đầy đủ chức năng trong giai đoạn thử nghiệm.
+
+**Tôi có thể sử dụng nó trong môi trường không phải Windows không?**  
+Có, Aspose.Email là phần mềm đa nền tảng và hoạt động trên cả Linux và Windows.
+
+**Nếu mô hình tái phát của tôi không diễn ra như mong đợi thì sao?**  
+Kiểm tra lại của bạn `DayOfMonth` Và `MonthOfYear` cài đặt để đảm bảo chúng phù hợp với lịch trình dự định của bạn.
+
+**Tôi có thể tìm thêm tài nguyên về MapiTasks ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.

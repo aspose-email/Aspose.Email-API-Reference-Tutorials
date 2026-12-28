@@ -181,13 +181,18 @@ messages = client.ListMessages(client.MailboxInfo.InboxUri, query, false);
 通过掌握 Aspose.Email 的 ExchangeClient，您可以显著提升您的电子邮件管理能力。本指南为您提供了在各种场景下有效过滤电子邮件所需的工具和技巧。如需进一步了解 Aspose.Email for .NET 的功能，请深入研究其文档或尝试在您的项目中实施这些解决方案。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email？**
-   - Aspose.Email for .NET 是一个使用 C# 简化电子邮件和邮箱的创建和管理的库。
-2. **如何安装 Aspose.Email？**
-   - 使用 NuGet 包管理器、CLI 命令或直接 IDE 安装将其添加到您的项目中。
-3. **ExchangeClient 有哪些常见用途？**
-   - 根据日期、发件人和收件人等各种标准自动过滤电子邮件。
-4. **我可以按内容类型过滤电子邮件吗？**
-   - 是的，使用查询构建器，例如 `ExchangeQueryBuilder`，您可以指定包括送达通知在内的内容类型。
-5. **如果我的应用程序在访问大型邮箱时崩溃了怎么办？**
-   - 确保高效的内存管理和连接处理，如性能注意事项部分所述。
+
+**什么是 Aspose.Email？**  
+Aspose.Email for .NET 是一个使用 C# 简化电子邮件和邮箱的创建和管理的库。
+
+**如何安装 Aspose.Email？**  
+使用 NuGet 包管理器、CLI 命令或直接 IDE 安装将其添加到您的项目中。
+
+**ExchangeClient 有哪些常见用途？**  
+根据日期、发件人和收件人等各种标准自动过滤电子邮件。
+
+**我可以按内容类型过滤电子邮件吗？**  
+是的，使用查询构建器，例如 `ExchangeQueryBuilder`，您可以指定包括送达通知在内的内容类型。
+
+**如果我的应用程序在访问大型邮箱时崩溃了怎么办？**  
+确保高效的内存管理和连接处理，如性能注意事项部分所述。

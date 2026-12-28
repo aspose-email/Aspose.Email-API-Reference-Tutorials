@@ -137,20 +137,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử và xem 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Email cho Java là gì?**
-   - Đây là thư viện cho phép các ứng dụng Java tương tác với nhiều máy chủ email khác nhau, bao gồm cả Microsoft Exchange.
+**Aspose.Email cho Java là gì?**  
+Đây là thư viện cho phép các ứng dụng Java tương tác với nhiều máy chủ email khác nhau, bao gồm cả Microsoft Exchange.
 
-2. **Làm thế nào để tôi xử lý lỗi xác thực khi tạo `ExchangeClient` ví dụ?**
-   - Xác minh thông tin đăng nhập của bạn và đảm bảo URL máy chủ là chính xác.
+**Làm thế nào để tôi xử lý lỗi xác thực khi tạo `ExchangeClient` ví dụ?**  
+Xác minh thông tin đăng nhập của bạn và đảm bảo URL máy chủ là chính xác.
 
-3. **Tôi có thể sử dụng Aspose.Email cho Java trong các dự án thương mại không?**
-   - Có, nhưng bạn cần có giấy phép hợp lệ. Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép.
+**Tôi có thể sử dụng Aspose.Email cho Java trong các dự án thương mại không?**  
+Có, nhưng bạn cần có giấy phép hợp lệ. Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép.
 
-4. **Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Email là gì?**
-   - Độ trễ mạng và sử dụng bộ nhớ không hiệu quả là những mối quan tâm điển hình. Tối ưu hóa bằng cách xử lý hàng loạt các hoạt động và quản lý tài nguyên hiệu quả.
+**Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Email là gì?**  
+Độ trễ mạng và sử dụng bộ nhớ không hiệu quả là những mối quan tâm điển hình. Tối ưu hóa bằng cách xử lý hàng loạt các hoạt động và quản lý tài nguyên hiệu quả.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với Aspose.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với Aspose.
 
 ## Tài nguyên (H2)
 

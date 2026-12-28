@@ -250,8 +250,6 @@ A: Tegye a kódját try‑catch blokkba, naplózza a kivétel stack trace‑ét,
 **Q: Milyen biztonsági legjobb gyakorlatokat kell követnem?**  
 A: Ellenőrizze az összes e-mail címet, tisztítsa meg a fájl útvonalakat, és soha ne ágyazza be közvetlenül a felhasználó által megadott adatokat az e-mail törzsbe escape nélkül.
 
-## GyIK (kiegészítő)
-
 **Q: Használhatom ezt a megközelítést SMTP szerver nélkül?**  
 A: Igen—az Aspose.Email lehetővé teszi üzenetek (pl. MSG, EML) létrehozását és mentését anélkül, hogy SMTP-n keresztül küldené őket.
 

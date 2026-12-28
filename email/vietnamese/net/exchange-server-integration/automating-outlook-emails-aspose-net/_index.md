@@ -144,16 +144,20 @@ Bây giờ bạn đã biết cách tự động tạo và lưu tin nhắn Outloo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm chính của việc sử dụng Aspose.Email cho .NET là gì?**
-   - Nó đơn giản hóa các quy trình tạo, chuyển đổi và thao tác email.
-2. **Tôi có thể lưu email ở định dạng khác ngoài MSG không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng như EML và MBOX.
-3. **Có giới hạn số lượng email tôi có thể xử lý cùng một lúc không?**
-   - Giới hạn phụ thuộc vào tài nguyên hệ thống của bạn; hãy luôn kiểm tra với khối lượng dữ liệu của bạn.
-4. **Tôi phải làm sao để khắc phục sự cố nếu việc chuyển đổi email của tôi không thành công?**
-   - Kiểm tra các ngoại lệ trong nhật ký, đảm bảo cài đặt thuộc tính chính xác và xác thực đường dẫn tệp.
-5. **Những biện pháp tốt nhất để tích hợp Aspose.Email vào các ứng dụng lớn hơn là gì?**
-   - Sử dụng mã mô-đun, xử lý ngoại lệ một cách khéo léo và theo dõi số liệu hiệu suất.
+**Ưu điểm chính của việc sử dụng Aspose.Email cho .NET là gì?**  
+Nó đơn giản hóa các quy trình tạo, chuyển đổi và thao tác email.
+
+**Tôi có thể lưu email ở định dạng khác ngoài MSG không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng như EML và MBOX.
+
+**Có giới hạn số lượng email tôi có thể xử lý cùng một lúc không?**  
+Giới hạn phụ thuộc vào tài nguyên hệ thống của bạn; hãy luôn kiểm tra với khối lượng dữ liệu của bạn.
+
+**Tôi phải làm sao để khắc phục sự cố nếu việc chuyển đổi email của tôi không thành công?**  
+Kiểm tra các ngoại lệ trong nhật ký, đảm bảo cài đặt thuộc tính chính xác và xác thực đường dẫn tệp.
+
+**Những biện pháp tốt nhất để tích hợp Aspose.Email vào các ứng dụng lớn hơn là gì?**  
+Sử dụng mã mô-đun, xử lý ngoại lệ một cách khéo léo và theo dõi số liệu hiệu suất.
 
 ## Tài nguyên
 

@@ -189,13 +189,17 @@ Ao seguir este tutorial, você aprendeu a acessar e manipular com eficiência as
 
 ## Seção de perguntas frequentes
 
-1. **Como posso solucionar problemas de propriedades ausentes?**
-   - Verifique se o arquivo MSG não está corrompido e se você está usando tags de propriedade corretas.
-2. **O Aspose.Email pode lidar com anexos grandes de forma eficiente?**
-   - Sim, mas considere processar em partes para otimizar o desempenho.
-3. **Quais são alguns problemas comuns com automação de e-mail?**
-   - Manusear diferentes formatos de e-mail e garantir a integridade dos dados durante a manipulação.
-4. **Há suporte para clientes de e-mail que não sejam da Microsoft?**
-   - O Aspose.Email se concentra principalmente em arquivos MSG do Microsoft Outlook.
-5. **Como posso integrar isso aos sistemas existentes?**
-   - Use APIs para se conectar com CRM ou outras plataformas, aproveitando os recursos de integração do Java.
+**Como posso solucionar problemas de propriedades ausentes?**  
+Verifique se o arquivo MSG não está corrompido e se você está usando tags de propriedade corretas.
+
+**O Aspose.Email pode lidar com anexos grandes de forma eficiente?**  
+Sim, mas considere processar em partes para otimizar o desempenho.
+
+**Quais são alguns problemas comuns com automação de e-mail?**  
+Manusear diferentes formatos de e-mail e garantir a integridade dos dados durante a manipulação.
+
+**Há suporte para clientes de e-mail que não sejam da Microsoft?**  
+O Aspose.Email se concentra principalmente em arquivos MSG do Microsoft Outlook.
+
+**Como posso integrar isso aos sistemas existentes?**  
+Use APIs para se conectar com CRM ou outras plataformas, aproveitando os recursos de integração do Java.

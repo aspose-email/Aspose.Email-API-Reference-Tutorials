@@ -181,16 +181,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a 
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Emailt .NET-hez licenc nélkül?** 
-   Igen, elkezdheted egy ingyenes próbaverzióval, de 30 nap után korlátozásokba ütközhetsz.
-2. **Melyek az Aspose.Email telepítésének fő módszerei?**
-   A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a Package Manager Console-t.
-3. **Hogyan állíthatom be az időzónát az EWS kliensemhez?**
-   Érvényes hozzárendelése `TimezoneId` húr a `client.TimezoneId` ingatlan.
-4. **Mit tegyek, ha megszakad a kapcsolatom?**
-   Ellenőrizze hálózati hitelesítő adatait, a szerver URL-címét és az internetkapcsolatot.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatakor?**
-   Kötegelt műveletek, hatékony erőforrás-kezelés és hatékony lekérdezések szűrése.
+**Használhatom az Aspose.Emailt .NET-hez licenc nélkül?**  
+Igen, elkezdheted egy ingyenes próbaverzióval, de 30 nap után korlátozásokba ütközhetsz.
+
+**Melyek az Aspose.Email telepítésének fő módszerei?**  
+A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a Package Manager Console-t.
+
+**Hogyan állíthatom be az időzónát az EWS kliensemhez?**  
+Érvényes hozzárendelése `TimezoneId` húr a `client.TimezoneId` ingatlan.
+
+**Mit tegyek, ha megszakad a kapcsolatom?**  
+Ellenőrizze hálózati hitelesítő adatait, a szerver URL-címét és az internetkapcsolatot.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatakor?**  
+Kötegelt műveletek, hatékony erőforrás-kezelés és hatékony lekérdezések szűrése.
 
 ## Erőforrás
 

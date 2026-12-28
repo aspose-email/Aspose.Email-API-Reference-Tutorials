@@ -134,20 +134,20 @@ You've now learned how to connect to a POP3 server using Aspose.Email for .NET. 
 
 ## FAQ Section
 
-1. **What is POP3?**
-   - POP3 stands for Post Office Protocol version 3, used to retrieve emails from a server.
+**What is POP3?**  
+POP3 stands for Post Office Protocol version 3, used to retrieve emails from a server.
 
-2. **How do I handle connection errors with Aspose.Email?**
-   - Use try-catch blocks around your connection logic and check the server's error messages.
+**How do I handle connection errors with Aspose.Email?**  
+Use try-catch blocks around your connection logic and check the server's error messages.
 
-3. **Can Aspose.Email be used in cross-platform applications?**
-   - Yes, it supports .NET Core/Standard, making it suitable for cross-platform development.
+**Can Aspose.Email be used in cross-platform applications?**  
+Yes, it supports .NET Core/Standard, making it suitable for cross-platform development.
 
-4. **What are security considerations when using POP3?**
-   - Always use secure ports (like 995) and enable SSL/TLS to protect your credentials and data.
+**What are security considerations when using POP3?**  
+Always use secure ports (like 995) and enable SSL/TLS to protect your credentials and data.
 
-5. **How do I customize email retrieval with Aspose.Email?**
-   - Use filters or search criteria provided by the library to tailor which emails you download.
+**How do I customize email retrieval with Aspose.Email?**  
+Use filters or search criteria provided by the library to tailor which emails you download.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

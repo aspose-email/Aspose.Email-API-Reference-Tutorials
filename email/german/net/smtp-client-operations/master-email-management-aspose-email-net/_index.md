@@ -181,13 +181,18 @@ Bei der Arbeit mit großen Mengen an E-Mail-Daten ist die Leistungsoptimierung e
 Durch die Beherrschung des ExchangeClients von Aspose.Email können Sie Ihre E-Mail-Verwaltung deutlich verbessern. Dieser Leitfaden vermittelt Ihnen die notwendigen Tools und Techniken, um E-Mails in verschiedenen Szenarien effektiv zu filtern. Um mehr über die Funktionen von Aspose.Email für .NET zu erfahren, lesen Sie die Dokumentation oder implementieren Sie die Lösungen in Ihren Projekten.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email?**
-   - Aspose.Email für .NET ist eine Bibliothek, die die Erstellung und Verwaltung von E-Mails und Postfächern mit C# vereinfacht.
-2. **Wie installiere ich Aspose.Email?**
-   - Verwenden Sie den NuGet-Paket-Manager, CLI-Befehle oder die direkte IDE-Installation, um es Ihrem Projekt hinzuzufügen.
-3. **Was sind einige gängige Verwendungszwecke für ExchangeClient?**
-   - Automatisierte E-Mail-Filterung anhand verschiedener Kriterien wie Datum, Absender und Empfänger.
-4. **Kann ich E-Mails nach Inhaltstyp filtern?**
-   - Ja, mit Abfragegeneratoren wie `ExchangeQueryBuilder`können Sie Inhaltstypen einschließlich Zustellbenachrichtigungen angeben.
-5. **Was passiert, wenn meine Anwendung beim Zugriff auf große Postfächer abstürzt?**
-   - Sorgen Sie für eine effiziente Speicherverwaltung und Verbindungsbehandlung, wie im Abschnitt „Leistungsüberlegungen“ beschrieben.
+
+**Was ist Aspose.Email?**  
+Aspose.Email für .NET ist eine Bibliothek, die die Erstellung und Verwaltung von E-Mails und Postfächern mit C# vereinfacht.
+
+**Wie installiere ich Aspose.Email?**  
+Verwenden Sie den NuGet-Paket-Manager, CLI-Befehle oder die direkte IDE-Installation, um es Ihrem Projekt hinzuzufügen.
+
+**Was sind einige gängige Verwendungszwecke für ExchangeClient?**  
+Automatisierte E-Mail-Filterung anhand verschiedener Kriterien wie Datum, Absender und Empfänger.
+
+**Kann ich E-Mails nach Inhaltstyp filtern?**  
+Ja, mit Abfragegeneratoren wie `ExchangeQueryBuilder`können Sie Inhaltstypen einschließlich Zustellbenachrichtigungen angeben.
+
+**Was passiert, wenn meine Anwendung beim Zugriff auf große Postfächer abstürzt?**  
+Sorgen Sie für eine effiziente Speicherverwaltung und Verbindungsbehandlung, wie im Abschnitt „Leistungsüberlegungen“ beschrieben.

@@ -185,20 +185,20 @@ Siap untuk melangkah ke tahap berikutnya? Coba terapkan solusi ini di lingkungan
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang memfasilitasi manajemen email melalui berbagai protokol seperti EWS.
-   
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**
-   - Anda dapat memulai dengan uji coba gratis, mengajukan lisensi sementara, atau membeli lisensi penuh.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang memfasilitasi manajemen email melalui berbagai protokol seperti EWS.
 
-3. **Bisakah saya menggunakan Aspose.Email tanpa server Exchange?**
-   - Ya, ia mendukung berbagai protokol dan layanan email selain hanya server Exchange.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**  
+Anda dapat memulai dengan uji coba gratis, mengajukan lisensi sementara, atau membeli lisensi penuh.
 
-4. **Apa keuntungan menggunakan EWS dengan Aspose.Email?**
-   - Menyediakan akses terperinci terhadap data kotak surat Exchange, memungkinkan kemampuan manajemen tingkat lanjut.
+**Bisakah saya menggunakan Aspose.Email tanpa server Exchange?**  
+Ya, ia mendukung berbagai protokol dan layanan email selain hanya server Exchange.
 
-5. **Bagaimana cara memecahkan masalah konektivitas dengan server Exchange saya?**
-   - Verifikasi kredensial jaringan Anda, periksa ketersediaan server, dan pastikan Anda menggunakan URI yang benar untuk pengaturan Anda.
+**Apa keuntungan menggunakan EWS dengan Aspose.Email?**  
+Menyediakan akses terperinci terhadap data kotak surat Exchange, memungkinkan kemampuan manajemen tingkat lanjut.
+
+**Bagaimana cara memecahkan masalah konektivitas dengan server Exchange saya?**  
+Verifikasi kredensial jaringan Anda, periksa ketersediaan server, dan pastikan Anda menggunakan URI yang benar untuk pengaturan Anda.
 
 ## Sumber daya
 

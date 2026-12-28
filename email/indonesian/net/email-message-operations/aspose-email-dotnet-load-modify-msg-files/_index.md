@@ -162,20 +162,20 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat, mengubah, dan menyimpan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan saat memuat berkas MSG?**
-   - Pastikan jalur berkas sudah benar dan berkas tidak rusak. Gunakan blok try-catch untuk mengelola pengecualian dengan baik.
-   
-2. **Bisakah Aspose.Email memproses email dalam mode batch?**
-   - Ya, Anda dapat mengotomatiskan pemrosesan beberapa email dengan mengulangi kumpulan file pesan.
+**Bagaimana cara menangani kesalahan saat memuat berkas MSG?**  
+Pastikan jalur berkas sudah benar dan berkas tidak rusak. Gunakan blok try-catch untuk mengelola pengecualian dengan baik.
 
-3. **Apa model lisensi untuk Aspose.Email?**
-   - Aspose menawarkan lisensi uji coba dan komersial, memungkinkan fleksibilitas berdasarkan kebutuhan penggunaan Anda.
+**Bisakah Aspose.Email memproses email dalam mode batch?**  
+Ya, Anda dapat mengotomatiskan pemrosesan beberapa email dengan mengulangi kumpulan file pesan.
 
-4. **Apakah Aspose.Email kompatibel dengan bahasa pemrograman lain?**
-   - Meskipun tutorial ini berfokus pada .NET, Aspose juga menyediakan pustaka untuk Java, C++, dan banyak lagi.
+**Apa model lisensi untuk Aspose.Email?**  
+Aspose menawarkan lisensi uji coba dan komersial, memungkinkan fleksibilitas berdasarkan kebutuhan penggunaan Anda.
 
-5. **Bagaimana saya dapat berkontribusi pada komunitas pengembangan Aspose?**
-   - Berpartisipasilah dalam forum seperti [Forum Aspose](https://forum.aspose.com/c/email/10) atau jelajahi repositori GitHub mereka untuk kontribusi.
+**Apakah Aspose.Email kompatibel dengan bahasa pemrograman lain?**  
+Meskipun tutorial ini berfokus pada .NET, Aspose juga menyediakan pustaka untuk Java, C++, dan banyak lagi.
+
+**Bagaimana saya dapat berkontribusi pada komunitas pengembangan Aspose?**  
+Berpartisipasilah dalam forum seperti [Forum Aspose](https://forum.aspose.com/c/email/10) atau jelajahi repositori GitHub mereka untuk kontribusi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

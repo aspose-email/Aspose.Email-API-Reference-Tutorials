@@ -119,16 +119,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan tölthet be X.509 tanúsítványokat
 **Következő lépések**: Fedezze fel az Aspose.Email további funkcióit, például az aláírt e-mailek küldését SMTP-n keresztül vagy más alkalmazásokkal való integrációt.
 
 ## GYIK szekció
-1. **Mi az a digitális aláírás?**
-   - A digitális aláírás igazolja az e-mail üzenet hitelességét és integritását.
-2. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, elkezdheti próbaverzióval; vásároljon licenceket a kibővített funkciókhoz.
-3. **Hogyan oldhatom meg a tanúsítványhibákat?**
-   - Ellenőrizze a fájlelérési utakat, a jelszavakat, és győződjön meg arról, hogy a tanúsítványok érvényesek.
-4. **Milyen gyakori problémák merülnek fel e-mailek aláírásakor?**
-   - Gyakori problémák közé tartoznak a helytelen konfigurációk és a hálózati problémák a küldés során.
-5. **Integrálható az Aspose.Email más rendszerekkel?**
-   - Igen, integrálható különböző platformokkal a fokozott funkcionalitás érdekében.
+
+**Mi az a digitális aláírás?**  
+A digitális aláírás igazolja az e-mail üzenet hitelességét és integritását.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, elkezdheti próbaverzióval; vásároljon licenceket a kibővített funkciókhoz.
+
+**Hogyan oldhatom meg a tanúsítványhibákat?**  
+Ellenőrizze a fájlelérési utakat, a jelszavakat, és győződjön meg arról, hogy a tanúsítványok érvényesek.
+
+**Milyen gyakori problémák merülnek fel e-mailek aláírásakor?**  
+Gyakori problémák közé tartoznak a helytelen konfigurációk és a hálózati problémák a küldés során.
+
+**Integrálható az Aspose.Email más rendszerekkel?**  
+Igen, integrálható különböző platformokkal a fokozott funkcionalitás érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

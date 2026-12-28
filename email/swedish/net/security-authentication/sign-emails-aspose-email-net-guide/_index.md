@@ -119,16 +119,21 @@ I den här handledningen går vi igenom hur man laddar X.509-certifikat och sign
 **Nästa steg**Utforska ytterligare funktioner i Aspose.Email, som att skicka signerade e-postmeddelanden via SMTP eller integrera med andra applikationer.
 
 ## FAQ-sektion
-1. **Vad är en digital signatur?**
-   - En digital signatur verifierar äktheten och integriteten hos ett e-postmeddelande.
-2. **Kan jag använda Aspose.Email gratis?**
-   - Ja, du kan börja med en testversion; köp licenser för utökade funktioner.
-3. **Hur felsöker jag certifikatfel?**
-   - Dubbelkolla sökvägar och lösenord och se till att certifikaten är giltiga.
-4. **Vilka är vanliga problem när man signerar e-postmeddelanden?**
-   - Vanliga problem inkluderar felaktiga konfigurationer och nätverksproblem under sändning.
-5. **Kan Aspose.Email integreras med andra system?**
-   - Ja, den kan integreras med olika plattformar för förbättrad funktionalitet.
+
+**Vad är en digital signatur?**  
+En digital signatur verifierar äktheten och integriteten hos ett e-postmeddelande.
+
+**Kan jag använda Aspose.Email gratis?**  
+Ja, du kan börja med en testversion; köp licenser för utökade funktioner.
+
+**Hur felsöker jag certifikatfel?**  
+Dubbelkolla sökvägar och lösenord och se till att certifikaten är giltiga.
+
+**Vilka är vanliga problem när man signerar e-postmeddelanden?**  
+Vanliga problem inkluderar felaktiga konfigurationer och nätverksproblem under sändning.
+
+**Kan Aspose.Email integreras med andra system?**  
+Ja, den kan integreras med olika plattformar för förbättrad funktionalitet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

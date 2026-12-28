@@ -163,20 +163,20 @@ So erweitern Sie Ihre Fähigkeiten weiter:
 
 ## FAQ-Bereich
 
-1. **Welche .NET-Version ist mindestens für Aspose.Email erforderlich?**
-   - Aspose.Email unterstützt .NET Framework 4.6.1 und höher, einschließlich .NET Core und .NET Standard.
+**Welche .NET-Version ist mindestens für Aspose.Email erforderlich?**  
+Aspose.Email unterstützt .NET Framework 4.6.1 und höher, einschließlich .NET Core und .NET Standard.
 
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit Exchange um?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass die Server-URI von Ihrem Netzwerk aus zugänglich ist.
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit Exchange um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass die Server-URI von Ihrem Netzwerk aus zugänglich ist.
 
-3. **Kann ich Nachrichten aus anderen Postfächern als dem Posteingang auflisten?**
-   - Ja, ändern `MailboxInfo` mit der URI des gewünschten Ordners.
+**Kann ich Nachrichten aus anderen Postfächern als dem Posteingang auflisten?**  
+Ja, ändern `MailboxInfo` mit der URI des gewünschten Ordners.
 
-4. **Was soll ich tun, wenn meiner Anwendung beim Verarbeiten von E-Mails nicht genügend Speicher zur Verfügung steht?**
-   - Erwägen Sie die Verarbeitung von E-Mails in kleineren Stapeln oder optimieren Sie Ihren Code, um große Datensätze effizient zu verarbeiten.
+**Was soll ich tun, wenn meiner Anwendung beim Verarbeiten von E-Mails nicht genügend Speicher zur Verfügung steht?**  
+Erwägen Sie die Verarbeitung von E-Mails in kleineren Stapeln oder optimieren Sie Ihren Code, um große Datensätze effizient zu verarbeiten.
 
-5. **Wie kann ich Aspose.Email in andere Microsoft-Dienste wie Azure Active Directory integrieren?**
-   - Verwenden Sie die entsprechenden Konnektoren und Authentifizierungsmechanismen von Aspose.Email für die Integration mit anderen Microsoft-Ökosystemen.
+**Wie kann ich Aspose.Email in andere Microsoft-Dienste wie Azure Active Directory integrieren?**  
+Verwenden Sie die entsprechenden Konnektoren und Authentifizierungsmechanismen von Aspose.Email für die Integration mit anderen Microsoft-Ökosystemen.
 
 ## Ressourcen
 

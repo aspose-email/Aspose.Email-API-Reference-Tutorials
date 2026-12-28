@@ -129,16 +129,20 @@ Esta guía le ha proporcionado los conocimientos necesarios para crear y configu
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Email para programar citas recurrentes?**
-   - Sí, estableciendo patrones de recurrencia dentro del `Appointment` objeto.
-2. **¿Es posible integrar esto con calendarios de terceros?**
-   - ¡Por supuesto! Usa el formato de archivo ICS guardado para mayor compatibilidad.
-3. **¿Cuáles son algunos errores comunes al crear citas de forma programada?**
-   - Asegúrese de que las zonas horarias y los formatos de fecha sean consistentes en todos los sistemas.
-4. **¿Cómo manejo las actualizaciones de citas en un entorno multiusuario?**
-   - Implementar lógica para verificar las citas existentes antes de actualizar o crear nuevas.
-5. **¿Puede Aspose.Email gestionar archivos adjuntos en eventos del calendario?**
-   - Los archivos adjuntos se pueden administrar, pero requieren un manejo adicional dentro del `Appointment` objeto.
+**¿Puedo utilizar Aspose.Email para programar citas recurrentes?**  
+Sí, estableciendo patrones de recurrencia dentro del `Appointment` objeto.
+
+**¿Es posible integrar esto con calendarios de terceros?**  
+¡Por supuesto! Usa el formato de archivo ICS guardado para mayor compatibilidad.
+
+**¿Cuáles son algunos errores comunes al crear citas de forma programada?**  
+Asegúrese de que las zonas horarias y los formatos de fecha sean consistentes en todos los sistemas.
+
+**¿Cómo manejo las actualizaciones de citas en un entorno multiusuario?**  
+Implementar lógica para verificar las citas existentes antes de actualizar o crear nuevas.
+
+**¿Puede Aspose.Email gestionar archivos adjuntos en eventos del calendario?**  
+Los archivos adjuntos se pueden administrar, pero requieren un manejo adicional dentro del `Appointment` objeto.
 
 ## Recursos
 

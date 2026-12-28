@@ -136,16 +136,21 @@ try {
 下一步可能包括探索 Aspose.Email 庫的其他功能或與其他系統（如資料庫）整合以產生動態電子郵件內容。
 
 ## 常見問題部分
-1. **如何處理電子郵件中的大附件？**
-   - 使用 Aspose.Email 的附件管理功能來有效地編碼和附加文件。
-2. **我可以傳送 HTML 格式的電子郵件嗎？**
-   - 是的，設定 `MailMessage.isBodyHtml` 財產 `true` 並包含您的 HTML 內容。
-3. **如果我的 SMTP 伺服器需要 SSL/TLS 怎麼辦？**
-   - 配置 `SmtpClient` 和 `client。setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **如何管理電子郵件配額？**
-   - 監控您的 SMTP 使用情況並實施檢查以保持在限制範圍內，可能使用 webhook 進行警報。
-5. **Aspose.Email 可以處理電子郵件範本嗎？**
-   - 是的，在發送之前利用庫的功能加載並使用動態資料填充模板。
+
+**如何處理電子郵件中的大附件？**  
+使用 Aspose.Email 的附件管理功能來有效地編碼和附加文件。
+
+**我可以傳送 HTML 格式的電子郵件嗎？**  
+是的，設定 `MailMessage.isBodyHtml` 財產 `true` 並包含您的 HTML 內容。
+
+**如果我的 SMTP 伺服器需要 SSL/TLS 怎麼辦？**  
+配置 `SmtpClient` 和 `client。setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**如何管理電子郵件配額？**  
+監控您的 SMTP 使用情況並實施檢查以保持在限制範圍內，可能使用 webhook 進行警報。
+
+**Aspose.Email 可以處理電子郵件範本嗎？**  
+是的，在發送之前利用庫的功能加載並使用動態資料填充模板。
 
 ## 資源
 - [Aspose.Email Java 文檔](https://reference.aspose.com/email/java/)

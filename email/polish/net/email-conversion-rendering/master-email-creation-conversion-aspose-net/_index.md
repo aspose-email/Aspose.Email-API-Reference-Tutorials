@@ -100,16 +100,22 @@ Aby lepiej poznać możliwości Aspose.Email, zapoznaj się z jego obszerną dok
 - Spróbuj zintegrować to rozwiązanie ze swoją istniejącą aplikacją .NET.
 - Poznaj dodatkowe funkcjonalności oferowane przez Aspose.Email, aby zwiększyć możliwości obsługi poczty e-mail.
 ## Sekcja FAQ
-1. **Jak postępować z dużymi załącznikami?**
-   - Użyj `Attachment` Klasyfikuj i zarządzaj zasobami mądrze.
-2. **Czy Aspose.Email obsługuje wiadomości e-mail w formacie HTML?**
-   - Tak, ustaw `IsBodyHtml = true` na `MailMessage`.
-3. **A co z problemami z kodowaniem wiadomości e-mail?**
-   - Określ kodowanie znaków, jeśli masz problemy ze znakami niestandardowymi.
-4. **Jak rozwiązywać problemy związane z błędami konwersji?**
-   - Sprawdź, czy nie brakuje żadnych zależności lub czy ścieżki do plików nie są nieprawidłowe.
-5. **Czy Aspose.Email może obsługiwać masowe operacje wysyłania wiadomości e-mail?**
-   - Tak, jest zoptymalizowany pod kątem wydajnej obsługi dużej liczby wiadomości e-mail.
+
+**Jak postępować z dużymi załącznikami?**  
+Użyj `Attachment` Klasyfikuj i zarządzaj zasobami mądrze.
+
+**Czy Aspose.Email obsługuje wiadomości e-mail w formacie HTML?**  
+Tak, ustaw `IsBodyHtml = true` na `MailMessage`.
+
+**A co z problemami z kodowaniem wiadomości e-mail?**  
+Określ kodowanie znaków, jeśli masz problemy ze znakami niestandardowymi.
+
+**Jak rozwiązywać problemy związane z błędami konwersji?**  
+Sprawdź, czy nie brakuje żadnych zależności lub czy ścieżki do plików nie są nieprawidłowe.
+
+**Czy Aspose.Email może obsługiwać masowe operacje wysyłania wiadomości e-mail?**  
+Tak, jest zoptymalizowany pod kątem wydajnej obsługi dużej liczby wiadomości e-mail.
+
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
 - [Pobierz Aspose.Email](https://releases.aspose.com/email/net/)

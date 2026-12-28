@@ -155,20 +155,20 @@ Envisagez d'explorer davantage de fonctionnalités offertes par Aspose.Email ou 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un proxy SOCKS ?**
-   - Un proxy SOCKS est un type de proxy réseau qui achemine le trafic au niveau de la couche de transport, prenant en charge divers protocoles tels que HTTP et FTP.
+**Qu'est-ce qu'un proxy SOCKS ?**  
+Un proxy SOCKS est un type de proxy réseau qui achemine le trafic au niveau de la couche de transport, prenant en charge divers protocoles tels que HTTP et FTP.
 
-2. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   - Visite [ce lien](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire gratuit.
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visite [ce lien](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire gratuit.
 
-3. **Les proxys peuvent-ils affecter le délai de livraison des e-mails ?**
-   - Oui, l’utilisation d’un proxy peut introduire de la latence en raison de l’étape de routage supplémentaire.
+**Les proxys peuvent-ils affecter le délai de livraison des e-mails ?**  
+Oui, l’utilisation d’un proxy peut introduire de la latence en raison de l’étape de routage supplémentaire.
 
-4. **SOCKS5 est-il meilleur que HTTP pour envoyer des e-mails ?**
-   - Cela dépend de votre cas d'utilisation. SOCKS5 prend en charge davantage de protocoles et de méthodes d'authentification que HTTP.
+**SOCKS5 est-il meilleur que HTTP pour envoyer des e-mails ?**  
+Cela dépend de votre cas d'utilisation. SOCKS5 prend en charge davantage de protocoles et de méthodes d'authentification que HTTP.
 
-5. **Comment résoudre les problèmes de connexion avec les proxys ?**
-   - Assurez-vous que les paramètres proxy sont corrects, vérifiez la connectivité réseau et vérifiez les journaux pour détecter d'éventuelles erreurs.
+**Comment résoudre les problèmes de connexion avec les proxys ?**  
+Assurez-vous que les paramètres proxy sont corrects, vérifiez la connectivité réseau et vérifiez les journaux pour détecter d'éventuelles erreurs.
 
 ## Ressources
 

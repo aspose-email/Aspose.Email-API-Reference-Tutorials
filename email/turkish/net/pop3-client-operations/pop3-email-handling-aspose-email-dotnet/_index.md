@@ -171,16 +171,20 @@ Bizimle iletişime geçmekten çekinmeyin [Aspose destek forumu](https://forum.a
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-posta işlemlerini yönetmek için tasarlanmış kapsamlı bir kütüphanedir.
-2. **Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işleme ve yeniden kullanma yoluyla optimize edin `Pop3Client` Kaynak tüketimini en aza indirmek için örnekler.
-3. **Aspose.Email'i kurumsal düzeydeki uygulamalar için kullanabilir miyim?**
-   - Evet, ölçeklenebilir ve hem küçük projeler hem de büyük ölçekli kurumsal çözümler için uygundur.
-4. **Aspose.Email hangi güvenlik özelliklerini sağlıyor?**
-   - Veri iletimi sırasında verileri korumak için 995 numaralı portta SSL/TLS ile güvenli bağlantıları destekler.
-5. **POP3 sunucusuna bağlantı sorunlarını nasıl giderebilirim?**
-   - Doğru kimlik bilgilerini, ana bilgisayar ayrıntılarını ve ağ ayarlarını sağlayın. Gerekirse güvenlik duvarı yapılandırmalarını kontrol edin.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-posta işlemlerini yönetmek için tasarlanmış kapsamlı bir kütüphanedir.
+
+**Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işleme ve yeniden kullanma yoluyla optimize edin `Pop3Client` Kaynak tüketimini en aza indirmek için örnekler.
+
+**Aspose.Email'i kurumsal düzeydeki uygulamalar için kullanabilir miyim?**  
+Evet, ölçeklenebilir ve hem küçük projeler hem de büyük ölçekli kurumsal çözümler için uygundur.
+
+**Aspose.Email hangi güvenlik özelliklerini sağlıyor?**  
+Veri iletimi sırasında verileri korumak için 995 numaralı portta SSL/TLS ile güvenli bağlantıları destekler.
+
+**POP3 sunucusuna bağlantı sorunlarını nasıl giderebilirim?**  
+Doğru kimlik bilgilerini, ana bilgisayar ayrıntılarını ve ağ ayarlarını sağlayın. Gerekirse güvenlik duvarı yapılandırmalarını kontrol edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

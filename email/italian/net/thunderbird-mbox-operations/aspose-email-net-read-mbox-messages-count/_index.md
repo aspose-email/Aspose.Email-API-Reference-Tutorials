@@ -118,11 +118,21 @@ Hai imparato come utilizzare Aspose.Email per .NET per contare i messaggi in un 
 - Integrare questa soluzione in sistemi di gestione della posta elettronica più ampi.
 
 ## Sezione FAQ
-1. **Che cos'è un file MBOX?** Un file MBOX è un formato standard per l'archiviazione dei messaggi di posta elettronica in un unico file, utilizzato da molti client di posta elettronica.
-2. **Posso usare Aspose.Email per .NET per analizzare singole email?** Sì, è possibile estendere la funzionalità per leggere ed elaborare ogni messaggio singolarmente all'interno dell'archivio.
-3. **Come posso gestire in modo efficiente file MBOX di grandi dimensioni?** Si consiglia di elaborare i messaggi in batch o di utilizzare metodi asincroni per gestire in modo efficace l'utilizzo della memoria.
-4. **Aspose.Email per .NET è compatibile con tutte le versioni di .NET?** Sì, supporta vari ambienti, tra cui .NET Core e .NET Framework.
-5. **Dove posso trovare altre risorse sulle funzionalità di Aspose.Email?** Visita il [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) per guide ed esempi completi.
+
+**Che cos'è un file MBOX?**  
+Un file MBOX è un formato standard per l'archiviazione dei messaggi di posta elettronica in un unico file, utilizzato da molti client di posta elettronica.
+
+**Posso usare Aspose.Email per .NET per analizzare singole email?**  
+Sì, è possibile estendere la funzionalità per leggere ed elaborare ogni messaggio singolarmente all'interno dell'archivio.
+
+**Come posso gestire in modo efficiente file MBOX di grandi dimensioni?**  
+Si consiglia di elaborare i messaggi in batch o di utilizzare metodi asincroni per gestire in modo efficace l'utilizzo della memoria.
+
+**Aspose.Email per .NET è compatibile con tutte le versioni di .NET?**  
+Sì, supporta vari ambienti, tra cui .NET Core e .NET Framework.
+
+**Dove posso trovare altre risorse sulle funzionalità di Aspose.Email?**  
+Visita il [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) per guide ed esempi completi.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

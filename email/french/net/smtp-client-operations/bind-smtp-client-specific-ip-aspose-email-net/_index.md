@@ -130,20 +130,20 @@ Dans ce tutoriel, vous avez appris à configurer un client SMTP avec une adresse
 
 ## Section FAQ
 
-**Q1 : Comment puis-je tester la configuration de mon client SMTP sans envoyer d’e-mails réels ?**
-- Utilisez un environnement de préparation ou un serveur alternatif pour vérifier les paramètres avant la mise en ligne.
+**Q1: Comment puis-je tester la configuration de mon client SMTP sans envoyer d’e-mails réels ?**  
+Utilisez un environnement de préparation ou un serveur alternatif pour vérifier les paramètres avant la mise en ligne.
 
-**Q2 : Quelles sont les implications en matière de sécurité de la liaison à une adresse IP spécifique ?**
-- La liaison à une adresse IP spécifique garantit des chemins réseau prévisibles et réduit les risques associés aux changements d'adresse IP dynamiques.
+**Q2: Quelles sont les implications en matière de sécurité de la liaison à une adresse IP spécifique ?**  
+La liaison à une adresse IP spécifique garantit des chemins réseau prévisibles et réduit les risques associés aux changements d'adresse IP dynamiques.
 
-**Q3 : Aspose.Email peut-il gérer plusieurs protocoles de messagerie en plus de SMTP ?**
-- Oui, il prend en charge POP3, IMAP4 et autres. Vérifier [Documentation d'Aspose](https://reference.aspose.com/email/net/) pour plus de détails.
+**Q3: Aspose.Email peut-il gérer plusieurs protocoles de messagerie en plus de SMTP ?**  
+Oui, il prend en charge POP3, IMAP4 et autres. Vérifier [Documentation d'Aspose](https://reference.aspose.com/email/net/) pour plus de détails.
 
-**Q4 : Existe-t-il un moyen de gérer les pièces jointes des e-mails avec Aspose.Email ?**
-- Aspose.Email propose des méthodes robustes pour gérer les pièces jointes. Découvrez l'API pour les fonctionnalités de gestion des pièces jointes.
+**Q4: Existe-t-il un moyen de gérer les pièces jointes des e-mails avec Aspose.Email ?**  
+Aspose.Email propose des méthodes robustes pour gérer les pièces jointes. Découvrez l'API pour les fonctionnalités de gestion des pièces jointes.
 
-**Q5 : Comment gérer les erreurs lors de l'envoi d'e-mails via Aspose.Email ?**
-- Implémentez la gestion des erreurs à l’aide de blocs try-catch et enregistrez des messages détaillés pour le dépannage.
+**Q5: Comment gérer les erreurs lors de l'envoi d'e-mails via Aspose.Email ?**  
+Implémentez la gestion des erreurs à l’aide de blocs try-catch et enregistrez des messages détaillés pour le dépannage.
 
 ## Ressources
 

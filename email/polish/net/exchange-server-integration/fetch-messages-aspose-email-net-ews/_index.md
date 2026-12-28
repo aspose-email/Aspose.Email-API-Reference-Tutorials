@@ -171,20 +171,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie łączyć się z serwe
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami uwierzytelniania?**  
-   Sprawdź, czy Twoje dane logowania są poprawne i czy Twoje konto ma dostęp do EWS.
+**Jak radzić sobie z błędami uwierzytelniania?**  
+Sprawdź, czy Twoje dane logowania są poprawne i czy Twoje konto ma dostęp do EWS.
 
-2. **Czy mogę pobierać wiadomości z podfolderów?**  
-   Tak, określ adres URI folderu w `ListMessages` metoda.
+**Czy mogę pobierać wiadomości z podfolderów?**  
+Tak, określ adres URI folderu w `ListMessages` metoda.
 
-3. **Co się stanie, jeśli nastąpi przerwa w połączeniu?**  
-   Sprawdź łączność sieciową i rozważ zwiększenie ustawień limitu czasu.
+**Co się stanie, jeśli nastąpi przerwa w połączeniu?**  
+Sprawdź łączność sieciową i rozważ zwiększenie ustawień limitu czasu.
 
-4. **Jak filtrować wiadomości e-mail według daty lub nadawcy?**  
-   Przed pobraniem wiadomości użyj opcji filtrowania EWS, aby zawęzić listę.
+**Jak filtrować wiadomości e-mail według daty lub nadawcy?**  
+Przed pobraniem wiadomości użyj opcji filtrowania EWS, aby zawęzić listę.
 
-5. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
-   Tak, obsługuje szereg środowisk .NET od wersji 2.0 wzwyż.
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje szereg środowisk .NET od wersji 2.0 wzwyż.
 
 ## Zasoby
 

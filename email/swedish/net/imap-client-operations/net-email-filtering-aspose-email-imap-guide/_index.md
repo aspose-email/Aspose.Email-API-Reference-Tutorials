@@ -163,11 +163,15 @@ För att utforska funktionerna i Aspose.Email ytterligare, överväg att dyka ne
 Redo att testa det? Implementera dessa tekniker i ditt nästa projekt och effektivisera dina e-posthanteringsprocesser!
 
 ## FAQ-sektion
-1. **Vad är IMAP, och hur skiljer det sig från POP3?**
-   - IMAP (Internet Message Access Protocol) låter dig komma åt e-postmeddelanden direkt på servern, vilket stöder flera enheter som använder samma konto. POP3 (Post Office Protocol 3) laddar däremot ner meddelanden för lokal lagring och tar vanligtvis bort dem från servern.
-2. **Hur kan jag filtrera e-postmeddelanden baserat på avsändare med Aspose.Email?**
-   - Utnyttja `builder.From.Contains("sender@example.com")` i din `ImapQueryBuilder` för att filtrera e-postmeddelanden som skickas från en specifik adress.
-3. **Vad ska jag göra om min IMAP-anslutning misslyckas upprepade gånger?**
-   - Kontrollera nätverksanslutningen, verifiera serverinformation och inloggningsuppgifter och se till att inga brandväggsrestriktioner blockerar porten (vanligtvis 143 för IMAP).
-4. **Kan Aspose.Email hantera stora volymer e-postmeddelanden effektivt?**
-   - Ja, genom att använda effektiva tekniker för frågebyggande och resurshantering.
+
+**Vad är IMAP, och hur skiljer det sig från POP3?**  
+IMAP (Internet Message Access Protocol) låter dig komma åt e-postmeddelanden direkt på servern, vilket stöder flera enheter som använder samma konto. POP3 (Post Office Protocol 3) laddar däremot ner meddelanden för lokal lagring och tar vanligtvis bort dem från servern.
+
+**Hur kan jag filtrera e-postmeddelanden baserat på avsändare med Aspose.Email?**  
+Utnyttja `builder.From.Contains("sender@example.com")` i din `ImapQueryBuilder` för att filtrera e-postmeddelanden som skickas från en specifik adress.
+
+**Vad ska jag göra om min IMAP-anslutning misslyckas upprepade gånger?**  
+Kontrollera nätverksanslutningen, verifiera serverinformation och inloggningsuppgifter och se till att inga brandväggsrestriktioner blockerar porten (vanligtvis 143 för IMAP).
+
+**Kan Aspose.Email hantera stora volymer e-postmeddelanden effektivt?**  
+Ja, genom att använda effektiva tekniker för frågebyggande och resurshantering.

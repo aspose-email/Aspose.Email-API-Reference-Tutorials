@@ -173,16 +173,21 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 考虑探索 Aspose.Email 的其他功能，例如操作日历事件或与 Outlook 服务集成。
 
 ## 常见问题解答部分
-1. **如何解决附件问题？**
-   - 确保文件路径正确且文件存在于指定位置。
-2. **如果我的 PST 文件很大怎么办？**
-   - 考虑将条目拆分为多个 PST 以获得更好的性能。
-3. **我可以将其与其他电子邮件格式一起使用吗？**
-   - 是的，Aspose.Email 支持多种格式；请查看文档了解详情。
-4. **附件数量有限制吗？**
-   - 实际限制取决于系统的内存容量和文件大小。
-5. **如何处理 Aspose.Email 中的异常？**
-   - 使用 try-catch 块来管理潜在的 IOException 或其他异常。
+
+**如何解决附件问题？**  
+确保文件路径正确且文件存在于指定位置。
+
+**如果我的 PST 文件很大怎么办？**  
+考虑将条目拆分为多个 PST 以获得更好的性能。
+
+**我可以将其与其他电子邮件格式一起使用吗？**  
+是的，Aspose.Email 支持多种格式；请查看文档了解详情。
+
+**附件数量有限制吗？**  
+实际限制取决于系统的内存容量和文件大小。
+
+**如何处理 Aspose.Email 中的异常？**  
+使用 try-catch 块来管理潜在的 IOException 或其他异常。
 
 ## 资源
 - **文档**： [Aspose Email Java API](https://reference.aspose.com/email/java/)

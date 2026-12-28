@@ -160,20 +160,20 @@ catch (Exception ex)
 
 ## 常见问题解答部分
 
-1. **加载 EML 文件时如何处理附件？**
-   - 使用 `MailMessage.Attachments` 属性来管理文件附件。
+**加载 EML 文件时如何处理附件？**  
+使用 `MailMessage.Attachments` 属性来管理文件附件。
 
-2. **Aspose.Email 除了 EML 之外还能支持其他电子邮件格式吗？**
-   - 是的，它支持包括 MSG 和 MHT 在内的多种格式。
+**Aspose.Email 除了 EML 之外还能支持其他电子邮件格式吗？**  
+是的，它支持包括 MSG 和 MHT 在内的多种格式。
 
-3. **如果我的 SMTP 服务器需要 SSL/TLS 怎么办？**
-   - 配置您的 `SmtpClient` 使用适当的安全设置 `client。SecurityOptions`.
+**如果我的 SMTP 服务器需要 SSL/TLS 怎么办？**  
+配置您的 `SmtpClient` 使用适当的安全设置 `client。SecurityOptions`.
 
-4. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
 
-5. **发送电子邮件时有哪些常见错误以及如何修复它们？**
-   - 常见问题包括凭据或服务器设置不正确。请确保所有配置符合您的 SMTP 提供商的要求。
+**发送电子邮件时有哪些常见错误以及如何修复它们？**  
+常见问题包括凭据或服务器设置不正确。请确保所有配置符合您的 SMTP 提供商的要求。
 
 ## 资源
 

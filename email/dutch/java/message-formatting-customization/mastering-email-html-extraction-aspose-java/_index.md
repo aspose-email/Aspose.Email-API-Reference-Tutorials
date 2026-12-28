@@ -133,20 +133,20 @@ Klaar om deze oplossing in uw projecten te implementeren? Raadpleeg de onderstaa
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Gebruik batchverwerkingstechnieken en optimaliseer de Java-geheugeninstellingen.
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Gebruik batchverwerkingstechnieken en optimaliseer de Java-geheugeninstellingen.
 
-2. **Kan Aspose.Email ook platte tekstbestanden extraheren?**
-   - Ja, gebruik `getHtmlBodyText(false)` om HTML om te zetten naar platte tekst zonder links.
+**Kan Aspose.Email ook platte tekstbestanden extraheren?**  
+Ja, gebruik `getHtmlBodyText(false)` om HTML om te zetten naar platte tekst zonder links.
 
-3. **Wat als de geëxtraheerde inhoud misvormde HTML bevat?**
-   - Overweeg het gebruik van aanvullende bibliotheken zoals Jsoup voor verdere HTML-opschoning.
+**Wat als de geëxtraheerde inhoud misvormde HTML bevat?**  
+Overweeg het gebruik van aanvullende bibliotheken zoals Jsoup voor verdere HTML-opschoning.
 
-4. **Is het mogelijk om het URL-extractiegedrag aan te passen?**
-   - Momenteel biedt Aspose.Email basismogelijkheden voor inclusie/exclusie via Booleaanse parameters. Voor geavanceerde aanpassingen is mogelijk nabewerking nodig.
+**Is het mogelijk om het URL-extractiegedrag aan te passen?**  
+Momenteel biedt Aspose.Email basismogelijkheden voor inclusie/exclusie via Booleaanse parameters. Voor geavanceerde aanpassingen is mogelijk nabewerking nodig.
 
-5. **Hoe los ik licentieproblemen met Aspose.Email op?**
-   - Zorg ervoor dat uw licentiebestand correct is geplaatst en geladen in de context van uw toepassing.
+**Hoe los ik licentieproblemen met Aspose.Email op?**  
+Zorg ervoor dat uw licentiebestand correct is geplaatst en geladen in de context van uw toepassing.
 
 ## Bronnen
 

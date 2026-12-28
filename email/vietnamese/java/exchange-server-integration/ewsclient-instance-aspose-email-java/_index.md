@@ -83,16 +83,22 @@ Trong hướng dẫn này, bạn đã học cách thiết lập và tạo phiên
 **Các bước tiếp theo:**
 Khám phá các chức năng bổ sung trong thư viện Aspose.Email, chẳng hạn như quản lý sự kiện lịch hoặc xử lý tệp đính kèm. Hãy cân nhắc tích hợp các tính năng này vào dự án của bạn để mở rộng thêm khả năng của ứng dụng.
 ## Phần Câu hỏi thường gặp
-1. **EWS là gì?**
-   - Dịch vụ Web Exchange (EWS) cho phép truy cập theo chương trình vào hộp thư Microsoft Exchange và các dịch vụ liên quan.
-2. **Tôi có thể sử dụng Aspose.Email cho Java trong một dự án thương mại không?**
-   - Có, nhưng bạn cần phải có giấy phép phù hợp.
-3. **Những vấn đề thường gặp khi kết nối với EWS là gì?**
-   - Nguyên nhân thường gặp là thông tin đăng nhập hoặc URL máy chủ không chính xác.
-4. **Tôi xử lý ngoại lệ trong mã của mình như thế nào?**
-   - Sử dụng các khối try-catch xung quanh hoạt động mạng của bạn để quản lý các ngoại lệ một cách hợp lý.
-5. **Aspose.Email có tương thích với tất cả các phiên bản Java không?**
-   - Nên sử dụng JDK 16 trở lên để tương thích với các tính năng thư viện mới nhất.
+
+**EWS là gì?**  
+Dịch vụ Web Exchange (EWS) cho phép truy cập theo chương trình vào hộp thư Microsoft Exchange và các dịch vụ liên quan.
+
+**Tôi có thể sử dụng Aspose.Email cho Java trong một dự án thương mại không?**  
+Có, nhưng bạn cần phải có giấy phép phù hợp.
+
+**Những vấn đề thường gặp khi kết nối với EWS là gì?**  
+Nguyên nhân thường gặp là thông tin đăng nhập hoặc URL máy chủ không chính xác.
+
+**Tôi xử lý ngoại lệ trong mã của mình như thế nào?**  
+Sử dụng các khối try-catch xung quanh hoạt động mạng của bạn để quản lý các ngoại lệ một cách hợp lý.
+
+**Aspose.Email có tương thích với tất cả các phiên bản Java không?**  
+Nên sử dụng JDK 16 trở lên để tương thích với các tính năng thư viện mới nhất.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/java/)
 - [Tải xuống Aspose.Email cho Java](https://releases.aspose.com/email/java/)

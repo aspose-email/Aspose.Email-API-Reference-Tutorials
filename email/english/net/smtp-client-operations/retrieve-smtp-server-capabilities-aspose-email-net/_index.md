@@ -171,16 +171,20 @@ Ready to enhance your application? Try implementing this solution today!
 
 ## FAQ Section
 
-1. **What if I encounter a timeout error when connecting to the SMTP server?**
-   - Ensure network settings allow outgoing connections on the specified port and that there are no firewall restrictions.
-2. **Can Aspose.Email for .NET be used in commercial applications?**
-   - Yes, but you'll need to purchase a license for production use after evaluating with a free trial.
-3. **How do I handle SSL certificate validation errors when connecting?**
-   - Ensure your system's date and time are accurate, and consider implementing custom certificate validation logic if necessary.
-4. **What versions of .NET Framework or Core does Aspose.Email support?**
-   - Aspose.Email for .NET supports a wide range of .NET versions; refer to the [documentation](https://reference.aspose.com/email/net/) for specifics.
-5. **Is there support available if I encounter issues with Aspose.Email for .NET?**
-   - Yes, you can seek assistance on their [support forum](https://forum.aspose.com/c/email/10).
+**What if I encounter a timeout error when connecting to the SMTP server?**  
+Ensure network settings allow outgoing connections on the specified port and that there are no firewall restrictions.
+
+**Can Aspose.Email for .NET be used in commercial applications?**  
+Yes, but you'll need to purchase a license for production use after evaluating with a free trial.
+
+**How do I handle SSL certificate validation errors when connecting?**  
+Ensure your system's date and time are accurate, and consider implementing custom certificate validation logic if necessary.
+
+**What versions of .NET Framework or Core does Aspose.Email support?**  
+Aspose.Email for .NET supports a wide range of .NET versions; refer to the [documentation](https://reference.aspose.com/email/net/) for specifics.
+
+**Is there support available if I encounter issues with Aspose.Email for .NET?**  
+Yes, you can seek assistance on their [support forum](https://forum.aspose.com/c/email/10).
 
 ## Resources
 

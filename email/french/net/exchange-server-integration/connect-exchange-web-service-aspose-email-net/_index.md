@@ -183,9 +183,12 @@ Vous savez maintenant comment vous connecter au service Web Exchange avec Aspose
 Prêt à mettre en œuvre ces concepts ? Essayez-le et découvrez comment Aspose.Email peut améliorer votre candidature !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque qui fournit des fonctionnalités pour interagir avec les protocoles de messagerie tels que EWS, IMAP, SMTP, etc.
-2. **Comment gérer efficacement de gros volumes d’e-mails ?**
-   - Utilisez le traitement par lots et les opérations asynchrones.
-3. **Puis-je me connecter à différentes versions d’Exchange Server ?**
-   - Oui, Aspose.Email prend en charge différentes versions de serveur Exchange via EWS.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque qui fournit des fonctionnalités pour interagir avec les protocoles de messagerie tels que EWS, IMAP, SMTP, etc.
+
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
+Utilisez le traitement par lots et les opérations asynchrones.
+
+**Puis-je me connecter à différentes versions d’Exchange Server ?**  
+Oui, Aspose.Email prend en charge différentes versions de serveur Exchange via EWS.

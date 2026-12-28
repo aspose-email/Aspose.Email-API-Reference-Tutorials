@@ -137,20 +137,21 @@ Siguiendo esta guía, ha aprendido a conectarse a un servidor IMAP y a recuperar
 ¿Listo para ir más allá? Prueba a implementar estas soluciones en tus proyectos y descubre cómo optimizan tus procesos de gestión de correo electrónico.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca completa para administrar correos electrónicos, compatible con varios protocolos, incluidos IMAP, SMTP, POP3, etc.
 
-2. **¿Puedo utilizar Aspose.Email con cualquier lenguaje de programación?**
-   - Si bien esta guía se centra en C#, Aspose.Email también admite Java y otros lenguajes a través de sus respectivas API.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca completa para administrar correos electrónicos, compatible con varios protocolos, incluidos IMAP, SMTP, POP3, etc.
 
-3. **¿Cómo puedo solucionar problemas de conexión al servidor IMAP?**
-   - Verifique sus credenciales, asegúrese de que el puerto 993 esté abierto y verifique si las configuraciones de cifrado TLS están configuradas correctamente.
+**¿Puedo utilizar Aspose.Email con cualquier lenguaje de programación?**  
+Si bien esta guía se centra en C#, Aspose.Email también admite Java y otros lenguajes a través de sus respectivas API.
 
-4. **¿Es posible recuperar correos electrónicos de carpetas distintas de la Bandeja de entrada usando Aspose.Email?**
-   - Sí, puede acceder y administrar correos electrónicos en cualquier carpeta de buzón disponible en el servidor IMAP.
+**¿Cómo puedo solucionar problemas de conexión al servidor IMAP?**  
+Verifique sus credenciales, asegúrese de que el puerto 993 esté abierto y verifique si las configuraciones de cifrado TLS están configuradas correctamente.
 
-5. **¿Cómo gestiona Aspose.Email la seguridad al conectarse a un servidor IMAP?**
-   - Admite cifrado TLS y permite configurar diferentes opciones de seguridad para comunicaciones de correo electrónico seguras.
+**¿Es posible recuperar correos electrónicos de carpetas distintas de la Bandeja de entrada usando Aspose.Email?**  
+Sí, puede acceder y administrar correos electrónicos en cualquier carpeta de buzón disponible en el servidor IMAP.
+
+**¿Cómo gestiona Aspose.Email la seguridad al conectarse a un servidor IMAP?**  
+Admite cifrado TLS y permite configurar diferentes opciones de seguridad para comunicaciones de correo electrónico seguras.
 
 ## Recursos
 - [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)

@@ -142,16 +142,21 @@ Du har nu bemästrat hur man konfigurerar en SMTP-klient och vidarebefordrar e-p
 Redo att implementera dessa lösningar? Börja med att konfigurera din miljö och utforska möjligheterna med Aspose.Email!
 
 ## FAQ-sektion
-1. **Vad används SMTP till i e-postkonfigurationer?**
-   - SMTP (Simple Mail Transfer Protocol) används för att skicka e-postmeddelanden över nätverk, vilket säkerställer säker leverans från avsändare till mottagare.
-2. **Hur felsöker jag autentiseringsproblem med Aspose.Email?**
-   - Dubbelkolla att ditt användarnamn och lösenord är korrekta. Kontrollera om servern kräver specifika säkerhetsalternativ eller portar.
-3. **Kan Aspose.Email hantera bilagor i vidarebefordrade meddelanden?**
-   - Ja, Aspose.Email stöder sömlös hantering av e-postbilagor under vidarebefordran.
-4. **Vilken roll spelar SecurityOptions.SSLExplicit i SMTP-konfigurationen?**
-   - Den anger att SSL-kryptering ska initieras explicit av klienten, vilket säkerställer säker kommunikation med servern.
-5. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/temporary-license/) att begära en tillfällig licens för utökad åtkomst utan utvärderingsbegränsningar.
+
+**Vad används SMTP till i e-postkonfigurationer?**  
+SMTP (Simple Mail Transfer Protocol) används för att skicka e-postmeddelanden över nätverk, vilket säkerställer säker leverans från avsändare till mottagare.
+
+**Hur felsöker jag autentiseringsproblem med Aspose.Email?**  
+Dubbelkolla att ditt användarnamn och lösenord är korrekta. Kontrollera om servern kräver specifika säkerhetsalternativ eller portar.
+
+**Kan Aspose.Email hantera bilagor i vidarebefordrade meddelanden?**  
+Ja, Aspose.Email stöder sömlös hantering av e-postbilagor under vidarebefordran.
+
+**Vilken roll spelar SecurityOptions.SSLExplicit i SMTP-konfigurationen?**  
+Den anger att SSL-kryptering ska initieras explicit av klienten, vilket säkerställer säker kommunikation med servern.
+
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/temporary-license/) att begära en tillfällig licens för utökad åtkomst utan utvärderingsbegränsningar.
 
 ## Resurser
 - **Dokumentation**: [Aspose e-post Java-referens](https://reference.aspose.com/email/java/)

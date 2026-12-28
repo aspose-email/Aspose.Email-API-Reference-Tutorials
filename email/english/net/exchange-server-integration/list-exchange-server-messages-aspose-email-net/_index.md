@@ -168,20 +168,20 @@ To further expand your skills:
 
 ## FAQ Section
 
-1. **What is the minimum version of .NET required for Aspose.Email?**
-   - Aspose.Email supports .NET Framework 4.6.1 and later, including .NET Core and .NET Standard.
+**What is the minimum version of .NET required for Aspose.Email?**  
+Aspose.Email supports .NET Framework 4.6.1 and later, including .NET Core and .NET Standard.
 
-2. **How do I handle authentication errors when connecting to Exchange?**
-   - Ensure your credentials are correct and that the server URI is accessible from your network.
+**How do I handle authentication errors when connecting to Exchange?**  
+Ensure your credentials are correct and that the server URI is accessible from your network.
 
-3. **Can I list messages from mailboxes other than the Inbox?**
-   - Yes, modify `MailboxInfo` with the desired folder's URI.
+**Can I list messages from mailboxes other than the Inbox?**  
+Yes, modify `MailboxInfo` with the desired folder's URI.
 
-4. **What should I do if my application runs out of memory when processing emails?**
-   - Consider processing emails in smaller batches or optimize your code to handle large datasets efficiently.
+**What should I do if my application runs out of memory when processing emails?**  
+Consider processing emails in smaller batches or optimize your code to handle large datasets efficiently.
 
-5. **How can I integrate Aspose.Email with other Microsoft services like Azure Active Directory?**
-   - Use the appropriate connectors and authentication mechanisms provided by Aspose.Email for integration with other Microsoft ecosystems.
+**How can I integrate Aspose.Email with other Microsoft services like Azure Active Directory?**  
+Use the appropriate connectors and authentication mechanisms provided by Aspose.Email for integration with other Microsoft ecosystems.
 
 ## Resources
 

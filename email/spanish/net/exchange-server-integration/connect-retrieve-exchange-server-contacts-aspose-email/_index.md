@@ -121,16 +121,21 @@ Al trabajar con Aspose.Email y Exchange Server, tenga en cuenta lo siguiente:
 Ya aprendió a conectarse a un servidor Exchange mediante Aspose.Email para .NET y a recuperar contactos. Esta funcionalidad puede mejorar aplicaciones como sistemas CRM o herramientas de gestión de correo electrónico. Para más información, consulte [Documentación de Aspose.Email](https://reference.aspose.com/email/net/) para funciones adicionales.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca que permite la gestión del correo electrónico, incluida la conexión a servidores Exchange.
-2. **¿Cómo manejo los fallos de autenticación?**
-   - Verifique sus credenciales y la configuración del dominio. Asegúrese de que se hayan otorgado los permisos necesarios.
-3. **¿Puedo recuperar contactos de varias cuentas simultáneamente?**
-   - Sí, inicializar por separado `ExchangeClient` instancias para cada cuenta.
-4. **¿Cuáles son los problemas de rendimiento más comunes con Aspose.Email?**
-   - Uso ineficiente de memoria al procesar grandes volúmenes de datos. Optimice mediante operaciones por lotes y métodos asíncronos.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad o consultar la documentación oficial para obtener guías de solución de problemas.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca que permite la gestión del correo electrónico, incluida la conexión a servidores Exchange.
+
+**¿Cómo manejo los fallos de autenticación?**  
+Verifique sus credenciales y la configuración del dominio. Asegúrese de que se hayan otorgado los permisos necesarios.
+
+**¿Puedo recuperar contactos de varias cuentas simultáneamente?**  
+Sí, inicializar por separado `ExchangeClient` instancias para cada cuenta.
+
+**¿Cuáles son los problemas de rendimiento más comunes con Aspose.Email?**  
+Uso ineficiente de memoria al procesar grandes volúmenes de datos. Optimice mediante operaciones por lotes y métodos asíncronos.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad o consultar la documentación oficial para obtener guías de solución de problemas.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

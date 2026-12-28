@@ -171,20 +171,20 @@ En suivant ce guide, vous avez appris à modifier différentes propriétés d'un
 
 ## Section FAQ (H2)
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Email pour Java ?**
-   - Assurez-vous d’avoir JDK 16 ou une version ultérieure et d’inclure la dépendance de la bibliothèque dans votre projet.
+**Quelle est la configuration système requise pour utiliser Aspose.Email pour Java ?**  
+Assurez-vous d’avoir JDK 16 ou une version ultérieure et d’inclure la dépendance de la bibliothèque dans votre projet.
 
-2. **Comment gérer les exceptions lors du chargement d'un fichier de courrier électronique ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions IOException potentielles pendant les opérations sur les fichiers.
+**Comment gérer les exceptions lors du chargement d'un fichier de courrier électronique ?**  
+Utilisez des blocs try-catch pour gérer les exceptions IOException potentielles pendant les opérations sur les fichiers.
 
-3. **Puis-je modifier les pièces jointes avec Aspose.Email pour Java ?**
-   - Oui, vous pouvez manipuler les pièces jointes à l’aide des méthodes fournies par la bibliothèque.
+**Puis-je modifier les pièces jointes avec Aspose.Email pour Java ?**  
+Oui, vous pouvez manipuler les pièces jointes à l’aide des méthodes fournies par la bibliothèque.
 
-4. **Est-il possible d'envoyer des e-mails directement via Aspose.Email ?**
-   - Alors qu'Aspose.Email se concentre sur la manipulation et l'analyse, l'intégration avec les clients SMTP est possible pour les capacités d'envoi.
+**Est-il possible d'envoyer des e-mails directement via Aspose.Email ?**  
+Alors qu'Aspose.Email se concentre sur la manipulation et l'analyse, l'intégration avec les clients SMTP est possible pour les capacités d'envoi.
 
-5. **Comment résoudre les problèmes de mémoire lors du traitement de fichiers de courrier électronique volumineux ?**
-   - Optimisez votre code en gérant soigneusement les cycles de vie des objets et envisagez de traiter les e-mails en lots plus petits.
+**Comment résoudre les problèmes de mémoire lors du traitement de fichiers de courrier électronique volumineux ?**  
+Optimisez votre code en gérant soigneusement les cycles de vie des objets et envisagez de traiter les e-mails en lots plus petits.
 
 ## Ressources
 

@@ -152,16 +152,21 @@ En suivant ce guide, vous avez appris à manipuler les structures de fichiers PS
 Prêt à aller plus loin ? Essayez d'implémenter cette solution dans vos projets !
 
 ## Section FAQ
-**Q1 : Qu'est-ce qu'Aspose.Email pour Java ?**
+
+**Q1: Qu'est-ce qu'Aspose.Email pour Java ?**  
 : C'est une bibliothèque qui fournit des outils pour la manipulation des e-mails, y compris la gestion des fichiers PST.
-**Q2 : Comment obtenir une licence pour Aspose.Email ?**
-R : Vous pouvez obtenir un essai gratuit ou acheter une licence complète auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
-**Q3 : Puis-je utiliser Aspose.Email avec d’autres IDE Java en plus d’IntelliJ IDEA ?**
-R : Oui, il est compatible avec tout IDE Java qui prend en charge les dépendances Maven.
-**Q4 : Quel est le but de modifier la classe de conteneur d'un dossier ?**
-R : Cela permet d’organiser et de gérer plus efficacement les données de courrier électronique dans les fichiers PST.
-**Q5 : Comment gérer efficacement les fichiers PST volumineux ?**
-A : Traitez-les en lots plus petits et assurez une gestion appropriée des ressources pour optimiser les performances.
+
+**Q2: Comment obtenir une licence pour Aspose.Email ?**  
+Vous pouvez obtenir un essai gratuit ou acheter une licence complète auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
+
+**Q3: Puis-je utiliser Aspose.Email avec d’autres IDE Java en plus d’IntelliJ IDEA ?**  
+Oui, il est compatible avec tout IDE Java qui prend en charge les dépendances Maven.
+
+**Q4: Quel est le but de modifier la classe de conteneur d'un dossier ?**  
+Cela permet d’organiser et de gérer plus efficacement les données de courrier électronique dans les fichiers PST.
+
+**Q5: Comment gérer efficacement les fichiers PST volumineux ?**  
+Traitez-les en lots plus petits et assurez une gestion appropriée des ressources pour optimiser les performances.
 
 ## Ressources
 - **Documentation**: [Aspose.Email pour Java](https://reference.aspose.com/email/java/)

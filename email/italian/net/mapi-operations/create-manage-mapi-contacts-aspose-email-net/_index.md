@@ -138,20 +138,20 @@ Sentiti libero di approfondire ulteriormente e di implementare queste soluzioni 
 
 ## Sezione FAQ
 
-1. **Che cosa è MAPI?**
-   - MAPI è l'acronimo di Messaging Application Programming Interface e semplifica l'integrazione delle applicazioni di messaggistica con altri servizi.
+**Che cosa è MAPI?**  
+MAPI è l'acronimo di Messaging Application Programming Interface e semplifica l'integrazione delle applicazioni di messaggistica con altri servizi.
 
-2. **Come posso gestire grandi set di dati di contatti?**
-   - Utilizzare tecniche efficienti di gestione della memoria e ottimizzare le operazioni di I/O per gestire in modo efficace grandi set di dati.
+**Come posso gestire grandi set di dati di contatti?**  
+Utilizzare tecniche efficienti di gestione della memoria e ottimizzare le operazioni di I/O per gestire in modo efficace grandi set di dati.
 
-3. **Posso integrare i contatti di Aspose.Email con Outlook?**
-   - Sì, Aspose.Email supporta l'esportazione dei contatti in formati compatibili con Microsoft Outlook, consentendo un'integrazione perfetta.
+**Posso integrare i contatti di Aspose.Email con Outlook?**  
+Sì, Aspose.Email supporta l'esportazione dei contatti in formati compatibili con Microsoft Outlook, consentendo un'integrazione perfetta.
 
-4. **Quali sono alcuni problemi comuni durante la creazione di contatti MAPI?**
-   - Percorsi errati e riferimenti a librerie mancanti sono problemi frequenti; assicurati che il tuo ambiente sia configurato correttamente.
+**Quali sono alcuni problemi comuni durante la creazione di contatti MAPI?**  
+Percorsi errati e riferimenti a librerie mancanti sono problemi frequenti; assicurati che il tuo ambiente sia configurato correttamente.
 
-5. **Esiste supporto per gli aggiornamenti dei contatti?**
-   - Sì, puoi modificare i contatti esistenti caricandoli in un `MapiContact` oggetto e aggiornandone le proprietà prima di salvarlo.
+**Esiste supporto per gli aggiornamenti dei contatti?**  
+Sì, puoi modificare i contatti esistenti caricandoli in un `MapiContact` oggetto e aggiornandone le proprietà prima di salvarlo.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

@@ -137,20 +137,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak połączyć się
 Gotowy, aby pójść dalej? Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jak usprawniają one procesy zarządzania pocztą e-mail.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Kompleksowa biblioteka do zarządzania wiadomościami e-mail, obsługująca różne protokoły, w tym IMAP, SMTP, POP3 itp.
 
-2. **Czy mogę używać Aspose.Email w dowolnym języku programowania?**
-   - Chociaż niniejszy przewodnik skupia się na języku C#, Aspose.Email obsługuje również Javę i inne języki poprzez ich odpowiednie interfejsy API.
+**Czym jest Aspose.Email dla .NET?**  
+Kompleksowa biblioteka do zarządzania wiadomościami e-mail, obsługująca różne protokoły, w tym IMAP, SMTP, POP3 itp.
 
-3. **Jak rozwiązywać problemy z połączeniem z serwerem IMAP?**
-   - Sprawdź swoje dane uwierzytelniające, upewnij się, że port 993 jest otwarty i potwierdź, czy ustawienia szyfrowania TLS są prawidłowo skonfigurowane.
+**Czy mogę używać Aspose.Email w dowolnym języku programowania?**  
+Chociaż niniejszy przewodnik skupia się na języku C#, Aspose.Email obsługuje również Javę i inne języki poprzez ich odpowiednie interfejsy API.
 
-4. **Czy za pomocą Aspose.Email można pobierać wiadomości e-mail z folderów innych niż Skrzynka odbiorcza?**
-   - Tak, możesz uzyskać dostęp i zarządzać wiadomościami e-mail w dowolnym folderze skrzynki pocztowej dostępnym na serwerze IMAP.
+**Jak rozwiązywać problemy z połączeniem z serwerem IMAP?**  
+Sprawdź swoje dane uwierzytelniające, upewnij się, że port 993 jest otwarty i potwierdź, czy ustawienia szyfrowania TLS są prawidłowo skonfigurowane.
 
-5. **W jaki sposób Aspose.Email zapewnia bezpieczeństwo podczas łączenia się z serwerem IMAP?**
-   - Obsługuje szyfrowanie TLS i umożliwia konfigurację różnych opcji zabezpieczeń w celu zapewnienia bezpiecznej komunikacji e-mail.
+**Czy za pomocą Aspose.Email można pobierać wiadomości e-mail z folderów innych niż Skrzynka odbiorcza?**  
+Tak, możesz uzyskać dostęp i zarządzać wiadomościami e-mail w dowolnym folderze skrzynki pocztowej dostępnym na serwerze IMAP.
+
+**W jaki sposób Aspose.Email zapewnia bezpieczeństwo podczas łączenia się z serwerem IMAP?**  
+Obsługuje szyfrowanie TLS i umożliwia konfigurację różnych opcji zabezpieczeń w celu zapewnienia bezpiecznej komunikacji e-mail.
 
 ## Zasoby
 - [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

@@ -153,16 +153,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak bir Exchange Server'
 Bu çözümleri uygulamaya hazır mısınız? Şuraya gidin: [Aspose'un belgeleri](https://reference.aspose.com/email/net/) Daha fazlasını öğrenmek ve yolculuğunuza bugün başlamak için!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'in temel amacı nedir?**
-   - Exchange sunucularında görev yönetimi de dahil olmak üzere e-posta yönetimini kolaylaştırır.
-2. **Exchange sunucusuna bağlanırken kimlik doğrulama sorunlarını nasıl çözebilirim?**
-   - Doğru kimlik bilgilerini kullandığınızdan emin olun ve sunucuya olan ağ bağlantınızı doğrulayın.
-3. **Bu yöntem Microsoft Exchange dışındaki diğer e-posta servisleriyle de kullanılabilir mi?**
-   - Öncelikle Exchange için tasarlanmıştır, ancak Aspose.Email farklı servislerle çalışabilen çeşitli protokolleri destekler.
-4. **Görevlerim doğru şekilde güncellenmiyorsa ne yapmalıyım?**
-   - Ağ bağlantınızı kontrol edin ve görev URI'lerinin doğru olduğundan emin olun.
-5. **Aspose.Email kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un örnekler sayfası](https://reference.aspose.com/email/net/) Kapsamlı eğitimler için.
+
+**Aspose.Email for .NET'in temel amacı nedir?**  
+Exchange sunucularında görev yönetimi de dahil olmak üzere e-posta yönetimini kolaylaştırır.
+
+**Exchange sunucusuna bağlanırken kimlik doğrulama sorunlarını nasıl çözebilirim?**  
+Doğru kimlik bilgilerini kullandığınızdan emin olun ve sunucuya olan ağ bağlantınızı doğrulayın.
+
+**Bu yöntem Microsoft Exchange dışındaki diğer e-posta servisleriyle de kullanılabilir mi?**  
+Öncelikle Exchange için tasarlanmıştır, ancak Aspose.Email farklı servislerle çalışabilen çeşitli protokolleri destekler.
+
+**Görevlerim doğru şekilde güncellenmiyorsa ne yapmalıyım?**  
+Ağ bağlantınızı kontrol edin ve görev URI'lerinin doğru olduğundan emin olun.
+
+**Aspose.Email kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un örnekler sayfası](https://reference.aspose.com/email/net/) Kapsamlı eğitimler için.
 
 ## Kaynaklar
 - **Belgeleme**: Yetenekleri daha derinlemesine inceleyin [Aspose'un E-posta belgeleri](https://reference.aspose.com/email/net/).

@@ -148,17 +148,20 @@ Next steps could include exploring other features of the Aspose.Email library or
 
 ## FAQ Section
 
-1. **What is an EWS URL?**
-   - It's a Uniform Resource Locator (URL) used to connect applications to Microsoft Exchange servers via Exchange Web Services.
-   
-2. **How does Autodiscover improve email management?**
-   - It automates the retrieval of server connection details, minimizing manual setup and errors.
-3. **Can I use Aspose.Email for multiple accounts simultaneously?**
-   - Yes, you can initialize separate instances of `AutodiscoverService` for different accounts.
-4. **What if my network credentials are incorrect?**
-   - Ensure your email address and password are correct and that they have the necessary permissions to access Exchange services.
-5. **Is there a way to handle exceptions during autodiscovery?**
-   - Implement try-catch blocks around your autodiscover logic to handle potential exceptions gracefully.
+**What is an EWS URL?**  
+It's a Uniform Resource Locator (URL) used to connect applications to Microsoft Exchange servers via Exchange Web Services.
+
+**How does Autodiscover improve email management?**  
+It automates the retrieval of server connection details, minimizing manual setup and errors.
+
+**Can I use Aspose.Email for multiple accounts simultaneously?**  
+Yes, you can initialize separate instances of `AutodiscoverService` for different accounts.
+
+**What if my network credentials are incorrect?**  
+Ensure your email address and password are correct and that they have the necessary permissions to access Exchange services.
+
+**Is there a way to handle exceptions during autodiscovery?**  
+Implement try-catch blocks around your autodiscover logic to handle potential exceptions gracefully.
 
 ## Resources
 

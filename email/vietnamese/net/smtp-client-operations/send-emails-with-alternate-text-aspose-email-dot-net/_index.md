@@ -175,16 +175,20 @@ Sẵn sàng triển khai giải pháp này vào dự án của bạn? Hãy chuy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**  
-   Đây là thư viện được thiết kế để giúp các nhà phát triển tạo, thao tác và gửi email theo chương trình trong các ứng dụng .NET.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Email?**  
-   Bắt đầu bằng cách cài đặt gói thông qua NuGet và thiết lập cấu hình SMTP như trong hướng dẫn này.
-3. **Tôi có thể sử dụng Aspose.Email cho các dự án thương mại không?**  
-   Có, sau khi mua giấy phép hoặc sử dụng phiên bản dùng thử để đánh giá các tính năng.
-4. **Chế độ xem thay thế trong email là gì?**  
-   Chúng cho phép bạn gửi cả phiên bản HTML và văn bản thuần túy của email, đảm bảo khả năng tương thích với tất cả các ứng dụng email.
-5. **Tôi phải xử lý những trường hợp ngoại lệ khi gửi email như thế nào?**  
-   Triển khai các khối try-catch xung quanh bạn `SmtpClient.Send` gọi phương thức như được trình bày trong hướng dẫn.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện được thiết kế để giúp các nhà phát triển tạo, thao tác và gửi email theo chương trình trong các ứng dụng .NET.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Email?**  
+Bắt đầu bằng cách cài đặt gói thông qua NuGet và thiết lập cấu hình SMTP như trong hướng dẫn này.
+
+**Tôi có thể sử dụng Aspose.Email cho các dự án thương mại không?**  
+Có, sau khi mua giấy phép hoặc sử dụng phiên bản dùng thử để đánh giá các tính năng.
+
+**Chế độ xem thay thế trong email là gì?**  
+Chúng cho phép bạn gửi cả phiên bản HTML và văn bản thuần túy của email, đảm bảo khả năng tương thích với tất cả các ứng dụng email.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi gửi email như thế nào?**  
+Triển khai các khối try-catch xung quanh bạn `SmtpClient.Send` gọi phương thức như được trình bày trong hướng dẫn.
 
 ## Tài nguyên
 

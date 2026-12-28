@@ -143,20 +143,20 @@ Ready to dive deeper? Try implementing these solutions in your next project!
 
 ## FAQ Section
 
-1. **What is a PST file?** 
-   A PST (Personal Storage Table) file is used by Microsoft Outlook to store emails, contacts, and other items locally on your computer.
+**What is a PST file?**  
+A PST (Personal Storage Table) file is used by Microsoft Outlook to store emails, contacts, and other items locally on your computer.
 
-2. **How do I install Aspose.Email for .NET?**
-   Use the .NET CLI or Package Manager as shown earlier in this guide.
+**How do I install Aspose.Email for .NET?**  
+Use the .NET CLI or Package Manager as shown earlier in this guide.
 
-3. **Can I access subfolders within a PST file using Aspose.Email?**
-   Yes, you can retrieve and interact with all subfolders inside a PST file using `GetSubFolders()` method.
+**Can I access subfolders within a PST file using Aspose.Email?**  
+Yes, you can retrieve and interact with all subfolders inside a PST file using `GetSubFolders()` method.
 
-4. **What kind of information can be extracted from a PST folder?**
-   You can extract details such as the folder's name, total items count, and unread items count.
+**What kind of information can be extracted from a PST folder?**  
+You can extract details such as the folder's name, total items count, and unread items count.
 
-5. **Are there any limitations when accessing large PST files?**
-   Large PST files may require efficient memory management to prevent performance issues.
+**Are there any limitations when accessing large PST files?**  
+Large PST files may require efficient memory management to prevent performance issues.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

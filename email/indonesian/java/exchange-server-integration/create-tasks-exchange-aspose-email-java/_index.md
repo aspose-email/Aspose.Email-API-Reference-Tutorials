@@ -139,16 +139,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memanfaatkan **Aspose
 Siap untuk mengembangkan proyek Anda lebih jauh? Terapkan konsep-konsep ini hari ini dan lihat sendiri peningkatan efisiensinya!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Email for Java digunakan?**
-   - Ini adalah pustaka hebat yang dirancang untuk berinteraksi dengan klien email seperti Microsoft Exchange melalui EWS.
-2. **Bisakah saya menggunakan Aspose.Email tanpa langsung membelinya?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara.
-3. **Apa saja kesalahan umum saat menghubungkan ke Exchange?**
-   - Kredensial yang salah, URL server yang tidak valid, dan masalah jaringan merupakan penyebab yang sering terjadi.
-4. **Bagaimana cara memecahkan masalah kinerja dengan Aspose.Email?**
-   - Pastikan manajemen memori yang efisien dan pertimbangkan untuk mengoptimalkan proses pembuatan tugas dengan mengelompokkan permintaan.
-5. **Bisakah Aspose.Email diintegrasikan dengan aplikasi Java lainnya?**
-   - Tentu saja! Sangat serbaguna dan dapat dengan mudah diintegrasikan ke berbagai sistem berbasis Java.
+
+**Untuk apa Aspose.Email for Java digunakan?**  
+Ini adalah pustaka hebat yang dirancang untuk berinteraksi dengan klien email seperti Microsoft Exchange melalui EWS.
+
+**Bisakah saya menggunakan Aspose.Email tanpa langsung membelinya?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara.
+
+**Apa saja kesalahan umum saat menghubungkan ke Exchange?**  
+Kredensial yang salah, URL server yang tidak valid, dan masalah jaringan merupakan penyebab yang sering terjadi.
+
+**Bagaimana cara memecahkan masalah kinerja dengan Aspose.Email?**  
+Pastikan manajemen memori yang efisien dan pertimbangkan untuk mengoptimalkan proses pembuatan tugas dengan mengelompokkan permintaan.
+
+**Bisakah Aspose.Email diintegrasikan dengan aplikasi Java lainnya?**  
+Tentu saja! Sangat serbaguna dan dapat dengan mudah diintegrasikan ke berbagai sistem berbasis Java.
 
 ## Sumber daya
 - [Aspose.Email untuk Dokumentasi Java](https://reference.aspose.com/email/java/)

@@ -164,16 +164,21 @@ En este tutorial, aprendiste a conectarte a un servidor IMAP usando Aspose.Email
 Para continuar explorando las características de Aspose.Email, considere profundizar en funcionalidades adicionales, como obtener y procesar correos electrónicos de servidores.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los requisitos previos para utilizar Aspose.Email?**
-   - Necesita un conocimiento básico de C# y un entorno de desarrollo .NET.
-2. **¿Cómo obtengo una licencia para Aspose.Email?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para comprar o solicitar una licencia temporal.
-3. **¿Puedo utilizar Aspose.Email con otros protocolos de correo electrónico como POP3?**
-   - Sí, Aspose.Email admite varios protocolos, incluidos POP3 y SMTP.
-4. **¿Qué debo hacer si tengo problemas de conexión?**
-   - Verifique la configuración de su red y asegúrese de que el servidor IMAP sea accesible en el puerto 993.
-5. **¿Cómo puedo gestionar grandes volúmenes de correo electrónico con Aspose.Email?**
-   - Considere el procesamiento por lotes y la gestión eficiente de recursos para lograr un rendimiento óptimo.
+
+**¿Cuáles son los requisitos previos para utilizar Aspose.Email?**  
+Necesita un conocimiento básico de C# y un entorno de desarrollo .NET.
+
+**¿Cómo obtengo una licencia para Aspose.Email?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para comprar o solicitar una licencia temporal.
+
+**¿Puedo utilizar Aspose.Email con otros protocolos de correo electrónico como POP3?**  
+Sí, Aspose.Email admite varios protocolos, incluidos POP3 y SMTP.
+
+**¿Qué debo hacer si tengo problemas de conexión?**  
+Verifique la configuración de su red y asegúrese de que el servidor IMAP sea accesible en el puerto 993.
+
+**¿Cómo puedo gestionar grandes volúmenes de correo electrónico con Aspose.Email?**  
+Considere el procesamiento por lotes y la gestión eficiente de recursos para lograr un rendimiento óptimo.
 
 ## Recursos
 - [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)

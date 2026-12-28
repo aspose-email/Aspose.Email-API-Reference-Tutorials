@@ -156,17 +156,20 @@ Aspose.Email for .NET 可以增强各种实际应用程序，例如：
 
 ## 常见问题解答部分
 
-1. **Aspose.Email 支持哪些文件格式？**
-   - 它支持 EML、HTML、MHTML、MSG 等。
-   
-2. **如何获得免费试用许可证？**
-   - 访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 请求一个。
-3. **我可以在商业应用程序中使用 Aspose.Email 吗？**
-   - 是的，购买许可证后，可以用于商业用途。
-4. **加载电子邮件时有哪些常见问题？**
-   - 不正确的文件路径或缺少依赖项通常会导致问题。
-5. **如何将 Aspose.Email 与其他系统集成？**
-   - 使用其广泛的 API 在不同平台之间连接和交换数据。
+**Aspose.Email 支持哪些文件格式？**  
+它支持 EML、HTML、MHTML、MSG 等。
+
+**如何获得免费试用许可证？**  
+访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 请求一个。
+
+**我可以在商业应用程序中使用 Aspose.Email 吗？**  
+是的，购买许可证后，可以用于商业用途。
+
+**加载电子邮件时有哪些常见问题？**  
+不正确的文件路径或缺少依赖项通常会导致问题。
+
+**如何将 Aspose.Email 与其他系统集成？**  
+使用其广泛的 API 在不同平台之间连接和交换数据。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)

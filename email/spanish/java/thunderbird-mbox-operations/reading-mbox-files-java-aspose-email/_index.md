@@ -114,16 +114,21 @@ Ya ha aprendido a configurar y utilizar la biblioteca Aspose.Email para Java par
 Considere explorar funciones más avanzadas de Aspose.Email, como convertir correos electrónicos o administrar archivos adjuntos, para mejorar aún más sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo obtengo una licencia de prueba gratuita?**
-   - Visita el [página de prueba gratuita](https://releases.aspose.com/email/java/) y siga las instrucciones proporcionadas.
-2. **¿Qué pasa si mi archivo MBOX es demasiado grande para procesarlo?**
-   - Considere dividir su archivo u optimizar la configuración de memoria de Java.
-3. **¿Puedo leer archivos MBOX cifrados con Aspose.Email?**
-   - Sí, pero el descifrado puede requerir pasos adicionales dependiendo del método de cifrado.
-4. **¿Cómo manejo las excepciones durante la lectura?**
-   - Implemente bloques try-catch alrededor de la lógica de lectura para administrar y registrar errores de manera efectiva.
-5. **¿Hay soporte para otros formatos de correo electrónico además de MBOX?**
-   - Aspose.Email admite una amplia gama de formatos, incluidos PST, MSG, EML y más.
+
+**¿Cómo obtengo una licencia de prueba gratuita?**  
+Visita el [página de prueba gratuita](https://releases.aspose.com/email/java/) y siga las instrucciones proporcionadas.
+
+**¿Qué pasa si mi archivo MBOX es demasiado grande para procesarlo?**  
+Considere dividir su archivo u optimizar la configuración de memoria de Java.
+
+**¿Puedo leer archivos MBOX cifrados con Aspose.Email?**  
+Sí, pero el descifrado puede requerir pasos adicionales dependiendo del método de cifrado.
+
+**¿Cómo manejo las excepciones durante la lectura?**  
+Implemente bloques try-catch alrededor de la lógica de lectura para administrar y registrar errores de manera efectiva.
+
+**¿Hay soporte para otros formatos de correo electrónico además de MBOX?**  
+Aspose.Email admite una amplia gama de formatos, incluidos PST, MSG, EML y más.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

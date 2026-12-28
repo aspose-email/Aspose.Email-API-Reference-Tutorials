@@ -151,20 +151,20 @@ Les prochaines étapes pourraient inclure l’exploration de configurations de m
 
 ## Section FAQ
 
-**Q1 : Comment gérer les exceptions lors de la configuration de MailMessage ?**
-- Utilisez des blocs try-catch autour des opérations critiques et enregistrez les erreurs pour l'analyse.
+**Q1: Comment gérer les exceptions lors de la configuration de MailMessage ?**  
+Utilisez des blocs try-catch autour des opérations critiques et enregistrez les erreurs pour l'analyse.
 
-**Q2 : Aspose.Email peut-il être utilisé dans un environnement multithread ?**
-- Oui, assurez la sécurité des threads en gérant correctement les ressources partagées.
+**Q2: Aspose.Email peut-il être utilisé dans un environnement multithread ?**  
+Oui, assurez la sécurité des threads en gérant correctement les ressources partagées.
 
-**Q3 : Que se passe-t-il si mes adresses e-mail sont générées dynamiquement ?**
-- Validez les adresses récupérées dynamiquement avant de les ajouter aux propriétés MailMessage.
+**Q3: Que se passe-t-il si mes adresses e-mail sont générées dynamiquement ?**  
+Validez les adresses récupérées dynamiquement avant de les ajouter aux propriétés MailMessage.
 
-**Q4 : Comment personnaliser la ligne d’objet ou le corps d’un e-mail ?**
-- Utiliser `message.Subject` et `message.Body` propriétés pour définir un contenu personnalisé.
+**Q4: Comment personnaliser la ligne d’objet ou le corps d’un e-mail ?**  
+Utiliser `message.Subject` et `message.Body` propriétés pour définir un contenu personnalisé.
 
-**Q5 : Existe-t-il une limite au nombre de destinataires dans les champs À, CC ou Cci ?**
-- Bien qu'Aspose.Email n'impose pas de limites strictes, tenez compte des restrictions du serveur lors de l'envoi d'e-mails en masse.
+**Q5: Existe-t-il une limite au nombre de destinataires dans les champs À, CC ou Cci ?**  
+Bien qu'Aspose.Email n'impose pas de limites strictes, tenez compte des restrictions du serveur lors de l'envoi d'e-mails en masse.
 
 ## Ressources
 

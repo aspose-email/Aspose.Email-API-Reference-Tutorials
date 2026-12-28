@@ -157,20 +157,20 @@ Install-Package Aspose.Email
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 提供電子郵件處理功能的程式庫，包括 OAuth 驗證和 Google 日曆管理。
+**什麼是 Aspose.Email for .NET？**  
+提供電子郵件處理功能的程式庫，包括 OAuth 驗證和 Google 日曆管理。
 
-2. **如何取得刷新令牌？**
-   - 使用 `GoogleOAuthHelper.GetAccessToken` 方法來檢索存取令牌和刷新令牌。
+**如何取得刷新令牌？**  
+使用 `GoogleOAuthHelper.GetAccessToken` 方法來檢索存取令牌和刷新令牌。
 
-3. **我可以一次更新多個日曆嗎？**
-   - 雖然 Aspose.Email 每個操作處理一個日曆，但您可以循環瀏覽日曆 ID 進行批次更新。
+**我可以一次更新多個日曆嗎？**  
+雖然 Aspose.Email 每個操作處理一個日曆，但您可以循環瀏覽日曆 ID 進行批次更新。
 
-4. **如果我的訪問令牌過期了該怎麼辦？**
-   - 使用刷新令牌透過呼叫取得新的存取令牌 `GoogleOAuthHelper.GetAccessToken` 再次。
+**如果我的訪問令牌過期了該怎麼辦？**  
+使用刷新令牌透過呼叫取得新的存取令牌 `GoogleOAuthHelper.GetAccessToken` 再次。
 
-5. **在哪裡可以找到更多 Aspose.Email 功能的範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和程式碼範例。
+**在哪裡可以找到更多 Aspose.Email 功能的範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 

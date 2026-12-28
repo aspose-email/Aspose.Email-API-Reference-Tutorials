@@ -143,17 +143,20 @@ Redo att implementera? Börja experimentera med de medföljande kodavsnitten och
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek utformat för att hantera e-poståtgärder i .NET-applikationer, inklusive hantering av Outlook-meddelanden.
-   
-2. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd NuGet-pakethanterare eller .NET CLI enligt beskrivningen i installationsavsnittet.
-3. **Kan jag använda en gratis provperiod av Aspose.Email?**
-   - Ja, du kan ladda ner en tillfällig licens för att utvärdera dess funktioner.
-4. **Vilka är några vanliga problem när man sätter kategorier?**
-   - Felaktiga sökvägar och felaktiga kategorinamn är vanliga problem; se till att de är noggranna för att undvika fel.
-5. **Hur kan jag optimera prestandan med Aspose.Email?**
-   - Fokusera på effektiv minnesanvändning, särskilt vid bearbetning av stora volymer meddelanden.
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek utformat för att hantera e-poståtgärder i .NET-applikationer, inklusive hantering av Outlook-meddelanden.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd NuGet-pakethanterare eller .NET CLI enligt beskrivningen i installationsavsnittet.
+
+**Kan jag använda en gratis provperiod av Aspose.Email?**  
+Ja, du kan ladda ner en tillfällig licens för att utvärdera dess funktioner.
+
+**Vilka är några vanliga problem när man sätter kategorier?**  
+Felaktiga sökvägar och felaktiga kategorinamn är vanliga problem; se till att de är noggranna för att undvika fel.
+
+**Hur kan jag optimera prestandan med Aspose.Email?**  
+Fokusera på effektiv minnesanvändning, särskilt vid bearbetning av stora volymer meddelanden.
 
 ## Resurser
 

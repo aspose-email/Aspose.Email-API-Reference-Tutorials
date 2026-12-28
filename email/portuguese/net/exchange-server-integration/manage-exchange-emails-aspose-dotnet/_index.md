@@ -142,20 +142,20 @@ Pronto para colocar suas novas habilidades em prática? Experimente implementar 
 
 ## Seção de perguntas frequentes
 
-1. **O que é EWS e por que usá-lo com Aspose.Email para .NET?**
-   - O EWS (Exchange Web Services) permite acesso programático aos servidores Exchange, tornando-o ideal para tarefas de automação.
+**O que é EWS e por que usá-lo com Aspose.Email para .NET?**  
+O EWS (Exchange Web Services) permite acesso programático aos servidores Exchange, tornando-o ideal para tarefas de automação.
 
-2. **Posso me conectar a servidores Exchange locais usando este método?**
-   - Sim, desde que seu servidor suporte EWS e você tenha o URL e as credenciais corretas.
+**Posso me conectar a servidores Exchange locais usando este método?**  
+Sim, desde que seu servidor suporte EWS e você tenha o URL e as credenciais corretas.
 
-3. **Como lidar com erros de autenticação ao conectar ao Exchange?**
-   - Certifique-se de que seu nome de usuário, senha e domínio estejam corretos. Além disso, verifique se as políticas de rede permitem acesso ao servidor.
+**Como lidar com erros de autenticação ao conectar ao Exchange?**  
+Certifique-se de que seu nome de usuário, senha e domínio estejam corretos. Além disso, verifique se as políticas de rede permitem acesso ao servidor.
 
-4. **É possível filtrar e-mails por critérios específicos ao listar mensagens?**
-   - Sim, o Aspose.Email fornece métodos para aplicar filtros com base em data, remetente ou outros atributos.
+**É possível filtrar e-mails por critérios específicos ao listar mensagens?**  
+Sim, o Aspose.Email fornece métodos para aplicar filtros com base em data, remetente ou outros atributos.
 
-5. **Como lidar com grandes volumes de e-mail de forma eficiente?**
-   - Considere implementar paginação e otimizar chamadas de rede para gerenciar o desempenho de forma eficaz.
+**Como lidar com grandes volumes de e-mail de forma eficiente?**  
+Considere implementar paginação e otimizar chamadas de rede para gerenciar o desempenho de forma eficaz.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

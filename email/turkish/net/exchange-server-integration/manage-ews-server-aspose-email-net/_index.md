@@ -173,16 +173,20 @@ Sonraki adımlar arasında Aspose.Email'in daha gelişmiş özelliklerini keşfe
 
 ## SSS Bölümü
 
-1. **Aspose.Email kullanarak bir EWS sunucusuna bağlanmanın temel amacı nedir?**
-   - E-postaları ve dağıtım listelerini programlı olarak yönetmek.
-2. **Sadece dağıtım listelerini değil, tüm e-posta klasörlerini listeleyebilir miyim?**
-   - Evet, farklı türdeki e-posta verilerinin listelenmesi için benzer yöntemler mevcuttur.
-3. **Dağıtım listesinden bireysel üyeleri silmek mümkün müdür?**
-   - Bu eğitimde tüm listelerin silinmesi anlatılırken, Aspose.Email üye yönetimi işlemlerini de destekliyor.
-4. **EWS sunucusuna bağlantı başarısız olursa ne yapmalıyım?**
-   - Kimlik bilgilerinizi, ağ bağlantınızı ve erişimi engelleyebilecek güvenlik duvarı kurallarını kontrol edin.
-5. **Büyük dağıtım listelerini yönetirken performansa etkileri var mı?**
-   - Performans, toplu işlem ve asenkron yöntemler kullanılarak optimize edilebilir.
+**Aspose.Email kullanarak bir EWS sunucusuna bağlanmanın temel amacı nedir?**  
+E-postaları ve dağıtım listelerini programlı olarak yönetmek.
+
+**Sadece dağıtım listelerini değil, tüm e-posta klasörlerini listeleyebilir miyim?**  
+Evet, farklı türdeki e-posta verilerinin listelenmesi için benzer yöntemler mevcuttur.
+
+**Dağıtım listesinden bireysel üyeleri silmek mümkün müdür?**  
+Bu eğitimde tüm listelerin silinmesi anlatılırken, Aspose.Email üye yönetimi işlemlerini de destekliyor.
+
+**EWS sunucusuna bağlantı başarısız olursa ne yapmalıyım?**  
+Kimlik bilgilerinizi, ağ bağlantınızı ve erişimi engelleyebilecek güvenlik duvarı kurallarını kontrol edin.
+
+**Büyük dağıtım listelerini yönetirken performansa etkileri var mı?**  
+Performans, toplu işlem ve asenkron yöntemler kullanılarak optimize edilebilir.
 
 ## Kaynaklar
 

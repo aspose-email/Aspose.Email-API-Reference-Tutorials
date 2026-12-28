@@ -138,16 +138,21 @@ Incentivamos você a tentar implementar esta solução e ver como ela aprimora s
 ## Seção de perguntas frequentes
 
 ### Perguntas frequentes
-1. **Como lidar com exceções durante o processo de divisão?**
-   - Use blocos try-catch para gerenciar erros inesperados com elegância.
-2. **Posso personalizar o tamanho do bloco dinamicamente com base no conteúdo do arquivo?**
-   - Sim, ajuste o `SplitInto` parâmetro do método conforme necessário para seus requisitos específicos.
-3. **É possível acompanhar o progresso ao dividir um arquivo PST?**
-   - Inscreva-se em eventos como `StorageProcessed` e `ItemMoved` para monitorar o progresso.
-4. **que devo fazer se meu aplicativo ficar sem memória durante a divisão?**
-   - Otimize seu código para melhor uso de memória, potencialmente processando partes menores de forma incremental.
-5. **Como posso garantir a integridade dos dados após dividir um arquivo PST?**
-   - Valide cada bloco para confirmar se todos os e-mails e anexos foram transferidos corretamente.
+
+**Como lidar com exceções durante o processo de divisão?**  
+Use blocos try-catch para gerenciar erros inesperados com elegância.
+
+**Posso personalizar o tamanho do bloco dinamicamente com base no conteúdo do arquivo?**  
+Sim, ajuste o `SplitInto` parâmetro do método conforme necessário para seus requisitos específicos.
+
+**É possível acompanhar o progresso ao dividir um arquivo PST?**  
+Inscreva-se em eventos como `StorageProcessed` e `ItemMoved` para monitorar o progresso.
+
+**que devo fazer se meu aplicativo ficar sem memória durante a divisão?**  
+Otimize seu código para melhor uso de memória, potencialmente processando partes menores de forma incremental.
+
+**Como posso garantir a integridade dos dados após dividir um arquivo PST?**  
+Valide cada bloco para confirmar se todos os e-mails e anexos foram transferidos corretamente.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

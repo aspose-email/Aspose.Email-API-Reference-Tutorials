@@ -144,16 +144,21 @@ Artık Aspose.Email for .NET ile yıllık tekrar eden görevler oluşturma konus
 Bu çözümü uygulamaya hazır mısınız? Bir sonraki projenizde deneyin!
 
 ## SSS Bölümü
-1. **Tekrar eden görevler için farklı saat dilimlerini nasıl idare edebilirim?**
-   - Görev başlangıç tarihlerini ayarlayın `TimeZone` bölgeler arasında doğru şekilde hizalanmasını sağlamak için yöntemler.
-2. **Aspose.Email kullanarak aylık tekrarlama desenleri oluşturabilir miyim?**
-   - Evet, kullan `MapiCalendarMonthlyRecurrencePattern` özel aylık programlar için.
-3. **Yıllık görevler oluştururken sık karşılaşılan tuzaklar nelerdir?**
-   - Zaman dilimlerinin yanlış işlenmesi ve bitiş tarihlerinin veya aralıklarının uygunsuz şekilde yapılandırılması.
-4. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Aspose'un tüm olanaklarını sınırsız bir şekilde değerlendirmek için başvurunuzu Aspose web sitesi üzerinden yapın.
-5. **Aspose.Email for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/net/) Ve [Destek Forumu](https://forum.aspose.com/c/email/10) Ayrıntılı kılavuzlar ve topluluk yardımı için.
+
+**Tekrar eden görevler için farklı saat dilimlerini nasıl idare edebilirim?**  
+Görev başlangıç tarihlerini ayarlayın `TimeZone` bölgeler arasında doğru şekilde hizalanmasını sağlamak için yöntemler.
+
+**Aspose.Email kullanarak aylık tekrarlama desenleri oluşturabilir miyim?**  
+Evet, kullan `MapiCalendarMonthlyRecurrencePattern` özel aylık programlar için.
+
+**Yıllık görevler oluştururken sık karşılaşılan tuzaklar nelerdir?**  
+Zaman dilimlerinin yanlış işlenmesi ve bitiş tarihlerinin veya aralıklarının uygunsuz şekilde yapılandırılması.
+
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Aspose'un tüm olanaklarını sınırsız bir şekilde değerlendirmek için başvurunuzu Aspose web sitesi üzerinden yapın.
+
+**Aspose.Email for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/net/) Ve [Destek Forumu](https://forum.aspose.com/c/email/10) Ayrıntılı kılavuzlar ve topluluk yardımı için.
 
 ## Kaynaklar
 - **Belgeleme**: Keşfedin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)

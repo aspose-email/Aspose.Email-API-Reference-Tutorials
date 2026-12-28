@@ -128,16 +128,21 @@ In deze handleiding hebt u geleerd hoe u een Exchange-client initialiseert, e-ma
 Klaar voor de volgende stap? Implementeer deze strategieën vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe los ik authenticatieproblemen met Exchange-servers op?**
-   - Zorg dat de inloggegevens en server-URL correct zijn.
-2. **Kan Aspose.Email grote e-mailbijlagen efficiënt verwerken?**
-   - Ja, gebruik streamverwerking voor het verwerken van grote bestanden.
-3. **Wat zijn veelvoorkomende prestatieknelpunten bij het gebruik van Aspose.Email?**
-   - Onjuist geheugenbeheer en de verwerking van grote bijlagen kunnen de prestaties beïnvloeden.
-4. **Is Aspose.Email compatibel met alle .NET-versies?**
-   - Het ondersteunt een breed scala aan .NET-omgevingen, waaronder Core en Framework.
-5. **Hoe kan ik de opties voor het laden van e-mails verder aanpassen?**
-   - Verken aanvullende parameters in `EmlLoadOptions` voor fijnafstemming.
+
+**Hoe los ik authenticatieproblemen met Exchange-servers op?**  
+Zorg dat de inloggegevens en server-URL correct zijn.
+
+**Kan Aspose.Email grote e-mailbijlagen efficiënt verwerken?**  
+Ja, gebruik streamverwerking voor het verwerken van grote bestanden.
+
+**Wat zijn veelvoorkomende prestatieknelpunten bij het gebruik van Aspose.Email?**  
+Onjuist geheugenbeheer en de verwerking van grote bijlagen kunnen de prestaties beïnvloeden.
+
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Het ondersteunt een breed scala aan .NET-omgevingen, waaronder Core en Framework.
+
+**Hoe kan ik de opties voor het laden van e-mails verder aanpassen?**  
+Verken aanvullende parameters in `EmlLoadOptions` voor fijnafstemming.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

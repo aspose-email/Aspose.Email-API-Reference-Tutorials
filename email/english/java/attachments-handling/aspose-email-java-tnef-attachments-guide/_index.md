@@ -237,21 +237,19 @@ A2: Yes, you can start with a free trial. However, the trial version imposes cer
 A3: Aspose.Email supports conversion among most popular formats—including EML, MSG, and MHTML—but verify specific format support in the [documentation](https://reference.aspose.com/email/java/).
 
 **Q4: How do I troubleshoot file‑not‑found errors with Aspose.Email?**  
-A5: Double‑check that the file paths you pass to the API are correct, that the files exist, and that the executing process has read/write permissions for those directories.
+A4: Double‑check that the file paths you pass to the API are correct, that the files exist, and that the executing process has read/write permissions for those directories.
 
 **Q5: What is the best way to handle large attachments with Aspose.Email?**  
 A5: Process attachments in smaller streams or chunks, and always close streams promptly. This reduces memory pressure and prevents `OutOfMemoryError`.
 
-## Frequently asked questions (additional)
+**Q6: Does Aspose.Email automatically strip TNEF when converting to EML?**  
+A6: No. By default, TNEF data is preserved. You can control this behavior with `MailConversionOptions.setConvertAsTnef`.
 
-**Q: Does Aspose.Email automatically strip TNEF when converting to EML?**  
-A: No. By default, TNEF data is preserved. You can control this behavior with `MailConversionOptions.setConvertAsTnef`.
+**Q7: Can I programmatically list all attachments in a loaded message?**  
+A7: Yes—use `mail.getAttachments()` which returns a collection you can iterate over.
 
-**Q: Can I programmatically list all attachments in a loaded message?**  
-A: Yes—use `mail.getAttachments()` which returns a collection you can iterate over.
-
-**Q: Is there a way to batch convert msg files to eml in one run?**  
-A: Absolutely. Loop through the files, apply the conversion steps shown above, and save each result.
+**Q8: Is there a way to batch convert msg files to eml in one run?**  
+A8: Absolutely. Loop through the files, apply the conversion steps shown above, and save each result.
 
 **Related resources:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Download a temporary license from the Aspose.Email Java releases page: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 

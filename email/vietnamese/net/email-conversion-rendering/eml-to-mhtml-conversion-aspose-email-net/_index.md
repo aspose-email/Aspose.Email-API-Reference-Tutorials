@@ -118,16 +118,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Các bước tiếp theo? Khám phá thêm các tính năng do Aspose.Email cung cấp như tạo tin nhắn email mới hoặc tích hợp với các hệ thống như Outlook và Exchange.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi nhiều tệp EML cùng lúc không?** 
-   Có, bạn có thể lặp lại thư mục các tệp EML và áp dụng quy trình chuyển đổi cho từng tệp.
-2. **Nếu email của tôi có tệp đính kèm thì sao?**
-   Định dạng MHTML lưu trữ các tệp đính kèm như một phần của nội dung HTML, do đó chúng sẽ được đưa vào tệp đầu ra của bạn.
-3. **Có mất phí gì khi sử dụng Aspose.Email cho .NET không?**
-   Mặc dù có bản dùng thử miễn phí nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép.
-4. **Tôi có thể chuyển đổi EML sang các định dạng khác ngoài MHTML không?**
-   Có, Aspose.Email hỗ trợ nhiều định dạng email khác nhau bao gồm MSG và EMLX.
-5. **Aspose.Email hỗ trợ những nền tảng nào?**
-   Nó tương thích với .NET Framework và .NET Core trên nhiều hệ điều hành.
+
+**Tôi có thể chuyển đổi nhiều tệp EML cùng lúc không?**  
+Có, bạn có thể lặp lại thư mục các tệp EML và áp dụng quy trình chuyển đổi cho từng tệp.
+
+**Nếu email của tôi có tệp đính kèm thì sao?**  
+Định dạng MHTML lưu trữ các tệp đính kèm như một phần của nội dung HTML, do đó chúng sẽ được đưa vào tệp đầu ra của bạn.
+
+**Có mất phí gì khi sử dụng Aspose.Email cho .NET không?**  
+Mặc dù có bản dùng thử miễn phí nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép.
+
+**Tôi có thể chuyển đổi EML sang các định dạng khác ngoài MHTML không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng email khác nhau bao gồm MSG và EMLX.
+
+**Aspose.Email hỗ trợ những nền tảng nào?**  
+Nó tương thích với .NET Framework và .NET Core trên nhiều hệ điều hành.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose Email cho .NET](https://reference.aspose.com/email/net/)

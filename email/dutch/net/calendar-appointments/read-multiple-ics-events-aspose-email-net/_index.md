@@ -120,16 +120,20 @@ In deze gids wordt beschreven hoe u meerdere gebeurtenissen uit een `.ics` besta
 
 ## FAQ-sectie
 
-1. **Wat is een ICS-bestand?**
-   - Een `.ics` bestand slaat gebeurtenisinformatie op in een gestandaardiseerd formaat voor digitale kalenders.
-2. **Hoe kan ik grote .ics-bestanden efficiënt verwerken?**
-   - Overweeg om gebeurtenissen in kleinere batches te verwerken en asynchrone methoden te gebruiken.
-3. **Kan Aspose.Email andere agendaformaten lezen?**
-   - Ja, het ondersteunt verschillende kalendergerelateerde functionaliteiten naast `.ics` bestanden.
-4. **Wat moet ik doen als het pad naar mijn bestand onjuist is?**
-   - Controleer de directorypaden nogmaals en zorg ervoor dat de toepassing de juiste machtigingen heeft.
-5. **Zijn er beperkingen aan het gebruik van een gratis proefversie van Aspose.Email?**
-   - Er kunnen gebruiksbeperkingen gelden voor de gratis proefperiode. Overweeg een upgrade voor alle functies.
+**Wat is een ICS-bestand?**  
+Een `.ics` bestand slaat gebeurtenisinformatie op in een gestandaardiseerd formaat voor digitale kalenders.
+
+**Hoe kan ik grote .ics-bestanden efficiënt verwerken?**  
+Overweeg om gebeurtenissen in kleinere batches te verwerken en asynchrone methoden te gebruiken.
+
+**Kan Aspose.Email andere agendaformaten lezen?**  
+Ja, het ondersteunt verschillende kalendergerelateerde functionaliteiten naast `.ics` bestanden.
+
+**Wat moet ik doen als het pad naar mijn bestand onjuist is?**  
+Controleer de directorypaden nogmaals en zorg ervoor dat de toepassing de juiste machtigingen heeft.
+
+**Zijn er beperkingen aan het gebruik van een gratis proefversie van Aspose.Email?**  
+Er kunnen gebruiksbeperkingen gelden voor de gratis proefperiode. Overweeg een upgrade voor alle functies.
 
 ## Bronnen
 

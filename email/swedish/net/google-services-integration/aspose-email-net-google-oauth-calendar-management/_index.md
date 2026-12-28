@@ -157,20 +157,20 @@ I den här handledningen har du lärt dig hur du integrerar Aspose.Email för .N
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek som tillhandahåller funktioner för e-posthantering, inklusive OAuth-autentisering och hantering av Google Kalender.
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek som tillhandahåller funktioner för e-posthantering, inklusive OAuth-autentisering och hantering av Google Kalender.
 
-2. **Hur får jag tag i en uppdateringstoken?**
-   - Använd `GoogleOAuthHelper.GetAccessToken` metod för att hämta både åtkomst- och uppdateringstoken.
+**Hur får jag tag i en uppdateringstoken?**  
+Använd `GoogleOAuthHelper.GetAccessToken` metod för att hämta både åtkomst- och uppdateringstoken.
 
-3. **Kan jag uppdatera flera kalendrar samtidigt?**
-   - Medan Aspose.Email hanterar en kalender per operation, kan du loopa igenom kalender-ID:n för batchuppdateringar.
+**Kan jag uppdatera flera kalendrar samtidigt?**  
+Medan Aspose.Email hanterar en kalender per operation, kan du loopa igenom kalender-ID:n för batchuppdateringar.
 
-4. **Vad ska jag göra om min åtkomsttoken går ut?**
-   - Använd uppdateringstoken för att hämta en ny åtkomsttoken genom att anropa `GoogleOAuthHelper.GetAccessToken` igen.
+**Vad ska jag göra om min åtkomsttoken går ut?**  
+Använd uppdateringstoken för att hämta en ny åtkomsttoken genom att anropa `GoogleOAuthHelper.GetAccessToken` igen.
 
-5. **Var kan jag hitta fler exempel på Aspose.Email-funktioner?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på Aspose.Email-funktioner?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
 
 ## Resurser
 

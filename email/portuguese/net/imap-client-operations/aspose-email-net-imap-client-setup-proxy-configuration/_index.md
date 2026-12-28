@@ -154,20 +154,21 @@ Seguindo este guia, você aprendeu como se conectar a um servidor IMAP usando o 
 - Explore os recursos do Aspose.Email para processamento e automação de e-mail.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal benefício de usar um proxy SOCKS com Aspose.Email?**  
-   Um proxy SOCKS permite acesso seguro e indireto a servidores de e-mail, aumentando a privacidade e a segurança em diferentes redes.
 
-2. **Como lidar com exceções ao acessar pastas por meio de um proxy?**  
-   Use blocos try-catch para gerenciar erros como problemas de rede ou falhas de autenticação.
+**Qual é o principal benefício de usar um proxy SOCKS com Aspose.Email?**  
+Um proxy SOCKS permite acesso seguro e indireto a servidores de e-mail, aumentando a privacidade e a segurança em diferentes redes.
 
-3. **Aspose.Email pode ser usado para tarefas de automação de e-mail?**  
-   Sim, ele é altamente adequado para automatizar tarefas como enviar e-mails, gerenciar anexos e organizar o conteúdo da caixa de entrada.
+**Como lidar com exceções ao acessar pastas por meio de um proxy?**  
+Use blocos try-catch para gerenciar erros como problemas de rede ou falhas de autenticação.
 
-4. **Quais são os pré-requisitos para usar o Aspose.Email com .NET?**  
-   Você precisará de um conhecimento básico de C# e .NET, além de acesso a um servidor IMAP e um ambiente de desenvolvimento.
+**Aspose.Email pode ser usado para tarefas de automação de e-mail?**  
+Sim, ele é altamente adequado para automatizar tarefas como enviar e-mails, gerenciar anexos e organizar o conteúdo da caixa de entrada.
 
-5. **Onde posso encontrar mais recursos no Aspose.Email?**  
-   Visite o [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e referências de API.
+**Quais são os pré-requisitos para usar o Aspose.Email com .NET?**  
+Você precisará de um conhecimento básico de C# e .NET, além de acesso a um servidor IMAP e um ambiente de desenvolvimento.
+
+**Onde posso encontrar mais recursos no Aspose.Email?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - Documentação: [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)

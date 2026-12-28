@@ -137,16 +137,22 @@ tym samouczku przyjrzeliśmy się sposobowi tworzenia i zarządzania plikami MSG
 - Poznaj inne możliwości Aspose.Email, które pozwolą Ci na jeszcze większą automatyzację.
 Gotowy do działania? Zacznij wdrażać to, czego się nauczyłeś już dziś!
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email dla Java za pomocą Maven?**
-   - Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
-2. **Czym jest kompresja treści w plikach MSG i dlaczego warto z niej korzystać?**
-   - Kompresja treści zmniejsza rozmiar pliku poprzez kompresję zawartości RTF, co zwiększa wydajność przechowywania.
-3. **Czy mogę przekonwertować dowolną wiadomość programu Outlook na format MIME?**
-   - Tak, Aspose.Email obsługuje konwersję wiadomości programu Outlook do formatu MIME w celu zapewnienia szerszej zgodności.
-4. **Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   - Użyj licencji tymczasowej, aby uniknąć przerw w procesie tworzenia oprogramowania.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację?**
-   - Odwiedzać [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Jak zainstalować Aspose.Email dla Java za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
+
+**Czym jest kompresja treści w plikach MSG i dlaczego warto z niej korzystać?**  
+Kompresja treści zmniejsza rozmiar pliku poprzez kompresję zawartości RTF, co zwiększa wydajność przechowywania.
+
+**Czy mogę przekonwertować dowolną wiadomość programu Outlook na format MIME?**  
+Tak, Aspose.Email obsługuje konwersję wiadomości programu Outlook do formatu MIME w celu zapewnienia szerszej zgodności.
+
+**Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Użyj licencji tymczasowej, aby uniknąć przerw w procesie tworzenia oprogramowania.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację?**  
+Odwiedzać [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
 ## Zasoby
 - **Dokumentacja:** [Aspose Email Java Reference](https://reference.aspose.com/email/java/)
 - **Pobierz Aspose.Email:** [Wydania Aspose](https://releases.aspose.com/email/java/)

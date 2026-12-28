@@ -164,16 +164,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Nachrichten mit Aspose.Email für 
 Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und weitere Möglichkeiten mit Aspose.Email für Java zu erkunden!
 
 ## FAQ-Bereich
-1. **Kann ich Nachrichten zwischen PST-Dateien auf verschiedenen Computern übertragen?**
-   - Ja, solange die PST-Dateien von der Umgebung Ihrer Anwendung aus zugänglich sind.
-2. **Was soll ich tun, wenn die Übertragung einer Nachricht fehlschlägt?**
-   - Suchen Sie nach Fehlern in Ihrem Code und stellen Sie sicher, dass die Quellnachricht nicht beschädigt ist.
-3. **Wie kann ich große PST-Dateien effizient verarbeiten?**
-   - Verwenden Sie die Stapelverarbeitung und überwachen Sie die Speichernutzung genau, um eine Erschöpfung der Ressourcen zu vermeiden.
-4. **Ist es möglich, Nachrichten vor der Übertragung zu filtern?**
-   - Ja, implementieren Sie eine benutzerdefinierte Logik, um Nachrichten basierend auf Kriterien wie Datum oder Absender zu filtern.
-5. **Kann ich Aspose.Email für Java in einer kommerziellen Anwendung verwenden?**
-   - Auf jeden Fall, aber stellen Sie sicher, dass Sie die entsprechende Lizenz von Aspose erhalten.
+
+**Kann ich Nachrichten zwischen PST-Dateien auf verschiedenen Computern übertragen?**  
+Ja, solange die PST-Dateien von der Umgebung Ihrer Anwendung aus zugänglich sind.
+
+**Was soll ich tun, wenn die Übertragung einer Nachricht fehlschlägt?**  
+Suchen Sie nach Fehlern in Ihrem Code und stellen Sie sicher, dass die Quellnachricht nicht beschädigt ist.
+
+**Wie kann ich große PST-Dateien effizient verarbeiten?**  
+Verwenden Sie die Stapelverarbeitung und überwachen Sie die Speichernutzung genau, um eine Erschöpfung der Ressourcen zu vermeiden.
+
+**Ist es möglich, Nachrichten vor der Übertragung zu filtern?**  
+Ja, implementieren Sie eine benutzerdefinierte Logik, um Nachrichten basierend auf Kriterien wie Datum oder Absender zu filtern.
+
+**Kann ich Aspose.Email für Java in einer kommerziellen Anwendung verwenden?**  
+Auf jeden Fall, aber stellen Sie sicher, dass Sie die entsprechende Lizenz von Aspose erhalten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

@@ -174,20 +174,20 @@ Pronto para integrar o carregamento de arquivos PST ao seu projeto? Experimente 
 
 ## Seção de perguntas frequentes
 
-1. **E se eu encontrar uma "FileNotFoundException"?**
-   - Certifique-se de que o caminho para o seu arquivo PST esteja correto e acessível.
+**E se eu encontrar uma "FileNotFoundException"?**  
+Certifique-se de que o caminho para o seu arquivo PST esteja correto e acessível.
 
-2. **Posso carregar vários arquivos PST simultaneamente?**
-   - Sim, criando separadamente `PersonalStorage` instâncias para cada arquivo.
+**Posso carregar vários arquivos PST simultaneamente?**  
+Sim, criando separadamente `PersonalStorage` instâncias para cada arquivo.
 
-3. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - Verifique a documentação oficial para obter detalhes de compatibilidade com versões específicas do .NET.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Verifique a documentação oficial para obter detalhes de compatibilidade com versões específicas do .NET.
 
-4. **Como posso lidar com arquivos PST grandes sem ficar sem memória?**
-   - Considere processar e-mails em lotes menores e usar métodos assíncronos.
+**Como posso lidar com arquivos PST grandes sem ficar sem memória?**  
+Considere processar e-mails em lotes menores e usar métodos assíncronos.
 
-5. **Quais são alguns erros comuns ao carregar arquivos PST e como eles podem ser resolvidos?**
-   - Problemas comuns incluem caminhos de arquivo ou permissões incorretos; certifique-se de que os caminhos estejam corretos e acessíveis.
+**Quais são alguns erros comuns ao carregar arquivos PST e como eles podem ser resolvidos?**  
+Problemas comuns incluem caminhos de arquivo ou permissões incorretos; certifique-se de que os caminhos estejam corretos e acessíveis.
 
 ## Recursos
 

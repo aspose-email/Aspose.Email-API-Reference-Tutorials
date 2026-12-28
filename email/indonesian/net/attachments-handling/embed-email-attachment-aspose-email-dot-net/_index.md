@@ -142,16 +142,20 @@ Merasa terinspirasi? Cobalah terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyematkan beberapa email sebagai lampiran?**
-   - Ya, Anda dapat menambahkan beberapa `MapiMessage` objek sebagai lampiran pada satu pesan utama.
-2. **Apakah Aspose.Email untuk .NET kompatibel dengan semua format email?**
-   - Mendukung banyak format email populer, termasuk MSG, EML, dan MHTML.
-3. **Bagaimana cara menangani masalah perizinan selama pengembangan?**
-   - Manfaatkan uji coba gratis atau dapatkan lisensi sementara dari Aspose untuk menguji secara menyeluruh.
-4. **Apa saja kendala umum saat menyematkan email?**
-   - Masalah umum meliputi jalur berkas yang salah dan tidak membuang objek dengan benar setelah digunakan.
-5. **Bisakah fungsi ini diintegrasikan dengan sistem lain?**
-   - Ya, dapat diintegrasikan dengan sistem CRM atau aplikasi khusus untuk manajemen email yang lebih baik.
+**Bisakah saya menyematkan beberapa email sebagai lampiran?**  
+Ya, Anda dapat menambahkan beberapa `MapiMessage` objek sebagai lampiran pada satu pesan utama.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua format email?**  
+Mendukung banyak format email populer, termasuk MSG, EML, dan MHTML.
+
+**Bagaimana cara menangani masalah perizinan selama pengembangan?**  
+Manfaatkan uji coba gratis atau dapatkan lisensi sementara dari Aspose untuk menguji secara menyeluruh.
+
+**Apa saja kendala umum saat menyematkan email?**  
+Masalah umum meliputi jalur berkas yang salah dan tidak membuang objek dengan benar setelah digunakan.
+
+**Bisakah fungsi ini diintegrasikan dengan sistem lain?**  
+Ya, dapat diintegrasikan dengan sistem CRM atau aplikasi khusus untuk manajemen email yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

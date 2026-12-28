@@ -132,20 +132,20 @@ Klaar om het uit te proberen? Experimenteer met verschillende soorten berichten 
 
 ## FAQ-sectie
 
-1. **Wat is een MAPI-notitie?**  
-   Een MAPI-notitie is een onderdeel van een e-mailbericht waarin door de gebruiker gedefinieerde informatie wordt opgeslagen in de indeling die door Microsoft Outlook wordt gebruikt.
+**Wat is een MAPI-notitie?**  
+Een MAPI-notitie is een onderdeel van een e-mailbericht waarin door de gebruiker gedefinieerde informatie wordt opgeslagen in de indeling die door Microsoft Outlook wordt gebruikt.
 
-2. **Hoe ga ik om met fouten bij het lezen van een MAPI-notitie?**  
-   Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat uw toepassing problemen met de toegang tot bestanden op een correcte manier afhandelt.
+**Hoe ga ik om met fouten bij het lezen van een MAPI-notitie?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat uw toepassing problemen met de toegang tot bestanden op een correcte manier afhandelt.
 
-3. **Kan Aspose.Email andere soorten berichten dan notities lezen?**  
-   Ja, het ondersteunt verschillende berichttypen, zoals e-mails, bijlagen, agenda-items, enzovoort.
+**Kan Aspose.Email andere soorten berichten dan notities lezen?**  
+Ja, het ondersteunt verschillende berichttypen, zoals e-mails, bijlagen, agenda-items, enzovoort.
 
-4. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email in .NET?**  
-   hebt een compatibele .NET-omgeving nodig en moet ervoor zorgen dat alle afhankelijkheden correct zijn geïnstalleerd.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email in .NET?**  
+hebt een compatibele .NET-omgeving nodig en moet ervoor zorgen dat alle afhankelijkheden correct zijn geïnstalleerd.
 
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Email?**  
-   Ja, u kunt ondersteuning krijgen via het Aspose-forum of rechtstreeks contact opnemen met het ondersteuningsteam.
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Email?**  
+Ja, u kunt ondersteuning krijgen via het Aspose-forum of rechtstreeks contact opnemen met het ondersteuningsteam.
 
 ## Bronnen
 

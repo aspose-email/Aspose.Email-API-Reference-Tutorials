@@ -138,20 +138,20 @@ Ahora debería tener una sólida comprensión de cómo usar Aspose.Email para .N
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo PST?** 
-   Microsoft Outlook utiliza un archivo PST (tabla de almacenamiento personal) para almacenar correos electrónicos, contactos y otros elementos localmente en su computadora.
+**¿Qué es un archivo PST?**  
+Microsoft Outlook utiliza un archivo PST (tabla de almacenamiento personal) para almacenar correos electrónicos, contactos y otros elementos localmente en su computadora.
 
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   Utilice la CLI de .NET o el Administrador de paquetes como se mostró anteriormente en esta guía.
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se mostró anteriormente en esta guía.
 
-3. **¿Puedo acceder a subcarpetas dentro de un archivo PST usando Aspose.Email?**
-   Sí, puede recuperar e interactuar con todas las subcarpetas dentro de un archivo PST usando `GetSubFolders()` método.
+**¿Puedo acceder a subcarpetas dentro de un archivo PST usando Aspose.Email?**  
+Sí, puede recuperar e interactuar con todas las subcarpetas dentro de un archivo PST usando `GetSubFolders()` método.
 
-4. **¿Qué tipo de información se puede extraer de una carpeta PST?**
-   Puede extraer detalles como el nombre de la carpeta, el número total de elementos y el número de elementos no leídos.
+**¿Qué tipo de información se puede extraer de una carpeta PST?**  
+Puede extraer detalles como el nombre de la carpeta, el número total de elementos y el número de elementos no leídos.
 
-5. **¿Existen alguna limitación al acceder a archivos PST grandes?**
-   Los archivos PST grandes pueden requerir una gestión de memoria eficiente para evitar problemas de rendimiento.
+**¿Existen alguna limitación al acceder a archivos PST grandes?**  
+Los archivos PST grandes pueden requerir una gestión de memoria eficiente para evitar problemas de rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

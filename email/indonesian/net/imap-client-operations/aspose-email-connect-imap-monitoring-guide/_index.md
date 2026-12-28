@@ -181,20 +181,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fitur tambah
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**
-- Pastikan alamat server dan kredensial Anda benar. Terapkan blok try-catch di sekitar logika koneksi untuk menangani pengecualian dengan baik.
+**Q1: Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**  
+Pastikan alamat server dan kredensial Anda benar. Terapkan blok try-catch di sekitar logika koneksi untuk menangani pengecualian dengan baik.
 
-**Q2: Dapatkah saya memantau beberapa folder IMAP secara bersamaan?**
-- Ya, Anda dapat mulai memantau folder yang berbeda dengan memanggil `StartMonitoring` untuk setiap folder.
+**Q2: Dapatkah saya memantau beberapa folder IMAP secara bersamaan?**  
+Ya, Anda dapat mulai memantau folder yang berbeda dengan memanggil `StartMonitoring` untuk setiap folder.
 
-**Q3: Bagaimana jika aplikasi saya tidak segera menerima pemberitahuan email?**
-- Periksa konektivitas jaringan dan pastikan server Anda mendukung protokol notifikasi waktu nyata seperti IDLE.
+**Q3: Bagaimana jika aplikasi saya tidak segera menerima pemberitahuan email?**  
+Periksa konektivitas jaringan dan pastikan server Anda mendukung protokol notifikasi waktu nyata seperti IDLE.
 
-**Q4: Bagaimana cara mengamankan koneksi SMTP dengan Aspose.Email?**
-- Gunakan pengaturan SSL/TLS yang tersedia di `SmtpClient` konfigurasi untuk mengamankan komunikasi.
+**Q4: Bagaimana cara mengamankan koneksi SMTP dengan Aspose.Email?**  
+Gunakan pengaturan SSL/TLS yang tersedia di `SmtpClient` konfigurasi untuk mengamankan komunikasi.
 
-**Q5: Apakah ada cara untuk menghentikan sementara pemantauan email?**
-- Meskipun tidak didukung secara langsung, Anda dapat menghentikan pemantauan dan memulai ulang sesuai kebutuhan menggunakan `StopMonitoring` Dan `StartMonitoring`.
+**Q5: Apakah ada cara untuk menghentikan sementara pemantauan email?**  
+Meskipun tidak didukung secara langsung, Anda dapat menghentikan pemantauan dan memulai ulang sesuai kebutuhan menggunakan `StopMonitoring` Dan `StartMonitoring`.
 
 ## Sumber daya
 

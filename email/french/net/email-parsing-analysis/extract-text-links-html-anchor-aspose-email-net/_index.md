@@ -157,16 +157,21 @@ Expérimentez différentes structures HTML ou étendez les fonctionnalités en i
 **Appel à l'action :** Essayez de mettre en œuvre ces solutions dans vos projets pour constater les avantages par vous-même !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - C'est une bibliothèque puissante pour le traitement et l'analyse des e-mails, y compris l'extraction de contenu HTML.
-2. **Puis-je utiliser cette méthode avec des structures HTML complexes ?**
-   - Oui, mais assurez-vous d’une logique supplémentaire pour les balises ou attributs imbriqués.
-3. **Comment gérer le HTML mal formé ?**
-   - Implémentez la gestion des erreurs pour gérer les fermetures de balises inattendues ou les éléments manquants.
-4. **Existe-t-il une limite au nombre de balises d'ancrage traitées ?**
-   - Aucune limite inhérente, mais tenez compte des impacts sur les performances avec de grands ensembles de données.
-5. **Ces méthodes peuvent-elles être utilisées dans des applications Web ?**
-   - Absolument ! Ils s'intègrent parfaitement aux projets ASP.NET pour le traitement côté serveur.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+C'est une bibliothèque puissante pour le traitement et l'analyse des e-mails, y compris l'extraction de contenu HTML.
+
+**Puis-je utiliser cette méthode avec des structures HTML complexes ?**  
+Oui, mais assurez-vous d’une logique supplémentaire pour les balises ou attributs imbriqués.
+
+**Comment gérer le HTML mal formé ?**  
+Implémentez la gestion des erreurs pour gérer les fermetures de balises inattendues ou les éléments manquants.
+
+**Existe-t-il une limite au nombre de balises d'ancrage traitées ?**  
+Aucune limite inhérente, mais tenez compte des impacts sur les performances avec de grands ensembles de données.
+
+**Ces méthodes peuvent-elles être utilisées dans des applications Web ?**  
+Absolument ! Ils s'intègrent parfaitement aux projets ASP.NET pour le traitement côté serveur.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

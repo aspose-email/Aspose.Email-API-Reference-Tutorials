@@ -143,20 +143,21 @@ Artık Aspose.Email for .NET kullanarak MAPI notlarını nasıl oluşturacağın
 Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu çözümü küçük bir projede uygulayın ve faydalarını gerçek zamanlı olarak görün!
 
 ## SSS Bölümü
-**S1: Aspose.Email for .NET'i Linux'ta kullanabilir miyim?**
-- Evet, Aspose.Email .NET Core gibi platformlar arası ortamlarla uyumludur.
 
-**S2: Not renklerini içeriğe göre dinamik olarak değiştirmek mümkün müdür?**
-- Kesinlikle! Notların renk özelliğini içeriklerine veya diğer kriterlere göre ayarlamak için mantığı uygulayabilirsiniz.
+**S1: Aspose.Email for .NET'i Linux'ta kullanabilir miyim?**  
+Evet, Aspose.Email .NET Core gibi platformlar arası ortamlarla uyumludur.
 
-**S3: Büyük PST dosyalarını etkili bir şekilde nasıl yönetebilirim?**
-- Bellek kullanımını etkili bir şekilde yönetmek için parçalama işlemlerini ve akış tekniklerini kullanmayı düşünün.
+**S2: Not renklerini içeriğe göre dinamik olarak değiştirmek mümkün müdür?**  
+Kesinlikle! Notların renk özelliğini içeriklerine veya diğer kriterlere göre ayarlamak için mantığı uygulayabilirsiniz.
 
-**S4: Aspose.Email aynı anda birden fazla PST dosyası oluşturabilir mi?**
-- Evet, ancak kaynak çekişmesini önlemek için her dosya için ayrı iş parçacıkları veya işlemler kullanılması önerilir.
+**S3: Büyük PST dosyalarını etkili bir şekilde nasıl yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için parçalama işlemlerini ve akış tekniklerini kullanmayı düşünün.
 
-**S5: Aspose.Email hakkında ek kaynakları nerede bulabilirim?**
-- Keşfedin [Aspose Belgeleri](https://reference.aspose.com/email/net/) Ve [Topluluk Forumu](https://forum.aspose.com/c/email/10) Kapsamlı rehberlik ve destek için.
+**S4: Aspose.Email aynı anda birden fazla PST dosyası oluşturabilir mi?**  
+Evet, ancak kaynak çekişmesini önlemek için her dosya için ayrı iş parçacıkları veya işlemler kullanılması önerilir.
+
+**S5: Aspose.Email hakkında ek kaynakları nerede bulabilirim?**  
+Keşfedin [Aspose Belgeleri](https://reference.aspose.com/email/net/) Ve [Topluluk Forumu](https://forum.aspose.com/c/email/10) Kapsamlı rehberlik ve destek için.
 
 ## Kaynaklar
 - **Belgeleme**: [Burayı ziyaret edin](https://reference.aspose.com/email/net/)

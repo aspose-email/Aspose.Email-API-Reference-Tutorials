@@ -119,16 +119,20 @@ Erfahren Sie mehr über Aspose.Email, indem Sie die [umfassende Dokumentation](h
 
 ## FAQ-Bereich
 
-1. **Kann ich diese Bibliothek für andere E-Mail-Formate verwenden?**
-   - Ja, Aspose.Email unterstützt Formate wie MSG, MHT usw.
-2. **Welche Probleme treten häufig beim Speichern von E-Mails mit Anhängen auf?**
-   - Stellen Sie sicher, dass Dateipfade und Berechtigungen korrekt sind, um Zugriffsfehler zu vermeiden.
-3. **Wie gehe ich effizient mit großen Anhängen um?**
-   - Streamen Sie Anhänge direkt, um Speicher zu sparen, anstatt sie vollständig in den Speicher zu laden.
-4. **Ist Aspose.Email mit allen .NET-Versionen kompatibel?**
-   - Es unterstützt eine breite Palette von .NET-Frameworks; überprüfen Sie die neueste Kompatibilität auf deren [Veröffentlichungsseite](https://releases.aspose.com/email/net/).
-5. **Was soll ich tun, wenn meine TNEF-Anhänge nicht erhalten bleiben?**
-   - Überprüfen Sie Ihre `EmlSaveOptions` Konfiguration, um sicherzustellen, dass Sie `FileCompatibilityMode` korrekt.
+**Kann ich diese Bibliothek für andere E-Mail-Formate verwenden?**  
+Ja, Aspose.Email unterstützt Formate wie MSG, MHT usw.
+
+**Welche Probleme treten häufig beim Speichern von E-Mails mit Anhängen auf?**  
+Stellen Sie sicher, dass Dateipfade und Berechtigungen korrekt sind, um Zugriffsfehler zu vermeiden.
+
+**Wie gehe ich effizient mit großen Anhängen um?**  
+Streamen Sie Anhänge direkt, um Speicher zu sparen, anstatt sie vollständig in den Speicher zu laden.
+
+**Ist Aspose.Email mit allen .NET-Versionen kompatibel?**  
+Es unterstützt eine breite Palette von .NET-Frameworks; überprüfen Sie die neueste Kompatibilität auf deren [Veröffentlichungsseite](https://releases.aspose.com/email/net/).
+
+**Was soll ich tun, wenn meine TNEF-Anhänge nicht erhalten bleiben?**  
+Überprüfen Sie Ihre `EmlSaveOptions` Konfiguration, um sicherzustellen, dass Sie `FileCompatibilityMode` korrekt.
 
 ## Ressourcen
 

@@ -108,20 +108,21 @@ client.removeMessageFlags(1, ImapMessageFlags.isRead());
 透過將 Aspose.Email for Java 整合到您的專案中，您可以有效率地管理 IMAP 信箱中的電子郵件標記。本教學透過實際範例介紹如何設定和刪除郵件標記，並提供了效能優化的見解。接下來的步驟包括探索該庫的更多功能，或考慮與其他系統整合以增強功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for Java？**
-   - 強大的電子郵件處理 API，支援各種協議，包括 IMAP。
 
-2. **如何有效率地處理大量電子郵件？**
-   - 使用批次並優化連接設定。
+**什麼是 Aspose.Email for Java？**  
+強大的電子郵件處理 API，支援各種協議，包括 IMAP。
 
-3. **我可以將 Aspose.Email 與其他程式語言一起使用嗎？**
-   - 是的，它也適用於.NET 和其他平台。
+**如何有效率地處理大量電子郵件？**  
+使用批次並優化連接設定。
 
-4. **在 Java 應用程式中使用 IMAP 有哪些安全隱患？**
-   - 請務必使用安全連線（SSL/TLS）並安全地處理憑證。
+**我可以將 Aspose.Email 與其他程式語言一起使用嗎？**  
+是的，它也適用於.NET 和其他平台。
 
-5. **如何管理 Aspose.Email 的許可證？**
-   - 造訪他們的網站申請試用或購買訂閱。
+**在 Java 應用程式中使用 IMAP 有哪些安全隱患？**  
+請務必使用安全連線（SSL/TLS）並安全地處理憑證。
+
+**如何管理 Aspose.Email 的許可證？**  
+造訪他們的網站申請試用或購買訂閱。
 
 ## 資源
 - **文件**： [Aspose 電子郵件文檔](https://reference.aspose.com/email/java/)

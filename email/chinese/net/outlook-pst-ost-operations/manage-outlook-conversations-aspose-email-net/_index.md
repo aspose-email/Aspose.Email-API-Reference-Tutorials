@@ -154,17 +154,21 @@ foreach (var messageInfo in messages)
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Email for .NET 有哪些好处？**
-   - 提供强大的电子邮件管理功能。
-   - 与 EWS 无缝集成，提供对 Exchange 邮箱的全面控制。
-2. **我可以将此库用于 Outlook 365 吗？**
-   - 是的，Aspose.Email 支持连接到各种版本的 Outlook，包括 Outlook 365。
-3. **Aspose.Email .NET 的系统要求是什么？**
-   - 与任何支持 .NET Framework 或 .NET Core 的环境兼容。
-4. **设置 EWS 客户端连接时如何处理身份验证错误？**
-   - 确保您的凭据和域配置正确，并验证对 Exchange 服务器的网络访问。
-5. **是否支持多线程电子邮件处理？**
-   - 是的，Aspose.Email 支持异步操作，允许同时高效处理多个电子邮件任务。
+**使用 Aspose.Email for .NET 有哪些好处？**  
+提供强大的电子邮件管理功能。
+- 与 EWS 无缝集成，提供对 Exchange 邮箱的全面控制。
+
+**我可以将此库用于 Outlook 365 吗？**  
+是的，Aspose.Email 支持连接到各种版本的 Outlook，包括 Outlook 365。
+
+**Aspose.Email .NET 的系统要求是什么？**  
+与任何支持 .NET Framework 或 .NET Core 的环境兼容。
+
+**设置 EWS 客户端连接时如何处理身份验证错误？**  
+确保您的凭据和域配置正确，并验证对 Exchange 服务器的网络访问。
+
+**是否支持多线程电子邮件处理？**  
+是的，Aspose.Email 支持异步操作，允许同时高效处理多个电子邮件任务。
 
 ## 资源
 - **文档：** [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)

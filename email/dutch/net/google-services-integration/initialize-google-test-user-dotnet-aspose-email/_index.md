@@ -170,20 +170,20 @@ Voor verdere verkenning kunt u dieper ingaan op de uitgebreide functies van Aspo
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik OAuth2-inloggegevens voor een Google-testgebruiker?**
-   - Maak een project in de [Google Developer Console](https://console.developers.google.com/), schakel Gmail API in en maak OAuth 2.0-inloggegevens aan.
+**Hoe verkrijg ik OAuth2-inloggegevens voor een Google-testgebruiker?**  
+Maak een project in de [Google Developer Console](https://console.developers.google.com/), schakel Gmail API in en maak OAuth 2.0-inloggegevens aan.
 
-2. **Kan Aspose.Email gebruikt worden met andere e-mailproviders dan Google?**
-   - Ja, het ondersteunt verschillende protocollen, zoals IMAP, POP3 en SMTP voor meerdere e-maildiensten.
+**Kan Aspose.Email gebruikt worden met andere e-mailproviders dan Google?**  
+Ja, het ondersteunt verschillende protocollen, zoals IMAP, POP3 en SMTP voor meerdere e-maildiensten.
 
-3. **Wat is de betekenis van een vernieuwingstoken in deze context?**
-   - Met een vernieuwingstoken kan uw applicatie toegang krijgen tot gebruikersgegevens zonder dat u zich herhaaldelijk hoeft aan te melden. Dit zorgt voor soepelere testomgevingen.
+**Wat is de betekenis van een vernieuwingstoken in deze context?**  
+Met een vernieuwingstoken kan uw applicatie toegang krijgen tot gebruikersgegevens zonder dat u zich herhaaldelijk hoeft aan te melden. Dit zorgt voor soepelere testomgevingen.
 
-4. **Hoe kan ik veelvoorkomende problemen met Aspose.Email-initialisatie oplossen?**
-   - Controleer uw netwerkverbinding, verifieer API-sleutels en tokens en raadpleeg de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor gedetailleerde stappen voor probleemoplossing.
+**Hoe kan ik veelvoorkomende problemen met Aspose.Email-initialisatie oplossen?**  
+Controleer uw netwerkverbinding, verifieer API-sleutels en tokens en raadpleeg de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor gedetailleerde stappen voor probleemoplossing.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email?**
-   - Bezoek de [Aspose.Email GitHub-repository](https://github.com/aspose-email/Aspose.Email-for-.NET) en verschillende codevoorbeelden verkennen.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email?**  
+Bezoek de [Aspose.Email GitHub-repository](https://github.com/aspose-email/Aspose.Email-for-.NET) en verschillende codevoorbeelden verkennen.
 
 ## Bronnen
 

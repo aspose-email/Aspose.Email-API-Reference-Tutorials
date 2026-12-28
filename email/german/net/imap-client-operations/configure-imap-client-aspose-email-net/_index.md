@@ -141,20 +141,21 @@ Hier sind einige Anwendungsfälle für die Konfiguration eines IMAP-Clients mit 
 In dieser Anleitung haben Sie gelernt, wie Sie einen IMAP-Client mit Aspose.Email für .NET konfigurieren und E-Mails mit Seiteneinstellungen effizient auflisten. Diese Fähigkeiten sind entscheidend für die Entwicklung robuster E-Mail-Anwendungen. Um die Funktionen von Aspose.Email weiter zu erkunden, können Sie die umfangreiche Dokumentation lesen oder mit verschiedenen Konfigurationen experimentieren.
 
 ## FAQ-Bereich (H2)
-**1. Wie gehe ich mit Verbindungstimeouts um?**
-- Stellen Sie sicher, dass Ihre Serveradresse korrekt ist, und überprüfen Sie die Netzwerkkonnektivität.
 
-**2. Was passiert, wenn meine Anmeldeinformationen falsch sind?**
-- Überprüfen Sie den Benutzernamen und das Passwort auf Tippfehler.
+**1. Wie gehe ich mit Verbindungstimeouts um?**  
+Stellen Sie sicher, dass Ihre Serveradresse korrekt ist, und überprüfen Sie die Netzwerkkonnektivität.
 
-**3. Kann ich IMAP über nicht standardmäßige Ports verwenden?**
-- Ja, aber stellen Sie sicher, dass Ihr E-Mail-Anbieter dies unterstützt.
+**2. Was passiert, wenn meine Anmeldeinformationen falsch sind?**  
+Überprüfen Sie den Benutzernamen und das Passwort auf Tippfehler.
 
-**4. Wie implementiere ich die Paginierung beim E-Mail-Abruf?**
-- Verwenden `PageSettings` um anzugeben, wie viele Nachrichten pro Seite abgerufen werden sollen.
+**3. Kann ich IMAP über nicht standardmäßige Ports verwenden?**  
+Ja, aber stellen Sie sicher, dass Ihr E-Mail-Anbieter dies unterstützt.
 
-**5. Welche Verschlüsselungsprotokolle werden von Aspose.Email unterstützt?**
-- Aspose.Email unterstützt TLS/SSL für sichere Kommunikation.
+**4. Wie implementiere ich die Paginierung beim E-Mail-Abruf?**  
+Verwenden `PageSettings` um anzugeben, wie viele Nachrichten pro Seite abgerufen werden sollen.
+
+**5. Welche Verschlüsselungsprotokolle werden von Aspose.Email unterstützt?**  
+Aspose.Email unterstützt TLS/SSL für sichere Kommunikation.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose E-Mail .NET](https://reference.aspose.com/email/net/)

@@ -141,16 +141,21 @@ Anda kini telah mempelajari cara terhubung ke server IMAP menggunakan Aspose.Ema
 
 ## Bagian FAQ
 ### Pertanyaan Umum tentang Menghubungkan ke Server IMAP dengan Java
-1. **Apa cara terbaik untuk menangani kegagalan koneksi?**
-   - Terapkan logika percobaan ulang dan catat pesan kesalahan terperinci untuk pemecahan masalah.
-2. **Dapatkah saya menggunakan Aspose.Email untuk Java dalam aplikasi komersial?**
-   - Ya, tetapi Anda harus mendapatkan lisensi yang valid dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
-3. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan pemrosesan batch dan operasi asinkron untuk mengelola beban secara efektif.
-4. **Tindakan keamanan apa yang harus saya pertimbangkan saat menghubungkan ke server IMAP?**
-   - Selalu gunakan SSL/TLS untuk enkripsi, dan ikuti praktik terbaik untuk manajemen kredensial.
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Email dengan kerangka kerja Java lainnya?**
-   - Ya, Anda dapat mengintegrasikannya secara mulus dengan kerangka kerja seperti Spring atau Hibernate untuk meningkatkan fungsionalitas.
+
+**Apa cara terbaik untuk menangani kegagalan koneksi?**  
+Terapkan logika percobaan ulang dan catat pesan kesalahan terperinci untuk pemecahan masalah.
+
+**Dapatkah saya menggunakan Aspose.Email untuk Java dalam aplikasi komersial?**  
+Ya, tetapi Anda harus mendapatkan lisensi yang valid dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan pemrosesan batch dan operasi asinkron untuk mengelola beban secara efektif.
+
+**Tindakan keamanan apa yang harus saya pertimbangkan saat menghubungkan ke server IMAP?**  
+Selalu gunakan SSL/TLS untuk enkripsi, dan ikuti praktik terbaik untuk manajemen kredensial.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Email dengan kerangka kerja Java lainnya?**  
+Ya, Anda dapat mengintegrasikannya secara mulus dengan kerangka kerja seperti Spring atau Hibernate untuk meningkatkan fungsionalitas.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)

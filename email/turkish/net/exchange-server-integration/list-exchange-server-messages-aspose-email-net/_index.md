@@ -163,20 +163,20 @@ Becerilerinizi daha da geliştirmek için:
 
 ## SSS Bölümü
 
-1. **Aspose.Email için gereken minimum .NET sürümü nedir?**
-   - Aspose.Email, .NET Core ve .NET Standard dahil olmak üzere .NET Framework 4.6.1 ve sonraki sürümlerini destekler.
+**Aspose.Email için gereken minimum .NET sürümü nedir?**  
+Aspose.Email, .NET Core ve .NET Standard dahil olmak üzere .NET Framework 4.6.1 ve sonraki sürümlerini destekler.
 
-2. **Exchange'e bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan ve sunucu URI'sinin ağınızdan erişilebilir olduğundan emin olun.
+**Exchange'e bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan ve sunucu URI'sinin ağınızdan erişilebilir olduğundan emin olun.
 
-3. **Gelen Kutusu dışındaki posta kutularındaki mesajları listeleyebilir miyim?**
-   - Evet, değiştir `MailboxInfo` İstenilen klasörün URI'si ile.
+**Gelen Kutusu dışındaki posta kutularındaki mesajları listeleyebilir miyim?**  
+Evet, değiştir `MailboxInfo` İstenilen klasörün URI'si ile.
 
-4. **E-postaları işlerken uygulamamın belleği dolarsa ne yapmalıyım?**
-   - E-postaları daha küçük gruplar halinde işlemeyi düşünün veya kodunuzu büyük veri kümelerini verimli bir şekilde işleyecek şekilde optimize edin.
+**E-postaları işlerken uygulamamın belleği dolarsa ne yapmalıyım?**  
+E-postaları daha küçük gruplar halinde işlemeyi düşünün veya kodunuzu büyük veri kümelerini verimli bir şekilde işleyecek şekilde optimize edin.
 
-5. **Aspose.Email'i Azure Active Directory gibi diğer Microsoft hizmetleriyle nasıl entegre edebilirim?**
-   - Diğer Microsoft ekosistemleriyle entegrasyon için Aspose.Email tarafından sağlanan uygun bağlayıcıları ve kimlik doğrulama mekanizmalarını kullanın.
+**Aspose.Email'i Azure Active Directory gibi diğer Microsoft hizmetleriyle nasıl entegre edebilirim?**  
+Diğer Microsoft ekosistemleriyle entegrasyon için Aspose.Email tarafından sağlanan uygun bağlayıcıları ve kimlik doğrulama mekanizmalarını kullanın.
 
 ## Kaynaklar
 

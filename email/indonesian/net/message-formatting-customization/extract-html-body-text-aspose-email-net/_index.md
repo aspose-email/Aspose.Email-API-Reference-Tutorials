@@ -124,16 +124,20 @@ Siap untuk mengembangkan proyek Anda lebih jauh? Jelajahi lebih banyak fitur di 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email .NET digunakan?**
-   - Ini adalah pustaka untuk mengelola file dan pesan email secara terprogram, termasuk membaca, menulis, dan memodifikasi.
-2. **Bagaimana cara menyertakan URL dalam teks yang diekstrak?**
-   - Tetapkan parameter ke true saat memanggil `GetHtmlBodyText`.
-3. **Bisakah saya mengekstrak teks biasa dari beberapa email sekaligus?**
-   - Ya, proses setiap berkas email secara individual atau gunakan teknik pemrosesan paralel untuk efisiensi.
-4. **Apa yang terjadi jika lisensi saya tidak berlaku?**
-   - Anda akan dibatasi pada fungsionalitas uji coba hingga lisensi yang valid diterapkan.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**
-   - Kunjungi [Repositori GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) untuk contoh kode dan tutorial.
+**Untuk apa Aspose.Email .NET digunakan?**  
+Ini adalah pustaka untuk mengelola file dan pesan email secara terprogram, termasuk membaca, menulis, dan memodifikasi.
+
+**Bagaimana cara menyertakan URL dalam teks yang diekstrak?**  
+Tetapkan parameter ke true saat memanggil `GetHtmlBodyText`.
+
+**Bisakah saya mengekstrak teks biasa dari beberapa email sekaligus?**  
+Ya, proses setiap berkas email secara individual atau gunakan teknik pemrosesan paralel untuk efisiensi.
+
+**Apa yang terjadi jika lisensi saya tidak berlaku?**  
+Anda akan dibatasi pada fungsionalitas uji coba hingga lisensi yang valid diterapkan.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**  
+Kunjungi [Repositori GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) untuk contoh kode dan tutorial.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

@@ -129,20 +129,20 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies van Aspose.Ema
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Het is een uitgebreide bibliotheek die is ontworpen voor gebruik met e-mails in .NET-toepassingen.
+**Wat is Aspose.Email voor .NET?**  
+Het is een uitgebreide bibliotheek die is ontworpen voor gebruik met e-mails in .NET-toepassingen.
 
-2. **Kan ik distributielijsten programmatisch maken?**
-   - Ja, met behulp van de hierboven beschreven stappen.
+**Kan ik distributielijsten programmatisch maken?**  
+Ja, met behulp van de hierboven beschreven stappen.
 
-3. **Hoe ga ik om met grote e-maillijsten?**
-   - Implementeer batchverwerking en efficiënt geheugenbeheertechnieken.
+**Hoe ga ik om met grote e-maillijsten?**  
+Implementeer batchverwerking en efficiënt geheugenbeheertechnieken.
 
-4. **Waar kan ik meer informatie vinden over Aspose.Email voor .NET?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/email/net/).
+**Waar kan ik meer informatie vinden over Aspose.Email voor .NET?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/email/net/).
 
-5. **Wat moet ik doen als mijn licentie verloopt?**
-   - Overweeg een nieuwe licentie aan te schaffen of uw bestaande licentie te verlengen via de [Aspose-site](https://purchase.aspose.com/buy).
+**Wat moet ik doen als mijn licentie verloopt?**  
+Overweeg een nieuwe licentie aan te schaffen of uw bestaande licentie te verlengen via de [Aspose-site](https://purchase.aspose.com/buy).
 
 ## Bronnen
 - **Documentatie**: [Meer informatie over Aspose.Email voor .NET](https://reference.aspose.com/email/net/)

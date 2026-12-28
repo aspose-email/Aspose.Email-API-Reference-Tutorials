@@ -111,16 +111,21 @@ foreach (Attachment attachment in message.Attachments)
 若要繼續探索 Aspose.Email 的功能，請考慮深入了解更多進階功能，例如發送附件的電子郵件或解析複雜的 MIME 類型。立即實施此解決方案，簡化您的電子郵件處理流程！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Email for .NET？**
-   - 使用 .NET CLI、套件管理器或 NuGet UI 將程式庫新增至您的專案。
-2. **我可以在沒有完整許可證的情況下使用 Aspose.Email 嗎？**
-   - 是的，從免費試用開始或申請臨時許可證以用於評估目的。
-3. **Aspose.Email 可以處理哪些文件格式？**
-   - 它支援各種電子郵件格式，如 EML、MSG 和 MHTML。
-4. **如何解決附件遺失的問題？**
-   - 處理之前驗證來源電子郵件是否包含附件。
-5. **Aspose.Email 是否與所有 .NET 版本相容？**
-   - 是的，它與 .NET Framework 和 .NET Core/5+ 相容。
+
+**如何安裝 Aspose.Email for .NET？**  
+使用 .NET CLI、套件管理器或 NuGet UI 將程式庫新增至您的專案。
+
+**我可以在沒有完整許可證的情況下使用 Aspose.Email 嗎？**  
+是的，從免費試用開始或申請臨時許可證以用於評估目的。
+
+**Aspose.Email 可以處理哪些文件格式？**  
+它支援各種電子郵件格式，如 EML、MSG 和 MHTML。
+
+**如何解決附件遺失的問題？**  
+處理之前驗證來源電子郵件是否包含附件。
+
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+是的，它與 .NET Framework 和 .NET Core/5+ 相容。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

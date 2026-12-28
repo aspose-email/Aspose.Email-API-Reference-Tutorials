@@ -142,20 +142,20 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Probeer deze oplossin
 
 ## FAQ-sectie
 
-1. **Wat is EWS en waarom zou u het gebruiken met Aspose.Email voor .NET?**
-   - EWS (Exchange Web Services) biedt programmatische toegang tot Exchange-servers, waardoor het ideaal is voor automatiseringstaken.
+**Wat is EWS en waarom zou u het gebruiken met Aspose.Email voor .NET?**  
+EWS (Exchange Web Services) biedt programmatische toegang tot Exchange-servers, waardoor het ideaal is voor automatiseringstaken.
 
-2. **Kan ik via deze methode verbinding maken met on-premises Exchange-servers?**
-   - Ja, zolang uw server EWS ondersteunt en u over de juiste URL en inloggegevens beschikt.
+**Kan ik via deze methode verbinding maken met on-premises Exchange-servers?**  
+Ja, zolang uw server EWS ondersteunt en u over de juiste URL en inloggegevens beschikt.
 
-3. **Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange?**
-   - Zorg ervoor dat uw gebruikersnaam, wachtwoord en domein correct zijn. Controleer ook of het netwerkbeleid toegang tot de server toestaat.
+**Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange?**  
+Zorg ervoor dat uw gebruikersnaam, wachtwoord en domein correct zijn. Controleer ook of het netwerkbeleid toegang tot de server toestaat.
 
-4. **Is het mogelijk om e-mails te filteren op specifieke criteria bij het weergeven van berichten?**
-   - Ja, Aspose.Email biedt methoden om filters toe te passen op basis van datum, afzender of andere kenmerken.
+**Is het mogelijk om e-mails te filteren op specifieke criteria bij het weergeven van berichten?**  
+Ja, Aspose.Email biedt methoden om filters toe te passen op basis van datum, afzender of andere kenmerken.
 
-5. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Overweeg de implementatie van paging en optimalisatie van netwerkoproepen om de prestaties effectief te beheren.
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Overweeg de implementatie van paging en optimalisatie van netwerkoproepen om de prestaties effectief te beheren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

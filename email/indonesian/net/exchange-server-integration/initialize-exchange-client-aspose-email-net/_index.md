@@ -151,20 +151,20 @@ Siap untuk membawa kemampuan email aplikasi Anda ke tingkat berikutnya? Mulailah
 
 ## Bagian FAQ
 
-1. **Apa saja prasyarat untuk menggunakan Aspose.Email .NET?**
-   - Anda memerlukan lingkungan .NET yang kompatibel dan kredensial akses ke server Exchange Anda.
+**Apa saja prasyarat untuk menggunakan Aspose.Email .NET?**  
+Anda memerlukan lingkungan .NET yang kompatibel dan kredensial akses ke server Exchange Anda.
 
-2. **Bagaimana cara menangani masalah autentikasi dengan ExchangeClient?**
-   - Pastikan Anda telah memasukkan kredensial yang benar dan periksa apakah ada batasan jaringan yang mencegah akses.
+**Bagaimana cara menangani masalah autentikasi dengan ExchangeClient?**  
+Pastikan Anda telah memasukkan kredensial yang benar dan periksa apakah ada batasan jaringan yang mencegah akses.
 
-3. **Bisakah Aspose.Email mengelola email dari berbagai versi server Exchange?**
-   - Ya, Aspose.Email mendukung berbagai versi server Microsoft Exchange.
+**Bisakah Aspose.Email mengelola email dari berbagai versi server Exchange?**  
+Ya, Aspose.Email mendukung berbagai versi server Microsoft Exchange.
 
-4. **Apakah mungkin untuk memfilter pesan berdasarkan kriteria selain ID?**
-   - Sementara tutorial ini berfokus pada ID pesan, Aspose.Email menawarkan metode tambahan untuk memfilter berdasarkan tanggal, pengirim, dan lainnya.
+**Apakah mungkin untuk memfilter pesan berdasarkan kriteria selain ID?**  
+Sementara tutorial ini berfokus pada ID pesan, Aspose.Email menawarkan metode tambahan untuk memfilter berdasarkan tanggal, pengirim, dan lainnya.
 
-5. **Apa yang harus saya lakukan jika metode ListMessagesById tidak memberikan hasil apa pun?**
-   - Verifikasi bahwa ID pesan sudah benar dan periksa validitas URI kotak masuk.
+**Apa yang harus saya lakukan jika metode ListMessagesById tidak memberikan hasil apa pun?**  
+Verifikasi bahwa ID pesan sudah benar dan periksa validitas URI kotak masuk.
 
 ## Sumber daya
 

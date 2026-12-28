@@ -127,16 +127,21 @@ Redo att börja? Testa stegen i den här guiden och se hur Aspose.Email föränd
 ## FAQ-sektion
 
 ### Vanliga frågor
-1. **Hur installerar jag Aspose.Email för .NET om jag använder en annan IDE?**
-   - Du kan använda NuGet Package Manager via vilken utvecklingsmiljö som helst som stöds genom att söka efter "Aspose.Email".
-2. **Vilket är det bästa sättet att hantera fel när man läser meddelandefiler?**
-   - Implementera try-catch-block och logga undantag för bättre felhantering.
-3. **Kan jag extrahera bilagor från .msg-filer med hjälp av Aspose.Email?**
-   - Ja, använd `MapiMessage.Attachments` för att komma åt e-postbilagor.
-4. **Finns det licensavgifter för Aspose.Email?**
-   - Det finns gratis provperioder tillgängliga, men fortsatt användning kräver vanligtvis ett köp av licens.
-5. **Hur kan jag bidra eller ge feedback på Aspose.Email?**
-   - Gå med i Aspose-communityforumet [här](https://forum.aspose.com/c/email/10) att dela dina tankar och ställa frågor.
+
+**Hur installerar jag Aspose.Email för .NET om jag använder en annan IDE?**  
+Du kan använda NuGet Package Manager via vilken utvecklingsmiljö som helst som stöds genom att söka efter "Aspose.Email".
+
+**Vilket är det bästa sättet att hantera fel när man läser meddelandefiler?**  
+Implementera try-catch-block och logga undantag för bättre felhantering.
+
+**Kan jag extrahera bilagor från .msg-filer med hjälp av Aspose.Email?**  
+Ja, använd `MapiMessage.Attachments` för att komma åt e-postbilagor.
+
+**Finns det licensavgifter för Aspose.Email?**  
+Det finns gratis provperioder tillgängliga, men fortsatt användning kräver vanligtvis ett köp av licens.
+
+**Hur kan jag bidra eller ge feedback på Aspose.Email?**  
+Gå med i Aspose-communityforumet [här](https://forum.aspose.com/c/email/10) att dela dina tankar och ställa frågor.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

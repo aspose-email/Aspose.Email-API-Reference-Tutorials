@@ -102,16 +102,22 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Email:
 Anda kini telah menguasai keterampilan penting yang dibutuhkan untuk terhubung ke server POP3 dan memfilter email menggunakan Aspose.Email dalam .NET. Dengan menerapkan teknik ini, Anda dapat meningkatkan proses pengelolaan email secara signifikan.
 Untuk mengeksplorasi lebih jauh kemampuan Aspose.Email, pertimbangkan untuk bereksperimen dengan fitur lain seperti penguraian email atau integrasi dengan protokol lain seperti IMAP. Jangan ragu untuk mencoba implementasinya di lingkungan pengujian!
 ## Bagian FAQ
-1. **Apa itu POP3?**
-   - POP3 (Post Office Protocol 3) adalah protokol standar internet yang digunakan oleh klien email lokal untuk mengambil email dari server jauh.
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET Framework dan .NET Core?**
-   - Ya, Aspose.Email mendukung kedua platform, memberikan fleksibilitas dalam lingkungan pengembangan Anda.
-3. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
-4. **Apakah mungkin untuk memfilter email berdasarkan pengirim?**
-   - Ya, Anda bisa menggunakannya `builder.From.Contains("sender@example.com")` untuk menyaring pesan dari pengirim tertentu.
-5. **Apa keuntungan menggunakan Aspose.Email untuk manajemen email?**
-   - Aspose.Email menawarkan fitur-fitur tangguh seperti koneksi server, penyaringan email, dan kemampuan penguraian, yang menyederhanakan tugas penanganan email Anda secara efisien.
+
+**Apa itu POP3?**  
+POP3 (Post Office Protocol 3) adalah protokol standar internet yang digunakan oleh klien email lokal untuk mengambil email dari server jauh.
+
+**Dapatkah saya menggunakan Aspose.Email untuk .NET Framework dan .NET Core?**  
+Ya, Aspose.Email mendukung kedua platform, memberikan fleksibilitas dalam lingkungan pengembangan Anda.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
+
+**Apakah mungkin untuk memfilter email berdasarkan pengirim?**  
+Ya, Anda bisa menggunakannya `builder.From.Contains("sender@example.com")` untuk menyaring pesan dari pengirim tertentu.
+
+**Apa keuntungan menggunakan Aspose.Email untuk manajemen email?**  
+Aspose.Email menawarkan fitur-fitur tangguh seperti koneksi server, penyaringan email, dan kemampuan penguraian, yang menyederhanakan tugas penanganan email Anda secara efisien.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
 - [Unduh Versi Terbaru](https://releases.aspose.com/email/net/)

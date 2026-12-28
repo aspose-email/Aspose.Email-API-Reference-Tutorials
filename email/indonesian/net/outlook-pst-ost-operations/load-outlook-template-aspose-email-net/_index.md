@@ -122,16 +122,20 @@ Jelajahi fitur-fitur Aspose.Email for .NET lebih lanjut untuk memperluas kemampu
 
 ## Bagian FAQ
 
-1. **Apa itu berkas OFT?**
-   - Berkas Templat Outlook yang digunakan untuk membuat templat email standar.
-2. **Bisakah saya memodifikasi templat yang dimuat secara terprogram?**
-   - Ya, setelah dimuat ke dalam `MailMessage`, Anda dapat mengedit bidang dan properti sesuai kebutuhan.
-3. **Bagaimana cara menangani kesalahan saat memuat templat?**
-   - Gunakan blok try-catch untuk mengelola pengecualian yang terkait dengan akses file atau masalah format.
-4. **Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Outlook?**
-   - Mendukung berbagai format email, tetapi kompatibilitasnya mungkin bervariasi berdasarkan fitur spesifik yang digunakan dalam file OFT Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**
-   - Kunjungi mereka [halaman dokumentasi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
+**Apa itu berkas OFT?**  
+Berkas Templat Outlook yang digunakan untuk membuat templat email standar.
+
+**Bisakah saya memodifikasi templat yang dimuat secara terprogram?**  
+Ya, setelah dimuat ke dalam `MailMessage`, Anda dapat mengedit bidang dan properti sesuai kebutuhan.
+
+**Bagaimana cara menangani kesalahan saat memuat templat?**  
+Gunakan blok try-catch untuk mengelola pengecualian yang terkait dengan akses file atau masalah format.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Outlook?**  
+Mendukung berbagai format email, tetapi kompatibilitasnya mungkin bervariasi berdasarkan fitur spesifik yang digunakan dalam file OFT Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**  
+Kunjungi mereka [halaman dokumentasi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 

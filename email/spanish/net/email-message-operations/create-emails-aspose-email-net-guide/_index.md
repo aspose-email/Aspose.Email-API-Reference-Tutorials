@@ -143,20 +143,20 @@ Aprendió a crear y configurar mensajes de correo electrónico con Aspose.Email 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Email para .NET en aplicaciones comerciales?**
-   - Sí, siempre que tenga la licencia correspondiente de Aspose.
+**¿Puedo utilizar Aspose.Email para .NET en aplicaciones comerciales?**  
+Sí, siempre que tenga la licencia correspondiente de Aspose.
 
-2. **¿Qué formatos de archivos puede manejar Aspose.Email?**
-   - Admite múltiples formatos, incluidos EML, MSG y MHTML, entre otros.
+**¿Qué formatos de archivos puede manejar Aspose.Email?**  
+Admite múltiples formatos, incluidos EML, MSG y MHTML, entre otros.
 
-3. **¿Aspose.Email es compatible con todas las versiones de .NET?**
-   - Sí, es compatible con la mayoría de los frameworks .NET más recientes.
+**¿Aspose.Email es compatible con todas las versiones de .NET?**  
+Sí, es compatible con la mayoría de los frameworks .NET más recientes.
 
-4. **¿Cómo gestiono grandes volúmenes de correo electrónico?**
-   - Utilice prácticas eficientes de gestión de memoria y procesamiento por lotes siempre que sea posible.
+**¿Cómo gestiono grandes volúmenes de correo electrónico?**  
+Utilice prácticas eficientes de gestión de memoria y procesamiento por lotes siempre que sea posible.
 
-5. **¿Qué pasa si encuentro un error al guardar correos electrónicos?**
-   - Asegúrese de que las rutas sean correctas y que los permisos de archivo estén configurados adecuadamente.
+**¿Qué pasa si encuentro un error al guardar correos electrónicos?**  
+Asegúrese de que las rutas sean correctas y que los permisos de archivo estén configurados adecuadamente.
 
 ## Recursos
 

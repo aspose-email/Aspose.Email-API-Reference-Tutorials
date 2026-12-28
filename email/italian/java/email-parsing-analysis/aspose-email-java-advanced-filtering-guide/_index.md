@@ -215,25 +215,25 @@ Ottimizzare le prestazioni è fondamentale quando si gestiscono grandi volumi di
 ## Sezione FAQ
 
 **D1: Qual è il modo migliore per gestire ParseException nei filtri data?**  
-- **R:** Avvolgi sempre le chiamate `sdf.parse()` in blocchi try‑catch per gestire le eccezioni di parsing in modo elegante.
+Avvolgi sempre le chiamate `sdf.parse()` in blocchi try‑catch per gestire le eccezioni di parsing in modo elegante.
 
 **D2: Posso usare Aspose.Email per Java con altri protocolli email oltre a Exchange?**  
-- **R:** Sì, Aspose.Email supporta vari protocolli, inclusi IMAP e POP3. Consulta la documentazione per i dettagli.
+Sì, Aspose.Email supporta vari protocolli, inclusi IMAP e POP3. Consulta la documentazione per i dettagli.
 
 **D3: Come posso ottimizzare le prestazioni delle query in caselle di posta di grandi dimensioni?**  
-- **R:** Ottimizza restringendo il più possibile le condizioni di filtro e considera l'uso di meccanismi di paging.
+Ottimizza restringendo il più possibile le condizioni di filtro e considera l'uso di meccanismi di paging.
 
 **D4: È necessario acquistare una licenza subito dopo aver provato la versione di prova gratuita?**  
-- **R:** Sebbene la prova gratuita sia ottima per la valutazione, l'acquisto di una licenza sblocca tutte le funzionalità senza limitazioni.
+Sebbene la prova gratuita sia ottima per la valutazione, l'acquisto di una licenza sblocca tutte le funzionalità senza limitazioni.
 
 **D5: Come integro Aspose.Email con altre applicazioni Java?**  
-- **R:** Usa Aspose.Email come libreria nei tuoi progetti Java. Offre un'integrazione semplice.
+Usa Aspose.Email come libreria nei tuoi progetti Java. Offre un'integrazione semplice.
 
 **D6: Posso combinare più di due condizioni con logica AND/OR?**  
-- **R:** Sì—concatena condizioni aggiuntive sullo stesso `MailQueryBuilder` o annida chiamate OR secondo necessità.
+Sì—concatena condizioni aggiuntive sullo stesso `MailQueryBuilder` o annida chiamate OR secondo necessità.
 
 **D7: Il filtraggio sensibile al maiuscolo/minuscolo funziona anche per la riga dell'oggetto?**  
-- **R:** Assolutamente. Passa `true` al metodo `contains` per qualsiasi campo su cui desideri un confronto sensibile al maiuscolo/minuscolo.
+Assolutamente. Passa `true` al metodo `contains` per qualsiasi campo su cui desideri un confronto sensibile al maiuscolo/minuscolo.
 
 ---
 

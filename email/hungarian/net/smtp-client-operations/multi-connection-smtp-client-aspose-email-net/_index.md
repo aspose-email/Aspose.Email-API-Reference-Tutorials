@@ -180,7 +180,8 @@ Készen állsz arra, hogy új tudásodat a gyakorlatban is alkalmazd? Merülj el
 
 ## GYIK szekció
 
-1. **Mi az előnye több SMTP kapcsolat használatának?**
-   - Több kapcsolat lerövidítheti a nagy mennyiségű e-mail küldéséhez szükséges időt az egyidejű küldések lehetővé tételével.
-2. **Használhatom az Aspose.Emailt .NET-en kívüli alkalmazásokhoz?**
-   - Igen, az Aspose Java, C++ és más platformokhoz kínál könyvtárakat, amelyek mindegyike hasonló funkciókkal rendelkezik.
+**Mi az előnye több SMTP kapcsolat használatának?**  
+Több kapcsolat lerövidítheti a nagy mennyiségű e-mail küldéséhez szükséges időt az egyidejű küldések lehetővé tételével.
+
+**Használhatom az Aspose.Emailt .NET-en kívüli alkalmazásokhoz?**  
+Igen, az Aspose Java, C++ és más platformokhoz kínál könyvtárakat, amelyek mindegyike hasonló funkciókkal rendelkezik.

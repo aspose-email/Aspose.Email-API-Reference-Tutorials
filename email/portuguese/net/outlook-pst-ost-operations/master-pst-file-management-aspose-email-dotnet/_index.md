@@ -137,20 +137,21 @@ Agora, você já deve ter um conhecimento sólido de como usar o Aspose.Email pa
 Para aprofundar seus conhecimentos, explore a documentação do Aspose.Email ou tente integrar esses recursos em projetos mais complexos.
 
 ## Seção de perguntas frequentes
-**Q1:** Como lidar com arquivos PST grandes com o Aspose.Email?
-- **A1:** Considere processá-los em partes e garanta que haja recursos de sistema suficientes disponíveis.
 
-**Q2:** Posso usar o Aspose.Email for .NET para ler arquivos PST sem criar um novo?
-- **A2:** Sim, você pode abrir arquivos PST existentes usando `FromFile` método sem modificar seu conteúdo.
+**Como lidar com arquivos PST grandes com o Aspose.Email?**  
+Considere processá-los em partes e garanta que haja recursos de sistema suficientes disponíveis.
 
-**T3:** Existe um limite para o número de senhas que posso definir ou remover em operações em massa?
-- **A3:** Cada operação é executada individualmente por arquivo; para operações em massa, itere pela sua lista de arquivos.
+**Posso usar o Aspose.Email for .NET para ler arquivos PST sem criar um novo?**  
+Sim, você pode abrir arquivos PST existentes usando `FromFile` método sem modificar seu conteúdo.
 
-**T4:** Há alguma limitação ao definir senhas em arquivos PST?
-- **A4:** Certifique-se de estar usando versões compatíveis do Aspose.Email e .NET para evitar problemas de compatibilidade.
+**Existe um limite para o número de senhas que posso definir ou remover em operações em massa?**  
+Cada operação é executada individualmente por arquivo; para operações em massa, itere pela sua lista de arquivos.
 
-**Q5:** Como posso garantir a segurança dos meus arquivos PST em ambientes de nuvem?
-- **A5:** Use senhas fortes e exclusivas e considere métodos de criptografia adicionais fornecidos pelo seu provedor de armazenamento em nuvem.
+**Há alguma limitação ao definir senhas em arquivos PST?**  
+Certifique-se de estar usando versões compatíveis do Aspose.Email e .NET para evitar problemas de compatibilidade.
+
+**Como posso garantir a segurança dos meus arquivos PST em ambientes de nuvem?**  
+Use senhas fortes e exclusivas e considere métodos de criptografia adicionais fornecidos pelo seu provedor de armazenamento em nuvem.
 
 ## Recursos
 Para leitura adicional e recursos, explore:

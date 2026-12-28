@@ -157,16 +157,20 @@ Ya domina la configuración de un cliente SMTP con Aspose.Email .NET, la prepara
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email .NET?**
-   - Una biblioteca integral para gestionar operaciones de correo electrónico, incluido el envío y la recepción de correos electrónicos, dentro de aplicaciones .NET.
-2. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
-3. **¿Se puede utilizar Aspose.Email para enviar correos electrónicos masivos?**
-   - Sí, admite la gestión de colas y el procesamiento por lotes para operaciones de correo electrónico masivo eficientes.
-4. **¿Qué protocolos de cifrado admite Aspose.Email?**
-   - Admite protocolos TLS/SSL para la transmisión segura de correo electrónico.
-5. **¿Cómo manejo los envíos de correo electrónico fallidos con Aspose.Email?**
-   - Utilice controladores de eventos como `FailedQueueSending` para gestionar y registrar fallos de forma eficaz.
+**¿Qué es Aspose.Email .NET?**  
+Una biblioteca integral para gestionar operaciones de correo electrónico, incluido el envío y la recepción de correos electrónicos, dentro de aplicaciones .NET.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+
+**¿Se puede utilizar Aspose.Email para enviar correos electrónicos masivos?**  
+Sí, admite la gestión de colas y el procesamiento por lotes para operaciones de correo electrónico masivo eficientes.
+
+**¿Qué protocolos de cifrado admite Aspose.Email?**  
+Admite protocolos TLS/SSL para la transmisión segura de correo electrónico.
+
+**¿Cómo manejo los envíos de correo electrónico fallidos con Aspose.Email?**  
+Utilice controladores de eventos como `FailedQueueSending` para gestionar y registrar fallos de forma eficaz.
 
 ## Recursos
 

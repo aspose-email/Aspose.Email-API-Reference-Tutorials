@@ -160,20 +160,20 @@ Ya aprendió a cargar y enviar archivos EML con Aspose.Email para .NET. Con esta
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los archivos adjuntos al cargar archivos EML?**
-   - Utilice el `MailMessage.Attachments` Propiedad para administrar archivos adjuntos.
+**¿Cómo manejo los archivos adjuntos al cargar archivos EML?**  
+Utilice el `MailMessage.Attachments` Propiedad para administrar archivos adjuntos.
 
-2. **¿Puede Aspose.Email admitir otros formatos de correo electrónico además de EML?**
-   - Sí, admite varios formatos, incluidos MSG y MHT.
+**¿Puede Aspose.Email admitir otros formatos de correo electrónico además de EML?**  
+Sí, admite varios formatos, incluidos MSG y MHT.
 
-3. **¿Qué pasa si mi servidor SMTP requiere SSL/TLS?**
-   - Configura tu `SmtpClient` con la configuración de seguridad adecuada utilizando `client.SecurityOptions`.
+**¿Qué pasa si mi servidor SMTP requiere SSL/TLS?**  
+Configura tu `SmtpClient` con la configuración de seguridad adecuada utilizando `client.SecurityOptions`.
 
-4. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
-5. **¿Cuáles son algunos errores comunes al enviar correos electrónicos y cómo puedo solucionarlos?**
-   - Los problemas comunes incluyen credenciales o configuraciones del servidor incorrectas. Asegúrese de que todas las configuraciones coincidan con los requisitos de su proveedor SMTP.
+**¿Cuáles son algunos errores comunes al enviar correos electrónicos y cómo puedo solucionarlos?**  
+Los problemas comunes incluyen credenciales o configuraciones del servidor incorrectas. Asegúrese de que todas las configuraciones coincidan con los requisitos de su proveedor SMTP.
 
 ## Recursos
 

@@ -165,20 +165,20 @@ Pronti a mettere in pratica le vostre competenze? Approfondite l'argomento [Docu
 
 ## Sezione FAQ
 
-1. **Che cos'è l'archiviazione OLM in Outlook?**
-   - I file OLM sono file di archiviazione offline utilizzati da Microsoft Outlook per archiviare i dati di posta elettronica.
+**Che cos'è l'archiviazione OLM in Outlook?**  
+I file OLM sono file di archiviazione offline utilizzati da Microsoft Outlook per archiviare i dati di posta elettronica.
 
-2. **Posso usare Aspose.Email Java con altri formati di file?**
-   - Sì, Aspose.Email supporta un'ampia gamma di formati di posta elettronica e di calendario oltre a OLM.
+**Posso usare Aspose.Email Java con altri formati di file?**  
+Sì, Aspose.Email supporta un'ampia gamma di formati di posta elettronica e di calendario oltre a OLM.
 
-3. **Come posso gestire in modo efficiente i file OLM di grandi dimensioni?**
-   - Per gestire in modo efficace l'utilizzo della memoria, si consiglia di elaborare le e-mail in batch.
+**Come posso gestire in modo efficiente i file OLM di grandi dimensioni?**  
+Per gestire in modo efficace l'utilizzo della memoria, si consiglia di elaborare le e-mail in batch.
 
-4. **Aspose.Email Java supporta l'accesso multi-thread?**
-   - Sebbene Aspose.Email sia di per sé thread-safe, è opportuno gestire in modo appropriato l'accesso simultaneo alle risorse condivise.
+**Aspose.Email Java supporta l'accesso multi-thread?**  
+Sebbene Aspose.Email sia di per sé thread-safe, è opportuno gestire in modo appropriato l'accesso simultaneo alle risorse condivise.
 
-5. **Posso personalizzare il processo di recupero della gerarchia delle cartelle?**
-   - Sì, estendi e modifica il `OlmFolder` classe in base alle esigenze specifiche.
+**Posso personalizzare il processo di recupero della gerarchia delle cartelle?**  
+Sì, estendi e modifica il `OlmFolder` classe in base alle esigenze specifiche.
 
 ## Risorse
 

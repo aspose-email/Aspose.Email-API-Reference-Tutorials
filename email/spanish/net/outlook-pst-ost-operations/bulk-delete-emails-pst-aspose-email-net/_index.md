@@ -131,16 +131,21 @@ Implementar la eliminación masiva de correos electrónicos con Aspose.Email par
 Explore más funciones de Aspose.Email, como la conversión de correo electrónico o las funcionalidades de búsqueda avanzada para mejorar aún más sus soluciones de gestión de correo electrónico.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo eliminar correos electrónicos de carpetas distintas de la Bandeja de entrada?**
-   - Sí, simplemente reemplace "Bandeja de entrada" con cualquier nombre de carpeta válido en `GetSubFolder`.
-2. **¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-   - Procese las eliminaciones en fragmentos más pequeños y monitoree los recursos del sistema.
-3. **¿Qué pasa con los correos electrónicos eliminados? ¿Se pueden recuperar?**
-   - Los correos electrónicos eliminados son irrecuperables a menos que se haga una copia de seguridad previa.
-4. **¿Aspose.Email es compatible con todas las versiones de .NET Framework?**
-   - Es compatible con la mayoría de las versiones modernas de .NET Framework; verifique la compatibilidad para casos de uso específicos.
-5. **¿Cómo manejo los errores durante el proceso de eliminación?**
-   - Implemente bloques try-catch para administrar excepciones y registrar cualquier problema encontrado.
+
+**¿Puedo eliminar correos electrónicos de carpetas distintas de la Bandeja de entrada?**  
+Sí, simplemente reemplace "Bandeja de entrada" con cualquier nombre de carpeta válido en `GetSubFolder`.
+
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Procese las eliminaciones en fragmentos más pequeños y monitoree los recursos del sistema.
+
+**¿Qué pasa con los correos electrónicos eliminados? ¿Se pueden recuperar?**  
+Los correos electrónicos eliminados son irrecuperables a menos que se haga una copia de seguridad previa.
+
+**¿Aspose.Email es compatible con todas las versiones de .NET Framework?**  
+Es compatible con la mayoría de las versiones modernas de .NET Framework; verifique la compatibilidad para casos de uso específicos.
+
+**¿Cómo manejo los errores durante el proceso de eliminación?**  
+Implemente bloques try-catch para administrar excepciones y registrar cualquier problema encontrado.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

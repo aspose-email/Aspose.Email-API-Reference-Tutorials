@@ -151,20 +151,20 @@ Aby jeszcze bardziej udoskonalić swoją aplikację, zapoznaj się z dodatkowymi
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób radzenia sobie z błędami uwierzytelniania SMTP?**
-   - Zweryfikuj poświadczenia i dostęp do sieci. Użyj rejestrowania, aby uzyskać szczegółowe informacje o błędach.
+**Jaki jest najlepszy sposób radzenia sobie z błędami uwierzytelniania SMTP?**  
+Zweryfikuj poświadczenia i dostęp do sieci. Użyj rejestrowania, aby uzyskać szczegółowe informacje o błędach.
 
-2. **Czy Aspose.Email może wysyłać wiadomości e-mail z załącznikami?**
-   - Tak, możesz dołączać pliki za pomocą `MailMessage.Attachments.Add()` metoda.
+**Czy Aspose.Email może wysyłać wiadomości e-mail z załącznikami?**  
+Tak, możesz dołączać pliki za pomocą `MailMessage.Attachments.Add()` metoda.
 
-3. **Jak rozwiązywać problemy z nieudanymi wysyłkami wiadomości e-mail?**
-   - Sprawdź konfigurację serwera, upewnij się, że port SMTP jest otwarty i przejrzyj dzienniki wyjątków.
+**Jak rozwiązywać problemy z nieudanymi wysyłkami wiadomości e-mail?**  
+Sprawdź konfigurację serwera, upewnij się, że port SMTP jest otwarty i przejrzyj dzienniki wyjątków.
 
-4. **Czy istnieje sposób na przetestowanie wysyłania wiadomości e-mail bez obciążania serwera produkcyjnego?**
-   - Użyj funkcji testowych Aspose.Email lub skonfiguruj swojego klienta dla testowego serwera SMTP.
+**Czy istnieje sposób na przetestowanie wysyłania wiadomości e-mail bez obciążania serwera produkcyjnego?**  
+Użyj funkcji testowych Aspose.Email lub skonfiguruj swojego klienta dla testowego serwera SMTP.
 
-5. **Jakie protokoły bezpieczeństwa obsługuje Aspose.Email?**
-   - Obsługuje SSL/TLS poprzez `SecurityOptions.SSLExplicit` i inne konfiguracje.
+**Jakie protokoły bezpieczeństwa obsługuje Aspose.Email?**  
+Obsługuje SSL/TLS poprzez `SecurityOptions.SSLExplicit` i inne konfiguracje.
 
 ## Zasoby
 

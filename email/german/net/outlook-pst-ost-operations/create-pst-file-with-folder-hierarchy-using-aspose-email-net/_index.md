@@ -127,20 +127,20 @@ Versuchen Sie, diese Techniken in Ihren Projekten umzusetzen, und teilen Sie Ihr
 
 ## FAQ-Bereich
 
-1. **Was ist eine PST-Datei?**
-   - Eine PST-Datei (Personal Storage Table) wird von Microsoft Outlook verwendet, um E-Mail-Nachrichten, Kalenderereignisse und andere Elemente lokal auf dem Computer eines Benutzers zu speichern.
+**Was ist eine PST-Datei?**  
+Eine PST-Datei (Personal Storage Table) wird von Microsoft Outlook verwendet, um E-Mail-Nachrichten, Kalenderereignisse und andere Elemente lokal auf dem Computer eines Benutzers zu speichern.
 
-2. **Kann ich verschachtelte Ordner innerhalb der PST-Datei erstellen?**
-   - Ja, Sie können mehrere Ebenen der Ordnerhierarchie mithilfe der Zeichenfolgennotation definieren, wie in diesem Lernprogramm gezeigt.
+**Kann ich verschachtelte Ordner innerhalb der PST-Datei erstellen?**  
+Ja, Sie können mehrere Ebenen der Ordnerhierarchie mithilfe der Zeichenfolgennotation definieren, wie in diesem Lernprogramm gezeigt.
 
-3. **Ist Aspose.Email für .NET kostenlos?**
-   - Aspose.Email bietet eine kostenlose Testversion mit eingeschränkter Funktionalität. Für den vollständigen Zugriff müssen Sie eine Lizenz erwerben oder eine temporäre Lizenz anfordern.
+**Ist Aspose.Email für .NET kostenlos?**  
+Aspose.Email bietet eine kostenlose Testversion mit eingeschränkter Funktionalität. Für den vollständigen Zugriff müssen Sie eine Lizenz erwerben oder eine temporäre Lizenz anfordern.
 
-4. **Wie stelle ich die Datenintegrität beim Erstellen von PST-Dateien sicher?**
-   - Behandeln Sie Ausnahmen immer ordnungsgemäß und validieren Sie Ihre Pfade vor Operationen. Entsorgen Sie Ressourcen mit dem `Dispose()` Verfahren.
+**Wie stelle ich die Datenintegrität beim Erstellen von PST-Dateien sicher?**  
+Behandeln Sie Ausnahmen immer ordnungsgemäß und validieren Sie Ihre Pfade vor Operationen. Entsorgen Sie Ressourcen mit dem `Dispose()` Verfahren.
 
-5. **Kann Aspose.Email in Webanwendungen verwendet werden?**
-   - Ja, es ist für den reibungslosen Betrieb in verschiedenen .NET-Umgebungen, einschließlich Webanwendungen, konzipiert.
+**Kann Aspose.Email in Webanwendungen verwendet werden?**  
+Ja, es ist für den reibungslosen Betrieb in verschiedenen .NET-Umgebungen, einschließlich Webanwendungen, konzipiert.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

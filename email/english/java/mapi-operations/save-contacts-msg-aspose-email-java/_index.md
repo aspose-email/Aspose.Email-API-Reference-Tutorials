@@ -135,20 +135,20 @@ Ready to take your project to the next level? Try implementing these steps in yo
 
 ## FAQ Section
 
-1. **What is Aspose.Email for Java used for?**
-   - It's a powerful library for handling email formats and managing contact information within Java applications.
+**What is Aspose.Email for Java used for?**  
+It's a powerful library for handling email formats and managing contact information within Java applications.
 
-2. **Can I use Aspose.Email with other programming languages?**
-   - Yes, Aspose provides similar libraries for .NET, C++, and more.
+**Can I use Aspose.Email with other programming languages?**  
+Yes, Aspose provides similar libraries for .NET, C++, and more.
 
-3. **How do I handle large PST files efficiently?**
-   - Utilize asynchronous processing and optimize memory management to maintain performance.
+**How do I handle large PST files efficiently?**  
+Utilize asynchronous processing and optimize memory management to maintain performance.
 
-4. **What are the licensing options for Aspose.Email?**
-   - Free trials, temporary licenses for evaluation, and full purchase options are available.
+**What are the licensing options for Aspose.Email?**  
+Free trials, temporary licenses for evaluation, and full purchase options are available.
 
-5. **Where can I find more information on handling MSG formats?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/email/java/) for detailed guides and examples.
+**Where can I find more information on handling MSG formats?**  
+Visit [Aspose Documentation](https://reference.aspose.com/email/java/) for detailed guides and examples.
 
 ## Resources
 

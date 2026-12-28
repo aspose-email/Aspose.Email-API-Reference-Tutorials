@@ -167,16 +167,21 @@ Artık MAPI mesajlarının nasıl oluşturulacağını ve yönetileceğini keşf
 Bu çözümleri projelerinize entegre ederek veya Aspose.Email'de bulunan daha gelişmiş özellikleri keşfederek bir sonraki adımı atın!
 
 ## SSS Bölümü
-1. **MapiMessage nedir?**
-   - MAPI mesajı, bayraklar ve oylama seçenekleri gibi çeşitli özellikleri ayarlamanıza izin veren bir e-postayı temsil eden bir nesnedir.
-2. **Lisans satın almadan Aspose.Email'i hemen kullanabilir miyim?**
-   - Evet, öncelikle özelliklerini keşfetmek için ücretsiz deneme veya geçici lisansla başlayın.
-3. **Bir mesajdan belirli oylama butonlarını nasıl kaldırabilirim?**
-   - Kullanmak `FollowUpManager.RemoveVotingButton()` yöntemi, mesaj nesnesini ve buton metnini geçirerek.
-4. **Bu kütüphaneyi kullanarak taslak e-postalar oluşturmak mümkün müdür?**
-   - Evet, geçiş yaparak `MSGFLAG_UNSENT` uygun şekilde bayraklayın.
-5. **Aspose.Email kullanırken performans açısından hangi hususlara dikkat edilmeli?**
-   - Verimli bellek yönetimi hayati önem taşır; artık ihtiyaç duyulmayan nesnelerden kurtulun ve uygulamanın daha iyi yanıt vermesi için eşzamansız işlemleri göz önünde bulundurun.
+
+**MapiMessage nedir?**  
+MAPI mesajı, bayraklar ve oylama seçenekleri gibi çeşitli özellikleri ayarlamanıza izin veren bir e-postayı temsil eden bir nesnedir.
+
+**Lisans satın almadan Aspose.Email'i hemen kullanabilir miyim?**  
+Evet, öncelikle özelliklerini keşfetmek için ücretsiz deneme veya geçici lisansla başlayın.
+
+**Bir mesajdan belirli oylama butonlarını nasıl kaldırabilirim?**  
+Kullanmak `FollowUpManager.RemoveVotingButton()` yöntemi, mesaj nesnesini ve buton metnini geçirerek.
+
+**Bu kütüphaneyi kullanarak taslak e-postalar oluşturmak mümkün müdür?**  
+Evet, geçiş yaparak `MSGFLAG_UNSENT` uygun şekilde bayraklayın.
+
+**Aspose.Email kullanırken performans açısından hangi hususlara dikkat edilmeli?**  
+Verimli bellek yönetimi hayati önem taşır; artık ihtiyaç duyulmayan nesnelerden kurtulun ve uygulamanın daha iyi yanıt vermesi için eşzamansız işlemleri göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)

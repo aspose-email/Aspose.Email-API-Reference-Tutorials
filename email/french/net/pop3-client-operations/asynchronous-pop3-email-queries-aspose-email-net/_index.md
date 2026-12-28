@@ -146,20 +146,20 @@ Pour améliorer davantage vos compétences, envisagez d’intégrer cette soluti
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet pour l’ajouter en tant que package.
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet pour l’ajouter en tant que package.
 
-2. **Quels sont les problèmes courants lors de la configuration d’un client POP3 ?**
-   - Assurez-vous que les informations et les identifiants du serveur sont corrects. Vérifiez les paramètres de sécurité, comme la configuration SSL/TLS.
+**Quels sont les problèmes courants lors de la configuration d’un client POP3 ?**  
+Assurez-vous que les informations et les identifiants du serveur sont corrects. Vérifiez les paramètres de sécurité, comme la configuration SSL/TLS.
 
-3. **Puis-je utiliser Aspose.Email à des fins commerciales ?**
-   - Oui, achetez une licence sur le site Web d'Aspose pour une utilisation commerciale.
+**Puis-je utiliser Aspose.Email à des fins commerciales ?**  
+Oui, achetez une licence sur le site Web d'Aspose pour une utilisation commerciale.
 
-4. **Comment les requêtes asynchrones améliorent-elles les performances ?**
-   - Il permet à votre application d'effectuer d'autres tâches en attendant les données de courrier électronique, améliorant ainsi la réactivité.
+**Comment les requêtes asynchrones améliorent-elles les performances ?**  
+Il permet à votre application d'effectuer d'autres tâches en attendant les données de courrier électronique, améliorant ainsi la réactivité.
 
-5. **Quelles sont les possibilités d’intégration avec Aspose.Email ?**
-   - Intégrez-vous aux systèmes CRM, automatisez les flux de travail ou améliorez les clients de messagerie personnalisés.
+**Quelles sont les possibilités d’intégration avec Aspose.Email ?**  
+Intégrez-vous aux systèmes CRM, automatisez les flux de travail ou améliorez les clients de messagerie personnalisés.
 
 ## Ressources
 

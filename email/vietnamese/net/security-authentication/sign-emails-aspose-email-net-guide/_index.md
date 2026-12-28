@@ -119,16 +119,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách tải chứ
 **Các bước tiếp theo**: Khám phá các tính năng bổ sung của Aspose.Email, chẳng hạn như gửi email đã ký qua SMTP hoặc tích hợp với các ứng dụng khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Chữ ký số là gì?**
-   - Chữ ký số xác minh tính xác thực và toàn vẹn của tin nhắn email.
-2. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, bạn có thể bắt đầu với phiên bản dùng thử; mua giấy phép để có nhiều tính năng mở rộng.
-3. **Làm thế nào để khắc phục lỗi chứng chỉ?**
-   - Kiểm tra lại đường dẫn tệp, mật khẩu và đảm bảo chứng chỉ hợp lệ.
-4. **Những vấn đề thường gặp khi ký email là gì?**
-   - Các vấn đề thường gặp bao gồm cấu hình không đúng và sự cố mạng trong quá trình gửi.
-5. **Aspose.Email có thể tích hợp với các hệ thống khác không?**
-   - Có, nó có thể được tích hợp với nhiều nền tảng khác nhau để nâng cao chức năng.
+
+**Chữ ký số là gì?**  
+Chữ ký số xác minh tính xác thực và toàn vẹn của tin nhắn email.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, bạn có thể bắt đầu với phiên bản dùng thử; mua giấy phép để có nhiều tính năng mở rộng.
+
+**Làm thế nào để khắc phục lỗi chứng chỉ?**  
+Kiểm tra lại đường dẫn tệp, mật khẩu và đảm bảo chứng chỉ hợp lệ.
+
+**Những vấn đề thường gặp khi ký email là gì?**  
+Các vấn đề thường gặp bao gồm cấu hình không đúng và sự cố mạng trong quá trình gửi.
+
+**Aspose.Email có thể tích hợp với các hệ thống khác không?**  
+Có, nó có thể được tích hợp với nhiều nền tảng khác nhau để nâng cao chức năng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

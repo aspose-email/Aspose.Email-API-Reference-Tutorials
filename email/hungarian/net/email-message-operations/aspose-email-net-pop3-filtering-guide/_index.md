@@ -102,16 +102,22 @@ Az Aspose.Email használatakor az optimális teljesítmény biztosítása érdek
 Most már elsajátítottad a POP3-kiszolgálóhoz való csatlakozáshoz és az e-mailek szűréséhez szükséges alapvető készségeket az Aspose.Email használatával .NET-ben. Ezen technikák alkalmazásával jelentősen javíthatod az e-mail-kezelési folyamataidat.
 Az Aspose.Email képességeinek további felfedezéséhez érdemes lehet más funkciókkal is kísérletezni, például az e-mail-elemzéssel vagy a különböző protokollokkal, például az IMAP-pal való integrációval. Ne habozzon kipróbálni a megvalósítást egy tesztkörnyezetben!
 ## GYIK szekció
-1. **Mi az a POP3?**
-   - A POP3 (Post Office Protocol 3) egy internetes szabványprotokoll, amelyet a helyi e-mail kliensek használnak e-mailek távoli szerverről történő letöltésére.
-2. **Használhatom az Aspose.Emailt mind a .NET Framework, mind a .NET Core rendszerhez?**
-   - Igen, az Aspose.Email mindkét platformot támogatja, így rugalmasságot biztosít a fejlesztői környezetben.
-3. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
-4. **Lehetséges szűrni az e-maileket feladó szerint?**
-   - Igen, használhatod `builder.From.Contains("sender@example.com")` adott feladóktól érkező üzenetek szűrésére.
-5. **Milyen előnyei vannak az Aspose.Email használatának az e-mail kezeléshez?**
-   - Az Aspose.Email olyan robusztus funkciókat kínál, mint a szerverkapcsolat, az e-mail-szűrés és az elemzési képességek, amelyek hatékonyan leegyszerűsítik az e-mail-kezelési feladatokat.
+
+**Mi az a POP3?**  
+A POP3 (Post Office Protocol 3) egy internetes szabványprotokoll, amelyet a helyi e-mail kliensek használnak e-mailek távoli szerverről történő letöltésére.
+
+**Használhatom az Aspose.Emailt mind a .NET Framework, mind a .NET Core rendszerhez?**  
+Igen, az Aspose.Email mindkét platformot támogatja, így rugalmasságot biztosít a fejlesztői környezetben.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+
+**Lehetséges szűrni az e-maileket feladó szerint?**  
+Igen, használhatod `builder.From.Contains("sender@example.com")` adott feladóktól érkező üzenetek szűrésére.
+
+**Milyen előnyei vannak az Aspose.Email használatának az e-mail kezeléshez?**  
+Az Aspose.Email olyan robusztus funkciókat kínál, mint a szerverkapcsolat, az e-mail-szűrés és az elemzési képességek, amelyek hatékonyan leegyszerűsítik az e-mail-kezelési feladatokat.
+
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
 - [Legújabb verzió letöltése](https://releases.aspose.com/email/net/)

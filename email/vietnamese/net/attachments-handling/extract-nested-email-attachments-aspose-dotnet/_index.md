@@ -169,17 +169,17 @@ Hãy hành động ngay hôm nay và bắt đầu triển khai các giải pháp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ để xử lý email, hỗ trợ nhiều định dạng như MSG, EML, v.v.
-   
-2. **Tôi phải xử lý nhiều tệp đính kèm lồng nhau như thế nào?**
-   - Lặp lại thông qua `Attachments` thu thập và áp dụng logic trích xuất tương tự cho mỗi tệp đính kèm.
+**Aspose.Email cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ để xử lý email, hỗ trợ nhiều định dạng như MSG, EML, v.v.
 
-3. **Giải pháp này có thể hoạt động với các ứng dụng email khác ngoài Outlook không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau, giúp nó phù hợp với nhiều môi trường khác nhau.
+**Tôi phải xử lý nhiều tệp đính kèm lồng nhau như thế nào?**  
+Lặp lại thông qua `Attachments` thu thập và áp dụng logic trích xuất tương tự cho mỗi tệp đính kèm.
 
-4. **Một số vấn đề thường gặp khi trích xuất tệp đính kèm là gì?**
-   - Những lỗi thường gặp bao gồm đường dẫn tệp không chính xác và định dạng tệp đính kèm không được hỗ trợ; hãy đảm bảo khả năng tương thích trước khi xử lý.
+**Giải pháp này có thể hoạt động với các ứng dụng email khác ngoài Outlook không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau, giúp nó phù hợp với nhiều môi trường khác nhau.
 
-5. **Có giới hạn về kích thước email mà tôi có thể xử lý bằng phương pháp này không?**
-   - Mặc dù Aspose.Email rất mạnh mẽ, nhưng những email rất lớn có thể yêu cầu các chiến lược quản lý bộ nhớ bổ sung.
+**Một số vấn đề thường gặp khi trích xuất tệp đính kèm là gì?**  
+Những lỗi thường gặp bao gồm đường dẫn tệp không chính xác và định dạng tệp đính kèm không được hỗ trợ; hãy đảm bảo khả năng tương thích trước khi xử lý.
+
+**Có giới hạn về kích thước email mà tôi có thể xử lý bằng phương pháp này không?**  
+Mặc dù Aspose.Email rất mạnh mẽ, nhưng những email rất lớn có thể yêu cầu các chiến lược quản lý bộ nhớ bổ sung.

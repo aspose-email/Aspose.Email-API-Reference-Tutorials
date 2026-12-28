@@ -151,16 +151,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã có được kiến thứ
 **Các bước tiếp theo**Thử nghiệm các tính năng bổ sung do Aspose.Email cung cấp và khám phá thêm các tích hợp khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với email trên nhiều nền tảng khác nhau.
-2. **Tôi phải xử lý mã thông báo OAuth đã hết hạn như thế nào?**
-   - Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới khi cần thiết.
-3. **Tôi có thể lấy danh bạ từ nhiều tài khoản Gmail cùng lúc không?**
-   - Có, bằng cách khởi tạo riêng biệt `IGmailClient` trường hợp cho mỗi tài khoản.
-4. **Tôi có thể lưu danh bạ ở định dạng nào?**
-   - MSG và VCF là những định dạng thường được Aspose.Email hỗ trợ.
-5. **Có giới hạn số lượng liên hệ tôi có thể lấy không?**
-   - API của Google có giới hạn sử dụng; hãy tham khảo tài liệu để biết thông tin chi tiết.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với email trên nhiều nền tảng khác nhau.
+
+**Tôi phải xử lý mã thông báo OAuth đã hết hạn như thế nào?**  
+Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới khi cần thiết.
+
+**Tôi có thể lấy danh bạ từ nhiều tài khoản Gmail cùng lúc không?**  
+Có, bằng cách khởi tạo riêng biệt `IGmailClient` trường hợp cho mỗi tài khoản.
+
+**Tôi có thể lưu danh bạ ở định dạng nào?**  
+MSG và VCF là những định dạng thường được Aspose.Email hỗ trợ.
+
+**Có giới hạn số lượng liên hệ tôi có thể lấy không?**  
+API của Google có giới hạn sử dụng; hãy tham khảo tài liệu để biết thông tin chi tiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

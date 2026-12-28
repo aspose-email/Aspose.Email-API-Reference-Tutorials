@@ -152,16 +152,20 @@ Ebben az útmutatóban megtanultad, hogyan tölthetsz be és kinyerhetsz üzenet
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Emailt licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
-2. **Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**
-   - Használjon memóriakezelési technikákat, például az objektumok azonnali megsemmisítését és az adatok darabokban történő feldolgozását.
-3. **Mi a legjobb módja az Aspose.Email integrálásának más rendszerekkel?**
-   - Használjon .NET-et támogató API-kat és kódtárakat a zökkenőmentes integráció érdekében.
-4. **Vannak-e korlátozások az almappák olvasásakor?**
-   - Győződjön meg arról, hogy a hozzáfért OLM fájlokhoz megfelelő jogosultságok vannak beállítva.
-5. **Módosíthatom az e-mail üzeneteket a kibontásuk után?**
-   - Igen, szükség esetén MapiMessage objektumokkal szerkesztheti és mentheti a módosításokat a tárhelyre.
+**Használhatom az Aspose.Emailt licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
+
+**Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**  
+Használjon memóriakezelési technikákat, például az objektumok azonnali megsemmisítését és az adatok darabokban történő feldolgozását.
+
+**Mi a legjobb módja az Aspose.Email integrálásának más rendszerekkel?**  
+Használjon .NET-et támogató API-kat és kódtárakat a zökkenőmentes integráció érdekében.
+
+**Vannak-e korlátozások az almappák olvasásakor?**  
+Győződjön meg arról, hogy a hozzáfért OLM fájlokhoz megfelelő jogosultságok vannak beállítva.
+
+**Módosíthatom az e-mail üzeneteket a kibontásuk után?**  
+Igen, szükség esetén MapiMessage objektumokkal szerkesztheti és mentheti a módosításokat a tárhelyre.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

@@ -156,20 +156,21 @@ Ezzel az oktatóanyaggal értékes készségekre tettél szert az Outlook PST f�
 Arra biztatunk, hogy alkalmazd a ma tanultakat, és fedezd fel az Aspose.Email teljes potenciálját a projektjeidben!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Email-t?** 
-   Telepítse a .NET CLI, a Package Manager vagy a NuGet Package Manager felhasználói felületén keresztül a korábban leírtak szerint.
 
-2. **Törölhetek üzeneteket a teljes PST fájl betöltése nélkül?**
-   Bár a betöltés szükséges az üzenet tartalmának eléréséhez, a műveletek optimalizálhatók, ha bizonyos mappákra koncentrálunk.
+**Hogyan telepíthetem az Aspose.Email-t?**  
+Telepítse a .NET CLI, a Package Manager vagy a NuGet Package Manager felhasználói felületén keresztül a korábban leírtak szerint.
 
-3. **Mit tegyek, ha az alkalmazásom összeomlik nagy PST fájlok kezelése közben?**
-   Próbálja meg kisebb kötegekben feldolgozni, és győződjön meg arról, hogy elegendő rendszererőforrás áll rendelkezésre.
+**Törölhetek üzeneteket a teljes PST fájl betöltése nélkül?**  
+Bár a betöltés szükséges az üzenet tartalmának eléréséhez, a műveletek optimalizálhatók, ha bizonyos mappákra koncentrálunk.
 
-4. **Van mód titkosított PST fájlok kezelésére az Aspose.Email segítségével?**
-   Igen, de a környezettől függően további lépésekre lehet szükség a hozzáférés visszafejtéséhez vagy hitelesítéséhez.
+**Mit tegyek, ha az alkalmazásom összeomlik nagy PST fájlok kezelése közben?**  
+Próbálja meg kisebb kötegekben feldolgozni, és győződjön meg arról, hogy elegendő rendszererőforrás áll rendelkezésre.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy mennyiségű e-mail kezelésekor?**
-   Hatékony ciklus- és kötegelt feldolgozási technikák alkalmazása az erőforrások hatékony kezelése mellett.
+**Van mód titkosított PST fájlok kezelésére az Aspose.Email segítségével?**  
+Igen, de a környezettől függően további lépésekre lehet szükség a hozzáférés visszafejtéséhez vagy hitelesítéséhez.
+
+**Hogyan optimalizálhatom a teljesítményt nagy mennyiségű e-mail kezelésekor?**  
+Hatékony ciklus- és kötegelt feldolgozási technikák alkalmazása az erőforrások hatékony kezelése mellett.
 
 ## Erőforrás
 - [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)

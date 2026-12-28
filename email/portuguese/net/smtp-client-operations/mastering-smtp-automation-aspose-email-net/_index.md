@@ -157,16 +157,20 @@ Agora você domina a configuração de um cliente SMTP usando o Aspose.Email .NE
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email .NET?**
-   - Uma biblioteca abrangente para lidar com operações de e-mail, incluindo envio e recebimento de e-mails, em aplicativos .NET.
-2. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
-3. **O Aspose.Email pode ser usado para envio de e-mails em massa?**
-   - Sim, ele suporta gerenciamento de filas e processamento em lote para operações eficientes de e-mail em massa.
-4. **Quais protocolos de criptografia o Aspose.Email suporta?**
-   - Ele suporta protocolos TLS/SSL para transmissão segura de e-mail.
-5. **Como lidar com envios de e-mail com falha com o Aspose.Email?**
-   - Use manipuladores de eventos como `FailedQueueSending` para gerenciar e registrar falhas de forma eficaz.
+**O que é Aspose.Email .NET?**  
+Uma biblioteca abrangente para lidar com operações de e-mail, incluindo envio e recebimento de e-mails, em aplicativos .NET.
+
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+
+**O Aspose.Email pode ser usado para envio de e-mails em massa?**  
+Sim, ele suporta gerenciamento de filas e processamento em lote para operações eficientes de e-mail em massa.
+
+**Quais protocolos de criptografia o Aspose.Email suporta?**  
+Ele suporta protocolos TLS/SSL para transmissão segura de e-mail.
+
+**Como lidar com envios de e-mail com falha com o Aspose.Email?**  
+Use manipuladores de eventos como `FailedQueueSending` para gerenciar e registrar falhas de forma eficaz.
 
 ## Recursos
 

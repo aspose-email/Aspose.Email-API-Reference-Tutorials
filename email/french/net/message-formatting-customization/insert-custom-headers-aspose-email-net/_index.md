@@ -146,20 +146,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un en-tête d'e-mail personnalisé ?**
-   - Un en-tête d'e-mail personnalisé est une métadonnée supplémentaire insérée dans un e-mail qui n'est pas visible dans le corps mais qui peut être utilisée à diverses fins telles que le suivi ou la conformité.
+**Qu'est-ce qu'un en-tête d'e-mail personnalisé ?**  
+Un en-tête d'e-mail personnalisé est une métadonnée supplémentaire insérée dans un e-mail qui n'est pas visible dans le corps mais qui peut être utilisée à diverses fins telles que le suivi ou la conformité.
 
-2. **Comment assurer la compatibilité avec différents clients de messagerie ?**
-   - Utilisez des en-têtes standard lorsque cela est possible et testez-les sur les clients de messagerie les plus courants pour garantir un comportement cohérent.
+**Comment assurer la compatibilité avec différents clients de messagerie ?**  
+Utilisez des en-têtes standard lorsque cela est possible et testez-les sur les clients de messagerie les plus courants pour garantir un comportement cohérent.
 
-3. **Les en-têtes personnalisés peuvent-ils avoir un impact sur la délivrabilité des e-mails ?**
-   - En général, non, mais évitez d'utiliser excessivement des en-têtes non standard, car certains filtres anti-spam pourraient les signaler.
+**Les en-têtes personnalisés peuvent-ils avoir un impact sur la délivrabilité des e-mails ?**  
+En général, non, mais évitez d'utiliser excessivement des en-têtes non standard, car certains filtres anti-spam pourraient les signaler.
 
-4. **Comment gérer les erreurs dans les opérations Aspose.Email ?**
-   - Implémentez des blocs try-catch autour de votre code et enregistrez toutes les exceptions pour le dépannage.
+**Comment gérer les erreurs dans les opérations Aspose.Email ?**  
+Implémentez des blocs try-catch autour de votre code et enregistrez toutes les exceptions pour le dépannage.
 
-5. **Puis-je modifier les en-têtes existants au lieu d'en ajouter de nouveaux ?**
-   - Oui, utilisez le `Headers["header-name"] = "new-value"` syntaxe pour mettre à jour les en-têtes existants.
+**Puis-je modifier les en-têtes existants au lieu d'en ajouter de nouveaux ?**  
+Oui, utilisez le `Headers["header-name"] = "new-value"` syntaxe pour mettre à jour les en-têtes existants.
 
 ## Ressources
 

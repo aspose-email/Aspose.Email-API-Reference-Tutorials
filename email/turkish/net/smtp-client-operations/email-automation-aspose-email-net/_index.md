@@ -138,16 +138,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak bir IMAP sunucusuna nasıl bağla
 Sonraki adımlar arasında Aspose.Email tarafından sunulan ekleri yönetme veya e-postaları SMTP üzerinden gönderme gibi ek özellikleri keşfetmek yer alabilir.
 
 ## SSS Bölümü (H2)
-1. **Aspose.Email for .NET'in temel kullanım amacı nedir?**
-   - .NET uygulamaları içerisinde e-posta işlemlerini programlı olarak yönetmek için kullanılır.
-2. **Aspose.Email ile birden fazla IMAP sunucusunu nasıl yönetebilirim?**
-   - Ayrı örnekler oluşturabilirsiniz `ImapClient` her sunucu bağlantısı için nesneler.
-3. **Aspose.Email'i e-posta göndermek için de kullanabilir miyim?**
-   - Evet, Aspose.Email e-posta gönderiminde SMTP'yi de destekliyor.
-4. **IMAP bağlantım başarısız olursa ne yapmalıyım?**
-   - Kimlik bilgilerinizi ve ağ ayarlarınızı doğrulayın; [Aspose forumu](https://forum.aspose.com/c/email/10) destek için.
-5. **Bu eğitimi e-posta eklerini de kapsayacak şekilde nasıl genişletebilirim?**
-   - Aspose.Email'in ek işleme özelliklerini dokümanlarında keşfedin.
+
+**Aspose.Email for .NET'in temel kullanım amacı nedir?**  
+.NET uygulamaları içerisinde e-posta işlemlerini programlı olarak yönetmek için kullanılır.
+
+**Aspose.Email ile birden fazla IMAP sunucusunu nasıl yönetebilirim?**  
+Ayrı örnekler oluşturabilirsiniz `ImapClient` her sunucu bağlantısı için nesneler.
+
+**Aspose.Email'i e-posta göndermek için de kullanabilir miyim?**  
+Evet, Aspose.Email e-posta gönderiminde SMTP'yi de destekliyor.
+
+**IMAP bağlantım başarısız olursa ne yapmalıyım?**  
+Kimlik bilgilerinizi ve ağ ayarlarınızı doğrulayın; [Aspose forumu](https://forum.aspose.com/c/email/10) destek için.
+
+**Bu eğitimi e-posta eklerini de kapsayacak şekilde nasıl genişletebilirim?**  
+Aspose.Email'in ek işleme özelliklerini dokümanlarında keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta .NET Belgeleri](https://reference.aspose.com/email/net/)

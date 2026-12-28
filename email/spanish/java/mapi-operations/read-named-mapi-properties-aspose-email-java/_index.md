@@ -190,9 +190,11 @@ En este tutorial, aprendió a leer propiedades MAPI con nombre desde ambos `Mapi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo gestionar correos electrónicos grandes de manera eficiente con Aspose.Email?**
-   - Utilice API de transmisión para procesar archivos adjuntos sin cargar archivos completos en la memoria.
-2. **¿Puedo leer propiedades de varios archivos adjuntos simultáneamente?**
-   - Sí, itere sobre la colección de archivos adjuntos y aplique una lógica de extracción de propiedades similar para cada elemento.
-3. **¿Qué pasa si mi aplicación necesita manejar correos electrónicos en formatos distintos de MSG o EML?**
-   - Aspose.Email admite varios formatos de correo electrónico; consulte [Documentación de Aspose](https://docs.aspose.com/email/java/) Para más detalles.
+**¿Cómo puedo gestionar correos electrónicos grandes de manera eficiente con Aspose.Email?**  
+Utilice API de transmisión para procesar archivos adjuntos sin cargar archivos completos en la memoria.
+
+**¿Puedo leer propiedades de varios archivos adjuntos simultáneamente?**  
+Sí, itere sobre la colección de archivos adjuntos y aplique una lógica de extracción de propiedades similar para cada elemento.
+
+**¿Qué pasa si mi aplicación necesita manejar correos electrónicos en formatos distintos de MSG o EML?**  
+Aspose.Email admite varios formatos de correo electrónico; consulte [Documentación de Aspose](https://docs.aspose.com/email/java/) Para más detalles.

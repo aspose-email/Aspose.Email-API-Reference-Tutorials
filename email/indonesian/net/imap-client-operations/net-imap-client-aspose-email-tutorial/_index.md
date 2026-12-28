@@ -141,20 +141,20 @@ Langkah selanjutnya: Bereksperimenlah dengan mengintegrasikan pengaturan klien I
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatasi kegagalan autentikasi?**
-   - Pastikan kredensial yang benar dan server mendukung SSL/TLS pada port 993.
-   
-2. **Dapatkah saya menggunakan kode ini untuk server IMAP lainnya?**
-   - Ya, ganti `"imap.gmail.com"` dengan alamat server Anda dan sesuaikan pengaturan sebagaimana mestinya.
+**Bagaimana cara mengatasi kegagalan autentikasi?**  
+Pastikan kredensial yang benar dan server mendukung SSL/TLS pada port 993.
 
-3. **Apa itu `SecurityOptions.Auto` Mengerjakan?**
-   - Ia menegosiasikan protokol keamanan terbaik yang tersedia (SSL/TLS) secara otomatis.
-   
-4. **Bagaimana cara menyimpan pesan dalam format selain EML?**
-   - Gunakan metode konversi Aspose.Email untuk mengubah email yang disimpan ke dalam format lain seperti MSG atau PDF.
+**Dapatkah saya menggunakan kode ini untuk server IMAP lainnya?**  
+Ya, ganti `"imap.gmail.com"` dengan alamat server Anda dan sesuaikan pengaturan sebagaimana mestinya.
 
-5. **Apa yang harus saya lakukan jika `client.ListMessages()` mengembalikan koleksi kosong?**
-   - Verifikasi bahwa Anda memiliki hak akses ke kotak masuk dan periksa apakah ada masalah jaringan.
+**Apa itu `SecurityOptions.Auto` Mengerjakan?**  
+Ia menegosiasikan protokol keamanan terbaik yang tersedia (SSL/TLS) secara otomatis.
+
+**Bagaimana cara menyimpan pesan dalam format selain EML?**  
+Gunakan metode konversi Aspose.Email untuk mengubah email yang disimpan ke dalam format lain seperti MSG atau PDF.
+
+**Apa yang harus saya lakukan jika `client.ListMessages()` mengembalikan koleksi kosong?**  
+Verifikasi bahwa Anda memiliki hak akses ke kotak masuk dan periksa apakah ada masalah jaringan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

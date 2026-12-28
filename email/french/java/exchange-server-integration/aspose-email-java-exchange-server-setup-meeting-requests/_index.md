@@ -174,16 +174,21 @@ Pour garantir des performances optimales :
 Vous avez configuré Aspose.Email pour Java, vous êtes connecté à un serveur Exchange et avez créé des demandes de réunion. Ces compétences ouvrent de nombreuses possibilités pour améliorer l'efficacité des communications de votre organisation. Poursuivez votre exploration des autres fonctionnalités d'Aspose.Email en consultant le [documentation](https://reference.aspose.com/email/java/).
 
 ## Section FAQ (H2)
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Une bibliothèque qui simplifie l’automatisation des e-mails et l’intégration avec des protocoles de serveur comme Exchange.
-2. **Comment acquérir une licence pour Aspose.Email ?**
-   - Visite [Site d'achat d'Aspose](https://purchase.aspose.com/buy) ou obtenir une licence temporaire à partir de la même page.
-3. **Puis-je utiliser Aspose.Email sans serveur Exchange ?**
-   - Oui, il prend en charge divers protocoles de messagerie, notamment SMTP et IMAP.
-4. **Quels sont les problèmes courants lors de la configuration `ExchangeClient`?**
-   - Les erreurs de connexion surviennent souvent en raison d'URL de serveur ou d'informations d'identification incorrectes.
-5. **Comment puis-je optimiser les performances avec Aspose.Email ?**
-   - Des mises à jour régulières et des pratiques de codage efficaces contribuent à maintenir des performances optimales.
+
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Une bibliothèque qui simplifie l’automatisation des e-mails et l’intégration avec des protocoles de serveur comme Exchange.
+
+**Comment acquérir une licence pour Aspose.Email ?**  
+Visite [Site d'achat d'Aspose](https://purchase.aspose.com/buy) ou obtenir une licence temporaire à partir de la même page.
+
+**Puis-je utiliser Aspose.Email sans serveur Exchange ?**  
+Oui, il prend en charge divers protocoles de messagerie, notamment SMTP et IMAP.
+
+**Quels sont les problèmes courants lors de la configuration `ExchangeClient`?**  
+Les erreurs de connexion surviennent souvent en raison d'URL de serveur ou d'informations d'identification incorrectes.
+
+**Comment puis-je optimiser les performances avec Aspose.Email ?**  
+Des mises à jour régulières et des pratiques de codage efficaces contribuent à maintenir des performances optimales.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)

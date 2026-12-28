@@ -173,16 +173,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện được thiết kế để hoạt động với các giao thức email như EWS, POP3 và IMAP.
-2. **Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**
-   - Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết.
-3. **Aspose.Email có thể sử dụng với máy chủ Exchange tại chỗ không?**
-   - Có, nhưng hãy đảm bảo rằng máy chủ hỗ trợ EWS và bạn cung cấp thông tin URI chính xác.
-4. **Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Email là gì?**
-   - Độ trễ mạng, phân bổ tài nguyên không hợp lý và xử lý dữ liệu không hiệu quả có thể ảnh hưởng đến hiệu suất.
-5. **Tôi có thể tìm thấy hỗ trợ cho Aspose.Email ở đâu?**
-   - Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) hoặc tham khảo tài liệu chính thức.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện được thiết kế để hoạt động với các giao thức email như EWS, POP3 và IMAP.
+
+**Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**  
+Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết.
+
+**Aspose.Email có thể sử dụng với máy chủ Exchange tại chỗ không?**  
+Có, nhưng hãy đảm bảo rằng máy chủ hỗ trợ EWS và bạn cung cấp thông tin URI chính xác.
+
+**Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Email là gì?**  
+Độ trễ mạng, phân bổ tài nguyên không hợp lý và xử lý dữ liệu không hiệu quả có thể ảnh hưởng đến hiệu suất.
+
+**Tôi có thể tìm thấy hỗ trợ cho Aspose.Email ở đâu?**  
+Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) hoặc tham khảo tài liệu chính thức.
 
 ## Tài nguyên
 

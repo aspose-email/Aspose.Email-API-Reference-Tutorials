@@ -126,16 +126,22 @@ mailMessage.Dispose();
 Postępując zgodnie z tym przewodnikiem, pomyślnie skonfigurowałeś serwer proxy HTTP do komunikacji SMTP przy użyciu Aspose.Email w .NET. Ta konfiguracja umożliwia aplikacjom niezawodne wysyłanie wiadomości e-mail nawet przez sieci o ograniczonych możliwościach.
 Aby jeszcze bardziej rozwinąć swoje umiejętności, rozważ zapoznanie się z dodatkowymi funkcjami biblioteki Aspose.Email i zintegrowanie ich z bardziej złożonymi procesami obsługi wiadomości e-mail.
 ## Sekcja FAQ (H2)
-1. **Jak obsługiwać uwierzytelnianie proxy?**
-   - Jeśli Twój serwer proxy wymaga uwierzytelnienia, określ dane uwierzytelniające użytkownika podczas jego tworzenia. `HttpProxy` przykład.
-2. **Co mam zrobić, jeśli wiadomości e-mail nie są wysyłane?**
-   - Sprawdź dane serwera SMTP, sprawdź łączność sieciową i upewnij się, że ustawienia serwera proxy są prawidłowe.
-3. **Czy Aspose.Email obsługuje załączniki w wiadomościach e-mail?**
-   - Tak, możesz dodawać załączniki do swojego `MailMessage` wystąpienia przed ich wysłaniem.
-4. **Czy istnieje sposób na wydajne wysyłanie masowych wiadomości e-mail?**
-   - Rozważ zastosowanie technik przetwarzania wsadowego i monitoruj wykorzystanie sieci, aby uzyskać optymalną wydajność.
-5. **Jakie opcje licencjonowania są dostępne w przypadku Aspose.Email?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, uzyskać tymczasową licencję lub zakupić pełną licencję, zależnie od swoich potrzeb.
+
+**Jak obsługiwać uwierzytelnianie proxy?**  
+Jeśli Twój serwer proxy wymaga uwierzytelnienia, określ dane uwierzytelniające użytkownika podczas jego tworzenia. `HttpProxy` przykład.
+
+**Co mam zrobić, jeśli wiadomości e-mail nie są wysyłane?**  
+Sprawdź dane serwera SMTP, sprawdź łączność sieciową i upewnij się, że ustawienia serwera proxy są prawidłowe.
+
+**Czy Aspose.Email obsługuje załączniki w wiadomościach e-mail?**  
+Tak, możesz dodawać załączniki do swojego `MailMessage` wystąpienia przed ich wysłaniem.
+
+**Czy istnieje sposób na wydajne wysyłanie masowych wiadomości e-mail?**  
+Rozważ zastosowanie technik przetwarzania wsadowego i monitoruj wykorzystanie sieci, aby uzyskać optymalną wydajność.
+
+**Jakie opcje licencjonowania są dostępne w przypadku Aspose.Email?**  
+Możesz zacząć od bezpłatnego okresu próbnego, uzyskać tymczasową licencję lub zakupić pełną licencję, zależnie od swoich potrzeb.
+
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
 - [Pobierz najnowszą wersję](https://releases.aspose.com/email/net/)

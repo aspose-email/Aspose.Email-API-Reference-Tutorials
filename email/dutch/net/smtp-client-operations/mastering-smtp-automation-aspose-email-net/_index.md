@@ -157,16 +157,20 @@ Je beheerst nu het instellen van een SMTP-client met Aspose.Email .NET, het voor
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email .NET?**
-   - Een uitgebreide bibliotheek voor het verwerken van e-mailbewerkingen, waaronder het verzenden en ontvangen van e-mails binnen .NET-toepassingen.
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
-3. **Kan Aspose.Email gebruikt worden voor het versturen van bulk-e-mails?**
-   - Ja, het ondersteunt wachtrijbeheer en batchverwerking voor efficiënte bulk-e-mailverwerking.
-4. **Welke encryptieprotocollen ondersteunt Aspose.Email?**
-   - Het ondersteunt TLS/SSL-protocollen voor veilige e-mailoverdracht.
-5. **Hoe ga ik om met mislukte e-mailverzendingen met Aspose.Email?**
-   - Gebruik gebeurtenis-handlers zoals `FailedQueueSending` om storingen effectief te beheren en te registreren.
+**Wat is Aspose.Email .NET?**  
+Een uitgebreide bibliotheek voor het verwerken van e-mailbewerkingen, waaronder het verzenden en ontvangen van e-mails binnen .NET-toepassingen.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+
+**Kan Aspose.Email gebruikt worden voor het versturen van bulk-e-mails?**  
+Ja, het ondersteunt wachtrijbeheer en batchverwerking voor efficiënte bulk-e-mailverwerking.
+
+**Welke encryptieprotocollen ondersteunt Aspose.Email?**  
+Het ondersteunt TLS/SSL-protocollen voor veilige e-mailoverdracht.
+
+**Hoe ga ik om met mislukte e-mailverzendingen met Aspose.Email?**  
+Gebruik gebeurtenis-handlers zoals `FailedQueueSending` om storingen effectief te beheren en te registreren.
 
 ## Bronnen
 

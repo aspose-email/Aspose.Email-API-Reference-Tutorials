@@ -126,16 +126,22 @@ mailMessage.Dispose();
 Genom att följa den här guiden har du konfigurerat en HTTP-proxy för SMTP-kommunikation med Aspose.Email i .NET. Den här konfigurationen gör att dina applikationer kan skicka e-postmeddelanden tillförlitligt även över restriktiva nätverk.
 För att ytterligare förbättra dina färdigheter kan du överväga att utforska ytterligare funktioner i Aspose.Email-biblioteket och integrera dem i mer komplexa e-postarbetsflöden.
 ## Vanliga frågor (H2)
-1. **Hur hanterar jag proxy-autentisering?**
-   - Om din proxy kräver autentisering, ange användaruppgifter när du skapar `HttpProxy` exempel.
-2. **Vad ska jag göra om e-postmeddelanden inte skickas?**
-   - Verifiera SMTP-serverinformation, kontrollera nätverksanslutningen och se till att proxyinställningarna är korrekta.
-3. **Kan Aspose.Email hantera bilagor i e-postmeddelanden?**
-   - Ja, du kan lägga till bilagor till din `MailMessage` exempel innan de skickas.
-4. **Finns det ett effektivt sätt att skicka massutskickade e-postmeddelanden?**
-   - Överväg batchbearbetningstekniker och övervaka nätverksanvändningen för optimal prestanda.
-5. **Vilka licensalternativ finns tillgängliga med Aspose.Email?**
-   - Du kan börja med en gratis provperiod, skaffa en tillfällig licens eller köpa en fullständig licens baserat på dina behov.
+
+**Hur hanterar jag proxy-autentisering?**  
+Om din proxy kräver autentisering, ange användaruppgifter när du skapar `HttpProxy` exempel.
+
+**Vad ska jag göra om e-postmeddelanden inte skickas?**  
+Verifiera SMTP-serverinformation, kontrollera nätverksanslutningen och se till att proxyinställningarna är korrekta.
+
+**Kan Aspose.Email hantera bilagor i e-postmeddelanden?**  
+Ja, du kan lägga till bilagor till din `MailMessage` exempel innan de skickas.
+
+**Finns det ett effektivt sätt att skicka massutskickade e-postmeddelanden?**  
+Överväg batchbearbetningstekniker och övervaka nätverksanvändningen för optimal prestanda.
+
+**Vilka licensalternativ finns tillgängliga med Aspose.Email?**  
+Du kan börja med en gratis provperiod, skaffa en tillfällig licens eller köpa en fullständig licens baserat på dina behov.
+
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
 - [Ladda ner senaste versionen](https://releases.aspose.com/email/net/)

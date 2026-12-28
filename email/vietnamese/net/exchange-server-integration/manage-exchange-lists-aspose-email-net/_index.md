@@ -155,25 +155,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   
-   Aspose.Email for .NET cung cấp các công cụ mạnh mẽ để xử lý và quản lý email, bao gồm kết nối với Microsoft Exchange Server.
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Aspose.Email for .NET cung cấp các công cụ mạnh mẽ để xử lý và quản lý email, bao gồm kết nối với Microsoft Exchange Server.
 
-2. **Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**
-   
-   Đảm bảo thông tin đăng nhập của bạn là chính xác và URL máy chủ khớp với cài đặt môi trường của bạn.
+**Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và URL máy chủ khớp với cài đặt môi trường của bạn.
 
-3. **Tôi có thể sử dụng hướng dẫn này với bất kỳ phiên bản .NET nào không?**
-   
-   Có, miễn là bạn đang sử dụng phiên bản tương thích (ví dụ: .NET Framework 4.x trở lên, .NET Core/5+/6+).
+**Tôi có thể sử dụng hướng dẫn này với bất kỳ phiên bản .NET nào không?**  
+Có, miễn là bạn đang sử dụng phiên bản tương thích (ví dụ: .NET Framework 4.x trở lên, .NET Core/5+/6+).
 
-4. **Tôi phải làm gì nếu cập nhật danh sách phân phối không thành công?**
-   
-   Kiểm tra xem `ChangeKey` là hiện hành và hợp lệ trước khi thực hiện thay đổi.
+**Tôi phải làm gì nếu cập nhật danh sách phân phối không thành công?**  
+Kiểm tra xem `ChangeKey` là hiện hành và hợp lệ trước khi thực hiện thay đổi.
 
-5. **Tôi có thể nhận được hỗ trợ cho các vấn đề liên quan đến Aspose.Email như thế nào?**
-   
-   Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) để được hỗ trợ giải quyết mọi vấn đề bạn gặp phải.
+**Tôi có thể nhận được hỗ trợ cho các vấn đề liên quan đến Aspose.Email như thế nào?**  
+Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) để được hỗ trợ giải quyết mọi vấn đề bạn gặp phải.
 
 ## Tài nguyên
 

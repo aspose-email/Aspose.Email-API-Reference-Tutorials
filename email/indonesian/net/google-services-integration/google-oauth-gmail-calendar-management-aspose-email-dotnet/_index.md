@@ -151,16 +151,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengau
 Apa selanjutnya? Jelajahi fitur lebih lanjut di [Dokumentasi Aspose](https://reference.aspose.com/email/net/) atau pertimbangkan untuk mengintegrasikan fungsi yang lebih canggih seperti berbagi kalender atau pemberitahuan acara.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kedaluwarsa token OAuth?**
-   - Gunakan token penyegaran untuk mendapatkan token akses baru tanpa campur tangan pengguna.
-2. **Bisakah saya memperbarui beberapa janji temu sekaligus?**
-   - Ya, Anda dapat mengulang ID janji temu dan menerapkan pembaruan sebagaimana mestinya, meskipun perlu memperhatikan batasan kecepatan API.
-3. **Bagaimana jika aplikasi saya perlu menangani layanan kalender yang berbeda?**
-   - Aspose.Email mendukung berbagai klien email; lihat dokumentasi untuk implementasi spesifik.
-4. **Seberapa amankah penggunaan OAuth dengan Aspose.Email?**
-   - Google OAuth menyediakan keamanan yang kuat, dan Aspose memastikan penanganan data yang aman dalam metode pustakanya.
-5. **Apa saja masalah umum saat mengintegrasikan API Gmail?**
-   - Kendala yang umum terjadi meliputi definisi cakupan yang salah atau izin yang hilang; pastikan pengaturan API Anda selaras dengan cakupan yang diperlukan untuk operasi.
+
+**Bagaimana cara menangani kedaluwarsa token OAuth?**  
+Gunakan token penyegaran untuk mendapatkan token akses baru tanpa campur tangan pengguna.
+
+**Bisakah saya memperbarui beberapa janji temu sekaligus?**  
+Ya, Anda dapat mengulang ID janji temu dan menerapkan pembaruan sebagaimana mestinya, meskipun perlu memperhatikan batasan kecepatan API.
+
+**Bagaimana jika aplikasi saya perlu menangani layanan kalender yang berbeda?**  
+Aspose.Email mendukung berbagai klien email; lihat dokumentasi untuk implementasi spesifik.
+
+**Seberapa amankah penggunaan OAuth dengan Aspose.Email?**  
+Google OAuth menyediakan keamanan yang kuat, dan Aspose memastikan penanganan data yang aman dalam metode pustakanya.
+
+**Apa saja masalah umum saat mengintegrasikan API Gmail?**  
+Kendala yang umum terjadi meliputi definisi cakupan yang salah atau izin yang hilang; pastikan pengaturan API Anda selaras dengan cakupan yang diperlukan untuk operasi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

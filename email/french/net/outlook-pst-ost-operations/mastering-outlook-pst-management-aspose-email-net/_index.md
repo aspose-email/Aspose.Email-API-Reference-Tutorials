@@ -156,20 +156,21 @@ En suivant ce tutoriel, vous avez acquis de précieuses compétences en chargeme
 Nous vous encourageons à mettre en œuvre ce que vous avez appris aujourd'hui et à explorer tout le potentiel d'Aspose.Email dans vos projets !
 
 ## Section FAQ
-1. **Comment installer Aspose.Email ?** 
-   Installez via .NET CLI, Package Manager ou NuGet Package Manager UI comme décrit précédemment.
 
-2. **Puis-je supprimer des messages sans charger l’intégralité du fichier PST ?**
-   Bien que le chargement soit nécessaire pour accéder au contenu du message, les opérations peuvent être optimisées en se concentrant sur des dossiers spécifiques.
+**Comment installer Aspose.Email ?**  
+Installez via .NET CLI, Package Manager ou NuGet Package Manager UI comme décrit précédemment.
 
-3. **Que dois-je faire si mon application plante lors de la gestion de fichiers PST volumineux ?**
-   Essayez de traiter par lots plus petits et assurez-vous que des ressources système suffisantes sont disponibles.
+**Puis-je supprimer des messages sans charger l’intégralité du fichier PST ?**  
+Bien que le chargement soit nécessaire pour accéder au contenu du message, les opérations peuvent être optimisées en se concentrant sur des dossiers spécifiques.
 
-4. **Existe-t-il un moyen de gérer les fichiers PST cryptés avec Aspose.Email ?**
-   Oui, mais des étapes supplémentaires peuvent être nécessaires pour décrypter ou authentifier l’accès en fonction de votre environnement.
+**Que dois-je faire si mon application plante lors de la gestion de fichiers PST volumineux ?**  
+Essayez de traiter par lots plus petits et assurez-vous que des ressources système suffisantes sont disponibles.
 
-5. **Comment puis-je optimiser les performances lorsque je travaille avec de gros volumes d’e-mails ?**
-   Utilisez des techniques efficaces de traitement en boucle et par lots tout en gérant efficacement les ressources.
+**Existe-t-il un moyen de gérer les fichiers PST cryptés avec Aspose.Email ?**  
+Oui, mais des étapes supplémentaires peuvent être nécessaires pour décrypter ou authentifier l’accès en fonction de votre environnement.
+
+**Comment puis-je optimiser les performances lorsque je travaille avec de gros volumes d’e-mails ?**  
+Utilisez des techniques efficaces de traitement en boucle et par lots tout en gérant efficacement les ressources.
 
 ## Ressources
 - [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)

@@ -153,20 +153,21 @@ Ten samouczek zawiera kompleksowy przewodnik po implementacji funkcji koresponde
 Gotowy, aby przenieść automatyzację poczty e-mail na wyższy poziom? Odkryj [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/) aby uzyskać więcej informacji i wskazówek!
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy z połączeniem SMTP w Aspose.Email?**
-   - Sprawdź prawidłowe ustawienia serwera, dane uwierzytelniające i łączność sieciową.
 
-2. **Czy mogę używać Aspose.Email do wysyłania wiadomości e-mail z załącznikami?**
-   - Tak, możesz dołączać pliki za pomocą `Attachments` własność `MailMessage`.
+**Jak rozwiązywać problemy z połączeniem SMTP w Aspose.Email?**  
+Sprawdź prawidłowe ustawienia serwera, dane uwierzytelniające i łączność sieciową.
 
-3. **Czy w Aspose.Email można formatować treść wiadomości e-mail za pomocą kodu HTML?**
-   - Oczywiście! Użyj `HtmlBody` właściwość umożliwiająca dołączenie zawartości HTML.
+**Czy mogę używać Aspose.Email do wysyłania wiadomości e-mail z załącznikami?**  
+Tak, możesz dołączać pliki za pomocą `Attachments` własność `MailMessage`.
 
-4. **Jakie są najczęstsze problemy występujące podczas operacji korespondencji seryjnej?**
-   - Nieprawidłowe powiązania danych lub składnia szablonu mogą prowadzić do błędów.
+**Czy w Aspose.Email można formatować treść wiadomości e-mail za pomocą kodu HTML?**  
+Oczywiście! Użyj `HtmlBody` właściwość umożliwiająca dołączenie zawartości HTML.
 
-5. **Jak efektywnie zarządzać dużą liczbą wiadomości e-mail?**
-   - Wdrażaj przetwarzanie wsadowe i optymalizuj zapytania do źródeł danych, aby zwiększyć wydajność.
+**Jakie są najczęstsze problemy występujące podczas operacji korespondencji seryjnej?**  
+Nieprawidłowe powiązania danych lub składnia szablonu mogą prowadzić do błędów.
+
+**Jak efektywnie zarządzać dużą liczbą wiadomości e-mail?**  
+Wdrażaj przetwarzanie wsadowe i optymalizuj zapytania do źródeł danych, aby zwiększyć wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

@@ -135,20 +135,20 @@ Ebben az útmutatóban az Aspose.Email for .NET beállítását és használatá
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Email for .NET-et a projektembe?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a korábban leírtak szerint, hogy hozzáadja a projekthez.
+**Hogyan telepíthetem az Aspose.Email for .NET-et a projektembe?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a korábban leírtak szerint, hogy hozzáadja a projekthez.
 
-2. **Használhatom az Aspose.Email for .NET-et az OST-n kívül más fájlformátumokkal is?**
-   - Igen, az Aspose.Email számos e-mail és adattárolási formátumot támogat, beleértve a PST-t és az MSG-t is.
+**Használhatom az Aspose.Email for .NET-et az OST-n kívül más fájlformátumokkal is?**  
+Igen, az Aspose.Email számos e-mail és adattárolási formátumot támogat, beleértve a PST-t és az MSG-t is.
 
-3. **Mit tegyek, ha az alkalmazásom összeomlik nagy OST fájlok olvasása közben?**
-   - Biztosítsa a megfelelő memóriakezelést az objektumok helyes megsemmisítésével, és fontolja meg a kisebb darabokban történő feldolgozást.
+**Mit tegyek, ha az alkalmazásom összeomlik nagy OST fájlok olvasása közben?**  
+Biztosítsa a megfelelő memóriakezelést az objektumok helyes megsemmisítésével, és fontolja meg a kisebb darabokban történő feldolgozást.
 
-4. **Van támogatás az aszinkron műveletekhez az Aspose.Email segítségével?**
-   - Igen, az Aspose.Email aszinkron metódusokat kínál a teljesítmény javítása érdekében.
+**Van támogatás az aszinkron műveletekhez az Aspose.Email segítségével?**  
+Igen, az Aspose.Email aszinkron metódusokat kínál a teljesítmény javítása érdekében.
 
-5. **Hol találok további információt az Aspose.Email hibáinak elhárításáról?**
-   - Látogassa meg a [Aspose Fórumok](https://forum.aspose.com/c/email/10) a közösségi és hivatalos támogatásért.
+**Hol találok további információt az Aspose.Email hibáinak elhárításáról?**  
+Látogassa meg a [Aspose Fórumok](https://forum.aspose.com/c/email/10) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email .NET API referencia](https://reference.aspose.com/email/net/)

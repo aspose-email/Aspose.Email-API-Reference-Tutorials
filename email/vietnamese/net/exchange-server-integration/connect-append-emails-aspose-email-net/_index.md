@@ -164,16 +164,21 @@ Trong hướng dẫn này, bạn đã học cách kết nối với máy chủ I
 Để tiếp tục khám phá các tính năng của Aspose.Email, hãy cân nhắc tìm hiểu thêm các chức năng bổ sung như lấy và xử lý email từ máy chủ.
 
 ## Phần Câu hỏi thường gặp
-1. **Điều kiện tiên quyết để sử dụng Aspose.Email là gì?**
-   - Bạn cần có hiểu biết cơ bản về C# và môi trường phát triển .NET.
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua hoặc yêu cầu cấp giấy phép tạm thời.
-3. **Tôi có thể sử dụng Aspose.Email với các giao thức email khác như POP3 không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm POP3 và SMTP.
-4. **Tôi phải làm gì nếu gặp sự cố kết nối?**
-   - Xác minh cài đặt mạng của bạn và đảm bảo máy chủ IMAP có thể truy cập được trên cổng 993.
-5. **Làm thế nào tôi có thể xử lý khối lượng email lớn bằng Aspose.Email?**
-   - Hãy cân nhắc xử lý hàng loạt và quản lý tài nguyên hiệu quả để có hiệu suất tối ưu.
+
+**Điều kiện tiên quyết để sử dụng Aspose.Email là gì?**  
+Bạn cần có hiểu biết cơ bản về C# và môi trường phát triển .NET.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua hoặc yêu cầu cấp giấy phép tạm thời.
+
+**Tôi có thể sử dụng Aspose.Email với các giao thức email khác như POP3 không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm POP3 và SMTP.
+
+**Tôi phải làm gì nếu gặp sự cố kết nối?**  
+Xác minh cài đặt mạng của bạn và đảm bảo máy chủ IMAP có thể truy cập được trên cổng 993.
+
+**Làm thế nào tôi có thể xử lý khối lượng email lớn bằng Aspose.Email?**  
+Hãy cân nhắc xử lý hàng loạt và quản lý tài nguyên hiệu quả để có hiệu suất tối ưu.
 
 ## Tài nguyên
 - [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)

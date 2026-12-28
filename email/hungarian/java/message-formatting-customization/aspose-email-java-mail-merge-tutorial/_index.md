@@ -200,16 +200,20 @@ Az oktatóanyag követésével megtanultad, hogyan állíthatod be az Aspose.Ema
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Egy hatékony könyvtár e-mailek kezelésére Java alkalmazásokban.
-2. **Hogyan kezelhetek nagy adathalmazokat a körlevelezésben?**
-   - Fontolja meg a streaming API-k használatát és az adatstruktúra optimalizálását.
-3. **Használhatok szövegen kívül más helyőrzőket a sablonban?**
-   - Igen, egyéni rutinokat használhat dinamikus tartalom létrehozásához.
-4. **Milyen gyakori problémák merülnek fel a körlevelek beállításakor?**
-   - Ellenőrizze a helytelen helyőrzőneveket vagy az egyező adatforrás-oszlopokat.
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg az Aspose fórumokat vagy hivatalos támogatási csatornáikat.
+**Mi az Aspose.Email Java-hoz?**  
+Egy hatékony könyvtár e-mailek kezelésére Java alkalmazásokban.
+
+**Hogyan kezelhetek nagy adathalmazokat a körlevelezésben?**  
+Fontolja meg a streaming API-k használatát és az adatstruktúra optimalizálását.
+
+**Használhatok szövegen kívül más helyőrzőket a sablonban?**  
+Igen, egyéni rutinokat használhat dinamikus tartalom létrehozásához.
+
+**Milyen gyakori problémák merülnek fel a körlevelek beállításakor?**  
+Ellenőrizze a helytelen helyőrzőneveket vagy az egyező adatforrás-oszlopokat.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg az Aspose fórumokat vagy hivatalos támogatási csatornáikat.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/java/)

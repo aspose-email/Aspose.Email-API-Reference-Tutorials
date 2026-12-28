@@ -166,16 +166,21 @@ Siguiendo esta guía, ha aprendido a inicializar de forma segura un cliente IMAP
 Como próximos pasos, considere explorar más funciones de la biblioteca Aspose.Email o integrarla con otros sistemas como CRM o plataformas de tickets. Si está listo, ¿por qué no se adentra en la implementación de estas soluciones en sus proyectos?
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Email?**
-   - Visita [Lanzamientos de Aspose](https://releases.aspose.com/email/java/) para descargar la biblioteca y comenzar con una prueba gratuita.
-2. **¿Qué protocolos de cifrado admite Aspose.Email?**
-   - Admite TLS y SSL implícito, entre otros, lo que garantiza una comunicación por correo electrónico segura.
-3. **¿Puedo integrar Aspose.Email con otras bibliotecas o marcos de Java?**
-   - Sí, se integra perfectamente con marcos Java populares como Spring Boot para un desarrollo de aplicaciones sólido.
-4. **¿Cómo puedo solucionar problemas de conexión con el cliente IMAP?**
-   - Verifique la configuración de su red, verifique los detalles del servidor y asegúrese de que las configuraciones SSL sean correctas.
-5. **¿Cuáles son algunos casos de uso comunes para crear múltiples mensajes de correo electrónico mediante programación?**
-   - Notificaciones masivas, campañas de marketing, automatización de la atención al cliente y personalización de correo electrónico basada en datos.
+
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Email?**  
+Visita [Lanzamientos de Aspose](https://releases.aspose.com/email/java/) para descargar la biblioteca y comenzar con una prueba gratuita.
+
+**¿Qué protocolos de cifrado admite Aspose.Email?**  
+Admite TLS y SSL implícito, entre otros, lo que garantiza una comunicación por correo electrónico segura.
+
+**¿Puedo integrar Aspose.Email con otras bibliotecas o marcos de Java?**  
+Sí, se integra perfectamente con marcos Java populares como Spring Boot para un desarrollo de aplicaciones sólido.
+
+**¿Cómo puedo solucionar problemas de conexión con el cliente IMAP?**  
+Verifique la configuración de su red, verifique los detalles del servidor y asegúrese de que las configuraciones SSL sean correctas.
+
+**¿Cuáles son algunos casos de uso comunes para crear múltiples mensajes de correo electrónico mediante programación?**  
+Notificaciones masivas, campañas de marketing, automatización de la atención al cliente y personalización de correo electrónico basada en datos.
 
 ## Recursos
 Para obtener más ayuda e información más detallada:

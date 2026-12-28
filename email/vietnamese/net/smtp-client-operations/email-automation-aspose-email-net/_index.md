@@ -138,16 +138,21 @@ Trong hướng dẫn này, bạn đã học cách kết nối với máy chủ I
 Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ sung do Aspose.Email cung cấp, chẳng hạn như xử lý tệp đính kèm hoặc gửi email qua SMTP.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Mục đích chính của việc sử dụng Aspose.Email cho .NET là gì?**
-   - Nó được sử dụng để quản lý các hoạt động email theo chương trình trong các ứng dụng .NET.
-2. **Làm thế nào để xử lý nhiều máy chủ IMAP với Aspose.Email?**
-   - Bạn có thể tạo ra các phiên bản riêng biệt `ImapClient` đối tượng cho mỗi kết nối máy chủ.
-3. **Tôi có thể sử dụng Aspose.Email để gửi email không?**
-   - Có, Aspose.Email cũng hỗ trợ SMTP để gửi email.
-4. **Tôi phải làm gì nếu kết nối IMAP của tôi không thành công?**
-   - Xác minh thông tin đăng nhập và cài đặt mạng của bạn; tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
-5. **Tôi có thể mở rộng hướng dẫn này để xử lý tệp đính kèm email như thế nào?**
-   - Khám phá các tính năng xử lý tệp đính kèm của Aspose.Email trong tài liệu của họ.
+
+**Mục đích chính của việc sử dụng Aspose.Email cho .NET là gì?**  
+Nó được sử dụng để quản lý các hoạt động email theo chương trình trong các ứng dụng .NET.
+
+**Làm thế nào để xử lý nhiều máy chủ IMAP với Aspose.Email?**  
+Bạn có thể tạo ra các phiên bản riêng biệt `ImapClient` đối tượng cho mỗi kết nối máy chủ.
+
+**Tôi có thể sử dụng Aspose.Email để gửi email không?**  
+Có, Aspose.Email cũng hỗ trợ SMTP để gửi email.
+
+**Tôi phải làm gì nếu kết nối IMAP của tôi không thành công?**  
+Xác minh thông tin đăng nhập và cài đặt mạng của bạn; tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
+
+**Tôi có thể mở rộng hướng dẫn này để xử lý tệp đính kèm email như thế nào?**  
+Khám phá các tính năng xử lý tệp đính kèm của Aspose.Email trong tài liệu của họ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)

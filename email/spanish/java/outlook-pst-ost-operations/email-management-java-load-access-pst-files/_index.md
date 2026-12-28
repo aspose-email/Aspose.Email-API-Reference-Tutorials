@@ -136,9 +136,12 @@ En este tutorial, aprendió a cargar y acceder a archivos PST de Outlook con Asp
 **Próximos pasos**:Implemente esta solución en sus propios proyectos o explore las funcionalidades avanzadas que ofrece Aspose.Email para Java.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo PST?**
-   - Un archivo PST (tabla de almacenamiento personal) es un formato de datos utilizado por Microsoft Outlook para almacenar correos electrónicos, archivos adjuntos y otros elementos localmente en su computadora.
-2. **¿Puedo procesar varios archivos PST simultáneamente usando Aspose.Email para Java?**
-   - Sí, administre varios archivos PST creando carpetas separadas `PersonalStorage` instancias para cada archivo y procesarlas de forma independiente.
-3. **¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**
-   - Implemente estrategias de carga diferida y optimice su código para procesar datos en fragmentos más pequeños en lugar de cargar todo en la memoria de una vez.
+
+**¿Qué es un archivo PST?**  
+Un archivo PST (tabla de almacenamiento personal) es un formato de datos utilizado por Microsoft Outlook para almacenar correos electrónicos, archivos adjuntos y otros elementos localmente en su computadora.
+
+**¿Puedo procesar varios archivos PST simultáneamente usando Aspose.Email para Java?**  
+Sí, administre varios archivos PST creando carpetas separadas `PersonalStorage` instancias para cada archivo y procesarlas de forma independiente.
+
+**¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**  
+Implemente estrategias de carga diferida y optimice su código para procesar datos en fragmentos más pequeños en lugar de cargar todo en la memoria de una vez.

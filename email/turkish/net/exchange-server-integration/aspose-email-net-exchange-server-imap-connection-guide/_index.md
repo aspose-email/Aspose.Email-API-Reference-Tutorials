@@ -173,5 +173,6 @@ Bu eğitimde, ImapClient ile Aspose.Email .NET kullanarak bir Exchange Server'a 
 Daha fazla üretkenlik ve akıcı iş akışları için bu yetenekleri daha büyük projelere entegre etmeyi düşünün. Uygulamaya hazır mısınız? Şuraya gidin: [Aspose'nin resmi kaynakları](https://reference.aspose.com/email/net/) Başlamak için!
 
 ## SSS Bölümü
-**1. Aspose.Email .NET nedir ve neden kullanmalıyım?**
-- *Cevap*: Aspose.Email .NET, .NET uygulamalarında e-posta görevlerini programlı olarak işlemek için bir kütüphanedir. Exchange Sunucularına bağlanmak için IMAP dahil olmak üzere çeşitli protokolleri destekler.
+
+**1. Aspose.Email .NET nedir ve neden kullanmalıyım?**  
+*Cevap*: Aspose.Email .NET, .NET uygulamalarında e-posta görevlerini programlı olarak işlemek için bir kütüphanedir. Exchange Sunucularına bağlanmak için IMAP dahil olmak üzere çeşitli protokolleri destekler.

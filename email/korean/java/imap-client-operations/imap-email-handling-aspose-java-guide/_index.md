@@ -143,16 +143,21 @@ Aspose.Email의 다양한 기능을 자세히 살펴보려면 방대한 문서�
 한번 시도해 볼 준비가 되셨나요? 오늘 배운 내용을 테스트 프로젝트에 적용해 보고 가능성을 탐색해 보세요!
 
 ## FAQ 섹션
-1. **Maven을 사용하지 않는 경우 Java용 Aspose.Email을 어떻게 설정합니까?**
-   - JAR 파일을 다운로드하세요 [Aspose 다운로드](https://releases.aspose.com/email/java/) 프로젝트의 클래스 경로에 추가하세요.
-2. **Aspose.Email for Java를 SMTP나 POP3와 같은 다른 이메일 프로토콜과 함께 사용할 수 있나요?**
-   - 네, Aspose.Email은 SMTP, POP3 등 다양한 프로토콜을 지원합니다.
-3. **대량의 이메일을 효율적으로 처리하는 가장 좋은 방법은 무엇입니까?**
-   - 페이지 분할을 활용하고 정렬 매개변수를 최적화하여 메모리 사용량을 효과적으로 관리합니다.
-4. **이메일 검색 프로세스를 어떻게 보안할 수 있나요?**
-   - SSL/TLS 암호화를 사용하고 보안 설정을 업데이트했는지 확인하세요. `ImapClient`.
-5. **Java용 Aspose.Email에서 성능 문제가 발생하면 어떻게 해야 하나요?**
-   - 리소스 활용도를 검토하고 구성을 최적화하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10) 지원을 위해.
+
+**Maven을 사용하지 않는 경우 Java용 Aspose.Email을 어떻게 설정합니까?**  
+JAR 파일을 다운로드하세요 [Aspose 다운로드](https://releases.aspose.com/email/java/) 프로젝트의 클래스 경로에 추가하세요.
+
+**Aspose.Email for Java를 SMTP나 POP3와 같은 다른 이메일 프로토콜과 함께 사용할 수 있나요?**  
+네, Aspose.Email은 SMTP, POP3 등 다양한 프로토콜을 지원합니다.
+
+**대량의 이메일을 효율적으로 처리하는 가장 좋은 방법은 무엇입니까?**  
+페이지 분할을 활용하고 정렬 매개변수를 최적화하여 메모리 사용량을 효과적으로 관리합니다.
+
+**이메일 검색 프로세스를 어떻게 보안할 수 있나요?**  
+SSL/TLS 암호화를 사용하고 보안 설정을 업데이트했는지 확인하세요. `ImapClient`.
+
+**Java용 Aspose.Email에서 성능 문제가 발생하면 어떻게 해야 하나요?**  
+리소스 활용도를 검토하고 구성을 최적화하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10) 지원을 위해.
 
 ## 자원
 - **선적 서류 비치**: [Aspose 이메일 Java 문서](https://reference.aspose.com/email/java/)

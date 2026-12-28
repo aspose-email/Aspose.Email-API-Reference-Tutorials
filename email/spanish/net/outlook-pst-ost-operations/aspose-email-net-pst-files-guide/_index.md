@@ -112,16 +112,21 @@ Ya domina los conceptos básicos de la carga y el acceso a archivos PST con Aspo
 **Próximos pasos**:Experimente con las diferentes funciones que ofrece Aspose.Email e intégrelas en sus aplicaciones para resolver necesidades comerciales complejas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar problemas de acceso a archivos?**
-   - Verifique la ruta del archivo PST, los permisos y asegúrese de que no esté dañado.
-2. **¿Puede Aspose.Email manejar archivos PST grandes de manera eficiente?**
-   - Sí, con una gestión adecuada de los recursos, puede procesar incluso archivos PST grandes.
-3. **¿Hay alguna manera de filtrar correos electrónicos por fecha al acceder a ellos desde un archivo PST?**
-   - Implementar lógica personalizada usando `MailMessage` Propiedades para filtrar según fechas.
-4. **¿Qué pasa si encuentro errores durante la instalación?**
-   - Asegúrese de que su entorno cumpla con los requisitos previos y verifique si hay problemas de red o conflictos de paquetes.
-5. **¿Cómo puedo obtener ayuda si tengo problemas con Aspose.Email?**
-   - Utilice el [Foros de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad o comunicarse directamente con su equipo técnico.
+
+**¿Cómo puedo solucionar problemas de acceso a archivos?**  
+Verifique la ruta del archivo PST, los permisos y asegúrese de que no esté dañado.
+
+**¿Puede Aspose.Email manejar archivos PST grandes de manera eficiente?**  
+Sí, con una gestión adecuada de los recursos, puede procesar incluso archivos PST grandes.
+
+**¿Hay alguna manera de filtrar correos electrónicos por fecha al acceder a ellos desde un archivo PST?**  
+Implementar lógica personalizada usando `MailMessage` Propiedades para filtrar según fechas.
+
+**¿Qué pasa si encuentro errores durante la instalación?**  
+Asegúrese de que su entorno cumpla con los requisitos previos y verifique si hay problemas de red o conflictos de paquetes.
+
+**¿Cómo puedo obtener ayuda si tengo problemas con Aspose.Email?**  
+Utilice el [Foros de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad o comunicarse directamente con su equipo técnico.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

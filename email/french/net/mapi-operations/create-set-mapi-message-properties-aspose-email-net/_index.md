@@ -168,16 +168,21 @@ Vous maîtrisez désormais la création et la définition de propriétés pour M
 **Appel à l'action :** Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment gérer plusieurs destinataires ?**
-   - Ajoutez chaque destinataire en utilisant `mapiMsg.Recipients.Add()` avec différents `MapiRecipientType` valeurs.
-2. **Les propriétés personnalisées peuvent-elles être modifiées ultérieurement ?**
-   - Oui, utilisez `mapiMsg.SetProperty()` pour mettre à jour ou ajouter de nouvelles propriétés.
-3. **Que faire si je rencontre des problèmes de mémoire ?**
-   - Assurez-vous d’éliminer correctement les objets et envisagez d’utiliser des méthodes asynchrones pour une meilleure gestion des ressources.
-4. **Aspose.Email est-il adapté au traitement de courriers électroniques à volume élevé ?**
-   - Absolument ! Conçu pour l'efficacité, il faut toujours surveiller les performances en production.
-5. **Comment résoudre les problèmes d’intégration avec d’autres systèmes ?**
-   - Consultez les journaux détaillés et utilisez les ressources d’assistance disponibles si vous rencontrez des problèmes lors de l’intégration.
+
+**Comment gérer plusieurs destinataires ?**  
+Ajoutez chaque destinataire en utilisant `mapiMsg.Recipients.Add()` avec différents `MapiRecipientType` valeurs.
+
+**Les propriétés personnalisées peuvent-elles être modifiées ultérieurement ?**  
+Oui, utilisez `mapiMsg.SetProperty()` pour mettre à jour ou ajouter de nouvelles propriétés.
+
+**Que faire si je rencontre des problèmes de mémoire ?**  
+Assurez-vous d’éliminer correctement les objets et envisagez d’utiliser des méthodes asynchrones pour une meilleure gestion des ressources.
+
+**Aspose.Email est-il adapté au traitement de courriers électroniques à volume élevé ?**  
+Absolument ! Conçu pour l'efficacité, il faut toujours surveiller les performances en production.
+
+**Comment résoudre les problèmes d’intégration avec d’autres systèmes ?**  
+Consultez les journaux détaillés et utilisez les ressources d’assistance disponibles si vous rencontrez des problèmes lors de l’intégration.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)

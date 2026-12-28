@@ -158,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的庫，允許開發人員以程式設計方式建立、操作和發送電子郵件。
-2. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，從臨時駕照開始 [Aspose 的網站](https://purchase。aspose.com/temporary-license/).
-3. **如何自訂電子郵件的 HTML 正文？**
-   - 在您的 HTML 內容中使用佔位符，並使用 Aspose.Email 的模板引擎動態合併它們。
-4. **常見的 SMTP 錯誤有哪些？如何解決？**
-   - 問題通常包括憑證或伺服器配置不正確。請確保所有設定準確無誤，並諮詢 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **可以非同步發送電子郵件嗎？**
-   - 是的，實施非同步模式可以在批次電子郵件操作期間獲得更好的效能。
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，允許開發人員以程式設計方式建立、操作和發送電子郵件。
+
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，從臨時駕照開始 [Aspose 的網站](https://purchase。aspose.com/temporary-license/).
+
+**如何自訂電子郵件的 HTML 正文？**  
+在您的 HTML 內容中使用佔位符，並使用 Aspose.Email 的模板引擎動態合併它們。
+
+**常見的 SMTP 錯誤有哪些？如何解決？**  
+問題通常包括憑證或伺服器配置不正確。請確保所有設定準確無誤，並諮詢 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**可以非同步發送電子郵件嗎？**  
+是的，實施非同步模式可以在批次電子郵件操作期間獲得更好的效能。
 
 ## 資源
 

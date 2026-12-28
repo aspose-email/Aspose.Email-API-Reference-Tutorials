@@ -149,20 +149,20 @@ Ready to secure your emails? Try implementing the solution today and ensure your
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET used for?**
-   - It's a comprehensive library for managing email operations, including sending, receiving, and encrypting emails in .NET applications.
+**What is Aspose.Email for .NET used for?**  
+It's a comprehensive library for managing email operations, including sending, receiving, and encrypting emails in .NET applications.
 
-2. **Can I use Aspose.Email on both Windows and Linux?**
-   - Yes, Aspose.Email supports cross-platform development with .NET Core.
+**Can I use Aspose.Email on both Windows and Linux?**  
+Yes, Aspose.Email supports cross-platform development with .NET Core.
 
-3. **How do I handle errors during encryption?**
-   - Check for exceptions related to certificate loading or message formatting issues.
+**How do I handle errors during encryption?**  
+Check for exceptions related to certificate loading or message formatting issues.
 
-4. **Is there a cost associated with using Aspose.Email?**
-   - A free trial is available; beyond that, you may need to purchase a license.
+**Is there a cost associated with using Aspose.Email?**  
+A free trial is available; beyond that, you may need to purchase a license.
 
-5. **Where can I find more information about email encryption standards?**
-   - Visit the official [Aspose documentation](https://reference.aspose.com/email/net/) for detailed guides and specifications.
+**Where can I find more information about email encryption standards?**  
+Visit the official [Aspose documentation](https://reference.aspose.com/email/net/) for detailed guides and specifications.
 
 ## Resources
 - **Documentation:** [Aspose Email .NET Reference](https://reference.aspose.com/email/net/)

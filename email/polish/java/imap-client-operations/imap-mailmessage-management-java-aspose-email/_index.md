@@ -201,13 +201,17 @@ W tym przewodniku opisano, jak używać Aspose.Email for Java do efektywnego zar
 
 ## Sekcja FAQ
 
-1. **Jak sobie radzić z błędami połączenia IMAP?**
-   - Sprawdź poprawność danych uwierzytelniających serwera i łączność sieciową.
-2. **Czy mogę używać tej biblioteki z innymi protokołami pocztowymi, np. SMTP?**
-   - Tak, Aspose.Email obsługuje także SMTP i inne protokoły.
-3. **Co zrobić, jeśli mój serwer wymaga uwierzytelnienia OAuth?**
-   - Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/email/java/) do skonfigurowania protokołu OAuth.
-4. **Jak mogę efektywnie zarządzać dużą liczbą wiadomości e-mail?**
-   - Wdrożenie przetwarzania wsadowego i optymalizacja ponownego wykorzystania połączeń.
-5. **Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**
-   - Tak, jest zaprojektowany tak, aby dostosowywać się do potrzeb biznesowych i obsługuje wiele zaawansowanych funkcji.
+**Jak sobie radzić z błędami połączenia IMAP?**  
+Sprawdź poprawność danych uwierzytelniających serwera i łączność sieciową.
+
+**Czy mogę używać tej biblioteki z innymi protokołami pocztowymi, np. SMTP?**  
+Tak, Aspose.Email obsługuje także SMTP i inne protokoły.
+
+**Co zrobić, jeśli mój serwer wymaga uwierzytelnienia OAuth?**  
+Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/email/java/) do skonfigurowania protokołu OAuth.
+
+**Jak mogę efektywnie zarządzać dużą liczbą wiadomości e-mail?**  
+Wdrożenie przetwarzania wsadowego i optymalizacja ponownego wykorzystania połączeń.
+
+**Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**  
+Tak, jest zaprojektowany tak, aby dostosowywać się do potrzeb biznesowych i obsługuje wiele zaawansowanych funkcji.

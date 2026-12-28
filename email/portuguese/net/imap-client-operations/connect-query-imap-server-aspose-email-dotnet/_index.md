@@ -208,20 +208,20 @@ Incentivamos você a tentar implementar essas soluções em seus projetos e comp
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com tempos limite do servidor IMAP?**
-   - Certifique-se de que as configurações de rede permitam conexões estáveis; ajuste os valores de tempo limite, se necessário.
+**Como lidar com tempos limite do servidor IMAP?**  
+Certifique-se de que as configurações de rede permitam conexões estáveis; ajuste os valores de tempo limite, se necessário.
 
-2. **O Aspose.Email pode ser usado com servidores IMAP não padrão?**
-   - Sim, desde que suportem protocolos IMAP padrão.
+**O Aspose.Email pode ser usado com servidores IMAP não padrão?**  
+Sim, desde que suportem protocolos IMAP padrão.
 
-3. **Quais são os benefícios de usar o Aspose.Email em vez de bibliotecas nativas do .NET?**
-   - Ele oferece um conjunto mais abrangente de recursos e é mais fácil de integrar para tarefas complexas, como consultas.
+**Quais são os benefícios de usar o Aspose.Email em vez de bibliotecas nativas do .NET?**  
+Ele oferece um conjunto mais abrangente de recursos e é mais fácil de integrar para tarefas complexas, como consultas.
 
-4. **Há suporte para conexões SSL/TLS?**
-   - Sim, você pode configurar `ImapClient` para usar conexões seguras.
+**Há suporte para conexões SSL/TLS?**  
+Sim, você pode configurar `ImapClient` para usar conexões seguras.
 
-5. **Como lidar com grandes volumes de e-mails de forma eficiente?**
-   - Use paginação e limite o número de mensagens processadas por consulta.
+**Como lidar com grandes volumes de e-mails de forma eficiente?**  
+Use paginação e limite o número de mensagens processadas por consulta.
 
 ## Recursos
 

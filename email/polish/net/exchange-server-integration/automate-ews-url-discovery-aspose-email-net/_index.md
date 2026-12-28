@@ -143,17 +143,20 @@ Kolejne kroki mogą obejmować eksplorację innych funkcji biblioteki Aspose.Ema
 
 ## Sekcja FAQ
 
-1. **Co to jest adres URL EWS?**
-   - To jednolity lokalizator zasobów (URL) służący do łączenia aplikacji z serwerami Microsoft Exchange za pośrednictwem usług Exchange Web Services.
-   
-2. **W jaki sposób funkcja Autodiscover usprawnia zarządzanie pocztą e-mail?**
-   - Automatyzuje pobieranie szczegółów połączenia z serwerem, minimalizując ręczną konfigurację i ryzyko błędów.
-3. **Czy mogę używać Aspose.Email dla wielu kont jednocześnie?**
-   - Tak, możesz zainicjować osobne wystąpienia `AutodiscoverService` dla różnych kont.
-4. **Co zrobić, jeśli moje dane uwierzytelniające sieci są nieprawidłowe?**
-   - Sprawdź, czy Twój adres e-mail i hasło są prawidłowe i czy masz niezbędne uprawnienia dostępu do usług Exchange.
-5. **Czy istnieje sposób na obsługę wyjątków podczas automatycznego wykrywania?**
-   - Zaimplementuj bloki try-catch wokół logiki automatycznego wykrywania, aby sprawnie obsługiwać potencjalne wyjątki.
+**Co to jest adres URL EWS?**  
+To jednolity lokalizator zasobów (URL) służący do łączenia aplikacji z serwerami Microsoft Exchange za pośrednictwem usług Exchange Web Services.
+
+**W jaki sposób funkcja Autodiscover usprawnia zarządzanie pocztą e-mail?**  
+Automatyzuje pobieranie szczegółów połączenia z serwerem, minimalizując ręczną konfigurację i ryzyko błędów.
+
+**Czy mogę używać Aspose.Email dla wielu kont jednocześnie?**  
+Tak, możesz zainicjować osobne wystąpienia `AutodiscoverService` dla różnych kont.
+
+**Co zrobić, jeśli moje dane uwierzytelniające sieci są nieprawidłowe?**  
+Sprawdź, czy Twój adres e-mail i hasło są prawidłowe i czy masz niezbędne uprawnienia dostępu do usług Exchange.
+
+**Czy istnieje sposób na obsługę wyjątków podczas automatycznego wykrywania?**  
+Zaimplementuj bloki try-catch wokół logiki automatycznego wykrywania, aby sprawnie obsługiwać potencjalne wyjątki.
 
 ## Zasoby
 

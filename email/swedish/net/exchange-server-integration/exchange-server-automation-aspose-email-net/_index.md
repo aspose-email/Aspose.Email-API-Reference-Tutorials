@@ -149,16 +149,21 @@ I den här handledningen har du lärt dig hur du ansluter till en Exchange-serve
 **Nästa steg**Utforska andra funktioner som Aspose.Email erbjuder, som att skicka e-post eller hantera kalendrar, för att ytterligare förbättra programmets funktioner.
 
 ## FAQ-sektion
-1. **Hur hanterar jag autentiseringsfel med Aspose.Email?**
-   - Se till att inloggningsuppgifterna är korrekta och att de har nödvändiga behörigheter.
-2. **Kan Aspose.Email användas gratis i produktionsmiljöer?**
-   - En gratis provperiod är tillgänglig, men en licens måste köpas för full produktionsanvändning.
-3. **Vilka systemkrav finns för att använda Aspose.Email med .NET?**
-   - Kräver .NET 4.5 eller senare och en Exchange-server med EWS aktiverat.
-4. **Hur hanterar jag stora uppsättningar inkorgsregler effektivt?**
-   - Använd batchbearbetning och effektiva frågetekniker för att minimera resursförbrukningen.
-5. **Är det möjligt att integrera Aspose.Email med andra e-postklienter förutom Exchange?**
-   - Ja, Aspose.Email stöder flera protokoll inklusive IMAP, POP3 och SMTP.
+
+**Hur hanterar jag autentiseringsfel med Aspose.Email?**  
+Se till att inloggningsuppgifterna är korrekta och att de har nödvändiga behörigheter.
+
+**Kan Aspose.Email användas gratis i produktionsmiljöer?**  
+En gratis provperiod är tillgänglig, men en licens måste köpas för full produktionsanvändning.
+
+**Vilka systemkrav finns för att använda Aspose.Email med .NET?**  
+Kräver .NET 4.5 eller senare och en Exchange-server med EWS aktiverat.
+
+**Hur hanterar jag stora uppsättningar inkorgsregler effektivt?**  
+Använd batchbearbetning och effektiva frågetekniker för att minimera resursförbrukningen.
+
+**Är det möjligt att integrera Aspose.Email med andra e-postklienter förutom Exchange?**  
+Ja, Aspose.Email stöder flera protokoll inklusive IMAP, POP3 och SMTP.
 
 ## Resurser
 - [Aspose Email .NET-dokumentation](https://reference.aspose.com/email/net/)

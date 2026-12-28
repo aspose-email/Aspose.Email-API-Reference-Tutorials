@@ -187,9 +187,12 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menerapkan pengecuali
 Siap untuk melangkah ke tahap berikutnya? Terapkan strategi ini dalam proyek Anda dan rasakan pengelolaan email yang lebih mudah!
 
 ## Bagian FAQ
-1. **Apa itu pengecualian khusus dalam .NET?**
-   - Mekanisme penanganan kesalahan yang ditentukan pengguna dan dirancang untuk skenario tertentu.
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan NuGet Package Manager atau .NET CLI untuk menambahkan paket ke proyek Anda.
-3. **Dapatkah saya menggunakan Aspose.Email dengan versi .NET Framework yang lebih lama?**
-   - Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi perpustakaan.
+
+**Apa itu pengecualian khusus dalam .NET?**  
+Mekanisme penanganan kesalahan yang ditentukan pengguna dan dirancang untuk skenario tertentu.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan NuGet Package Manager atau .NET CLI untuk menambahkan paket ke proyek Anda.
+
+**Dapatkah saya menggunakan Aspose.Email dengan versi .NET Framework yang lebih lama?**  
+Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi perpustakaan.

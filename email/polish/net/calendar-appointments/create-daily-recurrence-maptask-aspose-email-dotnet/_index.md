@@ -133,16 +133,21 @@ Teraz wiesz, jak utworzyć i skonfigurować `MapiTask` codzienną rekurencją pr
 Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć te koncepcje w projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Email dla .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca programową obsługę poczty e-mail, kalendarza i operacji związanych z zadaniami w aplikacjach .NET.
-2. **Czy mogę ustawić inne wzorce powtarzania niż dzienny?**
-   - Tak, możesz skonfigurować tygodniowe, miesięczne lub niestandardowe wzorce powtarzania za pomocą `MapiCalendarRecurrencePatternType`.
-3. **Czy można zapisywać zadania w formatach innych niż .msg?**
-   - Aspose.Email obsługuje różne formaty; zapoznaj się z [ZadaniaZapiszFormat](https://reference.aspose.com/email/net/) aby zobaczyć więcej opcji.
-4. **Jak obsługiwać wyjątki podczas zapisywania zadań?**
-   - Zaimplementuj bloki try-catch wokół logiki zapisywania zadań, aby sprawnie zarządzać wszelkimi błędami.
-5. **Gdzie mogę otrzymać tymczasową licencję na Aspose.Email?**
-   - Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
+**Do czego służy Aspose.Email dla .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca programową obsługę poczty e-mail, kalendarza i operacji związanych z zadaniami w aplikacjach .NET.
+
+**Czy mogę ustawić inne wzorce powtarzania niż dzienny?**  
+Tak, możesz skonfigurować tygodniowe, miesięczne lub niestandardowe wzorce powtarzania za pomocą `MapiCalendarRecurrencePatternType`.
+
+**Czy można zapisywać zadania w formatach innych niż .msg?**  
+Aspose.Email obsługuje różne formaty; zapoznaj się z [ZadaniaZapiszFormat](https://reference.aspose.com/email/net/) aby zobaczyć więcej opcji.
+
+**Jak obsługiwać wyjątki podczas zapisywania zadań?**  
+Zaimplementuj bloki try-catch wokół logiki zapisywania zadań, aby sprawnie zarządzać wszelkimi błędami.
+
+**Gdzie mogę otrzymać tymczasową licencję na Aspose.Email?**  
+Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

@@ -250,8 +250,6 @@ A: Omge din kod med ett try‑catch‑block, logga undantags‑stackspåret och 
 **Q: Vilka säkerhetsbästa praxis bör jag följa?**  
 A: Validera alla e‑postadresser, sanera filvägar och bädda aldrig in användargenererad data direkt i e‑postkroppen utan att först escapera den.
 
-## FAQ (Ytterligare)
-
 **Q: Kan jag använda detta tillvägagångssätt utan en SMTP‑server?**  
 A: Ja—Aspose.Email låter dig skapa och spara meddelanden (t.ex. MSG, EML) utan att skicka dem via SMTP.
 

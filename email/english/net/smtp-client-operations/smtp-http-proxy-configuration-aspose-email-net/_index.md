@@ -131,16 +131,22 @@ mailMessage.Dispose();
 By following this guide, you have successfully configured an HTTP proxy for SMTP communication using Aspose.Email in .NET. This setup allows your applications to send emails reliably even through restrictive networks.
 To further enhance your skills, consider exploring additional features of the Aspose.Email library and integrating them into more complex email workflows.
 ## FAQ Section (H2)
-1. **How do I handle proxy authentication?**
-   - If your proxy requires authentication, specify user credentials when creating the `HttpProxy` instance.
-2. **What should I do if emails are not being sent?**
-   - Verify SMTP server details, check network connectivity, and ensure the proxy settings are correct.
-3. **Can Aspose.Email handle attachments in emails?**
-   - Yes, you can add attachments to your `MailMessage` instances before sending them.
-4. **Is there a way to send bulk emails efficiently?**
-   - Consider batch processing techniques and monitor network usage for optimal performance.
-5. **What are the licensing options available with Aspose.Email?**
-   - You can start with a free trial, obtain a temporary license, or purchase a full license based on your needs.
+
+**How do I handle proxy authentication?**  
+If your proxy requires authentication, specify user credentials when creating the `HttpProxy` instance.
+
+**What should I do if emails are not being sent?**  
+Verify SMTP server details, check network connectivity, and ensure the proxy settings are correct.
+
+**Can Aspose.Email handle attachments in emails?**  
+Yes, you can add attachments to your `MailMessage` instances before sending them.
+
+**Is there a way to send bulk emails efficiently?**  
+Consider batch processing techniques and monitor network usage for optimal performance.
+
+**What are the licensing options available with Aspose.Email?**  
+You can start with a free trial, obtain a temporary license, or purchase a full license based on your needs.
+
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)
 - [Download Latest Version](https://releases.aspose.com/email/net/)

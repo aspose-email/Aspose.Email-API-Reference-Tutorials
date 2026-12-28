@@ -130,20 +130,20 @@ Projenizi bir üst seviyeye taşımaya hazır mısınız? Bu adımları bugün o
 
 ## SSS Bölümü
 
-1. **Aspose.Email for Java ne için kullanılır?**
-   - Java uygulamaları içerisinde e-posta formatlarını yönetmek ve iletişim bilgilerini yönetmek için güçlü bir kütüphanedir.
+**Aspose.Email for Java ne için kullanılır?**  
+Java uygulamaları içerisinde e-posta formatlarını yönetmek ve iletişim bilgilerini yönetmek için güçlü bir kütüphanedir.
 
-2. **Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, C++ ve daha fazlası için benzer kütüphaneler sağlıyor.
+**Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++ ve daha fazlası için benzer kütüphaneler sağlıyor.
 
-3. **Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-   - Performansı korumak için asenkron işlemeyi kullanın ve bellek yönetimini optimize edin.
+**Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Performansı korumak için asenkron işlemeyi kullanın ve bellek yönetimini optimize edin.
 
-4. **Aspose.Email için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz denemeler, değerlendirme için geçici lisanslar ve tam satın alma seçenekleri mevcuttur.
+**Aspose.Email için lisanslama seçenekleri nelerdir?**  
+Ücretsiz denemeler, değerlendirme için geçici lisanslar ve tam satın alma seçenekleri mevcuttur.
 
-5. **MSG formatlarının kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/email/java/) Ayrıntılı kılavuzlar ve örnekler için.
+**MSG formatlarının kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/email/java/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

@@ -116,16 +116,21 @@ En suivant ce guide, vous avez appris à configurer Aspose.Email pour .NET, à v
 Prêt à vous lancer ? Essayez d'appliquer ces étapes à votre prochain projet !
 
 ## Section FAQ
-1. **Quelle est la capacité d’un serveur IMAP ?**
-   - Il fait référence aux fonctionnalités et commandes spécifiques prises en charge par un serveur de messagerie, qui peuvent être exploitées pour une gestion optimisée des e-mails.
-2. **Comment gérer les erreurs de connexion avec Aspose.Email ?**
-   - Vérifiez les paramètres réseau, vérifiez les informations d’identification et assurez-vous que l’adresse du serveur est correcte.
-3. **Puis-je utiliser Aspose.Email pour des projets commerciaux ?**
-   - Oui, mais vous devrez acheter une licence pour une utilisation à long terme.
-4. **Quels sont les problèmes courants lors de la récupération des fonctionnalités IMAP ?**
-   - Des informations d'identification incorrectes ou des problèmes de réseau peuvent empêcher la récupération réussie des capacités.
-5. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Il est conçu pour fonctionner avec .NET Core et .NET Framework, mais vérifiez toujours la dernière documentation pour les mises à jour de compatibilité.
+
+**Quelle est la capacité d’un serveur IMAP ?**  
+Il fait référence aux fonctionnalités et commandes spécifiques prises en charge par un serveur de messagerie, qui peuvent être exploitées pour une gestion optimisée des e-mails.
+
+**Comment gérer les erreurs de connexion avec Aspose.Email ?**  
+Vérifiez les paramètres réseau, vérifiez les informations d’identification et assurez-vous que l’adresse du serveur est correcte.
+
+**Puis-je utiliser Aspose.Email pour des projets commerciaux ?**  
+Oui, mais vous devrez acheter une licence pour une utilisation à long terme.
+
+**Quels sont les problèmes courants lors de la récupération des fonctionnalités IMAP ?**  
+Des informations d'identification incorrectes ou des problèmes de réseau peuvent empêcher la récupération réussie des capacités.
+
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Il est conçu pour fonctionner avec .NET Core et .NET Framework, mais vérifiez toujours la dernière documentation pour les mises à jour de compatibilité.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

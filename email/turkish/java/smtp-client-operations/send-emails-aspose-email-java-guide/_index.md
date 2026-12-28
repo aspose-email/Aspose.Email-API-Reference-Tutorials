@@ -136,16 +136,21 @@ Bu eğitimde, Java için Aspose.Email'i nasıl kuracağınızı, e-posta mesajla
 Sonraki adımlar arasında Aspose.Email kütüphanesinin ek özelliklerini keşfetmek veya dinamik e-posta içeriği oluşturmak için veritabanları gibi diğer sistemlerle entegrasyon sağlamak yer alabilir.
 
 ## SSS Bölümü
-1. **E-postalardaki büyük ekleri nasıl idare edebilirim?**
-   - Dosyaları etkili bir şekilde kodlamak ve eklemek için Aspose.Email'in ek yönetimi işlevlerini kullanın.
-2. **HTML formatlı e-postalar gönderebilir miyim?**
-   - Evet, ayarlayın `MailMessage.isBodyHtml` mülk `true` ve HTML içeriğinizi ekleyin.
-3. **SMTP sunucum SSL/TLS gerektiriyorsa ne olur?**
-   - Yapılandır `SmtpClient` ile `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **E-posta kotasını nasıl yönetebilirim?**
-   - SMTP kullanımınızı izleyin ve sınırlar içinde kalmak için kontroller uygulayın; hatta uyarılar için webhook'ları kullanabilirsiniz.
-5. **Aspose.Email e-posta şablonlarını işleyebilir mi?**
-   - Evet, göndermeden önce şablonları dinamik verilerle yüklemek ve doldurmak için kütüphanenin özelliklerini kullanın.
+
+**E-postalardaki büyük ekleri nasıl idare edebilirim?**  
+Dosyaları etkili bir şekilde kodlamak ve eklemek için Aspose.Email'in ek yönetimi işlevlerini kullanın.
+
+**HTML formatlı e-postalar gönderebilir miyim?**  
+Evet, ayarlayın `MailMessage.isBodyHtml` mülk `true` ve HTML içeriğinizi ekleyin.
+
+**SMTP sunucum SSL/TLS gerektiriyorsa ne olur?**  
+Yapılandır `SmtpClient` ile `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**E-posta kotasını nasıl yönetebilirim?**  
+SMTP kullanımınızı izleyin ve sınırlar içinde kalmak için kontroller uygulayın; hatta uyarılar için webhook'ları kullanabilirsiniz.
+
+**Aspose.Email e-posta şablonlarını işleyebilir mi?**  
+Evet, göndermeden önce şablonları dinamik verilerle yüklemek ve doldurmak için kütüphanenin özelliklerini kullanın.
 
 ## Kaynaklar
 - [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)

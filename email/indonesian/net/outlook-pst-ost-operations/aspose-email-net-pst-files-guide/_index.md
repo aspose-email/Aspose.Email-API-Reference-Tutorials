@@ -112,16 +112,21 @@ Anda kini telah menguasai dasar-dasar memuat dan mengakses file PST dengan Aspos
 **Langkah Berikutnya**: Bereksperimenlah dengan berbagai fitur yang ditawarkan oleh Aspose.Email dan integrasikan ke dalam aplikasi Anda untuk memecahkan kebutuhan bisnis yang kompleks.
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah akses berkas?**
-   - Verifikasi jalur file PST, izin, dan pastikan tidak rusak.
-2. **Bisakah Aspose.Email menangani file PST besar secara efisien?**
-   - Ya, dengan manajemen sumber daya yang tepat, Anda dapat memproses file PST berukuran besar sekalipun.
-3. **Apakah ada cara untuk memfilter email berdasarkan tanggal saat mengaksesnya dari file PST?**
-   - Terapkan logika kustom menggunakan `MailMessage` properti untuk difilter berdasarkan tanggal.
-4. **Bagaimana jika saya menemukan kesalahan selama instalasi?**
-   - Pastikan lingkungan Anda memenuhi prasyarat dan periksa masalah jaringan atau konflik paket.
-5. **Bagaimana saya bisa mendapatkan dukungan jika saya menghadapi tantangan dengan Aspose.Email?**
-   - Memanfaatkan [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas atau hubungi tim teknis mereka secara langsung.
+
+**Bagaimana cara memecahkan masalah akses berkas?**  
+Verifikasi jalur file PST, izin, dan pastikan tidak rusak.
+
+**Bisakah Aspose.Email menangani file PST besar secara efisien?**  
+Ya, dengan manajemen sumber daya yang tepat, Anda dapat memproses file PST berukuran besar sekalipun.
+
+**Apakah ada cara untuk memfilter email berdasarkan tanggal saat mengaksesnya dari file PST?**  
+Terapkan logika kustom menggunakan `MailMessage` properti untuk difilter berdasarkan tanggal.
+
+**Bagaimana jika saya menemukan kesalahan selama instalasi?**  
+Pastikan lingkungan Anda memenuhi prasyarat dan periksa masalah jaringan atau konflik paket.
+
+**Bagaimana saya bisa mendapatkan dukungan jika saya menghadapi tantangan dengan Aspose.Email?**  
+Memanfaatkan [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas atau hubungi tim teknis mereka secara langsung.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

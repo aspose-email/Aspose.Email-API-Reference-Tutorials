@@ -160,20 +160,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý tệp đính kèm khi tải tệp EML như thế nào?**
-   - Sử dụng `MailMessage.Attachments` Thuộc tính quản lý tệp đính kèm.
+**Tôi phải xử lý tệp đính kèm khi tải tệp EML như thế nào?**  
+Sử dụng `MailMessage.Attachments` Thuộc tính quản lý tệp đính kèm.
 
-2. **Aspose.Email có thể hỗ trợ các định dạng email khác ngoài EML không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm MSG và MHT.
+**Aspose.Email có thể hỗ trợ các định dạng email khác ngoài EML không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm MSG và MHT.
 
-3. **Nếu máy chủ SMTP của tôi yêu cầu SSL/TLS thì sao?**
-   - Cấu hình của bạn `SmtpClient` với các thiết lập bảo mật phù hợp bằng cách sử dụng `client.SecurityOptions`.
+**Nếu máy chủ SMTP của tôi yêu cầu SSL/TLS thì sao?**  
+Cấu hình của bạn `SmtpClient` với các thiết lập bảo mật phù hợp bằng cách sử dụng `client.SecurityOptions`.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-5. **Một số lỗi thường gặp khi gửi email là gì và tôi có thể khắc phục chúng như thế nào?**
-   - Các vấn đề thường gặp bao gồm thông tin đăng nhập hoặc cài đặt máy chủ không chính xác. Đảm bảo tất cả cấu hình đều phù hợp với yêu cầu của nhà cung cấp SMTP của bạn.
+**Một số lỗi thường gặp khi gửi email là gì và tôi có thể khắc phục chúng như thế nào?**  
+Các vấn đề thường gặp bao gồm thông tin đăng nhập hoặc cài đặt máy chủ không chính xác. Đảm bảo tất cả cấu hình đều phù hợp với yêu cầu của nhà cung cấp SMTP của bạn.
 
 ## Tài nguyên
 

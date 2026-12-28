@@ -199,20 +199,20 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 
 ## 常見問題部分
 
-1. **什麼是 MAPI？**
-   - MAPI（訊息應用程式介面）是一種允許應用程式發送和接收電子郵件以及管理聯絡人的協定。
-   
-2. **我可以在商業專案中使用 Aspose.Email for .NET 嗎？**
-   - 是的，但您需要從 Aspose 獲得許可證。
+**什麼是 MAPI？**  
+MAPI（訊息應用程式介面）是一種允許應用程式發送和接收電子郵件以及管理聯絡人的協定。
 
-3. **如何處理大量聯絡人資料？**
-   - 使用高效的記憶體管理技術並考慮非同步操作。
+**我可以在商業專案中使用 Aspose.Email for .NET 嗎？**  
+是的，但您需要從 Aspose 獲得許可證。
 
-4. **是否有可用於解決 Aspose.Email 問題的支援？**
-   - 是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 尋求幫助。
+**如何處理大量聯絡人資料？**  
+使用高效的記憶體管理技術並考慮非同步操作。
 
-5. **我可以自訂 MAPI 聯絡人中的使用者定義欄位嗎？**
-   - 當然！您可以根據需要添加任何自訂字段，使用 `OtherFields`。
+**是否有可用於解決 Aspose.Email 問題的支援？**  
+是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 尋求幫助。
+
+**我可以自訂 MAPI 聯絡人中的使用者定義欄位嗎？**  
+當然！您可以根據需要添加任何自訂字段，使用 `OtherFields`。
 
 ## 資源
 

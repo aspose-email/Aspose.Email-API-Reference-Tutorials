@@ -120,16 +120,21 @@ Megtanultad, hogyan implementálhatsz egy olyan funkciót, amely ellenőrzi a je
 Készségeid további fejlesztéséhez fedezd fel az Aspose.Email által kínált további funkciókat, és integráld azokat a projektjeidbe.
 
 ## GYIK szekció
-1. **Mi az a PST fájl?**
-   - A személyes tárolótábla (PST) fájl a Microsoft Outlook összes elemét tárolja, beleértve az e-maileket, névjegyeket és naptári eseményeket.
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - A .NET CLI vagy a csomagkezelő segítségével add hozzá az Aspose.Email csomagot a projektedhez.
-3. **Használhatom ezt a funkciót kereskedelmi alkalmazásban?**
-   - Igen, a megfelelő licenccel használhatod az Aspose.Email funkcióit kereskedelmi alkalmazásokban.
-4. **Mit tegyek, ha a PST fájlom nem nyílik meg?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy nincsenek-e olvasási jogosultsági problémák a rendszerén.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogass el az Aspose fórumára közösségi támogatásért, vagy vedd fel a kapcsolatot az ügyfélszolgálatukkal segítségért.
+
+**Mi az a PST fájl?**  
+A személyes tárolótábla (PST) fájl a Microsoft Outlook összes elemét tárolja, beleértve az e-maileket, névjegyeket és naptári eseményeket.
+
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+A .NET CLI vagy a csomagkezelő segítségével add hozzá az Aspose.Email csomagot a projektedhez.
+
+**Használhatom ezt a funkciót kereskedelmi alkalmazásban?**  
+Igen, a megfelelő licenccel használhatod az Aspose.Email funkcióit kereskedelmi alkalmazásokban.
+
+**Mit tegyek, ha a PST fájlom nem nyílik meg?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy nincsenek-e olvasási jogosultsági problémák a rendszerén.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogass el az Aspose fórumára közösségi támogatásért, vagy vedd fel a kapcsolatot az ügyfélszolgálatukkal segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)

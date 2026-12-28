@@ -117,16 +117,21 @@ Az útmutató követésével elsajátíthatja a szavazási eredmények kinyerés
 Következő lépésként érdemes lehet az Aspose.Email egyéb funkcióit is megvizsgálni, például az e-mailek programozott létrehozását vagy módosítását.
 
 ## GYIK szekció
-1. **Mi a MAPI üzenetekből származó szavazási eredmények kinyerésének elsődleges felhasználási esete?**
-   - Ideális a felmérések és visszajelzések gyűjtésének automatizálására.
-2. **Elolvashatom a nem szavazati joggal rendelkező e-mailekre érkező válaszokat ezzel a módszerrel?**
-   - Ez a funkció a MAPI üzenetek szavazási tulajdonságait célozza meg.
-3. **Hogyan kezeljem az üzenetek betöltése során fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek, például a „fájl nem található” vagy a hozzáférési problémák szabályos kezeléséhez.
-4. **Van-e korlátozás a feldolgozható címzettek válaszainak számára?**
-   - Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól és az üzenetek összetettségétől függően változhat.
-5. **Hogyan biztosíthatom az adatvédelmet az e-mailes válaszok kezelésekor?**
-   - Mindig tartsa be az adatvédelmi előírásokat, például a GDPR-t, és ügyeljen a bizalmas információk megfelelő kezelésére.
+
+**Mi a MAPI üzenetekből származó szavazási eredmények kinyerésének elsődleges felhasználási esete?**  
+Ideális a felmérések és visszajelzések gyűjtésének automatizálására.
+
+**Elolvashatom a nem szavazati joggal rendelkező e-mailekre érkező válaszokat ezzel a módszerrel?**  
+Ez a funkció a MAPI üzenetek szavazási tulajdonságait célozza meg.
+
+**Hogyan kezeljem az üzenetek betöltése során fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek, például a „fájl nem található” vagy a hozzáférési problémák szabályos kezeléséhez.
+
+**Van-e korlátozás a feldolgozható címzettek válaszainak számára?**  
+Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól és az üzenetek összetettségétől függően változhat.
+
+**Hogyan biztosíthatom az adatvédelmet az e-mailes válaszok kezelésekor?**  
+Mindig tartsa be az adatvédelmi előírásokat, például a GDPR-t, és ügyeljen a bizalmas információk megfelelő kezelésére.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)

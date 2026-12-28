@@ -124,20 +124,20 @@ Eksploruj dalej, integrując te funkcje z większymi aplikacjami lub automatyzuj
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że moje szablony programu Outlook będą zgodne z różnymi wersjami programu Outlook?**
-   - Aspose.Email gwarantuje kompatybilność z różnymi wersjami programu Outlook dzięki przestrzeganiu standardowych formatów wiadomości e-mail.
+**Jak mogę mieć pewność, że moje szablony programu Outlook będą zgodne z różnymi wersjami programu Outlook?**  
+Aspose.Email gwarantuje kompatybilność z różnymi wersjami programu Outlook dzięki przestrzeganiu standardowych formatów wiadomości e-mail.
 
-2. **Czy mogę zmodyfikować istniejący szablon po zapisaniu go jako OFT?**
-   - Tak, załaduj plik OFT z powrotem do `MapiMessage` obiekt i wprowadź zmiany, a następnie ponownie zapisz.
+**Czy mogę zmodyfikować istniejący szablon po zapisaniu go jako OFT?**  
+Tak, załaduj plik OFT z powrotem do `MapiMessage` obiekt i wprowadź zmiany, a następnie ponownie zapisz.
 
-3. **Jakie są typowe pułapki przy używaniu Aspose.Email dla .NET z szablonami programu Outlook?**
-   - Upewnij się, że ścieżki do plików są poprawnie określone i obsługuj wyjątki podczas operacji na plikach.
+**Jakie są typowe pułapki przy używaniu Aspose.Email dla .NET z szablonami programu Outlook?**  
+Upewnij się, że ścieżki do plików są poprawnie określone i obsługuj wyjątki podczas operacji na plikach.
 
-4. **Czy możliwe jest zintegrowanie tego rozwiązania z innymi klientami poczty e-mail poza Outlookiem?**
-   - Chociaż Aspose.Email jest zoptymalizowany dla programu Outlook, wiele jego funkcjonalności można dostosować do obsługi innych protokołów poczty e-mail, np. SMTP lub IMAP.
+**Czy możliwe jest zintegrowanie tego rozwiązania z innymi klientami poczty e-mail poza Outlookiem?**  
+Chociaż Aspose.Email jest zoptymalizowany dla programu Outlook, wiele jego funkcjonalności można dostosować do obsługi innych protokołów poczty e-mail, np. SMTP lub IMAP.
 
-5. **Jak zarządzać licencjami w przypadku wdrożeń Aspose.Email na dużą skalę?**
-   - Jeśli szukasz rozwiązań dla przedsiębiorstw, skontaktuj się z Aspose, aby omówić opcje licencjonowania zbiorczego i wsparcia dostosowane do Twoich potrzeb.
+**Jak zarządzać licencjami w przypadku wdrożeń Aspose.Email na dużą skalę?**  
+Jeśli szukasz rozwiązań dla przedsiębiorstw, skontaktuj się z Aspose, aby omówić opcje licencjonowania zbiorczego i wsparcia dostosowane do Twoich potrzeb.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

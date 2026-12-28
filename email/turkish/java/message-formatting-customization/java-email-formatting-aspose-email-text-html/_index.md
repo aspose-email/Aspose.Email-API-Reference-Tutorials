@@ -145,16 +145,21 @@ Artık Aspose.Email for Java kullanarak e-posta randevularını nasıl biçimlen
 Daha ileri gitmeye hazır mısınız? Daha fazla bilgi ve destek için aşağıdaki kaynaklara göz atın!
 
 ## SSS Bölümü
-1. **Randevularda farklı zaman dilimlerini nasıl idare edebilirim?**
-   - Kullanmak `Appointment` gibi yöntemler `setTimeZone()` Zaman dilimi farklılıklarını etkin bir şekilde yönetmek.
-2. **Tekrarlayan randevuları biçimlendirebilir miyim?**
-   - Evet, Aspose.Email bir dizi içindeki her bir oluşumun ayrıntılarını biçimlendirmeyi destekler.
-3. **E-postalarda biçimlendirmem doğru görüntülenmezse ne olur?**
-   - E-posta istemcinizin HTML'yi desteklediğinden emin olun ve uyumluluğu farklı istemcilerle test edin.
-4. **Diğer diller veya karakter setleri için destek var mı?**
-   - Evet, biçimlendirme seçeneklerinizde uygun yerel ayarları belirleyerek uluslararasılaşmayı yönetin.
-5. **Aspose.Email ile ilgili sorunları nasıl giderebilirim?**
-   - Belirli rehberlik için Aspose forumlarına veya belgelerine bakın veya destek ekibiyle iletişime geçin.
+
+**Randevularda farklı zaman dilimlerini nasıl idare edebilirim?**  
+Kullanmak `Appointment` gibi yöntemler `setTimeZone()` Zaman dilimi farklılıklarını etkin bir şekilde yönetmek.
+
+**Tekrarlayan randevuları biçimlendirebilir miyim?**  
+Evet, Aspose.Email bir dizi içindeki her bir oluşumun ayrıntılarını biçimlendirmeyi destekler.
+
+**E-postalarda biçimlendirmem doğru görüntülenmezse ne olur?**  
+E-posta istemcinizin HTML'yi desteklediğinden emin olun ve uyumluluğu farklı istemcilerle test edin.
+
+**Diğer diller veya karakter setleri için destek var mı?**  
+Evet, biçimlendirme seçeneklerinizde uygun yerel ayarları belirleyerek uluslararasılaşmayı yönetin.
+
+**Aspose.Email ile ilgili sorunları nasıl giderebilirim?**  
+Belirli rehberlik için Aspose forumlarına veya belgelerine bakın veya destek ekibiyle iletişime geçin.
 
 ## Kaynaklar
 - [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)

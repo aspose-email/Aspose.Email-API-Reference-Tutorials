@@ -129,20 +129,20 @@ Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiunt
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Si tratta di una libreria completa progettata per funzionare con le e-mail nelle applicazioni .NET.
+**Che cos'è Aspose.Email per .NET?**  
+Si tratta di una libreria completa progettata per funzionare con le e-mail nelle applicazioni .NET.
 
-2. **Posso creare liste di distribuzione in modo programmatico?**
-   - Sì, seguendo i passaggi descritti sopra.
+**Posso creare liste di distribuzione in modo programmatico?**  
+Sì, seguendo i passaggi descritti sopra.
 
-3. **Come posso gestire grandi liste di posta elettronica?**
-   - Implementare tecniche di elaborazione batch e di gestione efficiente della memoria.
+**Come posso gestire grandi liste di posta elettronica?**  
+Implementare tecniche di elaborazione batch e di gestione efficiente della memoria.
 
-4. **Dove posso trovare altre risorse su Aspose.Email per .NET?**
-   - Visita il [documentazione ufficiale](https://reference.aspose.com/email/net/).
+**Dove posso trovare altre risorse su Aspose.Email per .NET?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/email/net/).
 
-5. **Cosa devo fare se la mia patente scade?**
-   - Prendi in considerazione l'acquisto di una nuova licenza o il rinnovo di quella esistente tramite [Sito di Aspose](https://purchase.aspose.com/buy).
+**Cosa devo fare se la mia patente scade?**  
+Prendi in considerazione l'acquisto di una nuova licenza o il rinnovo di quella esistente tramite [Sito di Aspose](https://purchase.aspose.com/buy).
 
 ## Risorse
 - **Documentazione**: [Scopri di più su Aspose.Email per .NET](https://reference.aspose.com/email/net/)

@@ -153,20 +153,21 @@ Den här handledningen gav en omfattande guide till implementering av dokumentko
 Redo att ta din e-postautomatisering till nästa nivå? Utforska [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/) för fler tips och råd!
 
 ## FAQ-sektion
-1. **Hur felsöker jag SMTP-anslutningsfel i Aspose.Email?**
-   - Säkerställ korrekta serverinställningar, inloggningsuppgifter och nätverksanslutning.
 
-2. **Kan jag använda Aspose.Email för att skicka e-postmeddelanden med bilagor?**
-   - Ja, du kan bifoga filer med hjälp av `Attachments` egendom av `MailMessage`.
+**Hur felsöker jag SMTP-anslutningsfel i Aspose.Email?**  
+Säkerställ korrekta serverinställningar, inloggningsuppgifter och nätverksanslutning.
 
-3. **Är det möjligt att formatera e-postinnehåll med HTML i Aspose.Email?**
-   - Absolut! Använd `HtmlBody` egenskap för att inkludera HTML-innehåll.
+**Kan jag använda Aspose.Email för att skicka e-postmeddelanden med bilagor?**  
+Ja, du kan bifoga filer med hjälp av `Attachments` egendom av `MailMessage`.
 
-4. **Vilka är några vanliga problem med dokumentkopplingar?**
-   - Felaktiga databindningar eller mallsyntax kan leda till fel.
+**Är det möjligt att formatera e-postinnehåll med HTML i Aspose.Email?**  
+Absolut! Använd `HtmlBody` egenskap för att inkludera HTML-innehåll.
 
-5. **Hur hanterar jag stora mängder e-postmeddelanden effektivt?**
-   - Implementera batchbearbetning och optimera dina datakällfrågor för bättre prestanda.
+**Vilka är några vanliga problem med dokumentkopplingar?**  
+Felaktiga databindningar eller mallsyntax kan leda till fel.
+
+**Hur hanterar jag stora mängder e-postmeddelanden effektivt?**  
+Implementera batchbearbetning och optimera dina datakällfrågor för bättre prestanda.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

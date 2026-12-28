@@ -187,5 +187,5 @@ Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplor
 
 ## Sezione FAQ
 
-**1. Che cos'è Aspose.Email per .NET?**
-- Si tratta di una libreria che consente agli sviluppatori di lavorare con i formati di posta elettronica nelle applicazioni .NET, offrendo funzionalità come la lettura, la creazione e la conversione di messaggi di posta elettronica.
+**1. Che cos'è Aspose.Email per .NET?**  
+Si tratta di una libreria che consente agli sviluppatori di lavorare con i formati di posta elettronica nelle applicazioni .NET, offrendo funzionalità come la lettura, la creazione e la conversione di messaggi di posta elettronica.

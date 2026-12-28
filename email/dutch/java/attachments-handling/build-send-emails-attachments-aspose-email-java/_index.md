@@ -250,8 +250,6 @@ Omring je code met een try‑catch‑blok, log de stack‑trace van de uitzonder
 **V: Welke beveiligings‑best practices moet ik volgen?**  
 Valideer alle e‑mailadressen, reinig bestandspaden en voeg nooit door gebruikers geleverde data direct in de e‑mailbody in zonder deze te escapen.
 
-## FAQ (Aanvullend)
-
 **V: Kan ik deze aanpak gebruiken zonder een SMTP‑server?**  
 Ja—Aspose.Email laat je berichten (bijv. MSG, EML) maken en opslaan zonder ze via SMTP te verzenden.
 

@@ -150,16 +150,22 @@ Việc thực hiện các biện pháp tốt nhất sẽ giúp duy trì hoạt �
 Bây giờ bạn đã biết cách tải xuống tin nhắn từ Exchange Public Folders bằng Aspose.Email cho .NET. Khả năng này có thể cải thiện đáng kể chiến lược quản lý email của bạn, giúp chiến lược này hiệu quả và tự động hơn. 
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác do Aspose.Email cung cấp hoặc tích hợp giải pháp này vào quy trình làm việc lớn hơn.
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa EWS và IMAP/POP3 là gì?**
-   - EWS cung cấp khả năng tích hợp sâu hơn với các tính năng dành riêng cho Exchange so với IMAP và POP3.
-2. **Làm thế nào tôi có thể xử lý các thư mục công cộng lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và phân trang để quản lý việc sử dụng bộ nhớ hiệu quả.
-3. **Aspose.Email .NET có tương thích với tất cả các phiên bản của Exchange Server không?**
-   - Có, nó hỗ trợ nhiều phiên bản máy chủ Exchange; tuy nhiên, hãy xác minh khả năng tương thích của các tính năng cụ thể.
-4. **Tôi phải làm gì nếu xác thực không thành công?**
-   - Kiểm tra thông tin đăng nhập và quyền truy cập mạng vào máy chủ Exchange.
-5. **Giải pháp này có thể áp dụng cho các dịch vụ email khác không?**
-   - Mặc dù Aspose.Email chủ yếu nhắm vào các dịch vụ của Microsoft, nhưng nó cũng hỗ trợ nhiều nền tảng khác nhau với một số tùy chỉnh.
+
+**Sự khác biệt giữa EWS và IMAP/POP3 là gì?**  
+EWS cung cấp khả năng tích hợp sâu hơn với các tính năng dành riêng cho Exchange so với IMAP và POP3.
+
+**Làm thế nào tôi có thể xử lý các thư mục công cộng lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và phân trang để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Aspose.Email .NET có tương thích với tất cả các phiên bản của Exchange Server không?**  
+Có, nó hỗ trợ nhiều phiên bản máy chủ Exchange; tuy nhiên, hãy xác minh khả năng tương thích của các tính năng cụ thể.
+
+**Tôi phải làm gì nếu xác thực không thành công?**  
+Kiểm tra thông tin đăng nhập và quyền truy cập mạng vào máy chủ Exchange.
+
+**Giải pháp này có thể áp dụng cho các dịch vụ email khác không?**  
+Mặc dù Aspose.Email chủ yếu nhắm vào các dịch vụ của Microsoft, nhưng nó cũng hỗ trợ nhiều nền tảng khác nhau với một số tùy chỉnh.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Tải về**: [Bản phát hành Email Aspose](https://releases.aspose.com/email/net/)

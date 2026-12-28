@@ -189,17 +189,17 @@ Bu eğitim boyunca, Aspose.Email for .NET kullanarak bir vCard kişisinin nasıl
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - Kapsamlı e-posta işleme ve iletişim yönetimi yetenekleri sağlayan bir kütüphanedir.
+**Aspose.Email for .NET nedir?**  
+Kapsamlı e-posta işleme ve iletişim yönetimi yetenekleri sağlayan bir kütüphanedir.
 
-2. **Kişileri vCard 3.0 dışındaki formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Email vCard'ların birden fazla sürümünü destekler; `VCardSaveOptions` buna göre.
+**Kişileri vCard 3.0 dışındaki formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Email vCard'ların birden fazla sürümünü destekler; `VCardSaveOptions` buna göre.
 
-3. **Çok sayıda kişiyle etkin bir şekilde nasıl iletişim kurabilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için toplu işleme ve verimli veri yapılarını kullanın.
+**Çok sayıda kişiyle etkin bir şekilde nasıl iletişim kurabilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için toplu işleme ve verimli veri yapılarını kullanın.
 
-4. **Aspose.Email for .NET tüm .NET framework'leriyle uyumlu mudur?**
-   - Evet, Core ve Framework sürümleri de dahil olmak üzere çeşitli .NET platformlarında sorunsuz çalışacak şekilde tasarlanmıştır.
+**Aspose.Email for .NET tüm .NET framework'leriyle uyumlu mudur?**  
+Evet, Core ve Framework sürümleri de dahil olmak üzere çeşitli .NET platformlarında sorunsuz çalışacak şekilde tasarlanmıştır.
 
-5. **Kurulum sırasında hatalarla karşılaşırsam ne yapmalıyım?**
-   - Doğru .NET sürümünün yüklü olduğundan ve Aspose.Email'in proje bağımlılıklarınıza düzgün şekilde eklendiğinden emin olun.
+**Kurulum sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+Doğru .NET sürümünün yüklü olduğundan ve Aspose.Email'in proje bağımlılıklarınıza düzgün şekilde eklendiğinden emin olun.

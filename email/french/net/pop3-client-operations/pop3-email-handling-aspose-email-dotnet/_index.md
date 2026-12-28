@@ -171,16 +171,20 @@ N'hésitez pas à contacter le [Forum d'assistance Aspose](https://forum.aspose.
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque complète conçue pour gérer les opérations de messagerie dans les applications .NET.
-2. **Comment gérer efficacement de gros volumes d'e-mails avec Aspose.Email ?**
-   - Optimiser en utilisant le traitement par lots et la réutilisation `Pop3Client` instances pour minimiser la consommation de ressources.
-3. **Puis-je utiliser Aspose.Email pour des applications de niveau entreprise ?**
-   - Oui, il est évolutif et adapté aussi bien aux petits projets qu'aux solutions d'entreprise à grande échelle.
-4. **Quelles fonctionnalités de sécurité Aspose.Email fournit-il ?**
-   - Il prend en charge les connexions sécurisées avec SSL/TLS sur le port 995 pour protéger les données pendant la transmission.
-5. **Comment résoudre les problèmes de connexion au serveur POP3 ?**
-   - Assurez-vous que les informations d'identification, les détails de l'hôte et les paramètres réseau sont corrects. Vérifiez la configuration du pare-feu si nécessaire.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque complète conçue pour gérer les opérations de messagerie dans les applications .NET.
+
+**Comment gérer efficacement de gros volumes d'e-mails avec Aspose.Email ?**  
+Optimiser en utilisant le traitement par lots et la réutilisation `Pop3Client` instances pour minimiser la consommation de ressources.
+
+**Puis-je utiliser Aspose.Email pour des applications de niveau entreprise ?**  
+Oui, il est évolutif et adapté aussi bien aux petits projets qu'aux solutions d'entreprise à grande échelle.
+
+**Quelles fonctionnalités de sécurité Aspose.Email fournit-il ?**  
+Il prend en charge les connexions sécurisées avec SSL/TLS sur le port 995 pour protéger les données pendant la transmission.
+
+**Comment résoudre les problèmes de connexion au serveur POP3 ?**  
+Assurez-vous que les informations d'identification, les détails de l'hôte et les paramètres réseau sont corrects. Vérifiez la configuration du pare-feu si nécessaire.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

@@ -122,16 +122,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie TNEF-Anhänge beim Konvertieren v
 Bereit für die Umsetzung? Probieren Sie diese Lösungen aus und überzeugen Sie sich selbst, wie sie Ihre E-Mail-Management-Prozesse verbessern!
 
 ## FAQ-Bereich
-1. **Was ist TNEF und warum sollte man es erhalten?**
-   *TNEF steht für Transport Neutral Encapsulation Format und wird hauptsächlich von Microsoft Outlook verwendet. Durch die Beibehaltung wird sichergestellt, dass umfangreiche Inhalte in Anhängen erhalten bleiben.*
-2. **Kann ich Aspose.Email mit .NET Core oder .NET 5/6+ verwenden?**
-   *Ja, Aspose.Email unterstützt die neuesten Versionen von .NET.*
-3. **Wie behebe ich Probleme mit der Beibehaltung von TNEF-Anhängen?**
-   *Sicherstellen `PreserveTnefAttachments` auf „true“ gesetzt ist, und überprüfen Sie, ob Ihre Dateipfade korrekt sind.*
-4. **Was soll ich tun, wenn meine EML-Dateien nach der Konvertierung immer noch beschädigt sind?**
-   *Suchen Sie in Aspose.Email nach Updates, da neuere Versionen möglicherweise Fehlerbehebungen enthalten. Erwägen Sie außerdem die Anpassung der Lade- und Speicheroptionen.*
-5. **Gibt es eine Möglichkeit, diesen Prozess für Massen-E-Mails zu automatisieren?**
-   *Ja, Sie können die Stapelverarbeitung implementieren, indem Sie innerhalb Ihrer Anwendungslogik über E-Mail-Dateien iterieren.*
+
+**Was ist TNEF und warum sollte man es erhalten?**  
+*TNEF steht für Transport Neutral Encapsulation Format und wird hauptsächlich von Microsoft Outlook verwendet. Durch die Beibehaltung wird sichergestellt, dass umfangreiche Inhalte in Anhängen erhalten bleiben.*
+
+**Kann ich Aspose.Email mit .NET Core oder .NET 5/6+ verwenden?**  
+*Ja, Aspose.Email unterstützt die neuesten Versionen von .NET.*
+
+**Wie behebe ich Probleme mit der Beibehaltung von TNEF-Anhängen?**  
+*Sicherstellen `PreserveTnefAttachments` auf „true“ gesetzt ist, und überprüfen Sie, ob Ihre Dateipfade korrekt sind.*
+
+**Was soll ich tun, wenn meine EML-Dateien nach der Konvertierung immer noch beschädigt sind?**  
+*Suchen Sie in Aspose.Email nach Updates, da neuere Versionen möglicherweise Fehlerbehebungen enthalten. Erwägen Sie außerdem die Anpassung der Lade- und Speicheroptionen.*
+
+**Gibt es eine Möglichkeit, diesen Prozess für Massen-E-Mails zu automatisieren?**  
+*Ja, Sie können die Stapelverarbeitung implementieren, indem Sie innerhalb Ihrer Anwendungslogik über E-Mail-Dateien iterieren.*
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

@@ -139,20 +139,20 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Email für .NET eine
 
 ## FAQ-Bereich
 
-1. **Was ist ein POP3-Server?**
-   - Ein Post Office Protocol 3 (POP3)-Server verwaltet den Abruf von E-Mails von einem E-Mail-Dienstanbieter.
+**Was ist ein POP3-Server?**  
+Ein Post Office Protocol 3 (POP3)-Server verwaltet den Abruf von E-Mails von einem E-Mail-Dienstanbieter.
 
-2. **Wie gehe ich mit SSL-Verbindungen in Aspose.Email für .NET um?**
-   - Verwenden `SecurityOptions.Auto` um die automatische Auswahl von Sicherheitsprotokollen zu ermöglichen, oder `SecurityOptions.SSLExplicit`.
+**Wie gehe ich mit SSL-Verbindungen in Aspose.Email für .NET um?**  
+Verwenden `SecurityOptions.Auto` um die automatische Auswahl von Sicherheitsprotokollen zu ermöglichen, oder `SecurityOptions.SSLExplicit`.
 
-3. **Kann ich zusammen mit E-Mails auch Anhänge herunterladen?**
-   - Ja, verwenden Sie die `SaveMessage` Methode und extrahieren Sie Anhänge aus E-Mail-Elementen.
+**Kann ich zusammen mit E-Mails auch Anhänge herunterladen?**  
+Ja, verwenden Sie die `SaveMessage` Methode und extrahieren Sie Anhänge aus E-Mail-Elementen.
 
-4. **Was passiert, wenn meine Verbindung aufgrund falscher Anmeldeinformationen fehlschlägt?**
-   - Stellen Sie sicher, dass Ihr Benutzername und Ihr Passwort korrekt sind und mit denen Ihres E-Mail-Dienstanbieters übereinstimmen.
+**Was passiert, wenn meine Verbindung aufgrund falscher Anmeldeinformationen fehlschlägt?**  
+Stellen Sie sicher, dass Ihr Benutzername und Ihr Passwort korrekt sind und mit denen Ihres E-Mail-Dienstanbieters übereinstimmen.
 
-5. **Wie bewältige ich große Mengen an E-Mails effizient?**
-   - Implementieren Sie beim Abrufen von Nachrichten Paginierungs- oder Stapelverarbeitungstechniken.
+**Wie bewältige ich große Mengen an E-Mails effizient?**  
+Implementieren Sie beim Abrufen von Nachrichten Paginierungs- oder Stapelverarbeitungstechniken.
 
 ## Ressourcen
 

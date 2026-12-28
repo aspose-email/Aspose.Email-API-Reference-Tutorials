@@ -143,16 +143,21 @@ We encourage you to try implementing this solution and see how it enhances your 
 ## FAQ Section
 
 ### Common Questions
-1. **How do I handle exceptions during the split process?**
-   - Use try-catch blocks to manage unexpected errors gracefully.
-2. **Can I customize the chunk size dynamically based on file content?**
-   - Yes, adjust the `SplitInto` method parameter as needed for your specific requirements.
-3. **Is it possible to track progress while splitting a PST file?**
-   - Subscribe to events like `StorageProcessed` and `ItemMoved` to monitor progress.
-4. **What should I do if my application runs out of memory during the split?**
-   - Optimize your code for better memory usage, potentially by processing smaller parts incrementally.
-5. **How can I ensure data integrity after splitting a PST file?**
-   - Validate each chunk to confirm all emails and attachments are correctly transferred.
+
+**How do I handle exceptions during the split process?**  
+Use try-catch blocks to manage unexpected errors gracefully.
+
+**Can I customize the chunk size dynamically based on file content?**  
+Yes, adjust the `SplitInto` method parameter as needed for your specific requirements.
+
+**Is it possible to track progress while splitting a PST file?**  
+Subscribe to events like `StorageProcessed` and `ItemMoved` to monitor progress.
+
+**What should I do if my application runs out of memory during the split?**  
+Optimize your code for better memory usage, potentially by processing smaller parts incrementally.
+
+**How can I ensure data integrity after splitting a PST file?**  
+Validate each chunk to confirm all emails and attachments are correctly transferred.
 
 ## Resources
 - **Documentation**: [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

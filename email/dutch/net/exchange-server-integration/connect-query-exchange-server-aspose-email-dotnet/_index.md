@@ -160,16 +160,21 @@ In deze tutorial hebben we uitgelegd hoe je verbinding kunt maken met Exchange W
 Om uw reis met Aspose.Email voort te zetten, kunt u andere functies verkennen, zoals agenda-integratie of bijlageverwerking. We raden u aan deze oplossingen in uw projecten te implementeren en te zien hoe ze de efficiëntie verbeteren.
 
 ## FAQ-sectie
-1. **Hoe stel ik mijn omgeving in voor het gebruik van Aspose.Email?**
-   - Installeer de bibliotheek via .NET CLI of Package Manager Console zoals eerder getoond en zorg ervoor dat u toegang hebt tot een Exchange-server waarop EWS is ingeschakeld.
-2. **Kan ik verbinding maken met elke versie van Exchange Server?**
-   - Ja, maar zorg ervoor dat uw server EWS ondersteunt en voldoet aan de specifieke vereisten voor authenticatie en connectiviteit.
-3. **Wat zijn enkele veelvoorkomende problemen bij het verbinden met EWS?**
-   - Onjuiste inloggegevens of netwerkbeperkingen kunnen een succesvolle verbinding verhinderen. Controleer of alle gegevens correct zijn en raadpleeg indien nodig uw IT-afdeling.
-4. **Hoe los ik queryfouten in ExchangeQueryBuilder op?**
-   - Controleer nogmaals de criteria die in `ExchangeQueryBuilder` op eventuele syntaxisfouten of logische problemen die onverwachte resultaten kunnen veroorzaken.
-5. **Is er ondersteuning beschikbaar voor Aspose.Email-gebruikers?**
-   - Ja, bezoek [Aspose-ondersteuning](https://forum.aspose.com/c/email/10) voor hulp bij specifieke vragen of bij het oplossen van problemen.
+
+**Hoe stel ik mijn omgeving in voor het gebruik van Aspose.Email?**  
+Installeer de bibliotheek via .NET CLI of Package Manager Console zoals eerder getoond en zorg ervoor dat u toegang hebt tot een Exchange-server waarop EWS is ingeschakeld.
+
+**Kan ik verbinding maken met elke versie van Exchange Server?**  
+Ja, maar zorg ervoor dat uw server EWS ondersteunt en voldoet aan de specifieke vereisten voor authenticatie en connectiviteit.
+
+**Wat zijn enkele veelvoorkomende problemen bij het verbinden met EWS?**  
+Onjuiste inloggegevens of netwerkbeperkingen kunnen een succesvolle verbinding verhinderen. Controleer of alle gegevens correct zijn en raadpleeg indien nodig uw IT-afdeling.
+
+**Hoe los ik queryfouten in ExchangeQueryBuilder op?**  
+Controleer nogmaals de criteria die in `ExchangeQueryBuilder` op eventuele syntaxisfouten of logische problemen die onverwachte resultaten kunnen veroorzaken.
+
+**Is er ondersteuning beschikbaar voor Aspose.Email-gebruikers?**  
+Ja, bezoek [Aspose-ondersteuning](https://forum.aspose.com/c/email/10) voor hulp bij specifieke vragen of bij het oplossen van problemen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

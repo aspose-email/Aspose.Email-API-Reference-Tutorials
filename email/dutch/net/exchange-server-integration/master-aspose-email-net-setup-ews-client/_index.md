@@ -181,16 +181,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing vandaag n
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Email voor .NET gebruiken zonder licentie?** 
-   Ja, u kunt beginnen met een gratis proefperiode, maar na 30 dagen loopt u tegen beperkingen aan.
-2. **Wat zijn de belangrijkste methoden voor het installeren van Aspose.Email?**
-   Gebruik de .NET CLI of Package Manager Console om het aan uw project toe te voegen.
-3. **Hoe stel ik de tijdzone in voor mijn EWS-client?**
-   Wijs een geldige toe `TimezoneId` touwtje naar de `client.TimezoneId` eigendom.
-4. **Wat moet ik doen als mijn verbinding mislukt?**
-   Controleer uw netwerkreferenties, server-URL en internetverbinding.
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**
-   Batchbewerkingen, beheer bronnen efficiënt en filter query's effectief.
+**Kan ik Aspose.Email voor .NET gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar na 30 dagen loopt u tegen beperkingen aan.
+
+**Wat zijn de belangrijkste methoden voor het installeren van Aspose.Email?**  
+Gebruik de .NET CLI of Package Manager Console om het aan uw project toe te voegen.
+
+**Hoe stel ik de tijdzone in voor mijn EWS-client?**  
+Wijs een geldige toe `TimezoneId` touwtje naar de `client.TimezoneId` eigendom.
+
+**Wat moet ik doen als mijn verbinding mislukt?**  
+Controleer uw netwerkreferenties, server-URL en internetverbinding.
+
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**  
+Batchbewerkingen, beheer bronnen efficiënt en filter query's effectief.
 
 ## Bronnen
 

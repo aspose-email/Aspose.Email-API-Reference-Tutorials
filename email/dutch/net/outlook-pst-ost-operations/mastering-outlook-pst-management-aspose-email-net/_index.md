@@ -156,20 +156,21 @@ Door deze tutorial te volgen, hebt u waardevolle vaardigheden opgedaan in het la
 Wij moedigen u aan om wat u vandaag hebt geleerd in de praktijk te brengen en het volledige potentieel van Aspose.Email in uw projecten te verkennen!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Email?** 
-   Installeer via .NET CLI, Package Manager of NuGet Package Manager UI zoals eerder beschreven.
 
-2. **Kan ik berichten verwijderen zonder het volledige PST-bestand te laden?**
-   Hoewel het laden noodzakelijk is om toegang te krijgen tot de inhoud van berichten, kunnen de bewerkingen worden geoptimaliseerd door te focussen op specifieke mappen.
+**Hoe installeer ik Aspose.Email?**  
+Installeer via .NET CLI, Package Manager of NuGet Package Manager UI zoals eerder beschreven.
 
-3. **Wat moet ik doen als mijn applicatie crasht tijdens het beheren van grote PST-bestanden?**
-   Probeer de verwerking in kleinere batches uit te voeren en zorg ervoor dat er voldoende systeembronnen beschikbaar zijn.
+**Kan ik berichten verwijderen zonder het volledige PST-bestand te laden?**  
+Hoewel het laden noodzakelijk is om toegang te krijgen tot de inhoud van berichten, kunnen de bewerkingen worden geoptimaliseerd door te focussen op specifieke mappen.
 
-4. **Is er een manier om gecodeerde PST-bestanden te verwerken met Aspose.Email?**
-   Ja, maar afhankelijk van uw omgeving zijn er mogelijk aanvullende stappen vereist om de toegang te ontsleutelen of te verifiëren.
+**Wat moet ik doen als mijn applicatie crasht tijdens het beheren van grote PST-bestanden?**  
+Probeer de verwerking in kleinere batches uit te voeren en zorg ervoor dat er voldoende systeembronnen beschikbaar zijn.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het werken met grote hoeveelheden e-mails?**
-   Maak gebruik van efficiënte looping- en batchverwerkingstechnieken en beheer uw bronnen effectief.
+**Is er een manier om gecodeerde PST-bestanden te verwerken met Aspose.Email?**  
+Ja, maar afhankelijk van uw omgeving zijn er mogelijk aanvullende stappen vereist om de toegang te ontsleutelen of te verifiëren.
+
+**Hoe kan ik de prestaties optimaliseren bij het werken met grote hoeveelheden e-mails?**  
+Maak gebruik van efficiënte looping- en batchverwerkingstechnieken en beheer uw bronnen effectief.
 
 ## Bronnen
 - [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/)

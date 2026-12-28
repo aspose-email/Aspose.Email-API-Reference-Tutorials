@@ -181,16 +181,20 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare questa so
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Email per .NET senza licenza?** 
-   Sì, puoi iniziare con una prova gratuita, ma dopo 30 giorni incontrerai delle limitazioni.
-2. **Quali sono i metodi principali per installare Aspose.Email?**
-   Per aggiungerlo al progetto, utilizzare la CLI .NET o la console di Gestione pacchetti.
-3. **Come posso impostare il fuso orario per il mio client EWS?**
-   Assegna un valido `TimezoneId` stringa al `client.TimezoneId` proprietà.
-4. **Cosa devo fare se la mia connessione si interrompe?**
-   Verifica le credenziali di rete, l'URL del server e la connettività Internet.
-5. **Come posso ottimizzare le prestazioni quando utilizzo Aspose.Email?**
-   Esegui operazioni in batch, gestisci le risorse in modo efficiente e filtra le query in modo efficace.
+**Posso usare Aspose.Email per .NET senza licenza?**  
+Sì, puoi iniziare con una prova gratuita, ma dopo 30 giorni incontrerai delle limitazioni.
+
+**Quali sono i metodi principali per installare Aspose.Email?**  
+Per aggiungerlo al progetto, utilizzare la CLI .NET o la console di Gestione pacchetti.
+
+**Come posso impostare il fuso orario per il mio client EWS?**  
+Assegna un valido `TimezoneId` stringa al `client.TimezoneId` proprietà.
+
+**Cosa devo fare se la mia connessione si interrompe?**  
+Verifica le credenziali di rete, l'URL del server e la connettività Internet.
+
+**Come posso ottimizzare le prestazioni quando utilizzo Aspose.Email?**  
+Esegui operazioni in batch, gestisci le risorse in modo efficiente e filtra le query in modo efficace.
 
 ## Risorse
 

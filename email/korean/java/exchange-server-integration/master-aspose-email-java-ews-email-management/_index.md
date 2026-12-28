@@ -157,20 +157,20 @@ Aspose.Email Java로 작업할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 라이선스 페이지](https://purchase.aspose.com/temporary-license/) 무료 체험판 라이센스를 신청하세요.
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 라이선스 페이지](https://purchase.aspose.com/temporary-license/) 무료 체험판 라이센스를 신청하세요.
 
-2. **Exchange 외의 다른 이메일 서버에서도 Aspose.Email을 사용할 수 있나요?**
-   - 네, Aspose.Email은 EWS 외에도 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
+**Exchange 외의 다른 이메일 서버에서도 Aspose.Email을 사용할 수 있나요?**  
+네, Aspose.Email은 EWS 외에도 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
 
-3. **연결 문제가 발생하면 어떻게 해야 하나요?**
-   - 네트워크 설정을 확인하고, 올바른 자격 증명이 사용되었는지 확인하고, 서버 URL에 대한 액세스를 차단할 수 있는 방화벽 구성을 확인하세요.
+**연결 문제가 발생하면 어떻게 해야 하나요?**  
+네트워크 설정을 확인하고, 올바른 자격 증명이 사용되었는지 확인하고, 서버 URL에 대한 액세스를 차단할 수 있는 방화벽 구성을 확인하세요.
 
-4. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - Aspose.Email에서 제공하는 페이징이나 일괄 처리 기술을 사용하여 메모리 사용량을 효과적으로 관리합니다.
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+Aspose.Email에서 제공하는 페이징이나 일괄 처리 기술을 사용하여 메모리 사용량을 효과적으로 관리합니다.
 
-5. **Java에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 포괄적인 탐색 [선적 서류 비치](https://reference.aspose.com/email/java/) 추가 지침은 커뮤니티 포럼에서 확인하세요.
+**Java에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+포괄적인 탐색 [선적 서류 비치](https://reference.aspose.com/email/java/) 추가 지침은 커뮤니티 포럼에서 확인하세요.
 
 ## 자원
 - 선적 서류 비치: [Aspose 이메일 Java 참조](https://reference.aspose.com/email/java/)

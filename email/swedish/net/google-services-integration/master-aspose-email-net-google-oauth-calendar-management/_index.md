@@ -174,16 +174,21 @@ Den här handledningen behandlade konfiguration av Aspose.Email för .NET, imple
 För vidare utforskning, överväg att dyka djupare in i [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/) eller utforska avancerade funktioner som hantering av bilagor och e-postmeddelanden.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email?**
-   - Ett .NET-bibliotek som förenklar skapande, hantering och hantering av e-post.
-2. **Hur får jag OAuth-inloggningsuppgifter för Google?**
-   - Skapa ett projekt i Google Cloud Console för att hämta klient-ID och hemlighet.
-3. **Kan jag hantera flera kalendrar med Aspose.Email?**
-   - Ja, du kan skapa, hämta och uppdatera flera kalendrar per användare.
-4. **Vilka är vanliga problem när man använder Aspose.Email för OAuth?**
-   - Säkerställ att inloggningsuppgifterna är korrekta; tokens måste uppdateras regelbundet.
-5. **Hur hanterar jag e-postbilagor med Aspose.Email?**
-   - Använd bibliotekets metoder för hantering av bilagor för att lägga till eller hämta bilagor effektivt.
+
+**Vad är Aspose.Email?**  
+Ett .NET-bibliotek som förenklar skapande, hantering och hantering av e-post.
+
+**Hur får jag OAuth-inloggningsuppgifter för Google?**  
+Skapa ett projekt i Google Cloud Console för att hämta klient-ID och hemlighet.
+
+**Kan jag hantera flera kalendrar med Aspose.Email?**  
+Ja, du kan skapa, hämta och uppdatera flera kalendrar per användare.
+
+**Vilka är vanliga problem när man använder Aspose.Email för OAuth?**  
+Säkerställ att inloggningsuppgifterna är korrekta; tokens måste uppdateras regelbundet.
+
+**Hur hanterar jag e-postbilagor med Aspose.Email?**  
+Använd bibliotekets metoder för hantering av bilagor för att lägga till eller hämta bilagor effektivt.
 
 ## Resurser
 - **Dokumentation:** [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

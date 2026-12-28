@@ -136,16 +136,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami dokumentasi Aspose.
 
 ## Bagian FAQ
 
-1. **Bagaimana jika jalur file PST salah?**
-   - Memastikan `dataDir` menunjuk ke direktori yang benar tempat file PST Anda disimpan.
-2. **Bagaimana cara mengatasi kegagalan validasi kata sandi?**
-   - Periksa kembali kata sandi yang diberikan dan pastikan cocok dengan kata sandi yang ditetapkan pada berkas PST.
-3. **Bisakah metode ini menangani file PST besar secara efisien?**
-   - Ya, Aspose.Email dioptimalkan untuk menangani file besar; namun, pantau penggunaan memori dalam aplikasi yang penting bagi kinerja.
-4. **Apakah ada versi gratis Aspose.Email yang tersedia?**
-   - Versi uji coba tersedia untuk menguji kemampuan perpustakaan sebelum membeli.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang manajemen email .NET dengan Aspose?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
+**Bagaimana jika jalur file PST salah?**  
+Memastikan `dataDir` menunjuk ke direktori yang benar tempat file PST Anda disimpan.
+
+**Bagaimana cara mengatasi kegagalan validasi kata sandi?**  
+Periksa kembali kata sandi yang diberikan dan pastikan cocok dengan kata sandi yang ditetapkan pada berkas PST.
+
+**Bisakah metode ini menangani file PST besar secara efisien?**  
+Ya, Aspose.Email dioptimalkan untuk menangani file besar; namun, pantau penggunaan memori dalam aplikasi yang penting bagi kinerja.
+
+**Apakah ada versi gratis Aspose.Email yang tersedia?**  
+Versi uji coba tersedia untuk menguji kemampuan perpustakaan sebelum membeli.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang manajemen email .NET dengan Aspose?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 

@@ -152,20 +152,21 @@ Sie haben gelernt, wie Sie die Google OAuth-Authentifizierung implementieren und
 **Nächste Schritte**: Entdecken Sie weitere Funktionen von Aspose.Email oder integrieren Sie es in Systeme wie Microsoft Outlook oder benutzerdefinierte CRM-Lösungen.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen Zugriffstoken und Aktualisierungstoken in OAuth?**
-   - Zugriffstoken werden für API-Anfragen verwendet, während Aktualisierungstoken abgelaufene Zugriffstoken ohne Benutzereingriff erneuern.
 
-2. **Kann ich Aspose.Email verwenden, um andere E-Mails als Gmail zu verwalten?**
-   - Ja, es unterstützt verschiedene E-Mail-Dienste wie Outlook, Yahoo Mail und mehr.
+**Was ist der Unterschied zwischen Zugriffstoken und Aktualisierungstoken in OAuth?**  
+Zugriffstoken werden für API-Anfragen verwendet, während Aktualisierungstoken abgelaufene Zugriffstoken ohne Benutzereingriff erneuern.
 
-3. **Wie behandle ich OAuth-Fehler mit Google-APIs?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen gültig sind und dass die erforderlichen Berechtigungen in der Google Developer Console aktiviert sind.
+**Kann ich Aspose.Email verwenden, um andere E-Mails als Gmail zu verwalten?**  
+Ja, es unterstützt verschiedene E-Mail-Dienste wie Outlook, Yahoo Mail und mehr.
 
-4. **Was soll ich tun, wenn bei Aspose.Email Leistungsprobleme auftreten?**
-   - Optimieren Sie die API-Nutzung und verwalten Sie Ressourcen effizient, wie im Abschnitt „Leistungsüberlegungen“ beschrieben.
+**Wie behandle ich OAuth-Fehler mit Google-APIs?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen gültig sind und dass die erforderlichen Berechtigungen in der Google Developer Console aktiviert sind.
 
-5. **Ist es möglich, mit Aspose.Email wiederkehrende Termine zu planen?**
-   - Ja, definieren Sie Wiederholungsregeln beim Erstellen eines Terminobjekts.
+**Was soll ich tun, wenn bei Aspose.Email Leistungsprobleme auftreten?**  
+Optimieren Sie die API-Nutzung und verwalten Sie Ressourcen effizient, wie im Abschnitt „Leistungsüberlegungen“ beschrieben.
+
+**Ist es möglich, mit Aspose.Email wiederkehrende Termine zu planen?**  
+Ja, definieren Sie Wiederholungsregeln beim Erstellen eines Terminobjekts.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

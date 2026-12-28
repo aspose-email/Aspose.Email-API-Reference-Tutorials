@@ -163,20 +163,20 @@ Pour développer davantage vos compétences :
 
 ## Section FAQ
 
-1. **Quelle est la version minimale de .NET requise pour Aspose.Email ?**
-   - Aspose.Email prend en charge .NET Framework 4.6.1 et versions ultérieures, y compris .NET Core et .NET Standard.
+**Quelle est la version minimale de .NET requise pour Aspose.Email ?**  
+Aspose.Email prend en charge .NET Framework 4.6.1 et versions ultérieures, y compris .NET Core et .NET Standard.
 
-2. **Comment gérer les erreurs d’authentification lors de la connexion à Exchange ?**
-   - Assurez-vous que vos informations d’identification sont correctes et que l’URI du serveur est accessible depuis votre réseau.
+**Comment gérer les erreurs d’authentification lors de la connexion à Exchange ?**  
+Assurez-vous que vos informations d’identification sont correctes et que l’URI du serveur est accessible depuis votre réseau.
 
-3. **Puis-je répertorier les messages provenant de boîtes aux lettres autres que la boîte de réception ?**
-   - Oui, modifier `MailboxInfo` avec l'URI du dossier souhaité.
+**Puis-je répertorier les messages provenant de boîtes aux lettres autres que la boîte de réception ?**  
+Oui, modifier `MailboxInfo` avec l'URI du dossier souhaité.
 
-4. **Que dois-je faire si mon application manque de mémoire lors du traitement des e-mails ?**
-   - Envisagez de traiter les e-mails en lots plus petits ou d’optimiser votre code pour gérer efficacement de grands ensembles de données.
+**Que dois-je faire si mon application manque de mémoire lors du traitement des e-mails ?**  
+Envisagez de traiter les e-mails en lots plus petits ou d’optimiser votre code pour gérer efficacement de grands ensembles de données.
 
-5. **Comment puis-je intégrer Aspose.Email à d’autres services Microsoft comme Azure Active Directory ?**
-   - Utilisez les connecteurs et mécanismes d’authentification appropriés fournis par Aspose.Email pour l’intégration avec d’autres écosystèmes Microsoft.
+**Comment puis-je intégrer Aspose.Email à d’autres services Microsoft comme Azure Active Directory ?**  
+Utilisez les connecteurs et mécanismes d’authentification appropriés fournis par Aspose.Email pour l’intégration avec d’autres écosystèmes Microsoft.
 
 ## Ressources
 

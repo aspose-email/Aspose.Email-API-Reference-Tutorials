@@ -152,20 +152,21 @@ hebt geleerd hoe u Google OAuth-authenticatie implementeert en agendabewerkingen
 **Volgende stappen**: Ontdek de verdere functionaliteiten van Aspose.Email of integreer het met systemen zoals Microsoft Outlook of aangepaste CRM-oplossingen.
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen toegangstokens en vernieuwingstokens in OAuth?**
-   - Toegangstokens worden gebruikt voor API-aanvragen, terwijl vernieuwingstokens verlopen toegangstokens vernieuwen zonder tussenkomst van de gebruiker.
 
-2. **Kan ik Aspose.Email gebruiken om andere e-mails dan Gmail te beheren?**
-   - Ja, het ondersteunt verschillende e-maildiensten zoals Outlook, Yahoo Mail en meer.
+**Wat is het verschil tussen toegangstokens en vernieuwingstokens in OAuth?**  
+Toegangstokens worden gebruikt voor API-aanvragen, terwijl vernieuwingstokens verlopen toegangstokens vernieuwen zonder tussenkomst van de gebruiker.
 
-3. **Hoe ga ik om met OAuth-fouten met Google API's?**
-   - Zorg ervoor dat uw inloggegevens geldig zijn en dat de benodigde machtigingen zijn ingeschakeld in de Google Developer Console.
+**Kan ik Aspose.Email gebruiken om andere e-mails dan Gmail te beheren?**  
+Ja, het ondersteunt verschillende e-maildiensten zoals Outlook, Yahoo Mail en meer.
 
-4. **Wat moet ik doen als ik prestatieproblemen met Aspose.Email ervaar?**
-   - Optimaliseer API-gebruik en beheer resources efficiënt zoals besproken in het gedeelte Prestatieoverwegingen.
+**Hoe ga ik om met OAuth-fouten met Google API's?**  
+Zorg ervoor dat uw inloggegevens geldig zijn en dat de benodigde machtigingen zijn ingeschakeld in de Google Developer Console.
 
-5. **Is het mogelijk om terugkerende afspraken te plannen met Aspose.Email?**
-   - Ja, u kunt herhalingsregels definiëren bij het maken van een afspraakobject.
+**Wat moet ik doen als ik prestatieproblemen met Aspose.Email ervaar?**  
+Optimaliseer API-gebruik en beheer resources efficiënt zoals besproken in het gedeelte Prestatieoverwegingen.
+
+**Is het mogelijk om terugkerende afspraken te plannen met Aspose.Email?**  
+Ja, u kunt herhalingsregels definiëren bij het maken van een afspraakobject.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

@@ -132,20 +132,21 @@ Als u de mogelijkheden nog verder wilt verkennen, kunt u dieper ingaan op de gea
 Klaar om te implementeren? [Download Aspose.E-mail](https://releases.aspose.com/email/net/) en begin vandaag nog met het verbeteren van uw applicaties!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Email voor .NET gebruiken met Exchange Online (Office 365)?**
-   - Ja, zowel on-premises Exchange-servers als Office 365 worden ondersteund.
 
-2. **Wat zijn enkele veelvoorkomende problemen bij het verbinden met een Exchange-server?**
-   - Zorg ervoor dat uw inloggegevens de juiste machtigingen hebben en controleer of de URI van de mailbox correct is.
+**Kan ik Aspose.Email voor .NET gebruiken met Exchange Online (Office 365)?**  
+Ja, zowel on-premises Exchange-servers als Office 365 worden ondersteund.
 
-3. **Zit er een limiet aan het aantal e-mails dat ik tegelijk kan verwerken met Aspose.Email voor .NET?**
-   - Hoewel er geen vaste limiet is, verbetert de verwerking van grote volumes in batches de prestaties en betrouwbaarheid.
+**Wat zijn enkele veelvoorkomende problemen bij het verbinden met een Exchange-server?**  
+Zorg ervoor dat uw inloggegevens de juiste machtigingen hebben en controleer of de URI van de mailbox correct is.
 
-4. **Hoe ga ik om met uitzonderingen bij het gebruik van Aspose.Email?**
-   - Gebruik try-catch-blokken om mogelijke fouten tijdens bewerkingen zoals verbindings- of verwijdertaken te beheren.
+**Zit er een limiet aan het aantal e-mails dat ik tegelijk kan verwerken met Aspose.Email voor .NET?**  
+Hoewel er geen vaste limiet is, verbetert de verwerking van grote volumes in batches de prestaties en betrouwbaarheid.
 
-5. **Kan ik de e-mailindelingen aanpassen die Aspose.Email voor .NET verwerkt?**
-   - Ja, er worden verschillende formaten ondersteund, waaronder EML, MSG en meer. U kunt desgewenst aanpassingen doorvoeren.
+**Hoe ga ik om met uitzonderingen bij het gebruik van Aspose.Email?**  
+Gebruik try-catch-blokken om mogelijke fouten tijdens bewerkingen zoals verbindings- of verwijdertaken te beheren.
+
+**Kan ik de e-mailindelingen aanpassen die Aspose.Email voor .NET verwerkt?**  
+Ja, er worden verschillende formaten ondersteund, waaronder EML, MSG en meer. U kunt desgewenst aanpassingen doorvoeren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

@@ -122,16 +122,21 @@ Az útmutató követésével megtanultad, hogyan őrizheted meg a TNEF mellékle
 Készen állsz a gyakorlatba ültetni? Próbáld ki ezeket a megoldásokat, és nézd meg, hogyan javítják az e-mail-kezelési folyamataidat!
 
 ## GYIK szekció
-1. **Mi a TNEF, és miért kell megőrizni?**
-   *TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet elsősorban a Microsoft Outlook használ. Megőrzése biztosítja, hogy a mellékletekben található gazdag tartalom érintetlen maradjon.*
-2. **Használhatom az Aspose.Emailt .NET Core-ral vagy .NET 5/6+-szal?**
-   *Igen, az Aspose.Email támogatja a .NET legújabb verzióit.*
-3. **Hogyan oldhatom meg a TNEF mellékletmegőrzéssel kapcsolatos problémákat?**
-   *Biztosítsa `PreserveTnefAttachments` értékre van állítva, és ellenőrizze, hogy a fájlelérési utak helyesek-e.*
-4. **Mit tegyek, ha az EML fájljaim a konvertálás után is sérültek?**
-   *Ellenőrizze az Aspose.Email frissítéseit, mivel az újabb verziók javításokat tartalmazhatnak. Fontolja meg a betöltési és mentési beállítások módosítását is.*
-5. **Van mód automatizálni ezt a folyamatot tömeges e-mailek esetén?**
-   *Igen, a kötegelt feldolgozást az alkalmazáslogikán belüli e-mail fájlok iterálásával is megvalósíthatja.*
+
+**Mi a TNEF, és miért kell megőrizni?**  
+*TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet elsősorban a Microsoft Outlook használ. Megőrzése biztosítja, hogy a mellékletekben található gazdag tartalom érintetlen maradjon.*
+
+**Használhatom az Aspose.Emailt .NET Core-ral vagy .NET 5/6+-szal?**  
+*Igen, az Aspose.Email támogatja a .NET legújabb verzióit.*
+
+**Hogyan oldhatom meg a TNEF mellékletmegőrzéssel kapcsolatos problémákat?**  
+*Biztosítsa `PreserveTnefAttachments` értékre van állítva, és ellenőrizze, hogy a fájlelérési utak helyesek-e.*
+
+**Mit tegyek, ha az EML fájljaim a konvertálás után is sérültek?**  
+*Ellenőrizze az Aspose.Email frissítéseit, mivel az újabb verziók javításokat tartalmazhatnak. Fontolja meg a betöltési és mentési beállítások módosítását is.*
+
+**Van mód automatizálni ezt a folyamatot tömeges e-mailek esetén?**  
+*Igen, a kötegelt feldolgozást az alkalmazáslogikán belüli e-mail fájlok iterálásával is megvalósíthatja.*
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

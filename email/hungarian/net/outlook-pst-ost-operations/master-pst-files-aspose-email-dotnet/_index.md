@@ -151,11 +151,15 @@ Ezen ajánlott gyakorlatok követése segít hatékony erőforrás-felhasználá
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet PST fájlokat betölteni, navigálni és feldolgozni az Aspose.Email for .NET segítségével. Ezen technikák elsajátításával robusztus módon kezelheti az Outlook adatait programozottan, új lehetőségeket nyitva meg az e-mailek kezelésében és feldolgozásában.
 Szakértelmed bővítéséhez érdemes lehet az Aspose.Email fejlettebb funkcióit is megismerni, vagy más üzleti eszközökkel integrálni.
 ## GYIK szekció
-1. **Mi az Aspose.Email?**
-   - Egy .NET könyvtár, amely API-t biztosít e-mailek és PST fájlok kezeléséhez Microsoft Outlook telepítése nélkül.
-2. **Hatékonyan tudom feldolgozni a nagy PST fájlokat?**
-   - Igen, a fájlnak csak a szükséges részeinek betöltésével és az erőforrások gondos kezelésével.
-3. **Hogyan kezeljem a hibákat, amikor egy PST fájlban lévő nem létező mappához férek hozzá?**
-   - Kivételkezelés használata a fogáshoz `FolderNotFoundException` és kezelje azt elegánsan az alkalmazásán belül.
-4. **Ingyenesen használható az Aspose.Email?**
-   - Ingyenes próbaverziót kínál, de hosszú távú vagy kereskedelmi használathoz licenc vásárlása szükséges.
+
+**Mi az Aspose.Email?**  
+Egy .NET könyvtár, amely API-t biztosít e-mailek és PST fájlok kezeléséhez Microsoft Outlook telepítése nélkül.
+
+**Hatékonyan tudom feldolgozni a nagy PST fájlokat?**  
+Igen, a fájlnak csak a szükséges részeinek betöltésével és az erőforrások gondos kezelésével.
+
+**Hogyan kezeljem a hibákat, amikor egy PST fájlban lévő nem létező mappához férek hozzá?**  
+Kivételkezelés használata a fogáshoz `FolderNotFoundException` és kezelje azt elegánsan az alkalmazásán belül.
+
+**Ingyenesen használható az Aspose.Email?**  
+Ingyenes próbaverziót kínál, de hosszú távú vagy kereskedelmi használathoz licenc vásárlása szükséges.

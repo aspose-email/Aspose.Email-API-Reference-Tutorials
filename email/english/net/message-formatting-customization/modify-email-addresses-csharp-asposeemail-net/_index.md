@@ -143,20 +143,20 @@ To take this further, explore additional features of Aspose.Email such as attach
 
 ## FAQ Section
 
-1. **What is the primary advantage of using Aspose.Email for .NET?**
-   - It simplifies complex email operations with its robust API, making tasks like address modification straightforward and efficient.
+**What is the primary advantage of using Aspose.Email for .NET?**  
+It simplifies complex email operations with its robust API, making tasks like address modification straightforward and efficient.
 
-2. **Can I use Aspose.Email for .NET in a commercial application?**
-   - Yes, you can purchase a license to use it commercially. Visit the [purchase page](https://purchase.aspose.com/buy) for details.
+**Can I use Aspose.Email for .NET in a commercial application?**  
+Yes, you can purchase a license to use it commercially. Visit the [purchase page](https://purchase.aspose.com/buy) for details.
 
-3. **How do I handle errors when modifying email addresses?**
-   - Implement exception handling around your code blocks and check Aspose.Email documentation for specific error codes.
+**How do I handle errors when modifying email addresses?**  
+Implement exception handling around your code blocks and check Aspose.Email documentation for specific error codes.
 
-4. **Is there support for non-English characters in friendly names?**
-   - Yes, Aspose.Email supports UTF-8 encoding, allowing the use of international characters in email headers.
+**Is there support for non-English characters in friendly names?**  
+Yes, Aspose.Email supports UTF-8 encoding, allowing the use of international characters in email headers.
 
-5. **Where can I find more examples of using Aspose.Email .NET?**
-   - Check out the [Aspose documentation](https://reference.aspose.com/email/net/) for comprehensive guides and code samples.
+**Where can I find more examples of using Aspose.Email .NET?**  
+Check out the [Aspose documentation](https://reference.aspose.com/email/net/) for comprehensive guides and code samples.
 
 ## Resources
 - **Documentation**: Learn more at [Aspose Documentation](https://reference.aspose.com/email/net/)

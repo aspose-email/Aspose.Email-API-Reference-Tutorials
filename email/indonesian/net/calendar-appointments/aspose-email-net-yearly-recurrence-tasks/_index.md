@@ -144,16 +144,21 @@ Anda kini telah menguasai pembuatan tugas tahunan yang berulang dengan Aspose.Em
 Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani zona waktu yang berbeda untuk tugas berulang?**
-   - Sesuaikan tanggal mulai tugas dengan `TimeZone` metode untuk memastikannya selaras dengan benar di seluruh wilayah.
-2. **Bisakah saya membuat pola pengulangan bulanan menggunakan Aspose.Email?**
-   - Ya, gunakan `MapiCalendarMonthlyRecurrencePattern` untuk jadwal bulanan khusus.
-3. **Apa saja kendala umum saat menyiapkan tugas tahunan?**
-   - Penanganan zona waktu yang salah dan konfigurasi tanggal akhir atau interval yang tidak tepat.
-4. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Daftarkan melalui situs web Aspose untuk mengevaluasi kemampuan penuhnya tanpa batasan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk .NET?**
-   - Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Dukungan](https://forum.aspose.com/c/email/10) untuk panduan terperinci dan bantuan komunitas.
+
+**Bagaimana cara menangani zona waktu yang berbeda untuk tugas berulang?**  
+Sesuaikan tanggal mulai tugas dengan `TimeZone` metode untuk memastikannya selaras dengan benar di seluruh wilayah.
+
+**Bisakah saya membuat pola pengulangan bulanan menggunakan Aspose.Email?**  
+Ya, gunakan `MapiCalendarMonthlyRecurrencePattern` untuk jadwal bulanan khusus.
+
+**Apa saja kendala umum saat menyiapkan tugas tahunan?**  
+Penanganan zona waktu yang salah dan konfigurasi tanggal akhir atau interval yang tidak tepat.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Daftarkan melalui situs web Aspose untuk mengevaluasi kemampuan penuhnya tanpa batasan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk .NET?**  
+Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Dukungan](https://forum.aspose.com/c/email/10) untuk panduan terperinci dan bantuan komunitas.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi di [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

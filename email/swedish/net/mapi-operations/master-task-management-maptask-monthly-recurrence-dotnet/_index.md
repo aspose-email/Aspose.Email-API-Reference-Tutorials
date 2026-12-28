@@ -162,16 +162,20 @@ Genom att följa den här handledningen har du lärt dig hur du använder Aspose
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Det är ett bibliotek som tillhandahåller e-postrelaterade funktioner, inklusive skapande av uppgifter och schemaläggning i .NET-applikationer.
-2. **Hur hanterar jag tidszonskillnader när jag skapar uppgifter?**
-   - Använda `TimeZone.CurrentTimeZone.GetUtcOffset` för att justera datum baserat på lokala systeminställningar.
-3. **Kan jag ställa in olika återkommande mönster med Aspose.Email?**
-   - Ja, förutom månatliga återkommande mönster kan du även konfigurera dagliga eller årliga mönster.
-4. **Vilka licensalternativ finns det för Aspose.Email?**
-   - Börja med en gratis provperiod, begär en tillfällig licens eller köp en prenumeration för långvarig användning.
-5. **Hur felsöker jag vanliga problem med att skapa uppgifter?**
-   - Verifiera tidszoninställningar och upprepningsparametrar för att säkerställa att uppgifter fungerar som förväntat.
+**Vad är Aspose.Email för .NET?**  
+Det är ett bibliotek som tillhandahåller e-postrelaterade funktioner, inklusive skapande av uppgifter och schemaläggning i .NET-applikationer.
+
+**Hur hanterar jag tidszonskillnader när jag skapar uppgifter?**  
+Använda `TimeZone.CurrentTimeZone.GetUtcOffset` för att justera datum baserat på lokala systeminställningar.
+
+**Kan jag ställa in olika återkommande mönster med Aspose.Email?**  
+Ja, förutom månatliga återkommande mönster kan du även konfigurera dagliga eller årliga mönster.
+
+**Vilka licensalternativ finns det för Aspose.Email?**  
+Börja med en gratis provperiod, begär en tillfällig licens eller köp en prenumeration för långvarig användning.
+
+**Hur felsöker jag vanliga problem med att skapa uppgifter?**  
+Verifiera tidszoninställningar och upprepningsparametrar för att säkerställa att uppgifter fungerar som förväntat.
 
 ## Resurser
 

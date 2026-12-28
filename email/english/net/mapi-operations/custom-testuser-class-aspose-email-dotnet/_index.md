@@ -188,20 +188,20 @@ By following this tutorial, you've learned how to design a custom `TestUser` cla
 
 ## FAQ Section
 
-1. **What is operator overloading in C#?**
-   - Operator overloading allows customizing the behavior of standard operators (e.g., `==`) for your own classes.
+**What is operator overloading in C#?**  
+Operator overloading allows customizing the behavior of standard operators (e.g., `==`) for your own classes.
 
-2. **How do I install Aspose.Email using NuGet?**
-   - Open the NuGet Package Manager UI, search for "Aspose.Email," and click Install.
+**How do I install Aspose.Email using NuGet?**  
+Open the NuGet Package Manager UI, search for "Aspose.Email," and click Install.
 
-3. **Can I use Aspose.Email in a commercial project?**
-   - Yes, but you need to purchase a license after your free trial period ends.
+**Can I use Aspose.Email in a commercial project?**  
+Yes, but you need to purchase a license after your free trial period ends.
 
-4. **What is implicit conversion in C#?**
-   - Implicit conversion allows an object of one type to be used as another without explicit casting.
+**What is implicit conversion in C#?**  
+Implicit conversion allows an object of one type to be used as another without explicit casting.
 
-5. **How do I handle null values in user comparisons?**
-   - Ensure your `Equals` method handles null checks gracefully, returning false if either operand is null.
+**How do I handle null values in user comparisons?**  
+Ensure your `Equals` method handles null checks gracefully, returning false if either operand is null.
 
 ## Resources
 - **Documentation**: [Aspose.Email for .NET Documentation](https://reference.aspose.com/email/net/)

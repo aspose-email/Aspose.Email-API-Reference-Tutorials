@@ -142,16 +142,21 @@ You've now learned how to delete an Exchange distribution list using Aspose.Emai
 Ready to implement this solution? Try it out today and streamline your Exchange management tasks!
 
 ## FAQ Section
-1. **What is Aspose.Email .NET?**
-   - A powerful library allowing seamless interaction with email servers, including Microsoft Exchange.
-2. **How do I handle exceptions when deleting a list?**
-   - Use try-catch blocks to manage potential errors during the deletion process.
-3. **Can this method be used for other types of lists?**
-   - While focused on distribution lists, similar methods exist for contact groups and resource lists.
-4. **What are common pitfalls in using Aspose.Email .NET?**
-   - Common issues include incorrect credentials and network connectivity problems.
-5. **Is there a way to list all distribution lists before deletion?**
-   - Yes, you can use `client.ListDistributionLists()` to retrieve all available lists for review.
+
+**What is Aspose.Email .NET?**  
+A powerful library allowing seamless interaction with email servers, including Microsoft Exchange.
+
+**How do I handle exceptions when deleting a list?**  
+Use try-catch blocks to manage potential errors during the deletion process.
+
+**Can this method be used for other types of lists?**  
+While focused on distribution lists, similar methods exist for contact groups and resource lists.
+
+**What are common pitfalls in using Aspose.Email .NET?**  
+Common issues include incorrect credentials and network connectivity problems.
+
+**Is there a way to list all distribution lists before deletion?**  
+Yes, you can use `client.ListDistributionLists()` to retrieve all available lists for review.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

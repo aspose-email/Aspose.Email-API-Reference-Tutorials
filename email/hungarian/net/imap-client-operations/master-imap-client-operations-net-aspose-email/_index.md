@@ -182,16 +182,20 @@ Most már megtanultad, hogyan csatlakoztathatsz, törölhetsz és nevezhetsz át
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az IMAP szerver hitelesítési hibáit?**
-   - Győződjön meg a hitelesítő adatok helyességéről, és ellenőrizze a hálózati engedélyeket.
-2. **Mit tegyek, ha egy mappa átnevezéskor nem létezik?**
-   - Az átnevezés megkísérlése előtt ellenőrizze, hogy a mappa neve létezik-e.
-3. **Használható az Aspose.Email más e-mail protokollokkal?**
-   - Igen, az Aspose.Email támogatja a POP3-at és az SMTP-t is.
-4. **Hogyan optimalizálhatom az Aspose.Email teljesítményét nagyméretű alkalmazásokban?**
-   - Használjon hatékony kapcsolatbeállításokat, és kezelje megfelelően az erőforrásokat.
-5. **Milyen long tail kulcsszavak kapcsolódnak az Aspose.Email .NET-hez?**
-   - „Aspose.Email .NET IMAP kliens műveletek”, „biztonságos IMAP kapcsolatok az Aspose.Email segítségével”
+**Hogyan kezeljem az IMAP szerver hitelesítési hibáit?**  
+Győződjön meg a hitelesítő adatok helyességéről, és ellenőrizze a hálózati engedélyeket.
+
+**Mit tegyek, ha egy mappa átnevezéskor nem létezik?**  
+Az átnevezés megkísérlése előtt ellenőrizze, hogy a mappa neve létezik-e.
+
+**Használható az Aspose.Email más e-mail protokollokkal?**  
+Igen, az Aspose.Email támogatja a POP3-at és az SMTP-t is.
+
+**Hogyan optimalizálhatom az Aspose.Email teljesítményét nagyméretű alkalmazásokban?**  
+Használjon hatékony kapcsolatbeállításokat, és kezelje megfelelően az erőforrásokat.
+
+**Milyen long tail kulcsszavak kapcsolódnak az Aspose.Email .NET-hez?**  
+„Aspose.Email .NET IMAP kliens műveletek”, „biztonságos IMAP kapcsolatok az Aspose.Email segítségével”
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

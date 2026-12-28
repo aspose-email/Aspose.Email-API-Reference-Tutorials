@@ -138,20 +138,20 @@ Como próximos passos, explore mais funcionalidades do Aspose.Email ou integre e
 
 ## Seção de perguntas frequentes
 
-1. **O que é EWSClient?**
-   - O `EWSClient` é uma classe em Aspose.Email que facilita a interação com o Microsoft Exchange Web Service.
+**O que é EWSClient?**  
+O `EWSClient` é uma classe em Aspose.Email que facilita a interação com o Microsoft Exchange Web Service.
 
-2. **Posso usar esse método para atualizar tarefas existentes?**
-   - Sim, você pode modificar e atualizar tarefas de forma semelhante, recuperando-as primeiro e depois aplicando as alterações.
+**Posso usar esse método para atualizar tarefas existentes?**  
+Sim, você pode modificar e atualizar tarefas de forma semelhante, recuperando-as primeiro e depois aplicando as alterações.
 
-3. **Quais são os status de tarefas suportados no Exchange?**
-   - Os status de tarefas comuns incluem `NotStarted`, `InProgress`, e `Completed`.
+**Quais são os status de tarefas suportados no Exchange?**  
+Os status de tarefas comuns incluem `NotStarted`, `InProgress`, e `Completed`.
 
-4. **Como lidar com erros de autenticação?**
-   - Certifique-se de que suas credenciais estejam corretas, verifique as permissões de rede e verifique a precisão do URL do servidor.
+**Como lidar com erros de autenticação?**  
+Certifique-se de que suas credenciais estejam corretas, verifique as permissões de rede e verifique a precisão do URL do servidor.
 
-5. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - O Aspose.Email suporta versões do .NET Framework e do .NET Core, portanto a compatibilidade deve ser ampla.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+O Aspose.Email suporta versões do .NET Framework e do .NET Core, portanto a compatibilidade deve ser ampla.
 
 ## Recursos
 

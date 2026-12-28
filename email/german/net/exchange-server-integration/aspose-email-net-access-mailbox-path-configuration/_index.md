@@ -139,16 +139,21 @@ Sie haben nun gelernt, wie Sie mit EWS auf ein anderes Postfach zugreifen und Pf
 **Aufruf zum Handeln:** Versuchen Sie, diese Lösungen in Ihrem nächsten .NET-Projekt zu implementieren und sehen Sie, wie sie die Fähigkeiten Ihrer Anwendung verbessern können!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine umfassende Bibliothek zur E-Mail-Verwaltung, die verschiedene Protokolle einschließlich EWS unterstützt.
-2. **Kann ich auf andere Postfächer als mein eigenes zugreifen?**
-   - Ja, mit dem `EWSClient` mit den entsprechenden Anmeldeinformationen und Berechtigungen.
-3. **Wie gehe ich mit unterschiedlichen Umgebungen und Dateipfaden um?**
-   - Verwenden Sie in Ihrem Code Platzhalter für Verzeichnisse, um einfach zwischen Umgebungen zu wechseln.
-4. **Gibt es Einschränkungen beim Zugriff auf das Postfach eines anderen Benutzers?**
-   - Der Zugriff unterliegt den Konfigurationen und Berechtigungseinstellungen des Exchange-Servers.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Email?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Beispiele.
+
+**Was ist Aspose.Email für .NET?**  
+Eine umfassende Bibliothek zur E-Mail-Verwaltung, die verschiedene Protokolle einschließlich EWS unterstützt.
+
+**Kann ich auf andere Postfächer als mein eigenes zugreifen?**  
+Ja, mit dem `EWSClient` mit den entsprechenden Anmeldeinformationen und Berechtigungen.
+
+**Wie gehe ich mit unterschiedlichen Umgebungen und Dateipfaden um?**  
+Verwenden Sie in Ihrem Code Platzhalter für Verzeichnisse, um einfach zwischen Umgebungen zu wechseln.
+
+**Gibt es Einschränkungen beim Zugriff auf das Postfach eines anderen Benutzers?**  
+Der Zugriff unterliegt den Konfigurationen und Berechtigungseinstellungen des Exchange-Servers.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Email?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Email .NET-Dokumente](https://reference.aspose.com/email/net/)

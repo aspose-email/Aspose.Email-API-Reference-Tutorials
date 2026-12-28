@@ -174,16 +174,21 @@ Hướng dẫn này bao gồm thiết lập Aspose.Email cho .NET, triển khai 
 Để khám phá sâu hơn, hãy cân nhắc đi sâu hơn vào [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) hoặc khám phá các tính năng nâng cao như xử lý tệp đính kèm và email.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email là gì?**
-   - Thư viện .NET giúp đơn giản hóa việc tạo, xử lý và quản lý email.
-2. **Làm thế nào để tôi có được thông tin xác thực OAuth cho Google?**
-   - Tạo một dự án trong Google Cloud Console để lấy ID và bí mật của máy khách.
-3. **Tôi có thể quản lý nhiều lịch bằng Aspose.Email không?**
-   - Có, bạn có thể tạo, tải và cập nhật nhiều lịch cho mỗi người dùng.
-4. **Những vấn đề thường gặp khi sử dụng Aspose.Email cho OAuth là gì?**
-   - Đảm bảo thông tin đăng nhập là chính xác; mã thông báo phải được làm mới định kỳ.
-5. **Tôi xử lý tệp đính kèm email bằng Aspose.Email như thế nào?**
-   - Sử dụng phương pháp xử lý tệp đính kèm của thư viện để thêm hoặc lấy tệp đính kèm một cách hiệu quả.
+
+**Aspose.Email là gì?**  
+Thư viện .NET giúp đơn giản hóa việc tạo, xử lý và quản lý email.
+
+**Làm thế nào để tôi có được thông tin xác thực OAuth cho Google?**  
+Tạo một dự án trong Google Cloud Console để lấy ID và bí mật của máy khách.
+
+**Tôi có thể quản lý nhiều lịch bằng Aspose.Email không?**  
+Có, bạn có thể tạo, tải và cập nhật nhiều lịch cho mỗi người dùng.
+
+**Những vấn đề thường gặp khi sử dụng Aspose.Email cho OAuth là gì?**  
+Đảm bảo thông tin đăng nhập là chính xác; mã thông báo phải được làm mới định kỳ.
+
+**Tôi xử lý tệp đính kèm email bằng Aspose.Email như thế nào?**  
+Sử dụng phương pháp xử lý tệp đính kèm của thư viện để thêm hoặc lấy tệp đính kèm một cách hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)

@@ -124,20 +124,21 @@ Je hebt nu onder de knie hoe je een `ImapClient` en mappen hernoemen met Aspose.
 Als volgende stap kunt u overwegen om meer geavanceerde functies van de Aspose.Email-bibliotheek te verkennen of deze functionaliteiten te integreren in grotere toepassingen.
 
 ## FAQ-sectie
-**V1: Wat is Aspose.Email voor .NET?**
-- **A**:Het is een uitgebreide bibliotheek die het werken met e-mailprotocollen in .NET-omgevingen vereenvoudigt.
 
-**V2: Hoe ga ik om met uitzonderingen bij het hernoemen van mappen?**
-- **A**: Gebruik try-catch-blokken om problemen tijdens mapbewerkingen op een elegante manier vast te leggen en op te lossen.
+**V1: Wat is Aspose.Email voor .NET?**  
+**A**:Het is een uitgebreide bibliotheek die het werken met e-mailprotocollen in .NET-omgevingen vereenvoudigt.
 
-**V3: Kan Aspose.Email voor .NET met andere e-mailproviders dan Gmail werken?**
-- **A**: Ja, verschillende IMAP-servers worden ondersteund. Zorg er wel voor dat u de juiste servergegevens opgeeft.
+**V2: Hoe ga ik om met uitzonderingen bij het hernoemen van mappen?**  
+**A**: Gebruik try-catch-blokken om problemen tijdens mapbewerkingen op een elegante manier vast te leggen en op te lossen.
 
-**V4: Wat moet ik doen als ik de foutmelding "Map niet gevonden" krijg bij het hernoemen?**
-- **A**: Controleer of de mapnaam correct is gespeld en in uw mailbox staat voordat u de naam ervan probeert te wijzigen.
+**V3: Kan Aspose.Email voor .NET met andere e-mailproviders dan Gmail werken?**  
+**A**: Ja, verschillende IMAP-servers worden ondersteund. Zorg er wel voor dat u de juiste servergegevens opgeeft.
 
-**V5: Is er een manier om deze functionaliteiten te testen zonder mijn e-mailadres te gebruiken?**
-- **A**: Overweeg om een speciaal testaccount op uw IMAP-server in te stellen of gebruik mock-services voor ontwikkelingsdoeleinden.
+**V4: Wat moet ik doen als ik de foutmelding "Map niet gevonden" krijg bij het hernoemen?**  
+**A**: Controleer of de mapnaam correct is gespeld en in uw mailbox staat voordat u de naam ervan probeert te wijzigen.
+
+**V5: Is er een manier om deze functionaliteiten te testen zonder mijn e-mailadres te gebruiken?**  
+**A**: Overweeg om een speciaal testaccount op uw IMAP-server in te stellen of gebruik mock-services voor ontwikkelingsdoeleinden.
 
 ## Bronnen
 Voor meer informatie en bronnen kunt u de volgende links raadplegen:

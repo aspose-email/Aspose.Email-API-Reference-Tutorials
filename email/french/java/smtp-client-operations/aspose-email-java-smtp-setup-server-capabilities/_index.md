@@ -128,20 +128,20 @@ Prêt à mettre en pratique vos apprentissages ? Mettez en œuvre ces étapes d
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Email pour Java ?**
-   - Il s'agit d'une bibliothèque puissante pour gérer les e-mails avec des fonctionnalités telles que la configuration du client SMTP et la récupération des capacités du serveur.
+**À quoi sert Aspose.Email pour Java ?**  
+Il s'agit d'une bibliothèque puissante pour gérer les e-mails avec des fonctionnalités telles que la configuration du client SMTP et la récupération des capacités du serveur.
 
-2. **Comment garantir une transmission sécurisée des e-mails avec Aspose.Email ?**
-   - Utiliser `SecurityOptions.Auto` pour sélectionner automatiquement le meilleur protocole de sécurité disponible.
+**Comment garantir une transmission sécurisée des e-mails avec Aspose.Email ?**  
+Utiliser `SecurityOptions.Auto` pour sélectionner automatiquement le meilleur protocole de sécurité disponible.
 
-3. **Puis-je récupérer les capacités du serveur à partir de n’importe quel serveur SMTP ?**
-   - Oui, à condition que votre client SMTP soit correctement configuré et connecté.
+**Puis-je récupérer les capacités du serveur à partir de n’importe quel serveur SMTP ?**  
+Oui, à condition que votre client SMTP soit correctement configuré et connecté.
 
-4. **Que dois-je faire si mon client SMTP ne parvient pas à se connecter ?**
-   - Vérifiez les paramètres réseau, assurez-vous que les informations d’identification sont correctes et vérifiez l’accessibilité des ports.
+**Que dois-je faire si mon client SMTP ne parvient pas à se connecter ?**  
+Vérifiez les paramètres réseau, assurez-vous que les informations d’identification sont correctes et vérifiez l’accessibilité des ports.
 
-5. **Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Email pour Java ?**
-   - Suivez les meilleures pratiques de gestion des ressources et configurez efficacement votre client SMTP.
+**Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Email pour Java ?**  
+Suivez les meilleures pratiques de gestion des ressources et configurez efficacement votre client SMTP.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)

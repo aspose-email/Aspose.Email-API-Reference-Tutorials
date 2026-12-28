@@ -140,16 +140,21 @@ Agora você domina os conceitos básicos da implementação do Aspose.Email para
 Pronto para levar sua aplicação para o próximo nível? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Quais plataformas o Aspose.Email .NET suporta?**
-   - Ele suporta todos os principais frameworks .NET, incluindo .NET Core e .NET 5+.
-2. **Posso usar o Aspose.Email para operações de e-mail em larga escala?**
-   - Sim, ele foi projetado para lidar com processamento de e-mails de alto volume de forma eficiente.
-3. **Existe algum custo associado ao uso do Aspose.Email?**
-   - Há opções de teste gratuitas disponíveis; no entanto, os recursos completos exigem a compra de uma licença.
-4. **Como soluciono problemas de conexão SMTP?**
-   - Verifique se os dados e credenciais do seu servidor estão corretos. Verifique as configurações do firewall da rede.
-5. **Posso analisar e-mails de várias contas simultaneamente?**
-   - Sim, inicializando separadamente `ImapClient` ou `Pop3Client` instâncias para cada conta.
+
+**Quais plataformas o Aspose.Email .NET suporta?**  
+Ele suporta todos os principais frameworks .NET, incluindo .NET Core e .NET 5+.
+
+**Posso usar o Aspose.Email para operações de e-mail em larga escala?**  
+Sim, ele foi projetado para lidar com processamento de e-mails de alto volume de forma eficiente.
+
+**Existe algum custo associado ao uso do Aspose.Email?**  
+Há opções de teste gratuitas disponíveis; no entanto, os recursos completos exigem a compra de uma licença.
+
+**Como soluciono problemas de conexão SMTP?**  
+Verifique se os dados e credenciais do seu servidor estão corretos. Verifique as configurações do firewall da rede.
+
+**Posso analisar e-mails de várias contas simultaneamente?**  
+Sim, inicializando separadamente `ImapClient` ou `Pop3Client` instâncias para cada conta.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

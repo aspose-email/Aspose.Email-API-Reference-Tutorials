@@ -131,17 +131,20 @@ Explore mais experimentando outros recursos do Aspose.Email, como exportar e-mai
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar esse método para vários arquivos OLM?**
-   - Sim, você pode percorrer uma coleção de caminhos de arquivos OLM e aplicar a mesma lógica.
-   
-2. **E se meu arquivo OLM estiver corrompido?**
-   - Certifique-se de que seu arquivo não esteja danificado antes de tentar carregá-lo. O Aspose.Email pode gerar exceções se o arquivo for inválido.
-3. **Como lidar com arquivos OLM grandes de forma eficiente?**
-   - Considere processar pastas incrementalmente e usar técnicas de eficiência de memória.
-4. **Há alguma limitação com esse recurso?**
-   - Esteja ciente das restrições de recursos do seu sistema ao lidar com conjuntos de dados muito grandes.
-5. **Isso pode ser usado em um aplicativo web?**
-   - Claro, apenas garanta que o ambiente do servidor tenha acesso às dependências necessárias.
+**Posso usar esse método para vários arquivos OLM?**  
+Sim, você pode percorrer uma coleção de caminhos de arquivos OLM e aplicar a mesma lógica.
+
+**E se meu arquivo OLM estiver corrompido?**  
+Certifique-se de que seu arquivo não esteja danificado antes de tentar carregá-lo. O Aspose.Email pode gerar exceções se o arquivo for inválido.
+
+**Como lidar com arquivos OLM grandes de forma eficiente?**  
+Considere processar pastas incrementalmente e usar técnicas de eficiência de memória.
+
+**Há alguma limitação com esse recurso?**  
+Esteja ciente das restrições de recursos do seu sistema ao lidar com conjuntos de dados muito grandes.
+
+**Isso pode ser usado em um aplicativo web?**  
+Claro, apenas garanta que o ambiente do servidor tenha acesso às dependências necessárias.
 
 ## Recursos
 

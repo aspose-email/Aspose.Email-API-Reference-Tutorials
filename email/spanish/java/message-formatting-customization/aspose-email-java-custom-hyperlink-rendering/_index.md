@@ -156,16 +156,21 @@ Dominar la representación personalizada de hipervínculos en correos electróni
 ¿Listo para llevar tus habilidades al siguiente nivel? Explora las funciones adicionales que ofrece Aspose.Email e intégralas en tus proyectos para obtener capacidades de procesamiento de correo electrónico aún más potentes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro una licencia temporal para Aspose.Email?**
-   - Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal gratuita.
-2. **¿Puedo representar hipervínculos en correos electrónicos enviados vía SMTP con Aspose.Email?**
-   - Sí, puede procesar y personalizar el contenido del correo electrónico antes de enviarlo a través de un servidor SMTP utilizando Aspose.Email.
-3. **¿Cuáles son los beneficios de excluir? `href` ¿Atributos en los correos electrónicos?**
-   - A excepción de `href` Los atributos mejoran la seguridad al evitar que los usuarios hagan clic en enlaces potencialmente dañinos sin intención explícita.
-4. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente con Aspose.Email?**
-   - Implemente estructuras de datos eficientes y utilice las funciones de optimización del rendimiento integradas de Aspose para administrar el uso de recursos de manera eficaz.
-5. **¿Dónde puedo encontrar más ejemplos y documentación para Aspose.Email?**
-   - Explora el [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/) para guías completas y ejemplos de código.
+
+**¿Cómo configuro una licencia temporal para Aspose.Email?**  
+Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal gratuita.
+
+**¿Puedo representar hipervínculos en correos electrónicos enviados vía SMTP con Aspose.Email?**  
+Sí, puede procesar y personalizar el contenido del correo electrónico antes de enviarlo a través de un servidor SMTP utilizando Aspose.Email.
+
+**¿Cuáles son los beneficios de excluir? `href` ¿Atributos en los correos electrónicos?**  
+A excepción de `href` Los atributos mejoran la seguridad al evitar que los usuarios hagan clic en enlaces potencialmente dañinos sin intención explícita.
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente con Aspose.Email?**  
+Implemente estructuras de datos eficientes y utilice las funciones de optimización del rendimiento integradas de Aspose para administrar el uso de recursos de manera eficaz.
+
+**¿Dónde puedo encontrar más ejemplos y documentación para Aspose.Email?**  
+Explora el [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/) para guías completas y ejemplos de código.
 
 ## Recursos
 - **Documentación**: [Referencia de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)

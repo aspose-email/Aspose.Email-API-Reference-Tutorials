@@ -153,20 +153,21 @@ Ce tutoriel propose un guide complet sur la mise en œuvre du publipostage avec 
 Prêt à faire passer l'automatisation de vos e-mails au niveau supérieur ? Explorez [Documentation Aspose.Email](https://reference.aspose.com/email/net/) pour plus d'informations et de conseils !
 
 ## Section FAQ
-1. **Comment résoudre les erreurs de connexion SMTP dans Aspose.Email ?**
-   - Assurez-vous que les paramètres du serveur, les informations d’identification et la connectivité réseau sont corrects.
 
-2. **Puis-je utiliser Aspose.Email pour envoyer des e-mails avec des pièces jointes ?**
-   - Oui, vous pouvez joindre des fichiers en utilisant le `Attachments` propriété de `MailMessage`.
+**Comment résoudre les erreurs de connexion SMTP dans Aspose.Email ?**  
+Assurez-vous que les paramètres du serveur, les informations d’identification et la connectivité réseau sont corrects.
 
-3. **Est-il possible de formater le contenu des e-mails à l'aide de HTML dans Aspose.Email ?**
-   - Absolument ! Utilisez le `HtmlBody` propriété pour inclure du contenu HTML.
+**Puis-je utiliser Aspose.Email pour envoyer des e-mails avec des pièces jointes ?**  
+Oui, vous pouvez joindre des fichiers en utilisant le `Attachments` propriété de `MailMessage`.
 
-4. **Quels sont les problèmes courants liés aux opérations de publipostage ?**
-   - Des liaisons de données ou une syntaxe de modèle incorrectes peuvent entraîner des erreurs.
+**Est-il possible de formater le contenu des e-mails à l'aide de HTML dans Aspose.Email ?**  
+Absolument ! Utilisez le `HtmlBody` propriété pour inclure du contenu HTML.
 
-5. **Comment gérer efficacement de gros volumes d’e-mails ?**
-   - Implémentez le traitement par lots et optimisez vos requêtes de source de données pour de meilleures performances.
+**Quels sont les problèmes courants liés aux opérations de publipostage ?**  
+Des liaisons de données ou une syntaxe de modèle incorrectes peuvent entraîner des erreurs.
+
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
+Implémentez le traitement par lots et optimisez vos requêtes de source de données pour de meilleures performances.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

@@ -187,5 +187,5 @@ Becerilerinizi daha da geliştirmek için Aspose.Email tarafından sunulan ek i�
 
 ## SSS Bölümü
 
-**1. Aspose.Email for .NET nedir?**
-- Geliştiricilerin .NET uygulamalarında e-posta formatlarıyla çalışabilmelerini sağlayan, e-postaları okuma, oluşturma ve dönüştürme gibi özellikler sunan bir kütüphanedir.
+**1. Aspose.Email for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında e-posta formatlarıyla çalışabilmelerini sağlayan, e-postaları okuma, oluşturma ve dönüştürme gibi özellikler sunan bir kütüphanedir.

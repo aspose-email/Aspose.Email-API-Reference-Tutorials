@@ -142,17 +142,21 @@ W tym przewodniku nauczyłeś się, jak czytać i drukować ścieżki folderów 
 Gotowy do wdrożenia tego rozwiązania w swoich projektach? Zacznij od eksperymentowania z dostarczonymi fragmentami kodu i dostosuj je do swoich potrzeb. Miłego kodowania!
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże pliki OLM?**
-   - Stosuj techniki buforowanego odczytu i ostrożnie zarządzaj wykorzystaniem pamięci, aby zapobiegać wąskim gardłom wydajności.
-   
-2. **Czy Aspose.Email można używać w innych formatach niż OLM?**
-   - Tak, obsługuje wiele formatów plików e-mail, takich jak PST, MSG, EML i inne.
-3. **Jaka jest zaleta korzystania z licencji tymczasowej?**
-   - Tymczasowa licencja umożliwia korzystanie ze wszystkich funkcji bez ograniczeń w okresie oceny.
-4. **Jak zintegrować tę funkcjonalność z innymi systemami?**
-   - Wykorzystaj punkty końcowe API lub mechanizmy eksportu danych, aby połączyć informacje o strukturze folderów z systemami CRM lub bazami danych.
-5. **Jakie są wymagania systemowe dla korzystania z Aspose.Email?**
-   - Upewnij się, że na komputerze deweloperskim zainstalowano pakiet .NET Core SDK i skonfigurowano program Visual Studio.
+
+**Jak wydajnie obsługiwać duże pliki OLM?**  
+Stosuj techniki buforowanego odczytu i ostrożnie zarządzaj wykorzystaniem pamięci, aby zapobiegać wąskim gardłom wydajności.
+
+**Czy Aspose.Email można używać w innych formatach niż OLM?**  
+Tak, obsługuje wiele formatów plików e-mail, takich jak PST, MSG, EML i inne.
+
+**Jaka jest zaleta korzystania z licencji tymczasowej?**  
+Tymczasowa licencja umożliwia korzystanie ze wszystkich funkcji bez ograniczeń w okresie oceny.
+
+**Jak zintegrować tę funkcjonalność z innymi systemami?**  
+Wykorzystaj punkty końcowe API lub mechanizmy eksportu danych, aby połączyć informacje o strukturze folderów z systemami CRM lub bazami danych.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Email?**  
+Upewnij się, że na komputerze deweloperskim zainstalowano pakiet .NET Core SDK i skonfigurowano program Visual Studio.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

@@ -150,16 +150,20 @@ Nous vous encourageons à essayer d'implémenter cette solution dans vos projets
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?** 
-   Il s'agit d'une bibliothèque puissante pour le traitement et la gestion des e-mails dans l'environnement .NET.
-2. **Comment installer Aspose.Email dans mon projet ?**
-   Utilisez le gestionnaire de packages NuGet ou les commandes CLI comme démontré précédemment.
-3. **Puis-je utiliser Aspose.Email avec n’importe quelle version d’Exchange Server ?**
-   Oui, il prend en charge différentes versions, mais vérifiez toujours la compatibilité pour des fonctionnalités spécifiques.
-4. **Que faire si je rencontre des erreurs d’authentification lors de la connexion au serveur ?**
-   Vérifiez vos informations d’identification et assurez-vous que le compte utilisateur dispose des autorisations suffisantes.
-5. **Comment puis-je gérer efficacement de gros volumes d’e-mails ?**
-   Envisagez le traitement par lots, les opérations asynchrones et les techniques efficaces de gestion de la mémoire.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque puissante pour le traitement et la gestion des e-mails dans l'environnement .NET.
+
+**Comment installer Aspose.Email dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet ou les commandes CLI comme démontré précédemment.
+
+**Puis-je utiliser Aspose.Email avec n’importe quelle version d’Exchange Server ?**  
+Oui, il prend en charge différentes versions, mais vérifiez toujours la compatibilité pour des fonctionnalités spécifiques.
+
+**Que faire si je rencontre des erreurs d’authentification lors de la connexion au serveur ?**  
+Vérifiez vos informations d’identification et assurez-vous que le compte utilisateur dispose des autorisations suffisantes.
+
+**Comment puis-je gérer efficacement de gros volumes d’e-mails ?**  
+Envisagez le traitement par lots, les opérations asynchrones et les techniques efficaces de gestion de la mémoire.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

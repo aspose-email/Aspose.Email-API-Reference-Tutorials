@@ -133,16 +133,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membaca properti MAPI
 Siap untuk mempraktikkan keterampilan ini? Cobalah menerapkan solusi ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
-2. **Apa saja masalah umum saat membaca properti MAPI?**
-   - Masalah umum meliputi jalur file yang salah dan pengenal properti yang hilang.
-3. **Bagaimana cara menangani pesan email dalam jumlah besar?**
-   - Memproses pesan secara berkelompok dan menggunakan teknik manajemen memori yang efisien.
-4. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Mendukung berbagai lingkungan .NET; selalu periksa catatan kompatibilitas terbaru.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**
-   - Dokumentasi resmi menyediakan contoh dan panduan yang komprehensif.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
+
+**Apa saja masalah umum saat membaca properti MAPI?**  
+Masalah umum meliputi jalur file yang salah dan pengenal properti yang hilang.
+
+**Bagaimana cara menangani pesan email dalam jumlah besar?**  
+Memproses pesan secara berkelompok dan menggunakan teknik manajemen memori yang efisien.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Mendukung berbagai lingkungan .NET; selalu periksa catatan kompatibilitas terbaru.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**  
+Dokumentasi resmi menyediakan contoh dan panduan yang komprehensif.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

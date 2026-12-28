@@ -142,17 +142,21 @@ In questa guida, hai imparato come leggere e stampare i percorsi delle cartelle 
 Pronti a implementare questa soluzione nei vostri progetti? Iniziate sperimentando con i frammenti di codice forniti e adattandoli alle vostre esigenze. Buona programmazione!
 
 ## Sezione FAQ
-1. **Come posso gestire in modo efficiente i file OLM di grandi dimensioni?**
-   - Utilizzare tecniche di lettura bufferizzate e gestire con attenzione l'utilizzo della memoria per evitare colli di bottiglia nelle prestazioni.
-   
-2. **Aspose.Email può essere utilizzato per formati diversi da OLM?**
-   - Sì, supporta numerosi formati di file di posta elettronica, tra cui PST, MSG, EML e altri.
-3. **Qual è il vantaggio di utilizzare una licenza temporanea?**
-   - Una licenza temporanea ti consente di valutare tutte le funzionalità senza limitazioni durante il periodo di valutazione.
-4. **Come posso integrare questa funzionalità con altri sistemi?**
-   - Utilizzare endpoint API o meccanismi di esportazione dati per collegare le informazioni sulla struttura delle cartelle con sistemi CRM o di database.
-5. **Quali sono i requisiti di sistema per utilizzare Aspose.Email?**
-   - Assicurati di aver installato .NET Core SDK e di aver configurato Visual Studio sul tuo computer di sviluppo.
+
+**Come posso gestire in modo efficiente i file OLM di grandi dimensioni?**  
+Utilizzare tecniche di lettura bufferizzate e gestire con attenzione l'utilizzo della memoria per evitare colli di bottiglia nelle prestazioni.
+
+**Aspose.Email può essere utilizzato per formati diversi da OLM?**  
+Sì, supporta numerosi formati di file di posta elettronica, tra cui PST, MSG, EML e altri.
+
+**Qual è il vantaggio di utilizzare una licenza temporanea?**  
+Una licenza temporanea ti consente di valutare tutte le funzionalità senza limitazioni durante il periodo di valutazione.
+
+**Come posso integrare questa funzionalità con altri sistemi?**  
+Utilizzare endpoint API o meccanismi di esportazione dati per collegare le informazioni sulla struttura delle cartelle con sistemi CRM o di database.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email?**  
+Assicurati di aver installato .NET Core SDK e di aver configurato Visual Studio sul tuo computer di sviluppo.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

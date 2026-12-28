@@ -173,5 +173,6 @@ In deze tutorial heb je geleerd hoe je verbinding kunt maken met een Exchange Se
 Overweeg deze mogelijkheden te integreren in grotere projecten voor een hogere productiviteit en gestroomlijnde workflows. Klaar om te implementeren? Ga naar [Officiële bronnen van Aspose](https://reference.aspose.com/email/net/) om te beginnen!
 
 ## FAQ-sectie
-**1. Wat is Aspose.Email .NET en waarom zou ik het gebruiken?**
-- *Antwoord*:Aspose.Email .NET is een bibliotheek voor het programmatisch verwerken van e-mailtaken in .NET-toepassingen. Het ondersteunt diverse protocollen, waaronder IMAP, voor verbinding met Exchange-servers.
+
+**1. Wat is Aspose.Email .NET en waarom zou ik het gebruiken?**  
+*Antwoord*:Aspose.Email .NET is een bibliotheek voor het programmatisch verwerken van e-mailtaken in .NET-toepassingen. Het ondersteunt diverse protocollen, waaronder IMAP, voor verbinding met Exchange-servers.

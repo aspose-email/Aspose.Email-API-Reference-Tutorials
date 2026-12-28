@@ -122,13 +122,18 @@ task.Save(filePath, TaskSaveFormat.Msg);
 - 探索 Aspose.Email for .NET 在任務管理及其他方面提供的更多功能。
 **行動呼籲**：嘗試在您的下一個專案中實施此解決方案以簡化任務調度！
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的庫，允許在 .NET 應用程式內操作電子郵件訊息、日曆和任務。
-2. **如何處理 Aspose.Email 的許可證問題？**
-   - 從免費試用開始或取得臨時許可證以在測試階段使用全部功能。
-3. **我可以在非 Windows 環境中使用它嗎？**
-   - 是的，Aspose.Email 是跨平台的，可以在 Linux 和 Windows 上運作。
-4. **如果我的重複模式沒有如預期應用怎麼辦？**
-   - 仔細檢查你的 `DayOfMonth` 和 `MonthOfYear` 設定以確保它們符合您的預定時間表。
-5. **在哪裡可以找到有關 MapiTasks 的更多資源？**
-   - 訪問 [Aspose.Email文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和 API 參考。
+
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，允許在 .NET 應用程式內操作電子郵件訊息、日曆和任務。
+
+**如何處理 Aspose.Email 的許可證問題？**  
+從免費試用開始或取得臨時許可證以在測試階段使用全部功能。
+
+**我可以在非 Windows 環境中使用它嗎？**  
+是的，Aspose.Email 是跨平台的，可以在 Linux 和 Windows 上運作。
+
+**如果我的重複模式沒有如預期應用怎麼辦？**  
+仔細檢查你的 `DayOfMonth` 和 `MonthOfYear` 設定以確保它們符合您的預定時間表。
+
+**在哪裡可以找到有關 MapiTasks 的更多資源？**  
+訪問 [Aspose.Email文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和 API 參考。

@@ -178,16 +178,20 @@ By following this guide, you've learned how to connect to Microsoft Exchange Web
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - It's a library designed to work with email protocols like EWS, POP3, and IMAP.
-2. **How do I handle authentication errors when connecting to EWS?**
-   - Double-check your credentials and ensure they have the necessary permissions.
-3. **Can Aspose.Email be used with on-premises Exchange servers?**
-   - Yes, but ensure that the server supports EWS and that you provide correct URI details.
-4. **What are some common performance issues when using Aspose.Email?**
-   - Network latency, improper resource disposal, and inefficient data handling can affect performance.
-5. **Where can I find support for Aspose.Email?**
-   - Visit their [support forum](https://forum.aspose.com/c/email/10) or consult the official documentation.
+**What is Aspose.Email for .NET?**  
+It's a library designed to work with email protocols like EWS, POP3, and IMAP.
+
+**How do I handle authentication errors when connecting to EWS?**  
+Double-check your credentials and ensure they have the necessary permissions.
+
+**Can Aspose.Email be used with on-premises Exchange servers?**  
+Yes, but ensure that the server supports EWS and that you provide correct URI details.
+
+**What are some common performance issues when using Aspose.Email?**  
+Network latency, improper resource disposal, and inefficient data handling can affect performance.
+
+**Where can I find support for Aspose.Email?**  
+Visit their [support forum](https://forum.aspose.com/c/email/10) or consult the official documentation.
 
 ## Resources
 

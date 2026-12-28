@@ -138,20 +138,20 @@ Pronti a portare le vostre competenze al livello successivo? Provate a implement
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per Java?**
-   - Si tratta di una libreria che offre funzionalità complete di manipolazione della posta elettronica, incluso il supporto POP3.
+**Che cos'è Aspose.Email per Java?**  
+Si tratta di una libreria che offre funzionalità complete di manipolazione della posta elettronica, incluso il supporto POP3.
 
-2. **Come gestisco gli errori durante la connessione a un server POP3?**
-   - Implementare la gestione degli errori utilizzando blocchi try-catch e verificare eccezioni specifiche correlate a problemi di rete o errori di autenticazione.
+**Come gestisco gli errori durante la connessione a un server POP3?**  
+Implementare la gestione degli errori utilizzando blocchi try-catch e verificare eccezioni specifiche correlate a problemi di rete o errori di autenticazione.
 
-3. **Aspose.Email può funzionare anche con i server IMAP?**
-   - Sì, Aspose.Email supporta più protocolli, tra cui IMAP, SMTP ed Exchange Web Services (EWS).
+**Aspose.Email può funzionare anche con i server IMAP?**  
+Sì, Aspose.Email supporta più protocolli, tra cui IMAP, SMTP ed Exchange Web Services (EWS).
 
-4. **Quali sono le opzioni di licenza per Aspose.Email?**
-   - Le opzioni includono una prova gratuita, licenze temporanee per test estesi e licenze complete da acquistare per l'uso in produzione.
+**Quali sono le opzioni di licenza per Aspose.Email?**  
+Le opzioni includono una prova gratuita, licenze temporanee per test estesi e licenze complete da acquistare per l'uso in produzione.
 
-5. **Come posso ottimizzare le prestazioni di recupero delle email con Aspose.Email?**
-   - Utilizzare il pool di connessioni, limitare le dimensioni di recupero dei messaggi e gestire le risorse in modo efficiente per migliorare le prestazioni.
+**Come posso ottimizzare le prestazioni di recupero delle email con Aspose.Email?**  
+Utilizzare il pool di connessioni, limitare le dimensioni di recupero dei messaggi e gestire le risorse in modo efficiente per migliorare le prestazioni.
 
 ## Risorse
 

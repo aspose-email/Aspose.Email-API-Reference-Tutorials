@@ -185,20 +185,20 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümü ortamınıza uygulam
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - EWS gibi çeşitli protokoller aracılığıyla e-posta yönetimini kolaylaştıran bir kütüphane.
-   
-2. **Aspose.Email için lisans nasıl alabilirim?**
-   - Ücretsiz denemeyle başlayabilir, geçici lisans başvurusunda bulunabilir veya tam lisans satın alabilirsiniz.
+**Aspose.Email for .NET nedir?**  
+EWS gibi çeşitli protokoller aracılığıyla e-posta yönetimini kolaylaştıran bir kütüphane.
 
-3. **Exchange sunucusu olmadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, Exchange sunucularının ötesinde birden fazla e-posta protokolünü ve hizmetini destekler.
+**Aspose.Email için lisans nasıl alabilirim?**  
+Ücretsiz denemeyle başlayabilir, geçici lisans başvurusunda bulunabilir veya tam lisans satın alabilirsiniz.
 
-4. **EWS'yi Aspose.Email ile kullanmanın faydaları nelerdir?**
-   - Exchange posta kutusu verilerine ayrıntılı erişim sağlayarak gelişmiş yönetim yeteneklerine olanak tanır.
+**Exchange sunucusu olmadan Aspose.Email'i kullanabilir miyim?**  
+Evet, Exchange sunucularının ötesinde birden fazla e-posta protokolünü ve hizmetini destekler.
 
-5. **Exchange sunucumdaki bağlantı sorunlarını nasıl giderebilirim?**
-   - Ağ kimlik bilgilerinizi doğrulayın, sunucu kullanılabilirliğini kontrol edin ve kurulumunuz için doğru URI'yi kullandığınızdan emin olun.
+**EWS'yi Aspose.Email ile kullanmanın faydaları nelerdir?**  
+Exchange posta kutusu verilerine ayrıntılı erişim sağlayarak gelişmiş yönetim yeteneklerine olanak tanır.
+
+**Exchange sunucumdaki bağlantı sorunlarını nasıl giderebilirim?**  
+Ağ kimlik bilgilerinizi doğrulayın, sunucu kullanılabilirliğini kontrol edin ve kurulumunuz için doğru URI'yi kullandığınızdan emin olun.
 
 ## Kaynaklar
 

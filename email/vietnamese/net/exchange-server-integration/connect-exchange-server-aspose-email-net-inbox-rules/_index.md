@@ -146,16 +146,21 @@ Khám phá thêm bằng cách tùy chỉnh các quy tắc dựa trên các đi�
 **Kêu gọi hành động:** Hãy thử áp dụng các giải pháp này vào môi trường của bạn để tận mắt chứng kiến lợi ích!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện cho phép thực hiện các tác vụ quản lý email bao gồm gửi, nhận và sắp xếp email thông qua máy chủ Exchange.
-2. **Tôi có thể kết nối tới bất kỳ máy chủ Exchange nào bằng phương pháp này không?**
-   - Có, miễn là bạn có thông tin đăng nhập và URL chính xác.
-3. **Tôi phải xử lý lỗi xác thực khi kết nối với máy chủ như thế nào?**
-   - Kiểm tra lại tên người dùng, mật khẩu, tên miền và kết nối mạng của bạn.
-4. **Một số vấn đề phổ biến khi tạo quy tắc là gì?**
-   - Đảm bảo ID thư mục tồn tại; xác minh rằng các điều kiện được thiết lập chính xác theo nội dung email hoặc người gửi.
-5. **Có giới hạn số lượng quy tắc tôi có thể tạo không?**
-   - Mặc dù Aspose.Email không áp đặt giới hạn, hãy kiểm tra chính sách của máy chủ Exchange để biết bất kỳ hạn chế nào.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện cho phép thực hiện các tác vụ quản lý email bao gồm gửi, nhận và sắp xếp email thông qua máy chủ Exchange.
+
+**Tôi có thể kết nối tới bất kỳ máy chủ Exchange nào bằng phương pháp này không?**  
+Có, miễn là bạn có thông tin đăng nhập và URL chính xác.
+
+**Tôi phải xử lý lỗi xác thực khi kết nối với máy chủ như thế nào?**  
+Kiểm tra lại tên người dùng, mật khẩu, tên miền và kết nối mạng của bạn.
+
+**Một số vấn đề phổ biến khi tạo quy tắc là gì?**  
+Đảm bảo ID thư mục tồn tại; xác minh rằng các điều kiện được thiết lập chính xác theo nội dung email hoặc người gửi.
+
+**Có giới hạn số lượng quy tắc tôi có thể tạo không?**  
+Mặc dù Aspose.Email không áp đặt giới hạn, hãy kiểm tra chính sách của máy chủ Exchange để biết bất kỳ hạn chế nào.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

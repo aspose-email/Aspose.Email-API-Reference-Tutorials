@@ -109,16 +109,21 @@ Fedezze fel az Aspose.Email további funkcióit, például az e-mailek lekérés
 Próbáld ki ezt a megoldást a következő projektedben, és tapasztald meg az e-mailek programozott kezelésének egyszerűségét!
 
 ## GYIK szekció
-1. **Mi az az IMAP szerver?**
-   - Az IMAP (Internet Message Access Protocol) szerver egy központi szerveren tárolja az e-mail üzeneteket, lehetővé téve az ügyfelek számára, hogy távolról megtekinthessék és kezelhessék postafiókjaikat.
-2. **Hogyan oldhatom meg az Aspose.Email kapcsolódási problémáit?**
-   - Győződjön meg arról, hogy a helyes szervercímet, felhasználónevet és jelszót használja. Ellenőrizze a hálózati problémákat vagy a tűzfalkorlátozásokat, amelyek blokkolhatják a kapcsolatokat.
-3. **Használhatom az Aspose.Emailt kereskedelmi alkalmazásokhoz?**
-   - Igen, de a próbaidőszakon túli kereskedelmi felhasználáshoz licencet kell vásárolnia.
-4. **Milyen biztonsági funkciókat támogat az Aspose.Email az IMAP-kiszolgálókhoz való csatlakozáskor?**
-   - Támogatja az SSL/TLS titkosítást a szerverrel való kommunikáció biztonsága érdekében.
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Használja az Aspose.Email által biztosított kötegelt feldolgozást és aszinkron metódusokat az erőforrások hatékony kezeléséhez.
+
+**Mi az az IMAP szerver?**  
+Az IMAP (Internet Message Access Protocol) szerver egy központi szerveren tárolja az e-mail üzeneteket, lehetővé téve az ügyfelek számára, hogy távolról megtekinthessék és kezelhessék postafiókjaikat.
+
+**Hogyan oldhatom meg az Aspose.Email kapcsolódási problémáit?**  
+Győződjön meg arról, hogy a helyes szervercímet, felhasználónevet és jelszót használja. Ellenőrizze a hálózati problémákat vagy a tűzfalkorlátozásokat, amelyek blokkolhatják a kapcsolatokat.
+
+**Használhatom az Aspose.Emailt kereskedelmi alkalmazásokhoz?**  
+Igen, de a próbaidőszakon túli kereskedelmi felhasználáshoz licencet kell vásárolnia.
+
+**Milyen biztonsági funkciókat támogat az Aspose.Email az IMAP-kiszolgálókhoz való csatlakozáskor?**  
+Támogatja az SSL/TLS titkosítást a szerverrel való kommunikáció biztonsága érdekében.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Használja az Aspose.Email által biztosított kötegelt feldolgozást és aszinkron metódusokat az erőforrások hatékony kezeléséhez.
 
 ## Erőforrás
 - [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)

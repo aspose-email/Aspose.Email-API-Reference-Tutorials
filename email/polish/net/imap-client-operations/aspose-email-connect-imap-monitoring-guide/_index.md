@@ -181,20 +181,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ integrację dodatkowych funkcji,
 
 ## Sekcja FAQ
 
-**P1: Jak poradzić sobie z błędami połączenia w Aspose.Email?**
-- Upewnij się, że adres serwera i poświadczenia są poprawne. Zaimplementuj bloki try-catch wokół logiki połączenia, aby sprawnie obsługiwać wyjątki.
+**P1: Jak poradzić sobie z błędami połączenia w Aspose.Email?**  
+Upewnij się, że adres serwera i poświadczenia są poprawne. Zaimplementuj bloki try-catch wokół logiki połączenia, aby sprawnie obsługiwać wyjątki.
 
-**P2: Czy mogę monitorować wiele folderów IMAP jednocześnie?**
-- Tak, możesz rozpocząć monitorowanie różnych folderów, dzwoniąc pod numer `StartMonitoring` dla każdego folderu.
+**P2: Czy mogę monitorować wiele folderów IMAP jednocześnie?**  
+Tak, możesz rozpocząć monitorowanie różnych folderów, dzwoniąc pod numer `StartMonitoring` dla każdego folderu.
 
-**P3: Co się stanie, jeśli moja aplikacja nie otrzyma natychmiastowych powiadomień e-mail?**
-- Sprawdź łączność sieciową i upewnij się, że Twój serwer obsługuje protokoły powiadomień w czasie rzeczywistym, takie jak IDLE.
+**P3: Co się stanie, jeśli moja aplikacja nie otrzyma natychmiastowych powiadomień e-mail?**  
+Sprawdź łączność sieciową i upewnij się, że Twój serwer obsługuje protokoły powiadomień w czasie rzeczywistym, takie jak IDLE.
 
-**P4: Jak zabezpieczyć połączenia SMTP za pomocą Aspose.Email?**
-- Użyj ustawień SSL/TLS dostępnych w `SmtpClient` konfiguracja zapewniająca bezpieczną komunikację.
+**P4: Jak zabezpieczyć połączenia SMTP za pomocą Aspose.Email?**  
+Użyj ustawień SSL/TLS dostępnych w `SmtpClient` konfiguracja zapewniająca bezpieczną komunikację.
 
-**P5: Czy istnieje sposób na tymczasowe wstrzymanie monitorowania poczty e-mail?**
-- Chociaż nie jest to bezpośrednio obsługiwane, możesz zatrzymać monitorowanie i ponownie je uruchomić w razie potrzeby, używając `StopMonitoring` I `StartMonitoring`.
+**P5: Czy istnieje sposób na tymczasowe wstrzymanie monitorowania poczty e-mail?**  
+Chociaż nie jest to bezpośrednio obsługiwane, możesz zatrzymać monitorowanie i ponownie je uruchomić w razie potrzeby, używając `StopMonitoring` I `StartMonitoring`.
 
 ## Zasoby
 

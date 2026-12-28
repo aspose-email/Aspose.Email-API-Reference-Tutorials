@@ -124,16 +124,20 @@ string body_without_url = mail.GetHtmlBodyText(false); // 'false' 排除 URL
 
 ## 常見問題部分
 
-1. **Aspose.Email .NET 用於什麼？**
-   - 它是一個以程式設計方式管理電子郵件檔案和訊息的函式庫，包括讀取、寫入和修改。
-2. **如何在提取的文本中包含 URL？**
-   - 呼叫時設定參數為true `GetHtmlBodyText`。
-3. **我可以一次從多封電子郵件中提取純文字嗎？**
-   - 是的，單獨處理每個電子郵件檔案或使用並行處理技術以提高效率。
-4. **如果我的許可證無效會怎樣？**
-   - 在獲得有效許可證之前，您將只能使用試用功能。
-5. **在哪裡可以找到更多 Aspose.Email 使用的範例？**
-   - 訪問 [Aspose.Email GitHub 儲存庫](https://github.com/aspose-email/Aspose.Email-for-.NET) 以獲取程式碼範例和教程。
+**Aspose.Email .NET 用於什麼？**  
+它是一個以程式設計方式管理電子郵件檔案和訊息的函式庫，包括讀取、寫入和修改。
+
+**如何在提取的文本中包含 URL？**  
+呼叫時設定參數為true `GetHtmlBodyText`。
+
+**我可以一次從多封電子郵件中提取純文字嗎？**  
+是的，單獨處理每個電子郵件檔案或使用並行處理技術以提高效率。
+
+**如果我的許可證無效會怎樣？**  
+在獲得有效許可證之前，您將只能使用試用功能。
+
+**在哪裡可以找到更多 Aspose.Email 使用的範例？**  
+訪問 [Aspose.Email GitHub 儲存庫](https://github.com/aspose-email/Aspose.Email-for-.NET) 以獲取程式碼範例和教程。
 
 ## 資源
 - **文件:** [Aspose.Email文檔](https://reference.aspose.com/email/net/)

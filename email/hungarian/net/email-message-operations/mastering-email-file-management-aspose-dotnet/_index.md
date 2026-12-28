@@ -172,16 +172,20 @@ Alkalmazd ezeket a megoldásokat a projektjeidben, és nézd meg a különbsége
 
 ## GYIK szekció
 
-1. **Milyen formátumokat tud kezelni az Aspose.Email for .NET?**
-   - Számos e-mail formátumot támogat, beleértve az EML-t, MSG-t, MHTML-t és egyebeket.
-2. **Ki tudom nyerni a mellékleteket titkosított e-mailekből?**
-   - Igen, de először vissza kell dekódolnia az e-maileket, mielőtt feldolgozná őket az Aspose.Email segítségével.
-3. **Lehetséges módosítani egy e-mailt a mellékletek mentése előtt?**
-   - Feltétlenül! Használd a `MailMessage` tiltakozhat az e-mailek szükség szerinti szerkesztése vagy frissítése ellen.
-4. **Hogyan kezelhetem hatékonyan a nagyméretű e-mail fájlokat?**
-   - A fájlokat darabokban dolgozza fel, és memóriakezelési technikákat használjon, például a streamek használat utáni megsemmisítését.
-5. **Használható az Aspose.Email e-mailek küldésére?**
-   - Igen, támogatja a különféle protokolokat, beleértve az SMTP-t is, amely lehetővé teszi az e-mailek programozott küldését.
+**Milyen formátumokat tud kezelni az Aspose.Email for .NET?**  
+Számos e-mail formátumot támogat, beleértve az EML-t, MSG-t, MHTML-t és egyebeket.
+
+**Ki tudom nyerni a mellékleteket titkosított e-mailekből?**  
+Igen, de először vissza kell dekódolnia az e-maileket, mielőtt feldolgozná őket az Aspose.Email segítségével.
+
+**Lehetséges módosítani egy e-mailt a mellékletek mentése előtt?**  
+Feltétlenül! Használd a `MailMessage` tiltakozhat az e-mailek szükség szerinti szerkesztése vagy frissítése ellen.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű e-mail fájlokat?**  
+A fájlokat darabokban dolgozza fel, és memóriakezelési technikákat használjon, például a streamek használat utáni megsemmisítését.
+
+**Használható az Aspose.Email e-mailek küldésére?**  
+Igen, támogatja a különféle protokolokat, beleértve az SMTP-t is, amely lehetővé teszi az e-mailek programozott küldését.
 
 ## Erőforrás
 

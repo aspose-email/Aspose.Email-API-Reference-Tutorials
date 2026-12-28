@@ -115,16 +115,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membac
 Siap menerapkan ini dalam proyek Anda? Mulailah dengan menguji menggunakan file contoh dan jelajahi kemampuan tambahan yang ditawarkan oleh Aspose.Email.
 
 ## Bagian FAQ
-1. **Apa itu MAPI?**  
-   MAPI (Messaging Application Programming Interface) adalah protokol yang digunakan untuk penanganan email, khususnya di Microsoft Outlook.
-2. **Bagaimana cara menangani nilai status penerima yang berbeda?**  
-   Periksa `RecipientTrackStatus` properti terhadap enum yang ditentukan untuk menentukan apakah enum tersebut diterima, ditolak, atau tidak ditanggapi.
-3. **Bisakah ini diintegrasikan dengan platform lain?**  
-   Ya, Aspose.Email dapat terintegrasi dengan berbagai sistem, termasuk CRM dan alat manajemen proyek.
-4. **Apa praktik terbaik untuk manajemen memori di .NET saat menggunakan Aspose.Email?**  
-   Buang objek dengan benar dan tangani pengecualian untuk memastikan penggunaan sumber daya yang efisien.
-5. **Bagaimana cara memecahkan masalah jalur berkas?**  
-   Verifikasi bahwa direktori yang ditentukan ada dan aplikasi Anda memiliki izin baca/tulis.
+
+**Apa itu MAPI?**  
+MAPI (Messaging Application Programming Interface) adalah protokol yang digunakan untuk penanganan email, khususnya di Microsoft Outlook.
+
+**Bagaimana cara menangani nilai status penerima yang berbeda?**  
+Periksa `RecipientTrackStatus` properti terhadap enum yang ditentukan untuk menentukan apakah enum tersebut diterima, ditolak, atau tidak ditanggapi.
+
+**Bisakah ini diintegrasikan dengan platform lain?**  
+Ya, Aspose.Email dapat terintegrasi dengan berbagai sistem, termasuk CRM dan alat manajemen proyek.
+
+**Apa praktik terbaik untuk manajemen memori di .NET saat menggunakan Aspose.Email?**  
+Buang objek dengan benar dan tangani pengecualian untuk memastikan penggunaan sumber daya yang efisien.
+
+**Bagaimana cara memecahkan masalah jalur berkas?**  
+Verifikasi bahwa direktori yang ditentukan ada dan aplikasi Anda memiliki izin baca/tulis.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

@@ -164,16 +164,20 @@ Explore outras funcionalidades oferecidas pelo Aspose.Email, como recebimento de
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para Java?**
-   - Uma biblioteca abrangente para gerenciamento de e-mail que oferece suporte ao envio, recebimento e processamento de e-mails usando diferentes protocolos, incluindo EWS.
-2. **Como posso obter uma licença de teste para o Aspose.Email?**
-   - Visite o [Página de teste gratuito do Aspose](https://releases.aspose.com/email/java/) para baixar uma licença temporária.
-3. **Posso usar esta biblioteca com outros frameworks Java, como Spring ou Hibernate?**
-   - Sim, você pode integrar o Aspose.Email perfeitamente a qualquer estrutura de aplicativo baseada em Java.
-4. **Quais são os problemas comuns ao se conectar a um Exchange Server?**
-   - URLs de servidor incorretas, credenciais inválidas e problemas de conectividade de rede são problemas típicos encontrados.
-5. **Como posso solucionar problemas de entregas de e-mail com falha?**
-   - Verifique os logs em busca de mensagens de erro, verifique o status do servidor e garanta que o conteúdo do seu e-mail esteja de acordo com os formatos padrão.
+**O que é Aspose.Email para Java?**  
+Uma biblioteca abrangente para gerenciamento de e-mail que oferece suporte ao envio, recebimento e processamento de e-mails usando diferentes protocolos, incluindo EWS.
+
+**Como posso obter uma licença de teste para o Aspose.Email?**  
+Visite o [Página de teste gratuito do Aspose](https://releases.aspose.com/email/java/) para baixar uma licença temporária.
+
+**Posso usar esta biblioteca com outros frameworks Java, como Spring ou Hibernate?**  
+Sim, você pode integrar o Aspose.Email perfeitamente a qualquer estrutura de aplicativo baseada em Java.
+
+**Quais são os problemas comuns ao se conectar a um Exchange Server?**  
+URLs de servidor incorretas, credenciais inválidas e problemas de conectividade de rede são problemas típicos encontrados.
+
+**Como posso solucionar problemas de entregas de e-mail com falha?**  
+Verifique os logs em busca de mensagens de erro, verifique o status do servidor e garanta que o conteúdo do seu e-mail esteja de acordo com os formatos padrão.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)

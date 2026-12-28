@@ -130,16 +130,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menetapkan lokal untuk thread An
 Siap menerapkan solusi ini? Cobalah langkah-langkah yang diuraikan di atas dan integrasikan ke dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menetapkan lokal tertentu untuk aplikasi Java saya menggunakan Aspose.Email?**
-   - Menggunakan `CurrentThreadSettings.setLocale()` dengan string lokal yang diinginkan, seperti "en-US".
-2. **Dapatkah saya menggunakan Aspose.Email untuk pemrosesan email secara batch?**
-   - Ya, dirancang untuk menangani operasi massal secara efisien.
-3. **Bagaimana jika pembuatan file PST saya gagal akibat izin yang tidak memadai?**
-   - Pastikan aplikasi Anda memiliki akses tulis ke jalur direktori yang ditentukan.
-4. **Bagaimana cara memperoleh lisensi sementara untuk Aspose.Email Java?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang fitur Aspose.Email?**
-   - Lihat selengkapnya [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/).
+
+**Bagaimana cara menetapkan lokal tertentu untuk aplikasi Java saya menggunakan Aspose.Email?**  
+Menggunakan `CurrentThreadSettings.setLocale()` dengan string lokal yang diinginkan, seperti "en-US".
+
+**Dapatkah saya menggunakan Aspose.Email untuk pemrosesan email secara batch?**  
+Ya, dirancang untuk menangani operasi massal secara efisien.
+
+**Bagaimana jika pembuatan file PST saya gagal akibat izin yang tidak memadai?**  
+Pastikan aplikasi Anda memiliki akses tulis ke jalur direktori yang ditentukan.
+
+**Bagaimana cara memperoleh lisensi sementara untuk Aspose.Email Java?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang fitur Aspose.Email?**  
+Lihat selengkapnya [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/).
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi semua fungsi [Di Sini](https://reference.aspose.com/email/java/).

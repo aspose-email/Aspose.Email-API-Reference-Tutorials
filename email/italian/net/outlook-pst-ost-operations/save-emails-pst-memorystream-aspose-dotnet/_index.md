@@ -112,16 +112,21 @@ Hai imparato come salvare le email dai file PST in `MemoryStream` Utilizzando As
 - Valuta la possibilità di integrare questa funzionalità nelle tue soluzioni di gestione della posta elettronica esistenti.
 
 ## Sezione FAQ
-1. **Posso salvare le email da cartelle diverse da Posta in arrivo?**
-   - Sì, modifica il percorso della cartella in `GetSubFolder("Inbox")` a qualsiasi nome di cartella desiderato.
-2. **Cosa succede se un file PST è protetto da password?**
-   - Per accedere ai contenuti sarà necessario fornire le credenziali o rimuovere la protezione.
-3. **Come gestisco le eccezioni durante l'estrazione delle email?**
-   - Implementare blocchi try-catch attorno a operazioni critiche come `FromFile` E `SaveMessageToStream`.
-4. **È possibile salvare le email su disco da un MemoryStream?**
-   - Sì, scrivendo il `MemoryStream` contenuto in un file utilizzando i metodi .NET standard.
-5. **Aspose.Email è in grado di gestire in modo efficiente file PST di grandi dimensioni?**
-   - Sì, ma prendi in considerazione l'ottimizzazione del codice per quanto riguarda le prestazioni e l'utilizzo della memoria, come discusso in precedenza.
+
+**Posso salvare le email da cartelle diverse da Posta in arrivo?**  
+Sì, modifica il percorso della cartella in `GetSubFolder("Inbox")` a qualsiasi nome di cartella desiderato.
+
+**Cosa succede se un file PST è protetto da password?**  
+Per accedere ai contenuti sarà necessario fornire le credenziali o rimuovere la protezione.
+
+**Come gestisco le eccezioni durante l'estrazione delle email?**  
+Implementare blocchi try-catch attorno a operazioni critiche come `FromFile` E `SaveMessageToStream`.
+
+**È possibile salvare le email su disco da un MemoryStream?**  
+Sì, scrivendo il `MemoryStream` contenuto in un file utilizzando i metodi .NET standard.
+
+**Aspose.Email è in grado di gestire in modo efficiente file PST di grandi dimensioni?**  
+Sì, ma prendi in considerazione l'ottimizzazione del codice per quanto riguarda le prestazioni e l'utilizzo della memoria, come discusso in precedenza.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

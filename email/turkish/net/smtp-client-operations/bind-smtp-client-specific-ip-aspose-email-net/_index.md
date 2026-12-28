@@ -130,20 +130,20 @@ Bu eğitimde, Aspose.Email for .NET kullanarak belirli bir IP adresiyle bir SMTP
 
 ## SSS Bölümü
 
-**S1: Gerçek e-postalar göndermeden SMTP istemci yapılandırmamı nasıl test edebilirim?**
-- Canlı yayına geçmeden önce ayarları doğrulamak için bir hazırlama ortamı veya alternatif bir sunucu kullanın.
+**S1: Gerçek e-postalar göndermeden SMTP istemci yapılandırmamı nasıl test edebilirim?**  
+Canlı yayına geçmeden önce ayarları doğrulamak için bir hazırlama ortamı veya alternatif bir sunucu kullanın.
 
-**S2: Belirli bir IP adresine bağlanmanın güvenlik açısından etkileri nelerdir?**
-- Belirli bir IP'ye bağlanmak, öngörülebilir ağ yollarını garanti eder ve dinamik IP değişiklikleriyle ilişkili riskleri azaltır.
+**S2: Belirli bir IP adresine bağlanmanın güvenlik açısından etkileri nelerdir?**  
+Belirli bir IP'ye bağlanmak, öngörülebilir ağ yollarını garanti eder ve dinamik IP değişiklikleriyle ilişkili riskleri azaltır.
 
-**S3: Aspose.Email, SMTP'nin yanı sıra birden fazla e-posta protokolünü de destekleyebilir mi?**
-- Evet, POP3, IMAP4 ve diğerlerini destekler. Kontrol edin [Aspose'un belgeleri](https://reference.aspose.com/email/net/) Daha detaylı bilgi için.
+**S3: Aspose.Email, SMTP'nin yanı sıra birden fazla e-posta protokolünü de destekleyebilir mi?**  
+Evet, POP3, IMAP4 ve diğerlerini destekler. Kontrol edin [Aspose'un belgeleri](https://reference.aspose.com/email/net/) Daha detaylı bilgi için.
 
-**S4: Aspose.Email ile e-posta eklerini yönetmenin bir yolu var mı?**
-- Aspose.Email, ekleri işlemek için sağlam yöntemler sağlar. Ek yönetimi özellikleri için API'yi keşfedin.
+**S4: Aspose.Email ile e-posta eklerini yönetmenin bir yolu var mı?**  
+Aspose.Email, ekleri işlemek için sağlam yöntemler sağlar. Ek yönetimi özellikleri için API'yi keşfedin.
 
-**S5: Aspose.Email üzerinden e-posta gönderirken oluşan hataları nasıl çözebilirim?**
-- Try-catch bloklarını kullanarak hata işlemeyi uygulayın ve sorun giderme için ayrıntılı mesajları günlüğe kaydedin.
+**S5: Aspose.Email üzerinden e-posta gönderirken oluşan hataları nasıl çözebilirim?**  
+Try-catch bloklarını kullanarak hata işlemeyi uygulayın ve sorun giderme için ayrıntılı mesajları günlüğe kaydedin.
 
 ## Kaynaklar
 

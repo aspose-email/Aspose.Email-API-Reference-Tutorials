@@ -135,20 +135,20 @@ Készen állsz a gyakorlatba ültetni? Látogass el az alábbi források részhe
 
 ## GYIK szekció
 
-1. **Mi az SSL tanúsítvány?**
-   - Az SSL tanúsítvány az adatok titkosításával biztosítja a biztonságos kommunikációt a kliens és a szerver között.
+**Mi az SSL tanúsítvány?**  
+Az SSL tanúsítvány az adatok titkosításával biztosítja a biztonságos kommunikációt a kliens és a szerver között.
 
-2. **Mikor kell figyelmen kívül hagynom az SSL tanúsítványokat?**
-   - Csak nem termelési környezetben, tesztelési vagy fejlesztési célokra érdemes figyelmen kívül hagyni őket.
+**Mikor kell figyelmen kívül hagynom az SSL tanúsítványokat?**  
+Csak nem termelési környezetben, tesztelési vagy fejlesztési célokra érdemes figyelmen kívül hagyni őket.
 
-3. **Biztonságos megkerülni az SSL-érvényesítést éles környezetben?**
-   - Nem, a biztonság fenntartása érdekében mindig szigorú SSL-érvényesítést kell kikényszeríteni az éles alkalmazásokban.
+**Biztonságos megkerülni az SSL-érvényesítést éles környezetben?**  
+Nem, a biztonság fenntartása érdekében mindig szigorú SSL-érvényesítést kell kikényszeríteni az éles alkalmazásokban.
 
-4. **Hogyan szerezhetek Aspose.Email licencet?**
-   - Látogassa meg a hivatalos Aspose weboldalt a próbaverzió és a vásárlási lehetőségek megtekintéséhez.
+**Hogyan szerezhetek Aspose.Email licencet?**  
+Látogassa meg a hivatalos Aspose weboldalt a próbaverzió és a vásárlási lehetőségek megtekintéséhez.
 
-5. **Mi van, ha más hálózati problémákba ütközöm?**
-   - Ellenőrizze a hálózati konfigurációt, és további segítségért forduljon az Aspose ügyfélszolgálatához.
+**Mi van, ha más hálózati problémákba ütközöm?**  
+Ellenőrizze a hálózati konfigurációt, és további segítségért forduljon az Aspose ügyfélszolgálatához.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

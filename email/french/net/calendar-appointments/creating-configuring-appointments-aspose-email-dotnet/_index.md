@@ -129,16 +129,20 @@ Ce guide vous a permis d'acquérir les connaissances nécessaires pour créer et
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Email pour planifier des rendez-vous récurrents ?**
-   - Oui, en mettant en place des modèles de récurrence au sein du `Appointment` objet.
-2. **Est-il possible d'intégrer cela avec des calendriers tiers ?**
-   - Absolument ! Utilisez le format de fichier ICS enregistré pour plus de compatibilité.
-3. **Quels sont les pièges courants lors de la création de rendez-vous par programmation ?**
-   - Assurez-vous que les fuseaux horaires et les formats de date sont cohérents entre les systèmes.
-4. **Comment gérer les mises à jour de rendez-vous dans un environnement multi-utilisateur ?**
-   - Implémentez une logique pour vérifier les rendez-vous existants avant de les mettre à jour ou d'en créer de nouveaux.
-5. **Aspose.Email peut-il gérer les pièces jointes dans les événements du calendrier ?**
-   - Les pièces jointes peuvent être gérées, mais elles nécessitent une gestion supplémentaire au sein du `Appointment` objet.
+**Puis-je utiliser Aspose.Email pour planifier des rendez-vous récurrents ?**  
+Oui, en mettant en place des modèles de récurrence au sein du `Appointment` objet.
+
+**Est-il possible d'intégrer cela avec des calendriers tiers ?**  
+Absolument ! Utilisez le format de fichier ICS enregistré pour plus de compatibilité.
+
+**Quels sont les pièges courants lors de la création de rendez-vous par programmation ?**  
+Assurez-vous que les fuseaux horaires et les formats de date sont cohérents entre les systèmes.
+
+**Comment gérer les mises à jour de rendez-vous dans un environnement multi-utilisateur ?**  
+Implémentez une logique pour vérifier les rendez-vous existants avant de les mettre à jour ou d'en créer de nouveaux.
+
+**Aspose.Email peut-il gérer les pièces jointes dans les événements du calendrier ?**  
+Les pièces jointes peuvent être gérées, mais elles nécessitent une gestion supplémentaire au sein du `Appointment` objet.
 
 ## Ressources
 

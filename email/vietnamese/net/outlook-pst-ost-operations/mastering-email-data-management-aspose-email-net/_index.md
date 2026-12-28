@@ -152,16 +152,20 @@ Trong hướng dẫn này, bạn đã học cách tải và trích xuất tin nh
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
-2. **Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng kịp thời và xử lý dữ liệu theo từng phần.
-3. **Cách tốt nhất để tích hợp Aspose.Email với các hệ thống khác là gì?**
-   - Sử dụng các API và thư viện hỗ trợ .NET để tích hợp liền mạch.
-4. **Có hạn chế nào khi đọc thư mục con không?**
-   - Đảm bảo quyền thích hợp được thiết lập trên các tệp OLM đang được truy cập.
-5. **Tôi có thể chỉnh sửa tin nhắn email sau khi trích xuất chúng không?**
-   - Có, hãy sử dụng các đối tượng MapiMessage để chỉnh sửa và lưu lại các thay đổi vào bộ nhớ nếu cần.
+**Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng kịp thời và xử lý dữ liệu theo từng phần.
+
+**Cách tốt nhất để tích hợp Aspose.Email với các hệ thống khác là gì?**  
+Sử dụng các API và thư viện hỗ trợ .NET để tích hợp liền mạch.
+
+**Có hạn chế nào khi đọc thư mục con không?**  
+Đảm bảo quyền thích hợp được thiết lập trên các tệp OLM đang được truy cập.
+
+**Tôi có thể chỉnh sửa tin nhắn email sau khi trích xuất chúng không?**  
+Có, hãy sử dụng các đối tượng MapiMessage để chỉnh sửa và lưu lại các thay đổi vào bộ nhớ nếu cần.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

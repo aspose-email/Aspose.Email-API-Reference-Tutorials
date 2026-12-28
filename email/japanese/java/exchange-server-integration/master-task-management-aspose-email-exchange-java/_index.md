@@ -189,8 +189,8 @@ Aspose.Email for Java を使用する場合は、最適なパフォーマンス�
 
 ## FAQセクション
 
-1. **Aspose.Email Java とは何ですか?**  
-   Aspose.Email for Java は、Java を使用して Microsoft Exchange サーバーとの電子メール通信を容易にするライブラリです。
+**Aspose.Email Java とは何ですか?**  
+Aspose.Email for Java は、Java を使用して Microsoft Exchange サーバーとの電子メール通信を容易にするライブラリです。
 
-2. **プロジェクトで Aspose.Email を設定するにはどうすればよいですか?**  
-   Mavenの依存関係を `pom.xml` 上記の説明に従って環境を構成します。
+**プロジェクトで Aspose.Email を設定するにはどうすればよいですか?**  
+Mavenの依存関係を `pom.xml` 上記の説明に従って環境を構成します。

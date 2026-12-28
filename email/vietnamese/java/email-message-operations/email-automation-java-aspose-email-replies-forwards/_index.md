@@ -229,19 +229,6 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 
 Hãy thử triển khai các giải pháp này trong dự án của bạn ngay hôm nay và trải nghiệm năng suất được cải thiện!
 
-## Phần Câu hỏi thường gặp
-
-1. **Aspose.Email for Java là gì?**  
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển quản lý email một cách lập trình, bao gồm tạo, chỉnh sửa và gửi email.
-2. **Làm thế nào để xử lý tệp đính kèm khi trả lời hoặc chuyển tiếp tin nhắn?**  
-   - Lớp `MapiMessage` cung cấp các phương thức để truy cập và thao tác các tệp đính kèm của tin nhắn. Sử dụng các phương thức này để bao gồm hoặc chỉnh sửa tệp đính kèm khi cần.
-3. **Tôi có thể tùy chỉnh thêm nội dung phản hồi không?**  
-   - Có, bạn có thể sử dụng các thẻ HTML trong phương thức `setResponseText` để định dạng phản hồi một cách sáng tạo.
-4. **Nếu phiên bản Java của tôi khác JDK 16 thì sao?**  
-   - Đảm bảo chỉ định `<classifier>` đúng trong phụ thuộc Maven của bạn hoặc tải xuống tệp JAR tương thích với phiên bản Java của bạn.
-5. **Có giới hạn nào với giấy phép dùng thử miễn phí không?**  
-   - Giấy phép dùng thử cung cấp đầy đủ các tính năng nhưng có thể bao gồm watermark hoặc giới hạn thời gian nếu không mua bản đầy đủ.
-
 ## Câu hỏi thường gặp
 
 **Q: Aspose.Email có hỗ trợ phân tích tệp MSG lớn hơn 200 MB không?**  
@@ -258,6 +245,21 @@ A: Có, Aspose.Email for Java hoàn toàn tương thích với Docker, Kubernete
 
 **Q: Làm sao để ghi lại thời gian xử lý cho mỗi tệp MSG?**  
 A: Bao quanh chuỗi tải‑xử lý‑lưu bằng `System.nanoTime()` hoặc một framework ghi log như SLF4J.
+
+**Q: Aspose.Email for Java là gì?**  
+A: Một thư viện mạnh mẽ cho phép các nhà phát triển quản lý email một cách lập trình, bao gồm tạo, chỉnh sửa và gửi email.
+
+**Q: Làm thế nào để xử lý tệp đính kèm khi trả lời hoặc chuyển tiếp tin nhắn?**  
+A: Lớp `MapiMessage` cung cấp các phương thức để truy cập và thao tác các tệp đính kèm của tin nhắn. Sử dụng các phương thức này để bao gồm hoặc chỉnh sửa tệp đính kèm khi cần.
+
+**Q: Tôi có thể tùy chỉnh thêm nội dung phản hồi không?**  
+A: Có, bạn có thể sử dụng các thẻ HTML trong phương thức `setResponseText` để định dạng phản hồi một cách sáng tạo.
+
+**Q: Nếu phiên bản Java của tôi khác JDK 16 thì sao?**  
+A: Đảm bảo chỉ định `<classifier>` đúng trong phụ thuộc Maven của bạn hoặc tải xuống tệp JAR tương thích với phiên bản Java của bạn.
+
+**Q: Có giới hạn nào với giấy phép dùng thử miễn phí không?**  
+A: Giấy phép dùng thử cung cấp đầy đủ các tính năng nhưng có thể bao gồm watermark hoặc giới hạn thời gian nếu không mua bản đầy đủ.
 
 ## Tài nguyên
 - [Aspose.Email Documentation](https://reference.aspose.com/email/java/)

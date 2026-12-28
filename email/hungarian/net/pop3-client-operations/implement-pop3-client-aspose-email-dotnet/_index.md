@@ -165,11 +165,15 @@ finally
 Gratulálunk! Sikeresen beállított egy POP3 klienskapcsolatot, és megtanulta, hogyan kérhet le és menthet e-maileket az Aspose.Email for .NET használatával. Ez a könyvtár leegyszerűsíti az e-mailek kezelését az alkalmazásain belül, megkönnyítve a kifinomult e-mail funkciók integrálását. Készségei további bővítéséhez érdemes lehet az Aspose.Email könyvtár további funkcióit felfedezni, vagy integrálni ezt a funkciót más rendszerekkel, például CRM platformokkal.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Átfogó könyvtár az e-mail műveletek kezeléséhez .NET alkalmazásokban, különféle protokollokat támogatva, beleértve a POP3-at is.
-2. **Hogyan állítsam be a fejlesztői környezetemet az Aspose.Email használatához?**
-   - Telepítsd az Aspose.Email csomagot NuGet-en keresztül, és győződj meg róla, hogy a .NET környezeted megfelelően van konfigurálva.
-3. **Használhatom ezt a beállítást a Gmailen kívüli e-mail szolgáltatókkal is?**
-   - Igen, csak frissítsd a `host` változót, hogy megegyezzen a szolgáltató POP3-kiszolgáló címével.
-4. **Milyen biztonsági intézkedéseket kell figyelembe vennem, amikor az Aspose.Emailt használom e-mailek lekéréséhez?**
-   - Mindig ügyeljen a biztonságos kapcsolatokra, és felelősségteljesen kezelje az olyan érzékeny adatokat, mint a jelszavak.
+
+**Mi az Aspose.Email .NET-hez?**  
+Átfogó könyvtár az e-mail műveletek kezeléséhez .NET alkalmazásokban, különféle protokollokat támogatva, beleértve a POP3-at is.
+
+**Hogyan állítsam be a fejlesztői környezetemet az Aspose.Email használatához?**  
+Telepítsd az Aspose.Email csomagot NuGet-en keresztül, és győződj meg róla, hogy a .NET környezeted megfelelően van konfigurálva.
+
+**Használhatom ezt a beállítást a Gmailen kívüli e-mail szolgáltatókkal is?**  
+Igen, csak frissítsd a `host` változót, hogy megegyezzen a szolgáltató POP3-kiszolgáló címével.
+
+**Milyen biztonsági intézkedéseket kell figyelembe vennem, amikor az Aspose.Emailt használom e-mailek lekéréséhez?**  
+Mindig ügyeljen a biztonságos kapcsolatokra, és felelősségteljesen kezelje az olyan érzékeny adatokat, mint a jelszavak.

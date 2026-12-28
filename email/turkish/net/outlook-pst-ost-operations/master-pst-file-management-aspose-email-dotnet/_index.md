@@ -137,20 +137,21 @@ Artık, PST dosyalarında parola oluşturmak, parola korumak ve parolaları kald
 Bilginizi daha da ileriye taşımak için Aspose.Email belgelerini inceleyin veya bu özellikleri daha karmaşık projelere entegre etmeyi deneyin.
 
 ## SSS Bölümü
-**S1:** Aspose.Email ile büyük PST dosyalarını nasıl işlerim?
-- **A1:** Bunları parçalar halinde işlemeyi düşünün ve yeterli sistem kaynaklarının mevcut olduğundan emin olun.
 
-**S2:** Yeni bir PST dosyası oluşturmadan Aspose.Email for .NET'i kullanarak PST dosyalarını okuyabilir miyim?
-- **A2:** Evet, mevcut PST dosyalarını kullanarak açabilirsiniz. `FromFile` içeriklerini değiştirmeden bu yöntemi kullanabilirsiniz.
+**S1: Aspose.Email ile büyük PST dosyalarını nasıl işlerim?**  
+Bunları parçalar halinde işlemeyi düşünün ve yeterli sistem kaynaklarının mevcut olduğundan emin olun.
 
-**S3:** Toplu işlemlerde belirleyebileceğim veya kaldırabileceğim şifre sayısında bir sınırlama var mı?
-- **A3:** Her işlem dosya başına ayrı ayrı gerçekleştirilir; toplu işlemler için dosya listenizde yineleme yapın.
+**S2: Yeni bir PST dosyası oluşturmadan Aspose.Email for .NET'i kullanarak PST dosyalarını okuyabilir miyim?**  
+Evet, mevcut PST dosyalarını kullanarak açabilirsiniz. `FromFile` içeriklerini değiştirmeden bu yöntemi kullanabilirsiniz.
 
-**S4:** PST dosyalarına şifre belirlerken herhangi bir sınırlama var mı?
-- **A4:** Uyumluluk sorunlarından kaçınmak için Aspose.Email ve .NET'in uyumlu sürümlerini kullandığınızdan emin olun.
+**S3: Toplu işlemlerde belirleyebileceğim veya kaldırabileceğim şifre sayısında bir sınırlama var mı?**  
+Her işlem dosya başına ayrı ayrı gerçekleştirilir; toplu işlemler için dosya listenizde yineleme yapın.
 
-**S5:** PST dosyalarımın bulut ortamlarındaki güvenliğini nasıl sağlayabilirim?
-- **A5:** Güçlü, benzersiz parolalar kullanın ve bulut depolama sağlayıcınız tarafından sağlanan ek şifreleme yöntemlerini göz önünde bulundurun.
+**S4: PST dosyalarına şifre belirlerken herhangi bir sınırlama var mı?**  
+Uyumluluk sorunlarından kaçınmak için Aspose.Email ve .NET'in uyumlu sürümlerini kullandığınızdan emin olun.
+
+**S5: PST dosyalarımın bulut ortamlarındaki güvenliğini nasıl sağlayabilirim?**  
+Güçlü, benzersiz parolalar kullanın ve bulut depolama sağlayıcınız tarafından sağlanan ek şifreleme yöntemlerini göz önünde bulundurun.
 
 ## Kaynaklar
 Daha fazla okuma ve kaynak için şunları keşfedin:

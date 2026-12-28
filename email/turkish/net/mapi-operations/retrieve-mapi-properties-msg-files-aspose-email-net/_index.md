@@ -118,11 +118,21 @@ Aspose.Email for .NET ile çalışırken şu performans iyileştirme ipuçların
 Artık, Aspose.Email for .NET kullanarak MSG dosyalarından MAPI özelliklerini nasıl alacağınız konusunda sağlam bir anlayışa sahip olmalısınız. Bu güçlü kitaplık karmaşık görevleri basitleştirir ve özel ihtiyaçlarınıza göre uyarlanabilen kapsamlı işlevler sunar. Becerilerinizi geliştirmeye devam etmek için, [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)Uygulamanızın ihtiyaçlarına göre diğer işlevleri entegre etmeyi veya performansı daha da iyileştirmeyi düşünün.
 
 ## SSS Bölümü
-1. **Ehliyetim yoksa ne olur?** Lisans satın almadan önce Aspose.Email'in yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
-2. **Büyük MSG dosyalarını nasıl verimli bir şekilde işleyebilirim?** Kaynakları etkin bir şekilde yönetmek için toplu işleme ve asenkron yöntemleri kullanın.
-3. **Konunun dışında başka özellikler de çıkarabilir miyim?** Evet, çeşitli MAPI özelliklerini ilgili referanslara başvurarak alabilirsiniz. `MapiPropertyTag`.
-4. **Aspose.Email .NET için hangi işletim sistemleri destekleniyor?** Windows, Linux ve MacOS ortamlarını destekler.
-5. **Sorun yaşarsam nereden destek alabilirim?** The [Aspose Forum](https://forum.aspose.com/c/email/10) Soru sormak ve topluluktan veya resmi destek almak için harika bir yerdir.
+
+**Ehliyetim yoksa ne olur?**  
+Lisans satın almadan önce Aspose.Email'in yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Büyük MSG dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Kaynakları etkin bir şekilde yönetmek için toplu işleme ve asenkron yöntemleri kullanın.
+
+**Konunun dışında başka özellikler de çıkarabilir miyim?**  
+Evet, çeşitli MAPI özelliklerini ilgili referanslara başvurarak alabilirsiniz. `MapiPropertyTag`.
+
+**Aspose.Email .NET için hangi işletim sistemleri destekleniyor?**  
+Windows, Linux ve MacOS ortamlarını destekler.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+The [Aspose Forum](https://forum.aspose.com/c/email/10) Soru sormak ve topluluktan veya resmi destek almak için harika bir yerdir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

@@ -146,20 +146,20 @@ A continuación, considere explorar funciones más avanzadas, como la conversió
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una licencia medida?**
-   - Una licencia medida le permite rastrear y controlar el uso de la API dentro de su aplicación.
+**¿Qué es una licencia medida?**  
+Una licencia medida le permite rastrear y controlar el uso de la API dentro de su aplicación.
 
-2. **¿Cómo puedo empezar a utilizar Aspose.Email para .NET?**
-   - Comience por instalarlo a través de NuGet, adquiriendo una licencia e inicializándolo en su proyecto.
+**¿Cómo puedo empezar a utilizar Aspose.Email para .NET?**  
+Comience por instalarlo a través de NuGet, adquiriendo una licencia e inicializándolo en su proyecto.
 
-3. **¿Puedo procesar archivos adjuntos utilizando Aspose.Email?**
-   - Sí, puedes acceder y manipular archivos adjuntos de correo electrónico fácilmente.
+**¿Puedo procesar archivos adjuntos utilizando Aspose.Email?**  
+Sí, puedes acceder y manipular archivos adjuntos de correo electrónico fácilmente.
 
-4. **¿Qué sucede si mi uso de API excede el límite medido?**
-   - Necesitará adquirir licencias adicionales o ajustar sus límites de uso según corresponda.
+**¿Qué sucede si mi uso de API excede el límite medido?**  
+Necesitará adquirir licencias adicionales o ajustar sus límites de uso según corresponda.
 
-5. **¿Dónde puedo obtener ayuda para problemas con Aspose.Email?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para obtener ayuda de expertos y miembros de la comunidad.
+**¿Dónde puedo obtener ayuda para problemas con Aspose.Email?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para obtener ayuda de expertos y miembros de la comunidad.
 
 ## Recursos
 

@@ -141,20 +141,21 @@ Aqui estão alguns casos de uso para configurar um cliente IMAP com Aspose.Email
 Neste guia, você aprendeu a configurar um cliente IMAP usando o Aspose.Email para .NET e a listar e-mails com eficiência usando as configurações de página. Essas habilidades são cruciais para o desenvolvimento de aplicativos robustos para gerenciamento de e-mails. Para explorar melhor os recursos do Aspose.Email, considere consultar sua extensa documentação ou experimentar diferentes configurações.
 
 ## Seção de perguntas frequentes (H2)
-**1. Como lidar com tempos limite de conexão?**
-- Certifique-se de que o endereço do seu servidor esteja correto e verifique a conectividade de rede.
 
-**2. E se minhas credenciais estiverem incorretas?**
-- Verifique novamente se há erros de digitação no nome de usuário e na senha.
+**1. Como lidar com tempos limite de conexão?**  
+Certifique-se de que o endereço do seu servidor esteja correto e verifique a conectividade de rede.
 
-**3. Posso usar IMAP em portas não padrão?**
-- Sim, mas certifique-se de que seu provedor de e-mail oferece suporte para isso.
+**2. E se minhas credenciais estiverem incorretas?**  
+Verifique novamente se há erros de digitação no nome de usuário e na senha.
 
-**4. Como implementar paginação na recuperação de e-mail?**
-- Usar `PageSettings` para especificar quantas mensagens buscar por página.
+**3. Posso usar IMAP em portas não padrão?**  
+Sim, mas certifique-se de que seu provedor de e-mail oferece suporte para isso.
 
-**5. Quais protocolos de criptografia são suportados pelo Aspose.Email?**
-- O Aspose.Email suporta TLS/SSL para comunicação segura.
+**4. Como implementar paginação na recuperação de e-mail?**  
+Usar `PageSettings` para especificar quantas mensagens buscar por página.
+
+**5. Quais protocolos de criptografia são suportados pelo Aspose.Email?**  
+O Aspose.Email suporta TLS/SSL para comunicação segura.
 
 ## Recursos
 - **Documentação**: [Aspose Email .NET](https://reference.aspose.com/email/net/)

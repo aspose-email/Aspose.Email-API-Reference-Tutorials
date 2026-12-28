@@ -153,20 +153,20 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat untuk membuat, memodifikas
 
 ## Bagian FAQ
 
-1. **Apa itu berkas PST?**
-   - File PST adalah Tabel Penyimpanan Pribadi Microsoft Outlook yang digunakan untuk menyimpan salinan pesan, acara kalender, dan item lainnya.
+**Apa itu berkas PST?**  
+File PST adalah Tabel Penyimpanan Pribadi Microsoft Outlook yang digunakan untuk menyimpan salinan pesan, acara kalender, dan item lainnya.
 
-2. **Bagaimana saya dapat menangani file PST besar secara efisien dengan Aspose.Email?**
-   - Pertimbangkan penggunaan pemrosesan batch dan struktur data yang efisien untuk mengoptimalkan kinerja.
+**Bagaimana saya dapat menangani file PST besar secara efisien dengan Aspose.Email?**  
+Pertimbangkan penggunaan pemrosesan batch dan struktur data yang efisien untuk mengoptimalkan kinerja.
 
-3. **Bisakah saya menambahkan lampiran ke email dalam file PST?**
-   - Ya, Anda bisa menggunakannya `MapiMessage` metode untuk menyertakan lampiran saat menambahkan pesan.
+**Bisakah saya menambahkan lampiran ke email dalam file PST?**  
+Ya, Anda bisa menggunakannya `MapiMessage` metode untuk menyertakan lampiran saat menambahkan pesan.
 
-4. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   - Lanjutkan pengujian dengan versi uji coba gratis terbatas dan pertimbangkan untuk membeli lisensi tambahan untuk akses tanpa gangguan.
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Lanjutkan pengujian dengan versi uji coba gratis terbatas dan pertimbangkan untuk membeli lisensi tambahan untuk akses tanpa gangguan.
 
-5. **Bagaimana cara memindahkan data dari satu berkas PST ke berkas PST lainnya?**
-   - Muat file PST sumber dan tujuan, lalu transfer item menggunakan metode API Aspose.Email.
+**Bagaimana cara memindahkan data dari satu berkas PST ke berkas PST lainnya?**  
+Muat file PST sumber dan tujuan, lalu transfer item menggunakan metode API Aspose.Email.
 
 ## Sumber daya
 

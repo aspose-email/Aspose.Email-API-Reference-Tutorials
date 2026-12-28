@@ -142,16 +142,20 @@ Fühlen Sie sich inspiriert? Versuchen Sie, diese Lösungen noch heute in Ihren 
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere E-Mails als Anhänge einbetten?**
-   - Ja, Sie können mehrere hinzufügen `MapiMessage` Objekte als Anhänge an eine einzelne Hauptnachricht.
-2. **Ist Aspose.Email für .NET mit allen E-Mail-Formaten kompatibel?**
-   - Es unterstützt viele gängige E-Mail-Formate, darunter MSG, EML und MHTML.
-3. **Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**
-   - Nutzen Sie die kostenlose Testversion oder erwerben Sie eine temporäre Lizenz von Aspose, um gründlich zu testen.
-4. **Welche häufigen Fallstricke gibt es beim Einbetten von E-Mails?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade und die nicht ordnungsgemäße Entsorgung von Objekten nach der Verwendung.
-5. **Kann diese Funktionalität in andere Systeme integriert werden?**
-   - Ja, es kann in CRM-Systeme oder benutzerdefinierte Anwendungen für eine verbesserte E-Mail-Verwaltung integriert werden.
+**Kann ich mehrere E-Mails als Anhänge einbetten?**  
+Ja, Sie können mehrere hinzufügen `MapiMessage` Objekte als Anhänge an eine einzelne Hauptnachricht.
+
+**Ist Aspose.Email für .NET mit allen E-Mail-Formaten kompatibel?**  
+Es unterstützt viele gängige E-Mail-Formate, darunter MSG, EML und MHTML.
+
+**Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**  
+Nutzen Sie die kostenlose Testversion oder erwerben Sie eine temporäre Lizenz von Aspose, um gründlich zu testen.
+
+**Welche häufigen Fallstricke gibt es beim Einbetten von E-Mails?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und die nicht ordnungsgemäße Entsorgung von Objekten nach der Verwendung.
+
+**Kann diese Funktionalität in andere Systeme integriert werden?**  
+Ja, es kann in CRM-Systeme oder benutzerdefinierte Anwendungen für eine verbesserte E-Mail-Verwaltung integriert werden.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

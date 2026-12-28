@@ -143,11 +143,21 @@ En este tutorial, aprendiste a inicializar un mensaje de correo electrónico con
 Explora más funciones de Aspose.Email profundizando en sus [documentación](https://reference.aspose.com/email/net/)Intente implementar diferentes configuraciones para ver cómo afectan la entrega y el procesamiento del correo electrónico.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo agrego varios encabezados personalizados?** Utilice el `Headers.Add` método para cada encabezado que desee incluir, garantizando nombres únicos.
-2. **¿Puede Aspose.Email gestionar archivos adjuntos?** Sí, admite agregar varios tipos de archivos adjuntos a través de sus funciones de administración de archivos adjuntos.
-3. **¿Existe un límite en el tamaño del correo electrónico al guardar con Aspose.Email?** Si bien los archivos .msg tienen límites inherentes, generalmente alrededor de 20 a 25 MB, administrar correos electrónicos grandes de manera eficiente puede requerir técnicas de división o compresión.
-4. **¿Cómo manejo las excepciones en el procesamiento del correo electrónico?** Implemente bloques try-catch para gestionar con elegancia los errores durante los procesos de creación y guardado de correos electrónicos.
-5. **¿Cuáles son algunas de las mejores prácticas para utilizar Aspose.Email con encabezados personalizados?** Asegúrese de que los encabezados cumplan con los estándares RFC cuando corresponda, evite la exposición de datos confidenciales y realice pruebas exhaustivas en diferentes clientes de correo electrónico.
+
+**¿Cómo agrego varios encabezados personalizados?**  
+Utilice el `Headers.Add` método para cada encabezado que desee incluir, garantizando nombres únicos.
+
+**¿Puede Aspose.Email gestionar archivos adjuntos?**  
+Sí, admite agregar varios tipos de archivos adjuntos a través de sus funciones de administración de archivos adjuntos.
+
+**¿Existe un límite en el tamaño del correo electrónico al guardar con Aspose.Email?**  
+Si bien los archivos .msg tienen límites inherentes, generalmente alrededor de 20 a 25 MB, administrar correos electrónicos grandes de manera eficiente puede requerir técnicas de división o compresión.
+
+**¿Cómo manejo las excepciones en el procesamiento del correo electrónico?**  
+Implemente bloques try-catch para gestionar con elegancia los errores durante los procesos de creación y guardado de correos electrónicos.
+
+**¿Cuáles son algunas de las mejores prácticas para utilizar Aspose.Email con encabezados personalizados?**  
+Asegúrese de que los encabezados cumplan con los estándares RFC cuando corresponda, evite la exposición de datos confidenciales y realice pruebas exhaustivas en diferentes clientes de correo electrónico.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

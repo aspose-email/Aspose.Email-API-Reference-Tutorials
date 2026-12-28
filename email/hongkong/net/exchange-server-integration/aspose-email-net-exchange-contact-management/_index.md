@@ -172,20 +172,20 @@ public static void ResolveContactsUsingContactName()
 
 ## 常見問題部分
 
-1. **Aspose.Email for .NET 用於什麼？**
-   - 它是一個功能強大的程式庫，旨在以程式方式管理電子郵件用戶端，包括 Microsoft Exchange 伺服器。
+**Aspose.Email for .NET 用於什麼？**  
+它是一個功能強大的程式庫，旨在以程式方式管理電子郵件用戶端，包括 Microsoft Exchange 伺服器。
 
-2. **如何處理 IEWSClient 的連線錯誤？**
-   - 驗證您的伺服器 URL 和憑證；確保網路連線；檢查 Exchange 伺服器上的使用者權限。
+**如何處理 IEWSClient 的連線錯誤？**  
+驗證您的伺服器 URL 和憑證；確保網路連線；檢查 Exchange 伺服器上的使用者權限。
 
-3. **除了 Exchange 之外，Aspose.Email 還可以用於其他電子郵件服務嗎？**
-   - 是的，它支援多種協議，包括 IMAP、POP3 和 SMTP。
+**除了 Exchange 之外，Aspose.Email 還可以用於其他電子郵件服務嗎？**  
+是的，它支援多種協議，包括 IMAP、POP3 和 SMTP。
 
-4. **在 .NET 應用程式中使用 Aspose.Email 的最佳實務是什麼？**
-   - 透過適當處置物件來有效管理資源；盡可能快取資料以減少伺服器請求。
+**在 .NET 應用程式中使用 Aspose.Email 的最佳實務是什麼？**  
+透過適當處置物件來有效管理資源；盡可能快取資料以減少伺服器請求。
 
-5. **如果我是電子郵件用戶端管理新手，該如何開始使用 Aspose.Email？**
-   - 從免費試用開始，瀏覽文檔，並嘗試類似本教學的基本範例。
+**如果我是電子郵件用戶端管理新手，該如何開始使用 Aspose.Email？**  
+從免費試用開始，瀏覽文檔，並嘗試類似本教學的基本範例。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

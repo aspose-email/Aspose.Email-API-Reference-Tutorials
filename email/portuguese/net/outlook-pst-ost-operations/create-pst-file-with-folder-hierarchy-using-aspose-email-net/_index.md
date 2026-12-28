@@ -127,20 +127,20 @@ Tente implementar essas técnicas em seus projetos e compartilhe suas experiênc
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo PST?**
-   - Um arquivo PST (Tabela de Armazenamento Pessoal) é usado pelo Microsoft Outlook para armazenar mensagens de e-mail, eventos de calendário e outros itens localmente no computador de um usuário.
+**O que é um arquivo PST?**  
+Um arquivo PST (Tabela de Armazenamento Pessoal) é usado pelo Microsoft Outlook para armazenar mensagens de e-mail, eventos de calendário e outros itens localmente no computador de um usuário.
 
-2. **Posso criar pastas aninhadas dentro do arquivo PST?**
-   - Sim, você pode definir vários níveis de hierarquia de pastas usando a notação de string, como mostrado neste tutorial.
+**Posso criar pastas aninhadas dentro do arquivo PST?**  
+Sim, você pode definir vários níveis de hierarquia de pastas usando a notação de string, como mostrado neste tutorial.
 
-3. **O Aspose.Email para .NET é gratuito?**
-   - O Aspose.Email oferece um teste gratuito com funcionalidades limitadas. Para acesso completo, você precisa comprar uma licença ou solicitar uma temporária.
+**O Aspose.Email para .NET é gratuito?**  
+O Aspose.Email oferece um teste gratuito com funcionalidades limitadas. Para acesso completo, você precisa comprar uma licença ou solicitar uma temporária.
 
-4. **Como posso garantir a integridade dos dados ao criar arquivos PST?**
-   - Sempre trate as exceções corretamente e valide seus caminhos antes das operações. Descarte recursos usando o `Dispose()` método.
+**Como posso garantir a integridade dos dados ao criar arquivos PST?**  
+Sempre trate as exceções corretamente e valide seus caminhos antes das operações. Descarte recursos usando o `Dispose()` método.
 
-5. **O Aspose.Email pode ser usado em aplicações web?**
-   - Sim, ele foi projetado para funcionar perfeitamente em vários ambientes .NET, incluindo aplicativos web.
+**O Aspose.Email pode ser usado em aplicações web?**  
+Sim, ele foi projetado para funcionar perfeitamente em vários ambientes .NET, incluindo aplicativos web.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

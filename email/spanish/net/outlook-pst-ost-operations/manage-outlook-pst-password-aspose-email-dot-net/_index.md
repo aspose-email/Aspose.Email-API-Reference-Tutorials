@@ -144,20 +144,20 @@ En este tutorial, aprendió a eliminar la propiedad de contraseña de un archivo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, comience con una prueba gratuita de 30 días y solicite una licencia temporal para una evaluación extendida.
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, comience con una prueba gratuita de 30 días y solicite una licencia temporal para una evaluación extendida.
 
-2. **¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-   - Utilice métodos asincrónicos y procesamiento por lotes para optimizar el rendimiento.
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Utilice métodos asincrónicos y procesamiento por lotes para optimizar el rendimiento.
 
-3. **¿Aspose.Email es compatible con todas las versiones .NET?**
-   - Es compatible con .NET Core y la versión completa de .NET Framework. Consulta la compatibilidad con versiones más recientes en el sitio web oficial.
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Es compatible con .NET Core y la versión completa de .NET Framework. Consulta la compatibilidad con versiones más recientes en el sitio web oficial.
 
-4. **¿Qué pasa si encuentro un error de licencia?**
-   - Asegúrese de que su archivo de licencia esté correctamente ubicado en el directorio de su proyecto y referenciado adecuadamente.
+**¿Qué pasa si encuentro un error de licencia?**  
+Asegúrese de que su archivo de licencia esté correctamente ubicado en el directorio de su proyecto y referenciado adecuadamente.
 
-5. **¿Puedo eliminar contraseñas de archivos PST sin Aspose.Email?**
-   - Si bien es posible utilizar herramientas de terceros, Aspose.Email ofrece un enfoque programático adaptado a las aplicaciones .NET.
+**¿Puedo eliminar contraseñas de archivos PST sin Aspose.Email?**  
+Si bien es posible utilizar herramientas de terceros, Aspose.Email ofrece un enfoque programático adaptado a las aplicaciones .NET.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

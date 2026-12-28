@@ -149,20 +149,20 @@ Este tutorial orientou você na conexão com um servidor Exchange usando o Aspos
 
 ## Seção de perguntas frequentes
 
-1. **O que é EWS no Exchange?**
-   - Exchange Web Services (EWS) é uma API que permite acesso a e-mail, calendário e informações de contato em servidores Microsoft Exchange.
+**O que é EWS no Exchange?**  
+Exchange Web Services (EWS) é uma API que permite acesso a e-mail, calendário e informações de contato em servidores Microsoft Exchange.
 
-2. **Como lidar com erros de autenticação com o Aspose.Email para .NET?**
-   - Verifique suas credenciais e a URL do servidor. Certifique-se de ter as permissões necessárias para executar operações do EWS.
+**Como lidar com erros de autenticação com o Aspose.Email para .NET?**  
+Verifique suas credenciais e a URL do servidor. Certifique-se de ter as permissões necessárias para executar operações do EWS.
 
-3. **Posso usar o Aspose.Email em um aplicativo web?**
-   - Sim, o Aspose.Email pode ser integrado em aplicativos ASP.NET.
+**Posso usar o Aspose.Email em um aplicativo web?**  
+Sim, o Aspose.Email pode ser integrado em aplicativos ASP.NET.
 
-4. **Como gerenciar grandes volumes de e-mails com eficiência?**
-   - Implemente paginação ou processamento em lote para lidar com grandes conjuntos de dados sem sobrecarregar os recursos do sistema.
+**Como gerenciar grandes volumes de e-mails com eficiência?**  
+Implemente paginação ou processamento em lote para lidar com grandes conjuntos de dados sem sobrecarregar os recursos do sistema.
 
-5. **O que é um arquivo local?**
-   - Um arquivo no local permite que você armazene mensagens mais antigas sem excluí-las da caixa de correio, ajudando na organização e na conformidade.
+**O que é um arquivo local?**  
+Um arquivo no local permite que você armazene mensagens mais antigas sem excluí-las da caixa de correio, ajudando na organização e na conformidade.
 
 ## Recursos
 

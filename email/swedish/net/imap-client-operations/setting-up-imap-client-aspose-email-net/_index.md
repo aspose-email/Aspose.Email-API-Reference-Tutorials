@@ -145,16 +145,21 @@ Optimera din applikations prestanda genom att:
 den här guiden utforskade vi hur man konfigurerar en IMAP-klient och hämtar ListUnsubscribe-rubriker med hjälp av Aspose.Email för .NET. Genom att följa dessa steg kan du förbättra din applikations e-posthanteringsfunktioner effektivt och säkert. Vi uppmuntrar dig att utforska ytterligare funktioner som erbjuds av Aspose.Email för att fullt ut utnyttja dess potential i dina projekt.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Email gratis?**
-   - Ja, en gratis provperiod är tillgänglig. För förlängd åtkomst, överväg att skaffa en tillfällig eller fullständig licens.
-2. **Vilka krypteringsprotokoll stöder Aspose.Email?**
-   - Den stöder TLS- och SSL-krypteringsprotokoll för att säkerställa säker e-postkommunikation.
-3. **Är det möjligt att hantera flera brevlådor med Aspose.Email?**
-   - Ja, du kan hantera flera brevlådor genom att initiera separata `ImapClient` instanser för varje postlåda.
-4. **Hur felsöker jag anslutningsfel?**
-   - Verifiera dina serveruppgifter och nätverksinställningar. Kontrollera dokumentationen eller supportforumen om problemen kvarstår.
-5. **Vilka är några bästa metoder för att använda Aspose.Email i produktionsmiljöer?**
-   - Implementera felhantering, optimera resursanvändningen och följ säkerhetsriktlinjerna.
+
+**Kan jag använda Aspose.Email gratis?**  
+Ja, en gratis provperiod är tillgänglig. För förlängd åtkomst, överväg att skaffa en tillfällig eller fullständig licens.
+
+**Vilka krypteringsprotokoll stöder Aspose.Email?**  
+Den stöder TLS- och SSL-krypteringsprotokoll för att säkerställa säker e-postkommunikation.
+
+**Är det möjligt att hantera flera brevlådor med Aspose.Email?**  
+Ja, du kan hantera flera brevlådor genom att initiera separata `ImapClient` instanser för varje postlåda.
+
+**Hur felsöker jag anslutningsfel?**  
+Verifiera dina serveruppgifter och nätverksinställningar. Kontrollera dokumentationen eller supportforumen om problemen kvarstår.
+
+**Vilka är några bästa metoder för att använda Aspose.Email i produktionsmiljöer?**  
+Implementera felhantering, optimera resursanvändningen och följ säkerhetsriktlinjerna.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)

@@ -139,16 +139,21 @@ Seguindo este guia, você terá uma base sólida para acessar caixas de correio 
 Para uma exploração mais aprofundada, considere se aprofundar na documentação do Aspose.Email e experimentar funcionalidades adicionais, como integração SMTP ou IMAP.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca poderosa projetada para lidar com protocolos de e-mail em aplicativos .NET.
-2. **Como configuro uma licença temporária para o Aspose.Email?**
-   - Solicite uma licença temporária através de [Site da Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Posso usar esta configuração com diferentes servidores de e-mail?**
-   - Sim, certifique-se de atualizar os detalhes e credenciais do servidor adequadamente.
-4. **O que devo fazer se meu aplicativo não conseguir se conectar via proxy?**
-   - Verifique novamente suas configurações de proxy e permissões de rede; consulte os logs para obter mensagens de erro detalhadas.
-5. **Como posso melhorar o desempenho da busca de e-mails?**
-   - Use métodos assíncronos sempre que possível e otimize sua configuração de proxy.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca poderosa projetada para lidar com protocolos de e-mail em aplicativos .NET.
+
+**Como configuro uma licença temporária para o Aspose.Email?**  
+Solicite uma licença temporária através de [Site da Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Posso usar esta configuração com diferentes servidores de e-mail?**  
+Sim, certifique-se de atualizar os detalhes e credenciais do servidor adequadamente.
+
+**O que devo fazer se meu aplicativo não conseguir se conectar via proxy?**  
+Verifique novamente suas configurações de proxy e permissões de rede; consulte os logs para obter mensagens de erro detalhadas.
+
+**Como posso melhorar o desempenho da busca de e-mails?**  
+Use métodos assíncronos sempre que possível e otimize sua configuração de proxy.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

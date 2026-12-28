@@ -126,16 +126,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak zapisać wiele zdarzeń w jedny
 Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Email lub zintegrowanie dodatkowych funkcjonalności, takich jak aktualizacje lub usuwanie zdarzeń, aby jeszcze bardziej rozszerzyć możliwości swojej aplikacji.
 
 ## Sekcja FAQ
-1. **Jak mogę mieć pewność, że moje wydarzenia uwzględniają strefę czasową?**
-   - Używać `DateTimeOffset` zamiast `DateTime` do precyzyjnego zarządzania strefą czasową podczas umawiania spotkań.
-2. **Czy mogę bardziej szczegółowo dostosować szczegóły wydarzenia?**
-   - Aspose.Email umożliwia personalizację, np. ustawianie alarmów lub określanie uczestników za pomocą dodatkowych właściwości.
-3. **Czy istnieje ograniczenie liczby zdarzeń, które można zapisać w pliku .ics?**
-   - Chociaż nie ma sztywnych ograniczeń, należy wziąć pod uwagę ograniczenia wydajności i zasobów w przypadku bardzo dużej liczby zdarzeń.
-4. **Czy mogę aktualizować istniejące spotkania w pliku .ics?**
-   - Tak, modyfikuj lub usuwaj spotkania, odczytując je, zmieniając i ponownie wpisując do `.ics` plik.
-5. **Co się stanie, jeśli moja aplikacja ulegnie awarii podczas zapisu pliku?**
-   - Wdróż obsługę błędów, aby zarządzać wyjątkami i mieć pewność, że Twoja aplikacja będzie mogła płynnie odzyskiwać sprawność po przerwaniu działania.
+
+**Jak mogę mieć pewność, że moje wydarzenia uwzględniają strefę czasową?**  
+Używać `DateTimeOffset` zamiast `DateTime` do precyzyjnego zarządzania strefą czasową podczas umawiania spotkań.
+
+**Czy mogę bardziej szczegółowo dostosować szczegóły wydarzenia?**  
+Aspose.Email umożliwia personalizację, np. ustawianie alarmów lub określanie uczestników za pomocą dodatkowych właściwości.
+
+**Czy istnieje ograniczenie liczby zdarzeń, które można zapisać w pliku .ics?**  
+Chociaż nie ma sztywnych ograniczeń, należy wziąć pod uwagę ograniczenia wydajności i zasobów w przypadku bardzo dużej liczby zdarzeń.
+
+**Czy mogę aktualizować istniejące spotkania w pliku .ics?**  
+Tak, modyfikuj lub usuwaj spotkania, odczytując je, zmieniając i ponownie wpisując do `.ics` plik.
+
+**Co się stanie, jeśli moja aplikacja ulegnie awarii podczas zapisu pliku?**  
+Wdróż obsługę błędów, aby zarządzać wyjątkami i mieć pewność, że Twoja aplikacja będzie mogła płynnie odzyskiwać sprawność po przerwaniu działania.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Email dla .NET Dokumentacja](https://reference.aspose.com/email/net/)

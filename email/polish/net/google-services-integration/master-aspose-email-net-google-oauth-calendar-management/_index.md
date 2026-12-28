@@ -174,16 +174,21 @@ Ten samouczek obejmował konfigurację Aspose.Email dla .NET, implementację uwi
 Aby uzyskać dalsze informacje, rozważ głębsze zanurzenie się w [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/) lub zapoznaj się z zaawansowanymi funkcjami, takimi jak obsługa załączników i wiadomości e-mail.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email?**
-   - Biblioteka .NET ułatwiająca tworzenie, przetwarzanie i zarządzanie wiadomościami e-mail.
-2. **Jak uzyskać dane uwierzytelniające OAuth dla Google?**
-   - Utwórz projekt w konsoli Google Cloud, aby uzyskać identyfikator klienta i tajny klucz.
-3. **Czy mogę zarządzać wieloma kalendarzami za pomocą Aspose.Email?**
-   - Tak, możesz tworzyć, pobierać i aktualizować wiele kalendarzy dla każdego użytkownika.
-4. **Jakie typowe problemy występują przy korzystaniu z Aspose.Email do uwierzytelniania OAuth?**
-   - Upewnij się, że dane uwierzytelniające są poprawne; tokeny muszą być okresowo odświeżane.
-5. **Jak obsługiwać załączniki do wiadomości e-mail za pomocą Aspose.Email?**
-   - Użyj metod obsługi załączników dostępnych w bibliotece, aby efektywnie dodawać i pobierać załączniki.
+
+**Czym jest Aspose.Email?**  
+Biblioteka .NET ułatwiająca tworzenie, przetwarzanie i zarządzanie wiadomościami e-mail.
+
+**Jak uzyskać dane uwierzytelniające OAuth dla Google?**  
+Utwórz projekt w konsoli Google Cloud, aby uzyskać identyfikator klienta i tajny klucz.
+
+**Czy mogę zarządzać wieloma kalendarzami za pomocą Aspose.Email?**  
+Tak, możesz tworzyć, pobierać i aktualizować wiele kalendarzy dla każdego użytkownika.
+
+**Jakie typowe problemy występują przy korzystaniu z Aspose.Email do uwierzytelniania OAuth?**  
+Upewnij się, że dane uwierzytelniające są poprawne; tokeny muszą być okresowo odświeżane.
+
+**Jak obsługiwać załączniki do wiadomości e-mail za pomocą Aspose.Email?**  
+Użyj metod obsługi załączników dostępnych w bibliotece, aby efektywnie dodawać i pobierać załączniki.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)

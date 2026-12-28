@@ -168,16 +168,21 @@ Aby zapewnić optymalną wydajność pracy z Aspose.Email:
 Masz teraz solidne podstawy do obsługi danych e-mail przy użyciu Aspose.Email dla .NET. Od ładowania i wyświetlania plików EML po zapisywanie ich w różnych formatach, jesteś wyposażony, aby skutecznie zintegrować te funkcjonalności ze swoimi aplikacjami. Rozważ eksplorację dalszych funkcji Aspose.Email lub zintegrowanie go z innymi systemami, aby ulepszyć swoje rozwiązania. Możliwości są ogromne!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże załączniki e-mail za pomocą Aspose.Email?**
-   - Używać `message.Attachments` zbieranie i przetwarzanie każdego załącznika osobno w celu lepszego zarządzania pamięcią.
-2. **Czy mogę używać Aspose.Email z platformą .NET Core?**
-   - Tak, Aspose.Email jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
-3. **Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**
-   - Choć nie ma sztywnego limitu, przetwarzanie dużych partii danych może wymagać dodatkowych czynności związanych z zarządzaniem pamięcią.
-4. **Jak rozwiązywać problemy z konwersją formatu pliku?**
-   - Upewnij się, że pliki źródłowe są poprawnie sformatowane i sprawdź komunikaty o błędach pod kątem konkretnych problemów związanych z metodami Aspose.Email.
-5. **A co jeśli wiadomość e-mail zawiera znaki spoza zestawu ASCII?**
-   - Aspose.Email obsługuje różne kodowania, co gwarantuje prawidłową obsługę znaków międzynarodowych.
+
+**Jak obsługiwać duże załączniki e-mail za pomocą Aspose.Email?**  
+Używać `message.Attachments` zbieranie i przetwarzanie każdego załącznika osobno w celu lepszego zarządzania pamięcią.
+
+**Czy mogę używać Aspose.Email z platformą .NET Core?**  
+Tak, Aspose.Email jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
+
+**Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**  
+Choć nie ma sztywnego limitu, przetwarzanie dużych partii danych może wymagać dodatkowych czynności związanych z zarządzaniem pamięcią.
+
+**Jak rozwiązywać problemy z konwersją formatu pliku?**  
+Upewnij się, że pliki źródłowe są poprawnie sformatowane i sprawdź komunikaty o błędach pod kątem konkretnych problemów związanych z metodami Aspose.Email.
+
+**A co jeśli wiadomość e-mail zawiera znaki spoza zestawu ASCII?**  
+Aspose.Email obsługuje różne kodowania, co gwarantuje prawidłową obsługę znaków międzynarodowych.
 
 ## Zasoby
 W celu dalszych eksploracji:

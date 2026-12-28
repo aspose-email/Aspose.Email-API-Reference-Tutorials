@@ -172,20 +172,20 @@ Redo att implementera? Utforska resurserna nedan och börja bygga idag!
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Email för .NET till?**
-   - Det är ett kraftfullt bibliotek utformat för att hantera e-postklienter programmatiskt, inklusive Microsoft Exchange-servrar.
+**Vad används Aspose.Email för .NET till?**  
+Det är ett kraftfullt bibliotek utformat för att hantera e-postklienter programmatiskt, inklusive Microsoft Exchange-servrar.
 
-2. **Hur hanterar jag anslutningsfel med IEWSClient?**
-   - Verifiera din server-URL och dina inloggningsuppgifter; säkerställ nätverksanslutningen; kontrollera användarbehörigheter på Exchange-servern.
+**Hur hanterar jag anslutningsfel med IEWSClient?**  
+Verifiera din server-URL och dina inloggningsuppgifter; säkerställ nätverksanslutningen; kontrollera användarbehörigheter på Exchange-servern.
 
-3. **Kan Aspose.Email användas för andra e-posttjänster förutom Exchange?**
-   - Ja, den stöder flera protokoll inklusive IMAP, POP3 och SMTP.
+**Kan Aspose.Email användas för andra e-posttjänster förutom Exchange?**  
+Ja, den stöder flera protokoll inklusive IMAP, POP3 och SMTP.
 
-4. **Vilka är de bästa metoderna för att använda Aspose.Email i en .NET-applikation?**
-   - Hantera resurser effektivt genom att kassera objekt på rätt sätt; cachelagra data när det är möjligt för att minska serverförfrågningar.
+**Vilka är de bästa metoderna för att använda Aspose.Email i en .NET-applikation?**  
+Hantera resurser effektivt genom att kassera objekt på rätt sätt; cachelagra data när det är möjligt för att minska serverförfrågningar.
 
-5. **Hur kan jag komma igång med Aspose.Email om jag inte har använt hantering av e-postklienter tidigare?**
-   - Börja med den kostnadsfria provperioden, utforska dokumentationen och experimentera med grundläggande exempel som den här handledningen.
+**Hur kan jag komma igång med Aspose.Email om jag inte har använt hantering av e-postklienter tidigare?**  
+Börja med den kostnadsfria provperioden, utforska dokumentationen och experimentera med grundläggande exempel som den här handledningen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

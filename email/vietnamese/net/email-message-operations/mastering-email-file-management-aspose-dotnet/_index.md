@@ -172,16 +172,20 @@ Triển khai các giải pháp này vào dự án của bạn và xem sự khác
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for .NET có thể xử lý những định dạng nào?**
-   - Nó hỗ trợ nhiều định dạng email bao gồm EML, MSG, MHTML, v.v.
-2. **Tôi có thể trích xuất tệp đính kèm từ email được mã hóa không?**
-   - Có, nhưng trước tiên bạn cần giải mã email trước khi xử lý chúng bằng Aspose.Email.
-3. **Có thể sửa đổi email trước khi lưu tệp đính kèm không?**
-   - Chắc chắn rồi! Sử dụng `MailMessage` phản đối việc chỉnh sửa hoặc cập nhật email khi cần thiết.
-4. **Làm thế nào để xử lý các tập tin email lớn một cách hiệu quả?**
-   - Xử lý tệp theo từng phần và sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các luồng sau khi sử dụng.
-5. **Có thể sử dụng Aspose.Email để gửi email không?**
-   - Có, nó hỗ trợ nhiều giao thức khác nhau bao gồm SMTP để gửi email theo chương trình.
+**Aspose.Email for .NET có thể xử lý những định dạng nào?**  
+Nó hỗ trợ nhiều định dạng email bao gồm EML, MSG, MHTML, v.v.
+
+**Tôi có thể trích xuất tệp đính kèm từ email được mã hóa không?**  
+Có, nhưng trước tiên bạn cần giải mã email trước khi xử lý chúng bằng Aspose.Email.
+
+**Có thể sửa đổi email trước khi lưu tệp đính kèm không?**  
+Chắc chắn rồi! Sử dụng `MailMessage` phản đối việc chỉnh sửa hoặc cập nhật email khi cần thiết.
+
+**Làm thế nào để xử lý các tập tin email lớn một cách hiệu quả?**  
+Xử lý tệp theo từng phần và sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các luồng sau khi sử dụng.
+
+**Có thể sử dụng Aspose.Email để gửi email không?**  
+Có, nó hỗ trợ nhiều giao thức khác nhau bao gồm SMTP để gửi email theo chương trình.
 
 ## Tài nguyên
 

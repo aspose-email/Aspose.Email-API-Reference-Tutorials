@@ -121,16 +121,21 @@ Beachten Sie bei der Arbeit mit Aspose.Email und Exchange Server:
 Sie haben nun gelernt, wie Sie mit Aspose.Email für .NET eine Verbindung zu einem Exchange Server herstellen und Kontakte abrufen. Diese Funktionalität kann Anwendungen wie CRM-Systeme oder E-Mail-Management-Tools verbessern. Erfahren Sie mehr über die [Aspose.Email-Dokumentation](https://reference.aspose.com/email/net/) für zusätzliche Funktionen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine Bibliothek, die E-Mail-Verwaltung ermöglicht, einschließlich der Verbindung mit Exchange-Servern.
-2. **Wie gehe ich mit Authentifizierungsfehlern um?**
-   - Überprüfen Sie Ihre Anmeldeinformationen und Domäneneinstellungen. Stellen Sie sicher, dass die erforderlichen Berechtigungen erteilt sind.
-3. **Kann ich Kontakte aus mehreren Konten gleichzeitig abrufen?**
-   - Ja, separat initialisieren `ExchangeClient` Instanzen für jedes Konto.
-4. **Was sind häufige Leistungsprobleme bei Aspose.Email?**
-   - Ineffiziente Speichernutzung bei der Verarbeitung großer Datenmengen. Optimieren Sie dies durch Batchverarbeitung von Vorgängen und die Verwendung asynchroner Methoden.
-5. **Wo finde ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Community-Support oder sehen Sie in der offiziellen Dokumentation nach Anleitungen zur Fehlerbehebung.
+
+**Was ist Aspose.Email für .NET?**  
+Eine Bibliothek, die E-Mail-Verwaltung ermöglicht, einschließlich der Verbindung mit Exchange-Servern.
+
+**Wie gehe ich mit Authentifizierungsfehlern um?**  
+Überprüfen Sie Ihre Anmeldeinformationen und Domäneneinstellungen. Stellen Sie sicher, dass die erforderlichen Berechtigungen erteilt sind.
+
+**Kann ich Kontakte aus mehreren Konten gleichzeitig abrufen?**  
+Ja, separat initialisieren `ExchangeClient` Instanzen für jedes Konto.
+
+**Was sind häufige Leistungsprobleme bei Aspose.Email?**  
+Ineffiziente Speichernutzung bei der Verarbeitung großer Datenmengen. Optimieren Sie dies durch Batchverarbeitung von Vorgängen und die Verwendung asynchroner Methoden.
+
+**Wo finde ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Community-Support oder sehen Sie in der offiziellen Dokumentation nach Anleitungen zur Fehlerbehebung.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

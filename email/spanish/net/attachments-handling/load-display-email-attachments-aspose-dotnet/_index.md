@@ -111,16 +111,21 @@ En este tutorial, aprendió a cargar mensajes de correo electrónico y mostrar s
 Para seguir explorando las capacidades de Aspose.Email, considere explorar funciones más avanzadas, como el envío de correos electrónicos con archivos adjuntos o el análisis de tipos MIME complejos. ¡Implemente esta solución hoy mismo y agilice sus procesos de gestión de correo electrónico!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet para agregar la biblioteca a su proyecto.
-2. **¿Puedo utilizar Aspose.Email sin una licencia completa?**
-   - Sí, comience con una prueba gratuita o solicite una licencia temporal para fines de evaluación.
-3. **¿Qué formatos de archivos puede manejar Aspose.Email?**
-   - Admite varios formatos de correo electrónico como EML, MSG y MHTML.
-4. **¿Cómo puedo solucionar problemas de archivos adjuntos faltantes?**
-   - Verifique que los correos electrónicos de origen contengan archivos adjuntos antes de procesarlos.
-5. **¿Aspose.Email es compatible con todas las versiones .NET?**
-   - Sí, es compatible con .NET Framework y .NET Core/5+.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet para agregar la biblioteca a su proyecto.
+
+**¿Puedo utilizar Aspose.Email sin una licencia completa?**  
+Sí, comience con una prueba gratuita o solicite una licencia temporal para fines de evaluación.
+
+**¿Qué formatos de archivos puede manejar Aspose.Email?**  
+Admite varios formatos de correo electrónico como EML, MSG y MHTML.
+
+**¿Cómo puedo solucionar problemas de archivos adjuntos faltantes?**  
+Verifique que los correos electrónicos de origen contengan archivos adjuntos antes de procesarlos.
+
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Sí, es compatible con .NET Framework y .NET Core/5+.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

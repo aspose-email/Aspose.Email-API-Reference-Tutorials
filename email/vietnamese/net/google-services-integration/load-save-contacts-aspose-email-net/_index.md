@@ -134,16 +134,20 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng khác
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý các tệp VCF lớn bằng Aspose.Email là gì?**
-   - Xử lý theo từng đợt nhỏ hơn và loại bỏ tài nguyên kịp thời.
-2. **Tôi có thể chuyển đổi danh bạ VCF trực tiếp sang MSG mà không cần các bước trung gian không?**
-   - Có, bằng cách tải VCF và lưu ngay dưới dạng MSG.
-3. **Nếu giấy phép của tôi hết hạn trong khi đang sử dụng thì sao?**
-   - Đảm bảo ứng dụng của bạn kiểm tra tính hợp lệ của giấy phép trước khi bắt đầu hoạt động.
-4. **Làm thế nào để khắc phục sự cố liên quan đến chuyển đổi danh bạ?**
-   - Kiểm tra tài liệu hoặc diễn đàn Aspose để biết các sự cố thường gặp và giải pháp.
-5. **Aspose.Email có thể xử lý nhiều định dạng VCF không?**
-   - Có, nó hỗ trợ nhiều phiên bản thông số kỹ thuật vCard khác nhau.
+**Cách tốt nhất để xử lý các tệp VCF lớn bằng Aspose.Email là gì?**  
+Xử lý theo từng đợt nhỏ hơn và loại bỏ tài nguyên kịp thời.
+
+**Tôi có thể chuyển đổi danh bạ VCF trực tiếp sang MSG mà không cần các bước trung gian không?**  
+Có, bằng cách tải VCF và lưu ngay dưới dạng MSG.
+
+**Nếu giấy phép của tôi hết hạn trong khi đang sử dụng thì sao?**  
+Đảm bảo ứng dụng của bạn kiểm tra tính hợp lệ của giấy phép trước khi bắt đầu hoạt động.
+
+**Làm thế nào để khắc phục sự cố liên quan đến chuyển đổi danh bạ?**  
+Kiểm tra tài liệu hoặc diễn đàn Aspose để biết các sự cố thường gặp và giải pháp.
+
+**Aspose.Email có thể xử lý nhiều định dạng VCF không?**  
+Có, nó hỗ trợ nhiều phiên bản thông số kỹ thuật vCard khác nhau.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

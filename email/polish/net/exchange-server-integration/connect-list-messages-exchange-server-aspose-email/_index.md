@@ -132,17 +132,22 @@ Nauczyłeś się, jak połączyć się z serwerem Exchange i wyświetlić wiadom
 Spróbuj zastosować te rozwiązania w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy z połączeniem w Aspose.Email?**
-   - Sprawdź poprawność adresów URL i danych uwierzytelniających serwera.
-   - Sprawdź łączność sieciową z serwerem Exchange.
-2. **Czy Aspose.Email może wydajnie obsługiwać duże skrzynki pocztowe?**
-   - Tak, wykorzystując techniki paginacji i filtrowania do efektywnego zarządzania ładunkiem danych.
-3. **Czy można używać Aspose.Email z serwerami innymi niż Exchange?**
-   - Zaprojektowano je przede wszystkim dla serwerów Exchange, jednak można rozważyć alternatywne interfejsy API dla innych typów serwerów.
-4. **Jakie są koszty licencji na Aspose.Email?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zobaczyć szczegółowe ceny i opcje.
-5. **W jaki sposób mogę włączyć się w działania forów wsparcia społeczności Aspose?**
-   - Podziel się swoimi spostrzeżeniami lub poszukaj pomocy pod adresem [Forum Aspose](https://forum.aspose.com/c/email/10).
+
+**Jak rozwiązywać problemy z połączeniem w Aspose.Email?**  
+Sprawdź poprawność adresów URL i danych uwierzytelniających serwera.
+- Sprawdź łączność sieciową z serwerem Exchange.
+
+**Czy Aspose.Email może wydajnie obsługiwać duże skrzynki pocztowe?**  
+Tak, wykorzystując techniki paginacji i filtrowania do efektywnego zarządzania ładunkiem danych.
+
+**Czy można używać Aspose.Email z serwerami innymi niż Exchange?**  
+Zaprojektowano je przede wszystkim dla serwerów Exchange, jednak można rozważyć alternatywne interfejsy API dla innych typów serwerów.
+
+**Jakie są koszty licencji na Aspose.Email?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zobaczyć szczegółowe ceny i opcje.
+
+**W jaki sposób mogę włączyć się w działania forów wsparcia społeczności Aspose?**  
+Podziel się swoimi spostrzeżeniami lub poszukaj pomocy pod adresem [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na temat [Dokumentacja Aspose](https://reference.aspose.com/email/net/)

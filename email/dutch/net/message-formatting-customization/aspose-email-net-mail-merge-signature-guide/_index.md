@@ -153,20 +153,21 @@ Deze tutorial biedt een uitgebreide handleiding voor het implementeren van mail 
 Klaar om je e-mailautomatisering naar een hoger niveau te tillen? Ontdek de [Aspose.Email-documentatie](https://reference.aspose.com/email/net/) voor meer inzichten en tips!
 
 ## FAQ-sectie
-1. **Hoe los ik SMTP-verbindingsfouten in Aspose.Email op?**
-   - Zorg dat de serverinstellingen, inloggegevens en netwerkconnectiviteit correct zijn.
 
-2. **Kan ik Aspose.Email gebruiken om e-mails met bijlagen te versturen?**
-   - Ja, u kunt bestanden toevoegen met behulp van de `Attachments` eigendom van `MailMessage`.
+**Hoe los ik SMTP-verbindingsfouten in Aspose.Email op?**  
+Zorg dat de serverinstellingen, inloggegevens en netwerkconnectiviteit correct zijn.
 
-3. **Is het mogelijk om e-mailinhoud op te maken met HTML in Aspose.Email?**
-   - Absoluut! Gebruik de `HtmlBody` eigenschap om HTML-inhoud op te nemen.
+**Kan ik Aspose.Email gebruiken om e-mails met bijlagen te versturen?**  
+Ja, u kunt bestanden toevoegen met behulp van de `Attachments` eigendom van `MailMessage`.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij samenvoegbewerkingen?**
-   - Onjuiste gegevensbindingen of sjabloonsyntaxis kunnen tot fouten leiden.
+**Is het mogelijk om e-mailinhoud op te maken met HTML in Aspose.Email?**  
+Absoluut! Gebruik de `HtmlBody` eigenschap om HTML-inhoud op te nemen.
 
-5. **Hoe beheer ik efficiënt grote hoeveelheden e-mails?**
-   - Implementeer batching en optimaliseer uw gegevensbronquery's voor betere prestaties.
+**Wat zijn enkele veelvoorkomende problemen bij samenvoegbewerkingen?**  
+Onjuiste gegevensbindingen of sjabloonsyntaxis kunnen tot fouten leiden.
+
+**Hoe beheer ik efficiënt grote hoeveelheden e-mails?**  
+Implementeer batching en optimaliseer uw gegevensbronquery's voor betere prestaties.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

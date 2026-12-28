@@ -138,16 +138,21 @@ Megvizsgáltuk, hogyan lehet IMAP-kiszolgálóhoz csatlakozni az Aspose.Email fo
 Tedd meg a következő lépést: alkalmazd ezt a megoldást egy valós helyzetben, vagy fedezd fel az Aspose.Email for Java által kínált fejlettebb funkciókat!
 
 ## GYIK szekció
-1. **Hogyan csatlakozhatok egy IMAP szerverhez az Aspose.Email használatával?**
-   - Állítsa be a `ImapClient` gazdagéppel, porttal, felhasználónévvel és jelszóval.
-2. **Milyen biztonsági beállítások érhetők el az Aspose.Emailben?**
-   - Használjon TLS titkosítási protokollokat és SSL implicit biztonságot a biztonságos kapcsolatokhoz.
-3. **Több mappából is lekérhetek e-maileket ezzel a beállítással?**
-   - Igen, használjon olyan módszereket, mint `selectFolder` mappák közötti váltás az üzenetek lekérése előtt.
-4. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Kötegelt lekérés és a memóriahasználat kezelése az erőforrások feldolgozás utáni eldobásával.
-5. **Hol találok további információt az Aspose.Email Java-hoz való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és példákért.
+
+**Hogyan csatlakozhatok egy IMAP szerverhez az Aspose.Email használatával?**  
+Állítsa be a `ImapClient` gazdagéppel, porttal, felhasználónévvel és jelszóval.
+
+**Milyen biztonsági beállítások érhetők el az Aspose.Emailben?**  
+Használjon TLS titkosítási protokollokat és SSL implicit biztonságot a biztonságos kapcsolatokhoz.
+
+**Több mappából is lekérhetek e-maileket ezzel a beállítással?**  
+Igen, használjon olyan módszereket, mint `selectFolder` mappák közötti váltás az üzenetek lekérése előtt.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Kötegelt lekérés és a memóriahasználat kezelése az erőforrások feldolgozás utáni eldobásával.
+
+**Hol találok további információt az Aspose.Email Java-hoz való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/)

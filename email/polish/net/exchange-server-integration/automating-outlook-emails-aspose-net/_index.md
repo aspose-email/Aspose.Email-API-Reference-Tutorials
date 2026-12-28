@@ -144,16 +144,20 @@ Aby uzyskać dalsze informacje, rozważ zanurzenie się w dodatkowych funkcjach 
 
 ## Sekcja FAQ
 
-1. **Jaka jest główna zaleta korzystania z Aspose.Email dla .NET?**
-   - Upraszcza procesy tworzenia, konwersji i edycji wiadomości e-mail.
-2. **Czy mogę zapisywać wiadomości e-mail w formatach innych niż MSG?**
-   - Tak, Aspose.Email obsługuje wiele formatów, takich jak EML i MBOX.
-3. **Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**
-   - Limit zależy od zasobów Twojego systemu. Zawsze testuj przy użyciu swoich wolumenów danych.
-4. **Jak rozwiązać problem, jeśli konwersja poczty e-mail się nie powiedzie?**
-   - Sprawdź wyjątki w dziennikach, upewnij się, że ustawienia właściwości są prawidłowe i sprawdź ścieżki plików.
-5. **Jakie są najlepsze praktyki integrowania Aspose.Email z większymi aplikacjami?**
-   - Używaj modułowego kodu, sprawnie obsługuj wyjątki i monitoruj wskaźniki wydajności.
+**Jaka jest główna zaleta korzystania z Aspose.Email dla .NET?**  
+Upraszcza procesy tworzenia, konwersji i edycji wiadomości e-mail.
+
+**Czy mogę zapisywać wiadomości e-mail w formatach innych niż MSG?**  
+Tak, Aspose.Email obsługuje wiele formatów, takich jak EML i MBOX.
+
+**Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**  
+Limit zależy od zasobów Twojego systemu. Zawsze testuj przy użyciu swoich wolumenów danych.
+
+**Jak rozwiązać problem, jeśli konwersja poczty e-mail się nie powiedzie?**  
+Sprawdź wyjątki w dziennikach, upewnij się, że ustawienia właściwości są prawidłowe i sprawdź ścieżki plików.
+
+**Jakie są najlepsze praktyki integrowania Aspose.Email z większymi aplikacjami?**  
+Używaj modułowego kodu, sprawnie obsługuj wyjątki i monitoruj wskaźniki wydajności.
 
 ## Zasoby
 

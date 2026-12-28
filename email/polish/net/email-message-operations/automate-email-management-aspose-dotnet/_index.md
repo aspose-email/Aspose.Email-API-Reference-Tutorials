@@ -168,20 +168,20 @@ W celu dalszego zgłębiania tej funkcjonalności, rozważ integrację tych funk
 
 ## Sekcja FAQ
 
-**P1: Jak mogę dokonać uwierzytelnienia, jeśli moje dane uwierzytelniające są nieprawidłowe?**
-- Upewnij się, że masz prawidłową nazwę użytkownika i hasło. Użyj bezpiecznej metody przechowywania i pobierania danych uwierzytelniających.
+**P1: Jak mogę dokonać uwierzytelnienia, jeśli moje dane uwierzytelniające są nieprawidłowe?**  
+Upewnij się, że masz prawidłową nazwę użytkownika i hasło. Użyj bezpiecznej metody przechowywania i pobierania danych uwierzytelniających.
 
-**P2: Co powinienem zrobić, jeśli `MoveMessageToFolder` nie powiedzie się?**
-- Sprawdź, czy adresy URI źródłowe i docelowe są prawidłowe i sprawdź, czy uprawnienia są wystarczające.
+**P2: Co powinienem zrobić, jeśli `MoveMessageToFolder` nie powiedzie się?**  
+Sprawdź, czy adresy URI źródłowe i docelowe są prawidłowe i sprawdź, czy uprawnienia są wystarczające.
 
-**P3: Czy mogę filtrować wiadomości e-mail według daty za pomocą Aspose.Email?**
-- Tak, użyj właściwości takich jak `ReceivedTime` aby filtrować wiadomości na podstawie daty otrzymania.
+**P3: Czy mogę filtrować wiadomości e-mail według daty za pomocą Aspose.Email?**  
+Tak, użyj właściwości takich jak `ReceivedTime` aby filtrować wiadomości na podstawie daty otrzymania.
 
-**P4: Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**
-- Mimo że nie ma sztywnego limitu, optymalizacja rozmiarów partii pomaga skutecznie zarządzać wydajnością.
+**P4: Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**  
+Mimo że nie ma sztywnego limitu, optymalizacja rozmiarów partii pomaga skutecznie zarządzać wydajnością.
 
-**P5: Gdzie mogę znaleźć więcej przykładów możliwości pakietu Aspose.Email?**
-- Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**P5: Gdzie mogę znaleźć więcej przykładów możliwości pakietu Aspose.Email?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 Aby dowiedzieć się więcej na temat funkcjonalności Aspose.Email, przejrzyj następujące zasoby:

@@ -152,16 +152,20 @@ U zou nu een gedegen begrip moeten hebben van hoe u e-mails kunt laden, versleut
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek voor het beheren van e-mails, inclusief het laden, verzenden en ontvangen van berichten binnen .NET-toepassingen.
-2. **Hoe los ik een encryptiefout op?**
-   - Zorg ervoor dat de certificaten geldig zijn en niet verlopen. Controleer uw bestandspaden en machtigingen.
-3. **Kan ik Aspose.Email gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor meerdere platforms, waaronder Java en Android.
-4. **Welke soorten e-mails kan ik versleutelen met Aspose.Email?**
-   - U kunt elk MIME-compatibel e-mailbericht versleutelen.
-5. **Is het mogelijk om meerdere e-mails in batch te verwerken voor encryptie of decryptie?**
-   - Ja, u kunt over een verzameling berichten itereren en dezelfde logica in een lus toepassen.
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek voor het beheren van e-mails, inclusief het laden, verzenden en ontvangen van berichten binnen .NET-toepassingen.
+
+**Hoe los ik een encryptiefout op?**  
+Zorg ervoor dat de certificaten geldig zijn en niet verlopen. Controleer uw bestandspaden en machtigingen.
+
+**Kan ik Aspose.Email gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor meerdere platforms, waaronder Java en Android.
+
+**Welke soorten e-mails kan ik versleutelen met Aspose.Email?**  
+U kunt elk MIME-compatibel e-mailbericht versleutelen.
+
+**Is het mogelijk om meerdere e-mails in batch te verwerken voor encryptie of decryptie?**  
+Ja, u kunt over een verzameling berichten itereren en dezelfde logica in een lus toepassen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

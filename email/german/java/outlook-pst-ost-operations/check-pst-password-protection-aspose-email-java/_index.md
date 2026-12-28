@@ -166,16 +166,20 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie es aus und sehen S
 
 ## FAQ-Bereich
 
-1. **Was ist der Zweck der Überprüfung, ob eine PST-Datei passwortgeschützt ist?**
-   - Um die Datensicherheit zu gewährleisten und Zugriffskontrollmaßnahmen für E-Mail-Archive zu überprüfen.
-2. **Wie gehe ich mit mehreren PST-Dateien in einem Verzeichnis um?**
-   - Verwenden Sie die Dateiverwaltungsfunktionen von Java, um durch Dateien zu iterieren und für jede Datei dieselbe Logik anzuwenden.
-3. **Kann Aspose.Email mit verschlüsselten E-Mails in PST-Dateien arbeiten?**
-   - Ja, es kann verschiedene Aspekte der E-Mail-Speicherung und -Verschlüsselung verwalten.
-4. **Was soll ich tun, wenn `isPasswordValid()` gibt false zurück?**
-   - Überprüfen Sie die Passworteingabe oder prüfen Sie, ob die PST-Datei durch einen anderen Mechanismus geschützt ist.
-5. **Wo finde ich weitere Dokumentation zu Aspose.Email für Java?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/email/java/) für ausführliche Anleitungen und API-Referenzen.
+**Was ist der Zweck der Überprüfung, ob eine PST-Datei passwortgeschützt ist?**  
+Um die Datensicherheit zu gewährleisten und Zugriffskontrollmaßnahmen für E-Mail-Archive zu überprüfen.
+
+**Wie gehe ich mit mehreren PST-Dateien in einem Verzeichnis um?**  
+Verwenden Sie die Dateiverwaltungsfunktionen von Java, um durch Dateien zu iterieren und für jede Datei dieselbe Logik anzuwenden.
+
+**Kann Aspose.Email mit verschlüsselten E-Mails in PST-Dateien arbeiten?**  
+Ja, es kann verschiedene Aspekte der E-Mail-Speicherung und -Verschlüsselung verwalten.
+
+**Was soll ich tun, wenn `isPasswordValid()` gibt false zurück?**  
+Überprüfen Sie die Passworteingabe oder prüfen Sie, ob die PST-Datei durch einen anderen Mechanismus geschützt ist.
+
+**Wo finde ich weitere Dokumentation zu Aspose.Email für Java?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/email/java/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

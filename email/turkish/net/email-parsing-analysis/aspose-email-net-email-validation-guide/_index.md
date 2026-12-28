@@ -132,20 +132,20 @@ Bunu uygulamaya koymaya hazır mısınız? Bugün basit bir uygulamayı deneyere
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamaları içerisinde doğrulama da dahil olmak üzere e-posta işlemlerini yönetmek için kapsamlı bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içerisinde doğrulama da dahil olmak üzere e-posta işlemlerini yönetmek için kapsamlı bir kütüphane.
 
-2. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, satın almadan veya geçici lisans edinmeden önce özellikleri test etmek için ücretsiz deneme sürümü mevcuttur.
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, satın almadan veya geçici lisans edinmeden önce özellikleri test etmek için ücretsiz deneme sürümü mevcuttur.
 
-3. **Geçersiz e-posta adreslerini nasıl idare edebilirim?**
-   - Kullanın `ValidationResult` Ayrıntılı hata mesajları almak ve sorunları buna göre çözmek için nesne.
+**Geçersiz e-posta adreslerini nasıl idare edebilirim?**  
+Kullanın `ValidationResult` Ayrıntılı hata mesajları almak ve sorunları buna göre çözmek için nesne.
 
-4. **Doğrulama sırasında DNS araması gerekli mi?**
-   - Kapsamlı doğrulama için, etki alanının varlığını doğrulamak amacıyla isteğe bağlı bir adım olarak DNS aramaları gerçekleştirilebilir.
+**Doğrulama sırasında DNS araması gerekli mi?**  
+Kapsamlı doğrulama için, etki alanının varlığını doğrulamak amacıyla isteğe bağlı bir adım olarak DNS aramaları gerçekleştirilebilir.
 
-5. **E-posta doğrulamasında sık karşılaşılan hatalar nelerdir?**
-   - Uluslararası alan adlarını görmezden gelmek veya tek kullanımlık e-posta adreslerini kontrol etmemek tipik dikkatsizliklerdir.
+**E-posta doğrulamasında sık karşılaşılan hatalar nelerdir?**  
+Uluslararası alan adlarını görmezden gelmek veya tek kullanımlık e-posta adreslerini kontrol etmemek tipik dikkatsizliklerdir.
 
 ## Kaynaklar
 

@@ -182,16 +182,20 @@ U hebt nu geleerd hoe u mappen kunt verbinden, verwijderen en hernoemen met behu
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met IMAP-serverauthenticatiefouten?**
-   - Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkmachtigingen.
-2. **Wat moet ik doen als een map niet bestaat wanneer ik deze hernoem?**
-   - Controleer of de mapnaam bestaat voordat u deze probeert te hernoemen.
-3. **Kan Aspose.Email gebruikt worden met andere e-mailprotocollen?**
-   - Ja, Aspose.Email ondersteunt ook POP3 en SMTP.
-4. **Hoe kan ik de prestaties van Aspose.Email optimaliseren in grootschalige toepassingen?**
-   - Gebruik efficiënte verbindingsinstellingen en beheer bronnen op de juiste manier.
-5. **Wat zijn enkele long-tail-zoekwoorden die gerelateerd zijn aan Aspose.Email .NET?**
-   - "Aspose.Email .NET IMAP-clientbewerkingen", "beveiligde IMAP-verbindingen met Aspose.Email"
+**Hoe ga ik om met IMAP-serverauthenticatiefouten?**  
+Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkmachtigingen.
+
+**Wat moet ik doen als een map niet bestaat wanneer ik deze hernoem?**  
+Controleer of de mapnaam bestaat voordat u deze probeert te hernoemen.
+
+**Kan Aspose.Email gebruikt worden met andere e-mailprotocollen?**  
+Ja, Aspose.Email ondersteunt ook POP3 en SMTP.
+
+**Hoe kan ik de prestaties van Aspose.Email optimaliseren in grootschalige toepassingen?**  
+Gebruik efficiënte verbindingsinstellingen en beheer bronnen op de juiste manier.
+
+**Wat zijn enkele long-tail-zoekwoorden die gerelateerd zijn aan Aspose.Email .NET?**  
+"Aspose.Email .NET IMAP-clientbewerkingen", "beveiligde IMAP-verbindingen met Aspose.Email"
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

@@ -149,11 +149,21 @@ In deze tutorial hebt u geleerd hoe u de functie 'E-mail verzenden met een los c
 Volgende stappen kunnen zijn het verkennen van aanvullende functies van Aspose.Email of het integreren van deze e-mailmogelijkheden in grotere applicaties. We moedigen u aan om te experimenteren en voort te bouwen op wat u hier hebt geleerd.
 
 ## FAQ-sectie
-1. **Wat is een losstaand certificaat?** Een losse certificaathandtekening biedt authenticiteit zonder dat de digitale handtekening in de e-mailinhoud wordt opgenomen.
-2. **Hoe ga ik om met uitzonderingen bij het verzenden van e-mails?** Gebruik try-catch-blokken om fouten tijdens de SMTP-bewerking vast te leggen en te registreren.
-3. **Kan ik Aspose.Email gebruiken met andere programmeertalen?** Ja, Aspose.Email is beschikbaar voor meerdere platforms, waaronder Java en C++.
-4. **Wat zijn enkele veelvoorkomende problemen bij het configureren van SMTP-instellingen?** Onjuiste inloggegevens of poortconfiguraties leiden vaak tot verbindingsproblemen.
-5. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?** Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en vraag een gratis tijdelijke licentie aan.
+
+**Wat is een losstaand certificaat?**  
+Een losse certificaathandtekening biedt authenticiteit zonder dat de digitale handtekening in de e-mailinhoud wordt opgenomen.
+
+**Hoe ga ik om met uitzonderingen bij het verzenden van e-mails?**  
+Gebruik try-catch-blokken om fouten tijdens de SMTP-bewerking vast te leggen en te registreren.
+
+**Kan ik Aspose.Email gebruiken met andere programmeertalen?**  
+Ja, Aspose.Email is beschikbaar voor meerdere platforms, waaronder Java en C++.
+
+**Wat zijn enkele veelvoorkomende problemen bij het configureren van SMTP-instellingen?**  
+Onjuiste inloggegevens of poortconfiguraties leiden vaak tot verbindingsproblemen.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en vraag een gratis tijdelijke licentie aan.
 
 ## Bronnen
 - **Documentatie:** https://reference.aspose.com/email/net/

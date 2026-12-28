@@ -168,16 +168,21 @@ Az Aspose.Email optimális teljesítményének biztosítása érdekében:
 Most már szilárd alapokkal rendelkezik az e-mail adatok kezeléséhez az Aspose.Email for .NET segítségével. Az EML fájlok betöltésétől és megjelenítésétől kezdve a különböző formátumokban történő mentésükig képes ezeket a funkciókat hatékonyan integrálni az alkalmazásaiba. Fontolja meg az Aspose.Email további funkcióinak felfedezését, vagy integrálja más rendszerekkel a megoldásai fejlesztése érdekében. A lehetőségek hatalmasak!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email használatával?**
-   - Használat `message.Attachments` minden egyes mellékletet külön-külön gyűjt és dolgoz fel a jobb memóriakezelés érdekében.
-2. **Használhatom az Aspose.Emailt a .NET Core-ral?**
-   - Igen, az Aspose.Email kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány e-mailt tudok egyszerre feldolgozni?**
-   - Bár nincs szigorú korlát, a nagy kötegek feldolgozása további memóriakezelési szempontokat igényelhet.
-4. **Hogyan oldhatom meg a fájlformátum-konverzióval kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a forrásfájlok megfelelően vannak formázva, és ellenőrizze a hibaüzeneteket az Aspose.Email metódusokkal kapcsolatos konkrét problémákkal kapcsolatban.
-5. **Mi van, ha az e-mail nem ASCII karaktereket tartalmaz?**
-   - Az Aspose.Email különféle kódolásokat támogat, biztosítva a nemzetközi karakterek megfelelő kezelését.
+
+**Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email használatával?**  
+Használat `message.Attachments` minden egyes mellékletet külön-külön gyűjt és dolgoz fel a jobb memóriakezelés érdekében.
+
+**Használhatom az Aspose.Emailt a .NET Core-ral?**  
+Igen, az Aspose.Email kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány e-mailt tudok egyszerre feldolgozni?**  
+Bár nincs szigorú korlát, a nagy kötegek feldolgozása további memóriakezelési szempontokat igényelhet.
+
+**Hogyan oldhatom meg a fájlformátum-konverzióval kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a forrásfájlok megfelelően vannak formázva, és ellenőrizze a hibaüzeneteket az Aspose.Email metódusokkal kapcsolatos konkrét problémákkal kapcsolatban.
+
+**Mi van, ha az e-mail nem ASCII karaktereket tartalmaz?**  
+Az Aspose.Email különféle kódolásokat támogat, biztosítva a nemzetközi karakterek megfelelő kezelését.
 
 ## Erőforrás
 További kutatáshoz:

@@ -173,5 +173,6 @@ Dans ce tutoriel, vous avez appris à vous connecter à un serveur Exchange avec
 Envisagez d'intégrer ces fonctionnalités à des projets plus vastes pour accroître la productivité et rationaliser les flux de travail. Prêt à les mettre en œuvre ? Rendez-vous sur [Ressources officielles d'Aspose](https://reference.aspose.com/email/net/) pour commencer !
 
 ## Section FAQ
-**1. Qu'est-ce qu'Aspose.Email .NET et pourquoi devrais-je l'utiliser ?**
-- *Répondre*Aspose.Email .NET est une bibliothèque permettant de gérer les tâches de messagerie par programmation dans les applications .NET. Elle prend en charge divers protocoles, dont IMAP pour la connexion aux serveurs Exchange.
+
+**1. Qu'est-ce qu'Aspose.Email .NET et pourquoi devrais-je l'utiliser ?**  
+*Répondre*Aspose.Email .NET est une bibliothèque permettant de gérer les tâches de messagerie par programmation dans les applications .NET. Elle prend en charge divers protocoles, dont IMAP pour la connexion aux serveurs Exchange.

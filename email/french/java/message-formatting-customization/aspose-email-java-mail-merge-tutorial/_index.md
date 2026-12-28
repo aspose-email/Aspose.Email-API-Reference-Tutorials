@@ -200,16 +200,20 @@ En suivant ce tutoriel, vous avez appris à configurer Aspose.Email pour Java et
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Une bibliothèque puissante pour gérer les e-mails dans les applications Java.
-2. **Comment gérer de grands ensembles de données dans le publipostage ?**
-   - Envisagez d’utiliser des API de streaming et d’optimiser votre structure de données.
-3. **Puis-je utiliser des espaces réservés autres que du texte dans le modèle ?**
-   - Oui, vous pouvez utiliser des routines personnalisées pour générer du contenu dynamique.
-4. **Quels sont les problèmes courants lors de la configuration du publipostage ?**
-   - Vérifiez les noms d’espace réservé incorrects ou les colonnes de source de données incompatibles.
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez les forums Aspose ou leurs canaux d'assistance officiels.
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Une bibliothèque puissante pour gérer les e-mails dans les applications Java.
+
+**Comment gérer de grands ensembles de données dans le publipostage ?**  
+Envisagez d’utiliser des API de streaming et d’optimiser votre structure de données.
+
+**Puis-je utiliser des espaces réservés autres que du texte dans le modèle ?**  
+Oui, vous pouvez utiliser des routines personnalisées pour générer du contenu dynamique.
+
+**Quels sont les problèmes courants lors de la configuration du publipostage ?**  
+Vérifiez les noms d’espace réservé incorrects ou les colonnes de source de données incompatibles.
+
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez les forums Aspose ou leurs canaux d'assistance officiels.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/java/)

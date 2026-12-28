@@ -136,16 +136,21 @@ Implementing bulk email deletion using Aspose.Email for .NET can significantly s
 Explore more features of Aspose.Email, like email conversion or advanced search functionalities to further enhance your email management solutions.
 
 ## FAQ Section
-1. **Can I delete emails from folders other than the Inbox?**
-   - Yes, simply replace "Inbox" with any valid folder name in `GetSubFolder`.
-2. **How do I handle large PST files efficiently?**
-   - Process deletions in smaller chunks and monitor system resources.
-3. **What happens to deleted emails? Are they recoverable?**
-   - Deleted emails are irrecoverable unless backed up beforehand.
-4. **Is Aspose.Email compatible with all versions of .NET Framework?**
-   - It is compatible with most modern .NET Framework versions; check compatibility for specific use cases.
-5. **How do I handle errors during the deletion process?**
-   - Implement try-catch blocks to manage exceptions and log any issues encountered.
+
+**Can I delete emails from folders other than the Inbox?**  
+Yes, simply replace "Inbox" with any valid folder name in `GetSubFolder`.
+
+**How do I handle large PST files efficiently?**  
+Process deletions in smaller chunks and monitor system resources.
+
+**What happens to deleted emails? Are they recoverable?**  
+Deleted emails are irrecoverable unless backed up beforehand.
+
+**Is Aspose.Email compatible with all versions of .NET Framework?**  
+It is compatible with most modern .NET Framework versions; check compatibility for specific use cases.
+
+**How do I handle errors during the deletion process?**  
+Implement try-catch blocks to manage exceptions and log any issues encountered.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

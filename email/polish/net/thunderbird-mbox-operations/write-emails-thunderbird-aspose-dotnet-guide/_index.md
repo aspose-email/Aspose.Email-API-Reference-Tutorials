@@ -141,20 +141,20 @@ Kolejne kroki obejmują eksplorację większej liczby funkcji Aspose.Email i int
 
 ## Sekcja FAQ
 
-**P1: Jak radzić sobie z dużymi plikami mbox?**
-- Stosuj techniki paginacji, aby przetwarzać wiadomości e-mail partiami, zamiast ładować cały plik na raz.
+**P1: Jak radzić sobie z dużymi plikami mbox?**  
+Stosuj techniki paginacji, aby przetwarzać wiadomości e-mail partiami, zamiast ładować cały plik na raz.
 
-**P2: Czy mogę zintegrować tę aplikację z innymi klientami poczty e-mail poza Thunderbirdem?**
-- Tak, Aspose.Email obsługuje różne formaty przechowywania danych i klientów, co czyni go niezwykle wszechstronnym.
+**P2: Czy mogę zintegrować tę aplikację z innymi klientami poczty e-mail poza Thunderbirdem?**  
+Tak, Aspose.Email obsługuje różne formaty przechowywania danych i klientów, co czyni go niezwykle wszechstronnym.
 
-**P3: Co powinienem zrobić, jeśli mój plik mbox jest uszkodzony?**
-- Spróbuj odzyskać plik mbox za pomocą funkcji naprawczej Aspose.Email.
+**P3: Co powinienem zrobić, jeśli mój plik mbox jest uszkodzony?**  
+Spróbuj odzyskać plik mbox za pomocą funkcji naprawczej Aspose.Email.
 
-**P4: Czy istnieje limit liczby wiadomości e-mail, które można napisać jednocześnie?**
-- Nie ma konkretnego limitu, ale należy wziąć pod uwagę wpływ na wydajność podczas jednoczesnego zapisywania dużych woluminów.
+**P4: Czy istnieje limit liczby wiadomości e-mail, które można napisać jednocześnie?**  
+Nie ma konkretnego limitu, ale należy wziąć pod uwagę wpływ na wydajność podczas jednoczesnego zapisywania dużych woluminów.
 
-**P5: Jak zapewnić bezpieczeństwo wątków podczas pisania wiadomości e-mail?**
-- Użyj mechanizmów synchronizacji, np. blokad, aby zarządzać jednoczesnym dostępem do pliku mbox.
+**P5: Jak zapewnić bezpieczeństwo wątków podczas pisania wiadomości e-mail?**  
+Użyj mechanizmów synchronizacji, np. blokad, aby zarządzać jednoczesnym dostępem do pliku mbox.
 
 ## Zasoby
 

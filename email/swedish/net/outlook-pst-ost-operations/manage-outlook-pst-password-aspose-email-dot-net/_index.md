@@ -144,20 +144,20 @@ Redo att testa det? Implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Email gratis?**
-   - Ja, börja med en 30-dagars gratis provperiod och begär en tillfällig licens för förlängd utvärdering.
+**Kan jag använda Aspose.Email gratis?**  
+Ja, börja med en 30-dagars gratis provperiod och begär en tillfällig licens för förlängd utvärdering.
 
-2. **Hur hanterar jag stora PST-filer effektivt?**
-   - Använd asynkrona metoder och batchbehandling för att optimera prestanda.
+**Hur hanterar jag stora PST-filer effektivt?**  
+Använd asynkrona metoder och batchbehandling för att optimera prestanda.
 
-3. **Är Aspose.Email kompatibelt med alla .NET-versioner?**
-   - Den stöder både .NET Core och hela .NET Framework. Kontrollera kompatibilitet med nyare versioner på den officiella webbplatsen.
+**Är Aspose.Email kompatibelt med alla .NET-versioner?**  
+Den stöder både .NET Core och hela .NET Framework. Kontrollera kompatibilitet med nyare versioner på den officiella webbplatsen.
 
-4. **Vad händer om jag stöter på ett licensfel?**
-   - Se till att din licensfil är korrekt placerad i din projektkatalog och att den har korrekt referenser.
+**Vad händer om jag stöter på ett licensfel?**  
+Se till att din licensfil är korrekt placerad i din projektkatalog och att den har korrekt referenser.
 
-5. **Kan jag ta bort lösenord från PST-filer utan Aspose.Email?**
-   - Även om det är möjligt med tredjepartsverktyg, erbjuder Aspose.Email en programmatisk metod skräddarsydd för .NET-applikationer.
+**Kan jag ta bort lösenord från PST-filer utan Aspose.Email?**  
+Även om det är möjligt med tredjepartsverktyg, erbjuder Aspose.Email en programmatisk metod skräddarsydd för .NET-applikationer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

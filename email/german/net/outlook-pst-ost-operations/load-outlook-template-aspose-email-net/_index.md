@@ -122,16 +122,20 @@ Entdecken Sie weitere Funktionen von Aspose.Email für .NET, um die Möglichkeit
 
 ## FAQ-Bereich
 
-1. **Was ist eine OFT-Datei?**
-   - Eine Outlook-Vorlagendatei zum Erstellen standardisierter E-Mail-Vorlagen.
-2. **Kann ich die geladene Vorlage programmgesteuert ändern?**
-   - Ja, einmal in ein `MailMessage`können Sie Felder und Eigenschaften nach Bedarf bearbeiten.
-3. **Wie gehe ich mit Fehlern beim Laden von Vorlagen um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen im Zusammenhang mit Dateizugriffs- oder Formatproblemen zu verwalten.
-4. **Ist Aspose.Email für .NET mit allen Outlook-Versionen kompatibel?**
-   - Es unterstützt verschiedene E-Mail-Formate, die Kompatibilität kann jedoch je nach den in Ihren OFT-Dateien verwendeten spezifischen Funktionen variieren.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Email?**
-   - Besuchen Sie ihre [Dokumentationsseite](https://reference.aspose.com/email/net/) für umfassende Anleitungen und API-Referenzen.
+**Was ist eine OFT-Datei?**  
+Eine Outlook-Vorlagendatei zum Erstellen standardisierter E-Mail-Vorlagen.
+
+**Kann ich die geladene Vorlage programmgesteuert ändern?**  
+Ja, einmal in ein `MailMessage`können Sie Felder und Eigenschaften nach Bedarf bearbeiten.
+
+**Wie gehe ich mit Fehlern beim Laden von Vorlagen um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen im Zusammenhang mit Dateizugriffs- oder Formatproblemen zu verwalten.
+
+**Ist Aspose.Email für .NET mit allen Outlook-Versionen kompatibel?**  
+Es unterstützt verschiedene E-Mail-Formate, die Kompatibilität kann jedoch je nach den in Ihren OFT-Dateien verwendeten spezifischen Funktionen variieren.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Email?**  
+Besuchen Sie ihre [Dokumentationsseite](https://reference.aspose.com/email/net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

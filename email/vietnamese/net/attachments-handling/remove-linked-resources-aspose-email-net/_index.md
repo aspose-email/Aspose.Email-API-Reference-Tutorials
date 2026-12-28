@@ -120,16 +120,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách xóa tài ng
 - Khám phá [Tài liệu Aspose](https://reference.aspose.com/email/net/) cho những trường hợp sử dụng nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển xử lý và thao tác các định dạng email trong các ứng dụng .NET.
-2. **Tôi chỉ có thể xóa một số loại tệp đính kèm nhất định phải không?**
-   - Có, bạn có thể lọc tệp đính kèm theo loại trước khi xóa chúng.
-3. **Tôi phải xử lý email không có tài nguyên liên kết như thế nào?**
-   - Mã sẽ thực thi mà không có vấn đề gì; nó chỉ không tìm thấy bất kỳ tài nguyên nào để loại bỏ.
-4. **Aspose.Email có được sử dụng miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử nhưng phải mua giấy phép để sử dụng cho mục đích thương mại.
-5. **Yêu cầu hệ thống để sử dụng Aspose.Email trên .NET là gì?**
-   - Bất kỳ môi trường .NET nào hỗ trợ các gói NuGet đều có thể sử dụng Aspose.Email.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển xử lý và thao tác các định dạng email trong các ứng dụng .NET.
+
+**Tôi chỉ có thể xóa một số loại tệp đính kèm nhất định phải không?**  
+Có, bạn có thể lọc tệp đính kèm theo loại trước khi xóa chúng.
+
+**Tôi phải xử lý email không có tài nguyên liên kết như thế nào?**  
+Mã sẽ thực thi mà không có vấn đề gì; nó chỉ không tìm thấy bất kỳ tài nguyên nào để loại bỏ.
+
+**Aspose.Email có được sử dụng miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử nhưng phải mua giấy phép để sử dụng cho mục đích thương mại.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Email trên .NET là gì?**  
+Bất kỳ môi trường .NET nào hỗ trợ các gói NuGet đều có thể sử dụng Aspose.Email.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/email/net/)

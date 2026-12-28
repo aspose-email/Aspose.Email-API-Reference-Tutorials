@@ -164,16 +164,21 @@ In questo tutorial, hai imparato come trasferire messaggi tra file PST utilizzan
 Ti invitiamo a implementare questa soluzione nei tuoi progetti ed esplorare ulteriori possibilità con Aspose.Email per Java!
 
 ## Sezione FAQ
-1. **Posso trasferire messaggi tra file PST su macchine diverse?**
-   - Sì, a patto che i file PST siano accessibili dall'ambiente della tua applicazione.
-2. **Cosa devo fare se il trasferimento di un messaggio non riesce?**
-   - Controlla la presenza di errori nel codice e assicurati che il messaggio sorgente non sia danneggiato.
-3. **Come posso gestire in modo efficiente file PST di grandi dimensioni?**
-   - Utilizzare l'elaborazione in batch e monitorare attentamente l'utilizzo della memoria per evitare l'esaurimento delle risorse.
-4. **È possibile filtrare i messaggi prima di trasferirli?**
-   - Sì, implementa una logica personalizzata per filtrare i messaggi in base a criteri quali data o mittente.
-5. **Posso utilizzare Aspose.Email per Java in un'applicazione commerciale?**
-   - Assolutamente sì, ma assicurati di ottenere la licenza appropriata da Aspose.
+
+**Posso trasferire messaggi tra file PST su macchine diverse?**  
+Sì, a patto che i file PST siano accessibili dall'ambiente della tua applicazione.
+
+**Cosa devo fare se il trasferimento di un messaggio non riesce?**  
+Controlla la presenza di errori nel codice e assicurati che il messaggio sorgente non sia danneggiato.
+
+**Come posso gestire in modo efficiente file PST di grandi dimensioni?**  
+Utilizzare l'elaborazione in batch e monitorare attentamente l'utilizzo della memoria per evitare l'esaurimento delle risorse.
+
+**È possibile filtrare i messaggi prima di trasferirli?**  
+Sì, implementa una logica personalizzata per filtrare i messaggi in base a criteri quali data o mittente.
+
+**Posso utilizzare Aspose.Email per Java in un'applicazione commerciale?**  
+Assolutamente sì, ma assicurati di ottenere la licenza appropriata da Aspose.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)

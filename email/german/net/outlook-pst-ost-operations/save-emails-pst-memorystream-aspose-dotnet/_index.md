@@ -112,16 +112,21 @@ Sie haben gelernt, wie Sie E-Mails aus PST-Dateien in `MemoryStream` mit Aspose.
 - Erwägen Sie die Integration dieser Funktionalität in Ihre vorhandenen E-Mail-Verwaltungslösungen.
 
 ## FAQ-Bereich
-1. **Kann ich E-Mails aus anderen Ordnern als dem Posteingang speichern?**
-   - Ja, ändern Sie den Ordnerpfad in `GetSubFolder("Inbox")` zu jedem gewünschten Ordnernamen.
-2. **Was passiert, wenn eine PST-Datei passwortgeschützt ist?**
-   - Sie müssen Anmeldeinformationen angeben oder den Schutz entfernen, bevor Sie auf Inhalte zugreifen können.
-3. **Wie gehe ich mit Ausnahmen während der E-Mail-Extraktion um?**
-   - Implementieren Sie Try-Catch-Blöcke um kritische Operationen wie `FromFile` Und `SaveMessageToStream`.
-4. **Ist es möglich, E-Mails von einem MemoryStream auf der Festplatte zu speichern?**
-   - Ja, indem Sie die `MemoryStream` Inhalte mithilfe von Standardmethoden von .NET in eine Datei.
-5. **Kann Aspose.Email große PST-Dateien effizient verarbeiten?**
-   - Ja, aber ziehen Sie in Erwägung, Ihren Code hinsichtlich Leistung und Speichernutzung zu optimieren, wie zuvor besprochen.
+
+**Kann ich E-Mails aus anderen Ordnern als dem Posteingang speichern?**  
+Ja, ändern Sie den Ordnerpfad in `GetSubFolder("Inbox")` zu jedem gewünschten Ordnernamen.
+
+**Was passiert, wenn eine PST-Datei passwortgeschützt ist?**  
+Sie müssen Anmeldeinformationen angeben oder den Schutz entfernen, bevor Sie auf Inhalte zugreifen können.
+
+**Wie gehe ich mit Ausnahmen während der E-Mail-Extraktion um?**  
+Implementieren Sie Try-Catch-Blöcke um kritische Operationen wie `FromFile` Und `SaveMessageToStream`.
+
+**Ist es möglich, E-Mails von einem MemoryStream auf der Festplatte zu speichern?**  
+Ja, indem Sie die `MemoryStream` Inhalte mithilfe von Standardmethoden von .NET in eine Datei.
+
+**Kann Aspose.Email große PST-Dateien effizient verarbeiten?**  
+Ja, aber ziehen Sie in Erwägung, Ihren Code hinsichtlich Leistung und Speichernutzung zu optimieren, wie zuvor besprochen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

@@ -172,20 +172,20 @@ Bạn đã sẵn sàng đưa việc xử lý email Java của mình lên một t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp MBOX là gì?**
-   - Tệp MBOX là định dạng chuẩn được một số ứng dụng email sử dụng để lưu trữ tin nhắn trong một tệp văn bản duy nhất.
+**Tệp MBOX là gì?**  
+Tệp MBOX là định dạng chuẩn được một số ứng dụng email sử dụng để lưu trữ tin nhắn trong một tệp văn bản duy nhất.
 
-2. **Tôi có thể sử dụng Aspose.Email cho mục đích thương mại không?**
-   - Có, bạn có thể mua giấy phép sử dụng cho mục đích thương mại sau khi dùng thử miễn phí.
+**Tôi có thể sử dụng Aspose.Email cho mục đích thương mại không?**  
+Có, bạn có thể mua giấy phép sử dụng cho mục đích thương mại sau khi dùng thử miễn phí.
 
-3. **Làm thế nào để xử lý các tệp MBOX lớn một cách hiệu quả?**
-   - Xử lý email theo từng đợt và quản lý tài nguyên cẩn thận để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các tệp MBOX lớn một cách hiệu quả?**  
+Xử lý email theo từng đợt và quản lý tài nguyên cẩn thận để tối ưu hóa hiệu suất.
 
-4. **Một số vấn đề phổ biến khi đọc tệp MBOX là gì?**
-   - Đảm bảo đường dẫn tệp là chính xác và bạn có đủ quyền để truy cập tệp đó.
+**Một số vấn đề phổ biến khi đọc tệp MBOX là gì?**  
+Đảm bảo đường dẫn tệp là chính xác và bạn có đủ quyền để truy cập tệp đó.
 
-5. **Aspose.Email có thể tích hợp với các thư viện Java khác không?**
-   - Có, nó có thể được tích hợp với nhiều thư viện và khung Java khác nhau để tăng cường chức năng.
+**Aspose.Email có thể tích hợp với các thư viện Java khác không?**  
+Có, nó có thể được tích hợp với nhiều thư viện và khung Java khác nhau để tăng cường chức năng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

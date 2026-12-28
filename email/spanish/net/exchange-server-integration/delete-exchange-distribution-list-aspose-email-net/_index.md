@@ -137,16 +137,21 @@ Ya aprendió a eliminar una lista de distribución de Exchange con Aspose.Email 
 ¿Listo para implementar esta solución? ¡Pruébela hoy mismo y agilice sus tareas de administración de Exchange!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email .NET?**
-   - Una potente biblioteca que permite una interacción fluida con servidores de correo electrónico, incluido Microsoft Exchange.
-2. **¿Cómo manejo las excepciones al eliminar una lista?**
-   - Utilice bloques try-catch para gestionar posibles errores durante el proceso de eliminación.
-3. **¿Se puede utilizar este método para otros tipos de listas?**
-   - Si bien se centra en las listas de distribución, existen métodos similares para grupos de contactos y listas de recursos.
-4. **¿Cuáles son los errores más comunes al utilizar Aspose.Email .NET?**
-   - Los problemas comunes incluyen credenciales incorrectas y problemas de conectividad de red.
-5. **¿Hay alguna manera de enumerar todas las listas de distribución antes de eliminarlas?**
-   - Sí, puedes utilizarlo `client.ListDistributionLists()` para recuperar todas las listas disponibles para su revisión.
+
+**¿Qué es Aspose.Email .NET?**  
+Una potente biblioteca que permite una interacción fluida con servidores de correo electrónico, incluido Microsoft Exchange.
+
+**¿Cómo manejo las excepciones al eliminar una lista?**  
+Utilice bloques try-catch para gestionar posibles errores durante el proceso de eliminación.
+
+**¿Se puede utilizar este método para otros tipos de listas?**  
+Si bien se centra en las listas de distribución, existen métodos similares para grupos de contactos y listas de recursos.
+
+**¿Cuáles son los errores más comunes al utilizar Aspose.Email .NET?**  
+Los problemas comunes incluyen credenciales incorrectas y problemas de conectividad de red.
+
+**¿Hay alguna manera de enumerar todas las listas de distribución antes de eliminarlas?**  
+Sí, puedes utilizarlo `client.ListDistributionLists()` para recuperar todas las listas disponibles para su revisión.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

@@ -154,20 +154,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - Khám phá khả năng xử lý và tự động hóa email của Aspose.Email.
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng proxy SOCKS với Aspose.Email là gì?**  
-   Proxy SOCKS cho phép truy cập gián tiếp và an toàn vào máy chủ email, tăng cường quyền riêng tư và bảo mật trên nhiều mạng khác nhau.
 
-2. **Tôi phải xử lý ngoại lệ như thế nào khi truy cập thư mục thông qua proxy?**  
-   Sử dụng khối try-catch để quản lý các lỗi như sự cố mạng hoặc lỗi xác thực một cách hiệu quả.
+**Lợi ích chính của việc sử dụng proxy SOCKS với Aspose.Email là gì?**  
+Proxy SOCKS cho phép truy cập gián tiếp và an toàn vào máy chủ email, tăng cường quyền riêng tư và bảo mật trên nhiều mạng khác nhau.
 
-3. **Aspose.Email có thể được sử dụng cho các tác vụ tự động hóa email không?**  
-   Có, nó rất phù hợp để tự động hóa các tác vụ như gửi email, quản lý tệp đính kèm và sắp xếp nội dung hộp thư đến.
+**Tôi phải xử lý ngoại lệ như thế nào khi truy cập thư mục thông qua proxy?**  
+Sử dụng khối try-catch để quản lý các lỗi như sự cố mạng hoặc lỗi xác thực một cách hiệu quả.
 
-4. **Điều kiện tiên quyết để sử dụng Aspose.Email với .NET là gì?**  
-   Bạn sẽ cần có hiểu biết cơ bản về C# và .NET, cùng với khả năng truy cập vào máy chủ IMAP và môi trường phát triển.
+**Aspose.Email có thể được sử dụng cho các tác vụ tự động hóa email không?**  
+Có, nó rất phù hợp để tự động hóa các tác vụ như gửi email, quản lý tệp đính kèm và sắp xếp nội dung hộp thư đến.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**  
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Điều kiện tiên quyết để sử dụng Aspose.Email với .NET là gì?**  
+Bạn sẽ cần có hiểu biết cơ bản về C# và .NET, cùng với khả năng truy cập vào máy chủ IMAP và môi trường phát triển.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)

@@ -164,20 +164,20 @@ Ahora comprende a fondo cómo usar Aspose.Email para .NET para gestionar funcion
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar problemas de formato de correo electrónico en HTML?**
-   - Asegúrese de que su HTML esté bien formado y pruébelo en diferentes clientes de correo electrónico para verificar la compatibilidad.
+**¿Cómo puedo solucionar problemas de formato de correo electrónico en HTML?**  
+Asegúrese de que su HTML esté bien formado y pruébelo en diferentes clientes de correo electrónico para verificar la compatibilidad.
 
-2. **¿Puedo convertir correos electrónicos de formatos distintos a EML usando Aspose.Email?**
-   - Sí, Aspose.Email admite varios formatos como MSG, MHTML, etc.
+**¿Puedo convertir correos electrónicos de formatos distintos a EML usando Aspose.Email?**  
+Sí, Aspose.Email admite varios formatos como MSG, MHTML, etc.
 
-3. **¿Cuáles son los costos de licencia para Aspose.Email?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para consultar precios y opciones actuales.
+**¿Cuáles son los costos de licencia para Aspose.Email?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para consultar precios y opciones actuales.
 
-4. **¿Es posible utilizar Aspose.Email en una aplicación web?**
-   - ¡Por supuesto! Se integra perfectamente con aplicaciones web y de escritorio.
+**¿Es posible utilizar Aspose.Email en una aplicación web?**  
+¡Por supuesto! Se integra perfectamente con aplicaciones web y de escritorio.
 
-5. **¿Cómo manejo archivos adjuntos de correo electrónico de gran tamaño con Aspose.Email?**
-   - Utilice las capacidades de transmisión para administrar la memoria de manera eficiente cuando trabaje con archivos grandes.
+**¿Cómo manejo archivos adjuntos de correo electrónico de gran tamaño con Aspose.Email?**  
+Utilice las capacidades de transmisión para administrar la memoria de manera eficiente cuando trabaje con archivos grandes.
 
 ## Recursos
 

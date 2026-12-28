@@ -109,16 +109,21 @@ Aspose.Email'in e-postaları alma veya e-posta klasörlerini yönetme gibi diğe
 Bu çözümü bir sonraki projenizde uygulamayı deneyin ve e-postaları programlı olarak yönetmenin kolaylığını deneyimleyin!
 
 ## SSS Bölümü
-1. **IMAP sunucusu nedir?**
-   - IMAP (İnternet İleti Erişim Protokolü) sunucusu, e-posta iletilerini merkezi bir sunucuda depolar ve istemcilerin posta kutularını uzaktan görüntülemelerine ve yönetmelerine olanak tanır.
-2. **Aspose.Email ile bağlantı sorunlarını nasıl giderebilirim?**
-   - Doğru sunucu adresinin, kullanıcı adının ve parolanın kullanıldığından emin olun. Bağlantıları engelleyebilecek ağ sorunlarını veya güvenlik duvarı kısıtlamalarını kontrol edin.
-3. **Aspose.Email'i ticari uygulamalar için kullanabilir miyim?**
-   - Evet, ancak deneme süresinin ötesinde ticari kullanım için lisans satın almanız gerekecektir.
-4. **Aspose.Email IMAP sunucularına bağlanırken hangi güvenlik özelliklerini destekliyor?**
-   - Sunucuyla iletişimin güvenliğini sağlamak için SSL/TLS şifrelemesini destekler.
-5. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Kaynakları etkili bir şekilde yönetmek için Aspose.Email tarafından sağlanan toplu işleme ve asenkron yöntemleri kullanın.
+
+**IMAP sunucusu nedir?**  
+IMAP (İnternet İleti Erişim Protokolü) sunucusu, e-posta iletilerini merkezi bir sunucuda depolar ve istemcilerin posta kutularını uzaktan görüntülemelerine ve yönetmelerine olanak tanır.
+
+**Aspose.Email ile bağlantı sorunlarını nasıl giderebilirim?**  
+Doğru sunucu adresinin, kullanıcı adının ve parolanın kullanıldığından emin olun. Bağlantıları engelleyebilecek ağ sorunlarını veya güvenlik duvarı kısıtlamalarını kontrol edin.
+
+**Aspose.Email'i ticari uygulamalar için kullanabilir miyim?**  
+Evet, ancak deneme süresinin ötesinde ticari kullanım için lisans satın almanız gerekecektir.
+
+**Aspose.Email IMAP sunucularına bağlanırken hangi güvenlik özelliklerini destekliyor?**  
+Sunucuyla iletişimin güvenliğini sağlamak için SSL/TLS şifrelemesini destekler.
+
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için Aspose.Email tarafından sağlanan toplu işleme ve asenkron yöntemleri kullanın.
 
 ## Kaynaklar
 - [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net/)

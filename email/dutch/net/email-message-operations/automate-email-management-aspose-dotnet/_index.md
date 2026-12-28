@@ -168,20 +168,20 @@ Voor verdere verkenning kunt u overwegen deze functionaliteiten te integreren me
 
 ## FAQ-sectie
 
-**V1: Hoe kan ik mij verifiëren als mijn inloggegevens onjuist zijn?**
-- Zorg ervoor dat u de juiste gebruikersnaam en het juiste wachtwoord gebruikt. Gebruik een veilige methode om uw inloggegevens op te slaan en op te halen.
+**Hoe kan ik mij verifiëren als mijn inloggegevens onjuist zijn?**  
+Zorg ervoor dat u de juiste gebruikersnaam en het juiste wachtwoord gebruikt. Gebruik een veilige methode om uw inloggegevens op te slaan en op te halen.
 
-**Vraag 2: Wat moet ik doen als `MoveMessageToFolder` mislukt?**
-- Controleer of zowel de bron- als de doel-URI geldig zijn en of de machtigingen voldoende zijn.
+**Wat moet ik doen als `MoveMessageToFolder` mislukt?**  
+Controleer of zowel de bron- als de doel-URI geldig zijn en of de machtigingen voldoende zijn.
 
-**V3: Kan ik e-mails filteren op datum met Aspose.Email?**
-- Ja, gebruik eigenschappen zoals `ReceivedTime` om berichten te filteren op basis van de ontvangstdatum.
+**Kan ik e-mails filteren op datum met Aspose.Email?**  
+Ja, gebruik eigenschappen zoals `ReceivedTime` om berichten te filteren op basis van de ontvangstdatum.
 
-**V4: Is er een limiet aan het aantal e-mails dat ik tegelijkertijd kan verwerken?**
-- Hoewel er geen vaste limiet is, kunt u de prestaties effectiever beheren door de batchgroottes te optimaliseren.
+**Is er een limiet aan het aantal e-mails dat ik tegelijkertijd kan verwerken?**  
+Hoewel er geen vaste limiet is, kunt u de prestaties effectiever beheren door de batchgroottes te optimaliseren.
 
-**V5: Waar kan ik meer voorbeelden vinden van de mogelijkheden van Aspose.Email?**
-- Bezoek [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van de mogelijkheden van Aspose.Email?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 Voor meer informatie over de functionaliteiten van Aspose.Email kunt u de volgende bronnen raadplegen:

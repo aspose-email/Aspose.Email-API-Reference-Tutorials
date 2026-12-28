@@ -139,16 +139,20 @@ You should now understand how to create and save a distribution list using Aspos
 
 ## FAQ Section
 
-1. **What is Aspose.Email for Java?**
-   - A comprehensive library for email processing tasks in Java applications.
-2. **How do I install Aspose.Email for Java using Maven?**
-   - Add the dependency to your `pom.xml` as shown above.
-3. **Can I use Aspose.Email for large-scale email management?**
-   - Yes, it's designed to handle bulk operations efficiently.
-4. **What should I consider for optimizing performance?**
-   - Manage memory usage and keep list sizes reasonable.
-5. **Where can I find more resources on using Aspose.Email for Java?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/email/java/) and download page for detailed guides and updates.
+**What is Aspose.Email for Java?**  
+A comprehensive library for email processing tasks in Java applications.
+
+**How do I install Aspose.Email for Java using Maven?**  
+Add the dependency to your `pom.xml` as shown above.
+
+**Can I use Aspose.Email for large-scale email management?**  
+Yes, it's designed to handle bulk operations efficiently.
+
+**What should I consider for optimizing performance?**  
+Manage memory usage and keep list sizes reasonable.
+
+**Where can I find more resources on using Aspose.Email for Java?**  
+Visit the [Aspose documentation](https://reference.aspose.com/email/java/) and download page for detailed guides and updates.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at [Aspose Email Java Documentation](https://reference.aspose.com/email/java/).

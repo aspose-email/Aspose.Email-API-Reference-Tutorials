@@ -128,16 +128,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie einen Exchange-Client initialisie
 Bereit für den nächsten Schritt? Setzen Sie diese Strategien noch heute in Ihren Projekten um!
 
 ## FAQ-Bereich
-1. **Wie behebe ich Authentifizierungsprobleme mit Exchange-Servern?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen und die Server-URL korrekt sind.
-2. **Kann Aspose.Email große E-Mail-Anhänge effizient verarbeiten?**
-   - Ja, verwenden Sie Stream-Verarbeitung zur Verarbeitung großer Dateien.
-3. **Was sind häufige Leistungsengpässe bei der Verwendung von Aspose.Email?**
-   - Unsachgemäße Speicherverwaltung und die Verarbeitung großer Anhänge können die Leistung beeinträchtigen.
-4. **Ist Aspose.Email mit allen .NET-Versionen kompatibel?**
-   - Es unterstützt eine breite Palette von .NET-Umgebungen, einschließlich Core und Framework.
-5. **Wie passe ich die E-Mail-Ladeoptionen weiter an?**
-   - Erkunden Sie zusätzliche Parameter in `EmlLoadOptions` zur Feinabstimmung.
+
+**Wie behebe ich Authentifizierungsprobleme mit Exchange-Servern?**  
+Stellen Sie sicher, dass die Anmeldeinformationen und die Server-URL korrekt sind.
+
+**Kann Aspose.Email große E-Mail-Anhänge effizient verarbeiten?**  
+Ja, verwenden Sie Stream-Verarbeitung zur Verarbeitung großer Dateien.
+
+**Was sind häufige Leistungsengpässe bei der Verwendung von Aspose.Email?**  
+Unsachgemäße Speicherverwaltung und die Verarbeitung großer Anhänge können die Leistung beeinträchtigen.
+
+**Ist Aspose.Email mit allen .NET-Versionen kompatibel?**  
+Es unterstützt eine breite Palette von .NET-Umgebungen, einschließlich Core und Framework.
+
+**Wie passe ich die E-Mail-Ladeoptionen weiter an?**  
+Erkunden Sie zusätzliche Parameter in `EmlLoadOptions` zur Feinabstimmung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

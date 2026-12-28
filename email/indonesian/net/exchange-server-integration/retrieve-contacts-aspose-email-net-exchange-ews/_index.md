@@ -128,16 +128,20 @@ Ambil tindakan hari ini dengan mencoba implementasi ini dalam proyek Anda!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang memfasilitasi interaksi dengan server email seperti Exchange melalui berbagai protokol, termasuk EWS.
-2. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke server Exchange?**
-   - Periksa kembali kredensial Anda dan pastikan URL server sudah benar.
-3. **Bisakah Aspose.Email bekerja secara offline?**
-   - Meskipun utamanya berinteraksi dengan layanan daring, Anda dapat memanipulasi berkas lokal seperti format PST atau MSG secara luring.
-4. **Apakah ada batasan berapa banyak kontak yang dapat saya ambil sekaligus?**
-   - Batasan kontak bergantung pada konfigurasi server Exchange Anda; konsultasikan dengan administrator sistem Anda jika diperlukan.
-5. **Bagaimana cara memperbarui informasi kontak menggunakan Aspose.Email?**
-   - Memanfaatkan `UpdateContact` metode setelah memodifikasi properti `MapiContact`.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang memfasilitasi interaksi dengan server email seperti Exchange melalui berbagai protokol, termasuk EWS.
+
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke server Exchange?**  
+Periksa kembali kredensial Anda dan pastikan URL server sudah benar.
+
+**Bisakah Aspose.Email bekerja secara offline?**  
+Meskipun utamanya berinteraksi dengan layanan daring, Anda dapat memanipulasi berkas lokal seperti format PST atau MSG secara luring.
+
+**Apakah ada batasan berapa banyak kontak yang dapat saya ambil sekaligus?**  
+Batasan kontak bergantung pada konfigurasi server Exchange Anda; konsultasikan dengan administrator sistem Anda jika diperlukan.
+
+**Bagaimana cara memperbarui informasi kontak menggunakan Aspose.Email?**  
+Memanfaatkan `UpdateContact` metode setelah memodifikasi properti `MapiContact`.
 
 ## Sumber daya
 

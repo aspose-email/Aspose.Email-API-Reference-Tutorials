@@ -161,16 +161,20 @@ Experimentera med ytterligare funktioner i Aspose.Email, som bilagor, HTML-inneh
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan `SmtpClient` och `MailMessage`?**
-   - `SmtpClient` hanterar anslutningen och överföringen via SMTP, medan `MailMessage` konstruerar e-postinnehållet.
-2. **Kan jag använda Aspose.Email för kommersiella projekt?**
-   - Ja, Aspose.Email stöder både gratis provperioder och betalda licenser för kommersiellt bruk.
-3. **Hur hanterar jag massutskick av e-post effektivt?**
-   - Överväg att använda batchbehandling och asynkrona metoder för att hantera stora volymer e-postmeddelanden.
-4. **Vad händer om min SMTP-server kräver tvåfaktorsautentisering (2FA)?**
-   - Du kan behöva generera och använda ett appspecifikt lösenord istället för ditt vanliga kontolösenord.
-5. **Hur felsöker jag fel vid e-postsändning?**
-   - Kontrollera loggarna för undantag, verifiera nätverksanslutningen och se till att SMTP-inställningarna är korrekta.
+**Vad är skillnaden mellan `SmtpClient` och `MailMessage`?**  
+`SmtpClient` hanterar anslutningen och överföringen via SMTP, medan `MailMessage` konstruerar e-postinnehållet.
+
+**Kan jag använda Aspose.Email för kommersiella projekt?**  
+Ja, Aspose.Email stöder både gratis provperioder och betalda licenser för kommersiellt bruk.
+
+**Hur hanterar jag massutskick av e-post effektivt?**  
+Överväg att använda batchbehandling och asynkrona metoder för att hantera stora volymer e-postmeddelanden.
+
+**Vad händer om min SMTP-server kräver tvåfaktorsautentisering (2FA)?**  
+Du kan behöva generera och använda ett appspecifikt lösenord istället för ditt vanliga kontolösenord.
+
+**Hur felsöker jag fel vid e-postsändning?**  
+Kontrollera loggarna för undantag, verifiera nätverksanslutningen och se till att SMTP-inställningarna är korrekta.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

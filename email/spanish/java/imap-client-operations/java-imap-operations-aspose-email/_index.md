@@ -198,5 +198,6 @@ Al dominar estas funcionalidades IMAP con Aspose.Email para Java, podrá gestion
 ¡Pruebe implementar estas soluciones hoy para mejorar las capacidades de gestión de correo electrónico de su aplicación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email?**
-   - Una biblioteca que proporciona funciones integrales de manipulación y gestión de correo electrónico, incluidas operaciones IMAP.
+
+**¿Qué es Aspose.Email?**  
+Una biblioteca que proporciona funciones integrales de manipulación y gestión de correo electrónico, incluidas operaciones IMAP.

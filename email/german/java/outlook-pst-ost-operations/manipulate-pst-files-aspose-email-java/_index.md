@@ -152,16 +152,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie PST-Dateistrukturen mit Aspose.Em
 Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-**F1: Was ist Aspose.Email für Java?**
-A: Es handelt sich um eine Bibliothek, die Tools zur E-Mail-Manipulation bereitstellt, einschließlich der Handhabung von PST-Dateien.
-**F2: Wie erhalte ich eine Lizenz für Aspose.Email?**
-A: Sie können eine kostenlose Testversion erhalten oder eine Volllizenz erwerben von der [Aspose-Website](https://purchase.aspose.com/buy).
-**F3: Kann ich Aspose.Email mit anderen Java-IDEs außer IntelliJ IDEA verwenden?**
-A: Ja, es ist mit jeder Java-IDE kompatibel, die Maven-Abhängigkeiten unterstützt.
-**F4: Welchen Zweck hat die Änderung der Containerklasse eines Ordners?**
-A: Es hilft dabei, E-Mail-Daten in PST-Dateien effektiver zu organisieren und zu verwalten.
-**F5: Wie gehe ich effizient mit großen PST-Dateien um?**
-A: Verarbeiten Sie sie in kleineren Stapeln und sorgen Sie für eine ordnungsgemäße Ressourcenverwaltung, um die Leistung zu optimieren.
+
+**F1: Was ist Aspose.Email für Java?**  
+A1: Es handelt sich um eine Bibliothek, die Tools zur E-Mail-Manipulation bereitstellt, einschließlich der Handhabung von PST-Dateien.
+
+**F2: Wie erhalte ich eine Lizenz für Aspose.Email?**  
+A2: Sie können eine kostenlose Testversion erhalten oder eine Volllizenz erwerben von der [Aspose-Website](https://purchase.aspose.com/buy).
+
+**F3: Kann ich Aspose.Email mit anderen Java-IDEs außer IntelliJ IDEA verwenden?**  
+A3: Ja, es ist mit jeder Java-IDE kompatibel, die Maven-Abhängigkeiten unterstützt.
+
+**F4: Welchen Zweck hat die Änderung der Containerklasse eines Ordners?**  
+A4: Es hilft dabei, E-Mail-Daten in PST-Dateien effektiver zu organisieren und zu verwalten.
+
+**F5: Wie gehe ich effizient mit großen PST-Dateien um?**  
+A5: Verarbeiten Sie sie in kleineren Stapeln und sorgen Sie für eine ordnungsgemäße Ressourcenverwaltung, um die Leistung zu optimieren.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email für Java](https://reference.aspose.com/email/java/)

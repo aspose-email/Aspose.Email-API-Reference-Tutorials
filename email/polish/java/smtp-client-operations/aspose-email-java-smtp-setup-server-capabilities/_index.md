@@ -128,20 +128,20 @@ Gotowy, aby zastosować zdobytą wiedzę w praktyce? Wdróż te kroki w swoim ko
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email for Java?**
-   - To potężna biblioteka do obsługi poczty elektronicznej, wyposażona w funkcje takie jak konfiguracja klienta SMTP i pobieranie danych z serwera.
+**Do czego służy Aspose.Email for Java?**  
+To potężna biblioteka do obsługi poczty elektronicznej, wyposażona w funkcje takie jak konfiguracja klienta SMTP i pobieranie danych z serwera.
 
-2. **Jak zagwarantować bezpieczeństwo przesyłania wiadomości e-mail za pomocą Aspose.Email?**
-   - Używać `SecurityOptions.Auto` aby automatycznie wybrać najlepszy dostępny protokół bezpieczeństwa.
+**Jak zagwarantować bezpieczeństwo przesyłania wiadomości e-mail za pomocą Aspose.Email?**  
+Używać `SecurityOptions.Auto` aby automatycznie wybrać najlepszy dostępny protokół bezpieczeństwa.
 
-3. **Czy mogę pobrać dane o możliwościach serwera z dowolnego serwera SMTP?**
-   - Tak, pod warunkiem, że Twój klient SMTP jest prawidłowo skonfigurowany i połączony.
+**Czy mogę pobrać dane o możliwościach serwera z dowolnego serwera SMTP?**  
+Tak, pod warunkiem, że Twój klient SMTP jest prawidłowo skonfigurowany i połączony.
 
-4. **Co powinienem zrobić, jeśli mój klient SMTP nie może nawiązać połączenia?**
-   - Sprawdź ustawienia sieciowe, upewnij się, że dane uwierzytelniające są prawidłowe i weryfikuj dostępność portów.
+**Co powinienem zrobić, jeśli mój klient SMTP nie może nawiązać połączenia?**  
+Sprawdź ustawienia sieciowe, upewnij się, że dane uwierzytelniające są prawidłowe i weryfikuj dostępność portów.
 
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email dla Java?**
-   - Postępuj zgodnie z najlepszymi praktykami zarządzania zasobami i skutecznie skonfiguruj swojego klienta SMTP.
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email dla Java?**  
+Postępuj zgodnie z najlepszymi praktykami zarządzania zasobami i skutecznie skonfiguruj swojego klienta SMTP.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)

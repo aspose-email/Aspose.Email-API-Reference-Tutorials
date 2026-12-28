@@ -128,20 +128,20 @@ Nyugodtan alkalmazd ezeket a lépéseket a projektjeidben, és fedezd fel őket 
 
 ## GYIK szekció
 
-1. **Mi az a MAPI feladat?** 
-   A MAPI-feladat ütemezett feladatokat vagy emlékeztetőket jelöl a MAPI protokollokat támogató e-mail klienseken belül, amelyeket gyakran MSG-fájlokban tárolnak.
+**Mi az a MAPI feladat?**  
+A MAPI-feladat ütemezett feladatokat vagy emlékeztetőket jelöl a MAPI protokollokat támogató e-mail klienseken belül, amelyeket gyakran MSG-fájlokban tárolnak.
 
-2. **Az Aspose.Email hatékonyan tudja kezelni a nagy mennyiségű .msg fájlt?**
-   Igen, megfelelő erőforrás-gazdálkodással és optimalizálással, a fent vázolt módon.
+**Az Aspose.Email hatékonyan tudja kezelni a nagy mennyiségű .msg fájlt?**  
+Igen, megfelelő erőforrás-gazdálkodással és optimalizálással, a fent vázolt módon.
 
-3. **Szükségem van kereskedelmi licencre az Aspose.Email éles környezetben történő használatához?**
-   A próbaidőszakon túli éles környezetekhez kereskedelmi licenc szükséges.
+**Szükségem van kereskedelmi licencre az Aspose.Email éles környezetben történő használatához?**  
+A próbaidőszakon túli éles környezetekhez kereskedelmi licenc szükséges.
 
-4. **Hogyan oldhatom meg a hibát, ha az .msg fájlom nem töltődik be megfelelően?**
-   Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy érvényes MAPI üzenetfájlról van szó.
+**Hogyan oldhatom meg a hibát, ha az .msg fájlom nem töltődik be megfelelően?**  
+Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy érvényes MAPI üzenetfájlról van szó.
 
-5. **Milyen gyakori integrációk vannak az Aspose.Email-lel?**
-   Integráció CRM rendszerekkel, feladatütemezőkkel vagy egyéni alkalmazásokkal a munkafolyamatok automatizálásának fokozása érdekében.
+**Milyen gyakori integrációk vannak az Aspose.Email-lel?**  
+Integráció CRM rendszerekkel, feladatütemezőkkel vagy egyéni alkalmazásokkal a munkafolyamatok automatizálásának fokozása érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

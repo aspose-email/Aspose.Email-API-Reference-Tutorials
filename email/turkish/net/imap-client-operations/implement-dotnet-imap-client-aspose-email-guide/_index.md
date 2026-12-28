@@ -176,16 +176,21 @@ Bu kılavuzu takip ederek, Aspose.Email kullanarak bir .NET IMAP istemcisini ba�
 Aspose.Email'in diğer özelliklerini keşfedin veya gelişmiş işlevsellik için diğer sistemlerle entegre edin. Şuraya göz atın [Aspose'un belgeleri](https://reference.aspose.com/email/net/) Daha detaylı kılavuzlar ve örnekler için.
 
 ## SSS
-1. **Aspose.Email'i kullanmak için ön koşullar nelerdir?**
-   - .NET Core SDK, IMAP destekli e-posta hesabı ve temel C# bilgisi.
-2. **IMAP bağlantıları için güvenlik seçeneklerini nasıl kullanırım?**
-   - Kullanmak `SecurityOptions.Auto` otomatik SSL/TLS müzakeresi için.
-3. **Bu kurulum Gmail dışındaki sağlayıcılarla da kullanılabilir mi?**
-   - Evet, sadece ana bilgisayarı, portu ve kimlik bilgilerini buna göre ayarlayın.
-4. **E-posta işlemlerinde istisnaları ele almanın iyi bir uygulaması nedir?**
-   - Olası bağlantı sorunlarını yönetmek için ağ operasyonları etrafında try-catch bloklarını uygulayın.
-5. **Çok sayıda e-postayla uğraşırken performansı nasıl optimize edebilirim?**
-   - Akış tekniklerini kullanmayı ve bağlantıları verimli bir şekilde yönetmeyi göz önünde bulundurun.
+
+**Aspose.Email'i kullanmak için ön koşullar nelerdir?**  
+.NET Core SDK, IMAP destekli e-posta hesabı ve temel C# bilgisi.
+
+**IMAP bağlantıları için güvenlik seçeneklerini nasıl kullanırım?**  
+Kullanmak `SecurityOptions.Auto` otomatik SSL/TLS müzakeresi için.
+
+**Bu kurulum Gmail dışındaki sağlayıcılarla da kullanılabilir mi?**  
+Evet, sadece ana bilgisayarı, portu ve kimlik bilgilerini buna göre ayarlayın.
+
+**E-posta işlemlerinde istisnaları ele almanın iyi bir uygulaması nedir?**  
+Olası bağlantı sorunlarını yönetmek için ağ operasyonları etrafında try-catch bloklarını uygulayın.
+
+**Çok sayıda e-postayla uğraşırken performansı nasıl optimize edebilirim?**  
+Akış tekniklerini kullanmayı ve bağlantıları verimli bir şekilde yönetmeyi göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

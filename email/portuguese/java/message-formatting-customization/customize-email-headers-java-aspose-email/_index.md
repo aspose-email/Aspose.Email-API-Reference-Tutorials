@@ -138,20 +138,20 @@ Agora, você já deve ter uma sólida compreensão de como definir e personaliza
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para Java?**
-   - Uma biblioteca abrangente para criar, enviar e gerenciar e-mails em aplicativos Java.
+**O que é Aspose.Email para Java?**  
+Uma biblioteca abrangente para criar, enviar e gerenciar e-mails em aplicativos Java.
 
-2. **Como defino cabeçalhos personalizados em um e-mail?**
-   - Use o `addHeader` método do `MailMessage` classe para incluir quaisquer metadados adicionais.
+**Como defino cabeçalhos personalizados em um e-mail?**  
+Use o `addHeader` método do `MailMessage` classe para incluir quaisquer metadados adicionais.
 
-3. **Posso usar o Aspose.Email para operações de e-mail em massa?**
-   - Sim, mas garanta que você otimize o desempenho e gerencie os recursos de forma eficaz.
+**Posso usar o Aspose.Email para operações de e-mail em massa?**  
+Sim, mas garanta que você otimize o desempenho e gerencie os recursos de forma eficaz.
 
-4. **Onde posso encontrar mais informações sobre como usar o Aspose.Email?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) para guias detalhados e referências de API.
+**Onde posso encontrar mais informações sobre como usar o Aspose.Email?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) para guias detalhados e referências de API.
 
-5. **E se meus e-mails não forem enviados corretamente?**
-   - Verifique se todos os campos obrigatórios estão definidos e seguem formatos válidos, especialmente endereços de e-mail e cabeçalhos.
+**E se meus e-mails não forem enviados corretamente?**  
+Verifique se todos os campos obrigatórios estão definidos e seguem formatos válidos, especialmente endereços de e-mail e cabeçalhos.
 
 ## Recursos
 

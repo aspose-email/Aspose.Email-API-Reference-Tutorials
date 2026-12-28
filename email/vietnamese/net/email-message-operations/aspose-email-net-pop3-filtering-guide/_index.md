@@ -102,16 +102,22 @@ Việc tích hợp Aspose.Email với các hệ thống khác có thể nâng ca
 Bây giờ bạn đã thành thạo các kỹ năng cần thiết để kết nối với máy chủ POP3 và lọc email bằng Aspose.Email trong .NET. Bằng cách triển khai các kỹ thuật này, bạn có thể cải thiện đáng kể quy trình quản lý email của mình.
 Để khám phá thêm khả năng của Aspose.Email, hãy cân nhắc thử nghiệm các tính năng khác như phân tích email hoặc tích hợp với các giao thức khác nhau như IMAP. Đừng ngần ngại thử triển khai trong môi trường thử nghiệm!
 ## Phần Câu hỏi thường gặp
-1. **POP3 là gì?**
-   - POP3 (Giao thức Bưu điện 3) là một giao thức chuẩn Internet được các máy khách email cục bộ sử dụng để lấy email từ máy chủ từ xa.
-2. **Tôi có thể sử dụng Aspose.Email cho cả .NET Framework và .NET Core không?**
-   - Có, Aspose.Email hỗ trợ cả hai nền tảng, mang lại sự linh hoạt trong môi trường phát triển của bạn.
-3. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
-4. **Có thể lọc email theo người gửi không?**
-   - Có, bạn có thể sử dụng `builder.From.Contains("sender@example.com")` để lọc tin nhắn từ những người gửi cụ thể.
-5. **Lợi ích của việc sử dụng Aspose.Email để quản lý email là gì?**
-   - Aspose.Email cung cấp các tính năng mạnh mẽ như kết nối máy chủ, lọc email và khả năng phân tích cú pháp, giúp hợp lý hóa các tác vụ xử lý email của bạn một cách hiệu quả.
+
+**POP3 là gì?**  
+POP3 (Giao thức Bưu điện 3) là một giao thức chuẩn Internet được các máy khách email cục bộ sử dụng để lấy email từ máy chủ từ xa.
+
+**Tôi có thể sử dụng Aspose.Email cho cả .NET Framework và .NET Core không?**  
+Có, Aspose.Email hỗ trợ cả hai nền tảng, mang lại sự linh hoạt trong môi trường phát triển của bạn.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+
+**Có thể lọc email theo người gửi không?**  
+Có, bạn có thể sử dụng `builder.From.Contains("sender@example.com")` để lọc tin nhắn từ những người gửi cụ thể.
+
+**Lợi ích của việc sử dụng Aspose.Email để quản lý email là gì?**  
+Aspose.Email cung cấp các tính năng mạnh mẽ như kết nối máy chủ, lọc email và khả năng phân tích cú pháp, giúp hợp lý hóa các tác vụ xử lý email của bạn một cách hiệu quả.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
 - [Tải xuống phiên bản mới nhất](https://releases.aspose.com/email/net/)

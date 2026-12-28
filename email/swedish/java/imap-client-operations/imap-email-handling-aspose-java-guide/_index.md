@@ -143,16 +143,21 @@ Utforska ytterligare funktioner i Aspose.Email genom att dyka ner i dess omfatta
 Redo att testa det? Implementera det du lärt dig idag i ett testprojekt och utforska möjligheterna!
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag Aspose.Email för Java om jag inte använder Maven?**
-   - Ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/email/java/) och lägg till den i ditt projekts klassväg.
-2. **Kan jag använda Aspose.Email för Java med andra e-postprotokoll som SMTP eller POP3?**
-   - Ja, Aspose.Email stöder flera protokoll inklusive SMTP, POP3 och mer.
-3. **Vilket är det bästa sättet att hantera stora mängder e-postmeddelanden effektivt?**
-   - Använd paginering och optimera sorteringsparametrar för att hantera minnesanvändningen effektivt.
-4. **Hur kan jag säkra min e-posthämtning?**
-   - Använd SSL/TLS-kryptering och se till att du har uppdaterade säkerhetsinställningar i din `ImapClient`.
-5. **Vad händer om jag stöter på prestandaproblem med Aspose.Email för Java?**
-   - Granska resursutnyttjandet, optimera konfigurationer och konsultera [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd.
+
+**Hur konfigurerar jag Aspose.Email för Java om jag inte använder Maven?**  
+Ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/email/java/) och lägg till den i ditt projekts klassväg.
+
+**Kan jag använda Aspose.Email för Java med andra e-postprotokoll som SMTP eller POP3?**  
+Ja, Aspose.Email stöder flera protokoll inklusive SMTP, POP3 och mer.
+
+**Vilket är det bästa sättet att hantera stora mängder e-postmeddelanden effektivt?**  
+Använd paginering och optimera sorteringsparametrar för att hantera minnesanvändningen effektivt.
+
+**Hur kan jag säkra min e-posthämtning?**  
+Använd SSL/TLS-kryptering och se till att du har uppdaterade säkerhetsinställningar i din `ImapClient`.
+
+**Vad händer om jag stöter på prestandaproblem med Aspose.Email för Java?**  
+Granska resursutnyttjandet, optimera konfigurationer och konsultera [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email Java-dokumentation](https://reference.aspose.com/email/java/)

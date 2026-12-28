@@ -177,20 +177,20 @@ Prêt à mettre en œuvre ces solutions ? Explorez la bibliothèque Aspose.Emai
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une pièce jointe MAPI ?**
-   - Une pièce jointe MAPI est une partie d'un message électronique qui peut contenir différents types de données, notamment des messages ou des documents intégrés.
-  
-2. **Comment gérer efficacement un grand nombre d'e-mails avec Aspose.Email ?**
-   - Utilisez des techniques de traitement par lots et optimisez la gestion des fichiers pour gérer efficacement les ressources.
+**Qu'est-ce qu'une pièce jointe MAPI ?**  
+Une pièce jointe MAPI est une partie d'un message électronique qui peut contenir différents types de données, notamment des messages ou des documents intégrés.
 
-3. **Puis-je lire des pièces jointes non intégrées à l'aide d'Aspose.Email ?**
-   - Oui, Aspose.Email prend en charge la lecture de tous les types de pièces jointes dans les messages MAPI.
-  
-4. **Quelles sont les limites d'une licence d'essai gratuite pour Aspose.Email ?**
-   - L'essai gratuit peut imposer des limites d'utilisation sur les appels API et les fonctionnalités accessibles pendant cette période.
+**Comment gérer efficacement un grand nombre d'e-mails avec Aspose.Email ?**  
+Utilisez des techniques de traitement par lots et optimisez la gestion des fichiers pour gérer efficacement les ressources.
 
-5. **Comment puis-je intégrer Aspose.Email avec d'autres systèmes ?**
-   - Utilisez les API .NET robustes d'Aspose pour créer des intégrations avec les systèmes de traitement des e-mails, de CRM ou de gestion des données existants.
+**Puis-je lire des pièces jointes non intégrées à l'aide d'Aspose.Email ?**  
+Oui, Aspose.Email prend en charge la lecture de tous les types de pièces jointes dans les messages MAPI.
+
+**Quelles sont les limites d'une licence d'essai gratuite pour Aspose.Email ?**  
+L'essai gratuit peut imposer des limites d'utilisation sur les appels API et les fonctionnalités accessibles pendant cette période.
+
+**Comment puis-je intégrer Aspose.Email avec d'autres systèmes ?**  
+Utilisez les API .NET robustes d'Aspose pour créer des intégrations avec les systèmes de traitement des e-mails, de CRM ou de gestion des données existants.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

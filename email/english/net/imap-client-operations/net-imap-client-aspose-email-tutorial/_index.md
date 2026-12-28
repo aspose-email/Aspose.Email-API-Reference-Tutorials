@@ -146,20 +146,20 @@ Next steps: Experiment by integrating the IMAP client setup into your existing a
 
 ## FAQ Section
 
-1. **How do I troubleshoot authentication failures?**
-   - Ensure correct credentials and that the server supports SSL/TLS on port 993.
-   
-2. **Can I use this code for other IMAP servers?**
-   - Yes, replace `"imap.gmail.com"` with your server's address and adjust settings accordingly.
+**How do I troubleshoot authentication failures?**  
+Ensure correct credentials and that the server supports SSL/TLS on port 993.
 
-3. **What does `SecurityOptions.Auto` do?**
-   - It negotiates the best available security protocol (SSL/TLS) automatically.
-   
-4. **How can I save messages in formats other than EML?**
-   - Use Aspose.Email’s conversion methods to transform saved emails into different formats like MSG or PDF.
+**Can I use this code for other IMAP servers?**  
+Yes, replace `"imap.gmail.com"` with your server's address and adjust settings accordingly.
 
-5. **What should I do if `client.ListMessages()` returns an empty collection?**
-   - Verify that you have access rights to the inbox and check for any network issues.
+**What does `SecurityOptions.Auto` do?**  
+It negotiates the best available security protocol (SSL/TLS) automatically.
+
+**How can I save messages in formats other than EML?**  
+Use Aspose.Email’s conversion methods to transform saved emails into different formats like MSG or PDF.
+
+**What should I do if `client.ListMessages()` returns an empty collection?**  
+Verify that you have access rights to the inbox and check for any network issues.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

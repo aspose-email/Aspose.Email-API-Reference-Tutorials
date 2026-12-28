@@ -121,20 +121,21 @@ Optimizar el rendimiento al gestionar grandes cantidades de correos electrónico
 Al utilizar Aspose.Email .NET con el cliente EWS, ha aprendido a administrar eficientemente las listas de distribución en un servidor Exchange. Estas habilidades le permiten optimizar los procesos de comunicación dentro de su organización. Considere explorar otras integraciones o automatizar tareas adicionales relacionadas con el correo electrónico.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo puedo solucionar problemas de conexión con el servidor Exchange?**
-- Asegúrese de que las credenciales y las URL sean correctas y verifique la conectividad de la red.
 
-**P2: ¿Puede Aspose.Email administrar otros aspectos de un servidor Exchange?**
-- Sí, admite varias operaciones como la gestión de mensajes y el acceso al calendario.
+**P1: ¿Cómo puedo solucionar problemas de conexión con el servidor Exchange?**  
+Asegúrese de que las credenciales y las URL sean correctas y verifique la conectividad de la red.
 
-**P3: ¿Es posible integrar esta solución con aplicaciones de terceros?**
-- Por supuesto, siempre que puedan interactuar a través de API o servicios web.
+**P2: ¿Puede Aspose.Email administrar otros aspectos de un servidor Exchange?**  
+Sí, admite varias operaciones como la gestión de mensajes y el acceso al calendario.
 
-**P4: ¿Cuáles son las limitaciones de una licencia de prueba gratuita?**
-- Las pruebas gratuitas pueden tener restricciones de funciones o límites de uso.
+**P3: ¿Es posible integrar esta solución con aplicaciones de terceros?**  
+Por supuesto, siempre que puedan interactuar a través de API o servicios web.
 
-**P5: ¿Cómo puedo gestionar grandes listas de distribución de manera eficiente?**
-- Implemente la paginación y el procesamiento por lotes para administrar mejor los recursos.
+**P4: ¿Cuáles son las limitaciones de una licencia de prueba gratuita?**  
+Las pruebas gratuitas pueden tener restricciones de funciones o límites de uso.
+
+**P5: ¿Cómo puedo gestionar grandes listas de distribución de manera eficiente?**  
+Implemente la paginación y el procesamiento por lotes para administrar mejor los recursos.
 
 ## Recursos
 Para obtener más información y herramientas, consulte estos enlaces:

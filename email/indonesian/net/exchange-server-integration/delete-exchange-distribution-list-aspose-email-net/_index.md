@@ -137,16 +137,21 @@ Anda kini telah mempelajari cara menghapus daftar distribusi Exchange menggunaka
 Siap menerapkan solusi ini? Cobalah hari ini dan sederhanakan tugas pengelolaan Exchange Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email .NET?**
-   - Pustaka canggih yang memungkinkan interaksi lancar dengan server email, termasuk Microsoft Exchange.
-2. **Bagaimana cara menangani pengecualian saat menghapus daftar?**
-   - Gunakan blok try-catch untuk mengelola potensi kesalahan selama proses penghapusan.
-3. **Bisakah metode ini digunakan untuk jenis daftar yang lain?**
-   - Meskipun difokuskan pada daftar distribusi, metode serupa ada untuk grup kontak dan daftar sumber daya.
-4. **Apa saja kendala umum saat menggunakan Aspose.Email .NET?**
-   - Masalah umum meliputi kredensial yang salah dan masalah konektivitas jaringan.
-5. **Apakah ada cara untuk mencantumkan semua daftar distribusi sebelum dihapus?**
-   - Ya, Anda bisa menggunakannya `client.ListDistributionLists()` untuk mengambil semua daftar yang tersedia untuk ditinjau.
+
+**Apa itu Aspose.Email .NET?**  
+Pustaka canggih yang memungkinkan interaksi lancar dengan server email, termasuk Microsoft Exchange.
+
+**Bagaimana cara menangani pengecualian saat menghapus daftar?**  
+Gunakan blok try-catch untuk mengelola potensi kesalahan selama proses penghapusan.
+
+**Bisakah metode ini digunakan untuk jenis daftar yang lain?**  
+Meskipun difokuskan pada daftar distribusi, metode serupa ada untuk grup kontak dan daftar sumber daya.
+
+**Apa saja kendala umum saat menggunakan Aspose.Email .NET?**  
+Masalah umum meliputi kredensial yang salah dan masalah konektivitas jaringan.
+
+**Apakah ada cara untuk mencantumkan semua daftar distribusi sebelum dihapus?**  
+Ya, Anda bisa menggunakannya `client.ListDistributionLists()` untuk mengambil semua daftar yang tersedia untuk ditinjau.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

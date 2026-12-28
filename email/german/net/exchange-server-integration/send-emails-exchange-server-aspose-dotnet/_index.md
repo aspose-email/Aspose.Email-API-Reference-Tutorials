@@ -144,9 +144,12 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Email für .NET E-Mails
 - Entdecken Sie zusätzliche Funktionen wie die Kalenderverwaltung mit Aspose.Email.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine robuste Bibliothek, die für die Verarbeitung von E-Mail-Vorgängen, einschließlich des Sendens und Empfangens über verschiedene Protokolle, entwickelt wurde.
-2. **Wie behebe ich Verbindungsprobleme mit dem Exchange-Server?**
-   - Stellen Sie sicher, dass Ihre Netzwerkeinstellungen Verbindungen zur Server-URL zulassen. Überprüfen Sie, ob die Authentifizierungsdaten korrekt sind.
-3. **Kann ich Aspose.Email für .NET in einer kommerziellen Anwendung verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz von Aspose verfügen.
+
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine robuste Bibliothek, die für die Verarbeitung von E-Mail-Vorgängen, einschließlich des Sendens und Empfangens über verschiedene Protokolle, entwickelt wurde.
+
+**Wie behebe ich Verbindungsprobleme mit dem Exchange-Server?**  
+Stellen Sie sicher, dass Ihre Netzwerkeinstellungen Verbindungen zur Server-URL zulassen. Überprüfen Sie, ob die Authentifizierungsdaten korrekt sind.
+
+**Kann ich Aspose.Email für .NET in einer kommerziellen Anwendung verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz von Aspose verfügen.

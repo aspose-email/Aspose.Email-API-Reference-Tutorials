@@ -127,16 +127,21 @@ string votingButtons = options.VotingButtons; // 投票選項以分號分隔的�
 ## 常見問題部分
 
 ### 常見問題
-1. **如果我使用不同的 IDE，如何安裝 Aspose.Email for .NET？**
-   - 您可以透過任何受支援的開發環境搜尋「Aspose.Email」來使用 NuGet 套件管理器。
-2. **讀取訊息檔案時處理錯誤的最佳方法是什麼？**
-   - 實作 try-catch 區塊並記錄異常以實現更好的錯誤管理。
-3. **我可以使用 Aspose.Email 從 .msg 檔案中提取附件嗎？**
-   - 是的，使用 `MapiMessage.Attachments` 存取電子郵件附件。
-4. **Aspose.Email 需要許可證費用嗎？**
-   - 有免費試用版可用；但是，繼續使用通常需要購買許可證。
-5. **我如何對 Aspose.Email 做出貢獻或提供回饋？**
-   - 加入 Aspose 社群論壇 [這裡](https://forum.aspose.com/c/email/10) 分享您的想法並提出問題。
+
+**如果我使用不同的 IDE，如何安裝 Aspose.Email for .NET？**  
+您可以透過任何受支援的開發環境搜尋「Aspose.Email」來使用 NuGet 套件管理器。
+
+**讀取訊息檔案時處理錯誤的最佳方法是什麼？**  
+實作 try-catch 區塊並記錄異常以實現更好的錯誤管理。
+
+**我可以使用 Aspose.Email 從 .msg 檔案中提取附件嗎？**  
+是的，使用 `MapiMessage.Attachments` 存取電子郵件附件。
+
+**Aspose.Email 需要許可證費用嗎？**  
+有免費試用版可用；但是，繼續使用通常需要購買許可證。
+
+**我如何對 Aspose.Email 做出貢獻或提供回饋？**  
+加入 Aspose 社群論壇 [這裡](https://forum.aspose.com/c/email/10) 分享您的想法並提出問題。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose.Email文檔](https://reference.aspose.com/email/net/)

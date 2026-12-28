@@ -164,20 +164,20 @@ Du har nu en gedigen förståelse för hur du använder Aspose.Email för .NET f
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag problem med e-postformatering i HTML?**
-   - Se till att din HTML-kod är korrekt utformad och testa den med olika e-postklienter för att kontrollera kompatibiliteten.
+**Hur felsöker jag problem med e-postformatering i HTML?**  
+Se till att din HTML-kod är korrekt utformad och testa den med olika e-postklienter för att kontrollera kompatibiliteten.
 
-2. **Kan jag konvertera e-postmeddelanden från andra format än EML med hjälp av Aspose.Email?**
-   - Ja, Aspose.Email stöder olika format som MSG, MHTML, etc.
+**Kan jag konvertera e-postmeddelanden från andra format än EML med hjälp av Aspose.Email?**  
+Ja, Aspose.Email stöder olika format som MSG, MHTML, etc.
 
-3. **Vad kostar licensen för Aspose.Email?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för att kontrollera aktuella priser och alternativ.
+**Vad kostar licensen för Aspose.Email?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för att kontrollera aktuella priser och alternativ.
 
-4. **Är det möjligt att använda Aspose.Email i en webbapplikation?**
-   - Absolut! Den kan integreras sömlöst i både skrivbords- och webbapplikationer.
+**Är det möjligt att använda Aspose.Email i en webbapplikation?**  
+Absolut! Den kan integreras sömlöst i både skrivbords- och webbapplikationer.
 
-5. **Hur hanterar jag stora e-postbilagor med Aspose.Email?**
-   - Använd strömningsfunktioner för att hantera minne effektivt när du hanterar stora filer.
+**Hur hanterar jag stora e-postbilagor med Aspose.Email?**  
+Använd strömningsfunktioner för att hantera minne effektivt när du hanterar stora filer.
 
 ## Resurser
 

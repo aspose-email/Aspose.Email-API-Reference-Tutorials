@@ -165,20 +165,20 @@ Artık, Aspose.Email for Java kullanarak Outlook Notları'nın nasıl oluşturul
 
 ## SSS Bölümü
 
-1. **MAPI Notu Nedir?**
-   - MAPI notu, Microsoft Outlook'ta zengin metin biçimlendirmesiyle notları saklamak için kullanılan bir mesaj türüdür.
+**MAPI Notu Nedir?**  
+MAPI notu, Microsoft Outlook'ta zengin metin biçimlendirmesiyle notları saklamak için kullanılan bir mesaj türüdür.
 
-2. **Bir notu kaydederken istisnaları nasıl ele alabilirim?**
-   - Dosya işlemleri sırasında olası IOException'ları yönetmek için try-catch bloklarını kullanın.
+**Bir notu kaydederken istisnaları nasıl ele alabilirim?**  
+Dosya işlemleri sırasında olası IOException'ları yönetmek için try-catch bloklarını kullanın.
 
-3. **Notlarımın görünümünü daha fazla özelleştirebilir miyim?**
-   - Evet, mevcut ek özellikleri ve yöntemleri keşfedin `MapiNote` özelleştirme için.
+**Notlarımın görünümünü daha fazla özelleştirebilir miyim?**  
+Evet, mevcut ek özellikleri ve yöntemleri keşfedin `MapiNote` özelleştirme için.
 
-4. **Aspose.Email entegrasyonunda karşılaşılan yaygın sorunlar nelerdir?**
-   - Çalışma zamanı hatalarını önlemek için tüm bağımlılıkların yapı yolunuzda doğru şekilde yapılandırıldığından emin olun.
+**Aspose.Email entegrasyonunda karşılaşılan yaygın sorunlar nelerdir?**  
+Çalışma zamanı hatalarını önlemek için tüm bağımlılıkların yapı yolunuzda doğru şekilde yapılandırıldığından emin olun.
 
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/email/10) Topluluk desteği için veya müşteri hizmetleriyle iletişime geçin.
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/email/10) Topluluk desteği için veya müşteri hizmetleriyle iletişime geçin.
 
 ## Kaynaklar
 

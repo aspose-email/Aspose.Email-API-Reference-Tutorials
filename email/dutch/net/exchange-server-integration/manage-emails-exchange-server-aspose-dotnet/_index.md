@@ -178,12 +178,15 @@ Overweeg als volgende stap om aanvullende functies te verkennen, zoals het filte
 
 ## FAQ-sectie
 
-1. **Hoe los ik verbindingsproblemen met Exchange Server op?**
-   - Controleer of de server-URL, gebruikersnaam, wachtwoord en domein correct zijn.
-   - Controleer de netwerkconnectiviteit met de Exchange-server.
-2. **Kan Aspose.Email grote hoeveelheden e-mails efficiënt verwerken?**
-   - Ja, dankzij batchverwerking en asynchrone bewerkingen kunnen grote datasets effectief worden beheerd.
-3. **In welke formaten kan ik berichten opslaan?**
-   - Naast EML ondersteunt Aspose.Email verschillende formaten zoals MSG, MHTML, etc.
-4. **Wordt er ondersteuning geboden voor verschillende versies van Exchange Server?**
-   - Ja, Aspose.Email is compatibel met meerdere versies van Microsoft Exchange Server.
+**Hoe los ik verbindingsproblemen met Exchange Server op?**  
+Controleer of de server-URL, gebruikersnaam, wachtwoord en domein correct zijn.
+- Controleer de netwerkconnectiviteit met de Exchange-server.
+
+**Kan Aspose.Email grote hoeveelheden e-mails efficiënt verwerken?**  
+Ja, dankzij batchverwerking en asynchrone bewerkingen kunnen grote datasets effectief worden beheerd.
+
+**In welke formaten kan ik berichten opslaan?**  
+Naast EML ondersteunt Aspose.Email verschillende formaten zoals MSG, MHTML, etc.
+
+**Wordt er ondersteuning geboden voor verschillende versies van Exchange Server?**  
+Ja, Aspose.Email is compatibel met meerdere versies van Microsoft Exchange Server.

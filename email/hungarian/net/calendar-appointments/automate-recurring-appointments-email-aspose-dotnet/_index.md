@@ -157,16 +157,21 @@ Ez az oktatóanyag bemutatta, hogyan hozhat létre és küldhet ismétlődő tal
 Fedezze fel az Aspose.Email további funkcióit a következő linkeken: [dokumentáció](https://reference.aspose.com/email/net/)Integrálja ezt a megoldást projektjeibe az ütemezési folyamatok hatékony egyszerűsítése érdekében.
 
 ## GYIK szekció (H2)
-1. **Hogyan kezeljem az SMTP hitelesítési problémáit?**
-   - Ellenőrizze a hitelesítő adatokat, és győződjön meg arról, hogy a Gmail-fiókokhoz engedélyezve van a kevésbé biztonságos alkalmazások hozzáférése.
-2. **Testreszabhatom az e-mail tartalmát?**
-   - Igen, használjon HTML törzset vagy mellékleteket az e-mailek szebbé tételéhez.
-3. **Mi van, ha a vizsgálatomra napi, nem pedig heti rendszerességgel van szükség?**
-   - Használat `DailyRecurrencePattern` hasonló paraméterekkel, mint `WeeklyRecurrencePattern`.
-4. **Hogyan oldhatom meg a sikertelen e-mail-küldések hibáit?**
-   - Ellenőrizze a hálózati kapcsolatot, az SMTP-kiszolgáló beállításait és a címzett spamszűrőit.
-5. **Lehetséges az Aspose.Email integrálása CRM rendszerekkel?**
-   - Igen, az Aspose.Email API-kat használva kérje le a kapcsolattartási adatokat a CRM-ből az e-mailek küldése előtt.
+
+**Hogyan kezeljem az SMTP hitelesítési problémáit?**  
+Ellenőrizze a hitelesítő adatokat, és győződjön meg arról, hogy a Gmail-fiókokhoz engedélyezve van a kevésbé biztonságos alkalmazások hozzáférése.
+
+**Testreszabhatom az e-mail tartalmát?**  
+Igen, használjon HTML törzset vagy mellékleteket az e-mailek szebbé tételéhez.
+
+**Mi van, ha a vizsgálatomra napi, nem pedig heti rendszerességgel van szükség?**  
+Használat `DailyRecurrencePattern` hasonló paraméterekkel, mint `WeeklyRecurrencePattern`.
+
+**Hogyan oldhatom meg a sikertelen e-mail-küldések hibáit?**  
+Ellenőrizze a hálózati kapcsolatot, az SMTP-kiszolgáló beállításait és a címzett spamszűrőit.
+
+**Lehetséges az Aspose.Email integrálása CRM rendszerekkel?**  
+Igen, az Aspose.Email API-kat használva kérje le a kapcsolattartási adatokat a CRM-ből az e-mailek küldése előtt.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

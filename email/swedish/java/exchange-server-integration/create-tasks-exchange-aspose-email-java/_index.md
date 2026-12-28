@@ -139,16 +139,21 @@ Genom att följa den här handledningen har du lärt dig hur du kan utnyttja **A
 Redo att ta ditt projekt vidare? Implementera dessa koncept idag och se effektivitetsvinsterna på nära håll!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Email för Java till?**
-   - Det är ett kraftfullt bibliotek utformat för att interagera med e-postklienter som Microsoft Exchange via EWS.
-2. **Kan jag använda Aspose.Email utan att köpa det direkt?**
-   - Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens.
-3. **Vilka är några vanliga fel när man ansluter till Exchange?**
-   - Felaktiga inloggningsuppgifter, ogiltiga server-URL:er och nätverksproblem är vanliga boven.
-4. **Hur felsöker jag prestandaproblem med Aspose.Email?**
-   - Säkerställ effektiv minneshantering och överväg att optimera processer för att skapa uppgifter genom att batcha förfrågningar.
-5. **Kan Aspose.Email integreras med andra Java-applikationer?**
-   - Absolut! Den är mycket mångsidig och kan enkelt integreras i olika Java-baserade system.
+
+**Vad används Aspose.Email för Java till?**  
+Det är ett kraftfullt bibliotek utformat för att interagera med e-postklienter som Microsoft Exchange via EWS.
+
+**Kan jag använda Aspose.Email utan att köpa det direkt?**  
+Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens.
+
+**Vilka är några vanliga fel när man ansluter till Exchange?**  
+Felaktiga inloggningsuppgifter, ogiltiga server-URL:er och nätverksproblem är vanliga boven.
+
+**Hur felsöker jag prestandaproblem med Aspose.Email?**  
+Säkerställ effektiv minneshantering och överväg att optimera processer för att skapa uppgifter genom att batcha förfrågningar.
+
+**Kan Aspose.Email integreras med andra Java-applikationer?**  
+Absolut! Den är mycket mångsidig och kan enkelt integreras i olika Java-baserade system.
 
 ## Resurser
 - [Aspose.Email för Java-dokumentation](https://reference.aspose.com/email/java/)

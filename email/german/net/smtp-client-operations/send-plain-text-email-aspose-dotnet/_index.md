@@ -144,20 +144,20 @@ Versuchen Sie, diese Schritte in Ihren Projekten zu implementieren und sehen Sie
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit SMTP-Authentifizierungsfehlern um?**
-   - Stellen Sie sicher, dass Benutzername, Passwort und Host korrekt sind. Prüfen Sie, ob Ihr SMTP-Anbieter besondere Anforderungen stellt.
+**Wie gehe ich mit SMTP-Authentifizierungsfehlern um?**  
+Stellen Sie sicher, dass Benutzername, Passwort und Host korrekt sind. Prüfen Sie, ob Ihr SMTP-Anbieter besondere Anforderungen stellt.
 
-2. **Kann ich mit Aspose.Email für .NET asynchron E-Mails senden?**
-   - Ja, erkunden Sie die von der Bibliothek bereitgestellten asynchronen Methoden, um die Leistung in skalierbaren Anwendungen zu verbessern.
+**Kann ich mit Aspose.Email für .NET asynchron E-Mails senden?**  
+Ja, erkunden Sie die von der Bibliothek bereitgestellten asynchronen Methoden, um die Leistung in skalierbaren Anwendungen zu verbessern.
 
-3. **Ist eine Integration mit anderen E-Mail-Anbietern wie Gmail oder Outlook möglich?**
-   - Absolut. Konfigurieren Sie die `SmtpClient` Instanz mit spezifischen Einstellungen, die Ihr gewählter Anbieter erfordert.
+**Ist eine Integration mit anderen E-Mail-Anbietern wie Gmail oder Outlook möglich?**  
+Absolut. Konfigurieren Sie die `SmtpClient` Instanz mit spezifischen Einstellungen, die Ihr gewählter Anbieter erfordert.
 
-4. **Was ist, wenn ich meinen E-Mails Anhänge hinzufügen muss?**
-   - Verwenden Sie die `Attachments` Sammlung in `MailMessage` um Dateien in Ihre E-Mail einzufügen.
+**Was ist, wenn ich meinen E-Mails Anhänge hinzufügen muss?**  
+Verwenden Sie die `Attachments` Sammlung in `MailMessage` um Dateien in Ihre E-Mail einzufügen.
 
-5. **Wie behebe ich Probleme, wenn E-Mails nicht gesendet werden?**
-   - Prüfen Sie die Protokolle auf Ausnahmen, die während des Sendevorgangs aufgetreten sind, und überprüfen Sie die Netzwerkkonnektivität und SMTP-Einstellungen.
+**Wie behebe ich Probleme, wenn E-Mails nicht gesendet werden?**  
+Prüfen Sie die Protokolle auf Ausnahmen, die während des Sendevorgangs aufgetreten sind, und überprüfen Sie die Netzwerkkonnektivität und SMTP-Einstellungen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

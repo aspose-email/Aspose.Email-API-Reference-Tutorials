@@ -119,16 +119,20 @@ Découvrez-en plus sur Aspose.Email en consultant son [documentation complète](
 
 ## Section FAQ
 
-1. **Puis-je utiliser cette bibliothèque pour d’autres formats de courrier électronique ?**
-   - Oui, Aspose.Email prend en charge des formats tels que MSG, MHT, etc.
-2. **Quels sont les problèmes courants lors de l’enregistrement d’e-mails avec des pièces jointes ?**
-   - Assurez-vous que les chemins d’accès et les autorisations des fichiers sont corrects pour éviter les erreurs d’accès.
-3. **Comment gérer efficacement les pièces jointes volumineuses ?**
-   - Diffusez les pièces jointes directement pour économiser de la mémoire plutôt que de les charger entièrement en mémoire.
-4. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge une large gamme de frameworks .NET ; vérifiez la dernière compatibilité sur leur [page de sortie](https://releases.aspose.com/email/net/).
-5. **Que dois-je faire si mes pièces jointes TNEF ne sont pas conservées ?**
-   - Vérifiez votre `EmlSaveOptions` configuration pour vous assurer que vous avez défini `FileCompatibilityMode` correctement.
+**Puis-je utiliser cette bibliothèque pour d’autres formats de courrier électronique ?**  
+Oui, Aspose.Email prend en charge des formats tels que MSG, MHT, etc.
+
+**Quels sont les problèmes courants lors de l’enregistrement d’e-mails avec des pièces jointes ?**  
+Assurez-vous que les chemins d’accès et les autorisations des fichiers sont corrects pour éviter les erreurs d’accès.
+
+**Comment gérer efficacement les pièces jointes volumineuses ?**  
+Diffusez les pièces jointes directement pour économiser de la mémoire plutôt que de les charger entièrement en mémoire.
+
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge une large gamme de frameworks .NET ; vérifiez la dernière compatibilité sur leur [page de sortie](https://releases.aspose.com/email/net/).
+
+**Que dois-je faire si mes pièces jointes TNEF ne sont pas conservées ?**  
+Vérifiez votre `EmlSaveOptions` configuration pour vous assurer que vous avez défini `FileCompatibilityMode` correctement.
 
 ## Ressources
 

@@ -173,16 +173,20 @@ Az útmutató követésével megtanulta, hogyan csatlakozhat a Microsoft Exchang
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy olyan könyvtár, amely olyan e-mail protokollokkal működik, mint az EWS, a POP3 és az IMAP.
-2. **Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**
-   - Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy rendelkeznek a szükséges engedélyekkel.
-3. **Használható az Aspose.Email helyszíni Exchange-kiszolgálókkal?**
-   - Igen, de győződjön meg róla, hogy a szerver támogatja az EWS-t, és hogy helyes URI-adatokat adott meg.
-4. **Milyen gyakori teljesítményproblémák merülnek fel az Aspose.Email használatakor?**
-   - A hálózati késleltetés, az erőforrások nem megfelelő felhasználása és a nem hatékony adatkezelés befolyásolhatja a teljesítményt.
-5. **Hol találok támogatást az Aspose.Emailhez?**
-   - Látogassa meg a [támogatási fórum](https://forum.aspose.com/c/email/10) vagy tekintse meg a hivatalos dokumentációt.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely olyan e-mail protokollokkal működik, mint az EWS, a POP3 és az IMAP.
+
+**Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**  
+Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy rendelkeznek a szükséges engedélyekkel.
+
+**Használható az Aspose.Email helyszíni Exchange-kiszolgálókkal?**  
+Igen, de győződjön meg róla, hogy a szerver támogatja az EWS-t, és hogy helyes URI-adatokat adott meg.
+
+**Milyen gyakori teljesítményproblémák merülnek fel az Aspose.Email használatakor?**  
+A hálózati késleltetés, az erőforrások nem megfelelő felhasználása és a nem hatékony adatkezelés befolyásolhatja a teljesítményt.
+
+**Hol találok támogatást az Aspose.Emailhez?**  
+Látogassa meg a [támogatási fórum](https://forum.aspose.com/c/email/10) vagy tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 

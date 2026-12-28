@@ -172,20 +172,20 @@ Siap menerapkan solusi ini? Mulailah membuat kode hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi dengan server POP3?**
-   - Periksa kembali nama pengguna, kata sandi, dan pengaturan server Anda. Pastikan akun Anda mengizinkan aplikasi yang kurang aman jika menggunakan Gmail.
+**Bagaimana cara menangani kesalahan autentikasi dengan server POP3?**  
+Periksa kembali nama pengguna, kata sandi, dan pengaturan server Anda. Pastikan akun Anda mengizinkan aplikasi yang kurang aman jika menggunakan Gmail.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET pada platform apa pun?**
-   - Ya, ini mendukung berbagai platform termasuk Windows, Linux, dan macOS.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET pada platform apa pun?**  
+Ya, ini mendukung berbagai platform termasuk Windows, Linux, dan macOS.
 
-3. **Apa implikasi keamanan penggunaan POP3 melalui IMAP?**
-   - POP3 biasanya mengunduh email ke perangkat lokal, yang mungkin kurang aman jika tidak dikelola dengan baik dibandingkan dengan IMAP yang menyimpan email di server.
+**Apa implikasi keamanan penggunaan POP3 melalui IMAP?**  
+POP3 biasanya mengunduh email ke perangkat lokal, yang mungkin kurang aman jika tidak dikelola dengan baik dibandingkan dengan IMAP yang menyimpan email di server.
 
-4. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
 
-5. **Apa saja masalah umum saat mengonfigurasi Pop3Client?**
-   - Masalah umum meliputi pengaturan server yang salah, pembatasan firewall, atau penggunaan kredensial yang kedaluwarsa.
+**Apa saja masalah umum saat mengonfigurasi Pop3Client?**  
+Masalah umum meliputi pengaturan server yang salah, pembatasan firewall, atau penggunaan kredensial yang kedaluwarsa.
 
 ## Sumber daya
 

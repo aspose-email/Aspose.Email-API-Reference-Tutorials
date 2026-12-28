@@ -190,19 +190,17 @@ R4: Implementa una gestión eficiente de la memoria y operaciones por lotes para
 **P5: ¿Dónde puedo encontrar más documentación sobre las funciones de Aspose.Email?**  
 R5: Visita la [Aspose Email Documentation](https://reference.aspose.com/email/java/) para guías detalladas y referencias de API.
 
-## Preguntas frecuentes adicionales
+**P6: ¿Aspose.Email admite otros formatos de correo como EML o PST?**  
+R6: Sí, la biblioteca puede leer y escribir EML, MSG, PST y otros formatos comunes.
 
-**P: ¿Aspose.Email admite otros formatos de correo como EML o PST?**  
-R: Sí, la biblioteca puede leer y escribir EML, MSG, PST y otros formatos comunes.
+**P7: ¿Puedo asignar colores a las categorías programáticamente?**  
+R7: Los colores de las categorías los gestiona Outlook; puedes establecer el nombre de la categoría y Outlook aplicará el color asociado si existe.
 
-**P: ¿Puedo asignar colores a las categorías programáticamente?**  
-R: Los colores de las categorías los gestiona Outlook; puedes establecer el nombre de la categoría y Outlook aplicará el color asociado si existe.
+**P8: ¿Cómo trabajo con categorías en un entorno multihilo?**  
+R8: Crea instancias separadas de `MapiMessage` por hilo o sincroniza el acceso a objetos compartidos para evitar problemas de concurrencia.
 
-**P: ¿Cómo trabajo con categorías en un entorno multihilo?**  
-R: Crea instancias separadas de `MapiMessage` por hilo o sincroniza el acceso a objetos compartidos para evitar problemas de concurrencia.
-
-**P: ¿Existe una forma de listar todas las categorías disponibles en el perfil de Outlook?**  
-R: Puedes obtener la lista de categorías predeterminadas mediante el método `FollowUpManager.getAllCategories()` (disponible en versiones más recientes).
+**P9: ¿Existe una forma de listar todas las categorías disponibles en el perfil de Outlook?**  
+R9: Puedes obtener la lista de categorías predeterminadas mediante el método `FollowUpManager.getAllCategories()` (disponible en versiones más recientes).
 
 ---
 

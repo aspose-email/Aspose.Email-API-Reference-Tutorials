@@ -173,16 +173,21 @@ Seguendo questa guida, hai imparato come analizzare i file OST e recuperare i no
 Pronti a implementare questa soluzione nei vostri progetti? Provatela oggi stesso!
 
 ## Sezione FAQ
-1. **Che cos'è un file OST?**
-   - Un file OST (Offline Storage Table) archivia una copia delle email di Exchange localmente sul tuo dispositivo.
-2. **Posso elaborare cartelle nidificate all'interno di un file OST?**
-   - Sì, il metodo ricorsivo `WalkFolders` gestisce in modo efficace le strutture di cartelle nidificate.
-3. **Come posso gestire in modo efficiente i file OST di grandi dimensioni?**
-   - Utilizzare tecniche di analisi efficienti e monitorare l'utilizzo delle risorse per ottimizzare le prestazioni.
-4. **È richiesta una licenza per Aspose.Email?**
-   - Inizialmente è sufficiente una prova gratuita o una licenza temporanea, ma per un utilizzo prolungato è consigliabile valutare l'acquisto.
-5. **Quali sono alcuni problemi comuni quando si lavora con Aspose.Email?**
-   - Tra i problemi più comuni rientrano errori nel percorso dei file e perdite di memoria; garantire una corretta gestione delle eccezioni e delle risorse.
+
+**Che cos'è un file OST?**  
+Un file OST (Offline Storage Table) archivia una copia delle email di Exchange localmente sul tuo dispositivo.
+
+**Posso elaborare cartelle nidificate all'interno di un file OST?**  
+Sì, il metodo ricorsivo `WalkFolders` gestisce in modo efficace le strutture di cartelle nidificate.
+
+**Come posso gestire in modo efficiente i file OST di grandi dimensioni?**  
+Utilizzare tecniche di analisi efficienti e monitorare l'utilizzo delle risorse per ottimizzare le prestazioni.
+
+**È richiesta una licenza per Aspose.Email?**  
+Inizialmente è sufficiente una prova gratuita o una licenza temporanea, ma per un utilizzo prolungato è consigliabile valutare l'acquisto.
+
+**Quali sono alcuni problemi comuni quando si lavora con Aspose.Email?**  
+Tra i problemi più comuni rientrano errori nel percorso dei file e perdite di memoria; garantire una corretta gestione delle eccezioni e delle risorse.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

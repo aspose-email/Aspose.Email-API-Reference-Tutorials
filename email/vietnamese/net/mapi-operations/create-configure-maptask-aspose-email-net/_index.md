@@ -130,20 +130,21 @@ Việc tạo và cấu hình MapiTasks với Aspose.Email cho .NET rất đơn g
 **Các bước tiếp theo:** Khám phá các tính năng nâng cao hơn của Aspose.Email, chẳng hạn như tệp đính kèm email hoặc tích hợp lịch, để mở rộng bộ công cụ tự động hóa của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Cài đặt bằng .NET CLI, Package Manager Console hoặc NuGet UI như mô tả trong phần thiết lập.
-   
-2. **Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy mua giấy phép tạm thời để thử nghiệm đầy đủ chức năng.
 
-3. **Làm thế nào để điều chỉnh nhiệm vụ cho các múi giờ khác nhau?**
-   - Sử dụng `TimeZone.CurrentTimeZone.GetUtcOffset` để áp dụng các giá trị bù trừ cục bộ cho ngày thực hiện nhiệm vụ của bạn.
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Cài đặt bằng .NET CLI, Package Manager Console hoặc NuGet UI như mô tả trong phần thiết lập.
 
-4. **Lợi ích của việc sử dụng MapiTask để quản lý dự án là gì?**
-   - Tự động hóa các lịch trình định kỳ, đảm bảo nhắc nhở và thời hạn nhất quán.
+**Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy mua giấy phép tạm thời để thử nghiệm đầy đủ chức năng.
 
-5. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Kiểm tra khả năng tương thích của chúng [trang tài liệu chính thức](https://reference.aspose.com/email/net/).
+**Làm thế nào để điều chỉnh nhiệm vụ cho các múi giờ khác nhau?**  
+Sử dụng `TimeZone.CurrentTimeZone.GetUtcOffset` để áp dụng các giá trị bù trừ cục bộ cho ngày thực hiện nhiệm vụ của bạn.
+
+**Lợi ích của việc sử dụng MapiTask để quản lý dự án là gì?**  
+Tự động hóa các lịch trình định kỳ, đảm bảo nhắc nhở và thời hạn nhất quán.
+
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Kiểm tra khả năng tương thích của chúng [trang tài liệu chính thức](https://reference.aspose.com/email/net/).
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn toàn diện tại [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)

@@ -108,16 +108,22 @@ Lorsque vous travaillez avec Aspose.Email dans des applications .NET, tenez comp
 Tout au long de ce tutoriel, vous avez appris à charger un e-mail avec Aspose.Email et à afficher les informations de son destinataire. Ces connaissances de base peuvent être approfondies pour créer des applications de traitement d'e-mails plus complexes ou pour les intégrer à d'autres systèmes.
 Pour les prochaines étapes, envisagez d'explorer les fonctionnalités supplémentaires d'Aspose.Email pour .NET, comme l'envoi d'e-mails ou la conversion entre différents formats. Testez la bibliothèque pour découvrir comment elle s'intègre à vos projets.
 ## Section FAQ
-1. **Qu'est-ce que MapiMessage ?**
-   - C'est une classe dans Aspose.Email utilisée pour gérer les messages au format MAPI.
-2. **Comment démarrer avec Aspose.Email pour .NET ?**
-   - Installez la bibliothèque via NuGet et configurez votre licence.
-3. **Puis-je traiter des e-mails provenant d'autres formats que MSG ?**
-   - Oui, Aspose.Email prend en charge divers formats de courrier électronique tels que EML, MBOX, etc.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Email pour .NET ?**
-   - Les problèmes courants incluent les erreurs de chemin de fichier et les limitations de fonctionnalités sans licence ; assurez-vous d'une configuration appropriée pour les éviter.
-5. **Comment puis-je optimiser les performances avec de grands ensembles de données de courrier électronique ?**
-   - Utilisez le traitement asynchrone et gérez efficacement la mémoire en supprimant les objets après utilisation.
+
+**Qu'est-ce que MapiMessage ?**  
+C'est une classe dans Aspose.Email utilisée pour gérer les messages au format MAPI.
+
+**Comment démarrer avec Aspose.Email pour .NET ?**  
+Installez la bibliothèque via NuGet et configurez votre licence.
+
+**Puis-je traiter des e-mails provenant d'autres formats que MSG ?**  
+Oui, Aspose.Email prend en charge divers formats de courrier électronique tels que EML, MBOX, etc.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Email pour .NET ?**  
+Les problèmes courants incluent les erreurs de chemin de fichier et les limitations de fonctionnalités sans licence ; assurez-vous d'une configuration appropriée pour les éviter.
+
+**Comment puis-je optimiser les performances avec de grands ensembles de données de courrier électronique ?**  
+Utilisez le traitement asynchrone et gérez efficacement la mémoire en supprimant les objets après utilisation.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Télécharger**: [Communiqués de presse d'Aspose](https://releases.aspose.com/email/net/)

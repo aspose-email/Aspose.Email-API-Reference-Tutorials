@@ -176,16 +176,21 @@ Door deze handleiding te volgen, hebt u de kennis verworven om een .NET IMAP-cli
 Ontdek de verdere functies van Aspose.Email of integreer het met andere systemen voor verbeterde functionaliteit. Bekijk [Aspose's documentatie](https://reference.aspose.com/email/net/) voor meer diepgaande handleidingen en voorbeelden.
 
 ## Veelgestelde vragen
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Email?**
-   - .NET Core SDK, een IMAP-compatibel e-mailaccount en basiskennis van C#.
-2. **Hoe ga ik om met beveiligingsopties voor IMAP-verbindingen?**
-   - Gebruik `SecurityOptions.Auto` voor automatische SSL/TLS-onderhandeling.
-3. **Kan deze configuratie gebruikt worden met andere providers dan Gmail?**
-   - Ja, u kunt eenvoudig de host, poort en referenties aanpassen.
-4. **Wat is een goede gewoonte voor het omgaan met uitzonderingen bij e-mailbewerkingen?**
-   - Implementeer try-catch-blokken rondom netwerkbewerkingen om potentiële connectiviteitsproblemen te beheren.
-5. **Hoe kan ik de prestaties optimaliseren bij het verwerken van grote hoeveelheden e-mails?**
-   - Overweeg het gebruik van streamingtechnieken en het efficiënt beheren van verbindingen.
+
+**Wat zijn de vereisten voor het gebruik van Aspose.Email?**  
+.NET Core SDK, een IMAP-compatibel e-mailaccount en basiskennis van C#.
+
+**Hoe ga ik om met beveiligingsopties voor IMAP-verbindingen?**  
+Gebruik `SecurityOptions.Auto` voor automatische SSL/TLS-onderhandeling.
+
+**Kan deze configuratie gebruikt worden met andere providers dan Gmail?**  
+Ja, u kunt eenvoudig de host, poort en referenties aanpassen.
+
+**Wat is een goede gewoonte voor het omgaan met uitzonderingen bij e-mailbewerkingen?**  
+Implementeer try-catch-blokken rondom netwerkbewerkingen om potentiële connectiviteitsproblemen te beheren.
+
+**Hoe kan ik de prestaties optimaliseren bij het verwerken van grote hoeveelheden e-mails?**  
+Overweeg het gebruik van streamingtechnieken en het efficiënt beheren van verbindingen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

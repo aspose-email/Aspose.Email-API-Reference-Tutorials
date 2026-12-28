@@ -170,20 +170,20 @@ By now, you should have a solid understanding of how to create and read Outlook 
 
 ## FAQ Section
 
-1. **What is a MAPI Note?**
-   - A MAPI note is a type of message used in Microsoft Outlook for storing notes with rich text formatting.
+**What is a MAPI Note?**  
+A MAPI note is a type of message used in Microsoft Outlook for storing notes with rich text formatting.
 
-2. **How do I handle exceptions when saving a note?**
-   - Use try-catch blocks to manage potential IOExceptions during file operations.
+**How do I handle exceptions when saving a note?**  
+Use try-catch blocks to manage potential IOExceptions during file operations.
 
-3. **Can I customize the appearance of my notes further?**
-   - Yes, explore additional properties and methods available in `MapiNote` for customization.
+**Can I customize the appearance of my notes further?**  
+Yes, explore additional properties and methods available in `MapiNote` for customization.
 
-4. **What are some common issues with Aspose.Email integration?**
-   - Ensure all dependencies are correctly configured in your build path to avoid runtime errors.
+**What are some common issues with Aspose.Email integration?**  
+Ensure all dependencies are correctly configured in your build path to avoid runtime errors.
 
-5. **How can I get support if I encounter issues?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/email/10) for community support or contact their customer service.
+**How can I get support if I encounter issues?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/email/10) for community support or contact their customer service.
 
 ## Resources
 

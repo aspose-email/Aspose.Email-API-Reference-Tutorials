@@ -136,16 +136,20 @@ További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose.Email doku
 
 ## GYIK szekció
 
-1. **Mi van, ha a PST fájl elérési útja helytelen?**
-   - Biztosítsa `dataDir` a megfelelő könyvtárra mutat, ahol a PST fájlok tárolva vannak.
-2. **Hogyan oldhatom meg a jelszó-érvényesítési hibákat?**
-   - Ellenőrizze a megadott jelszót, és győződjön meg arról, hogy megegyezik a PST fájlban beállított jelszóval.
-3. **Ez a módszer hatékonyan tudja kezelni a nagy PST fájlokat?**
-   - Igen, az Aspose.Email nagy fájlok kezelésére van optimalizálva; azonban figyelje a memóriahasználatot a teljesítménykritikus alkalmazásokban.
-4. **Van az Aspose.Email ingyenes verziója?**
-   - A vásárlás előtt próbaverzió áll rendelkezésre a könyvtár képességeinek kipróbálására.
-5. **Hol találok további információt az Aspose .NET e-mail-kezeléséről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és példákért.
+**Mi van, ha a PST fájl elérési útja helytelen?**  
+Biztosítsa `dataDir` a megfelelő könyvtárra mutat, ahol a PST fájlok tárolva vannak.
+
+**Hogyan oldhatom meg a jelszó-érvényesítési hibákat?**  
+Ellenőrizze a megadott jelszót, és győződjön meg arról, hogy megegyezik a PST fájlban beállított jelszóval.
+
+**Ez a módszer hatékonyan tudja kezelni a nagy PST fájlokat?**  
+Igen, az Aspose.Email nagy fájlok kezelésére van optimalizálva; azonban figyelje a memóriahasználatot a teljesítménykritikus alkalmazásokban.
+
+**Van az Aspose.Email ingyenes verziója?**  
+A vásárlás előtt próbaverzió áll rendelkezésre a könyvtár képességeinek kipróbálására.
+
+**Hol találok további információt az Aspose .NET e-mail-kezeléséről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

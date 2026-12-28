@@ -146,20 +146,20 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur Aspose.Email y
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara Kirim dan Kirim di Aspose.Email?**
-   - *Mengirim* segera mengirimkan email melalui server; *Kirim* mengantrekannya secara lokal sebelum mengirim.
-   
-2. **Bagaimana cara menangani kesalahan autentikasi saat menggunakan EWSClient?**
-   - Pastikan kredensial sudah benar, dan periksa konektivitas jaringan ke server Exchange Anda.
+**Apa perbedaan antara Kirim dan Kirim di Aspose.Email?**  
+*Mengirim* segera mengirimkan email melalui server; *Kirim* mengantrekannya secara lokal sebelum mengirim.
 
-3. **Bisakah saya mengirim email HTML dengan Aspose.Email?**
-   - Ya, Anda bisa membangunnya `MailMessage` objek dengan konten HTML di badan.
+**Bagaimana cara menangani kesalahan autentikasi saat menggunakan EWSClient?**  
+Pastikan kredensial sudah benar, dan periksa konektivitas jaringan ke server Exchange Anda.
 
-4. **Bagaimana cara memecahkan masalah pada penanganan acara?**
-   - Periksa kode registrasi acara untuk mengetahui adanya kesalahan dan pastikan pengendali telah ditetapkan dengan benar.
+**Bisakah saya mengirim email HTML dengan Aspose.Email?**  
+Ya, Anda bisa membangunnya `MailMessage` objek dengan konten HTML di badan.
 
-5. **Apakah ada batasan jumlah email yang dapat saya kirim menggunakan Aspose.Email?**
-   - Batasan penggunaan bergantung pada konfigurasi server Anda; konsultasikan dengan penyedia Anda jika perlu.
+**Bagaimana cara memecahkan masalah pada penanganan acara?**  
+Periksa kode registrasi acara untuk mengetahui adanya kesalahan dan pastikan pengendali telah ditetapkan dengan benar.
+
+**Apakah ada batasan jumlah email yang dapat saya kirim menggunakan Aspose.Email?**  
+Batasan penggunaan bergantung pada konfigurasi server Anda; konsultasikan dengan penyedia Anda jika perlu.
 
 ## Sumber daya
 

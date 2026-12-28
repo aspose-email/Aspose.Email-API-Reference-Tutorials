@@ -129,20 +129,20 @@ Vous savez maintenant comment vous connecter à un serveur POP3 avec Aspose.Emai
 
 ## Section FAQ
 
-1. **Qu'est-ce que POP3 ?**
-   - POP3 signifie Post Office Protocol version 3, utilisé pour récupérer des e-mails à partir d'un serveur.
+**Qu'est-ce que POP3 ?**  
+POP3 signifie Post Office Protocol version 3, utilisé pour récupérer des e-mails à partir d'un serveur.
 
-2. **Comment gérer les erreurs de connexion avec Aspose.Email ?**
-   - Utilisez des blocs try-catch autour de votre logique de connexion et vérifiez les messages d'erreur du serveur.
+**Comment gérer les erreurs de connexion avec Aspose.Email ?**  
+Utilisez des blocs try-catch autour de votre logique de connexion et vérifiez les messages d'erreur du serveur.
 
-3. **Aspose.Email peut-il être utilisé dans des applications multiplateformes ?**
-   - Oui, il prend en charge .NET Core/Standard, ce qui le rend adapté au développement multiplateforme.
+**Aspose.Email peut-il être utilisé dans des applications multiplateformes ?**  
+Oui, il prend en charge .NET Core/Standard, ce qui le rend adapté au développement multiplateforme.
 
-4. **Quelles sont les considérations de sécurité lors de l’utilisation de POP3 ?**
-   - Utilisez toujours des ports sécurisés (comme 995) et activez SSL/TLS pour protéger vos informations d'identification et vos données.
+**Quelles sont les considérations de sécurité lors de l’utilisation de POP3 ?**  
+Utilisez toujours des ports sécurisés (comme 995) et activez SSL/TLS pour protéger vos informations d'identification et vos données.
 
-5. **Comment personnaliser la récupération des e-mails avec Aspose.Email ?**
-   - Utilisez les filtres ou les critères de recherche fournis par la bibliothèque pour personnaliser les e-mails que vous téléchargez.
+**Comment personnaliser la récupération des e-mails avec Aspose.Email ?**  
+Utilisez les filtres ou les critères de recherche fournis par la bibliothèque pour personnaliser les e-mails que vous téléchargez.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

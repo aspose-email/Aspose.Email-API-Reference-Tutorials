@@ -141,16 +141,21 @@ Teraz wiesz, jak połączyć się z serwerem IMAP za pomocą Aspose.Email for Ja
 
 ## Sekcja FAQ
 ### Często zadawane pytania dotyczące łączenia się z serwerem IMAP za pomocą języka Java
-1. **Jaki jest najlepszy sposób radzenia sobie z awariami połączenia?**
-   - Wdróż logikę ponawiania prób i rejestruj szczegółowe komunikaty o błędach w celu rozwiązywania problemów.
-2. **Czy mogę używać Aspose.Email for Java w aplikacji komercyjnej?**
-   - Tak, ale musisz uzyskać ważną licencję od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
-3. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Wykorzystuj przetwarzanie wsadowe i operacje asynchroniczne, aby skutecznie zarządzać obciążeniem.
-4. **Jakie środki bezpieczeństwa powinienem wziąć pod uwagę łącząc się z serwerem IMAP?**
-   - Zawsze używaj protokołu SSL/TLS do szyfrowania i postępuj zgodnie z najlepszymi praktykami zarządzania poświadczeniami.
-5. **Czy można zintegrować Aspose.Email z innymi frameworkami Java?**
-   - Tak, można go bezproblemowo zintegrować z frameworkami takimi jak Spring czy Hibernate w celu uzyskania rozszerzonej funkcjonalności.
+
+**Jaki jest najlepszy sposób radzenia sobie z awariami połączenia?**  
+Wdróż logikę ponawiania prób i rejestruj szczegółowe komunikaty o błędach w celu rozwiązywania problemów.
+
+**Czy mogę używać Aspose.Email for Java w aplikacji komercyjnej?**  
+Tak, ale musisz uzyskać ważną licencję od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Wykorzystuj przetwarzanie wsadowe i operacje asynchroniczne, aby skutecznie zarządzać obciążeniem.
+
+**Jakie środki bezpieczeństwa powinienem wziąć pod uwagę łącząc się z serwerem IMAP?**  
+Zawsze używaj protokołu SSL/TLS do szyfrowania i postępuj zgodnie z najlepszymi praktykami zarządzania poświadczeniami.
+
+**Czy można zintegrować Aspose.Email z innymi frameworkami Java?**  
+Tak, można go bezproblemowo zintegrować z frameworkami takimi jak Spring czy Hibernate w celu uzyskania rozszerzonej funkcjonalności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)

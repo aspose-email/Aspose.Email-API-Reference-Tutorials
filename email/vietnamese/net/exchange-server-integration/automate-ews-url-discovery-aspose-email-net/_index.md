@@ -143,17 +143,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **URL EWS là gì?**
-   - Đây là Uniform Resource Locator (URL) được sử dụng để kết nối các ứng dụng với máy chủ Microsoft Exchange thông qua Dịch vụ web Exchange.
-   
-2. **Autodiscover cải thiện việc quản lý email như thế nào?**
-   - Nó tự động thu thập thông tin chi tiết về kết nối máy chủ, giảm thiểu việc thiết lập thủ công và lỗi.
-3. **Tôi có thể sử dụng Aspose.Email cho nhiều tài khoản cùng lúc không?**
-   - Có, bạn có thể khởi tạo các phiên bản riêng biệt của `AutodiscoverService` cho các tài khoản khác nhau.
-4. **Nếu thông tin đăng nhập mạng của tôi không chính xác thì sao?**
-   - Hãy đảm bảo địa chỉ email và mật khẩu của bạn là chính xác và có đủ quyền cần thiết để truy cập vào dịch vụ Exchange.
-5. **Có cách nào để xử lý các trường hợp ngoại lệ trong quá trình tự động phát hiện không?**
-   - Triển khai các khối try-catch xung quanh logic tự động phát hiện của bạn để xử lý các ngoại lệ tiềm ẩn một cách khéo léo.
+**URL EWS là gì?**  
+Đây là Uniform Resource Locator (URL) được sử dụng để kết nối các ứng dụng với máy chủ Microsoft Exchange thông qua Dịch vụ web Exchange.
+
+**Autodiscover cải thiện việc quản lý email như thế nào?**  
+Nó tự động thu thập thông tin chi tiết về kết nối máy chủ, giảm thiểu việc thiết lập thủ công và lỗi.
+
+**Tôi có thể sử dụng Aspose.Email cho nhiều tài khoản cùng lúc không?**  
+Có, bạn có thể khởi tạo các phiên bản riêng biệt của `AutodiscoverService` cho các tài khoản khác nhau.
+
+**Nếu thông tin đăng nhập mạng của tôi không chính xác thì sao?**  
+Hãy đảm bảo địa chỉ email và mật khẩu của bạn là chính xác và có đủ quyền cần thiết để truy cập vào dịch vụ Exchange.
+
+**Có cách nào để xử lý các trường hợp ngoại lệ trong quá trình tự động phát hiện không?**  
+Triển khai các khối try-catch xung quanh logic tự động phát hiện của bạn để xử lý các ngoại lệ tiềm ẩn một cách khéo léo.
 
 ## Tài nguyên
 

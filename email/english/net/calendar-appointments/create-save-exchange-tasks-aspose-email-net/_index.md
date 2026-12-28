@@ -149,20 +149,20 @@ By following this guide, you've learned how to create and save Exchange tasks us
 
 ## FAQ Section
 
-1. **How do I install Aspose.Email for .NET?**
-   - Use the .NET CLI, Package Manager, or NuGet UI to add it to your project.
+**How do I install Aspose.Email for .NET?**  
+Use the .NET CLI, Package Manager, or NuGet UI to add it to your project.
 
-2. **What is a temporary license?**
-   - A temporary license allows full access to features without purchase, ideal for evaluation.
+**What is a temporary license?**  
+A temporary license allows full access to features without purchase, ideal for evaluation.
 
-3. **Can I use Aspose.Email in commercial projects?**
-   - Yes, but you must acquire an appropriate license from Aspose.
+**Can I use Aspose.Email in commercial projects?**  
+Yes, but you must acquire an appropriate license from Aspose.
 
-4. **How do I save tasks as .msg files?**
-   - Use the `Save` method with a valid file path on your system.
+**How do I save tasks as .msg files?**  
+Use the `Save` method with a valid file path on your system.
 
-5. **What are common issues when using Aspose.Email?**
-   - Check for correct licensing, ensure paths exist for saving files, and verify API compatibility.
+**What are common issues when using Aspose.Email?**  
+Check for correct licensing, ensure paths exist for saving files, and verify API compatibility.
 
 ## Resources
 

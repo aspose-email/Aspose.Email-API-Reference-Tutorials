@@ -151,20 +151,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar och hanterar MAP
 - Dela denna kunskap med kollegor för att öka teamets effektivitet.
 
 ## FAQ-sektion
-1. **Vad är en MAPI-uppgift?**
-   En MAPI-uppgift är ett objekt i Microsoft Outlook som används för att spåra aktiviteter och deadlines.
 
-2. **Hur hanterar jag stora PST-filer effektivt?**
-   Arkivera regelbundet gamla uppgifter, optimera mappstrukturer och övervaka minnesanvändningen.
+**Vad är en MAPI-uppgift?**  
+En MAPI-uppgift är ett objekt i Microsoft Outlook som används för att spåra aktiviteter och deadlines.
 
-3. **Kan Aspose.Email hantera flera filformat?**
-   Ja, den stöder olika e-post- och lagringsformat, inklusive EML, MSG och PST.
+**Hur hanterar jag stora PST-filer effektivt?**  
+Arkivera regelbundet gamla uppgifter, optimera mappstrukturer och övervaka minnesanvändningen.
 
-4. **Finns det en gräns för antalet uppgifter i en PST-fil?**
-   Begränsningarna beror på dina systemresurser; att hantera stora mängder data effektivt är nyckeln.
+**Kan Aspose.Email hantera flera filformat?**  
+Ja, den stöder olika e-post- och lagringsformat, inklusive EML, MSG och PST.
 
-5. **Vilka är vanliga fel när man anger aktivitetsegenskaper?**
-   Vanliga problem inkluderar felaktiga datumformat eller nullvärden för obligatoriska fält.
+**Finns det en gräns för antalet uppgifter i en PST-fil?**  
+Begränsningarna beror på dina systemresurser; att hantera stora mängder data effektivt är nyckeln.
+
+**Vilka är vanliga fel när man anger aktivitetsegenskaper?**  
+Vanliga problem inkluderar felaktiga datumformat eller nullvärden för obligatoriska fält.
 
 ## Resurser
 - [Aspose.Email Java-dokumentation](https://reference.aspose.com/email/java/)

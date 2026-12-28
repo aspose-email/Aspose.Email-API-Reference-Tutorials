@@ -143,20 +143,20 @@ Próbáld ki, és alkalmazd a ma tanultakat!
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásokban?**
-   - Igen, amennyiben rendelkezik a megfelelő Aspose engedéllyel.
+**Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásokban?**  
+Igen, amennyiben rendelkezik a megfelelő Aspose engedéllyel.
 
-2. **Milyen fájlformátumokat tud kezelni az Aspose.Email?**
-   - Több formátumot is támogat, többek között az EML-t, az MSG-t és az MHTML-t.
+**Milyen fájlformátumokat tud kezelni az Aspose.Email?**  
+Több formátumot is támogat, többek között az EML-t, az MSG-t és az MHTML-t.
 
-3. **Az Aspose.Email kompatibilis a .NET összes verziójával?**
-   - Igen, kompatibilis a legtöbb legújabb .NET keretrendszerrel.
+**Az Aspose.Email kompatibilis a .NET összes verziójával?**  
+Igen, kompatibilis a legtöbb legújabb .NET keretrendszerrel.
 
-4. **Hogyan kezeljem a nagy mennyiségű e-mailt?**
-   - Használjon hatékony memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
+**Hogyan kezeljem a nagy mennyiségű e-mailt?**  
+Használjon hatékony memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
 
-5. **Mi van, ha hibát tapasztalok az e-mailek mentése közben?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és a fájlengedélyek megfelelően vannak beállítva.
+**Mi van, ha hibát tapasztalok az e-mailek mentése közben?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és a fájlengedélyek megfelelően vannak beállítva.
 
 ## Erőforrás
 

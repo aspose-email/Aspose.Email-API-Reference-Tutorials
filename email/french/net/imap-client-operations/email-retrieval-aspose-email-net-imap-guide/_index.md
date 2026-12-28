@@ -205,11 +205,15 @@ Vous avez maintenant exploré les fonctionnalités performantes d'Aspose.Email p
 Explorez davantage en intégrant d'autres fonctionnalités d'Aspose.Email ou en vous plongeant dans des techniques de requête avancées.
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Email pour .NET ?**
-   - Il facilite la récupération et la gestion transparentes des e-mails via les protocoles IMAP, POP3 et SMTP.
-2. **Puis-je me connecter à un serveur IMAP sécurisé en utilisant Aspose.Email ?**
-   - Oui, configurez votre `ImapClient` avec des options SSL/TLS selon les besoins.
-3. **Comment gérer efficacement de gros volumes d’e-mails ?**
-   - Utilisez le traitement par lots et des structures de requête efficaces pour gérer efficacement les ressources.
-4. **Quelles sont les alternatives à Aspose.Email pour la récupération des e-mails dans .NET ?**
-   - Pensez à des bibliothèques comme MailKit ou System.Net.Mail, mais Aspose.Email offre des fonctionnalités plus larges.
+
+**Quelle est l’utilisation principale d’Aspose.Email pour .NET ?**  
+Il facilite la récupération et la gestion transparentes des e-mails via les protocoles IMAP, POP3 et SMTP.
+
+**Puis-je me connecter à un serveur IMAP sécurisé en utilisant Aspose.Email ?**  
+Oui, configurez votre `ImapClient` avec des options SSL/TLS selon les besoins.
+
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
+Utilisez le traitement par lots et des structures de requête efficaces pour gérer efficacement les ressources.
+
+**Quelles sont les alternatives à Aspose.Email pour la récupération des e-mails dans .NET ?**  
+Pensez à des bibliothèques comme MailKit ou System.Net.Mail, mais Aspose.Email offre des fonctionnalités plus larges.

@@ -128,16 +128,20 @@ Agera idag genom att testa den här implementeringen i dina projekt!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Det är ett bibliotek som underlättar interaktion med e-postservrar som Exchange via olika protokoll, inklusive EWS.
-2. **Hur hanterar jag autentiseringsfel när jag ansluter till en Exchange-server?**
-   - Dubbelkolla dina inloggningsuppgifter och se till att serverns URL är korrekt.
-3. **Kan Aspose.Email fungera offline?**
-   - Även om den främst interagerar med onlinetjänster, kan du manipulera lokala filer som PST- eller MSG-format offline.
-4. **Finns det en gräns för hur många kontakter jag kan hämta samtidigt?**
-   - Kontaktgränserna beror på din Exchange-serverkonfiguration; kontakta din systemadministratör om det behövs.
-5. **Hur uppdaterar jag en kontakts information med Aspose.Email?**
-   - Använd `UpdateContact` metod efter att ha modifierat egenskaperna hos en `MapiContact`.
+**Vad är Aspose.Email för .NET?**  
+Det är ett bibliotek som underlättar interaktion med e-postservrar som Exchange via olika protokoll, inklusive EWS.
+
+**Hur hanterar jag autentiseringsfel när jag ansluter till en Exchange-server?**  
+Dubbelkolla dina inloggningsuppgifter och se till att serverns URL är korrekt.
+
+**Kan Aspose.Email fungera offline?**  
+Även om den främst interagerar med onlinetjänster, kan du manipulera lokala filer som PST- eller MSG-format offline.
+
+**Finns det en gräns för hur många kontakter jag kan hämta samtidigt?**  
+Kontaktgränserna beror på din Exchange-serverkonfiguration; kontakta din systemadministratör om det behövs.
+
+**Hur uppdaterar jag en kontakts information med Aspose.Email?**  
+Använd `UpdateContact` metod efter att ha modifierat egenskaperna hos en `MapiContact`.
 
 ## Resurser
 

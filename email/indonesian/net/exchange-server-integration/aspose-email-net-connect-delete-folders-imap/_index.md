@@ -137,20 +137,21 @@ Untuk eksplorasi lebih lanjut, selami [Dokumentasi Aspose](https://reference.asp
 - Integrasikan solusi ini ke dalam aplikasi yang lebih besar untuk mengotomatiskan alur kerja Anda.
 
 ## Bagian FAQ
-**Q1: Dapatkah saya terhubung ke server IMAP selain Gmail?**
-- Ya, Anda bisa. Ubah saja `Host` parameternya di dalam `ImapClient` konfigurasi.
 
-**Q2: Bagaimana jika koneksi saya gagal akibat masalah jaringan?**
-- Pastikan koneksi internet Anda stabil. Jika masalah berlanjut, verifikasi ketersediaan server.
+**Q1: Dapatkah saya terhubung ke server IMAP selain Gmail?**  
+Ya, Anda bisa. Ubah saja `Host` parameternya di dalam `ImapClient` konfigurasi.
 
-**Q3: Bagaimana cara menangani koneksi SSL/TLS secara manual?**
-- Menggunakan `SecurityOptions.SSLImplicit` atau `SecurityOptions.SSLOnConnect` untuk kontrol manual atas pengaturan keamanan.
+**Q2: Bagaimana jika koneksi saya gagal akibat masalah jaringan?**  
+Pastikan koneksi internet Anda stabil. Jika masalah berlanjut, verifikasi ketersediaan server.
 
-**Q4: Apakah ada batasan jumlah folder yang dapat saya hapus sekaligus?**
-- Tidak ada batasan khusus, tetapi pertimbangkan beban server dan waktu respons saat melakukan operasi massal.
+**Q3: Bagaimana cara menangani koneksi SSL/TLS secara manual?**  
+Menggunakan `SecurityOptions.SSLImplicit` atau `SecurityOptions.SSLOnConnect` untuk kontrol manual atas pengaturan keamanan.
 
-**Q5: Dapatkah saya menggunakan Aspose.Email dalam proyek komersial?**
-- Ya. Dapatkan lisensi yang sesuai dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
+**Q4: Apakah ada batasan jumlah folder yang dapat saya hapus sekaligus?**  
+Tidak ada batasan khusus, tetapi pertimbangkan beban server dan waktu respons saat melakukan operasi massal.
+
+**Q5: Dapatkah saya menggunakan Aspose.Email dalam proyek komersial?**  
+Ya. Dapatkan lisensi yang sesuai dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

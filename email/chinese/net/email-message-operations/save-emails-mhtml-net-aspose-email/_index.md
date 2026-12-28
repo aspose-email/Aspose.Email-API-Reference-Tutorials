@@ -139,20 +139,20 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 一个综合库，用于处理 .NET 应用程序中的电子邮件、日历项目和 Outlook 数据文件。
+**什么是 Aspose.Email for .NET？**  
+一个综合库，用于处理 .NET 应用程序中的电子邮件、日历项目和 Outlook 数据文件。
 
-2. **如何使用 Aspose.Email 将电子邮件保存为 PDF？**
-   - 使用 `SaveOptions.SaveFormat.Pdf` 选项 `MailMessage.Save()` 方法。
+**如何使用 Aspose.Email 将电子邮件保存为 PDF？**  
+使用 `SaveOptions.SaveFormat.Pdf` 选项 `MailMessage.Save()` 方法。
 
-3. **我可以自定义保存电子邮件的哪些部分吗？**
-   - 是的，通过详细配置 `MhtSaveOptions`。
+**我可以自定义保存电子邮件的哪些部分吗？**  
+是的，通过详细配置 `MhtSaveOptions`。
 
-4. **Aspose.Email 可以加载哪些类型的电子邮件？**
-   - 它支持各种格式，包括 `.msg`， `.eml`等等。
+**Aspose.Email 可以加载哪些类型的电子邮件？**  
+它支持各种格式，包括 `.msg`， `.eml`等等。
 
-5. **我可以保存的电子邮件大小有限制吗？**
-   - 性能可能因系统资源而异，但通常支持更大的电子邮件。
+**我可以保存的电子邮件大小有限制吗？**  
+性能可能因系统资源而异，但通常支持更大的电子邮件。
 
 ## 资源
 

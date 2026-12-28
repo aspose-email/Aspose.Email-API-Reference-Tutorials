@@ -134,16 +134,20 @@ Bây giờ bạn đã hiểu cách tạo và lưu danh sách phân phối bằng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện toàn diện cho các tác vụ xử lý email trong các ứng dụng Java.
-2. **Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**
-   - Thêm sự phụ thuộc vào bạn `pom.xml` như hình minh họa ở trên.
-3. **Tôi có thể sử dụng Aspose.Email để quản lý email quy mô lớn không?**
-   - Có, nó được thiết kế để xử lý hiệu quả các hoạt động số lượng lớn.
-4. **Tôi nên cân nhắc điều gì để tối ưu hóa hiệu suất?**
-   - Quản lý việc sử dụng bộ nhớ và giữ kích thước danh sách ở mức hợp lý.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) và tải xuống trang để biết hướng dẫn chi tiết và cập nhật.
+**Aspose.Email cho Java là gì?**  
+Một thư viện toàn diện cho các tác vụ xử lý email trong các ứng dụng Java.
+
+**Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**  
+Thêm sự phụ thuộc vào bạn `pom.xml` như hình minh họa ở trên.
+
+**Tôi có thể sử dụng Aspose.Email để quản lý email quy mô lớn không?**  
+Có, nó được thiết kế để xử lý hiệu quả các hoạt động số lượng lớn.
+
+**Tôi nên cân nhắc điều gì để tối ưu hóa hiệu suất?**  
+Quản lý việc sử dụng bộ nhớ và giữ kích thước danh sách ở mức hợp lý.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) và tải xuống trang để biết hướng dẫn chi tiết và cập nhật.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Java Email Aspose](https://reference.aspose.com/email/java/).

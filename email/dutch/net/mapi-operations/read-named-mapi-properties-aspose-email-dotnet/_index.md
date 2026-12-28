@@ -133,16 +133,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u benoemde MAPI-eigenschappen e
 Klaar om deze vaardigheden in de praktijk te brengen? Probeer deze oplossing eens in je volgende project!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te evalueren.
-2. **Wat zijn enkele veelvoorkomende problemen bij het lezen van MAPI-eigenschappen?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en ontbrekende eigenschaps-ID's.
-3. **Hoe verwerk ik grote hoeveelheden e-mailberichten?**
-   - Verwerk berichten in batches en gebruik efficiënte technieken voor geheugenbeheer.
-4. **Is Aspose.Email compatibel met alle .NET-versies?**
-   - Het ondersteunt een breed scala aan .NET-omgevingen; controleer altijd de meest recente compatibiliteitsnotities.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email?**
-   - De officiële documentatie biedt uitgebreide voorbeelden en handleidingen.
+
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te evalueren.
+
+**Wat zijn enkele veelvoorkomende problemen bij het lezen van MAPI-eigenschappen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en ontbrekende eigenschaps-ID's.
+
+**Hoe verwerk ik grote hoeveelheden e-mailberichten?**  
+Verwerk berichten in batches en gebruik efficiënte technieken voor geheugenbeheer.
+
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Het ondersteunt een breed scala aan .NET-omgevingen; controleer altijd de meest recente compatibiliteitsnotities.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email?**  
+De officiële documentatie biedt uitgebreide voorbeelden en handleidingen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

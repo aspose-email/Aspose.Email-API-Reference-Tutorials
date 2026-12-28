@@ -148,20 +148,20 @@ Du har nu lärt dig hur du ansluter till EWS med hjälp av Aspose.Email för .NE
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag olika tidszoner när jag filtrerar möten?**
-   Se till att `DateTime` Objekt som används i frågor tar hänsyn till tidszonskillnader genom att använda UTC-format eller konvertera lokala tider därefter.
+**Hur hanterar jag olika tidszoner när jag filtrerar möten?**  
+Se till att `DateTime` Objekt som används i frågor tar hänsyn till tidszonskillnader genom att använda UTC-format eller konvertera lokala tider därefter.
 
-2. **Vad ska jag göra om jag stöter på autentiseringsfel med EWS?**
-   Dubbelkolla dina inloggningsuppgifter och se till att de har nödvändig behörighet för att komma åt postlådan och kalenderdata.
+**Vad ska jag göra om jag stöter på autentiseringsfel med EWS?**  
+Dubbelkolla dina inloggningsuppgifter och se till att de har nödvändig behörighet för att komma åt postlådan och kalenderdata.
 
-3. **Kan Aspose.Email användas med andra e-posttjänster förutom Exchange?**
-   Även om den främst är utformad för EWS, kontrollera [Aspose-dokumentation](https://reference.aspose.com/email/net/) för support på andra tjänster.
+**Kan Aspose.Email användas med andra e-posttjänster förutom Exchange?**  
+Även om den främst är utformad för EWS, kontrollera [Aspose-dokumentation](https://reference.aspose.com/email/net/) för support på andra tjänster.
 
-4. **Hur hanterar jag stora mängder mötesdata effektivt?**
-   Implementera paginering eller batchbehandlingstekniker för att hantera resurser och förbättra prestanda.
+**Hur hanterar jag stora mängder mötesdata effektivt?**  
+Implementera paginering eller batchbehandlingstekniker för att hantera resurser och förbättra prestanda.
 
-5. **Finns det något sätt att testa filtreringen utan att påverka livedata?**
-   Överväg att använda en utvecklingspostlåda med exempelmöten för teständamål.
+**Finns det något sätt att testa filtreringen utan att påverka livedata?**  
+Överväg att använda en utvecklingspostlåda med exempelmöten för teständamål.
 
 ## Resurser
 

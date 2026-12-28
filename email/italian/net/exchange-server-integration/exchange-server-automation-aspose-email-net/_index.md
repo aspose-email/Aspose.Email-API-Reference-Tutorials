@@ -149,16 +149,21 @@ In questo tutorial, hai imparato come connetterti a un server Exchange utilizzan
 **Prossimi passi**: Esplora altre funzionalità fornite da Aspose.Email, come l'invio di e-mail o la gestione dei calendari, per migliorare ulteriormente le capacità della tua applicazione.
 
 ## Sezione FAQ
-1. **Come gestisco gli errori di autenticazione con Aspose.Email?**
-   - Assicurarsi che le credenziali siano corrette e che dispongano delle autorizzazioni necessarie.
-2. **Aspose.Email può essere utilizzato gratuitamente in ambienti di produzione?**
-   - È disponibile una prova gratuita, ma per un utilizzo produttivo completo è necessario acquistare una licenza.
-3. **Quali sono i requisiti di sistema per utilizzare Aspose.Email con .NET?**
-   - Richiede .NET 4.5 o versione successiva e un server Exchange con EWS abilitato.
-4. **Come posso gestire in modo efficiente grandi quantità di regole di posta in arrivo?**
-   - Utilizzare tecniche di elaborazione batch e di query efficienti per ridurre al minimo il consumo di risorse.
-5. **È possibile integrare Aspose.Email con altri client di posta elettronica oltre a Exchange?**
-   - Sì, Aspose.Email supporta più protocolli, tra cui IMAP, POP3 e SMTP.
+
+**Come gestisco gli errori di autenticazione con Aspose.Email?**  
+Assicurarsi che le credenziali siano corrette e che dispongano delle autorizzazioni necessarie.
+
+**Aspose.Email può essere utilizzato gratuitamente in ambienti di produzione?**  
+È disponibile una prova gratuita, ma per un utilizzo produttivo completo è necessario acquistare una licenza.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email con .NET?**  
+Richiede .NET 4.5 o versione successiva e un server Exchange con EWS abilitato.
+
+**Come posso gestire in modo efficiente grandi quantità di regole di posta in arrivo?**  
+Utilizzare tecniche di elaborazione batch e di query efficienti per ridurre al minimo il consumo di risorse.
+
+**È possibile integrare Aspose.Email con altri client di posta elettronica oltre a Exchange?**  
+Sì, Aspose.Email supporta più protocolli, tra cui IMAP, POP3 e SMTP.
 
 ## Risorse
 - [Documentazione di Aspose Email .NET](https://reference.aspose.com/email/net/)

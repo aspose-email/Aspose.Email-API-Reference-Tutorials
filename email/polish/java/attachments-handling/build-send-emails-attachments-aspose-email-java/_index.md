@@ -248,8 +248,6 @@ A: Wrap your code in a try‑catch block, log the exception stack trace, and ena
 **Q: Jakie najlepsze praktyki bezpieczeństwa powinienem stosować?**  
 A: Validate all email addresses, sanitize file paths, and never embed user‑provided data directly into the email body without escaping.
 
-## FAQ (Dodatkowe)
-
 **Q: Czy mogę używać tego podejścia bez serwera SMTP?**  
 A: Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
 

@@ -201,13 +201,17 @@ In deze handleiding wordt uitgelegd hoe u Aspose.Email voor Java kunt gebruiken 
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met IMAP-verbindingsfouten?**
-   - Zorg dat de serverreferenties correct zijn en controleer de netwerkconnectiviteit.
-2. **Kan ik deze bibliotheek gebruiken met andere e-mailprotocollen, zoals SMTP?**
-   - Ja, Aspose.Email ondersteunt onder andere SMTP.
-3. **Wat als mijn server OAuth-authenticatie vereist?**
-   - Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor het instellen van OAuth.
-4. **Hoe kan ik grote hoeveelheden e-mails efficiënt beheren?**
-   - Implementeer batchverwerking en optimaliseer hergebruik van verbindingen.
-5. **Is Aspose.Email geschikt voor zakelijke applicaties?**
-   - Ja, het is ontworpen om mee te schalen met de behoeften van uw bedrijf en ondersteunt verschillende geavanceerde functies.
+**Hoe ga ik om met IMAP-verbindingsfouten?**  
+Zorg dat de serverreferenties correct zijn en controleer de netwerkconnectiviteit.
+
+**Kan ik deze bibliotheek gebruiken met andere e-mailprotocollen, zoals SMTP?**  
+Ja, Aspose.Email ondersteunt onder andere SMTP.
+
+**Wat als mijn server OAuth-authenticatie vereist?**  
+Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor het instellen van OAuth.
+
+**Hoe kan ik grote hoeveelheden e-mails efficiënt beheren?**  
+Implementeer batchverwerking en optimaliseer hergebruik van verbindingen.
+
+**Is Aspose.Email geschikt voor zakelijke applicaties?**  
+Ja, het is ontworpen om mee te schalen met de behoeften van uw bedrijf en ondersteunt verschillende geavanceerde functies.

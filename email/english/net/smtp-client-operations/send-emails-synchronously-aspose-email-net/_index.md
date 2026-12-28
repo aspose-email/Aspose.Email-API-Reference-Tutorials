@@ -156,20 +156,21 @@ You've now learned how to send emails synchronously using Aspose.Email for .NET.
 Try implementing these skills in your next project to enhance your application's communication features!
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**  
-   A powerful library designed to handle email creation, configuration, and delivery within .NET applications.
 
-2. **How do I troubleshoot SMTP connection issues?**  
-   Verify server settings, check network connectivity, and ensure credentials are correct.
+**What is Aspose.Email for .NET?**  
+A powerful library designed to handle email creation, configuration, and delivery within .NET applications.
 
-3. **Can I send bulk emails with Aspose.Email?**  
-   Yes, you can configure your application to handle multiple email sends efficiently.
+**How do I troubleshoot SMTP connection issues?**  
+Verify server settings, check network connectivity, and ensure credentials are correct.
 
-4. **Is Aspose.Email free to use?**  
-   A trial version is available; however, a license is required for full functionality without limitations.
+**Can I send bulk emails with Aspose.Email?**  
+Yes, you can configure your application to handle multiple email sends efficiently.
 
-5. **How do I ensure my emails are secure?**  
-   Use SSL/TLS settings and validate server certificates when configuring your `SmtpClient`.
+**Is Aspose.Email free to use?**  
+A trial version is available; however, a license is required for full functionality without limitations.
+
+**How do I ensure my emails are secure?**  
+Use SSL/TLS settings and validate server certificates when configuring your `SmtpClient`.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

@@ -170,20 +170,20 @@ Pour une exploration plus approfondie, envisagez d'approfondir les fonctionnalit
 
 ## Section FAQ
 
-1. **Comment obtenir les informations d'identification OAuth2 pour un utilisateur de test Google ?**
-   - Créer un projet dans le [Console de développement Google](https://console.developers.google.com/), activez l'API Gmail et créez des informations d'identification OAuth 2.0.
+**Comment obtenir les informations d'identification OAuth2 pour un utilisateur de test Google ?**  
+Créer un projet dans le [Console de développement Google](https://console.developers.google.com/), activez l'API Gmail et créez des informations d'identification OAuth 2.0.
 
-2. **Aspose.Email peut-il être utilisé avec d'autres fournisseurs de messagerie en plus de Google ?**
-   - Oui, il prend en charge divers protocoles tels que IMAP, POP3, SMTP pour plusieurs services de messagerie.
+**Aspose.Email peut-il être utilisé avec d'autres fournisseurs de messagerie en plus de Google ?**  
+Oui, il prend en charge divers protocoles tels que IMAP, POP3, SMTP pour plusieurs services de messagerie.
 
-3. **Quelle est la signification d’un jeton d’actualisation dans ce contexte ?**
-   - Un jeton d'actualisation permet à votre application d'accéder aux données utilisateur sans avoir besoin de connexions répétées, facilitant ainsi des environnements de test plus fluides.
+**Quelle est la signification d’un jeton d’actualisation dans ce contexte ?**  
+Un jeton d'actualisation permet à votre application d'accéder aux données utilisateur sans avoir besoin de connexions répétées, facilitant ainsi des environnements de test plus fluides.
 
-4. **Comment puis-je résoudre les problèmes courants liés à l’initialisation d’Aspose.Email ?**
-   - Vérifiez votre connexion réseau, vérifiez les clés API et les jetons, et reportez-vous à la [Documentation Aspose](https://reference.aspose.com/email/net/) pour les étapes de dépannage détaillées.
+**Comment puis-je résoudre les problèmes courants liés à l’initialisation d’Aspose.Email ?**  
+Vérifiez votre connexion réseau, vérifiez les clés API et les jetons, et reportez-vous à la [Documentation Aspose](https://reference.aspose.com/email/net/) pour les étapes de dépannage détaillées.
 
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**
-   - Visitez le [Dépôt GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) et explorez divers exemples de code.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**  
+Visitez le [Dépôt GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) et explorez divers exemples de code.
 
 ## Ressources
 

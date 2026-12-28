@@ -163,16 +163,20 @@ By following this guide, you've learned how to efficiently use Aspose.Email for 
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - A powerful library that allows developers to create, manipulate, and send emails programmatically.
-2. **Can I use Aspose.Email for free?**
-   - Yes, start with a temporary license from [Aspose's site](https://purchase.aspose.com/temporary-license/).
-3. **How do I customize the HTML body of an email?**
-   - Use placeholders within your HTML content and merge them dynamically using Aspose.Email’s template engine.
-4. **What are common SMTP errors, and how can I troubleshoot them?**
-   - Issues often include incorrect credentials or server configurations. Ensure all settings are accurate and consult [SMTP troubleshooting guides](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Is it possible to send emails asynchronously?**
-   - Yes, implement asynchronous patterns for better performance during bulk email operations.
+**What is Aspose.Email for .NET?**  
+A powerful library that allows developers to create, manipulate, and send emails programmatically.
+
+**Can I use Aspose.Email for free?**  
+Yes, start with a temporary license from [Aspose's site](https://purchase.aspose.com/temporary-license/).
+
+**How do I customize the HTML body of an email?**  
+Use placeholders within your HTML content and merge them dynamically using Aspose.Email’s template engine.
+
+**What are common SMTP errors, and how can I troubleshoot them?**  
+Issues often include incorrect credentials or server configurations. Ensure all settings are accurate and consult [SMTP troubleshooting guides](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Is it possible to send emails asynchronously?**  
+Yes, implement asynchronous patterns for better performance during bulk email operations.
 
 ## Resources
 

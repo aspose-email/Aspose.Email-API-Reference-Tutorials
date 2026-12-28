@@ -100,16 +100,22 @@ email.Save(Path.Combine(outputDirectory, "email.msg"), SaveOptions.DefaultMsgUni
 - 尝试将此解决方案集成到您现有的 .NET 应用程序中。
 - 探索 Aspose.Email 提供的附加功能以增强您的电子邮件处理能力。
 ## 常见问题解答部分
-1. **如何处理大型附件？**
-   - 使用 `Attachment` 明智地分类和管理资源。
-2. **Aspose.Email 可以处理 HTML 电子邮件吗？**
-   - 是的，设置 `IsBodyHtml = true` 在 `MailMessage`。
-3. **电子邮件编码问题怎么样？**
-   - 如果遇到非标准字符的问题，请指定字符编码。
-4. **如何解决转换错误？**
-   - 检查是否有任何缺失的依赖项或不正确的文件路径。
-5. **Aspose.Email 可以处理批量电子邮件操作吗？**
-   - 是的，它针对高效处理大量电子邮件进行了优化。
+
+**如何处理大型附件？**  
+使用 `Attachment` 明智地分类和管理资源。
+
+**Aspose.Email 可以处理 HTML 电子邮件吗？**  
+是的，设置 `IsBodyHtml = true` 在 `MailMessage`。
+
+**电子邮件编码问题怎么样？**  
+如果遇到非标准字符的问题，请指定字符编码。
+
+**如何解决转换错误？**  
+检查是否有任何缺失的依赖项或不正确的文件路径。
+
+**Aspose.Email 可以处理批量电子邮件操作吗？**  
+是的，它针对高效处理大量电子邮件进行了优化。
+
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
 - [下载 Aspose.Email](https://releases.aspose.com/email/net/)

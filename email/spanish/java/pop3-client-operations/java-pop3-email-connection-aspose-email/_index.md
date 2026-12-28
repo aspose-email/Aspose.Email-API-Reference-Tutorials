@@ -138,20 +138,20 @@ En esta guía, exploramos cómo configurar y conectar un cliente POP3 con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Es una biblioteca que ofrece capacidades integrales de manipulación de correo electrónico, incluida compatibilidad con POP3.
+**¿Qué es Aspose.Email para Java?**  
+Es una biblioteca que ofrece capacidades integrales de manipulación de correo electrónico, incluida compatibilidad con POP3.
 
-2. **¿Cómo manejo los errores al conectarme a un servidor POP3?**
-   - Implemente el manejo de errores utilizando bloques try-catch y verifique excepciones específicas relacionadas con problemas de red o fallas de autenticación.
+**¿Cómo manejo los errores al conectarme a un servidor POP3?**  
+Implemente el manejo de errores utilizando bloques try-catch y verifique excepciones específicas relacionadas con problemas de red o fallas de autenticación.
 
-3. **¿Aspose.Email también puede funcionar con servidores IMAP?**
-   - Sí, Aspose.Email admite múltiples protocolos, incluidos IMAP, SMTP y Exchange Web Services (EWS).
+**¿Aspose.Email también puede funcionar con servidores IMAP?**  
+Sí, Aspose.Email admite múltiples protocolos, incluidos IMAP, SMTP y Exchange Web Services (EWS).
 
-4. **¿Cuáles son las opciones de licencia para Aspose.Email?**
-   - Las opciones incluyen una prueba gratuita, licencias temporales para pruebas extendidas y licencias de compra completas para uso en producción.
+**¿Cuáles son las opciones de licencia para Aspose.Email?**  
+Las opciones incluyen una prueba gratuita, licencias temporales para pruebas extendidas y licencias de compra completas para uso en producción.
 
-5. **¿Cómo puedo optimizar el rendimiento de recuperación de correo electrónico con Aspose.Email?**
-   - Utilice la agrupación de conexiones, limite el tamaño de obtención de mensajes y administre los recursos de manera eficiente para mejorar el rendimiento.
+**¿Cómo puedo optimizar el rendimiento de recuperación de correo electrónico con Aspose.Email?**  
+Utilice la agrupación de conexiones, limite el tamaño de obtención de mensajes y administre los recursos de manera eficiente para mejorar el rendimiento.
 
 ## Recursos
 

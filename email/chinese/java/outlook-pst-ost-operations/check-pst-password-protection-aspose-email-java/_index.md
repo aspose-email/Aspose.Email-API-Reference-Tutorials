@@ -166,16 +166,20 @@ System.out.println("Password is valid - " + isValidPassword);
 
 ## 常见问题解答部分
 
-1. **检查 PST 文件是否受密码保护的目的是什么？**
-   - 确保数据安全并验证电子邮件档案的访问控制措施。
-2. **如何处理目录中的多个 PST 文件？**
-   - 使用 Java 的文件处理功能来遍历文件并对每个文件应用相同的逻辑。
-3. **Aspose.Email 可以处理 PST 文件中的加密电子邮件吗？**
-   - 是的，它可以管理电子邮件存储和加密的各个方面。
-4. **如果 `isPasswordValid()` 返回 false？**
-   - 验证密码输入或检查 PST 文件是否受其他机制保护。
-5. **在哪里可以找到有关 Aspose.Email for Java 的更多文档？**
-   - 访问 [Aspose的官方文档](https://reference.aspose.com/email/java/) 以获取详细指南和 API 参考。
+**检查 PST 文件是否受密码保护的目的是什么？**  
+确保数据安全并验证电子邮件档案的访问控制措施。
+
+**如何处理目录中的多个 PST 文件？**  
+使用 Java 的文件处理功能来遍历文件并对每个文件应用相同的逻辑。
+
+**Aspose.Email 可以处理 PST 文件中的加密电子邮件吗？**  
+是的，它可以管理电子邮件存储和加密的各个方面。
+
+**如果 `isPasswordValid()` 返回 false？**  
+验证密码输入或检查 PST 文件是否受其他机制保护。
+
+**在哪里可以找到有关 Aspose.Email for Java 的更多文档？**  
+访问 [Aspose的官方文档](https://reference.aspose.com/email/java/) 以获取详细指南和 API 参考。
 
 ## 资源
 

@@ -130,16 +130,21 @@ Bu eğitimde, geçerli iş parçacığınız için bir yerel ayar belirlemeyi ve
 Bu çözümleri uygulamaya hazır mısınız? Yukarıda özetlenen adımları deneyin ve bunları projelerinize entegre edin!
 
 ## SSS Bölümü
-1. **Aspose.Email kullanarak Java uygulamam için belirli bir yerel ayarı nasıl ayarlarım?**
-   - Kullanmak `CurrentThreadSettings.setLocale()` İstenilen yerel ayar dizesiyle, örneğin "en-US".
-2. **E-postaların toplu işlenmesi için Aspose.Email'i kullanabilir miyim?**
-   - Evet, toplu operasyonları etkin bir şekilde yönetecek şekilde tasarlanmıştır.
-3. **Yetersiz izinler nedeniyle PST dosyam oluşturulamazsa ne olur?**
-   - Uygulamanızın belirtilen dizin yoluna yazma erişiminin olduğundan emin olun.
-4. **Aspose.Email Java için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
-5. **Aspose.Email özellikleri hakkında daha detaylı dokümanları nerede bulabilirim?**
-   - Kapsamlı bir şekilde inceleyin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/).
+
+**Aspose.Email kullanarak Java uygulamam için belirli bir yerel ayarı nasıl ayarlarım?**  
+Kullanmak `CurrentThreadSettings.setLocale()` İstenilen yerel ayar dizesiyle, örneğin "en-US".
+
+**E-postaların toplu işlenmesi için Aspose.Email'i kullanabilir miyim?**  
+Evet, toplu operasyonları etkin bir şekilde yönetecek şekilde tasarlanmıştır.
+
+**Yetersiz izinler nedeniyle PST dosyam oluşturulamazsa ne olur?**  
+Uygulamanızın belirtilen dizin yoluna yazma erişiminin olduğundan emin olun.
+
+**Aspose.Email Java için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+
+**Aspose.Email özellikleri hakkında daha detaylı dokümanları nerede bulabilirim?**  
+Kapsamlı bir şekilde inceleyin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/).
 
 ## Kaynaklar
 - **Belgeleme**: Tüm işlevleri keşfedin [Burada](https://reference.aspose.com/email/java/).

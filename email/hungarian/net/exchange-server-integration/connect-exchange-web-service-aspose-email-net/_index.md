@@ -183,9 +183,12 @@ Most már megtanultad, hogyan csatlakozhatsz az Exchange webszolgáltatáshoz az
 Készen állsz a megvalósításra? Próbáld ki, és nézd meg, hogyan fejlesztheti az Aspose.Email az alkalmazásodat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy olyan könyvtár, amely funkciókat biztosít az olyan e-mail protokollokkal való interakcióhoz, mint az EWS, IMAP, SMTP stb.
-2. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Használja a kötegelt feldolgozást és az aszinkron műveleteket.
-3. **Csatlakozhatok az Exchange Server különböző verzióihoz?**
-   - Igen, az Aspose.Email az EWS-en keresztül támogatja az Exchange szerver különböző verzióit.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan könyvtár, amely funkciókat biztosít az olyan e-mail protokollokkal való interakcióhoz, mint az EWS, IMAP, SMTP stb.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Használja a kötegelt feldolgozást és az aszinkron műveleteket.
+
+**Csatlakozhatok az Exchange Server különböző verzióihoz?**  
+Igen, az Aspose.Email az EWS-en keresztül támogatja az Exchange szerver különböző verzióit.

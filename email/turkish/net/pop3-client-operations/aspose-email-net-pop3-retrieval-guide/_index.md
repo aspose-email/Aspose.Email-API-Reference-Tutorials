@@ -173,11 +173,15 @@ Sonraki Adımlar:
 - Bu işlevleri daha büyük uygulamalara veya iş akışlarına entegre edin.
 
 ## SSS Bölümü
-1. **POP3 sunucusundaki bağlantı sorunlarını nasıl giderebilirim?**
-   - Ağ ayarlarınızın belirtilen bağlantı noktasına (şifrelenmemiş bağlantı için genellikle 110) giden bağlantılara izin verdiğinden emin olun. Kimlik bilgilerinin doğru olup olmadığını kontrol edin ve sunucu kullanılabilirliğini doğrulayın.
-2. **Aspose.Email şifreli bağlantıları işleyebilir mi?**
-   - Evet, uygun özellikleri ayarlayarak Pop3Client'ınızı SSL/TLS kullanacak şekilde yapılandırın.
-3. **E-postaları alırken hangi performans iyileştirmelerini uygulayabilirim?**
-   - Verimli sorgu ölçütleri kullanın ve mesajları gruplar halinde işleyin. Kaynakları etkili bir şekilde yönetmek için nesneleri uygun şekilde elden çıkarın.
-4. **Büyük miktarda e-posta alımını nasıl yönetirim?**
-   - Uygulamanın yanıt verme hızını korumak için mümkün olduğunda eşzamansız işlemeyi uygulayın ve sonuçları sayfalandırın.
+
+**POP3 sunucusundaki bağlantı sorunlarını nasıl giderebilirim?**  
+Ağ ayarlarınızın belirtilen bağlantı noktasına (şifrelenmemiş bağlantı için genellikle 110) giden bağlantılara izin verdiğinden emin olun. Kimlik bilgilerinin doğru olup olmadığını kontrol edin ve sunucu kullanılabilirliğini doğrulayın.
+
+**Aspose.Email şifreli bağlantıları işleyebilir mi?**  
+Evet, uygun özellikleri ayarlayarak Pop3Client'ınızı SSL/TLS kullanacak şekilde yapılandırın.
+
+**E-postaları alırken hangi performans iyileştirmelerini uygulayabilirim?**  
+Verimli sorgu ölçütleri kullanın ve mesajları gruplar halinde işleyin. Kaynakları etkili bir şekilde yönetmek için nesneleri uygun şekilde elden çıkarın.
+
+**Büyük miktarda e-posta alımını nasıl yönetirim?**  
+Uygulamanın yanıt verme hızını korumak için mümkün olduğunda eşzamansız işlemeyi uygulayın ve sonuçları sayfalandırın.

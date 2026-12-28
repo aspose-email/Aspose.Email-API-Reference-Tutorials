@@ -132,20 +132,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và lưu lịch hẹn b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp ICS là gì?**
-   - Tệp ICS là định dạng lịch chung được sử dụng để lưu trữ thông tin chi tiết về sự kiện như thời gian bắt đầu/kết thúc và địa điểm, tương thích với hầu hết các ứng dụng lịch.
+**Tệp ICS là gì?**  
+Tệp ICS là định dạng lịch chung được sử dụng để lưu trữ thông tin chi tiết về sự kiện như thời gian bắt đầu/kết thúc và địa điểm, tương thích với hầu hết các ứng dụng lịch.
 
-2. **Làm thế nào để khắc phục sự cố cài đặt Aspose.Email cho .NET?**
-   - Đảm bảo bạn đã cài đặt đúng phiên bản thông qua NuGet hoặc Package Manager Console và kiểm tra các phụ thuộc của dự án.
+**Làm thế nào để khắc phục sự cố cài đặt Aspose.Email cho .NET?**  
+Đảm bảo bạn đã cài đặt đúng phiên bản thông qua NuGet hoặc Package Manager Console và kiểm tra các phụ thuộc của dự án.
 
-3. **Tôi có thể sử dụng Aspose.Email cho .NET trong các dự án thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có được giấy phép hợp lệ nếu sử dụng sau thời gian dùng thử.
+**Tôi có thể sử dụng Aspose.Email cho .NET trong các dự án thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có được giấy phép hợp lệ nếu sử dụng sau thời gian dùng thử.
 
-4. **Một số lỗi thường gặp khi lưu tệp ICS là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc không đủ quyền để ghi tệp.
+**Một số lỗi thường gặp khi lưu tệp ICS là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc không đủ quyền để ghi tệp.
 
-5. **Làm thế nào để mở rộng chức năng cho các sự kiện định kỳ?**
-   - Khám phá tài liệu của Aspose.Email để xử lý các cuộc hẹn định kỳ, tận dụng các phương pháp và thuộc tính bổ sung do thư viện cung cấp.
+**Làm thế nào để mở rộng chức năng cho các sự kiện định kỳ?**  
+Khám phá tài liệu của Aspose.Email để xử lý các cuộc hẹn định kỳ, tận dụng các phương pháp và thuộc tính bổ sung do thư viện cung cấp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

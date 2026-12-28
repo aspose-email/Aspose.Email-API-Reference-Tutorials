@@ -187,5 +187,5 @@ Om uw vaardigheden verder te verbeteren, kunt u overwegen de aanvullende functio
 
 ## FAQ-sectie
 
-**1. Wat is Aspose.Email voor .NET?**
-- Het is een bibliotheek waarmee ontwikkelaars met e-mailindelingen in .NET-toepassingen kunnen werken en functies krijgen zoals het lezen, maken en converteren van e-mails.
+**1. Wat is Aspose.Email voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars met e-mailindelingen in .NET-toepassingen kunnen werken en functies krijgen zoals het lezen, maken en converteren van e-mails.

@@ -172,11 +172,15 @@ In this tutorial, we've explored how to implement Google OAuth in .NET using Asp
 Dive deeper by visiting the [Aspose Documentation](https://reference.aspose.com/email/net/) to unlock more potential uses and advanced features. Try implementing these solutions in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - It's a library that simplifies email management in .NET applications, offering seamless integration with various email protocols and services.
-2. **How do I handle expired access tokens?**
-   - Use the refresh token to obtain new access tokens without requiring user re-authentication.
-3. **Can this setup be used for non-Gmail accounts?**
-   - Yes, though you need to ensure compatibility by configuring OAuth credentials appropriately for other email providers.
-4. **What are common issues with Google OAuth in .NET?**
-   - Common challenges include incorrect client configuration and token expiration handling.
+
+**What is Aspose.Email for .NET?**  
+It's a library that simplifies email management in .NET applications, offering seamless integration with various email protocols and services.
+
+**How do I handle expired access tokens?**  
+Use the refresh token to obtain new access tokens without requiring user re-authentication.
+
+**Can this setup be used for non-Gmail accounts?**  
+Yes, though you need to ensure compatibility by configuring OAuth credentials appropriately for other email providers.
+
+**What are common issues with Google OAuth in .NET?**  
+Common challenges include incorrect client configuration and token expiration handling.

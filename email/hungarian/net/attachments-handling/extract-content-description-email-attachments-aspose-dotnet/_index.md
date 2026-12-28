@@ -108,16 +108,21 @@ Ez az oktatóanyag végigvezetett azon, hogyan kinyerheted a „Content-Descript
 **Következő lépések**Fedezze fel az Aspose.Email további funkcióit vagy más lehetőségeket, például az e-mailekbe ágyazott képek kezelését.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email?**
-   - Átfogó könyvtár e-mail-feldolgozáshoz .NET alkalmazásokban.
-2. **Hogyan kezeljem a „Tartalomleírás” nélküli mellékleteket?**
-   - Tartalék mechanizmusok, például naplózás vagy manuális felülvizsgálati jelzők alkalmazása.
-3. **Ki tudom nyerni más fejléceket az Aspose.Email használatával?**
-   - Igen, a különböző fejlécek eléréséhez a nevük megadásával `Headers` gyűjtemény.
-4. **Mit tegyek, ha hiányzik egy melléklet?**
-   - Hibakezelés beépítése a mellékletek nélküli e-mailek szabályos kezeléséhez.
-5. **Alkalmas az Aspose.Email nagyméretű alkalmazásokhoz?**
-   - Teljesen egyetértek, de érdemes figyelembe venni a teljesítményoptimalizálást és az erőforrás-gazdálkodás legjobb gyakorlatait.
+
+**Mi az Aspose.Email?**  
+Átfogó könyvtár e-mail-feldolgozáshoz .NET alkalmazásokban.
+
+**Hogyan kezeljem a „Tartalomleírás” nélküli mellékleteket?**  
+Tartalék mechanizmusok, például naplózás vagy manuális felülvizsgálati jelzők alkalmazása.
+
+**Ki tudom nyerni más fejléceket az Aspose.Email használatával?**  
+Igen, a különböző fejlécek eléréséhez a nevük megadásával `Headers` gyűjtemény.
+
+**Mit tegyek, ha hiányzik egy melléklet?**  
+Hibakezelés beépítése a mellékletek nélküli e-mailek szabályos kezeléséhez.
+
+**Alkalmas az Aspose.Email nagyméretű alkalmazásokhoz?**  
+Teljesen egyetértek, de érdemes figyelembe venni a teljesítményoptimalizálást és az erőforrás-gazdálkodás legjobb gyakorlatait.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET referencia](https://reference.aspose.com/email/net/)

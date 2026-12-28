@@ -164,20 +164,20 @@ Bây giờ bạn đã hiểu rõ cách sử dụng Aspose.Email cho .NET để q
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục sự cố định dạng email trong HTML?**
-   - Đảm bảo HTML của bạn được định dạng tốt và kiểm tra nó trên nhiều ứng dụng email khác nhau để xác minh khả năng tương thích.
+**Làm thế nào để khắc phục sự cố định dạng email trong HTML?**  
+Đảm bảo HTML của bạn được định dạng tốt và kiểm tra nó trên nhiều ứng dụng email khác nhau để xác minh khả năng tương thích.
 
-2. **Tôi có thể chuyển đổi email từ các định dạng khác ngoài EML bằng Aspose.Email không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng như MSG, MHTML, v.v.
+**Tôi có thể chuyển đổi email từ các định dạng khác ngoài EML bằng Aspose.Email không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng như MSG, MHTML, v.v.
 
-3. **Chi phí cấp phép cho Aspose.Email là bao nhiêu?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để kiểm tra giá cả và các tùy chọn hiện tại.
+**Chi phí cấp phép cho Aspose.Email là bao nhiêu?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để kiểm tra giá cả và các tùy chọn hiện tại.
 
-4. **Có thể sử dụng Aspose.Email trong ứng dụng web không?**
-   - Hoàn toàn có thể! Nó có thể được tích hợp vào cả ứng dụng máy tính để bàn và web một cách liền mạch.
+**Có thể sử dụng Aspose.Email trong ứng dụng web không?**  
+Hoàn toàn có thể! Nó có thể được tích hợp vào cả ứng dụng máy tính để bàn và web một cách liền mạch.
 
-5. **Làm thế nào để xử lý các tệp đính kèm email lớn bằng Aspose.Email?**
-   - Sử dụng khả năng phát trực tuyến để quản lý bộ nhớ hiệu quả khi xử lý các tệp lớn.
+**Làm thế nào để xử lý các tệp đính kèm email lớn bằng Aspose.Email?**  
+Sử dụng khả năng phát trực tuyến để quản lý bộ nhớ hiệu quả khi xử lý các tệp lớn.
 
 ## Tài nguyên
 

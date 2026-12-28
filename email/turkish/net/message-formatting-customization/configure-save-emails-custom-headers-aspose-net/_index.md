@@ -143,11 +143,21 @@ Bu eğitim boyunca, Aspose.Email for .NET kullanarak bir e-posta iletisini nası
 Aspose.Email'in daha fazla özelliğini keşfetmek için derinlemesine inceleme yapın [belgeleme](https://reference.aspose.com/email/net/)E-posta teslimatını ve işlenmesini nasıl etkilediklerini görmek için farklı yapılandırmaları uygulamayı deneyin.
 
 ## SSS Bölümü
-1. **Birden fazla özel başlığı nasıl eklerim?** Kullanın `Headers.Add` Dahil etmek istediğiniz her başlık için benzersiz isimler sağlayarak bir yöntem belirleyin.
-2. **Aspose.Email ekleri işleyebilir mi?** Evet, ek yönetimi özellikleri sayesinde çeşitli ek türlerinin eklenmesini destekler.
-3. **Aspose.Email ile kaydederken e-posta boyutunda bir sınır var mı?** .msg dosyalarının genellikle 20-25 MB civarında doğal sınırları olmasına rağmen, büyük e-postaları verimli bir şekilde yönetmek için bölme veya sıkıştırma teknikleri gerekebilir.
-4. **E-posta işlemede istisnaları nasıl ele alırım?** E-posta oluşturma ve kaydetme işlemleri sırasında hataları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
-5. **Aspose.Email'i özel başlıklarla kullanmak için en iyi uygulamalar nelerdir?** Uygun durumlarda başlıkların RFC standartlarına uygun olduğundan emin olun, hassas verilerin ifşa edilmesini önleyin ve farklı e-posta istemcilerinde kapsamlı testler yapın.
+
+**Birden fazla özel başlığı nasıl eklerim?**  
+Kullanın `Headers.Add` Dahil etmek istediğiniz her başlık için benzersiz isimler sağlayarak bir yöntem belirleyin.
+
+**Aspose.Email ekleri işleyebilir mi?**  
+Evet, ek yönetimi özellikleri sayesinde çeşitli ek türlerinin eklenmesini destekler.
+
+**Aspose.Email ile kaydederken e-posta boyutunda bir sınır var mı?**  
+.msg dosyalarının genellikle 20-25 MB civarında doğal sınırları olmasına rağmen, büyük e-postaları verimli bir şekilde yönetmek için bölme veya sıkıştırma teknikleri gerekebilir.
+
+**E-posta işlemede istisnaları nasıl ele alırım?**  
+E-posta oluşturma ve kaydetme işlemleri sırasında hataları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Aspose.Email'i özel başlıklarla kullanmak için en iyi uygulamalar nelerdir?**  
+Uygun durumlarda başlıkların RFC standartlarına uygun olduğundan emin olun, hassas verilerin ifşa edilmesini önleyin ve farklı e-posta istemcilerinde kapsamlı testler yapın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

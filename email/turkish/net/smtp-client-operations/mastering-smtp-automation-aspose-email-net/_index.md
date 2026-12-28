@@ -157,16 +157,20 @@ Artık Aspose.Email .NET kullanarak bir SMTP istemcisi kurmayı, mesajları haz�
 
 ## SSS Bölümü
 
-1. **Aspose.Email .NET nedir?**
-   - .NET uygulamaları içerisinde e-posta gönderme ve alma gibi e-posta işlemlerini yönetmek için kapsamlı bir kütüphane.
-2. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
-3. **Aspose.Email toplu e-posta gönderiminde kullanılabilir mi?**
-   - Evet, verimli toplu e-posta işlemleri için kuyruk yönetimini ve toplu işlemeyi destekler.
-4. **Aspose.Email hangi şifreleme protokollerini destekliyor?**
-   - Güvenli e-posta iletimi için TLS/SSL protokollerini destekler.
-5. **Aspose.Email ile başarısız e-posta gönderimlerini nasıl hallederim?**
-   - Şu gibi olay işleyicileri kullanın: `FailedQueueSending` Arızaları etkin bir şekilde yönetmek ve kayıt altına almak.
+**Aspose.Email .NET nedir?**  
+.NET uygulamaları içerisinde e-posta gönderme ve alma gibi e-posta işlemlerini yönetmek için kapsamlı bir kütüphane.
+
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
+
+**Aspose.Email toplu e-posta gönderiminde kullanılabilir mi?**  
+Evet, verimli toplu e-posta işlemleri için kuyruk yönetimini ve toplu işlemeyi destekler.
+
+**Aspose.Email hangi şifreleme protokollerini destekliyor?**  
+Güvenli e-posta iletimi için TLS/SSL protokollerini destekler.
+
+**Aspose.Email ile başarısız e-posta gönderimlerini nasıl hallederim?**  
+Şu gibi olay işleyicileri kullanın: `FailedQueueSending` Arızaları etkin bir şekilde yönetmek ve kayıt altına almak.
 
 ## Kaynaklar
 

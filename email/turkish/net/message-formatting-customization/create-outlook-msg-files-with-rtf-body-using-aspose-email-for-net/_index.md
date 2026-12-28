@@ -109,16 +109,22 @@ Bu eğitimde, Aspose.Email for .NET kullanarak RTF gövdeli Outlook MSG dosyalar
 Sonraki adımlarda, mevcut MSG dosyalarını okuma ve değiştirme veya SharePoint veya veritabanları gibi diğer sistemlerle entegrasyon gibi Aspose.Email'in ek özelliklerini keşfedin.
 E-posta işleme süreçlerinizi kolaylaştırmak için bu çözümü projelerinize uygulamayı deneyin!
 ## SSS Bölümü
-1. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, tüm özelliklerini sınırlama olmaksızın keşfetmek için geçici bir lisans indirebilirsiniz.
-2. **MSG dosyaları oluştururken ekleri nasıl işlerim?**
-   - Kullanın `Attachments` mülkiyeti `MailMessage` dönüştürmeden önce gerekli ekleri eklemek için `MapiMessage`.
-3. **Aspose.Email .NET Core ve .NET 5/6 ile uyumlu mu?**
-   - Evet, Aspose.Email modern .NET sürümleriyle tam uyumludur.
-4. **MSG dosyaları için dosya boyutu sınırlamaları nelerdir?**
-   - MSG dosyaları oldukça büyük olabilir, ancak pratik sınırlar e-postanın içeriğine ve eklerine bağlıdır.
-5. **MSG dosyalarını tekrar HTML'ye dönüştürebilir miyim?**
-   - Evet, MSG dosyalarını okumak ve HTML gövde içeriğini çıkarmak için Aspose.Email'in yöntemlerini kullanabilirsiniz.
+
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, tüm özelliklerini sınırlama olmaksızın keşfetmek için geçici bir lisans indirebilirsiniz.
+
+**MSG dosyaları oluştururken ekleri nasıl işlerim?**  
+Kullanın `Attachments` mülkiyeti `MailMessage` dönüştürmeden önce gerekli ekleri eklemek için `MapiMessage`.
+
+**Aspose.Email .NET Core ve .NET 5/6 ile uyumlu mu?**  
+Evet, Aspose.Email modern .NET sürümleriyle tam uyumludur.
+
+**MSG dosyaları için dosya boyutu sınırlamaları nelerdir?**  
+MSG dosyaları oldukça büyük olabilir, ancak pratik sınırlar e-postanın içeriğine ve eklerine bağlıdır.
+
+**MSG dosyalarını tekrar HTML'ye dönüştürebilir miyim?**  
+Evet, MSG dosyalarını okumak ve HTML gövde içeriğini çıkarmak için Aspose.Email'in yöntemlerini kullanabilirsiniz.
+
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
 - [.NET için Aspose.Email'i indirin](https://releases.aspose.com/email/net/)

@@ -130,16 +130,21 @@ Aspose.Email Javaは汎用性に富んでいます。以下に実際のシナリ
 これらのソリューションを実装する準備はできましたか？上記の手順を試して、プロジェクトに統合してみましょう。
 
 ## FAQセクション
-1. **Aspose.Email を使用して Java アプリケーションに特定のロケールを設定するにはどうすればよいでしょうか?**
-   - 使用 `CurrentThreadSettings.setLocale()` 「en-US」のような希望のロケール文字列を入力します。
-2. **Aspose.Email を使用して電子メールをバッチ処理できますか?**
-   - はい、一括操作を効率的に処理できるように設計されています。
-3. **権限不足により PST ファイルの作成に失敗した場合はどうなりますか?**
-   - アプリケーションに指定されたディレクトリ パスへの書き込みアクセス権があることを確認します。
-4. **Aspose.Email Java の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
-5. **Aspose.Email の機能に関する詳細なドキュメントはどこで入手できますか?**
-   - 包括的な [Aspose Email ドキュメント](https://reference。aspose.com/email/java/).
+
+**Aspose.Email を使用して Java アプリケーションに特定のロケールを設定するにはどうすればよいでしょうか?**  
+使用 `CurrentThreadSettings.setLocale()` 「en-US」のような希望のロケール文字列を入力します。
+
+**Aspose.Email を使用して電子メールをバッチ処理できますか?**  
+はい、一括操作を効率的に処理できるように設計されています。
+
+**権限不足により PST ファイルの作成に失敗した場合はどうなりますか?**  
+アプリケーションに指定されたディレクトリ パスへの書き込みアクセス権があることを確認します。
+
+**Aspose.Email Java の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
+
+**Aspose.Email の機能に関する詳細なドキュメントはどこで入手できますか?**  
+包括的な [Aspose Email ドキュメント](https://reference。aspose.com/email/java/).
 
 ## リソース
 - **ドキュメント**すべての機能を見る [ここ](https://reference。aspose.com/email/java/).

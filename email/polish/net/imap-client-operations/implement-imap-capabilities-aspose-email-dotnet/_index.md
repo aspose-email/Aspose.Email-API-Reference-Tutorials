@@ -116,16 +116,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skonfigurować Aspose.Email dla
 Gotowy do rozpoczęcia? Spróbuj wdrożyć te kroki w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest możliwość działania serwera IMAP?**
-   - Odnosi się do określonych funkcji i poleceń obsługiwanych przez serwer pocztowy, które można wykorzystać do zoptymalizowania zarządzania pocztą e-mail.
-2. **Jak radzić sobie z błędami połączenia w Aspose.Email?**
-   - Sprawdź ustawienia sieciowe, zweryfikuj dane uwierzytelniające i upewnij się, że adres serwera jest prawidłowy.
-3. **Czy mogę używać Aspose.Email w projektach komercyjnych?**
-   - Tak, ale będziesz musiał kupić licencję, aby móc korzystać z usługi długoterminowo.
-4. **Jakie są najczęstsze problemy przy przywracaniu możliwości protokołu IMAP?**
-   - Nieprawidłowe dane uwierzytelniające lub problemy z siecią mogą uniemożliwić pomyślne pobranie uprawnień.
-5. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Jest on przeznaczony do współpracy zarówno z .NET Core, jak i .NET Framework, ale zawsze należy sprawdzać najnowszą dokumentację w celu uzyskania aktualizacji dotyczących zgodności.
+
+**Czym jest możliwość działania serwera IMAP?**  
+Odnosi się do określonych funkcji i poleceń obsługiwanych przez serwer pocztowy, które można wykorzystać do zoptymalizowania zarządzania pocztą e-mail.
+
+**Jak radzić sobie z błędami połączenia w Aspose.Email?**  
+Sprawdź ustawienia sieciowe, zweryfikuj dane uwierzytelniające i upewnij się, że adres serwera jest prawidłowy.
+
+**Czy mogę używać Aspose.Email w projektach komercyjnych?**  
+Tak, ale będziesz musiał kupić licencję, aby móc korzystać z usługi długoterminowo.
+
+**Jakie są najczęstsze problemy przy przywracaniu możliwości protokołu IMAP?**  
+Nieprawidłowe dane uwierzytelniające lub problemy z siecią mogą uniemożliwić pomyślne pobranie uprawnień.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Jest on przeznaczony do współpracy zarówno z .NET Core, jak i .NET Framework, ale zawsze należy sprawdzać najnowszą dokumentację w celu uzyskania aktualizacji dotyczących zgodności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

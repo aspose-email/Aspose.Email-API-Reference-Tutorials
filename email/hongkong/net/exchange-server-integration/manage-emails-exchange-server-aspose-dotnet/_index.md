@@ -178,12 +178,15 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## 常見問題部分
 
-1. **如何解決 Exchange Server 的連線問題？**
-   - 驗證伺服器 URL、使用者名稱、密碼和網域是否正確。
-   - 檢查與 Exchange 伺服器的網路連線。
-2. **Aspose.Email 能有效處理大量電子郵件嗎？**
-   - 是的，透過使用批次和非同步操作，它可以有效地管理大型資料集。
-3. **我可以用什麼格式儲存訊息？**
-   - 除了 EML，Aspose.Email 也支援 MSG、MHTML 等各種格式。
-4. **是否支援不同版本的 Exchange Server？**
-   - 是的，Aspose.Email 與多個版本的 Microsoft Exchange Server 相容。
+**如何解決 Exchange Server 的連線問題？**  
+驗證伺服器 URL、使用者名稱、密碼和網域是否正確。
+- 檢查與 Exchange 伺服器的網路連線。
+
+**Aspose.Email 能有效處理大量電子郵件嗎？**  
+是的，透過使用批次和非同步操作，它可以有效地管理大型資料集。
+
+**我可以用什麼格式儲存訊息？**  
+除了 EML，Aspose.Email 也支援 MSG、MHTML 等各種格式。
+
+**是否支援不同版本的 Exchange Server？**  
+是的，Aspose.Email 與多個版本的 Microsoft Exchange Server 相容。

@@ -138,20 +138,20 @@ Hãy thoải mái khám phá thêm và triển khai các giải pháp này vào 
 
 ## Phần Câu hỏi thường gặp
 
-1. **MAPI là gì?**
-   - MAPI là viết tắt của Messaging Application Programming Interface, giúp tích hợp các ứng dụng nhắn tin với các dịch vụ khác.
+**MAPI là gì?**  
+MAPI là viết tắt của Messaging Application Programming Interface, giúp tích hợp các ứng dụng nhắn tin với các dịch vụ khác.
 
-2. **Tôi phải xử lý tập dữ liệu liên lạc lớn như thế nào?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa hoạt động I/O để quản lý các tập dữ liệu lớn một cách hiệu quả.
+**Tôi phải xử lý tập dữ liệu liên lạc lớn như thế nào?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa hoạt động I/O để quản lý các tập dữ liệu lớn một cách hiệu quả.
 
-3. **Tôi có thể tích hợp danh bạ Aspose.Email với Outlook không?**
-   - Có, Aspose.Email hỗ trợ xuất danh bạ theo định dạng tương thích với Microsoft Outlook, cho phép tích hợp liền mạch.
+**Tôi có thể tích hợp danh bạ Aspose.Email với Outlook không?**  
+Có, Aspose.Email hỗ trợ xuất danh bạ theo định dạng tương thích với Microsoft Outlook, cho phép tích hợp liền mạch.
 
-4. **Một số vấn đề thường gặp khi tạo liên hệ MAPI là gì?**
-   - Đường dẫn không chính xác và thiếu tham chiếu thư viện là những vấn đề thường gặp; hãy đảm bảo môi trường của bạn được thiết lập chính xác.
+**Một số vấn đề thường gặp khi tạo liên hệ MAPI là gì?**  
+Đường dẫn không chính xác và thiếu tham chiếu thư viện là những vấn đề thường gặp; hãy đảm bảo môi trường của bạn được thiết lập chính xác.
 
-5. **Có hỗ trợ cập nhật danh bạ không?**
-   - Có, bạn có thể sửa đổi các liên hệ hiện có bằng cách tải chúng vào `MapiContact` đối tượng và cập nhật thuộc tính của chúng trước khi lưu.
+**Có hỗ trợ cập nhật danh bạ không?**  
+Có, bạn có thể sửa đổi các liên hệ hiện có bằng cách tải chúng vào `MapiContact` đối tượng và cập nhật thuộc tính của chúng trước khi lưu.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

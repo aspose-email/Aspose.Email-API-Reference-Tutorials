@@ -144,16 +144,20 @@ Para explorar más a fondo, considere explorar las funciones adicionales que ofr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Email para .NET?**
-   - Simplifica los procesos de creación, conversión y manipulación de correos electrónicos.
-2. **¿Puedo guardar correos electrónicos en formatos distintos a MSG?**
-   - Sí, Aspose.Email admite múltiples formatos como EML y MBOX.
-3. **¿Existe un límite en la cantidad de correos electrónicos que puedo procesar a la vez?**
-   - El límite depende de los recursos de su sistema; pruebe siempre con sus volúmenes de datos.
-4. **¿Cómo puedo solucionar problemas si falla la conversión de mi correo electrónico?**
-   - Verifique si hay excepciones en los registros, asegúrese de que la configuración de propiedades sea correcta y valide las rutas de archivos.
-5. **¿Cuáles son las mejores prácticas para integrar Aspose.Email en aplicaciones más grandes?**
-   - Utilice código modular, gestione las excepciones con elegancia y supervise las métricas de rendimiento.
+**¿Cuál es la principal ventaja de utilizar Aspose.Email para .NET?**  
+Simplifica los procesos de creación, conversión y manipulación de correos electrónicos.
+
+**¿Puedo guardar correos electrónicos en formatos distintos a MSG?**  
+Sí, Aspose.Email admite múltiples formatos como EML y MBOX.
+
+**¿Existe un límite en la cantidad de correos electrónicos que puedo procesar a la vez?**  
+El límite depende de los recursos de su sistema; pruebe siempre con sus volúmenes de datos.
+
+**¿Cómo puedo solucionar problemas si falla la conversión de mi correo electrónico?**  
+Verifique si hay excepciones en los registros, asegúrese de que la configuración de propiedades sea correcta y valide las rutas de archivos.
+
+**¿Cuáles son las mejores prácticas para integrar Aspose.Email en aplicaciones más grandes?**  
+Utilice código modular, gestione las excepciones con elegancia y supervise las métricas de rendimiento.
 
 ## Recursos
 

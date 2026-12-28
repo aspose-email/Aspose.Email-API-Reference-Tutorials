@@ -120,16 +120,21 @@ Vous avez appris à implémenter une fonctionnalité qui vérifie la protection 
 Pour améliorer davantage vos compétences, explorez davantage de fonctionnalités offertes par Aspose.Email et intégrez-les à vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier PST ?**
-   - Un fichier PST (Personal Storage Table) stocke tous les éléments de Microsoft Outlook, y compris les e-mails, les contacts et les événements du calendrier.
-2. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages pour ajouter le package Aspose.Email à votre projet.
-3. **Puis-je utiliser cette fonctionnalité dans une application commerciale ?**
-   - Oui, vous pouvez utiliser les fonctionnalités d'Aspose.Email dans des applications commerciales avec la licence appropriée.
-4. **Que dois-je faire si mon fichier PST ne s'ouvre pas ?**
-   - Assurez-vous que le chemin du fichier est correct et vérifiez s'il existe des problèmes d'autorisation de lecture sur votre système.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le forum d'Aspose pour obtenir de l'aide auprès de la communauté ou contactez leur service client pour obtenir de l'aide.
+
+**Qu'est-ce qu'un fichier PST ?**  
+Un fichier PST (Personal Storage Table) stocke tous les éléments de Microsoft Outlook, y compris les e-mails, les contacts et les événements du calendrier.
+
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages pour ajouter le package Aspose.Email à votre projet.
+
+**Puis-je utiliser cette fonctionnalité dans une application commerciale ?**  
+Oui, vous pouvez utiliser les fonctionnalités d'Aspose.Email dans des applications commerciales avec la licence appropriée.
+
+**Que dois-je faire si mon fichier PST ne s'ouvre pas ?**  
+Assurez-vous que le chemin du fichier est correct et vérifiez s'il existe des problèmes d'autorisation de lecture sur votre système.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le forum d'Aspose pour obtenir de l'aide auprès de la communauté ou contactez leur service client pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)

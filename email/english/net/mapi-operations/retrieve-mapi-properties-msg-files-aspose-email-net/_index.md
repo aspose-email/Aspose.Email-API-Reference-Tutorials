@@ -123,11 +123,21 @@ When working with Aspose.Email for .NET, consider these performance optimization
 By now, you should have a solid understanding of how to retrieve MAPI properties from MSG files using Aspose.Email for .NET. This powerful library simplifies complex tasks and offers extensive functionality that can be tailored to your specific needs. To continue enhancing your skills, explore more features in the [Aspose.Email Documentation](https://reference.aspose.com/email/net/). Consider integrating other functionalities or optimizing performance further based on your application's demands.
 
 ## FAQ Section
-1. **What if I don’t have a license?** You can start with a free trial to evaluate Aspose.Email’s capabilities before purchasing a license.
-2. **How do I handle large MSG files efficiently?** Use batch processing and asynchronous methods to manage resources effectively.
-3. **Can I extract other properties besides the subject?** Yes, you can retrieve various MAPI properties by referencing their respective `MapiPropertyTag`.
-4. **What operating systems are supported for Aspose.Email .NET?** It supports Windows, Linux, and MacOS environments.
-5. **Where can I find support if I run into issues?** The [Aspose Forum](https://forum.aspose.com/c/email/10) is a great place to ask questions and get community or official support.
+
+**What if I don’t have a license?**  
+You can start with a free trial to evaluate Aspose.Email’s capabilities before purchasing a license.
+
+**How do I handle large MSG files efficiently?**  
+Use batch processing and asynchronous methods to manage resources effectively.
+
+**Can I extract other properties besides the subject?**  
+Yes, you can retrieve various MAPI properties by referencing their respective `MapiPropertyTag`.
+
+**What operating systems are supported for Aspose.Email .NET?**  
+It supports Windows, Linux, and MacOS environments.
+
+**Where can I find support if I run into issues?**  
+The [Aspose Forum](https://forum.aspose.com/c/email/10) is a great place to ask questions and get community or official support.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

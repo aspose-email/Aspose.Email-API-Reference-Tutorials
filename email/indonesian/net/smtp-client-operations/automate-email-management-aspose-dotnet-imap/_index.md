@@ -129,15 +129,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara terhubung ke server I
 Siap untuk melangkah lebih jauh? Jelajahi integrasi fitur-fitur ini ke dalam aplikasi yang lebih besar atau otomatisasi tugas yang lebih rumit dengan fungsi Aspose.Email tambahan.
 
 ## Bagian FAQ
-1. **Berapa nomor port default untuk IMAP?**
+
+**Berapa nomor port default untuk IMAP?**  
 Port default adalah 143, tetapi koneksi aman biasanya menggunakan port 993.
-2. **Bagaimana cara menangani SSL/TLS dengan Aspose.Email?**
+
+**Bagaimana cara menangani SSL/TLS dengan Aspose.Email?**  
 Konfigurasikan Anda `ImapClient` untuk mengaktifkan SSL sesuai kebutuhan: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Bisakah saya mencari email yang lebih lama dari sekarang?**
+
+**Bisakah saya mencari email yang lebih lama dari sekarang?**  
 Ya, sesuaikan `InternalDate.On` metode atau menggunakan rentang tanggal di `ImapQueryBuilder`.
-4. **Bagaimana jika server IMAP saya memerlukan autentikasi melalui OAuth2?**
+
+**Bagaimana jika server IMAP saya memerlukan autentikasi melalui OAuth2?**  
 Aspose.Email mendukung OAuth2. Terapkan langkah-langkah yang diperlukan untuk mengautentikasi menggunakan token OAuth.
-5. **Bagaimana cara menangani email bervolume besar secara efisien?**
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
 Gunakan batching dan optimalkan kueri Anda untuk memproses email dalam potongan-potongan yang dapat dikelola.
 
 ## Sumber daya

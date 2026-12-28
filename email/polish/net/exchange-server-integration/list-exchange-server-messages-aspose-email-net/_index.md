@@ -163,20 +163,20 @@ Aby dalej rozwijać swoje umiejętności:
 
 ## Sekcja FAQ
 
-1. **Jaka jest minimalna wersja .NET wymagana dla Aspose.Email?**
-   - Aspose.Email obsługuje środowisko .NET Framework 4.6.1 i nowsze, w tym .NET Core i .NET Standard.
+**Jaka jest minimalna wersja .NET wymagana dla Aspose.Email?**  
+Aspose.Email obsługuje środowisko .NET Framework 4.6.1 i nowsze, w tym .NET Core i .NET Standard.
 
-2. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z Exchange?**
-   - Sprawdź, czy Twoje dane uwierzytelniające są poprawne i czy adres URI serwera jest dostępny z Twojej sieci.
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z Exchange?**  
+Sprawdź, czy Twoje dane uwierzytelniające są poprawne i czy adres URI serwera jest dostępny z Twojej sieci.
 
-3. **Czy mogę wyświetlić wiadomości ze skrzynek innych niż Skrzynka odbiorcza?**
-   - Tak, modyfikuj `MailboxInfo` z URI żądanego folderu.
+**Czy mogę wyświetlić wiadomości ze skrzynek innych niż Skrzynka odbiorcza?**  
+Tak, modyfikuj `MailboxInfo` z URI żądanego folderu.
 
-4. **Co powinienem zrobić, jeśli podczas przetwarzania wiadomości e-mail w mojej aplikacji zabraknie pamięci?**
-   - Rozważ przetwarzanie wiadomości e-mail w mniejszych partiach lub zoptymalizuj kod, aby wydajnie obsługiwać duże zbiory danych.
+**Co powinienem zrobić, jeśli podczas przetwarzania wiadomości e-mail w mojej aplikacji zabraknie pamięci?**  
+Rozważ przetwarzanie wiadomości e-mail w mniejszych partiach lub zoptymalizuj kod, aby wydajnie obsługiwać duże zbiory danych.
 
-5. **W jaki sposób mogę zintegrować Aspose.Email z innymi usługami Microsoft, np. Azure Active Directory?**
-   - Użyj odpowiednich łączników i mechanizmów uwierzytelniania udostępnianych przez Aspose.Email w celu integracji z innymi ekosystemami Microsoft.
+**W jaki sposób mogę zintegrować Aspose.Email z innymi usługami Microsoft, np. Azure Active Directory?**  
+Użyj odpowiednich łączników i mechanizmów uwierzytelniania udostępnianych przez Aspose.Email w celu integracji z innymi ekosystemami Microsoft.
 
 ## Zasoby
 

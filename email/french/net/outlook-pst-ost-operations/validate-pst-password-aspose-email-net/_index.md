@@ -136,16 +136,20 @@ Pour une exploration plus approfondie, envisagez de plonger plus profondément d
 
 ## Section FAQ
 
-1. **Que faire si le chemin du fichier PST est incorrect ?**
-   - Assurer `dataDir` pointe vers le répertoire correct où vos fichiers PST sont stockés.
-2. **Comment résoudre les problèmes de validation de mot de passe ?**
-   - Vérifiez le mot de passe fourni et assurez-vous qu'il correspond à celui défini dans le fichier PST.
-3. **Cette méthode peut-elle gérer efficacement les fichiers PST volumineux ?**
-   - Oui, Aspose.Email est optimisé pour la gestion de fichiers volumineux ; cependant, surveillez l'utilisation de la mémoire dans les applications critiques en termes de performances.
-4. **Existe-t-il une version gratuite d'Aspose.Email disponible ?**
-   - Une version d'essai est disponible pour tester les capacités de la bibliothèque avant l'achat.
-5. **Où puis-je trouver plus d'informations sur la gestion des e-mails .NET avec Aspose ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
+**Que faire si le chemin du fichier PST est incorrect ?**  
+Assurer `dataDir` pointe vers le répertoire correct où vos fichiers PST sont stockés.
+
+**Comment résoudre les problèmes de validation de mot de passe ?**  
+Vérifiez le mot de passe fourni et assurez-vous qu'il correspond à celui défini dans le fichier PST.
+
+**Cette méthode peut-elle gérer efficacement les fichiers PST volumineux ?**  
+Oui, Aspose.Email est optimisé pour la gestion de fichiers volumineux ; cependant, surveillez l'utilisation de la mémoire dans les applications critiques en termes de performances.
+
+**Existe-t-il une version gratuite d'Aspose.Email disponible ?**  
+Une version d'essai est disponible pour tester les capacités de la bibliothèque avant l'achat.
+
+**Où puis-je trouver plus d'informations sur la gestion des e-mails .NET avec Aspose ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
 
 ## Ressources
 

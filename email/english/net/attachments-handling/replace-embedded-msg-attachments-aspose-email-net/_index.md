@@ -144,20 +144,20 @@ Ready to implement this solution? Head over to our resources section, and start 
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?** 
-   - A comprehensive library that facilitates the manipulation of email messages within .NET applications.
+**What is Aspose.Email for .NET?**  
+A comprehensive library that facilitates the manipulation of email messages within .NET applications.
 
-2. **Can I use Aspose.Email for free?**
-   - Start with a free trial and obtain a temporary license to explore its full capabilities.
+**Can I use Aspose.Email for free?**  
+Start with a free trial and obtain a temporary license to explore its full capabilities.
 
-3. **Is it possible to handle different file formats using Aspose.Email?**
-   - Yes, the library supports various email formats including EML, MSG, MHTML, etc.
+**Is it possible to handle different file formats using Aspose.Email?**  
+Yes, the library supports various email formats including EML, MSG, MHTML, etc.
 
-4. **How do I manage attachments in an email message?**
-   - Use the `MapiMessage.Attachments` collection to add, remove, or replace attachments within a message.
+**How do I manage attachments in an email message?**  
+Use the `MapiMessage.Attachments` collection to add, remove, or replace attachments within a message.
 
-5. **What are some best practices for using Aspose.Email with .NET?**
-   - Ensure proper resource management by disposing of streams and memory objects appropriately.
+**What are some best practices for using Aspose.Email with .NET?**  
+Ensure proper resource management by disposing of streams and memory objects appropriately.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

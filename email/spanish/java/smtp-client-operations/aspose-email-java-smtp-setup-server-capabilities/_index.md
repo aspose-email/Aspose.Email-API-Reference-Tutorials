@@ -128,20 +128,20 @@ En este tutorial, aprendiste a configurar un cliente SMTP con Aspose.Email para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Email para Java?**
-   - Es una potente biblioteca para gestionar correos electrónicos con funciones como configuración de cliente SMTP y recuperación de capacidades del servidor.
+**¿Para qué se utiliza Aspose.Email para Java?**  
+Es una potente biblioteca para gestionar correos electrónicos con funciones como configuración de cliente SMTP y recuperación de capacidades del servidor.
 
-2. **¿Cómo puedo garantizar una transmisión segura de correo electrónico con Aspose.Email?**
-   - Usar `SecurityOptions.Auto` para seleccionar automáticamente el mejor protocolo de seguridad disponible.
+**¿Cómo puedo garantizar una transmisión segura de correo electrónico con Aspose.Email?**  
+Usar `SecurityOptions.Auto` para seleccionar automáticamente el mejor protocolo de seguridad disponible.
 
-3. **¿Puedo recuperar capacidades de servidor desde cualquier servidor SMTP?**
-   - Sí, siempre que su cliente SMTP esté configurado y conectado correctamente.
+**¿Puedo recuperar capacidades de servidor desde cualquier servidor SMTP?**  
+Sí, siempre que su cliente SMTP esté configurado y conectado correctamente.
 
-4. **¿Qué debo hacer si mi cliente SMTP no puede conectarse?**
-   - Verifique la configuración de red, asegúrese de que las credenciales sean correctas y verifique la accesibilidad del puerto.
+**¿Qué debo hacer si mi cliente SMTP no puede conectarse?**  
+Verifique la configuración de red, asegúrese de que las credenciales sean correctas y verifique la accesibilidad del puerto.
 
-5. **¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email para Java?**
-   - Siga las mejores prácticas de administración de recursos y configure su cliente SMTP de manera efectiva.
+**¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email para Java?**  
+Siga las mejores prácticas de administración de recursos y configure su cliente SMTP de manera efectiva.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

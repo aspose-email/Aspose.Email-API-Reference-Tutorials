@@ -205,11 +205,15 @@ Most már megismerkedtél az Aspose.Email for .NET robusztus funkcióival az e-m
 Fedezze fel a lehetőségeket további Aspose.Email funkciók integrálásával vagy a fejlett lekérdezési technikák elsajátításával.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email elsődleges felhasználási módja .NET-ben?**
-   - Zökkenőmentes e-mail-lekérés és -kezelés IMAP, POP3 és SMTP protokollokon keresztül.
-2. **Csatlakozhatok egy biztonságos IMAP-kiszolgálóhoz az Aspose.Email használatával?**
-   - Igen, konfigurálja a `ImapClient` SSL/TLS opciókkal, szükség szerint.
-3. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Kötegelt feldolgozás és hatékony lekérdezési struktúrák használata az erőforrások hatékony kezeléséhez.
-4. **Milyen alternatívái vannak az Aspose.Emailnek .NET-ben történő e-mail-lekérésekhez?**
-   - Vegyük például a MailKit vagy a System.Net.Mail könyvtárakat, de az Aspose.Email szélesebb funkcionalitást kínál.
+
+**Mi az Aspose.Email elsődleges felhasználási módja .NET-ben?**  
+Zökkenőmentes e-mail-lekérés és -kezelés IMAP, POP3 és SMTP protokollokon keresztül.
+
+**Csatlakozhatok egy biztonságos IMAP-kiszolgálóhoz az Aspose.Email használatával?**  
+Igen, konfigurálja a `ImapClient` SSL/TLS opciókkal, szükség szerint.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Kötegelt feldolgozás és hatékony lekérdezési struktúrák használata az erőforrások hatékony kezeléséhez.
+
+**Milyen alternatívái vannak az Aspose.Emailnek .NET-ben történő e-mail-lekérésekhez?**  
+Vegyük például a MailKit vagy a System.Net.Mail könyvtárakat, de az Aspose.Email szélesebb funkcionalitást kínál.

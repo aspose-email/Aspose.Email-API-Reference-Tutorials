@@ -138,20 +138,20 @@ Ready to take it further? Explore the official documentation to dive deeper into
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.Email for .NET?**
-   - To manage emails, calendars, and contacts on Exchange servers programmatically.
+**What is the primary use of Aspose.Email for .NET?**  
+To manage emails, calendars, and contacts on Exchange servers programmatically.
 
-2. **Can I fetch multiple contacts at once using Aspose.Email?**
-   - Yes, you can retrieve a list of contacts and iterate over them to perform bulk operations.
+**Can I fetch multiple contacts at once using Aspose.Email?**  
+Yes, you can retrieve a list of contacts and iterate over them to perform bulk operations.
 
-3. **Is it possible to filter contacts during retrieval?**
-   - While direct filtering isn't supported in the basic API call, you can implement logic in your application after fetching all contacts.
+**Is it possible to filter contacts during retrieval?**  
+While direct filtering isn't supported in the basic API call, you can implement logic in your application after fetching all contacts.
 
-4. **How do I handle errors when using Aspose.Email for .NET?**
-   - Implement exception handling using try-catch blocks and log error details for troubleshooting.
+**How do I handle errors when using Aspose.Email for .NET?**  
+Implement exception handling using try-catch blocks and log error details for troubleshooting.
 
-5. **What are some common performance issues with Aspose.Email?**
-   - Common issues include excessive API calls, improper resource management, and inefficient data processing methods.
+**What are some common performance issues with Aspose.Email?**  
+Common issues include excessive API calls, improper resource management, and inefficient data processing methods.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

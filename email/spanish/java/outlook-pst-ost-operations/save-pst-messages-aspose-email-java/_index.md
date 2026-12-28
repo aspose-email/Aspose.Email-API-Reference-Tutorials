@@ -180,20 +180,20 @@ Experimente con diferentes configuraciones y explore las funciones adicionales d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-   - Utilice técnicas de transmisión para procesar mensajes en lotes, reduciendo la sobrecarga de memoria.
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Utilice técnicas de transmisión para procesar mensajes en lotes, reduciendo la sobrecarga de memoria.
 
-2. **¿Puedo guardar correos electrónicos de carpetas distintas a 'Mi Bandeja de entrada'?**
-   - Sí, ajuste la ruta de la carpeta en su código para acceder a diferentes subcarpetas.
+**¿Puedo guardar correos electrónicos de carpetas distintas a 'Mi Bandeja de entrada'?**  
+Sí, ajuste la ruta de la carpeta en su código para acceder a diferentes subcarpetas.
 
-3. **¿Qué pasa si el asunto de un mensaje contiene caracteres de nombre de archivo no válidos?**
-   - Implemente la lógica de desinfección para reemplazar o eliminar caracteres no válidos antes de usarlos como nombres de archivos.
+**¿Qué pasa si el asunto de un mensaje contiene caracteres de nombre de archivo no válidos?**  
+Implemente la lógica de desinfección para reemplazar o eliminar caracteres no válidos antes de usarlos como nombres de archivos.
 
-4. **¿Cómo manejo las excepciones al guardar mensajes?**
-   - Utilice bloques try-catch alrededor de operaciones de archivos y registre errores para solucionar problemas.
+**¿Cómo manejo las excepciones al guardar mensajes?**  
+Utilice bloques try-catch alrededor de operaciones de archivos y registre errores para solucionar problemas.
 
-5. **¿Es Aspose.Email adecuado para aplicaciones empresariales?**
-   - Absolutamente, su arquitectura escalable lo hace ideal para tareas de procesamiento de correo electrónico a gran escala.
+**¿Es Aspose.Email adecuado para aplicaciones empresariales?**  
+Absolutamente, su arquitectura escalable lo hace ideal para tareas de procesamiento de correo electrónico a gran escala.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

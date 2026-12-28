@@ -127,16 +127,21 @@ Készen állsz a kezdésre? Próbáld ki az útmutató lépéseit, és nézd meg
 ## GYIK szekció
 
 ### Gyakran ismételt kérdések
-1. **Hogyan telepíthetem az Aspose.Email for .NET-et, ha másik IDE-t használok?**
-   - A NuGet csomagkezelőt bármely támogatott fejlesztői környezetben használhatja az „Aspose.Email” kereséssel.
-2. **Mi a legjobb módja a hibák kezelésének az üzenetfájlok olvasása során?**
-   - Implementáljon try-catch blokkokat és naplózza a kivételeket a jobb hibakezelés érdekében.
-3. **Ki tudom nyerni a mellékleteket .msg fájlokból az Aspose.Email segítségével?**
-   - Igen, használom `MapiMessage.Attachments` e-mail mellékletek eléréséhez.
-4. **Vannak licencdíjak az Aspose.Email használatáért?**
-   - Ingyenes próbaverziók érhetők el; azonban a folyamatos használathoz általában licencvásárlás szükséges.
-5. **Hogyan tudok hozzájárulni vagy visszajelzést adni az Aspose.Email-hez?**
-   - Csatlakozz az Aspose közösségi fórumhoz [itt](https://forum.aspose.com/c/email/10) hogy megosszd a gondolataidat és kérdéseket tegyél fel.
+
+**Hogyan telepíthetem az Aspose.Email for .NET-et, ha másik IDE-t használok?**  
+A NuGet csomagkezelőt bármely támogatott fejlesztői környezetben használhatja az „Aspose.Email” kereséssel.
+
+**Mi a legjobb módja a hibák kezelésének az üzenetfájlok olvasása során?**  
+Implementáljon try-catch blokkokat és naplózza a kivételeket a jobb hibakezelés érdekében.
+
+**Ki tudom nyerni a mellékleteket .msg fájlokból az Aspose.Email segítségével?**  
+Igen, használom `MapiMessage.Attachments` e-mail mellékletek eléréséhez.
+
+**Vannak licencdíjak az Aspose.Email használatáért?**  
+Ingyenes próbaverziók érhetők el; azonban a folyamatos használathoz általában licencvásárlás szükséges.
+
+**Hogyan tudok hozzájárulni vagy visszajelzést adni az Aspose.Email-hez?**  
+Csatlakozz az Aspose közösségi fórumhoz [itt](https://forum.aspose.com/c/email/10) hogy megosszd a gondolataidat és kérdéseket tegyél fel.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

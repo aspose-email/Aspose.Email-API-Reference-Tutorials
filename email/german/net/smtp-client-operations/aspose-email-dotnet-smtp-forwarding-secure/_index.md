@@ -148,16 +148,21 @@ Bereit, das Gelernte umzusetzen? Versuchen Sie noch heute, ein automatisiertes E
 ## FAQ-Bereich
 
 Hier sind einige häufig gestellte Fragen und Antworten zur Verwendung von Aspose.Email für .NET:
-1. **Wie gehe ich mit Ausnahmen während SMTP-Vorgängen um?**
-   - Verwenden Sie Try-Catch-Blöcke um `SmtpClient` Methoden zur ordnungsgemäßen Verwaltung netzwerkbezogener Fehler.
-2. **Was passiert, wenn mein SMTP-Server einen anderen Port verwendet?**
-   - Passen Sie die `Port` Eigentum in Ihrem `SmtpClient` Konfiguration entsprechend.
-3. **Kann ich E-Mails mit Anhängen weiterleiten?**
-   - Ja, laden Sie die E-Mail mit Anhängen hoch und verwenden Sie dieselbe Weiterleitungsmethode wie oben gezeigt.
-4. **Wie sichere ich meine SMTP-Anmeldeinformationen?**
-   - Vermeiden Sie es, sie direkt in Ihren Quellcode einzubinden. Erwägen Sie die Verwendung von Umgebungsvariablen oder eines sicheren Tresordienstes.
-5. **Welche Alternativen zu SSLExplicit gibt es hinsichtlich der Sicherheitsoptionen?**
-   - Weitere Optionen sind `Auto`, `SSLImplicit`, Und `None`, abhängig von den Serverfunktionen und -anforderungen.
+
+**Wie gehe ich mit Ausnahmen während SMTP-Vorgängen um?**  
+Verwenden Sie Try-Catch-Blöcke um `SmtpClient` Methoden zur ordnungsgemäßen Verwaltung netzwerkbezogener Fehler.
+
+**Was passiert, wenn mein SMTP-Server einen anderen Port verwendet?**  
+Passen Sie die `Port` Eigentum in Ihrem `SmtpClient` Konfiguration entsprechend.
+
+**Kann ich E-Mails mit Anhängen weiterleiten?**  
+Ja, laden Sie die E-Mail mit Anhängen hoch und verwenden Sie dieselbe Weiterleitungsmethode wie oben gezeigt.
+
+**Wie sichere ich meine SMTP-Anmeldeinformationen?**  
+Vermeiden Sie es, sie direkt in Ihren Quellcode einzubinden. Erwägen Sie die Verwendung von Umgebungsvariablen oder eines sicheren Tresordienstes.
+
+**Welche Alternativen zu SSLExplicit gibt es hinsichtlich der Sicherheitsoptionen?**  
+Weitere Optionen sind `Auto`, `SSLImplicit`, Und `None`, abhängig von den Serverfunktionen und -anforderungen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email .NET-Referenz](https://reference.aspose.com/email/net/)

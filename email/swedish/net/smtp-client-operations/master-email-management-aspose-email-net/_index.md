@@ -181,13 +181,18 @@ Att optimera prestanda är nyckeln när man arbetar med stora volymer e-postdata
 Genom att bemästra Aspose.Emails ExchangeClient kan du avsevärt förbättra dina e-posthanteringsmöjligheter. Den här guiden har utrustat dig med de verktyg och tekniker som behövs för att filtrera e-postmeddelanden effektivt i en mängd olika scenarier. För att utforska mer om vad Aspose.Email för .NET erbjuder, läs deras dokumentation eller försök att implementera dessa lösningar i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email?**
-   - Aspose.Email för .NET är ett bibliotek som förenklar skapandet och hanteringen av e-postmeddelanden och brevlådor med hjälp av C#.
-2. **Hur installerar jag Aspose.Email?**
-   - Använd NuGet Package Manager, CLI-kommandon eller direkt IDE-installation för att lägga till den i ditt projekt.
-3. **Vilka är några vanliga användningsområden för ExchangeClient?**
-   - Automatisera e-postfiltrering baserat på olika kriterier som datum, avsändare och mottagare.
-4. **Kan jag filtrera e-postmeddelanden efter innehållstyp?**
-   - Ja, med hjälp av frågebyggare som `ExchangeQueryBuilder`, kan du ange innehållstyper inklusive leveransmeddelanden.
-5. **Vad händer om mitt program kraschar när jag öppnar stora postlådor?**
-   - Säkerställ effektiv minneshantering och anslutningshantering enligt beskrivningen i avsnittet om prestandaöverväganden.
+
+**Vad är Aspose.Email?**  
+Aspose.Email för .NET är ett bibliotek som förenklar skapandet och hanteringen av e-postmeddelanden och brevlådor med hjälp av C#.
+
+**Hur installerar jag Aspose.Email?**  
+Använd NuGet Package Manager, CLI-kommandon eller direkt IDE-installation för att lägga till den i ditt projekt.
+
+**Vilka är några vanliga användningsområden för ExchangeClient?**  
+Automatisera e-postfiltrering baserat på olika kriterier som datum, avsändare och mottagare.
+
+**Kan jag filtrera e-postmeddelanden efter innehållstyp?**  
+Ja, med hjälp av frågebyggare som `ExchangeQueryBuilder`, kan du ange innehållstyper inklusive leveransmeddelanden.
+
+**Vad händer om mitt program kraschar när jag öppnar stora postlådor?**  
+Säkerställ effektiv minneshantering och anslutningshantering enligt beskrivningen i avsnittet om prestandaöverväganden.

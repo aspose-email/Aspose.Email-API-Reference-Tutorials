@@ -150,20 +150,20 @@ Bu çözümü projenizde uygulamaya hazır mısınız? Bugün Aspose.Email ile d
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET ne için kullanılır?**  
-   E-postalarınızı yönetmek, okumak, yazmak ve çeşitli formatlarda göndermek için güçlü bir kütüphanedir.
+**Aspose.Email for .NET ne için kullanılır?**  
+E-postalarınızı yönetmek, okumak, yazmak ve çeşitli formatlarda göndermek için güçlü bir kütüphanedir.
 
-2. **Aspose.Email kullanarak HTML e-postaları gönderebilir miyim?**  
-   Evet, HTML biçimli e-postaları ayarlayarak oluşturabilir ve gönderebilirsiniz. `IsBodyHtml` mülkiyetin doğruya çevrilmesi.
+**Aspose.Email kullanarak HTML e-postaları gönderebilir miyim?**  
+Evet, HTML biçimli e-postaları ayarlayarak oluşturabilir ve gönderebilirsiniz. `IsBodyHtml` mülkiyetin doğruya çevrilmesi.
 
-3. **SMTP kimlik doğrulama hatalarını nasıl halledebilirim?**  
-   Kimlik bilgilerinizin doğru olduğundan ve sunucunuzun IP adresinizden gelen bağlantılara izin verdiğinden emin olun.
+**SMTP kimlik doğrulama hatalarını nasıl halledebilirim?**  
+Kimlik bilgilerinizin doğru olduğundan ve sunucunuzun IP adresinizden gelen bağlantılara izin verdiğinden emin olun.
 
-4. **Aspose.Email, EML dosyalarında ekleri destekliyor mu?**  
-   Evet, eklentileri olan e-postaları yükleyebilir ve gönderebilirsiniz. `MailMessage` sınıf.
+**Aspose.Email, EML dosyalarında ekleri destekliyor mu?**  
+Evet, eklentileri olan e-postaları yükleyebilir ve gönderebilirsiniz. `MailMessage` sınıf.
 
-5. **Bu kütüphaneyi toplu e-posta işlemleri için kullanabilir miyim?**  
-   Kesinlikle! Kaynakları verimli bir şekilde yönetirken birden fazla e-postayı bir döngüde göndererek performansı optimize edebilirsiniz.
+**Bu kütüphaneyi toplu e-posta işlemleri için kullanabilir miyim?**  
+Kesinlikle! Kaynakları verimli bir şekilde yönetirken birden fazla e-postayı bir döngüde göndererek performansı optimize edebilirsiniz.
 
 ## Kaynaklar
 

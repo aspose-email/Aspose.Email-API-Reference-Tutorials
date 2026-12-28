@@ -133,16 +133,21 @@ Ahora ya sabes cómo crear y configurar un `MapiTask` Con recurrencia diaria usa
 ¿Listo para llevar tus habilidades al siguiente nivel? ¡Intenta implementar estos conceptos en un proyecto hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Email para .NET?**
-   - Es una biblioteca integral para gestionar operaciones relacionadas con correo electrónico, calendario y tareas mediante programación en aplicaciones .NET.
-2. **¿Puedo establecer otros patrones de recurrencia además del diario?**
-   - Sí, puede configurar patrones de recurrencia semanales, mensuales o personalizados utilizando el `MapiCalendarRecurrencePatternType`.
-3. **¿Es posible guardar tareas en formatos distintos a .msg?**
-   - Aspose.Email admite varios formatos; consulte [Formato de guardado de tareas](https://reference.aspose.com/email/net/) para más opciones.
-4. **¿Cómo manejo las excepciones al guardar tareas?**
-   - Implemente bloques try-catch alrededor de su lógica de guardado de tareas para administrar con elegancia cualquier error.
-5. **¿Dónde puedo obtener una licencia temporal para Aspose.Email?**
-   - Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿Para qué se utiliza Aspose.Email para .NET?**  
+Es una biblioteca integral para gestionar operaciones relacionadas con correo electrónico, calendario y tareas mediante programación en aplicaciones .NET.
+
+**¿Puedo establecer otros patrones de recurrencia además del diario?**  
+Sí, puede configurar patrones de recurrencia semanales, mensuales o personalizados utilizando el `MapiCalendarRecurrencePatternType`.
+
+**¿Es posible guardar tareas en formatos distintos a .msg?**  
+Aspose.Email admite varios formatos; consulte [Formato de guardado de tareas](https://reference.aspose.com/email/net/) para más opciones.
+
+**¿Cómo manejo las excepciones al guardar tareas?**  
+Implemente bloques try-catch alrededor de su lógica de guardado de tareas para administrar con elegancia cualquier error.
+
+**¿Dónde puedo obtener una licencia temporal para Aspose.Email?**  
+Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

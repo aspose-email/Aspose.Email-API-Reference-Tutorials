@@ -157,16 +157,21 @@ client.Send(msg1);
 探索 Aspose.Email 的更多功能，請查看 [文件](https://reference.aspose.com/email/net/)將此解決方案整合到您的專案中，以有效簡化調度流程。
 
 ## 常見問題部分（H2）
-1. **如何處理 SMTP 的身份驗證問題？**
-   - 驗證憑證並確保為 Gmail 帳戶啟用安全性較低的應用程式存取。
-2. **我可以進一步自訂電子郵件內容嗎？**
-   - 是的，使用 HTML 正文或附件來增強您的電子郵件。
-3. **如果我的預約需要每天重複而不是每週重複怎麼辦？**
-   - 使用 `DailyRecurrencePattern` 具有類似參數 `WeeklyRecurrencePattern`。
-4. **如何解決電子郵件發送失敗的問題？**
-   - 檢查網路連線、SMTP 伺服器設定和收件者的垃圾郵件過濾器。
-5. **可以將 Aspose.Email 與 CRM 系統整合嗎？**
-   - 是的，在發送電子郵件之前，使用 Aspose.Email API 從您的 CRM 中獲取聯絡人詳細資訊。
+
+**如何處理 SMTP 的身份驗證問題？**  
+驗證憑證並確保為 Gmail 帳戶啟用安全性較低的應用程式存取。
+
+**我可以進一步自訂電子郵件內容嗎？**  
+是的，使用 HTML 正文或附件來增強您的電子郵件。
+
+**如果我的預約需要每天重複而不是每週重複怎麼辦？**  
+使用 `DailyRecurrencePattern` 具有類似參數 `WeeklyRecurrencePattern`。
+
+**如何解決電子郵件發送失敗的問題？**  
+檢查網路連線、SMTP 伺服器設定和收件者的垃圾郵件過濾器。
+
+**可以將 Aspose.Email 與 CRM 系統整合嗎？**  
+是的，在發送電子郵件之前，使用 Aspose.Email API 從您的 CRM 中獲取聯絡人詳細資訊。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)

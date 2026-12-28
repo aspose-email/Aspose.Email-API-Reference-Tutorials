@@ -133,16 +133,21 @@ task.Save(dataDir + "/SetDailyNeverEndRecurrence_out.msg", TaskSaveFormat.Msg);
 準備好進一步提升你的技能了嗎？今天就嘗試在專案中運用這些概念吧！
 
 ## 常見問題部分
-1. **Aspose.Email for .NET 用於什麼？**
-   - 它是一個綜合庫，用於在 .NET 應用程式中以程式設計方式處理電子郵件、日曆和任務相關操作。
-2. **除了每日重複模式外，我還可以設定其他重複模式嗎？**
-   - 是的，您可以使用 `MapiCalendarRecurrencePatternType`。
-3. **是否可以將任務儲存為 .msg 以外的格式？**
-   - Aspose.Email 支援多種格式；請參閱 [任務保存格式](https://reference.aspose.com/email/net/) 以獲得更多選項。
-4. **保存任務時如何處理異常？**
-   - 圍繞任務保存邏輯實作 try-catch 區塊，以優雅地管理任何錯誤。
-5. **我可以在哪裡獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+
+**Aspose.Email for .NET 用於什麼？**  
+它是一個綜合庫，用於在 .NET 應用程式中以程式設計方式處理電子郵件、日曆和任務相關操作。
+
+**除了每日重複模式外，我還可以設定其他重複模式嗎？**  
+是的，您可以使用 `MapiCalendarRecurrencePatternType`。
+
+**是否可以將任務儲存為 .msg 以外的格式？**  
+Aspose.Email 支援多種格式；請參閱 [任務保存格式](https://reference.aspose.com/email/net/) 以獲得更多選項。
+
+**保存任務時如何處理異常？**  
+圍繞任務保存邏輯實作 try-catch 區塊，以優雅地管理任何錯誤。
+
+**我可以在哪裡獲得 Aspose.Email 的臨時許可證？**  
+訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

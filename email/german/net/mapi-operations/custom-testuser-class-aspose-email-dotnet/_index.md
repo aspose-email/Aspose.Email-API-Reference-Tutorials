@@ -182,20 +182,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine benutzerdefinierte `TestUser`
 
 ## FAQ-Bereich
 
-1. **Was ist Operatorüberladung in C#?**
-   - Durch die Überladung von Operatoren kann das Verhalten von Standardoperatoren angepasst werden (z. B. `==`) für Ihre eigenen Klassen.
+**Was ist Operatorüberladung in C#?**  
+Durch die Überladung von Operatoren kann das Verhalten von Standardoperatoren angepasst werden (z. B. `==`) für Ihre eigenen Klassen.
 
-2. **Wie installiere ich Aspose.Email mit NuGet?**
-   - Öffnen Sie die Benutzeroberfläche des NuGet-Paket-Managers, suchen Sie nach „Aspose.Email“ und klicken Sie auf „Installieren“.
+**Wie installiere ich Aspose.Email mit NuGet?**  
+Öffnen Sie die Benutzeroberfläche des NuGet-Paket-Managers, suchen Sie nach „Aspose.Email“ und klicken Sie auf „Installieren“.
 
-3. **Kann ich Aspose.Email in einem kommerziellen Projekt verwenden?**
-   - Ja, aber Sie müssen nach Ablauf Ihres kostenlosen Testzeitraums eine Lizenz erwerben.
+**Kann ich Aspose.Email in einem kommerziellen Projekt verwenden?**  
+Ja, aber Sie müssen nach Ablauf Ihres kostenlosen Testzeitraums eine Lizenz erwerben.
 
-4. **Was ist implizite Konvertierung in C#?**
-   - Durch implizite Konvertierung kann ein Objekt eines Typs ohne explizite Konvertierung als ein Objekt eines anderen Typs verwendet werden.
+**Was ist implizite Konvertierung in C#?**  
+Durch implizite Konvertierung kann ein Objekt eines Typs ohne explizite Konvertierung als ein Objekt eines anderen Typs verwendet werden.
 
-5. **Wie gehe ich mit Nullwerten in Benutzervergleichen um?**
-   - Stellen Sie sicher, dass Ihre `Equals` Die Methode verarbeitet Nullprüfungen ordnungsgemäß und gibt „false“ zurück, wenn einer der Operanden null ist.
+**Wie gehe ich mit Nullwerten in Benutzervergleichen um?**  
+Stellen Sie sicher, dass Ihre `Equals` Die Methode verarbeitet Nullprüfungen ordnungsgemäß und gibt „false“ zurück, wenn einer der Operanden null ist.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email für .NET Dokumentation](https://reference.aspose.com/email/net/)

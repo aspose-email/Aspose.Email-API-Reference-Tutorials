@@ -164,16 +164,20 @@ Esplora ulteriori funzionalità offerte da Aspose.Email, come la ricezione di em
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per Java?**
-   - Una libreria completa per la gestione della posta elettronica che supporta l'invio, la ricezione e l'elaborazione di e-mail utilizzando diversi protocolli, tra cui EWS.
-2. **Come posso ottenere una licenza di prova per Aspose.Email?**
-   - Visita il [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/java/) per scaricare una licenza temporanea.
-3. **Posso usare questa libreria con altri framework Java come Spring o Hibernate?**
-   - Sì, puoi integrare Aspose.Email senza problemi in qualsiasi framework applicativo basato su Java.
-4. **Quali sono i problemi più comuni quando ci si connette a un server Exchange?**
-   - Problemi tipici sono URL del server errati, credenziali non valide e problemi di connettività di rete.
-5. **Come posso risolvere i problemi di recapito delle email non riuscite?**
-   - Controlla i registri per messaggi di errore, verifica lo stato del server e assicurati che il contenuto delle tue email rispetti i formati standard.
+**Che cos'è Aspose.Email per Java?**  
+Una libreria completa per la gestione della posta elettronica che supporta l'invio, la ricezione e l'elaborazione di e-mail utilizzando diversi protocolli, tra cui EWS.
+
+**Come posso ottenere una licenza di prova per Aspose.Email?**  
+Visita il [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/java/) per scaricare una licenza temporanea.
+
+**Posso usare questa libreria con altri framework Java come Spring o Hibernate?**  
+Sì, puoi integrare Aspose.Email senza problemi in qualsiasi framework applicativo basato su Java.
+
+**Quali sono i problemi più comuni quando ci si connette a un server Exchange?**  
+Problemi tipici sono URL del server errati, credenziali non valide e problemi di connettività di rete.
+
+**Come posso risolvere i problemi di recapito delle email non riuscite?**  
+Controlla i registri per messaggi di errore, verifica lo stato del server e assicurati che il contenuto delle tue email rispetti i formati standard.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)

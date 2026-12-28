@@ -140,20 +140,20 @@ Utforska ytterligare funktioner i Aspose.Email eller försök att integrera med 
 
 ## FAQ-sektion
 
-1. **Kan jag ändra återkommande frekvens?**
-   Ja, justera `Period` egenskapen i återkommande mönstret för att ställa in olika frekvenser.
+**Kan jag ändra återkommande frekvens?**  
+Ja, justera `Period` egenskapen i återkommande mönstret för att ställa in olika frekvenser.
 
-2. **Vad händer om min tidszon ändras?**
-   Uppdatera `localZone` och beräkna om tidsintervallet för att återspegla korrekta datum- och tidsinställningar.
+**Vad händer om min tidszon ändras?**  
+Uppdatera `localZone` och beräkna om tidsintervallet för att återspegla korrekta datum- och tidsinställningar.
 
-3. **Hur stoppar jag en återkommande uppgift?**
-   Ändra `EndType` egenskapen eller ta bort uppgiften från ditt lagringssystem.
+**Hur stoppar jag en återkommande uppgift?**  
+Ändra `EndType` egenskapen eller ta bort uppgiften från ditt lagringssystem.
 
-4. **Är Aspose.Email .NET gratis att använda?**
-   Den är tillgänglig för en gratis provperiod, men kommersiell användning kräver köp av en licens.
+**Är Aspose.Email .NET gratis att använda?**  
+Den är tillgänglig för en gratis provperiod, men kommersiell användning kräver köp av en licens.
 
-5. **Kan detta integreras med andra system?**
-   Ja, det kan användas tillsammans med CRM- och projektledningsverktyg för omfattande uppgiftsplanering.
+**Kan detta integreras med andra system?**  
+Ja, det kan användas tillsammans med CRM- och projektledningsverktyg för omfattande uppgiftsplanering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

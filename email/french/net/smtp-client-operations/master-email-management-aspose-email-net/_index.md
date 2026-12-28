@@ -181,13 +181,18 @@ L'optimisation des performances est essentielle lorsque l'on travaille avec de g
 En maîtrisant le client Exchange d'Aspose.Email, vous pouvez améliorer considérablement vos capacités de gestion des e-mails. Ce guide vous a fourni les outils et techniques nécessaires pour filtrer efficacement les e-mails dans divers scénarios. Pour découvrir plus en détail les fonctionnalités d'Aspose.Email pour .NET, consultez sa documentation ou essayez d'implémenter ces solutions dans vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email ?**
-   - Aspose.Email pour .NET est une bibliothèque qui simplifie la création et la gestion des e-mails et des boîtes aux lettres à l'aide de C#.
-2. **Comment installer Aspose.Email ?**
-   - Utilisez le gestionnaire de packages NuGet, les commandes CLI ou l’installation directe de l’IDE pour l’ajouter à votre projet.
-3. **Quelles sont les utilisations courantes d’ExchangeClient ?**
-   - Automatisation du filtrage des e-mails en fonction de divers critères tels que la date, l'expéditeur et le destinataire.
-4. **Puis-je filtrer les e-mails par type de contenu ?**
-   - Oui, en utilisant des générateurs de requêtes comme `ExchangeQueryBuilder`, vous pouvez spécifier des types de contenu, y compris des notifications de livraison.
-5. **Que se passe-t-il si mon application plante lors de l’accès à des boîtes aux lettres volumineuses ?**
-   - Assurez une gestion efficace de la mémoire et de la connexion comme indiqué dans la section Considérations sur les performances.
+
+**Qu'est-ce qu'Aspose.Email ?**  
+Aspose.Email pour .NET est une bibliothèque qui simplifie la création et la gestion des e-mails et des boîtes aux lettres à l'aide de C#.
+
+**Comment installer Aspose.Email ?**  
+Utilisez le gestionnaire de packages NuGet, les commandes CLI ou l’installation directe de l’IDE pour l’ajouter à votre projet.
+
+**Quelles sont les utilisations courantes d’ExchangeClient ?**  
+Automatisation du filtrage des e-mails en fonction de divers critères tels que la date, l'expéditeur et le destinataire.
+
+**Puis-je filtrer les e-mails par type de contenu ?**  
+Oui, en utilisant des générateurs de requêtes comme `ExchangeQueryBuilder`, vous pouvez spécifier des types de contenu, y compris des notifications de livraison.
+
+**Que se passe-t-il si mon application plante lors de l’accès à des boîtes aux lettres volumineuses ?**  
+Assurez une gestion efficace de la mémoire et de la connexion comme indiqué dans la section Considérations sur les performances.

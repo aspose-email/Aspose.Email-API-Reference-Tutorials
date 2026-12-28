@@ -173,11 +173,15 @@ Prochaines étapes :
 - Intégrez ces fonctionnalités dans des applications ou des flux de travail plus volumineux.
 
 ## Section FAQ
-1. **Comment résoudre les problèmes de connexion avec un serveur POP3 ?**
-   - Assurez-vous que vos paramètres réseau autorisent les connexions sortantes vers le port spécifié (généralement 110 pour les connexions non chiffrées). Vérifiez l'exactitude des informations d'identification et la disponibilité du serveur.
-2. **Aspose.Email peut-il gérer les connexions cryptées ?**
-   - Oui, configurez votre Pop3Client pour utiliser SSL/TLS en définissant les propriétés appropriées.
-3. **Quelles optimisations de performances puis-je appliquer lors de la récupération des e-mails ?**
-   - Utilisez des critères de requête efficaces et traitez les messages par lots. Supprimez les objets de manière appropriée pour gérer efficacement les ressources.
-4. **Comment gérer de gros volumes de récupération d'e-mails ?**
-   - Implémentez le traitement asynchrone et paginez les résultats lorsque cela est possible pour maintenir la réactivité de l'application.
+
+**Comment résoudre les problèmes de connexion avec un serveur POP3 ?**  
+Assurez-vous que vos paramètres réseau autorisent les connexions sortantes vers le port spécifié (généralement 110 pour les connexions non chiffrées). Vérifiez l'exactitude des informations d'identification et la disponibilité du serveur.
+
+**Aspose.Email peut-il gérer les connexions cryptées ?**  
+Oui, configurez votre Pop3Client pour utiliser SSL/TLS en définissant les propriétés appropriées.
+
+**Quelles optimisations de performances puis-je appliquer lors de la récupération des e-mails ?**  
+Utilisez des critères de requête efficaces et traitez les messages par lots. Supprimez les objets de manière appropriée pour gérer efficacement les ressources.
+
+**Comment gérer de gros volumes de récupération d'e-mails ?**  
+Implémentez le traitement asynchrone et paginez les résultats lorsque cela est possible pour maintenir la réactivité de l'application.

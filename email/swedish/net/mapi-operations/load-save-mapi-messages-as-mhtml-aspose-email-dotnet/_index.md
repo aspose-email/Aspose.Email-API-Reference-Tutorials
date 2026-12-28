@@ -159,11 +159,15 @@ I den här handledningen har du lärt dig hur du laddar MAPI-meddelanden från f
 - Utforska ytterligare funktioner som Aspose.Email erbjuder för .NET.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Email gratis?**
-   - Ja, du kan börja med en 30-dagars gratis provlicens för att testa alla funktioner utan begränsningar.
-2. **Vilka format stöder Aspose.Email förutom MAPI och MHTML?**
-   - Den stöder olika e-postformat inklusive EML, MSG, PST och mer.
-3. **Hur hanterar jag stora filer i Aspose.Email?**
-   - Använd minneseffektiva tekniker som strömning för att läsa/skriva stora filer.
-4. **Kan jag integrera den här funktionen i en webbapplikation?**
-   - Absolut! Den här funktionen är idealisk för webbapplikationer som kräver funktioner för e-posthantering.
+
+**Kan jag använda Aspose.Email gratis?**  
+Ja, du kan börja med en 30-dagars gratis provlicens för att testa alla funktioner utan begränsningar.
+
+**Vilka format stöder Aspose.Email förutom MAPI och MHTML?**  
+Den stöder olika e-postformat inklusive EML, MSG, PST och mer.
+
+**Hur hanterar jag stora filer i Aspose.Email?**  
+Använd minneseffektiva tekniker som strömning för att läsa/skriva stora filer.
+
+**Kan jag integrera den här funktionen i en webbapplikation?**  
+Absolut! Den här funktionen är idealisk för webbapplikationer som kräver funktioner för e-posthantering.

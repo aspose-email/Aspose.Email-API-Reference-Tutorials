@@ -156,20 +156,20 @@ Készen állsz arra, hogy új tudásodat a gyakorlatban is alkalmazd? Próbáld 
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek hatékonyan nagyméretű PST fájlokat az Aspose.Email for .NET használatával?**
-   - Fontolja meg a feladatok kisebb, kezelhető részekre bontását, és használjon kötegelt feldolgozási technikákat.
+**Hogyan kezelhetek hatékonyan nagyméretű PST fájlokat az Aspose.Email for .NET használatával?**  
+Fontolja meg a feladatok kisebb, kezelhető részekre bontását, és használjon kötegelt feldolgozási technikákat.
 
-2. **Létrehozhatok beágyazott almappákat egy PST fájlon belül?**
-   - Igen, rekurzívan hozzáadhat almappákat az e-mailek további rendszerezéséhez.
+**Létrehozhatok beágyazott almappákat egy PST fájlon belül?**  
+Igen, rekurzívan hozzáadhat almappákat az e-mailek további rendszerezéséhez.
 
-3. **Milyen korlátai vannak a PST fájlok Aspose.Email for .NET segítségével történő létrehozásának?**
-   - Bár hatékony, Unicode vagy ANSI formátumok használatakor ügyeljen az Outlook formátumspecifikációinak betartására.
+**Milyen korlátai vannak a PST fájlok Aspose.Email for .NET segítségével történő létrehozásának?**  
+Bár hatékony, Unicode vagy ANSI formátumok használatakor ügyeljen az Outlook formátumspecifikációinak betartására.
 
-4. **Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat a PST létrehozása során?**
-   - Ellenőrizze duplán a könyvtárengedélyeket és elérési utakat, hogy biztosítsa az alkalmazás általi hozzáférhetőséget.
+**Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat a PST létrehozása során?**  
+Ellenőrizze duplán a könyvtárengedélyeket és elérési utakat, hogy biztosítsa az alkalmazás általi hozzáférhetőséget.
 
-5. **Használható az Aspose.Email többszálú környezetben több PST fájl egyidejű feldolgozására?**
-   - Igen, de a szálak biztonságát gondosan kell kezelni, hogy elkerüljük a konfliktusokat a megosztott erőforrások elérésekor.
+**Használható az Aspose.Email többszálú környezetben több PST fájl egyidejű feldolgozására?**  
+Igen, de a szálak biztonságát gondosan kell kezelni, hogy elkerüljük a konfliktusokat a megosztott erőforrások elérésekor.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

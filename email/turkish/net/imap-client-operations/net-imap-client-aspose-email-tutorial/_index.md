@@ -141,20 +141,20 @@ Sonraki adımlar: IMAP istemci kurulumunu mevcut uygulamalarınıza entegre eder
 
 ## SSS Bölümü
 
-1. **Kimlik doğrulama hatalarını nasıl giderebilirim?**
-   - Doğru kimlik bilgilerini ve sunucunun 993 numaralı portta SSL/TLS'yi desteklediğinden emin olun.
-   
-2. **Bu kodu diğer IMAP sunucularında kullanabilir miyim?**
-   - Evet, değiştir `"imap.gmail.com"` sunucunuzun adresini girin ve ayarlarınızı buna göre yapın.
+**Kimlik doğrulama hatalarını nasıl giderebilirim?**  
+Doğru kimlik bilgilerini ve sunucunun 993 numaralı portta SSL/TLS'yi desteklediğinden emin olun.
 
-3. **Ne yapar? `SecurityOptions.Auto` Yapmak?**
-   - Mevcut en iyi güvenlik protokolünü (SSL/TLS) otomatik olarak müzakere eder.
-   
-4. **Mesajları EML dışındaki formatlarda nasıl kaydedebilirim?**
-   - Kaydedilen e-postalarınızı MSG veya PDF gibi farklı formatlara dönüştürmek için Aspose.Email'in dönüştürme yöntemlerini kullanın.
+**Bu kodu diğer IMAP sunucularında kullanabilir miyim?**  
+Evet, değiştir `"imap.gmail.com"` sunucunuzun adresini girin ve ayarlarınızı buna göre yapın.
 
-5. **Eğer ne yapmalıyım? `client.ListMessages()` boş bir koleksiyon mu döndürüyor?**
-   - Gelen kutusuna erişim haklarınız olduğunu doğrulayın ve herhangi bir ağ sorunu olup olmadığını kontrol edin.
+**Ne yapar? `SecurityOptions.Auto` Yapmak?**  
+Mevcut en iyi güvenlik protokolünü (SSL/TLS) otomatik olarak müzakere eder.
+
+**Mesajları EML dışındaki formatlarda nasıl kaydedebilirim?**  
+Kaydedilen e-postalarınızı MSG veya PDF gibi farklı formatlara dönüştürmek için Aspose.Email'in dönüştürme yöntemlerini kullanın.
+
+**Eğer ne yapmalıyım? `client.ListMessages()` boş bir koleksiyon mu döndürüyor?**  
+Gelen kutusuna erişim haklarınız olduğunu doğrulayın ve herhangi bir ağ sorunu olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

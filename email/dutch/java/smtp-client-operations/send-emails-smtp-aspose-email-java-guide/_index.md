@@ -150,16 +150,20 @@ Om de volgende stap te zetten, kunt u meer functies verkennen die Aspose.Email v
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik bijlagen in e-mails met Aspose.Email?**
-   - Gebruik `MailMessage`'S `addAttachment()` Methode om bestanden in uw e-mail op te nemen.
-2. **Kan ik OAuth 2.0 gebruiken voor authenticatie in plaats van een wachtwoord?**
-   - Ja, configureer de SMTP-client met OAuth-referenties volgens de richtlijnen van Gmail.
-3. **Wat zijn veelvoorkomende fouten bij het verzenden van e-mails via Aspose.Email?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste serverinstellingen en problemen met de netwerkconnectiviteit.
-4. **Is het mogelijk om e-mails in HTML-formaat te versturen?**
-   - Set `message.isBodyHtml(true);` om HTML-inhoud in de hoofdtekst van uw e-mail in te schakelen.
-5. **Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken?**
-   - Overweeg een wachtrijsysteem te implementeren en e-mails asynchroon te versturen.
+**Hoe verwerk ik bijlagen in e-mails met Aspose.Email?**  
+Gebruik `MailMessage`'S `addAttachment()` Methode om bestanden in uw e-mail op te nemen.
+
+**Kan ik OAuth 2.0 gebruiken voor authenticatie in plaats van een wachtwoord?**  
+Ja, configureer de SMTP-client met OAuth-referenties volgens de richtlijnen van Gmail.
+
+**Wat zijn veelvoorkomende fouten bij het verzenden van e-mails via Aspose.Email?**  
+Veelvoorkomende problemen zijn onder meer onjuiste serverinstellingen en problemen met de netwerkconnectiviteit.
+
+**Is het mogelijk om e-mails in HTML-formaat te versturen?**  
+Set `message.isBodyHtml(true);` om HTML-inhoud in de hoofdtekst van uw e-mail in te schakelen.
+
+**Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken?**  
+Overweeg een wachtrijsysteem te implementeren en e-mails asynchroon te versturen.
 
 ## Bronnen
 

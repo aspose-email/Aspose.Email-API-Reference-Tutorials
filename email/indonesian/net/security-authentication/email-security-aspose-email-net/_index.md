@@ -152,16 +152,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka untuk mengelola email, termasuk memuat, mengirim, dan menerima pesan dalam aplikasi .NET.
-2. **Bagaimana cara memecahkan masalah kesalahan enkripsi?**
-   - Pastikan sertifikatnya valid dan belum kedaluwarsa. Periksa jalur file dan izin Anda.
-3. **Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk Java dan Android.
-4. **Jenis email apa yang dapat saya enkripsi menggunakan Aspose.Email?**
-   - Anda dapat mengenkripsi pesan email apa pun yang sesuai MIME.
-5. **Apakah mungkin untuk memproses beberapa email secara batch untuk enkripsi atau dekripsi?**
-   - Ya, ulangi kumpulan pesan dan terapkan logika yang sama dalam satu lingkaran.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka untuk mengelola email, termasuk memuat, mengirim, dan menerima pesan dalam aplikasi .NET.
+
+**Bagaimana cara memecahkan masalah kesalahan enkripsi?**  
+Pastikan sertifikatnya valid dan belum kedaluwarsa. Periksa jalur file dan izin Anda.
+
+**Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk Java dan Android.
+
+**Jenis email apa yang dapat saya enkripsi menggunakan Aspose.Email?**  
+Anda dapat mengenkripsi pesan email apa pun yang sesuai MIME.
+
+**Apakah mungkin untuk memproses beberapa email secara batch untuk enkripsi atau dekripsi?**  
+Ya, ulangi kumpulan pesan dan terapkan logika yang sama dalam satu lingkaran.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

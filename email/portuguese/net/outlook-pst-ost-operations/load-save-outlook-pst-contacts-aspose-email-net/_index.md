@@ -163,20 +163,20 @@ Pronto para colocar suas novas habilidades em prática? Experimente diferentes a
 
 ## Seção de perguntas frequentes
 
-1. **Posso carregar arquivos PST do armazenamento em nuvem?**
-   - Sim, você precisará de etapas adicionais para baixar o arquivo localmente antes de carregá-lo.
+**Posso carregar arquivos PST do armazenamento em nuvem?**  
+Sim, você precisará de etapas adicionais para baixar o arquivo localmente antes de carregá-lo.
 
-2. **se meu arquivo PST estiver criptografado?**
-   - Certifique-se de ter a senha correta definida ao acessar o arquivo PST usando o Aspose.Email.
+**se meu arquivo PST estiver criptografado?**  
+Certifique-se de ter a senha correta definida ao acessar o arquivo PST usando o Aspose.Email.
 
-3. **Como posso lidar com arquivos PST grandes sem ficar sem memória?**
-   - Considere processar os contatos em lotes menores e descartar os objetos imediatamente.
+**Como posso lidar com arquivos PST grandes sem ficar sem memória?**  
+Considere processar os contatos em lotes menores e descartar os objetos imediatamente.
 
-4. **Este método pode ser usado com versões mais antigas do Outlook?**
-   - Sim, desde que o formato PST seja suportado por essas versões.
+**Este método pode ser usado com versões mais antigas do Outlook?**  
+Sim, desde que o formato PST seja suportado por essas versões.
 
-5. **Quais são alguns erros comuns que posso encontrar?**
-   - Pastas ausentes ou caminhos de arquivo incorretos podem levar a exceções; certifique-se de que suas estruturas de diretório estejam precisas.
+**Quais são alguns erros comuns que posso encontrar?**  
+Pastas ausentes ou caminhos de arquivo incorretos podem levar a exceções; certifique-se de que suas estruturas de diretório estejam precisas.
 
 ## Recursos
 

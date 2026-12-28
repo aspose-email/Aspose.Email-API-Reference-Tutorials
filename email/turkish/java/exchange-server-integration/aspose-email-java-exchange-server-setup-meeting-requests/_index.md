@@ -174,16 +174,21 @@ En iyi performansı sağlamak için:
 Java için Aspose.Email'i başarıyla kurdunuz, bir Exchange Server'a bağlandınız ve toplantı istekleri oluşturdunuz. Bu beceriler, kuruluşunuzun iletişim verimliliğini artırmak için sayısız olasılık sunar. Aspose.Email'in diğer özelliklerini keşfetmeye devam etmek için şuraya bakın: [belgeleme](https://reference.aspose.com/email/java/).
 
 ## SSS Bölümü (H2)
-1. **Java için Aspose.Email nedir?**
-   - Exchange gibi sunucu protokolleriyle e-posta otomasyonunu ve entegrasyonunu basitleştiren bir kütüphane.
-2. **Aspose.Email için lisans nasıl edinebilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sitesi](https://purchase.aspose.com/buy) veya aynı sayfadan geçici lisans alabilirsiniz.
-3. **Exchange Server olmadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, SMTP ve IMAP dahil olmak üzere çeşitli e-posta protokollerini destekler.
-4. **Kurulum sırasında yaygın sorunlar nelerdir? `ExchangeClient`?**
-   - Bağlantı hataları genellikle yanlış sunucu URL'leri veya kimlik bilgilerinden kaynaklanır.
-5. **Aspose.Email ile performansı nasıl optimize edebilirim?**
-   - Düzenli güncellemeler ve etkili kodlama uygulamaları optimum performansın korunmasına yardımcı olur.
+
+**Java için Aspose.Email nedir?**  
+Exchange gibi sunucu protokolleriyle e-posta otomasyonunu ve entegrasyonunu basitleştiren bir kütüphane.
+
+**Aspose.Email için lisans nasıl edinebilirim?**  
+Ziyaret etmek [Aspose'un satın alma sitesi](https://purchase.aspose.com/buy) veya aynı sayfadan geçici lisans alabilirsiniz.
+
+**Exchange Server olmadan Aspose.Email'i kullanabilir miyim?**  
+Evet, SMTP ve IMAP dahil olmak üzere çeşitli e-posta protokollerini destekler.
+
+**Kurulum sırasında yaygın sorunlar nelerdir? `ExchangeClient`?**  
+Bağlantı hataları genellikle yanlış sunucu URL'leri veya kimlik bilgilerinden kaynaklanır.
+
+**Aspose.Email ile performansı nasıl optimize edebilirim?**  
+Düzenli güncellemeler ve etkili kodlama uygulamaları optimum performansın korunmasına yardımcı olur.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

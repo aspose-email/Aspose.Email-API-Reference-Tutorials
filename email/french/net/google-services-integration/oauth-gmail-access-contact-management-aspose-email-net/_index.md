@@ -151,16 +151,21 @@ En suivant ce guide, vous avez acquis les connaissances nécessaires pour intég
 **Prochaines étapes**Expérimentez les fonctionnalités supplémentaires fournies par Aspose.Email et explorez d'autres intégrations.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de travailler avec des e-mails sur différentes plates-formes.
-2. **Comment gérer les jetons OAuth expirés ?**
-   - Utilisez le jeton d’actualisation pour obtenir un nouveau jeton d’accès si nécessaire.
-3. **Puis-je récupérer des contacts de plusieurs comptes Gmail simultanément ?**
-   - Oui, en initialisant séparément `IGmailClient` instances pour chaque compte.
-4. **Dans quels formats puis-je enregistrer mes contacts ?**
-   - MSG et VCF sont des formats couramment utilisés pris en charge par Aspose.Email.
-5. **Y a-t-il une limite au nombre de contacts que je peux récupérer ?**
-   - Les API Google ont des limites d'utilisation ; reportez-vous à leur documentation pour plus de détails.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de travailler avec des e-mails sur différentes plates-formes.
+
+**Comment gérer les jetons OAuth expirés ?**  
+Utilisez le jeton d’actualisation pour obtenir un nouveau jeton d’accès si nécessaire.
+
+**Puis-je récupérer des contacts de plusieurs comptes Gmail simultanément ?**  
+Oui, en initialisant séparément `IGmailClient` instances pour chaque compte.
+
+**Dans quels formats puis-je enregistrer mes contacts ?**  
+MSG et VCF sont des formats couramment utilisés pris en charge par Aspose.Email.
+
+**Y a-t-il une limite au nombre de contacts que je peux récupérer ?**  
+Les API Google ont des limites d'utilisation ; reportez-vous à leur documentation pour plus de détails.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

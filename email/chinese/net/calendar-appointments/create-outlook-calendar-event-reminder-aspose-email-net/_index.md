@@ -141,16 +141,21 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 准备好提升您的日历管理技能了吗？不妨尝试在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **使用 Aspose.Email .NET 的系统要求是什么？**
-   - 您需要一个 .NET 环境（例如，Visual Studio）并可以访问 Aspose.Email 库。
-2. **设置提醒时如何处理错误？**
-   - 确保输入的数据有效，尤其是日期和时间，以避免常见错误。
-3. **我可以使用这种方法创建重复事件吗？**
-   - 是的，通过修改 `Appointment` 对象属性，然后再将其转换为 `MapiMessage`。
-4. **是否可以将此功能集成到现有应用程序中？**
-   - 当然！Aspose.Email 可以与各种 .NET 应用程序集成。
-5. **如果我遇到许可问题怎么办？**
-   - 请参阅 Aspose 官方网站以获取有关获取和排除许可证故障的指导。
+
+**使用 Aspose.Email .NET 的系统要求是什么？**  
+您需要一个 .NET 环境（例如，Visual Studio）并可以访问 Aspose.Email 库。
+
+**设置提醒时如何处理错误？**  
+确保输入的数据有效，尤其是日期和时间，以避免常见错误。
+
+**我可以使用这种方法创建重复事件吗？**  
+是的，通过修改 `Appointment` 对象属性，然后再将其转换为 `MapiMessage`。
+
+**是否可以将此功能集成到现有应用程序中？**  
+当然！Aspose.Email 可以与各种 .NET 应用程序集成。
+
+**如果我遇到许可问题怎么办？**  
+请参阅 Aspose 官方网站以获取有关获取和排除许可证故障的指导。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)

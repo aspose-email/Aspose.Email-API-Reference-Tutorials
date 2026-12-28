@@ -140,16 +140,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc triển
 Sẵn sàng đưa ứng dụng của bạn lên tầm cao mới? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email .NET hỗ trợ những nền tảng nào?**
-   - Nó hỗ trợ tất cả các nền tảng .NET chính, bao gồm .NET Core và .NET 5+.
-2. **Tôi có thể sử dụng Aspose.Email cho các hoạt động email quy mô lớn không?**
-   - Có, nó được thiết kế để xử lý hiệu quả khối lượng email lớn.
-3. **Có mất phí khi sử dụng Aspose.Email không?**
-   - Có các tùy chọn dùng thử miễn phí; tuy nhiên, để có đầy đủ tính năng, bạn cần phải mua giấy phép.
-4. **Làm thế nào để khắc phục sự cố kết nối SMTP?**
-   - Đảm bảo thông tin chi tiết và thông tin đăng nhập máy chủ của bạn là chính xác. Kiểm tra cài đặt tường lửa mạng.
-5. **Tôi có thể phân tích email từ nhiều tài khoản cùng lúc không?**
-   - Có, bằng cách khởi tạo riêng biệt `ImapClient` hoặc `Pop3Client` trường hợp cho mỗi tài khoản.
+
+**Aspose.Email .NET hỗ trợ những nền tảng nào?**  
+Nó hỗ trợ tất cả các nền tảng .NET chính, bao gồm .NET Core và .NET 5+.
+
+**Tôi có thể sử dụng Aspose.Email cho các hoạt động email quy mô lớn không?**  
+Có, nó được thiết kế để xử lý hiệu quả khối lượng email lớn.
+
+**Có mất phí khi sử dụng Aspose.Email không?**  
+Có các tùy chọn dùng thử miễn phí; tuy nhiên, để có đầy đủ tính năng, bạn cần phải mua giấy phép.
+
+**Làm thế nào để khắc phục sự cố kết nối SMTP?**  
+Đảm bảo thông tin chi tiết và thông tin đăng nhập máy chủ của bạn là chính xác. Kiểm tra cài đặt tường lửa mạng.
+
+**Tôi có thể phân tích email từ nhiều tài khoản cùng lúc không?**  
+Có, bằng cách khởi tạo riêng biệt `ImapClient` hoặc `Pop3Client` trường hợp cho mỗi tài khoản.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

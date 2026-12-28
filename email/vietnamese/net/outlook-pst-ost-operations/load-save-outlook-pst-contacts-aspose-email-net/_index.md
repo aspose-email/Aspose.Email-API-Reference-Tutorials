@@ -163,20 +163,20 @@ Sẵn sàng áp dụng các kỹ năng mới học được của bạn vào th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể tải tệp PST từ bộ nhớ đám mây không?**
-   - Có, bạn sẽ cần thực hiện các bước bổ sung để tải tệp xuống cục bộ trước khi tải tệp đó.
+**Tôi có thể tải tệp PST từ bộ nhớ đám mây không?**  
+Có, bạn sẽ cần thực hiện các bước bổ sung để tải tệp xuống cục bộ trước khi tải tệp đó.
 
-2. **Nếu tệp PST của tôi bị mã hóa thì sao?**
-   - Đảm bảo bạn đã đặt đúng mật khẩu khi truy cập tệp PST bằng Aspose.Email.
+**Nếu tệp PST của tôi bị mã hóa thì sao?**  
+Đảm bảo bạn đã đặt đúng mật khẩu khi truy cập tệp PST bằng Aspose.Email.
 
-3. **Làm thế nào để xử lý các tệp PST lớn mà không hết bộ nhớ?**
-   - Hãy cân nhắc xử lý các tiếp điểm theo từng đợt nhỏ hơn và loại bỏ các vật thể ngay lập tức.
+**Làm thế nào để xử lý các tệp PST lớn mà không hết bộ nhớ?**  
+Hãy cân nhắc xử lý các tiếp điểm theo từng đợt nhỏ hơn và loại bỏ các vật thể ngay lập tức.
 
-4. **Phương pháp này có thể sử dụng với các phiên bản Outlook cũ hơn không?**
-   - Có, miễn là định dạng PST được các phiên bản đó hỗ trợ.
+**Phương pháp này có thể sử dụng với các phiên bản Outlook cũ hơn không?**  
+Có, miễn là định dạng PST được các phiên bản đó hỗ trợ.
 
-5. **Một số lỗi phổ biến mà tôi có thể gặp phải là gì?**
-   - Các thư mục bị thiếu hoặc đường dẫn tệp không chính xác có thể dẫn đến ngoại lệ; hãy đảm bảo cấu trúc thư mục của bạn là chính xác.
+**Một số lỗi phổ biến mà tôi có thể gặp phải là gì?**  
+Các thư mục bị thiếu hoặc đường dẫn tệp không chính xác có thể dẫn đến ngoại lệ; hãy đảm bảo cấu trúc thư mục của bạn là chính xác.
 
 ## Tài nguyên
 

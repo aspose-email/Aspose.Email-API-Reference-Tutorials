@@ -157,20 +157,20 @@ Berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspose.Email atau men
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang menyediakan fungsionalitas penanganan email, termasuk autentikasi OAuth dan manajemen Google Kalender.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang menyediakan fungsionalitas penanganan email, termasuk autentikasi OAuth dan manajemen Google Kalender.
 
-2. **Bagaimana cara memperoleh token penyegaran?**
-   - Gunakan `GoogleOAuthHelper.GetAccessToken` metode untuk mengambil token akses dan penyegaran.
+**Bagaimana cara memperoleh token penyegaran?**  
+Gunakan `GoogleOAuthHelper.GetAccessToken` metode untuk mengambil token akses dan penyegaran.
 
-3. **Bisakah saya memperbarui beberapa kalender sekaligus?**
-   - Sementara Aspose.Email menangani satu kalender per operasi, Anda dapat mengulang ID kalender untuk pembaruan batch.
+**Bisakah saya memperbarui beberapa kalender sekaligus?**  
+Sementara Aspose.Email menangani satu kalender per operasi, Anda dapat mengulang ID kalender untuk pembaruan batch.
 
-4. **Apa yang harus saya lakukan jika token akses saya kedaluwarsa?**
-   - Gunakan token penyegaran untuk mendapatkan token akses baru dengan memanggil `GoogleOAuthHelper.GetAccessToken` lagi.
+**Apa yang harus saya lakukan jika token akses saya kedaluwarsa?**  
+Gunakan token penyegaran untuk mendapatkan token akses baru dengan memanggil `GoogleOAuthHelper.GetAccessToken` lagi.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Email?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Email?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 

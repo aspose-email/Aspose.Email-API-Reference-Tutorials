@@ -200,16 +200,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u Aspose.Email instelt voor Jav
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor Java?**
-   - Een krachtige bibliotheek voor het verwerken van e-mails binnen Java-toepassingen.
-2. **Hoe verwerk ik grote datasets in Mail Merge?**
-   - Overweeg het gebruik van streaming API's en optimaliseer uw gegevensstructuur.
-3. **Kan ik in de sjabloon ook andere tijdelijke aanduidingen dan tekst gebruiken?**
-   - Ja, u kunt aangepaste routines gebruiken om dynamische inhoud te genereren.
-4. **Wat zijn veelvoorkomende problemen bij het instellen van Mail Merge?**
-   - Controleer op onjuiste tijdelijke aanduidingen of niet-overeenkomende gegevensbronkolommen.
-5. **Hoe krijg ik ondersteuning als ik problemen ondervind?**
-   - Bezoek de Aspose-forums of hun officiële ondersteuningskanalen.
+**Wat is Aspose.Email voor Java?**  
+Een krachtige bibliotheek voor het verwerken van e-mails binnen Java-toepassingen.
+
+**Hoe verwerk ik grote datasets in Mail Merge?**  
+Overweeg het gebruik van streaming API's en optimaliseer uw gegevensstructuur.
+
+**Kan ik in de sjabloon ook andere tijdelijke aanduidingen dan tekst gebruiken?**  
+Ja, u kunt aangepaste routines gebruiken om dynamische inhoud te genereren.
+
+**Wat zijn veelvoorkomende problemen bij het instellen van Mail Merge?**  
+Controleer op onjuiste tijdelijke aanduidingen of niet-overeenkomende gegevensbronkolommen.
+
+**Hoe krijg ik ondersteuning als ik problemen ondervind?**  
+Bezoek de Aspose-forums of hun officiële ondersteuningskanalen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/java/)

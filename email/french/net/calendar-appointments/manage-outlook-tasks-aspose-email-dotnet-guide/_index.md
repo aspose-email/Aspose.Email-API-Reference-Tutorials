@@ -153,16 +153,21 @@ En suivant ce guide, vous avez appris à créer et configurer des tâches MAPI a
 Prêt à passer à l'étape suivante ? Implémentez cette solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   - Visite [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez leurs instructions pour obtenir un permis temporaire.
-2. **Puis-je intégrer la gestion des tâches à d’autres systèmes logiciels ?**
-   - Oui, vous pouvez utiliser des API pour connecter les fonctionnalités d'Aspose.Email aux systèmes CRM ou ERP afin d'automatiser la création et les mises à jour des tâches.
-3. **Quelles sont les erreurs courantes lors de la création de fichiers PST ?**
-   - Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers et les problèmes d'autorisations. Assurez-vous que votre application dispose d'un accès en écriture au répertoire spécifié.
-4. **Est-il possible de mettre à jour une tâche MAPI existante ?**
-   - Oui, vous pouvez récupérer et modifier des tâches en les chargeant à partir d'un fichier PST à l'aide de `MapiMessage.Load` et mettre à jour leurs propriétés.
-5. **Comment gérer efficacement de gros volumes de tâches ?**
-   - Envisagez de traiter les tâches par lots et d’optimiser votre code pour les opérations asynchrones afin d’améliorer les performances.
+
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visite [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez leurs instructions pour obtenir un permis temporaire.
+
+**Puis-je intégrer la gestion des tâches à d’autres systèmes logiciels ?**  
+Oui, vous pouvez utiliser des API pour connecter les fonctionnalités d'Aspose.Email aux systèmes CRM ou ERP afin d'automatiser la création et les mises à jour des tâches.
+
+**Quelles sont les erreurs courantes lors de la création de fichiers PST ?**  
+Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers et les problèmes d'autorisations. Assurez-vous que votre application dispose d'un accès en écriture au répertoire spécifié.
+
+**Est-il possible de mettre à jour une tâche MAPI existante ?**  
+Oui, vous pouvez récupérer et modifier des tâches en les chargeant à partir d'un fichier PST à l'aide de `MapiMessage.Load` et mettre à jour leurs propriétés.
+
+**Comment gérer efficacement de gros volumes de tâches ?**  
+Envisagez de traiter les tâches par lots et d’optimiser votre code pour les opérations asynchrones afin d’améliorer les performances.
 
 ## Ressources
 - [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)

@@ -153,20 +153,21 @@ Dieses Tutorial bietet eine umfassende Anleitung zur Implementierung von Serienb
 Sind Sie bereit, Ihre E-Mail-Automatisierung auf die nächste Stufe zu heben? Entdecken Sie die [Aspose.Email-Dokumentation](https://reference.aspose.com/email/net/) für weitere Einblicke und Tipps!
 
 ## FAQ-Bereich
-1. **Wie behebe ich SMTP-Verbindungsfehler in Aspose.Email?**
-   - Stellen Sie sicher, dass die Servereinstellungen, Anmeldeinformationen und Netzwerkkonnektivität korrekt sind.
 
-2. **Kann ich Aspose.Email zum Senden von E-Mails mit Anhängen verwenden?**
-   - Ja, Sie können Dateien anhängen mit dem `Attachments` Eigentum von `MailMessage`.
+**Wie behebe ich SMTP-Verbindungsfehler in Aspose.Email?**  
+Stellen Sie sicher, dass die Servereinstellungen, Anmeldeinformationen und Netzwerkkonnektivität korrekt sind.
 
-3. **Ist es möglich, E-Mail-Inhalte mit HTML in Aspose.Email zu formatieren?**
-   - Absolut! Nutzen Sie die `HtmlBody` Eigenschaft, um HTML-Inhalte einzuschließen.
+**Kann ich Aspose.Email zum Senden von E-Mails mit Anhängen verwenden?**  
+Ja, Sie können Dateien anhängen mit dem `Attachments` Eigentum von `MailMessage`.
 
-4. **Welche Probleme treten bei Serienbriefvorgängen häufig auf?**
-   - Falsche Datenbindungen oder Vorlagensyntax können zu Fehlern führen.
+**Ist es möglich, E-Mail-Inhalte mit HTML in Aspose.Email zu formatieren?**  
+Absolut! Nutzen Sie die `HtmlBody` Eigenschaft, um HTML-Inhalte einzuschließen.
 
-5. **Wie verwalte ich große Mengen an E-Mails effizient?**
-   - Implementieren Sie Batchverarbeitung und optimieren Sie Ihre Datenquellenabfragen für eine bessere Leistung.
+**Welche Probleme treten bei Serienbriefvorgängen häufig auf?**  
+Falsche Datenbindungen oder Vorlagensyntax können zu Fehlern führen.
+
+**Wie verwalte ich große Mengen an E-Mails effizient?**  
+Implementieren Sie Batchverarbeitung und optimieren Sie Ihre Datenquellenabfragen für eine bessere Leistung.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

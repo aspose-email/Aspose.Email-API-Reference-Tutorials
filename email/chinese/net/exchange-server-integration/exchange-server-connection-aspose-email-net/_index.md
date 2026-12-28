@@ -154,20 +154,20 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 它是一个使用 .NET 促进 Exchange 服务器上电子邮件自动化的库。
+**什么是 Aspose.Email for .NET？**  
+它是一个使用 .NET 促进 Exchange 服务器上电子邮件自动化的库。
 
-2. **我可以将 Aspose.Email 与不同版本的 .NET 一起使用吗？**
-   - 是的，它支持.NET Framework 和 .NET Core/5+/6+。
+**我可以将 Aspose.Email 与不同版本的 .NET 一起使用吗？**  
+是的，它支持.NET Framework 和 .NET Core/5+/6+。
 
-3. **我是否需要互联网连接才能连接到本地 Exchange 服务器？**
-   - 仅当您的服务器需要通过网络进行身份验证时才需要互联网连接。
+**我是否需要互联网连接才能连接到本地 Exchange 服务器？**  
+仅当您的服务器需要通过网络进行身份验证时才需要互联网连接。
 
-4. **如何处理 Aspose.Email 的许可证到期？**
-   - 通过以下方式更新您的许可证 [Aspose购买页面](https://purchase.aspose.com/buy) 到期之前。
+**如何处理 Aspose.Email 的许可证到期？**  
+通过以下方式更新您的许可证 [Aspose购买页面](https://purchase.aspose.com/buy) 到期之前。
 
-5. **连接到 Exchange Server 时有哪些常见问题？**
-   - 常见问题包括服务器 URL 不正确、凭据无效以及网络连接问题。
+**连接到 Exchange Server 时有哪些常见问题？**  
+常见问题包括服务器 URL 不正确、凭据无效以及网络连接问题。
 
 ## 资源
 

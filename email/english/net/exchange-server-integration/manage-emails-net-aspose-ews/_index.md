@@ -165,20 +165,20 @@ This tutorial guided you through connecting to an Exchange Server, creating and 
 
 ## FAQ Section
 
-1. **What is Exchange Web Services (EWS)?**
-   - EWS provides programmatic access to Exchange Server functionalities, enabling interaction with emails, calendars, contacts, etc.
+**What is Exchange Web Services (EWS)?**  
+EWS provides programmatic access to Exchange Server functionalities, enabling interaction with emails, calendars, contacts, etc.
 
-2. **How do I obtain a temporary license for Aspose.Email?**
-   - Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
+**How do I obtain a temporary license for Aspose.Email?**  
+Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
 
-3. **Can I use Aspose.Email in a multi-threaded environment?**
-   - Yes, but manage instances properly to avoid conflicts between threads.
+**Can I use Aspose.Email in a multi-threaded environment?**  
+Yes, but manage instances properly to avoid conflicts between threads.
 
-4. **What are common issues when connecting to Exchange Server?**
-   - Network connectivity problems, incorrect credentials, or server downtime might cause connection failures.
+**What are common issues when connecting to Exchange Server?**  
+Network connectivity problems, incorrect credentials, or server downtime might cause connection failures.
 
-5. **How can I optimize email processing performance with Aspose.Email?**
-   - Use asynchronous operations and proper resource management techniques for enhanced efficiency.
+**How can I optimize email processing performance with Aspose.Email?**  
+Use asynchronous operations and proper resource management techniques for enhanced efficiency.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

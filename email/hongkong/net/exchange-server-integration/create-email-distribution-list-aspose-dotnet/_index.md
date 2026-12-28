@@ -129,20 +129,20 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個綜合性的庫，旨在處理 .NET 應用程式中的電子郵件。
+**什麼是 Aspose.Email for .NET？**  
+它是一個綜合性的庫，旨在處理 .NET 應用程式中的電子郵件。
 
-2. **我可以透過程式設計建立分發清單嗎？**
-   - 是的，使用上面概述的步驟。
+**我可以透過程式設計建立分發清單嗎？**  
+是的，使用上面概述的步驟。
 
-3. **我該如何處理大量電子郵件清單？**
-   - 實現批次和高效的記憶體管理技術。
+**我該如何處理大量電子郵件清單？**  
+實現批次和高效的記憶體管理技術。
 
-4. **在哪裡可以找到更多關於 Aspose.Email for .NET 的資源？**
-   - 訪問 [官方文檔](https://reference。aspose.com/email/net/).
+**在哪裡可以找到更多關於 Aspose.Email for .NET 的資源？**  
+訪問 [官方文檔](https://reference。aspose.com/email/net/).
 
-5. **如果我的執照過期了該怎麼辦？**
-   - 考慮購買新許可證或透過以下方式續訂現有許可證 [Aspose 網站](https://purchase。aspose.com/buy).
+**如果我的執照過期了該怎麼辦？**  
+考慮購買新許可證或透過以下方式續訂現有許可證 [Aspose 網站](https://purchase。aspose.com/buy).
 
 ## 資源
 - **文件**： [了解有關 Aspose.Email for .NET 的更多信息](https://reference.aspose.com/email/net/)

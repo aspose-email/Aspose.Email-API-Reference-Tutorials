@@ -141,16 +141,21 @@ class ConnectToIMAPServer {
 
 ## 常见问题解答部分
 ### 关于使用 Java 连接 IMAP 服务器的常见问题
-1. **处理连接失败的最佳方法是什么？**
-   - 实现重试逻辑并记录详细的错误消息以进行故障排除。
-2. **我可以在商业应用程序中使用 Aspose.Email for Java 吗？**
-   - 是的，但你必须从 [Aspose的购买页面](https://purchase。aspose.com/buy).
-3. **如何高效地处理大量电子邮件？**
-   - 使用批处理和异步操作来有效地管理负载。
-4. **连接到 IMAP 服务器时应考虑哪些安全措施？**
-   - 始终使用 SSL/TLS 进行加密，并遵循凭证管理的最佳实践。
-5. **是否可以将 Aspose.Email 与其他 Java 框架集成？**
-   - 是的，您可以将它与 Spring 或 Hibernate 等框架无缝集成以增强功能。
+
+**处理连接失败的最佳方法是什么？**  
+实现重试逻辑并记录详细的错误消息以进行故障排除。
+
+**我可以在商业应用程序中使用 Aspose.Email for Java 吗？**  
+是的，但你必须从 [Aspose的购买页面](https://purchase。aspose.com/buy).
+
+**如何高效地处理大量电子邮件？**  
+使用批处理和异步操作来有效地管理负载。
+
+**连接到 IMAP 服务器时应考虑哪些安全措施？**  
+始终使用 SSL/TLS 进行加密，并遵循凭证管理的最佳实践。
+
+**是否可以将 Aspose.Email 与其他 Java 框架集成？**  
+是的，您可以将它与 Spring 或 Hibernate 等框架无缝集成以增强功能。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)

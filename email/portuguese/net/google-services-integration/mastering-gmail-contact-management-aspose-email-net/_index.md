@@ -166,16 +166,20 @@ Pronto para dar um passo adiante? Experimente implementar essas soluções em se
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com a expiração do token?**
-   - Use o token de atualização para obter novos tokens de acesso conforme necessário.
-2. **Posso criar contatos com campos personalizados?**
-   - Sim, o Aspose.Email suporta uma ampla variedade de atributos de contato.
-3. **E se minhas chamadas de API falharem intermitentemente?**
-   - Implemente a lógica de repetição e garanta a estabilidade da rede antes de executar solicitações.
-4. **Há suporte para ambientes multilíngues?**
-   - O Aspose.Email foi projetado para ser versátil em diferentes plataformas de desenvolvimento.
-5. **Como posso proteger as credenciais do cliente?**
-   - Armazene-os com segurança usando variáveis de ambiente ou um sistema de cofre seguro.
+**Como lidar com a expiração do token?**  
+Use o token de atualização para obter novos tokens de acesso conforme necessário.
+
+**Posso criar contatos com campos personalizados?**  
+Sim, o Aspose.Email suporta uma ampla variedade de atributos de contato.
+
+**E se minhas chamadas de API falharem intermitentemente?**  
+Implemente a lógica de repetição e garanta a estabilidade da rede antes de executar solicitações.
+
+**Há suporte para ambientes multilíngues?**  
+O Aspose.Email foi projetado para ser versátil em diferentes plataformas de desenvolvimento.
+
+**Como posso proteger as credenciais do cliente?**  
+Armazene-os com segurança usando variáveis de ambiente ou um sistema de cofre seguro.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

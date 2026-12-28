@@ -163,11 +163,15 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere sumergirse
 ¿Listo para probarlo? ¡Implementa estas técnicas en tu próximo proyecto y optimiza tus procesos de gestión de correo electrónico!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es IMAP y en qué se diferencia de POP3?**
-   - IMAP (Protocolo de Acceso a Mensajes de Internet) permite acceder a los correos electrónicos directamente en el servidor, lo que permite que varios dispositivos accedan a la misma cuenta. POP3 (Protocolo de Oficina Postal 3), en cambio, descarga los mensajes para su almacenamiento local y, por lo general, los elimina del servidor.
-2. **¿Cómo puedo filtrar correos electrónicos según el remitente usando Aspose.Email?**
-   - Utilizar `builder.From.Contains("sender@example.com")` En tu `ImapQueryBuilder` para filtrar correos electrónicos enviados desde una dirección específica.
-3. **¿Qué debo hacer si mi conexión IMAP falla repetidamente?**
-   - Verifique la conectividad de la red, verifique los detalles y las credenciales del servidor y asegúrese de que no haya restricciones de firewall que bloqueen el puerto (normalmente 143 para IMAP).
-4. **¿Puede Aspose.Email gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Sí, mediante técnicas eficientes de creación de consultas y gestión de recursos.
+
+**¿Qué es IMAP y en qué se diferencia de POP3?**  
+IMAP (Protocolo de Acceso a Mensajes de Internet) permite acceder a los correos electrónicos directamente en el servidor, lo que permite que varios dispositivos accedan a la misma cuenta. POP3 (Protocolo de Oficina Postal 3), en cambio, descarga los mensajes para su almacenamiento local y, por lo general, los elimina del servidor.
+
+**¿Cómo puedo filtrar correos electrónicos según el remitente usando Aspose.Email?**  
+Utilizar `builder.From.Contains("sender@example.com")` En tu `ImapQueryBuilder` para filtrar correos electrónicos enviados desde una dirección específica.
+
+**¿Qué debo hacer si mi conexión IMAP falla repetidamente?**  
+Verifique la conectividad de la red, verifique los detalles y las credenciales del servidor y asegúrese de que no haya restricciones de firewall que bloqueen el puerto (normalmente 143 para IMAP).
+
+**¿Puede Aspose.Email gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Sí, mediante técnicas eficientes de creación de consultas y gestión de recursos.

@@ -136,9 +136,12 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be és érhetsz el Outlo
 **Következő lépések**Implementálja ezt a megoldást saját projektjeiben, vagy fedezze fel az Aspose.Email for Java által kínált speciális funkciókat.
 
 ## GYIK szekció
-1. **Mi az a PST fájl?**
-   - A PST (Personal Storage Table) fájl egy adatformátum, amelyet a Microsoft Outlook használ e-mailek, mellékletek és egyéb elemek helyi tárolására a számítógépen.
-2. **Feldolgozhatok több PST fájlt egyszerre az Aspose.Email for Java használatával?**
-   - Igen, több PST fájl kezelése különálló fájlok létrehozásával `PersonalStorage` példányok minden fájlhoz, és azok egymástól független feldolgozása.
-3. **Hogyan kezelhetek nagy PST fájlokat anélkül, hogy elfogyna a memória?**
-   - Alkalmazzon lusta betöltési stratégiákat, és optimalizálja a kódját, hogy kisebb részletekben dolgozza fel az adatokat, ahelyett, hogy mindent egyszerre töltene be a memóriába.
+
+**Mi az a PST fájl?**  
+A PST (Personal Storage Table) fájl egy adatformátum, amelyet a Microsoft Outlook használ e-mailek, mellékletek és egyéb elemek helyi tárolására a számítógépen.
+
+**Feldolgozhatok több PST fájlt egyszerre az Aspose.Email for Java használatával?**  
+Igen, több PST fájl kezelése különálló fájlok létrehozásával `PersonalStorage` példányok minden fájlhoz, és azok egymástól független feldolgozása.
+
+**Hogyan kezelhetek nagy PST fájlokat anélkül, hogy elfogyna a memória?**  
+Alkalmazzon lusta betöltési stratégiákat, és optimalizálja a kódját, hogy kisebb részletekben dolgozza fel az adatokat, ahelyett, hogy mindent egyszerre töltene be a memóriába.

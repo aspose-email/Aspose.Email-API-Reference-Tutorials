@@ -116,16 +116,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyiapkan Aspose.Emai
 Siap untuk memulai? Coba terapkan langkah-langkah ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa kemampuan server IMAP?**
-   - Merujuk pada fitur dan perintah spesifik yang didukung oleh server email, yang dapat dimanfaatkan untuk pengelolaan email yang optimal.
-2. **Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**
-   - Periksa pengaturan jaringan, verifikasi kredensial, dan pastikan alamat server sudah benar.
-3. **Dapatkah saya menggunakan Aspose.Email untuk proyek komersial?**
-   - Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang.
-4. **Apa saja masalah umum saat mengambil kemampuan IMAP?**
-   - Kredensial yang salah atau masalah jaringan dapat mencegah keberhasilan pengambilan kapabilitas.
-5. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Ini dirancang untuk bekerja dengan .NET Core dan .NET Framework, tetapi selalu periksa dokumentasi terbaru untuk pembaruan kompatibilitas.
+
+**Apa kemampuan server IMAP?**  
+Merujuk pada fitur dan perintah spesifik yang didukung oleh server email, yang dapat dimanfaatkan untuk pengelolaan email yang optimal.
+
+**Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**  
+Periksa pengaturan jaringan, verifikasi kredensial, dan pastikan alamat server sudah benar.
+
+**Dapatkah saya menggunakan Aspose.Email untuk proyek komersial?**  
+Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang.
+
+**Apa saja masalah umum saat mengambil kemampuan IMAP?**  
+Kredensial yang salah atau masalah jaringan dapat mencegah keberhasilan pengambilan kapabilitas.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Ini dirancang untuk bekerja dengan .NET Core dan .NET Framework, tetapi selalu periksa dokumentasi terbaru untuk pembaruan kompatibilitas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

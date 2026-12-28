@@ -189,19 +189,17 @@ A4: Implementieren Sie eine effiziente Speicherverwaltung und Batch‑Operatione
 **Q5: Wo finde ich weitere Dokumentation zu den Aspose.Email‑Funktionen?**  
 A5: Besuchen Sie die [Aspose Email Dokumentation](https://reference.aspose.com/email/java/) für detaillierte Anleitungen und API‑Referenzen.
 
-## Weitere häufig gestellte Fragen
+**Q6: Unterstützt Aspose.Email andere E‑Mail‑Formate wie EML oder PST?**  
+A6: Ja, die Bibliothek kann EML, MSG, PST und andere gängige Formate lesen und schreiben.
 
-**Q: Unterstützt Aspose.Email andere E‑Mail‑Formate wie EML oder PST?**  
-A: Ja, die Bibliothek kann EML, MSG, PST und andere gängige Formate lesen und schreiben.
+**Q7: Kann ich Kategorien programmgesteuert Farben zuweisen?**  
+A7: Kategoriefarben werden von Outlook verwaltet; Sie können den Kategorienamen festlegen, und Outlook wendet die zugehörige Farbe an, falls vorhanden.
 
-**Q: Kann ich Kategorien programmgesteuert Farben zuweisen?**  
-A: Kategoriefarben werden von Outlook verwaltet; Sie können den Kategorienamen festlegen, und Outlook wendet die zugehörige Farbe an, falls vorhanden.
+**Q8: Wie arbeite ich mit Kategorien in einer Multi‑Thread‑Umgebung?**  
+A8: Erstellen Sie separate `MapiMessage`‑Instanzen pro Thread oder synchronisieren Sie den Zugriff auf gemeinsam genutzte Objekte, um Konkurrenzprobleme zu vermeiden.
 
-**Q: Wie arbeite ich mit Kategorien in einer Multi‑Thread‑Umgebung?**  
-A: Erstellen Sie separate `MapiMessage`‑Instanzen pro Thread oder synchronisieren Sie den Zugriff auf gemeinsam genutzte Objekte, um Konkurrenzprobleme zu vermeiden.
-
-**Q: Gibt es eine Möglichkeit, alle verfügbaren Kategorien im Outlook‑Profil aufzulisten?**  
-A: Sie können die Standardkategorienliste über die Methode `FollowUpManager.getAllCategories()` abrufen (verfügbar in neueren Versionen).
+**Q9: Gibt es eine Möglichkeit, alle verfügbaren Kategorien im Outlook‑Profil aufzulisten?**  
+A9: Sie können die Standardkategorienliste über die Methode `FollowUpManager.getAllCategories()` abrufen (verfügbar in neueren Versionen).
 
 ---
 

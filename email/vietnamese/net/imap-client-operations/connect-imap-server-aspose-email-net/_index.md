@@ -132,20 +132,20 @@ Tiếp theo, hãy thử triển khai các khái niệm này vào một dự án 
 
 ## Phần Câu hỏi thường gặp
 
-1. **IMAP là gì?**
-   - Giao thức truy cập tin nhắn Internet (IMAP) cho phép máy khách email truy cập các tin nhắn được lưu trữ trên máy chủ email.
+**IMAP là gì?**  
+Giao thức truy cập tin nhắn Internet (IMAP) cho phép máy khách email truy cập các tin nhắn được lưu trữ trên máy chủ email.
 
-2. **Tôi có thể sử dụng Aspose.Email cho các giao thức email khác không?**
-   - Có, Aspose.Email cũng hỗ trợ POP3 và SMTP.
+**Tôi có thể sử dụng Aspose.Email cho các giao thức email khác không?**  
+Có, Aspose.Email cũng hỗ trợ POP3 và SMTP.
 
-3. **Tôi phải xử lý lỗi như thế nào khi kết nối với máy chủ IMAP?**
-   - Triển khai các khối try-catch xung quanh logic kết nối của bạn để bắt các ngoại lệ như `ImapException`.
+**Tôi phải xử lý lỗi như thế nào khi kết nối với máy chủ IMAP?**  
+Triển khai các khối try-catch xung quanh logic kết nối của bạn để bắt các ngoại lệ như `ImapException`.
 
-4. **Có cần thiết phải sử dụng SSL/TLS cho kết nối an toàn không?**
-   - Nên sử dụng SSL/TLS để đảm bảo an toàn dữ liệu trong quá trình truyền tải.
+**Có cần thiết phải sử dụng SSL/TLS cho kết nối an toàn không?**  
+Nên sử dụng SSL/TLS để đảm bảo an toàn dữ liệu trong quá trình truyền tải.
 
-5. **Tôi có thể xử lý khối lượng email lớn một cách hiệu quả không?**
-   - Có, hãy cân nhắc sử dụng các hoạt động hàng loạt và tối ưu hóa các cuộc gọi mạng như đã thảo luận trong phần cân nhắc về hiệu suất.
+**Tôi có thể xử lý khối lượng email lớn một cách hiệu quả không?**  
+Có, hãy cân nhắc sử dụng các hoạt động hàng loạt và tối ưu hóa các cuộc gọi mạng như đã thảo luận trong phần cân nhắc về hiệu suất.
 
 ## Tài nguyên
 

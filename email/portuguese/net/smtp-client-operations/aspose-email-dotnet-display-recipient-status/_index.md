@@ -115,16 +115,21 @@ Agora, você já deve ter uma sólida compreensão de como ler e exibir o status
 Pronto para implementar isso em seus projetos? Comece testando com um arquivo de exemplo e explore os recursos adicionais oferecidos pelo Aspose.Email.
 
 ## Seção de perguntas frequentes
-1. **O que é MAPI?**  
-   MAPI (Messaging Application Programming Interface) é um protocolo usado para tratamento de e-mail, especialmente no Microsoft Outlook.
-2. **Como lidar com diferentes valores de status de destinatário?**  
-   Verifique o `RecipientTrackStatus` propriedade em relação a enumerações definidas para determinar se eles aceitaram, recusaram ou não responderam.
-3. **Isso pode ser integrado com outras plataformas?**  
-   Sim, o Aspose.Email pode ser integrado a vários sistemas, incluindo CRM e ferramentas de gerenciamento de projetos.
-4. **Quais são as melhores práticas para gerenciamento de memória no .NET ao usar Aspose.Email?**  
-   Descarte objetos corretamente e trate exceções para garantir o uso eficiente dos recursos.
-5. **Como soluciono problemas de caminho de arquivo?**  
-   Verifique se o diretório especificado existe e se seu aplicativo tem permissões de leitura/gravação.
+
+**O que é MAPI?**  
+MAPI (Messaging Application Programming Interface) é um protocolo usado para tratamento de e-mail, especialmente no Microsoft Outlook.
+
+**Como lidar com diferentes valores de status de destinatário?**  
+Verifique o `RecipientTrackStatus` propriedade em relação a enumerações definidas para determinar se eles aceitaram, recusaram ou não responderam.
+
+**Isso pode ser integrado com outras plataformas?**  
+Sim, o Aspose.Email pode ser integrado a vários sistemas, incluindo CRM e ferramentas de gerenciamento de projetos.
+
+**Quais são as melhores práticas para gerenciamento de memória no .NET ao usar Aspose.Email?**  
+Descarte objetos corretamente e trate exceções para garantir o uso eficiente dos recursos.
+
+**Como soluciono problemas de caminho de arquivo?**  
+Verifique se o diretório especificado existe e se seu aplicativo tem permissões de leitura/gravação.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

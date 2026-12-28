@@ -154,20 +154,20 @@ Probeer deze verbinding vandaag nog in uw project te implementeren en zie hoe he
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Het is een bibliotheek die e-mailautomatisering op Exchange-servers mogelijk maakt met behulp van .NET.
+**Wat is Aspose.Email voor .NET?**  
+Het is een bibliotheek die e-mailautomatisering op Exchange-servers mogelijk maakt met behulp van .NET.
 
-2. **Kan ik Aspose.Email gebruiken met verschillende versies van .NET?**
-   - Ja, het ondersteunt .NET Framework en .NET Core/5+/6+.
+**Kan ik Aspose.Email gebruiken met verschillende versies van .NET?**  
+Ja, het ondersteunt .NET Framework en .NET Core/5+/6+.
 
-3. **Heb ik een internetverbinding nodig om verbinding te maken met mijn lokale Exchange-server?**
-   - Een internetverbinding is alleen nodig als uw server authenticatie via internet vereist.
+**Heb ik een internetverbinding nodig om verbinding te maken met mijn lokale Exchange-server?**  
+Een internetverbinding is alleen nodig als uw server authenticatie via internet vereist.
 
-4. **Hoe ga ik om met het verlopen van de licentie voor Aspose.Email?**
-   - Vernieuw uw licentie via de [Aspose-aankooppagina](https://purchase.aspose.com/buy) voordat het verloopt.
+**Hoe ga ik om met het verlopen van de licentie voor Aspose.Email?**  
+Vernieuw uw licentie via de [Aspose-aankooppagina](https://purchase.aspose.com/buy) voordat het verloopt.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het verbinden met Exchange Server?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste server-URL's, ongeldige inloggegevens en problemen met de netwerkconnectiviteit.
+**Wat zijn enkele veelvoorkomende problemen bij het verbinden met Exchange Server?**  
+Veelvoorkomende problemen zijn onder meer onjuiste server-URL's, ongeldige inloggegevens en problemen met de netwerkconnectiviteit.
 
 ## Bronnen
 

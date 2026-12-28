@@ -155,20 +155,20 @@ Hãy khám phá thêm nhiều tính năng khác do Aspose.Email cung cấp hoặ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Proxy SOCKS là gì?**
-   - Proxy SOCKS là một loại proxy mạng định tuyến lưu lượng ở lớp vận chuyển, hỗ trợ nhiều giao thức khác nhau như HTTP và FTP.
+**Proxy SOCKS là gì?**  
+Proxy SOCKS là một loại proxy mạng định tuyến lưu lượng ở lớp vận chuyển, hỗ trợ nhiều giao thức khác nhau như HTTP và FTP.
 
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [liên kết này](https://purchase.aspose.com/temporary-license/) để xin cấp giấy phép tạm thời miễn phí.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [liên kết này](https://purchase.aspose.com/temporary-license/) để xin cấp giấy phép tạm thời miễn phí.
 
-3. **Proxy có thể ảnh hưởng đến thời gian gửi email không?**
-   - Có, việc sử dụng proxy có thể gây ra độ trễ do bước định tuyến bổ sung.
+**Proxy có thể ảnh hưởng đến thời gian gửi email không?**  
+Có, việc sử dụng proxy có thể gây ra độ trễ do bước định tuyến bổ sung.
 
-4. **SOCKS5 có tốt hơn HTTP trong việc gửi email không?**
-   - Tùy thuộc vào trường hợp sử dụng của bạn. SOCKS5 hỗ trợ nhiều giao thức và phương pháp xác thực hơn so với HTTP.
+**SOCKS5 có tốt hơn HTTP trong việc gửi email không?**  
+Tùy thuộc vào trường hợp sử dụng của bạn. SOCKS5 hỗ trợ nhiều giao thức và phương pháp xác thực hơn so với HTTP.
 
-5. **Làm thế nào để khắc phục sự cố kết nối với proxy?**
-   - Đảm bảo cài đặt proxy chính xác, xác minh kết nối mạng và kiểm tra nhật ký để tìm lỗi.
+**Làm thế nào để khắc phục sự cố kết nối với proxy?**  
+Đảm bảo cài đặt proxy chính xác, xác minh kết nối mạng và kiểm tra nhật ký để tìm lỗi.
 
 ## Tài nguyên
 

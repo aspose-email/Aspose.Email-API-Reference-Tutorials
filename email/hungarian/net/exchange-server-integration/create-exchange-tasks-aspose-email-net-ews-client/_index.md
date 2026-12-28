@@ -138,20 +138,20 @@ Következő lépésként fedezze fel az Aspose.Email további funkcióit, vagy i
 
 ## GYIK szekció
 
-1. **Mi az EWSClient?**
-   - A `EWSClient` egy osztály az Aspose.Email-ben, amely megkönnyíti a Microsoft Exchange webszolgáltatással való interakciót.
+**Mi az EWSClient?**  
+A `EWSClient` egy osztály az Aspose.Email-ben, amely megkönnyíti a Microsoft Exchange webszolgáltatással való interakciót.
 
-2. **Használhatom ezt a módszert meglévő feladatok frissítésére?**
-   - Igen, a feladatokat hasonlóképpen módosíthatja és frissítheti úgy, hogy először lekéri őket, majd alkalmazza a módosításokat.
+**Használhatom ezt a módszert meglévő feladatok frissítésére?**  
+Igen, a feladatokat hasonlóképpen módosíthatja és frissítheti úgy, hogy először lekéri őket, majd alkalmazza a módosításokat.
 
-3. **Milyen feladatállapotok támogatottak az Exchange-ben?**
-   - Gyakori feladatállapotok közé tartoznak a következők: `NotStarted`, `InProgress`, és `Completed`.
+**Milyen feladatállapotok támogatottak az Exchange-ben?**  
+Gyakori feladatállapotok közé tartoznak a következők: `NotStarted`, `InProgress`, és `Completed`.
 
-4. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a hitelesítő adatai helyesek, ellenőrizze a hálózati engedélyeket, és ellenőrizze a szerver URL-címének pontosságát.
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, ellenőrizze a hálózati engedélyeket, és ellenőrizze a szerver URL-címének pontosságát.
 
-5. **Az Aspose.Email kompatibilis a .NET összes verziójával?**
-   - Az Aspose.Email mind a .NET Framework, mind a .NET Core verziókat támogatja, így a kompatibilitásnak széleskörűnek kell lennie.
+**Az Aspose.Email kompatibilis a .NET összes verziójával?**  
+Az Aspose.Email mind a .NET Framework, mind a .NET Core verziókat támogatja, így a kompatibilitásnak széleskörűnek kell lennie.
 
 ## Erőforrás
 

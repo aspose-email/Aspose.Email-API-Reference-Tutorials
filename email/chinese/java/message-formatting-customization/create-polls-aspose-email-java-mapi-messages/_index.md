@@ -155,20 +155,20 @@ private static MapiMessage createTestMessage(boolean draft) {
 
 ## 常见问题解答部分
 
-1. **Java 中的 Aspose.Email 用于民意调查的主要用途是什么？**  
-   Aspose.Email 允许您在 MAPI 消息中嵌入交互式投票，从而增强参与度和决策过程。
+**Java 中的 Aspose.Email 用于民意调查的主要用途是什么？**  
+Aspose.Email 允许您在 MAPI 消息中嵌入交互式投票，从而增强参与度和决策过程。
 
-2. **除了基本选择之外，我还可以自定义投票选项吗？**  
-   是的，您可以通过调整 `setVotingButtons` 范围。
+**除了基本选择之外，我还可以自定义投票选项吗？**  
+是的，您可以通过调整 `setVotingButtons` 范围。
 
-3. **Aspose.Email 需要许可证吗？**  
-   虽然您可以使用免费试用版进行评估，但获得许可证可以消除限制并解锁全部功能。
+**Aspose.Email 需要许可证吗？**  
+虽然您可以使用免费试用版进行评估，但获得许可证可以消除限制并解锁全部功能。
 
-4. **如何解决保存 MAPI 消息时出现的问题？**  
-   确保您的输出目录路径正确并且您对指定位置具有写入权限。
+**如何解决保存 MAPI 消息时出现的问题？**  
+确保您的输出目录路径正确并且您对指定位置具有写入权限。
 
-5. **我可以使用 Aspose.Email 将投票与其他系统集成吗？**  
-   当然！民意调查结果可以提取并集成到 CRM 或分析平台中，以获得更深入的洞察。
+**我可以使用 Aspose.Email 将投票与其他系统集成吗？**  
+当然！民意调查结果可以提取并集成到 CRM 或分析平台中，以获得更深入的洞察。
 
 ## 资源
 - **文档**： [Aspose Email Java 文档](https://reference.aspose.com/email/java/)

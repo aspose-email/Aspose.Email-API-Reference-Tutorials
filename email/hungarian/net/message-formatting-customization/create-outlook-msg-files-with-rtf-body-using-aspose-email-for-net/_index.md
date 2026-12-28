@@ -109,16 +109,22 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre RTF törzsű Outloo
 Következő lépésként az Aspose.Email további funkcióit érdemes megismerni, például a meglévő MSG-fájlok olvasását és módosítását, vagy más rendszerekkel, például SharePointtel vagy adatbázisokkal való integrációt.
 Próbálja ki ezt a megoldást a projektjeiben az e-mail-kezelési folyamatok egyszerűsítése érdekében!
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, letölthet egy ideiglenes licencet, hogy korlátozás nélkül felfedezhesse a program összes funkcióját.
-2. **Hogyan kezeljem a mellékleteket MSG fájlok létrehozásakor?**
-   - Használd a `Attachments` tulajdona `MailMessage` hogy hozzáadja a szükséges mellékleteket, mielőtt átalakítaná `MapiMessage`.
-3. **Az Aspose.Email kompatibilis a .NET Core-ral és a .NET 5/6-tal?**
-   - Igen, az Aspose.Email teljes mértékben kompatibilis a modern .NET verziókkal.
-4. **Milyen fájlméret-korlátozások vonatkoznak az MSG fájlokra?**
-   - Az MSG fájlok mérete meglehetősen nagy lehet, de a gyakorlati korlátok az e-mail tartalmától és a mellékletektől függenek.
-5. **Vissza tudom konvertálni az MSG fájlokat HTML-be?**
-   - Igen, az Aspose.Email metódusaival MSG fájlokat olvashatsz, és HTML-törzstartalmukat kinyerheted.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, letölthet egy ideiglenes licencet, hogy korlátozás nélkül felfedezhesse a program összes funkcióját.
+
+**Hogyan kezeljem a mellékleteket MSG fájlok létrehozásakor?**  
+Használd a `Attachments` tulajdona `MailMessage` hogy hozzáadja a szükséges mellékleteket, mielőtt átalakítaná `MapiMessage`.
+
+**Az Aspose.Email kompatibilis a .NET Core-ral és a .NET 5/6-tal?**  
+Igen, az Aspose.Email teljes mértékben kompatibilis a modern .NET verziókkal.
+
+**Milyen fájlméret-korlátozások vonatkoznak az MSG fájlokra?**  
+Az MSG fájlok mérete meglehetősen nagy lehet, de a gyakorlati korlátok az e-mail tartalmától és a mellékletektől függenek.
+
+**Vissza tudom konvertálni az MSG fájlokat HTML-be?**  
+Igen, az Aspose.Email metódusaival MSG fájlokat olvashatsz, és HTML-törzstartalmukat kinyerheted.
+
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
 - [Aspose.Email letöltése .NET-hez](https://releases.aspose.com/email/net/)

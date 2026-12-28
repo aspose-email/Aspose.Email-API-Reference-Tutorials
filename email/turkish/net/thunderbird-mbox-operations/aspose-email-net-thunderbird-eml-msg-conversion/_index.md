@@ -160,20 +160,20 @@ Sonraki adımlar arasında Aspose.Email tarafından sunulan e-posta gönderme ve
 
 ## SSS Bölümü
 
-1. **Büyük MBOX dosyalarını nasıl işlerim?**
-   - Bellek kullanımını yönetmek için mesajları daha küçük gruplar halinde işlemeyi ve kaynakların verimli bir şekilde kullanılmasını sağlamayı düşünün.
+**Büyük MBOX dosyalarını nasıl işlerim?**  
+Bellek kullanımını yönetmek için mesajları daha küçük gruplar halinde işlemeyi ve kaynakların verimli bir şekilde kullanılmasını sağlamayı düşünün.
 
-2. **Bu çözümü canlı e-posta sistemleri için kullanabilir miyim?**
-   - Evet, ancak e-postalara programlı olarak erişirken ve bunları değiştirirken güvenlik ve gizlilik düzenlemelerine uyduğunuzdan emin olun.
+**Bu çözümü canlı e-posta sistemleri için kullanabilir miyim?**  
+Evet, ancak e-postalara programlı olarak erişirken ve bunları değiştirirken güvenlik ve gizlilik düzenlemelerine uyduğunuzdan emin olun.
 
-3. **Konu satırım özel karakterler içeriyorsa ne yapmalıyım?**
-   - Kullanın `Replace` Dosya adlarında geçerli olmayabilecek karakterleri değiştirme yöntemi.
+**Konu satırım özel karakterler içeriyorsa ne yapmalıyım?**  
+Kullanın `Replace` Dosya adlarında geçerli olmayabilecek karakterleri değiştirme yöntemi.
 
-4. **Mesajları okurken veya kaydederken oluşan hataları nasıl giderebilirim?**
-   - Aspose.Email yöntemleri tarafından atılan istisnaları kontrol edin ve yollarınızın doğru şekilde ayarlandığından emin olun.
+**Mesajları okurken veya kaydederken oluşan hataları nasıl giderebilirim?**  
+Aspose.Email yöntemleri tarafından atılan istisnaları kontrol edin ve yollarınızın doğru şekilde ayarlandığından emin olun.
 
-5. **Kaydetmeden önce e-postaları filtrelemek mümkün mü?**
-   - Evet, döngü içinde yalnızca gönderen veya tarih gibi ölçütlere dayalı belirli e-postaları işlemek için koşullar uygulayın.
+**Kaydetmeden önce e-postaları filtrelemek mümkün mü?**  
+Evet, döngü içinde yalnızca gönderen veya tarih gibi ölçütlere dayalı belirli e-postaları işlemek için koşullar uygulayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

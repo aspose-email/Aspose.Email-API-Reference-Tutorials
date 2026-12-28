@@ -128,20 +128,20 @@ Pronto para colocar o que aprendeu em prática? Implemente estes passos no seu p
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email para Java?**
-   - É uma biblioteca poderosa para lidar com e-mails com recursos como configuração de cliente SMTP e recuperação de recursos de servidor.
+**Para que é usado o Aspose.Email para Java?**  
+É uma biblioteca poderosa para lidar com e-mails com recursos como configuração de cliente SMTP e recuperação de recursos de servidor.
 
-2. **Como posso garantir a transmissão segura de e-mails com o Aspose.Email?**
-   - Usar `SecurityOptions.Auto` para selecionar automaticamente o melhor protocolo de segurança disponível.
+**Como posso garantir a transmissão segura de e-mails com o Aspose.Email?**  
+Usar `SecurityOptions.Auto` para selecionar automaticamente o melhor protocolo de segurança disponível.
 
-3. **Posso recuperar recursos de servidor de qualquer servidor SMTP?**
-   - Sim, desde que seu cliente SMTP esteja configurado e conectado corretamente.
+**Posso recuperar recursos de servidor de qualquer servidor SMTP?**  
+Sim, desde que seu cliente SMTP esteja configurado e conectado corretamente.
 
-4. **O que devo fazer se meu cliente SMTP não conseguir se conectar?**
-   - Verifique as configurações de rede, garanta as credenciais corretas e verifique a acessibilidade da porta.
+**O que devo fazer se meu cliente SMTP não conseguir se conectar?**  
+Verifique as configurações de rede, garanta as credenciais corretas e verifique a acessibilidade da porta.
 
-5. **Como posso otimizar o desempenho ao usar o Aspose.Email para Java?**
-   - Siga as práticas recomendadas de gerenciamento de recursos e configure seu cliente SMTP de forma eficaz.
+**Como posso otimizar o desempenho ao usar o Aspose.Email para Java?**  
+Siga as práticas recomendadas de gerenciamento de recursos e configure seu cliente SMTP de forma eficaz.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)

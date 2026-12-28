@@ -139,16 +139,21 @@ Artık EWS kullanarak başka bir posta kutusuna nasıl erişeceğinizi ve Aspose
 **Harekete Geçme Çağrısı:** Bu çözümleri bir sonraki .NET projenizde deneyin ve bunların uygulamanızın yeteneklerini nasıl artırabileceğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - EWS dahil olmak üzere çeşitli protokolleri destekleyen kapsamlı bir e-posta yönetimi kütüphanesi.
-2. **Kendi posta kutularım dışındaki posta kutularına erişebilir miyim?**
-   - Evet, kullanarak `EWSClient` Uygun kimlik bilgileri ve izinlerle.
-3. **Dosya yollarıyla farklı ortamları nasıl idare edebilirim?**
-   - Ortamlar arasında kolayca geçiş yapabilmek için kodunuzda dizinler için yer tutucular kullanın.
-4. **Başka bir kullanıcının posta kutusuna erişimde kısıtlamalar var mı?**
-   - Erişim, Exchange sunucusu yapılandırmalarına ve izin ayarlarına tabidir.
-5. **Aspose.Email hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.Email for .NET nedir?**  
+EWS dahil olmak üzere çeşitli protokolleri destekleyen kapsamlı bir e-posta yönetimi kütüphanesi.
+
+**Kendi posta kutularım dışındaki posta kutularına erişebilir miyim?**  
+Evet, kullanarak `EWSClient` Uygun kimlik bilgileri ve izinlerle.
+
+**Dosya yollarıyla farklı ortamları nasıl idare edebilirim?**  
+Ortamlar arasında kolayca geçiş yapabilmek için kodunuzda dizinler için yer tutucular kullanın.
+
+**Başka bir kullanıcının posta kutusuna erişimde kısıtlamalar var mı?**  
+Erişim, Exchange sunucusu yapılandırmalarına ve izin ayarlarına tabidir.
+
+**Aspose.Email hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta .NET Belgeleri](https://reference.aspose.com/email/net/)

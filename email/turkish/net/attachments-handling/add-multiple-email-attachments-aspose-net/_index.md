@@ -144,16 +144,21 @@ E-posta işleme yeteneklerinizi daha da geliştirmek için Aspose.Email'in diğe
 **Harekete Geçme Çağrısı:** Bu çözümü bir sonraki projenizde uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Email ile büyük ekleri nasıl işlerim?**
-   - Eklemeden önce akış API'lerini kullanmayı ve dosyaları sıkıştırmayı düşünün.
-2. **Aspose.Email farklı dosya formatlarını işleyebilir mi?**
-   - Evet, çeşitli dosya biçimleri için geniş bir MIME türü yelpazesini destekler.
-3. **Aspose.Email'de yaygın SMTP hataları nelerdir?**
-   - Yaygın sorunlar arasında kimlik doğrulama hataları ve hatalı sunucu yapılandırmaları yer alır.
-4. **Ekleyebileceğim ek sayısında bir sınırlama var mı?**
-   - Limit, e-posta sağlayıcınıza bağlıdır; ancak genellikle 20'nin altında tutulması önerilir.
-5. **Ek hatalarını nasıl giderebilirim?**
-   - Dosya yollarının doğru olduğundan emin olun, yeterli izinleri kontrol edin ve SMTP ayarlarını doğrulayın.
+
+**Aspose.Email ile büyük ekleri nasıl işlerim?**  
+Eklemeden önce akış API'lerini kullanmayı ve dosyaları sıkıştırmayı düşünün.
+
+**Aspose.Email farklı dosya formatlarını işleyebilir mi?**  
+Evet, çeşitli dosya biçimleri için geniş bir MIME türü yelpazesini destekler.
+
+**Aspose.Email'de yaygın SMTP hataları nelerdir?**  
+Yaygın sorunlar arasında kimlik doğrulama hataları ve hatalı sunucu yapılandırmaları yer alır.
+
+**Ekleyebileceğim ek sayısında bir sınırlama var mı?**  
+Limit, e-posta sağlayıcınıza bağlıdır; ancak genellikle 20'nin altında tutulması önerilir.
+
+**Ek hatalarını nasıl giderebilirim?**  
+Dosya yollarının doğru olduğundan emin olun, yeterli izinleri kontrol edin ve SMTP ayarlarını doğrulayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

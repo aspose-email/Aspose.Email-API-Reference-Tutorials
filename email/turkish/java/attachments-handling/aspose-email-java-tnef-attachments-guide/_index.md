@@ -236,21 +236,19 @@ C2: Evet, ücretsiz bir deneme ile başlayabilirsiniz. Ancak, deneme sürümü t
 C3: Aspose.Email, EML, MSG ve MHTML dahil olmak üzere en popüler formatlar arasında dönüşümü destekler; ancak belirli format desteğini [documentation](https://reference.aspose.com/email/java/) içinde doğrulayın.
 
 **S4: Aspose.Email ile dosya‑bulunamadı hatalarını nasıl gideririm?**  
-C5: API'ye gönderdiğiniz dosya yollarının doğru, dosyaların mevcut ve çalışan sürecin bu dizinlere okuma/yazma izinlerinin olduğundan emin olun.
+C4: API'ye gönderdiğiniz dosya yollarının doğru, dosyaların mevcut ve çalışan sürecin bu dizinlere okuma/yazma izinlerinin olduğundan emin olun.
 
 **S5: Aspose.Email ile büyük ekleri yönetmenin en iyi yolu nedir?**  
 C5: Ekleri daha küçük akışlar veya parçalar halinde işleyin ve her zaman akışları hızlı bir şekilde kapatın. Bu, bellek baskısını azaltır ve `OutOfMemoryError` oluşmasını önler.
 
-## Sıkça sorulan sorular (ek)
+**S6: Aspose.Email EML'ye dönüştürürken TNEF'i otomatik olarak kaldırır mı?**  
+C6: Hayır. Varsayılan olarak TNEF verileri korunur. Bu davranışı `MailConversionOptions.setConvertAsTnef` ile kontrol edebilirsiniz.
 
-**S: Aspose.Email EML'ye dönüştürürken TNEF'i otomatik olarak kaldırır mı?**  
-C: Hayır. Varsayılan olarak TNEF verileri korunur. Bu davranışı `MailConversionOptions.setConvertAsTnef` ile kontrol edebilirsiniz.
+**S7: Yüklenmiş bir mesajdaki tüm ekleri programlı olarak listeleyebilir miyim?**  
+C7: Evet—`mail.getAttachments()` kullanın; bu, üzerinde döngü kurabileceğiniz bir koleksiyon döndürür.
 
-**S: Yüklenmiş bir mesajdaki tüm ekleri programlı olarak listeleyebilir miyim?**  
-C: Evet—`mail.getAttachments()` kullanın; bu, üzerinde döngü kurabileceğiniz bir koleksiyon döndürür.
-
-**S: Tek bir çalıştırmada msg dosyalarını eml'ye toplu olarak dönüştürmenin bir yolu var mı?**  
-C: Kesinlikle. Dosyalar arasında döngü yapın, yukarıda gösterilen dönüşüm adımlarını uygulayın ve her sonucu kaydedin.
+**S8: Tek bir çalıştırmada msg dosyalarını eml'ye toplu olarak dönüştürmenin bir yolu var mı?**  
+C8: Kesinlikle. Dosyalar arasında döngü yapın, yukarıda gösterilen dönüşüm adımlarını uygulayın ve her sonucu kaydedin.
 
 **İlgili kaynaklar:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Aspose.Email Java sürüm sayfasından geçici bir lisans indirin: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 

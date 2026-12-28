@@ -198,11 +198,11 @@ Ready to take your Java email automation to the next level? Start implementing t
 
 ## FAQ Section
 
-1. **How do I set up Aspose.Email in a non-Maven project?**
-   You can manually download the JAR files from the Aspose website and add them to your project's build path.
+**How do I set up Aspose.Email in a non-Maven project?**  
+You can manually download the JAR files from the Aspose website and add them to your project's build path.
 
-2. **What if my IMAP server uses a different port than 993?**
-   Modify the `setPort` method with the appropriate port number provided by your email service provider.
+**What if my IMAP server uses a different port than 993?**  
+Modify the `setPort` method with the appropriate port number provided by your email service provider.
 
-3. **Can I use this setup for Gmail accounts?**
-   Yes, but ensure that you enable 'Allow less secure apps' in your Google account settings or use OAuth 2.0 authentication.
+**Can I use this setup for Gmail accounts?**  
+Yes, but ensure that you enable 'Allow less secure apps' in your Google account settings or use OAuth 2.0 authentication.

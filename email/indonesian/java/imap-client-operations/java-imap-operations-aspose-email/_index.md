@@ -198,5 +198,6 @@ Dengan menguasai fungsi-fungsi IMAP ini dengan Aspose.Email untuk Java, Anda dap
 Cobalah menerapkan solusi ini hari ini untuk meningkatkan kemampuan manajemen email aplikasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email?**
-   - Pustaka yang menyediakan fitur manipulasi dan manajemen email yang komprehensif, termasuk operasi IMAP.
+
+**Apa itu Aspose.Email?**  
+Pustaka yang menyediakan fitur manipulasi dan manajemen email yang komprehensif, termasuk operasi IMAP.

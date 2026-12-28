@@ -124,20 +124,21 @@ Most már elsajátítottad, hogyan kell beállítani egy `ImapClient` és mappá
 Következő lépésként érdemes lehet megfontolni az Aspose.Email könyvtár fejlettebb funkcióinak felfedezését, vagy ezen funkciók integrálását nagyobb alkalmazásokba.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Email .NET-hez?**
-- **Egy**Ez egy átfogó könyvtár, amely leegyszerűsíti az e-mail protokollokkal való munkát .NET környezetekben.
 
-**2. kérdés: Hogyan kezeljem a kivételeket mappák átnevezésekor?**
-- **Egy**Használjon try-catch blokkokat a mappákkal kapcsolatos műveletek során felmerülő problémák szabályos rögzítésére és kezelésére.
+**1. kérdés: Mi az Aspose.Email .NET-hez?**  
+**Egy**Ez egy átfogó könyvtár, amely leegyszerűsíti az e-mail protokollokkal való munkát .NET környezetekben.
 
-**3. kérdés: Az Aspose.Email for .NET működhet más e-mail szolgáltatókkal is a Gmailen kívül?**
-- **Egy**Igen, különféle IMAP-kiszolgálókat támogat; csak győződjön meg róla, hogy a helyes kiszolgálóadatokat adja meg.
+**2. kérdés: Hogyan kezeljem a kivételeket mappák átnevezésekor?**  
+**Egy**Használjon try-catch blokkokat a mappákkal kapcsolatos műveletek során felmerülő problémák szabályos rögzítésére és kezelésére.
 
-**4. kérdés: Mi van, ha átnevezéskor „A mappa nem található” hibát kapok?**
-- **Egy**: Az átnevezés megkísérlése előtt ellenőrizze, hogy a mappa neve helyesen van-e leírva, és létezik-e a postaládájában.
+**3. kérdés: Az Aspose.Email for .NET működhet más e-mail szolgáltatókkal is a Gmailen kívül?**  
+**Egy**Igen, különféle IMAP-kiszolgálókat támogat; csak győződjön meg róla, hogy a helyes kiszolgálóadatokat adja meg.
 
-**5. kérdés: Van mód ezeknek a funkcióknak a tesztelésére a tényleges e-mail hitelesítő adataim használata nélkül?**
-- **Egy**Fontold meg egy dedikált tesztelési fiók létrehozását az IMAP-kiszolgálódon, vagy használj próbaszolgáltatásokat fejlesztési célokra.
+**4. kérdés: Mi van, ha átnevezéskor „A mappa nem található” hibát kapok?**  
+**Egy**: Az átnevezés megkísérlése előtt ellenőrizze, hogy a mappa neve helyesen van-e leírva, és létezik-e a postaládájában.
+
+**5. kérdés: Van mód ezeknek a funkcióknak a tesztelésére a tényleges e-mail hitelesítő adataim használata nélkül?**  
+**Egy**Fontold meg egy dedikált tesztelési fiók létrehozását az IMAP-kiszolgálódon, vagy használj próbaszolgáltatásokat fejlesztési célokra.
 
 ## Erőforrás
 További olvasmányokért és forrásokért tekintse meg az alábbi linkeket:

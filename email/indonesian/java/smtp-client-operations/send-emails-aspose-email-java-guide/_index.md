@@ -136,16 +136,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menyiapkan Aspose.Email untuk Ja
 Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan pada pustaka Aspose.Email atau integrasi dengan sistem lain seperti basis data untuk pembuatan konten email dinamis.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani lampiran besar dalam email?**
-   - Gunakan fungsi manajemen lampiran Aspose.Email untuk mengodekan dan melampirkan file secara efisien.
-2. **Bisakah saya mengirim email berformat HTML?**
-   - Ya, atur `MailMessage.isBodyHtml` properti untuk `true` dan sertakan konten HTML Anda.
-3. **Bagaimana jika server SMTP saya memerlukan SSL/TLS?**
-   - Konfigurasi `SmtpClient` dengan `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **Bagaimana cara mengelola kuota email?**
-   - Pantau penggunaan SMTP Anda dan terapkan pemeriksaan agar tetap dalam batasan, mungkin menggunakan webhook untuk peringatan.
-5. **Bisakah Aspose.Email menangani templat email?**
-   - Ya, manfaatkan fitur perpustakaan untuk memuat dan mengisi templat dengan data dinamis sebelum mengirim.
+
+**Bagaimana cara menangani lampiran besar dalam email?**  
+Gunakan fungsi manajemen lampiran Aspose.Email untuk mengodekan dan melampirkan file secara efisien.
+
+**Bisakah saya mengirim email berformat HTML?**  
+Ya, atur `MailMessage.isBodyHtml` properti untuk `true` dan sertakan konten HTML Anda.
+
+**Bagaimana jika server SMTP saya memerlukan SSL/TLS?**  
+Konfigurasi `SmtpClient` dengan `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**Bagaimana cara mengelola kuota email?**  
+Pantau penggunaan SMTP Anda dan terapkan pemeriksaan agar tetap dalam batasan, mungkin menggunakan webhook untuk peringatan.
+
+**Bisakah Aspose.Email menangani templat email?**  
+Ya, manfaatkan fitur perpustakaan untuk memuat dan mengisi templat dengan data dinamis sebelum mengirim.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.Email](https://reference.aspose.com/email/java/)

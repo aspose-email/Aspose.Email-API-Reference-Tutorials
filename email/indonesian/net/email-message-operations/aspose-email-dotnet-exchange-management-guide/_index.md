@@ -128,16 +128,21 @@ Dalam panduan ini, Anda telah mempelajari cara menginisialisasi klien Exchange, 
 Siap untuk melangkah ke tahap berikutnya? Terapkan strategi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah autentikasi dengan server Exchange?**
-   - Pastikan kredensial dan URL server benar.
-2. **Bisakah Aspose.Email menangani lampiran email besar secara efisien?**
-   - Ya, gunakan pemrosesan aliran untuk menangani berkas besar.
-3. **Apa saja hambatan kinerja umum saat menggunakan Aspose.Email?**
-   - Manajemen memori yang tidak tepat dan penanganan lampiran yang besar dapat memengaruhi kinerja.
-4. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Mendukung berbagai lingkungan .NET, termasuk Core dan Framework.
-5. **Bagaimana cara menyesuaikan opsi pemuatan email lebih lanjut?**
-   - Jelajahi parameter tambahan di `EmlLoadOptions` untuk penyempurnaan.
+
+**Bagaimana cara memecahkan masalah autentikasi dengan server Exchange?**  
+Pastikan kredensial dan URL server benar.
+
+**Bisakah Aspose.Email menangani lampiran email besar secara efisien?**  
+Ya, gunakan pemrosesan aliran untuk menangani berkas besar.
+
+**Apa saja hambatan kinerja umum saat menggunakan Aspose.Email?**  
+Manajemen memori yang tidak tepat dan penanganan lampiran yang besar dapat memengaruhi kinerja.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Mendukung berbagai lingkungan .NET, termasuk Core dan Framework.
+
+**Bagaimana cara menyesuaikan opsi pemuatan email lebih lanjut?**  
+Jelajahi parameter tambahan di `EmlLoadOptions` untuk penyempurnaan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

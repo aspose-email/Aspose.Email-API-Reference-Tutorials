@@ -144,16 +144,21 @@ Khám phá các tính năng khác của Aspose.Email để nâng cao hơn nữa 
 **Kêu gọi hành động:** Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp đính kèm lớn bằng Aspose.Email?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến và nén tệp trước khi đính kèm.
-2. **Aspose.Email có thể xử lý các định dạng tệp khác nhau không?**
-   - Có, nó hỗ trợ nhiều loại MIME cho nhiều định dạng tệp khác nhau.
-3. **Lỗi SMTP thường gặp với Aspose.Email là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi xác thực và cấu hình máy chủ không chính xác.
-4. **Có giới hạn số lượng tệp đính kèm mà tôi có thể thêm không?**
-   - Giới hạn này tùy thuộc vào nhà cung cấp dịch vụ email của bạn, nhưng nhìn chung bạn nên giữ giới hạn dưới 20.
-5. **Làm thế nào để khắc phục lỗi đính kèm?**
-   - Đảm bảo đường dẫn tệp chính xác, kiểm tra xem có đủ quyền hay không và xác minh cài đặt SMTP.
+
+**Làm thế nào để xử lý các tệp đính kèm lớn bằng Aspose.Email?**  
+Hãy cân nhắc sử dụng API phát trực tuyến và nén tệp trước khi đính kèm.
+
+**Aspose.Email có thể xử lý các định dạng tệp khác nhau không?**  
+Có, nó hỗ trợ nhiều loại MIME cho nhiều định dạng tệp khác nhau.
+
+**Lỗi SMTP thường gặp với Aspose.Email là gì?**  
+Các vấn đề thường gặp bao gồm lỗi xác thực và cấu hình máy chủ không chính xác.
+
+**Có giới hạn số lượng tệp đính kèm mà tôi có thể thêm không?**  
+Giới hạn này tùy thuộc vào nhà cung cấp dịch vụ email của bạn, nhưng nhìn chung bạn nên giữ giới hạn dưới 20.
+
+**Làm thế nào để khắc phục lỗi đính kèm?**  
+Đảm bảo đường dẫn tệp chính xác, kiểm tra xem có đủ quyền hay không và xác minh cài đặt SMTP.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

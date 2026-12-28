@@ -166,16 +166,20 @@ Klaar om deze oplossing te implementeren? Probeer het uit en ontdek hoe Aspose.E
 
 ## FAQ-sectie
 
-1. **Waarom wordt er gecontroleerd of een PST-bestand met een wachtwoord is beveiligd?**
-   - Om de beveiliging van gegevens te garanderen en toegangscontrolemaatregelen voor e-mailarchieven te verifiëren.
-2. **Hoe ga ik om met meerdere PST-bestanden in een map?**
-   - Gebruik de bestandsverwerkingsmogelijkheden van Java om door bestanden te itereren en dezelfde logica op elk bestand toe te passen.
-3. **Kan Aspose.Email werken met versleutelde e-mails in PST-bestanden?**
-   - Ja, het kan verschillende aspecten van e-mailopslag en -versleuteling beheren.
-4. **Wat moet ik doen als `isPasswordValid()` geeft false terug?**
-   - Controleer het ingevoerde wachtwoord of controleer of het PST-bestand door een ander mechanisme wordt beveiligd.
-5. **Waar kan ik meer documentatie vinden over Aspose.Email voor Java?**
-   - Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en API-referenties.
+**Waarom wordt er gecontroleerd of een PST-bestand met een wachtwoord is beveiligd?**  
+Om de beveiliging van gegevens te garanderen en toegangscontrolemaatregelen voor e-mailarchieven te verifiëren.
+
+**Hoe ga ik om met meerdere PST-bestanden in een map?**  
+Gebruik de bestandsverwerkingsmogelijkheden van Java om door bestanden te itereren en dezelfde logica op elk bestand toe te passen.
+
+**Kan Aspose.Email werken met versleutelde e-mails in PST-bestanden?**  
+Ja, het kan verschillende aspecten van e-mailopslag en -versleuteling beheren.
+
+**Wat moet ik doen als `isPasswordValid()` geeft false terug?**  
+Controleer het ingevoerde wachtwoord of controleer of het PST-bestand door een ander mechanisme wordt beveiligd.
+
+**Waar kan ik meer documentatie vinden over Aspose.Email voor Java?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 

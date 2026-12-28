@@ -145,16 +145,21 @@ Ahora que has aprendido a dar formato a las citas por correo electrónico con As
 ¿Listo para ir más allá? ¡Consulta los recursos a continuación para obtener más información y apoyo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar diferentes zonas horarias con mis citas?**
-   - Usar `Appointment` métodos como `setTimeZone()` para gestionar eficazmente las diferencias de zona horaria.
-2. **¿Puedo formatear citas recurrentes?**
-   - Sí, Aspose.Email admite el formato de los detalles de cada ocurrencia dentro de una serie.
-3. **¿Qué pasa si mi formato no se muestra correctamente en los correos electrónicos?**
-   - Asegúrese de que el cliente de correo electrónico admita HTML y pruebe con diferentes clientes la compatibilidad.
-4. **¿Hay soporte para otros idiomas o conjuntos de caracteres?**
-   - Sí, maneja la internacionalización configurando las configuraciones regionales apropiadas en tus opciones de formato.
-5. **¿Cómo puedo solucionar problemas con Aspose.Email?**
-   - Consulte los foros o la documentación de Aspose, o comuníquese con su equipo de soporte para obtener orientación específica.
+
+**¿Cómo puedo manejar diferentes zonas horarias con mis citas?**  
+Usar `Appointment` métodos como `setTimeZone()` para gestionar eficazmente las diferencias de zona horaria.
+
+**¿Puedo formatear citas recurrentes?**  
+Sí, Aspose.Email admite el formato de los detalles de cada ocurrencia dentro de una serie.
+
+**¿Qué pasa si mi formato no se muestra correctamente en los correos electrónicos?**  
+Asegúrese de que el cliente de correo electrónico admita HTML y pruebe con diferentes clientes la compatibilidad.
+
+**¿Hay soporte para otros idiomas o conjuntos de caracteres?**  
+Sí, maneja la internacionalización configurando las configuraciones regionales apropiadas en tus opciones de formato.
+
+**¿Cómo puedo solucionar problemas con Aspose.Email?**  
+Consulte los foros o la documentación de Aspose, o comuníquese con su equipo de soporte para obtener orientación específica.
 
 ## Recursos
 - [Documentación de Java de Aspose.Email](https://reference.aspose.com/email/java/)

@@ -120,16 +120,21 @@ PST dosyalarında parola korumasını kontrol eden bir özelliğin nasıl uygula
 Becerilerinizi daha da geliştirmek için Aspose.Email'in sunduğu diğer özellikleri keşfedin ve bunları projelerinize entegre edin.
 
 ## SSS Bölümü
-1. **PST dosyası nedir?**
-   - Kişisel Depolama Tablosu (PST) dosyası, e-postalar, kişiler ve takvim etkinlikleri de dahil olmak üzere Microsoft Outlook içindeki tüm öğeleri depolar.
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Aspose.Email paketini projenize eklemek için .NET CLI veya Paket Yöneticisini kullanın.
-3. **Bu özelliği ticari bir uygulamada kullanabilir miyim?**
-   - Evet, Aspose.Email'in özelliklerini uygun lisansla ticari uygulamalarda kullanabilirsiniz.
-4. **PST dosyam açılmıyorsa ne yapmalıyım?**
-   - Dosya yolunun doğru olduğundan emin olun ve sisteminizde herhangi bir okuma izni sorunu olup olmadığını kontrol edin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Topluluk desteği için Aspose forumunu ziyaret edin veya yardım için müşteri hizmetleriyle iletişime geçin.
+
+**PST dosyası nedir?**  
+Kişisel Depolama Tablosu (PST) dosyası, e-postalar, kişiler ve takvim etkinlikleri de dahil olmak üzere Microsoft Outlook içindeki tüm öğeleri depolar.
+
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Aspose.Email paketini projenize eklemek için .NET CLI veya Paket Yöneticisini kullanın.
+
+**Bu özelliği ticari bir uygulamada kullanabilir miyim?**  
+Evet, Aspose.Email'in özelliklerini uygun lisansla ticari uygulamalarda kullanabilirsiniz.
+
+**PST dosyam açılmıyorsa ne yapmalıyım?**  
+Dosya yolunun doğru olduğundan emin olun ve sisteminizde herhangi bir okuma izni sorunu olup olmadığını kontrol edin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Topluluk desteği için Aspose forumunu ziyaret edin veya yardım için müşteri hizmetleriyle iletişime geçin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)

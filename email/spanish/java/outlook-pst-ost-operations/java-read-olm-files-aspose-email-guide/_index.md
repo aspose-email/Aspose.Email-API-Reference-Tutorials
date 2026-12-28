@@ -174,14 +174,17 @@ Explore más funcionalidades de la biblioteca Aspose.Email visitando su [documen
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo OLM?**
-   - Un archivo OLM es un archivo de datos utilizado por Mac Outlook para almacenar correos electrónicos, contactos, calendarios, etc.
-   
-2. **¿Cómo puedo manejar archivos OLM grandes de manera eficiente?**
-   - Utilice procesamiento por lotes y técnicas de gestión de memoria eficiente para manejar grandes conjuntos de datos.
-3. **¿Puede Aspose.Email integrarse con otros clientes de correo electrónico?**
-   - Sí, Aspose.Email admite una amplia gama de formatos para la integración con varios sistemas.
-4. **¿Qué pasa si mi aplicación falla durante el procesamiento?**
-   - Garantizar el manejo y uso adecuados de las excepciones `try-finally` Bloques para gestionar recursos de forma eficaz.
-5. **¿Cómo actualizo la versión de la biblioteca en Maven?**
-   - Modificar el `<version>` etiqueta en tu `pom.xml` archivo con el último número de versión disponible de Aspose [Repositorio Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**¿Qué es un archivo OLM?**  
+Un archivo OLM es un archivo de datos utilizado por Mac Outlook para almacenar correos electrónicos, contactos, calendarios, etc.
+
+**¿Cómo puedo manejar archivos OLM grandes de manera eficiente?**  
+Utilice procesamiento por lotes y técnicas de gestión de memoria eficiente para manejar grandes conjuntos de datos.
+
+**¿Puede Aspose.Email integrarse con otros clientes de correo electrónico?**  
+Sí, Aspose.Email admite una amplia gama de formatos para la integración con varios sistemas.
+
+**¿Qué pasa si mi aplicación falla durante el procesamiento?**  
+Garantizar el manejo y uso adecuados de las excepciones `try-finally` Bloques para gestionar recursos de forma eficaz.
+
+**¿Cómo actualizo la versión de la biblioteca en Maven?**  
+Modificar el `<version>` etiqueta en tu `pom.xml` archivo con el último número de versión disponible de Aspose [Repositorio Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

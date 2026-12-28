@@ -126,16 +126,22 @@ mailMessage.Dispose();
 En suivant ce guide, vous avez configuré avec succès un proxy HTTP pour la communication SMTP avec Aspose.Email dans .NET. Cette configuration permet à vos applications d'envoyer des e-mails de manière fiable, même sur des réseaux restreints.
 Pour améliorer davantage vos compétences, envisagez d’explorer des fonctionnalités supplémentaires de la bibliothèque Aspose.Email et de les intégrer dans des flux de travail de messagerie plus complexes.
 ## Section FAQ (H2)
-1. **Comment gérer l’authentification proxy ?**
-   - Si votre proxy nécessite une authentification, spécifiez les informations d'identification de l'utilisateur lors de la création du `HttpProxy` exemple.
-2. **Que dois-je faire si les e-mails ne sont pas envoyés ?**
-   - Vérifiez les détails du serveur SMTP, vérifiez la connectivité réseau et assurez-vous que les paramètres proxy sont corrects.
-3. **Aspose.Email peut-il gérer les pièces jointes dans les e-mails ?**
-   - Oui, vous pouvez ajouter des pièces jointes à votre `MailMessage` instances avant de les envoyer.
-4. **Existe-t-il un moyen d’envoyer efficacement des e-mails en masse ?**
-   - Envisagez des techniques de traitement par lots et surveillez l’utilisation du réseau pour des performances optimales.
-5. **Quelles sont les options de licence disponibles avec Aspose.Email ?**
-   - Vous pouvez commencer par un essai gratuit, obtenir une licence temporaire ou acheter une licence complète en fonction de vos besoins.
+
+**Comment gérer l’authentification proxy ?**  
+Si votre proxy nécessite une authentification, spécifiez les informations d'identification de l'utilisateur lors de la création du `HttpProxy` exemple.
+
+**Que dois-je faire si les e-mails ne sont pas envoyés ?**  
+Vérifiez les détails du serveur SMTP, vérifiez la connectivité réseau et assurez-vous que les paramètres proxy sont corrects.
+
+**Aspose.Email peut-il gérer les pièces jointes dans les e-mails ?**  
+Oui, vous pouvez ajouter des pièces jointes à votre `MailMessage` instances avant de les envoyer.
+
+**Existe-t-il un moyen d’envoyer efficacement des e-mails en masse ?**  
+Envisagez des techniques de traitement par lots et surveillez l’utilisation du réseau pour des performances optimales.
+
+**Quelles sont les options de licence disponibles avec Aspose.Email ?**  
+Vous pouvez commencer par un essai gratuit, obtenir une licence temporaire ou acheter une licence complète en fonction de vos besoins.
+
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
 - [Télécharger la dernière version](https://releases.aspose.com/email/net/)

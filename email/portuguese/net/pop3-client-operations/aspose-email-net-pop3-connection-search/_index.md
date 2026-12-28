@@ -195,13 +195,18 @@ Você aprendeu como se conectar a um servidor POP3 e aplicar filtros que diferen
 Pronto para implementar essas soluções? Experimente no seu próximo projeto e veja as melhorias de eficiência em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca robusta que simplifica as operações de e-mail em aplicativos .NET, oferecendo recursos como conexão a servidores POP3 e aplicação de filtros de pesquisa.
-2. **Preciso de alguma configuração especial para usar o Aspose.Email?**
-   - Certifique-se de ter um ambiente .NET compatível e acesso às credenciais do seu servidor POP3.
-3. **Esta biblioteca pode lidar com grandes volumes de e-mails?**
-   - Sim, ele foi projetado para processamento eficiente de operações de e-mail em ambientes corporativos e de pequena escala.
-4. **Quão seguro é usar o Aspose.Email para lidar com dados confidenciais?**
-   - Ele suporta conexões seguras (POP3S) e segue as melhores práticas de segurança e proteção de dados.
-5. **Onde posso encontrar mais recursos ou suporte?**
-   - Visite o [Documentação Aspose](https://docs.aspose.com/email/net/) e fóruns da comunidade para obter mais assistência.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca robusta que simplifica as operações de e-mail em aplicativos .NET, oferecendo recursos como conexão a servidores POP3 e aplicação de filtros de pesquisa.
+
+**Preciso de alguma configuração especial para usar o Aspose.Email?**  
+Certifique-se de ter um ambiente .NET compatível e acesso às credenciais do seu servidor POP3.
+
+**Esta biblioteca pode lidar com grandes volumes de e-mails?**  
+Sim, ele foi projetado para processamento eficiente de operações de e-mail em ambientes corporativos e de pequena escala.
+
+**Quão seguro é usar o Aspose.Email para lidar com dados confidenciais?**  
+Ele suporta conexões seguras (POP3S) e segue as melhores práticas de segurança e proteção de dados.
+
+**Onde posso encontrar mais recursos ou suporte?**  
+Visite o [Documentação Aspose](https://docs.aspose.com/email/net/) e fóruns da comunidade para obter mais assistência.

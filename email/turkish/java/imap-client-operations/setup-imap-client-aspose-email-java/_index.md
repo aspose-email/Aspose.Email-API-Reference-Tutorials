@@ -139,20 +139,20 @@ Sonraki adımlar arasında Aspose.Email'in gelişmiş özelliklerini keşfetmek 
 
 ## SSS Bölümü
 
-1. **Aspose.Email'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Aspose.Email'i verimli bir şekilde çalıştırmak için Java Development Kit 16 veya üzeri gereklidir.
+**Aspose.Email'i kullanmak için sistem gereksinimleri nelerdir?**  
+Aspose.Email'i verimli bir şekilde çalıştırmak için Java Development Kit 16 veya üzeri gereklidir.
 
-2. **IMAP sunucumdaki bağlantı sorunlarını nasıl giderebilirim?**
-   - Ana bilgisayar ayrıntılarınızı, kimlik bilgilerinizi kontrol edin ve güvenlik duvarı ayarlarınızda 993 portunun açık olduğundan emin olun.
+**IMAP sunucumdaki bağlantı sorunlarını nasıl giderebilirim?**  
+Ana bilgisayar ayrıntılarınızı, kimlik bilgilerinizi kontrol edin ve güvenlik duvarı ayarlarınızda 993 portunun açık olduğundan emin olun.
 
-3. **PST dosyasından tekrarlanmayan içerikleri geri yükleyebilir miyim?**
-   - Evet, ayarlayın `ImapRestoreSettings` gerektiğinde yinelemeli geri yüklemeyi devre dışı bırakmak için.
+**PST dosyasından tekrarlanmayan içerikleri geri yükleyebilir miyim?**  
+Evet, ayarlayın `ImapRestoreSettings` gerektiğinde yinelemeli geri yüklemeyi devre dışı bırakmak için.
 
-4. **IMAP iletişiminde TLS kullanmanın faydaları nelerdir?**
-   - TLS kullanımı, istemciniz ile sunucunuz arasında değiş tokuş edilen tüm verilerin şifrelenmesini sağlayarak güvenliği artırır.
+**IMAP iletişiminde TLS kullanmanın faydaları nelerdir?**  
+TLS kullanımı, istemciniz ile sunucunuz arasında değiş tokuş edilen tüm verilerin şifrelenmesini sağlayarak güvenliği artırır.
 
-5. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) birine başvurmak.
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) birine başvurmak.
 
 ## Kaynaklar
 

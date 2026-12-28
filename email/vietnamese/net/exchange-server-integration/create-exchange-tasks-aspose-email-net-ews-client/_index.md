@@ -138,20 +138,20 @@ Bước tiếp theo là khám phá thêm các chức năng của Aspose.Email ho
 
 ## Phần Câu hỏi thường gặp
 
-1. **EWSClient là gì?**
-   - Các `EWSClient` là một lớp trong Aspose.Email giúp tương tác dễ dàng hơn với Dịch vụ web Microsoft Exchange.
+**EWSClient là gì?**  
+Các `EWSClient` là một lớp trong Aspose.Email giúp tương tác dễ dàng hơn với Dịch vụ web Microsoft Exchange.
 
-2. **Tôi có thể sử dụng phương pháp này để cập nhật các tác vụ hiện có không?**
-   - Có, bạn có thể sửa đổi và cập nhật các tác vụ theo cách tương tự bằng cách truy xuất chúng trước rồi mới áp dụng các thay đổi.
+**Tôi có thể sử dụng phương pháp này để cập nhật các tác vụ hiện có không?**  
+Có, bạn có thể sửa đổi và cập nhật các tác vụ theo cách tương tự bằng cách truy xuất chúng trước rồi mới áp dụng các thay đổi.
 
-3. **Trạng thái tác vụ được hỗ trợ trong Exchange là gì?**
-   - Trạng thái nhiệm vụ chung bao gồm `NotStarted`, `InProgress`, Và `Completed`.
+**Trạng thái tác vụ được hỗ trợ trong Exchange là gì?**  
+Trạng thái nhiệm vụ chung bao gồm `NotStarted`, `InProgress`, Và `Completed`.
 
-4. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác, kiểm tra quyền mạng và xác minh tính chính xác của URL máy chủ.
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác, kiểm tra quyền mạng và xác minh tính chính xác của URL máy chủ.
 
-5. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Aspose.Email hỗ trợ cả phiên bản .NET Framework và .NET Core, do đó khả năng tương thích sẽ rộng rãi.
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Aspose.Email hỗ trợ cả phiên bản .NET Framework và .NET Core, do đó khả năng tương thích sẽ rộng rãi.
 
 ## Tài nguyên
 

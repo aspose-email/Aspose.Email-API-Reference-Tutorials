@@ -151,16 +151,21 @@ contact.Save(outputDir + "/contact_out.vcf", ContactSaveFormat.VCard);
 **后续步骤**：试验 Aspose.Email 提供的附加功能并探索进一步的集成。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的库，允许开发人员跨各种平台处理电子邮件。
-2. **如何处理过期的 OAuth 令牌？**
-   - 必要时使用刷新令牌获取新的访问令牌。
-3. **我可以同时从多个 Gmail 帐户获取联系人吗？**
-   - 是的，通过初始化单独的 `IGmailClient` 每个帐户的实例。
-4. **我可以用什么格式保存联系人？**
-   - MSG和VCF是Aspose.Email支持的常用格式。
-5. **我可以获取的联系人数量有限制吗？**
-   - Google API 有使用限制；有关具体信息，请参阅其文档。
+
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，允许开发人员跨各种平台处理电子邮件。
+
+**如何处理过期的 OAuth 令牌？**  
+必要时使用刷新令牌获取新的访问令牌。
+
+**我可以同时从多个 Gmail 帐户获取联系人吗？**  
+是的，通过初始化单独的 `IGmailClient` 每个帐户的实例。
+
+**我可以用什么格式保存联系人？**  
+MSG和VCF是Aspose.Email支持的常用格式。
+
+**我可以获取的联系人数量有限制吗？**  
+Google API 有使用限制；有关具体信息，请参阅其文档。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)

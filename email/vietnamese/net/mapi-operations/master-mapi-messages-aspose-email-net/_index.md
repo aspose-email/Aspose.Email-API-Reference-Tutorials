@@ -167,16 +167,21 @@ Bây giờ bạn đã khám phá cách tạo và quản lý tin nhắn MAPI bằ
 Hãy thực hiện bước tiếp theo bằng cách tích hợp các giải pháp này vào dự án của bạn hoặc khám phá các tính năng nâng cao hơn có sẵn trong Aspose.Email!
 
 ## Phần Câu hỏi thường gặp
-1. **MapiMessage là gì?**
-   - Tin nhắn MAPI là một đối tượng đại diện cho email, cho phép thiết lập nhiều thuộc tính khác nhau như cờ và tùy chọn bỏ phiếu.
-2. **Tôi có thể sử dụng Aspose.Email mà không cần mua giấy phép ngay lập tức không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng trước.
-3. **Làm thế nào để xóa các nút bỏ phiếu cụ thể khỏi tin nhắn?**
-   - Sử dụng `FollowUpManager.RemoveVotingButton()` phương pháp, truyền đối tượng tin nhắn và văn bản nút.
-4. **Có thể tạo email nháp bằng thư viện này không?**
-   - Có, bằng cách chuyển đổi `MSGFLAG_UNSENT` đánh dấu một cách thích hợp.
-5. **Một số cân nhắc về hiệu suất khi sử dụng Aspose.Email là gì?**
-   - Quản lý bộ nhớ hiệu quả là rất quan trọng; loại bỏ các đối tượng không còn cần thiết và cân nhắc các hoạt động không đồng bộ để ứng dụng phản hồi tốt hơn.
+
+**MapiMessage là gì?**  
+Tin nhắn MAPI là một đối tượng đại diện cho email, cho phép thiết lập nhiều thuộc tính khác nhau như cờ và tùy chọn bỏ phiếu.
+
+**Tôi có thể sử dụng Aspose.Email mà không cần mua giấy phép ngay lập tức không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng trước.
+
+**Làm thế nào để xóa các nút bỏ phiếu cụ thể khỏi tin nhắn?**  
+Sử dụng `FollowUpManager.RemoveVotingButton()` phương pháp, truyền đối tượng tin nhắn và văn bản nút.
+
+**Có thể tạo email nháp bằng thư viện này không?**  
+Có, bằng cách chuyển đổi `MSGFLAG_UNSENT` đánh dấu một cách thích hợp.
+
+**Một số cân nhắc về hiệu suất khi sử dụng Aspose.Email là gì?**  
+Quản lý bộ nhớ hiệu quả là rất quan trọng; loại bỏ các đối tượng không còn cần thiết và cân nhắc các hoạt động không đồng bộ để ứng dụng phản hồi tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)

@@ -156,20 +156,20 @@ Prêt à mettre vos nouvelles connaissances en pratique ? Essayez d'appliquer c
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers PST volumineux à l'aide d'Aspose.Email pour .NET ?**
-   - Envisagez de diviser les tâches en morceaux plus petits et gérables et d’utiliser des techniques de traitement par lots.
+**Comment gérer efficacement les fichiers PST volumineux à l'aide d'Aspose.Email pour .NET ?**  
+Envisagez de diviser les tâches en morceaux plus petits et gérables et d’utiliser des techniques de traitement par lots.
 
-2. **Puis-je créer des sous-dossiers imbriqués dans un fichier PST ?**
-   - Oui, vous pouvez ajouter de manière récursive des sous-dossiers pour organiser davantage vos e-mails.
+**Puis-je créer des sous-dossiers imbriqués dans un fichier PST ?**  
+Oui, vous pouvez ajouter de manière récursive des sous-dossiers pour organiser davantage vos e-mails.
 
-3. **Quelles sont les limites de la création de fichiers PST avec Aspose.Email pour .NET ?**
-   - Bien que puissant, il garantit la conformité avec les spécifications de format d'Outlook lors de l'utilisation des formats Unicode ou ANSI.
+**Quelles sont les limites de la création de fichiers PST avec Aspose.Email pour .NET ?**  
+Bien que puissant, il garantit la conformité avec les spécifications de format d'Outlook lors de l'utilisation des formats Unicode ou ANSI.
 
-4. **Comment résoudre les problèmes de chemin de fichier lors de la création d'un fichier PST ?**
-   - Vérifiez les autorisations et les chemins d’accès aux répertoires pour garantir l’accessibilité de votre application.
+**Comment résoudre les problèmes de chemin de fichier lors de la création d'un fichier PST ?**  
+Vérifiez les autorisations et les chemins d’accès aux répertoires pour garantir l’accessibilité de votre application.
 
-5. **Aspose.Email peut-il être utilisé dans un environnement multithread pour traiter plusieurs fichiers PST simultanément ?**
-   - Oui, mais gérez soigneusement la sécurité des threads pour éviter les conflits lors de l’accès aux ressources partagées.
+**Aspose.Email peut-il être utilisé dans un environnement multithread pour traiter plusieurs fichiers PST simultanément ?**  
+Oui, mais gérez soigneusement la sécurité des threads pour éviter les conflits lors de l’accès aux ressources partagées.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

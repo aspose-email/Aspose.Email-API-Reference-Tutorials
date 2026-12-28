@@ -189,13 +189,17 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für Java effekti
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Probleme mit fehlenden Eigenschaften?**
-   - Stellen Sie sicher, dass die MSG-Datei nicht beschädigt ist und dass Sie die richtigen Eigenschafts-Tags verwenden.
-2. **Kann Aspose.Email große Anhänge effizient verarbeiten?**
-   - Ja, aber ziehen Sie zur Leistungsoptimierung die Verarbeitung in Blöcken in Betracht.
-3. **Welche häufigen Probleme treten bei der E-Mail-Automatisierung auf?**
-   - Umgang mit unterschiedlichen E-Mail-Formaten und Sicherstellung der Datenintegrität während der Bearbeitung.
-4. **Gibt es Unterstützung für E-Mail-Clients anderer Hersteller als Microsoft?**
-   - Aspose.Email konzentriert sich hauptsächlich auf MSG-Dateien von Microsoft Outlook.
-5. **Wie kann ich dies in bestehende Systeme integrieren?**
-   - Verwenden Sie APIs, um eine Verbindung mit CRM oder anderen Plattformen herzustellen und nutzen Sie die Integrationsfunktionen von Java.
+**Wie behebe ich Probleme mit fehlenden Eigenschaften?**  
+Stellen Sie sicher, dass die MSG-Datei nicht beschädigt ist und dass Sie die richtigen Eigenschafts-Tags verwenden.
+
+**Kann Aspose.Email große Anhänge effizient verarbeiten?**  
+Ja, aber ziehen Sie zur Leistungsoptimierung die Verarbeitung in Blöcken in Betracht.
+
+**Welche häufigen Probleme treten bei der E-Mail-Automatisierung auf?**  
+Umgang mit unterschiedlichen E-Mail-Formaten und Sicherstellung der Datenintegrität während der Bearbeitung.
+
+**Gibt es Unterstützung für E-Mail-Clients anderer Hersteller als Microsoft?**  
+Aspose.Email konzentriert sich hauptsächlich auf MSG-Dateien von Microsoft Outlook.
+
+**Wie kann ich dies in bestehende Systeme integrieren?**  
+Verwenden Sie APIs, um eine Verbindung mit CRM oder anderen Plattformen herzustellen und nutzen Sie die Integrationsfunktionen von Java.

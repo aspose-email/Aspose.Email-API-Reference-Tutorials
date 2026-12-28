@@ -146,20 +146,20 @@ Erwägen Sie als nächsten Schritt, erweiterte Funktionen von Aspose.Email zu er
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen Senden und Übermitteln in Aspose.Email?**
-   - *Schicken* sendet sofort eine E-Mail über den Server; *Einreichen* stellt es vor dem Senden lokal in die Warteschlange.
-   
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verwendung von EWSClient um?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkkonnektivität zu Ihrem Exchange-Server.
+**Was ist der Unterschied zwischen Senden und Übermitteln in Aspose.Email?**  
+*Schicken* sendet sofort eine E-Mail über den Server; *Einreichen* stellt es vor dem Senden lokal in die Warteschlange.
 
-3. **Kann ich mit Aspose.Email HTML-E-Mails versenden?**
-   - Ja, Sie können konstruieren `MailMessage` Objekte mit HTML-Inhalt im Textkörper.
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verwendung von EWSClient um?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkkonnektivität zu Ihrem Exchange-Server.
 
-4. **Wie behebe ich Probleme mit der Ereignisbehandlung?**
-   - Überprüfen Sie den Ereignisregistrierungscode auf Fehler und stellen Sie sicher, dass die Handler richtig definiert sind.
+**Kann ich mit Aspose.Email HTML-E-Mails versenden?**  
+Ja, Sie können konstruieren `MailMessage` Objekte mit HTML-Inhalt im Textkörper.
 
-5. **Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email senden kann?**
-   - Die Nutzungsbeschränkungen hängen von der Konfiguration Ihres Servers ab. Wenden Sie sich bei Bedarf an Ihren Anbieter.
+**Wie behebe ich Probleme mit der Ereignisbehandlung?**  
+Überprüfen Sie den Ereignisregistrierungscode auf Fehler und stellen Sie sicher, dass die Handler richtig definiert sind.
+
+**Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email senden kann?**  
+Die Nutzungsbeschränkungen hängen von der Konfiguration Ihres Servers ab. Wenden Sie sich bei Bedarf an Ihren Anbieter.
 
 ## Ressourcen
 

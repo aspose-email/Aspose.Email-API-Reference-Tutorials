@@ -135,16 +135,21 @@ foreach (Attachment attachment in mailMsg.Attachments)
 **后续步骤**：尝试不同的电子邮件文件类型或探索 Aspose.Email 提供的其他功能，以进一步增强您的应用程序。
 
 ## 常见问题解答部分
-1. **如何处理大型附件？**
-   - 考虑使用流技术并监控内存使用情况。
-2. **我可以在商业项目中使用 Aspose.Email for .NET 吗？**
-   - 是的，但请确保您拥有适当的许可证。
-3. **加载 EML 文件时常见问题有哪些？**
-   - 文件路径错误或格式规范不正确可能会导致失败。
-4. **除了 EML 之外，还支持其他电子邮件格式吗？**
-   - Aspose.Email 支持多种格式，包括 MSG 和 MHTML。
-5. **如何获取故障排除帮助？**
-   - 访问 [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10) 为社区提供援助。
+
+**如何处理大型附件？**  
+考虑使用流技术并监控内存使用情况。
+
+**我可以在商业项目中使用 Aspose.Email for .NET 吗？**  
+是的，但请确保您拥有适当的许可证。
+
+**加载 EML 文件时常见问题有哪些？**  
+文件路径错误或格式规范不正确可能会导致失败。
+
+**除了 EML 之外，还支持其他电子邮件格式吗？**  
+Aspose.Email 支持多种格式，包括 MSG 和 MHTML。
+
+**如何获取故障排除帮助？**  
+访问 [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10) 为社区提供援助。
 
 ## 资源
 - **文档**：探索深入指南 [Aspose 的文档](https://reference。aspose.com/email/net/).

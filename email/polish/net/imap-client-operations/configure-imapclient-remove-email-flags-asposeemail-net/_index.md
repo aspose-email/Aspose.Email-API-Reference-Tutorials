@@ -116,20 +116,21 @@ Teraz wiesz, jak skonfigurować `ImapClient` używając Aspose.Email dla .NET, s
 Kolejne kroki mogą obejmować eksplorację dodatkowych funkcji biblioteki Aspose.Email lub integrację tej funkcjonalności z większymi systemami, takimi jak platformy CRM.
 
 ## Sekcja FAQ
-1. **Jak sobie radzić z błędami połączenia z serwerem IMAP?**
-   - Użyj bloków try-catch do zarządzania wyjątkami i zapewnienia prawidłowego rejestrowania błędów na potrzeby debugowania.
 
-2. **Czy mogę używać Aspose.Email dla .NET na serwerach innych niż Gmail?**
-   - Tak, skonfiguruj `ImapClient` ustawienia hosta, nazwy użytkownika, hasła i portu zgodnie ze specyfikacjami Twojego dostawcy poczty e-mail.
+**Jak sobie radzić z błędami połączenia z serwerem IMAP?**  
+Użyj bloków try-catch do zarządzania wyjątkami i zapewnienia prawidłowego rejestrowania błędów na potrzeby debugowania.
 
-3. **Jakie kwestie bezpieczeństwa należy wziąć pod uwagę przy korzystaniu z protokołu IMAP przez SSL?**
-   - Zawsze upewniaj się, że łączysz się przez bezpieczny port (np. 993) i, jeśli to możliwe, sprawdź certyfikaty serwera.
+**Czy mogę używać Aspose.Email dla .NET na serwerach innych niż Gmail?**  
+Tak, skonfiguruj `ImapClient` ustawienia hosta, nazwy użytkownika, hasła i portu zgodnie ze specyfikacjami Twojego dostawcy poczty e-mail.
 
-4. **Jak wybrać inny folder w skrzynce pocztowej?**
-   - Używać `imapClient.SelectFolder("FolderName")` aby przełączać się między folderami przed wykonaniem operacji.
+**Jakie kwestie bezpieczeństwa należy wziąć pod uwagę przy korzystaniu z protokołu IMAP przez SSL?**  
+Zawsze upewniaj się, że łączysz się przez bezpieczny port (np. 993) i, jeśli to możliwe, sprawdź certyfikaty serwera.
 
-5. **Co się stanie, jeśli próba usunięcia flagi e-mailowej się nie powiedzie?**
-   - Wdróż odpowiednią obsługę błędów i rejestrowanie ich w blokach try-catch, aby sprawnie zarządzać błędami.
+**Jak wybrać inny folder w skrzynce pocztowej?**  
+Używać `imapClient.SelectFolder("FolderName")` aby przełączać się między folderami przed wykonaniem operacji.
+
+**Co się stanie, jeśli próba usunięcia flagi e-mailowej się nie powiedzie?**  
+Wdróż odpowiednią obsługę błędów i rejestrowanie ich w blokach try-catch, aby sprawnie zarządzać błędami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

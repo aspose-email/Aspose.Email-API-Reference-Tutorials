@@ -135,16 +135,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET eine Ve
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Authentifizierungsfehlern um?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind, und prüfen Sie, ob Netzwerkprobleme vorliegen.
-2. **Kann diese Methode zum Herstellen einer Verbindung mit Office 365 verwendet werden?**
-   - Ja, der gleiche Ansatz funktioniert für die Verbindung mit Microsoft Office 365 Exchange Online.
-3. **Ist es möglich, Gespräche nach Datum zu filtern?**
-   - Implementieren Sie zusätzliche Filter mithilfe der API-Methoden von Aspose.Email.
-4. **Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**
-   - Die kostenlose Testversion unterliegt in der Regel Funktionseinschränkungen und kann nach einer bestimmten Zeit ablaufen.
-5. **Wie bewältige ich große Mengen an E-Mails effizient?**
-   - Verwenden Sie Paginierung und Batchverarbeitung, um die Ressourcennutzung effektiv zu verwalten.
+**Wie gehe ich mit Authentifizierungsfehlern um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind, und prüfen Sie, ob Netzwerkprobleme vorliegen.
+
+**Kann diese Methode zum Herstellen einer Verbindung mit Office 365 verwendet werden?**  
+Ja, der gleiche Ansatz funktioniert für die Verbindung mit Microsoft Office 365 Exchange Online.
+
+**Ist es möglich, Gespräche nach Datum zu filtern?**  
+Implementieren Sie zusätzliche Filter mithilfe der API-Methoden von Aspose.Email.
+
+**Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**  
+Die kostenlose Testversion unterliegt in der Regel Funktionseinschränkungen und kann nach einer bestimmten Zeit ablaufen.
+
+**Wie bewältige ich große Mengen an E-Mails effizient?**  
+Verwenden Sie Paginierung und Batchverarbeitung, um die Ressourcennutzung effektiv zu verwalten.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

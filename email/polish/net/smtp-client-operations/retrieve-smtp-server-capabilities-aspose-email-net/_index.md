@@ -166,16 +166,20 @@ Gotowy na ulepszenie swojej aplikacji? Spróbuj wdrożyć to rozwiązanie już d
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli podczas łączenia się z serwerem SMTP wystąpi błąd przekroczenia limitu czasu?**
-   - Sprawdź, czy ustawienia sieciowe zezwalają na połączenia wychodzące na określonym porcie i czy nie ma żadnych ograniczeń narzuconych przez zaporę sieciową.
-2. **Czy Aspose.Email dla .NET można używać w aplikacjach komercyjnych?**
-   - Tak, ale po przetestowaniu i skorzystaniu z bezpłatnego okresu próbnego będziesz musiał zakupić licencję do użytku produkcyjnego.
-3. **Jak poradzić sobie z błędami weryfikacji certyfikatu SSL podczas nawiązywania połączenia?**
-   - Upewnij się, że data i godzina w Twoim systemie są poprawne. W razie potrzeby rozważ wdrożenie niestandardowej logiki weryfikacji certyfikatu.
-4. **Jakie wersje .NET Framework lub Core obsługuje Aspose.Email?**
-   - Aspose.Email dla .NET obsługuje szeroką gamę wersji .NET; zapoznaj się z [dokumentacja](https://reference.aspose.com/email/net/) po szczegóły.
-5. **Czy jest dostępna pomoc techniczna, jeśli wystąpią problemy z Aspose.Email dla .NET?**
-   - Tak, możesz szukać pomocy u nich [forum wsparcia](https://forum.aspose.com/c/email/10).
+**Co zrobić, jeśli podczas łączenia się z serwerem SMTP wystąpi błąd przekroczenia limitu czasu?**  
+Sprawdź, czy ustawienia sieciowe zezwalają na połączenia wychodzące na określonym porcie i czy nie ma żadnych ograniczeń narzuconych przez zaporę sieciową.
+
+**Czy Aspose.Email dla .NET można używać w aplikacjach komercyjnych?**  
+Tak, ale po przetestowaniu i skorzystaniu z bezpłatnego okresu próbnego będziesz musiał zakupić licencję do użytku produkcyjnego.
+
+**Jak poradzić sobie z błędami weryfikacji certyfikatu SSL podczas nawiązywania połączenia?**  
+Upewnij się, że data i godzina w Twoim systemie są poprawne. W razie potrzeby rozważ wdrożenie niestandardowej logiki weryfikacji certyfikatu.
+
+**Jakie wersje .NET Framework lub Core obsługuje Aspose.Email?**  
+Aspose.Email dla .NET obsługuje szeroką gamę wersji .NET; zapoznaj się z [dokumentacja](https://reference.aspose.com/email/net/) po szczegóły.
+
+**Czy jest dostępna pomoc techniczna, jeśli wystąpią problemy z Aspose.Email dla .NET?**  
+Tak, możesz szukać pomocy u nich [forum wsparcia](https://forum.aspose.com/c/email/10).
 
 ## Zasoby
 

@@ -134,15 +134,21 @@ Genom att följa den här guiden har du lärt dig hur du konfigurerar och optime
 ### Nästa steg
 Fortsätt utforska ytterligare funktioner i Aspose.Email för .NET genom att granska dess omfattande dokumentation och experimentera med olika konfigurationer skräddarsydda efter dina behov.
 ## FAQ-sektion
-1. **Hur får jag en licens för Aspose.Email?**
-   - Du kan börja med en gratis provperiod eller köpa en fullständig licens från [Asposes webbplats](https://purchase.aspose.com/buy).
-2. **Vilka är vanliga problem när man konfigurerar IMAP-klienter?**
-   - Vanliga problem inkluderar felaktiga serveruppgifter, krypteringsprotokoll som inte stöds och nätverksbegränsningar.
-3. **Kan jag använda Aspose.Email för .NET i kommersiella applikationer?**
-   - Ja, men du måste köpa en licens för produktionsmiljöer.
-4. **Hur förbättrar multianslutningsläget prestandan?**
-   - Det gör att flera e-poståtgärder kan bearbetas samtidigt, vilket minskar tiden det tar för massutskick.
-5. **Vad ska jag göra om min IMAP-anslutning misslyckas?**
-   - Kontrollera dina nätverksinställningar och se till att serverinformationen är korrekt. Granska loggarna för specifika felmeddelanden.
+
+**Hur får jag en licens för Aspose.Email?**  
+Du kan börja med en gratis provperiod eller köpa en fullständig licens från [Asposes webbplats](https://purchase.aspose.com/buy).
+
+**Vilka är vanliga problem när man konfigurerar IMAP-klienter?**  
+Vanliga problem inkluderar felaktiga serveruppgifter, krypteringsprotokoll som inte stöds och nätverksbegränsningar.
+
+**Kan jag använda Aspose.Email för .NET i kommersiella applikationer?**  
+Ja, men du måste köpa en licens för produktionsmiljöer.
+
+**Hur förbättrar multianslutningsläget prestandan?**  
+Det gör att flera e-poståtgärder kan bearbetas samtidigt, vilket minskar tiden det tar för massutskick.
+
+**Vad ska jag göra om min IMAP-anslutning misslyckas?**  
+Kontrollera dina nätverksinställningar och se till att serverinformationen är korrekt. Granska loggarna för specifika felmeddelanden.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net)

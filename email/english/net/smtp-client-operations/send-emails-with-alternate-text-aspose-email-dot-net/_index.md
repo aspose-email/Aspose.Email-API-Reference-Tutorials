@@ -180,16 +180,20 @@ Ready to implement this solution in your projects? Head over to the resources se
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**  
-   It's a library designed to help developers create, manipulate, and send emails programmatically within .NET applications.
-2. **How do I get started with Aspose.Email?**  
-   Begin by installing the package via NuGet and setting up your SMTP configuration as shown in this guide.
-3. **Can I use Aspose.Email for commercial projects?**  
-   Yes, after purchasing a license or using a trial version to evaluate its features.
-4. **What are alternate views in emails?**  
-   They allow you to send both HTML and plain text versions of an email, ensuring compatibility with all email clients.
-5. **How do I handle exceptions when sending emails?**  
-   Implement try-catch blocks around your `SmtpClient.Send` method calls as demonstrated in the tutorial.
+**What is Aspose.Email for .NET?**  
+It's a library designed to help developers create, manipulate, and send emails programmatically within .NET applications.
+
+**How do I get started with Aspose.Email?**  
+Begin by installing the package via NuGet and setting up your SMTP configuration as shown in this guide.
+
+**Can I use Aspose.Email for commercial projects?**  
+Yes, after purchasing a license or using a trial version to evaluate its features.
+
+**What are alternate views in emails?**  
+They allow you to send both HTML and plain text versions of an email, ensuring compatibility with all email clients.
+
+**How do I handle exceptions when sending emails?**  
+Implement try-catch blocks around your `SmtpClient.Send` method calls as demonstrated in the tutorial.
 
 ## Resources
 

@@ -151,20 +151,20 @@ Gotowy, aby to wprowadzić w życie? Spróbuj wdrożyć niestandardowe rozwiąza
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania wstępne, aby móc korzystać z Aspose.Email dla .NET?**
-   - Podstawowa znajomość języka C# i znajomość Exchange Web Services (EWS).
+**Jakie są wymagania wstępne, aby móc korzystać z Aspose.Email dla .NET?**  
+Podstawowa znajomość języka C# i znajomość Exchange Web Services (EWS).
 
-2. **Jak zainstalować Aspose.Email w moim projekcie?**
-   - Użyj NuGet, .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
+**Jak zainstalować Aspose.Email w moim projekcie?**  
+Użyj NuGet, .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
 
-3. **Czy mogę dodać wiele niestandardowych nagłówków do jednego żądania?**
-   - Tak, po prostu dodaj każdy nagłówek do swojej kolekcji przed wysłaniem żądania.
+**Czy mogę dodać wiele niestandardowych nagłówków do jednego żądania?**  
+Tak, po prostu dodaj każdy nagłówek do swojej kolekcji przed wysłaniem żądania.
 
-4. **Co powinienem zrobić, jeśli napotkam problemy z uwierzytelnianiem?**
-   - Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy masz odpowiednie uprawnienia dostępu do serwera EWS.
+**Co powinienem zrobić, jeśli napotkam problemy z uwierzytelnianiem?**  
+Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy masz odpowiednie uprawnienia dostępu do serwera EWS.
 
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**
-   - Stosuj metody asynchroniczne, efektywnie zarządzaj pamięcią i ograniczaj zbędne żądania.
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**  
+Stosuj metody asynchroniczne, efektywnie zarządzaj pamięcią i ograniczaj zbędne żądania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

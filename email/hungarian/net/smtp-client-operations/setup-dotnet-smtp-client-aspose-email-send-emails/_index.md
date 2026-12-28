@@ -151,20 +151,20 @@ Az alkalmazás további fejlesztéséhez fedezze fel az Aspose.Email további fu
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja az SMTP hitelesítési hibák kezelésének?**
-   - Ellenőrizze a hitelesítő adatokat és a hálózati hozzáférést. Használja a naplózást a részletes hibajelentésekhez.
+**Mi a legjobb módja az SMTP hitelesítési hibák kezelésének?**  
+Ellenőrizze a hitelesítő adatokat és a hálózati hozzáférést. Használja a naplózást a részletes hibajelentésekhez.
 
-2. **Az Aspose.Email küldhet melléklettel ellátott e-maileket?**
-   - Igen, csatolhatsz fájlokat a következővel: `MailMessage.Attachments.Add()` módszer.
+**Az Aspose.Email küldhet melléklettel ellátott e-maileket?**  
+Igen, csatolhatsz fájlokat a következővel: `MailMessage.Attachments.Add()` módszer.
 
-3. **Hogyan oldhatom meg a sikertelen e-mail-küldések hibáit?**
-   - Ellenőrizd a szerver konfigurációját, győződj meg róla, hogy az SMTP port nyitva van, és tekintsd át a kivételnaplókat.
+**Hogyan oldhatom meg a sikertelen e-mail-küldések hibáit?**  
+Ellenőrizd a szerver konfigurációját, győződj meg róla, hogy az SMTP port nyitva van, és tekintsd át a kivételnaplókat.
 
-4. **Van mód az e-mail küldés tesztelésére az éles szerver elérése nélkül?**
-   - Használd az Aspose.Email tesztelési funkcióit, vagy konfiguráld a kliensed egy teszt SMTP szerverhez.
+**Van mód az e-mail küldés tesztelésére az éles szerver elérése nélkül?**  
+Használd az Aspose.Email tesztelési funkcióit, vagy konfiguráld a kliensed egy teszt SMTP szerverhez.
 
-5. **Milyen biztonsági protokollokat támogat az Aspose.Email?**
-   - SSL/TLS támogatás `SecurityOptions.SSLExplicit` és egyéb konfigurációk.
+**Milyen biztonsági protokollokat támogat az Aspose.Email?**  
+SSL/TLS támogatás `SecurityOptions.SSLExplicit` és egyéb konfigurációk.
 
 ## Erőforrás
 

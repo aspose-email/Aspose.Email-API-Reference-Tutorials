@@ -135,20 +135,20 @@ Bu kılavuzda, OST dosyalarını verimli bir şekilde okumak için Aspose.Email 
 
 ## SSS Bölümü
 
-1. **Projeme Aspose.Email for .NET'i nasıl yüklerim?**
-   - Daha önce anlatıldığı gibi .NET CLI veya Paket Yöneticisini kullanarak projenize ekleyin.
+**Projeme Aspose.Email for .NET'i nasıl yüklerim?**  
+Daha önce anlatıldığı gibi .NET CLI veya Paket Yöneticisini kullanarak projenize ekleyin.
 
-2. **Aspose.Email for .NET'i OST dışındaki diğer dosya formatlarıyla kullanabilir miyim?**
-   - Evet, Aspose.Email, PST ve MSG dahil olmak üzere çok çeşitli e-posta ve veri depolama formatlarını destekler.
+**Aspose.Email for .NET'i OST dışındaki diğer dosya formatlarıyla kullanabilir miyim?**  
+Evet, Aspose.Email, PST ve MSG dahil olmak üzere çok çeşitli e-posta ve veri depolama formatlarını destekler.
 
-3. **Büyük OST dosyalarını okurken uygulamam çökerse ne yapmalıyım?**
-   - Nesneleri doğru şekilde düzenleyerek ve daha küçük parçalar halinde işlemeyi göz önünde bulundurarak uygun bellek yönetimini sağlayın.
+**Büyük OST dosyalarını okurken uygulamam çökerse ne yapmalıyım?**  
+Nesneleri doğru şekilde düzenleyerek ve daha küçük parçalar halinde işlemeyi göz önünde bulundurarak uygun bellek yönetimini sağlayın.
 
-4. **Aspose.Email ile asenkron işlemler için destek var mı?**
-   - Evet, Aspose.Email performansı artırmak için asenkron yöntemler sunuyor.
+**Aspose.Email ile asenkron işlemler için destek var mı?**  
+Evet, Aspose.Email performansı artırmak için asenkron yöntemler sunuyor.
 
-5. **Aspose.Email ile ilgili sorunların giderilmesi hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/email/10) Topluluk ve resmi destek için.
+**Aspose.Email ile ilgili sorunların giderilmesi hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/email/10) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta .NET API Başvurusu](https://reference.aspose.com/email/net/)

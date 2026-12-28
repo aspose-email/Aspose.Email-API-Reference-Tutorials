@@ -139,15 +139,21 @@ By following this guide, you've learned how to configure and optimize the Aspose
 ### Next Steps
 Continue exploring additional functionalities within Aspose.Email for .NET by reviewing its extensive documentation and experimenting with different configurations tailored to your needs.
 ## FAQ Section
-1. **How do I obtain a license for Aspose.Email?**
-   - You can start with a free trial or purchase a full license from the [Aspose website](https://purchase.aspose.com/buy).
-2. **What are common issues when setting up IMAP clients?**
-   - Common problems include incorrect server details, unsupported encryption protocols, and network restrictions.
-3. **Can I use Aspose.Email for .NET in commercial applications?**
-   - Yes, but you will need to purchase a license for production environments.
-4. **How does multi-connection mode improve performance?**
-   - It allows multiple email operations to be processed simultaneously, reducing the time taken for bulk tasks.
-5. **What should I do if my IMAP connection fails?**
-   - Check your network settings and ensure that the server details are correct. Review logs for specific error messages.
+
+**How do I obtain a license for Aspose.Email?**  
+You can start with a free trial or purchase a full license from the [Aspose website](https://purchase.aspose.com/buy).
+
+**What are common issues when setting up IMAP clients?**  
+Common problems include incorrect server details, unsupported encryption protocols, and network restrictions.
+
+**Can I use Aspose.Email for .NET in commercial applications?**  
+Yes, but you will need to purchase a license for production environments.
+
+**How does multi-connection mode improve performance?**  
+It allows multiple email operations to be processed simultaneously, reducing the time taken for bulk tasks.
+
+**What should I do if my IMAP connection fails?**  
+Check your network settings and ensure that the server details are correct. Review logs for specific error messages.
+
 ## Resources
 - **Documentation**: [Aspose.Email .NET Documentation](https://reference.aspose.com/email/net)

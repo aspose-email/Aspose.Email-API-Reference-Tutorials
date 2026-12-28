@@ -130,16 +130,21 @@ I den här handledningen har du lärt dig hur du ställer in en språkinställni
 Redo att implementera dessa lösningar? Testa stegen som beskrivs ovan och integrera dem i dina projekt!
 
 ## FAQ-sektion
-1. **Hur ställer jag in en specifik språkinställning för mitt Java-program med hjälp av Aspose.Email?**
-   - Använda `CurrentThreadSettings.setLocale()` med önskad språksträng, som "en-US".
-2. **Kan jag använda Aspose.Email för batchbehandling av e-postmeddelanden?**
-   - Ja, den är utformad för att hantera bulkoperationer effektivt.
-3. **Vad händer om min PST-fil skapas misslyckas på grund av otillräckliga behörigheter?**
-   - Se till att din applikation har skrivåtkomst till den angivna katalogsökvägen.
-4. **Hur kan jag få en tillfällig licens för Aspose.Email Java?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
-5. **Var kan jag hitta mer detaljerad dokumentation om Aspose.Emails funktioner?**
-   - Kolla in den omfattande [Aspose e-postdokumentation](https://reference.aspose.com/email/java/).
+
+**Hur ställer jag in en specifik språkinställning för mitt Java-program med hjälp av Aspose.Email?**  
+Använda `CurrentThreadSettings.setLocale()` med önskad språksträng, som "en-US".
+
+**Kan jag använda Aspose.Email för batchbehandling av e-postmeddelanden?**  
+Ja, den är utformad för att hantera bulkoperationer effektivt.
+
+**Vad händer om min PST-fil skapas misslyckas på grund av otillräckliga behörigheter?**  
+Se till att din applikation har skrivåtkomst till den angivna katalogsökvägen.
+
+**Hur kan jag få en tillfällig licens för Aspose.Email Java?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+
+**Var kan jag hitta mer detaljerad dokumentation om Aspose.Emails funktioner?**  
+Kolla in den omfattande [Aspose e-postdokumentation](https://reference.aspose.com/email/java/).
 
 ## Resurser
 - **Dokumentation**Utforska alla funktioner [här](https://reference.aspose.com/email/java/).

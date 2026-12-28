@@ -147,16 +147,21 @@ Bu kılavuz boyunca, Java için Aspose.Email kullanarak e-posta oluşturmayı ve
 **Harekete Geçme Çağrısı:** Java ve Aspose.Email ile e-postaları programlı olarak göndermenin gücünden yararlanmak için bu adımları projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email kullanarak toplu e-posta gönderebilir miyim?**
-   - Evet, alıcıların listesini yineleyerek ve SMTP istemcinizi yüksek hacimli gönderimler için yapılandırarak.
-2. **SMTP sunucumda kimlik doğrulama hatalarıyla karşılaşırsam ne olur?**
-   - Kullanıcı adınızı ve parola ayarlarınızı iki kez kontrol edin ve SMTP sunucunuzun uygulamanızın IP adresinden gelen bağlantıları kabul edecek şekilde yapılandırıldığından emin olun.
-3. **E-postalardaki ekleri nasıl idare edebilirim?**
-   - Kullanmak `message.getAttachments().add()` E-postayı göndermeden önce dosya eklemek için.
-4. **HTML formatlı mesaj göndermek mümkün müdür?**
-   - Kesinlikle! Mesajınızın gövdesini kullanarak ayarlayın `setHtmlBody()` ve gerektiğinde HTML etiketleri ekleyin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk yardımı için başvurun veya rehberlik için resmi belgelere bakın.
+
+**Aspose.Email kullanarak toplu e-posta gönderebilir miyim?**  
+Evet, alıcıların listesini yineleyerek ve SMTP istemcinizi yüksek hacimli gönderimler için yapılandırarak.
+
+**SMTP sunucumda kimlik doğrulama hatalarıyla karşılaşırsam ne olur?**  
+Kullanıcı adınızı ve parola ayarlarınızı iki kez kontrol edin ve SMTP sunucunuzun uygulamanızın IP adresinden gelen bağlantıları kabul edecek şekilde yapılandırıldığından emin olun.
+
+**E-postalardaki ekleri nasıl idare edebilirim?**  
+Kullanmak `message.getAttachments().add()` E-postayı göndermeden önce dosya eklemek için.
+
+**HTML formatlı mesaj göndermek mümkün müdür?**  
+Kesinlikle! Mesajınızın gövdesini kullanarak ayarlayın `setHtmlBody()` ve gerektiğinde HTML etiketleri ekleyin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk yardımı için başvurun veya rehberlik için resmi belgelere bakın.
 
 ## Kaynaklar
 - **Belgeler:** [Resmi Belgeler](https://reference.aspose.com/email/java/)

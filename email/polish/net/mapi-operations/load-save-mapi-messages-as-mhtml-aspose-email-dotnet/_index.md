@@ -159,11 +159,15 @@ W tym samouczku nauczyłeś się, jak ładować wiadomości MAPI z plików i zap
 - Poznaj dodatkowe funkcjonalności oferowane przez Aspose.Email dla platformy .NET.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, możesz zacząć od 30-dniowej bezpłatnej licencji próbnej, aby przetestować pełne możliwości programu bez ograniczeń.
-2. **Jakie formaty obsługuje Aspose.Email oprócz MAPI i MHTML?**
-   - Obsługuje różne formaty wiadomości e-mail, w tym EML, MSG, PST i inne.
-3. **Jak obsługiwać duże pliki w Aspose.Email?**
-   - Do odczytu i zapisu dużych plików należy stosować techniki oszczędzające pamięć, takie jak przesyłanie strumieniowe.
-4. **Czy mogę zintegrować tę funkcję z aplikacją internetową?**
-   - Oczywiście! Ta funkcjonalność jest idealna dla aplikacji internetowych wymagających funkcji zarządzania pocztą e-mail.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, możesz zacząć od 30-dniowej bezpłatnej licencji próbnej, aby przetestować pełne możliwości programu bez ograniczeń.
+
+**Jakie formaty obsługuje Aspose.Email oprócz MAPI i MHTML?**  
+Obsługuje różne formaty wiadomości e-mail, w tym EML, MSG, PST i inne.
+
+**Jak obsługiwać duże pliki w Aspose.Email?**  
+Do odczytu i zapisu dużych plików należy stosować techniki oszczędzające pamięć, takie jak przesyłanie strumieniowe.
+
+**Czy mogę zintegrować tę funkcję z aplikacją internetową?**  
+Oczywiście! Ta funkcjonalność jest idealna dla aplikacji internetowych wymagających funkcji zarządzania pocztą e-mail.

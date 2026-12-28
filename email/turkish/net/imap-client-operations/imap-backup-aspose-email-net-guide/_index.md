@@ -188,20 +188,20 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak bir IMAP sunucusuna 
 
 ## SSS Bölümü
 
-1. **IMAP'ta kimlik doğrulama hatalarıyla baş etmenin en iyi yolu nedir?**
-   - E-posta hesabınızda kimlik bilgilerinizin doğru olduğundan ve iki faktörlü kimlik doğrulama ayarlarının düzgün şekilde yapılandırıldığından emin olun.
+**IMAP'ta kimlik doğrulama hatalarıyla baş etmenin en iyi yolu nedir?**  
+E-posta hesabınızda kimlik bilgilerinizin doğru olduğundan ve iki faktörlü kimlik doğrulama ayarlarının düzgün şekilde yapılandırıldığından emin olun.
 
-2. **Büyük posta kutuları için yedekleme performansını nasıl optimize edebilirim?**
-   - Çoklu bağlantı modunu kullanın, varsa toplu boyutlarını ayarlayın ve ağ bant genişliği kısıtlamalarını göz önünde bulundurun.
+**Büyük posta kutuları için yedekleme performansını nasıl optimize edebilirim?**  
+Çoklu bağlantı modunu kullanın, varsa toplu boyutlarını ayarlayın ve ağ bant genişliği kısıtlamalarını göz önünde bulundurun.
 
-3. **Aspose.Email farklı IMAP sunucu yapılandırmalarını işleyebilir mi?**
-   - Evet, farklı sunucu gereksinimlerini karşılamak için çeşitli güvenlik seçeneklerini ve bağlantı ayarlarını destekler.
+**Aspose.Email farklı IMAP sunucu yapılandırmalarını işleyebilir mi?**  
+Evet, farklı sunucu gereksinimlerini karşılamak için çeşitli güvenlik seçeneklerini ve bağlantı ayarlarını destekler.
 
-4. **Birden fazla hesaba ait e-postaları aynı anda yedeklemek mümkün müdür?**
-   - Tek bir işlemde doğrudan desteklenmese de, çoklu iş parçacığı tekniklerini kullanarak her hesap için paralel işleme uygulayabilirsiniz.
+**Birden fazla hesaba ait e-postaları aynı anda yedeklemek mümkün müdür?**  
+Tek bir işlemde doğrudan desteklenmese de, çoklu iş parçacığı tekniklerini kullanarak her hesap için paralel işleme uygulayabilirsiniz.
 
-5. **Yedekleme işlemi yarıda kalırsa ne yapmalıyım?**
-   - Belirli sorunlar için hata günlüklerini inceleyin ve PST dosyası oluşturma için yeterli disk alanının mevcut olduğundan emin olun.
+**Yedekleme işlemi yarıda kalırsa ne yapmalıyım?**  
+Belirli sorunlar için hata günlüklerini inceleyin ve PST dosyası oluşturma için yeterli disk alanının mevcut olduğundan emin olun.
 
 ## Kaynaklar
 

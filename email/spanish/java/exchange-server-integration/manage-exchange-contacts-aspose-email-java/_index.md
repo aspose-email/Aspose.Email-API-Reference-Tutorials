@@ -138,16 +138,21 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Email:
 **Próximos pasos:** Experimente con funcionalidades adicionales como el envío de correos electrónicos o la gestión de eventos del calendario utilizando Aspose.Email para mejorar la productividad.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para Java?**
-   - Es una biblioteca que permite a los desarrolladores interactuar con protocolos y formatos de correo electrónico, incluido Exchange Server.
-2. **¿Cómo obtengo una licencia para Aspose.Email?**
-   - Puede obtener una prueba gratuita temporal o comprar una licencia completa a través de su sitio web oficial.
-3. **¿Puedo administrar otros servicios de correo electrónico utilizando Aspose.Email?**
-   - Sí, admite varios protocolos y formatos más allá de Microsoft Exchange.
-4. **¿Cuáles son los beneficios de usar subcarpetas en Contactos?**
-   - Las subcarpetas ayudan a organizar los contactos por categorías, como departamentos o proyectos, mejorando la accesibilidad y la eficiencia de la gestión.
-5. **¿Cómo puedo solucionar problemas de conexión con Exchange Server?**
-   - Verifique la URL de su servidor, las credenciales y la configuración de red; consulte la documentación de Aspose.Email para conocer errores comunes.
+
+**¿Qué es Aspose.Email para Java?**  
+Es una biblioteca que permite a los desarrolladores interactuar con protocolos y formatos de correo electrónico, incluido Exchange Server.
+
+**¿Cómo obtengo una licencia para Aspose.Email?**  
+Puede obtener una prueba gratuita temporal o comprar una licencia completa a través de su sitio web oficial.
+
+**¿Puedo administrar otros servicios de correo electrónico utilizando Aspose.Email?**  
+Sí, admite varios protocolos y formatos más allá de Microsoft Exchange.
+
+**¿Cuáles son los beneficios de usar subcarpetas en Contactos?**  
+Las subcarpetas ayudan a organizar los contactos por categorías, como departamentos o proyectos, mejorando la accesibilidad y la eficiencia de la gestión.
+
+**¿Cómo puedo solucionar problemas de conexión con Exchange Server?**  
+Verifique la URL de su servidor, las credenciales y la configuración de red; consulte la documentación de Aspose.Email para conocer errores comunes.
 
 ## Recursos
 - **Documentación:** [Referencia de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)

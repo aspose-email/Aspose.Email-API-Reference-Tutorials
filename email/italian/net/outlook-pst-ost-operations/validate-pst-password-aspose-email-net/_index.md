@@ -136,16 +136,20 @@ Per ulteriori approfondimenti, ti consigliamo di leggere più a fondo la documen
 
 ## Sezione FAQ
 
-1. **Cosa succede se il percorso del file PST non è corretto?**
-   - Garantire `dataDir` punta alla directory corretta in cui sono archiviati i file PST.
-2. **Come posso risolvere i problemi di convalida della password?**
-   - Ricontrolla la password fornita e assicurati che corrisponda a quella impostata nel file PST.
-3. **Questo metodo riesce a gestire in modo efficiente file PST di grandi dimensioni?**
-   - Sì, Aspose.Email è ottimizzato per la gestione di file di grandi dimensioni; tuttavia, è consigliabile monitorare l'utilizzo della memoria nelle applicazioni critiche per le prestazioni.
-4. **Esiste una versione gratuita di Aspose.Email?**
-   - È disponibile una versione di prova per testare le funzionalità della libreria prima di acquistarla.
-5. **Dove posso trovare maggiori informazioni sulla gestione della posta elettronica .NET con Aspose?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/email/net/) per guide ed esempi completi.
+**Cosa succede se il percorso del file PST non è corretto?**  
+Garantire `dataDir` punta alla directory corretta in cui sono archiviati i file PST.
+
+**Come posso risolvere i problemi di convalida della password?**  
+Ricontrolla la password fornita e assicurati che corrisponda a quella impostata nel file PST.
+
+**Questo metodo riesce a gestire in modo efficiente file PST di grandi dimensioni?**  
+Sì, Aspose.Email è ottimizzato per la gestione di file di grandi dimensioni; tuttavia, è consigliabile monitorare l'utilizzo della memoria nelle applicazioni critiche per le prestazioni.
+
+**Esiste una versione gratuita di Aspose.Email?**  
+È disponibile una versione di prova per testare le funzionalità della libreria prima di acquistarla.
+
+**Dove posso trovare maggiori informazioni sulla gestione della posta elettronica .NET con Aspose?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/email/net/) per guide ed esempi completi.
 
 ## Risorse
 

@@ -145,16 +145,21 @@ En este tutorial, exploramos cómo conectarse a un servidor IMAP y obtener corre
 Considere explorar funciones más avanzadas de Aspose.Email, como la gestión de archivos adjuntos o la integración con otros protocolos de correo electrónico como POP3 y SMTP. ¡Actúe ahora e implemente estas soluciones para optimizar el procesamiento de su correo electrónico!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cuál es el beneficio principal de utilizar Aspose.Email para Java?**
-   - Simplifica la conexión a servidores de correo electrónico y la gestión de correos electrónicos mediante programación, mejorando la productividad.
-2. **¿Cómo manejo los errores al recuperar correos electrónicos?**
-   - Implemente mecanismos de manejo de errores, como bloques try-catch, en su código para administrar las excepciones con elegancia.
-3. **¿Puedo usar Aspose.Email con otros marcos de Java como Spring Boot?**
-   - Sí, se puede integrar en varias aplicaciones basadas en Java para una gestión perfecta del correo electrónico.
-4. **¿Cuáles son los protocolos de seguridad admitidos por Aspose.Email?**
-   - Admite protocolos de cifrado SSL/TLS para garantizar conexiones seguras.
-5. **¿Cómo puedo optimizar el rendimiento al obtener grandes cantidades de correos electrónicos?**
-   - Utilice procesamiento por lotes y técnicas de gestión de memoria eficiente para mejorar el rendimiento.
+
+**¿Cuál es el beneficio principal de utilizar Aspose.Email para Java?**  
+Simplifica la conexión a servidores de correo electrónico y la gestión de correos electrónicos mediante programación, mejorando la productividad.
+
+**¿Cómo manejo los errores al recuperar correos electrónicos?**  
+Implemente mecanismos de manejo de errores, como bloques try-catch, en su código para administrar las excepciones con elegancia.
+
+**¿Puedo usar Aspose.Email con otros marcos de Java como Spring Boot?**  
+Sí, se puede integrar en varias aplicaciones basadas en Java para una gestión perfecta del correo electrónico.
+
+**¿Cuáles son los protocolos de seguridad admitidos por Aspose.Email?**  
+Admite protocolos de cifrado SSL/TLS para garantizar conexiones seguras.
+
+**¿Cómo puedo optimizar el rendimiento al obtener grandes cantidades de correos electrónicos?**  
+Utilice procesamiento por lotes y técnicas de gestión de memoria eficiente para mejorar el rendimiento.
 
 ## Recursos
 - [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/)

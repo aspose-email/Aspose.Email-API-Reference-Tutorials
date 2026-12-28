@@ -201,13 +201,17 @@ Panduan ini membahas cara menggunakan Aspose.Email untuk Java guna mengelola pes
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan koneksi IMAP?**
-   - Pastikan kredensial server benar dan periksa konektivitas jaringan.
-2. **Dapatkah saya menggunakan pustaka ini dengan protokol email lain seperti SMTP?**
-   - Ya, Aspose.Email juga mendukung SMTP di antara protokol lainnya.
-3. **Bagaimana jika server saya memerlukan autentikasi OAuth?**
-   - Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk menyiapkan OAuth.
-4. **Bagaimana saya dapat mengelola email bervolume besar secara efisien?**
-   - Terapkan pemrosesan batch dan optimalkan penggunaan kembali koneksi.
-5. **Apakah Aspose.Email cocok untuk aplikasi perusahaan?**
-   - Ya, ini dirancang untuk disesuaikan dengan kebutuhan bisnis dan mendukung berbagai fitur canggih.
+**Bagaimana cara menangani kesalahan koneksi IMAP?**  
+Pastikan kredensial server benar dan periksa konektivitas jaringan.
+
+**Dapatkah saya menggunakan pustaka ini dengan protokol email lain seperti SMTP?**  
+Ya, Aspose.Email juga mendukung SMTP di antara protokol lainnya.
+
+**Bagaimana jika server saya memerlukan autentikasi OAuth?**  
+Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk menyiapkan OAuth.
+
+**Bagaimana saya dapat mengelola email bervolume besar secara efisien?**  
+Terapkan pemrosesan batch dan optimalkan penggunaan kembali koneksi.
+
+**Apakah Aspose.Email cocok untuk aplikasi perusahaan?**  
+Ya, ini dirancang untuk disesuaikan dengan kebutuhan bisnis dan mendukung berbagai fitur canggih.

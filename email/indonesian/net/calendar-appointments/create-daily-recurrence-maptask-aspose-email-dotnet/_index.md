@@ -133,16 +133,21 @@ Sekarang Anda tahu cara membuat dan mengonfigurasi `MapiTask` dengan pengulangan
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan konsep-konsep ini dalam sebuah proyek hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   - Ini adalah pustaka komprehensif untuk menangani email, kalender, dan operasi terkait tugas secara terprogram dalam aplikasi .NET.
-2. **Bisakah saya mengatur pola pengulangan lain selain harian?**
-   - Ya, Anda dapat mengonfigurasi pola pengulangan mingguan, bulanan, atau kustom menggunakan `MapiCalendarRecurrencePatternType`.
-3. **Apakah mungkin untuk menyimpan tugas dalam format selain .msg?**
-   - Aspose.Email mendukung berbagai format; lihat [TugasSimpanFormat](https://reference.aspose.com/email/net/) untuk pilihan lainnya.
-4. **Bagaimana cara menangani pengecualian saat menyimpan tugas?**
-   - Terapkan blok try-catch di sekitar logika penyimpanan tugas Anda untuk mengelola kesalahan dengan baik.
-5. **Di mana saya bisa mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka komprehensif untuk menangani email, kalender, dan operasi terkait tugas secara terprogram dalam aplikasi .NET.
+
+**Bisakah saya mengatur pola pengulangan lain selain harian?**  
+Ya, Anda dapat mengonfigurasi pola pengulangan mingguan, bulanan, atau kustom menggunakan `MapiCalendarRecurrencePatternType`.
+
+**Apakah mungkin untuk menyimpan tugas dalam format selain .msg?**  
+Aspose.Email mendukung berbagai format; lihat [TugasSimpanFormat](https://reference.aspose.com/email/net/) untuk pilihan lainnya.
+
+**Bagaimana cara menangani pengecualian saat menyimpan tugas?**  
+Terapkan blok try-catch di sekitar logika penyimpanan tugas Anda untuk mengelola kesalahan dengan baik.
+
+**Di mana saya bisa mendapatkan lisensi sementara untuk Aspose.Email?**  
+Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

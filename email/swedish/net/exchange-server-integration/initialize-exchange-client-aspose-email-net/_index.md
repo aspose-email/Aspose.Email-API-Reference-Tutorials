@@ -151,20 +151,20 @@ Redo att ta din applikations e-postfunktioner till nästa nivå? Börja implemen
 
 ## FAQ-sektion
 
-1. **Vilka är förutsättningarna för att använda Aspose.Email .NET?**
-   - Du behöver en kompatibel .NET-miljö och åtkomstuppgifter till din Exchange-server.
+**Vilka är förutsättningarna för att använda Aspose.Email .NET?**  
+Du behöver en kompatibel .NET-miljö och åtkomstuppgifter till din Exchange-server.
 
-2. **Hur hanterar jag autentiseringsproblem med ExchangeClient?**
-   - Se till att du har angett korrekta inloggningsuppgifter och kontrollera om det finns några nätverksbegränsningar som förhindrar åtkomst.
+**Hur hanterar jag autentiseringsproblem med ExchangeClient?**  
+Se till att du har angett korrekta inloggningsuppgifter och kontrollera om det finns några nätverksbegränsningar som förhindrar åtkomst.
 
-3. **Kan Aspose.Email hantera e-postmeddelanden från olika versioner av Exchange-servrar?**
-   - Ja, Aspose.Email stöder ett brett utbud av Microsoft Exchange Server-versioner.
+**Kan Aspose.Email hantera e-postmeddelanden från olika versioner av Exchange-servrar?**  
+Ja, Aspose.Email stöder ett brett utbud av Microsoft Exchange Server-versioner.
 
-4. **Är det möjligt att filtrera meddelanden efter andra kriterier än ID?**
-   - Även om den här handledningen fokuserar på meddelande-ID:n, erbjuder Aspose.Email ytterligare metoder för att filtrera efter datum, avsändare med mera.
+**Är det möjligt att filtrera meddelanden efter andra kriterier än ID?**  
+Även om den här handledningen fokuserar på meddelande-ID:n, erbjuder Aspose.Email ytterligare metoder för att filtrera efter datum, avsändare med mera.
 
-5. **Vad ska jag göra om ListMessagesById-metoden inte returnerar några resultat?**
-   - Kontrollera att meddelande-ID:t är korrekt och kontrollera inkorgens URI:s giltighet.
+**Vad ska jag göra om ListMessagesById-metoden inte returnerar några resultat?**  
+Kontrollera att meddelande-ID:t är korrekt och kontrollera inkorgens URI:s giltighet.
 
 ## Resurser
 

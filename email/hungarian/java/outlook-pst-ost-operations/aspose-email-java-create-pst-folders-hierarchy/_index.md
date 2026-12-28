@@ -128,16 +128,20 @@ További kutatás céljából érdemes lehet további Aspose.Email funkciókat i
 
 ## GYIK szekció
 
-1. **Mi a Java minimális verziója az Aspose.Email használatához?**
-   - A JDK 16 vagy újabb verziója ajánlott az Aspose.Email funkcióival való kompatibilitás biztosítása érdekében.
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/email/java/) a könyvtár letöltéséhez és teszteléséhez.
-3. **Milyen gyakori problémák merülhetnek fel PST fájlok létrehozásakor?**
-   - A helytelen könyvtárútvonalak vagy a nem engedélyezett használat hibákhoz vezethet a fájlok létrehozása során.
-4. **Létrehozhatok három szintnél mélyebb beágyazott mappákat?**
-   - Igen, az Aspose.Email támogatja a mélyen beágyazott mappastruktúrákat, az alkalmazás igényei szerint.
-5. **Hogyan tudom ezt más rendszerekkel integrálni?**
-   - Az Aspose.Email integrációs lehetőségeket kínál különféle e-mail kliensekkel és platformokkal, lehetővé téve a zökkenőmentes adatcserét.
+**Mi a Java minimális verziója az Aspose.Email használatához?**  
+A JDK 16 vagy újabb verziója ajánlott az Aspose.Email funkcióival való kompatibilitás biztosítása érdekében.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/email/java/) a könyvtár letöltéséhez és teszteléséhez.
+
+**Milyen gyakori problémák merülhetnek fel PST fájlok létrehozásakor?**  
+A helytelen könyvtárútvonalak vagy a nem engedélyezett használat hibákhoz vezethet a fájlok létrehozása során.
+
+**Létrehozhatok három szintnél mélyebb beágyazott mappákat?**  
+Igen, az Aspose.Email támogatja a mélyen beágyazott mappastruktúrákat, az alkalmazás igényei szerint.
+
+**Hogyan tudom ezt más rendszerekkel integrálni?**  
+Az Aspose.Email integrációs lehetőségeket kínál különféle e-mail kliensekkel és platformokkal, lehetővé téve a zökkenőmentes adatcserét.
 
 ## Erőforrás
 

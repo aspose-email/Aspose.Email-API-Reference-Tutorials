@@ -137,16 +137,21 @@ Agora você aprendeu a excluir uma lista de distribuição do Exchange usando o 
 Pronto para implementar esta solução? Experimente hoje mesmo e simplifique suas tarefas de gerenciamento do Exchange!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email .NET?**
-   - Uma biblioteca poderosa que permite interação perfeita com servidores de e-mail, incluindo o Microsoft Exchange.
-2. **Como lidar com exceções ao excluir uma lista?**
-   - Use blocos try-catch para gerenciar possíveis erros durante o processo de exclusão.
-3. **Esse método pode ser usado para outros tipos de listas?**
-   - Embora focado em listas de distribuição, existem métodos semelhantes para grupos de contato e listas de recursos.
-4. **Quais são as armadilhas comuns no uso do Aspose.Email .NET?**
-   - Problemas comuns incluem credenciais incorretas e problemas de conectividade de rede.
-5. **Existe uma maneira de listar todas as listas de distribuição antes da exclusão?**
-   - Sim, você pode usar `client.ListDistributionLists()` para recuperar todas as listas disponíveis para revisão.
+
+**O que é Aspose.Email .NET?**  
+Uma biblioteca poderosa que permite interação perfeita com servidores de e-mail, incluindo o Microsoft Exchange.
+
+**Como lidar com exceções ao excluir uma lista?**  
+Use blocos try-catch para gerenciar possíveis erros durante o processo de exclusão.
+
+**Esse método pode ser usado para outros tipos de listas?**  
+Embora focado em listas de distribuição, existem métodos semelhantes para grupos de contato e listas de recursos.
+
+**Quais são as armadilhas comuns no uso do Aspose.Email .NET?**  
+Problemas comuns incluem credenciais incorretas e problemas de conectividade de rede.
+
+**Existe uma maneira de listar todas as listas de distribuição antes da exclusão?**  
+Sim, você pode usar `client.ListDistributionLists()` para recuperar todas as listas disponíveis para revisão.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

@@ -112,16 +112,21 @@ Você aprendeu como salvar e-mails de arquivos PST em `MemoryStream` usando Aspo
 - Considere integrar essa funcionalidade às suas soluções de gerenciamento de e-mail existentes.
 
 ## Seção de perguntas frequentes
-1. **Posso salvar e-mails de outras pastas além da Caixa de entrada?**
-   - Sim, modifique o caminho da pasta em `GetSubFolder("Inbox")` para qualquer nome de pasta desejado.
-2. **O que acontece se um arquivo PST for protegido por senha?**
-   - Você precisará fornecer credenciais ou remover a proteção antes de acessar o conteúdo.
-3. **Como lidar com exceções durante a extração de e-mail?**
-   - Implementar blocos try-catch em torno de operações críticas como `FromFile` e `SaveMessageToStream`.
-4. **É possível salvar e-mails em disco a partir de um MemoryStream?**
-   - Sim, escrevendo o `MemoryStream` conteúdo em um arquivo usando métodos .NET padrão.
-5. **O Aspose.Email pode lidar com arquivos PST grandes de forma eficiente?**
-   - Sim, mas considere otimizar seu código para desempenho e uso de memória, conforme discutido anteriormente.
+
+**Posso salvar e-mails de outras pastas além da Caixa de entrada?**  
+Sim, modifique o caminho da pasta em `GetSubFolder("Inbox")` para qualquer nome de pasta desejado.
+
+**O que acontece se um arquivo PST for protegido por senha?**  
+Você precisará fornecer credenciais ou remover a proteção antes de acessar o conteúdo.
+
+**Como lidar com exceções durante a extração de e-mail?**  
+Implementar blocos try-catch em torno de operações críticas como `FromFile` e `SaveMessageToStream`.
+
+**É possível salvar e-mails em disco a partir de um MemoryStream?**  
+Sim, escrevendo o `MemoryStream` conteúdo em um arquivo usando métodos .NET padrão.
+
+**O Aspose.Email pode lidar com arquivos PST grandes de forma eficiente?**  
+Sim, mas considere otimizar seu código para desempenho e uso de memória, conforme discutido anteriormente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

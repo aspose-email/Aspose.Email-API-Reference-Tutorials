@@ -127,13 +127,18 @@ You have now learned how to create and save MAPI tasks with yearly recurrence us
 - Explore further functionalities provided by Aspose.Email for .NET in task management and beyond.
 **Call to Action**: Try implementing this solution in your next project to simplify task scheduling!
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A powerful library that allows manipulation of email messages, calendars, and tasks within .NET applications.
-2. **How do I handle license issues with Aspose.Email?**
-   - Start with a free trial or acquire a temporary license for full functionality during testing phases.
-3. **Can I use this in non-Windows environments?**
-   - Yes, Aspose.Email is cross-platform and works on Linux as well as Windows.
-4. **What if my recurrence pattern doesn't apply as expected?**
-   - Double-check your `DayOfMonth` and `MonthOfYear` settings to ensure they match your intended schedule.
-5. **Where can I find more resources on MapiTasks?**
-   - Visit the [Aspose.Email Documentation](https://reference.aspose.com/email/net/) for comprehensive guides and API references.
+
+**What is Aspose.Email for .NET?**  
+A powerful library that allows manipulation of email messages, calendars, and tasks within .NET applications.
+
+**How do I handle license issues with Aspose.Email?**  
+Start with a free trial or acquire a temporary license for full functionality during testing phases.
+
+**Can I use this in non-Windows environments?**  
+Yes, Aspose.Email is cross-platform and works on Linux as well as Windows.
+
+**What if my recurrence pattern doesn't apply as expected?**  
+Double-check your `DayOfMonth` and `MonthOfYear` settings to ensure they match your intended schedule.
+
+**Where can I find more resources on MapiTasks?**  
+Visit the [Aspose.Email Documentation](https://reference.aspose.com/email/net/) for comprehensive guides and API references.

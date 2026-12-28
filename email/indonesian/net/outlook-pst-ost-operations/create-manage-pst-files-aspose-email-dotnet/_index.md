@@ -156,20 +156,20 @@ Siap menerapkan pengetahuan baru Anda? Cobalah menerapkan solusi ini dalam proye
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file PST besar secara efisien menggunakan Aspose.Email untuk .NET?**
-   - Pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil dan mudah dikelola, lalu gunakan teknik pemrosesan batch.
+**Bagaimana cara menangani file PST besar secara efisien menggunakan Aspose.Email untuk .NET?**  
+Pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil dan mudah dikelola, lalu gunakan teknik pemrosesan batch.
 
-2. **Bisakah saya membuat subfolder bersarang dalam berkas PST?**
-   - Ya, Anda dapat menambahkan subfolder secara rekursif untuk mengatur email Anda lebih lanjut.
+**Bisakah saya membuat subfolder bersarang dalam berkas PST?**  
+Ya, Anda dapat menambahkan subfolder secara rekursif untuk mengatur email Anda lebih lanjut.
 
-3. **Apa batasan pembuatan file PST dengan Aspose.Email untuk .NET?**
-   - Meskipun ampuh, pastikan kepatuhan terhadap spesifikasi format Outlook saat menggunakan format Unicode atau ANSI.
+**Apa batasan pembuatan file PST dengan Aspose.Email untuk .NET?**  
+Meskipun ampuh, pastikan kepatuhan terhadap spesifikasi format Outlook saat menggunakan format Unicode atau ANSI.
 
-4. **Bagaimana cara mengatasi masalah jalur file selama pembuatan PST?**
-   - Periksa ulang izin dan jalur direktori untuk memastikan aksesibilitas oleh aplikasi Anda.
+**Bagaimana cara mengatasi masalah jalur file selama pembuatan PST?**  
+Periksa ulang izin dan jalur direktori untuk memastikan aksesibilitas oleh aplikasi Anda.
 
-5. **Bisakah Aspose.Email digunakan dalam lingkungan multi-threaded untuk memproses beberapa file PST secara bersamaan?**
-   - Ya, tetapi kelola keamanan utas dengan hati-hati untuk menghindari konflik saat mengakses sumber daya bersama.
+**Bisakah Aspose.Email digunakan dalam lingkungan multi-threaded untuk memproses beberapa file PST secara bersamaan?**  
+Ya, tetapi kelola keamanan utas dengan hati-hati untuk menghindari konflik saat mengakses sumber daya bersama.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

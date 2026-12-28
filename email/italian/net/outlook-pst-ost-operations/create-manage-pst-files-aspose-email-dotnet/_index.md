@@ -156,20 +156,20 @@ Pronti a mettere in pratica le vostre nuove conoscenze? Provate a implementare q
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente file PST di grandi dimensioni utilizzando Aspose.Email per .NET?**
-   - Si consiglia di suddividere le attività in parti più piccole e gestibili e di utilizzare tecniche di elaborazione in batch.
+**Come posso gestire in modo efficiente file PST di grandi dimensioni utilizzando Aspose.Email per .NET?**  
+Si consiglia di suddividere le attività in parti più piccole e gestibili e di utilizzare tecniche di elaborazione in batch.
 
-2. **Posso creare sottocartelle nidificate all'interno di un file PST?**
-   - Sì, puoi aggiungere ricorsivamente sottocartelle per organizzare ulteriormente le tue email.
+**Posso creare sottocartelle nidificate all'interno di un file PST?**  
+Sì, puoi aggiungere ricorsivamente sottocartelle per organizzare ulteriormente le tue email.
 
-3. **Quali sono le limitazioni nella creazione di file PST con Aspose.Email per .NET?**
-   - Pur essendo potente, assicuratevi di rispettare le specifiche di formato di Outlook quando utilizzate i formati Unicode o ANSI.
+**Quali sono le limitazioni nella creazione di file PST con Aspose.Email per .NET?**  
+Pur essendo potente, assicuratevi di rispettare le specifiche di formato di Outlook quando utilizzate i formati Unicode o ANSI.
 
-4. **Come posso risolvere i problemi relativi al percorso dei file durante la creazione del PST?**
-   - Controlla attentamente i permessi e i percorsi delle directory per garantire l'accessibilità da parte della tua applicazione.
+**Come posso risolvere i problemi relativi al percorso dei file durante la creazione del PST?**  
+Controlla attentamente i permessi e i percorsi delle directory per garantire l'accessibilità da parte della tua applicazione.
 
-5. **Aspose.Email può essere utilizzato in un ambiente multi-thread per elaborare più file PST contemporaneamente?**
-   - Sì, ma gestisci attentamente la sicurezza dei thread per evitare conflitti durante l'accesso alle risorse condivise.
+**Aspose.Email può essere utilizzato in un ambiente multi-thread per elaborare più file PST contemporaneamente?**  
+Sì, ma gestisci attentamente la sicurezza dei thread per evitare conflitti durante l'accesso alle risorse condivise.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

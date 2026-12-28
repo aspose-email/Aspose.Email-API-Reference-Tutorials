@@ -163,20 +163,20 @@ Gotowy, aby wykorzystać swoje nowo nabyte umiejętności w praktyce? Eksperymen
 
 ## Sekcja FAQ
 
-1. **Czy mogę ładować pliki PST z pamięci masowej w chmurze?**
-   - Tak, przed załadowaniem pliku konieczne będzie wykonanie dodatkowych czynności w celu jego lokalnego pobrania.
+**Czy mogę ładować pliki PST z pamięci masowej w chmurze?**  
+Tak, przed załadowaniem pliku konieczne będzie wykonanie dodatkowych czynności w celu jego lokalnego pobrania.
 
-2. **Co zrobić, jeśli mój plik PST jest zaszyfrowany?**
-   - Upewnij się, że ustawiłeś prawidłowe hasło podczas uzyskiwania dostępu do pliku PST za pomocą Aspose.Email.
+**Co zrobić, jeśli mój plik PST jest zaszyfrowany?**  
+Upewnij się, że ustawiłeś prawidłowe hasło podczas uzyskiwania dostępu do pliku PST za pomocą Aspose.Email.
 
-3. **Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**
-   - Rozważ przetwarzanie kontaktów w mniejszych partiach i szybkie usuwanie obiektów.
+**Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**  
+Rozważ przetwarzanie kontaktów w mniejszych partiach i szybkie usuwanie obiektów.
 
-4. **Czy tę metodę można stosować w przypadku starszych wersji programu Outlook?**
-   - Tak, pod warunkiem, że format PST jest obsługiwany przez te wersje.
+**Czy tę metodę można stosować w przypadku starszych wersji programu Outlook?**  
+Tak, pod warunkiem, że format PST jest obsługiwany przez te wersje.
 
-5. **Jakie typowe błędy mogę napotkać?**
-   - Brakujące foldery lub nieprawidłowe ścieżki plików mogą powodować wyjątki. Upewnij się, że struktura katalogów jest prawidłowa.
+**Jakie typowe błędy mogę napotkać?**  
+Brakujące foldery lub nieprawidłowe ścieżki plików mogą powodować wyjątki. Upewnij się, że struktura katalogów jest prawidłowa.
 
 ## Zasoby
 

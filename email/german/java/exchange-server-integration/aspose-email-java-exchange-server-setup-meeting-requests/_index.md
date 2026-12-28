@@ -174,16 +174,21 @@ So gewährleisten Sie eine optimale Leistung:
 Sie haben Aspose.Email für Java erfolgreich eingerichtet, mit einem Exchange Server verbunden und Besprechungsanfragen erstellt. Diese Kenntnisse eröffnen zahlreiche Möglichkeiten zur Verbesserung der Kommunikationseffizienz Ihres Unternehmens. Entdecken Sie weitere Funktionen von Aspose.Email anhand der [Dokumentation](https://reference.aspose.com/email/java/).
 
 ## FAQ-Bereich (H2)
-1. **Was ist Aspose.Email für Java?**
-   - Eine Bibliothek, die die E-Mail-Automatisierung und Integration mit Serverprotokollen wie Exchange vereinfacht.
-2. **Wie erwerbe ich eine Lizenz für Aspose.Email?**
-   - Besuchen [Asposes Einkaufsseite](https://purchase.aspose.com/buy) oder erhalten Sie auf derselben Seite eine vorübergehende Lizenz.
-3. **Kann ich Aspose.Email ohne Exchange Server verwenden?**
-   - Ja, es unterstützt verschiedene E-Mail-Protokolle, einschließlich SMTP und IMAP.
-4. **Was sind häufige Probleme beim Einrichten `ExchangeClient`?**
-   - Verbindungsfehler entstehen häufig aufgrund falscher Server-URLs oder Anmeldeinformationen.
-5. **Wie kann ich die Leistung mit Aspose.Email optimieren?**
-   - Regelmäßige Updates und effiziente Codierungspraktiken tragen zur Aufrechterhaltung einer optimalen Leistung bei.
+
+**Was ist Aspose.Email für Java?**  
+Eine Bibliothek, die die E-Mail-Automatisierung und Integration mit Serverprotokollen wie Exchange vereinfacht.
+
+**Wie erwerbe ich eine Lizenz für Aspose.Email?**  
+Besuchen [Asposes Einkaufsseite](https://purchase.aspose.com/buy) oder erhalten Sie auf derselben Seite eine vorübergehende Lizenz.
+
+**Kann ich Aspose.Email ohne Exchange Server verwenden?**  
+Ja, es unterstützt verschiedene E-Mail-Protokolle, einschließlich SMTP und IMAP.
+
+**Was sind häufige Probleme beim Einrichten `ExchangeClient`?**  
+Verbindungsfehler entstehen häufig aufgrund falscher Server-URLs oder Anmeldeinformationen.
+
+**Wie kann ich die Leistung mit Aspose.Email optimieren?**  
+Regelmäßige Updates und effiziente Codierungspraktiken tragen zur Aufrechterhaltung einer optimalen Leistung bei.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

@@ -145,20 +145,20 @@ Explore further functionalities of Aspose.Email or try integrating with other sy
 
 ## FAQ Section
 
-1. **Can I change the recurrence frequency?**
-   Yes, adjust the `Period` property in the recurrence pattern to set different frequencies.
+**Can I change the recurrence frequency?**  
+Yes, adjust the `Period` property in the recurrence pattern to set different frequencies.
 
-2. **What if my timezone changes?**
-   Update the `localZone` and recalculate the time span to reflect accurate datetime settings.
+**What if my timezone changes?**  
+Update the `localZone` and recalculate the time span to reflect accurate datetime settings.
 
-3. **How do I stop a recurring task?**
-   Modify the `EndType` property or delete the task from your storage system.
+**How do I stop a recurring task?**  
+Modify the `EndType` property or delete the task from your storage system.
 
-4. **Is Aspose.Email .NET free to use?**
-   It’s available for a free trial, but commercial use requires purchasing a license.
+**Is Aspose.Email .NET free to use?**  
+It’s available for a free trial, but commercial use requires purchasing a license.
 
-5. **Can this be integrated with other systems?**
-   Yes, it can be used alongside CRM and project management tools for comprehensive task scheduling.
+**Can this be integrated with other systems?**  
+Yes, it can be used alongside CRM and project management tools for comprehensive task scheduling.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

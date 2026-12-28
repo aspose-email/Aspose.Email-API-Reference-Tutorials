@@ -156,20 +156,20 @@ To further expand your knowledge, explore additional features provided by Aspose
 
 ## FAQ Section
 
-1. **What is MHTML?**
-   - MHTML (MIME HTML) is a web page archive format used to combine resources linked from the page into a single file.
+**What is MHTML?**  
+MHTML (MIME HTML) is a web page archive format used to combine resources linked from the page into a single file.
 
-2. **Can I load emails directly from a server using Aspose.Email for .NET?**
-   - Yes, Aspose.Email supports loading emails from various sources including IMAP and POP3 servers.
+**Can I load emails directly from a server using Aspose.Email for .NET?**  
+Yes, Aspose.Email supports loading emails from various sources including IMAP and POP3 servers.
 
-3. **How do I handle large email attachments when saving as MHTML?**
-   - Consider processing attachments separately to manage resource usage efficiently.
+**How do I handle large email attachments when saving as MHTML?**  
+Consider processing attachments separately to manage resource usage efficiently.
 
-4. **Is it possible to customize the appearance of MHT files further?**
-   - Yes, you can style your emails using CSS within the MHT file for a tailored look.
+**Is it possible to customize the appearance of MHT files further?**  
+Yes, you can style your emails using CSS within the MHT file for a tailored look.
 
-5. **What are some common issues when saving emails as MHTML?**
-   - Common issues include incorrect paths and insufficient permissions; ensure these aspects are correctly configured.
+**What are some common issues when saving emails as MHTML?**  
+Common issues include incorrect paths and insufficient permissions; ensure these aspects are correctly configured.
 
 ## Resources
 

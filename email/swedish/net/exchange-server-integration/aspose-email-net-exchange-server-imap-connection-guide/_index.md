@@ -173,5 +173,6 @@ I den här handledningen har du lärt dig hur du ansluter till en Exchange Serve
 Överväg att integrera dessa funktioner i större projekt för ökad produktivitet och effektiva arbetsflöden. Redo att implementera? Gå vidare till [Asposes officiella resurser](https://reference.aspose.com/email/net/) att komma igång!
 
 ## FAQ-sektion
-**1. Vad är Aspose.Email .NET, och varför ska jag använda det?**
-- *Svar*Aspose.Email .NET är ett bibliotek för att hantera e-postuppgifter programmatiskt i .NET-applikationer. Det stöder olika protokoll, inklusive IMAP för anslutning till Exchange-servrar.
+
+**1. Vad är Aspose.Email .NET, och varför ska jag använda det?**  
+*Svar*Aspose.Email .NET är ett bibliotek för att hantera e-postuppgifter programmatiskt i .NET-applikationer. Det stöder olika protokoll, inklusive IMAP för anslutning till Exchange-servrar.

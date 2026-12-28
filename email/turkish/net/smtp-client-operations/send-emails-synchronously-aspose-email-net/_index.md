@@ -151,20 +151,21 @@ Artık Aspose.Email for .NET kullanarak e-postaları eşzamanlı olarak nasıl g
 Uygulamanızın iletişim özelliklerini geliştirmek için bu becerileri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**  
-   .NET uygulamaları içerisinde e-posta oluşturma, yapılandırma ve dağıtımını yönetmek için tasarlanmış güçlü bir kütüphane.
 
-2. **SMTP bağlantı sorunlarını nasıl giderebilirim?**  
-   Sunucu ayarlarını doğrulayın, ağ bağlantısını kontrol edin ve kimlik bilgilerinin doğru olduğundan emin olun.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içerisinde e-posta oluşturma, yapılandırma ve dağıtımını yönetmek için tasarlanmış güçlü bir kütüphane.
 
-3. **Aspose.Email ile toplu e-posta gönderebilir miyim?**  
-   Evet, uygulamanızı birden fazla e-posta gönderimini verimli bir şekilde yönetecek şekilde yapılandırabilirsiniz.
+**SMTP bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu ayarlarını doğrulayın, ağ bağlantısını kontrol edin ve kimlik bilgilerinin doğru olduğundan emin olun.
 
-4. **Aspose.Email'i kullanmak ücretsiz mi?**  
-   Deneme sürümü mevcut; ancak, sınırlama olmaksızın tam işlevsellik için lisans gereklidir.
+**Aspose.Email ile toplu e-posta gönderebilir miyim?**  
+Evet, uygulamanızı birden fazla e-posta gönderimini verimli bir şekilde yönetecek şekilde yapılandırabilirsiniz.
 
-5. **E-postalarımın güvenliğini nasıl sağlayabilirim?**  
-   Yapılandırma sırasında SSL/TLS ayarlarını kullanın ve sunucu sertifikalarını doğrulayın. `SmtpClient`.
+**Aspose.Email'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut; ancak, sınırlama olmaksızın tam işlevsellik için lisans gereklidir.
+
+**E-postalarımın güvenliğini nasıl sağlayabilirim?**  
+Yapılandırma sırasında SSL/TLS ayarlarını kullanın ve sunucu sertifikalarını doğrulayın. `SmtpClient`.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

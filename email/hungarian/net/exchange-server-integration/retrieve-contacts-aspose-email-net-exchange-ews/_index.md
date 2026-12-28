@@ -128,16 +128,20 @@ Cselekedj még ma, és próbáld ki ezt a megvalósítást a projektjeidben!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy olyan könyvtár, amely megkönnyíti az olyan e-mail szerverekkel való interakciót, mint az Exchange, különféle protokollokon, beleértve az EWS-t is, keresztül.
-2. **Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**
-   - Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy a szerver URL-címe helyes.
-3. **Működhet offline az Aspose.Email?**
-   - Bár elsősorban online szolgáltatásokkal működik együtt, offline módban is kezelheti a helyi fájlokat, például a PST vagy MSG formátumokat.
-4. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány névjegyet kérhetek le?**
-   - kapcsolattartási korlátok az Exchange szerver konfigurációjától függenek; szükség esetén forduljon a rendszergazdához.
-5. **Hogyan frissíthetem egy kapcsolattartó adatait az Aspose.Email használatával?**
-   - Használd ki a `UpdateContact` metódus egy tulajdonságának módosítása után `MapiContact`.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely megkönnyíti az olyan e-mail szerverekkel való interakciót, mint az Exchange, különféle protokollokon, beleértve az EWS-t is, keresztül.
+
+**Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**  
+Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy a szerver URL-címe helyes.
+
+**Működhet offline az Aspose.Email?**  
+Bár elsősorban online szolgáltatásokkal működik együtt, offline módban is kezelheti a helyi fájlokat, például a PST vagy MSG formátumokat.
+
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány névjegyet kérhetek le?**  
+kapcsolattartási korlátok az Exchange szerver konfigurációjától függenek; szükség esetén forduljon a rendszergazdához.
+
+**Hogyan frissíthetem egy kapcsolattartó adatait az Aspose.Email használatával?**  
+Használd ki a `UpdateContact` metódus egy tulajdonságának módosítása után `MapiContact`.
 
 ## Erőforrás
 

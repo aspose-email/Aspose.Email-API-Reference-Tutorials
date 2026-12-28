@@ -156,17 +156,20 @@ Aspose.Email'in e-posta gönderme veya ekleri düzenleme gibi ek yeteneklerini k
 
 ## SSS Bölümü
 
-1. **Aspose.Email hangi dosya formatlarını destekliyor?**
-   - EML, HTML, MHTML, MSG ve daha fazlasını destekler.
-   
-2. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
-3. **Aspose.Email'i ticari uygulamalarda kullanabilir miyim?**
-   - Evet, lisans satın alındıktan sonra ticari amaçlı kullanılabilir.
-4. **E-postaları yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları veya eksik bağımlılıklar sıklıkla sorunlara yol açar.
-5. **Aspose.Email'i diğer sistemlerle nasıl entegre edebilirim?**
-   - Farklı platformlar arasında bağlantı kurmak ve veri alışverişi yapmak için kapsamlı API'sini kullanın.
+**Aspose.Email hangi dosya formatlarını destekliyor?**  
+EML, HTML, MHTML, MSG ve daha fazlasını destekler.
+
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Aspose.Email'i ticari uygulamalarda kullanabilir miyim?**  
+Evet, lisans satın alındıktan sonra ticari amaçlı kullanılabilir.
+
+**E-postaları yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları veya eksik bağımlılıklar sıklıkla sorunlara yol açar.
+
+**Aspose.Email'i diğer sistemlerle nasıl entegre edebilirim?**  
+Farklı platformlar arasında bağlantı kurmak ve veri alışverişi yapmak için kapsamlı API'sini kullanın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

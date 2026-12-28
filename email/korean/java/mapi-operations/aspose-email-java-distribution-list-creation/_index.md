@@ -134,16 +134,20 @@ dlist.save(outputDir + "/distlist_out.msg");
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - Java 애플리케이션에서 이메일 처리 작업을 위한 포괄적인 라이브러리입니다.
-2. **Maven을 사용하여 Java용 Aspose.Email을 어떻게 설치합니까?**
-   - 종속성을 추가하세요 `pom.xml` 위에 표시된 대로.
-3. **Aspose.Email을 사용하여 대규모 이메일을 관리할 수 있나요?**
-   - 네, 대량 작업을 효율적으로 처리하도록 설계되었습니다.
-4. **성능을 최적화하기 위해 무엇을 고려해야 합니까?**
-   - 메모리 사용량을 관리하고 목록 크기를 적절하게 유지합니다.
-5. **Java에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 업데이트는 다운로드 페이지에서 확인하세요.
+**Java용 Aspose.Email이란 무엇인가요?**  
+Java 애플리케이션에서 이메일 처리 작업을 위한 포괄적인 라이브러리입니다.
+
+**Maven을 사용하여 Java용 Aspose.Email을 어떻게 설치합니까?**  
+종속성을 추가하세요 `pom.xml` 위에 표시된 대로.
+
+**Aspose.Email을 사용하여 대규모 이메일을 관리할 수 있나요?**  
+네, 대량 작업을 효율적으로 처리하도록 설계되었습니다.
+
+**성능을 최적화하기 위해 무엇을 고려해야 합니까?**  
+메모리 사용량을 관리하고 목록 크기를 적절하게 유지합니다.
+
+**Java에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 업데이트는 다운로드 페이지에서 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드를 탐색하세요 [Aspose 이메일 Java 문서](https://reference.aspose.com/email/java/).

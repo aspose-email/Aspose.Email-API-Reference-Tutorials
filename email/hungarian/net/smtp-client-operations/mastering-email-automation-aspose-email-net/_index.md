@@ -140,16 +140,21 @@ Most már elsajátítottad az Aspose.Email for .NET megvalósításának alapjai
 Készen állsz, hogy alkalmazásaidat a következő szintre emeld? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Milyen platformokat támogat az Aspose.Email .NET?**
-   - Támogatja az összes főbb .NET keretrendszert, beleértve a .NET Core-t és a .NET 5+-t.
-2. **Használhatom az Aspose.Emailt nagyméretű e-mail műveletekhez?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a nagy mennyiségű e-mail feldolgozását.
-3. **Vannak-e költségei az Aspose.Email használatának?**
-   - Ingyenes próbaverziók állnak rendelkezésre; a teljes funkciók használatához azonban licenc vásárlása szükséges.
-4. **Hogyan oldhatom meg az SMTP-kapcsolattal kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a szerver adatai és hitelesítő adatai helyesek. Ellenőrizze a hálózati tűzfal beállításait.
-5. **Több fiókból egyszerre is elemezhetek e-maileket?**
-   - Igen, külön inicializálással `ImapClient` vagy `Pop3Client` példányok minden fiókhoz.
+
+**Milyen platformokat támogat az Aspose.Email .NET?**  
+Támogatja az összes főbb .NET keretrendszert, beleértve a .NET Core-t és a .NET 5+-t.
+
+**Használhatom az Aspose.Emailt nagyméretű e-mail műveletekhez?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a nagy mennyiségű e-mail feldolgozását.
+
+**Vannak-e költségei az Aspose.Email használatának?**  
+Ingyenes próbaverziók állnak rendelkezésre; a teljes funkciók használatához azonban licenc vásárlása szükséges.
+
+**Hogyan oldhatom meg az SMTP-kapcsolattal kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a szerver adatai és hitelesítő adatai helyesek. Ellenőrizze a hálózati tűzfal beállításait.
+
+**Több fiókból egyszerre is elemezhetek e-maileket?**  
+Igen, külön inicializálással `ImapClient` vagy `Pop3Client` példányok minden fiókhoz.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

@@ -126,16 +126,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u meerdere gebeurtenissen in
 Overweeg om de geavanceerdere functies van Aspose.Email te verkennen of integreer aanvullende functionaliteiten zoals gebeurtenisupdates of -verwijderingen om de mogelijkheden van uw applicatie verder uit te breiden.
 
 ## FAQ-sectie
-1. **Hoe zorg ik ervoor dat mijn evenementen rekening houden met de tijdzone?**
-   - Gebruik `DateTimeOffset` in plaats van `DateTime` voor nauwkeurig tijdzonebeheer in uw afspraken.
-2. **Kan ik de evenementdetails specifieker aanpassen?**
-   - Met Aspose.Email kunt u aanpassingen doorvoeren, zoals het instellen van alarmen of het opgeven van extra eigenschappen voor deelnemers.
-3. **Bestaat er een limiet aan het aantal gebeurtenissen dat naar een .ics-bestand kan worden geschreven?**
-   - Hoewel er geen vaste limiet bestaat, moet u rekening houden met prestatie- en resourcebeperkingen bij zeer grote aantallen gebeurtenissen.
-4. **Kan ik bestaande afspraken in het .ics-bestand bijwerken?**
-   - Ja, u kunt afspraken wijzigen of verwijderen door ze te lezen, te wijzigen en terug te schrijven in de `.ics` bestand.
-5. **Wat als mijn applicatie crasht tijdens het schrijven van een bestand?**
-   - Implementeer foutverwerking om uitzonderingen te beheren en ervoor te zorgen dat uw applicatie goed kan herstellen van onderbrekingen.
+
+**Hoe zorg ik ervoor dat mijn evenementen rekening houden met de tijdzone?**  
+Gebruik `DateTimeOffset` in plaats van `DateTime` voor nauwkeurig tijdzonebeheer in uw afspraken.
+
+**Kan ik de evenementdetails specifieker aanpassen?**  
+Met Aspose.Email kunt u aanpassingen doorvoeren, zoals het instellen van alarmen of het opgeven van extra eigenschappen voor deelnemers.
+
+**Bestaat er een limiet aan het aantal gebeurtenissen dat naar een .ics-bestand kan worden geschreven?**  
+Hoewel er geen vaste limiet bestaat, moet u rekening houden met prestatie- en resourcebeperkingen bij zeer grote aantallen gebeurtenissen.
+
+**Kan ik bestaande afspraken in het .ics-bestand bijwerken?**  
+Ja, u kunt afspraken wijzigen of verwijderen door ze te lezen, te wijzigen en terug te schrijven in de `.ics` bestand.
+
+**Wat als mijn applicatie crasht tijdens het schrijven van een bestand?**  
+Implementeer foutverwerking om uitzonderingen te beheren en ervoor te zorgen dat uw applicatie goed kan herstellen van onderbrekingen.
 
 ## Bronnen
 - **Documentatie:** [Aspose.E-mail voor .NET-referentie](https://reference.aspose.com/email/net/)

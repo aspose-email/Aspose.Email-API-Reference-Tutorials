@@ -120,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Bu öğreticiyi takip ederek, Aspose.Email .NET kullanarak bir MAPI Günlüğü oluşturmayı öğrendiniz. Bu özellik açısından zengin kitaplık, e-posta görevlerini entegrasyon ve otomasyon kolaylığıyla verimli bir şekilde yönetmenizi sağlar. Diğer sistemlerle entegre ederek veya günlük girişlerinizi belirli ihtiyaçlarınıza göre özelleştirerek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **MapiJournal Nedir?**
-   - MapiJournal nesnesi, e-posta sistemlerinde kullanılan, ek bilgiler içeren takvim etkinliklerine benzer yapılandırılmış bir girişi temsil eder.
-2. **Dosya yollarını güvenli bir şekilde nasıl yönetebilirim?**
-   - Dizin geçiş güvenlik açıklarını önlemek için giriş yollarını her zaman doğrulayın ve temizleyin.
-3. **Birden fazla ek ekleyebilir miyim?**
-   - Evet, MapiJournal'ınıza birden fazla dosya eklemek için bir dizi dosya yolu üzerinde yineleme yapın.
-4. **Ya günlüğüm doğru şekilde kaydedilmezse?**
-   - Çıktı dizininin yazılabilir olduğundan emin olun ve tüm dosya adlarının geçerli olduğunu doğrulayın.
-5. **Ek boyutlarında herhangi bir sınırlama var mı?**
-   - E-posta servis sağlayıcıları veya sistem yapılandırmalarıyla ilgili özel kısıtlamalar için belgeleri kontrol edin.
+
+**MapiJournal Nedir?**  
+MapiJournal nesnesi, e-posta sistemlerinde kullanılan, ek bilgiler içeren takvim etkinliklerine benzer yapılandırılmış bir girişi temsil eder.
+
+**Dosya yollarını güvenli bir şekilde nasıl yönetebilirim?**  
+Dizin geçiş güvenlik açıklarını önlemek için giriş yollarını her zaman doğrulayın ve temizleyin.
+
+**Birden fazla ek ekleyebilir miyim?**  
+Evet, MapiJournal'ınıza birden fazla dosya eklemek için bir dizi dosya yolu üzerinde yineleme yapın.
+
+**Ya günlüğüm doğru şekilde kaydedilmezse?**  
+Çıktı dizininin yazılabilir olduğundan emin olun ve tüm dosya adlarının geçerli olduğunu doğrulayın.
+
+**Ek boyutlarında herhangi bir sınırlama var mı?**  
+E-posta servis sağlayıcıları veya sistem yapılandırmalarıyla ilgili özel kısıtlamalar için belgeleri kontrol edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

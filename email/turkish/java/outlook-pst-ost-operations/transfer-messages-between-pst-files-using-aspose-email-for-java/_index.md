@@ -164,16 +164,21 @@ Bu eğitimde, Aspose.Email for Java kullanarak PST dosyaları arasında mesajlar
 Bu çözümü projelerinize uygulamanızı ve Aspose.Email for Java ile daha fazla olasılığı keşfetmenizi öneririz!
 
 ## SSS Bölümü
-1. **Farklı makinelerdeki PST dosyaları arasında mesaj aktarımı yapabilir miyim?**
-   - Evet, PST dosyalarına uygulamanızın ortamından erişilebildiği sürece.
-2. **Mesaj aktarımı başarısız olursa ne yapmalıyım?**
-   - Kodunuzdaki hataları kontrol edin ve kaynak mesajının bozulmadığından emin olun.
-3. **Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-   - Kaynakların tükenmesini önlemek için toplu işlemeyi kullanın ve bellek kullanımını yakından izleyin.
-4. **Mesajları aktarmadan önce filtrelemek mümkün mü?**
-   - Evet, tarih veya gönderen gibi kriterlere göre mesajları filtrelemek için özel mantık uygulayın.
-5. **Aspose.Email for Java'yı ticari bir uygulamada kullanabilir miyim?**
-   - Kesinlikle, ancak Aspose'dan uygun lisansı aldığınızdan emin olun.
+
+**Farklı makinelerdeki PST dosyaları arasında mesaj aktarımı yapabilir miyim?**  
+Evet, PST dosyalarına uygulamanızın ortamından erişilebildiği sürece.
+
+**Mesaj aktarımı başarısız olursa ne yapmalıyım?**  
+Kodunuzdaki hataları kontrol edin ve kaynak mesajının bozulmadığından emin olun.
+
+**Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Kaynakların tükenmesini önlemek için toplu işlemeyi kullanın ve bellek kullanımını yakından izleyin.
+
+**Mesajları aktarmadan önce filtrelemek mümkün mü?**  
+Evet, tarih veya gönderen gibi kriterlere göre mesajları filtrelemek için özel mantık uygulayın.
+
+**Aspose.Email for Java'yı ticari bir uygulamada kullanabilir miyim?**  
+Kesinlikle, ancak Aspose'dan uygun lisansı aldığınızdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

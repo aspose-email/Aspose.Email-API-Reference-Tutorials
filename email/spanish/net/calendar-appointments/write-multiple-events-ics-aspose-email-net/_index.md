@@ -126,16 +126,21 @@ Siguiendo esta guía, aprendió a escribir varios eventos en un solo `.ics` Arch
 Considere explorar funciones más avanzadas de Aspose.Email o integrar funcionalidades adicionales como actualizaciones o eliminaciones de eventos para expandir aún más las capacidades de su aplicación.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo asegurarme de que mis eventos tengan en cuenta la zona horaria?**
-   - Usar `DateTimeOffset` en lugar de `DateTime` para una gestión precisa de la zona horaria en sus citas.
-2. **¿Puedo personalizar los detalles del evento de forma más específica?**
-   - Aspose.Email permite la personalización, como configurar alarmas o especificar asistentes con propiedades adicionales.
-3. **¿Existe un límite en la cantidad de eventos que se pueden escribir en un archivo .ics?**
-   - Si bien no existe un límite estricto, tenga en cuenta las limitaciones de rendimiento y recursos para una cantidad muy grande de eventos.
-4. **¿Puedo actualizar citas existentes en el archivo .ics?**
-   - Sí, modifique o elimine citas leyéndolas, alterándolas y reescribiéndolas en el `.ics` archivo.
-5. **¿Qué pasa si mi aplicación falla durante la escritura del archivo?**
-   - Implemente el manejo de errores para administrar excepciones y garantizar que su aplicación pueda recuperarse sin problemas de las interrupciones.
+
+**¿Cómo puedo asegurarme de que mis eventos tengan en cuenta la zona horaria?**  
+Usar `DateTimeOffset` en lugar de `DateTime` para una gestión precisa de la zona horaria en sus citas.
+
+**¿Puedo personalizar los detalles del evento de forma más específica?**  
+Aspose.Email permite la personalización, como configurar alarmas o especificar asistentes con propiedades adicionales.
+
+**¿Existe un límite en la cantidad de eventos que se pueden escribir en un archivo .ics?**  
+Si bien no existe un límite estricto, tenga en cuenta las limitaciones de rendimiento y recursos para una cantidad muy grande de eventos.
+
+**¿Puedo actualizar citas existentes en el archivo .ics?**  
+Sí, modifique o elimine citas leyéndolas, alterándolas y reescribiéndolas en el `.ics` archivo.
+
+**¿Qué pasa si mi aplicación falla durante la escritura del archivo?**  
+Implemente el manejo de errores para administrar excepciones y garantizar que su aplicación pueda recuperarse sin problemas de las interrupciones.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Email para .NET](https://reference.aspose.com/email/net/)

@@ -112,16 +112,21 @@ Opanowałeś już podstawy ładowania i uzyskiwania dostępu do plików PST za p
 **Następne kroki**:Eksperymentuj z różnymi funkcjami oferowanymi przez Aspose.Email i zintegruj je ze swoimi aplikacjami, aby rozwiązać złożone problemy biznesowe.
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy z dostępem do plików?**
-   - Sprawdź ścieżkę do pliku PST, uprawnienia i upewnij się, że nie jest uszkodzony.
-2. **Czy Aspose.Email sprawnie obsługuje duże pliki PST?**
-   - Tak, przy odpowiednim zarządzaniu zasobami możesz przetwarzać nawet duże pliki PST.
-3. **Czy istnieje możliwość filtrowania wiadomości e-mail według daty podczas uzyskiwania do nich dostępu z pliku PST?**
-   - Wdrażanie logiki niestandardowej przy użyciu `MailMessage` Właściwości umożliwiające filtrowanie na podstawie dat.
-4. **Co zrobić, jeśli podczas instalacji wystąpią błędy?**
-   - Upewnij się, że Twoje środowisko spełnia wymagania wstępne i sprawdź, czy nie występują problemy z siecią lub konflikty pakietów.
-5. **Jak mogę uzyskać pomoc, jeśli mam problemy z Aspose.Email?**
-   - Wykorzystaj [Fora Aspose](https://forum.aspose.com/c/email/10) Jeśli potrzebujesz wsparcia ze strony społeczności, skontaktuj się z naszym zespołem technicznym bezpośrednio.
+
+**Jak rozwiązywać problemy z dostępem do plików?**  
+Sprawdź ścieżkę do pliku PST, uprawnienia i upewnij się, że nie jest uszkodzony.
+
+**Czy Aspose.Email sprawnie obsługuje duże pliki PST?**  
+Tak, przy odpowiednim zarządzaniu zasobami możesz przetwarzać nawet duże pliki PST.
+
+**Czy istnieje możliwość filtrowania wiadomości e-mail według daty podczas uzyskiwania do nich dostępu z pliku PST?**  
+Wdrażanie logiki niestandardowej przy użyciu `MailMessage` Właściwości umożliwiające filtrowanie na podstawie dat.
+
+**Co zrobić, jeśli podczas instalacji wystąpią błędy?**  
+Upewnij się, że Twoje środowisko spełnia wymagania wstępne i sprawdź, czy nie występują problemy z siecią lub konflikty pakietów.
+
+**Jak mogę uzyskać pomoc, jeśli mam problemy z Aspose.Email?**  
+Wykorzystaj [Fora Aspose](https://forum.aspose.com/c/email/10) Jeśli potrzebujesz wsparcia ze strony społeczności, skontaktuj się z naszym zespołem technicznym bezpośrednio.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

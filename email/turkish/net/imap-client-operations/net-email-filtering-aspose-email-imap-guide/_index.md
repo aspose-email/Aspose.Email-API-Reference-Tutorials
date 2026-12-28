@@ -163,11 +163,15 @@ Aspose.Email'in yeteneklerini daha fazla keşfetmek için kapsamlı dokümanlar�
 Denemeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygulayın ve e-posta yönetim süreçlerinizi kolaylaştırın!
 
 ## SSS Bölümü
-1. **IMAP nedir ve POP3'ten farkı nedir?**
-   - IMAP (İnternet İleti Erişim Protokolü), e-postalara doğrudan sunucudan erişmenizi sağlar ve aynı hesaba erişen birden fazla cihazı destekler. Buna karşılık POP3 (Post Office Protocol 3), yerel depolama için iletileri indirir ve genellikle bunları sunucudan siler.
-2. **Aspose.Email kullanarak e-postaları gönderene göre nasıl filtreleyebilirim?**
-   - Faydalanmak `builder.From.Contains("sender@example.com")` senin içinde `ImapQueryBuilder` Belirli bir adresten gönderilen e-postaları filtrelemek için.
-3. **IMAP bağlantım tekrar tekrar kesilirse ne yapmalıyım?**
-   - Ağ bağlantısını kontrol edin, sunucu ayrıntılarını ve kimlik bilgilerini doğrulayın ve herhangi bir güvenlik duvarı kısıtlamasının portu engellemediğinden emin olun (genellikle IMAP için 143).
-4. **Aspose.Email büyük miktardaki e-postaları verimli bir şekilde yönetebilir mi?**
-   - Evet, verimli sorgu oluşturma ve kaynak yönetimi tekniklerini kullanarak.
+
+**IMAP nedir ve POP3'ten farkı nedir?**  
+IMAP (İnternet İleti Erişim Protokolü), e-postalara doğrudan sunucudan erişmenizi sağlar ve aynı hesaba erişen birden fazla cihazı destekler. Buna karşılık POP3 (Post Office Protocol 3), yerel depolama için iletileri indirir ve genellikle bunları sunucudan siler.
+
+**Aspose.Email kullanarak e-postaları gönderene göre nasıl filtreleyebilirim?**  
+Faydalanmak `builder.From.Contains("sender@example.com")` senin içinde `ImapQueryBuilder` Belirli bir adresten gönderilen e-postaları filtrelemek için.
+
+**IMAP bağlantım tekrar tekrar kesilirse ne yapmalıyım?**  
+Ağ bağlantısını kontrol edin, sunucu ayrıntılarını ve kimlik bilgilerini doğrulayın ve herhangi bir güvenlik duvarı kısıtlamasının portu engellemediğinden emin olun (genellikle IMAP için 143).
+
+**Aspose.Email büyük miktardaki e-postaları verimli bir şekilde yönetebilir mi?**  
+Evet, verimli sorgu oluşturma ve kaynak yönetimi tekniklerini kullanarak.

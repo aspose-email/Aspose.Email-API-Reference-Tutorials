@@ -128,16 +128,20 @@ Ya ha aprendido a conectarse a un servidor Exchange y a recuperar contactos con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca que facilita la interacción con servidores de correo electrónico como Exchange a través de varios protocolos, incluido EWS.
-2. **¿Cómo manejo los errores de autenticación al conectarme a un servidor Exchange?**
-   - Verifique nuevamente sus credenciales y asegúrese de que la URL del servidor sea correcta.
-3. **¿Puede Aspose.Email funcionar sin conexión?**
-   - Si bien interactúa principalmente con servicios en línea, puede manipular archivos locales como formatos PST o MSG sin conexión.
-4. **¿Existe un límite en la cantidad de contactos que puedo recuperar a la vez?**
-   - Los límites de contacto dependen de la configuración de su servidor Exchange; consulte con su administrador del sistema si es necesario.
-5. **¿Cómo actualizo la información de un contacto usando Aspose.Email?**
-   - Utilice el `UpdateContact` método después de modificar las propiedades de un `MapiContact`.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca que facilita la interacción con servidores de correo electrónico como Exchange a través de varios protocolos, incluido EWS.
+
+**¿Cómo manejo los errores de autenticación al conectarme a un servidor Exchange?**  
+Verifique nuevamente sus credenciales y asegúrese de que la URL del servidor sea correcta.
+
+**¿Puede Aspose.Email funcionar sin conexión?**  
+Si bien interactúa principalmente con servicios en línea, puede manipular archivos locales como formatos PST o MSG sin conexión.
+
+**¿Existe un límite en la cantidad de contactos que puedo recuperar a la vez?**  
+Los límites de contacto dependen de la configuración de su servidor Exchange; consulte con su administrador del sistema si es necesario.
+
+**¿Cómo actualizo la información de un contacto usando Aspose.Email?**  
+Utilice el `UpdateContact` método después de modificar las propiedades de un `MapiContact`.
 
 ## Recursos
 

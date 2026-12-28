@@ -133,20 +133,20 @@ Pronti a spingervi oltre? Esplorate la documentazione ufficiale per scoprire pi�
 
 ## Sezione FAQ
 
-1. **Qual è l'utilizzo principale di Aspose.Email per .NET?**
-   - Per gestire e-mail, calendari e contatti sui server Exchange a livello di programmazione.
+**Qual è l'utilizzo principale di Aspose.Email per .NET?**  
+Per gestire e-mail, calendari e contatti sui server Exchange a livello di programmazione.
 
-2. **Posso recuperare più contatti contemporaneamente utilizzando Aspose.Email?**
-   - Sì, puoi recuperare un elenco di contatti e scorrere i risultati per eseguire operazioni in blocco.
+**Posso recuperare più contatti contemporaneamente utilizzando Aspose.Email?**  
+Sì, puoi recuperare un elenco di contatti e scorrere i risultati per eseguire operazioni in blocco.
 
-3. **È possibile filtrare i contatti durante il recupero?**
-   - Sebbene il filtraggio diretto non sia supportato nella chiamata API di base, puoi implementare la logica nella tua applicazione dopo aver recuperato tutti i contatti.
+**È possibile filtrare i contatti durante il recupero?**  
+Sebbene il filtraggio diretto non sia supportato nella chiamata API di base, puoi implementare la logica nella tua applicazione dopo aver recuperato tutti i contatti.
 
-4. **Come gestisco gli errori quando utilizzo Aspose.Email per .NET?**
-   - Implementare la gestione delle eccezioni utilizzando blocchi try-catch e registrare i dettagli degli errori per la risoluzione dei problemi.
+**Come gestisco gli errori quando utilizzo Aspose.Email per .NET?**  
+Implementare la gestione delle eccezioni utilizzando blocchi try-catch e registrare i dettagli degli errori per la risoluzione dei problemi.
 
-5. **Quali sono alcuni problemi di prestazioni comuni con Aspose.Email?**
-   - Tra i problemi più comuni rientrano chiamate API eccessive, gestione impropria delle risorse e metodi di elaborazione dei dati inefficienti.
+**Quali sono alcuni problemi di prestazioni comuni con Aspose.Email?**  
+Tra i problemi più comuni rientrano chiamate API eccessive, gestione impropria delle risorse e metodi di elaborazione dei dati inefficienti.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

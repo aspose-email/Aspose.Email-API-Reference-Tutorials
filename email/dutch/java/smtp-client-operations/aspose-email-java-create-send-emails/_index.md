@@ -147,16 +147,21 @@ In deze handleiding hebt u geleerd hoe u e-mails kunt maken en verzenden met Asp
 **Oproep tot actie:** Probeer deze stappen in uw project uit en profiteer van de kracht van het programmatisch versturen van e-mails met Java en Aspose.Email!
 
 ## FAQ-sectie
-1. **Kan ik bulk-e-mails versturen met Aspose.Email?**
-   - Ja, door een lijst met ontvangers te doorlopen en uw SMTP-client te configureren voor verzendingen met een groot volume.
-2. **Wat moet ik doen als er authenticatiefouten optreden bij mijn SMTP-server?**
-   - Controleer uw gebruikersnaam- en wachtwoordinstellingen en zorg ervoor dat uw SMTP-server is geconfigureerd om verbindingen van het IP-adres van uw toepassing te accepteren.
-3. **Hoe ga ik om met bijlagen in e-mails?**
-   - Gebruik `message.getAttachments().add()` om bestanden toe te voegen voordat u de e-mail verzendt.
-4. **Is het mogelijk om HTML-geformatteerde berichten te versturen?**
-   - Absoluut! Stel de hoofdtekst van uw bericht in met `setHtmlBody()` en voeg indien nodig HTML-tags toe.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor hulp van de gemeenschap of raadpleeg de officiële documentatie voor begeleiding.
+
+**Kan ik bulk-e-mails versturen met Aspose.Email?**  
+Ja, door een lijst met ontvangers te doorlopen en uw SMTP-client te configureren voor verzendingen met een groot volume.
+
+**Wat moet ik doen als er authenticatiefouten optreden bij mijn SMTP-server?**  
+Controleer uw gebruikersnaam- en wachtwoordinstellingen en zorg ervoor dat uw SMTP-server is geconfigureerd om verbindingen van het IP-adres van uw toepassing te accepteren.
+
+**Hoe ga ik om met bijlagen in e-mails?**  
+Gebruik `message.getAttachments().add()` om bestanden toe te voegen voordat u de e-mail verzendt.
+
+**Is het mogelijk om HTML-geformatteerde berichten te versturen?**  
+Absoluut! Stel de hoofdtekst van uw bericht in met `setHtmlBody()` en voeg indien nodig HTML-tags toe.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor hulp van de gemeenschap of raadpleeg de officiële documentatie voor begeleiding.
 
 ## Bronnen
 - **Documentatie:** [Officiële documentatie](https://reference.aspose.com/email/java/)

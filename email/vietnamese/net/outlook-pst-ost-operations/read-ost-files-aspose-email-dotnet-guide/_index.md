@@ -135,20 +135,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến việc thiết l�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET vào dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager như đã mô tả trước đó để thêm nó vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Email cho .NET vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager như đã mô tả trước đó để thêm nó vào dự án của bạn.
 
-2. **Tôi có thể sử dụng Aspose.Email cho .NET với các định dạng tệp khác ngoài OST không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng lưu trữ dữ liệu và email bao gồm PST và MSG.
+**Tôi có thể sử dụng Aspose.Email cho .NET với các định dạng tệp khác ngoài OST không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng lưu trữ dữ liệu và email bao gồm PST và MSG.
 
-3. **Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố khi đọc các tệp OST lớn?**
-   - Đảm bảo quản lý bộ nhớ hợp lý bằng cách phân bổ các đối tượng một cách chính xác và cân nhắc xử lý thành các phần nhỏ hơn.
+**Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố khi đọc các tệp OST lớn?**  
+Đảm bảo quản lý bộ nhớ hợp lý bằng cách phân bổ các đối tượng một cách chính xác và cân nhắc xử lý thành các phần nhỏ hơn.
 
-4. **Có hỗ trợ các hoạt động không đồng bộ với Aspose.Email không?**
-   - Có, Aspose.Email cung cấp các phương pháp không đồng bộ để nâng cao hiệu suất.
+**Có hỗ trợ các hoạt động không đồng bộ với Aspose.Email không?**  
+Có, Aspose.Email cung cấp các phương pháp không đồng bộ để nâng cao hiệu suất.
 
-5. **Tôi có thể tìm thêm thông tin về cách khắc phục sự cố với Aspose.Email ở đâu?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng và chính quyền hỗ trợ.
+**Tôi có thể tìm thêm thông tin về cách khắc phục sự cố với Aspose.Email ở đâu?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo API Aspose Email .NET](https://reference.aspose.com/email/net/)

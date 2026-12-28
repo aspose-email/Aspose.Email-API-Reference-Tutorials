@@ -108,16 +108,21 @@ Este tutorial te guió en la extracción del encabezado "Content-Description" de
 **Próximos pasos**:Explore características adicionales de Aspose.Email u otras funcionalidades como el manejo de imágenes incrustadas en correos electrónicos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email?**
-   - Una biblioteca completa para el procesamiento de correo electrónico en aplicaciones .NET.
-2. **¿Cómo manejo los archivos adjuntos sin 'Content-Description'?**
-   - Implementar mecanismos de respaldo, como el registro o la revisión manual de indicadores.
-3. **¿Puedo extraer otros encabezados usando Aspose.Email?**
-   - Sí, acceda a varios encabezados especificando sus nombres en el `Headers` recopilación.
-4. **¿Qué debo hacer si falta un archivo adjunto?**
-   - Incluya el manejo de errores para administrar correos electrónicos sin archivos adjuntos de manera elegante.
-5. **¿Es Aspose.Email adecuado para aplicaciones a gran escala?**
-   - Por supuesto, pero considere las optimizaciones de rendimiento y las mejores prácticas de gestión de recursos.
+
+**¿Qué es Aspose.Email?**  
+Una biblioteca completa para el procesamiento de correo electrónico en aplicaciones .NET.
+
+**¿Cómo manejo los archivos adjuntos sin 'Content-Description'?**  
+Implementar mecanismos de respaldo, como el registro o la revisión manual de indicadores.
+
+**¿Puedo extraer otros encabezados usando Aspose.Email?**  
+Sí, acceda a varios encabezados especificando sus nombres en el `Headers` recopilación.
+
+**¿Qué debo hacer si falta un archivo adjunto?**  
+Incluya el manejo de errores para administrar correos electrónicos sin archivos adjuntos de manera elegante.
+
+**¿Es Aspose.Email adecuado para aplicaciones a gran escala?**  
+Por supuesto, pero considere las optimizaciones de rendimiento y las mejores prácticas de gestión de recursos.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Email .NET](https://reference.aspose.com/email/net/)

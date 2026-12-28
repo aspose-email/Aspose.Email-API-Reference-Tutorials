@@ -176,16 +176,21 @@ In dieser Anleitung erfahren Sie, wie Sie einen .NET IMAP-Client mit Aspose.Emai
 Entdecken Sie weitere Funktionen von Aspose.Email oder integrieren Sie es in andere Systeme für erweiterte Funktionalität. Schauen Sie sich an [Asposes Dokumentation](https://reference.aspose.com/email/net/) für ausführlichere Anleitungen und Beispiele.
 
 ## Häufig gestellte Fragen
-1. **Was sind die Voraussetzungen für die Nutzung von Aspose.Email?**
-   - .NET Core SDK, ein IMAP-fähiges E-Mail-Konto und grundlegende C#-Kenntnisse.
-2. **Wie gehe ich mit Sicherheitsoptionen für IMAP-Verbindungen um?**
-   - Verwenden `SecurityOptions.Auto` zur automatischen SSL/TLS-Aushandlung.
-3. **Kann dieses Setup mit anderen Anbietern als Gmail verwendet werden?**
-   - Ja, passen Sie einfach Host, Port und Anmeldeinformationen entsprechend an.
-4. **Was ist eine bewährte Vorgehensweise zum Behandeln von Ausnahmen bei E-Mail-Vorgängen?**
-   - Implementieren Sie Try-Catch-Blöcke rund um Netzwerkvorgänge, um potenzielle Verbindungsprobleme zu bewältigen.
-5. **Wie kann ich die Leistung beim Verarbeiten großer E-Mail-Mengen optimieren?**
-   - Erwägen Sie den Einsatz von Streaming-Techniken und eine effiziente Verwaltung von Verbindungen.
+
+**Was sind die Voraussetzungen für die Nutzung von Aspose.Email?**  
+.NET Core SDK, ein IMAP-fähiges E-Mail-Konto und grundlegende C#-Kenntnisse.
+
+**Wie gehe ich mit Sicherheitsoptionen für IMAP-Verbindungen um?**  
+Verwenden `SecurityOptions.Auto` zur automatischen SSL/TLS-Aushandlung.
+
+**Kann dieses Setup mit anderen Anbietern als Gmail verwendet werden?**  
+Ja, passen Sie einfach Host, Port und Anmeldeinformationen entsprechend an.
+
+**Was ist eine bewährte Vorgehensweise zum Behandeln von Ausnahmen bei E-Mail-Vorgängen?**  
+Implementieren Sie Try-Catch-Blöcke rund um Netzwerkvorgänge, um potenzielle Verbindungsprobleme zu bewältigen.
+
+**Wie kann ich die Leistung beim Verarbeiten großer E-Mail-Mengen optimieren?**  
+Erwägen Sie den Einsatz von Streaming-Techniken und eine effiziente Verwaltung von Verbindungen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

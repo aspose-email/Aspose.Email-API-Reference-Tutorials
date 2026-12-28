@@ -137,20 +137,21 @@ Az útmutató követésével megtanulta, hogyan csatlakozhat egy IMAP-kiszolgál
 Készen áll a továbblépésre? Próbálja ki ezeket a megoldásokat a projektjeiben, és nézze meg, hogyan egyszerűsítik az e-mail-kezelési folyamatait.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Átfogó könyvtár e-mailek kezeléséhez, amely különféle protokollokat támogat, beleértve az IMAP-ot, SMTP-t, POP3-at stb.
 
-2. **Használhatom az Aspose.Emailt bármilyen programozási nyelven?**
-   - Bár ez az útmutató a C#-ra összpontosít, az Aspose.Email a Java és más nyelveket is támogatja a megfelelő API-kon keresztül.
+**Mi az Aspose.Email .NET-hez?**  
+Átfogó könyvtár e-mailek kezeléséhez, amely különféle protokollokat támogat, beleértve az IMAP-ot, SMTP-t, POP3-at stb.
 
-3. **Hogyan oldhatom meg az IMAP-kiszolgálóval való kapcsolódási problémákat?**
-   - Ellenőrizze a hitelesítő adatait, győződjön meg arról, hogy a 993-as port nyitva van, és hogy a TLS titkosítási beállítások megfelelően vannak-e konfigurálva.
+**Használhatom az Aspose.Emailt bármilyen programozási nyelven?**  
+Bár ez az útmutató a C#-ra összpontosít, az Aspose.Email a Java és más nyelveket is támogatja a megfelelő API-kon keresztül.
 
-4. **Lehetséges az Aspose.Email használatával a Beérkezett üzenetek mappán kívüli mappákból is lekérni e-maileket?**
-   - Igen, az IMAP-kiszolgálón elérhető bármelyik postafiókmappában elérheti és kezelheti az e-maileket.
+**Hogyan oldhatom meg az IMAP-kiszolgálóval való kapcsolódási problémákat?**  
+Ellenőrizze a hitelesítő adatait, győződjön meg arról, hogy a 993-as port nyitva van, és hogy a TLS titkosítási beállítások megfelelően vannak-e konfigurálva.
 
-5. **Hogyan kezeli az Aspose.Email a biztonságot IMAP-kiszolgálóhoz való csatlakozáskor?**
-   - Támogatja a TLS titkosítást, és lehetővé teszi a különböző biztonsági beállítások konfigurálását a biztonságos e-mail kommunikáció érdekében.
+**Lehetséges az Aspose.Email használatával a Beérkezett üzenetek mappán kívüli mappákból is lekérni e-maileket?**  
+Igen, az IMAP-kiszolgálón elérhető bármelyik postafiókmappában elérheti és kezelheti az e-maileket.
+
+**Hogyan kezeli az Aspose.Email a biztonságot IMAP-kiszolgálóhoz való csatlakozáskor?**  
+Támogatja a TLS titkosítást, és lehetővé teszi a különböző biztonsági beállítások konfigurálását a biztonságos e-mail kommunikáció érdekében.
 
 ## Erőforrás
 - [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

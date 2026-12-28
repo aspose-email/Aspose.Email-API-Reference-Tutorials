@@ -205,16 +205,20 @@ By following this tutorial, you've learned how to set up Aspose.Email for Java a
 
 ## FAQ Section
 
-1. **What is Aspose.Email for Java?**
-   - A powerful library for handling emails within Java applications.
-2. **How do I handle large data sets in Mail Merge?**
-   - Consider using streaming APIs and optimizing your data structure.
-3. **Can I use placeholders other than text in the template?**
-   - Yes, you can use custom routines to generate dynamic content.
-4. **What are common issues during Mail Merge setup?**
-   - Check for incorrect placeholder names or mismatched data source columns.
-5. **How do I get support if I encounter issues?**
-   - Visit Aspose forums or their official support channels.
+**What is Aspose.Email for Java?**  
+A powerful library for handling emails within Java applications.
+
+**How do I handle large data sets in Mail Merge?**  
+Consider using streaming APIs and optimizing your data structure.
+
+**Can I use placeholders other than text in the template?**  
+Yes, you can use custom routines to generate dynamic content.
+
+**What are common issues during Mail Merge setup?**  
+Check for incorrect placeholder names or mismatched data source columns.
+
+**How do I get support if I encounter issues?**  
+Visit Aspose forums or their official support channels.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/java/)

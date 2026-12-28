@@ -145,16 +145,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập máy 
 Sẵn sàng nâng cao kỹ năng tự động hóa email của bạn lên một tầm cao mới? Hãy thử triển khai các tính năng này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế để hỗ trợ việc xử lý email trong các ứng dụng .NET.
-2. **Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**
-   - Đảm bảo thông tin đăng nhập là chính xác; kiểm tra kết nối máy chủ và cài đặt tường lửa.
-3. **Tôi có thể sử dụng Aspose.Email cho các triển khai quy mô lớn không?**
-   - Có, nó có khả năng mở rộng nhưng hãy đảm bảo cơ sở hạ tầng của bạn có thể hỗ trợ được tải.
-4. **Aspose.Email có thể lưu email ở những định dạng nào?**
-   - Chủ yếu là tệp MSG, với tùy chọn chuyển đổi sang các định dạng khác như EML hoặc PST.
-5. **Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để biết thông tin chi tiết về việc xin giấy phép tạm thời.
+
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế để hỗ trợ việc xử lý email trong các ứng dụng .NET.
+
+**Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**  
+Đảm bảo thông tin đăng nhập là chính xác; kiểm tra kết nối máy chủ và cài đặt tường lửa.
+
+**Tôi có thể sử dụng Aspose.Email cho các triển khai quy mô lớn không?**  
+Có, nó có khả năng mở rộng nhưng hãy đảm bảo cơ sở hạ tầng của bạn có thể hỗ trợ được tải.
+
+**Aspose.Email có thể lưu email ở những định dạng nào?**  
+Chủ yếu là tệp MSG, với tùy chọn chuyển đổi sang các định dạng khác như EML hoặc PST.
+
+**Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để biết thông tin chi tiết về việc xin giấy phép tạm thời.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/email/net/)

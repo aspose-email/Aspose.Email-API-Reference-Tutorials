@@ -164,20 +164,20 @@ Aspose.Email for .NET 提供多種功能，適用於各種實際場景：
 
 ## 常見問題部分
 
-1. **如何解決 HTML 中的電子郵件格式問題？**
-   - 確保您的 HTML 格式正確，並在不同的電子郵件用戶端上進行測試以驗證相容性。
+**如何解決 HTML 中的電子郵件格式問題？**  
+確保您的 HTML 格式正確，並在不同的電子郵件用戶端上進行測試以驗證相容性。
 
-2. **我可以使用 Aspose.Email 轉換 EML 以外格式的電子郵件嗎？**
-   - 是的，Aspose.Email 支援各種格式，如 MSG、MHTML 等。
+**我可以使用 Aspose.Email 轉換 EML 以外格式的電子郵件嗎？**  
+是的，Aspose.Email 支援各種格式，如 MSG、MHTML 等。
 
-3. **Aspose.Email 的授權費用是多少？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 檢查當前價格和選項。
+**Aspose.Email 的授權費用是多少？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 檢查當前價格和選項。
 
-4. **是否可以在 Web 應用程式中使用 Aspose.Email？**
-   - 當然！它可以無縫整合到桌面和 Web 應用程式中。
+**是否可以在 Web 應用程式中使用 Aspose.Email？**  
+當然！它可以無縫整合到桌面和 Web 應用程式中。
 
-5. **如何使用 Aspose.Email 處理大型電子郵件附件？**
-   - 處理大檔案時，利用串流功能有效管理記憶體。
+**如何使用 Aspose.Email 處理大型電子郵件附件？**  
+處理大檔案時，利用串流功能有效管理記憶體。
 
 ## 資源
 

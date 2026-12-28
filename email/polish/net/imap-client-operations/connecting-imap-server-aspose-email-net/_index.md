@@ -97,16 +97,22 @@ Aby uzyskać optymalną wydajność podczas korzystania z Aspose.Email:
 W tym samouczku przyjrzeliśmy się sposobowi łączenia się z serwerem IMAP za pomocą Aspose.Email dla .NET. Poprzez skonfigurowanie `ImapClient` i skutecznie zarządzając połączeniami, możesz zintegrować solidne funkcjonalności poczty e-mail ze swoimi aplikacjami. Rozważ zapoznanie się z większą liczbą funkcji oferowanych przez Aspose.Email, aby ulepszyć możliwości zarządzania pocztą e-mail.
 Kolejne kroki mogą obejmować bardziej dogłębne zapoznanie się z przetwarzaniem wiadomości e-mail lub integrację z innymi systemami w celu uzyskania kompleksowego rozwiązania.
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy z połączeniem?**
-   - Sprawdź szczegóły serwera, łączność sieciową i ustawienia zapory.
-2. **Czy Aspose.Email może obsługiwać wiele kont jednocześnie?**
-   - Tak, utwórz osobne `ImapClient` wystąpień dla każdego konta.
-3. **Jakie są korzyści z korzystania z licencji tymczasowej?**
-   - Umożliwia dostęp do wszystkich funkcji w trakcie opracowywania oprogramowania, bez konieczności natychmiastowego dokonywania zakupu.
-4. **Jak efektywnie zarządzać dużą liczbą wiadomości e-mail?**
-   - Wdrażanie technik przetwarzania wsadowego i zarządzania zasobami.
-5. **Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**
-   - Tak, obsługuje skalowalne rozwiązania z solidnymi funkcjami dostosowanymi do potrzeb przedsiębiorstwa.
+
+**Jak rozwiązywać problemy z połączeniem?**  
+Sprawdź szczegóły serwera, łączność sieciową i ustawienia zapory.
+
+**Czy Aspose.Email może obsługiwać wiele kont jednocześnie?**  
+Tak, utwórz osobne `ImapClient` wystąpień dla każdego konta.
+
+**Jakie są korzyści z korzystania z licencji tymczasowej?**  
+Umożliwia dostęp do wszystkich funkcji w trakcie opracowywania oprogramowania, bez konieczności natychmiastowego dokonywania zakupu.
+
+**Jak efektywnie zarządzać dużą liczbą wiadomości e-mail?**  
+Wdrażanie technik przetwarzania wsadowego i zarządzania zasobami.
+
+**Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**  
+Tak, obsługuje skalowalne rozwiązania z solidnymi funkcjami dostosowanymi do potrzeb przedsiębiorstwa.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
 - **Pobierać**: [Wydania Aspose.Email](https://releases.aspose.com/email/net/)

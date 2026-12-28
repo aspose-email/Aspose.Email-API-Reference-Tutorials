@@ -163,20 +163,20 @@ Siap untuk mempraktikkan keterampilan baru Anda? Bereksperimenlah dengan berbaga
 
 ## Bagian FAQ
 
-1. **Bisakah saya memuat file PST dari penyimpanan cloud?**
-   - Ya, Anda memerlukan langkah tambahan untuk mengunduh berkas secara lokal sebelum memuatnya.
+**Bisakah saya memuat file PST dari penyimpanan cloud?**  
+Ya, Anda memerlukan langkah tambahan untuk mengunduh berkas secara lokal sebelum memuatnya.
 
-2. **Bagaimana jika berkas PST saya dienkripsi?**
-   - Pastikan Anda telah menetapkan kata sandi yang benar saat mengakses file PST menggunakan Aspose.Email.
+**Bagaimana jika berkas PST saya dienkripsi?**  
+Pastikan Anda telah menetapkan kata sandi yang benar saat mengakses file PST menggunakan Aspose.Email.
 
-3. **Bagaimana cara menangani file PST besar tanpa kehabisan memori?**
-   - Pertimbangkan untuk memproses kontak dalam kelompok yang lebih kecil dan segera membuang objek tersebut.
+**Bagaimana cara menangani file PST besar tanpa kehabisan memori?**  
+Pertimbangkan untuk memproses kontak dalam kelompok yang lebih kecil dan segera membuang objek tersebut.
 
-4. **Bisakah metode ini digunakan dengan versi Outlook yang lebih lama?**
-   - Ya, selama format PST didukung oleh versi tersebut.
+**Bisakah metode ini digunakan dengan versi Outlook yang lebih lama?**  
+Ya, selama format PST didukung oleh versi tersebut.
 
-5. **Apa saja kesalahan umum yang mungkin saya temui?**
-   - Folder yang hilang atau jalur file yang salah dapat menyebabkan pengecualian; pastikan struktur direktori Anda akurat.
+**Apa saja kesalahan umum yang mungkin saya temui?**  
+Folder yang hilang atau jalur file yang salah dapat menyebabkan pengecualian; pastikan struktur direktori Anda akurat.
 
 ## Sumber daya
 

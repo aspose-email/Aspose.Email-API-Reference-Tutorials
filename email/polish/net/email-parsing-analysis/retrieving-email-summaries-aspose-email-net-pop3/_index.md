@@ -132,16 +132,21 @@ Nauczyłeś się, jak pobierać podsumowania wiadomości e-mail za pomocą klien
 - Wdróż rozwiązanie w swoim projekcie, aby zmienić możliwości obsługi poczty e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?** 
-   Potężna biblioteka upraszczająca zarządzanie pocztą e-mail w aplikacjach .NET, obsługująca protokoły POP3, IMAP i SMTP.
-2. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   Złóż wniosek za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby uzyskać większy dostęp podczas testów.
-3. **Czy mogę pobierać załączniki do wiadomości e-mail za pomocą tej metody?**
-   Nie, pobiera tylko informacje podsumowujące, takie jak temat i data.
-4. **Co zrobić, jeśli połączenie POP3 zostanie zerwane?**
-   Sprawdź uprawnienia serwera i zapewnij dostępność serwera ze swojej sieci.
-5. **Czy można zintegrować Aspose.Email z innymi protokołami pocztowymi?**
-   Tak, Aspose.Email obsługuje protokoły IMAP i SMTP, co pozwala na wszechstronne zarządzanie pocztą e-mail.
+
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka upraszczająca zarządzanie pocztą e-mail w aplikacjach .NET, obsługująca protokoły POP3, IMAP i SMTP.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Złóż wniosek za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby uzyskać większy dostęp podczas testów.
+
+**Czy mogę pobierać załączniki do wiadomości e-mail za pomocą tej metody?**  
+Nie, pobiera tylko informacje podsumowujące, takie jak temat i data.
+
+**Co zrobić, jeśli połączenie POP3 zostanie zerwane?**  
+Sprawdź uprawnienia serwera i zapewnij dostępność serwera ze swojej sieci.
+
+**Czy można zintegrować Aspose.Email z innymi protokołami pocztowymi?**  
+Tak, Aspose.Email obsługuje protokoły IMAP i SMTP, co pozwala na wszechstronne zarządzanie pocztą e-mail.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)

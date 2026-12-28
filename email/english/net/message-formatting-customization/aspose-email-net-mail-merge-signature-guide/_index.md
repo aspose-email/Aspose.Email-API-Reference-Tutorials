@@ -158,20 +158,21 @@ This tutorial provided a comprehensive guide on implementing mail merge with sig
 Ready to take your email automation to the next level? Explore the [Aspose.Email documentation](https://reference.aspose.com/email/net/) for more insights and tips!
 
 ## FAQ Section
-1. **How do I troubleshoot SMTP connection errors in Aspose.Email?**
-   - Ensure correct server settings, credentials, and network connectivity.
 
-2. **Can I use Aspose.Email to send emails with attachments?**
-   - Yes, you can attach files using the `Attachments` property of `MailMessage`.
+**How do I troubleshoot SMTP connection errors in Aspose.Email?**  
+Ensure correct server settings, credentials, and network connectivity.
 
-3. **Is it possible to format email content using HTML in Aspose.Email?**
-   - Absolutely! Use the `HtmlBody` property to include HTML content.
+**Can I use Aspose.Email to send emails with attachments?**  
+Yes, you can attach files using the `Attachments` property of `MailMessage`.
 
-4. **What are some common issues with mail merge operations?**
-   - Incorrect data bindings or template syntax can lead to errors.
+**Is it possible to format email content using HTML in Aspose.Email?**  
+Absolutely! Use the `HtmlBody` property to include HTML content.
 
-5. **How do I manage large volumes of emails efficiently?**
-   - Implement batching and optimize your data source queries for better performance.
+**What are some common issues with mail merge operations?**  
+Incorrect data bindings or template syntax can lead to errors.
+
+**How do I manage large volumes of emails efficiently?**  
+Implement batching and optimize your data source queries for better performance.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

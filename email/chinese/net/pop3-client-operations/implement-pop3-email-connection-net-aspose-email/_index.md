@@ -129,20 +129,20 @@ SecurityOptions securityOptions = SecurityOptions.Auto;
 
 ## 常见问题解答部分
 
-1. **什么是 POP3？**
-   - POP3 代表邮局协议版本 3，用于从服务器检索电子邮件。
+**什么是 POP3？**  
+POP3 代表邮局协议版本 3，用于从服务器检索电子邮件。
 
-2. **如何处理 Aspose.Email 的连接错误？**
-   - 在连接逻辑周围使用 try-catch 块并检查服务器的错误消息。
+**如何处理 Aspose.Email 的连接错误？**  
+在连接逻辑周围使用 try-catch 块并检查服务器的错误消息。
 
-3. **Aspose.Email 可以在跨平台应用程序中使用吗？**
-   - 是的，它支持 .NET Core/Standard，适合跨平台开发。
+**Aspose.Email 可以在跨平台应用程序中使用吗？**  
+是的，它支持 .NET Core/Standard，适合跨平台开发。
 
-4. **使用 POP3 时需要考虑哪些安全问题？**
-   - 始终使用安全端口（如 995）并启用 SSL/TLS 来保护您的凭据和数据。
+**使用 POP3 时需要考虑哪些安全问题？**  
+始终使用安全端口（如 995）并启用 SSL/TLS 来保护您的凭据和数据。
 
-5. **如何使用 Aspose.Email 自定义电子邮件检索？**
-   - 使用图书馆提供的过滤器或搜索条件来定制您下载的电子邮件。
+**如何使用 Aspose.Email 自定义电子邮件检索？**  
+使用图书馆提供的过滤器或搜索条件来定制您下载的电子邮件。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)

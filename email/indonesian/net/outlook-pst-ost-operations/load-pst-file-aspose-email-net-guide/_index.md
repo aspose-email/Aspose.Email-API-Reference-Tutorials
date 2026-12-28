@@ -120,20 +120,20 @@ Siap untuk mencobanya? Mulailah menerapkan solusi ini dalam proyek Anda hari ini
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET, dan mengapa saya harus menggunakannya?**
-   - Ini menyederhanakan tugas pemrosesan email seperti memuat file PST, sehingga memungkinkan pengembang untuk mengintegrasikan fungsionalitas email tingkat lanjut ke dalam aplikasi mereka.
+**Apa itu Aspose.Email untuk .NET, dan mengapa saya harus menggunakannya?**  
+Ini menyederhanakan tugas pemrosesan email seperti memuat file PST, sehingga memungkinkan pengembang untuk mengintegrasikan fungsionalitas email tingkat lanjut ke dalam aplikasi mereka.
 
-2. **Bagaimana cara memasang Aspose.Email di proyek saya?**
-   - Tambahkan paket Aspose.Email menggunakan NuGet Package Manager atau dengan menjalankan `dotnet add package Aspose.Email` melalui .NET CLI.
+**Bagaimana cara memasang Aspose.Email di proyek saya?**  
+Tambahkan paket Aspose.Email menggunakan NuGet Package Manager atau dengan menjalankan `dotnet add package Aspose.Email` melalui .NET CLI.
 
-3. **Bisakah saya memuat file PST terenkripsi dengan Aspose.Email?**
-   - Ya, Aspose.Email mendukung pemuatan file PST terenkripsi jika Anda memberikan kredensial yang diperlukan.
+**Bisakah saya memuat file PST terenkripsi dengan Aspose.Email?**  
+Ya, Aspose.Email mendukung pemuatan file PST terenkripsi jika Anda memberikan kredensial yang diperlukan.
 
-4. **Apa saja masalah umum saat memuat berkas PST?**
-   - Masalah umum meliputi jalur file yang salah atau dependensi yang hilang. Pastikan pengaturan Anda sesuai dengan prasyarat panduan ini.
+**Apa saja masalah umum saat memuat berkas PST?**  
+Masalah umum meliputi jalur file yang salah atau dependensi yang hilang. Pastikan pengaturan Anda sesuai dengan prasyarat panduan ini.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Email?**
-   - Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/email/net/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Email?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/email/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/email/net/).

@@ -143,20 +143,20 @@ Hãy thử và áp dụng những gì bạn đã học được hôm nay!
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email cho .NET trong các ứng dụng thương mại không?**
-   - Có, miễn là bạn có giấy phép phù hợp từ Aspose.
+**Tôi có thể sử dụng Aspose.Email cho .NET trong các ứng dụng thương mại không?**  
+Có, miễn là bạn có giấy phép phù hợp từ Aspose.
 
-2. **Aspose.Email có thể xử lý những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng bao gồm EML, MSG và MHTML cùng nhiều định dạng khác.
+**Aspose.Email có thể xử lý những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng bao gồm EML, MSG và MHTML cùng nhiều định dạng khác.
 
-3. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó tương thích với hầu hết các nền tảng .NET mới nhất.
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó tương thích với hầu hết các nền tảng .NET mới nhất.
 
-4. **Tôi phải quản lý khối lượng email lớn như thế nào?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý hàng loạt khi có thể.
+**Tôi phải quản lý khối lượng email lớn như thế nào?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý hàng loạt khi có thể.
 
-5. **Tôi phải làm sao nếu gặp lỗi khi lưu email?**
-   - Đảm bảo đường dẫn chính xác và quyền tệp được thiết lập phù hợp.
+**Tôi phải làm sao nếu gặp lỗi khi lưu email?**  
+Đảm bảo đường dẫn chính xác và quyền tệp được thiết lập phù hợp.
 
 ## Tài nguyên
 

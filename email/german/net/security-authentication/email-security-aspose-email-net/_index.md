@@ -152,16 +152,20 @@ Sie sollten nun ein solides Verständnis für das Laden, Verschlüsseln und Ents
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine Bibliothek zum Verwalten von E-Mails, einschließlich Laden, Senden und Empfangen von Nachrichten innerhalb von .NET-Anwendungen.
-2. **Wie behebe ich einen Verschlüsselungsfehler?**
-   - Stellen Sie sicher, dass die Zertifikate gültig und nicht abgelaufen sind. Überprüfen Sie Ihre Dateipfade und Berechtigungen.
-3. **Kann ich Aspose.Email mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für mehrere Plattformen, einschließlich Java und Android.
-4. **Welche Arten von E-Mails kann ich mit Aspose.Email verschlüsseln?**
-   - Sie können jede MIME-kompatible E-Mail-Nachricht verschlüsseln.
-5. **Ist es möglich, mehrere E-Mails stapelweise zu verschlüsseln oder zu entschlüsseln?**
-   - Ja, iterieren Sie über eine Sammlung von Nachrichten und wenden Sie die gleiche Logik in einer Schleife an.
+**Was ist Aspose.Email für .NET?**  
+Eine Bibliothek zum Verwalten von E-Mails, einschließlich Laden, Senden und Empfangen von Nachrichten innerhalb von .NET-Anwendungen.
+
+**Wie behebe ich einen Verschlüsselungsfehler?**  
+Stellen Sie sicher, dass die Zertifikate gültig und nicht abgelaufen sind. Überprüfen Sie Ihre Dateipfade und Berechtigungen.
+
+**Kann ich Aspose.Email mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für mehrere Plattformen, einschließlich Java und Android.
+
+**Welche Arten von E-Mails kann ich mit Aspose.Email verschlüsseln?**  
+Sie können jede MIME-kompatible E-Mail-Nachricht verschlüsseln.
+
+**Ist es möglich, mehrere E-Mails stapelweise zu verschlüsseln oder zu entschlüsseln?**  
+Ja, iterieren Sie über eine Sammlung von Nachrichten und wenden Sie die gleiche Logik in einer Schleife an.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

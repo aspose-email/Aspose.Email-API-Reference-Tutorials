@@ -150,20 +150,20 @@ Gotowy do wdrożenia tego rozwiązania w swoim projekcie? Zacznij eksperymentowa
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email dla .NET?**  
-   To potężna biblioteka umożliwiająca zarządzanie wiadomościami e-mail, w tym ich czytanie, pisanie i wysyłanie w różnych formatach.
+**Do czego służy Aspose.Email dla .NET?**  
+To potężna biblioteka umożliwiająca zarządzanie wiadomościami e-mail, w tym ich czytanie, pisanie i wysyłanie w różnych formatach.
 
-2. **Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**  
-   Tak, możesz tworzyć i wysyłać wiadomości e-mail w formacie HTML, ustawiając `IsBodyHtml` właściwość na true.
+**Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**  
+Tak, możesz tworzyć i wysyłać wiadomości e-mail w formacie HTML, ustawiając `IsBodyHtml` właściwość na true.
 
-3. **Jak radzić sobie z błędami uwierzytelniania SMTP?**  
-   Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy serwer zezwala na połączenia z Twojego adresu IP.
+**Jak radzić sobie z błędami uwierzytelniania SMTP?**  
+Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy serwer zezwala na połączenia z Twojego adresu IP.
 
-4. **Czy Aspose.Email obsługuje załączniki w plikach EML?**  
-   Tak, możesz ładować i wysyłać wiadomości e-mail z załącznikami za pomocą `MailMessage` klasa.
+**Czy Aspose.Email obsługuje załączniki w plikach EML?**  
+Tak, możesz ładować i wysyłać wiadomości e-mail z załącznikami za pomocą `MailMessage` klasa.
 
-5. **Czy mogę używać tej biblioteki do przetwarzania wsadowego wiadomości e-mail?**  
-   Oczywiście! Możesz zoptymalizować wydajność, wysyłając wiele wiadomości e-mail w pętli, jednocześnie efektywnie zarządzając zasobami.
+**Czy mogę używać tej biblioteki do przetwarzania wsadowego wiadomości e-mail?**  
+Oczywiście! Możesz zoptymalizować wydajność, wysyłając wiele wiadomości e-mail w pętli, jednocześnie efektywnie zarządzając zasobami.
 
 ## Zasoby
 

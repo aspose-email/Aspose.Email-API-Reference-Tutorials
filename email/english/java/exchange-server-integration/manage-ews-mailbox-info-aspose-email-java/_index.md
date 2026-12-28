@@ -131,16 +131,20 @@ To further explore the capabilities of Aspose.Email, consider diving into additi
 
 ## FAQ Section
 
-1. **What are the system requirements for using Aspose.Email for Java?**
-   - A compatible JDK (preferably 16 or later) and Maven for dependency management.
-2. **How do I handle authentication errors when connecting to EWS?**
-   - Verify your credentials and ensure they have the necessary permissions on the Exchange server.
-3. **Can I manage multiple mailboxes simultaneously?**
-   - Yes, by creating separate `EWSClient` instances for each mailbox.
-4. **What should I do if my application experiences slow performance?**
-   - Optimize network calls and review your Java memory management practices.
-5. **How can I keep up with updates to Aspose.Email for Java?**
-   - Regularly check the official documentation and download new releases from their site.
+**What are the system requirements for using Aspose.Email for Java?**  
+A compatible JDK (preferably 16 or later) and Maven for dependency management.
+
+**How do I handle authentication errors when connecting to EWS?**  
+Verify your credentials and ensure they have the necessary permissions on the Exchange server.
+
+**Can I manage multiple mailboxes simultaneously?**  
+Yes, by creating separate `EWSClient` instances for each mailbox.
+
+**What should I do if my application experiences slow performance?**  
+Optimize network calls and review your Java memory management practices.
+
+**How can I keep up with updates to Aspose.Email for Java?**  
+Regularly check the official documentation and download new releases from their site.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

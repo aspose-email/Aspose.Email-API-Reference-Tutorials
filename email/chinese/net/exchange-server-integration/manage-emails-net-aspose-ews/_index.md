@@ -160,20 +160,20 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 
 ## 常见问题解答部分
 
-1. **什么是 Exchange Web 服务 (EWS)？**
-   - EWS 提供对 Exchange Server 功能的编程访问，实现与电子邮件、日历、联系人等的交互。
+**什么是 Exchange Web 服务 (EWS)？**  
+EWS 提供对 Exchange Server 功能的编程访问，实现与电子邮件、日历、联系人等的交互。
 
-2. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [临时执照页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [临时执照页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
 
-3. **我可以在多线程环境中使用 Aspose.Email 吗？**
-   - 是的，但要妥善管理实例以避免线程之间发生冲突。
+**我可以在多线程环境中使用 Aspose.Email 吗？**  
+是的，但要妥善管理实例以避免线程之间发生冲突。
 
-4. **连接到 Exchange Server 时常见问题有哪些？**
-   - 网络连接问题、凭据不正确或服务器停机可能会导致连接失败。
+**连接到 Exchange Server 时常见问题有哪些？**  
+网络连接问题、凭据不正确或服务器停机可能会导致连接失败。
 
-5. **如何使用 Aspose.Email 优化电子邮件处理性能？**
-   - 使用异步操作和适当的资源管理技术来提高效率。
+**如何使用 Aspose.Email 优化电子邮件处理性能？**  
+使用异步操作和适当的资源管理技术来提高效率。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)

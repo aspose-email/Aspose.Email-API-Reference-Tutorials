@@ -180,20 +180,20 @@ Experimenteer met verschillende configuraties en ontdek de extra functies van As
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote PST-bestanden efficiënt verwerken?**
-   - Gebruik streamingtechnieken om berichten in batches te verwerken en zo de geheugenbelasting te beperken.
+**Hoe kan ik grote PST-bestanden efficiënt verwerken?**  
+Gebruik streamingtechnieken om berichten in batches te verwerken en zo de geheugenbelasting te beperken.
 
-2. **Kan ik e-mails opslaan uit andere mappen dan 'MijnInbox'?**
-   - Ja, u kunt het mappad in uw code aanpassen om toegang te krijgen tot verschillende submappen.
+**Kan ik e-mails opslaan uit andere mappen dan 'MijnInbox'?**  
+Ja, u kunt het mappad in uw code aanpassen om toegang te krijgen tot verschillende submappen.
 
-3. **Wat moet ik doen als het onderwerp van een bericht ongeldige tekens in de bestandsnaam bevat?**
-   - Implementeer saneringslogica om ongeldige tekens te vervangen of te verwijderen voordat u ze als bestandsnamen gebruikt.
+**Wat moet ik doen als het onderwerp van een bericht ongeldige tekens in de bestandsnaam bevat?**  
+Implementeer saneringslogica om ongeldige tekens te vervangen of te verwijderen voordat u ze als bestandsnamen gebruikt.
 
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van berichten?**
-   - Gebruik try-catch-blokken rond bestandsbewerkingen en logfouten voor probleemoplossing.
+**Hoe ga ik om met uitzonderingen bij het opslaan van berichten?**  
+Gebruik try-catch-blokken rond bestandsbewerkingen en logfouten voor probleemoplossing.
 
-5. **Is Aspose.Email geschikt voor zakelijke applicaties?**
-   - Absoluut, dankzij de schaalbare architectuur is het ideaal voor grootschalige e-mailverwerkingstaken.
+**Is Aspose.Email geschikt voor zakelijke applicaties?**  
+Absoluut, dankzij de schaalbare architectuur is het ideaal voor grootschalige e-mailverwerkingstaken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

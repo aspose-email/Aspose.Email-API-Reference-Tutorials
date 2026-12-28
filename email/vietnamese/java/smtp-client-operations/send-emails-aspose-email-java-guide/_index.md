@@ -136,16 +136,21 @@ Trong hướng dẫn này, bạn đã học cách thiết lập Aspose.Email cho
 Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ sung của thư viện Aspose.Email hoặc tích hợp với các hệ thống khác như cơ sở dữ liệu để tạo nội dung email động.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp đính kèm lớn trong email như thế nào?**
-   - Sử dụng chức năng quản lý tệp đính kèm của Aspose.Email để mã hóa và đính kèm tệp hiệu quả.
-2. **Tôi có thể gửi email định dạng HTML không?**
-   - Vâng, thiết lập `MailMessage.isBodyHtml` tài sản để `true` và bao gồm nội dung HTML của bạn.
-3. **Nếu máy chủ SMTP của tôi yêu cầu SSL/TLS thì sao?**
-   - Cấu hình `SmtpClient` với `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **Tôi quản lý hạn ngạch email như thế nào?**
-   - Theo dõi mức sử dụng SMTP của bạn và thực hiện kiểm tra để đảm bảo nằm trong giới hạn, có thể sử dụng webhooks để cảnh báo.
-5. **Aspose.Email có thể xử lý mẫu email không?**
-   - Có, hãy sử dụng các tính năng của thư viện để tải và điền dữ liệu động vào mẫu trước khi gửi.
+
+**Tôi phải xử lý các tệp đính kèm lớn trong email như thế nào?**  
+Sử dụng chức năng quản lý tệp đính kèm của Aspose.Email để mã hóa và đính kèm tệp hiệu quả.
+
+**Tôi có thể gửi email định dạng HTML không?**  
+Vâng, thiết lập `MailMessage.isBodyHtml` tài sản để `true` và bao gồm nội dung HTML của bạn.
+
+**Nếu máy chủ SMTP của tôi yêu cầu SSL/TLS thì sao?**  
+Cấu hình `SmtpClient` với `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**Tôi quản lý hạn ngạch email như thế nào?**  
+Theo dõi mức sử dụng SMTP của bạn và thực hiện kiểm tra để đảm bảo nằm trong giới hạn, có thể sử dụng webhooks để cảnh báo.
+
+**Aspose.Email có thể xử lý mẫu email không?**  
+Có, hãy sử dụng các tính năng của thư viện để tải và điền dữ liệu động vào mẫu trước khi gửi.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)

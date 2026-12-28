@@ -173,16 +173,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u verbinding kunt maken met 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Het is een bibliotheek die is ontworpen om te werken met e-mailprotocollen zoals EWS, POP3 en IMAP.
-2. **Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**
-   - Controleer uw inloggegevens en zorg ervoor dat ze over de juiste rechten beschikken.
-3. **Kan Aspose.Email gebruikt worden met on-premises Exchange-servers?**
-   - Ja, maar zorg ervoor dat de server EWS ondersteunt en dat u de juiste URI-gegevens opgeeft.
-4. **Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van Aspose.Email?**
-   - Netwerklatentie, onjuiste toewijzing van bronnen en inefficiënte gegevensverwerking kunnen de prestaties beïnvloeden.
-5. **Waar kan ik ondersteuning vinden voor Aspose.Email?**
-   - Bezoek hun [ondersteuningsforum](https://forum.aspose.com/c/email/10) of raadpleeg de officiële documentatie.
+**Wat is Aspose.Email voor .NET?**  
+Het is een bibliotheek die is ontworpen om te werken met e-mailprotocollen zoals EWS, POP3 en IMAP.
+
+**Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**  
+Controleer uw inloggegevens en zorg ervoor dat ze over de juiste rechten beschikken.
+
+**Kan Aspose.Email gebruikt worden met on-premises Exchange-servers?**  
+Ja, maar zorg ervoor dat de server EWS ondersteunt en dat u de juiste URI-gegevens opgeeft.
+
+**Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van Aspose.Email?**  
+Netwerklatentie, onjuiste toewijzing van bronnen en inefficiënte gegevensverwerking kunnen de prestaties beïnvloeden.
+
+**Waar kan ik ondersteuning vinden voor Aspose.Email?**  
+Bezoek hun [ondersteuningsforum](https://forum.aspose.com/c/email/10) of raadpleeg de officiële documentatie.
 
 ## Bronnen
 

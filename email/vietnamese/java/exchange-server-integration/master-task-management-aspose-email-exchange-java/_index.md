@@ -189,8 +189,8 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email Java là gì?**  
-   Aspose.Email for Java là một thư viện hỗ trợ giao tiếp email với máy chủ Microsoft Exchange bằng Java.
+**Aspose.Email Java là gì?**  
+Aspose.Email for Java là một thư viện hỗ trợ giao tiếp email với máy chủ Microsoft Exchange bằng Java.
 
-2. **Làm thế nào để thiết lập Aspose.Email trong dự án của tôi?**  
-   Thêm phụ thuộc Maven vào `pom.xml` và cấu hình môi trường của bạn như mô tả ở trên.
+**Làm thế nào để thiết lập Aspose.Email trong dự án của tôi?**  
+Thêm phụ thuộc Maven vào `pom.xml` và cấu hình môi trường của bạn như mô tả ở trên.

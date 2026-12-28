@@ -176,20 +176,20 @@ Ez az útmutató felvértezi Önt az Exchange Serverhez IMAP-on keresztüli csat
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email Java-t?**
-   - E-mail-kezelési feladatokhoz használják, például IMAP-on keresztüli szerverekhez való csatlakozáshoz és e-mailek feldolgozásához.
+**Mire használják az Aspose.Email Java-t?**  
+E-mail-kezelési feladatokhoz használják, például IMAP-on keresztüli szerverekhez való csatlakozáshoz és e-mailek feldolgozásához.
 
-2. **Hogyan kezeljem a csatlakozás közbeni hibákat?**
-   - Használj try-catch blokkokat a kapcsolati kódod körül a kivételek és a naplózási problémák szabályos kezeléséhez.
+**Hogyan kezeljem a csatlakozás közbeni hibákat?**  
+Használj try-catch blokkokat a kapcsolati kódod körül a kivételek és a naplózási problémák szabályos kezeléséhez.
 
-3. **Használható az Aspose.Email Java az IMAP-on kívül más protokollokkal is?**
-   - Igen, támogatja a POP3-at és az SMTP-t is a különböző e-mail-kezelési feladatokhoz.
+**Használható az Aspose.Email Java az IMAP-on kívül más protokollokkal is?**  
+Igen, támogatja a POP3-at és az SMTP-t is a különböző e-mail-kezelési feladatokhoz.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány üzenetet tudok letölteni?**
-   - Bár nincs szigorú korlát, nagy mennyiségű e-mail letöltésekor vegye figyelembe a szerver teljesítményét és terhelését.
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány üzenetet tudok letölteni?**  
+Bár nincs szigorú korlát, nagy mennyiségű e-mail letöltésekor vegye figyelembe a szerver teljesítményét és terhelését.
 
-5. **Hogyan kezelhetem az Aspose.Email Java licenceit?**
-   - Szerezzen be egy ingyenes próbaverziót, vagy vásároljon licencet a weboldalukról, és alkalmazza azt a következő használatával: `License` osztály a jelentkezésedben.
+**Hogyan kezelhetem az Aspose.Email Java licenceit?**  
+Szerezzen be egy ingyenes próbaverziót, vagy vásároljon licencet a weboldalukról, és alkalmazza azt a következő használatával: `License` osztály a jelentkezésedben.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

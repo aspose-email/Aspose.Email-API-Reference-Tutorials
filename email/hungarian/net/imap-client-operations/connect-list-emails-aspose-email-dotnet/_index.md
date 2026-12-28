@@ -128,16 +128,21 @@ Az Aspose.Email használatakor az optimális teljesítmény biztosítása érdek
 Ez az útmutató a Microsoft Exchange Serverhez való csatlakozást és a beérkezett üzenetek listázását ismertette az Aspose.Email for .NET használatával. Végigvezettük magunkat a könyvtár beállításán, a szerverhez való csatlakozáson és az e-mail adatok programozott lekérésén. Fedezzen fel további funkciókat, például e-mailek küldését vagy naptári események kezelését az Aspose.Email segítségével, hogy elmélyítse ismereteit.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a hitelesítő adatok helyesek, és hogy a felhasználó rendelkezik a szükséges jogosultságokkal.
-2. **Mi a teendő, ha nem tudok csatlakozni az Exchange szerverhez?**
-   - Ellenőrizd a hálózati kapcsolatot, és győződj meg róla, hogy a szerver URL-címe elérhető.
-3. **Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokhoz is?**
-   - Igen, támogatja a POP3, IMAP, SMTP és egyebeket.
-4. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány e-mailt tudok letölteni?**
-   - A függvénytár kezelhető kötegekben kéri le az üzeneteket a teljesítményproblémák elkerülése érdekében.
-5. **Hogyan hibakereshetem a csatlakozási problémákat az Aspose.Email segítségével?**
-   - Engedélyezze a részletes naplózást az alkalmazáson belül a hibaadatok rögzítéséhez a hibaelhárításhoz.
+
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatok helyesek, és hogy a felhasználó rendelkezik a szükséges jogosultságokkal.
+
+**Mi a teendő, ha nem tudok csatlakozni az Exchange szerverhez?**  
+Ellenőrizd a hálózati kapcsolatot, és győződj meg róla, hogy a szerver URL-címe elérhető.
+
+**Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokhoz is?**  
+Igen, támogatja a POP3, IMAP, SMTP és egyebeket.
+
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány e-mailt tudok letölteni?**  
+A függvénytár kezelhető kötegekben kéri le az üzeneteket a teljesítményproblémák elkerülése érdekében.
+
+**Hogyan hibakereshetem a csatlakozási problémákat az Aspose.Email segítségével?**  
+Engedélyezze a részletes naplózást az alkalmazáson belül a hibaadatok rögzítéséhez a hibaelhárításhoz.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

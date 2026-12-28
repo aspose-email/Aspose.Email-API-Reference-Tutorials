@@ -199,20 +199,20 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 
 ## FAQ 섹션
 
-1. **MAPI란 무엇인가요?**
-   - MAPI(Messaging Application Programming Interface)는 애플리케이션이 이메일을 보내고 받고, 연락처를 관리할 수 있도록 하는 프로토콜입니다.
-   
-2. **상업용 프로젝트에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 하지만 Aspose에서 라이센스를 취득해야 합니다.
+**MAPI란 무엇인가요?**  
+MAPI(Messaging Application Programming Interface)는 애플리케이션이 이메일을 보내고 받고, 연락처를 관리할 수 있도록 하는 프로토콜입니다.
 
-3. **대량의 연락처 데이터를 어떻게 처리하나요?**
-   - 효율적인 메모리 관리 기술을 사용하고 비동기 작업을 고려하세요.
+**상업용 프로젝트에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 하지만 Aspose에서 라이센스를 취득해야 합니다.
 
-4. **Aspose.Email 관련 문제 해결에 대한 지원이 제공되나요?**
-   - 네, 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10) 도움을 요청하세요.
+**대량의 연락처 데이터를 어떻게 처리하나요?**  
+효율적인 메모리 관리 기술을 사용하고 비동기 작업을 고려하세요.
 
-5. **MAPI 연락처에서 사용자 정의 필드를 사용자 정의할 수 있나요?**
-   - 물론입니다! 필요에 따라 사용자 정의 필드를 추가할 수 있습니다. `OtherFields`.
+**Aspose.Email 관련 문제 해결에 대한 지원이 제공되나요?**  
+네, 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10) 도움을 요청하세요.
+
+**MAPI 연락처에서 사용자 정의 필드를 사용자 정의할 수 있나요?**  
+물론입니다! 필요에 따라 사용자 정의 필드를 추가할 수 있습니다. `OtherFields`.
 
 ## 자원
 

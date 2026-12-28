@@ -140,16 +140,21 @@ Seguendo questa guida, hai imparato a gestire in modo efficiente le attività di
 Prendi in considerazione l'esplorazione delle funzionalità più avanzate offerte da Aspose.Email o la sua integrazione con altre soluzioni aziendali per migliorare ulteriormente le tue capacità.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Email per .NET?**
-   - Installare tramite NuGet utilizzando i comandi forniti in precedenza.
-2. **Posso usare Aspose.Email con altri servizi di posta elettronica?**
-   - Sì, supporta più protocolli, tra cui IMAP, POP3 e SMTP.
-3. **Quali sono alcuni problemi comuni con l'eliminazione delle attività?**
-   - Assicurati di avere le autorizzazioni appropriate; controlla la connettività del server.
-4. **Esiste un modo per filtrare le attività in base all'intervallo di date?**
-   - Utilizzare condizioni di filtraggio aggiuntive nel `FilterAndDeleteTasks` metodo per criteri di data.
-5. **Come posso gestire in modo efficiente grandi volumi di attività?**
-   - Ottimizza il tuo codice per l'elaborazione batch e prendi in considerazione la paginazione per il recupero delle attività.
+
+**Come faccio a installare Aspose.Email per .NET?**  
+Installare tramite NuGet utilizzando i comandi forniti in precedenza.
+
+**Posso usare Aspose.Email con altri servizi di posta elettronica?**  
+Sì, supporta più protocolli, tra cui IMAP, POP3 e SMTP.
+
+**Quali sono alcuni problemi comuni con l'eliminazione delle attività?**  
+Assicurati di avere le autorizzazioni appropriate; controlla la connettività del server.
+
+**Esiste un modo per filtrare le attività in base all'intervallo di date?**  
+Utilizzare condizioni di filtraggio aggiuntive nel `FilterAndDeleteTasks` metodo per criteri di data.
+
+**Come posso gestire in modo efficiente grandi volumi di attività?**  
+Ottimizza il tuo codice per l'elaborazione batch e prendi in considerazione la paginazione per il recupero delle attività.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

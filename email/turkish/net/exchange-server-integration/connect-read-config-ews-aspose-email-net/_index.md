@@ -173,16 +173,20 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak Microsoft Exchange W
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - EWS, POP3 ve IMAP gibi e-posta protokolleriyle çalışmak üzere tasarlanmış bir kütüphanedir.
-2. **EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizi iki kez kontrol edin ve gerekli izinlere sahip olduklarından emin olun.
-3. **Aspose.Email şirket içi Exchange sunucularında kullanılabilir mi?**
-   - Evet, ancak sunucunun EWS'yi desteklediğinden ve doğru URI ayrıntılarını sağladığınızdan emin olun.
-4. **Aspose.Email kullanırken karşılaşılan yaygın performans sorunları nelerdir?**
-   - Ağ gecikmesi, kaynakların uygunsuz kullanımı ve verimsiz veri kullanımı performansı etkileyebilir.
-5. **Aspose.Email için desteği nereden bulabilirim?**
-   - Onları ziyaret edin [destek forumu](https://forum.aspose.com/c/email/10) veya resmi belgelere bakın.
+**Aspose.Email for .NET nedir?**  
+EWS, POP3 ve IMAP gibi e-posta protokolleriyle çalışmak üzere tasarlanmış bir kütüphanedir.
+
+**EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizi iki kez kontrol edin ve gerekli izinlere sahip olduklarından emin olun.
+
+**Aspose.Email şirket içi Exchange sunucularında kullanılabilir mi?**  
+Evet, ancak sunucunun EWS'yi desteklediğinden ve doğru URI ayrıntılarını sağladığınızdan emin olun.
+
+**Aspose.Email kullanırken karşılaşılan yaygın performans sorunları nelerdir?**  
+Ağ gecikmesi, kaynakların uygunsuz kullanımı ve verimsiz veri kullanımı performansı etkileyebilir.
+
+**Aspose.Email için desteği nereden bulabilirim?**  
+Onları ziyaret edin [destek forumu](https://forum.aspose.com/c/email/10) veya resmi belgelere bakın.
 
 ## Kaynaklar
 

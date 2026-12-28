@@ -83,16 +83,22 @@ Dalam tutorial ini, Anda telah mempelajari cara menyiapkan dan membuat instance 
 **Langkah Berikutnya:**
 Jelajahi fungsi tambahan dalam pustaka Aspose.Email, seperti mengelola acara kalender atau menangani lampiran. Pertimbangkan untuk mengintegrasikan fitur-fitur ini ke dalam proyek Anda untuk lebih memperluas kemampuan aplikasi Anda.
 ## Bagian FAQ
-1. **Apa itu EWS?**
-   - Exchange Web Services (EWS) memungkinkan akses terprogram ke kotak surat Microsoft Exchange dan layanan terkait.
-2. **Dapatkah saya menggunakan Aspose.Email untuk Java dalam proyek komersial?**
-   - Ya, tetapi Anda harus memperoleh lisensi yang sesuai.
-3. **Apa saja masalah umum saat menghubungkan ke EWS?**
-   - Kredensial atau URL server yang salah merupakan penyebab umum.
-4. **Bagaimana cara menangani pengecualian dalam kode saya?**
-   - Gunakan blok try-catch di sekitar operasi jaringan Anda untuk mengelola pengecualian dengan baik.
-5. **Apakah Aspose.Email kompatibel dengan semua versi Java?**
-   - Disarankan untuk menggunakan JDK 16 atau yang lebih tinggi agar kompatibel dengan fitur pustaka terbaru.
+
+**Apa itu EWS?**  
+Exchange Web Services (EWS) memungkinkan akses terprogram ke kotak surat Microsoft Exchange dan layanan terkait.
+
+**Dapatkah saya menggunakan Aspose.Email untuk Java dalam proyek komersial?**  
+Ya, tetapi Anda harus memperoleh lisensi yang sesuai.
+
+**Apa saja masalah umum saat menghubungkan ke EWS?**  
+Kredensial atau URL server yang salah merupakan penyebab umum.
+
+**Bagaimana cara menangani pengecualian dalam kode saya?**  
+Gunakan blok try-catch di sekitar operasi jaringan Anda untuk mengelola pengecualian dengan baik.
+
+**Apakah Aspose.Email kompatibel dengan semua versi Java?**  
+Disarankan untuk menggunakan JDK 16 atau yang lebih tinggi agar kompatibel dengan fitur pustaka terbaru.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/java/)
 - [Unduh Aspose.Email untuk Java](https://releases.aspose.com/email/java/)

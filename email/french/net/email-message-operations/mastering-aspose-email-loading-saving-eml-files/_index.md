@@ -168,16 +168,21 @@ Pour garantir des performances optimales lorsque vous travaillez avec Aspose.E-m
 Vous disposez désormais de bases solides pour gérer vos données de messagerie avec Aspose.Email pour .NET. Du chargement et de l'affichage de fichiers EML à leur enregistrement dans différents formats, vous êtes prêt à intégrer efficacement ces fonctionnalités à vos applications. Envisagez d'explorer d'autres fonctionnalités d'Aspose.Email ou de l'intégrer à d'autres systèmes pour améliorer vos solutions. Les possibilités sont vastes !
 
 ## Section FAQ
-1. **Comment gérer les pièces jointes volumineuses des e-mails à l'aide d'Aspose.Email ?**
-   - Utiliser `message.Attachments` collectez et traitez chaque pièce jointe individuellement pour une meilleure gestion de la mémoire.
-2. **Puis-je utiliser Aspose.Email avec .NET Core ?**
-   - Oui, Aspose.Email est compatible avec les applications .NET Framework et .NET Core.
-3. **Y a-t-il une limite au nombre d’e-mails que je peux traiter à la fois ?**
-   - Bien qu'il n'y ait pas de limite stricte, le traitement de lots volumineux peut nécessiter des considérations supplémentaires en matière de gestion de la mémoire.
-4. **Comment résoudre les problèmes de conversion de format de fichier ?**
-   - Assurez-vous que les fichiers sources sont correctement formatés et vérifiez les messages d'erreur pour les problèmes spécifiques liés aux méthodes Aspose.Email.
-5. **Que faire si l’e-mail contient des caractères non ASCII ?**
-   - Aspose.Email prend en charge divers encodages, garantissant une gestion correcte des caractères internationaux.
+
+**Comment gérer les pièces jointes volumineuses des e-mails à l'aide d'Aspose.Email ?**  
+Utiliser `message.Attachments` collectez et traitez chaque pièce jointe individuellement pour une meilleure gestion de la mémoire.
+
+**Puis-je utiliser Aspose.Email avec .NET Core ?**  
+Oui, Aspose.Email est compatible avec les applications .NET Framework et .NET Core.
+
+**Y a-t-il une limite au nombre d’e-mails que je peux traiter à la fois ?**  
+Bien qu'il n'y ait pas de limite stricte, le traitement de lots volumineux peut nécessiter des considérations supplémentaires en matière de gestion de la mémoire.
+
+**Comment résoudre les problèmes de conversion de format de fichier ?**  
+Assurez-vous que les fichiers sources sont correctement formatés et vérifiez les messages d'erreur pour les problèmes spécifiques liés aux méthodes Aspose.Email.
+
+**Que faire si l’e-mail contient des caractères non ASCII ?**  
+Aspose.Email prend en charge divers encodages, garantissant une gestion correcte des caractères internationaux.
 
 ## Ressources
 Pour une exploration plus approfondie :

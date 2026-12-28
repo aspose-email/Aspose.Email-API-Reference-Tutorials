@@ -149,16 +149,21 @@ W tym samouczku nauczyłeś się, jak połączyć się z serwerem Exchange za po
 **Następne kroki**: Poznaj inne funkcje udostępniane przez Aspose.Email, takie jak wysyłanie wiadomości e-mail i zarządzanie kalendarzami, aby jeszcze bardziej zwiększyć możliwości swojej aplikacji.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**
-   - Sprawdź, czy dane uwierzytelniające są prawidłowe i mają niezbędne uprawnienia.
-2. **Czy Aspose.Email można używać bezpłatnie w środowiskach produkcyjnych?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu pełnego wykorzystania produkcyjnego konieczne jest zakupienie licencji.
-3. **Jakie są wymagania systemowe dla korzystania z Aspose.Email z platformą .NET?**
-   - Wymagany jest program .NET w wersji 4.5 lub nowszej oraz serwer Exchange z włączonym EWS.
-4. **Jak efektywnie zarządzać dużymi zestawami reguł skrzynki odbiorczej?**
-   - Stosuj przetwarzanie wsadowe i efektywne techniki zapytań, aby zminimalizować zużycie zasobów.
-5. **Czy można zintegrować Aspose.Email z innymi klientami poczty e-mail poza Exchange?**
-   - Tak, Aspose.Email obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
+
+**Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**  
+Sprawdź, czy dane uwierzytelniające są prawidłowe i mają niezbędne uprawnienia.
+
+**Czy Aspose.Email można używać bezpłatnie w środowiskach produkcyjnych?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu pełnego wykorzystania produkcyjnego konieczne jest zakupienie licencji.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Email z platformą .NET?**  
+Wymagany jest program .NET w wersji 4.5 lub nowszej oraz serwer Exchange z włączonym EWS.
+
+**Jak efektywnie zarządzać dużymi zestawami reguł skrzynki odbiorczej?**  
+Stosuj przetwarzanie wsadowe i efektywne techniki zapytań, aby zminimalizować zużycie zasobów.
+
+**Czy można zintegrować Aspose.Email z innymi klientami poczty e-mail poza Exchange?**  
+Tak, Aspose.Email obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
 
 ## Zasoby
 - [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)

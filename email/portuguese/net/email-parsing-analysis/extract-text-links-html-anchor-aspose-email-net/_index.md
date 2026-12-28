@@ -157,16 +157,21 @@ Experimente diferentes estruturas HTML ou amplie a funcionalidade integrando rec
 **Chamada para ação:** Experimente implementar essas soluções em seus projetos para ver os benefícios em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca poderosa para processamento e análise de e-mail, incluindo extração de conteúdo HTML.
-2. **Posso usar esse método com estruturas HTML complexas?**
-   - Sim, mas garanta lógica adicional para tags ou atributos aninhados.
-3. **Como lidar com HTML malformado?**
-   - Implemente o tratamento de erros para gerenciar fechamentos de tags inesperados ou elementos ausentes.
-4. **Existe um limite para o número de tags de âncora processadas?**
-   - Não há limite inerente, mas considere os impactos no desempenho com grandes conjuntos de dados.
-5. **Esses métodos podem ser usados em aplicações web?**
-   - Com certeza! Eles se integram perfeitamente a projetos ASP.NET para processamento no lado do servidor.
+
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca poderosa para processamento e análise de e-mail, incluindo extração de conteúdo HTML.
+
+**Posso usar esse método com estruturas HTML complexas?**  
+Sim, mas garanta lógica adicional para tags ou atributos aninhados.
+
+**Como lidar com HTML malformado?**  
+Implemente o tratamento de erros para gerenciar fechamentos de tags inesperados ou elementos ausentes.
+
+**Existe um limite para o número de tags de âncora processadas?**  
+Não há limite inerente, mas considere os impactos no desempenho com grandes conjuntos de dados.
+
+**Esses métodos podem ser usados em aplicações web?**  
+Com certeza! Eles se integram perfeitamente a projetos ASP.NET para processamento no lado do servidor.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

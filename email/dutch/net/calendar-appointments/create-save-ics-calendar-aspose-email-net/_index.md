@@ -132,20 +132,20 @@ In deze tutorial heb je geleerd hoe je agenda-afspraken kunt maken en opslaan me
 
 ## FAQ-sectie
 
-1. **Wat is een ICS-bestand?**
-   - Een ICS-bestand is een universeel kalenderformaat dat wordt gebruikt om gebeurtenisgegevens op te slaan, zoals begin- en eindtijden en locaties. Het is compatibel met de meeste kalendertoepassingen.
+**Wat is een ICS-bestand?**  
+Een ICS-bestand is een universeel kalenderformaat dat wordt gebruikt om gebeurtenisgegevens op te slaan, zoals begin- en eindtijden en locaties. Het is compatibel met de meeste kalendertoepassingen.
 
-2. **Hoe los ik installatieproblemen met Aspose.Email voor .NET op?**
-   - Zorg ervoor dat u de juiste versie hebt geïnstalleerd via NuGet of Package Manager Console en controleer de afhankelijkheden van uw project.
+**Hoe los ik installatieproblemen met Aspose.Email voor .NET op?**  
+Zorg ervoor dat u de juiste versie hebt geïnstalleerd via NuGet of Package Manager Console en controleer de afhankelijkheden van uw project.
 
-3. **Kan ik Aspose.Email voor .NET gebruiken in commerciële projecten?**
-   - Ja, maar zorg ervoor dat u een geldige licentie aanschaft als u de app na de proefperiode wilt gebruiken.
+**Kan ik Aspose.Email voor .NET gebruiken in commerciële projecten?**  
+Ja, maar zorg ervoor dat u een geldige licentie aanschaft als u de app na de proefperiode wilt gebruiken.
 
-4. **Wat zijn enkele veelvoorkomende fouten bij het opslaan van een ICS-bestand?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of onvoldoende rechten om bestanden te schrijven.
+**Wat zijn enkele veelvoorkomende fouten bij het opslaan van een ICS-bestand?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of onvoldoende rechten om bestanden te schrijven.
 
-5. **Hoe breid ik de functionaliteit voor terugkerende evenementen uit?**
-   - Raadpleeg de documentatie van Aspose.Email voor informatie over het verwerken van terugkerende afspraken en het benutten van aanvullende methoden en eigenschappen die door de bibliotheek worden aangeboden.
+**Hoe breid ik de functionaliteit voor terugkerende evenementen uit?**  
+Raadpleeg de documentatie van Aspose.Email voor informatie over het verwerken van terugkerende afspraken en het benutten van aanvullende methoden en eigenschappen die door de bibliotheek worden aangeboden.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

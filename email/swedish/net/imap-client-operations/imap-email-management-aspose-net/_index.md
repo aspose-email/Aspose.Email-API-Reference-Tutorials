@@ -137,20 +137,21 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till en IMAP-s
 Redo att ta det vidare? Försök att implementera dessa lösningar i dina projekt och se hur de effektiviserar dina e-posthanteringsprocesser.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett omfattande bibliotek för att hantera e-postmeddelanden, med stöd för olika protokoll inklusive IMAP, SMTP, POP3, etc.
 
-2. **Kan jag använda Aspose.Email med vilket programmeringsspråk som helst?**
-   - Även om den här guiden fokuserar på C#, stöder Aspose.Email även Java och andra språk genom deras respektive API:er.
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek för att hantera e-postmeddelanden, med stöd för olika protokoll inklusive IMAP, SMTP, POP3, etc.
 
-3. **Hur felsöker jag anslutningsproblem till IMAP-servern?**
-   - Kontrollera dina inloggningsuppgifter, se till att port 993 är öppen och verifiera om TLS-krypteringsinställningarna är korrekt konfigurerade.
+**Kan jag använda Aspose.Email med vilket programmeringsspråk som helst?**  
+Även om den här guiden fokuserar på C#, stöder Aspose.Email även Java och andra språk genom deras respektive API:er.
 
-4. **Är det möjligt att hämta e-postmeddelanden från andra mappar än Inkorgen med hjälp av Aspose.Email?**
-   - Ja, du kan komma åt och hantera e-postmeddelanden i vilken postlådemapp som helst som är tillgänglig på IMAP-servern.
+**Hur felsöker jag anslutningsproblem till IMAP-servern?**  
+Kontrollera dina inloggningsuppgifter, se till att port 993 är öppen och verifiera om TLS-krypteringsinställningarna är korrekt konfigurerade.
 
-5. **Hur hanterar Aspose.Email säkerhet vid anslutning till en IMAP-server?**
-   - Den stöder TLS-kryptering och tillåter konfigurering av olika säkerhetsalternativ för säker e-postkommunikation.
+**Är det möjligt att hämta e-postmeddelanden från andra mappar än Inkorgen med hjälp av Aspose.Email?**  
+Ja, du kan komma åt och hantera e-postmeddelanden i vilken postlådemapp som helst som är tillgänglig på IMAP-servern.
+
+**Hur hanterar Aspose.Email säkerhet vid anslutning till en IMAP-server?**  
+Den stöder TLS-kryptering och tillåter konfigurering av olika säkerhetsalternativ för säker e-postkommunikation.
 
 ## Resurser
 - [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

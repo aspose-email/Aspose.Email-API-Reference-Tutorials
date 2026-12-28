@@ -173,16 +173,21 @@ Bây giờ bạn đã học cách sử dụng Aspose.Email for Java để tạo 
 Hãy cân nhắc khám phá các tính năng khác của Aspose.Email, chẳng hạn như quản lý sự kiện lịch hoặc tích hợp với các dịch vụ Outlook.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố đính kèm?**
-   - Đảm bảo đường dẫn tệp chính xác và tệp tồn tại ở những vị trí đã chỉ định.
-2. **Nếu tệp PST của tôi có dung lượng lớn thì sao?**
-   - Hãy cân nhắc việc chia các mục nhập thành nhiều PST để có hiệu suất tốt hơn.
-3. **Tôi có thể sử dụng định dạng này với các định dạng email khác không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau; hãy kiểm tra tài liệu để biết thông tin chi tiết.
-4. **Có giới hạn số lượng tệp đính kèm không?**
-   - Giới hạn thực tế phụ thuộc vào dung lượng bộ nhớ và kích thước tệp của hệ thống bạn.
-5. **Làm thế nào để xử lý ngoại lệ trong Aspose.Email?**
-   - Sử dụng khối try-catch để quản lý các IOException tiềm ẩn hoặc các ngoại lệ khác.
+
+**Làm thế nào để khắc phục sự cố đính kèm?**  
+Đảm bảo đường dẫn tệp chính xác và tệp tồn tại ở những vị trí đã chỉ định.
+
+**Nếu tệp PST của tôi có dung lượng lớn thì sao?**  
+Hãy cân nhắc việc chia các mục nhập thành nhiều PST để có hiệu suất tốt hơn.
+
+**Tôi có thể sử dụng định dạng này với các định dạng email khác không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau; hãy kiểm tra tài liệu để biết thông tin chi tiết.
+
+**Có giới hạn số lượng tệp đính kèm không?**  
+Giới hạn thực tế phụ thuộc vào dung lượng bộ nhớ và kích thước tệp của hệ thống bạn.
+
+**Làm thế nào để xử lý ngoại lệ trong Aspose.Email?**  
+Sử dụng khối try-catch để quản lý các IOException tiềm ẩn hoặc các ngoại lệ khác.
 
 ## Tài nguyên
 - **Tài liệu**: [API Java Email Aspose](https://reference.aspose.com/email/java/)

@@ -153,20 +153,20 @@ Door deze handleiding te volgen, beschikt u nu over de tools om PST-bestanden te
 
 ## FAQ-sectie
 
-1. **Wat is een PST-bestand?**
-   - Een PST-bestand is de persoonlijke opslagtabel van Microsoft Outlook en wordt gebruikt voor het opslaan van kopieën van berichten, agenda-items en andere items.
+**Wat is een PST-bestand?**  
+Een PST-bestand is de persoonlijke opslagtabel van Microsoft Outlook en wordt gebruikt voor het opslaan van kopieën van berichten, agenda-items en andere items.
 
-2. **Hoe kan ik grote PST-bestanden efficiënt verwerken met Aspose.Email?**
-   - Overweeg batchverwerking en efficiënte datastructuren te gebruiken om de prestaties te optimaliseren.
+**Hoe kan ik grote PST-bestanden efficiënt verwerken met Aspose.Email?**  
+Overweeg batchverwerking en efficiënte datastructuren te gebruiken om de prestaties te optimaliseren.
 
-3. **Kan ik bijlagen toevoegen aan e-mails in het PST-bestand?**
-   - Ja, je kunt gebruiken `MapiMessage` Methoden om bijlagen mee te sturen bij het toevoegen van berichten.
+**Kan ik bijlagen toevoegen aan e-mails in het PST-bestand?**  
+Ja, je kunt gebruiken `MapiMessage` Methoden om bijlagen mee te sturen bij het toevoegen van berichten.
 
-4. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   - Blijf testen met een beperkte gratis proefversie en overweeg de aanschaf van een uitgebreide licentie voor ononderbroken toegang.
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+Blijf testen met een beperkte gratis proefversie en overweeg de aanschaf van een uitgebreide licentie voor ononderbroken toegang.
 
-5. **Hoe migreer ik gegevens van het ene PST-bestand naar het andere?**
-   - Laad zowel de bron- als de doel-PST-bestanden en verstuur vervolgens de items met behulp van de API-methoden van Aspose.Email.
+**Hoe migreer ik gegevens van het ene PST-bestand naar het andere?**  
+Laad zowel de bron- als de doel-PST-bestanden en verstuur vervolgens de items met behulp van de API-methoden van Aspose.Email.
 
 ## Bronnen
 

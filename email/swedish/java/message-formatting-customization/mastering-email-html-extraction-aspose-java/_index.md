@@ -133,20 +133,20 @@ Redo att implementera den här lösningen i dina projekt? Gå till resurserna ne
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora e-postvolymer effektivt?**
-   - Använd batchbehandlingstekniker och optimera Java-minnesinställningar.
+**Hur hanterar jag stora e-postvolymer effektivt?**  
+Använd batchbehandlingstekniker och optimera Java-minnesinställningar.
 
-2. **Kan Aspose.Email även extrahera vanliga textfiler?**
-   - Ja, använd `getHtmlBodyText(false)` för att konvertera HTML till vanlig text utan länkar.
+**Kan Aspose.Email även extrahera vanliga textfiler?**  
+Ja, använd `getHtmlBodyText(false)` för att konvertera HTML till vanlig text utan länkar.
 
-3. **Vad händer om det extraherade innehållet innehåller felaktig HTML?**
-   - Överväg att använda ytterligare bibliotek som Jsoup för ytterligare HTML-sanering.
+**Vad händer om det extraherade innehållet innehåller felaktig HTML?**  
+Överväg att använda ytterligare bibliotek som Jsoup för ytterligare HTML-sanering.
 
-4. **Är det möjligt att anpassa URL-extraheringsbeteendet?**
-   - För närvarande erbjuder Aspose.Email grundläggande inkludering/exkludering via booleska parametrar; avancerad anpassning kan kräva efterbehandling.
+**Är det möjligt att anpassa URL-extraheringsbeteendet?**  
+För närvarande erbjuder Aspose.Email grundläggande inkludering/exkludering via booleska parametrar; avancerad anpassning kan kräva efterbehandling.
 
-5. **Hur felsöker jag licensproblem med Aspose.Email?**
-   - Se till att din licensfil är korrekt placerad och laddad i din applikationskontext.
+**Hur felsöker jag licensproblem med Aspose.Email?**  
+Se till att din licensfil är korrekt placerad och laddad i din applikationskontext.
 
 ## Resurser
 

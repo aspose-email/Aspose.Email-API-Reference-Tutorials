@@ -160,20 +160,20 @@ Hướng dẫn này hướng dẫn bạn cách kết nối với Exchange Server
 
 ## Phần Câu hỏi thường gặp
 
-1. **Dịch vụ Web Exchange (EWS) là gì?**
-   - EWS cung cấp quyền truy cập theo chương trình vào các chức năng của Exchange Server, cho phép tương tác với email, lịch, danh bạ, v.v.
+**Dịch vụ Web Exchange (EWS) là gì?**  
+EWS cung cấp quyền truy cập theo chương trình vào các chức năng của Exchange Server, cho phép tương tác với email, lịch, danh bạ, v.v.
 
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-3. **Tôi có thể sử dụng Aspose.Email trong môi trường đa luồng không?**
-   - Có, nhưng hãy quản lý các phiên bản một cách hợp lý để tránh xung đột giữa các luồng.
+**Tôi có thể sử dụng Aspose.Email trong môi trường đa luồng không?**  
+Có, nhưng hãy quản lý các phiên bản một cách hợp lý để tránh xung đột giữa các luồng.
 
-4. **Những vấn đề thường gặp khi kết nối với Exchange Server là gì?**
-   - Sự cố kết nối mạng, thông tin đăng nhập không chính xác hoặc thời gian ngừng hoạt động của máy chủ có thể gây ra lỗi kết nối.
+**Những vấn đề thường gặp khi kết nối với Exchange Server là gì?**  
+Sự cố kết nối mạng, thông tin đăng nhập không chính xác hoặc thời gian ngừng hoạt động của máy chủ có thể gây ra lỗi kết nối.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất xử lý email bằng Aspose.Email?**
-   - Sử dụng các hoạt động không đồng bộ và kỹ thuật quản lý tài nguyên phù hợp để nâng cao hiệu quả.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất xử lý email bằng Aspose.Email?**  
+Sử dụng các hoạt động không đồng bộ và kỹ thuật quản lý tài nguyên phù hợp để nâng cao hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

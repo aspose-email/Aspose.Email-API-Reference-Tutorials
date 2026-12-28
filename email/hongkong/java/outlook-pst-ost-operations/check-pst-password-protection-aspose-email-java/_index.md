@@ -166,16 +166,20 @@ System.out.println("Password is valid - " + isValidPassword);
 
 ## 常見問題部分
 
-1. **檢查 PST 檔案是否受密碼保護的目的為何？**
-   - 確保資料安全並驗證電子郵件檔案的存取控制措施。
-2. **如何處理目錄中的多個 PST 檔案？**
-   - 使用 Java 的檔案處理功能來遍歷檔案並對每個檔案應用相同的邏輯。
-3. **Aspose.Email 可以處理 PST 檔案中的加密電子郵件嗎？**
-   - 是的，它可以管理電子郵件儲存和加密的各個方面。
-4. **如果 `isPasswordValid()` 返回 false？**
-   - 驗證密碼輸入或檢查 PST 檔案是否受其他機制保護。
-5. **在哪裡可以找到有關 Aspose.Email for Java 的更多文件？**
-   - 訪問 [Aspose的官方文檔](https://reference.aspose.com/email/java/) 以取得詳細指南和 API 參考。
+**檢查 PST 檔案是否受密碼保護的目的為何？**  
+確保資料安全並驗證電子郵件檔案的存取控制措施。
+
+**如何處理目錄中的多個 PST 檔案？**  
+使用 Java 的檔案處理功能來遍歷檔案並對每個檔案應用相同的邏輯。
+
+**Aspose.Email 可以處理 PST 檔案中的加密電子郵件嗎？**  
+是的，它可以管理電子郵件儲存和加密的各個方面。
+
+**如果 `isPasswordValid()` 返回 false？**  
+驗證密碼輸入或檢查 PST 檔案是否受其他機制保護。
+
+**在哪裡可以找到有關 Aspose.Email for Java 的更多文件？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/email/java/) 以取得詳細指南和 API 參考。
 
 ## 資源
 

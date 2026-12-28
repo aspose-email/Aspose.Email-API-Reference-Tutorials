@@ -135,16 +135,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak EML eklerini nasıl verimli bir �
 **Sonraki Adımlar**: Uygulamalarınızı daha da geliştirmek için farklı e-posta dosya türlerini deneyin veya Aspose.Email tarafından sunulan ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Büyük ekleri nasıl idare edebilirim?**
-   - Akış tekniklerini kullanmayı ve bellek kullanımını izlemeyi düşünün.
-2. **Aspose.Email for .NET'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak uygun lisansa sahip olduğunuzdan emin olun.
-3. **EML dosyalarını yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolu hataları veya yanlış format özellikleri başarısızlıklara yol açabilir.
-4. **EML dışında başka e-posta formatları için destek var mı?**
-   - Aspose.Email, MSG ve MHTML dahil olmak üzere çeşitli formatları destekler.
-5. **Sorun giderme konusunda nasıl yardım alabilirim?**
-   - Ziyaret edin [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10) Toplum yardımı için.
+
+**Büyük ekleri nasıl idare edebilirim?**  
+Akış tekniklerini kullanmayı ve bellek kullanımını izlemeyi düşünün.
+
+**Aspose.Email for .NET'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak uygun lisansa sahip olduğunuzdan emin olun.
+
+**EML dosyalarını yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolu hataları veya yanlış format özellikleri başarısızlıklara yol açabilir.
+
+**EML dışında başka e-posta formatları için destek var mı?**  
+Aspose.Email, MSG ve MHTML dahil olmak üzere çeşitli formatları destekler.
+
+**Sorun giderme konusunda nasıl yardım alabilirim?**  
+Ziyaret edin [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10) Toplum yardımı için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose'un Belgeleri](https://reference.aspose.com/email/net/).

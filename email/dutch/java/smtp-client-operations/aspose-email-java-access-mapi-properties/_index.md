@@ -189,13 +189,17 @@ Door deze tutorial te volgen, hebt u geleerd hoe u effectief toegang krijgt tot 
 
 ## FAQ-sectie
 
-1. **Hoe los ik problemen met ontbrekende eigenschappen op?**
-   - Controleer of het MSG-bestand niet beschadigd is en of u de juiste eigenschapstags gebruikt.
-2. **Kan Aspose.Email grote bijlagen efficiënt verwerken?**
-   - Ja, maar overweeg om de verwerking in delen te doen om de prestaties te optimaliseren.
-3. **Wat zijn enkele veelvoorkomende problemen met e-mailautomatisering?**
-   - Verwerken van verschillende e-mailformaten en waarborgen van de integriteit van de gegevens tijdens verwerking.
-4. **Wordt er ondersteuning geboden voor e-mailclients die niet van Microsoft zijn?**
-   - Aspose.Email richt zich voornamelijk op Microsoft Outlook MSG-bestanden.
-5. **Hoe kan ik dit integreren in bestaande systemen?**
-   - Gebruik API's om verbinding te maken met CRM of andere platforms en benut daarbij de integratiemogelijkheden van Java.
+**Hoe los ik problemen met ontbrekende eigenschappen op?**  
+Controleer of het MSG-bestand niet beschadigd is en of u de juiste eigenschapstags gebruikt.
+
+**Kan Aspose.Email grote bijlagen efficiënt verwerken?**  
+Ja, maar overweeg om de verwerking in delen te doen om de prestaties te optimaliseren.
+
+**Wat zijn enkele veelvoorkomende problemen met e-mailautomatisering?**  
+Verwerken van verschillende e-mailformaten en waarborgen van de integriteit van de gegevens tijdens verwerking.
+
+**Wordt er ondersteuning geboden voor e-mailclients die niet van Microsoft zijn?**  
+Aspose.Email richt zich voornamelijk op Microsoft Outlook MSG-bestanden.
+
+**Hoe kan ik dit integreren in bestaande systemen?**  
+Gebruik API's om verbinding te maken met CRM of andere platforms en benut daarbij de integratiemogelijkheden van Java.

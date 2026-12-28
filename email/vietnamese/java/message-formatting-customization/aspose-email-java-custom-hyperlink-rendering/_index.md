@@ -156,16 +156,21 @@ Làm chủ việc kết xuất siêu liên kết tùy chỉnh trong email Java b
 Sẵn sàng nâng cao kỹ năng của bạn? Khám phá các tính năng bổ sung do Aspose.Email cung cấp và tích hợp chúng vào các dự án của bạn để có khả năng xử lý email mạnh mẽ hơn nữa.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Email?**
-   - Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để xin cấp giấy phép tạm thời miễn phí.
-2. **Tôi có thể hiển thị siêu liên kết trong email được gửi qua SMTP bằng Aspose.Email không?**
-   - Có, bạn có thể xử lý và tùy chỉnh nội dung email trước khi gửi qua máy chủ SMTP bằng Aspose.Email.
-3. **Lợi ích của việc loại trừ là gì? `href` thuộc tính trong email?**
-   - Loại trừ `href` thuộc tính tăng cường bảo mật bằng cách ngăn chặn người dùng nhấp vào các liên kết có khả năng gây hại mà không có mục đích rõ ràng.
-4. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?**
-   - Triển khai các cấu trúc dữ liệu hiệu quả và sử dụng các tính năng tối ưu hóa hiệu suất tích hợp của Aspose để quản lý việc sử dụng tài nguyên một cách hiệu quả.
-5. **Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Email ở đâu?**
-   - Khám phá [Tài liệu Email Aspose](https://reference.aspose.com/email/java/) để có hướng dẫn toàn diện và mẫu mã.
+
+**Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Email?**  
+Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để xin cấp giấy phép tạm thời miễn phí.
+
+**Tôi có thể hiển thị siêu liên kết trong email được gửi qua SMTP bằng Aspose.Email không?**  
+Có, bạn có thể xử lý và tùy chỉnh nội dung email trước khi gửi qua máy chủ SMTP bằng Aspose.Email.
+
+**Lợi ích của việc loại trừ là gì? `href` thuộc tính trong email?**  
+Loại trừ `href` thuộc tính tăng cường bảo mật bằng cách ngăn chặn người dùng nhấp vào các liên kết có khả năng gây hại mà không có mục đích rõ ràng.
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?**  
+Triển khai các cấu trúc dữ liệu hiệu quả và sử dụng các tính năng tối ưu hóa hiệu suất tích hợp của Aspose để quản lý việc sử dụng tài nguyên một cách hiệu quả.
+
+**Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Email ở đâu?**  
+Khám phá [Tài liệu Email Aspose](https://reference.aspose.com/email/java/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Email Aspose](https://reference.aspose.com/email/java/)

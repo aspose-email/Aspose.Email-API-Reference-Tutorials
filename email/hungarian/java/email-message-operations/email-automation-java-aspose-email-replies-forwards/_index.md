@@ -229,19 +229,6 @@ Ezzel az útmutatóval megtanultad, hogyan használd ki az Aspose.Email for Java
 
 Próbáld ki ezeket a megoldásokat a projektjeidben még ma, és tapasztald meg a megnövekedett termelékenységet!
 
-## GYIK szakasz
-
-1. **Mi az Aspose.Email for Java?**
-   - Egy erőteljes könyvtár, amely lehetővé teszi a fejlesztők számára az e‑mail üzenetek programozott kezelését, beleértve azok létrehozását, módosítását és küldését.
-2. **Hogyan kezelem a mellékleteket válasz vagy továbbítás esetén?**
-   - A `MapiMessage` osztály módszereket biztosít a mellékletek eléréséhez és manipulálásához. Használd ezeket a módszereket a mellékletek szükség szerinti belefoglalásához vagy módosításához.
-3. **Testreszabhatom tovább a válasz szövegét?**
-   - Igen, a `setResponseText` metóduson belül HTML címkéket használhatsz a válaszok kreatív formázásához.
-4. **Mi van, ha a Java verzióm eltér a JDK 16‑tól?**
-   - Győződj meg róla, hogy a Maven függőségben a megfelelő `<classifier>`‑t adod meg, vagy tölts le egy kompatibilis JAR‑fájlt a Java verziódhoz.
-5. **Vannak korlátozások az ingyenes próba licencben?**
-   - Az ingyenes próba teljes hozzáférést biztosít minden funkcióhoz, de előfordulhat vízjelek vagy időbeli korlátozások vásárlás nélkül.
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Támogatja az Aspose.Email a 200 MB-nál nagyobb MSG fájlok elemzését?**  
@@ -258,6 +245,21 @@ A: Igen, az Aspose.Email for Java teljes mértékben kompatibilis a Docker, Kube
 
 **Q: Hogyan naplózom az egyes MSG fájlok feldolgozási idejét?**  
 A: Csomagold be a load‑process‑save szekvenciát a `System.nanoTime()` vagy egy naplózási keretrendszer, például az SLF4J használatával.
+
+**Q: Mi az Aspose.Email for Java?**  
+A: Egy erőteljes könyvtár, amely lehetővé teszi a fejlesztők számára az e‑mail üzenetek programozott kezelését, beleértve azok létrehozását, módosítását és küldését.
+
+**Q: Hogyan kezelem a mellékleteket válasz vagy továbbítás esetén?**  
+A: A `MapiMessage` osztály módszereket biztosít a mellékletek eléréséhez és manipulálásához. Használd ezeket a módszereket a mellékletek szükség szerinti belefoglalásához vagy módosításához.
+
+**Q: Testreszabhatom tovább a válasz szövegét?**  
+A: Igen, a `setResponseText` metóduson belül HTML címkéket használhatsz a válaszok kreatív formázásához.
+
+**Q: Mi van, ha a Java verzióm eltér a JDK 16‑tól?**  
+A: Győződj meg róla, hogy a Maven függőségben a megfelelő `<classifier>`‑t adod meg, vagy tölts le egy kompatibilis JAR‑fájlt a Java verziódhoz.
+
+**Q: Vannak korlátozások az ingyenes próba licencben?**  
+A: Az ingyenes próba teljes hozzáférést biztosít minden funkcióhoz, de előfordulhat vízjelek vagy időbeli korlátozások vásárlás nélkül.
 
 ## Erőforrások
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/java/)

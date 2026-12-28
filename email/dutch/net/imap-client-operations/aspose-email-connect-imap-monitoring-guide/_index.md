@@ -181,20 +181,20 @@ Voor verdere verkenning kunt u overwegen om aanvullende functies te integreren, 
 
 ## FAQ-sectie
 
-**V1: Hoe ga ik om met verbindingsfouten met Aspose.Email?**
-- Zorg ervoor dat uw serveradres en -referenties correct zijn. Implementeer try-catch-blokken rondom verbindingslogica om uitzonderingen netjes af te handelen.
+**V1: Hoe ga ik om met verbindingsfouten met Aspose.Email?**  
+Zorg ervoor dat uw serveradres en -referenties correct zijn. Implementeer try-catch-blokken rondom verbindingslogica om uitzonderingen netjes af te handelen.
 
-**V2: Kan ik meerdere IMAP-mappen tegelijkertijd bewaken?**
-- Ja, u kunt verschillende mappen gaan monitoren door `StartMonitoring` voor elke map.
+**V2: Kan ik meerdere IMAP-mappen tegelijkertijd bewaken?**  
+Ja, u kunt verschillende mappen gaan monitoren door `StartMonitoring` voor elke map.
 
-**V3: Wat als mijn applicatie niet direct e-mailmeldingen ontvangt?**
-- Controleer de netwerkconnectiviteit en zorg ervoor dat uw server realtime-meldingsprotocollen zoals IDLE ondersteunt.
+**V3: Wat als mijn applicatie niet direct e-mailmeldingen ontvangt?**  
+Controleer de netwerkconnectiviteit en zorg ervoor dat uw server realtime-meldingsprotocollen zoals IDLE ondersteunt.
 
-**V4: Hoe beveilig ik SMTP-verbindingen met Aspose.Email?**
-- Gebruik de SSL/TLS-instellingen die beschikbaar zijn in de `SmtpClient` configuratie om communicatie te beveiligen.
+**V4: Hoe beveilig ik SMTP-verbindingen met Aspose.Email?**  
+Gebruik de SSL/TLS-instellingen die beschikbaar zijn in de `SmtpClient` configuratie om communicatie te beveiligen.
 
-**V5: Is er een manier om e-mailbewaking tijdelijk te pauzeren?**
-- Hoewel dit niet direct wordt ondersteund, kunt u de monitoring stoppen en indien nodig opnieuw starten met behulp van `StopMonitoring` En `StartMonitoring`.
+**V5: Is er een manier om e-mailbewaking tijdelijk te pauzeren?**  
+Hoewel dit niet direct wordt ondersteund, kunt u de monitoring stoppen en indien nodig opnieuw starten met behulp van `StopMonitoring` En `StartMonitoring`.
 
 ## Bronnen
 

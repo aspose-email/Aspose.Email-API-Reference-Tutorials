@@ -140,16 +140,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hanterar Exch
 Överväg att utforska mer avancerade funktioner som erbjuds av Aspose.Email eller integrera det med andra företagslösningar för att ytterligare förbättra dina möjligheter.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Email för .NET?**
-   - Installera via NuGet med hjälp av kommandona som angavs tidigare.
-2. **Kan jag använda Aspose.Email med andra e-posttjänster?**
-   - Ja, den stöder flera protokoll inklusive IMAP, POP3 och SMTP.
-3. **Vilka är några vanliga problem med borttagning av uppgifter?**
-   - Se till att du har rätt behörigheter; kontrollera serveranslutningen.
-4. **Finns det något sätt att filtrera uppgifter efter datumintervall?**
-   - Använd ytterligare filtreringsvillkor i `FilterAndDeleteTasks` metod för datumkriterier.
-5. **Hur kan jag hantera stora mängder uppgifter effektivt?**
-   - Optimera din kod för batchbearbetning och överväg paginering för hämtning av uppgifter.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Installera via NuGet med hjälp av kommandona som angavs tidigare.
+
+**Kan jag använda Aspose.Email med andra e-posttjänster?**  
+Ja, den stöder flera protokoll inklusive IMAP, POP3 och SMTP.
+
+**Vilka är några vanliga problem med borttagning av uppgifter?**  
+Se till att du har rätt behörigheter; kontrollera serveranslutningen.
+
+**Finns det något sätt att filtrera uppgifter efter datumintervall?**  
+Använd ytterligare filtreringsvillkor i `FilterAndDeleteTasks` metod för datumkriterier.
+
+**Hur kan jag hantera stora mängder uppgifter effektivt?**  
+Optimera din kod för batchbearbetning och överväg paginering för hämtning av uppgifter.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

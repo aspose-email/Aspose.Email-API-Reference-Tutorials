@@ -153,16 +153,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć i konfigurować zadani
 Gotowy na kolejny krok? Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z ich instrukcjami, aby uzyskać tymczasową licencję.
-2. **Czy mogę zintegrować zarządzanie zadaniami z innymi systemami oprogramowania?**
-   - Tak, możesz używać interfejsów API do łączenia funkcjonalności Aspose.Email z systemami CRM lub ERP w celu automatyzacji tworzenia zadań i aktualizacji.
-3. **Jakie są najczęstsze błędy przy tworzeniu plików PST?**
-   - Typowe problemy obejmują błędy ścieżki pliku i problemy z uprawnieniami. Upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonym katalogu.
-4. **Czy można zaktualizować istniejące zadanie MAPI?**
-   - Tak, możesz pobierać i modyfikować zadania, ładując je z pliku PST za pomocą `MapiMessage.Load` i aktualizowanie ich właściwości.
-5. **Jak efektywnie obsługiwać dużą liczbę zadań?**
-   - Rozważ przetwarzanie zadań w partiach i zoptymalizuj kod pod kątem operacji asynchronicznych, aby zwiększyć wydajność.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z ich instrukcjami, aby uzyskać tymczasową licencję.
+
+**Czy mogę zintegrować zarządzanie zadaniami z innymi systemami oprogramowania?**  
+Tak, możesz używać interfejsów API do łączenia funkcjonalności Aspose.Email z systemami CRM lub ERP w celu automatyzacji tworzenia zadań i aktualizacji.
+
+**Jakie są najczęstsze błędy przy tworzeniu plików PST?**  
+Typowe problemy obejmują błędy ścieżki pliku i problemy z uprawnieniami. Upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonym katalogu.
+
+**Czy można zaktualizować istniejące zadanie MAPI?**  
+Tak, możesz pobierać i modyfikować zadania, ładując je z pliku PST za pomocą `MapiMessage.Load` i aktualizowanie ich właściwości.
+
+**Jak efektywnie obsługiwać dużą liczbę zadań?**  
+Rozważ przetwarzanie zadań w partiach i zoptymalizuj kod pod kątem operacji asynchronicznych, aby zwiększyć wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)

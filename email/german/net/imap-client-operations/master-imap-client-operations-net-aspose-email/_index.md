@@ -182,16 +182,20 @@ Sie haben nun gelernt, wie Sie Ordner mit der Aspose.Email .NET-Bibliothek verbi
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Authentifizierungsfehlern beim IMAP-Server um?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkberechtigungen.
-2. **Was soll ich tun, wenn ein Ordner beim Umbenennen nicht vorhanden ist?**
-   - Vergewissern Sie sich, dass der Ordnername vorhanden ist, bevor Sie versuchen, ihn umzubenennen.
-3. **Kann Aspose.Email mit anderen E-Mail-Protokollen verwendet werden?**
-   - Ja, Aspose.Email unterstützt auch POP3 und SMTP.
-4. **Wie kann ich die Leistung von Aspose.Email in groß angelegten Anwendungen optimieren?**
-   - Verwenden Sie effiziente Verbindungseinstellungen und verwalten Sie die Ressourcen ordnungsgemäß.
-5. **Was sind einige Long-Tail-Keywords im Zusammenhang mit Aspose.Email .NET?**
-   - „Aspose.Email .NET IMAP-Client-Operationen“, „Sichere IMAP-Verbindungen mit Aspose.Email“
+**Wie gehe ich mit Authentifizierungsfehlern beim IMAP-Server um?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkberechtigungen.
+
+**Was soll ich tun, wenn ein Ordner beim Umbenennen nicht vorhanden ist?**  
+Vergewissern Sie sich, dass der Ordnername vorhanden ist, bevor Sie versuchen, ihn umzubenennen.
+
+**Kann Aspose.Email mit anderen E-Mail-Protokollen verwendet werden?**  
+Ja, Aspose.Email unterstützt auch POP3 und SMTP.
+
+**Wie kann ich die Leistung von Aspose.Email in groß angelegten Anwendungen optimieren?**  
+Verwenden Sie effiziente Verbindungseinstellungen und verwalten Sie die Ressourcen ordnungsgemäß.
+
+**Was sind einige Long-Tail-Keywords im Zusammenhang mit Aspose.Email .NET?**  
+„Aspose.Email .NET IMAP-Client-Operationen“, „Sichere IMAP-Verbindungen mit Aspose.Email“
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

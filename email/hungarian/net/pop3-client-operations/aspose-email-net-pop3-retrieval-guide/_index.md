@@ -173,11 +173,15 @@ Következő lépések:
 - Integrálja ezeket a funkciókat nagyobb alkalmazásokba vagy munkafolyamatokba.
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg a POP3-kiszolgálóval kapcsolatos kapcsolódási problémákat?**
-   - Győződjön meg arról, hogy a hálózati beállításai engedélyezik a kimenő kapcsolatokat a megadott porton (általában 110-es titkosítatlan port esetén). Ellenőrizze a hitelesítő adatok helyességét, és ellenőrizze a szerver elérhetőségét.
-2. **Az Aspose.Email képes kezelni a titkosított kapcsolatokat?**
-   - Igen, konfigurálja a Pop3Clientjét SSL/TLS használatára a megfelelő tulajdonságok beállításával.
-3. **Milyen teljesítményoptimalizálási lehetőségeket alkalmazhatok az e-mailek letöltésekor?**
-   - Hatékony lekérdezési feltételek használata és az üzenetek kötegelt feldolgozása. Az objektumok megfelelő selejtezése az erőforrások hatékony kezelése érdekében.
-4. **Hogyan kezeljem a nagy mennyiségű e-mail-visszakeresést?**
-   - Az alkalmazás válaszidejének fenntartása érdekében lehetőség szerint aszinkron feldolgozást és az eredményeket lapozással kell megvalósítani.
+
+**Hogyan oldhatom meg a POP3-kiszolgálóval kapcsolatos kapcsolódási problémákat?**  
+Győződjön meg arról, hogy a hálózati beállításai engedélyezik a kimenő kapcsolatokat a megadott porton (általában 110-es titkosítatlan port esetén). Ellenőrizze a hitelesítő adatok helyességét, és ellenőrizze a szerver elérhetőségét.
+
+**Az Aspose.Email képes kezelni a titkosított kapcsolatokat?**  
+Igen, konfigurálja a Pop3Clientjét SSL/TLS használatára a megfelelő tulajdonságok beállításával.
+
+**Milyen teljesítményoptimalizálási lehetőségeket alkalmazhatok az e-mailek letöltésekor?**  
+Hatékony lekérdezési feltételek használata és az üzenetek kötegelt feldolgozása. Az objektumok megfelelő selejtezése az erőforrások hatékony kezelése érdekében.
+
+**Hogyan kezeljem a nagy mennyiségű e-mail-visszakeresést?**  
+Az alkalmazás válaszidejének fenntartása érdekében lehetőség szerint aszinkron feldolgozást és az eredményeket lapozással kell megvalósítani.

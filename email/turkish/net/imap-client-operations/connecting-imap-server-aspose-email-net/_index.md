@@ -97,16 +97,22 @@ Aspose.Email kullanırken en iyi performansı elde etmek için:
 Bu eğitimde, Aspose.Email for .NET kullanarak bir IMAP sunucusuna nasıl bağlanılacağını inceledik. `ImapClient` ve bağlantıları etkili bir şekilde yöneterek, sağlam e-posta işlevlerini uygulamalarınıza entegre edebilirsiniz. E-posta yönetimi yeteneklerinizi geliştirmek için Aspose.Email tarafından sağlanan daha fazla özelliği keşfetmeyi düşünün.
 Sonraki adımlar arasında e-posta işleme konusunda daha derinlemesine bilgi edinmek veya kapsamlı bir çözüm için diğer sistemlerle entegrasyon sağlamak yer alabilir.
 ## SSS Bölümü
-1. **Bağlantı sorunlarını nasıl giderebilirim?**
-   - Sunucu ayrıntılarını, ağ bağlantısını ve güvenlik duvarı ayarlarını doğrulayın.
-2. **Aspose.Email aynı anda birden fazla hesabı yönetebilir mi?**
-   - Evet, ayrı oluştur `ImapClient` Her hesap için örnekler.
-3. **Geçici lisans kullanmanın faydaları nelerdir?**
-   - Geliştirme sırasında hemen satın alma taahhüdünde bulunmadan tüm özelliklere erişim sağlar.
-4. **Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**
-   - Toplu işleme ve kaynak yönetimi tekniklerini uygulayın.
-5. **Aspose.Email kurumsal uygulamalar için uygun mudur?**
-   - Evet, kurumsal ihtiyaçlara göre uyarlanmış sağlam özelliklerle ölçeklenebilir çözümleri destekler.
+
+**Bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu ayrıntılarını, ağ bağlantısını ve güvenlik duvarı ayarlarını doğrulayın.
+
+**Aspose.Email aynı anda birden fazla hesabı yönetebilir mi?**  
+Evet, ayrı oluştur `ImapClient` Her hesap için örnekler.
+
+**Geçici lisans kullanmanın faydaları nelerdir?**  
+Geliştirme sırasında hemen satın alma taahhüdünde bulunmadan tüm özelliklere erişim sağlar.
+
+**Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**  
+Toplu işleme ve kaynak yönetimi tekniklerini uygulayın.
+
+**Aspose.Email kurumsal uygulamalar için uygun mudur?**  
+Evet, kurumsal ihtiyaçlara göre uyarlanmış sağlam özelliklerle ölçeklenebilir çözümleri destekler.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek**: [Aspose.E-posta Bültenleri](https://releases.aspose.com/email/net/)

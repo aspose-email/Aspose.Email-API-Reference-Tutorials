@@ -151,16 +151,21 @@ Genom att följa den här guiden har du fått kunskapen för att integrera OAuth
 **Nästa steg**Experimentera med ytterligare funktioner som tillhandahålls av Aspose.Email och utforska ytterligare integrationer.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek som låter utvecklare arbeta med e-postmeddelanden på olika plattformar.
-2. **Hur hanterar jag utgångna OAuth-tokens?**
-   - Använd uppdateringstoken för att hämta en ny åtkomsttoken vid behov.
-3. **Kan jag hämta kontakter från flera Gmail-konton samtidigt?**
-   - Ja, genom att initiera separat `IGmailClient` instanser för varje konto.
-4. **I vilka format kan jag spara kontakter?**
-   - MSG och VCF är vanliga format som stöds av Aspose.Email.
-5. **Finns det en gräns för hur många kontakter jag kan hämta?**
-   - Googles API:er har användningsgränser; se deras dokumentation för mer information.
+
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare arbeta med e-postmeddelanden på olika plattformar.
+
+**Hur hanterar jag utgångna OAuth-tokens?**  
+Använd uppdateringstoken för att hämta en ny åtkomsttoken vid behov.
+
+**Kan jag hämta kontakter från flera Gmail-konton samtidigt?**  
+Ja, genom att initiera separat `IGmailClient` instanser för varje konto.
+
+**I vilka format kan jag spara kontakter?**  
+MSG och VCF är vanliga format som stöds av Aspose.Email.
+
+**Finns det en gräns för hur många kontakter jag kan hämta?**  
+Googles API:er har användningsgränser; se deras dokumentation för mer information.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

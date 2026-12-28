@@ -144,20 +144,20 @@ Készen állsz a cselekvésre? Alkalmazd ezeket a technikákat a következő pro
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony könyvtár az e-mailek kezeléséhez, amely zökkenőmentes integrációt kínál különféle e-mail szolgáltatásokkal, például az Exchange Serverrel.
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony könyvtár az e-mailek kezeléséhez, amely zökkenőmentes integrációt kínál különféle e-mail szolgáltatásokkal, például az Exchange Serverrel.
 
-2. **Hogyan kezeljem a hitelesítési hibákat a szerverhez való csatlakozáskor?**
-   - Győződjön meg arról, hogy a hitelesítő adatok pontosak, és az engedélyek megfelelően vannak beállítva az Exchange-fiókjában.
+**Hogyan kezeljem a hitelesítési hibákat a szerverhez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatok pontosak, és az engedélyek megfelelően vannak beállítva az Exchange-fiókjában.
 
-3. **Áthelyezhetek több beszélgetést egyszerre?**
-   - Igen, iteráljon egy üzenetgyűjteményen, és a hatékonyság érdekében alkalmazzon kötegelt műveleteket.
+**Áthelyezhetek több beszélgetést egyszerre?**  
+Igen, iteráljon egy üzenetgyűjteményen, és a hatékonyság érdekében alkalmazzon kötegelt műveleteket.
 
-4. **Milyen teljesítménybeli problémákra kell figyelnem?**
-   - Nagy mennyiségű e-mail feldolgozásakor ügyeljen a hálózathasználatra és a memóriakezelésre.
+**Milyen teljesítménybeli problémákra kell figyelnem?**  
+Nagy mennyiségű e-mail feldolgozásakor ügyeljen a hálózathasználatra és a memóriakezelésre.
 
-5. **Hol találok további forrásokat az Aspose.Email-lel kapcsolatban?**
-   - Látogassa meg a [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Email-lel kapcsolatban?**  
+Látogassa meg a [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/email/net/

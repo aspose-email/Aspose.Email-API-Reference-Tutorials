@@ -144,20 +144,20 @@ Probeer deze stappen gerust uit in uw projecten en ontdek hoe Aspose.Email uw e-
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met SMTP-authenticatiefouten?**
-   - Zorg ervoor dat de gebruikersnaam, het wachtwoord en de host correct zijn. Controleer of uw SMTP-provider speciale vereisten heeft.
+**Hoe ga ik om met SMTP-authenticatiefouten?**  
+Zorg ervoor dat de gebruikersnaam, het wachtwoord en de host correct zijn. Controleer of uw SMTP-provider speciale vereisten heeft.
 
-2. **Kan ik asynchroon e-mails versturen met Aspose.Email voor .NET?**
-   - Ja, u kunt de asynchrone methoden van de bibliotheek verkennen om de prestaties van schaalbare applicaties te verbeteren.
+**Kan ik asynchroon e-mails versturen met Aspose.Email voor .NET?**  
+Ja, u kunt de asynchrone methoden van de bibliotheek verkennen om de prestaties van schaalbare applicaties te verbeteren.
 
-3. **Is integratie met andere e-mailproviders zoals Gmail of Outlook mogelijk?**
-   - Absoluut. Configureer de `SmtpClient` bijvoorbeeld met specifieke instellingen die vereist zijn door de door u gekozen provider.
+**Is integratie met andere e-mailproviders zoals Gmail of Outlook mogelijk?**  
+Absoluut. Configureer de `SmtpClient` bijvoorbeeld met specifieke instellingen die vereist zijn door de door u gekozen provider.
 
-4. **Wat als ik bijlagen aan mijn e-mails wil toevoegen?**
-   - Gebruik de `Attachments` collectie in `MailMessage` om bestanden aan uw e-mail toe te voegen.
+**Wat als ik bijlagen aan mijn e-mails wil toevoegen?**  
+Gebruik de `Attachments` collectie in `MailMessage` om bestanden aan uw e-mail toe te voegen.
 
-5. **Hoe los ik problemen op als e-mails niet worden verzonden?**
-   - Controleer de logboeken op uitzonderingen die zijn opgetreden tijdens de verzendbewerking en controleer de netwerkconnectiviteit en SMTP-instellingen.
+**Hoe los ik problemen op als e-mails niet worden verzonden?**  
+Controleer de logboeken op uitzonderingen die zijn opgetreden tijdens de verzendbewerking en controleer de netwerkconnectiviteit en SMTP-instellingen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

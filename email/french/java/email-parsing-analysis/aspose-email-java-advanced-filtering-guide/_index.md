@@ -215,26 +215,26 @@ Optimiser les performances est crucial lorsqu’on manipule de gros volumes de d
 
 ## Section FAQ
 
-**Q1 : Quelle est la meilleure façon de gérer `ParseException` dans les filtres de date ?**  
-- **R :** Encapsulez toujours les appels `sdf.parse()` dans des blocs try‑catch afin de gérer gracieusement les exceptions d’analyse.
+**Q1: Quelle est la meilleure façon de gérer `ParseException` dans les filtres de date ?**  
+Encapsulez toujours les appels `sdf.parse()` dans des blocs try‑catch afin de gérer gracieusement les exceptions d’analyse.
 
-**Q2 : Puis‑je utiliser Aspose.Email pour Java avec d’autres protocoles de messagerie que Exchange ?**  
-- **R :** Oui, Aspose.Email prend en charge divers protocoles, y compris IMAP et POP3. Consultez la documentation pour plus de détails.
+**Q2: Puis‑je utiliser Aspose.Email pour Java avec d’autres protocoles de messagerie que Exchange ?**  
+Oui, Aspose.Email prend en charge divers protocoles, y compris IMAP et POP3. Consultez la documentation pour plus de détails.
 
-**Q3 : Comment optimiser les performances des requêtes dans de grandes boîtes aux lettres ?**  
-- **R :** Optimisez en restreignant autant que possible les conditions de filtrage et envisagez d’utiliser des mécanismes de pagination.
+**Q3: Comment optimiser les performances des requêtes dans de grandes boîtes aux lettres ?**  
+Optimisez en restreignant autant que possible les conditions de filtrage et envisagez d’utiliser des mécanismes de pagination.
 
-**Q4 : Est‑il nécessaire d’acheter une licence immédiatement après l’essai gratuit ?**  
-- **R :** Bien que l’essai gratuit soit excellent pour l’évaluation, l’achat d’une licence débloque toutes les fonctionnalités sans limitations.
+**Q4: Est‑il nécessaire d’acheter une licence immédiatement après l’essai gratuit ?**  
+Bien que l’essai gratuit soit excellent pour l’évaluation, l’achat d’une licence débloque toutes les fonctionnalités sans limitations.
 
-**Q5 : Comment intégrer Aspose.Email avec d’autres applications Java ?**  
-- **R :** Utilisez Aspose.Email comme bibliothèque dans vos projets Java. L’intégration est directe et simple.
+**Q5: Comment intégrer Aspose.Email avec d’autres applications Java ?**  
+Utilisez Aspose.Email comme bibliothèque dans vos projets Java. L’intégration est directe et simple.
 
-**Q6 : Puis‑je combiner plus de deux conditions avec la logique AND/OR ?**  
-- **R :** Oui—chaînez des conditions supplémentaires sur le même `MailQueryBuilder` ou imbriquez des appels OR selon les besoins.
+**Q6: Puis‑je combiner plus de deux conditions avec la logique AND/OR ?**  
+Oui—chaînez des conditions supplémentaires sur le même `MailQueryBuilder` ou imbriquez des appels OR selon les besoins.
 
-**Q7 : Le filtrage sensible à la casse fonctionne‑t‑il également pour la ligne d’objet ?**  
-- **R :** Absolument. Passez `true` à la méthode `contains` pour tout champ que vous souhaitez filtrer de manière sensible à la casse.
+**Q7: Le filtrage sensible à la casse fonctionne‑t‑il également pour la ligne d’objet ?**  
+Absolument. Passez `true` à la méthode `contains` pour tout champ que vous souhaitez filtrer de manière sensible à la casse.
 
 ---
 

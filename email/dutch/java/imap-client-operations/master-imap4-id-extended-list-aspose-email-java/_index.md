@@ -145,16 +145,21 @@ In deze tutorial hebben we onderzocht hoe je de IMAP4 ID- en Extended List-funct
 Klaar om dieper te duiken? Probeer deze concepten eens toe te passen in een project of verken de [Aspose.Email-documentatie](https://reference.aspose.com/email/java/) voor meer inzichten.
 
 ## FAQ-sectie
-1. **Wat is de IMAP4-ID-extensie?**
-   - Het wordt door clients gebruikt om hun capaciteiten en identiteit aan de server door te geven.
-2. **Hoe ga ik om met verbindingsfouten in Aspose.Email?**
-   - Implementeer try-catch-blokken rond netwerkaanroepen en controleer op specifieke uitzonderingen.
-3. **Kan ik Aspose.Email met verschillende e-mailproviders gebruiken?**
-   - Ja, het ondersteunt een breed scala aan IMAP-servers, waaronder Gmail, Yahoo en andere.
-4. **Wat zijn de voordelen van het gebruik van uitgebreide lijstopdrachten in IMAP?**
-   - Hiermee kunt u gedetailleerde mapkenmerken ophalen die verder gaan dan alleen de namen.
-5. **Is Aspose.Email Java geschikt voor bedrijfsapplicaties?**
-   - Absoluut, dankzij de robuuste functionaliteit is het ideaal voor e-mailoplossingen op ondernemingsniveau.
+
+**Wat is de IMAP4-ID-extensie?**  
+Het wordt door clients gebruikt om hun capaciteiten en identiteit aan de server door te geven.
+
+**Hoe ga ik om met verbindingsfouten in Aspose.Email?**  
+Implementeer try-catch-blokken rond netwerkaanroepen en controleer op specifieke uitzonderingen.
+
+**Kan ik Aspose.Email met verschillende e-mailproviders gebruiken?**  
+Ja, het ondersteunt een breed scala aan IMAP-servers, waaronder Gmail, Yahoo en andere.
+
+**Wat zijn de voordelen van het gebruik van uitgebreide lijstopdrachten in IMAP?**  
+Hiermee kunt u gedetailleerde mapkenmerken ophalen die verder gaan dan alleen de namen.
+
+**Is Aspose.Email Java geschikt voor bedrijfsapplicaties?**  
+Absoluut, dankzij de robuuste functionaliteit is het ideaal voor e-mailoplossingen op ondernemingsniveau.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

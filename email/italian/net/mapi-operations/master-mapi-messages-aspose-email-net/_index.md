@@ -167,16 +167,21 @@ Ora hai esplorato come creare e gestire i messaggi MAPI con **Aspose.Email** per
 Fai il passo successivo integrando queste soluzioni nei tuoi progetti o esplorando le funzionalità più avanzate disponibili in Aspose.Email!
 
 ## Sezione FAQ
-1. **Che cosa è un MapiMessage?**
-   - Un messaggio MAPI è un oggetto che rappresenta un'e-mail e che consente di impostare varie proprietà, come flag e opzioni di voto.
-2. **Posso utilizzare Aspose.Email senza acquistare subito una licenza?**
-   - Sì, inizia con una prova gratuita o una licenza temporanea per esplorarne prima le funzionalità.
-3. **Come faccio a rimuovere specifici pulsanti di voto da un messaggio?**
-   - Utilizzo `FollowUpManager.RemoveVotingButton()` metodo, passando l'oggetto messaggio e il testo del pulsante.
-4. **È possibile creare bozze di email utilizzando questa libreria?**
-   - Sì, attivando/disattivando l'opzione `MSGFLAG_UNSENT` contrassegnare in modo appropriato.
-5. **Quali sono alcune considerazioni sulle prestazioni quando si utilizza Aspose.Email?**
-   - Una gestione efficiente della memoria è fondamentale: eliminare gli oggetti che non sono più necessari e prendere in considerazione operazioni asincrone per una migliore reattività dell'applicazione.
+
+**Che cosa è un MapiMessage?**  
+Un messaggio MAPI è un oggetto che rappresenta un'e-mail e che consente di impostare varie proprietà, come flag e opzioni di voto.
+
+**Posso utilizzare Aspose.Email senza acquistare subito una licenza?**  
+Sì, inizia con una prova gratuita o una licenza temporanea per esplorarne prima le funzionalità.
+
+**Come faccio a rimuovere specifici pulsanti di voto da un messaggio?**  
+Utilizzo `FollowUpManager.RemoveVotingButton()` metodo, passando l'oggetto messaggio e il testo del pulsante.
+
+**È possibile creare bozze di email utilizzando questa libreria?**  
+Sì, attivando/disattivando l'opzione `MSGFLAG_UNSENT` contrassegnare in modo appropriato.
+
+**Quali sono alcune considerazioni sulle prestazioni quando si utilizza Aspose.Email?**  
+Una gestione efficiente della memoria è fondamentale: eliminare gli oggetti che non sono più necessari e prendere in considerazione operazioni asincrone per una migliore reattività dell'applicazione.
 
 ## Risorse
 - [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/)

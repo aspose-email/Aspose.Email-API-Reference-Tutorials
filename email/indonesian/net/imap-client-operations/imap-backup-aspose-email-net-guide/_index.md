@@ -188,20 +188,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke server IM
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani kesalahan autentikasi dengan IMAP?**
-   - Pastikan kredensial Anda benar dan pengaturan autentikasi dua faktor dikonfigurasi dengan benar di akun email Anda.
+**Apa cara terbaik untuk menangani kesalahan autentikasi dengan IMAP?**  
+Pastikan kredensial Anda benar dan pengaturan autentikasi dua faktor dikonfigurasi dengan benar di akun email Anda.
 
-2. **Bagaimana cara mengoptimalkan kinerja pencadangan untuk kotak surat besar?**
-   - Gunakan mode multi-koneksi, sesuaikan ukuran batch jika berlaku, dan pertimbangkan batasan lebar pita jaringan.
+**Bagaimana cara mengoptimalkan kinerja pencadangan untuk kotak surat besar?**  
+Gunakan mode multi-koneksi, sesuaikan ukuran batch jika berlaku, dan pertimbangkan batasan lebar pita jaringan.
 
-3. **Bisakah Aspose.Email menangani konfigurasi server IMAP yang berbeda?**
-   - Ya, mendukung berbagai pilihan keamanan dan pengaturan koneksi untuk mengakomodasi berbagai persyaratan server.
+**Bisakah Aspose.Email menangani konfigurasi server IMAP yang berbeda?**  
+Ya, mendukung berbagai pilihan keamanan dan pengaturan koneksi untuk mengakomodasi berbagai persyaratan server.
 
-4. **Apakah mungkin untuk mencadangkan email dari beberapa akun secara bersamaan?**
-   - Meskipun tidak didukung secara langsung dalam satu operasi, Anda dapat menerapkan pemrosesan paralel untuk setiap akun menggunakan teknik multi-threading.
+**Apakah mungkin untuk mencadangkan email dari beberapa akun secara bersamaan?**  
+Meskipun tidak didukung secara langsung dalam satu operasi, Anda dapat menerapkan pemrosesan paralel untuk setiap akun menggunakan teknik multi-threading.
 
-5. **Apa yang harus saya lakukan jika proses pencadangan gagal di tengah jalan?**
-   - Tinjau log kesalahan untuk masalah tertentu dan pastikan ruang disk yang cukup tersedia untuk pembuatan file PST.
+**Apa yang harus saya lakukan jika proses pencadangan gagal di tengah jalan?**  
+Tinjau log kesalahan untuk masalah tertentu dan pastikan ruang disk yang cukup tersedia untuk pembuatan file PST.
 
 ## Sumber daya
 

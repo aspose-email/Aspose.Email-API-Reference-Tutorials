@@ -117,20 +117,20 @@ Pronto para se aprofundar? Implemente esta solução em seus projetos e explore 
 
 ## Seção de perguntas frequentes
 
-1. **Como o Aspose.Email lida com arquivos de e-mail grandes de forma eficiente?**
-   - O Aspose.Email foi projetado para gerenciar grandes conjuntos de dados com uso otimizado de recursos, garantindo o mínimo de consumo de memória.
+**Como o Aspose.Email lida com arquivos de e-mail grandes de forma eficiente?**  
+O Aspose.Email foi projetado para gerenciar grandes conjuntos de dados com uso otimizado de recursos, garantindo o mínimo de consumo de memória.
 
-2. **Posso usar o Aspose.Email para processamento em lote de e-mails?**
-   - Sim, ele suporta operações em lote que podem ser agendadas ou acionadas conforme necessário.
+**Posso usar o Aspose.Email para processamento em lote de e-mails?**  
+Sim, ele suporta operações em lote que podem ser agendadas ou acionadas conforme necessário.
 
-3. **Há suporte para outros formatos de e-mail além de MSG e EML?**
-   - Com certeza! O Aspose.Email suporta uma ampla variedade de formatos, incluindo PST, OST e muito mais.
+**Há suporte para outros formatos de e-mail além de MSG e EML?**  
+Com certeza! O Aspose.Email suporta uma ampla variedade de formatos, incluindo PST, OST e muito mais.
 
-4. **E se eu tiver problemas com a preservação de mensagens incorporadas?**
-   - Certifique-se de que está usando a versão mais recente e verifique o [fórum de suporte](https://forum.aspose.com/c/email/10) para orientação.
+**E se eu tiver problemas com a preservação de mensagens incorporadas?**  
+Certifique-se de que está usando a versão mais recente e verifique o [fórum de suporte](https://forum.aspose.com/c/email/10) para orientação.
 
-5. **O Aspose.Email pode ser integrado a outras bibliotecas ou estruturas .NET?**
-   - Sim, ele é altamente compatível com bibliotecas .NET populares e pode ser integrado a arquiteturas de sistemas mais amplas.
+**O Aspose.Email pode ser integrado a outras bibliotecas ou estruturas .NET?**  
+Sim, ele é altamente compatível com bibliotecas .NET populares e pode ser integrado a arquiteturas de sistemas mais amplas.
 
 ## Recursos
 

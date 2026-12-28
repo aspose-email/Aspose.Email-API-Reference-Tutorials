@@ -151,16 +151,21 @@ U zou nu een gedegen begrip moeten hebben van hoe u gebruikers kunt authenticere
 Wat nu? Ontdek meer functies in de [Aspose-documentatie](https://reference.aspose.com/email/net/) of overweeg om geavanceerdere functionaliteiten te integreren, zoals het delen van agenda's of meldingen over evenementen.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met het verlopen van OAuth-tokens?**
-   - Gebruik het vernieuwingstoken om een nieuw toegangstoken te verkrijgen zonder tussenkomst van de gebruiker.
-2. **Kan ik meerdere afspraken tegelijk bijwerken?**
-   - Ja, u kunt afspraak-ID's doorlopen en updates toepassen. Houd wel rekening met API-snelheidslimieten.
-3. **Wat als mijn applicatie verschillende agendaservices moet verwerken?**
-   - Aspose.Email ondersteunt verschillende e-mailclients; raadpleeg de documentatie voor specifieke implementaties.
-4. **Hoe veilig is het gebruik van OAuth met Aspose.Email?**
-   - Google OAuth biedt robuuste beveiliging en Aspose garandeert veilige gegevensverwerking in zijn bibliotheekmethoden.
-5. **Wat zijn enkele veelvoorkomende problemen bij het integreren van Gmail API's?**
-   - Veelvoorkomende valkuilen zijn onder meer onjuiste scopedefinities of ontbrekende machtigingen. Zorg ervoor dat uw API-instellingen zijn afgestemd op de vereiste scopes voor bewerkingen.
+
+**Hoe ga ik om met het verlopen van OAuth-tokens?**  
+Gebruik het vernieuwingstoken om een nieuw toegangstoken te verkrijgen zonder tussenkomst van de gebruiker.
+
+**Kan ik meerdere afspraken tegelijk bijwerken?**  
+Ja, u kunt afspraak-ID's doorlopen en updates toepassen. Houd wel rekening met API-snelheidslimieten.
+
+**Wat als mijn applicatie verschillende agendaservices moet verwerken?**  
+Aspose.Email ondersteunt verschillende e-mailclients; raadpleeg de documentatie voor specifieke implementaties.
+
+**Hoe veilig is het gebruik van OAuth met Aspose.Email?**  
+Google OAuth biedt robuuste beveiliging en Aspose garandeert veilige gegevensverwerking in zijn bibliotheekmethoden.
+
+**Wat zijn enkele veelvoorkomende problemen bij het integreren van Gmail API's?**  
+Veelvoorkomende valkuilen zijn onder meer onjuiste scopedefinities of ontbrekende machtigingen. Zorg ervoor dat uw API-instellingen zijn afgestemd op de vereiste scopes voor bewerkingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)

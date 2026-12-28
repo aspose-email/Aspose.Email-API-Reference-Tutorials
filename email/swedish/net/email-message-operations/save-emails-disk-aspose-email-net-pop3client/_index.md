@@ -139,16 +139,21 @@ I den här handledningen har du lärt dig hur du sparar e-postmeddelanden direkt
 - Utforska andra funktioner som erbjuds av Aspose.Email för .NET, såsom e-postparsning och manipulation.
 
 ## FAQ-sektion
-1. **Vad är fördelen med att spara e-postmeddelanden utan att analysera dem?**
-   - Det bevarar e-postmeddelandets fullständiga struktur och metadata.
-2. **Kan jag spara flera e-postmeddelanden samtidigt med den här metoden?**
-   - Ja, genom att iterera igenom meddelandesekvensnummer.
-3. **Hur hanterar jag undantag när jag sparar e-post?**
-   - Implementera try-catch-block för att hantera fel effektivt.
-4. **Vad händer om min POP-server kräver andra autentiseringsmetoder?**
-   - Justera `SecurityOptions` egendom i enlighet därmed.
-5. **Är det möjligt att spara e-postmeddelanden i andra format än .eml?**
-   - Även om den här handledningen fokuserar på att spara som `.eml`Aspose.Email stöder olika e-postformat för export och konvertering.
+
+**Vad är fördelen med att spara e-postmeddelanden utan att analysera dem?**  
+Det bevarar e-postmeddelandets fullständiga struktur och metadata.
+
+**Kan jag spara flera e-postmeddelanden samtidigt med den här metoden?**  
+Ja, genom att iterera igenom meddelandesekvensnummer.
+
+**Hur hanterar jag undantag när jag sparar e-post?**  
+Implementera try-catch-block för att hantera fel effektivt.
+
+**Vad händer om min POP-server kräver andra autentiseringsmetoder?**  
+Justera `SecurityOptions` egendom i enlighet därmed.
+
+**Är det möjligt att spara e-postmeddelanden i andra format än .eml?**  
+Även om den här handledningen fokuserar på att spara som `.eml`Aspose.Email stöder olika e-postformat för export och konvertering.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

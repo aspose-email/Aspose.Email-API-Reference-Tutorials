@@ -165,20 +165,20 @@ Next steps could include exploring additional features offered by Aspose.Email s
 
 ## FAQ Section
 
-1. **How do I handle large MBOX files?**
-   - Consider processing messages in smaller batches and ensure efficient resource disposal to manage memory usage.
+**How do I handle large MBOX files?**  
+Consider processing messages in smaller batches and ensure efficient resource disposal to manage memory usage.
 
-2. **Can I use this solution for live email systems?**
-   - Yes, but ensure compliance with security and privacy regulations when accessing and manipulating emails programmatically.
+**Can I use this solution for live email systems?**  
+Yes, but ensure compliance with security and privacy regulations when accessing and manipulating emails programmatically.
 
-3. **What if my subject line contains special characters?**
-   - Use the `Replace` method to substitute any characters that may not be valid in file names.
+**What if my subject line contains special characters?**  
+Use the `Replace` method to substitute any characters that may not be valid in file names.
 
-4. **How do I troubleshoot errors during reading or saving messages?**
-   - Check for exceptions thrown by Aspose.Email methods and ensure your paths are correctly set up.
+**How do I troubleshoot errors during reading or saving messages?**  
+Check for exceptions thrown by Aspose.Email methods and ensure your paths are correctly set up.
 
-5. **Is it possible to filter emails before saving?**
-   - Yes, apply conditions within the loop to process only specific emails based on criteria like sender or date.
+**Is it possible to filter emails before saving?**  
+Yes, apply conditions within the loop to process only specific emails based on criteria like sender or date.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

@@ -116,20 +116,21 @@ Vous avez maintenant appris à configurer un `ImapClient` Utiliser Aspose.Email 
 Les prochaines étapes pourraient inclure l’exploration de fonctionnalités supplémentaires de la bibliothèque Aspose.Email ou l’intégration de cette fonctionnalité dans des systèmes plus vastes comme les plates-formes CRM.
 
 ## Section FAQ
-1. **Comment gérer les erreurs de connexion au serveur IMAP ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions et garantir une journalisation des erreurs appropriée pour le débogage.
 
-2. **Puis-je utiliser Aspose.Email pour .NET avec des serveurs non Gmail ?**
-   - Oui, configurez le `ImapClient` paramètres d'hôte, de nom d'utilisateur, de mot de passe et de port selon les spécifications de votre fournisseur de messagerie.
+**Comment gérer les erreurs de connexion au serveur IMAP ?**  
+Utilisez des blocs try-catch pour gérer les exceptions et garantir une journalisation des erreurs appropriée pour le débogage.
 
-3. **Quelles sont les considérations de sécurité à prendre en compte lors de l’utilisation d’IMAP sur SSL ?**
-   - Assurez-vous toujours que vous vous connectez via un port sécurisé (comme 993) et vérifiez les certificats du serveur si possible.
+**Puis-je utiliser Aspose.Email pour .NET avec des serveurs non Gmail ?**  
+Oui, configurez le `ImapClient` paramètres d'hôte, de nom d'utilisateur, de mot de passe et de port selon les spécifications de votre fournisseur de messagerie.
 
-4. **Comment sélectionner un dossier différent dans la boîte aux lettres ?**
-   - Utiliser `imapClient.SelectFolder("FolderName")` pour basculer entre les dossiers avant d'effectuer des opérations.
+**Quelles sont les considérations de sécurité à prendre en compte lors de l’utilisation d’IMAP sur SSL ?**  
+Assurez-vous toujours que vous vous connectez via un port sécurisé (comme 993) et vérifiez les certificats du serveur si possible.
 
-5. **Que se passe-t-il si la suppression d'un signalement par e-mail échoue ?**
-   - Implémentez une gestion des erreurs et une journalisation appropriées dans vos blocs try-catch pour gérer les échecs avec élégance.
+**Comment sélectionner un dossier différent dans la boîte aux lettres ?**  
+Utiliser `imapClient.SelectFolder("FolderName")` pour basculer entre les dossiers avant d'effectuer des opérations.
+
+**Que se passe-t-il si la suppression d'un signalement par e-mail échoue ?**  
+Implémentez une gestion des erreurs et une journalisation appropriées dans vos blocs try-catch pour gérer les échecs avec élégance.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

@@ -139,20 +139,20 @@ En este tutorial, exploramos cómo usar Aspose.Email para .NET para crear una co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un servidor POP3?**
-   - Un servidor de Protocolo de oficina postal 3 (POP3) administra la recuperación de correos electrónicos de un proveedor de servicios de correo electrónico.
+**¿Qué es un servidor POP3?**  
+Un servidor de Protocolo de oficina postal 3 (POP3) administra la recuperación de correos electrónicos de un proveedor de servicios de correo electrónico.
 
-2. **¿Cómo manejo las conexiones SSL en Aspose.Email para .NET?**
-   - Usar `SecurityOptions.Auto` para permitir la selección automática de protocolos de seguridad o especificar `SecurityOptions.SSLExplicit`.
+**¿Cómo manejo las conexiones SSL en Aspose.Email para .NET?**  
+Usar `SecurityOptions.Auto` para permitir la selección automática de protocolos de seguridad o especificar `SecurityOptions.SSLExplicit`.
 
-3. **¿Puedo descargar archivos adjuntos junto con los correos electrónicos?**
-   - Sí, usa el `SaveMessage` Método y extracción de archivos adjuntos de elementos de correo electrónico.
+**¿Puedo descargar archivos adjuntos junto con los correos electrónicos?**  
+Sí, usa el `SaveMessage` Método y extracción de archivos adjuntos de elementos de correo electrónico.
 
-4. **¿Qué pasa si mi conexión falla debido a credenciales incorrectas?**
-   - Asegúrese de que su nombre de usuario y contraseña sean correctos y coincidan con los proporcionados por su proveedor de servicios de correo electrónico.
+**¿Qué pasa si mi conexión falla debido a credenciales incorrectas?**  
+Asegúrese de que su nombre de usuario y contraseña sean correctos y coincidan con los proporcionados por su proveedor de servicios de correo electrónico.
 
-5. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Implementar técnicas de paginación o procesamiento por lotes al recuperar mensajes.
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Implementar técnicas de paginación o procesamiento por lotes al recuperar mensajes.
 
 ## Recursos
 

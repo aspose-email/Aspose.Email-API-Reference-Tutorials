@@ -133,16 +133,21 @@ Vous savez maintenant comment créer et configurer un `MapiTask` avec une récur
 Prêt à développer vos compétences ? Essayez d'appliquer ces concepts dans un projet dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque complète permettant de gérer par programmation les opérations liées aux e-mails, au calendrier et aux tâches dans les applications .NET.
-2. **Puis-je définir d'autres modèles de récurrence en plus de ceux quotidiens ?**
-   - Oui, vous pouvez configurer des modèles de récurrence hebdomadaires, mensuels ou personnalisés à l'aide du `MapiCalendarRecurrencePatternType`.
-3. **Est-il possible d'enregistrer des tâches dans des formats autres que .msg ?**
-   - Aspose.Email prend en charge différents formats ; reportez-vous à [TâcheEnregistrerFormat](https://reference.aspose.com/email/net/) pour plus d'options.
-4. **Comment gérer les exceptions lors de l’enregistrement des tâches ?**
-   - Implémentez des blocs try-catch autour de votre logique de sauvegarde des tâches pour gérer avec élégance toutes les erreurs.
-5. **Où puis-je obtenir une licence temporaire pour Aspose.Email ?**
-   - Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
+**À quoi sert Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque complète permettant de gérer par programmation les opérations liées aux e-mails, au calendrier et aux tâches dans les applications .NET.
+
+**Puis-je définir d'autres modèles de récurrence en plus de ceux quotidiens ?**  
+Oui, vous pouvez configurer des modèles de récurrence hebdomadaires, mensuels ou personnalisés à l'aide du `MapiCalendarRecurrencePatternType`.
+
+**Est-il possible d'enregistrer des tâches dans des formats autres que .msg ?**  
+Aspose.Email prend en charge différents formats ; reportez-vous à [TâcheEnregistrerFormat](https://reference.aspose.com/email/net/) pour plus d'options.
+
+**Comment gérer les exceptions lors de l’enregistrement des tâches ?**  
+Implémentez des blocs try-catch autour de votre logique de sauvegarde des tâches pour gérer avec élégance toutes les erreurs.
+
+**Où puis-je obtenir une licence temporaire pour Aspose.Email ?**  
+Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

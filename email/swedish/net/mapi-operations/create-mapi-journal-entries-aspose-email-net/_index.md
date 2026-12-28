@@ -120,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Genom att följa den här handledningen har du lärt dig hur du skapar en MAPI-journal med Aspose.Email.NET. Detta funktionsrika bibliotek ger dig möjlighet att hantera e-postuppgifter effektivt med enkel integration och automatisering. Utforska vidare genom att integrera med andra system eller anpassa dina journalposter för specifika behov.
 
 ## FAQ-sektion
-1. **Vad är en MapiJournal?**
-   - Ett MapiJournal-objekt representerar en strukturerad post som används i e-postsystem, liknande kalenderhändelser med ytterligare information.
-2. **Hur hanterar jag filsökvägar på ett säkert sätt?**
-   - Validera och sanera alltid inmatningsvägar för att förhindra sårbarheter vid kataloggenomgång.
-3. **Kan jag lägga till flera bilagor?**
-   - Ja, iterera över en matris med filsökvägar för att bifoga flera filer till din MapiJournal.
-4. **Vad händer om min journal inte sparas korrekt?**
-   - Se till att utdatakatalogen är skrivbar och verifiera att alla filnamn är giltiga.
-5. **Finns det begränsningar för storleken på bilagor?**
-   - Kontrollera dokumentationen för eventuella specifika begränsningar relaterade till e-postleverantörer eller systemkonfigurationer.
+
+**Vad är en MapiJournal?**  
+Ett MapiJournal-objekt representerar en strukturerad post som används i e-postsystem, liknande kalenderhändelser med ytterligare information.
+
+**Hur hanterar jag filsökvägar på ett säkert sätt?**  
+Validera och sanera alltid inmatningsvägar för att förhindra sårbarheter vid kataloggenomgång.
+
+**Kan jag lägga till flera bilagor?**  
+Ja, iterera över en matris med filsökvägar för att bifoga flera filer till din MapiJournal.
+
+**Vad händer om min journal inte sparas korrekt?**  
+Se till att utdatakatalogen är skrivbar och verifiera att alla filnamn är giltiga.
+
+**Finns det begränsningar för storleken på bilagor?**  
+Kontrollera dokumentationen för eventuella specifika begränsningar relaterade till e-postleverantörer eller systemkonfigurationer.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

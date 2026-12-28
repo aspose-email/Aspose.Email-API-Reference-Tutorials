@@ -102,16 +102,22 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Email:
 Ya domina las habilidades esenciales para conectarse a un servidor POP3 y filtrar correos electrónicos con Aspose.Email en .NET. Al implementar estas técnicas, podrá optimizar significativamente sus procesos de gestión de correo electrónico.
 Para explorar más a fondo las capacidades de Aspose.Email, considere experimentar con otras funciones, como el análisis de correo electrónico o la integración con diferentes protocolos como IMAP. ¡No dude en probar la implementación en un entorno de prueba!
 ## Sección de preguntas frecuentes
-1. **¿Qué es POP3?**
-   - POP3 (Post Office Protocol 3) es un protocolo estándar de Internet utilizado por clientes de correo electrónico locales para recuperar correos electrónicos de un servidor remoto.
-2. **¿Puedo usar Aspose.Email tanto para .NET Framework como para .NET Core?**
-   - Sí, Aspose.Email admite ambas plataformas, lo que permite flexibilidad en su entorno de desarrollo.
-3. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
-4. **¿Es posible filtrar correos electrónicos por remitente?**
-   - Sí, puedes utilizarlo `builder.From.Contains("sender@example.com")` para filtrar mensajes de remitentes específicos.
-5. **¿Cuáles son los beneficios de utilizar Aspose.Email para la gestión del correo electrónico?**
-   - Aspose.Email ofrece funciones robustas como conexión a servidor, filtrado de correo electrónico y capacidades de análisis, agilizando sus tareas de manejo de correo electrónico de manera eficiente.
+
+**¿Qué es POP3?**  
+POP3 (Post Office Protocol 3) es un protocolo estándar de Internet utilizado por clientes de correo electrónico locales para recuperar correos electrónicos de un servidor remoto.
+
+**¿Puedo usar Aspose.Email tanto para .NET Framework como para .NET Core?**  
+Sí, Aspose.Email admite ambas plataformas, lo que permite flexibilidad en su entorno de desarrollo.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+
+**¿Es posible filtrar correos electrónicos por remitente?**  
+Sí, puedes utilizarlo `builder.From.Contains("sender@example.com")` para filtrar mensajes de remitentes específicos.
+
+**¿Cuáles son los beneficios de utilizar Aspose.Email para la gestión del correo electrónico?**  
+Aspose.Email ofrece funciones robustas como conexión a servidor, filtrado de correo electrónico y capacidades de análisis, agilizando sus tareas de manejo de correo electrónico de manera eficiente.
+
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
 - [Descargar la última versión](https://releases.aspose.com/email/net/)

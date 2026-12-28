@@ -132,20 +132,20 @@ Ya aprendió a leer una nota MAPI con Aspose.Email para .NET. Esta función se p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una nota MAPI?**  
-   Una nota MAPI es una parte de un mensaje de correo electrónico que almacena información definida por el usuario en el formato utilizado por Microsoft Outlook.
+**¿Qué es una nota MAPI?**  
+Una nota MAPI es una parte de un mensaje de correo electrónico que almacena información definida por el usuario en el formato utilizado por Microsoft Outlook.
 
-2. **¿Cómo manejo los errores al leer una nota MAPI?**  
-   Utilice bloques try-catch para administrar excepciones y garantizar que su aplicación maneje los problemas de acceso a archivos sin problemas.
+**¿Cómo manejo los errores al leer una nota MAPI?**  
+Utilice bloques try-catch para administrar excepciones y garantizar que su aplicación maneje los problemas de acceso a archivos sin problemas.
 
-3. **¿Puede Aspose.Email leer otros tipos de mensajes además de notas?**  
-   Sí, admite varios tipos de mensajes, como correos electrónicos, archivos adjuntos, entradas de calendario, etc.
+**¿Puede Aspose.Email leer otros tipos de mensajes además de notas?**  
+Sí, admite varios tipos de mensajes, como correos electrónicos, archivos adjuntos, entradas de calendario, etc.
 
-4. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Email en .NET?**  
-   Necesita un entorno .NET compatible y asegurarse de que todas las dependencias estén instaladas correctamente.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Email en .NET?**  
+Necesita un entorno .NET compatible y asegurarse de que todas las dependencias estén instaladas correctamente.
 
-5. **¿Hay soporte disponible si tengo problemas con Aspose.Email?**  
-   Sí, puede acceder al soporte a través del foro de Aspose o comunicarse directamente con su equipo de soporte.
+**¿Hay soporte disponible si tengo problemas con Aspose.Email?**  
+Sí, puede acceder al soporte a través del foro de Aspose o comunicarse directamente con su equipo de soporte.
 
 ## Recursos
 

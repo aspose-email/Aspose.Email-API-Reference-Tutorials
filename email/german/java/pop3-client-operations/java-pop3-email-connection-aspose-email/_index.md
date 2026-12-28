@@ -138,20 +138,20 @@ Bereit, Ihre Fähigkeiten auf die nächste Stufe zu heben? Versuchen Sie noch he
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für Java?**
-   - Es handelt sich um eine Bibliothek mit umfassenden Funktionen zur E-Mail-Bearbeitung, einschließlich POP3-Unterstützung.
+**Was ist Aspose.Email für Java?**  
+Es handelt sich um eine Bibliothek mit umfassenden Funktionen zur E-Mail-Bearbeitung, einschließlich POP3-Unterstützung.
 
-2. **Wie gehe ich mit Fehlern bei der Verbindung mit einem POP3-Server um?**
-   - Implementieren Sie die Fehlerbehandlung mithilfe von Try-Catch-Blöcken und suchen Sie nach bestimmten Ausnahmen im Zusammenhang mit Netzwerkproblemen oder Authentifizierungsfehlern.
+**Wie gehe ich mit Fehlern bei der Verbindung mit einem POP3-Server um?**  
+Implementieren Sie die Fehlerbehandlung mithilfe von Try-Catch-Blöcken und suchen Sie nach bestimmten Ausnahmen im Zusammenhang mit Netzwerkproblemen oder Authentifizierungsfehlern.
 
-3. **Kann Aspose.Email auch mit IMAP-Servern funktionieren?**
-   - Ja, Aspose.Email unterstützt mehrere Protokolle, darunter IMAP, SMTP und Exchange Web Services (EWS).
+**Kann Aspose.Email auch mit IMAP-Servern funktionieren?**  
+Ja, Aspose.Email unterstützt mehrere Protokolle, darunter IMAP, SMTP und Exchange Web Services (EWS).
 
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Email?**
-   - Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen für erweiterte Tests und Vollkauflizenzen für den Produktionseinsatz.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Email?**  
+Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen für erweiterte Tests und Vollkauflizenzen für den Produktionseinsatz.
 
-5. **Wie kann ich die Leistung beim E-Mail-Abruf mit Aspose.Email optimieren?**
-   - Verwenden Sie Verbindungspooling, begrenzen Sie die Größe des Nachrichtenabrufs und verwalten Sie Ressourcen effizient, um die Leistung zu verbessern.
+**Wie kann ich die Leistung beim E-Mail-Abruf mit Aspose.Email optimieren?**  
+Verwenden Sie Verbindungspooling, begrenzen Sie die Größe des Nachrichtenabrufs und verwalten Sie Ressourcen effizient, um die Leistung zu verbessern.
 
 ## Ressourcen
 

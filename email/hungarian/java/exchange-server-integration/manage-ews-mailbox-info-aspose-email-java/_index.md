@@ -126,16 +126,20 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes lehet tovább
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények vannak az Aspose.Email Java-ban való használatához?**
-   - Kompatibilis JDK (lehetőleg 16-os vagy újabb) és Maven a függőségek kezeléséhez.
-2. **Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**
-   - Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy rendelkeznek a szükséges engedélyekkel az Exchange-kiszolgálón.
-3. **Kezelhetek egyszerre több postaládát?**
-   - Igen, különálló `EWSClient` példányok minden postaládához.
-4. **Mit tegyek, ha az alkalmazásom teljesítménye lassú?**
-   - Optimalizálja a hálózati hívásokat, és tekintse át Java memóriakezelési gyakorlatát.
-5. **Hogyan követhetem nyomon az Aspose.Email for Java frissítéseit?**
-   - Rendszeresen ellenőrizd a hivatalos dokumentációt, és töltsd le az új kiadásokat a weboldalukról.
+**Milyen rendszerkövetelmények vannak az Aspose.Email Java-ban való használatához?**  
+Kompatibilis JDK (lehetőleg 16-os vagy újabb) és Maven a függőségek kezeléséhez.
+
+**Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**  
+Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy rendelkeznek a szükséges engedélyekkel az Exchange-kiszolgálón.
+
+**Kezelhetek egyszerre több postaládát?**  
+Igen, különálló `EWSClient` példányok minden postaládához.
+
+**Mit tegyek, ha az alkalmazásom teljesítménye lassú?**  
+Optimalizálja a hálózati hívásokat, és tekintse át Java memóriakezelési gyakorlatát.
+
+**Hogyan követhetem nyomon az Aspose.Email for Java frissítéseit?**  
+Rendszeresen ellenőrizd a hivatalos dokumentációt, és töltsd le az új kiadásokat a weboldalukról.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

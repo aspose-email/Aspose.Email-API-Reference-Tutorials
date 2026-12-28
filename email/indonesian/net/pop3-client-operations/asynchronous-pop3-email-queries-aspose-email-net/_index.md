@@ -146,20 +146,20 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi kemungkinan mengintegrasika
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet untuk menambahkannya sebagai paket.
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet untuk menambahkannya sebagai paket.
 
-2. **Apa saja masalah umum saat menyiapkan klien POP3?**
-   - Pastikan detail dan kredensial server benar. Verifikasi pengaturan keamanan seperti konfigurasi SSL/TLS.
+**Apa saja masalah umum saat menyiapkan klien POP3?**  
+Pastikan detail dan kredensial server benar. Verifikasi pengaturan keamanan seperti konfigurasi SSL/TLS.
 
-3. **Dapatkah saya menggunakan Aspose.Email untuk tujuan komersial?**
-   - Ya, beli lisensi dari situs web Aspose untuk penggunaan komersial.
+**Dapatkah saya menggunakan Aspose.Email untuk tujuan komersial?**  
+Ya, beli lisensi dari situs web Aspose untuk penggunaan komersial.
 
-4. **Bagaimana kueri asinkron meningkatkan kinerja?**
-   - Ini memungkinkan aplikasi Anda melakukan tugas lain sambil menunggu data email, meningkatkan daya tanggap.
+**Bagaimana kueri asinkron meningkatkan kinerja?**  
+Ini memungkinkan aplikasi Anda melakukan tugas lain sambil menunggu data email, meningkatkan daya tanggap.
 
-5. **Apa sajakah kemungkinan integrasi dengan Aspose.Email?**
-   - Integrasikan dengan sistem CRM, otomatisasi alur kerja, atau tingkatkan klien email khusus.
+**Apa sajakah kemungkinan integrasi dengan Aspose.Email?**  
+Integrasikan dengan sistem CRM, otomatisasi alur kerja, atau tingkatkan klien email khusus.
 
 ## Sumber daya
 

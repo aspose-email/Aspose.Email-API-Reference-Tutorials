@@ -167,20 +167,20 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur lanjutan dari pustaka Aspos
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang canggih untuk bekerja dengan email, mendukung berbagai protokol seperti EWS, IMAP, POP3.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang canggih untuk bekerja dengan email, mendukung berbagai protokol seperti EWS, IMAP, POP3.
 
-2. **Dapatkah saya menggunakan lisensi sementara untuk proyek jangka panjang?**
-   - Lisensi sementara dimaksudkan untuk evaluasi. Untuk proyek jangka panjang, pertimbangkan untuk membeli lisensi penuh.
+**Dapatkah saya menggunakan lisensi sementara untuk proyek jangka panjang?**  
+Lisensi sementara dimaksudkan untuk evaluasi. Untuk proyek jangka panjang, pertimbangkan untuk membeli lisensi penuh.
 
-3. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Ya, ini mendukung berbagai kerangka kerja .NET termasuk .NET Core dan .NET Framework.
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai kerangka kerja .NET termasuk .NET Core dan .NET Framework.
 
-4. **Bagaimana cara menangani pengecualian dalam operasi Aspose.Email?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
+**Bagaimana cara menangani pengecualian dalam operasi Aspose.Email?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
 
-5. **Dapatkah saya menyesuaikan konten email saat menambahkan pesan?**
-   - Ya, Anda dapat menentukan baris subjek, konten badan, dan properti lainnya menggunakan `MailMessage`.
+**Dapatkah saya menyesuaikan konten email saat menambahkan pesan?**  
+Ya, Anda dapat menentukan baris subjek, konten badan, dan properti lainnya menggunakan `MailMessage`.
 
 ## Sumber daya
 

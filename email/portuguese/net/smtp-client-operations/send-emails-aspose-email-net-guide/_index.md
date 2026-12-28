@@ -146,20 +146,20 @@ Como próximo passo, considere explorar recursos mais avançados do Aspose.Email
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre Enviar e Enviar no Aspose.Email?**
-   - *Enviar* envia imediatamente um e-mail através do servidor; *Enviar* coloca-o na fila localmente antes de enviar.
-   
-2. **Como lidar com erros de autenticação ao usar o EWSClient?**
-   - Certifique-se de que as credenciais estejam corretas e verifique a conectividade de rede com seu servidor Exchange.
+**Qual é a diferença entre Enviar e Enviar no Aspose.Email?**  
+*Enviar* envia imediatamente um e-mail através do servidor; *Enviar* coloca-o na fila localmente antes de enviar.
 
-3. **Posso enviar e-mails em HTML com o Aspose.Email?**
-   - Sim, você pode construir `MailMessage` objetos com conteúdo HTML no corpo.
+**Como lidar com erros de autenticação ao usar o EWSClient?**  
+Certifique-se de que as credenciais estejam corretas e verifique a conectividade de rede com seu servidor Exchange.
 
-4. **Como soluciono problemas com o tratamento de eventos?**
-   - Verifique se há erros no código de registro do evento e certifique-se de que os manipuladores estejam definidos corretamente.
+**Posso enviar e-mails em HTML com o Aspose.Email?**  
+Sim, você pode construir `MailMessage` objetos com conteúdo HTML no corpo.
 
-5. **Existe um limite para o número de e-mails que posso enviar usando o Aspose.Email?**
-   - Os limites de uso dependem da configuração do seu servidor; consulte seu provedor, se necessário.
+**Como soluciono problemas com o tratamento de eventos?**  
+Verifique se há erros no código de registro do evento e certifique-se de que os manipuladores estejam definidos corretamente.
+
+**Existe um limite para o número de e-mails que posso enviar usando o Aspose.Email?**  
+Os limites de uso dependem da configuração do seu servidor; consulte seu provedor, se necessário.
 
 ## Recursos
 

@@ -134,16 +134,20 @@ Powinieneś teraz wiedzieć, jak tworzyć i zapisywać listę dystrybucyjną za 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla Java?**
-   - Kompleksowa biblioteka do zadań przetwarzania wiadomości e-mail w aplikacjach Java.
-2. **Jak zainstalować Aspose.Email dla Java za pomocą Maven?**
-   - Dodaj zależność do swojego `pom.xml` jak pokazano powyżej.
-3. **Czy mogę używać Aspose.Email do zarządzania dużą liczbą wiadomości e-mail?**
-   - Tak, jest on zaprojektowany do wydajnego wykonywania operacji masowych.
-4. **Na co powinienem zwrócić uwagę, aby zoptymalizować wydajność?**
-   - Zarządzaj wykorzystaniem pamięci i utrzymuj rozsądne rozmiary list.
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Email dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) i stronę pobierania, na której znajdziesz szczegółowe przewodniki i aktualizacje.
+**Czym jest Aspose.Email dla Java?**  
+Kompleksowa biblioteka do zadań przetwarzania wiadomości e-mail w aplikacjach Java.
+
+**Jak zainstalować Aspose.Email dla Java za pomocą Maven?**  
+Dodaj zależność do swojego `pom.xml` jak pokazano powyżej.
+
+**Czy mogę używać Aspose.Email do zarządzania dużą liczbą wiadomości e-mail?**  
+Tak, jest on zaprojektowany do wydajnego wykonywania operacji masowych.
+
+**Na co powinienem zwrócić uwagę, aby zoptymalizować wydajność?**  
+Zarządzaj wykorzystaniem pamięci i utrzymuj rozsądne rozmiary list.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Email dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) i stronę pobierania, na której znajdziesz szczegółowe przewodniki i aktualizacje.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose Email Java](https://reference.aspose.com/email/java/).

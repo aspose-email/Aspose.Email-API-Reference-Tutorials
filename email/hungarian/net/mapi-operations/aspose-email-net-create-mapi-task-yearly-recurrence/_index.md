@@ -122,13 +122,18 @@ Most már megtanulta, hogyan hozhat létre és menthet éves ismétlődésű MAP
 - Fedezze fel az Aspose.Email for .NET által kínált további funkciókat a feladatkezelésben és azon túl.
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezt a megoldást a következő projektedben a feladatütemezés egyszerűsítése érdekében!
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony függvénykönyvtár, amely lehetővé teszi az e-mailek, naptárak és feladatok kezelését .NET alkalmazásokon belül.
-2. **Hogyan kezelhetem a licencproblémákat az Aspose.Email használatával?**
-   - Kezdje ingyenes próbaverzióval, vagy vásároljon ideiglenes licencet a teljes funkcionalitás eléréséhez a tesztelési fázisok alatt.
-3. **Használhatom ezt nem Windows környezetben?**
-   - Igen, az Aspose.Email több platformon is elérhető, és Linuxon, valamint Windowson is működik.
-4. **Mi van, ha az ismétlődési mintázatom nem a várt módon érvényesül?**
-   - Ellenőrizze kétszer a `DayOfMonth` és `MonthOfYear` beállításokat, hogy azok biztosan megfeleljenek a kívánt ütemtervnek.
-5. **Hol találok további forrásokat a MapiTasks-szal kapcsolatban?**
-   - Látogassa meg a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony függvénykönyvtár, amely lehetővé teszi az e-mailek, naptárak és feladatok kezelését .NET alkalmazásokon belül.
+
+**Hogyan kezelhetem a licencproblémákat az Aspose.Email használatával?**  
+Kezdje ingyenes próbaverzióval, vagy vásároljon ideiglenes licencet a teljes funkcionalitás eléréséhez a tesztelési fázisok alatt.
+
+**Használhatom ezt nem Windows környezetben?**  
+Igen, az Aspose.Email több platformon is elérhető, és Linuxon, valamint Windowson is működik.
+
+**Mi van, ha az ismétlődési mintázatom nem a várt módon érvényesül?**  
+Ellenőrizze kétszer a `DayOfMonth` és `MonthOfYear` beállításokat, hogy azok biztosan megfeleljenek a kívánt ütemtervnek.
+
+**Hol találok további forrásokat a MapiTasks-szal kapcsolatban?**  
+Látogassa meg a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.

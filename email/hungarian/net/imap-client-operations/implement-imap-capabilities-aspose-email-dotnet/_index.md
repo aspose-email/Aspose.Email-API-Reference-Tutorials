@@ -116,16 +116,21 @@ Az útmutató követésével megtanultad, hogyan állítsd be az Aspose.Emailt .
 Készen állsz a kezdésre? Próbáld meg megvalósítani ezeket a lépéseket a következő projektedben!
 
 ## GYIK szekció
-1. **Mire képes egy IMAP szerver?**
-   - Az e-mail-kiszolgáló által támogatott specifikus funkciókra és parancsokra utal, amelyek kihasználhatók az optimalizált e-mail-kezeléshez.
-2. **Hogyan kezelhetem a csatlakozási hibákat az Aspose.Email segítségével?**
-   - Ellenőrizze a hálózati beállításokat, ellenőrizze a hitelesítő adatokat, és győződjön meg arról, hogy a szerver címe helyes.
-3. **Használhatom az Aspose.Emailt kereskedelmi projektekhez?**
-   - Igen, de hosszú távú használathoz licencet kell vásárolnia.
-4. **Milyen gyakori problémák merülhetnek fel az IMAP-képességek lekérésekor?**
-   - helytelen hitelesítő adatok vagy hálózati problémák megakadályozhatják a képességek sikeres lekérését.
-5. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Úgy tervezték, hogy mind a .NET Core, mind a .NET Framework rendszerrel működjön, de mindig ellenőrizze a legújabb dokumentációt a kompatibilitási frissítésekért.
+
+**Mire képes egy IMAP szerver?**  
+Az e-mail-kiszolgáló által támogatott specifikus funkciókra és parancsokra utal, amelyek kihasználhatók az optimalizált e-mail-kezeléshez.
+
+**Hogyan kezelhetem a csatlakozási hibákat az Aspose.Email segítségével?**  
+Ellenőrizze a hálózati beállításokat, ellenőrizze a hitelesítő adatokat, és győződjön meg arról, hogy a szerver címe helyes.
+
+**Használhatom az Aspose.Emailt kereskedelmi projektekhez?**  
+Igen, de hosszú távú használathoz licencet kell vásárolnia.
+
+**Milyen gyakori problémák merülhetnek fel az IMAP-képességek lekérésekor?**  
+helytelen hitelesítő adatok vagy hálózati problémák megakadályozhatják a képességek sikeres lekérését.
+
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Úgy tervezték, hogy mind a .NET Core, mind a .NET Framework rendszerrel működjön, de mindig ellenőrizze a legújabb dokumentációt a kompatibilitási frissítésekért.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

@@ -153,20 +153,20 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**
-   - Bạn có thể mua, đăng ký dùng thử tạm thời hoặc yêu cầu cấp giấy phép tạm thời miễn phí thông qua trang web Aspose.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**  
+Bạn có thể mua, đăng ký dùng thử tạm thời hoặc yêu cầu cấp giấy phép tạm thời miễn phí thông qua trang web Aspose.
 
-2. **Tôi có thể gửi email HTML bằng Aspose.Email không?**
-   - Có, bằng cách tạo ra một `AlternateView` với nội dung HTML và thêm vào tin nhắn email của bạn.
+**Tôi có thể gửi email HTML bằng Aspose.Email không?**  
+Có, bằng cách tạo ra một `AlternateView` với nội dung HTML và thêm vào tin nhắn email của bạn.
 
-3. **Những vấn đề thường gặp khi cấu hình SmtpClient là gì?**
-   - Thông tin máy chủ hoặc thông tin xác thực không chính xác thường dẫn đến lỗi kết nối.
+**Những vấn đề thường gặp khi cấu hình SmtpClient là gì?**  
+Thông tin máy chủ hoặc thông tin xác thực không chính xác thường dẫn đến lỗi kết nối.
 
-4. **Aspose.Email có phù hợp để gửi email số lượng lớn không?**
-   - Có, với cấu hình và tối ưu hóa phù hợp, nó có thể xử lý khối lượng lớn một cách hiệu quả.
+**Aspose.Email có phù hợp để gửi email số lượng lớn không?**  
+Có, với cấu hình và tối ưu hóa phù hợp, nó có thể xử lý khối lượng lớn một cách hiệu quả.
 
-5. **Làm thế nào để gỡ lỗi khi gửi email không thành công?**
-   - Kiểm tra nhật ký ngoại lệ và đảm bảo cài đặt SMTP của bạn là chính xác. Điều chỉnh cấu hình khi cần thiết.
+**Làm thế nào để gỡ lỗi khi gửi email không thành công?**  
+Kiểm tra nhật ký ngoại lệ và đảm bảo cài đặt SMTP của bạn là chính xác. Điều chỉnh cấu hình khi cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

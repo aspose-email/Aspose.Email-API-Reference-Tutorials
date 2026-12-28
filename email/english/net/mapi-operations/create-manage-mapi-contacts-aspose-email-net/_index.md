@@ -143,20 +143,20 @@ Feel free to explore further and implement these solutions into your projects!
 
 ## FAQ Section
 
-1. **What is MAPI?**
-   - MAPI stands for Messaging Application Programming Interface, which facilitates the integration of messaging applications with other services.
+**What is MAPI?**  
+MAPI stands for Messaging Application Programming Interface, which facilitates the integration of messaging applications with other services.
 
-2. **How do I handle large contact datasets?**
-   - Use efficient memory management techniques and optimize I/O operations to manage large datasets effectively.
+**How do I handle large contact datasets?**  
+Use efficient memory management techniques and optimize I/O operations to manage large datasets effectively.
 
-3. **Can I integrate Aspose.Email contacts with Outlook?**
-   - Yes, Aspose.Email supports exporting contacts in formats compatible with Microsoft Outlook, enabling seamless integration.
+**Can I integrate Aspose.Email contacts with Outlook?**  
+Yes, Aspose.Email supports exporting contacts in formats compatible with Microsoft Outlook, enabling seamless integration.
 
-4. **What are some common issues when creating MAPI contacts?**
-   - Incorrect paths and missing library references are frequent issues; ensure your environment is correctly set up.
+**What are some common issues when creating MAPI contacts?**  
+Incorrect paths and missing library references are frequent issues; ensure your environment is correctly set up.
 
-5. **Is there support for contact updates?**
-   - Yes, you can modify existing contacts by loading them into a `MapiContact` object and updating their properties before saving.
+**Is there support for contact updates?**  
+Yes, you can modify existing contacts by loading them into a `MapiContact` object and updating their properties before saving.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

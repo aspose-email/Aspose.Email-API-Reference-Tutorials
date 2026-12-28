@@ -147,16 +147,21 @@ Ao longo deste guia, você aprendeu a criar e enviar e-mails usando o Aspose.Ema
 **Chamada para ação:** Tente implementar essas etapas em seu projeto para aproveitar o poder do envio programático de e-mails com Java e Aspose.Email!
 
 ## Seção de perguntas frequentes
-1. **Posso enviar e-mails em massa usando o Aspose.Email?**
-   - Sim, iterando sobre uma lista de destinatários e configurando seu cliente SMTP para envios de alto volume.
-2. **E se eu encontrar erros de autenticação com meu servidor SMTP?**
-   - Verifique novamente suas configurações de nome de usuário e senha e certifique-se de que seu servidor SMTP esteja configurado para aceitar conexões do endereço IP do seu aplicativo.
-3. **Como lidar com anexos em e-mails?**
-   - Usar `message.getAttachments().add()` para anexar arquivos antes de enviar o e-mail.
-4. **É possível enviar mensagens em formato HTML?**
-   - Com certeza! Defina o corpo da sua mensagem usando `setHtmlBody()` e inclua tags HTML conforme necessário.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para obter assistência da comunidade ou consulte a documentação oficial para obter orientação.
+
+**Posso enviar e-mails em massa usando o Aspose.Email?**  
+Sim, iterando sobre uma lista de destinatários e configurando seu cliente SMTP para envios de alto volume.
+
+**E se eu encontrar erros de autenticação com meu servidor SMTP?**  
+Verifique novamente suas configurações de nome de usuário e senha e certifique-se de que seu servidor SMTP esteja configurado para aceitar conexões do endereço IP do seu aplicativo.
+
+**Como lidar com anexos em e-mails?**  
+Usar `message.getAttachments().add()` para anexar arquivos antes de enviar o e-mail.
+
+**É possível enviar mensagens em formato HTML?**  
+Com certeza! Defina o corpo da sua mensagem usando `setHtmlBody()` e inclua tags HTML conforme necessário.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para obter assistência da comunidade ou consulte a documentação oficial para obter orientação.
 
 ## Recursos
 - **Documentação:** [Documentação Oficial](https://reference.aspose.com/email/java/)

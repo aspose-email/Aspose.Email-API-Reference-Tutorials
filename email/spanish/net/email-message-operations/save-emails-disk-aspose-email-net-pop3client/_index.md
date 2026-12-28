@@ -139,16 +139,21 @@ En este tutorial, aprendió a guardar correos electrónicos directamente en el d
 - Explore otras funciones que ofrece Aspose.Email para .NET, como el análisis y la manipulación de correo electrónico.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el beneficio de guardar correos electrónicos sin analizarlos?**
-   - Conserva la estructura completa y los metadatos del correo electrónico.
-2. **¿Puedo guardar varios correos electrónicos a la vez usando este método?**
-   - Sí, iterando a través de los números de secuencia de mensajes.
-3. **¿Cómo manejo las excepciones al guardar un correo electrónico?**
-   - Implemente bloques try-catch para gestionar errores de manera efectiva.
-4. **¿Qué pasa si mi servidor POP requiere métodos de autenticación diferentes?**
-   - Ajustar el `SecurityOptions` propiedad en consecuencia.
-5. **¿Es posible guardar correos electrónicos en formatos distintos a .eml?**
-   - Si bien este tutorial se centra en guardar como `.eml`Aspose.Email admite varios formatos de correo electrónico para exportación y conversión.
+
+**¿Cuál es el beneficio de guardar correos electrónicos sin analizarlos?**  
+Conserva la estructura completa y los metadatos del correo electrónico.
+
+**¿Puedo guardar varios correos electrónicos a la vez usando este método?**  
+Sí, iterando a través de los números de secuencia de mensajes.
+
+**¿Cómo manejo las excepciones al guardar un correo electrónico?**  
+Implemente bloques try-catch para gestionar errores de manera efectiva.
+
+**¿Qué pasa si mi servidor POP requiere métodos de autenticación diferentes?**  
+Ajustar el `SecurityOptions` propiedad en consecuencia.
+
+**¿Es posible guardar correos electrónicos en formatos distintos a .eml?**  
+Si bien este tutorial se centra en guardar como `.eml`Aspose.Email admite varios formatos de correo electrónico para exportación y conversión.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

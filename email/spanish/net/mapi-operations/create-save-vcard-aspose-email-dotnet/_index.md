@@ -189,17 +189,17 @@ En este tutorial, hemos explorado cómo crear y guardar un contacto vCard con As
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca que proporciona capacidades integrales de procesamiento de correo electrónico y gestión de contactos.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca que proporciona capacidades integrales de procesamiento de correo electrónico y gestión de contactos.
 
-2. **¿Puedo guardar contactos en formatos distintos a vCard 3.0?**
-   - Sí, Aspose.Email admite varias versiones de vCards; ajuste el `VCardSaveOptions` respectivamente.
+**¿Puedo guardar contactos en formatos distintos a vCard 3.0?**  
+Sí, Aspose.Email admite varias versiones de vCards; ajuste el `VCardSaveOptions` respectivamente.
 
-3. **¿Cómo puedo gestionar grandes cantidades de contactos de manera eficiente?**
-   - Utilice el procesamiento por lotes y estructuras de datos eficientes para administrar el uso de la memoria de manera eficaz.
+**¿Cómo puedo gestionar grandes cantidades de contactos de manera eficiente?**  
+Utilice el procesamiento por lotes y estructuras de datos eficientes para administrar el uso de la memoria de manera eficaz.
 
-4. **¿Aspose.Email para .NET es compatible con todos los marcos .NET?**
-   - Sí, está diseñado para funcionar sin problemas en varias plataformas .NET, incluidas las versiones Core y Framework.
+**¿Aspose.Email para .NET es compatible con todos los marcos .NET?**  
+Sí, está diseñado para funcionar sin problemas en varias plataformas .NET, incluidas las versiones Core y Framework.
 
-5. **¿Qué debo hacer si encuentro errores durante la configuración?**
-   - Asegúrese de tener instalada la versión correcta de .NET y de que Aspose.Email esté agregado correctamente a las dependencias de su proyecto.
+**¿Qué debo hacer si encuentro errores durante la configuración?**  
+Asegúrese de tener instalada la versión correcta de .NET y de que Aspose.Email esté agregado correctamente a las dependencias de su proyecto.

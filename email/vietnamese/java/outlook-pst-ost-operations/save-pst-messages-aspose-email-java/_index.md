@@ -180,20 +180,20 @@ Thử nghiệm với các cấu hình khác nhau và khám phá các tính năng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**
-   - Sử dụng kỹ thuật phát trực tuyến để xử lý tin nhắn theo từng đợt, giảm thiểu chi phí bộ nhớ.
+**Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**  
+Sử dụng kỹ thuật phát trực tuyến để xử lý tin nhắn theo từng đợt, giảm thiểu chi phí bộ nhớ.
 
-2. **Tôi có thể lưu email từ các thư mục khác ngoài 'myInbox' không?**
-   - Có, hãy điều chỉnh đường dẫn thư mục trong mã của bạn để truy cập vào các thư mục con khác nhau.
+**Tôi có thể lưu email từ các thư mục khác ngoài 'myInbox' không?**  
+Có, hãy điều chỉnh đường dẫn thư mục trong mã của bạn để truy cập vào các thư mục con khác nhau.
 
-3. **Nếu chủ đề thư chứa các ký tự tên tệp không hợp lệ thì sao?**
-   - Triển khai logic khử trùng để thay thế hoặc loại bỏ các ký tự không hợp lệ trước khi sử dụng chúng làm tên tệp.
+**Nếu chủ đề thư chứa các ký tự tên tệp không hợp lệ thì sao?**  
+Triển khai logic khử trùng để thay thế hoặc loại bỏ các ký tự không hợp lệ trước khi sử dụng chúng làm tên tệp.
 
-4. **Tôi phải xử lý ngoại lệ như thế nào khi lưu tin nhắn?**
-   - Sử dụng các khối try-catch xung quanh các hoạt động của tệp và lỗi nhật ký để khắc phục sự cố.
+**Tôi phải xử lý ngoại lệ như thế nào khi lưu tin nhắn?**  
+Sử dụng các khối try-catch xung quanh các hoạt động của tệp và lỗi nhật ký để khắc phục sự cố.
 
-5. **Aspose.Email có phù hợp với các ứng dụng doanh nghiệp không?**
-   - Hoàn toàn đúng, kiến trúc có khả năng mở rộng của nó khiến nó trở nên lý tưởng cho các tác vụ xử lý email quy mô lớn.
+**Aspose.Email có phù hợp với các ứng dụng doanh nghiệp không?**  
+Hoàn toàn đúng, kiến trúc có khả năng mở rộng của nó khiến nó trở nên lý tưởng cho các tác vụ xử lý email quy mô lớn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

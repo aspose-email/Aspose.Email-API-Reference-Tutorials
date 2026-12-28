@@ -174,16 +174,21 @@ Ez az oktatóanyag az Aspose.Email .NET-hez való beállítását, a Google OAut
 További kutatáshoz érdemes mélyebben belemerülni a témába. [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) vagy olyan speciális funkciók felfedezése, mint a mellékletek és e-mailek kezelése.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email?**
-   - Egy .NET könyvtár, amely leegyszerűsíti az e-mailek létrehozását, kezelését és kezelését.
-2. **Hogyan szerezhetek OAuth hitelesítő adatokat a Google-hoz?**
-   - Hozz létre egy projektet a Google Cloud Console-ban az ügyfél-azonosító és a titkos kód megszerzéséhez.
-3. **Több naptárat is kezelhetek az Aspose.Email segítségével?**
-   - Igen, felhasználónként több naptárat is létrehozhat, lekérhet és frissíthet.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Email OAuth-hoz való használatakor?**
-   - Győződjön meg a hitelesítő adatok helyességéről; a tokeneket rendszeresen frissíteni kell.
-5. **Hogyan kezelhetem az e-mail mellékleteket az Aspose.Email segítségével?**
-   - Használja a könyvtár mellékletkezelési módszereit a mellékletek hatékony hozzáadásához vagy lekéréséhez.
+
+**Mi az Aspose.Email?**  
+Egy .NET könyvtár, amely leegyszerűsíti az e-mailek létrehozását, kezelését és kezelését.
+
+**Hogyan szerezhetek OAuth hitelesítő adatokat a Google-hoz?**  
+Hozz létre egy projektet a Google Cloud Console-ban az ügyfél-azonosító és a titkos kód megszerzéséhez.
+
+**Több naptárat is kezelhetek az Aspose.Email segítségével?**  
+Igen, felhasználónként több naptárat is létrehozhat, lekérhet és frissíthet.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Email OAuth-hoz való használatakor?**  
+Győződjön meg a hitelesítő adatok helyességéről; a tokeneket rendszeresen frissíteni kell.
+
+**Hogyan kezelhetem az e-mail mellékleteket az Aspose.Email segítségével?**  
+Használja a könyvtár mellékletkezelési módszereit a mellékletek hatékony hozzáadásához vagy lekéréséhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

@@ -119,20 +119,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u verbinding kunt maken met 
 Klaar om je integratievaardigheden naar een hoger niveau te tillen? Implementeer deze oplossing vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Hoe los ik verbindingsproblemen met EWS op met behulp van Aspose.Email?**
-   - Zorg ervoor dat de inloggegevens en URI's correct zijn en controleer de netwerkconnectiviteit.
 
-2. **Kan ik ook privédistributielijsten uitbreiden?**
-   - Ja, gebruik `ExpandDistributionList` voor zowel openbare als privélijsten als u over de benodigde machtigingen beschikt.
+**Hoe los ik verbindingsproblemen met EWS op met behulp van Aspose.Email?**  
+Zorg ervoor dat de inloggegevens en URI's correct zijn en controleer de netwerkconnectiviteit.
 
-3. **Wat zijn enkele veelvoorkomende fouten bij het uitbreiden van een lijst?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste inloggegevens of onvoldoende machtigingen voor toegang tot de lijst.
+**Kan ik ook privédistributielijsten uitbreiden?**  
+Ja, gebruik `ExpandDistributionList` voor zowel openbare als privélijsten als u over de benodigde machtigingen beschikt.
 
-4. **Hoe kan ik de prestaties optimaliseren bij het werken met grote distributielijsten?**
-   - Gebruik efficiënte datastructuren, batch-aanvragen en verwijder objecten snel om resources effectief te beheren.
+**Wat zijn enkele veelvoorkomende fouten bij het uitbreiden van een lijst?**  
+Veelvoorkomende problemen zijn onder meer onjuiste inloggegevens of onvoldoende machtigingen voor toegang tot de lijst.
 
-5. **Is Aspose.Email voor .NET compatibel met andere e-mailservers dan Exchange?**
-   - Hoewel Aspose.Email primair is ontworpen voor EWS, ondersteunt het verschillende protocollen zoals IMAP en POP3 voor bredere compatibiliteit.
+**Hoe kan ik de prestaties optimaliseren bij het werken met grote distributielijsten?**  
+Gebruik efficiënte datastructuren, batch-aanvragen en verwijder objecten snel om resources effectief te beheren.
+
+**Is Aspose.Email voor .NET compatibel met andere e-mailservers dan Exchange?**  
+Hoewel Aspose.Email primair is ontworpen voor EWS, ondersteunt het verschillende protocollen zoals IMAP en POP3 voor bredere compatibiliteit.
 
 ## Bronnen
 - [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)

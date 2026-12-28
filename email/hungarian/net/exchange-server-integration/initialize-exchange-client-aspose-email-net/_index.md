@@ -151,20 +151,20 @@ Készen állsz arra, hogy alkalmazása e-mail képességeit a következő szintr
 
 ## GYIK szekció
 
-1. **Milyen előfeltételei vannak az Aspose.Email .NET használatának?**
-   - Kompatibilis .NET környezetre és hozzáférési hitelesítő adatokra van szüksége az Exchange-kiszolgálóhoz.
+**Milyen előfeltételei vannak az Aspose.Email .NET használatának?**  
+Kompatibilis .NET környezetre és hozzáférési hitelesítő adatokra van szüksége az Exchange-kiszolgálóhoz.
 
-2. **Hogyan kezelhetem a hitelesítési problémákat az ExchangeClienttel?**
-   - Győződjön meg arról, hogy helyesen adta meg a hitelesítő adatokat, és ellenőrizze, hogy van-e hálózati korlátozás, amely megakadályozza a hozzáférést.
+**Hogyan kezelhetem a hitelesítési problémákat az ExchangeClienttel?**  
+Győződjön meg arról, hogy helyesen adta meg a hitelesítő adatokat, és ellenőrizze, hogy van-e hálózati korlátozás, amely megakadályozza a hozzáférést.
 
-3. **Az Aspose.Email képes kezelni az Exchange szerverek különböző verzióiról származó e-maileket?**
-   - Igen, az Aspose.Email a Microsoft Exchange szerver verzióinak széles skáláját támogatja.
+**Az Aspose.Email képes kezelni az Exchange szerverek különböző verzióiról származó e-maileket?**  
+Igen, az Aspose.Email a Microsoft Exchange szerver verzióinak széles skáláját támogatja.
 
-4. **Lehetséges az üzenetek szűrése az azonosítón kívüli kritériumok alapján?**
-   - Míg ez az oktatóanyag az üzenetazonosítókra összpontosít, az Aspose.Email további módszereket kínál a dátum, a feladó és egyebek szerinti szűrésre.
+**Lehetséges az üzenetek szűrése az azonosítón kívüli kritériumok alapján?**  
+Míg ez az oktatóanyag az üzenetazonosítókra összpontosít, az Aspose.Email további módszereket kínál a dátum, a feladó és egyebek szerinti szűrésre.
 
-5. **Mit tegyek, ha a ListMessagesById metódus nem ad vissza eredményt?**
-   - Ellenőrizze az üzenetazonosító helyességét, és ellenőrizze a beérkező levelek URI-jának érvényességét.
+**Mit tegyek, ha a ListMessagesById metódus nem ad vissza eredményt?**  
+Ellenőrizze az üzenetazonosító helyességét, és ellenőrizze a beérkező levelek URI-jának érvényességét.
 
 ## Erőforrás
 

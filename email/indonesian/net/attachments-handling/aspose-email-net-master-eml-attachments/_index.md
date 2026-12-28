@@ -135,16 +135,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat dan mengelola lampiran EM
 **Langkah Berikutnya**: Bereksperimenlah dengan berbagai jenis file email atau jelajahi fitur tambahan yang ditawarkan oleh Aspose.Email untuk lebih menyempurnakan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani lampiran berukuran besar?**
-   - Pertimbangkan untuk menggunakan teknik streaming dan pantau penggunaan memori.
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam proyek komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai.
-3. **Apa saja masalah umum saat memuat file EML?**
-   - Kesalahan jalur berkas atau spesifikasi format yang salah dapat menyebabkan kegagalan.
-4. **Apakah ada dukungan untuk format email lain selain EML?**
-   - Aspose.Email mendukung berbagai format termasuk MSG dan MHTML.
-5. **Bagaimana cara mendapatkan bantuan untuk pemecahan masalah?**
-   - Kunjungi [Forum Email Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat.
+
+**Bagaimana cara menangani lampiran berukuran besar?**  
+Pertimbangkan untuk menggunakan teknik streaming dan pantau penggunaan memori.
+
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam proyek komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai.
+
+**Apa saja masalah umum saat memuat file EML?**  
+Kesalahan jalur berkas atau spesifikasi format yang salah dapat menyebabkan kegagalan.
+
+**Apakah ada dukungan untuk format email lain selain EML?**  
+Aspose.Email mendukung berbagai format termasuk MSG dan MHTML.
+
+**Bagaimana cara mendapatkan bantuan untuk pemecahan masalah?**  
+Kunjungi [Forum Email Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan mendalam di [Dokumentasi Aspose](https://reference.aspose.com/email/net/).

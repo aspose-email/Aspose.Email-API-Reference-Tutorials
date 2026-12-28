@@ -144,16 +144,20 @@ További felfedezéshez érdemes lehet belemerülni az Aspose.Email által kín�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez való használatának fő előnye?**
-   - Leegyszerűsíti az e-mailek létrehozásának, konvertálásának és kezelésének folyamatait.
-2. **Menthetek e-maileket MSG-től eltérő formátumban?**
-   - Igen, az Aspose.Email több formátumot is támogat, például az EML-t és az MBOX-ot.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány e-mailt tudok egyszerre feldolgozni?**
-   - A korlát a rendszer erőforrásaitól függ; mindig tesztelje az adatmennyiséggel.
-4. **Hogyan oldjam meg a hibát, ha az e-mail konverzióm sikertelen?**
-   - Kivételek keresése a naplókban, a tulajdonságok helyes beállításainak biztosítása és a fájlelérési utak ellenőrzése.
-5. **Melyek a legjobb gyakorlatok az Aspose.Email nagyobb alkalmazásokba való integrálására?**
-   - Használjon moduláris kódot, kezelje a kivételeket szabályosan, és figyelje a teljesítménymutatókat.
+**Mi az Aspose.Email .NET-hez való használatának fő előnye?**  
+Leegyszerűsíti az e-mailek létrehozásának, konvertálásának és kezelésének folyamatait.
+
+**Menthetek e-maileket MSG-től eltérő formátumban?**  
+Igen, az Aspose.Email több formátumot is támogat, például az EML-t és az MBOX-ot.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány e-mailt tudok egyszerre feldolgozni?**  
+A korlát a rendszer erőforrásaitól függ; mindig tesztelje az adatmennyiséggel.
+
+**Hogyan oldjam meg a hibát, ha az e-mail konverzióm sikertelen?**  
+Kivételek keresése a naplókban, a tulajdonságok helyes beállításainak biztosítása és a fájlelérési utak ellenőrzése.
+
+**Melyek a legjobb gyakorlatok az Aspose.Email nagyobb alkalmazásokba való integrálására?**  
+Használjon moduláris kódot, kezelje a kivételeket szabályosan, és figyelje a teljesítménymutatókat.
 
 ## Erőforrás
 

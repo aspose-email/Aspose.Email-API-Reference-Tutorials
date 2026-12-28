@@ -136,16 +136,21 @@ This guide explored converting MSG files to TNEF using Aspose.Email for .NET. By
 **Ready to try?** Implement these solutions in your projects and experience seamless email conversions.
 
 ## FAQ Section
-1. **What is TNEF, and why use it?**
-   - TNEF (Transport Neutral Encapsulation Format) encapsulates all rich content within an email, ensuring no data loss during transport.
-2. **How do I handle large attachments when converting to TNEF?**
-   - Ensure your system has adequate memory and manage resources efficiently by disposing of objects properly.
-3. **Can Aspose.Email convert emails from formats other than MSG?**
-   - Yes, it supports a wide range of email formats for loading and saving operations.
-4. **What are the licensing options for Aspose.Email?**
-   - Start with a free trial or temporary license; purchase a full license for extended use.
-5. **Where can I find support if I encounter issues?**
-   - Visit the [Aspose Email Forum](https://forum.aspose.com/c/email/10) for community support and troubleshooting tips.
+
+**What is TNEF, and why use it?**  
+TNEF (Transport Neutral Encapsulation Format) encapsulates all rich content within an email, ensuring no data loss during transport.
+
+**How do I handle large attachments when converting to TNEF?**  
+Ensure your system has adequate memory and manage resources efficiently by disposing of objects properly.
+
+**Can Aspose.Email convert emails from formats other than MSG?**  
+Yes, it supports a wide range of email formats for loading and saving operations.
+
+**What are the licensing options for Aspose.Email?**  
+Start with a free trial or temporary license; purchase a full license for extended use.
+
+**Where can I find support if I encounter issues?**  
+Visit the [Aspose Email Forum](https://forum.aspose.com/c/email/10) for community support and troubleshooting tips.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose.Email Documentation](https://reference.aspose.com/email/net/).

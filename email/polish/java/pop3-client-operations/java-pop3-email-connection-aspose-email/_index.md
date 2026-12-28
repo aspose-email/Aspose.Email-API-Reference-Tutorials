@@ -138,20 +138,20 @@ Gotowy, aby przenieść swoje umiejętności na wyższy poziom? Spróbuj wdroży
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla Java?**
-   - Jest to biblioteka zapewniająca kompleksowe możliwości obsługi poczty e-mail, w tym obsługę protokołu POP3.
+**Czym jest Aspose.Email dla Java?**  
+Jest to biblioteka zapewniająca kompleksowe możliwości obsługi poczty e-mail, w tym obsługę protokołu POP3.
 
-2. **Jak poradzić sobie z błędami podczas łączenia się z serwerem POP3?**
-   - Wdrażaj obsługę błędów za pomocą bloków try-catch i sprawdzaj, czy występują określone wyjątki związane z problemami sieciowymi lub błędami uwierzytelniania.
+**Jak poradzić sobie z błędami podczas łączenia się z serwerem POP3?**  
+Wdrażaj obsługę błędów za pomocą bloków try-catch i sprawdzaj, czy występują określone wyjątki związane z problemami sieciowymi lub błędami uwierzytelniania.
 
-3. **Czy Aspose.Email może działać również z serwerami IMAP?**
-   - Tak, Aspose.Email obsługuje wiele protokołów, w tym IMAP, SMTP i Exchange Web Services (EWS).
+**Czy Aspose.Email może działać również z serwerami IMAP?**  
+Tak, Aspose.Email obsługuje wiele protokołów, w tym IMAP, SMTP i Exchange Web Services (EWS).
 
-4. **Jakie są opcje licencjonowania dla Aspose.Email?**
-   - Dostępne opcje obejmują bezpłatną wersję próbną, licencje tymczasowe na potrzeby rozszerzonego testowania oraz pełne licencje zakupowe do użytku produkcyjnego.
+**Jakie są opcje licencjonowania dla Aspose.Email?**  
+Dostępne opcje obejmują bezpłatną wersję próbną, licencje tymczasowe na potrzeby rozszerzonego testowania oraz pełne licencje zakupowe do użytku produkcyjnego.
 
-5. **Jak mogę zoptymalizować wydajność pobierania wiadomości e-mail za pomocą Aspose.Email?**
-   - Aby zwiększyć wydajność, stosuj pule połączeń, ograniczaj rozmiary pobieranych wiadomości i efektywnie zarządzaj zasobami.
+**Jak mogę zoptymalizować wydajność pobierania wiadomości e-mail za pomocą Aspose.Email?**  
+Aby zwiększyć wydajność, stosuj pule połączeń, ograniczaj rozmiary pobieranych wiadomości i efektywnie zarządzaj zasobami.
 
 ## Zasoby
 

@@ -150,20 +150,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Mulailah bereksperimen dengan Aspo
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email for .NET digunakan?**  
-   Ini adalah pustaka yang ampuh untuk mengelola email, termasuk membaca, menulis, dan mengirimnya dalam berbagai format.
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka yang ampuh untuk mengelola email, termasuk membaca, menulis, dan mengirimnya dalam berbagai format.
 
-2. **Bisakah saya mengirim email HTML menggunakan Aspose.Email?**  
-   Ya, Anda dapat membuat dan mengirim email berformat HTML dengan mengatur `IsBodyHtml` properti menjadi benar.
+**Bisakah saya mengirim email HTML menggunakan Aspose.Email?**  
+Ya, Anda dapat membuat dan mengirim email berformat HTML dengan mengatur `IsBodyHtml` properti menjadi benar.
 
-3. **Bagaimana cara menangani kesalahan autentikasi SMTP?**  
-   Pastikan kredensial Anda benar dan server Anda mengizinkan koneksi dari alamat IP Anda.
+**Bagaimana cara menangani kesalahan autentikasi SMTP?**  
+Pastikan kredensial Anda benar dan server Anda mengizinkan koneksi dari alamat IP Anda.
 
-4. **Apakah Aspose.Email mendukung lampiran dalam file EML?**  
-   Ya, Anda dapat memuat dan mengirim email dengan lampiran menggunakan `MailMessage` kelas.
+**Apakah Aspose.Email mendukung lampiran dalam file EML?**  
+Ya, Anda dapat memuat dan mengirim email dengan lampiran menggunakan `MailMessage` kelas.
 
-5. **Dapatkah saya menggunakan pustaka ini untuk pemrosesan email batch?**  
-   Tentu saja! Anda dapat mengoptimalkan kinerja dengan mengirimkan beberapa email sekaligus sambil mengelola sumber daya secara efisien.
+**Dapatkah saya menggunakan pustaka ini untuk pemrosesan email batch?**  
+Tentu saja! Anda dapat mengoptimalkan kinerja dengan mengirimkan beberapa email sekaligus sambil mengelola sumber daya secara efisien.
 
 ## Sumber daya
 

@@ -151,20 +151,20 @@ catch (Exception ex)
 
 ## 常見問題部分
 
-1. **處理 SMTP 身份驗證錯誤的最佳方法是什麼？**
-   - 驗證憑證和網路存取權限。使用日誌記錄取得詳細的錯誤洞察。
+**處理 SMTP 身份驗證錯誤的最佳方法是什麼？**  
+驗證憑證和網路存取權限。使用日誌記錄取得詳細的錯誤洞察。
 
-2. **Aspose.Email 可以傳送附有附件的電子郵件嗎？**
-   - 是的，您可以使用 `MailMessage.Attachments.Add()` 方法。
+**Aspose.Email 可以傳送附有附件的電子郵件嗎？**  
+是的，您可以使用 `MailMessage.Attachments.Add()` 方法。
 
-3. **如何解決電子郵件發送失敗的問題？**
-   - 檢查伺服器配置，確保 SMTP 連接埠已打開，並查看異常日誌。
+**如何解決電子郵件發送失敗的問題？**  
+檢查伺服器配置，確保 SMTP 連接埠已打開，並查看異常日誌。
 
-4. **有沒有一種方法可以在不影響生產伺服器的情況下測試電子郵件發送？**
-   - 使用 Aspose.Email 的測試功能或為測試 SMTP 伺服器設定您的用戶端。
+**有沒有一種方法可以在不影響生產伺服器的情況下測試電子郵件發送？**  
+使用 Aspose.Email 的測試功能或為測試 SMTP 伺服器設定您的用戶端。
 
-5. **Aspose.Email 支援哪些安全協定？**
-   - 支援 SSL/TLS `SecurityOptions.SSLExplicit` 以及其他配置。
+**Aspose.Email 支援哪些安全協定？**  
+支援 SSL/TLS `SecurityOptions.SSLExplicit` 以及其他配置。
 
 ## 資源
 

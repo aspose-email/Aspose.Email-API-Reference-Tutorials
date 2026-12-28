@@ -129,20 +129,20 @@ Bây giờ bạn đã học cách kết nối với máy chủ POP3 bằng Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **POP3 là gì?**
-   - POP3 là viết tắt của Giao thức Bưu điện phiên bản 3, được sử dụng để lấy email từ máy chủ.
+**POP3 là gì?**  
+POP3 là viết tắt của Giao thức Bưu điện phiên bản 3, được sử dụng để lấy email từ máy chủ.
 
-2. **Tôi phải xử lý lỗi kết nối với Aspose.Email như thế nào?**
-   - Sử dụng các khối try-catch xung quanh logic kết nối của bạn và kiểm tra thông báo lỗi của máy chủ.
+**Tôi phải xử lý lỗi kết nối với Aspose.Email như thế nào?**  
+Sử dụng các khối try-catch xung quanh logic kết nối của bạn và kiểm tra thông báo lỗi của máy chủ.
 
-3. **Aspose.Email có thể được sử dụng trong các ứng dụng đa nền tảng không?**
-   - Có, nó hỗ trợ .NET Core/Standard, phù hợp cho phát triển đa nền tảng.
+**Aspose.Email có thể được sử dụng trong các ứng dụng đa nền tảng không?**  
+Có, nó hỗ trợ .NET Core/Standard, phù hợp cho phát triển đa nền tảng.
 
-4. **Cần cân nhắc những vấn đề bảo mật nào khi sử dụng POP3?**
-   - Luôn sử dụng các cổng an toàn (như 995) và bật SSL/TLS để bảo vệ thông tin đăng nhập và dữ liệu của bạn.
+**Cần cân nhắc những vấn đề bảo mật nào khi sử dụng POP3?**  
+Luôn sử dụng các cổng an toàn (như 995) và bật SSL/TLS để bảo vệ thông tin đăng nhập và dữ liệu của bạn.
 
-5. **Làm thế nào để tùy chỉnh chức năng truy xuất email bằng Aspose.Email?**
-   - Sử dụng bộ lọc hoặc tiêu chí tìm kiếm do thư viện cung cấp để tùy chỉnh email bạn tải xuống.
+**Làm thế nào để tùy chỉnh chức năng truy xuất email bằng Aspose.Email?**  
+Sử dụng bộ lọc hoặc tiêu chí tìm kiếm do thư viện cung cấp để tùy chỉnh email bạn tải xuống.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

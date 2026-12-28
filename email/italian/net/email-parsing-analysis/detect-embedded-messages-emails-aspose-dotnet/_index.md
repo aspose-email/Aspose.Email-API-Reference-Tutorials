@@ -143,16 +143,20 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare questa so
 
 ## Sezione FAQ
 
-1. **Posso utilizzare Aspose.Email per .NET con versioni precedenti di .NET Framework?**
-   - Sì, ma per garantire la compatibilità, consulta la documentazione di Aspose per i framework supportati.
-2. **Come faccio a gestire più messaggi incorporati in un'e-mail?**
-   - Scorrere la raccolta degli allegati e applicare la logica di rilevamento a ciascun allegato.
-3. **Esiste un limite al numero di email che posso elaborare con Aspose.Email?**
-   - No, ma le prestazioni possono variare in base alle risorse del sistema e alla complessità delle e-mail.
-4. **Cosa devo fare se il controllo del messaggio incorporato restituisce falso ma sospetto che ci sia un'e-mail annidata?**
-   - Verificare che il tipo di contenuto dell'allegato corrisponda agli standard previsti per i messaggi incorporati.
-5. **Posso usare Aspose.Email per gestire gli allegati senza rilevare i messaggi?**
-   - Assolutamente sì! Aspose.Email offre un'ampia gamma di funzionalità per la gestione di vari tipi di allegati e funzionalità di posta elettronica.
+**Posso utilizzare Aspose.Email per .NET con versioni precedenti di .NET Framework?**  
+Sì, ma per garantire la compatibilità, consulta la documentazione di Aspose per i framework supportati.
+
+**Come faccio a gestire più messaggi incorporati in un'e-mail?**  
+Scorrere la raccolta degli allegati e applicare la logica di rilevamento a ciascun allegato.
+
+**Esiste un limite al numero di email che posso elaborare con Aspose.Email?**  
+No, ma le prestazioni possono variare in base alle risorse del sistema e alla complessità delle e-mail.
+
+**Cosa devo fare se il controllo del messaggio incorporato restituisce falso ma sospetto che ci sia un'e-mail annidata?**  
+Verificare che il tipo di contenuto dell'allegato corrisponda agli standard previsti per i messaggi incorporati.
+
+**Posso usare Aspose.Email per gestire gli allegati senza rilevare i messaggi?**  
+Assolutamente sì! Aspose.Email offre un'ampia gamma di funzionalità per la gestione di vari tipi di allegati e funzionalità di posta elettronica.
 
 ## Risorse
 - **Documentazione**: [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/)

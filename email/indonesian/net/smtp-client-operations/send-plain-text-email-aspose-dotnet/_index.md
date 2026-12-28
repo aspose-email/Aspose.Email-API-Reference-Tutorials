@@ -144,20 +144,20 @@ Jangan ragu untuk mencoba menerapkan langkah-langkah ini dalam proyek Anda dan l
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi SMTP?**
-   - Pastikan nama pengguna, kata sandi, dan host sudah benar. Periksa apakah ada persyaratan khusus dari penyedia SMTP Anda.
+**Bagaimana cara menangani kesalahan autentikasi SMTP?**  
+Pastikan nama pengguna, kata sandi, dan host sudah benar. Periksa apakah ada persyaratan khusus dari penyedia SMTP Anda.
 
-2. **Bisakah saya mengirim email secara asinkron menggunakan Aspose.Email untuk .NET?**
-   - Ya, jelajahi metode asinkron yang disediakan oleh pustaka untuk meningkatkan kinerja dalam aplikasi yang dapat diskalakan.
+**Bisakah saya mengirim email secara asinkron menggunakan Aspose.Email untuk .NET?**  
+Ya, jelajahi metode asinkron yang disediakan oleh pustaka untuk meningkatkan kinerja dalam aplikasi yang dapat diskalakan.
 
-3. **Apakah mungkin untuk terintegrasi dengan penyedia email lain seperti Gmail atau Outlook?**
-   - Tentu saja. Konfigurasikan `SmtpClient` contoh dengan pengaturan spesifik yang dipersyaratkan oleh penyedia pilihan Anda.
+**Apakah mungkin untuk terintegrasi dengan penyedia email lain seperti Gmail atau Outlook?**  
+Tentu saja. Konfigurasikan `SmtpClient` contoh dengan pengaturan spesifik yang dipersyaratkan oleh penyedia pilihan Anda.
 
-4. **Bagaimana jika saya perlu menambahkan lampiran ke email saya?**
-   - Gunakan `Attachments` koleksi di `MailMessage` untuk menyertakan file dengan email Anda.
+**Bagaimana jika saya perlu menambahkan lampiran ke email saya?**  
+Gunakan `Attachments` koleksi di `MailMessage` untuk menyertakan file dengan email Anda.
 
-5. **Bagaimana cara men-debug masalah saat email tidak terkirim?**
-   - Periksa log untuk pengecualian yang tertangkap selama operasi pengiriman dan verifikasi konektivitas jaringan dan pengaturan SMTP.
+**Bagaimana cara men-debug masalah saat email tidak terkirim?**  
+Periksa log untuk pengecualian yang tertangkap selama operasi pengiriman dan verifikasi konektivitas jaringan dan pengaturan SMTP.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

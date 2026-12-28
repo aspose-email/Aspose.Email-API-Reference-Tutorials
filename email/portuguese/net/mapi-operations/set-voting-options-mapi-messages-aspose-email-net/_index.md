@@ -146,16 +146,21 @@ Seguindo este guia, você aprendeu a definir opções de votação em mensagens 
 **Próximos passos**: Experimente diferentes configurações e explore funcionalidades adicionais oferecidas pelo Aspose.Email.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para testar seus recursos básicos.
-2. **Como as opções de votação melhoram a eficiência da comunicação?**
-   - Eles permitem a coleta rápida de feedback sem a necessidade de reuniões ou formulários separados.
-3. **Quais são os custos de licenciamento do Aspose.Email?**
-   - Os detalhes de licenciamento e preços variam; consulte o site oficial da Aspose para ver as ofertas atuais.
-4. **O Aspose.Email é compatível com todos os clientes de e-mail?**
-   - Ele suporta uma ampla gama de clientes compatíveis com MAPI, embora os recursos possam variar um pouco.
-5. **Como posso solucionar problemas com a entrega de mensagens?**
-   - Verifique as configurações de rede e garanta configurações corretas em seu código para um processamento perfeito de mensagens.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, você pode começar com um teste gratuito para testar seus recursos básicos.
+
+**Como as opções de votação melhoram a eficiência da comunicação?**  
+Eles permitem a coleta rápida de feedback sem a necessidade de reuniões ou formulários separados.
+
+**Quais são os custos de licenciamento do Aspose.Email?**  
+Os detalhes de licenciamento e preços variam; consulte o site oficial da Aspose para ver as ofertas atuais.
+
+**O Aspose.Email é compatível com todos os clientes de e-mail?**  
+Ele suporta uma ampla gama de clientes compatíveis com MAPI, embora os recursos possam variar um pouco.
+
+**Como posso solucionar problemas com a entrega de mensagens?**  
+Verifique as configurações de rede e garanta configurações corretas em seu código para um processamento perfeito de mensagens.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email .NET](https://reference.aspose.com/email/net/)

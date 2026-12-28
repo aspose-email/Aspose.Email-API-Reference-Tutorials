@@ -140,20 +140,20 @@ Ready to put this into practice? Head over to the resources section below and st
 
 ## FAQ Section
 
-1. **What is an SSL certificate?**
-   - An SSL certificate ensures secure communication between a client and server by encrypting data.
+**What is an SSL certificate?**  
+An SSL certificate ensures secure communication between a client and server by encrypting data.
 
-2. **When should I ignore SSL certificates?**
-   - Consider ignoring them only in non-production environments for testing or development purposes.
+**When should I ignore SSL certificates?**  
+Consider ignoring them only in non-production environments for testing or development purposes.
 
-3. **Is it safe to bypass SSL validation in production?**
-   - No, always enforce strict SSL validation in live applications to maintain security.
+**Is it safe to bypass SSL validation in production?**  
+No, always enforce strict SSL validation in live applications to maintain security.
 
-4. **How can I acquire an Aspose.Email license?**
-   - Visit the official Aspose site to explore trial and purchase options.
+**How can I acquire an Aspose.Email license?**  
+Visit the official Aspose site to explore trial and purchase options.
 
-5. **What if I encounter other network issues?**
-   - Verify your network configuration and consult Aspose’s support for further assistance.
+**What if I encounter other network issues?**  
+Verify your network configuration and consult Aspose’s support for further assistance.
 
 ## Resources
 - **Documentation:** [Aspose Email Documentation](https://reference.aspose.com/email/net/)

@@ -149,16 +149,21 @@ You've now mastered creating yearly recurring tasks with Aspose.Email for .NET. 
 Ready to implement this solution? Try it out in your next project!
 
 ## FAQ Section
-1. **How do I handle different time zones for recurring tasks?**
-   - Adjust task start dates with `TimeZone` methods to ensure they align correctly across regions.
-2. **Can I create monthly recurrence patterns using Aspose.Email?**
-   - Yes, use `MapiCalendarMonthlyRecurrencePattern` for custom monthly schedules.
-3. **What are common pitfalls when setting up yearly tasks?**
-   - Incorrect handling of time zones and improper configuration of end dates or intervals.
-4. **How do I get a temporary license for Aspose.Email?**
-   - Apply through the Aspose website to evaluate its full capabilities without limitations.
-5. **Where can I find more resources on using Aspose.Email for .NET?**
-   - Visit the official [Aspose Documentation](https://reference.aspose.com/email/net/) and [Support Forum](https://forum.aspose.com/c/email/10) for detailed guides and community help.
+
+**How do I handle different time zones for recurring tasks?**  
+Adjust task start dates with `TimeZone` methods to ensure they align correctly across regions.
+
+**Can I create monthly recurrence patterns using Aspose.Email?**  
+Yes, use `MapiCalendarMonthlyRecurrencePattern` for custom monthly schedules.
+
+**What are common pitfalls when setting up yearly tasks?**  
+Incorrect handling of time zones and improper configuration of end dates or intervals.
+
+**How do I get a temporary license for Aspose.Email?**  
+Apply through the Aspose website to evaluate its full capabilities without limitations.
+
+**Where can I find more resources on using Aspose.Email for .NET?**  
+Visit the official [Aspose Documentation](https://reference.aspose.com/email/net/) and [Support Forum](https://forum.aspose.com/c/email/10) for detailed guides and community help.
 
 ## Resources
 - **Documentation**: Explore at [Aspose Email Documentation](https://reference.aspose.com/email/net/)

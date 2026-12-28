@@ -130,16 +130,21 @@ Aspose.Email Java 功能多样。以下是一些实际场景：
 准备好实施这些解决方案了吗？尝试一下上面列出的步骤，并将其集成到您的项目中！
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Email 为我的 Java 应用程序设置特定的语言环境？**
-   - 使用 `CurrentThreadSettings.setLocale()` 使用所需的语言环境字符串，如“en-US”。
-2. **我可以使用 Aspose.Email 批量处理电子邮件吗？**
-   - 是的，它旨在有效地处理批量操作。
-3. **如果我的 PST 文件创建由于权限不足而失败怎么办？**
-   - 确保您的应用程序对指定的目录路径具有写权限。
-4. **如何获得 Aspose.Email Java 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
-5. **在哪里可以找到有关 Aspose.Email 功能的更详细文档？**
-   - 查看全面的 [Aspose 电子邮件文档](https://reference。aspose.com/email/java/).
+
+**如何使用 Aspose.Email 为我的 Java 应用程序设置特定的语言环境？**  
+使用 `CurrentThreadSettings.setLocale()` 使用所需的语言环境字符串，如“en-US”。
+
+**我可以使用 Aspose.Email 批量处理电子邮件吗？**  
+是的，它旨在有效地处理批量操作。
+
+**如果我的 PST 文件创建由于权限不足而失败怎么办？**  
+确保您的应用程序对指定的目录路径具有写权限。
+
+**如何获得 Aspose.Email Java 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
+
+**在哪里可以找到有关 Aspose.Email 功能的更详细文档？**  
+查看全面的 [Aspose 电子邮件文档](https://reference。aspose.com/email/java/).
 
 ## 资源
 - **文档**：探索所有功能 [这里](https://reference。aspose.com/email/java/).

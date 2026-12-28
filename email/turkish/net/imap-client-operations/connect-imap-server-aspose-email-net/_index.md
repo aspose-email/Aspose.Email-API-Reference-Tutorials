@@ -132,20 +132,20 @@ Daha sonra bu kavramları bir projede uygulamaya çalışın ve Aspose tarafınd
 
 ## SSS Bölümü
 
-1. **IMAP Nedir?**
-   - İnternet İleti Erişim Protokolü (IMAP), e-posta istemcilerinin bir posta sunucusunda depolanan iletilere erişmesine olanak tanır.
+**IMAP Nedir?**  
+İnternet İleti Erişim Protokolü (IMAP), e-posta istemcilerinin bir posta sunucusunda depolanan iletilere erişmesine olanak tanır.
 
-2. **Aspose.Email'i diğer e-posta protokolleri için kullanabilir miyim?**
-   - Evet, Aspose.Email POP3 ve SMTP'yi de destekliyor.
+**Aspose.Email'i diğer e-posta protokolleri için kullanabilir miyim?**  
+Evet, Aspose.Email POP3 ve SMTP'yi de destekliyor.
 
-3. **IMAP sunucusuna bağlanırken oluşan hataları nasıl çözebilirim?**
-   - Bağlantı mantığınız etrafında try-catch bloklarını uygulayarak istisnaları yakalayın. `ImapException`.
+**IMAP sunucusuna bağlanırken oluşan hataları nasıl çözebilirim?**  
+Bağlantı mantığınız etrafında try-catch bloklarını uygulayarak istisnaları yakalayın. `ImapException`.
 
-4. **Güvenli bağlantı için SSL/TLS kullanmak gerekli mi?**
-   - Veri iletimi sırasında veri güvenliğinin sağlanması için SSL/TLS kullanılması şiddetle tavsiye edilir.
+**Güvenli bağlantı için SSL/TLS kullanmak gerekli mi?**  
+Veri iletimi sırasında veri güvenliğinin sağlanması için SSL/TLS kullanılması şiddetle tavsiye edilir.
 
-5. **Büyük miktardaki e-postaları etkin bir şekilde işleyebilir miyim?**
-   - Evet, performans değerlendirmeleri bölümünde tartışıldığı gibi toplu işlemleri kullanmayı ve ağ çağrılarını optimize etmeyi düşünün.
+**Büyük miktardaki e-postaları etkin bir şekilde işleyebilir miyim?**  
+Evet, performans değerlendirmeleri bölümünde tartışıldığı gibi toplu işlemleri kullanmayı ve ağ çağrılarını optimize etmeyi düşünün.
 
 ## Kaynaklar
 

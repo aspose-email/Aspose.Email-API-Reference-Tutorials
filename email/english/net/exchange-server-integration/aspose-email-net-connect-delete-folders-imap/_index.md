@@ -142,20 +142,21 @@ For further exploration, dive into the [Aspose documentation](https://reference.
 - Integrate this solution into larger applications to automate your workflow.
 
 ## FAQ Section
-**Q1: Can I connect to IMAP servers other than Gmail?**
-- Yes, you can. Just change the `Host` parameter in the `ImapClient` configuration.
 
-**Q2: What if my connection fails due to network issues?**
-- Ensure your internet connection is stable. If issues persist, verify server availability.
+**Q1: Can I connect to IMAP servers other than Gmail?**  
+Yes, you can. Just change the `Host` parameter in the `ImapClient` configuration.
 
-**Q3: How do I handle SSL/TLS connections manually?**
-- Use `SecurityOptions.SSLImplicit` or `SecurityOptions.SSLOnConnect` for manual control over security settings.
+**Q2: What if my connection fails due to network issues?**  
+Ensure your internet connection is stable. If issues persist, verify server availability.
 
-**Q4: Is there a limit to the number of folders I can delete at once?**
-- No specific limit, but consider server load and response times when performing bulk operations.
+**Q3: How do I handle SSL/TLS connections manually?**  
+Use `SecurityOptions.SSLImplicit` or `SecurityOptions.SSLOnConnect` for manual control over security settings.
 
-**Q5: Can I use Aspose.Email in commercial projects?**
-- Yes. Acquire an appropriate license from [Aspose's purchase page](https://purchase.aspose.com/buy).
+**Q4: Is there a limit to the number of folders I can delete at once?**  
+No specific limit, but consider server load and response times when performing bulk operations.
+
+**Q5: Can I use Aspose.Email in commercial projects?**  
+Yes. Acquire an appropriate license from [Aspose's purchase page](https://purchase.aspose.com/buy).
 
 ## Resources
 - **Documentation**: [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

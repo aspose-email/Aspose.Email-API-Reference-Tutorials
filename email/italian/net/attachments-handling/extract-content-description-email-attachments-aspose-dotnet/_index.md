@@ -108,16 +108,21 @@ Questo tutorial ti ha guidato nell'estrazione dell'intestazione "Content-Descrip
 **Prossimi passi**Esplora le funzionalità aggiuntive di Aspose.Email o altre funzionalità come la gestione delle immagini incorporate nelle e-mail.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email?**
-   - Una libreria completa per l'elaborazione della posta elettronica nelle applicazioni .NET.
-2. **Come posso gestire gli allegati senza 'Content-Description'?**
-   - Implementare meccanismi di fallback, come la registrazione o i flag di revisione manuale.
-3. **Posso estrarre altre intestazioni utilizzando Aspose.Email?**
-   - Sì, accedi a varie intestazioni specificandone i nomi nel `Headers` collezione.
-4. **Cosa devo fare se manca un allegato?**
-   - Includere la gestione degli errori per gestire in modo più efficiente le email senza allegati.
-5. **Aspose.Email è adatto ad applicazioni su larga scala?**
-   - Assolutamente sì, ma occorre considerare le ottimizzazioni delle prestazioni e le migliori pratiche di gestione delle risorse.
+
+**Che cos'è Aspose.Email?**  
+Una libreria completa per l'elaborazione della posta elettronica nelle applicazioni .NET.
+
+**Come posso gestire gli allegati senza 'Content-Description'?**  
+Implementare meccanismi di fallback, come la registrazione o i flag di revisione manuale.
+
+**Posso estrarre altre intestazioni utilizzando Aspose.Email?**  
+Sì, accedi a varie intestazioni specificandone i nomi nel `Headers` collezione.
+
+**Cosa devo fare se manca un allegato?**  
+Includere la gestione degli errori per gestire in modo più efficiente le email senza allegati.
+
+**Aspose.Email è adatto ad applicazioni su larga scala?**  
+Assolutamente sì, ma occorre considerare le ottimizzazioni delle prestazioni e le migliori pratiche di gestione delle risorse.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Email .NET](https://reference.aspose.com/email/net/)

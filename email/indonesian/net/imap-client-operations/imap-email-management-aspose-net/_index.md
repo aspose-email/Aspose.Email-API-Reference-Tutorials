@@ -137,20 +137,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke server IM
 Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda dan lihat bagaimana solusi ini menyederhanakan proses pengelolaan email Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk mengelola email, mendukung berbagai protokol termasuk IMAP, SMTP, POP3, dll.
 
-2. **Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman apa pun?**
-   - Meskipun panduan ini berfokus pada C#, Aspose.Email juga mendukung Java dan bahasa lain melalui API masing-masing.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk mengelola email, mendukung berbagai protokol termasuk IMAP, SMTP, POP3, dll.
 
-3. **Bagaimana cara memecahkan masalah koneksi ke server IMAP?**
-   - Periksa kredensial Anda, pastikan port 993 terbuka, dan verifikasi apakah pengaturan enkripsi TLS dikonfigurasi dengan benar.
+**Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman apa pun?**  
+Meskipun panduan ini berfokus pada C#, Aspose.Email juga mendukung Java dan bahasa lain melalui API masing-masing.
 
-4. **Apakah mungkin untuk mengambil email dari folder selain Kotak Masuk menggunakan Aspose.Email?**
-   - Ya, Anda dapat mengakses dan mengelola email di folder kotak surat mana pun yang tersedia di server IMAP.
+**Bagaimana cara memecahkan masalah koneksi ke server IMAP?**  
+Periksa kredensial Anda, pastikan port 993 terbuka, dan verifikasi apakah pengaturan enkripsi TLS dikonfigurasi dengan benar.
 
-5. **Bagaimana Aspose.Email menangani keamanan saat menghubungkan ke server IMAP?**
-   - Mendukung enkripsi TLS dan memungkinkan konfigurasi berbagai opsi keamanan untuk komunikasi email yang aman.
+**Apakah mungkin untuk mengambil email dari folder selain Kotak Masuk menggunakan Aspose.Email?**  
+Ya, Anda dapat mengakses dan mengelola email di folder kotak surat mana pun yang tersedia di server IMAP.
+
+**Bagaimana Aspose.Email menangani keamanan saat menghubungkan ke server IMAP?**  
+Mendukung enkripsi TLS dan memungkinkan konfigurasi berbagai opsi keamanan untuk komunikasi email yang aman.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

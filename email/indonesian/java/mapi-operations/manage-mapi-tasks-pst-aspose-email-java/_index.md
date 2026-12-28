@@ -151,20 +151,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan mengelola 
 - Bagikan pengetahuan ini dengan rekan kerja untuk meningkatkan efisiensi tim.
 
 ## Bagian FAQ
-1. **Apa itu Tugas MAPI?**
-   Tugas MAPI adalah item di Microsoft Outlook yang digunakan untuk melacak aktivitas dan tenggat waktu.
 
-2. **Bagaimana cara mengelola file PST berukuran besar secara efisien?**
-   Arsipkan tugas lama secara teratur, optimalkan struktur folder, dan pantau penggunaan memori.
+**Apa itu Tugas MAPI?**  
+Tugas MAPI adalah item di Microsoft Outlook yang digunakan untuk melacak aktivitas dan tenggat waktu.
 
-3. **Bisakah Aspose.Email menangani banyak format file?**
-   Ya, mendukung berbagai format email dan penyimpanan, termasuk EML, MSG, dan PST.
+**Bagaimana cara mengelola file PST berukuran besar secara efisien?**  
+Arsipkan tugas lama secara teratur, optimalkan struktur folder, dan pantau penggunaan memori.
 
-4. **Apakah ada batasan jumlah tugas dalam PST?**
-   Batasannya bergantung pada sumber daya sistem Anda; mengelola data besar secara efektif adalah kuncinya.
+**Bisakah Aspose.Email menangani banyak format file?**  
+Ya, mendukung berbagai format email dan penyimpanan, termasuk EML, MSG, dan PST.
 
-5. **Apa saja kesalahan umum saat mengatur properti tugas?**
-   Masalah umum meliputi format tanggal yang salah atau nilai nol untuk bidang wajib.
+**Apakah ada batasan jumlah tugas dalam PST?**  
+Batasannya bergantung pada sumber daya sistem Anda; mengelola data besar secara efektif adalah kuncinya.
+
+**Apa saja kesalahan umum saat mengatur properti tugas?**  
+Masalah umum meliputi format tanggal yang salah atau nilai nol untuk bidang wajib.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.Email](https://reference.aspose.com/email/java/)

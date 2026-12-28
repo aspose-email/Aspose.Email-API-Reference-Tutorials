@@ -114,16 +114,21 @@ Du har nu lärt dig hur du konfigurerar och använder Aspose.Email for Java-bibl
 Överväg att utforska mer avancerade funktioner i Aspose.Email, som att konvertera e-postmeddelanden eller hantera bilagor, för att ytterligare förbättra dina projekt.
 
 ## FAQ-sektion
-1. **Hur får jag en gratis provlicens?**
-   - Besök [gratis provsida](https://releases.aspose.com/email/java/) och följ de angivna instruktionerna.
-2. **Vad händer om min MBOX-fil är för stor för bearbetning?**
-   - Överväg att dela din fil eller optimera Java-minnesinställningarna.
-3. **Kan jag läsa krypterade MBOX-filer med Aspose.Email?**
-   - Ja, men dekryptering kan kräva ytterligare steg beroende på din krypteringsmetod.
-4. **Hur hanterar jag undantag under läsning?**
-   - Implementera try-catch-block runt läslogiken för att hantera och logga fel effektivt.
-5. **Finns det stöd för andra e-postformat förutom MBOX?**
-   - Aspose.Email stöder ett brett utbud av format, inklusive PST, MSG, EML och mer.
+
+**Hur får jag en gratis provlicens?**  
+Besök [gratis provsida](https://releases.aspose.com/email/java/) och följ de angivna instruktionerna.
+
+**Vad händer om min MBOX-fil är för stor för bearbetning?**  
+Överväg att dela din fil eller optimera Java-minnesinställningarna.
+
+**Kan jag läsa krypterade MBOX-filer med Aspose.Email?**  
+Ja, men dekryptering kan kräva ytterligare steg beroende på din krypteringsmetod.
+
+**Hur hanterar jag undantag under läsning?**  
+Implementera try-catch-block runt läslogiken för att hantera och logga fel effektivt.
+
+**Finns det stöd för andra e-postformat förutom MBOX?**  
+Aspose.Email stöder ett brett utbud av format, inklusive PST, MSG, EML och mer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)

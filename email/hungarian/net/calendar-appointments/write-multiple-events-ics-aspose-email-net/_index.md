@@ -126,16 +126,21 @@ Az útmutató követésével megtanultad, hogyan írhatsz több eseményt egyetl
 Fontolja meg az Aspose.Email fejlettebb funkcióinak felfedezését, vagy további funkciók, például eseményfrissítések vagy -törlések integrálását az alkalmazás képességeinek további bővítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan biztosíthatom, hogy az eseményeim időzónához igazodjanak?**
-   - Használat `DateTimeOffset` helyett `DateTime` a találkozók pontos időzónájának kezeléséhez.
-2. **Személyre szabhatom az esemény részleteit konkrétabban?**
-   - Az Aspose.Email lehetővé teszi a testreszabást, például riasztások beállítását vagy résztvevők további tulajdonságokkal való megadását.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány esemény írható egy .ics fájlba?**
-   - Bár nincsenek szigorú korlátok, vegye figyelembe a teljesítmény- és erőforrás-korlátokat nagyon nagy számú esemény esetén.
-4. **Frissíthetem a meglévő találkozókat az .ics fájlban?**
-   - Igen, módosíthatja vagy törölheti a találkozókat olvasás, módosítás és a rendszerbe való visszaírás útján. `.ics` fájl.
-5. **Mi van, ha az alkalmazásom összeomlik fájlírás közben?**
-   - Hibakezelést kell alkalmazni a kivételek kezelésére, és biztosítani kell, hogy az alkalmazás zökkenőmentesen helyreálljon a megszakítások után.
+
+**Hogyan biztosíthatom, hogy az eseményeim időzónához igazodjanak?**  
+Használat `DateTimeOffset` helyett `DateTime` a találkozók pontos időzónájának kezeléséhez.
+
+**Személyre szabhatom az esemény részleteit konkrétabban?**  
+Az Aspose.Email lehetővé teszi a testreszabást, például riasztások beállítását vagy résztvevők további tulajdonságokkal való megadását.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány esemény írható egy .ics fájlba?**  
+Bár nincsenek szigorú korlátok, vegye figyelembe a teljesítmény- és erőforrás-korlátokat nagyon nagy számú esemény esetén.
+
+**Frissíthetem a meglévő találkozókat az .ics fájlban?**  
+Igen, módosíthatja vagy törölheti a találkozókat olvasás, módosítás és a rendszerbe való visszaírás útján. `.ics` fájl.
+
+**Mi van, ha az alkalmazásom összeomlik fájlírás közben?**  
+Hibakezelést kell alkalmazni a kivételek kezelésére, és biztosítani kell, hogy az alkalmazás zökkenőmentesen helyreálljon a megszakítások után.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET-hez – referencia](https://reference.aspose.com/email/net/)

@@ -147,16 +147,21 @@ You've now mastered configuring an SMTP client and forwarding emails using **Asp
 Ready to implement these solutions? Start by setting up your environment and dive into the possibilities with Aspose.Email!
 
 ## FAQ Section
-1. **What is SMTP used for in email configurations?**
-   - SMTP (Simple Mail Transfer Protocol) is used for sending emails across networks, ensuring secure delivery from sender to receiver.
-2. **How do I troubleshoot authentication issues with Aspose.Email?**
-   - Double-check your username and password accuracy. Verify if the server requires specific security options or ports.
-3. **Can Aspose.Email handle attachments in forwarded messages?**
-   - Yes, Aspose.Email supports managing email attachments seamlessly during forwarding operations.
-4. **What is the role of SecurityOptions.SSLExplicit in SMTP configuration?**
-   - It specifies that SSL encryption should be initiated explicitly by the client, ensuring secure communication with the server.
-5. **How do I obtain a temporary license for Aspose.Email?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/temporary-license/) to request a temporary license for extended access without evaluation limitations.
+
+**What is SMTP used for in email configurations?**  
+SMTP (Simple Mail Transfer Protocol) is used for sending emails across networks, ensuring secure delivery from sender to receiver.
+
+**How do I troubleshoot authentication issues with Aspose.Email?**  
+Double-check your username and password accuracy. Verify if the server requires specific security options or ports.
+
+**Can Aspose.Email handle attachments in forwarded messages?**  
+Yes, Aspose.Email supports managing email attachments seamlessly during forwarding operations.
+
+**What is the role of SecurityOptions.SSLExplicit in SMTP configuration?**  
+It specifies that SSL encryption should be initiated explicitly by the client, ensuring secure communication with the server.
+
+**How do I obtain a temporary license for Aspose.Email?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/temporary-license/) to request a temporary license for extended access without evaluation limitations.
 
 ## Resources
 - **Documentation**: [Aspose Email Java Reference](https://reference.aspose.com/email/java/)

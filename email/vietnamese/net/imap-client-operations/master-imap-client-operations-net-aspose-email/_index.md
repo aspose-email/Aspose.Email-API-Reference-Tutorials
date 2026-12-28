@@ -182,16 +182,20 @@ Bây giờ bạn đã học cách kết nối, xóa và đổi tên thư mục b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực máy chủ IMAP như thế nào?**
-   - Đảm bảo thông tin đăng nhập chính xác và kiểm tra quyền mạng.
-2. **Tôi phải làm gì nếu thư mục không tồn tại khi đổi tên?**
-   - Xác nhận tên thư mục đã tồn tại trước khi đổi tên.
-3. **Aspose.Email có thể sử dụng với các giao thức email khác không?**
-   - Có, Aspose.Email cũng hỗ trợ POP3 và SMTP.
-4. **Làm thế nào tôi có thể tối ưu hóa hiệu suất Aspose.Email trong các ứng dụng quy mô lớn?**
-   - Sử dụng cài đặt kết nối hiệu quả và quản lý tài nguyên hợp lý.
-5. **Một số từ khóa đuôi dài liên quan đến Aspose.Email .NET là gì?**
-   - "Hoạt động của máy khách Aspose.Email .NET IMAP", "kết nối IMAP an toàn với Aspose.Email"
+**Tôi phải xử lý lỗi xác thực máy chủ IMAP như thế nào?**  
+Đảm bảo thông tin đăng nhập chính xác và kiểm tra quyền mạng.
+
+**Tôi phải làm gì nếu thư mục không tồn tại khi đổi tên?**  
+Xác nhận tên thư mục đã tồn tại trước khi đổi tên.
+
+**Aspose.Email có thể sử dụng với các giao thức email khác không?**  
+Có, Aspose.Email cũng hỗ trợ POP3 và SMTP.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất Aspose.Email trong các ứng dụng quy mô lớn?**  
+Sử dụng cài đặt kết nối hiệu quả và quản lý tài nguyên hợp lý.
+
+**Một số từ khóa đuôi dài liên quan đến Aspose.Email .NET là gì?**  
+"Hoạt động của máy khách Aspose.Email .NET IMAP", "kết nối IMAP an toàn với Aspose.Email"
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

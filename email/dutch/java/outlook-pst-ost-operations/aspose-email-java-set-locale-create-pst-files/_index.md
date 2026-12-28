@@ -130,16 +130,21 @@ In deze tutorial heb je geleerd hoe je een locale voor je huidige thread instelt
 Klaar om deze oplossingen te implementeren? Probeer de bovenstaande stappen uit en integreer ze in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe stel ik een specifieke landinstelling in voor mijn Java-applicatie met behulp van Aspose.Email?**
-   - Gebruik `CurrentThreadSettings.setLocale()` met de gewenste landinstelling, bijvoorbeeld "en-US".
-2. **Kan ik Aspose.Email gebruiken voor batchverwerking van e-mails?**
-   - Ja, het is ontworpen om grote hoeveelheden bewerkingen efficiënt uit te voeren.
-3. **Wat moet ik doen als het aanmaken van mijn PST-bestand mislukt vanwege onvoldoende machtigingen?**
-   - Zorg ervoor dat uw toepassing schrijftoegang heeft tot het opgegeven directorypad.
-4. **Hoe kan ik een tijdelijke licentie voor Aspose.Email Java verkrijgen?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
-5. **Waar kan ik meer gedetailleerde documentatie over Aspose.Email-functies vinden?**
-   - Bekijk de uitgebreide [Aspose E-maildocumentatie](https://reference.aspose.com/email/java/).
+
+**Hoe stel ik een specifieke landinstelling in voor mijn Java-applicatie met behulp van Aspose.Email?**  
+Gebruik `CurrentThreadSettings.setLocale()` met de gewenste landinstelling, bijvoorbeeld "en-US".
+
+**Kan ik Aspose.Email gebruiken voor batchverwerking van e-mails?**  
+Ja, het is ontworpen om grote hoeveelheden bewerkingen efficiënt uit te voeren.
+
+**Wat moet ik doen als het aanmaken van mijn PST-bestand mislukt vanwege onvoldoende machtigingen?**  
+Zorg ervoor dat uw toepassing schrijftoegang heeft tot het opgegeven directorypad.
+
+**Hoe kan ik een tijdelijke licentie voor Aspose.Email Java verkrijgen?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
+
+**Waar kan ik meer gedetailleerde documentatie over Aspose.Email-functies vinden?**  
+Bekijk de uitgebreide [Aspose E-maildocumentatie](https://reference.aspose.com/email/java/).
 
 ## Bronnen
 - **Documentatie**: Ontdek alle functionaliteiten [hier](https://reference.aspose.com/email/java/).

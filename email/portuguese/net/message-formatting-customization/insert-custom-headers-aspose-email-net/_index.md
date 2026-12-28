@@ -146,20 +146,20 @@ Pronto para implementar esta solução? Experimente hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **O que é um cabeçalho de e-mail personalizado?**
-   - Um cabeçalho de e-mail personalizado é um metadado adicional inserido em um e-mail que não fica visível no corpo, mas pode ser usado para vários propósitos, como rastreamento ou conformidade.
+**O que é um cabeçalho de e-mail personalizado?**  
+Um cabeçalho de e-mail personalizado é um metadado adicional inserido em um e-mail que não fica visível no corpo, mas pode ser usado para vários propósitos, como rastreamento ou conformidade.
 
-2. **Como posso garantir a compatibilidade com diferentes clientes de e-mail?**
-   - Use cabeçalhos padrão sempre que possível e teste em clientes de e-mail populares para garantir um comportamento consistente.
+**Como posso garantir a compatibilidade com diferentes clientes de e-mail?**  
+Use cabeçalhos padrão sempre que possível e teste em clientes de e-mail populares para garantir um comportamento consistente.
 
-3. **Cabeçalhos personalizados podem afetar a entregabilidade de e-mails?**
-   - Geralmente não, mas evite usar cabeçalhos não padrão em excesso, pois alguns filtros de spam podem sinalizá-los.
+**Cabeçalhos personalizados podem afetar a entregabilidade de e-mails?**  
+Geralmente não, mas evite usar cabeçalhos não padrão em excesso, pois alguns filtros de spam podem sinalizá-los.
 
-4. **Como lidar com erros nas operações do Aspose.Email?**
-   - Implemente blocos try-catch em seu código e registre quaisquer exceções para solução de problemas.
+**Como lidar com erros nas operações do Aspose.Email?**  
+Implemente blocos try-catch em seu código e registre quaisquer exceções para solução de problemas.
 
-5. **Posso modificar cabeçalhos existentes em vez de adicionar novos?**
-   - Sim, use o `Headers["header-name"] = "new-value"` sintaxe para atualizar cabeçalhos existentes.
+**Posso modificar cabeçalhos existentes em vez de adicionar novos?**  
+Sim, use o `Headers["header-name"] = "new-value"` sintaxe para atualizar cabeçalhos existentes.
 
 ## Recursos
 

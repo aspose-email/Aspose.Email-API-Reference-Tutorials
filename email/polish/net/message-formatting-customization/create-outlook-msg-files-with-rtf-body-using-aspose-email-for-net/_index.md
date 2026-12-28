@@ -109,16 +109,22 @@ W tym samouczku dowiedziałeś się, jak tworzyć pliki MSG programu Outlook z t
 W kolejnym kroku zapoznaj się z dodatkowymi funkcjami Aspose.Email, takimi jak odczytywanie i modyfikowanie istniejących plików MSG lub integracja z innymi systemami, np. SharePoint lub bazami danych.
 Wypróbuj to rozwiązanie w swoich projektach, aby usprawnić procesy obsługi poczty e-mail!
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, możesz pobrać tymczasową licencję i korzystać ze wszystkich funkcji bez ograniczeń.
-2. **Jak obsługiwać załączniki podczas tworzenia plików MSG?**
-   - Użyj `Attachments` własność `MailMessage` aby dodać wszelkie niezbędne załączniki przed konwersją do `MapiMessage`.
-3. **Czy Aspose.Email jest kompatybilny z .NET Core i .NET 5/6?**
-   - Tak, Aspose.Email jest w pełni kompatybilny z nowoczesnymi wersjami .NET.
-4. **Jakie są ograniczenia rozmiaru plików MSG?**
-   - Pliki MSG mogą być dość duże, ale praktyczne ograniczenia zależą od zawartości wiadomości e-mail i załączników.
-5. **Czy mogę przekonwertować pliki MSG z powrotem na format HTML?**
-   - Tak, możesz używać metod Aspose.Email do odczytywania plików MSG i wyodrębniania ich zawartości HTML.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, możesz pobrać tymczasową licencję i korzystać ze wszystkich funkcji bez ograniczeń.
+
+**Jak obsługiwać załączniki podczas tworzenia plików MSG?**  
+Użyj `Attachments` własność `MailMessage` aby dodać wszelkie niezbędne załączniki przed konwersją do `MapiMessage`.
+
+**Czy Aspose.Email jest kompatybilny z .NET Core i .NET 5/6?**  
+Tak, Aspose.Email jest w pełni kompatybilny z nowoczesnymi wersjami .NET.
+
+**Jakie są ograniczenia rozmiaru plików MSG?**  
+Pliki MSG mogą być dość duże, ale praktyczne ograniczenia zależą od zawartości wiadomości e-mail i załączników.
+
+**Czy mogę przekonwertować pliki MSG z powrotem na format HTML?**  
+Tak, możesz używać metod Aspose.Email do odczytywania plików MSG i wyodrębniania ich zawartości HTML.
+
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
 - [Pobierz Aspose.Email dla .NET](https://releases.aspose.com/email/net/)

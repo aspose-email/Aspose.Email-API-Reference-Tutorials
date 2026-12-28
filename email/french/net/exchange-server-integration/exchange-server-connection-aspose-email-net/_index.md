@@ -154,20 +154,20 @@ Essayez d’implémenter cette connexion dans votre projet dès aujourd’hui et
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque qui facilite l'automatisation des e-mails sur les serveurs Exchange à l'aide de .NET.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque qui facilite l'automatisation des e-mails sur les serveurs Exchange à l'aide de .NET.
 
-2. **Puis-je utiliser Aspose.Email avec différentes versions de .NET ?**
-   - Oui, il prend en charge .NET Framework et .NET Core/5+/6+.
+**Puis-je utiliser Aspose.Email avec différentes versions de .NET ?**  
+Oui, il prend en charge .NET Framework et .NET Core/5+/6+.
 
-3. **Ai-je besoin d’une connexion Internet pour me connecter à mon serveur Exchange local ?**
-   - Une connexion Internet n'est nécessaire que si votre serveur nécessite une authentification sur le Web.
+**Ai-je besoin d’une connexion Internet pour me connecter à mon serveur Exchange local ?**  
+Une connexion Internet n'est nécessaire que si votre serveur nécessite une authentification sur le Web.
 
-4. **Comment gérer l'expiration de la licence pour Aspose.Email ?**
-   - Renouvelez votre licence via le [Page d'achat Aspose](https://purchase.aspose.com/buy) avant son expiration.
+**Comment gérer l'expiration de la licence pour Aspose.Email ?**  
+Renouvelez votre licence via le [Page d'achat Aspose](https://purchase.aspose.com/buy) avant son expiration.
 
-5. **Quels sont les problèmes courants lors de la connexion à Exchange Server ?**
-   - Les problèmes courants incluent des URL de serveur incorrectes, des informations d’identification non valides et des problèmes de connectivité réseau.
+**Quels sont les problèmes courants lors de la connexion à Exchange Server ?**  
+Les problèmes courants incluent des URL de serveur incorrectes, des informations d’identification non valides et des problèmes de connectivité réseau.
 
 ## Ressources
 

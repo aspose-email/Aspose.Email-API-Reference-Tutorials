@@ -137,16 +137,21 @@ Genom att följa den här guiden har du lärt dig hur du sparar ett kalenderobje
 Redo att implementera detta i dina projekt? Experimentera och se hur det kan effektivisera ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek som låter utvecklare arbeta med e-postmeddelanden, kalenderobjekt och mer sömlöst.
-2. **Hur hanterar jag filbehörigheter när jag sparar MSG-filer?**
-   - Se till att katalogen har skrivbehörighet; justera åtkomsträttigheterna om det behövs.
-3. **Kan jag ändra en befintlig MSG-fil med Aspose.Email?**
-   - Ja, använd `MapiMessage` klassmetoder för att ladda och uppdatera MSG-filer.
-4. **Vilka är några vanliga problem när man sparar kalenderobjekt som MSG?**
-   - Problemen inkluderar felaktiga sökvägar eller ej tillämpade licenser som begränsar funktionaliteten.
-5. **Finns det ett sätt att automatisera MSG-export i bulk?**
-   - Ja, upprepa `MapiCalendar` objektsamlingar och spara var och en med liknande kodlogik.
+
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek som låter utvecklare arbeta med e-postmeddelanden, kalenderobjekt och mer sömlöst.
+
+**Hur hanterar jag filbehörigheter när jag sparar MSG-filer?**  
+Se till att katalogen har skrivbehörighet; justera åtkomsträttigheterna om det behövs.
+
+**Kan jag ändra en befintlig MSG-fil med Aspose.Email?**  
+Ja, använd `MapiMessage` klassmetoder för att ladda och uppdatera MSG-filer.
+
+**Vilka är några vanliga problem när man sparar kalenderobjekt som MSG?**  
+Problemen inkluderar felaktiga sökvägar eller ej tillämpade licenser som begränsar funktionaliteten.
+
+**Finns det ett sätt att automatisera MSG-export i bulk?**  
+Ja, upprepa `MapiCalendar` objektsamlingar och spara var och en med liknande kodlogik.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

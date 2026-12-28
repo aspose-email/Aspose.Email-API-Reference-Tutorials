@@ -99,12 +99,16 @@ vCard（VCF）ファイルを MHTML 形式に効率的に変換する方法を�
 
 **Q: Can I convert a batch of EML files to MSG in one go?**  
 A: Yes. Loop through a directory, load each file with `MailMessage`, and call `save` for each output MSG.  
+
 **Q: What happens to embedded images during conversion?**  
 A: They are preserved as inline attachments and appear correctly in the resulting MSG or rendered HTML.  
+
 **Q: Is it possible to skip certain headers when converting?**  
 A: Use `MailMessageSaveOptions` to exclude specific headers or metadata if you need a lighter output.  
+
 **Q: Does the library support encrypted or password‑protected EML files?**  
 A: Decryption must be performed before loading; Aspose.Email can read the message once you provide the correct password.  
+
 **Q: How does “convert email attachments” work under the hood?**  
 A: The API copies each attachment stream into the target format’s attachment collection, ensuring no data loss.
 

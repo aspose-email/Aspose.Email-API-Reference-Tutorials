@@ -150,20 +150,20 @@ Sẵn sàng triển khai giải pháp này vào dự án của bạn? Hãy bắt
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for .NET được sử dụng để làm gì?**  
-   Đây là một thư viện mạnh mẽ để quản lý email, bao gồm đọc, viết và gửi chúng theo nhiều định dạng khác nhau.
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để quản lý email, bao gồm đọc, viết và gửi chúng theo nhiều định dạng khác nhau.
 
-2. **Tôi có thể gửi email HTML bằng Aspose.Email không?**  
-   Có, bạn có thể tạo và gửi email định dạng HTML bằng cách thiết lập `IsBodyHtml` thuộc tính thành đúng.
+**Tôi có thể gửi email HTML bằng Aspose.Email không?**  
+Có, bạn có thể tạo và gửi email định dạng HTML bằng cách thiết lập `IsBodyHtml` thuộc tính thành đúng.
 
-3. **Tôi phải xử lý lỗi xác thực SMTP như thế nào?**  
-   Đảm bảo thông tin đăng nhập của bạn là chính xác và máy chủ cho phép kết nối từ địa chỉ IP của bạn.
+**Tôi phải xử lý lỗi xác thực SMTP như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và máy chủ cho phép kết nối từ địa chỉ IP của bạn.
 
-4. **Aspose.Email có hỗ trợ tệp đính kèm trong tệp EML không?**  
-   Có, bạn có thể tải và gửi email có tệp đính kèm bằng cách sử dụng `MailMessage` lớp học.
+**Aspose.Email có hỗ trợ tệp đính kèm trong tệp EML không?**  
+Có, bạn có thể tải và gửi email có tệp đính kèm bằng cách sử dụng `MailMessage` lớp học.
 
-5. **Tôi có thể sử dụng thư viện này để xử lý email hàng loạt không?**  
-   Chắc chắn rồi! Bạn có thể tối ưu hóa hiệu suất bằng cách gửi nhiều email theo vòng lặp trong khi quản lý tài nguyên hiệu quả.
+**Tôi có thể sử dụng thư viện này để xử lý email hàng loạt không?**  
+Chắc chắn rồi! Bạn có thể tối ưu hóa hiệu suất bằng cách gửi nhiều email theo vòng lặp trong khi quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 

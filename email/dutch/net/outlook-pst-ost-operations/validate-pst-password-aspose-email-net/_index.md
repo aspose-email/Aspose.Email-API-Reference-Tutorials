@@ -136,16 +136,20 @@ Voor verdere verkenning kunt u de documentatie van Aspose.Email verder bestudere
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als het pad naar het PST-bestand onjuist is?**
-   - Ervoor zorgen `dataDir` verwijst naar de juiste map waar uw PST-bestanden zijn opgeslagen.
-2. **Hoe los ik problemen met wachtwoordvalidatie op?**
-   - Controleer het opgegeven wachtwoord nogmaals en zorg ervoor dat het overeenkomt met het wachtwoord in het PST-bestand.
-3. **Kan deze methode grote PST-bestanden efficiënt verwerken?**
-   - Ja, Aspose.Email is geoptimaliseerd voor het verwerken van grote bestanden. Houd echter wel het geheugengebruik in prestatiekritieke toepassingen in de gaten.
-4. **Is er een gratis versie van Aspose.Email beschikbaar?**
-   - Er is een proefversie beschikbaar waarmee u de mogelijkheden van de bibliotheek kunt testen voordat u tot aanschaf overgaat.
-5. **Waar kan ik meer informatie vinden over .NET-e-mailbeheer met Aspose?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en voorbeelden.
+**Wat moet ik doen als het pad naar het PST-bestand onjuist is?**  
+Ervoor zorgen `dataDir` verwijst naar de juiste map waar uw PST-bestanden zijn opgeslagen.
+
+**Hoe los ik problemen met wachtwoordvalidatie op?**  
+Controleer het opgegeven wachtwoord nogmaals en zorg ervoor dat het overeenkomt met het wachtwoord in het PST-bestand.
+
+**Kan deze methode grote PST-bestanden efficiënt verwerken?**  
+Ja, Aspose.Email is geoptimaliseerd voor het verwerken van grote bestanden. Houd echter wel het geheugengebruik in prestatiekritieke toepassingen in de gaten.
+
+**Is er een gratis versie van Aspose.Email beschikbaar?**  
+Er is een proefversie beschikbaar waarmee u de mogelijkheden van de bibliotheek kunt testen voordat u tot aanschaf overgaat.
+
+**Waar kan ik meer informatie vinden over .NET-e-mailbeheer met Aspose?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 

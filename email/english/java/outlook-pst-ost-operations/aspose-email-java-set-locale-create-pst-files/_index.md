@@ -135,16 +135,21 @@ In this tutorial, you've learned how to set a locale for your current thread and
 Ready to implement these solutions? Try out the steps outlined above and integrate them into your projects!
 
 ## FAQ Section
-1. **How do I set a specific locale for my Java application using Aspose.Email?**
-   - Use `CurrentThreadSettings.setLocale()` with the desired locale string, like "en-US".
-2. **Can I use Aspose.Email for batch processing of emails?**
-   - Yes, it’s designed to handle bulk operations efficiently.
-3. **What if my PST file creation fails due to insufficient permissions?**
-   - Ensure your application has write access to the specified directory path.
-4. **How can I obtain a temporary license for Aspose.Email Java?**
-   - Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
-5. **Where can I find more detailed documentation on Aspose.Email features?**
-   - Check out the comprehensive [Aspose Email Documentation](https://reference.aspose.com/email/java/).
+
+**How do I set a specific locale for my Java application using Aspose.Email?**  
+Use `CurrentThreadSettings.setLocale()` with the desired locale string, like "en-US".
+
+**Can I use Aspose.Email for batch processing of emails?**  
+Yes, it’s designed to handle bulk operations efficiently.
+
+**What if my PST file creation fails due to insufficient permissions?**  
+Ensure your application has write access to the specified directory path.
+
+**How can I obtain a temporary license for Aspose.Email Java?**  
+Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
+
+**Where can I find more detailed documentation on Aspose.Email features?**  
+Check out the comprehensive [Aspose Email Documentation](https://reference.aspose.com/email/java/).
 
 ## Resources
 - **Documentation**: Explore all functionalities [here](https://reference.aspose.com/email/java/).

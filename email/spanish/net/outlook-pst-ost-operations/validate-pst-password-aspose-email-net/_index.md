@@ -136,16 +136,20 @@ Para explorar más a fondo, considere profundizar en la documentación de Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si la ruta del archivo PST es incorrecta?**
-   - Asegurar `dataDir` señala el directorio correcto donde se almacenan sus archivos PST.
-2. **¿Cómo puedo solucionar errores de validación de contraseña?**
-   - Verifique nuevamente la contraseña proporcionada y asegúrese de que coincida con la configurada en el archivo PST.
-3. **¿Puede este método manejar archivos PST grandes de manera eficiente?**
-   - Sí, Aspose.Email está optimizado para manejar archivos grandes; sin embargo, monitoree el uso de memoria en aplicaciones de rendimiento crítico.
-4. **¿Existe una versión gratuita de Aspose.Email disponible?**
-   - Hay una versión de prueba disponible para probar las capacidades de la biblioteca antes de comprarla.
-5. **¿Dónde puedo encontrar más información sobre la gestión de correo electrónico .NET con Aspose?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos.
+**¿Qué pasa si la ruta del archivo PST es incorrecta?**  
+Asegurar `dataDir` señala el directorio correcto donde se almacenan sus archivos PST.
+
+**¿Cómo puedo solucionar errores de validación de contraseña?**  
+Verifique nuevamente la contraseña proporcionada y asegúrese de que coincida con la configurada en el archivo PST.
+
+**¿Puede este método manejar archivos PST grandes de manera eficiente?**  
+Sí, Aspose.Email está optimizado para manejar archivos grandes; sin embargo, monitoree el uso de memoria en aplicaciones de rendimiento crítico.
+
+**¿Existe una versión gratuita de Aspose.Email disponible?**  
+Hay una versión de prueba disponible para probar las capacidades de la biblioteca antes de comprarla.
+
+**¿Dónde puedo encontrar más información sobre la gestión de correo electrónico .NET con Aspose?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos.
 
 ## Recursos
 

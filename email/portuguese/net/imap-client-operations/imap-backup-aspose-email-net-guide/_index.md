@@ -188,20 +188,20 @@ Seguindo este guia, você aprendeu a se conectar a um servidor IMAP e fazer back
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de lidar com erros de autenticação com IMAP?**
-   - Verifique se suas credenciais estão corretas e se as configurações de autenticação de dois fatores estão configuradas corretamente na sua conta de e-mail.
+**Qual é a melhor maneira de lidar com erros de autenticação com IMAP?**  
+Verifique se suas credenciais estão corretas e se as configurações de autenticação de dois fatores estão configuradas corretamente na sua conta de e-mail.
 
-2. **Como posso otimizar o desempenho de backup para caixas de correio grandes?**
-   - Use o modo de conexão múltipla, ajuste os tamanhos dos lotes, se aplicável, e considere as restrições de largura de banda da rede.
+**Como posso otimizar o desempenho de backup para caixas de correio grandes?**  
+Use o modo de conexão múltipla, ajuste os tamanhos dos lotes, se aplicável, e considere as restrições de largura de banda da rede.
 
-3. **O Aspose.Email pode lidar com diferentes configurações de servidor IMAP?**
-   - Sim, ele suporta várias opções de segurança e configurações de conexão para acomodar diferentes requisitos de servidor.
+**O Aspose.Email pode lidar com diferentes configurações de servidor IMAP?**  
+Sim, ele suporta várias opções de segurança e configurações de conexão para acomodar diferentes requisitos de servidor.
 
-4. **É possível fazer backup de e-mails de várias contas simultaneamente?**
-   - Embora não seja diretamente suportado em uma única operação, você pode implementar o processamento paralelo para cada conta usando técnicas de multithreading.
+**É possível fazer backup de e-mails de várias contas simultaneamente?**  
+Embora não seja diretamente suportado em uma única operação, você pode implementar o processamento paralelo para cada conta usando técnicas de multithreading.
 
-5. **O que devo fazer se o processo de backup falhar no meio do caminho?**
-   - Revise os logs de erros para problemas específicos e certifique-se de que haja espaço em disco suficiente para a geração do arquivo PST.
+**O que devo fazer se o processo de backup falhar no meio do caminho?**  
+Revise os logs de erros para problemas específicos e certifique-se de que haja espaço em disco suficiente para a geração do arquivo PST.
 
 ## Recursos
 

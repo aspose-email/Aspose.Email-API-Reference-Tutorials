@@ -160,20 +160,20 @@ Questo tutorial ti ha guidato nella connessione a un server Exchange, nella crea
 
 ## Sezione FAQ
 
-1. **Che cosa sono i Servizi Web di Exchange (EWS)?**
-   - EWS fornisce accesso programmatico alle funzionalità di Exchange Server, consentendo l'interazione con e-mail, calendari, contatti, ecc.
+**Che cosa sono i Servizi Web di Exchange (EWS)?**  
+EWS fornisce accesso programmatico alle funzionalità di Exchange Server, consentendo l'interazione con e-mail, calendari, contatti, ecc.
 
-2. **Come posso ottenere una licenza temporanea per Aspose.Email?**
-   - Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
+**Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
 
-3. **Posso utilizzare Aspose.Email in un ambiente multi-thread?**
-   - Sì, ma gestisci le istanze in modo appropriato per evitare conflitti tra i thread.
+**Posso utilizzare Aspose.Email in un ambiente multi-thread?**  
+Sì, ma gestisci le istanze in modo appropriato per evitare conflitti tra i thread.
 
-4. **Quali sono i problemi più comuni durante la connessione a Exchange Server?**
-   - Problemi di connettività di rete, credenziali errate o tempi di inattività del server potrebbero causare errori di connessione.
+**Quali sono i problemi più comuni durante la connessione a Exchange Server?**  
+Problemi di connettività di rete, credenziali errate o tempi di inattività del server potrebbero causare errori di connessione.
 
-5. **Come posso ottimizzare le prestazioni di elaborazione delle email con Aspose.Email?**
-   - Utilizzare operazioni asincrone e tecniche di gestione delle risorse adeguate per una maggiore efficienza.
+**Come posso ottimizzare le prestazioni di elaborazione delle email con Aspose.Email?**  
+Utilizzare operazioni asincrone e tecniche di gestione delle risorse adeguate per una maggiore efficienza.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

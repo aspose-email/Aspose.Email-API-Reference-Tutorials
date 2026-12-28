@@ -128,16 +128,21 @@ Trong hướng dẫn này, bạn đã học cách khởi tạo máy khách Excha
 Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các chiến lược này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố xác thực với máy chủ Exchange?**
-   - Đảm bảo thông tin đăng nhập và URL máy chủ chính xác.
-2. **Aspose.Email có thể xử lý các tệp đính kèm email lớn một cách hiệu quả không?**
-   - Có, hãy sử dụng xử lý luồng để xử lý các tệp lớn.
-3. **Những trở ngại về hiệu suất thường gặp khi sử dụng Aspose.Email là gì?**
-   - Quản lý bộ nhớ không đúng cách và xử lý tệp đính kèm lớn có thể ảnh hưởng đến hiệu suất.
-4. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều môi trường .NET, bao gồm Core và Framework.
-5. **Tôi có thể tùy chỉnh thêm tùy chọn tải email như thế nào?**
-   - Khám phá các thông số bổ sung trong `EmlLoadOptions` để tinh chỉnh.
+
+**Làm thế nào để khắc phục sự cố xác thực với máy chủ Exchange?**  
+Đảm bảo thông tin đăng nhập và URL máy chủ chính xác.
+
+**Aspose.Email có thể xử lý các tệp đính kèm email lớn một cách hiệu quả không?**  
+Có, hãy sử dụng xử lý luồng để xử lý các tệp lớn.
+
+**Những trở ngại về hiệu suất thường gặp khi sử dụng Aspose.Email là gì?**  
+Quản lý bộ nhớ không đúng cách và xử lý tệp đính kèm lớn có thể ảnh hưởng đến hiệu suất.
+
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều môi trường .NET, bao gồm Core và Framework.
+
+**Tôi có thể tùy chỉnh thêm tùy chọn tải email như thế nào?**  
+Khám phá các thông số bổ sung trong `EmlLoadOptions` để tinh chỉnh.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

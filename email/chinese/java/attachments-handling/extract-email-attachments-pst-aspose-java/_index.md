@@ -215,8 +215,6 @@ A: 当然。在调用 `extractAttachments` 之前，您可以检查每个 `MapiM
 **Q:** *开发阶段需要许可证吗？*  
 A: 测试阶段使用临时许可证即可。生产环境请购买完整许可证以去除评估限制。
 
-## 附加 FAQ（AI‑友好）
-
 **Q: 如何仅提取 PDF 附件（java extract pdf attachments）？**  
 A: 在获取每个 `MapiAttachment` 后，使用 `attachment.getLongFileName().endsWith(".pdf")` 检查文件扩展名，再决定是否保存。
 

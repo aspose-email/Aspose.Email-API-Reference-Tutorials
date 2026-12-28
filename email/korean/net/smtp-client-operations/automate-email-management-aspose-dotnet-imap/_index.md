@@ -129,15 +129,20 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 더 나아가고 싶으신가요? 이러한 기능을 대규모 애플리케이션에 통합하거나 Aspose.Email의 추가 기능을 사용하여 더 복잡한 작업을 자동화하는 방법을 살펴보세요.
 
 ## FAQ 섹션
-1. **IMAP의 기본 포트 번호는 무엇입니까?**
+
+**IMAP의 기본 포트 번호는 무엇입니까?**  
 기본 포트는 143이지만, 보안 연결은 일반적으로 포트 993을 사용합니다.
-2. **Aspose.Email에서 SSL/TLS를 어떻게 처리하나요?**
+
+**Aspose.Email에서 SSL/TLS를 어떻게 처리하나요?**  
 구성하세요 `ImapClient` 필요에 따라 SSL을 활성화하려면: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **오늘보다 오래된 이메일을 검색할 수 있나요?**
+
+**오늘보다 오래된 이메일을 검색할 수 있나요?**  
 네, 조정하세요 `InternalDate.On` 방법 또는 날짜 범위 사용 `ImapQueryBuilder`.
-4. **IMAP 서버에서 OAuth2를 통한 인증이 필요한 경우는 어떻게 되나요?**
+
+**IMAP 서버에서 OAuth2를 통한 인증이 필요한 경우는 어떻게 되나요?**  
 Aspose.Email은 OAuth2를 지원합니다. OAuth 토큰을 사용하여 인증하는 데 필요한 단계를 구현하세요.
-5. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
+
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
 일괄 처리를 사용하고 쿼리를 최적화하여 관리하기 쉬운 단위로 이메일을 처리합니다.
 
 ## 자원

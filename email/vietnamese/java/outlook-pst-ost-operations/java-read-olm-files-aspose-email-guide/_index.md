@@ -174,14 +174,17 @@ Khám phá thêm các chức năng của thư viện Aspose.Email bằng cách t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp OLM là gì?**
-   - Tệp OLM là tệp dữ liệu được Mac Outlook sử dụng để lưu trữ email, danh bạ, lịch, v.v.
-   
-2. **Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**
-   - Sử dụng kỹ thuật xử lý hàng loạt và quản lý bộ nhớ hiệu quả để xử lý các tập dữ liệu lớn.
-3. **Aspose.Email có thể tích hợp với các ứng dụng email khác không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau để tích hợp với nhiều hệ thống khác nhau.
-4. **Nếu ứng dụng của tôi gặp sự cố trong quá trình xử lý thì sao?**
-   - Đảm bảo xử lý và sử dụng ngoại lệ đúng cách `try-finally` khối để quản lý tài nguyên hiệu quả.
-5. **Làm thế nào để cập nhật phiên bản thư viện trong Maven?**
-   - Sửa đổi `<version>` gắn thẻ vào `pom.xml` tập tin có số phiên bản mới nhất có sẵn từ Aspose [Kho lưu trữ Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**Tệp OLM là gì?**  
+Tệp OLM là tệp dữ liệu được Mac Outlook sử dụng để lưu trữ email, danh bạ, lịch, v.v.
+
+**Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**  
+Sử dụng kỹ thuật xử lý hàng loạt và quản lý bộ nhớ hiệu quả để xử lý các tập dữ liệu lớn.
+
+**Aspose.Email có thể tích hợp với các ứng dụng email khác không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau để tích hợp với nhiều hệ thống khác nhau.
+
+**Nếu ứng dụng của tôi gặp sự cố trong quá trình xử lý thì sao?**  
+Đảm bảo xử lý và sử dụng ngoại lệ đúng cách `try-finally` khối để quản lý tài nguyên hiệu quả.
+
+**Làm thế nào để cập nhật phiên bản thư viện trong Maven?**  
+Sửa đổi `<version>` gắn thẻ vào `pom.xml` tập tin có số phiên bản mới nhất có sẵn từ Aspose [Kho lưu trữ Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

@@ -176,20 +176,20 @@ By following this guide, you’ve learned how to modify various properties of an
 
 ## FAQ Section (H2)
 
-1. **What are the system requirements for using Aspose.Email for Java?**
-   - Ensure you have JDK 16 or later and include the library dependency in your project.
+**What are the system requirements for using Aspose.Email for Java?**  
+Ensure you have JDK 16 or later and include the library dependency in your project.
 
-2. **How do I handle exceptions when loading an email file?**
-   - Use try-catch blocks to manage potential IOExceptions during file operations.
+**How do I handle exceptions when loading an email file?**  
+Use try-catch blocks to manage potential IOExceptions during file operations.
 
-3. **Can I modify attachments with Aspose.Email for Java?**
-   - Yes, you can manipulate attachments using methods provided by the library.
+**Can I modify attachments with Aspose.Email for Java?**  
+Yes, you can manipulate attachments using methods provided by the library.
 
-4. **Is it possible to send emails directly through Aspose.Email?**
-   - While Aspose.Email focuses on manipulation and parsing, integration with SMTP clients is possible for sending capabilities.
+**Is it possible to send emails directly through Aspose.Email?**  
+While Aspose.Email focuses on manipulation and parsing, integration with SMTP clients is possible for sending capabilities.
 
-5. **How do I resolve memory issues when processing large email files?**
-   - Optimize your code by managing object lifecycles carefully and consider processing emails in smaller batches.
+**How do I resolve memory issues when processing large email files?**  
+Optimize your code by managing object lifecycles carefully and consider processing emails in smaller batches.
 
 ## Resources
 

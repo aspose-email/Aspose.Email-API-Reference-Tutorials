@@ -174,16 +174,21 @@ Sie haben nun gelernt, wie Sie einen EWS-Client mit Aspose.Email für .NET einri
 Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren, und sehen Sie, wie sie Ihre Aufgabenverwaltungsprozesse optimieren!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Authentifizierungsfehlern bei Aspose.Email um?**
-   - Stellen Sie sicher, dass die angegebenen Anmeldeinformationen korrekt sind und Sie über die erforderlichen Berechtigungen für den Zugriff auf EWS verfügen.
-2. **Kann ich mit diesem Setup Aufgaben aus mehreren Postfächern abrufen?**
-   - Ja, durch die Änderung der `mailboxUri` auf verschiedene Postfächer verweisen.
-3. **Was ist, wenn mein Server SSL/TLS-Verbindungen erfordert?**
-   - Konfigurieren Sie Ihren Netzwerkclient, um bei Bedarf sichere Verbindungen zu erzwingen.
-4. **Ist Aspose.Email für .NET mit allen Exchange-Versionen kompatibel?**
-   - Es werden mehrere Versionen unterstützt. Überprüfen Sie jedoch immer die spezifische Versionskompatibilität in der Dokumentation.
-5. **Wie behebe ich Verbindungsprobleme mit EWS?**
-   - Überprüfen Sie die Serververfügbarkeit und Netzwerkkonfigurationen. Sehen Sie sich die Protokolle auf detaillierte Fehlermeldungen an.
+
+**Wie gehe ich mit Authentifizierungsfehlern bei Aspose.Email um?**  
+Stellen Sie sicher, dass die angegebenen Anmeldeinformationen korrekt sind und Sie über die erforderlichen Berechtigungen für den Zugriff auf EWS verfügen.
+
+**Kann ich mit diesem Setup Aufgaben aus mehreren Postfächern abrufen?**  
+Ja, durch die Änderung der `mailboxUri` auf verschiedene Postfächer verweisen.
+
+**Was ist, wenn mein Server SSL/TLS-Verbindungen erfordert?**  
+Konfigurieren Sie Ihren Netzwerkclient, um bei Bedarf sichere Verbindungen zu erzwingen.
+
+**Ist Aspose.Email für .NET mit allen Exchange-Versionen kompatibel?**  
+Es werden mehrere Versionen unterstützt. Überprüfen Sie jedoch immer die spezifische Versionskompatibilität in der Dokumentation.
+
+**Wie behebe ich Verbindungsprobleme mit EWS?**  
+Überprüfen Sie die Serververfügbarkeit und Netzwerkkonfigurationen. Sehen Sie sich die Protokolle auf detaillierte Fehlermeldungen an.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

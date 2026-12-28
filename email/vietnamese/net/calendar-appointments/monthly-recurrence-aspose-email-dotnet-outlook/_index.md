@@ -168,16 +168,21 @@ Chúng tôi đã đề cập đến cách thiết lập các mẫu lặp lại h
 Khám phá các tính năng bổ sung của Aspose.Email hoặc thử nghiệm các quy tắc lặp lại khác nhau để điều chỉnh giải pháp phù hợp hơn với yêu cầu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện toàn diện được sử dụng để xử lý email trong các ứng dụng .NET.
-2. **Làm thế nào để thiết lập phiên bản dùng thử của Aspose.Email?**
-   - Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/) để bắt đầu thử nghiệm đầy đủ tính năng mà không có giới hạn.
-3. **Tôi có thể tùy chỉnh các mẫu lặp lại ngoài khoảng thời gian hàng tháng không?**
-   - Có, Aspose.Email hỗ trợ nhiều quy tắc lặp lại khác nhau bao gồm các mẫu hàng ngày, hàng tuần và hàng năm.
-4. **Tôi phải làm sao nếu nhiệm vụ của tôi cần điều chỉnh sau khi thiết lập chế độ lặp lại?**
-   - Bạn có thể sửa đổi chi tiết tác vụ trực tiếp trong Outlook hoặc điều chỉnh logic mã để phản ánh những thay đổi trong lịch trình của bạn.
-5. **Aspose.Email xử lý các múi giờ khác nhau như thế nào?**
-   - Tính năng này cho phép bạn chỉ định múi giờ địa phương, đảm bảo các tác vụ của bạn phù hợp với cài đặt khu vực.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện được sử dụng để xử lý email trong các ứng dụng .NET.
+
+**Làm thế nào để thiết lập phiên bản dùng thử của Aspose.Email?**  
+Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/) để bắt đầu thử nghiệm đầy đủ tính năng mà không có giới hạn.
+
+**Tôi có thể tùy chỉnh các mẫu lặp lại ngoài khoảng thời gian hàng tháng không?**  
+Có, Aspose.Email hỗ trợ nhiều quy tắc lặp lại khác nhau bao gồm các mẫu hàng ngày, hàng tuần và hàng năm.
+
+**Tôi phải làm sao nếu nhiệm vụ của tôi cần điều chỉnh sau khi thiết lập chế độ lặp lại?**  
+Bạn có thể sửa đổi chi tiết tác vụ trực tiếp trong Outlook hoặc điều chỉnh logic mã để phản ánh những thay đổi trong lịch trình của bạn.
+
+**Aspose.Email xử lý các múi giờ khác nhau như thế nào?**  
+Tính năng này cho phép bạn chỉ định múi giờ địa phương, đảm bảo các tác vụ của bạn phù hợp với cài đặt khu vực.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)

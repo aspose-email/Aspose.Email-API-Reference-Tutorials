@@ -200,16 +200,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện mạnh mẽ để xử lý email trong các ứng dụng Java.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn trong Mail Merge?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến và tối ưu hóa cấu trúc dữ liệu của bạn.
-3. **Tôi có thể sử dụng chỗ giữ chỗ khác ngoài văn bản trong mẫu không?**
-   - Có, bạn có thể sử dụng các thói quen tùy chỉnh để tạo nội dung động.
-4. **Những vấn đề thường gặp trong quá trình thiết lập Mail Merge là gì?**
-   - Kiểm tra xem tên giữ chỗ có không đúng hoặc cột nguồn dữ liệu không khớp không.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Truy cập diễn đàn Aspose hoặc kênh hỗ trợ chính thức của họ.
+**Aspose.Email cho Java là gì?**  
+Một thư viện mạnh mẽ để xử lý email trong các ứng dụng Java.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Mail Merge?**  
+Hãy cân nhắc sử dụng API phát trực tuyến và tối ưu hóa cấu trúc dữ liệu của bạn.
+
+**Tôi có thể sử dụng chỗ giữ chỗ khác ngoài văn bản trong mẫu không?**  
+Có, bạn có thể sử dụng các thói quen tùy chỉnh để tạo nội dung động.
+
+**Những vấn đề thường gặp trong quá trình thiết lập Mail Merge là gì?**  
+Kiểm tra xem tên giữ chỗ có không đúng hoặc cột nguồn dữ liệu không khớp không.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Truy cập diễn đàn Aspose hoặc kênh hỗ trợ chính thức của họ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/java/)

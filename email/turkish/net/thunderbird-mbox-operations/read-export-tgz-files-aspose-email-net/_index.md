@@ -155,16 +155,20 @@ Artık Aspose.Email for .NET kullanarak TGZ dosyalarını nasıl okuyup dışa a
 
 ## SSS Bölümü
 
-1. **TGZ dosyası nedir?**
-   - TGZ dosyası, Unix tabanlı sistemlerde yaygın olarak kullanılan GZIP ile sıkıştırılmış bir tarball'dır.
-2. **Aspose.Email for .NET'i Windows'da kullanabilir miyim?**
-   - Evet, Aspose.Email Windows ortamlarıyla tam uyumludur.
-3. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını optimize edin ve dosyaları parçalar halinde işlemeyi düşünün.
-4. **Aspose.Email'i kullanmak için lisansa ihtiyacım var mı?**
-   - Başlangıçta ücretsiz deneme sürümü kullanılabilir; ancak üretim için lisans satın alınması gerekir.
-5. **Bu kütüphaneyi kullanmak için sistem gereksinimleri nelerdir?**
-   - Ortamınızın .NET Framework veya .NET Core'u desteklediğinden emin olun.
+**TGZ dosyası nedir?**  
+TGZ dosyası, Unix tabanlı sistemlerde yaygın olarak kullanılan GZIP ile sıkıştırılmış bir tarball'dır.
+
+**Aspose.Email for .NET'i Windows'da kullanabilir miyim?**  
+Evet, Aspose.Email Windows ortamlarıyla tam uyumludur.
+
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını optimize edin ve dosyaları parçalar halinde işlemeyi düşünün.
+
+**Aspose.Email'i kullanmak için lisansa ihtiyacım var mı?**  
+Başlangıçta ücretsiz deneme sürümü kullanılabilir; ancak üretim için lisans satın alınması gerekir.
+
+**Bu kütüphaneyi kullanmak için sistem gereksinimleri nelerdir?**  
+Ortamınızın .NET Framework veya .NET Core'u desteklediğinden emin olun.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/email/net/)

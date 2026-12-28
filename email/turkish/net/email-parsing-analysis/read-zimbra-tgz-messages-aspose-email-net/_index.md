@@ -145,16 +145,21 @@ Uygulamaya hazır mısınız? E-posta yönetim çözümlerinizi bugün geliştir
 ## SSS Bölümü
 
 ### Sık Sorulan Sorular:
-1. **Zimbra TGZ formatı nedir?**
-   - Zimbra sunucularının e-postaları depolamak için kullandığı özel bir arşiv biçimi.
-2. **Büyük TGZ dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - İletileri toplu olarak işleyin veya eşzamansız yöntemleri kullanın.
-3. **Aspose.Email, Zimbra TGZ haricindeki e-posta formatlarını da okuyabilir mi?**
-   - Evet, PST, OST ve MSG dahil olmak üzere geniş bir format yelpazesini destekler.
-4. **Arşivi okurken hatalarla karşılaşırsam ne olur?**
-   - Dosya yolu doğruluğunu doğrulayın, erişim izinlerini denetleyin ve içgörüler için istisna mesajlarını inceleyin.
-5. **Aspose.Email kullanıcıları için destek mevcut mu?**
-   - Evet, yardım mevcuttur [Aspose'nin forumu](https://forum.aspose.com/c/email/10).
+
+**Zimbra TGZ formatı nedir?**  
+Zimbra sunucularının e-postaları depolamak için kullandığı özel bir arşiv biçimi.
+
+**Büyük TGZ dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+İletileri toplu olarak işleyin veya eşzamansız yöntemleri kullanın.
+
+**Aspose.Email, Zimbra TGZ haricindeki e-posta formatlarını da okuyabilir mi?**  
+Evet, PST, OST ve MSG dahil olmak üzere geniş bir format yelpazesini destekler.
+
+**Arşivi okurken hatalarla karşılaşırsam ne olur?**  
+Dosya yolu doğruluğunu doğrulayın, erişim izinlerini denetleyin ve içgörüler için istisna mesajlarını inceleyin.
+
+**Aspose.Email kullanıcıları için destek mevcut mu?**  
+Evet, yardım mevcuttur [Aspose'nin forumu](https://forum.aspose.com/c/email/10).
 
 ## Kaynaklar
 

@@ -144,8 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 Các bước tiếp theo bao gồm tìm hiểu sâu hơn về các tính năng nâng cao của Aspose.Email hoặc tùy chỉnh thiết lập máy khách POP3 để đáp ứng các nhu cầu cụ thể trong dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Chế độ đa kết nối trong Aspose.Email cho .NET là gì?**
-   - Chế độ đa kết nối cho phép nhiều kết nối đồng thời tới máy chủ POP3, nâng cao tốc độ và hiệu quả truy xuất dữ liệu.
-   
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager để thêm Aspose.Email vào dự án của bạn.
+
+**Chế độ đa kết nối trong Aspose.Email cho .NET là gì?**  
+Chế độ đa kết nối cho phép nhiều kết nối đồng thời tới máy chủ POP3, nâng cao tốc độ và hiệu quả truy xuất dữ liệu.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager để thêm Aspose.Email vào dự án của bạn.

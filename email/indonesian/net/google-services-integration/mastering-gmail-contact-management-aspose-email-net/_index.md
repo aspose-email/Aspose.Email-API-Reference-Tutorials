@@ -166,16 +166,20 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kedaluwarsa token?**
-   - Gunakan token penyegaran untuk memperoleh token akses baru sesuai kebutuhan.
-2. **Bisakah saya membuat kontak dengan bidang khusus?**
-   - Ya, Aspose.Email mendukung berbagai atribut kontak.
-3. **Bagaimana jika panggilan API saya gagal sewaktu-waktu?**
-   - Terapkan logika percobaan ulang dan pastikan stabilitas jaringan sebelum mengeksekusi permintaan.
-4. **Apakah ada dukungan untuk lingkungan multibahasa?**
-   - Aspose.Email dirancang agar serbaguna di berbagai platform pengembangan.
-5. **Bagaimana saya dapat mengamankan kredensial klien?**
-   - Simpan dengan aman menggunakan variabel lingkungan atau sistem brankas yang aman.
+**Bagaimana cara menangani kedaluwarsa token?**  
+Gunakan token penyegaran untuk memperoleh token akses baru sesuai kebutuhan.
+
+**Bisakah saya membuat kontak dengan bidang khusus?**  
+Ya, Aspose.Email mendukung berbagai atribut kontak.
+
+**Bagaimana jika panggilan API saya gagal sewaktu-waktu?**  
+Terapkan logika percobaan ulang dan pastikan stabilitas jaringan sebelum mengeksekusi permintaan.
+
+**Apakah ada dukungan untuk lingkungan multibahasa?**  
+Aspose.Email dirancang agar serbaguna di berbagai platform pengembangan.
+
+**Bagaimana saya dapat mengamankan kredensial klien?**  
+Simpan dengan aman menggunakan variabel lingkungan atau sistem brankas yang aman.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

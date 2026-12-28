@@ -138,16 +138,21 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke server IMAP menggun
 Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur tambahan yang ditawarkan oleh Aspose.Email, seperti menangani lampiran atau mengirim email melalui SMTP.
 
 ## Bagian FAQ (H2)
-1. **Apa tujuan utama menggunakan Aspose.Email untuk .NET?**
-   - Digunakan untuk mengelola operasi email secara terprogram dalam aplikasi .NET.
-2. **Bagaimana cara menangani beberapa server IMAP dengan Aspose.Email?**
-   - Anda dapat membuat instance terpisah `ImapClient` objek untuk setiap koneksi server.
-3. **Bisakah saya menggunakan Aspose.Email untuk mengirim email juga?**
-   - Ya, Aspose.Email juga mendukung SMTP untuk mengirim email.
-4. **Apa yang harus saya lakukan jika koneksi IMAP saya gagal?**
-   - Verifikasi kredensial dan pengaturan jaringan Anda; konsultasikan [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan.
-5. **Bagaimana saya dapat memperluas tutorial ini untuk menangani lampiran email?**
-   - Jelajahi fitur penanganan lampiran Aspose.Email dalam dokumentasinya.
+
+**Apa tujuan utama menggunakan Aspose.Email untuk .NET?**  
+Digunakan untuk mengelola operasi email secara terprogram dalam aplikasi .NET.
+
+**Bagaimana cara menangani beberapa server IMAP dengan Aspose.Email?**  
+Anda dapat membuat instance terpisah `ImapClient` objek untuk setiap koneksi server.
+
+**Bisakah saya menggunakan Aspose.Email untuk mengirim email juga?**  
+Ya, Aspose.Email juga mendukung SMTP untuk mengirim email.
+
+**Apa yang harus saya lakukan jika koneksi IMAP saya gagal?**  
+Verifikasi kredensial dan pengaturan jaringan Anda; konsultasikan [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan.
+
+**Bagaimana saya dapat memperluas tutorial ini untuk menangani lampiran email?**  
+Jelajahi fitur penanganan lampiran Aspose.Email dalam dokumentasinya.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Email .NET](https://reference.aspose.com/email/net/)

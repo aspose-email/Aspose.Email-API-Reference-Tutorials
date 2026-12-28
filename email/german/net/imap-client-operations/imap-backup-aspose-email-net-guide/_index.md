@@ -188,20 +188,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Email für .NET eine V
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich am besten mit Authentifizierungsfehlern bei IMAP um?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass die Einstellungen für die Zwei-Faktor-Authentifizierung in Ihrem E-Mail-Konto richtig konfiguriert sind.
+**Wie gehe ich am besten mit Authentifizierungsfehlern bei IMAP um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass die Einstellungen für die Zwei-Faktor-Authentifizierung in Ihrem E-Mail-Konto richtig konfiguriert sind.
 
-2. **Wie kann ich die Sicherungsleistung für große Postfächer optimieren?**
-   - Verwenden Sie den Mehrfachverbindungsmodus, passen Sie die Batchgrößen gegebenenfalls an und berücksichtigen Sie Einschränkungen der Netzwerkbandbreite.
+**Wie kann ich die Sicherungsleistung für große Postfächer optimieren?**  
+Verwenden Sie den Mehrfachverbindungsmodus, passen Sie die Batchgrößen gegebenenfalls an und berücksichtigen Sie Einschränkungen der Netzwerkbandbreite.
 
-3. **Kann Aspose.Email verschiedene IMAP-Serverkonfigurationen verarbeiten?**
-   - Ja, es unterstützt verschiedene Sicherheitsoptionen und Verbindungseinstellungen, um unterschiedlichen Serveranforderungen gerecht zu werden.
+**Kann Aspose.Email verschiedene IMAP-Serverkonfigurationen verarbeiten?**  
+Ja, es unterstützt verschiedene Sicherheitsoptionen und Verbindungseinstellungen, um unterschiedlichen Serveranforderungen gerecht zu werden.
 
-4. **Ist es möglich, E-Mails von mehreren Konten gleichzeitig zu sichern?**
-   - Obwohl dies in einer einzelnen Operation nicht direkt unterstützt wird, können Sie mithilfe von Multithreading-Techniken eine parallele Verarbeitung für jedes Konto implementieren.
+**Ist es möglich, E-Mails von mehreren Konten gleichzeitig zu sichern?**  
+Obwohl dies in einer einzelnen Operation nicht direkt unterstützt wird, können Sie mithilfe von Multithreading-Techniken eine parallele Verarbeitung für jedes Konto implementieren.
 
-5. **Was soll ich tun, wenn der Sicherungsvorgang mittendrin fehlschlägt?**
-   - Überprüfen Sie die Fehlerprotokolle auf bestimmte Probleme und stellen Sie sicher, dass für die PST-Dateigenerierung ausreichend Speicherplatz verfügbar ist.
+**Was soll ich tun, wenn der Sicherungsvorgang mittendrin fehlschlägt?**  
+Überprüfen Sie die Fehlerprotokolle auf bestimmte Probleme und stellen Sie sicher, dass für die PST-Dateigenerierung ausreichend Speicherplatz verfügbar ist.
 
 ## Ressourcen
 

@@ -108,16 +108,22 @@ När du arbetar med Aspose.Email i .NET-applikationer, tänk på dessa prestanda
 Genom den här handledningen har du lärt dig hur du laddar ett e-postmeddelande med Aspose.Email och visar dess mottagarinformation. Denna grundläggande kunskap kan utökas för att bygga mer komplexa e-postbehandlingsprogram eller integreras med andra system.
 Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Email för .NET, till exempel att skicka e-postmeddelanden eller konvertera mellan olika e-postformat. Experimentera med biblioteket för att upptäcka hur det kan passa in i dina projekt.
 ## FAQ-sektion
-1. **Vad är MapiMessage?**
-   - Det är en klass i Aspose.Email som används för att hantera MAPI-formaterade meddelanden.
-2. **Hur kommer jag igång med Aspose.Email för .NET?**
-   - Installera biblioteket via NuGet och konfigurera din licens.
-3. **Kan jag behandla e-postmeddelanden från andra format än MSG?**
-   - Ja, Aspose.Email stöder olika e-postformat som EML, MBOX, etc.
-4. **Vilka är vanliga problem när man använder Aspose.Email för .NET?**
-   - Vanliga problem inkluderar fel i sökvägen till filer och begränsningar av olicensierade funktioner; se till att inställningarna är korrekta för att undvika dessa.
-5. **Hur kan jag optimera prestandan med stora e-postdatauppsättningar?**
-   - Använd asynkron bearbetning och hantera minne effektivt genom att kassera objekt efter användning.
+
+**Vad är MapiMessage?**  
+Det är en klass i Aspose.Email som används för att hantera MAPI-formaterade meddelanden.
+
+**Hur kommer jag igång med Aspose.Email för .NET?**  
+Installera biblioteket via NuGet och konfigurera din licens.
+
+**Kan jag behandla e-postmeddelanden från andra format än MSG?**  
+Ja, Aspose.Email stöder olika e-postformat som EML, MBOX, etc.
+
+**Vilka är vanliga problem när man använder Aspose.Email för .NET?**  
+Vanliga problem inkluderar fel i sökvägen till filer och begränsningar av olicensierade funktioner; se till att inställningarna är korrekta för att undvika dessa.
+
+**Hur kan jag optimera prestandan med stora e-postdatauppsättningar?**  
+Använd asynkron bearbetning och hantera minne effektivt genom att kassera objekt efter användning.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)
 - **Ladda ner**: [Aspose e-postmeddelanden](https://releases.aspose.com/email/net/)

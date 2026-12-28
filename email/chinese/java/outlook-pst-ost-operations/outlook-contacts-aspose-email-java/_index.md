@@ -152,11 +152,15 @@ contact.save(dataDir + "V30.vcf", opt);
 准备好了吗？尝试在您的项目中实施这些解决方案，看看它们如何简化您的联系人管理流程！
 
 ## 常见问题解答部分
-1. **如何使用 Maven 安装 Aspose.Email for Java？**
-   - 将上面提供的依赖片段添加到您的 `pom.xml` 文件并运行 Maven 更新。
-2. **我可以使用此库创建 VCard 4.0 联系人吗？**
-   - 是的，调整 `VCardSaveOptions.setVersion()` 使用方法 `VCardVersion。V40`.
-3. **如果我的执照不被认可怎么办？**
-   - 确保您的许可证文件路径正确且在创建任何对象之前已应用该路径。
-4. **保存联系人时如何处理异常？**
-   - 将保存操作包装在 try-catch 块中以管理 `IOException` 或其他相关例外情况。
+
+**如何使用 Maven 安装 Aspose.Email for Java？**  
+将上面提供的依赖片段添加到您的 `pom.xml` 文件并运行 Maven 更新。
+
+**我可以使用此库创建 VCard 4.0 联系人吗？**  
+是的，调整 `VCardSaveOptions.setVersion()` 使用方法 `VCardVersion。V40`.
+
+**如果我的执照不被认可怎么办？**  
+确保您的许可证文件路径正确且在创建任何对象之前已应用该路径。
+
+**保存联系人时如何处理异常？**  
+将保存操作包装在 try-catch 块中以管理 `IOException` 或其他相关例外情况。

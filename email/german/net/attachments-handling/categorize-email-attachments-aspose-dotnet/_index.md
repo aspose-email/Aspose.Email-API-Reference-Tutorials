@@ -128,11 +128,21 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie E-Mail-Anhänge 
 Um die Funktionen von Aspose.Email noch weiter zu erkunden, können Sie tiefer in die Materie eintauchen oder zusätzliche Integrationsmöglichkeiten mit anderen Systemen erkunden, um das volle Potenzial auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen Inline- und normalen Anhängen?**  Inline-Anhänge sind in den E-Mail-Text eingebettet (z. B. Bilder in HTML-E-Mails), während normale Anhänge separate Dateien sind, die an die E-Mail angehängt werden.
-2. **Wie verarbeite ich große Mengen an E-Mails effizient mit Aspose.Email?** Erwägen Sie die Stapelverarbeitung von E-Mails und die Nutzung asynchroner Vorgänge, sofern möglich.
-3. **Kann Aspose.Email mit anderen E-Mail-Formaten als MSG arbeiten?** Ja, Aspose.Email unterstützt verschiedene E-Mail-Formate, darunter EML, MBOX und mehr.
-4. **Was passiert, wenn beim Laden der Nachrichten ein Fehler auftritt?** Stellen Sie sicher, dass die Dateipfade korrekt sind und dass Sie über die entsprechenden Berechtigungen für den Zugriff auf die Dateien verfügen.
-5. **Wie kann ich die Speichernutzung beim Arbeiten mit großen Anhängen optimieren?** Entsorgen Sie Objekte entsprechend und verwenden Sie Streaming-Techniken zur Verarbeitung großer Datenmengen.
+
+**Was ist der Unterschied zwischen Inline- und normalen Anhängen?**  
+Inline-Anhänge sind in den E-Mail-Text eingebettet (z. B. Bilder in HTML-E-Mails), während normale Anhänge separate Dateien sind, die an die E-Mail angehängt werden.
+
+**Wie verarbeite ich große Mengen an E-Mails effizient mit Aspose.Email?**  
+Erwägen Sie die Stapelverarbeitung von E-Mails und die Nutzung asynchroner Vorgänge, sofern möglich.
+
+**Kann Aspose.Email mit anderen E-Mail-Formaten als MSG arbeiten?**  
+Ja, Aspose.Email unterstützt verschiedene E-Mail-Formate, darunter EML, MBOX und mehr.
+
+**Was passiert, wenn beim Laden der Nachrichten ein Fehler auftritt?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und dass Sie über die entsprechenden Berechtigungen für den Zugriff auf die Dateien verfügen.
+
+**Wie kann ich die Speichernutzung beim Arbeiten mit großen Anhängen optimieren?**  
+Entsorgen Sie Objekte entsprechend und verwenden Sie Streaming-Techniken zur Verarbeitung großer Datenmengen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

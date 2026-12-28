@@ -172,20 +172,20 @@ Bu çözümü uygulamaya hazır mısınız? Bugün kodlamaya başlayın!
 
 ## SSS Bölümü
 
-1. **POP3 sunucularında kimlik doğrulama hatalarını nasıl halledebilirim?**
-   - Kullanıcı adınızı, şifrenizi ve sunucu ayarlarınızı iki kez kontrol edin. Gmail kullanıyorsanız hesabınızın daha az güvenli uygulamalara izin verdiğinden emin olun.
+**POP3 sunucularında kimlik doğrulama hatalarını nasıl halledebilirim?**  
+Kullanıcı adınızı, şifrenizi ve sunucu ayarlarınızı iki kez kontrol edin. Gmail kullanıyorsanız hesabınızın daha az güvenli uygulamalara izin verdiğinden emin olun.
 
-2. **Aspose.Email for .NET'i herhangi bir platformda kullanabilir miyim?**
-   - Evet, Windows, Linux ve macOS dahil olmak üzere çeşitli platformları destekler.
+**Aspose.Email for .NET'i herhangi bir platformda kullanabilir miyim?**  
+Evet, Windows, Linux ve macOS dahil olmak üzere çeşitli platformları destekler.
 
-3. **POP3'ü IMAP'e tercih etmenin güvenlik açısından etkileri nelerdir?**
-   - POP3 genellikle e-postaları yerel bir cihaza indirir; bu da e-postaları sunucuda tutan IMAP ile karşılaştırıldığında, düzgün yönetilmediği takdirde daha az güvenli olabilir.
+**POP3'ü IMAP'e tercih etmenin güvenlik açısından etkileri nelerdir?**  
+POP3 genellikle e-postaları yerel bir cihaza indirir; bu da e-postaları sunucuda tutan IMAP ile karşılaştırıldığında, düzgün yönetilmediği takdirde daha az güvenli olabilir.
 
-4. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
 
-5. **Pop3Client'ı yapılandırırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış sunucu ayarları, güvenlik duvarı kısıtlamaları veya güncel olmayan kimlik bilgilerinin kullanılması yer alır.
+**Pop3Client'ı yapılandırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış sunucu ayarları, güvenlik duvarı kısıtlamaları veya güncel olmayan kimlik bilgilerinin kullanılması yer alır.
 
 ## Kaynaklar
 

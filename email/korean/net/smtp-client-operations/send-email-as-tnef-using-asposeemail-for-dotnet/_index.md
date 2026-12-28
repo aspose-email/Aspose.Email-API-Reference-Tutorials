@@ -155,20 +155,20 @@ TNEF로 이메일을 보내는 몇 가지 실용적인 응용 프로그램은 �
 
 ## FAQ 섹션
 
-1. **TNEF란 무엇인가요?**
-   - TNEF는 Transport Neutral Encapsulation Format의 약자로, Outlook에서 풍부한 콘텐츠 첨부 파일을 보내는 데 사용됩니다.
-   
-2. **Aspose.Email을 다른 .NET 프레임워크와 함께 사용할 수 있나요?**
-   - 네, .NET의 특정 버전과의 호환성을 보장하세요.
+**TNEF란 무엇인가요?**  
+TNEF는 Transport Neutral Encapsulation Format의 약자로, Outlook에서 풍부한 콘텐츠 첨부 파일을 보내는 데 사용됩니다.
 
-3. **TNEF를 사용하여 이메일 암호화를 어떻게 처리합니까?**
-   - 사용하세요 `SecurityOptions` 에 있는 재산 `SmtpClient` 보안 설정을 구성합니다.
+**Aspose.Email을 다른 .NET 프레임워크와 함께 사용할 수 있나요?**  
+네, .NET의 특정 버전과의 호환성을 보장하세요.
 
-4. **SMTP 서버가 TNEF를 지원하지 않으면 어떻게 되나요?**
-   - 다른 서버를 선택하거나 애플리케이션의 기능을 조정해야 할 수도 있습니다.
+**TNEF를 사용하여 이메일 암호화를 어떻게 처리합니까?**  
+사용하세요 `SecurityOptions` 에 있는 재산 `SmtpClient` 보안 설정을 구성합니다.
 
-5. **Aspose.Email for .NET에서 자주 발생하는 문제는 어떻게 해결할 수 있나요?**
-   - 를 참조하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원 및 문제 해결 팁을 확인하세요.
+**SMTP 서버가 TNEF를 지원하지 않으면 어떻게 되나요?**  
+다른 서버를 선택하거나 애플리케이션의 기능을 조정해야 할 수도 있습니다.
+
+**Aspose.Email for .NET에서 자주 발생하는 문제는 어떻게 해결할 수 있나요?**  
+를 참조하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원 및 문제 해결 팁을 확인하세요.
 
 ## 자원
 

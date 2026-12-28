@@ -129,20 +129,20 @@ Teraz wiesz, jak połączyć się z serwerem POP3 za pomocą Aspose.Email dla .N
 
 ## Sekcja FAQ
 
-1. **Czym jest POP3?**
-   - POP3 to skrót od protokołu pocztowego Post Office Protocol w wersji 3, używanego do pobierania wiadomości e-mail z serwera.
+**Czym jest POP3?**  
+POP3 to skrót od protokołu pocztowego Post Office Protocol w wersji 3, używanego do pobierania wiadomości e-mail z serwera.
 
-2. **Jak radzić sobie z błędami połączenia w Aspose.Email?**
-   - Stosuj bloki try-catch w logice połączenia i sprawdzaj komunikaty o błędach serwera.
+**Jak radzić sobie z błędami połączenia w Aspose.Email?**  
+Stosuj bloki try-catch w logice połączenia i sprawdzaj komunikaty o błędach serwera.
 
-3. **Czy Aspose.Email można używać w aplikacjach wieloplatformowych?**
-   - Tak, obsługuje platformę .NET Core/Standard, co czyni ją odpowiednią do tworzenia oprogramowania międzyplatformowego.
+**Czy Aspose.Email można używać w aplikacjach wieloplatformowych?**  
+Tak, obsługuje platformę .NET Core/Standard, co czyni ją odpowiednią do tworzenia oprogramowania międzyplatformowego.
 
-4. **Jakie kwestie bezpieczeństwa należy brać pod uwagę korzystając z protokołu POP3?**
-   - Zawsze używaj bezpiecznych portów (takich jak 995) i włączaj protokół SSL/TLS, aby chronić swoje dane uwierzytelniające.
+**Jakie kwestie bezpieczeństwa należy brać pod uwagę korzystając z protokołu POP3?**  
+Zawsze używaj bezpiecznych portów (takich jak 995) i włączaj protokół SSL/TLS, aby chronić swoje dane uwierzytelniające.
 
-5. **Jak dostosować pobieranie poczty e-mail za pomocą Aspose.Email?**
-   - Użyj filtrów i kryteriów wyszukiwania udostępnionych przez bibliotekę, aby szczegółowo określić, które wiadomości e-mail chcesz pobrać.
+**Jak dostosować pobieranie poczty e-mail za pomocą Aspose.Email?**  
+Użyj filtrów i kryteriów wyszukiwania udostępnionych przez bibliotekę, aby szczegółowo określić, które wiadomości e-mail chcesz pobrać.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

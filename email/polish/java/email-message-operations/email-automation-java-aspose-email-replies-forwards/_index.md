@@ -232,16 +232,20 @@ Wypróbuj te rozwiązania w swoich projektach już dziś i doświadcz zwiększon
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla Javy?**  
-   - Potężna biblioteka umożliwiająca programistom zarządzanie wiadomościami e‑mailowymi, w tym tworzenie, modyfikowanie i wysyłanie e‑maili.
-2. **Jak obsłużyć załączniki przy odpowiadaniu lub przekazywaniu wiadomości?**  
-   - Klasa `MapiMessage` udostępnia metody do dostępu i manipulacji załącznikami wiadomości. Użyj ich, aby dołączać lub modyfikować załączniki w razie potrzeby.
-3. **Czy mogę dalej dostosować tekst odpowiedzi?**  
-   - Tak, możesz używać znaczników HTML w metodzie `setResponseText`, aby kreatywnie formatować swoje odpowiedzi.
-4. **Co zrobić, jeśli moja wersja Javy różni się od JDK 16?**  
-   - Upewnij się, że w zależności od wersji Javy określisz właściwy `<classifier>` w zależności Maven lub pobierzesz kompatybilny plik JAR.
-5. **Czy istnieją ograniczenia w bezpłatnej wersji próbnej?**  
-   - Bezpłatna wersja próbna zapewnia pełny dostęp do wszystkich funkcji, ale może zawierać znak wodny lub ograniczenia czasowe bez zakupu.
+**Czym jest Aspose.Email dla Javy?**  
+Potężna biblioteka umożliwiająca programistom zarządzanie wiadomościami e‑mailowymi, w tym tworzenie, modyfikowanie i wysyłanie e‑maili.
+
+**Jak obsłużyć załączniki przy odpowiadaniu lub przekazywaniu wiadomości?**  
+Klasa `MapiMessage` udostępnia metody do dostępu i manipulacji załącznikami wiadomości. Użyj ich, aby dołączać lub modyfikować załączniki w razie potrzeby.
+
+**Czy mogę dalej dostosować tekst odpowiedzi?**  
+Tak, możesz używać znaczników HTML w metodzie `setResponseText`, aby kreatywnie formatować swoje odpowiedzi.
+
+**Co zrobić, jeśli moja wersja Javy różni się od JDK 16?**  
+Upewnij się, że w zależności od wersji Javy określisz właściwy `<classifier>` w zależności Maven lub pobierzesz kompatybilny plik JAR.
+
+**Czy istnieją ograniczenia w bezpłatnej wersji próbnej?**  
+Bezpłatna wersja próbna zapewnia pełny dostęp do wszystkich funkcji, ale może zawierać znak wodny lub ograniczenia czasowe bez zakupu.
 
 ## Często zadawane pytania
 

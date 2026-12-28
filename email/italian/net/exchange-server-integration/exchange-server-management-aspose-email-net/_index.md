@@ -144,20 +144,20 @@ Pronti ad agire? Implementate queste tecniche nel vostro prossimo progetto!
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una potente libreria per la gestione della posta elettronica, che offre un'integrazione perfetta con vari servizi di posta elettronica come Exchange Server.
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria per la gestione della posta elettronica, che offre un'integrazione perfetta con vari servizi di posta elettronica come Exchange Server.
 
-2. **Come gestisco gli errori di autenticazione durante la connessione al server?**
-   - Assicurati che le credenziali siano corrette e che le autorizzazioni siano impostate correttamente sul tuo account Exchange.
+**Come gestisco gli errori di autenticazione durante la connessione al server?**  
+Assicurati che le credenziali siano corrette e che le autorizzazioni siano impostate correttamente sul tuo account Exchange.
 
-3. **Posso spostare più conversazioni contemporaneamente?**
-   - Sì, esegui l'iterazione su una raccolta di messaggi e applica operazioni batch per migliorare l'efficienza.
+**Posso spostare più conversazioni contemporaneamente?**  
+Sì, esegui l'iterazione su una raccolta di messaggi e applica operazioni batch per migliorare l'efficienza.
 
-4. **Di quali problemi di prestazioni dovrei essere a conoscenza?**
-   - Quando si elaborano grandi volumi di e-mail, occorre prestare attenzione all'utilizzo della rete e alla gestione della memoria.
+**Di quali problemi di prestazioni dovrei essere a conoscenza?**  
+Quando si elaborano grandi volumi di e-mail, occorre prestare attenzione all'utilizzo della rete e alla gestione della memoria.
 
-5. **Dove posso trovare altre risorse per saperne di più su Aspose.Email?**
-   - Visita il [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/) per guide dettagliate ed esempi.
+**Dove posso trovare altre risorse per saperne di più su Aspose.Email?**  
+Visita il [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/) per guide dettagliate ed esempi.
 
 ## Risorse
 - **Documentazione**: https://reference.aspose.com/email/net/

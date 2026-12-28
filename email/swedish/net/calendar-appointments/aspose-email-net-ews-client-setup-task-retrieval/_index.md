@@ -174,16 +174,21 @@ Du har nu lärt dig hur du konfigurerar en EWS-klient med Aspose.Email för .NET
 Försök att implementera dessa lösningar i dina projekt idag och se hur de effektiviserar dina processer för uppgiftshantering!
 
 ## FAQ-sektion
-1. **Hur hanterar jag autentiseringsfel med Aspose.Email?**
-   - Se till att de angivna inloggningsuppgifterna är korrekta och att du har nödvändiga behörigheter för åtkomst till EWS.
-2. **Kan jag hämta uppgifter från flera postlådor med den här konfigurationen?**
-   - Ja, genom att modifiera `mailboxUri` att peka på olika brevlådor.
-3. **Vad händer om min server kräver SSL/TLS-anslutningar?**
-   - Konfigurera din nätverksklient för att tillämpa säkra anslutningar efter behov.
-4. **Är Aspose.Email för .NET kompatibelt med alla Exchange-versioner?**
-   - Den stöder flera versioner, men kontrollera alltid den specifika versionskompatibiliteten i dokumentationen.
-5. **Hur felsöker jag anslutningsproblem med EWS?**
-   - Verifiera servertillgänglighet och nätverkskonfigurationer; granska loggar för detaljerade felmeddelanden.
+
+**Hur hanterar jag autentiseringsfel med Aspose.Email?**  
+Se till att de angivna inloggningsuppgifterna är korrekta och att du har nödvändiga behörigheter för åtkomst till EWS.
+
+**Kan jag hämta uppgifter från flera postlådor med den här konfigurationen?**  
+Ja, genom att modifiera `mailboxUri` att peka på olika brevlådor.
+
+**Vad händer om min server kräver SSL/TLS-anslutningar?**  
+Konfigurera din nätverksklient för att tillämpa säkra anslutningar efter behov.
+
+**Är Aspose.Email för .NET kompatibelt med alla Exchange-versioner?**  
+Den stöder flera versioner, men kontrollera alltid den specifika versionskompatibiliteten i dokumentationen.
+
+**Hur felsöker jag anslutningsproblem med EWS?**  
+Verifiera servertillgänglighet och nätverkskonfigurationer; granska loggar för detaljerade felmeddelanden.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

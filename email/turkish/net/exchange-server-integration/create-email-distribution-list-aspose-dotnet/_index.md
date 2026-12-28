@@ -129,20 +129,20 @@ Becerilerinizi daha da geliştirmek için Aspose.Email for .NET'in ek özellikle
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-postalarla çalışmak üzere tasarlanmış kapsamlı bir kütüphanedir.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-postalarla çalışmak üzere tasarlanmış kapsamlı bir kütüphanedir.
 
-2. **Program aracılığıyla dağıtım listeleri oluşturabilir miyim?**
-   - Evet, yukarıda belirtilen adımları takip ederek.
+**Program aracılığıyla dağıtım listeleri oluşturabilir miyim?**  
+Evet, yukarıda belirtilen adımları takip ederek.
 
-3. **Büyük e-posta listelerini nasıl yönetirim?**
-   - Toplu işleme ve verimli bellek yönetimi tekniklerini uygulayın.
+**Büyük e-posta listelerini nasıl yönetirim?**  
+Toplu işleme ve verimli bellek yönetimi tekniklerini uygulayın.
 
-4. **Aspose.Email for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/email/net/).
+**Aspose.Email for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/email/net/).
 
-5. **Lisansımın süresi dolarsa ne yapmalıyım?**
-   - Yeni bir lisans satın almayı veya mevcut lisansınızı yenilemeyi düşünün. [Aspose sitesi](https://purchase.aspose.com/buy).
+**Lisansımın süresi dolarsa ne yapmalıyım?**  
+Yeni bir lisans satın almayı veya mevcut lisansınızı yenilemeyi düşünün. [Aspose sitesi](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email for .NET hakkında daha fazla bilgi edinin](https://reference.aspose.com/email/net/)

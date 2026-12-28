@@ -149,16 +149,20 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 
 ## 常见问题解答部分
 
-1. **什么是 EWS？**
-   - Exchange Web 服务 (EWS) 是一种允许以编程方式与 Microsoft Exchange 服务器进行交互的协议。
-2. **我可以在不购买许可证的情况下使用 Aspose.Email for Java 吗？**
-   - 是的，先免费试用一下，探索其功能。
-3. **如何处理身份验证错误？**
-   - 确保您的服务器 URL 和凭据正确无误。如果问题仍然存在，请检查网络连接。
-4. **除了 EWS 之外，是否还支持其他协议？**
-   - 除了 EWS 之外，Aspose.Email 还支持 IMAP、POP3 和 SMTP 等多种协议。
-5. **我可以将 Aspose.Email 与其他 Java 框架集成吗？**
-   - 是的，它可以无缝集成到 Spring Boot 应用程序或任何基于 Java 的项目中。
+**什么是 EWS？**  
+Exchange Web 服务 (EWS) 是一种允许以编程方式与 Microsoft Exchange 服务器进行交互的协议。
+
+**我可以在不购买许可证的情况下使用 Aspose.Email for Java 吗？**  
+是的，先免费试用一下，探索其功能。
+
+**如何处理身份验证错误？**  
+确保您的服务器 URL 和凭据正确无误。如果问题仍然存在，请检查网络连接。
+
+**除了 EWS 之外，是否还支持其他协议？**  
+除了 EWS 之外，Aspose.Email 还支持 IMAP、POP3 和 SMTP 等多种协议。
+
+**我可以将 Aspose.Email 与其他 Java 框架集成吗？**  
+是的，它可以无缝集成到 Spring Boot 应用程序或任何基于 Java 的项目中。
 
 ## 资源
 - **文档**： [Aspose Email for Java 文档](https://reference.aspose.com/email/java/)

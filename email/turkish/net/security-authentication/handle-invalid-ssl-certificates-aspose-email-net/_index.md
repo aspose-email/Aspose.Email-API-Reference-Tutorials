@@ -135,20 +135,20 @@ Bunu uygulamaya koymaya hazır mısınız? Aşağıdaki kaynaklar bölümüne gi
 
 ## SSS Bölümü
 
-1. **SSL sertifikası nedir?**
-   - SSL sertifikası, verileri şifreleyerek istemci ile sunucu arasındaki güvenli iletişimi sağlar.
+**SSL sertifikası nedir?**  
+SSL sertifikası, verileri şifreleyerek istemci ile sunucu arasındaki güvenli iletişimi sağlar.
 
-2. **SSL sertifikalarını ne zaman göz ardı etmeliyim?**
-   - Bunları yalnızca test veya geliştirme amaçlı üretim dışı ortamlarda görmezden gelmeyi düşünün.
+**SSL sertifikalarını ne zaman göz ardı etmeliyim?**  
+Bunları yalnızca test veya geliştirme amaçlı üretim dışı ortamlarda görmezden gelmeyi düşünün.
 
-3. **Üretimde SSL doğrulamasını atlatmak güvenli midir?**
-   - Hayır, güvenliği sağlamak için canlı uygulamalarda her zaman sıkı SSL doğrulamasını zorunlu kılın.
+**Üretimde SSL doğrulamasını atlatmak güvenli midir?**  
+Hayır, güvenliği sağlamak için canlı uygulamalarda her zaman sıkı SSL doğrulamasını zorunlu kılın.
 
-4. **Aspose.Email lisansını nasıl edinebilirim?**
-   - Deneme ve satın alma seçeneklerini keşfetmek için resmi Aspose sitesini ziyaret edin.
+**Aspose.Email lisansını nasıl edinebilirim?**  
+Deneme ve satın alma seçeneklerini keşfetmek için resmi Aspose sitesini ziyaret edin.
 
-5. **Başka ağ sorunlarıyla karşılaşırsam ne olur?**
-   - Ağ yapılandırmanızı doğrulayın ve daha fazla yardım için Aspose'un destek ekibine danışın.
+**Başka ağ sorunlarıyla karşılaşırsam ne olur?**  
+Ağ yapılandırmanızı doğrulayın ve daha fazla yardım için Aspose'un destek ekibine danışın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)

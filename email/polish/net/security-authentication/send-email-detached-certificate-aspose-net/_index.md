@@ -149,11 +149,21 @@ W tym samouczku dowiedziałeś się, jak zaimplementować funkcję wysyłania wi
 Następne kroki mogą obejmować eksplorację dodatkowych funkcji Aspose.Email lub integrację tych możliwości poczty e-mail z większymi aplikacjami. Zachęcamy do eksperymentowania i rozwijania tego, czego się tutaj nauczyłeś.
 
 ## Sekcja FAQ
-1. **Czym jest certyfikat oddzielny?** Oddzielny certyfikat podpisu zapewnia autentyczność bez konieczności osadzania podpisu cyfrowego w treści wiadomości e-mail.
-2. **Jak radzić sobie z wyjątkami podczas wysyłania wiadomości e-mail?** Użyj bloków try-catch, aby przechwytywać i rejestrować wszelkie błędy występujące podczas operacji SMTP.
-3. **Czy mogę używać Aspose.Email z innymi językami programowania?** Tak, Aspose.Email jest dostępny na wielu platformach, w tym Java i C++.
-4. **Jakie są najczęstsze problemy występujące podczas konfigurowania ustawień SMTP?** Nieprawidłowe dane uwierzytelniające lub konfiguracje portów często powodują zerwanie połączenia.
-5. **Jak uzyskać tymczasową licencję na Aspose.Email?** Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i poproś o bezpłatną licencję tymczasową.
+
+**Czym jest certyfikat oddzielny?**  
+Oddzielny certyfikat podpisu zapewnia autentyczność bez konieczności osadzania podpisu cyfrowego w treści wiadomości e-mail.
+
+**Jak radzić sobie z wyjątkami podczas wysyłania wiadomości e-mail?**  
+Użyj bloków try-catch, aby przechwytywać i rejestrować wszelkie błędy występujące podczas operacji SMTP.
+
+**Czy mogę używać Aspose.Email z innymi językami programowania?**  
+Tak, Aspose.Email jest dostępny na wielu platformach, w tym Java i C++.
+
+**Jakie są najczęstsze problemy występujące podczas konfigurowania ustawień SMTP?**  
+Nieprawidłowe dane uwierzytelniające lub konfiguracje portów często powodują zerwanie połączenia.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i poproś o bezpłatną licencję tymczasową.
 
 ## Zasoby
 - **Dokumentacja:** https://reference.aspose.com/email/net/

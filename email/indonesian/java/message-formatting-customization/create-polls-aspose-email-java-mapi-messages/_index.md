@@ -155,20 +155,20 @@ Siap untuk menyempurnakan email Anda? Mulailah menerapkan fitur-fitur hebat ini 
 
 ## Bagian FAQ
 
-1. **Apa penggunaan utama Aspose.Email di Java untuk jajak pendapat?**  
-   Aspose.Email memungkinkan Anda menyematkan jajak pendapat interaktif dalam pesan MAPI, meningkatkan keterlibatan dan proses pengambilan keputusan.
+**Apa penggunaan utama Aspose.Email di Java untuk jajak pendapat?**  
+Aspose.Email memungkinkan Anda menyematkan jajak pendapat interaktif dalam pesan MAPI, meningkatkan keterlibatan dan proses pengambilan keputusan.
 
-2. **Bisakah saya menyesuaikan pilihan pemungutan suara di luar pilihan dasar?**  
-   Ya, Anda dapat menentukan sejumlah tombol pemungutan suara khusus dengan menyesuaikan `setVotingButtons` parameter.
+**Bisakah saya menyesuaikan pilihan pemungutan suara di luar pilihan dasar?**  
+Ya, Anda dapat menentukan sejumlah tombol pemungutan suara khusus dengan menyesuaikan `setVotingButtons` parameter.
 
-3. **Apakah perlu memiliki lisensi untuk Aspose.Email?**  
-   Meskipun Anda dapat menggunakan uji coba gratis untuk evaluasi, memperoleh lisensi menghilangkan batasan dan membuka fitur lengkap.
+**Apakah perlu memiliki lisensi untuk Aspose.Email?**  
+Meskipun Anda dapat menggunakan uji coba gratis untuk evaluasi, memperoleh lisensi menghilangkan batasan dan membuka fitur lengkap.
 
-4. **Bagaimana cara memecahkan masalah saat menyimpan pesan MAPI?**  
-   Pastikan jalur direktori keluaran Anda benar dan Anda memiliki izin menulis untuk lokasi yang ditentukan.
+**Bagaimana cara memecahkan masalah saat menyimpan pesan MAPI?**  
+Pastikan jalur direktori keluaran Anda benar dan Anda memiliki izin menulis untuk lokasi yang ditentukan.
 
-5. **Dapatkah saya mengintegrasikan polling dengan sistem lain menggunakan Aspose.Email?**  
-   Tentu saja! Hasil jajak pendapat dapat diekstraksi dan diintegrasikan ke dalam platform CRM atau analitik untuk mendapatkan wawasan yang lebih mendalam.
+**Dapatkah saya mengintegrasikan polling dengan sistem lain menggunakan Aspose.Email?**  
+Tentu saja! Hasil jajak pendapat dapat diekstraksi dan diintegrasikan ke dalam platform CRM atau analitik untuk mendapatkan wawasan yang lebih mendalam.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Java Aspose Email](https://reference.aspose.com/email/java/)

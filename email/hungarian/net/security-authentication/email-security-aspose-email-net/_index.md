@@ -152,16 +152,20 @@ Mostanra már alaposan ismernie kell az e-mailek betöltését, titkosítását 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy könyvtár e-mailek kezeléséhez, beleértve az üzenetek betöltését, küldését és fogadását a .NET alkalmazásokon belül.
-2. **Hogyan oldhatok meg egy titkosítási hibát?**
-   - Győződjön meg arról, hogy a tanúsítványok érvényesek és nem jártak le. Ellenőrizze a fájlelérési utakat és az engedélyeket.
-3. **Használhatom az Aspose.Emailt más programozási nyelvekkel?**
-   - Igen, az Aspose több platformhoz, beleértve a Java-t és az Androidot is, biztosít könyvtárakat.
-4. **Milyen típusú e-maileket titkosíthatok az Aspose.Email segítségével?**
-   - Bármely MIME-kompatibilis e-mail üzenetet titkosíthat.
-5. **Lehetséges több e-mail kötegelt feldolgozása titkosítás vagy visszafejtés céljából?**
-   - Igen, iterálj egy üzenetgyűjteményen, és alkalmazd ugyanazt a logikát egy ciklusban.
+**Mi az Aspose.Email .NET-hez?**  
+Egy könyvtár e-mailek kezeléséhez, beleértve az üzenetek betöltését, küldését és fogadását a .NET alkalmazásokon belül.
+
+**Hogyan oldhatok meg egy titkosítási hibát?**  
+Győződjön meg arról, hogy a tanúsítványok érvényesek és nem jártak le. Ellenőrizze a fájlelérési utakat és az engedélyeket.
+
+**Használhatom az Aspose.Emailt más programozási nyelvekkel?**  
+Igen, az Aspose több platformhoz, beleértve a Java-t és az Androidot is, biztosít könyvtárakat.
+
+**Milyen típusú e-maileket titkosíthatok az Aspose.Email segítségével?**  
+Bármely MIME-kompatibilis e-mail üzenetet titkosíthat.
+
+**Lehetséges több e-mail kötegelt feldolgozása titkosítás vagy visszafejtés céljából?**  
+Igen, iterálj egy üzenetgyűjteményen, és alkalmazd ugyanazt a logikát egy ciklusban.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

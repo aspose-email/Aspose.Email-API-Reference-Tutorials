@@ -117,16 +117,21 @@ Mit dieser Anleitung können Sie nun Abstimmungsergebnisse aus MAPI-Nachrichten 
 Erwägen Sie als nächsten Schritt, andere Funktionen von Aspose.Email zu erkunden, beispielsweise das programmgesteuerte Erstellen oder Ändern von E-Mails.
 
 ## FAQ-Bereich
-1. **Was ist der primäre Anwendungsfall für das Extrahieren von Abstimmungsergebnissen aus MAPI-Nachrichten?**
-   - Es eignet sich ideal für die Automatisierung von Umfrage- und Feedback-Erfassungsprozessen.
-2. **Kann ich mit dieser Methode Antworten auf E-Mails lesen, die nicht zur Abstimmung bestimmt sind?**
-   - Diese spezielle Funktionalität zielt auf Abstimmungseigenschaften in MAPI-Nachrichten ab.
-3. **Wie gehe ich mit Fehlern beim Laden von Nachrichten um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen wie „Datei nicht gefunden“ oder Zugriffsprobleme ordnungsgemäß zu behandeln.
-4. **Gibt es eine Begrenzung für die Anzahl der Antworten der Empfänger, die verarbeitet werden können?**
-   - Keine spezifische Begrenzung, aber die Leistung kann je nach Systemressourcen und Nachrichtenkomplexität variieren.
-5. **Wie stelle ich den Datenschutz bei der Bearbeitung von E-Mail-Antworten sicher?**
-   - Halten Sie sich stets an Datenschutzbestimmungen wie die DSGVO und stellen Sie sicher, dass vertrauliche Informationen angemessen behandelt werden.
+
+**Was ist der primäre Anwendungsfall für das Extrahieren von Abstimmungsergebnissen aus MAPI-Nachrichten?**  
+Es eignet sich ideal für die Automatisierung von Umfrage- und Feedback-Erfassungsprozessen.
+
+**Kann ich mit dieser Methode Antworten auf E-Mails lesen, die nicht zur Abstimmung bestimmt sind?**  
+Diese spezielle Funktionalität zielt auf Abstimmungseigenschaften in MAPI-Nachrichten ab.
+
+**Wie gehe ich mit Fehlern beim Laden von Nachrichten um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen wie „Datei nicht gefunden“ oder Zugriffsprobleme ordnungsgemäß zu behandeln.
+
+**Gibt es eine Begrenzung für die Anzahl der Antworten der Empfänger, die verarbeitet werden können?**  
+Keine spezifische Begrenzung, aber die Leistung kann je nach Systemressourcen und Nachrichtenkomplexität variieren.
+
+**Wie stelle ich den Datenschutz bei der Bearbeitung von E-Mail-Antworten sicher?**  
+Halten Sie sich stets an Datenschutzbestimmungen wie die DSGVO und stellen Sie sicher, dass vertrauliche Informationen angemessen behandelt werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email für .NET Dokumentation](https://reference.aspose.com/email/net/)

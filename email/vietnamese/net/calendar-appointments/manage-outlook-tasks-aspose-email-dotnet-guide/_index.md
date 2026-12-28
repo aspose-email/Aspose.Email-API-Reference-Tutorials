@@ -153,16 +153,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và c�
 Sẵn sàng thực hiện bước tiếp theo? Triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn của họ để xin giấy phép tạm thời.
-2. **Tôi có thể tích hợp quản lý tác vụ với các hệ thống phần mềm khác không?**
-   - Có, bạn có thể sử dụng API để kết nối các chức năng của Aspose.Email với hệ thống CRM hoặc ERP để tự động hóa việc tạo và cập nhật tác vụ.
-3. **Những lỗi thường gặp khi tạo tệp PST là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và vấn đề về quyền. Đảm bảo ứng dụng của bạn có quyền ghi vào thư mục đã chỉ định.
-4. **Có thể cập nhật tác vụ MAPI hiện có không?**
-   - Có, bạn có thể truy xuất và sửa đổi các tác vụ bằng cách tải chúng từ tệp PST bằng cách sử dụng `MapiMessage.Load` và cập nhật các thuộc tính của chúng.
-5. **Làm sao tôi có thể xử lý khối lượng công việc lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý các tác vụ theo từng đợt và tối ưu hóa mã của bạn cho các hoạt động không đồng bộ để nâng cao hiệu suất.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn của họ để xin giấy phép tạm thời.
+
+**Tôi có thể tích hợp quản lý tác vụ với các hệ thống phần mềm khác không?**  
+Có, bạn có thể sử dụng API để kết nối các chức năng của Aspose.Email với hệ thống CRM hoặc ERP để tự động hóa việc tạo và cập nhật tác vụ.
+
+**Những lỗi thường gặp khi tạo tệp PST là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và vấn đề về quyền. Đảm bảo ứng dụng của bạn có quyền ghi vào thư mục đã chỉ định.
+
+**Có thể cập nhật tác vụ MAPI hiện có không?**  
+Có, bạn có thể truy xuất và sửa đổi các tác vụ bằng cách tải chúng từ tệp PST bằng cách sử dụng `MapiMessage.Load` và cập nhật các thuộc tính của chúng.
+
+**Làm sao tôi có thể xử lý khối lượng công việc lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các tác vụ theo từng đợt và tối ưu hóa mã của bạn cho các hoạt động không đồng bộ để nâng cao hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)

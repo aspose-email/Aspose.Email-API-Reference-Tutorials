@@ -138,16 +138,20 @@ De volgende stappen omvatten het verkennen van andere functies die Aspose.Email 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email?**
-   Een bibliotheek die een breed scala aan functionaliteiten biedt voor e-mailverwerking en integratie in .NET-toepassingen.
-2. **Hoe ga ik om met verbindingsfouten met IMAP-servers?**
-   Controleer de servergegevens, netwerkconnectiviteit en authenticatiegegevens.
-3. **Kan ik hiermee ook e-mails versturen?**
-   Ja, Aspose.Email ondersteunt ook het versturen van e-mails via SMTP.
-4. **Wat moet ik doen als de berichtenlijst leeg is?**
-   Controleer of u de juiste map hebt geselecteerd en of deze berichten bevat.
-5. **Wordt er ondersteuning geboden voor andere e-mailprotocollen?**
-   Naast IMAP ondersteunt Aspose.Email ook POP3 en SMTP.
+**Wat is Aspose.Email?**  
+Een bibliotheek die een breed scala aan functionaliteiten biedt voor e-mailverwerking en integratie in .NET-toepassingen.
+
+**Hoe ga ik om met verbindingsfouten met IMAP-servers?**  
+Controleer de servergegevens, netwerkconnectiviteit en authenticatiegegevens.
+
+**Kan ik hiermee ook e-mails versturen?**  
+Ja, Aspose.Email ondersteunt ook het versturen van e-mails via SMTP.
+
+**Wat moet ik doen als de berichtenlijst leeg is?**  
+Controleer of u de juiste map hebt geselecteerd en of deze berichten bevat.
+
+**Wordt er ondersteuning geboden voor andere e-mailprotocollen?**  
+Naast IMAP ondersteunt Aspose.Email ook POP3 en SMTP.
 
 ## Bronnen
 

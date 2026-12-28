@@ -153,16 +153,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan mengonfigu
 Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk mereka untuk mendapatkan lisensi sementara.
-2. **Dapatkah saya mengintegrasikan manajemen tugas dengan sistem perangkat lunak lain?**
-   - Ya, Anda dapat menggunakan API untuk menghubungkan fungsionalitas Aspose.Email dengan sistem CRM atau ERP untuk mengotomatiskan pembuatan dan pembaruan tugas.
-3. **Apa saja kesalahan umum saat membuat file PST?**
-   - Masalah umum meliputi kesalahan jalur file dan masalah izin. Pastikan aplikasi Anda memiliki akses tulis ke direktori yang ditentukan.
-4. **Apakah mungkin untuk memperbarui tugas MAPI yang ada?**
-   - Ya, Anda dapat mengambil dan mengubah tugas dengan memuatnya dari file PST menggunakan `MapiMessage.Load` dan memperbarui propertinya.
-5. **Bagaimana cara menangani sejumlah besar tugas secara efisien?**
-   - Pertimbangkan untuk memproses tugas secara batch dan optimalkan kode Anda untuk operasi asinkron guna meningkatkan kinerja.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk mereka untuk mendapatkan lisensi sementara.
+
+**Dapatkah saya mengintegrasikan manajemen tugas dengan sistem perangkat lunak lain?**  
+Ya, Anda dapat menggunakan API untuk menghubungkan fungsionalitas Aspose.Email dengan sistem CRM atau ERP untuk mengotomatiskan pembuatan dan pembaruan tugas.
+
+**Apa saja kesalahan umum saat membuat file PST?**  
+Masalah umum meliputi kesalahan jalur file dan masalah izin. Pastikan aplikasi Anda memiliki akses tulis ke direktori yang ditentukan.
+
+**Apakah mungkin untuk memperbarui tugas MAPI yang ada?**  
+Ya, Anda dapat mengambil dan mengubah tugas dengan memuatnya dari file PST menggunakan `MapiMessage.Load` dan memperbarui propertinya.
+
+**Bagaimana cara menangani sejumlah besar tugas secara efisien?**  
+Pertimbangkan untuk memproses tugas secara batch dan optimalkan kode Anda untuk operasi asinkron guna meningkatkan kinerja.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)

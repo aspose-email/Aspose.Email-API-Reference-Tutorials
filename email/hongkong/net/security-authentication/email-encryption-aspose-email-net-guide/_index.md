@@ -144,20 +144,20 @@ msg.Encrypt(publicCert);
 
 ## 常見問題部分
 
-1. **Aspose.Email for .NET 用於什麼？**
-   - 它是一個用於管理電子郵件操作的綜合庫，包括在 .NET 應用程式中發送、接收和加密電子郵件。
+**Aspose.Email for .NET 用於什麼？**  
+它是一個用於管理電子郵件操作的綜合庫，包括在 .NET 應用程式中發送、接收和加密電子郵件。
 
-2. **我可以在 Windows 和 Linux 上使用 Aspose.Email 嗎？**
-   - 是的，Aspose.Email 支援使用 .NET Core 進行跨平台開發。
+**我可以在 Windows 和 Linux 上使用 Aspose.Email 嗎？**  
+是的，Aspose.Email 支援使用 .NET Core 進行跨平台開發。
 
-3. **如何處理加密過程中的錯誤？**
-   - 檢查與憑證載入或訊息格式問題相關的異常。
+**如何處理加密過程中的錯誤？**  
+檢查與憑證載入或訊息格式問題相關的異常。
 
-4. **使用 Aspose.Email 是否需要付費？**
-   - 可以免費試用；除此之外，您可能需要購買許可證。
+**使用 Aspose.Email 是否需要付費？**  
+可以免費試用；除此之外，您可能需要購買許可證。
 
-5. **在哪裡可以找到有關電子郵件加密標準的更多資訊？**
-   - 訪問官方 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得詳細的指南和規格。
+**在哪裡可以找到有關電子郵件加密標準的更多資訊？**  
+訪問官方 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得詳細的指南和規格。
 
 ## 資源
 - **文件:** [Aspose Email .NET 參考](https://reference.aspose.com/email/net/)

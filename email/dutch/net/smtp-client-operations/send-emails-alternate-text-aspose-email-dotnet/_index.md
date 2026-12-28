@@ -153,20 +153,20 @@ Klaar om deze oplossing in uw project te implementeren? Probeer het vandaag nog!
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een licentie voor Aspose.Email?**
-   - U kunt een Aspose-licentie aanschaffen, een tijdelijke proefversie aanvragen of een gratis tijdelijke licentie aanvragen via de Aspose-website.
+**Hoe verkrijg ik een licentie voor Aspose.Email?**  
+U kunt een Aspose-licentie aanschaffen, een tijdelijke proefversie aanvragen of een gratis tijdelijke licentie aanvragen via de Aspose-website.
 
-2. **Kan ik HTML-e-mails versturen met Aspose.Email?**
-   - Ja, door een `AlternateView` met HTML-inhoud en deze aan uw e-mailbericht toevoegen.
+**Kan ik HTML-e-mails versturen met Aspose.Email?**  
+Ja, door een `AlternateView` met HTML-inhoud en deze aan uw e-mailbericht toevoegen.
 
-3. **Wat zijn veelvoorkomende problemen bij het configureren van SmtpClient?**
-   - Onjuiste servergegevens of verificatiegegevens leiden vaak tot verbindingsproblemen.
+**Wat zijn veelvoorkomende problemen bij het configureren van SmtpClient?**  
+Onjuiste servergegevens of verificatiegegevens leiden vaak tot verbindingsproblemen.
 
-4. **Is Aspose.Email geschikt voor het versturen van grote hoeveelheden e-mails?**
-   - Ja, met de juiste configuratie en optimalisatie kan het grote volumes efficiënt verwerken.
+**Is Aspose.Email geschikt voor het versturen van grote hoeveelheden e-mails?**  
+Ja, met de juiste configuratie en optimalisatie kan het grote volumes efficiënt verwerken.
 
-5. **Hoe kan ik mislukte e-mailverzendingen opsporen?**
-   - Controleer de uitzonderingslogboeken en zorg ervoor dat uw SMTP-instellingen correct zijn. Pas de configuratie indien nodig aan.
+**Hoe kan ik mislukte e-mailverzendingen opsporen?**  
+Controleer de uitzonderingslogboeken en zorg ervoor dat uw SMTP-instellingen correct zijn. Pas de configuratie indien nodig aan.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

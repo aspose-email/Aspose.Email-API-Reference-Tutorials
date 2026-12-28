@@ -134,20 +134,20 @@ Most már elsajátítottad a kézbesítési értesítéssel ellátott e-mailek l
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony függvénykönyvtár e-mailek létrehozásának és kezelésének programozott kezeléséhez .NET alkalmazásokon belül.
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony függvénykönyvtár e-mailek létrehozásának és kezelésének programozott kezeléséhez .NET alkalmazásokon belül.
 
-2. **Hogyan kezeljem a sikertelen e-mail kézbesítéseket?**
-   - Használja a kézbesítési értesítési beállításokat, amelyek a `MailMessage` hogy figyelmeztessen a hibákra.
+**Hogyan kezeljem a sikertelen e-mail kézbesítéseket?**  
+Használja a kézbesítési értesítési beállításokat, amelyek a `MailMessage` hogy figyelmeztessen a hibákra.
 
-3. **Küldhetek tömeges e-maileket az Aspose.Email segítségével?**
-   - Igen, konfigurálja az SMTP-kliensét kötegelt küldésre és hatékonyan kezelje az erőforrásokat.
+**Küldhetek tömeges e-maileket az Aspose.Email segítségével?**  
+Igen, konfigurálja az SMTP-kliensét kötegelt küldésre és hatékonyan kezelje az erőforrásokat.
 
-4. **Mire használják a MIME fejléceket?**
-   - További információkat nyújtanak az e-mailről, például kézbesítési értesítéseket vagy egyéni metaadatokat.
+**Mire használják a MIME fejléceket?**  
+További információkat nyújtanak az e-mailről, például kézbesítési értesítéseket vagy egyéni metaadatokat.
 
-5. **Hogyan szerezhetek ingyenes próbaverziót az Aspose.Email-ből?**
-   - Látogassa meg weboldalukat, és kérjen ideiglenes licencet értékelési célokra.
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.Email-ből?**  
+Látogassa meg weboldalukat, és kérjen ideiglenes licencet értékelési célokra.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)

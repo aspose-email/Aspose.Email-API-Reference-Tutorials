@@ -132,20 +132,20 @@ Prêt à essayer ? Expérimentez différents types de messages et découvrez ce
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une note MAPI ?**  
-   Une note MAPI est une partie d’un message électronique qui stocke des informations définies par l’utilisateur dans le format utilisé par Microsoft Outlook.
+**Qu'est-ce qu'une note MAPI ?**  
+Une note MAPI est une partie d’un message électronique qui stocke des informations définies par l’utilisateur dans le format utilisé par Microsoft Outlook.
 
-2. **Comment gérer les erreurs lors de la lecture d'une note MAPI ?**  
-   Utilisez les blocs try-catch pour gérer les exceptions et garantir que votre application gère les problèmes d'accès aux fichiers avec élégance.
+**Comment gérer les erreurs lors de la lecture d'une note MAPI ?**  
+Utilisez les blocs try-catch pour gérer les exceptions et garantir que votre application gère les problèmes d'accès aux fichiers avec élégance.
 
-3. **Aspose.Email peut-il lire d'autres types de messages en plus des notes ?**  
-   Oui, il prend en charge différents types de messages tels que les e-mails, les pièces jointes, les entrées de calendrier, etc.
+**Aspose.Email peut-il lire d'autres types de messages en plus des notes ?**  
+Oui, il prend en charge différents types de messages tels que les e-mails, les pièces jointes, les entrées de calendrier, etc.
 
-4. **Quelle est la configuration système requise pour utiliser Aspose.Email dans .NET ?**  
-   Vous avez besoin d’un environnement .NET compatible et assurez-vous que toutes les dépendances sont correctement installées.
+**Quelle est la configuration système requise pour utiliser Aspose.Email dans .NET ?**  
+Vous avez besoin d’un environnement .NET compatible et assurez-vous que toutes les dépendances sont correctement installées.
 
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Email ?**  
-   Oui, vous pouvez accéder au support via le forum Aspose ou contacter directement leur équipe d'assistance.
+**Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Email ?**  
+Oui, vous pouvez accéder au support via le forum Aspose ou contacter directement leur équipe d'assistance.
 
 ## Ressources
 

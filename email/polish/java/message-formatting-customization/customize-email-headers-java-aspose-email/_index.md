@@ -138,20 +138,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak ustawiać i dostosowywać nagł
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla Java?**
-   - Kompleksowa biblioteka umożliwiająca tworzenie, wysyłanie i zarządzanie wiadomościami e-mail w aplikacjach Java.
+**Czym jest Aspose.Email dla Java?**  
+Kompleksowa biblioteka umożliwiająca tworzenie, wysyłanie i zarządzanie wiadomościami e-mail w aplikacjach Java.
 
-2. **Jak ustawić niestandardowe nagłówki w wiadomości e-mail?**
-   - Użyj `addHeader` metoda `MailMessage` Klasa ta umożliwia dołączenie dodatkowych metadanych.
+**Jak ustawić niestandardowe nagłówki w wiadomości e-mail?**  
+Użyj `addHeader` metoda `MailMessage` Klasa ta umożliwia dołączenie dodatkowych metadanych.
 
-3. **Czy mogę używać Aspose.Email do masowego wysyłania wiadomości e-mail?**
-   - Tak, ale pamiętaj o optymalizacji wydajności i efektywnym zarządzaniu zasobami.
+**Czy mogę używać Aspose.Email do masowego wysyłania wiadomości e-mail?**  
+Tak, ale pamiętaj o optymalizacji wydajności i efektywnym zarządzaniu zasobami.
 
-4. **Gdzie mogę znaleźć więcej informacji na temat korzystania z Aspose.Email?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej informacji na temat korzystania z Aspose.Email?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
-5. **Co zrobić, jeśli moje wiadomości e-mail nie są wysyłane prawidłowo?**
-   - Sprawdź, czy wszystkie wymagane pola są wypełnione i czy są zgodne z prawidłowymi formatami, w szczególności adresy e-mail i nagłówki.
+**Co zrobić, jeśli moje wiadomości e-mail nie są wysyłane prawidłowo?**  
+Sprawdź, czy wszystkie wymagane pola są wypełnione i czy są zgodne z prawidłowymi formatami, w szczególności adresy e-mail i nagłówki.
 
 ## Zasoby
 

@@ -120,16 +120,21 @@ För vidare utforskning, överväg att integrera dessa metoder i större applika
 - Utforska [Aspose-dokumentation](https://reference.aspose.com/email/net/) för mer avancerade användningsfall.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek som låter utvecklare bearbeta och manipulera e-postformat i .NET-applikationer.
-2. **Kan jag bara ta bort specifika typer av bilagor?**
-   - Ja, du kan filtrera bilagor efter typ innan du tar bort dem.
-3. **Hur hanterar jag e-postmeddelanden utan länkade resurser?**
-   - Koden kommer att köras utan problem; den hittar helt enkelt inga resurser att ta bort.
-4. **Är Aspose.Email fritt att använda för kommersiella ändamål?**
-   - En testversion finns tillgänglig, men en licens måste köpas för kommersiellt bruk.
-5. **Vilka systemkrav finns för att använda Aspose.Email på .NET?**
-   - Alla .NET-miljöer som stöder NuGet-paket kan använda Aspose.Email.
+
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare bearbeta och manipulera e-postformat i .NET-applikationer.
+
+**Kan jag bara ta bort specifika typer av bilagor?**  
+Ja, du kan filtrera bilagor efter typ innan du tar bort dem.
+
+**Hur hanterar jag e-postmeddelanden utan länkade resurser?**  
+Koden kommer att köras utan problem; den hittar helt enkelt inga resurser att ta bort.
+
+**Är Aspose.Email fritt att använda för kommersiella ändamål?**  
+En testversion finns tillgänglig, men en licens måste köpas för kommersiellt bruk.
+
+**Vilka systemkrav finns för att använda Aspose.Email på .NET?**  
+Alla .NET-miljöer som stöder NuGet-paket kan använda Aspose.Email.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/email/net/)

@@ -143,17 +143,20 @@ Klaar om te implementeren? Experimenteer met de meegeleverde codefragmenten en p
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek die is ontworpen voor het beheren van e-mailbewerkingen in .NET-toepassingen, inclusief het bewerken van Outlook-berichten.
-   
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik NuGet-pakketbeheerders of de .NET CLI zoals beschreven in het installatiegedeelte.
-3. **Kan ik een gratis proefversie van Aspose.Email gebruiken?**
-   - Ja, u kunt een tijdelijke licentie downloaden om de functies ervan te evalueren.
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van categorieën?**
-   - Onjuiste bestandspaden en niet-overeenkomende categorienamen zijn typische problemen. Zorg voor nauwkeurigheid om fouten te voorkomen.
-5. **Hoe kan ik de prestaties van Aspose.Email optimaliseren?**
-   - Besteed aandacht aan efficiënt geheugengebruik, vooral bij het verwerken van grote hoeveelheden berichten.
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek die is ontworpen voor het beheren van e-mailbewerkingen in .NET-toepassingen, inclusief het bewerken van Outlook-berichten.
+
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik NuGet-pakketbeheerders of de .NET CLI zoals beschreven in het installatiegedeelte.
+
+**Kan ik een gratis proefversie van Aspose.Email gebruiken?**  
+Ja, u kunt een tijdelijke licentie downloaden om de functies ervan te evalueren.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van categorieën?**  
+Onjuiste bestandspaden en niet-overeenkomende categorienamen zijn typische problemen. Zorg voor nauwkeurigheid om fouten te voorkomen.
+
+**Hoe kan ik de prestaties van Aspose.Email optimaliseren?**  
+Besteed aandacht aan efficiënt geheugengebruik, vooral bij het verwerken van grote hoeveelheden berichten.
 
 ## Bronnen
 

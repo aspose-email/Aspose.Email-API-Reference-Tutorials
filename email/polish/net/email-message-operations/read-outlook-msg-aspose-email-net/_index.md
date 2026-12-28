@@ -127,16 +127,21 @@ Gotowy do rozpoczęcia? Wypróbuj kroki w tym przewodniku i zobacz, jak Aspose.E
 ## Sekcja FAQ
 
 ### Często zadawane pytania
-1. **Jak zainstalować Aspose.Email dla platformy .NET, jeśli używam innego środowiska IDE?**
-   - Menedżera pakietów NuGet można używać w dowolnym obsługiwanym środowisku programistycznym, wyszukując „Aspose.Email”.
-2. **Jaki jest najlepszy sposób radzenia sobie z błędami podczas odczytu plików wiadomości?**
-   - Wdrażaj bloki try-catch i rejestruj wyjątki w celu lepszego zarządzania błędami.
-3. **Czy mogę wyodrębnić załączniki z plików .msg za pomocą Aspose.Email?**
-   - Tak, użyj `MapiMessage.Attachments` aby uzyskać dostęp do załączników e-mail.
-4. **Czy za Aspose.Email obowiązują opłaty licencyjne?**
-   - Dostępne są bezpłatne wersje próbne, jednak dalsze korzystanie z usługi zazwyczaj wymaga zakupu licencji.
-5. **W jaki sposób mogę podzielić się swoją opinią na temat Aspose.Email?**
-   - Dołącz do forum społeczności Aspose [Tutaj](https://forum.aspose.com/c/email/10) aby podzielić się swoimi przemyśleniami i zadać pytania.
+
+**Jak zainstalować Aspose.Email dla platformy .NET, jeśli używam innego środowiska IDE?**  
+Menedżera pakietów NuGet można używać w dowolnym obsługiwanym środowisku programistycznym, wyszukując „Aspose.Email”.
+
+**Jaki jest najlepszy sposób radzenia sobie z błędami podczas odczytu plików wiadomości?**  
+Wdrażaj bloki try-catch i rejestruj wyjątki w celu lepszego zarządzania błędami.
+
+**Czy mogę wyodrębnić załączniki z plików .msg za pomocą Aspose.Email?**  
+Tak, użyj `MapiMessage.Attachments` aby uzyskać dostęp do załączników e-mail.
+
+**Czy za Aspose.Email obowiązują opłaty licencyjne?**  
+Dostępne są bezpłatne wersje próbne, jednak dalsze korzystanie z usługi zazwyczaj wymaga zakupu licencji.
+
+**W jaki sposób mogę podzielić się swoją opinią na temat Aspose.Email?**  
+Dołącz do forum społeczności Aspose [Tutaj](https://forum.aspose.com/c/email/10) aby podzielić się swoimi przemyśleniami i zadać pytania.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

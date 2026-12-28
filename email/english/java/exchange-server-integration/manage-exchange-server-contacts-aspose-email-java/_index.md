@@ -237,16 +237,20 @@ Next, consider exploring more advanced features of Aspose.Email or integrating i
 
 ## FAQ Section
 
-1. **How do I troubleshoot connection issues with the Exchange server?**
-   - Ensure that your credentials and server URI are correct.
-2. **Can I use Aspose.Email for Java with any version of Exchange Server?**
-   - Yes, but it's best to test compatibility as features might vary.
-3. **What if I encounter memory leaks while using Aspose.Email?**
-   - Monitor your application’s memory usage and optimize data handling practices.
-4. **How can I automate contact updates on the server?**
-   - Schedule regular scripts that utilize Aspose.Email's update methods.
-5. **Is there a way to validate email addresses before adding them?**
-   - Implement custom validation logic or use third-party libraries for pre-validation.
+**How do I troubleshoot connection issues with the Exchange server?**  
+Ensure that your credentials and server URI are correct.
+
+**Can I use Aspose.Email for Java with any version of Exchange Server?**  
+Yes, but it's best to test compatibility as features might vary.
+
+**What if I encounter memory leaks while using Aspose.Email?**  
+Monitor your application’s memory usage and optimize data handling practices.
+
+**How can I automate contact updates on the server?**  
+Schedule regular scripts that utilize Aspose.Email's update methods.
+
+**Is there a way to validate email addresses before adding them?**  
+Implement custom validation logic or use third-party libraries for pre-validation.
 
 ## Resources
 

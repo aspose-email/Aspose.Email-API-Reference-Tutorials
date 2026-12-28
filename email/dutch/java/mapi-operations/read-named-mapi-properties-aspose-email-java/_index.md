@@ -190,9 +190,11 @@ Probeer het eens! De implementatie van deze oplossing kan de manier waarop u e-m
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote e-mails efficiënt met Aspose.Email?**
-   - Gebruik streaming-API's om bijlagen te verwerken zonder dat u hele bestanden in het geheugen hoeft te laden.
-2. **Kan ik eigenschappen van meerdere bijlagen tegelijkertijd lezen?**
-   - Ja, u kunt over de bijlageverzameling itereren en voor elk item een vergelijkbare logica voor eigenschapsextractie toepassen.
-3. **Wat als mijn applicatie e-mails in andere formaten dan MSG of EML moet verwerken?**
-   - Aspose.Email ondersteunt verschillende e-mailformaten; zie [Aspose's documentatie](https://docs.aspose.com/email/java/) voor details.
+**Hoe verwerk ik grote e-mails efficiënt met Aspose.Email?**  
+Gebruik streaming-API's om bijlagen te verwerken zonder dat u hele bestanden in het geheugen hoeft te laden.
+
+**Kan ik eigenschappen van meerdere bijlagen tegelijkertijd lezen?**  
+Ja, u kunt over de bijlageverzameling itereren en voor elk item een vergelijkbare logica voor eigenschapsextractie toepassen.
+
+**Wat als mijn applicatie e-mails in andere formaten dan MSG of EML moet verwerken?**  
+Aspose.Email ondersteunt verschillende e-mailformaten; zie [Aspose's documentatie](https://docs.aspose.com/email/java/) voor details.

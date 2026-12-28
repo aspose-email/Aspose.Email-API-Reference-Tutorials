@@ -144,8 +144,9 @@ zou nu een goed begrip moeten hebben van hoe u Aspose.Email voor .NET's Pop3Clie
 Vervolgens gaat u dieper in op de geavanceerde functies van Aspose.Email of past u de POP3-clientinstellingen aan om te voldoen aan de specifieke behoeften van uw projecten.
 
 ## FAQ-sectie
-1. **Wat is de multi-verbindingsmodus in Aspose.Email voor .NET?**
-   - Met de multiverbindingsmodus kunt u meerdere, gelijktijdige verbindingen met een POP3-server maken, waardoor de snelheid en efficiëntie van het ophalen van gegevens worden verbeterd.
-   
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik de meegeleverde installatieopdrachten via .NET CLI of Package Manager om Aspose.Email aan uw project toe te voegen.
+
+**Wat is de multi-verbindingsmodus in Aspose.Email voor .NET?**  
+Met de multiverbindingsmodus kunt u meerdere, gelijktijdige verbindingen met een POP3-server maken, waardoor de snelheid en efficiëntie van het ophalen van gegevens worden verbeterd.
+
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de meegeleverde installatieopdrachten via .NET CLI of Package Manager om Aspose.Email aan uw project toe te voegen.

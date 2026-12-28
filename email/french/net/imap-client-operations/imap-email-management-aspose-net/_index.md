@@ -137,20 +137,21 @@ En suivant ce guide, vous avez appris à vous connecter à un serveur IMAP et à
 Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projets et constatez comment elles simplifient vos processus de gestion des e-mails.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète pour la gestion des e-mails, prenant en charge divers protocoles, notamment IMAP, SMTP, POP3, etc.
 
-2. **Puis-je utiliser Aspose.Email avec n'importe quel langage de programmation ?**
-   - Bien que ce guide se concentre sur C#, Aspose.Email prend également en charge Java et d’autres langages via leurs API respectives.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète pour la gestion des e-mails, prenant en charge divers protocoles, notamment IMAP, SMTP, POP3, etc.
 
-3. **Comment résoudre les problèmes de connexion au serveur IMAP ?**
-   - Vérifiez vos informations d’identification, assurez-vous que le port 993 est ouvert et vérifiez si les paramètres de cryptage TLS sont correctement configurés.
+**Puis-je utiliser Aspose.Email avec n'importe quel langage de programmation ?**  
+Bien que ce guide se concentre sur C#, Aspose.Email prend également en charge Java et d’autres langages via leurs API respectives.
 
-4. **Est-il possible de récupérer des e-mails à partir de dossiers autres que la boîte de réception à l'aide d'Aspose.Email ?**
-   - Oui, vous pouvez accéder et gérer les e-mails dans n'importe quel dossier de boîte aux lettres disponible sur le serveur IMAP.
+**Comment résoudre les problèmes de connexion au serveur IMAP ?**  
+Vérifiez vos informations d’identification, assurez-vous que le port 993 est ouvert et vérifiez si les paramètres de cryptage TLS sont correctement configurés.
 
-5. **Comment Aspose.Email gère-t-il la sécurité lors de la connexion à un serveur IMAP ?**
-   - Il prend en charge le cryptage TLS et permet de configurer différentes options de sécurité pour les communications par courrier électronique sécurisées.
+**Est-il possible de récupérer des e-mails à partir de dossiers autres que la boîte de réception à l'aide d'Aspose.Email ?**  
+Oui, vous pouvez accéder et gérer les e-mails dans n'importe quel dossier de boîte aux lettres disponible sur le serveur IMAP.
+
+**Comment Aspose.Email gère-t-il la sécurité lors de la connexion à un serveur IMAP ?**  
+Il prend en charge le cryptage TLS et permet de configurer différentes options de sécurité pour les communications par courrier électronique sécurisées.
 
 ## Ressources
 - [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)

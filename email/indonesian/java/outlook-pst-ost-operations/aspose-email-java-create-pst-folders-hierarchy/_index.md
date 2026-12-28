@@ -128,16 +128,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsionalit
 
 ## Bagian FAQ
 
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.Email?**
-   - JDK 16 atau lebih tinggi direkomendasikan untuk memastikan kompatibilitas dengan fitur Aspose.Email.
-2. **Bagaimana saya bisa mendapatkan lisensi uji coba gratis?**
-   - Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/email/java/) untuk mengunduh dan menguji perpustakaan.
-3. **Apa saja masalah umum saat membuat file PST?**
-   - Jalur direktori yang salah atau penggunaan tanpa izin dapat menimbulkan kesalahan selama pembuatan berkas.
-4. **Bisakah saya membuat folder bertingkat lebih dari tiga tingkat?**
-   - Ya, Aspose.Email mendukung struktur folder bertingkat sesuai kebutuhan aplikasi Anda.
-5. **Bagaimana cara mengintegrasikan ini dengan sistem lain?**
-   - Aspose.Email menawarkan kemampuan integrasi dengan berbagai klien dan platform email, yang memungkinkan pertukaran data yang lancar.
+**Berapa versi Java minimum yang diperlukan untuk Aspose.Email?**  
+JDK 16 atau lebih tinggi direkomendasikan untuk memastikan kompatibilitas dengan fitur Aspose.Email.
+
+**Bagaimana saya bisa mendapatkan lisensi uji coba gratis?**  
+Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/email/java/) untuk mengunduh dan menguji perpustakaan.
+
+**Apa saja masalah umum saat membuat file PST?**  
+Jalur direktori yang salah atau penggunaan tanpa izin dapat menimbulkan kesalahan selama pembuatan berkas.
+
+**Bisakah saya membuat folder bertingkat lebih dari tiga tingkat?**  
+Ya, Aspose.Email mendukung struktur folder bertingkat sesuai kebutuhan aplikasi Anda.
+
+**Bagaimana cara mengintegrasikan ini dengan sistem lain?**  
+Aspose.Email menawarkan kemampuan integrasi dengan berbagai klien dan platform email, yang memungkinkan pertukaran data yang lancar.
 
 ## Sumber daya
 

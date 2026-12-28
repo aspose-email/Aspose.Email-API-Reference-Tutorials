@@ -173,16 +173,20 @@ Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.Email o
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito principal de conectarse a un servidor EWS utilizando Aspose.Email?**
-   - Administrar correos electrónicos y listas de distribución mediante programación.
-2. **¿Puedo enumerar todas las carpetas de correo electrónico, no sólo las listas de distribución?**
-   - Sí, existen métodos similares para enumerar diferentes tipos de datos de correo electrónico.
-3. **¿Es posible eliminar miembros individuales de una lista de distribución?**
-   - Si bien este tutorial cubre la eliminación de listas completas, Aspose.Email también admite operaciones de administración de miembros.
-4. **¿Qué debo hacer si falla la conexión al servidor EWS?**
-   - Verifique sus credenciales, la conectividad de red y cualquier regla de firewall que pueda interferir con el acceso.
-5. **¿Existen impactos en el rendimiento al gestionar grandes listas de distribución?**
-   - El rendimiento se puede optimizar mediante el uso de procesamiento por lotes y métodos asincrónicos.
+**¿Cuál es el propósito principal de conectarse a un servidor EWS utilizando Aspose.Email?**  
+Administrar correos electrónicos y listas de distribución mediante programación.
+
+**¿Puedo enumerar todas las carpetas de correo electrónico, no sólo las listas de distribución?**  
+Sí, existen métodos similares para enumerar diferentes tipos de datos de correo electrónico.
+
+**¿Es posible eliminar miembros individuales de una lista de distribución?**  
+Si bien este tutorial cubre la eliminación de listas completas, Aspose.Email también admite operaciones de administración de miembros.
+
+**¿Qué debo hacer si falla la conexión al servidor EWS?**  
+Verifique sus credenciales, la conectividad de red y cualquier regla de firewall que pueda interferir con el acceso.
+
+**¿Existen impactos en el rendimiento al gestionar grandes listas de distribución?**  
+El rendimiento se puede optimizar mediante el uso de procesamiento por lotes y métodos asincrónicos.
 
 ## Recursos
 

@@ -171,20 +171,20 @@ En suivant ce tutoriel, vous avez appris à vous connecter efficacement à un se
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs d’authentification ?**  
-   Assurez-vous que vos informations d’identification sont correctes et que votre compte a accès à EWS.
+**Comment gérer les erreurs d’authentification ?**  
+Assurez-vous que vos informations d’identification sont correctes et que votre compte a accès à EWS.
 
-2. **Puis-je récupérer des messages à partir de sous-dossiers ?**  
-   Oui, spécifiez l'URI du dossier dans `ListMessages` méthode.
+**Puis-je récupérer des messages à partir de sous-dossiers ?**  
+Oui, spécifiez l'URI du dossier dans `ListMessages` méthode.
 
-3. **Que se passe-t-il si ma connexion expire ?**  
-   Vérifiez la connectivité réseau et envisagez d’augmenter les paramètres de délai d’expiration.
+**Que se passe-t-il si ma connexion expire ?**  
+Vérifiez la connectivité réseau et envisagez d’augmenter les paramètres de délai d’expiration.
 
-4. **Comment filtrer les e-mails par date ou par expéditeur ?**  
-   Utilisez les options de filtrage EWS pour affiner la liste avant de récupérer les messages.
+**Comment filtrer les e-mails par date ou par expéditeur ?**  
+Utilisez les options de filtrage EWS pour affiner la liste avant de récupérer les messages.
 
-5. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
-   Oui, il prend en charge une gamme de frameworks .NET à partir de la version 2.0.
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge une gamme de frameworks .NET à partir de la version 2.0.
 
 ## Ressources
 

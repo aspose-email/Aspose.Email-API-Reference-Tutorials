@@ -174,20 +174,20 @@ Pronto a integrare il caricamento di file PST nel tuo progetto? Provalo e scopri
 
 ## Sezione FAQ
 
-1. **Cosa succede se riscontro un'eccezione "FileNotFoundException"?**
-   - Assicurati che il percorso del file PST sia corretto e accessibile.
+**Cosa succede se riscontro un'eccezione "FileNotFoundException"?**  
+Assicurati che il percorso del file PST sia corretto e accessibile.
 
-2. **Posso caricare più file PST contemporaneamente?**
-   - Sì, creando separati `PersonalStorage` istanze per ogni file.
+**Posso caricare più file PST contemporaneamente?**  
+Sì, creando separati `PersonalStorage` istanze per ogni file.
 
-3. **Aspose.Email è compatibile con tutte le versioni .NET?**
-   - Per i dettagli sulla compatibilità con versioni specifiche di .NET, consultare la documentazione ufficiale.
+**Aspose.Email è compatibile con tutte le versioni .NET?**  
+Per i dettagli sulla compatibilità con versioni specifiche di .NET, consultare la documentazione ufficiale.
 
-4. **Come posso gestire file PST di grandi dimensioni senza esaurire la memoria?**
-   - Si consiglia di elaborare le e-mail in lotti più piccoli e di utilizzare metodi asincroni.
+**Come posso gestire file PST di grandi dimensioni senza esaurire la memoria?**  
+Si consiglia di elaborare le e-mail in lotti più piccoli e di utilizzare metodi asincroni.
 
-5. **Quali sono alcuni errori comuni durante il caricamento dei file PST e come possono essere risolti?**
-   - Problemi comuni includono percorsi o permessi di file errati; assicurarsi che i percorsi siano corretti e accessibili.
+**Quali sono alcuni errori comuni durante il caricamento dei file PST e come possono essere risolti?**  
+Problemi comuni includono percorsi o permessi di file errati; assicurarsi che i percorsi siano corretti e accessibili.
 
 ## Risorse
 

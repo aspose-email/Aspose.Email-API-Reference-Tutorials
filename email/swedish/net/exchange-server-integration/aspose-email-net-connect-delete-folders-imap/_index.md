@@ -137,20 +137,21 @@ För vidare utforskning, dyk ner i [Aspose-dokumentation](https://reference.aspo
 - Integrera den här lösningen i större applikationer för att automatisera ditt arbetsflöde.
 
 ## FAQ-sektion
-**F1: Kan jag ansluta till andra IMAP-servrar än Gmail?**
-- Ja, det kan du. Ändra bara `Host` parametern i `ImapClient` konfiguration.
 
-**F2: Vad händer om min anslutning misslyckas på grund av nätverksproblem?**
-- Se till att din internetanslutning är stabil. Om problemen kvarstår, kontrollera serverns tillgänglighet.
+**F1: Kan jag ansluta till andra IMAP-servrar än Gmail?**  
+Ja, det kan du. Ändra bara `Host` parametern i `ImapClient` konfiguration.
 
-**F3: Hur hanterar jag SSL/TLS-anslutningar manuellt?**
-- Använda `SecurityOptions.SSLImplicit` eller `SecurityOptions.SSLOnConnect` för manuell kontroll över säkerhetsinställningar.
+**F2: Vad händer om min anslutning misslyckas på grund av nätverksproblem?**  
+Se till att din internetanslutning är stabil. Om problemen kvarstår, kontrollera serverns tillgänglighet.
 
-**F4: Finns det en gräns för hur många mappar jag kan ta bort samtidigt?**
-- Ingen specifik gräns, men tänk på serverbelastning och svarstider när du utför massoperationer.
+**F3: Hur hanterar jag SSL/TLS-anslutningar manuellt?**  
+Använda `SecurityOptions.SSLImplicit` eller `SecurityOptions.SSLOnConnect` för manuell kontroll över säkerhetsinställningar.
 
-**F5: Kan jag använda Aspose.Email i kommersiella projekt?**
-- Ja. Skaffa en lämplig licens från [Asposes köpsida](https://purchase.aspose.com/buy).
+**F4: Finns det en gräns för hur många mappar jag kan ta bort samtidigt?**  
+Ingen specifik gräns, men tänk på serverbelastning och svarstider när du utför massoperationer.
+
+**F5: Kan jag använda Aspose.Email i kommersiella projekt?**  
+Ja. Skaffa en lämplig licens från [Asposes köpsida](https://purchase.aspose.com/buy).
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

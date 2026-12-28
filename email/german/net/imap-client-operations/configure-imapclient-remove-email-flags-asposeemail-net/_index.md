@@ -116,20 +116,21 @@ Sie haben nun gelernt, wie Sie ein `ImapClient` Verwenden Sie Aspose.Email für 
 Die nächsten Schritte könnten das Erkunden zusätzlicher Funktionen der Aspose.Email-Bibliothek oder die Integration dieser Funktionalität in größere Systeme wie CRM-Plattformen umfassen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Verbindungsfehlern zum IMAP-Server um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und eine ordnungsgemäße Fehlerprotokollierung für das Debuggen sicherzustellen.
 
-2. **Kann ich Aspose.Email für .NET mit Nicht-Gmail-Servern verwenden?**
-   - Ja, konfigurieren Sie die `ImapClient` Host-, Benutzername-, Passwort- und Port-Einstellungen gemäß den Angaben Ihres E-Mail-Anbieters.
+**Wie gehe ich mit Verbindungsfehlern zum IMAP-Server um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und eine ordnungsgemäße Fehlerprotokollierung für das Debuggen sicherzustellen.
 
-3. **Welche Sicherheitsaspekte gibt es bei der Verwendung von IMAP über SSL?**
-   - Stellen Sie immer sicher, dass Sie die Verbindung über einen sicheren Port (z. B. 993) herstellen, und überprüfen Sie nach Möglichkeit die Serverzertifikate.
+**Kann ich Aspose.Email für .NET mit Nicht-Gmail-Servern verwenden?**  
+Ja, konfigurieren Sie die `ImapClient` Host-, Benutzername-, Passwort- und Port-Einstellungen gemäß den Angaben Ihres E-Mail-Anbieters.
 
-4. **Wie wähle ich einen anderen Ordner im Postfach aus?**
-   - Verwenden `imapClient.SelectFolder("FolderName")` um vor dem Ausführen von Vorgängen zwischen Ordnern zu wechseln.
+**Welche Sicherheitsaspekte gibt es bei der Verwendung von IMAP über SSL?**  
+Stellen Sie immer sicher, dass Sie die Verbindung über einen sicheren Port (z. B. 993) herstellen, und überprüfen Sie nach Möglichkeit die Serverzertifikate.
 
-5. **Was passiert, wenn das Entfernen einer E-Mail-Markierung fehlschlägt?**
-   - Implementieren Sie eine ordnungsgemäße Fehlerbehandlung und -protokollierung in Ihren Try-Catch-Blöcken, um Fehler ordnungsgemäß zu bewältigen.
+**Wie wähle ich einen anderen Ordner im Postfach aus?**  
+Verwenden `imapClient.SelectFolder("FolderName")` um vor dem Ausführen von Vorgängen zwischen Ordnern zu wechseln.
+
+**Was passiert, wenn das Entfernen einer E-Mail-Markierung fehlschlägt?**  
+Implementieren Sie eine ordnungsgemäße Fehlerbehandlung und -protokollierung in Ihren Try-Catch-Blöcken, um Fehler ordnungsgemäß zu bewältigen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

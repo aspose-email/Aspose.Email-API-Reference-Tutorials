@@ -134,20 +134,20 @@ Du har nu bemästrat hur du skapar och skickar e-postmeddelanden med leveransmed
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek för att hantera e-post skapande och hantering programmatiskt i .NET-applikationer.
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek för att hantera e-post skapande och hantering programmatiskt i .NET-applikationer.
 
-2. **Hur hanterar jag misslyckade e-postleveranser?**
-   - Använd alternativen för leveransmeddelanden som är inställda i din `MailMessage` för att varna dig om misslyckanden.
+**Hur hanterar jag misslyckade e-postleveranser?**  
+Använd alternativen för leveransmeddelanden som är inställda i din `MailMessage` för att varna dig om misslyckanden.
 
-3. **Kan jag skicka massutskickade e-postmeddelanden med Aspose.Email?**
-   - Ja, konfigurera din SMTP-klient för batchutskick och hantera resurser effektivt.
+**Kan jag skicka massutskickade e-postmeddelanden med Aspose.Email?**  
+Ja, konfigurera din SMTP-klient för batchutskick och hantera resurser effektivt.
 
-4. **Vad används MIME-rubriker till?**
-   - De ger ytterligare information om e-postmeddelandet, till exempel leveransmeddelanden eller anpassade metadata.
+**Vad används MIME-rubriker till?**  
+De ger ytterligare information om e-postmeddelandet, till exempel leveransmeddelanden eller anpassade metadata.
 
-5. **Hur får jag en gratis provperiod av Aspose.Email?**
-   - Besök deras webbplats för att begära en tillfällig licens för utvärderingsändamål.
+**Hur får jag en gratis provperiod av Aspose.Email?**  
+Besök deras webbplats för att begära en tillfällig licens för utvärderingsändamål.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email .NET-dokumentation](https://reference.aspose.com/email/net/)

@@ -153,16 +153,21 @@ Seguendo questa guida, hai imparato a gestire le attività su un server Exchange
 Pronti a implementare queste soluzioni? Andate su [Documentazione di Aspose](https://reference.aspose.com/email/net/) per saperne di più e iniziare il tuo viaggio oggi stesso!
 
 ## Sezione FAQ
-1. **Qual è lo scopo principale di Aspose.Email per .NET?**
-   - Facilita la gestione della posta elettronica, inclusa la gestione delle attività sui server Exchange.
-2. **Come posso gestire i problemi di autenticazione quando mi connetto a un server Exchange?**
-   - Assicurati di utilizzare le credenziali corrette e verifica la tua connessione di rete al server.
-3. **Questo metodo può essere utilizzato anche con altri servizi di posta elettronica oltre a Microsoft Exchange?**
-   - Progettato principalmente per Exchange, Aspose.Email supporta vari protocolli che possono funzionare con servizi diversi.
-4. **Cosa devo fare se i miei compiti non vengono aggiornati correttamente?**
-   - Controlla la tua connessione di rete e assicurati che gli URI delle attività siano corretti.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Email?**
-   - Visita [Pagina degli esempi di Aspose](https://reference.aspose.com/email/net/) per tutorial completi.
+
+**Qual è lo scopo principale di Aspose.Email per .NET?**  
+Facilita la gestione della posta elettronica, inclusa la gestione delle attività sui server Exchange.
+
+**Come posso gestire i problemi di autenticazione quando mi connetto a un server Exchange?**  
+Assicurati di utilizzare le credenziali corrette e verifica la tua connessione di rete al server.
+
+**Questo metodo può essere utilizzato anche con altri servizi di posta elettronica oltre a Microsoft Exchange?**  
+Progettato principalmente per Exchange, Aspose.Email supporta vari protocolli che possono funzionare con servizi diversi.
+
+**Cosa devo fare se i miei compiti non vengono aggiornati correttamente?**  
+Controlla la tua connessione di rete e assicurati che gli URI delle attività siano corretti.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Email?**  
+Visita [Pagina degli esempi di Aspose](https://reference.aspose.com/email/net/) per tutorial completi.
 
 ## Risorse
 - **Documentazione**: Approfondisci le capacità con [Documentazione di Aspose Email](https://reference.aspose.com/email/net/).

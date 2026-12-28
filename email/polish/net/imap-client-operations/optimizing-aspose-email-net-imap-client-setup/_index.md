@@ -134,15 +134,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie skonfigurować i zop
 ### Następne kroki
 Kontynuuj odkrywanie dodatkowych funkcjonalności pakietu Aspose.Email dla platformy .NET, zapoznając się z jego obszerną dokumentacją i eksperymentując z różnymi konfiguracjami dostosowanymi do Twoich potrzeb.
 ## Sekcja FAQ
-1. **Jak uzyskać licencję na Aspose.Email?**
-   - Możesz zacząć od bezpłatnego okresu próbnego lub zakupić pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-2. **Jakie są najczęstsze problemy podczas konfigurowania klientów IMAP?**
-   - Do typowych problemów zaliczają się nieprawidłowe dane serwera, nieobsługiwane protokoły szyfrowania i ograniczenia sieciowe.
-3. **Czy mogę używać Aspose.Email for .NET w aplikacjach komercyjnych?**
-   - Tak, ale będziesz musiał zakupić licencję dla środowisk produkcyjnych.
-4. **W jaki sposób tryb wielokrotnego połączenia poprawia wydajność?**
-   - Umożliwia jednoczesne przetwarzanie wielu operacji związanych z pocztą elektroniczną, skracając czas potrzebny na realizację zadań masowych.
-5. **Co zrobić, jeśli połączenie IMAP zostanie zerwane?**
-   - Sprawdź ustawienia sieciowe i upewnij się, że dane serwera są poprawne. Przejrzyj dzienniki pod kątem konkretnych komunikatów o błędach.
+
+**Jak uzyskać licencję na Aspose.Email?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub zakupić pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+
+**Jakie są najczęstsze problemy podczas konfigurowania klientów IMAP?**  
+Do typowych problemów zaliczają się nieprawidłowe dane serwera, nieobsługiwane protokoły szyfrowania i ograniczenia sieciowe.
+
+**Czy mogę używać Aspose.Email for .NET w aplikacjach komercyjnych?**  
+Tak, ale będziesz musiał zakupić licencję dla środowisk produkcyjnych.
+
+**W jaki sposób tryb wielokrotnego połączenia poprawia wydajność?**  
+Umożliwia jednoczesne przetwarzanie wielu operacji związanych z pocztą elektroniczną, skracając czas potrzebny na realizację zadań masowych.
+
+**Co zrobić, jeśli połączenie IMAP zostanie zerwane?**  
+Sprawdź ustawienia sieciowe i upewnij się, że dane serwera są poprawne. Przejrzyj dzienniki pod kątem konkretnych komunikatów o błędach.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net)

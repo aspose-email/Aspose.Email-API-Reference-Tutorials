@@ -144,8 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 下一步包括深入了解 Aspose.Email 的高级功能或定制 POP3 客户端设置以满足项目的特定需求。
 
 ## 常见问题解答部分
-1. **Aspose.Email for .NET 中的多连接模式是什么？**
-   - 多连接模式允许多个用户同时连接到POP3服务器，提高数据检索速度和效率。
-   
-2. **如何安装 Aspose.Email for .NET？**
-   - 通过 .NET CLI 或包管理器使用提供的安装命令将 Aspose.Email 添加到您的项目中。
+
+**Aspose.Email for .NET 中的多连接模式是什么？**  
+多连接模式允许多个用户同时连接到POP3服务器，提高数据检索速度和效率。
+
+**如何安装 Aspose.Email for .NET？**  
+通过 .NET CLI 或包管理器使用提供的安装命令将 Aspose.Email 添加到您的项目中。

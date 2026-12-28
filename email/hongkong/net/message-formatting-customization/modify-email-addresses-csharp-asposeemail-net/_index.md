@@ -138,20 +138,20 @@ message.Save("path/to/MessageWithFriendlyName_out.eml", SaveOptions.DefaultEml);
 
 ## 常見問題部分
 
-1. **使用 Aspose.Email for .NET 的主要優點是什麼？**
-   - 它透過強大的 API 簡化了複雜的電子郵件操作，使地址修改等任務變得簡單且有效率。
+**使用 Aspose.Email for .NET 的主要優點是什麼？**  
+它透過強大的 API 簡化了複雜的電子郵件操作，使地址修改等任務變得簡單且有效率。
 
-2. **我可以在商業應用程式中使用 Aspose.Email for .NET 嗎？**
-   - 是的，您可以購買許可證以進行商業使用。請訪問 [購買頁面](https://purchase.aspose.com/buy) 了解詳情。
+**我可以在商業應用程式中使用 Aspose.Email for .NET 嗎？**  
+是的，您可以購買許可證以進行商業使用。請訪問 [購買頁面](https://purchase.aspose.com/buy) 了解詳情。
 
-3. **修改電子郵件地址時如何處理錯誤？**
-   - 在程式碼區塊周圍實現異常處理並檢查 Aspose.Email 文件以了解特定的錯誤代碼。
+**修改電子郵件地址時如何處理錯誤？**  
+在程式碼區塊周圍實現異常處理並檢查 Aspose.Email 文件以了解特定的錯誤代碼。
 
-4. **友善名稱是否支援非英語字元？**
-   - 是的，Aspose.Email 支援 UTF-8 編碼，允許在電子郵件標題中使用國際字元。
+**友善名稱是否支援非英語字元？**  
+是的，Aspose.Email 支援 UTF-8 編碼，允許在電子郵件標題中使用國際字元。
 
-5. **在哪裡可以找到更多使用 Aspose.Email .NET 的範例？**
-   - 查看 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和程式碼範例。
+**在哪裡可以找到更多使用 Aspose.Email .NET 的範例？**  
+查看 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 - **文件**：了解更多信息 [Aspose 文檔](https://reference.aspose.com/email/net/)

@@ -155,16 +155,20 @@ Ya ha aprendido a leer y exportar archivos TGZ con Aspose.Email para .NET. Esta 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo TGZ?**
-   - Un archivo TGZ es un archivo tar comprimido con GZIP, comúnmente utilizado en sistemas basados en Unix.
-2. **¿Puedo utilizar Aspose.Email para .NET en Windows?**
-   - Sí, Aspose.Email es totalmente compatible con entornos Windows.
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Optimice el uso de la memoria y considere procesar archivos en fragmentos.
-4. **¿Necesito una licencia para utilizar Aspose.Email?**
-   - Se puede utilizar una prueba gratuita inicialmente; sin embargo, para producción, se requiere una licencia comprada.
-5. **¿Cuáles son los requisitos del sistema para utilizar esta biblioteca?**
-   - Asegúrese de que su entorno sea compatible con .NET Framework o .NET Core.
+**¿Qué es un archivo TGZ?**  
+Un archivo TGZ es un archivo tar comprimido con GZIP, comúnmente utilizado en sistemas basados en Unix.
+
+**¿Puedo utilizar Aspose.Email para .NET en Windows?**  
+Sí, Aspose.Email es totalmente compatible con entornos Windows.
+
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Optimice el uso de la memoria y considere procesar archivos en fragmentos.
+
+**¿Necesito una licencia para utilizar Aspose.Email?**  
+Se puede utilizar una prueba gratuita inicialmente; sin embargo, para producción, se requiere una licencia comprada.
+
+**¿Cuáles son los requisitos del sistema para utilizar esta biblioteca?**  
+Asegúrese de que su entorno sea compatible con .NET Framework o .NET Core.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/email/net/)

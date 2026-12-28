@@ -119,16 +119,20 @@ Scopri di più su Aspose.Email consultando il suo [documentazione completa](http
 
 ## Sezione FAQ
 
-1. **Posso usare questa libreria per altri formati di posta elettronica?**
-   - Sì, Aspose.Email supporta formati come MSG, MHT, ecc.
-2. **Quali sono i problemi più comuni quando si salvano email con allegati?**
-   - Assicurarsi che i percorsi e le autorizzazioni dei file siano corretti per evitare errori di accesso.
-3. **Come posso gestire in modo efficiente gli allegati di grandi dimensioni?**
-   - Invia gli allegati direttamente per risparmiare memoria anziché caricarli interamente nella memoria.
-4. **Aspose.Email è compatibile con tutte le versioni .NET?**
-   - Supporta un'ampia gamma di framework .NET; controlla la compatibilità più recente sul loro [pagina di rilascio](https://releases.aspose.com/email/net/).
-5. **Cosa devo fare se i miei allegati TNEF non vengono conservati?**
-   - Ricontrolla il tuo `EmlSaveOptions` configurazione per assicurarti di aver impostato `FileCompatibilityMode` correttamente.
+**Posso usare questa libreria per altri formati di posta elettronica?**  
+Sì, Aspose.Email supporta formati come MSG, MHT, ecc.
+
+**Quali sono i problemi più comuni quando si salvano email con allegati?**  
+Assicurarsi che i percorsi e le autorizzazioni dei file siano corretti per evitare errori di accesso.
+
+**Come posso gestire in modo efficiente gli allegati di grandi dimensioni?**  
+Invia gli allegati direttamente per risparmiare memoria anziché caricarli interamente nella memoria.
+
+**Aspose.Email è compatibile con tutte le versioni .NET?**  
+Supporta un'ampia gamma di framework .NET; controlla la compatibilità più recente sul loro [pagina di rilascio](https://releases.aspose.com/email/net/).
+
+**Cosa devo fare se i miei allegati TNEF non vengono conservati?**  
+Ricontrolla il tuo `EmlSaveOptions` configurazione per assicurarti di aver impostato `FileCompatibilityMode` correttamente.
 
 ## Risorse
 

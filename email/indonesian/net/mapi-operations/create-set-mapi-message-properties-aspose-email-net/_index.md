@@ -168,16 +168,21 @@ Anda kini telah menguasai pembuatan dan pengaturan properti pada MapiMessages me
 **Ajakan Bertindak:** Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani banyak penerima?**
-   - Tambahkan setiap penerima menggunakan `mapiMsg.Recipients.Add()` dengan berbeda `MapiRecipientType` nilai-nilai.
-2. **Bisakah properti khusus dimodifikasi nanti?**
-   - Ya, gunakan `mapiMsg.SetProperty()` untuk memperbarui atau menambahkan properti baru.
-3. **Bagaimana jika saya mengalami masalah memori?**
-   - Pastikan pembuangan objek dilakukan dengan benar dan pertimbangkan penggunaan metode asinkron untuk manajemen sumber daya yang lebih baik.
-4. **Apakah Aspose.Email cocok untuk pemrosesan email bervolume tinggi?**
-   - Tentu saja! Dirancang untuk efisiensi, tetapi selalu pantau kinerja di lingkungan produksi.
-5. **Bagaimana cara memecahkan masalah integrasi dengan sistem lain?**
-   - Lihat log terperinci dan manfaatkan sumber daya dukungan yang tersedia jika Anda menghadapi masalah selama integrasi.
+
+**Bagaimana cara menangani banyak penerima?**  
+Tambahkan setiap penerima menggunakan `mapiMsg.Recipients.Add()` dengan berbeda `MapiRecipientType` nilai-nilai.
+
+**Bisakah properti khusus dimodifikasi nanti?**  
+Ya, gunakan `mapiMsg.SetProperty()` untuk memperbarui atau menambahkan properti baru.
+
+**Bagaimana jika saya mengalami masalah memori?**  
+Pastikan pembuangan objek dilakukan dengan benar dan pertimbangkan penggunaan metode asinkron untuk manajemen sumber daya yang lebih baik.
+
+**Apakah Aspose.Email cocok untuk pemrosesan email bervolume tinggi?**  
+Tentu saja! Dirancang untuk efisiensi, tetapi selalu pantau kinerja di lingkungan produksi.
+
+**Bagaimana cara memecahkan masalah integrasi dengan sistem lain?**  
+Lihat log terperinci dan manfaatkan sumber daya dukungan yang tersedia jika Anda menghadapi masalah selama integrasi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)

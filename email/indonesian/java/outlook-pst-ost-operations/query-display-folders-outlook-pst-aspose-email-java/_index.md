@@ -154,17 +154,20 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Email, pertimbangkan untuk memp
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka lengkap untuk menangani format email, termasuk file PST.
-   
-2. **Bagaimana cara mengatur Aspose.Email menggunakan Maven?**
-   - Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
-3. **Bisakah solusi ini digunakan dengan klien email lainnya?**
-   - Ya, tetapi Anda perlu menyesuaikan jalur file dan mungkin menggunakan metode berbeda untuk format non-Outlook.
-4. **Bagaimana jika saya mengalami kesalahan saat memuat berkas PST saya?**
-   - Verifikasi apakah jalur sudah benar dan pastikan pustaka Aspose.Email Anda dikonfigurasi dengan benar.
-5. **Bagaimana saya bisa mendapatkan dukungan dengan masalah Aspose.Email?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka lengkap untuk menangani format email, termasuk file PST.
+
+**Bagaimana cara mengatur Aspose.Email menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
+
+**Bisakah solusi ini digunakan dengan klien email lainnya?**  
+Ya, tetapi Anda perlu menyesuaikan jalur file dan mungkin menggunakan metode berbeda untuk format non-Outlook.
+
+**Bagaimana jika saya mengalami kesalahan saat memuat berkas PST saya?**  
+Verifikasi apakah jalur sudah benar dan pastikan pustaka Aspose.Email Anda dikonfigurasi dengan benar.
+
+**Bagaimana saya bisa mendapatkan dukungan dengan masalah Aspose.Email?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan.
 
 ## Sumber daya
 

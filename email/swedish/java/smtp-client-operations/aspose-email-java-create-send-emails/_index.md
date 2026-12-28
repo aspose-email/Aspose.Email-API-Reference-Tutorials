@@ -147,16 +147,21 @@ Genom den här guiden har du lärt dig hur du skapar och skickar e-postmeddeland
 **Uppmaning till handling:** Försök att implementera dessa steg i ditt projekt för att utnyttja kraften i att programmatiskt skicka e-postmeddelanden med Java och Aspose.Email!
 
 ## FAQ-sektion
-1. **Kan jag skicka massutskickade e-postmeddelanden med Aspose.Email?**
-   - Ja, genom att iterera över en lista med mottagare och konfigurera din SMTP-klient för utskick med hög volym.
-2. **Vad händer om jag stöter på autentiseringsfel med min SMTP-server?**
-   - Dubbelkolla dina användarnamns- och lösenordsinställningar och se till att din SMTP-server är konfigurerad för att acceptera anslutningar från din applikations IP-adress.
-3. **Hur hanterar jag bilagor i e-postmeddelanden?**
-   - Använda `message.getAttachments().add()` att bifoga filer innan du skickar e-postmeddelandet.
-4. **Är det möjligt att skicka meddelanden i HTML-format?**
-   - Absolut! Ange din meddelandetext med `setHtmlBody()` och inkludera HTML-taggar efter behov.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för samhällshjälp eller konsultera den officiella dokumentationen för vägledning.
+
+**Kan jag skicka massutskickade e-postmeddelanden med Aspose.Email?**  
+Ja, genom att iterera över en lista med mottagare och konfigurera din SMTP-klient för utskick med hög volym.
+
+**Vad händer om jag stöter på autentiseringsfel med min SMTP-server?**  
+Dubbelkolla dina användarnamns- och lösenordsinställningar och se till att din SMTP-server är konfigurerad för att acceptera anslutningar från din applikations IP-adress.
+
+**Hur hanterar jag bilagor i e-postmeddelanden?**  
+Använda `message.getAttachments().add()` att bifoga filer innan du skickar e-postmeddelandet.
+
+**Är det möjligt att skicka meddelanden i HTML-format?**  
+Absolut! Ange din meddelandetext med `setHtmlBody()` och inkludera HTML-taggar efter behov.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för samhällshjälp eller konsultera den officiella dokumentationen för vägledning.
 
 ## Resurser
 - **Dokumentation:** [Officiell dokumentation](https://reference.aspose.com/email/java/)

@@ -165,20 +165,20 @@ for (OlmFolder folder : folders) {
 
 ## 常见问题解答部分
 
-1. **Outlook 中的 OLM 存储是什么？**
-   - OLM 文件是 Microsoft Outlook 用于存档电子邮件数据的离线存储文件。
+**Outlook 中的 OLM 存储是什么？**  
+OLM 文件是 Microsoft Outlook 用于存档电子邮件数据的离线存储文件。
 
-2. **我可以将 Aspose.Email Java 与其他文件格式一起使用吗？**
-   - 是的，Aspose.Email 支持除 OLM 之外的各种电子邮件和日历格式。
+**我可以将 Aspose.Email Java 与其他文件格式一起使用吗？**  
+是的，Aspose.Email 支持除 OLM 之外的各种电子邮件和日历格式。
 
-3. **如何有效地处理大型 OLM 文件？**
-   - 考虑分批处理电子邮件以有效管理内存使用情况。
+**如何有效地处理大型 OLM 文件？**  
+考虑分批处理电子邮件以有效管理内存使用情况。
 
-4. **Aspose.Email Java 是否支持多线程访问？**
-   - 虽然 Aspose.Email 本身是线程安全的，但您应该适当地管理对共享资源的并发访问。
+**Aspose.Email Java 是否支持多线程访问？**  
+虽然 Aspose.Email 本身是线程安全的，但您应该适当地管理对共享资源的并发访问。
 
-5. **我可以自定义文件夹层次结构检索过程吗？**
-   - 是的，扩展和修改 `OlmFolder` 根据需要分类以满足特定要求。
+**我可以自定义文件夹层次结构检索过程吗？**  
+是的，扩展和修改 `OlmFolder` 根据需要分类以满足特定要求。
 
 ## 资源
 

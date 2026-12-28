@@ -144,9 +144,12 @@ Dans ce tutoriel, nous avons découvert comment envoyer des e-mails via un serve
 - Explorez des fonctionnalités supplémentaires telles que la gestion du calendrier à l'aide d'Aspose.Email.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque robuste conçue pour gérer les opérations de courrier électronique, y compris l'envoi et la réception via divers protocoles.
-2. **Comment résoudre les problèmes de connexion avec le serveur Exchange ?**
-   - Assurez-vous que vos paramètres réseau autorisent les connexions à l'URL du serveur. Vérifiez que les informations d'authentification sont correctes.
-3. **Puis-je utiliser Aspose.Email pour .NET dans une application commerciale ?**
-   - Oui, mais assurez-vous d'avoir une licence appropriée d'Aspose.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque robuste conçue pour gérer les opérations de courrier électronique, y compris l'envoi et la réception via divers protocoles.
+
+**Comment résoudre les problèmes de connexion avec le serveur Exchange ?**  
+Assurez-vous que vos paramètres réseau autorisent les connexions à l'URL du serveur. Vérifiez que les informations d'authentification sont correctes.
+
+**Puis-je utiliser Aspose.Email pour .NET dans une application commerciale ?**  
+Oui, mais assurez-vous d'avoir une licence appropriée d'Aspose.

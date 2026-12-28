@@ -164,16 +164,21 @@ I den här handledningen har du lärt dig hur du överför meddelanden mellan PS
 Vi uppmuntrar dig att implementera den här lösningen i dina projekt och utforska ytterligare möjligheter med Aspose.Email för Java!
 
 ## FAQ-sektion
-1. **Kan jag överföra meddelanden mellan PST-filer på olika maskiner?**
-   - Ja, så länge PST-filerna är tillgängliga från din applikationsmiljö.
-2. **Vad ska jag göra om ett meddelande inte överförs?**
-   - Kontrollera om det finns fel i din kod och se till att källmeddelandet inte är skadat.
-3. **Hur kan jag hantera stora PST-filer effektivt?**
-   - Använd batchbehandling och övervaka minnesanvändningen noggrant för att förhindra resursförbrukning.
-4. **Är det möjligt att filtrera meddelanden innan de överförs?**
-   - Ja, implementera anpassad logik för att filtrera meddelanden baserat på kriterier som datum eller avsändare.
-5. **Kan jag använda Aspose.Email för Java i ett kommersiellt program?**
-   - Absolut, men se till att du skaffar rätt licens från Aspose.
+
+**Kan jag överföra meddelanden mellan PST-filer på olika maskiner?**  
+Ja, så länge PST-filerna är tillgängliga från din applikationsmiljö.
+
+**Vad ska jag göra om ett meddelande inte överförs?**  
+Kontrollera om det finns fel i din kod och se till att källmeddelandet inte är skadat.
+
+**Hur kan jag hantera stora PST-filer effektivt?**  
+Använd batchbehandling och övervaka minnesanvändningen noggrant för att förhindra resursförbrukning.
+
+**Är det möjligt att filtrera meddelanden innan de överförs?**  
+Ja, implementera anpassad logik för att filtrera meddelanden baserat på kriterier som datum eller avsändare.
+
+**Kan jag använda Aspose.Email för Java i ett kommersiellt program?**  
+Absolut, men se till att du skaffar rätt licens från Aspose.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)

@@ -141,16 +141,21 @@ Ya ha aprendido a conectarse a un servidor IMAP con Aspose.Email para Java. Esta
 
 ## Sección de preguntas frecuentes
 ### Preguntas frecuentes sobre la conexión a un servidor IMAP con Java
-1. **¿Cuál es la mejor manera de manejar fallas de conexión?**
-   - Implemente la lógica de reintento y registre mensajes de error detallados para la resolución de problemas.
-2. **¿Puedo utilizar Aspose.Email para Java en una aplicación comercial?**
-   - Sí, pero debe obtener una licencia válida de [Página de compra de Aspose](https://purchase.aspose.com/buy).
-3. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Utilice el procesamiento por lotes y las operaciones asincrónicas para gestionar la carga de manera eficaz.
-4. **¿Qué medidas de seguridad debo tener en cuenta al conectarme a un servidor IMAP?**
-   - Utilice siempre SSL/TLS para el cifrado y siga las mejores prácticas para la gestión de credenciales.
-5. **¿Es posible integrar Aspose.Email con otros frameworks Java?**
-   - Sí, puedes integrarlo perfectamente con marcos como Spring o Hibernate para mejorar la funcionalidad.
+
+**¿Cuál es la mejor manera de manejar fallas de conexión?**  
+Implemente la lógica de reintento y registre mensajes de error detallados para la resolución de problemas.
+
+**¿Puedo utilizar Aspose.Email para Java en una aplicación comercial?**  
+Sí, pero debe obtener una licencia válida de [Página de compra de Aspose](https://purchase.aspose.com/buy).
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Utilice el procesamiento por lotes y las operaciones asincrónicas para gestionar la carga de manera eficaz.
+
+**¿Qué medidas de seguridad debo tener en cuenta al conectarme a un servidor IMAP?**  
+Utilice siempre SSL/TLS para el cifrado y siga las mejores prácticas para la gestión de credenciales.
+
+**¿Es posible integrar Aspose.Email con otros frameworks Java?**  
+Sí, puedes integrarlo perfectamente con marcos como Spring o Hibernate para mejorar la funcionalidad.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

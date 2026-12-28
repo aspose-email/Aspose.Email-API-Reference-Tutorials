@@ -144,20 +144,20 @@ Bạn đã sẵn sàng triển khai các giải pháp này vào dự án của m
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Phiên bản .NET tối thiểu cần có để sử dụng Aspose.Email là bao nhiêu?**
-- A1: Ít nhất .NET Framework 4.5 hoặc .NET Core 2.0.
+**Câu hỏi 1: Phiên bản .NET tối thiểu cần có để sử dụng Aspose.Email là bao nhiêu?**  
+Ít nhất .NET Framework 4.5 hoặc .NET Core 2.0.
 
-**Câu hỏi 2: Tôi phải xử lý lỗi xác thực khi kết nối với máy chủ Exchange như thế nào?**
-- A2: Xác minh thông tin xác thực và độ chính xác của tên miền và kiểm tra kết nối mạng.
+**Câu hỏi 2: Tôi phải xử lý lỗi xác thực khi kết nối với máy chủ Exchange như thế nào?**  
+Xác minh thông tin xác thực và độ chính xác của tên miền và kiểm tra kết nối mạng.
 
-**Câu hỏi 3: Tôi có thể gửi email có tệp đính kèm bằng Aspose.Email cho .NET không?**
-- A3: Có, thêm tệp vào `Attachments` bộ sưu tập của một `MailMessage`.
+**Câu hỏi 3: Tôi có thể gửi email có tệp đính kèm bằng Aspose.Email cho .NET không?**  
+Có, thêm tệp vào `Attachments` bộ sưu tập của một `MailMessage`.
 
-**Câu hỏi 4: Có thể tích hợp giải pháp này vào ứng dụng web ASP.NET Core không?**
-- A4: Hoàn toàn được! Thiết lập này hoạt động trong mọi môi trường .NET, bao gồm cả ASP.NET Core.
+**Câu hỏi 4: Có thể tích hợp giải pháp này vào ứng dụng web ASP.NET Core không?**  
+Hoàn toàn được! Thiết lập này hoạt động trong mọi môi trường .NET, bao gồm cả ASP.NET Core.
 
-**Câu hỏi 5: Tôi phải xử lý thế nào khi gửi nhiều email cho nhiều người nhận?**
-- A5: Sử dụng chuỗi được phân tách bằng dấu chấm phẩy hoặc thêm mỗi người nhận bằng `msg.To.Add()` phương pháp.
+**Câu hỏi 5: Tôi phải xử lý thế nào khi gửi nhiều email cho nhiều người nhận?**  
+Sử dụng chuỗi được phân tách bằng dấu chấm phẩy hoặc thêm mỗi người nhận bằng `msg.To.Add()` phương pháp.
 
 ## Tài nguyên
 

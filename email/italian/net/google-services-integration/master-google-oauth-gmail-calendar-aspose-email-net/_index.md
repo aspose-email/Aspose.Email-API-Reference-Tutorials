@@ -152,20 +152,21 @@ Hai imparato come implementare l'autenticazione Google OAuth ed eseguire operazi
 **Prossimi passi**: Esplora ulteriori funzionalità di Aspose.Email o integralo con sistemi come Microsoft Outlook o soluzioni CRM personalizzate.
 
 ## Sezione FAQ
-1. **Qual è la differenza tra token di accesso e token di aggiornamento in OAuth?**
-   - I token di accesso vengono utilizzati per le richieste API, mentre i token di aggiornamento rinnovano i token di accesso scaduti senza l'intervento dell'utente.
 
-2. **Posso usare Aspose.Email per gestire email diverse da Gmail?**
-   - Sì, supporta vari servizi di posta elettronica come Outlook, Yahoo Mail e altri.
+**Qual è la differenza tra token di accesso e token di aggiornamento in OAuth?**  
+I token di accesso vengono utilizzati per le richieste API, mentre i token di aggiornamento rinnovano i token di accesso scaduti senza l'intervento dell'utente.
 
-3. **Come gestisco gli errori OAuth con le API di Google?**
-   - Assicurati che le tue credenziali siano valide e che le autorizzazioni necessarie siano abilitate nella Google Developer Console.
+**Posso usare Aspose.Email per gestire email diverse da Gmail?**  
+Sì, supporta vari servizi di posta elettronica come Outlook, Yahoo Mail e altri.
 
-4. **Cosa devo fare se riscontro problemi di prestazioni con Aspose.Email?**
-   - Ottimizzare l'utilizzo delle API e gestire le risorse in modo efficiente come discusso nella sezione Considerazioni sulle prestazioni.
+**Come gestisco gli errori OAuth con le API di Google?**  
+Assicurati che le tue credenziali siano valide e che le autorizzazioni necessarie siano abilitate nella Google Developer Console.
 
-5. **È possibile pianificare appuntamenti ricorrenti utilizzando Aspose.Email?**
-   - Sì, definire le regole di ricorrenza quando si crea un oggetto appuntamento.
+**Cosa devo fare se riscontro problemi di prestazioni con Aspose.Email?**  
+Ottimizzare l'utilizzo delle API e gestire le risorse in modo efficiente come discusso nella sezione Considerazioni sulle prestazioni.
+
+**È possibile pianificare appuntamenti ricorrenti utilizzando Aspose.Email?**  
+Sì, definire le regole di ricorrenza quando si crea un oggetto appuntamento.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

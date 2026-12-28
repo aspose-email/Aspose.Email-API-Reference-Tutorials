@@ -132,20 +132,20 @@ Prêt à mettre cela en pratique ? Commencez dès aujourd'hui par tester une im
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète pour la gestion des opérations de messagerie, y compris la validation, dans les applications .NET.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète pour la gestion des opérations de messagerie, y compris la validation, dans les applications .NET.
 
-2. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, un essai gratuit est disponible pour tester les fonctionnalités avant l'achat ou l'acquisition d'une licence temporaire.
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, un essai gratuit est disponible pour tester les fonctionnalités avant l'achat ou l'acquisition d'une licence temporaire.
 
-3. **Comment gérer les adresses e-mail invalides ?**
-   - Utilisez le `ValidationResult` objet pour obtenir des messages d'erreur détaillés et résoudre les problèmes en conséquence.
+**Comment gérer les adresses e-mail invalides ?**  
+Utilisez le `ValidationResult` objet pour obtenir des messages d'erreur détaillés et résoudre les problèmes en conséquence.
 
-4. **La recherche DNS est-elle nécessaire lors de la validation ?**
-   - Pour une validation approfondie, des recherches DNS peuvent être effectuées en tant qu'étape facultative pour vérifier l'existence du domaine.
+**La recherche DNS est-elle nécessaire lors de la validation ?**  
+Pour une validation approfondie, des recherches DNS peuvent être effectuées en tant qu'étape facultative pour vérifier l'existence du domaine.
 
-5. **Quels sont les pièges courants dans la validation des e-mails ?**
-   - Ignorer les domaines internationalisés ou ne pas vérifier les adresses e-mail jetables sont des oublis typiques.
+**Quels sont les pièges courants dans la validation des e-mails ?**  
+Ignorer les domaines internationalisés ou ne pas vérifier les adresses e-mail jetables sont des oublis typiques.
 
 ## Ressources
 

@@ -164,16 +164,21 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolgál�
 Az Aspose.Email funkcióinak további felfedezéséhez érdemes lehet további funkciókat is megvizsgálni, például az e-mailek szerverekről történő lekérését és feldolgozását.
 
 ## GYIK szekció
-1. **Milyen előfeltételei vannak az Aspose.Email használatának?**
-   - Szükséged van C# alapismeretekre és egy .NET fejlesztői környezet ismeretére.
-2. **Hogyan szerezhetek licencet az Aspose.Emailhez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) ideiglenes jogosítvány megvásárlásához vagy igényléséhez.
-3. **Használhatom az Aspose.Emailt más e-mail protokollokkal, például a POP3-mal?**
-   - Igen, az Aspose.Email számos protokollt támogat, beleértve a POP3-at és az SMTP-t.
-4. **Mit tegyek, ha kapcsolódási problémákat tapasztalok?**
-   - Ellenőrizze a hálózati beállításokat, és győződjön meg arról, hogy az IMAP-kiszolgáló elérhető a 993-as porton.
-5. **Hogyan kezelhetek nagy mennyiségű e-mailt az Aspose.Email segítségével?**
-   - Az optimális teljesítmény érdekében érdemes kötegelt feldolgozást és hatékony erőforrás-gazdálkodást alkalmazni.
+
+**Milyen előfeltételei vannak az Aspose.Email használatának?**  
+Szükséged van C# alapismeretekre és egy .NET fejlesztői környezet ismeretére.
+
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) ideiglenes jogosítvány megvásárlásához vagy igényléséhez.
+
+**Használhatom az Aspose.Emailt más e-mail protokollokkal, például a POP3-mal?**  
+Igen, az Aspose.Email számos protokollt támogat, beleértve a POP3-at és az SMTP-t.
+
+**Mit tegyek, ha kapcsolódási problémákat tapasztalok?**  
+Ellenőrizze a hálózati beállításokat, és győződjön meg arról, hogy az IMAP-kiszolgáló elérhető a 993-as porton.
+
+**Hogyan kezelhetek nagy mennyiségű e-mailt az Aspose.Email segítségével?**  
+Az optimális teljesítmény érdekében érdemes kötegelt feldolgozást és hatékony erőforrás-gazdálkodást alkalmazni.
 
 ## Erőforrás
 - [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

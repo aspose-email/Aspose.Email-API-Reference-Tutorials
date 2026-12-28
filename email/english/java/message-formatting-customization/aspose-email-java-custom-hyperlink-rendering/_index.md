@@ -161,16 +161,21 @@ Mastering custom hyperlink rendering in Java emails using Aspose.Email enhances 
 Ready to take your skills further? Explore additional features offered by Aspose.Email and integrate them into your projects for even more powerful email processing capabilities.
 
 ## FAQ Section
-1. **How do I set up a temporary license for Aspose.Email?**
-   - Visit the [Temporary License page](https://purchase.aspose.com/temporary-license/) to apply for a free temporary license.
-2. **Can I render hyperlinks in emails sent via SMTP with Aspose.Email?**
-   - Yes, you can process and customize email content before sending it through an SMTP server using Aspose.Email.
-3. **What are the benefits of excluding `href` attributes in emails?**
-   - Excluding `href` attributes enhances security by preventing users from clicking on potentially harmful links without explicit intent.
-4. **How do I handle large volumes of emails efficiently with Aspose.Email?**
-   - Implement efficient data structures and utilize Aspose’s built-in performance optimization features to manage resource usage effectively.
-5. **Where can I find more examples and documentation for Aspose.Email?**
-   - Explore the [Aspose Email Documentation](https://reference.aspose.com/email/java/) for comprehensive guides and code samples.
+
+**How do I set up a temporary license for Aspose.Email?**  
+Visit the [Temporary License page](https://purchase.aspose.com/temporary-license/) to apply for a free temporary license.
+
+**Can I render hyperlinks in emails sent via SMTP with Aspose.Email?**  
+Yes, you can process and customize email content before sending it through an SMTP server using Aspose.Email.
+
+**What are the benefits of excluding `href` attributes in emails?**  
+Excluding `href` attributes enhances security by preventing users from clicking on potentially harmful links without explicit intent.
+
+**How do I handle large volumes of emails efficiently with Aspose.Email?**  
+Implement efficient data structures and utilize Aspose’s built-in performance optimization features to manage resource usage effectively.
+
+**Where can I find more examples and documentation for Aspose.Email?**  
+Explore the [Aspose Email Documentation](https://reference.aspose.com/email/java/) for comprehensive guides and code samples.
 
 ## Resources
 - **Documentation**: [Aspose Email Java Reference](https://reference.aspose.com/email/java/)

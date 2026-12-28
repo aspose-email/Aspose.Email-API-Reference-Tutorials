@@ -178,20 +178,20 @@ Bu çözümü projelerinize uygulamayı denemenizi ve iş akışı verimliliğin
 
 ## SSS Bölümü
 
-1. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, özelliklerini keşfedebilmeniz için deneme sürümü mevcuttur.
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini keşfedebilmeniz için deneme sürümü mevcuttur.
 
-2. **Exchange Server'a bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan ve sunucunun ağınızdan gelen bağlantılara izin verdiğinden emin olun.
+**Exchange Server'a bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan ve sunucunun ağınızdan gelen bağlantılara izin verdiğinden emin olun.
 
-3. **Randevum alıcıların takvimlerinde görünmüyorsa ne yapmalıyım?**
-   - E-postanızın alternatif bir görünüm olarak geçerli bir takvim daveti içerdiğini doğrulayın.
+**Randevum alıcıların takvimlerinde görünmüyorsa ne yapmalıyım?**  
+E-postanızın alternatif bir görünüm olarak geçerli bir takvim daveti içerdiğini doğrulayın.
 
-4. **Bu yöntem farklı sunucu tipleri için kullanılabilir mi?**
-   - Bu eğitim Exchange Sunucularına odaklanmıştır, ancak Aspose.Email çeşitli protokolleri desteklemektedir.
+**Bu yöntem farklı sunucu tipleri için kullanılabilir mi?**  
+Bu eğitim Exchange Sunucularına odaklanmıştır, ancak Aspose.Email çeşitli protokolleri desteklemektedir.
 
-5. **Toplantı iptallerini kod aracılığıyla nasıl yönetebilirim?**
-   - Randevu ayrıntılarını değiştirin ve katılımcıları bilgilendirmek için güncellenmiş bilgilerle yeniden gönderin.
+**Toplantı iptallerini kod aracılığıyla nasıl yönetebilirim?**  
+Randevu ayrıntılarını değiştirin ve katılımcıları bilgilendirmek için güncellenmiş bilgilerle yeniden gönderin.
 
 ## Kaynaklar
 

@@ -127,16 +127,21 @@ By following this guide, you've learned how to preserve TNEF attachments when co
 Ready to put this into practice? Try implementing these solutions and see how they enhance your email management processes!
 
 ## FAQ Section
-1. **What is TNEF, and why preserve it?**
-   *TNEF stands for Transport Neutral Encapsulation Format, used primarily by Microsoft Outlook. Preserving it ensures that rich content in attachments remains intact.*
-2. **Can I use Aspose.Email with .NET Core or .NET 5/6+?**
-   *Yes, Aspose.Email supports the latest versions of .NET.*
-3. **How do I troubleshoot issues with TNEF attachment preservation?**
-   *Ensure `PreserveTnefAttachments` is set to true and verify that your file paths are correct.*
-4. **What should I do if my EML files are still corrupted after conversion?**
-   *Check for updates in Aspose.Email, as newer versions might contain fixes. Also, consider adjusting load and save options.*
-5. **Is there a way to automate this process for bulk emails?**
-   *Yes, you can implement batch processing by iterating over email files within your application logic.*
+
+**What is TNEF, and why preserve it?**  
+*TNEF stands for Transport Neutral Encapsulation Format, used primarily by Microsoft Outlook. Preserving it ensures that rich content in attachments remains intact.*
+
+**Can I use Aspose.Email with .NET Core or .NET 5/6+?**  
+*Yes, Aspose.Email supports the latest versions of .NET.*
+
+**How do I troubleshoot issues with TNEF attachment preservation?**  
+*Ensure `PreserveTnefAttachments` is set to true and verify that your file paths are correct.*
+
+**What should I do if my EML files are still corrupted after conversion?**  
+*Check for updates in Aspose.Email, as newer versions might contain fixes. Also, consider adjusting load and save options.*
+
+**Is there a way to automate this process for bulk emails?**  
+*Yes, you can implement batch processing by iterating over email files within your application logic.*
 
 ## Resources
 - **Documentation**: [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

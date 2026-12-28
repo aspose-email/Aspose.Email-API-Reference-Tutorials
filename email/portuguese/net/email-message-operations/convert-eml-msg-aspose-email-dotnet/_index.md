@@ -141,20 +141,20 @@ Pronto para implementar esta solução? Comece a converter e-mails com confianç
 
 ## Seção de perguntas frequentes
 
-1. **Posso converter vários arquivos EML de uma só vez?**
-   - Sim, você pode percorrer um diretório de arquivos EML e aplicar a mesma lógica de carregamento e salvamento.
+**Posso converter vários arquivos EML de uma só vez?**  
+Sim, você pode percorrer um diretório de arquivos EML e aplicar a mesma lógica de carregamento e salvamento.
 
-2. **É possível preservar anexos durante a conversão?**
-   - Com certeza, o Aspose.Email lida com anexos perfeitamente durante as conversões.
+**É possível preservar anexos durante a conversão?**  
+Com certeza, o Aspose.Email lida com anexos perfeitamente durante as conversões.
 
-3. **Como lidar com exceções na conversão de e-mail?**
-   - Use blocos try-catch para gerenciar possíveis erros, como arquivo não encontrado ou cenários de acesso negado.
+**Como lidar com exceções na conversão de e-mail?**  
+Use blocos try-catch para gerenciar possíveis erros, como arquivo não encontrado ou cenários de acesso negado.
 
-4. **Este método pode ser usado para processamento em lote de e-mails?**
-   - Sim, automatize o processo com scripts que iteram em grandes conjuntos de dados de arquivos EML.
+**Este método pode ser usado para processamento em lote de e-mails?**  
+Sim, automatize o processo com scripts que iteram em grandes conjuntos de dados de arquivos EML.
 
-5. **Quais são os requisitos de sistema para executar o Aspose.Email?**
-   - Certifique-se de ter um .NET framework compatível e as permissões necessárias para ler/gravar arquivos.
+**Quais são os requisitos de sistema para executar o Aspose.Email?**  
+Certifique-se de ter um .NET framework compatível e as permissões necessárias para ler/gravar arquivos.
 
 ## Recursos
 

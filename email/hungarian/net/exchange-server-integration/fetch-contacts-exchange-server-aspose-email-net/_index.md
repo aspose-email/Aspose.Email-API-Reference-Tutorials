@@ -133,20 +133,20 @@ Készen állsz a továbblépésre? Böngészd át a hivatalos dokumentációt, h
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email elsődleges felhasználási módja .NET-ben?**
-   - E-mailek, naptárak és névjegyek programozott kezelése Exchange-kiszolgálókon.
+**Mi az Aspose.Email elsődleges felhasználási módja .NET-ben?**  
+E-mailek, naptárak és névjegyek programozott kezelése Exchange-kiszolgálókon.
 
-2. **Lekérhetek egyszerre több névjegyet az Aspose.Email használatával?**
-   - Igen, lekérhet egy névjegylistát, és iterálhat rajtuk tömeges műveletek végrehajtásához.
+**Lekérhetek egyszerre több névjegyet az Aspose.Email használatával?**  
+Igen, lekérhet egy névjegylistát, és iterálhat rajtuk tömeges műveletek végrehajtásához.
 
-3. **Lehetséges a névjegyek szűrése a keresés során?**
-   - Bár a közvetlen szűrés nem támogatott az alap API-hívásban, az összes névjegy lekérése után implementálhat logikát az alkalmazásban.
+**Lehetséges a névjegyek szűrése a keresés során?**  
+Bár a közvetlen szűrés nem támogatott az alap API-hívásban, az összes névjegy lekérése után implementálhat logikát az alkalmazásban.
 
-4. **Hogyan kezeljem a hibákat az Aspose.Email .NET-hez való használatakor?**
-   - Kivételkezelés implementálása try-catch blokkok használatával és a hibaadatok naplózása a hibaelhárításhoz.
+**Hogyan kezeljem a hibákat az Aspose.Email .NET-hez való használatakor?**  
+Kivételkezelés implementálása try-catch blokkok használatával és a hibaadatok naplózása a hibaelhárításhoz.
 
-5. **Milyen gyakori teljesítményproblémák vannak az Aspose.Email használatával?**
-   - Gyakori problémák közé tartoznak a túlzott API-hívások, a nem megfelelő erőforrás-kezelés és a nem hatékony adatfeldolgozási módszerek.
+**Milyen gyakori teljesítményproblémák vannak az Aspose.Email használatával?**  
+Gyakori problémák közé tartoznak a túlzott API-hívások, a nem megfelelő erőforrás-kezelés és a nem hatékony adatfeldolgozási módszerek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

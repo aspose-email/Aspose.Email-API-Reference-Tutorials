@@ -132,17 +132,22 @@ Anda telah mempelajari cara terhubung ke server Exchange dan membuat daftar pesa
 Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah koneksi dengan Aspose.Email?**
-   - Pastikan URL server dan kredensial yang benar.
-   - Periksa konektivitas jaringan ke server Exchange.
-2. **Bisakah Aspose.Email menangani kotak surat besar secara efisien?**
-   - Ya, dengan menggunakan teknik pagination dan filtering untuk mengelola muatan data secara efektif.
-3. **Apakah mungkin menggunakan Aspose.Email dengan server non-Exchange?**
-   - Terutama dirancang untuk server Exchange; namun, jelajahi API alternatif untuk jenis server lainnya.
-4. **Berapa biaya lisensi untuk Aspose.Email?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk harga dan pilihan terperinci.
-5. **Bagaimana cara berkontribusi pada forum dukungan komunitas Aspose?**
-   - Bagikan wawasan Anda atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/email/10).
+
+**Bagaimana cara memecahkan masalah koneksi dengan Aspose.Email?**  
+Pastikan URL server dan kredensial yang benar.
+- Periksa konektivitas jaringan ke server Exchange.
+
+**Bisakah Aspose.Email menangani kotak surat besar secara efisien?**  
+Ya, dengan menggunakan teknik pagination dan filtering untuk mengelola muatan data secara efektif.
+
+**Apakah mungkin menggunakan Aspose.Email dengan server non-Exchange?**  
+Terutama dirancang untuk server Exchange; namun, jelajahi API alternatif untuk jenis server lainnya.
+
+**Berapa biaya lisensi untuk Aspose.Email?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk harga dan pilihan terperinci.
+
+**Bagaimana cara berkontribusi pada forum dukungan komunitas Aspose?**  
+Bagikan wawasan Anda atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan mendalam tentang [Dokumentasi Aspose](https://reference.aspose.com/email/net/)

@@ -145,16 +145,21 @@ Neste tutorial, exploramos como se conectar a um servidor IMAP e buscar e-mails 
 Considere explorar recursos mais avançados do Aspose.Email, como gerenciamento de anexos ou integração com outros protocolos de e-mail, como POP3 e SMTP. Tome uma atitude agora mesmo e implemente essas soluções para otimizar suas tarefas de processamento de e-mail!
 
 ## Seção de perguntas frequentes (H2)
-1. **Qual é o principal benefício de usar o Aspose.Email para Java?**
-   - Ele simplifica a conexão com servidores de e-mail e o gerenciamento programático de e-mails, aumentando a produtividade.
-2. **Como lidar com erros ao buscar e-mails?**
-   - Implemente mecanismos de tratamento de erros, como blocos try-catch, em seu código para gerenciar exceções com elegância.
-3. **Posso usar o Aspose.Email com outras estruturas Java, como o Spring Boot?**
-   - Sim, ele pode ser integrado a vários aplicativos baseados em Java para um gerenciamento de e-mail perfeito.
-4. **Quais são os protocolos de segurança suportados pelo Aspose.Email?**
-   - Ele suporta protocolos de criptografia SSL/TLS para garantir conexões seguras.
-5. **Como otimizo o desempenho ao buscar um grande número de e-mails?**
-   - Utilize processamento em lote e técnicas eficientes de gerenciamento de memória para melhorar o desempenho.
+
+**Qual é o principal benefício de usar o Aspose.Email para Java?**  
+Ele simplifica a conexão com servidores de e-mail e o gerenciamento programático de e-mails, aumentando a produtividade.
+
+**Como lidar com erros ao buscar e-mails?**  
+Implemente mecanismos de tratamento de erros, como blocos try-catch, em seu código para gerenciar exceções com elegância.
+
+**Posso usar o Aspose.Email com outras estruturas Java, como o Spring Boot?**  
+Sim, ele pode ser integrado a vários aplicativos baseados em Java para um gerenciamento de e-mail perfeito.
+
+**Quais são os protocolos de segurança suportados pelo Aspose.Email?**  
+Ele suporta protocolos de criptografia SSL/TLS para garantir conexões seguras.
+
+**Como otimizo o desempenho ao buscar um grande número de e-mails?**  
+Utilize processamento em lote e técnicas eficientes de gerenciamento de memória para melhorar o desempenho.
 
 ## Recursos
 - [Documentação de e-mail Aspose](https://reference.aspose.com/email/java/)

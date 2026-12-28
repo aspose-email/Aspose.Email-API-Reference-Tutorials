@@ -104,16 +104,22 @@ Al trabajar con Aspose.Email, es importante tener en cuenta las optimizaciones d
 En este tutorial, aprendió a recuperar información de carpetas de un servidor Exchange de forma eficiente mediante Aspose.Email para .NET con compatibilidad con paginación. Ha explorado la configuración del entorno, la conexión al servidor y la implementación de la paginación para un rendimiento óptimo. 
 **Próximos pasos:** Experimente más integrando estas características en aplicaciones más grandes o explorando funcionalidades adicionales dentro de la biblioteca Aspose.Email.
 ## Sección de preguntas frecuentes
-1. **¿Cómo maneja Aspose.Email conjuntos de datos grandes?**
-   - Al utilizar soporte de paginación, administra de manera eficiente grandes listas de carpetas para evitar la sobrecarga de memoria.
-2. **¿Puedo utilizar Aspose.Email para .NET en una aplicación web?**
-   - Sí, es lo suficientemente versátil tanto para aplicaciones de escritorio como web.
-3. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Email?**
-   - Requiere .NET Framework 4.6 o superior o .NET Core/5+.
-4. **¿Hay alguna forma de probar Aspose.Email sin comprarlo?**
-   - Una licencia temporal le permite evaluar sus características antes de comprometerse con una compra.
-5. **¿Cómo puedo solucionar problemas de conexión con Exchange Server?**
-   - Asegúrese de que se utilicen las URL del servidor, las credenciales y las configuraciones de red correctas.
+
+**¿Cómo maneja Aspose.Email conjuntos de datos grandes?**  
+Al utilizar soporte de paginación, administra de manera eficiente grandes listas de carpetas para evitar la sobrecarga de memoria.
+
+**¿Puedo utilizar Aspose.Email para .NET en una aplicación web?**  
+Sí, es lo suficientemente versátil tanto para aplicaciones de escritorio como web.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Email?**  
+Requiere .NET Framework 4.6 o superior o .NET Core/5+.
+
+**¿Hay alguna forma de probar Aspose.Email sin comprarlo?**  
+Una licencia temporal le permite evaluar sus características antes de comprometerse con una compra.
+
+**¿Cómo puedo solucionar problemas de conexión con Exchange Server?**  
+Asegúrese de que se utilicen las URL del servidor, las credenciales y las configuraciones de red correctas.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
 - [Descargar Aspose.Email para .NET](https://releases.aspose.com/email/net/)

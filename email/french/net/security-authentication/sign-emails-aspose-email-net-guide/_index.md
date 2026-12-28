@@ -119,16 +119,21 @@ Dans ce tutoriel, nous avons expliqué comment charger des certificats X.509 et 
 **Prochaines étapes**: Explorez les fonctionnalités supplémentaires d'Aspose.Email, telles que l'envoi d'e-mails signés via SMTP ou l'intégration avec d'autres applications.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une signature numérique ?**
-   - Une signature numérique vérifie l’authenticité et l’intégrité d’un message électronique.
-2. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, vous pouvez commencer avec une version d’essai ; acheter des licences pour des fonctionnalités étendues.
-3. **Comment résoudre les erreurs de certificat ?**
-   - Vérifiez les chemins d’accès aux fichiers, les mots de passe et assurez-vous que les certificats sont valides.
-4. **Quels sont les problèmes courants lors de la signature d’e-mails ?**
-   - Les problèmes courants incluent des configurations incorrectes et des problèmes de réseau lors de l'envoi.
-5. **Aspose.Email peut-il s'intégrer à d'autres systèmes ?**
-   - Oui, il peut être intégré à diverses plates-formes pour des fonctionnalités améliorées.
+
+**Qu'est-ce qu'une signature numérique ?**  
+Une signature numérique vérifie l’authenticité et l’intégrité d’un message électronique.
+
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, vous pouvez commencer avec une version d’essai ; acheter des licences pour des fonctionnalités étendues.
+
+**Comment résoudre les erreurs de certificat ?**  
+Vérifiez les chemins d’accès aux fichiers, les mots de passe et assurez-vous que les certificats sont valides.
+
+**Quels sont les problèmes courants lors de la signature d’e-mails ?**  
+Les problèmes courants incluent des configurations incorrectes et des problèmes de réseau lors de l'envoi.
+
+**Aspose.Email peut-il s'intégrer à d'autres systèmes ?**  
+Oui, il peut être intégré à diverses plates-formes pour des fonctionnalités améliorées.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

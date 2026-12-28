@@ -166,16 +166,20 @@ Gotowy pójść o krok dalej? Spróbuj wdrożyć te rozwiązania w swoich projek
 
 ## Sekcja FAQ
 
-1. **Jak postępować w przypadku wygaśnięcia tokena?**
-   - Użyj tokena odświeżania, aby w razie potrzeby uzyskać nowe tokeny dostępu.
-2. **Czy mogę tworzyć kontakty z polami niestandardowymi?**
-   - Tak, Aspose.Email obsługuje szeroki zakres atrybutów kontaktu.
-3. **Co się stanie, jeśli moje wywołania API będą się okresowo kończyć niepowodzeniem?**
-   - Przed wykonaniem żądań wdroż logikę ponawiania prób i zapewnij stabilność sieci.
-4. **Czy istnieje wsparcie dla środowisk wielojęzycznych?**
-   - Aspose.Email został zaprojektowany tak, aby był wszechstronny i kompatybilny z różnymi platformami programistycznymi.
-5. **Jak mogę zabezpieczyć dane uwierzytelniające klienta?**
-   - Przechowuj je bezpiecznie, korzystając ze zmiennych środowiskowych lub bezpiecznego systemu sejfów.
+**Jak postępować w przypadku wygaśnięcia tokena?**  
+Użyj tokena odświeżania, aby w razie potrzeby uzyskać nowe tokeny dostępu.
+
+**Czy mogę tworzyć kontakty z polami niestandardowymi?**  
+Tak, Aspose.Email obsługuje szeroki zakres atrybutów kontaktu.
+
+**Co się stanie, jeśli moje wywołania API będą się okresowo kończyć niepowodzeniem?**  
+Przed wykonaniem żądań wdroż logikę ponawiania prób i zapewnij stabilność sieci.
+
+**Czy istnieje wsparcie dla środowisk wielojęzycznych?**  
+Aspose.Email został zaprojektowany tak, aby był wszechstronny i kompatybilny z różnymi platformami programistycznymi.
+
+**Jak mogę zabezpieczyć dane uwierzytelniające klienta?**  
+Przechowuj je bezpiecznie, korzystając ze zmiennych środowiskowych lub bezpiecznego systemu sejfów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

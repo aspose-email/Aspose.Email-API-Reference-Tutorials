@@ -150,16 +150,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này trong cá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?** 
-   Đây là thư viện mạnh mẽ để xử lý và quản lý email trong môi trường .NET.
-2. **Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**
-   Sử dụng NuGet Package Manager hoặc lệnh CLI như đã trình bày trước đó.
-3. **Tôi có thể sử dụng Aspose.Email với bất kỳ phiên bản Exchange Server nào không?**
-   Có, nó hỗ trợ nhiều phiên bản khác nhau nhưng hãy luôn kiểm tra khả năng tương thích của các tính năng cụ thể.
-4. **Tôi phải làm sao nếu gặp lỗi xác thực khi kết nối với máy chủ?**
-   Xác minh thông tin đăng nhập của bạn và đảm bảo tài khoản người dùng có đủ quyền.
-5. **Làm thế nào tôi có thể quản lý khối lượng email lớn một cách hiệu quả?**
-   Hãy xem xét xử lý hàng loạt, hoạt động không đồng bộ và các kỹ thuật quản lý bộ nhớ hiệu quả.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện mạnh mẽ để xử lý và quản lý email trong môi trường .NET.
+
+**Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**  
+Sử dụng NuGet Package Manager hoặc lệnh CLI như đã trình bày trước đó.
+
+**Tôi có thể sử dụng Aspose.Email với bất kỳ phiên bản Exchange Server nào không?**  
+Có, nó hỗ trợ nhiều phiên bản khác nhau nhưng hãy luôn kiểm tra khả năng tương thích của các tính năng cụ thể.
+
+**Tôi phải làm sao nếu gặp lỗi xác thực khi kết nối với máy chủ?**  
+Xác minh thông tin đăng nhập của bạn và đảm bảo tài khoản người dùng có đủ quyền.
+
+**Làm thế nào tôi có thể quản lý khối lượng email lớn một cách hiệu quả?**  
+Hãy xem xét xử lý hàng loạt, hoạt động không đồng bộ và các kỹ thuật quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

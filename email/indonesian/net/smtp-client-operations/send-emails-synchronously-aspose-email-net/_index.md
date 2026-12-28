@@ -151,20 +151,21 @@ Anda kini telah mempelajari cara mengirim email secara sinkron menggunakan Aspos
 Cobalah menerapkan keterampilan ini dalam proyek Anda berikutnya untuk meningkatkan fitur komunikasi aplikasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**  
-   Pustaka canggih yang dirancang untuk menangani pembuatan, konfigurasi, dan pengiriman email dalam aplikasi .NET.
 
-2. **Bagaimana cara memecahkan masalah koneksi SMTP?**  
-   Verifikasi pengaturan server, periksa konektivitas jaringan, dan pastikan kredensial sudah benar.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang dirancang untuk menangani pembuatan, konfigurasi, dan pengiriman email dalam aplikasi .NET.
 
-3. **Bisakah saya mengirim email massal dengan Aspose.Email?**  
-   Ya, Anda dapat mengonfigurasi aplikasi Anda untuk menangani beberapa pengiriman email secara efisien.
+**Bagaimana cara memecahkan masalah koneksi SMTP?**  
+Verifikasi pengaturan server, periksa konektivitas jaringan, dan pastikan kredensial sudah benar.
 
-4. **Apakah Aspose.Email gratis untuk digunakan?**  
-   Versi uji coba tersedia; namun, lisensi diperlukan untuk fungsionalitas penuh tanpa batasan.
+**Bisakah saya mengirim email massal dengan Aspose.Email?**  
+Ya, Anda dapat mengonfigurasi aplikasi Anda untuk menangani beberapa pengiriman email secara efisien.
 
-5. **Bagaimana cara memastikan email saya aman?**  
-   Gunakan pengaturan SSL/TLS dan validasi sertifikat server saat mengonfigurasi `SmtpClient`.
+**Apakah Aspose.Email gratis untuk digunakan?**  
+Versi uji coba tersedia; namun, lisensi diperlukan untuk fungsionalitas penuh tanpa batasan.
+
+**Bagaimana cara memastikan email saya aman?**  
+Gunakan pengaturan SSL/TLS dan validasi sertifikat server saat mengonfigurasi `SmtpClient`.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

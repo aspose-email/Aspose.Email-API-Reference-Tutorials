@@ -152,16 +152,21 @@ Du har nu bemästrat hur man laddar ner meddelanden från Exchange Server-mappar
 För mer detaljerad information och support, se resurserna nedan.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora mängder e-postmeddelanden?**
-   - Överväg pagineringsförfrågningar eller att använda filter för att hantera data effektivt.
-2. **Kan det här skriptet köras schemalagt?**
-   - Ja, integrera det med schemaläggare som cron-jobb för regelbunden körning.
-3. **Vad händer om min Exchange-server är bakom ett VPN?**
-   - Se till att dina nätverkskonfigurationer tillåter anslutning via VPN.
-4. **Hur kan jag anpassa format för att spara meddelanden?**
-   - Ändra `save` metodparametrar för att passa olika filformatkrav.
-5. **Är Aspose.Email Java gratis att använda för kommersiella ändamål?**
-   - Det kräver en licens, men du kan börja med en testversion och köpa en fullständig licens efter behov.
+
+**Hur hanterar jag stora mängder e-postmeddelanden?**  
+Överväg pagineringsförfrågningar eller att använda filter för att hantera data effektivt.
+
+**Kan det här skriptet köras schemalagt?**  
+Ja, integrera det med schemaläggare som cron-jobb för regelbunden körning.
+
+**Vad händer om min Exchange-server är bakom ett VPN?**  
+Se till att dina nätverkskonfigurationer tillåter anslutning via VPN.
+
+**Hur kan jag anpassa format för att spara meddelanden?**  
+Ändra `save` metodparametrar för att passa olika filformatkrav.
+
+**Är Aspose.Email Java gratis att använda för kommersiella ändamål?**  
+Det kräver en licens, men du kan börja med en testversion och köpa en fullständig licens efter behov.
 
 ## Resurser
 - [Aspose e-postdokumentation](https://reference.aspose.com/email/java/)

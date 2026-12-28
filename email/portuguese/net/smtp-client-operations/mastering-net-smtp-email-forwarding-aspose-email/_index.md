@@ -139,16 +139,21 @@ Agora você domina como implementar o Encaminhamento de E-mail SMTP usando o Asp
 Pronto para levar suas habilidades de automação de e-mail para o próximo nível? Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca abrangente que facilita diversas operações relacionadas a e-mail, incluindo encaminhamento SMTP.
-2. **Como configuro o Aspose.Email para .NET?**
-   - Instale via Gerenciador de Pacotes NuGet ou use os comandos CLI fornecidos na seção de configuração.
-3. **Posso encaminhar e-mails de forma assíncrona?**
-   - Sim, considere explorar métodos assíncronos para melhorar o desempenho do aplicativo.
-4. **O que devo fazer se minha conexão SMTP falhar?**
-   - Verifique os detalhes do seu servidor, as configurações de rede e certifique-se de que nenhum firewall esteja bloqueando a conexão.
-5. **Há limitações no tamanho dos e-mails ao encaminhar com o Aspose.Email?**
-   - Esteja atento às restrições de tamanho do seu servidor SMTP; e-mails grandes podem precisar ser tratados de forma diferente.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca abrangente que facilita diversas operações relacionadas a e-mail, incluindo encaminhamento SMTP.
+
+**Como configuro o Aspose.Email para .NET?**  
+Instale via Gerenciador de Pacotes NuGet ou use os comandos CLI fornecidos na seção de configuração.
+
+**Posso encaminhar e-mails de forma assíncrona?**  
+Sim, considere explorar métodos assíncronos para melhorar o desempenho do aplicativo.
+
+**O que devo fazer se minha conexão SMTP falhar?**  
+Verifique os detalhes do seu servidor, as configurações de rede e certifique-se de que nenhum firewall esteja bloqueando a conexão.
+
+**Há limitações no tamanho dos e-mails ao encaminhar com o Aspose.Email?**  
+Esteja atento às restrições de tamanho do seu servidor SMTP; e-mails grandes podem precisar ser tratados de forma diferente.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net/)

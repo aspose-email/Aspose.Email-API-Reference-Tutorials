@@ -151,20 +151,20 @@ Klaar om de e-mailfunctionaliteit van uw applicatie naar een hoger niveau te til
 
 ## FAQ-sectie
 
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Email .NET?**
-   - U hebt een compatibele .NET-omgeving en toegangsreferenties voor uw Exchange-server nodig.
+**Wat zijn de vereisten voor het gebruik van Aspose.Email .NET?**  
+U hebt een compatibele .NET-omgeving en toegangsreferenties voor uw Exchange-server nodig.
 
-2. **Hoe ga ik om met authenticatieproblemen met ExchangeClient?**
-   - Controleer of u de juiste gegevens hebt ingevoerd en controleer of er netwerkbeperkingen zijn die de toegang blokkeren.
+**Hoe ga ik om met authenticatieproblemen met ExchangeClient?**  
+Controleer of u de juiste gegevens hebt ingevoerd en controleer of er netwerkbeperkingen zijn die de toegang blokkeren.
 
-3. **Kan Aspose.Email e-mails van verschillende versies van Exchange-servers beheren?**
-   - Ja, Aspose.Email ondersteunt een breed scala aan Microsoft Exchange-serverversies.
+**Kan Aspose.Email e-mails van verschillende versies van Exchange-servers beheren?**  
+Ja, Aspose.Email ondersteunt een breed scala aan Microsoft Exchange-serverversies.
 
-4. **Is het mogelijk om berichten te filteren op andere criteria dan ID?**
-   - Hoewel deze tutorial zich richt op bericht-ID's, biedt Aspose.Email aanvullende methoden voor het filteren op datum, afzender en meer.
+**Is het mogelijk om berichten te filteren op andere criteria dan ID?**  
+Hoewel deze tutorial zich richt op bericht-ID's, biedt Aspose.Email aanvullende methoden voor het filteren op datum, afzender en meer.
 
-5. **Wat moet ik doen als de ListMessagesById-methode geen resultaten oplevert?**
-   - Controleer of de bericht-ID correct is en controleer de geldigheid van de URI van de inbox.
+**Wat moet ik doen als de ListMessagesById-methode geen resultaten oplevert?**  
+Controleer of de bericht-ID correct is en controleer de geldigheid van de URI van de inbox.
 
 ## Bronnen
 

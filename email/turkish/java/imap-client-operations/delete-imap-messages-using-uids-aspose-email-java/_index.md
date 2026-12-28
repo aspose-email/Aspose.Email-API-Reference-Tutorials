@@ -187,16 +187,20 @@ Artık Aspose.Email for Java'yı verimli IMAP mesaj yönetimi için nasıl kulla
 
 ## SSS Bölümü
 
-1. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinin doğru olduğunu ve IMAP sunucu ayarlarınızla eşleştiğini doğrulayın. `ImapClient`.
-2. **Gelen Kutusu dışındaki klasörlerdeki mesajları silebilir miyim?**
-   - Evet, kullan `client.selectFolder()` silme işlemini gerçekleştirmeden önce herhangi bir klasörü seçmek için.
-3. **Aspose.Email ile silme işlemini geri almak mümkün müdür?**
-   - Silindikten sonra, IMAP sunucuları genellikle mesaj kurtarmayı desteklemez. Her zaman gerektiğinde yedekleriniz veya arşivleriniz olduğundan emin olun.
-4. **Bağlantı zaman aşımıyla karşılaşırsam ne olur?**
-   - Bilgisayarınızdaki zaman aşımı ayarlarını artırın `ImapClient` yapılandırma veya ağ kararlılığını kontrol edin.
-5. **Aspose.Email şifrelenmiş e-postaları silmeye hazır hale getirebilir mi?**
-   - Evet, ancak istemcinizin IMAP sunucunuzun kullandığı şifreleme protokollerini desteklediğinden emin olun.
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinin doğru olduğunu ve IMAP sunucu ayarlarınızla eşleştiğini doğrulayın. `ImapClient`.
+
+**Gelen Kutusu dışındaki klasörlerdeki mesajları silebilir miyim?**  
+Evet, kullan `client.selectFolder()` silme işlemini gerçekleştirmeden önce herhangi bir klasörü seçmek için.
+
+**Aspose.Email ile silme işlemini geri almak mümkün müdür?**  
+Silindikten sonra, IMAP sunucuları genellikle mesaj kurtarmayı desteklemez. Her zaman gerektiğinde yedekleriniz veya arşivleriniz olduğundan emin olun.
+
+**Bağlantı zaman aşımıyla karşılaşırsam ne olur?**  
+Bilgisayarınızdaki zaman aşımı ayarlarını artırın `ImapClient` yapılandırma veya ağ kararlılığını kontrol edin.
+
+**Aspose.Email şifrelenmiş e-postaları silmeye hazır hale getirebilir mi?**  
+Evet, ancak istemcinizin IMAP sunucunuzun kullandığı şifreleme protokollerini desteklediğinden emin olun.
 
 ## Kaynaklar
 

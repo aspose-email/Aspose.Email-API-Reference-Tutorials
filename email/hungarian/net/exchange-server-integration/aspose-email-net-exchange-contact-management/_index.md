@@ -172,20 +172,20 @@ Készen áll a megvalósításra? Merüljön el az alábbi forrásokban, és kez
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email for .NET-et?**
-   - Ez egy hatékony könyvtár, amelyet az e-mail kliensek programozott kezelésére terveztek, beleértve a Microsoft Exchange szervereket is.
+**Mire használják az Aspose.Email for .NET-et?**  
+Ez egy hatékony könyvtár, amelyet az e-mail kliensek programozott kezelésére terveztek, beleértve a Microsoft Exchange szervereket is.
 
-2. **Hogyan kezeljem a csatlakozási hibákat az IEWSClient segítségével?**
-   - Ellenőrizze a kiszolgáló URL-címét és hitelesítő adatait; biztosítsa a hálózati kapcsolatot; ellenőrizze a felhasználói engedélyeket az Exchange-kiszolgálón.
+**Hogyan kezeljem a csatlakozási hibákat az IEWSClient segítségével?**  
+Ellenőrizze a kiszolgáló URL-címét és hitelesítő adatait; biztosítsa a hálózati kapcsolatot; ellenőrizze a felhasználói engedélyeket az Exchange-kiszolgálón.
 
-3. **Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokhoz is?**
-   - Igen, több protokollt is támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t.
+**Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokhoz is?**  
+Igen, több protokollt is támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t.
 
-4. **Melyek az Aspose.Email .NET alkalmazásokban történő használatának ajánlott gyakorlati módszerei?**
-   - Az erőforrások hatékony kezelése az objektumok megfelelő megsemmisítésével; az adatok gyorsítótárazása, ahol lehetséges, a szerverkérelmek csökkentése érdekében.
+**Melyek az Aspose.Email .NET alkalmazásokban történő használatának ajánlott gyakorlati módszerei?**  
+Az erőforrások hatékony kezelése az objektumok megfelelő megsemmisítésével; az adatok gyorsítótárazása, ahol lehetséges, a szerverkérelmek csökkentése érdekében.
 
-5. **Hogyan kezdhetem el az Aspose.Email használatát, ha még csak most ismerkedem az e-mail kliensek kezelésével?**
-   - Kezdd az ingyenes próbaverzióval, ismerkedj meg a dokumentációval, és kísérletezz olyan alapvető példákkal, mint ez az oktatóanyag.
+**Hogyan kezdhetem el az Aspose.Email használatát, ha még csak most ismerkedem az e-mail kliensek kezelésével?**  
+Kezdd az ingyenes próbaverzióval, ismerkedj meg a dokumentációval, és kísérletezz olyan alapvető példákkal, mint ez az oktatóanyag.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

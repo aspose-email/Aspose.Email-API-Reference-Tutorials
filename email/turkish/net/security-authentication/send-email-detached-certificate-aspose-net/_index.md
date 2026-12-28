@@ -149,11 +149,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak ayrı sertifika ile e-posta gönd
 Sonraki adımlar Aspose.Email'in ek özelliklerini keşfetmeyi veya bu e-posta yeteneklerini daha büyük uygulamalara entegre etmeyi içerebilir. Burada öğrendiklerinizi denemenizi ve genişletmenizi öneririz.
 
 ## SSS Bölümü
-1. **Ayrık sertifika nedir?** Ayrık sertifika imzası, dijital imzayı e-posta içeriğine gömmeden kimlik doğrulaması sağlar.
-2. **E-posta gönderirken istisnaları nasıl ele alabilirim?** SMTP işlemi sırasında oluşabilecek hataları yakalamak ve günlüğe kaydetmek için try-catch bloklarını kullanın.
-3. **Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?** Evet, Aspose.Email Java ve C++ da dahil olmak üzere birçok platformda kullanılabilir.
-4. **SMTP ayarlarını yapılandırırken karşılaşılan yaygın sorunlar nelerdir?** Hatalı kimlik bilgileri veya port yapılandırmaları sıklıkla bağlantı hatalarına yol açar.
-5. **Aspose.Email için geçici lisansı nasıl alabilirim?** Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve ücretsiz geçici lisans talebinde bulunabilirsiniz.
+
+**Ayrık sertifika nedir?**  
+Ayrık sertifika imzası, dijital imzayı e-posta içeriğine gömmeden kimlik doğrulaması sağlar.
+
+**E-posta gönderirken istisnaları nasıl ele alabilirim?**  
+SMTP işlemi sırasında oluşabilecek hataları yakalamak ve günlüğe kaydetmek için try-catch bloklarını kullanın.
+
+**Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Email Java ve C++ da dahil olmak üzere birçok platformda kullanılabilir.
+
+**SMTP ayarlarını yapılandırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı kimlik bilgileri veya port yapılandırmaları sıklıkla bağlantı hatalarına yol açar.
+
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve ücretsiz geçici lisans talebinde bulunabilirsiniz.
 
 ## Kaynaklar
 - **Belgeler:** https://reference.aspose.com/e-posta/net/

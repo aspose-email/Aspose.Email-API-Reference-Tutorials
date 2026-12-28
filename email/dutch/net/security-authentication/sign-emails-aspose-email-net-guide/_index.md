@@ -119,16 +119,21 @@ In deze tutorial hebben we uitgelegd hoe u X.509-certificaten kunt laden en e-ma
 **Volgende stappen**: Ontdek de extra functies van Aspose.Email, zoals het versturen van ondertekende e-mails via SMTP of integratie met andere applicaties.
 
 ## FAQ-sectie
-1. **Wat is een digitale handtekening?**
-   - Een digitale handtekening bevestigt de authenticiteit en integriteit van een e-mailbericht.
-2. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, u kunt beginnen met een proefversie en licenties kopen voor uitgebreide functies.
-3. **Hoe los ik certificaatfouten op?**
-   - Controleer de bestandspaden en wachtwoorden nogmaals en zorg ervoor dat de certificaten geldig zijn.
-4. **Wat zijn veelvoorkomende problemen bij het ondertekenen van e-mails?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste configuraties en netwerkproblemen tijdens het verzenden.
-5. **Kan Aspose.Email worden geïntegreerd met andere systemen?**
-   - Ja, het kan worden geïntegreerd met verschillende platforms voor verbeterde functionaliteit.
+
+**Wat is een digitale handtekening?**  
+Een digitale handtekening bevestigt de authenticiteit en integriteit van een e-mailbericht.
+
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, u kunt beginnen met een proefversie en licenties kopen voor uitgebreide functies.
+
+**Hoe los ik certificaatfouten op?**  
+Controleer de bestandspaden en wachtwoorden nogmaals en zorg ervoor dat de certificaten geldig zijn.
+
+**Wat zijn veelvoorkomende problemen bij het ondertekenen van e-mails?**  
+Veelvoorkomende problemen zijn onder meer onjuiste configuraties en netwerkproblemen tijdens het verzenden.
+
+**Kan Aspose.Email worden geïntegreerd met andere systemen?**  
+Ja, het kan worden geïntegreerd met verschillende platforms voor verbeterde functionaliteit.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

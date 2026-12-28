@@ -175,16 +175,20 @@ En este tutorial, explicamos cómo enviar correos electrónicos con texto altern
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**  
-   Es una biblioteca diseñada para ayudar a los desarrolladores a crear, manipular y enviar correos electrónicos mediante programación dentro de aplicaciones .NET.
-2. **¿Cómo puedo empezar a utilizar Aspose.Email?**  
-   Comience instalando el paquete a través de NuGet y configurando su configuración SMTP como se muestra en esta guía.
-3. **¿Puedo utilizar Aspose.Email para proyectos comerciales?**  
-   Sí, después de comprar una licencia o utilizar una versión de prueba para evaluar sus características.
-4. **¿Qué son las vistas alternativas en los correos electrónicos?**  
-   Permiten enviar versiones HTML y de texto simple de un correo electrónico, lo que garantiza la compatibilidad con todos los clientes de correo electrónico.
-5. **¿Cómo manejo las excepciones al enviar correos electrónicos?**  
-   Implementa bloques try-catch alrededor de tu `SmtpClient.Send` llamadas a métodos como se muestra en el tutorial.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca diseñada para ayudar a los desarrolladores a crear, manipular y enviar correos electrónicos mediante programación dentro de aplicaciones .NET.
+
+**¿Cómo puedo empezar a utilizar Aspose.Email?**  
+Comience instalando el paquete a través de NuGet y configurando su configuración SMTP como se muestra en esta guía.
+
+**¿Puedo utilizar Aspose.Email para proyectos comerciales?**  
+Sí, después de comprar una licencia o utilizar una versión de prueba para evaluar sus características.
+
+**¿Qué son las vistas alternativas en los correos electrónicos?**  
+Permiten enviar versiones HTML y de texto simple de un correo electrónico, lo que garantiza la compatibilidad con todos los clientes de correo electrónico.
+
+**¿Cómo manejo las excepciones al enviar correos electrónicos?**  
+Implementa bloques try-catch alrededor de tu `SmtpClient.Send` llamadas a métodos como se muestra en el tutorial.
 
 ## Recursos
 

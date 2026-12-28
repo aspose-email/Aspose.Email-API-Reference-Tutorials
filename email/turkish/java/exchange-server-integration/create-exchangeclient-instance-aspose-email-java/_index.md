@@ -137,20 +137,20 @@ Bu çözümü uygulamaya hazır mısınız? Deneyin ve e-posta yönetimi görevl
 
 ## SSS Bölümü (H2)
 
-1. **Java için Aspose.Email nedir?**
-   - Java uygulamalarının Microsoft Exchange de dahil olmak üzere çeşitli e-posta sunucularıyla etkileşime girmesini sağlayan bir kütüphanedir.
+**Java için Aspose.Email nedir?**  
+Java uygulamalarının Microsoft Exchange de dahil olmak üzere çeşitli e-posta sunucularıyla etkileşime girmesini sağlayan bir kütüphanedir.
 
-2. **Bir kimlik doğrulama oluştururken kimlik doğrulama hatalarını nasıl ele alırım? `ExchangeClient` misal?**
-   - Kimlik bilgilerinizi doğrulayın ve sunucu URL'sinin doğru olduğundan emin olun.
+**Bir kimlik doğrulama oluştururken kimlik doğrulama hatalarını nasıl ele alırım? `ExchangeClient` misal?**  
+Kimlik bilgilerinizi doğrulayın ve sunucu URL'sinin doğru olduğundan emin olun.
 
-3. **Aspose.Email for Java'yı ticari projelerde kullanabilir miyim?**
-   - Evet, ancak geçerli bir lisansa ihtiyacınız var. Ücretsiz denemeyle başlayabilir veya bir lisans satın alabilirsiniz.
+**Aspose.Email for Java'yı ticari projelerde kullanabilir miyim?**  
+Evet, ancak geçerli bir lisansa ihtiyacınız var. Ücretsiz denemeyle başlayabilir veya bir lisans satın alabilirsiniz.
 
-4. **Aspose.Email kullanırken karşılaşılan yaygın performans sorunları nelerdir?**
-   - Ağ gecikmesi ve verimsiz bellek kullanımı tipik endişelerdir. İşlemleri toplu olarak yaparak ve kaynakları etkili bir şekilde yöneterek optimize edin.
+**Aspose.Email kullanırken karşılaşılan yaygın performans sorunları nelerdir?**  
+Ağ gecikmesi ve verimsiz bellek kullanımı tipik endişelerdir. İşlemleri toplu olarak yaparak ve kaynakları etkili bir şekilde yöneterek optimize edin.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk desteği için veya doğrudan Aspose ile iletişime geçin.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk desteği için veya doğrudan Aspose ile iletişime geçin.
 
 ## Kaynaklar (H2)
 

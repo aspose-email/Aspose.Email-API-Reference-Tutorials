@@ -165,20 +165,20 @@ Sẵn sàng đưa kỹ năng của bạn vào thực tế? Hãy khám phá sâu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lưu trữ OLM trong Outlook là gì?**
-   - Tệp OLM là tệp lưu trữ ngoại tuyến được Microsoft Outlook sử dụng để lưu trữ dữ liệu email.
+**Lưu trữ OLM trong Outlook là gì?**  
+Tệp OLM là tệp lưu trữ ngoại tuyến được Microsoft Outlook sử dụng để lưu trữ dữ liệu email.
 
-2. **Tôi có thể sử dụng Aspose.Email Java với các định dạng tệp khác không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng email và lịch khác nhau ngoài OLM.
+**Tôi có thể sử dụng Aspose.Email Java với các định dạng tệp khác không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng email và lịch khác nhau ngoài OLM.
 
-3. **Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý email theo từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý email theo từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Có hỗ trợ truy cập đa luồng với Aspose.Email Java không?**
-   - Mặc dù Aspose.Email có tính an toàn theo luồng, bạn vẫn nên quản lý quyền truy cập đồng thời vào các tài nguyên được chia sẻ một cách phù hợp.
+**Có hỗ trợ truy cập đa luồng với Aspose.Email Java không?**  
+Mặc dù Aspose.Email có tính an toàn theo luồng, bạn vẫn nên quản lý quyền truy cập đồng thời vào các tài nguyên được chia sẻ một cách phù hợp.
 
-5. **Tôi có thể tùy chỉnh quy trình truy xuất phân cấp thư mục không?**
-   - Có, mở rộng và sửa đổi `OlmFolder` lớp học khi cần thiết để phù hợp với yêu cầu cụ thể.
+**Tôi có thể tùy chỉnh quy trình truy xuất phân cấp thư mục không?**  
+Có, mở rộng và sửa đổi `OlmFolder` lớp học khi cần thiết để phù hợp với yêu cầu cụ thể.
 
 ## Tài nguyên
 

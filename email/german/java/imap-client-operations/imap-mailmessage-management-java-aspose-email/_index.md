@@ -201,13 +201,17 @@ In diesem Handbuch erfahren Sie, wie Sie mit Aspose.Email für Java IMAP-Nachric
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit IMAP-Verbindungsfehlern um?**
-   - Stellen Sie sicher, dass die Serveranmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkkonnektivität.
-2. **Kann ich diese Bibliothek mit anderen E-Mail-Protokollen wie SMTP verwenden?**
-   - Ja, Aspose.Email unterstützt neben anderen Protokollen auch SMTP.
-3. **Was ist, wenn mein Server eine OAuth-Authentifizierung erfordert?**
-   - Weitere Informationen finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/email/java/) zum Einrichten von OAuth.
-4. **Wie kann ich große Mengen an E-Mails effizient verwalten?**
-   - Implementieren Sie die Stapelverarbeitung und optimieren Sie die Wiederverwendung von Verbindungen.
-5. **Ist Aspose.Email für Unternehmensanwendungen geeignet?**
-   - Ja, es ist so konzipiert, dass es mit den Geschäftsanforderungen skaliert und verschiedene erweiterte Funktionen unterstützt.
+**Wie gehe ich mit IMAP-Verbindungsfehlern um?**  
+Stellen Sie sicher, dass die Serveranmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkkonnektivität.
+
+**Kann ich diese Bibliothek mit anderen E-Mail-Protokollen wie SMTP verwenden?**  
+Ja, Aspose.Email unterstützt neben anderen Protokollen auch SMTP.
+
+**Was ist, wenn mein Server eine OAuth-Authentifizierung erfordert?**  
+Weitere Informationen finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/email/java/) zum Einrichten von OAuth.
+
+**Wie kann ich große Mengen an E-Mails effizient verwalten?**  
+Implementieren Sie die Stapelverarbeitung und optimieren Sie die Wiederverwendung von Verbindungen.
+
+**Ist Aspose.Email für Unternehmensanwendungen geeignet?**  
+Ja, es ist so konzipiert, dass es mit den Geschäftsanforderungen skaliert und verschiedene erweiterte Funktionen unterstützt.

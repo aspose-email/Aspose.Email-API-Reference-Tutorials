@@ -136,16 +136,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak zaimplementować asynchroniczne
 Poznaj dalsze możliwości oferowane przez Aspose.Email i rozważ integrację z bardziej złożonymi przepływami pracy lub systemami. Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami podczas operacji asynchronicznej?**
-   - Użyj bloków try-catch do wychwytywania wyjątków i rejestrowania komunikatów o błędach w celu rozwiązywania problemów.
-2. **Czy mogę używać tej usługi z innymi dostawcami poczty e-mail oprócz Gmaila?**
-   - Tak, dostosuj `Host`, `Username`, `Password`, I `Port` ustawienia odpowiednio.
-3. **Co zrobić, jeśli nastąpi przerwa w połączeniu?**
-   - Sprawdź stabilność sieci i rozważ zaimplementowanie logiki ponawiania prób w swoim kodzie.
-4. **Czy Aspose.Email .NET jest kompatybilny ze wszystkimi wersjami .NET Core/5+?**
-   - Tak, obsługuje szeroką gamę platform i wersji .NET.
-5. **Jak mogę filtrować wiadomości e-mail według daty, a nie tematu?**
-   - Użyj `builder.Date` Właściwość umożliwiająca określenie zakresów dat w zapytaniu.
+
+**Jak radzić sobie z błędami podczas operacji asynchronicznej?**  
+Użyj bloków try-catch do wychwytywania wyjątków i rejestrowania komunikatów o błędach w celu rozwiązywania problemów.
+
+**Czy mogę używać tej usługi z innymi dostawcami poczty e-mail oprócz Gmaila?**  
+Tak, dostosuj `Host`, `Username`, `Password`, I `Port` ustawienia odpowiednio.
+
+**Co zrobić, jeśli nastąpi przerwa w połączeniu?**  
+Sprawdź stabilność sieci i rozważ zaimplementowanie logiki ponawiania prób w swoim kodzie.
+
+**Czy Aspose.Email .NET jest kompatybilny ze wszystkimi wersjami .NET Core/5+?**  
+Tak, obsługuje szeroką gamę platform i wersji .NET.
+
+**Jak mogę filtrować wiadomości e-mail według daty, a nie tematu?**  
+Użyj `builder.Date` Właściwość umożliwiająca określenie zakresów dat w zapytaniu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

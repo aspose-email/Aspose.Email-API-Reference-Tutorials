@@ -126,16 +126,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách viết nhiề
 Hãy cân nhắc khám phá thêm các tính năng nâng cao của Aspose.Email hoặc tích hợp các chức năng bổ sung như cập nhật hoặc xóa sự kiện để mở rộng hơn nữa khả năng của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm sao để đảm bảo sự kiện của tôi phù hợp với múi giờ?**
-   - Sử dụng `DateTimeOffset` thay vì `DateTime` để quản lý múi giờ chính xác trong các cuộc hẹn của bạn.
-2. **Tôi có thể tùy chỉnh chi tiết sự kiện cụ thể hơn không?**
-   - Aspose.Email cho phép tùy chỉnh như cài đặt báo thức hoặc chỉ định người tham dự bằng các thuộc tính bổ sung.
-3. **Có giới hạn số lượng sự kiện có thể ghi vào tệp .ics không?**
-   - Mặc dù không có giới hạn cứng nào, hãy cân nhắc đến những hạn chế về hiệu suất và tài nguyên đối với số lượng sự kiện rất lớn.
-4. **Tôi có thể cập nhật các cuộc hẹn hiện có trong tệp .ics không?**
-   - Có, sửa đổi hoặc xóa các cuộc hẹn bằng cách đọc, thay đổi và viết lại chúng trở lại `.ics` tài liệu.
-5. **Phải làm sao nếu ứng dụng của tôi bị sập trong khi ghi tệp?**
-   - Triển khai xử lý lỗi để quản lý các ngoại lệ và đảm bảo ứng dụng của bạn có thể phục hồi bình thường sau các lần gián đoạn.
+
+**Làm sao để đảm bảo sự kiện của tôi phù hợp với múi giờ?**  
+Sử dụng `DateTimeOffset` thay vì `DateTime` để quản lý múi giờ chính xác trong các cuộc hẹn của bạn.
+
+**Tôi có thể tùy chỉnh chi tiết sự kiện cụ thể hơn không?**  
+Aspose.Email cho phép tùy chỉnh như cài đặt báo thức hoặc chỉ định người tham dự bằng các thuộc tính bổ sung.
+
+**Có giới hạn số lượng sự kiện có thể ghi vào tệp .ics không?**  
+Mặc dù không có giới hạn cứng nào, hãy cân nhắc đến những hạn chế về hiệu suất và tài nguyên đối với số lượng sự kiện rất lớn.
+
+**Tôi có thể cập nhật các cuộc hẹn hiện có trong tệp .ics không?**  
+Có, sửa đổi hoặc xóa các cuộc hẹn bằng cách đọc, thay đổi và viết lại chúng trở lại `.ics` tài liệu.
+
+**Phải làm sao nếu ứng dụng của tôi bị sập trong khi ghi tệp?**  
+Triển khai xử lý lỗi để quản lý các ngoại lệ và đảm bảo ứng dụng của bạn có thể phục hồi bình thường sau các lần gián đoạn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tham khảo Aspose.Email cho .NET](https://reference.aspose.com/email/net/)

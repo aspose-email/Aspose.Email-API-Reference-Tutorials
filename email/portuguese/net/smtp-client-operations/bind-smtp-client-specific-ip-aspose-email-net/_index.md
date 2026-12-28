@@ -130,20 +130,20 @@ Neste tutorial, você aprendeu a configurar um cliente SMTP com um endereço IP 
 
 ## Seção de perguntas frequentes
 
-**P1: Como posso testar a configuração do meu cliente SMTP sem enviar e-mails reais?**
-- Use um ambiente de preparação ou um servidor alternativo para verificar as configurações antes de entrar no ar.
+**Como posso testar a configuração do meu cliente SMTP sem enviar e-mails reais?**  
+Use um ambiente de preparação ou um servidor alternativo para verificar as configurações antes de entrar no ar.
 
-**P2: Quais são as implicações de segurança da vinculação a um endereço IP específico?**
-- A vinculação a um IP específico garante caminhos de rede previsíveis e reduz os riscos associados a alterações dinâmicas de IP.
+**Quais são as implicações de segurança da vinculação a um endereço IP específico?**  
+A vinculação a um IP específico garante caminhos de rede previsíveis e reduz os riscos associados a alterações dinâmicas de IP.
 
-**Q3: O Aspose.Email pode lidar com vários protocolos de e-mail além do SMTP?**
-- Sim, ele suporta POP3, IMAP4 e outros. Verifique [Documentação do Aspose](https://reference.aspose.com/email/net/) para mais detalhes.
+**O Aspose.Email pode lidar com vários protocolos de e-mail além do SMTP?**  
+Sim, ele suporta POP3, IMAP4 e outros. Verifique [Documentação do Aspose](https://reference.aspose.com/email/net/) para mais detalhes.
 
-**T4: Existe uma maneira de gerenciar anexos de e-mail com o Aspose.Email?**
-- Aspose.Email oferece métodos robustos para lidar com anexos. Explore a API para recursos de gerenciamento de anexos.
+**Existe uma maneira de gerenciar anexos de e-mail com o Aspose.Email?**  
+Aspose.Email oferece métodos robustos para lidar com anexos. Explore a API para recursos de gerenciamento de anexos.
 
-**P5: Como lidar com erros ao enviar e-mails pelo Aspose.Email?**
-- Implemente o tratamento de erros usando blocos try-catch e registre mensagens detalhadas para solução de problemas.
+**Como lidar com erros ao enviar e-mails pelo Aspose.Email?**  
+Implemente o tratamento de erros usando blocos try-catch e registre mensagens detalhadas para solução de problemas.
 
 ## Recursos
 

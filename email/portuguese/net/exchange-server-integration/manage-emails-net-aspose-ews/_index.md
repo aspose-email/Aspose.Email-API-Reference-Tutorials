@@ -160,20 +160,20 @@ Este tutorial guiou você na conexão com um Exchange Server, na criação e ane
 
 ## Seção de perguntas frequentes
 
-1. **O que é o Exchange Web Services (EWS)?**
-   - O EWS fornece acesso programático às funcionalidades do Exchange Server, permitindo a interação com e-mails, calendários, contatos, etc.
+**O que é o Exchange Web Services (EWS)?**  
+O EWS fornece acesso programático às funcionalidades do Exchange Server, permitindo a interação com e-mails, calendários, contatos, etc.
 
-2. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-3. **Posso usar o Aspose.Email em um ambiente multithread?**
-   - Sim, mas gerencie as instâncias adequadamente para evitar conflitos entre threads.
+**Posso usar o Aspose.Email em um ambiente multithread?**  
+Sim, mas gerencie as instâncias adequadamente para evitar conflitos entre threads.
 
-4. **Quais são os problemas comuns ao conectar-se ao Exchange Server?**
-   - Problemas de conectividade de rede, credenciais incorretas ou tempo de inatividade do servidor podem causar falhas de conexão.
+**Quais são os problemas comuns ao conectar-se ao Exchange Server?**  
+Problemas de conectividade de rede, credenciais incorretas ou tempo de inatividade do servidor podem causar falhas de conexão.
 
-5. **Como posso otimizar o desempenho do processamento de e-mail com o Aspose.Email?**
-   - Use operações assíncronas e técnicas adequadas de gerenciamento de recursos para maior eficiência.
+**Como posso otimizar o desempenho do processamento de e-mail com o Aspose.Email?**  
+Use operações assíncronas e técnicas adequadas de gerenciamento de recursos para maior eficiência.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

@@ -147,16 +147,21 @@ Bu kılavuzda, Aspose.Email for .NET kullanarak Outlook görevlerinin nasıl olu
 **Harekete Geçme Çağrısı:** Çözümü bugün projenizde uygulamaya çalışın ve sorunsuz görev otomasyonunu deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'i kullanmaya nasıl başlarım?**
-   - Kütüphaneyi NuGet aracılığıyla yükleyin, projenizde başlatın ve keşfedin [belgeleme](https://reference.aspose.com/email/net/).
-2. **Aspose.Email için lisanslama seçenekleri nelerdir?**
-   - Seçenekler ücretsiz denemelerden geçici lisanslara ve aboneliklere kadar uzanır. Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
-3. **Aspose.Email'i diğer sistemlerle entegre edebilir miyim?**
-   - Evet, çeşitli e-posta istemcileri ve sistemleriyle entegrasyon için kapsamlı destek sunuyor.
-4. **Görevleri kaydederken oluşan hataları nasıl düzeltebilirim?**
-   - Yolların doğru olduğundan emin olun ve dosya izinlerini kontrol edin. [destek forumu](https://forum.aspose.com/c/email/10) yardım için.
-5. **En iyi performansı elde etmek için nelere dikkat etmeliyim?**
-   - Kaynakları verimli bir şekilde yönetin, asenkron yöntemleri kullanın ve .NET bellek yönetimi uygulamalarını takip edin.
+
+**Aspose.Email for .NET'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi NuGet aracılığıyla yükleyin, projenizde başlatın ve keşfedin [belgeleme](https://reference.aspose.com/email/net/).
+
+**Aspose.Email için lisanslama seçenekleri nelerdir?**  
+Seçenekler ücretsiz denemelerden geçici lisanslara ve aboneliklere kadar uzanır. Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
+
+**Aspose.Email'i diğer sistemlerle entegre edebilir miyim?**  
+Evet, çeşitli e-posta istemcileri ve sistemleriyle entegrasyon için kapsamlı destek sunuyor.
+
+**Görevleri kaydederken oluşan hataları nasıl düzeltebilirim?**  
+Yolların doğru olduğundan emin olun ve dosya izinlerini kontrol edin. [destek forumu](https://forum.aspose.com/c/email/10) yardım için.
+
+**En iyi performansı elde etmek için nelere dikkat etmeliyim?**  
+Kaynakları verimli bir şekilde yönetin, asenkron yöntemleri kullanın ve .NET bellek yönetimi uygulamalarını takip edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net/)

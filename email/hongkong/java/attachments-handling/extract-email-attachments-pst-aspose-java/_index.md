@@ -215,18 +215,16 @@ A: 當然可以。在呼叫 `extractAttachments` 之前，您可以檢查每個 
 **Q:** *開發時需要授權嗎？*  
 A: 測試時臨時授權已足夠。正式環境則需購買完整授權以移除評估限制。
 
-## 其他常見問答（AI 友好）
-
-**Q:** *如何僅提取 PDF 附件（java extract pdf attachments）？*  
+**Q: *如何僅提取 PDF 附件（java extract pdf attachments）？***  
 A: 取得每個 `MapiAttachment` 後，使用 `attachment.getLongFileName().endsWith(".pdf")` 檢查檔案副檔名，再進行儲存。
 
-**Q:** *在哪裡可以找到更詳細的 aspose email java tutorial 程式碼範例？*  
+**Q: *在哪裡可以找到更詳細的 aspose email java tutorial 程式碼範例？***  
 A: 官方文件與範例倉庫提供大量範例——請參閱以下連結。
 
-**Q:** *此函式庫是否相容於較新版本的 Java（例如 JDK 21）？*  
+**Q: *此函式庫是否相容於較新版本的 Java（例如 JDK 21）？***  
 A: 是的，Aspose.Email for Java 向前相容；只要在可用時使用相應的 classifier（例如 `jdk21`）即可。
 
-**Q:** *我可以在 Linux 伺服器上將此提取作業排程執行嗎？*  
+**Q: *我可以在 Linux 伺服器上將此提取作業排程執行嗎？***  
 A: 當然可以。將程式碼打包成 JAR，設定 cron 工作，並確保伺服器具備所需的 JDK 與 Maven 執行環境。
 
 ## 資源

@@ -180,20 +180,20 @@ Bereksperimenlah dengan konfigurasi yang berbeda dan jelajahi fitur-fitur tambah
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file PST berukuran besar secara efisien?**
-   - Gunakan teknik streaming untuk memproses pesan secara batch, sehingga mengurangi overhead memori.
+**Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+Gunakan teknik streaming untuk memproses pesan secara batch, sehingga mengurangi overhead memori.
 
-2. **Bisakah saya menyimpan email dari folder selain 'myInbox'?**
-   - Ya, sesuaikan jalur folder dalam kode Anda untuk mengakses subfolder yang berbeda.
+**Bisakah saya menyimpan email dari folder selain 'myInbox'?**  
+Ya, sesuaikan jalur folder dalam kode Anda untuk mengakses subfolder yang berbeda.
 
-3. **Bagaimana jika subjek pesan berisi karakter nama file yang tidak valid?**
-   - Terapkan logika sanitasi untuk mengganti atau menghapus karakter yang tidak valid sebelum menggunakannya sebagai nama file.
+**Bagaimana jika subjek pesan berisi karakter nama file yang tidak valid?**  
+Terapkan logika sanitasi untuk mengganti atau menghapus karakter yang tidak valid sebelum menggunakannya sebagai nama file.
 
-4. **Bagaimana cara menangani pengecualian saat menyimpan pesan?**
-   - Gunakan blok try-catch di sekitar operasi file dan catat kesalahan untuk pemecahan masalah.
+**Bagaimana cara menangani pengecualian saat menyimpan pesan?**  
+Gunakan blok try-catch di sekitar operasi file dan catat kesalahan untuk pemecahan masalah.
 
-5. **Apakah Aspose.Email cocok untuk aplikasi perusahaan?**
-   - Tentu saja, arsitekturnya yang dapat diskalakan membuatnya ideal untuk tugas pemrosesan email berskala besar.
+**Apakah Aspose.Email cocok untuk aplikasi perusahaan?**  
+Tentu saja, arsitekturnya yang dapat diskalakan membuatnya ideal untuk tugas pemrosesan email berskala besar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)

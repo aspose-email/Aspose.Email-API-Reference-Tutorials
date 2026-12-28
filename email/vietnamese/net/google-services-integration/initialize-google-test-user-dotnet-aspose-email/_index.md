@@ -170,20 +170,20 @@ Bây giờ bạn đã biết cách thiết lập Aspose.Email cho .NET và khở
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được thông tin xác thực OAuth2 cho Người dùng thử nghiệm của Google?**
-   - Tạo một dự án trong [Bảng điều khiển dành cho nhà phát triển của Google](https://console.developers.google.com/), bật Gmail API và tạo thông tin xác thực OAuth 2.0.
+**Làm thế nào để tôi có được thông tin xác thực OAuth2 cho Người dùng thử nghiệm của Google?**  
+Tạo một dự án trong [Bảng điều khiển dành cho nhà phát triển của Google](https://console.developers.google.com/), bật Gmail API và tạo thông tin xác thực OAuth 2.0.
 
-2. **Aspose.Email có thể sử dụng với các nhà cung cấp email khác ngoài Google không?**
-   - Có, nó hỗ trợ nhiều giao thức khác nhau như IMAP, POP3, SMTP cho nhiều dịch vụ email.
+**Aspose.Email có thể sử dụng với các nhà cung cấp email khác ngoài Google không?**  
+Có, nó hỗ trợ nhiều giao thức khác nhau như IMAP, POP3, SMTP cho nhiều dịch vụ email.
 
-3. **Mã thông báo làm mới có ý nghĩa gì trong bối cảnh này?**
-   - Mã thông báo làm mới cho phép ứng dụng của bạn truy cập dữ liệu người dùng mà không cần phải đăng nhập nhiều lần, giúp môi trường thử nghiệm mượt mà hơn.
+**Mã thông báo làm mới có ý nghĩa gì trong bối cảnh này?**  
+Mã thông báo làm mới cho phép ứng dụng của bạn truy cập dữ liệu người dùng mà không cần phải đăng nhập nhiều lần, giúp môi trường thử nghiệm mượt mà hơn.
 
-4. **Làm thế nào để khắc phục sự cố thường gặp khi khởi tạo Aspose.Email?**
-   - Kiểm tra kết nối mạng của bạn, xác minh khóa API và mã thông báo và tham khảo [Tài liệu Aspose](https://reference.aspose.com/email/net/) để biết các bước khắc phục sự cố chi tiết.
+**Làm thế nào để khắc phục sự cố thường gặp khi khởi tạo Aspose.Email?**  
+Kiểm tra kết nối mạng của bạn, xác minh khóa API và mã thông báo và tham khảo [Tài liệu Aspose](https://reference.aspose.com/email/net/) để biết các bước khắc phục sự cố chi tiết.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email ở đâu?**
-   - Ghé thăm [Kho lưu trữ GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) và khám phá nhiều mẫu mã khác nhau.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email ở đâu?**  
+Ghé thăm [Kho lưu trữ GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) và khám phá nhiều mẫu mã khác nhau.
 
 ## Tài nguyên
 

@@ -152,16 +152,21 @@ Sie beherrschen nun die Verbindung zu EWS und die Erstellung komplexer Abfragen 
 - Integrieren Sie Ihre Lösung in größere Anwendungen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Authentifizierungsfehlern um?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und Sie über die erforderlichen Berechtigungen für den Zugriff auf EWS verfügen.
-2. **Kann ich dies für große Postfächer verwenden?**
-   - Ja, aber ziehen Sie zur Verbesserung der Leistung eine Optimierung der Abfragen in Betracht.
-3. **Was passiert, wenn meine Abfrage keine Ergebnisse liefert?**
-   - Überprüfen Sie Ihre Bedingungen noch einmal und stellen Sie sicher, dass sie mit den gesuchten E-Mails übereinstimmen.
-4. **Wie verwalte ich API-Ratenbegrenzungen?**
-   - Implementieren Sie eine Wiederholungslogik und beachten Sie alle von Microsoft bereitgestellten Richtlinien zur Ratenbegrenzung.
-5. **Kann ich Aspose.Email mit anderen E-Mail-Anbietern verwenden?**
-   - Ja, Aspose.Email unterstützt neben EWS mehrere Protokolle.
+
+**Wie gehe ich mit Authentifizierungsfehlern um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und Sie über die erforderlichen Berechtigungen für den Zugriff auf EWS verfügen.
+
+**Kann ich dies für große Postfächer verwenden?**  
+Ja, aber ziehen Sie zur Verbesserung der Leistung eine Optimierung der Abfragen in Betracht.
+
+**Was passiert, wenn meine Abfrage keine Ergebnisse liefert?**  
+Überprüfen Sie Ihre Bedingungen noch einmal und stellen Sie sicher, dass sie mit den gesuchten E-Mails übereinstimmen.
+
+**Wie verwalte ich API-Ratenbegrenzungen?**  
+Implementieren Sie eine Wiederholungslogik und beachten Sie alle von Microsoft bereitgestellten Richtlinien zur Ratenbegrenzung.
+
+**Kann ich Aspose.Email mit anderen E-Mail-Anbietern verwenden?**  
+Ja, Aspose.Email unterstützt neben EWS mehrere Protokolle.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Email für .NET-Dokumentation](https://reference.aspose.com/email/net/)

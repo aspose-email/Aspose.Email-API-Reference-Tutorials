@@ -137,20 +137,21 @@ Hướng dẫn này hướng dẫn bạn cách kết nối với máy chủ IMAP
 - Tích hợp giải pháp này vào các ứng dụng lớn hơn để tự động hóa quy trình làm việc của bạn.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể kết nối với máy chủ IMAP khác ngoài Gmail không?**
-- Vâng, bạn có thể. Chỉ cần thay đổi `Host` tham số trong `ImapClient` cấu hình.
 
-**Câu hỏi 2: Tôi phải làm sao nếu kết nối của tôi không thành công do sự cố mạng?**
-- Đảm bảo kết nối internet của bạn ổn định. Nếu sự cố vẫn tiếp diễn, hãy kiểm tra tính khả dụng của máy chủ.
+**Câu hỏi 1: Tôi có thể kết nối với máy chủ IMAP khác ngoài Gmail không?**  
+Vâng, bạn có thể. Chỉ cần thay đổi `Host` tham số trong `ImapClient` cấu hình.
 
-**Câu hỏi 3: Tôi xử lý kết nối SSL/TLS theo cách thủ công như thế nào?**
-- Sử dụng `SecurityOptions.SSLImplicit` hoặc `SecurityOptions.SSLOnConnect` để kiểm soát thủ công các thiết lập bảo mật.
+**Câu hỏi 2: Tôi phải làm sao nếu kết nối của tôi không thành công do sự cố mạng?**  
+Đảm bảo kết nối internet của bạn ổn định. Nếu sự cố vẫn tiếp diễn, hãy kiểm tra tính khả dụng của máy chủ.
 
-**Câu hỏi 4: Có giới hạn số lượng thư mục tôi có thể xóa cùng một lúc không?**
-- Không có giới hạn cụ thể, nhưng hãy cân nhắc đến thời gian tải và phản hồi của máy chủ khi thực hiện các thao tác hàng loạt.
+**Câu hỏi 3: Tôi xử lý kết nối SSL/TLS theo cách thủ công như thế nào?**  
+Sử dụng `SecurityOptions.SSLImplicit` hoặc `SecurityOptions.SSLOnConnect` để kiểm soát thủ công các thiết lập bảo mật.
 
-**Câu hỏi 5: Tôi có thể sử dụng Aspose.Email trong các dự án thương mại không?**
-- Có. Có được giấy phép phù hợp từ [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
+**Câu hỏi 4: Có giới hạn số lượng thư mục tôi có thể xóa cùng một lúc không?**  
+Không có giới hạn cụ thể, nhưng hãy cân nhắc đến thời gian tải và phản hồi của máy chủ khi thực hiện các thao tác hàng loạt.
+
+**Câu hỏi 5: Tôi có thể sử dụng Aspose.Email trong các dự án thương mại không?**  
+Có. Có được giấy phép phù hợp từ [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

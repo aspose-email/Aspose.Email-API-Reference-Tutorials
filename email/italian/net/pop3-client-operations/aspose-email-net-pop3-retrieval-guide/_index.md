@@ -173,11 +173,15 @@ Prossimi passi:
 - Integrare queste funzionalità in applicazioni o flussi di lavoro più ampi.
 
 ## Sezione FAQ
-1. **Come posso risolvere i problemi di connessione con un server POP3?**
-   - Assicurati che le impostazioni di rete consentano connessioni in uscita alla porta specificata (in genere 110 per connessioni non crittografate). Controlla che le credenziali siano corrette e verifica la disponibilità del server.
-2. **Aspose.Email può gestire connessioni crittografate?**
-   - Sì, configura il tuo Pop3Client per utilizzare SSL/TLS impostando le proprietà appropriate.
-3. **Quali ottimizzazioni delle prestazioni posso applicare durante il recupero delle email?**
-   - Utilizza criteri di query efficienti ed elabora i messaggi in batch. Elimina gli oggetti in modo appropriato per gestire le risorse in modo efficace.
-4. **Come posso gestire grandi volumi di recupero di e-mail?**
-   - Ove possibile, implementare l'elaborazione asincrona e suddividere i risultati in pagine per garantire la reattività dell'applicazione.
+
+**Come posso risolvere i problemi di connessione con un server POP3?**  
+Assicurati che le impostazioni di rete consentano connessioni in uscita alla porta specificata (in genere 110 per connessioni non crittografate). Controlla che le credenziali siano corrette e verifica la disponibilità del server.
+
+**Aspose.Email può gestire connessioni crittografate?**  
+Sì, configura il tuo Pop3Client per utilizzare SSL/TLS impostando le proprietà appropriate.
+
+**Quali ottimizzazioni delle prestazioni posso applicare durante il recupero delle email?**  
+Utilizza criteri di query efficienti ed elabora i messaggi in batch. Elimina gli oggetti in modo appropriato per gestire le risorse in modo efficace.
+
+**Come posso gestire grandi volumi di recupero di e-mail?**  
+Ove possibile, implementare l'elaborazione asincrona e suddividere i risultati in pagine per garantire la reattività dell'applicazione.

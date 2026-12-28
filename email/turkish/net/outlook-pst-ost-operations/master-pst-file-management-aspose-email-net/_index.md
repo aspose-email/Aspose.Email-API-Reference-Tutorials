@@ -141,20 +141,20 @@ Artık Aspose.Email for .NET kullanarak PST dosyalarını nasıl yöneteceğiniz
 
 ## SSS Bölümü
 
-1. **PST dosyası nedir?**
-   - Kişisel Depolama Tablosu (PST) dosyası, Microsoft Outlook için e-postaları, kişileri ve takvim etkinliklerini depolar.
+**PST dosyası nedir?**  
+Kişisel Depolama Tablosu (PST) dosyası, Microsoft Outlook için e-postaları, kişileri ve takvim etkinliklerini depolar.
 
-2. **Aspose.Email büyük PST dosyalarını işleyebilir mi?**
-   - Evet, büyük dosyaları optimize edilmiş bellek kullanımıyla verimli bir şekilde yönetir.
+**Aspose.Email büyük PST dosyalarını işleyebilir mi?**  
+Evet, büyük dosyaları optimize edilmiş bellek kullanımıyla verimli bir şekilde yönetir.
 
-3. **Diğer e-posta formatları için destek var mı?**
-   - Kesinlikle! Aspose.Email, EML, MSG ve daha fazlası gibi çeşitli formatları destekler.
+**Diğer e-posta formatları için destek var mı?**  
+Kesinlikle! Aspose.Email, EML, MSG ve daha fazlası gibi çeşitli formatları destekler.
 
-4. **PST yüklemesi sırasında oluşan sorunları nasıl giderebilirim?**
-   - Dosya yolunun doğru olduğundan ve sisteminizin dosyaya erişmek için yeterli izinlere sahip olduğundan emin olun.
+**PST yüklemesi sırasında oluşan sorunları nasıl giderebilirim?**  
+Dosya yolunun doğru olduğundan ve sisteminizin dosyaya erişmek için yeterli izinlere sahip olduğundan emin olun.
 
-5. **Güncellemeler geri alınabilir mi?**
-   - Güncellemeler genellikle kalıcı olsa da, değişiklik yapmadan önce yedek almak, gerektiğinde geri dönmeye yardımcı olabilir.
+**Güncellemeler geri alınabilir mi?**  
+Güncellemeler genellikle kalıcı olsa da, değişiklik yapmadan önce yedek almak, gerektiğinde geri dönmeye yardımcı olabilir.
 
 ## Kaynaklar
 

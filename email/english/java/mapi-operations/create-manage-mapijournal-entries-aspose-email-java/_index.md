@@ -178,16 +178,21 @@ You've now learned how to use Aspose.Email for Java to create MAPI journal entri
 Consider exploring other features of Aspose.Email, such as manipulating calendar events or integrating with Outlook services.
 
 ## FAQ Section
-1. **How do I troubleshoot attachment issues?**
-   - Ensure file paths are correct and files exist at specified locations.
-2. **What if my PST file is large?**
-   - Consider splitting entries into multiple PSTs for better performance.
-3. **Can I use this with other email formats?**
-   - Yes, Aspose.Email supports various formats; check the documentation for details.
-4. **Is there a limit to the number of attachments?**
-   - The practical limit depends on your system's memory capacity and file sizes.
-5. **How do I handle exceptions in Aspose.Email?**
-   - Use try-catch blocks to manage potential IOExceptions or other exceptions.
+
+**How do I troubleshoot attachment issues?**  
+Ensure file paths are correct and files exist at specified locations.
+
+**What if my PST file is large?**  
+Consider splitting entries into multiple PSTs for better performance.
+
+**Can I use this with other email formats?**  
+Yes, Aspose.Email supports various formats; check the documentation for details.
+
+**Is there a limit to the number of attachments?**  
+The practical limit depends on your system's memory capacity and file sizes.
+
+**How do I handle exceptions in Aspose.Email?**  
+Use try-catch blocks to manage potential IOExceptions or other exceptions.
 
 ## Resources
 - **Documentation**: [Aspose Email Java API](https://reference.aspose.com/email/java/)

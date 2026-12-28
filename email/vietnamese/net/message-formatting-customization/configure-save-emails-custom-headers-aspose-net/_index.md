@@ -143,11 +143,21 @@ Trong suốt hướng dẫn này, bạn đã học cách khởi tạo một emai
 Khám phá thêm nhiều tính năng của Aspose.Email bằng cách tìm hiểu sâu hơn [tài liệu](https://reference.aspose.com/email/net/). Hãy thử triển khai các cấu hình khác nhau để xem chúng ảnh hưởng như thế nào đến việc gửi và xử lý email.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thêm nhiều tiêu đề tùy chỉnh?** Sử dụng `Headers.Add` phương pháp cho mỗi tiêu đề bạn muốn đưa vào, đảm bảo tên là duy nhất.
-2. **Aspose.Email có thể xử lý tệp đính kèm không?** Có, ứng dụng này hỗ trợ thêm nhiều loại tệp đính kèm khác nhau thông qua tính năng quản lý tệp đính kèm.
-3. **Có giới hạn kích thước email khi lưu bằng Aspose.Email không?** Mặc dù các tệp .msg có giới hạn cố hữu, thường vào khoảng 20-25 MB, nhưng việc quản lý email lớn một cách hiệu quả có thể yêu cầu các kỹ thuật chia tách hoặc nén.
-4. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình xử lý email như thế nào?** Triển khai các khối try-catch để quản lý lỗi một cách hiệu quả trong quá trình tạo và lưu email.
-5. **Một số biện pháp tốt nhất khi sử dụng Aspose.Email với tiêu đề tùy chỉnh là gì?** Đảm bảo tiêu đề tuân thủ các tiêu chuẩn RFC khi áp dụng, tránh tiết lộ dữ liệu nhạy cảm và kiểm tra kỹ lưỡng trên nhiều ứng dụng email khác nhau.
+
+**Làm thế nào để thêm nhiều tiêu đề tùy chỉnh?**  
+Sử dụng `Headers.Add` phương pháp cho mỗi tiêu đề bạn muốn đưa vào, đảm bảo tên là duy nhất.
+
+**Aspose.Email có thể xử lý tệp đính kèm không?**  
+Có, ứng dụng này hỗ trợ thêm nhiều loại tệp đính kèm khác nhau thông qua tính năng quản lý tệp đính kèm.
+
+**Có giới hạn kích thước email khi lưu bằng Aspose.Email không?**  
+Mặc dù các tệp .msg có giới hạn cố hữu, thường vào khoảng 20-25 MB, nhưng việc quản lý email lớn một cách hiệu quả có thể yêu cầu các kỹ thuật chia tách hoặc nén.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình xử lý email như thế nào?**  
+Triển khai các khối try-catch để quản lý lỗi một cách hiệu quả trong quá trình tạo và lưu email.
+
+**Một số biện pháp tốt nhất khi sử dụng Aspose.Email với tiêu đề tùy chỉnh là gì?**  
+Đảm bảo tiêu đề tuân thủ các tiêu chuẩn RFC khi áp dụng, tránh tiết lộ dữ liệu nhạy cảm và kiểm tra kỹ lưỡng trên nhiều ứng dụng email khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

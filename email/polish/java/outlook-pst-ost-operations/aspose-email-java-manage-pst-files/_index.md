@@ -148,20 +148,20 @@ Postępując zgodnie z tym przewodnikiem, powinieneś teraz być w stanie tworzy
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki PST?**
-   - Korzystaj z przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, aby skutecznie zarządzać dużymi wolumenami.
+**Jak wydajnie obsługiwać duże pliki PST?**  
+Korzystaj z przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, aby skutecznie zarządzać dużymi wolumenami.
 
-2. **Czy mogę modyfikować istniejące wiadomości e-mail w pliku PST?**
-   - Tak, użyj funkcji Aspose.Email do aktualizowania lub modyfikowania wiadomości w pliku PST.
+**Czy mogę modyfikować istniejące wiadomości e-mail w pliku PST?**  
+Tak, użyj funkcji Aspose.Email do aktualizowania lub modyfikowania wiadomości w pliku PST.
 
-3. **Jakie są opcje licencjonowania dla Aspose.Email?**
-   - Opcje obejmują bezpłatne wersje próbne, licencje tymczasowe i pełne zakupy [Postawić](https://purchase.aspose.com/buy).
+**Jakie są opcje licencjonowania dla Aspose.Email?**  
+Opcje obejmują bezpłatne wersje próbne, licencje tymczasowe i pełne zakupy [Postawić](https://purchase.aspose.com/buy).
 
-4. **Jak mogę zintegrować zarządzanie PST z innymi aplikacjami Java?**
-   - Wykorzystaj API Aspose.Email do płynnej integracji funkcji obsługi wiadomości e-mail.
+**Jak mogę zintegrować zarządzanie PST z innymi aplikacjami Java?**  
+Wykorzystaj API Aspose.Email do płynnej integracji funkcji obsługi wiadomości e-mail.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) I [strona do pobrania](https://releases.aspose.com/email/java/).
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) I [strona do pobrania](https://releases.aspose.com/email/java/).
 
 Opanowując te techniki, możesz zwiększyć możliwości zarządzania pocztą e-mail w swoich aplikacjach Java, używając Aspose.Email for Java. Miłego kodowania!
 

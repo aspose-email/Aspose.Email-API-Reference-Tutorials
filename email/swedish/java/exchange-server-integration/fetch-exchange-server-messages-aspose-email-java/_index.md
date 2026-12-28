@@ -155,20 +155,20 @@ Nästa steg inkluderar att utforska andra funktioner inom Aspose.Email eller int
 
 ## FAQ-sektion
 
-**F1: Hur konfigurerar jag flera brevlådeanslutningar?**
-- Använd separata instanser av `IEWSClient` för varje postlåda, vilket ger unika inloggningsuppgifter.
+**F1: Hur konfigurerar jag flera brevlådeanslutningar?**  
+Använd separata instanser av `IEWSClient` för varje postlåda, vilket ger unika inloggningsuppgifter.
 
-**F2: Kan Aspose.Email hantera bilagor olika beroende på filtyp?**
-- Ja, iterera igenom `msg.getAttachments()` insamling och tillämpning av logik baserad på filändelser eller MIME-typer.
+**F2: Kan Aspose.Email hantera bilagor olika beroende på filtyp?**  
+Ja, iterera igenom `msg.getAttachments()` insamling och tillämpning av logik baserad på filändelser eller MIME-typer.
 
-**F3: Hur felsöker jag anslutningsproblem med EWS?**
-- Se till att din server-URL är korrekt. Verifiera inloggningsuppgifter och nätverksinställningar.
+**F3: Hur felsöker jag anslutningsproblem med EWS?**  
+Se till att din server-URL är korrekt. Verifiera inloggningsuppgifter och nätverksinställningar.
 
-**F4: Vilka är några bästa metoder för att hantera stora datamängder med paging?**
-- Justera `itemsPerPage` parameter för att balansera mellan prestanda och minnesanvändning.
+**F4: Vilka är några bästa metoder för att hantera stora datamängder med paging?**  
+Justera `itemsPerPage` parameter för att balansera mellan prestanda och minnesanvändning.
 
-**F5: Finns det stöd för andra e-postservrar förutom Exchange?**
-- Aspose.Email stöder även IMAP-, POP3- och SMTP-protokoll; se deras dokumentation för mer information.
+**F5: Finns det stöd för andra e-postservrar förutom Exchange?**  
+Aspose.Email stöder även IMAP-, POP3- och SMTP-protokoll; se deras dokumentation för mer information.
 
 ## Resurser
 

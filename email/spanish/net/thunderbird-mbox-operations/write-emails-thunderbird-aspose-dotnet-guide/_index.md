@@ -141,20 +141,20 @@ Los próximos pasos incluyen explorar más funciones de Aspose.Email e integrarl
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo manejo archivos mbox grandes?**
-- Utilice técnicas de paginación para procesar correos electrónicos en fragmentos en lugar de cargar el archivo completo de una vez.
+**P1: ¿Cómo manejo archivos mbox grandes?**  
+Utilice técnicas de paginación para procesar correos electrónicos en fragmentos en lugar de cargar el archivo completo de una vez.
 
-**P2: ¿Puedo integrar esto con otros clientes de correo electrónico además de Thunderbird?**
-- Sí, Aspose.Email admite varios formatos de almacenamiento y clientes, lo que lo hace muy versátil.
+**P2: ¿Puedo integrar esto con otros clientes de correo electrónico además de Thunderbird?**  
+Sí, Aspose.Email admite varios formatos de almacenamiento y clientes, lo que lo hace muy versátil.
 
-**P3: ¿Qué debo hacer si mi archivo mbox está dañado?**
-- Utilice las funcionalidades de reparación de Aspose.Email para intentar recuperar el archivo mbox.
+**P3: ¿Qué debo hacer si mi archivo mbox está dañado?**  
+Utilice las funcionalidades de reparación de Aspose.Email para intentar recuperar el archivo mbox.
 
-**P4: ¿Existe un límite en la cantidad de correos electrónicos que se pueden escribir a la vez?**
-- No hay un límite específico, pero considere el impacto en el rendimiento al escribir grandes volúmenes a la vez.
+**P4: ¿Existe un límite en la cantidad de correos electrónicos que se pueden escribir a la vez?**  
+No hay un límite específico, pero considere el impacto en el rendimiento al escribir grandes volúmenes a la vez.
 
-**P5: ¿Cómo puedo garantizar la seguridad del hilo al escribir correos electrónicos?**
-- Utilice mecanismos de sincronización como bloqueos para administrar el acceso simultáneo al archivo mbox.
+**P5: ¿Cómo puedo garantizar la seguridad del hilo al escribir correos electrónicos?**  
+Utilice mecanismos de sincronización como bloqueos para administrar el acceso simultáneo al archivo mbox.
 
 ## Recursos
 

@@ -146,20 +146,20 @@ Overweeg vervolgens om meer geavanceerde functies te verkennen, zoals e-mailconv
 
 ## FAQ-sectie
 
-1. **Wat is een meterlicentie?**
-   - Met een gemeten licentie kunt u het API-gebruik binnen uw applicatie volgen en beheren.
+**Wat is een meterlicentie?**  
+Met een gemeten licentie kunt u het API-gebruik binnen uw applicatie volgen en beheren.
 
-2. **Hoe ga ik aan de slag met Aspose.Email voor .NET?**
-   - Begin met de installatie via NuGet, koop een licentie en initialiseer het in uw project.
+**Hoe ga ik aan de slag met Aspose.Email voor .NET?**  
+Begin met de installatie via NuGet, koop een licentie en initialiseer het in uw project.
 
-3. **Kan ik bijlagen verwerken met Aspose.Email?**
-   - Ja, u kunt eenvoudig toegang krijgen tot e-mailbijlagen en deze bewerken.
+**Kan ik bijlagen verwerken met Aspose.Email?**  
+Ja, u kunt eenvoudig toegang krijgen tot e-mailbijlagen en deze bewerken.
 
-4. **Wat gebeurt er als mijn API-gebruik de gemeten limiet overschrijdt?**
-   - U moet dan aanvullende licenties aanschaffen of uw gebruikslimieten aanpassen.
+**Wat gebeurt er als mijn API-gebruik de gemeten limiet overschrijdt?**  
+U moet dan aanvullende licenties aanschaffen of uw gebruikslimieten aanpassen.
 
-5. **Waar kan ik ondersteuning krijgen voor problemen met Aspose.Email?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp van experts en leden van de gemeenschap.
+**Waar kan ik ondersteuning krijgen voor problemen met Aspose.Email?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp van experts en leden van de gemeenschap.
 
 ## Bronnen
 

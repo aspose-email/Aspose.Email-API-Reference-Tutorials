@@ -141,16 +141,21 @@ By now, you should have a solid understanding of how to implement asynchronous I
 Explore further capabilities offered by Aspose.Email and consider integrating it into more complex workflows or systems. Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **How do I handle errors during the asynchronous operation?**
-   - Use try-catch blocks to catch exceptions and log error messages for troubleshooting.
-2. **Can I use this with other email providers besides Gmail?**
-   - Yes, adjust the `Host`, `Username`, `Password`, and `Port` settings accordingly.
-3. **What should I do if my connection times out?**
-   - Check network stability, and consider implementing retry logic in your code.
-4. **Is Aspose.Email .NET compatible with all versions of .NET Core/5+?**
-   - Yes, it supports a wide range of .NET frameworks and versions.
-5. **How can I filter emails by date instead of subject?**
-   - Use the `builder.Date` property to specify date ranges in your query.
+
+**How do I handle errors during the asynchronous operation?**  
+Use try-catch blocks to catch exceptions and log error messages for troubleshooting.
+
+**Can I use this with other email providers besides Gmail?**  
+Yes, adjust the `Host`, `Username`, `Password`, and `Port` settings accordingly.
+
+**What should I do if my connection times out?**  
+Check network stability, and consider implementing retry logic in your code.
+
+**Is Aspose.Email .NET compatible with all versions of .NET Core/5+?**  
+Yes, it supports a wide range of .NET frameworks and versions.
+
+**How can I filter emails by date instead of subject?**  
+Use the `builder.Date` property to specify date ranges in your query.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

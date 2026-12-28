@@ -132,17 +132,22 @@ Ha aprendido a conectarse a un servidor Exchange y a listar mensajes de varias c
 ¡Pruebe implementar estas soluciones en su próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar problemas de conexión con Aspose.Email?**
-   - Asegúrese de que las URL y credenciales del servidor sean correctas.
-   - Verifique la conectividad de red con el servidor Exchange.
-2. **¿Puede Aspose.Email gestionar buzones de correo grandes de manera eficiente?**
-   - Sí, mediante el uso de técnicas de paginación y filtrado para gestionar las cargas de datos de forma eficaz.
-3. **¿Es posible utilizar Aspose.Email con servidores que no sean Exchange?**
-   - Diseñado principalmente para servidores Exchange; sin embargo, explore API alternativas para otros tipos de servidores.
-4. **¿Cuáles son los costos de licencia para Aspose.Email?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) Para conocer precios y opciones detallados.
-5. **¿Cómo puedo contribuir a los foros de soporte de la comunidad de Aspose?**
-   - Comparte tus ideas o busca ayuda en [Foro de Aspose](https://forum.aspose.com/c/email/10).
+
+**¿Cómo puedo solucionar problemas de conexión con Aspose.Email?**  
+Asegúrese de que las URL y credenciales del servidor sean correctas.
+- Verifique la conectividad de red con el servidor Exchange.
+
+**¿Puede Aspose.Email gestionar buzones de correo grandes de manera eficiente?**  
+Sí, mediante el uso de técnicas de paginación y filtrado para gestionar las cargas de datos de forma eficaz.
+
+**¿Es posible utilizar Aspose.Email con servidores que no sean Exchange?**  
+Diseñado principalmente para servidores Exchange; sin embargo, explore API alternativas para otros tipos de servidores.
+
+**¿Cuáles son los costos de licencia para Aspose.Email?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) Para conocer precios y opciones detallados.
+
+**¿Cómo puedo contribuir a los foros de soporte de la comunidad de Aspose?**  
+Comparte tus ideas o busca ayuda en [Foro de Aspose](https://forum.aspose.com/c/email/10).
 
 ## Recursos
 - **Documentación:** Explora guías detalladas sobre [Documentación de Aspose](https://reference.aspose.com/email/net/)

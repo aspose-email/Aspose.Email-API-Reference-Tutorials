@@ -187,16 +187,20 @@ Ora hai una solida conoscenza di come utilizzare Aspose.Email per Java per una g
 
 ## Sezione FAQ
 
-1. **Come gestisco gli errori di autenticazione?**
-   - Verifica che le credenziali siano corrette e corrispondano alle impostazioni del server IMAP nel tuo `ImapClient`.
-2. **Posso eliminare i messaggi da cartelle diverse dalla Posta in arrivo?**
-   - Sì, usa `client.selectFolder()` per scegliere una cartella qualsiasi prima di eseguire le eliminazioni.
-3. **È possibile annullare un'eliminazione con Aspose.Email?**
-   - Una volta eliminati, i server IMAP in genere non supportano il recupero dei messaggi. Assicurati sempre di disporre di backup o archivi, se necessario.
-4. **Cosa succede se si verificano timeout di connessione?**
-   - Aumenta le impostazioni di timeout nel tuo `ImapClient` configurazione o verificare la stabilità della rete.
-5. **Aspose.Email può gestire le email crittografate per l'eliminazione?**
-   - Sì, ma assicurati che il tuo client supporti i protocolli di crittografia utilizzati dal tuo server IMAP.
+**Come gestisco gli errori di autenticazione?**  
+Verifica che le credenziali siano corrette e corrispondano alle impostazioni del server IMAP nel tuo `ImapClient`.
+
+**Posso eliminare i messaggi da cartelle diverse dalla Posta in arrivo?**  
+Sì, usa `client.selectFolder()` per scegliere una cartella qualsiasi prima di eseguire le eliminazioni.
+
+**È possibile annullare un'eliminazione con Aspose.Email?**  
+Una volta eliminati, i server IMAP in genere non supportano il recupero dei messaggi. Assicurati sempre di disporre di backup o archivi, se necessario.
+
+**Cosa succede se si verificano timeout di connessione?**  
+Aumenta le impostazioni di timeout nel tuo `ImapClient` configurazione o verificare la stabilità della rete.
+
+**Aspose.Email può gestire le email crittografate per l'eliminazione?**  
+Sì, ma assicurati che il tuo client supporti i protocolli di crittografia utilizzati dal tuo server IMAP.
 
 ## Risorse
 

@@ -157,16 +157,20 @@ Bây giờ bạn đã thành thạo việc thiết lập máy khách SMTP bằng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email .NET là gì?**
-   - Một thư viện toàn diện để xử lý các hoạt động email, bao gồm gửi và nhận email, trong các ứng dụng .NET.
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
-3. **Có thể sử dụng Aspose.Email để gửi email hàng loạt không?**
-   - Có, nó hỗ trợ quản lý hàng đợi và xử lý hàng loạt để thực hiện các hoạt động gửi email hàng loạt hiệu quả.
-4. **Aspose.Email hỗ trợ những giao thức mã hóa nào?**
-   - Nó hỗ trợ giao thức TLS/SSL để truyền email an toàn.
-5. **Tôi phải xử lý thế nào khi gửi email không thành công bằng Aspose.Email?**
-   - Sử dụng trình xử lý sự kiện như `FailedQueueSending` để quản lý và ghi lại lỗi một cách hiệu quả.
+**Aspose.Email .NET là gì?**  
+Một thư viện toàn diện để xử lý các hoạt động email, bao gồm gửi và nhận email, trong các ứng dụng .NET.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
+
+**Có thể sử dụng Aspose.Email để gửi email hàng loạt không?**  
+Có, nó hỗ trợ quản lý hàng đợi và xử lý hàng loạt để thực hiện các hoạt động gửi email hàng loạt hiệu quả.
+
+**Aspose.Email hỗ trợ những giao thức mã hóa nào?**  
+Nó hỗ trợ giao thức TLS/SSL để truyền email an toàn.
+
+**Tôi phải xử lý thế nào khi gửi email không thành công bằng Aspose.Email?**  
+Sử dụng trình xử lý sự kiện như `FailedQueueSending` để quản lý và ghi lại lỗi một cách hiệu quả.
 
 ## Tài nguyên
 

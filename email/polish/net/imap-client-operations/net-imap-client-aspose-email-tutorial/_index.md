@@ -141,20 +141,20 @@ Następne kroki: Eksperymentuj, integrując konfigurację klienta IMAP z istniej
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązywać problemy z uwierzytelnianiem?**
-   - Sprawdź poprawność danych uwierzytelniających i upewnij się, że serwer obsługuje protokół SSL/TLS na porcie 993.
-   
-2. **Czy mogę użyć tego kodu na innych serwerach IMAP?**
-   - Tak, zamień `"imap.gmail.com"` z adresem swojego serwera i odpowiednio dostosuj ustawienia.
+**Jak rozwiązywać problemy z uwierzytelnianiem?**  
+Sprawdź poprawność danych uwierzytelniających i upewnij się, że serwer obsługuje protokół SSL/TLS na porcie 993.
 
-3. **Co robi `SecurityOptions.Auto` Do?**
-   - Automatycznie negocjuje najlepszy dostępny protokół bezpieczeństwa (SSL/TLS).
-   
-4. **Jak mogę zapisywać wiadomości w formatach innych niż EML?**
-   - Użyj metod konwersji Aspose.Email, aby przekształcić zapisane wiadomości e-mail do różnych formatów, takich jak MSG lub PDF.
+**Czy mogę użyć tego kodu na innych serwerach IMAP?**  
+Tak, zamień `"imap.gmail.com"` z adresem swojego serwera i odpowiednio dostosuj ustawienia.
 
-5. **Co powinienem zrobić, jeśli `client.ListMessages()` zwraca pustą kolekcję?**
-   - Sprawdź, czy masz uprawnienia dostępu do skrzynki odbiorczej i czy nie występują problemy sieciowe.
+**Co robi `SecurityOptions.Auto` Do?**  
+Automatycznie negocjuje najlepszy dostępny protokół bezpieczeństwa (SSL/TLS).
+
+**Jak mogę zapisywać wiadomości w formatach innych niż EML?**  
+Użyj metod konwersji Aspose.Email, aby przekształcić zapisane wiadomości e-mail do różnych formatów, takich jak MSG lub PDF.
+
+**Co powinienem zrobić, jeśli `client.ListMessages()` zwraca pustą kolekcję?**  
+Sprawdź, czy masz uprawnienia dostępu do skrzynki odbiorczej i czy nie występują problemy sieciowe.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

@@ -141,20 +141,20 @@ Prochaines étapes : expérimentez en intégrant la configuration du client IMA
 
 ## Section FAQ
 
-1. **Comment résoudre les échecs d’authentification ?**
-   - Assurez-vous que les informations d’identification sont correctes et que le serveur prend en charge SSL/TLS sur le port 993.
-   
-2. **Puis-je utiliser ce code pour d’autres serveurs IMAP ?**
-   - Oui, remplacer `"imap.gmail.com"` avec l'adresse de votre serveur et ajustez les paramètres en conséquence.
+**Comment résoudre les échecs d’authentification ?**  
+Assurez-vous que les informations d’identification sont correctes et que le serveur prend en charge SSL/TLS sur le port 993.
 
-3. **Qu'est-ce que `SecurityOptions.Auto` faire?**
-   - Il négocie automatiquement le meilleur protocole de sécurité disponible (SSL/TLS).
-   
-4. **Comment puis-je enregistrer des messages dans des formats autres que EML ?**
-   - Utilisez les méthodes de conversion d'Aspose.Email pour transformer les e-mails enregistrés en différents formats tels que MSG ou PDF.
+**Puis-je utiliser ce code pour d’autres serveurs IMAP ?**  
+Oui, remplacer `"imap.gmail.com"` avec l'adresse de votre serveur et ajustez les paramètres en conséquence.
 
-5. **Que dois-je faire si `client.ListMessages()` renvoie une collection vide ?**
-   - Vérifiez que vous disposez des droits d’accès à la boîte de réception et vérifiez s’il y a des problèmes de réseau.
+**Qu'est-ce que `SecurityOptions.Auto` faire?**  
+Il négocie automatiquement le meilleur protocole de sécurité disponible (SSL/TLS).
+
+**Comment puis-je enregistrer des messages dans des formats autres que EML ?**  
+Utilisez les méthodes de conversion d'Aspose.Email pour transformer les e-mails enregistrés en différents formats tels que MSG ou PDF.
+
+**Que dois-je faire si `client.ListMessages()` renvoie une collection vide ?**  
+Vérifiez que vous disposez des droits d’accès à la boîte de réception et vérifiez s’il y a des problèmes de réseau.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)

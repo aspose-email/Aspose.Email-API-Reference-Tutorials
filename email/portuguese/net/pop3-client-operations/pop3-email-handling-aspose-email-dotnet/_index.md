@@ -171,16 +171,20 @@ Sinta-se à vontade para entrar em contato com o [Fórum de suporte Aspose](http
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca abrangente projetada para gerenciar operações de e-mail em aplicativos .NET.
-2. **Como lidar com grandes volumes de e-mails de forma eficiente com o Aspose.Email?**
-   - Otimize usando processamento em lote e reutilização `Pop3Client` instâncias para minimizar o consumo de recursos.
-3. **Posso usar o Aspose.Email para aplicativos de nível empresarial?**
-   - Sim, ele é escalável e adequado tanto para pequenos projetos quanto para soluções empresariais de grande porte.
-4. **Quais recursos de segurança o Aspose.Email oferece?**
-   - Ele suporta conexões seguras com SSL/TLS na porta 995 para proteger dados durante a transmissão.
-5. **Como soluciono problemas de conexão com o servidor POP3?**
-   - Certifique-se de que as credenciais, os detalhes do host e as configurações de rede estejam corretos. Verifique as configurações do firewall, se necessário.
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca abrangente projetada para gerenciar operações de e-mail em aplicativos .NET.
+
+**Como lidar com grandes volumes de e-mails de forma eficiente com o Aspose.Email?**  
+Otimize usando processamento em lote e reutilização `Pop3Client` instâncias para minimizar o consumo de recursos.
+
+**Posso usar o Aspose.Email para aplicativos de nível empresarial?**  
+Sim, ele é escalável e adequado tanto para pequenos projetos quanto para soluções empresariais de grande porte.
+
+**Quais recursos de segurança o Aspose.Email oferece?**  
+Ele suporta conexões seguras com SSL/TLS na porta 995 para proteger dados durante a transmissão.
+
+**Como soluciono problemas de conexão com o servidor POP3?**  
+Certifique-se de que as credenciais, os detalhes do host e as configurações de rede estejam corretos. Verifique as configurações do firewall, se necessário.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

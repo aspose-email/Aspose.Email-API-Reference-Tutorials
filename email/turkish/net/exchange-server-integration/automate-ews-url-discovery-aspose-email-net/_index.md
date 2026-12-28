@@ -143,17 +143,20 @@ Sonraki adımlar arasında Aspose.Email kütüphanesinin diğer özelliklerini k
 
 ## SSS Bölümü
 
-1. **EWS URL'si nedir?**
-   - Uygulamaları Exchange Web Servisleri aracılığıyla Microsoft Exchange sunucularına bağlamak için kullanılan bir Tekdüzen Kaynak Bulucu'dur (URL).
-   
-2. **Autodiscover e-posta yönetimini nasıl iyileştirir?**
-   - Sunucu bağlantı detaylarının alınmasını otomatikleştirerek manuel kurulum ve hataları en aza indirir.
-3. **Aspose.Email'i aynı anda birden fazla hesap için kullanabilir miyim?**
-   - Evet, ayrı örneklerini başlatabilirsiniz `AutodiscoverService` farklı hesaplar için.
-4. **Ağ kimlik bilgilerim yanlışsa ne olur?**
-   - E-posta adresinizin ve parolanızın doğru olduğundan ve Exchange hizmetlerine erişmek için gerekli izinlere sahip olduğundan emin olun.
-5. **Otomatik keşif sırasında istisnaları işlemenin bir yolu var mı?**
-   - Olası istisnaları zarif bir şekilde ele almak için otomatik keşif mantığınız etrafında try-catch bloklarını uygulayın.
+**EWS URL'si nedir?**  
+Uygulamaları Exchange Web Servisleri aracılığıyla Microsoft Exchange sunucularına bağlamak için kullanılan bir Tekdüzen Kaynak Bulucu'dur (URL).
+
+**Autodiscover e-posta yönetimini nasıl iyileştirir?**  
+Sunucu bağlantı detaylarının alınmasını otomatikleştirerek manuel kurulum ve hataları en aza indirir.
+
+**Aspose.Email'i aynı anda birden fazla hesap için kullanabilir miyim?**  
+Evet, ayrı örneklerini başlatabilirsiniz `AutodiscoverService` farklı hesaplar için.
+
+**Ağ kimlik bilgilerim yanlışsa ne olur?**  
+E-posta adresinizin ve parolanızın doğru olduğundan ve Exchange hizmetlerine erişmek için gerekli izinlere sahip olduğundan emin olun.
+
+**Otomatik keşif sırasında istisnaları işlemenin bir yolu var mı?**  
+Olası istisnaları zarif bir şekilde ele almak için otomatik keşif mantığınız etrafında try-catch bloklarını uygulayın.
 
 ## Kaynaklar
 

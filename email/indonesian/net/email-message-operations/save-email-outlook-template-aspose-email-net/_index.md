@@ -129,20 +129,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
 
-1. **Apa itu berkas OFT?**
-   - File OFT adalah format templat yang digunakan oleh Microsoft Outlook untuk menyimpan email yang dapat digunakan kembali.
+**Apa itu berkas OFT?**  
+File OFT adalah format templat yang digunakan oleh Microsoft Outlook untuk menyimpan email yang dapat digunakan kembali.
 
-2. **Bisakah saya menyimpan format lain menggunakan Aspose.Email?**
-   - Ya, Aspose.Email mendukung berbagai format email seperti MSG dan EML.
+**Bisakah saya menyimpan format lain menggunakan Aspose.Email?**  
+Ya, Aspose.Email mendukung berbagai format email seperti MSG dan EML.
 
-3. **Apakah ada batasan ukuran templat email?**
-   - Meskipun Aspose.Email menangani file besar dengan baik, selalu pastikan aplikasi Anda dapat mengelola memori secara efisien.
+**Apakah ada batasan ukuran templat email?**  
+Meskipun Aspose.Email menangani file besar dengan baik, selalu pastikan aplikasi Anda dapat mengelola memori secara efisien.
 
-4. **Bagaimana cara mengatasi masalah jika berkas OFT saya tidak tersimpan dengan benar?**
-   - Periksa izin direktori, validasi jalur, dan konfirmasikan semua konfigurasi yang diperlukan sudah ada.
+**Bagaimana cara mengatasi masalah jika berkas OFT saya tidak tersimpan dengan benar?**  
+Periksa izin direktori, validasi jalur, dan konfirmasikan semua konfigurasi yang diperlukan sudah ada.
 
-5. **Bisakah ini diintegrasikan dengan sistem lain?**
-   - Tentu saja! Aspose.Email berfungsi dengan baik dalam kerangka kerja otomatisasi yang lebih luas atau aplikasi yang memerlukan fungsionalitas email.
+**Bisakah ini diintegrasikan dengan sistem lain?**  
+Tentu saja! Aspose.Email berfungsi dengan baik dalam kerangka kerja otomatisasi yang lebih luas atau aplikasi yang memerlukan fungsionalitas email.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

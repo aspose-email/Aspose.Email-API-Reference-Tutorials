@@ -152,16 +152,21 @@ Je beheerst nu de verbinding met EWS en het bouwen van complexe query's met Aspo
 - Integreer uw oplossing in grotere applicaties.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met authenticatiefouten?**
-   - Zorg ervoor dat uw inloggegevens correct zijn en dat u de vereiste machtigingen hebt voor toegang tot EWS.
-2. **Kan ik dit gebruiken voor grote mailboxen?**
-   - Ja, maar overweeg om query's te optimaliseren om de prestaties te verbeteren.
-3. **Wat als mijn zoekopdracht geen resultaten oplevert?**
-   - Controleer uw voorwaarden nogmaals en zorg ervoor dat ze overeenkomen met de e-mailadressen waarnaar u op zoek bent.
-4. **Hoe beheer ik API-tarieflimieten?**
-   - Implementeer logica voor opnieuw proberen en respecteer eventuele richtlijnen voor snelheidslimieten die door Microsoft zijn verstrekt.
-5. **Kan ik Aspose.Email gebruiken met andere e-mailproviders?**
-   - Ja, Aspose.Email ondersteunt meerdere protocollen naast EWS.
+
+**Hoe ga ik om met authenticatiefouten?**  
+Zorg ervoor dat uw inloggegevens correct zijn en dat u de vereiste machtigingen hebt voor toegang tot EWS.
+
+**Kan ik dit gebruiken voor grote mailboxen?**  
+Ja, maar overweeg om query's te optimaliseren om de prestaties te verbeteren.
+
+**Wat als mijn zoekopdracht geen resultaten oplevert?**  
+Controleer uw voorwaarden nogmaals en zorg ervoor dat ze overeenkomen met de e-mailadressen waarnaar u op zoek bent.
+
+**Hoe beheer ik API-tarieflimieten?**  
+Implementeer logica voor opnieuw proberen en respecteer eventuele richtlijnen voor snelheidslimieten die door Microsoft zijn verstrekt.
+
+**Kan ik Aspose.Email gebruiken met andere e-mailproviders?**  
+Ja, Aspose.Email ondersteunt meerdere protocollen naast EWS.
 
 ## Bronnen
 - **Documentatie**: [Aspose-e-mail voor .NET-documentatie](https://reference.aspose.com/email/net/)

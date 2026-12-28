@@ -181,13 +181,18 @@ Ottimizzare le prestazioni è fondamentale quando si lavora con grandi volumi di
 Padroneggiando ExchangeClient di Aspose.Email, puoi migliorare significativamente le tue capacità di gestione della posta elettronica. Questa guida ti ha fornito gli strumenti e le tecniche necessarie per filtrare efficacemente le email in una varietà di scenari. Per approfondire le offerte di Aspose.Email per .NET, consulta la documentazione o prova a implementare queste soluzioni nei tuoi progetti.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email?**
-   - Aspose.Email per .NET è una libreria che semplifica la creazione e la gestione di e-mail e caselle di posta utilizzando C#.
-2. **Come faccio a installare Aspose.Email?**
-   - Per aggiungerlo al progetto, utilizza NuGet Package Manager, i comandi CLI o l'installazione diretta dell'IDE.
-3. **Quali sono alcuni utilizzi comuni di ExchangeClient?**
-   - Automazione del filtraggio delle e-mail in base a vari criteri, quali data, mittente e destinatario.
-4. **Posso filtrare le email in base al tipo di contenuto?**
-   - Sì, utilizzando generatori di query come `ExchangeQueryBuilder`, è possibile specificare i tipi di contenuto, incluse le notifiche di consegna.
-5. **Cosa succede se la mia applicazione si blocca quando accedo a caselle di posta di grandi dimensioni?**
-   - Garantire una gestione efficiente della memoria e delle connessioni, come descritto nella sezione dedicata alle considerazioni sulle prestazioni.
+
+**Che cos'è Aspose.Email?**  
+Aspose.Email per .NET è una libreria che semplifica la creazione e la gestione di e-mail e caselle di posta utilizzando C#.
+
+**Come faccio a installare Aspose.Email?**  
+Per aggiungerlo al progetto, utilizza NuGet Package Manager, i comandi CLI o l'installazione diretta dell'IDE.
+
+**Quali sono alcuni utilizzi comuni di ExchangeClient?**  
+Automazione del filtraggio delle e-mail in base a vari criteri, quali data, mittente e destinatario.
+
+**Posso filtrare le email in base al tipo di contenuto?**  
+Sì, utilizzando generatori di query come `ExchangeQueryBuilder`, è possibile specificare i tipi di contenuto, incluse le notifiche di consegna.
+
+**Cosa succede se la mia applicazione si blocca quando accedo a caselle di posta di grandi dimensioni?**  
+Garantire una gestione efficiente della memoria e delle connessioni, come descritto nella sezione dedicata alle considerazioni sulle prestazioni.

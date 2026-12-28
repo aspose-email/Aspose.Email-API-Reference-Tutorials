@@ -153,20 +153,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**
-   - Anda dapat membeli, mengajukan uji coba sementara, atau meminta lisensi sementara gratis melalui situs web Aspose.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**  
+Anda dapat membeli, mengajukan uji coba sementara, atau meminta lisensi sementara gratis melalui situs web Aspose.
 
-2. **Bisakah saya mengirim email HTML dengan Aspose.Email?**
-   - Ya, dengan membuat sebuah `AlternateView` dengan konten HTML dan menambahkannya ke pesan email Anda.
+**Bisakah saya mengirim email HTML dengan Aspose.Email?**  
+Ya, dengan membuat sebuah `AlternateView` dengan konten HTML dan menambahkannya ke pesan email Anda.
 
-3. **Apa saja masalah umum saat mengonfigurasi SmtpClient?**
-   - Rincian server atau kredensial autentikasi yang salah sering kali menyebabkan kegagalan koneksi.
+**Apa saja masalah umum saat mengonfigurasi SmtpClient?**  
+Rincian server atau kredensial autentikasi yang salah sering kali menyebabkan kegagalan koneksi.
 
-4. **Apakah Aspose.Email cocok untuk pengiriman email bervolume tinggi?**
-   - Ya, dengan konfigurasi dan pengoptimalan yang tepat, ia dapat menangani volume besar secara efisien.
+**Apakah Aspose.Email cocok untuk pengiriman email bervolume tinggi?**  
+Ya, dengan konfigurasi dan pengoptimalan yang tepat, ia dapat menangani volume besar secara efisien.
 
-5. **Bagaimana cara men-debug pengiriman email yang gagal?**
-   - Periksa log pengecualian dan pastikan pengaturan SMTP Anda sudah benar. Sesuaikan konfigurasi sesuai kebutuhan.
+**Bagaimana cara men-debug pengiriman email yang gagal?**  
+Periksa log pengecualian dan pastikan pengaturan SMTP Anda sudah benar. Sesuaikan konfigurasi sesuai kebutuhan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

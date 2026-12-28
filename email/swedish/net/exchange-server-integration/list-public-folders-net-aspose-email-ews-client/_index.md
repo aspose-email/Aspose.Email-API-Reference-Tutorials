@@ -150,16 +150,21 @@ Redo att implementera dessa lösningar? Testa koden på ditt system och utforska
 ## FAQ-sektion
 
 ### Vanliga frågor
-1. **Vad är EWS, och varför ska man använda det med Aspose.Email?**
-   - Exchange Web Services (EWS) är ett SOAP-baserat protokoll som gör det möjligt för utvecklare att interagera med Microsoft Exchange-postlådor.
-2. **Kan jag lista undermappar i offentliga mappar?**
-   - Ja, utforska varje mapps innehåll med hjälp av rekursiva metoder eller genom att ange den överordnade mappens URI.
-3. **Vad ska jag göra om min anslutning till EWS misslyckas?**
-   - Verifiera inloggningsuppgifter och nätverksanslutning. Kontrollera brandväggsregler som påverkar åtkomst till Exchange-servern.
-4. **Hur kan jag hantera ett stort antal mappar effektivt?**
-   - Implementera paginering i din hämtningslogik för bättre resurshantering.
-5. **Finns det andra sätt att interagera med e-postmeddelanden med Aspose.Email?**
-   - Ja, utforska funktioner som att skicka och ta emot e-post samt komplexa hanteringsuppgifter som finns tillgängliga via biblioteket.
+
+**Vad är EWS, och varför ska man använda det med Aspose.Email?**  
+Exchange Web Services (EWS) är ett SOAP-baserat protokoll som gör det möjligt för utvecklare att interagera med Microsoft Exchange-postlådor.
+
+**Kan jag lista undermappar i offentliga mappar?**  
+Ja, utforska varje mapps innehåll med hjälp av rekursiva metoder eller genom att ange den överordnade mappens URI.
+
+**Vad ska jag göra om min anslutning till EWS misslyckas?**  
+Verifiera inloggningsuppgifter och nätverksanslutning. Kontrollera brandväggsregler som påverkar åtkomst till Exchange-servern.
+
+**Hur kan jag hantera ett stort antal mappar effektivt?**  
+Implementera paginering i din hämtningslogik för bättre resurshantering.
+
+**Finns det andra sätt att interagera med e-postmeddelanden med Aspose.Email?**  
+Ja, utforska funktioner som att skicka och ta emot e-post samt komplexa hanteringsuppgifter som finns tillgängliga via biblioteket.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

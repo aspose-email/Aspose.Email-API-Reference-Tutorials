@@ -161,16 +161,20 @@ Experimentieren Sie mit zusätzlichen Funktionen von Aspose.Email wie Anhängen,
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen `SmtpClient` Und `MailMessage`?**
-   - `SmtpClient` übernimmt die Verbindung und Übertragung über SMTP, während `MailMessage` erstellt den E-Mail-Inhalt.
-2. **Kann ich Aspose.Email für kommerzielle Projekte verwenden?**
-   - Ja, Aspose.Email unterstützt sowohl kostenlose Testversionen als auch kostenpflichtige Lizenzen für die kommerzielle Nutzung.
-3. **Wie gehe ich effizient mit dem Massenversand von E-Mails um?**
-   - Erwägen Sie die Verwendung von Stapelverarbeitung und asynchronen Methoden, um große Mengen an E-Mails zu verwalten.
-4. **Was ist, wenn mein SMTP-Server eine Zwei-Faktor-Authentifizierung (2FA) erfordert?**
-   - Möglicherweise müssen Sie anstelle Ihres regulären Kontokennworts ein app-spezifisches Kennwort generieren und verwenden.
-5. **Wie behebe ich Fehler beim Senden von E-Mails?**
-   - Überprüfen Sie die Protokolle auf Ausnahmen, überprüfen Sie die Netzwerkkonnektivität und stellen Sie sicher, dass die SMTP-Einstellungen korrekt sind.
+**Was ist der Unterschied zwischen `SmtpClient` Und `MailMessage`?**  
+`SmtpClient` übernimmt die Verbindung und Übertragung über SMTP, während `MailMessage` erstellt den E-Mail-Inhalt.
+
+**Kann ich Aspose.Email für kommerzielle Projekte verwenden?**  
+Ja, Aspose.Email unterstützt sowohl kostenlose Testversionen als auch kostenpflichtige Lizenzen für die kommerzielle Nutzung.
+
+**Wie gehe ich effizient mit dem Massenversand von E-Mails um?**  
+Erwägen Sie die Verwendung von Stapelverarbeitung und asynchronen Methoden, um große Mengen an E-Mails zu verwalten.
+
+**Was ist, wenn mein SMTP-Server eine Zwei-Faktor-Authentifizierung (2FA) erfordert?**  
+Möglicherweise müssen Sie anstelle Ihres regulären Kontokennworts ein app-spezifisches Kennwort generieren und verwenden.
+
+**Wie behebe ich Fehler beim Senden von E-Mails?**  
+Überprüfen Sie die Protokolle auf Ausnahmen, überprüfen Sie die Netzwerkkonnektivität und stellen Sie sicher, dass die SMTP-Einstellungen korrekt sind.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

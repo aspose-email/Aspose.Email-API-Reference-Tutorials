@@ -166,16 +166,21 @@ Az útmutató követésével megtanultad, hogyan inicializálhatsz biztonságosa
 Következő lépésként érdemes lehet megfontolni az Aspose.Email könyvtár további funkcióinak feltárását, vagy integrálni más rendszerekkel, például CRM-mel vagy jegyértékesítési platformokkal. Ha készen állsz, miért ne vetnéd bele magad ezeknek a megoldásoknak a megvalósításába a projektjeidben?
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.Emailhez?**
-   - Látogatás [Aspose kiadások](https://releases.aspose.com/email/java/) a könyvtár letöltéséhez és egy ingyenes próbaverzió megkezdéséhez.
-2. **Milyen titkosítási protokollokat támogat az Aspose.Email?**
-   - Többek között támogatja a TLS-t és az SSLImplicit-et, biztosítva a biztonságos e-mail kommunikációt.
-3. **Integrálhatom az Aspose.Email-t más Java könyvtárakkal vagy keretrendszerekkel?**
-   - Igen, zökkenőmentesen integrálható a népszerű Java keretrendszerekkel, mint például a Spring Boot, a robusztus alkalmazásfejlesztés érdekében.
-4. **Hogyan tudom elhárítani az IMAP klienssel kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizd a hálózati beállításokat, ellenőrizd a szerver adatait, és gondoskodj a helyes SSL-konfigurációkról.
-5. **Milyen gyakori felhasználási esetei vannak több e-mail üzenet programozott létrehozásának?**
-   - Tömeges értesítések, marketingkampányok, ügyfélszolgálati automatizálás és adatvezérelt e-mail személyre szabás.
+
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.Emailhez?**  
+Látogatás [Aspose kiadások](https://releases.aspose.com/email/java/) a könyvtár letöltéséhez és egy ingyenes próbaverzió megkezdéséhez.
+
+**Milyen titkosítási protokollokat támogat az Aspose.Email?**  
+Többek között támogatja a TLS-t és az SSLImplicit-et, biztosítva a biztonságos e-mail kommunikációt.
+
+**Integrálhatom az Aspose.Email-t más Java könyvtárakkal vagy keretrendszerekkel?**  
+Igen, zökkenőmentesen integrálható a népszerű Java keretrendszerekkel, mint például a Spring Boot, a robusztus alkalmazásfejlesztés érdekében.
+
+**Hogyan tudom elhárítani az IMAP klienssel kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizd a hálózati beállításokat, ellenőrizd a szerver adatait, és gondoskodj a helyes SSL-konfigurációkról.
+
+**Milyen gyakori felhasználási esetei vannak több e-mail üzenet programozott létrehozásának?**  
+Tömeges értesítések, marketingkampányok, ügyfélszolgálati automatizálás és adatvezérelt e-mail személyre szabás.
 
 ## Erőforrás
 További segítségért és részletesebb információkért:

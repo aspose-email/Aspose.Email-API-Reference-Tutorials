@@ -132,20 +132,21 @@ Aby dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawansowanymi 
 Gotowy do wdrożenia? [Pobierz Aspose.Email](https://releases.aspose.com/email/net/) i zacznij udoskonalać swoje aplikacje już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Email dla platformy .NET z usługą Exchange Online (Office 365)?**
-   - Tak, obsługuje zarówno lokalne serwery Exchange, jak i Office 365.
 
-2. **Jakie są najczęstsze problemy występujące podczas łączenia się z serwerem Exchange?**
-   - Upewnij się, że Twoje dane uwierzytelniające mają właściwe uprawnienia i sprawdź, czy adres URI skrzynki pocztowej jest prawidłowy.
+**Czy mogę używać Aspose.Email dla platformy .NET z usługą Exchange Online (Office 365)?**  
+Tak, obsługuje zarówno lokalne serwery Exchange, jak i Office 365.
 
-3. **Czy istnieje limit liczby wiadomości e-mail, które mogę przetwarzać jednocześnie za pomocą Aspose.Email dla .NET?**
-   - Mimo że nie ma sztywnego limitu, przetwarzanie dużych ilości danych w partiach poprawia wydajność i niezawodność.
+**Jakie są najczęstsze problemy występujące podczas łączenia się z serwerem Exchange?**  
+Upewnij się, że Twoje dane uwierzytelniające mają właściwe uprawnienia i sprawdź, czy adres URI skrzynki pocztowej jest prawidłowy.
 
-4. **Jak radzić sobie z wyjątkami podczas korzystania z Aspose.Email?**
-   - Użyj bloków try-catch, aby zarządzać potencjalnymi błędami podczas takich operacji, jak łączenie lub usuwanie.
+**Czy istnieje limit liczby wiadomości e-mail, które mogę przetwarzać jednocześnie za pomocą Aspose.Email dla .NET?**  
+Mimo że nie ma sztywnego limitu, przetwarzanie dużych ilości danych w partiach poprawia wydajność i niezawodność.
 
-5. **Czy mogę dostosować formaty wiadomości e-mail przetwarzane przez Aspose.Email dla platformy .NET?**
-   - Tak, obsługuje różne formaty, w tym EML, MSG i inne, co pozwala na dostosowanie ich do własnych potrzeb.
+**Jak radzić sobie z wyjątkami podczas korzystania z Aspose.Email?**  
+Użyj bloków try-catch, aby zarządzać potencjalnymi błędami podczas takich operacji, jak łączenie lub usuwanie.
+
+**Czy mogę dostosować formaty wiadomości e-mail przetwarzane przez Aspose.Email dla platformy .NET?**  
+Tak, obsługuje różne formaty, w tym EML, MSG i inne, co pozwala na dostosowanie ich do własnych potrzeb.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

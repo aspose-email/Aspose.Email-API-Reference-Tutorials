@@ -136,16 +136,21 @@ I den här handledningen har du lärt dig hur du konfigurerar Aspose.Email för 
 Nästa steg kan innefatta att utforska ytterligare funktioner i Aspose.Email-biblioteket eller integrera med andra system som databaser för dynamisk generering av e-postinnehåll.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora bilagor i e-postmeddelanden?**
-   - Använd Aspose.Emails funktioner för hantering av bilagor för att koda och bifoga filer effektivt.
-2. **Kan jag skicka e-postmeddelanden i HTML-format?**
-   - Ja, ställ in `MailMessage.isBodyHtml` egendom till `true` och inkludera ditt HTML-innehåll.
-3. **Vad händer om min SMTP-server kräver SSL/TLS?**
-   - Konfigurera `SmtpClient` med `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **Hur hanterar jag e-postkvoter?**
-   - Övervaka din SMTP-användning och implementera kontroller för att hålla dig inom gränserna, eventuellt med hjälp av webhooks för aviseringar.
-5. **Kan Aspose.Email hantera e-postmallar?**
-   - Ja, använd bibliotekets funktioner för att ladda och fylla i mallar med dynamisk data innan du skickar.
+
+**Hur hanterar jag stora bilagor i e-postmeddelanden?**  
+Använd Aspose.Emails funktioner för hantering av bilagor för att koda och bifoga filer effektivt.
+
+**Kan jag skicka e-postmeddelanden i HTML-format?**  
+Ja, ställ in `MailMessage.isBodyHtml` egendom till `true` och inkludera ditt HTML-innehåll.
+
+**Vad händer om min SMTP-server kräver SSL/TLS?**  
+Konfigurera `SmtpClient` med `client.setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**Hur hanterar jag e-postkvoter?**  
+Övervaka din SMTP-användning och implementera kontroller för att hålla dig inom gränserna, eventuellt med hjälp av webhooks för aviseringar.
+
+**Kan Aspose.Email hantera e-postmallar?**  
+Ja, använd bibliotekets funktioner för att ladda och fylla i mallar med dynamisk data innan du skickar.
 
 ## Resurser
 - [Aspose.Email Java-dokumentation](https://reference.aspose.com/email/java/)

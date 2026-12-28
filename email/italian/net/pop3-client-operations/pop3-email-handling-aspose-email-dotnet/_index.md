@@ -171,16 +171,20 @@ Sentiti libero di contattare il [Forum di supporto di Aspose](https://forum.aspo
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Si tratta di una libreria completa progettata per la gestione delle operazioni di posta elettronica nelle applicazioni .NET.
-2. **Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?**
-   - Ottimizza utilizzando l'elaborazione batch e il riutilizzo `Pop3Client` istanze per ridurre al minimo il consumo di risorse.
-3. **Posso utilizzare Aspose.Email per applicazioni di livello aziendale?**
-   - Sì, è scalabile e adatto sia a piccoli progetti che a soluzioni aziendali su larga scala.
-4. **Quali funzionalità di sicurezza offre Aspose.Email?**
-   - Supporta connessioni sicure con SSL/TLS sulla porta 995 per proteggere i dati durante la trasmissione.
-5. **Come posso risolvere i problemi di connessione al server POP3?**
-   - Assicuratevi che le credenziali, i dettagli dell'host e le impostazioni di rete siano corretti. Controllate le configurazioni del firewall, se necessario.
+**Che cos'è Aspose.Email per .NET?**  
+Si tratta di una libreria completa progettata per la gestione delle operazioni di posta elettronica nelle applicazioni .NET.
+
+**Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?**  
+Ottimizza utilizzando l'elaborazione batch e il riutilizzo `Pop3Client` istanze per ridurre al minimo il consumo di risorse.
+
+**Posso utilizzare Aspose.Email per applicazioni di livello aziendale?**  
+Sì, è scalabile e adatto sia a piccoli progetti che a soluzioni aziendali su larga scala.
+
+**Quali funzionalità di sicurezza offre Aspose.Email?**  
+Supporta connessioni sicure con SSL/TLS sulla porta 995 per proteggere i dati durante la trasmissione.
+
+**Come posso risolvere i problemi di connessione al server POP3?**  
+Assicuratevi che le credenziali, i dettagli dell'host e le impostazioni di rete siano corretti. Controllate le configurazioni del firewall, se necessario.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

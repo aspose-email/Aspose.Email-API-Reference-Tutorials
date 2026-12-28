@@ -97,16 +97,22 @@ Für optimale Leistung bei der Verwendung von Aspose.Email:
 In diesem Tutorial haben wir untersucht, wie man sich mit Aspose.Email für .NET mit einem IMAP-Server verbindet. Durch die Einrichtung des `ImapClient` Durch die effektive Verwaltung von Verbindungen können Sie robuste E-Mail-Funktionen in Ihre Anwendungen integrieren. Entdecken Sie weitere Funktionen von Aspose.Email, um Ihre E-Mail-Verwaltung zu verbessern.
 Zu den nächsten Schritten könnte ein tieferes Eintauchen in die E-Mail-Verarbeitung oder die Integration mit anderen Systemen für eine umfassende Lösung gehören.
 ## FAQ-Bereich
-1. **Wie behebe ich Verbindungsprobleme?**
-   - Überprüfen Sie Serverdetails, Netzwerkkonnektivität und Firewall-Einstellungen.
-2. **Kann Aspose.Email mehrere Konten gleichzeitig verwalten?**
-   - Ja, separate erstellen `ImapClient` Instanzen für jedes Konto.
-3. **Welche Vorteile bietet die Verwendung einer temporären Lizenz?**
-   - Es ermöglicht den vollständigen Funktionszugriff während der Entwicklung, ohne dass man sich sofort zu einem Kauf verpflichten muss.
-4. **Wie verwalte ich große Mengen an E-Mails effizient?**
-   - Implementieren Sie Stapelverarbeitungs- und Ressourcenverwaltungstechniken.
-5. **Ist Aspose.Email für Unternehmensanwendungen geeignet?**
-   - Ja, es unterstützt skalierbare Lösungen mit robusten Funktionen, die auf die Anforderungen von Unternehmen zugeschnitten sind.
+
+**Wie behebe ich Verbindungsprobleme?**  
+Überprüfen Sie Serverdetails, Netzwerkkonnektivität und Firewall-Einstellungen.
+
+**Kann Aspose.Email mehrere Konten gleichzeitig verwalten?**  
+Ja, separate erstellen `ImapClient` Instanzen für jedes Konto.
+
+**Welche Vorteile bietet die Verwendung einer temporären Lizenz?**  
+Es ermöglicht den vollständigen Funktionszugriff während der Entwicklung, ohne dass man sich sofort zu einem Kauf verpflichten muss.
+
+**Wie verwalte ich große Mengen an E-Mails effizient?**  
+Implementieren Sie Stapelverarbeitungs- und Ressourcenverwaltungstechniken.
+
+**Ist Aspose.Email für Unternehmensanwendungen geeignet?**  
+Ja, es unterstützt skalierbare Lösungen mit robusten Funktionen, die auf die Anforderungen von Unternehmen zugeschnitten sind.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
 - **Herunterladen**: [Aspose.Email-Versionen](https://releases.aspose.com/email/net/)

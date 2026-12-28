@@ -166,16 +166,20 @@ Pronti a implementare questa soluzione? Provatela e scoprite come Aspose.Email p
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo di verificare se un file PST è protetto da password?**
-   - Per garantire la sicurezza dei dati e verificare le misure di controllo degli accessi agli archivi di posta elettronica.
-2. **Come gestire più file PST in una directory?**
-   - Utilizza le funzionalità di gestione dei file di Java per scorrere i file e applicare la stessa logica a ciascuno di essi.
-3. **Aspose.Email può funzionare con email crittografate all'interno di file PST?**
-   - Sì, può gestire vari aspetti dell'archiviazione e della crittografia della posta elettronica.
-4. **Cosa dovrei fare se `isPasswordValid()` restituisce falso?**
-   - Verificare la password immessa o controllare se il file PST è protetto da un meccanismo diverso.
-5. **Dove posso trovare ulteriore documentazione su Aspose.Email per Java?**
-   - Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate e riferimenti API.
+**Qual è lo scopo di verificare se un file PST è protetto da password?**  
+Per garantire la sicurezza dei dati e verificare le misure di controllo degli accessi agli archivi di posta elettronica.
+
+**Come gestire più file PST in una directory?**  
+Utilizza le funzionalità di gestione dei file di Java per scorrere i file e applicare la stessa logica a ciascuno di essi.
+
+**Aspose.Email può funzionare con email crittografate all'interno di file PST?**  
+Sì, può gestire vari aspetti dell'archiviazione e della crittografia della posta elettronica.
+
+**Cosa dovrei fare se `isPasswordValid()` restituisce falso?**  
+Verificare la password immessa o controllare se il file PST è protetto da un meccanismo diverso.
+
+**Dove posso trovare ulteriore documentazione su Aspose.Email per Java?**  
+Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 

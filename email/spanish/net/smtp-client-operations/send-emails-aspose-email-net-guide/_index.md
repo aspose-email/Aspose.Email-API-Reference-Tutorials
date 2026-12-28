@@ -146,20 +146,20 @@ Como próximo paso, considere explorar funciones más avanzadas de Aspose.Email 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre Enviar y Enviar en Aspose.Email?**
-   - *Enviar* envía inmediatamente un correo electrónico a través del servidor; *Entregar* lo pone en cola localmente antes de enviarlo.
-   
-2. **¿Cómo manejo los errores de autenticación al utilizar EWSClient?**
-   - Asegúrese de que las credenciales sean correctas y verifique la conectividad de red con su servidor Exchange.
+**¿Cuál es la diferencia entre Enviar y Enviar en Aspose.Email?**  
+*Enviar* envía inmediatamente un correo electrónico a través del servidor; *Entregar* lo pone en cola localmente antes de enviarlo.
 
-3. **¿Puedo enviar correos electrónicos HTML con Aspose.Email?**
-   - Sí, puedes construir `MailMessage` objetos con contenido HTML en el cuerpo.
+**¿Cómo manejo los errores de autenticación al utilizar EWSClient?**  
+Asegúrese de que las credenciales sean correctas y verifique la conectividad de red con su servidor Exchange.
 
-4. **¿Cómo puedo solucionar problemas con el manejo de eventos?**
-   - Verifique el código de registro de eventos para detectar errores y asegúrese de que los controladores estén definidos correctamente.
+**¿Puedo enviar correos electrónicos HTML con Aspose.Email?**  
+Sí, puedes construir `MailMessage` objetos con contenido HTML en el cuerpo.
 
-5. **¿Existe un límite en la cantidad de correos electrónicos que puedo enviar usando Aspose.Email?**
-   - Los límites de uso dependen de la configuración de su servidor; consulte a su proveedor si es necesario.
+**¿Cómo puedo solucionar problemas con el manejo de eventos?**  
+Verifique el código de registro de eventos para detectar errores y asegúrese de que los controladores estén definidos correctamente.
+
+**¿Existe un límite en la cantidad de correos electrónicos que puedo enviar usando Aspose.Email?**  
+Los límites de uso dependen de la configuración de su servidor; consulte a su proveedor si es necesario.
 
 ## Recursos
 

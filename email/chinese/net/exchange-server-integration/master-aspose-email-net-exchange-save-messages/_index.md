@@ -145,16 +145,21 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 准备好将您的电子邮件自动化技能提升到新的水平了吗？立即尝试在您的项目中实现这些功能！
 
 ## 常见问题解答部分
-1. **Aspose.Email for .NET 用于什么？**
-   - 它是一个旨在促进 .NET 应用程序内电子邮件处理和处理的库。
-2. **如何使用 Aspose.Email 处理身份验证错误？**
-   - 确保凭证正确；检查服务器连接和防火墙设置。
-3. **我可以使用 Aspose.Email 进行大规模部署吗？**
-   - 是的，它是可扩展的，但要确保您的基础设施能够支持负载。
-4. **使用 Aspose.Email 可以将电子邮件保存为哪些格式？**
-   - 主要为 MSG 文件，可选择转换为其他格式，如 EML 或 PST。
-5. **如何获得延长测试的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 有关获取临时许可证的详细信息。
+
+**Aspose.Email for .NET 用于什么？**  
+它是一个旨在促进 .NET 应用程序内电子邮件处理和处理的库。
+
+**如何使用 Aspose.Email 处理身份验证错误？**  
+确保凭证正确；检查服务器连接和防火墙设置。
+
+**我可以使用 Aspose.Email 进行大规模部署吗？**  
+是的，它是可扩展的，但要确保您的基础设施能够支持负载。
+
+**使用 Aspose.Email 可以将电子邮件保存为哪些格式？**  
+主要为 MSG 文件，可选择转换为其他格式，如 EML 或 PST。
+
+**如何获得延长测试的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 有关获取临时许可证的详细信息。
 
 ## 资源
 - **文档**：探索综合指南 [Aspose 文档](https://reference.aspose.com/email/net/)

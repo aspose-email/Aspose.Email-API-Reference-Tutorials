@@ -118,16 +118,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi file EML k
 Langkah selanjutnya? Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Email seperti membuat pesan email baru atau mengintegrasikan dengan sistem seperti Outlook dan Exchange.
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi beberapa file EML sekaligus?** 
-   Ya, Anda dapat mengulangi direktori file EML dan menerapkan proses konversi ke masing-masing file.
-2. **Bagaimana jika email saya berisi lampiran?**
-   Format MHTML menyimpan lampiran sebagai bagian dari konten HTML, sehingga akan disertakan dalam berkas keluaran Anda.
-3. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Email untuk .NET?**
-   Meskipun uji coba gratis tersedia, penggunaan lanjutan memerlukan pembelian lisensi.
-4. **Bisakah saya mengonversi EML ke format lain selain MHTML?**
-   Ya, Aspose.Email mendukung berbagai format email termasuk MSG dan EMLX.
-5. **Platform apa yang didukung Aspose.Email?**
-   Kompatibel dengan .NET Framework dan .NET Core di berbagai sistem operasi.
+
+**Bisakah saya mengonversi beberapa file EML sekaligus?**  
+Ya, Anda dapat mengulangi direktori file EML dan menerapkan proses konversi ke masing-masing file.
+
+**Bagaimana jika email saya berisi lampiran?**  
+Format MHTML menyimpan lampiran sebagai bagian dari konten HTML, sehingga akan disertakan dalam berkas keluaran Anda.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Email untuk .NET?**  
+Meskipun uji coba gratis tersedia, penggunaan lanjutan memerlukan pembelian lisensi.
+
+**Bisakah saya mengonversi EML ke format lain selain MHTML?**  
+Ya, Aspose.Email mendukung berbagai format email termasuk MSG dan EMLX.
+
+**Platform apa yang didukung Aspose.Email?**  
+Kompatibel dengan .NET Framework dan .NET Core di berbagai sistem operasi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Email untuk .NET](https://reference.aspose.com/email/net/)

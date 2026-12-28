@@ -143,20 +143,21 @@ Ya domina la creación y el guardado de notas MAPI en un archivo PST con Aspose.
 ¿Listo para llevar tus habilidades al siguiente nivel? ¡Implementa esta solución en un proyecto pequeño y descubre los beneficios en tiempo real!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo usar Aspose.Email para .NET en Linux?**
-- Sí, Aspose.Email es compatible con entornos multiplataforma como .NET Core.
 
-**P2: ¿Es posible cambiar los colores de las notas de forma dinámica según el contenido?**
-- ¡Por supuesto! Puedes implementar lógica para configurar el color de las notas según su contenido u otros criterios.
+**P1: ¿Puedo usar Aspose.Email para .NET en Linux?**  
+Sí, Aspose.Email es compatible con entornos multiplataforma como .NET Core.
 
-**P3: ¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-- Considere dividir las operaciones en fragmentos y utilizar técnicas de transmisión para administrar el uso de la memoria de manera efectiva.
+**P2: ¿Es posible cambiar los colores de las notas de forma dinámica según el contenido?**  
+¡Por supuesto! Puedes implementar lógica para configurar el color de las notas según su contenido u otros criterios.
 
-**P4: ¿Puede Aspose.Email crear varios archivos PST simultáneamente?**
-- Sí, pero se recomienda utilizar subprocesos o procesos separados para cada archivo para evitar la contención de recursos.
+**P3: ¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Considere dividir las operaciones en fragmentos y utilizar técnicas de transmisión para administrar el uso de la memoria de manera efectiva.
 
-**P5: ¿Dónde puedo encontrar recursos adicionales en Aspose.Email?**
-- Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) y [Foro de la comunidad](https://forum.aspose.com/c/email/10) para obtener guías detalladas y soporte.
+**P4: ¿Puede Aspose.Email crear varios archivos PST simultáneamente?**  
+Sí, pero se recomienda utilizar subprocesos o procesos separados para cada archivo para evitar la contención de recursos.
+
+**P5: ¿Dónde puedo encontrar recursos adicionales en Aspose.Email?**  
+Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) y [Foro de la comunidad](https://forum.aspose.com/c/email/10) para obtener guías detalladas y soporte.
 
 ## Recursos
 - **Documentación**: [Visita aquí](https://reference.aspose.com/email/net/)

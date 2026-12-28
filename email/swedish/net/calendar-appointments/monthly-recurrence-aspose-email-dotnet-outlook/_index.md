@@ -168,16 +168,21 @@ Vi har gått igenom hur man konfigurerar månatliga återkommande mönster för 
 Utforska ytterligare funktioner i Aspose.Email eller experimentera med olika återkommande regler för att skräddarsy lösningen ytterligare efter dina behov.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett omfattande bibliotek som används för e-postbehandling i .NET-applikationer.
-2. **Hur konfigurerar jag en testversion av Aspose.Email?**
-   - Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/net/) för att börja testa alla funktioner utan begränsningar.
-3. **Kan jag anpassa återkommande mönster utöver månatliga intervall?**
-   - Ja, Aspose.Email stöder olika återkommande regler, inklusive dagliga, veckovisa och årliga mönster.
-4. **Vad händer om mina uppgifter behöver justeras efter att jag har konfigurerat en upprepning?**
-   - Du kan ändra uppgiftsdetaljer direkt i Outlook eller justera kodlogiken för att återspegla ändringar i din schemaläggning.
-5. **Hur hanterar Aspose.Email olika tidszoner?**
-   - Det låter dig ange lokala tidszonsförskjutningar, vilket säkerställer att dina uppgifter överensstämmer med regionala inställningar.
+
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek som används för e-postbehandling i .NET-applikationer.
+
+**Hur konfigurerar jag en testversion av Aspose.Email?**  
+Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/net/) för att börja testa alla funktioner utan begränsningar.
+
+**Kan jag anpassa återkommande mönster utöver månatliga intervall?**  
+Ja, Aspose.Email stöder olika återkommande regler, inklusive dagliga, veckovisa och årliga mönster.
+
+**Vad händer om mina uppgifter behöver justeras efter att jag har konfigurerat en upprepning?**  
+Du kan ändra uppgiftsdetaljer direkt i Outlook eller justera kodlogiken för att återspegla ändringar i din schemaläggning.
+
+**Hur hanterar Aspose.Email olika tidszoner?**  
+Det låter dig ange lokala tidszonsförskjutningar, vilket säkerställer att dina uppgifter överensstämmer med regionala inställningar.
 
 ## Resurser
 - **Dokumentation:** [Aspose Email .NET-dokumentation](https://reference.aspose.com/email/net/)

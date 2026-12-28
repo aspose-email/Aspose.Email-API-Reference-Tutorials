@@ -121,16 +121,21 @@ Quando si lavora con Aspose.Email ed Exchange Server, tenere presente quanto seg
 Ora hai imparato come connetterti a un server Exchange utilizzando Aspose.Email per .NET e recuperare i contatti. Questa funzionalità può migliorare applicazioni come sistemi CRM o strumenti di gestione della posta elettronica. Per approfondire, consulta la sezione [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) per funzionalità aggiuntive.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria che consente la gestione della posta elettronica, inclusa la connessione ai server Exchange.
-2. **Come gestisco gli errori di autenticazione?**
-   - Controlla attentamente le tue credenziali e le impostazioni del dominio. Assicurati che siano concesse le autorizzazioni necessarie.
-3. **Posso recuperare i contatti da più account contemporaneamente?**
-   - Sì, inizializza separatamente `ExchangeClient` istanze per ciascun account.
-4. **Quali sono i problemi di prestazioni più comuni con Aspose.Email?**
-   - Utilizzo inefficiente della memoria durante l'elaborazione di grandi volumi di dati. Ottimizzare tramite operazioni in batch e utilizzando metodi asincroni.
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per il supporto della community o consultare la documentazione ufficiale per le guide alla risoluzione dei problemi.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria che consente la gestione della posta elettronica, inclusa la connessione ai server Exchange.
+
+**Come gestisco gli errori di autenticazione?**  
+Controlla attentamente le tue credenziali e le impostazioni del dominio. Assicurati che siano concesse le autorizzazioni necessarie.
+
+**Posso recuperare i contatti da più account contemporaneamente?**  
+Sì, inizializza separatamente `ExchangeClient` istanze per ciascun account.
+
+**Quali sono i problemi di prestazioni più comuni con Aspose.Email?**  
+Utilizzo inefficiente della memoria durante l'elaborazione di grandi volumi di dati. Ottimizzare tramite operazioni in batch e utilizzando metodi asincroni.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per il supporto della community o consultare la documentazione ufficiale per le guide alla risoluzione dei problemi.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

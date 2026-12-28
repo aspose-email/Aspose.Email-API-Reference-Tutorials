@@ -177,20 +177,20 @@ Bereit, diese Lösungen zu implementieren? Tauchen Sie noch heute in die Aspose.
 
 ## FAQ-Bereich
 
-1. **Was ist ein MAPI-Anhang?**
-   - Ein MAPI-Anhang ist Teil einer E-Mail-Nachricht, der verschiedene Datentypen enthalten kann, darunter eingebettete Nachrichten oder Dokumente.
-  
-2. **Wie verarbeite ich mit Aspose.Email effizient eine große Anzahl von E-Mails?**
-   - Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Dateiverwaltung, um Ressourcen effektiv zu verwalten.
+**Was ist ein MAPI-Anhang?**  
+Ein MAPI-Anhang ist Teil einer E-Mail-Nachricht, der verschiedene Datentypen enthalten kann, darunter eingebettete Nachrichten oder Dokumente.
 
-3. **Kann ich mit Aspose.Email nicht eingebettete Anhänge lesen?**
-   - Ja, Aspose.Email unterstützt das Lesen aller Arten von Anhängen in MAPI-Nachrichten.
-  
-4. **Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz für Aspose.Email?**
-   - Die kostenlose Testversion kann Nutzungsbeschränkungen für API-Aufrufe und innerhalb dieses Zeitraums zugängliche Funktionen mit sich bringen.
+**Wie verarbeite ich mit Aspose.Email effizient eine große Anzahl von E-Mails?**  
+Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Dateiverwaltung, um Ressourcen effektiv zu verwalten.
 
-5. **Wie kann ich Aspose.Email in andere Systeme integrieren?**
-   - Verwenden Sie die robusten .NET-APIs von Aspose, um Integrationen mit vorhandenen E-Mail-Verarbeitungs-, CRM- oder Datenverwaltungssystemen zu erstellen.
+**Kann ich mit Aspose.Email nicht eingebettete Anhänge lesen?**  
+Ja, Aspose.Email unterstützt das Lesen aller Arten von Anhängen in MAPI-Nachrichten.
+
+**Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz für Aspose.Email?**  
+Die kostenlose Testversion kann Nutzungsbeschränkungen für API-Aufrufe und innerhalb dieses Zeitraums zugängliche Funktionen mit sich bringen.
+
+**Wie kann ich Aspose.Email in andere Systeme integrieren?**  
+Verwenden Sie die robusten .NET-APIs von Aspose, um Integrationen mit vorhandenen E-Mail-Verarbeitungs-, CRM- oder Datenverwaltungssystemen zu erstellen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

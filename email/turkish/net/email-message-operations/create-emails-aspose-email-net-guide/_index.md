@@ -143,20 +143,20 @@ Deneyin ve bugün öğrendiklerinizi uygulayın!
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET'i ticari uygulamalarda kullanabilir miyim?**
-   - Evet, Aspose'dan uygun lisansa sahip olduğunuz sürece.
+**Aspose.Email for .NET'i ticari uygulamalarda kullanabilir miyim?**  
+Evet, Aspose'dan uygun lisansa sahip olduğunuz sürece.
 
-2. **Aspose.Email hangi dosya formatlarını işleyebilir?**
-   - EML, MSG ve MHTML gibi birden fazla formatı destekler.
+**Aspose.Email hangi dosya formatlarını işleyebilir?**  
+EML, MSG ve MHTML gibi birden fazla formatı destekler.
 
-3. **Aspose.Email .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, en son .NET framework'lerinin çoğuyla uyumludur.
+**Aspose.Email .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, en son .NET framework'lerinin çoğuyla uyumludur.
 
-4. **Büyük e-posta hacimlerini nasıl yönetebilirim?**
-   - Mümkün olduğunda verimli bellek yönetimi uygulamalarını ve toplu işlemleri kullanın.
+**Büyük e-posta hacimlerini nasıl yönetebilirim?**  
+Mümkün olduğunda verimli bellek yönetimi uygulamalarını ve toplu işlemleri kullanın.
 
-5. **E-postaları kaydederken bir hatayla karşılaşırsam ne olur?**
-   - Yolların doğru olduğundan ve dosya izinlerinin uygun şekilde ayarlandığından emin olun.
+**E-postaları kaydederken bir hatayla karşılaşırsam ne olur?**  
+Yolların doğru olduğundan ve dosya izinlerinin uygun şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 

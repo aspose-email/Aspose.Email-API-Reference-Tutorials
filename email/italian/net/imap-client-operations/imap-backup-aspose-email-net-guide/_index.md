@@ -188,20 +188,20 @@ Seguendo questa guida, hai imparato come connetterti a un server IMAP ed eseguir
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per gestire gli errori di autenticazione con IMAP?**
-   - Assicurati che le tue credenziali siano corrette e che le impostazioni di autenticazione a due fattori siano configurate correttamente sul tuo account di posta elettronica.
+**Qual è il modo migliore per gestire gli errori di autenticazione con IMAP?**  
+Assicurati che le tue credenziali siano corrette e che le impostazioni di autenticazione a due fattori siano configurate correttamente sul tuo account di posta elettronica.
 
-2. **Come posso ottimizzare le prestazioni di backup per caselle di posta di grandi dimensioni?**
-   - Utilizzare la modalità multi-connessione, adattare le dimensioni dei batch se applicabile e tenere in considerazione i limiti della larghezza di banda della rete.
+**Come posso ottimizzare le prestazioni di backup per caselle di posta di grandi dimensioni?**  
+Utilizzare la modalità multi-connessione, adattare le dimensioni dei batch se applicabile e tenere in considerazione i limiti della larghezza di banda della rete.
 
-3. **Aspose.Email può gestire diverse configurazioni del server IMAP?**
-   - Sì, supporta varie opzioni di sicurezza e impostazioni di connessione per soddisfare i diversi requisiti del server.
+**Aspose.Email può gestire diverse configurazioni del server IMAP?**  
+Sì, supporta varie opzioni di sicurezza e impostazioni di connessione per soddisfare i diversi requisiti del server.
 
-4. **È possibile eseguire il backup delle e-mail di più account contemporaneamente?**
-   - Sebbene non sia direttamente supportato in un'unica operazione, è possibile implementare l'elaborazione parallela per ciascun account utilizzando tecniche multi-threading.
+**È possibile eseguire il backup delle e-mail di più account contemporaneamente?**  
+Sebbene non sia direttamente supportato in un'unica operazione, è possibile implementare l'elaborazione parallela per ciascun account utilizzando tecniche multi-threading.
 
-5. **Cosa devo fare se il processo di backup fallisce a metà?**
-   - Esaminare i registri degli errori per individuare problemi specifici e assicurarsi che vi sia spazio sufficiente sul disco per la generazione del file PST.
+**Cosa devo fare se il processo di backup fallisce a metà?**  
+Esaminare i registri degli errori per individuare problemi specifici e assicurarsi che vi sia spazio sufficiente sul disco per la generazione del file PST.
 
 ## Risorse
 

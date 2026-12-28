@@ -146,16 +146,21 @@ Daha karmaşık koşullara göre kuralları özelleştirerek veya bu çözümü 
 **Harekete Geçme Çağrısı:** Bu çözümleri kendi ortamınızda uygulamaya çalışın ve faydalarını ilk elden görün!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - Exchange sunucuları üzerinden e-posta gönderme, alma ve düzenleme gibi e-posta yönetimi görevlerini sağlayan bir kütüphanedir.
-2. **Bu yöntemi kullanarak herhangi bir Exchange sunucusuna bağlanabilir miyim?**
-   - Evet, doğru kimlik bilgilerine ve URL'ye sahip olduğunuz sürece.
-3. **Sunucuya bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kullanıcı adınızı, şifrenizi, alan adınızı ve ağ bağlantınızı iki kez kontrol edin.
-4. **Kural oluşturmada karşılaşılan yaygın sorunlar nelerdir?**
-   - Klasör kimliklerinin mevcut olduğundan emin olun; koşulların e-posta içeriğine veya gönderene göre doğru şekilde ayarlandığını doğrulayın.
-5. **Oluşturabileceğim kural sayısında bir sınırlama var mı?**
-   - Aspose.Email herhangi bir sınırlama getirmese de, herhangi bir kısıtlama olup olmadığını görmek için Exchange sunucunuzun politikasını kontrol edin.
+
+**Aspose.Email for .NET nedir?**  
+Exchange sunucuları üzerinden e-posta gönderme, alma ve düzenleme gibi e-posta yönetimi görevlerini sağlayan bir kütüphanedir.
+
+**Bu yöntemi kullanarak herhangi bir Exchange sunucusuna bağlanabilir miyim?**  
+Evet, doğru kimlik bilgilerine ve URL'ye sahip olduğunuz sürece.
+
+**Sunucuya bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kullanıcı adınızı, şifrenizi, alan adınızı ve ağ bağlantınızı iki kez kontrol edin.
+
+**Kural oluşturmada karşılaşılan yaygın sorunlar nelerdir?**  
+Klasör kimliklerinin mevcut olduğundan emin olun; koşulların e-posta içeriğine veya gönderene göre doğru şekilde ayarlandığını doğrulayın.
+
+**Oluşturabileceğim kural sayısında bir sınırlama var mı?**  
+Aspose.Email herhangi bir sınırlama getirmese de, herhangi bir kısıtlama olup olmadığını görmek için Exchange sunucunuzun politikasını kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

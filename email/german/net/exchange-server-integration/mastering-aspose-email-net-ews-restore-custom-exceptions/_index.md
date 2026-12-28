@@ -187,9 +187,12 @@ In diesem Tutorial haben Sie gelernt, wie Sie benutzerdefinierte Ausnahmen für 
 Bereit für den nächsten Schritt? Implementieren Sie diese Strategien in Ihren Projekten und erleben Sie optimiertes E-Mail-Management!
 
 ## FAQ-Bereich
-1. **Was ist eine benutzerdefinierte Ausnahme in .NET?**
-   - Ein benutzerdefinierter Fehlerbehandlungsmechanismus, der auf bestimmte Szenarien zugeschnitten ist.
-2. **Wie installiere ich Aspose.Email für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, um das Paket zu Ihrem Projekt hinzuzufügen.
-3. **Kann ich Aspose.Email mit älteren Versionen von .NET Framework verwenden?**
-   - Ja, stellen Sie jedoch die Kompatibilität sicher, indem Sie die Dokumentation der Bibliothek prüfen.
+
+**Was ist eine benutzerdefinierte Ausnahme in .NET?**  
+Ein benutzerdefinierter Fehlerbehandlungsmechanismus, der auf bestimmte Szenarien zugeschnitten ist.
+
+**Wie installiere ich Aspose.Email für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, um das Paket zu Ihrem Projekt hinzuzufügen.
+
+**Kann ich Aspose.Email mit älteren Versionen von .NET Framework verwenden?**  
+Ja, stellen Sie jedoch die Kompatibilität sicher, indem Sie die Dokumentation der Bibliothek prüfen.

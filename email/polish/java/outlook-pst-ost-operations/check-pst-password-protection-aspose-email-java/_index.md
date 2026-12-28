@@ -166,16 +166,20 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je i zobacz, jak Aspose.Email 
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel sprawdzania, czy plik PST jest chroniony hasłem?**
-   - Aby zapewnić bezpieczeństwo danych i zweryfikować środki kontroli dostępu do archiwów poczty elektronicznej.
-2. **Jak obsługiwać wiele plików PST w jednym katalogu?**
-   - Wykorzystaj możliwości obsługi plików w Javie do iteracyjnego przeglądania plików i zastosuj tę samą logikę do każdego z nich.
-3. **Czy Aspose.Email może obsługiwać zaszyfrowane wiadomości e-mail w plikach PST?**
-   - Tak, może zarządzać różnymi aspektami przechowywania i szyfrowania wiadomości e-mail.
-4. **Co powinienem zrobić, jeśli `isPasswordValid()` zwraca fałsz?**
-   - Sprawdź wprowadzone hasło lub sprawdź, czy plik PST jest chroniony innym mechanizmem.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Email dla Java?**
-   - Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/email/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Jaki jest cel sprawdzania, czy plik PST jest chroniony hasłem?**  
+Aby zapewnić bezpieczeństwo danych i zweryfikować środki kontroli dostępu do archiwów poczty elektronicznej.
+
+**Jak obsługiwać wiele plików PST w jednym katalogu?**  
+Wykorzystaj możliwości obsługi plików w Javie do iteracyjnego przeglądania plików i zastosuj tę samą logikę do każdego z nich.
+
+**Czy Aspose.Email może obsługiwać zaszyfrowane wiadomości e-mail w plikach PST?**  
+Tak, może zarządzać różnymi aspektami przechowywania i szyfrowania wiadomości e-mail.
+
+**Co powinienem zrobić, jeśli `isPasswordValid()` zwraca fałsz?**  
+Sprawdź wprowadzone hasło lub sprawdź, czy plik PST jest chroniony innym mechanizmem.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Email dla Java?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/email/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

@@ -122,13 +122,18 @@ Artık Aspose.Email for .NET kullanarak yıllık tekrarlamayla MAPI görevlerini
 - Aspose.Email for .NET'in görev yönetimi ve daha fazlası alanında sunduğu diğer işlevleri keşfedin.
 **Eyleme Çağrı**: Görev planlamasını basitleştirmek için bir sonraki projenizde bu çözümü uygulamaya çalışın!
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamaları içerisinde e-posta mesajlarının, takvimlerin ve görevlerin düzenlenmesine olanak sağlayan güçlü bir kütüphane.
-2. **Aspose.Email ile ilgili lisans sorunlarını nasıl çözebilirim?**
-   - Ücretsiz denemeyle başlayın veya test aşamalarında tam işlevsellik için geçici bir lisans edinin.
-3. **Bunu Windows dışındaki ortamlarda kullanabilir miyim?**
-   - Evet, Aspose.Email platformlar arasıdır ve Linux'un yanı sıra Windows'ta da çalışır.
-4. **Ya tekrarlama düzenim beklendiği gibi uygulanmazsa?**
-   - İki kez kontrol edin `DayOfMonth` Ve `MonthOfYear` Planladığınız programa uygun olduğundan emin olmak için ayarlarınızı yapın.
-5. **MapiTasks hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içerisinde e-posta mesajlarının, takvimlerin ve görevlerin düzenlenmesine olanak sağlayan güçlü bir kütüphane.
+
+**Aspose.Email ile ilgili lisans sorunlarını nasıl çözebilirim?**  
+Ücretsiz denemeyle başlayın veya test aşamalarında tam işlevsellik için geçici bir lisans edinin.
+
+**Bunu Windows dışındaki ortamlarda kullanabilir miyim?**  
+Evet, Aspose.Email platformlar arasıdır ve Linux'un yanı sıra Windows'ta da çalışır.
+
+**Ya tekrarlama düzenim beklendiği gibi uygulanmazsa?**  
+İki kez kontrol edin `DayOfMonth` Ve `MonthOfYear` Planladığınız programa uygun olduğundan emin olmak için ayarlarınızı yapın.
+
+**MapiTasks hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.

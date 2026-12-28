@@ -155,16 +155,20 @@ if (!Directory.Exists(outputDirectory))
 
 ## FAQ 섹션
 
-1. **TGZ 파일이란 무엇인가요?**
-   - TGZ 파일은 GZIP으로 압축된 tarball로, 일반적으로 Unix 기반 시스템에서 사용됩니다.
-2. **Windows에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, Aspose.Email은 Windows 환경과 완벽하게 호환됩니다.
-3. **대용량 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메모리 사용을 최적화하고 파일을 청크로 처리하는 것을 고려하세요.
-4. **Aspose.Email을 사용하려면 라이센스가 필요합니까?**
-   - 처음에는 무료 체험판을 사용할 수 있지만, 실제로 사용하려면 라이선스를 구매해야 합니다.
-5. **이 도서관을 이용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - 사용자 환경이 .NET Framework 또는 .NET Core를 지원하는지 확인하세요.
+**TGZ 파일이란 무엇인가요?**  
+TGZ 파일은 GZIP으로 압축된 tarball로, 일반적으로 Unix 기반 시스템에서 사용됩니다.
+
+**Windows에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, Aspose.Email은 Windows 환경과 완벽하게 호환됩니다.
+
+**대용량 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리 사용을 최적화하고 파일을 청크로 처리하는 것을 고려하세요.
+
+**Aspose.Email을 사용하려면 라이센스가 필요합니까?**  
+처음에는 무료 체험판을 사용할 수 있지만, 실제로 사용하려면 라이선스를 구매해야 합니다.
+
+**이 도서관을 이용하기 위한 시스템 요구 사항은 무엇입니까?**  
+사용자 환경이 .NET Framework 또는 .NET Core를 지원하는지 확인하세요.
 
 ## 자원
 - [Aspose 문서](https://reference.aspose.com/email/net/)

@@ -132,20 +132,21 @@ Bây giờ bạn đã học cách kết nối với máy chủ Exchange và qu�
 Sẵn sàng thực hiện chưa? [Tải xuống Aspose.Email](https://releases.aspose.com/email/net/) và bắt đầu nâng cao ứng dụng của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Email cho .NET với Exchange Online (Office 365) không?**
-   - Có, nó hỗ trợ cả máy chủ Exchange tại chỗ và Office 365.
 
-2. **Một số vấn đề thường gặp khi kết nối với máy chủ Exchange là gì?**
-   - Đảm bảo thông tin đăng nhập của bạn có đúng quyền; xác minh URI hộp thư là chính xác.
+**Tôi có thể sử dụng Aspose.Email cho .NET với Exchange Online (Office 365) không?**  
+Có, nó hỗ trợ cả máy chủ Exchange tại chỗ và Office 365.
 
-3. **Có giới hạn số lượng email tôi có thể xử lý cùng lúc bằng Aspose.Email cho .NET không?**
-   - Mặc dù không có giới hạn cứng, việc xử lý khối lượng lớn theo từng đợt sẽ cải thiện hiệu suất và độ tin cậy.
+**Một số vấn đề thường gặp khi kết nối với máy chủ Exchange là gì?**  
+Đảm bảo thông tin đăng nhập của bạn có đúng quyền; xác minh URI hộp thư là chính xác.
 
-4. **Tôi phải xử lý ngoại lệ như thế nào khi sử dụng Aspose.Email?**
-   - Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn trong các hoạt động như kết nối hoặc xóa.
+**Có giới hạn số lượng email tôi có thể xử lý cùng lúc bằng Aspose.Email cho .NET không?**  
+Mặc dù không có giới hạn cứng, việc xử lý khối lượng lớn theo từng đợt sẽ cải thiện hiệu suất và độ tin cậy.
 
-5. **Tôi có thể tùy chỉnh định dạng email được Aspose.Email xử lý cho .NET không?**
-   - Có, ứng dụng này hỗ trợ nhiều định dạng khác nhau bao gồm EML, MSG, v.v., cho phép tùy chỉnh khi cần thiết.
+**Tôi phải xử lý ngoại lệ như thế nào khi sử dụng Aspose.Email?**  
+Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn trong các hoạt động như kết nối hoặc xóa.
+
+**Tôi có thể tùy chỉnh định dạng email được Aspose.Email xử lý cho .NET không?**  
+Có, ứng dụng này hỗ trợ nhiều định dạng khác nhau bao gồm EML, MSG, v.v., cho phép tùy chỉnh khi cần thiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

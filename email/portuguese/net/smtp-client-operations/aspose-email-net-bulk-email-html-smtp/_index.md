@@ -158,16 +158,20 @@ Seguindo este guia, você aprendeu a usar o Aspose.Email para .NET com eficiênc
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores criar, manipular e enviar e-mails programaticamente.
-2. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, comece com uma licença temporária de [Site da Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Como posso personalizar o corpo HTML de um e-mail?**
-   - Use marcadores de posição no seu conteúdo HTML e mescle-os dinamicamente usando o mecanismo de modelos do Aspose.Email.
-4. **Quais são os erros comuns de SMTP e como posso solucioná-los?**
-   - Os problemas geralmente incluem credenciais ou configurações de servidor incorretas. Certifique-se de que todas as configurações estejam corretas e consulte [Guias de solução de problemas de SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **É possível enviar e-mails de forma assíncrona?**
-   - Sim, implemente padrões assíncronos para melhor desempenho durante operações de e-mail em massa.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores criar, manipular e enviar e-mails programaticamente.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, comece com uma licença temporária de [Site da Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Como posso personalizar o corpo HTML de um e-mail?**  
+Use marcadores de posição no seu conteúdo HTML e mescle-os dinamicamente usando o mecanismo de modelos do Aspose.Email.
+
+**Quais são os erros comuns de SMTP e como posso solucioná-los?**  
+Os problemas geralmente incluem credenciais ou configurações de servidor incorretas. Certifique-se de que todas as configurações estejam corretas e consulte [Guias de solução de problemas de SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**É possível enviar e-mails de forma assíncrona?**  
+Sim, implemente padrões assíncronos para melhor desempenho durante operações de e-mail em massa.
 
 ## Recursos
 

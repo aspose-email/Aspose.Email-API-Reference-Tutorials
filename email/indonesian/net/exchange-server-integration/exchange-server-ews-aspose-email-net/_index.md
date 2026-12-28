@@ -149,20 +149,20 @@ Tutorial ini memandu Anda untuk terhubung ke server Exchange menggunakan Aspose.
 
 ## Bagian FAQ
 
-1. **Apa itu EWS di Exchange?**
-   - Exchange Web Services (EWS) adalah API yang memungkinkan akses ke email, kalender, dan informasi kontak di server Microsoft Exchange.
+**Apa itu EWS di Exchange?**  
+Exchange Web Services (EWS) adalah API yang memungkinkan akses ke email, kalender, dan informasi kontak di server Microsoft Exchange.
 
-2. **Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email untuk .NET?**
-   - Verifikasi kredensial dan URL server Anda. Pastikan Anda memiliki izin yang diperlukan untuk menjalankan operasi EWS.
+**Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email untuk .NET?**  
+Verifikasi kredensial dan URL server Anda. Pastikan Anda memiliki izin yang diperlukan untuk menjalankan operasi EWS.
 
-3. **Dapatkah saya menggunakan Aspose.Email dalam aplikasi web?**
-   - Ya, Aspose.Email dapat diintegrasikan ke dalam aplikasi ASP.NET.
+**Dapatkah saya menggunakan Aspose.Email dalam aplikasi web?**  
+Ya, Aspose.Email dapat diintegrasikan ke dalam aplikasi ASP.NET.
 
-4. **Bagaimana cara mengelola email bervolume besar secara efisien?**
-   - Terapkan pagination atau pemrosesan batch untuk menangani kumpulan data besar tanpa membebani sumber daya sistem.
+**Bagaimana cara mengelola email bervolume besar secara efisien?**  
+Terapkan pagination atau pemrosesan batch untuk menangani kumpulan data besar tanpa membebani sumber daya sistem.
 
-5. **Apa itu arsip di tempat?**
-   - Arsip di tempat memungkinkan Anda menyimpan pesan lama tanpa menghapusnya dari kotak surat, membantu pengorganisasian dan kepatuhan.
+**Apa itu arsip di tempat?**  
+Arsip di tempat memungkinkan Anda menyimpan pesan lama tanpa menghapusnya dari kotak surat, membantu pengorganisasian dan kepatuhan.
 
 ## Sumber daya
 

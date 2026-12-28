@@ -190,19 +190,17 @@ A4: Verimli bellek yönetimi ve toplu işlemler uygulayarak optimum performans e
 **Q5: Aspose.Email özellikleri hakkında daha fazla belgeyi nerede bulabilirim?**  
 A5: Ayrıntılı kılavuzlar ve API referansları için [Aspose Email Documentation](https://reference.aspose.com/email/java/) adresini ziyaret edin.
 
-## Ek Sıkça Sorulan Sorular
+**Q6: Aspose.Email EML veya PST gibi diğer e-posta formatlarını destekliyor mu?**  
+A6: Evet, kütüphane EML, MSG, PST ve diğer yaygın formatları okuyup yazabilir.
 
-**Q: Aspose.Email EML veya PST gibi diğer e-posta formatlarını destekliyor mu?**  
-A: Evet, kütüphane EML, MSG, PST ve diğer yaygın formatları okuyup yazabilir.
+**Q7: Kategorilere programlı olarak renk atayabilir miyim?**  
+A7: Kategori renkleri Outlook tarafından yönetilir; kategori adını ayarlayabilirsiniz ve Outlook mevcutsa ilişkili rengi uygular.
 
-**Q: Kategorilere programlı olarak renk atayabilir miyim?**  
-A: Kategori renkleri Outlook tarafından yönetilir; kategori adını ayarlayabilirsiniz ve Outlook mevcutsa ilişkili rengi uygular.
+**Q8: Çok‑iş parçacıklı bir ortamda kategorilerle nasıl çalışırım?**  
+A8: Her iş parçacığı için ayrı `MapiMessage` örnekleri oluşturun veya ortak nesnelere erişimi senkronize ederek eşzamanlılık sorunlarından kaçının.
 
-**Q: Çok‑iş parçacıklı bir ortamda kategorilerle nasıl çalışırım?**  
-A: Her iş parçacığı için ayrı `MapiMessage` örnekleri oluşturun veya ortak nesnelere erişimi senkronize ederek eşzamanlılık sorunlarından kaçının.
-
-**Q: Outlook profilindeki mevcut tüm kategorileri listelemenin bir yolu var mı?**  
-A: `FollowUpManager.getAllCategories()` yöntemiyle (yeni sürümlerde mevcut) varsayılan kategori listesini alabilirsiniz.
+**Q9: Outlook profilindeki mevcut tüm kategorileri listelemenin bir yolu var mı?**  
+A9: `FollowUpManager.getAllCategories()` yöntemiyle (yeni sürümlerde mevcut) varsayılan kategori listesini alabilirsiniz.
 
 ---
 

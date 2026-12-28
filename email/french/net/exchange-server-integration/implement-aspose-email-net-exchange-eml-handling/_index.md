@@ -165,16 +165,20 @@ Prêt à relever le défi ? Rendez-vous sur [Documentation d'Aspose](https://re
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs d’authentification lors de l’initialisation du client Exchange ?**
-   - Vérifiez l’URL de votre serveur, votre nom d’utilisateur, votre mot de passe et vos informations d’identification de domaine.
-2. **Que dois-je faire si `ListMessages` renvoie une collection vide ?**
-   - Vérifiez que vous avez accès à la boîte aux lettres spécifiée et vérifiez s’il y a des problèmes de réseau.
-3. **Puis-je enregistrer des messages dans des formats autres que EML ?**
-   - Oui, Aspose.Email prend en charge l'enregistrement des messages dans divers formats tels que MSG, MHTML, etc.
-4. **Comment puis-je améliorer les performances lors du traitement d’un grand nombre d’e-mails ?**
-   - Implémentez le traitement par lots et envisagez des opérations asynchrones pour améliorer l’efficacité.
-5. **Où puis-je trouver des ressources supplémentaires pour le dépannage ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10) pour l'assistance communautaire et les conseils d'experts.
+**Comment gérer les erreurs d’authentification lors de l’initialisation du client Exchange ?**  
+Vérifiez l’URL de votre serveur, votre nom d’utilisateur, votre mot de passe et vos informations d’identification de domaine.
+
+**Que dois-je faire si `ListMessages` renvoie une collection vide ?**  
+Vérifiez que vous avez accès à la boîte aux lettres spécifiée et vérifiez s’il y a des problèmes de réseau.
+
+**Puis-je enregistrer des messages dans des formats autres que EML ?**  
+Oui, Aspose.Email prend en charge l'enregistrement des messages dans divers formats tels que MSG, MHTML, etc.
+
+**Comment puis-je améliorer les performances lors du traitement d’un grand nombre d’e-mails ?**  
+Implémentez le traitement par lots et envisagez des opérations asynchrones pour améliorer l’efficacité.
+
+**Où puis-je trouver des ressources supplémentaires pour le dépannage ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10) pour l'assistance communautaire et les conseils d'experts.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)

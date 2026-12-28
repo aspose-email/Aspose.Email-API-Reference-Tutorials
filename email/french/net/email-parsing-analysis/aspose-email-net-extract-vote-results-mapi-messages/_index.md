@@ -117,16 +117,21 @@ En suivant ce guide, vous maîtriserez désormais les compétences nécessaires 
 Dans une prochaine étape, envisagez d’explorer d’autres fonctionnalités d’Aspose.Email, telles que la création ou la modification d’e-mails par programmation.
 
 ## Section FAQ
-1. **Quel est le principal cas d’utilisation de l’extraction des résultats de vote à partir des messages MAPI ?**
-   - Il est idéal pour automatiser les processus d’enquête et de collecte de commentaires.
-2. **Puis-je lire les réponses des e-mails sans vote en utilisant cette méthode ?**
-   - Cette fonctionnalité spécifique cible les propriétés de vote dans les messages MAPI.
-3. **Comment gérer les erreurs lors du chargement des messages ?**
-   - Implémentez des blocs try-catch pour gérer avec élégance les exceptions telles que les fichiers introuvables ou les problèmes d'accès.
-4. **Existe-t-il une limite au nombre de réponses des destinataires qui peuvent être traitées ?**
-   - Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources système et de la complexité des messages.
-5. **Comment garantir la confidentialité des données lors du traitement des réponses par courrier électronique ?**
-   - Respectez toujours les réglementations en matière de protection des données telles que le RGPD, en veillant à ce que les informations sensibles soient traitées de manière appropriée.
+
+**Quel est le principal cas d’utilisation de l’extraction des résultats de vote à partir des messages MAPI ?**  
+Il est idéal pour automatiser les processus d’enquête et de collecte de commentaires.
+
+**Puis-je lire les réponses des e-mails sans vote en utilisant cette méthode ?**  
+Cette fonctionnalité spécifique cible les propriétés de vote dans les messages MAPI.
+
+**Comment gérer les erreurs lors du chargement des messages ?**  
+Implémentez des blocs try-catch pour gérer avec élégance les exceptions telles que les fichiers introuvables ou les problèmes d'accès.
+
+**Existe-t-il une limite au nombre de réponses des destinataires qui peuvent être traitées ?**  
+Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources système et de la complexité des messages.
+
+**Comment garantir la confidentialité des données lors du traitement des réponses par courrier électronique ?**  
+Respectez toujours les réglementations en matière de protection des données telles que le RGPD, en veillant à ce que les informations sensibles soient traitées de manière appropriée.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)

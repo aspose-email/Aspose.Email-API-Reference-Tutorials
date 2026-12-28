@@ -142,20 +142,20 @@ Yeni becerilerinizi uygulamaya koymaya hazır mısınız? Bu çözümü bugün p
 
 ## SSS Bölümü
 
-1. **EWS nedir ve neden Aspose.Email for .NET ile birlikte kullanılmalıdır?**
-   - EWS (Exchange Web Servisleri), Exchange sunucularına programlı erişime olanak tanır ve bu sayede otomasyon görevleri için idealdir.
+**EWS nedir ve neden Aspose.Email for .NET ile birlikte kullanılmalıdır?**  
+EWS (Exchange Web Servisleri), Exchange sunucularına programlı erişime olanak tanır ve bu sayede otomasyon görevleri için idealdir.
 
-2. **Bu yöntemi kullanarak şirket içi Exchange sunucularına bağlanabilir miyim?**
-   - Evet, sunucunuz EWS'yi destekliyorsa ve doğru URL ve kimlik bilgilerine sahipseniz.
+**Bu yöntemi kullanarak şirket içi Exchange sunucularına bağlanabilir miyim?**  
+Evet, sunucunuz EWS'yi destekliyorsa ve doğru URL ve kimlik bilgilerine sahipseniz.
 
-3. **Exchange'e bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kullanıcı adınızın, parolanızın ve etki alanınızın doğru olduğundan emin olun. Ayrıca, ağ politikalarının sunucuya erişime izin verdiğini doğrulayın.
+**Exchange'e bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kullanıcı adınızın, parolanızın ve etki alanınızın doğru olduğundan emin olun. Ayrıca, ağ politikalarının sunucuya erişime izin verdiğini doğrulayın.
 
-4. **Mesajları listelerken e-postaları belirli kriterlere göre filtrelemek mümkün müdür?**
-   - Evet, Aspose.Email tarihe, gönderene veya diğer niteliklere göre filtreler uygulamak için yöntemler sağlar.
+**Mesajları listelerken e-postaları belirli kriterlere göre filtrelemek mümkün müdür?**  
+Evet, Aspose.Email tarihe, gönderene veya diğer niteliklere göre filtreler uygulamak için yöntemler sağlar.
 
-5. **Büyük miktardaki e-postaları nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı etkili bir şekilde yönetmek için sayfalama uygulamasını ve ağ çağrılarını optimize etmeyi düşünün.
+**Büyük miktardaki e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+Performansı etkili bir şekilde yönetmek için sayfalama uygulamasını ve ağ çağrılarını optimize etmeyi düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

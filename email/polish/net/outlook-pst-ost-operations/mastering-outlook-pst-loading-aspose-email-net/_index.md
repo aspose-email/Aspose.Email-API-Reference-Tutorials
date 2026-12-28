@@ -174,20 +174,20 @@ Gotowy na zintegrowanie ładowania pliku PST ze swoim projektem? Wypróbuj i poz
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli napotkam wyjątek „FileNotFoundException”?**
-   - Upewnij się, że ścieżka do pliku PST jest prawidłowa i dostępna.
+**Co zrobić, jeśli napotkam wyjątek „FileNotFoundException”?**  
+Upewnij się, że ścieżka do pliku PST jest prawidłowa i dostępna.
 
-2. **Czy mogę załadować wiele plików PST jednocześnie?**
-   - Tak, poprzez tworzenie osobnych `PersonalStorage` wystąpień dla każdego pliku.
+**Czy mogę załadować wiele plików PST jednocześnie?**  
+Tak, poprzez tworzenie osobnych `PersonalStorage` wystąpień dla każdego pliku.
 
-3. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Szczegóły dotyczące zgodności z konkretnymi wersjami .NET można znaleźć w oficjalnej dokumentacji.
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Szczegóły dotyczące zgodności z konkretnymi wersjami .NET można znaleźć w oficjalnej dokumentacji.
 
-4. **Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**
-   - Rozważ przetwarzanie wiadomości e-mail w mniejszych partiach i wykorzystanie metod asynchronicznych.
+**Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**  
+Rozważ przetwarzanie wiadomości e-mail w mniejszych partiach i wykorzystanie metod asynchronicznych.
 
-5. **Jakie są najczęstsze błędy występujące przy wczytywaniu plików PST i jak można je rozwiązać?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub uprawnienia; należy upewnić się, że ścieżki są poprawne i dostępne.
+**Jakie są najczęstsze błędy występujące przy wczytywaniu plików PST i jak można je rozwiązać?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub uprawnienia; należy upewnić się, że ścieżki są poprawne i dostępne.
 
 ## Zasoby
 

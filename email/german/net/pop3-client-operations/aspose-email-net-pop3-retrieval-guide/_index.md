@@ -173,11 +173,15 @@ Nächste Schritte:
 - Integrieren Sie diese Funktionen in größere Anwendungen oder Arbeitsabläufe.
 
 ## FAQ-Bereich
-1. **Wie behebe ich Verbindungsprobleme mit einem POP3-Server?**
-   - Stellen Sie sicher, dass Ihre Netzwerkeinstellungen ausgehende Verbindungen zum angegebenen Port zulassen (normalerweise 110 für unverschlüsselte Verbindungen). Überprüfen Sie die Richtigkeit der Anmeldeinformationen und die Serververfügbarkeit.
-2. **Kann Aspose.Email verschlüsselte Verbindungen verarbeiten?**
-   - Ja, konfigurieren Sie Ihren Pop3Client für die Verwendung von SSL/TLS, indem Sie entsprechende Eigenschaften festlegen.
-3. **Welche Leistungsoptimierungen kann ich beim Abrufen von E-Mails vornehmen?**
-   - Verwenden Sie effiziente Abfragekriterien und verarbeiten Sie Nachrichten stapelweise. Entsorgen Sie Objekte entsprechend, um Ressourcen effektiv zu verwalten.
-4. **Wie gehe ich mit dem Abruf großer Mengen von E-Mails um?**
-   - Implementieren Sie nach Möglichkeit eine asynchrone Verarbeitung und paginieren Sie die Ergebnisse, um die Reaktionsfähigkeit der Anwendung aufrechtzuerhalten.
+
+**Wie behebe ich Verbindungsprobleme mit einem POP3-Server?**  
+Stellen Sie sicher, dass Ihre Netzwerkeinstellungen ausgehende Verbindungen zum angegebenen Port zulassen (normalerweise 110 für unverschlüsselte Verbindungen). Überprüfen Sie die Richtigkeit der Anmeldeinformationen und die Serververfügbarkeit.
+
+**Kann Aspose.Email verschlüsselte Verbindungen verarbeiten?**  
+Ja, konfigurieren Sie Ihren Pop3Client für die Verwendung von SSL/TLS, indem Sie entsprechende Eigenschaften festlegen.
+
+**Welche Leistungsoptimierungen kann ich beim Abrufen von E-Mails vornehmen?**  
+Verwenden Sie effiziente Abfragekriterien und verarbeiten Sie Nachrichten stapelweise. Entsorgen Sie Objekte entsprechend, um Ressourcen effektiv zu verwalten.
+
+**Wie gehe ich mit dem Abruf großer Mengen von E-Mails um?**  
+Implementieren Sie nach Möglichkeit eine asynchrone Verarbeitung und paginieren Sie die Ergebnisse, um die Reaktionsfähigkeit der Anwendung aufrechtzuerhalten.

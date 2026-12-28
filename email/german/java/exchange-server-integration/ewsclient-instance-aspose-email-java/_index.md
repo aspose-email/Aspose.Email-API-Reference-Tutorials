@@ -83,16 +83,22 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für Java eine EW
 **Nächste Schritte:**
 Entdecken Sie zusätzliche Funktionen der Aspose.Email-Bibliothek, z. B. die Verwaltung von Kalenderereignissen oder die Bearbeitung von Anhängen. Integrieren Sie diese Funktionen in Ihre Projekte, um die Möglichkeiten Ihrer Anwendung weiter zu erweitern.
 ## FAQ-Bereich
-1. **Was ist EWS?**
-   - Exchange Web Services (EWS) ermöglicht den programmgesteuerten Zugriff auf Microsoft Exchange-Postfächer und zugehörige Dienste.
-2. **Kann ich Aspose.Email für Java in einem kommerziellen Projekt verwenden?**
-   - Ja, aber Sie müssen die entsprechende Lizenz erwerben.
-3. **Welche Probleme treten häufig bei der Verbindung mit EWS auf?**
-   - Häufige Ursachen sind falsche Anmeldeinformationen oder Server-URLs.
-4. **Wie behandle ich Ausnahmen in meinem Code?**
-   - Verwenden Sie Try-Catch-Blöcke für Ihre Netzwerkvorgänge, um Ausnahmen ordnungsgemäß zu verwalten.
-5. **Ist Aspose.Email mit allen Java-Versionen kompatibel?**
-   - Für die Kompatibilität mit den neuesten Bibliotheksfunktionen wird empfohlen, JDK 16 oder höher zu verwenden.
+
+**Was ist EWS?**  
+Exchange Web Services (EWS) ermöglicht den programmgesteuerten Zugriff auf Microsoft Exchange-Postfächer und zugehörige Dienste.
+
+**Kann ich Aspose.Email für Java in einem kommerziellen Projekt verwenden?**  
+Ja, aber Sie müssen die entsprechende Lizenz erwerben.
+
+**Welche Probleme treten häufig bei der Verbindung mit EWS auf?**  
+Häufige Ursachen sind falsche Anmeldeinformationen oder Server-URLs.
+
+**Wie behandle ich Ausnahmen in meinem Code?**  
+Verwenden Sie Try-Catch-Blöcke für Ihre Netzwerkvorgänge, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Ist Aspose.Email mit allen Java-Versionen kompatibel?**  
+Für die Kompatibilität mit den neuesten Bibliotheksfunktionen wird empfohlen, JDK 16 oder höher zu verwenden.
+
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/java/)
 - [Laden Sie Aspose.Email für Java herunter](https://releases.aspose.com/email/java/)

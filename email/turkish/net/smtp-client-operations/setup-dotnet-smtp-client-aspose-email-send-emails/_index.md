@@ -151,20 +151,20 @@ Uygulamanızı daha da geliştirmek için Aspose.Email'in e-posta ayrıştırma,
 
 ## SSS Bölümü
 
-1. **SMTP kimlik doğrulama hatalarıyla başa çıkmanın en iyi yolu nedir?**
-   - Kimlik bilgilerini ve ağ erişimini doğrulayın. Ayrıntılı hata içgörüleri için günlük kaydını kullanın.
+**SMTP kimlik doğrulama hatalarıyla başa çıkmanın en iyi yolu nedir?**  
+Kimlik bilgilerini ve ağ erişimini doğrulayın. Ayrıntılı hata içgörüleri için günlük kaydını kullanın.
 
-2. **Aspose.Email ekli dosya içeren e-postalar gönderebilir mi?**
-   - Evet, dosyaları kullanarak ekleyebilirsiniz. `MailMessage.Attachments.Add()` yöntem.
+**Aspose.Email ekli dosya içeren e-postalar gönderebilir mi?**  
+Evet, dosyaları kullanarak ekleyebilirsiniz. `MailMessage.Attachments.Add()` yöntem.
 
-3. **Başarısız e-posta gönderim sorunlarını nasıl giderebilirim?**
-   - Sunucu yapılandırmalarını kontrol edin, SMTP portunun açık olduğundan emin olun ve istisna günlüklerini inceleyin.
+**Başarısız e-posta gönderim sorunlarını nasıl giderebilirim?**  
+Sunucu yapılandırmalarını kontrol edin, SMTP portunun açık olduğundan emin olun ve istisna günlüklerini inceleyin.
 
-4. **Üretim sunucusuna ulaşmadan e-posta gönderimini test etmenin bir yolu var mı?**
-   - Aspose.Email'in test özelliklerini kullanın veya istemcinizi bir test SMTP sunucusu için yapılandırın.
+**Üretim sunucusuna ulaşmadan e-posta gönderimini test etmenin bir yolu var mı?**  
+Aspose.Email'in test özelliklerini kullanın veya istemcinizi bir test SMTP sunucusu için yapılandırın.
 
-5. **Aspose.Email hangi güvenlik protokollerini destekliyor?**
-   - SSL/TLS'yi destekler `SecurityOptions.SSLExplicit` ve diğer yapılandırmalar.
+**Aspose.Email hangi güvenlik protokollerini destekliyor?**  
+SSL/TLS'yi destekler `SecurityOptions.SSLExplicit` ve diğer yapılandırmalar.
 
 ## Kaynaklar
 

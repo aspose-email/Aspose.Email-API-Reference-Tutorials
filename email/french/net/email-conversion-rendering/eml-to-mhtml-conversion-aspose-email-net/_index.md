@@ -118,16 +118,21 @@ En suivant ce guide, vous avez appris à convertir des fichiers EML en MHTML ave
 Prochaines étapes ? Explorez les autres fonctionnalités d'Aspose.Email, comme la création de nouveaux messages ou l'intégration avec des systèmes comme Outlook et Exchange.
 
 ## Section FAQ
-1. **Puis-je convertir plusieurs fichiers EML à la fois ?** 
-   Oui, vous pouvez parcourir un répertoire de fichiers EML et appliquer le processus de conversion à chacun d’eux.
-2. **Que faire si mes e-mails contiennent des pièces jointes ?**
-   Le format MHTML conserve les pièces jointes dans le cadre du contenu HTML, elles seront donc incluses dans votre fichier de sortie.
-3. **Y a-t-il des frais associés à l’utilisation d’Aspose.Email pour .NET ?**
-   Bien qu'un essai gratuit soit disponible, une utilisation continue nécessite l'achat d'une licence.
-4. **Puis-je convertir EML vers d’autres formats en plus de MHTML ?**
-   Oui, Aspose.Email prend en charge divers formats de courrier électronique, notamment MSG et EMLX.
-5. **Quelles plateformes Aspose.Email prend-il en charge ?**
-   Il est compatible avec .NET Framework et .NET Core sur plusieurs systèmes d'exploitation.
+
+**Puis-je convertir plusieurs fichiers EML à la fois ?**  
+Oui, vous pouvez parcourir un répertoire de fichiers EML et appliquer le processus de conversion à chacun d’eux.
+
+**Que faire si mes e-mails contiennent des pièces jointes ?**  
+Le format MHTML conserve les pièces jointes dans le cadre du contenu HTML, elles seront donc incluses dans votre fichier de sortie.
+
+**Y a-t-il des frais associés à l’utilisation d’Aspose.Email pour .NET ?**  
+Bien qu'un essai gratuit soit disponible, une utilisation continue nécessite l'achat d'une licence.
+
+**Puis-je convertir EML vers d’autres formats en plus de MHTML ?**  
+Oui, Aspose.Email prend en charge divers formats de courrier électronique, notamment MSG et EMLX.
+
+**Quelles plateformes Aspose.Email prend-il en charge ?**  
+Il est compatible avec .NET Framework et .NET Core sur plusieurs systèmes d'exploitation.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose Email pour .NET](https://reference.aspose.com/email/net/)

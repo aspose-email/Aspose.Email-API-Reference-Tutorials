@@ -120,20 +120,20 @@ Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez, és miért érdemes használni?**
-   - Leegyszerűsíti az e-mail-feldolgozási feladatokat, például a PST-fájlok betöltését, lehetővé téve a fejlesztők számára, hogy fejlett e-mail-funkciókat integráljanak alkalmazásaikba.
+**Mi az Aspose.Email .NET-hez, és miért érdemes használni?**  
+Leegyszerűsíti az e-mail-feldolgozási feladatokat, például a PST-fájlok betöltését, lehetővé téve a fejlesztők számára, hogy fejlett e-mail-funkciókat integráljanak alkalmazásaikba.
 
-2. **Hogyan telepíthetem az Aspose.Email-t a projektembe?**
-   - Adja hozzá az Aspose.Email csomagot a NuGet csomagkezelővel vagy a következő futtatásával: `dotnet add package Aspose.Email` .NET CLI-n keresztül.
+**Hogyan telepíthetem az Aspose.Email-t a projektembe?**  
+Adja hozzá az Aspose.Email csomagot a NuGet csomagkezelővel vagy a következő futtatásával: `dotnet add package Aspose.Email` .NET CLI-n keresztül.
 
-3. **Betölthetek titkosított PST fájlokat az Aspose.Email segítségével?**
-   - Igen, az Aspose.Email támogatja a titkosított PST fájlok betöltését, ha megadod a szükséges hitelesítő adatokat.
+**Betölthetek titkosított PST fájlokat az Aspose.Email segítségével?**  
+Igen, az Aspose.Email támogatja a titkosított PST fájlok betöltését, ha megadod a szükséges hitelesítő adatokat.
 
-4. **Milyen gyakori problémák merülhetnek fel PST fájlok betöltésekor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a hiányzó függőségek. Győződjön meg arról, hogy a beállításai megfelelnek az útmutató előfeltételeinek.
+**Milyen gyakori problémák merülhetnek fel PST fájlok betöltésekor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a hiányzó függőségek. Győződjön meg arról, hogy a beállításai megfelelnek az útmutató előfeltételeinek.
 
-5. **Hol találok további információt az Aspose.Email funkcióiról?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/email/net/) részletes útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.Email funkcióiról?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/email/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/email/net/).

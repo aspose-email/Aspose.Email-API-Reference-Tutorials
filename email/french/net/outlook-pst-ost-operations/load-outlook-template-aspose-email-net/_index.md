@@ -122,16 +122,20 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Email pour .NET afin d'�
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier OFT ?**
-   - Un fichier de modèle Outlook utilisé pour créer des modèles de courrier électronique standardisés.
-2. **Puis-je modifier le modèle chargé par programmation ?**
-   - Oui, une fois chargé dans un `MailMessage`, vous pouvez modifier les champs et les propriétés selon vos besoins.
-3. **Comment gérer les erreurs lors du chargement des modèles ?**
-   - Utilisez les blocs try-catch pour gérer les exceptions liées aux problèmes d’accès aux fichiers ou de format.
-4. **Aspose.Email pour .NET est-il compatible avec toutes les versions d'Outlook ?**
-   - Il prend en charge différents formats de courrier électronique, mais la compatibilité peut varier en fonction des fonctionnalités spécifiques utilisées dans vos fichiers OFT.
-5. **Où puis-je trouver plus de ressources sur Aspose.Email ?**
-   - Visitez leur [page de documentation](https://reference.aspose.com/email/net/) pour des guides complets et des références API.
+**Qu'est-ce qu'un fichier OFT ?**  
+Un fichier de modèle Outlook utilisé pour créer des modèles de courrier électronique standardisés.
+
+**Puis-je modifier le modèle chargé par programmation ?**  
+Oui, une fois chargé dans un `MailMessage`, vous pouvez modifier les champs et les propriétés selon vos besoins.
+
+**Comment gérer les erreurs lors du chargement des modèles ?**  
+Utilisez les blocs try-catch pour gérer les exceptions liées aux problèmes d’accès aux fichiers ou de format.
+
+**Aspose.Email pour .NET est-il compatible avec toutes les versions d'Outlook ?**  
+Il prend en charge différents formats de courrier électronique, mais la compatibilité peut varier en fonction des fonctionnalités spécifiques utilisées dans vos fichiers OFT.
+
+**Où puis-je trouver plus de ressources sur Aspose.Email ?**  
+Visitez leur [page de documentation](https://reference.aspose.com/email/net/) pour des guides complets et des références API.
 
 ## Ressources
 

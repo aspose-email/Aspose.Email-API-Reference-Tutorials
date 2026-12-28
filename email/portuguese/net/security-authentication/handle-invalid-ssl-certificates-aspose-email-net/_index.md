@@ -135,20 +135,20 @@ Pronto para colocar isso em prática? Acesse a seção de recursos abaixo e come
 
 ## Seção de perguntas frequentes
 
-1. **O que é um certificado SSL?**
-   - Um certificado SSL garante uma comunicação segura entre um cliente e um servidor criptografando dados.
+**O que é um certificado SSL?**  
+Um certificado SSL garante uma comunicação segura entre um cliente e um servidor criptografando dados.
 
-2. **Quando devo ignorar certificados SSL?**
-   - Considere ignorá-los apenas em ambientes que não sejam de produção para fins de teste ou desenvolvimento.
+**Quando devo ignorar certificados SSL?**  
+Considere ignorá-los apenas em ambientes que não sejam de produção para fins de teste ou desenvolvimento.
 
-3. **É seguro ignorar a validação SSL na produção?**
-   - Não, sempre aplique uma validação SSL rigorosa em aplicativos ativos para manter a segurança.
+**É seguro ignorar a validação SSL na produção?**  
+Não, sempre aplique uma validação SSL rigorosa em aplicativos ativos para manter a segurança.
 
-4. **Como posso adquirir uma licença do Aspose.Email?**
-   - Visite o site oficial da Aspose para explorar opções de teste e compra.
+**Como posso adquirir uma licença do Aspose.Email?**  
+Visite o site oficial da Aspose para explorar opções de teste e compra.
 
-5. **E se eu encontrar outros problemas de rede?**
-   - Verifique sua configuração de rede e consulte o suporte da Aspose para obter mais assistência.
+**E se eu encontrar outros problemas de rede?**  
+Verifique sua configuração de rede e consulte o suporte da Aspose para obter mais assistência.
 
 ## Recursos
 - **Documentação:** [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)

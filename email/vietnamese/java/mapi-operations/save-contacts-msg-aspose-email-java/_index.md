@@ -130,20 +130,20 @@ Sẵn sàng đưa dự án của bạn lên tầm cao mới? Hãy thử triển 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để xử lý các định dạng email và quản lý thông tin liên lạc trong các ứng dụng Java.
+**Aspose.Email for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để xử lý các định dạng email và quản lý thông tin liên lạc trong các ứng dụng Java.
 
-2. **Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện tương tự cho .NET, C++, v.v.
+**Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện tương tự cho .NET, C++, v.v.
 
-3. **Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**
-   - Sử dụng xử lý không đồng bộ và tối ưu hóa quản lý bộ nhớ để duy trì hiệu suất.
+**Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**  
+Sử dụng xử lý không đồng bộ và tối ưu hóa quản lý bộ nhớ để duy trì hiệu suất.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Email?**
-   - Có sẵn bản dùng thử miễn phí, giấy phép tạm thời để đánh giá và tùy chọn mua đầy đủ.
+**Có những tùy chọn cấp phép nào cho Aspose.Email?**  
+Có sẵn bản dùng thử miễn phí, giấy phép tạm thời để đánh giá và tùy chọn mua đầy đủ.
 
-5. **Tôi có thể tìm thêm thông tin về cách xử lý định dạng MSG ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và ví dụ.
+**Tôi có thể tìm thêm thông tin về cách xử lý định dạng MSG ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 

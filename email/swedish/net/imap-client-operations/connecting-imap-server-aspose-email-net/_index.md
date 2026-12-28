@@ -97,16 +97,22 @@ För optimal prestanda vid användning av Aspose.Email:
 I den här handledningen utforskade vi hur man ansluter till en IMAP-server med Aspose.Email för .NET. Genom att konfigurera `ImapClient` och hantera anslutningar effektivt kan du integrera robusta e-postfunktioner i dina applikationer. Överväg att utforska fler funktioner som Aspose.Email erbjuder för att förbättra dina e-posthanteringsmöjligheter.
 Nästa steg kan innefatta att fördjupa sig i e-posthantering eller integrera med andra system för en heltäckande lösning.
 ## FAQ-sektion
-1. **Hur felsöker jag anslutningsproblem?**
-   - Verifiera serverinformation, nätverksanslutning och brandväggsinställningar.
-2. **Kan Aspose.Email hantera flera konton samtidigt?**
-   - Ja, skapa separat `ImapClient` instanser för varje konto.
-3. **Vilka är fördelarna med att använda en tillfällig licens?**
-   - Det ger tillgång till alla funktioner under utveckling utan att man behöver förbinda sig till ett omedelbart köp.
-4. **Hur hanterar jag stora mängder e-postmeddelanden effektivt?**
-   - Implementera batchbearbetnings- och resurshanteringstekniker.
-5. **Är Aspose.Email lämpligt för företagsapplikationer?**
-   - Ja, den stöder skalbara lösningar med robusta funktioner skräddarsydda för företagsbehov.
+
+**Hur felsöker jag anslutningsproblem?**  
+Verifiera serverinformation, nätverksanslutning och brandväggsinställningar.
+
+**Kan Aspose.Email hantera flera konton samtidigt?**  
+Ja, skapa separat `ImapClient` instanser för varje konto.
+
+**Vilka är fördelarna med att använda en tillfällig licens?**  
+Det ger tillgång till alla funktioner under utveckling utan att man behöver förbinda sig till ett omedelbart köp.
+
+**Hur hanterar jag stora mängder e-postmeddelanden effektivt?**  
+Implementera batchbearbetnings- och resurshanteringstekniker.
+
+**Är Aspose.Email lämpligt för företagsapplikationer?**  
+Ja, den stöder skalbara lösningar med robusta funktioner skräddarsydda för företagsbehov.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
 - **Ladda ner**: [Aspose.Email-utgåvor](https://releases.aspose.com/email/net/)

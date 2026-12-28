@@ -185,20 +185,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải ph
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện hỗ trợ quản lý email thông qua nhiều giao thức khác nhau như EWS.
-   
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, đăng ký giấy phép tạm thời hoặc mua giấy phép đầy đủ.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện hỗ trợ quản lý email thông qua nhiều giao thức khác nhau như EWS.
 
-3. **Tôi có thể sử dụng Aspose.Email mà không cần máy chủ Exchange không?**
-   - Có, nó hỗ trợ nhiều giao thức và dịch vụ email ngoài máy chủ Exchange.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, đăng ký giấy phép tạm thời hoặc mua giấy phép đầy đủ.
 
-4. **Lợi ích của việc sử dụng EWS với Aspose.Email là gì?**
-   - Nó cung cấp quyền truy cập chi tiết vào dữ liệu hộp thư Exchange, cho phép có khả năng quản lý nâng cao.
+**Tôi có thể sử dụng Aspose.Email mà không cần máy chủ Exchange không?**  
+Có, nó hỗ trợ nhiều giao thức và dịch vụ email ngoài máy chủ Exchange.
 
-5. **Làm thế nào để khắc phục sự cố kết nối với máy chủ Exchange của tôi?**
-   - Xác minh thông tin đăng nhập mạng, kiểm tra tính khả dụng của máy chủ và đảm bảo bạn đang sử dụng đúng URI cho thiết lập của mình.
+**Lợi ích của việc sử dụng EWS với Aspose.Email là gì?**  
+Nó cung cấp quyền truy cập chi tiết vào dữ liệu hộp thư Exchange, cho phép có khả năng quản lý nâng cao.
+
+**Làm thế nào để khắc phục sự cố kết nối với máy chủ Exchange của tôi?**  
+Xác minh thông tin đăng nhập mạng, kiểm tra tính khả dụng của máy chủ và đảm bảo bạn đang sử dụng đúng URI cho thiết lập của mình.
 
 ## Tài nguyên
 

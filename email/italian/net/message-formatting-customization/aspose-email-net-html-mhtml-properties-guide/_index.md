@@ -164,20 +164,20 @@ Ora hai una solida conoscenza di come utilizzare Aspose.Email per .NET per gesti
 
 ## Sezione FAQ
 
-1. **Come posso risolvere i problemi di formattazione delle email in HTML?**
-   - Assicurati che il codice HTML sia ben formato e testalo su diversi client di posta elettronica per verificarne la compatibilità.
+**Come posso risolvere i problemi di formattazione delle email in HTML?**  
+Assicurati che il codice HTML sia ben formato e testalo su diversi client di posta elettronica per verificarne la compatibilità.
 
-2. **Posso convertire le email da formati diversi da EML utilizzando Aspose.Email?**
-   - Sì, Aspose.Email supporta vari formati come MSG, MHTML, ecc.
+**Posso convertire le email da formati diversi da EML utilizzando Aspose.Email?**  
+Sì, Aspose.Email supporta vari formati come MSG, MHTML, ecc.
 
-3. **Quali sono i costi di licenza per Aspose.Email?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per verificare prezzi e opzioni attuali.
+**Quali sono i costi di licenza per Aspose.Email?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per verificare prezzi e opzioni attuali.
 
-4. **È possibile utilizzare Aspose.Email in un'applicazione web?**
-   - Assolutamente sì! Può essere integrato perfettamente sia nelle applicazioni desktop che in quelle web.
+**È possibile utilizzare Aspose.Email in un'applicazione web?**  
+Assolutamente sì! Può essere integrato perfettamente sia nelle applicazioni desktop che in quelle web.
 
-5. **Come posso gestire allegati e-mail di grandi dimensioni con Aspose.Email?**
-   - Utilizzare le funzionalità di streaming per gestire in modo efficiente la memoria quando si gestiscono file di grandi dimensioni.
+**Come posso gestire allegati e-mail di grandi dimensioni con Aspose.Email?**  
+Utilizzare le funzionalità di streaming per gestire in modo efficiente la memoria quando si gestiscono file di grandi dimensioni.
 
 ## Risorse
 

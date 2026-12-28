@@ -127,20 +127,20 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn và ch
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp PST là gì?**
-   - Tệp PST (Bảng lưu trữ cá nhân) được Microsoft Outlook sử dụng để lưu trữ thư email, sự kiện lịch và các mục khác cục bộ trên máy tính của người dùng.
+**Tệp PST là gì?**  
+Tệp PST (Bảng lưu trữ cá nhân) được Microsoft Outlook sử dụng để lưu trữ thư email, sự kiện lịch và các mục khác cục bộ trên máy tính của người dùng.
 
-2. **Tôi có thể tạo các thư mục lồng nhau trong tệp PST không?**
-   - Có, bạn có thể xác định nhiều cấp phân cấp thư mục bằng cách sử dụng ký hiệu chuỗi như được trình bày trong hướng dẫn này.
+**Tôi có thể tạo các thư mục lồng nhau trong tệp PST không?**  
+Có, bạn có thể xác định nhiều cấp phân cấp thư mục bằng cách sử dụng ký hiệu chuỗi như được trình bày trong hướng dẫn này.
 
-3. **Aspose.Email cho .NET có miễn phí không?**
-   - Aspose.Email cung cấp bản dùng thử miễn phí với chức năng hạn chế. Để có quyền truy cập đầy đủ, bạn cần mua giấy phép hoặc yêu cầu giấy phép tạm thời.
+**Aspose.Email cho .NET có miễn phí không?**  
+Aspose.Email cung cấp bản dùng thử miễn phí với chức năng hạn chế. Để có quyền truy cập đầy đủ, bạn cần mua giấy phép hoặc yêu cầu giấy phép tạm thời.
 
-4. **Làm thế nào để đảm bảo tính toàn vẹn của dữ liệu khi tạo tệp PST?**
-   - Luôn xử lý ngoại lệ đúng cách và xác thực đường dẫn của bạn trước khi thực hiện các hoạt động. Xử lý tài nguyên bằng cách sử dụng `Dispose()` phương pháp.
+**Làm thế nào để đảm bảo tính toàn vẹn của dữ liệu khi tạo tệp PST?**  
+Luôn xử lý ngoại lệ đúng cách và xác thực đường dẫn của bạn trước khi thực hiện các hoạt động. Xử lý tài nguyên bằng cách sử dụng `Dispose()` phương pháp.
 
-5. **Aspose.Email có thể được sử dụng trong các ứng dụng web không?**
-   - Có, nó được thiết kế để hoạt động liền mạch trên nhiều môi trường .NET khác nhau, bao gồm cả các ứng dụng web.
+**Aspose.Email có thể được sử dụng trong các ứng dụng web không?**  
+Có, nó được thiết kế để hoạt động liền mạch trên nhiều môi trường .NET khác nhau, bao gồm cả các ứng dụng web.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

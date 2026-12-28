@@ -111,16 +111,21 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be e-mail üzeneteket é
 Az Aspose.Email képességeinek további felfedezéséhez érdemes lehet belemerülni a fejlettebb funkciókba, mint például a mellékletekkel ellátott e-mailek küldése vagy az összetett MIME-típusok elemzése. Vezesse be ezt a megoldást még ma, és egyszerűsítse e-mail-kezelési folyamatait!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - A .NET CLI, a Package Manager vagy a NuGet felhasználói felület használatával adhatja hozzá a függvénytárat a projekthez.
-2. **Használhatom az Aspose.Emailt teljes licenc nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval, vagy kérjen ideiglenes licencet kiértékelési célokra.
-3. **Milyen fájlformátumokat tud kezelni az Aspose.Email?**
-   - Különböző e-mail formátumokat támogat, mint például az EML, MSG és MHTML.
-4. **Hogyan oldhatom meg a hiányzó mellékletek hibáit?**
-   - Feldolgozás előtt ellenőrizze, hogy a forrás e-mailek tartalmaznak-e mellékleteket.
-5. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Igen, kompatibilis a .NET Framework és a .NET Core/5+ rendszerekkel.
+
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+A .NET CLI, a Package Manager vagy a NuGet felhasználói felület használatával adhatja hozzá a függvénytárat a projekthez.
+
+**Használhatom az Aspose.Emailt teljes licenc nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval, vagy kérjen ideiglenes licencet kiértékelési célokra.
+
+**Milyen fájlformátumokat tud kezelni az Aspose.Email?**  
+Különböző e-mail formátumokat támogat, mint például az EML, MSG és MHTML.
+
+**Hogyan oldhatom meg a hiányzó mellékletek hibáit?**  
+Feldolgozás előtt ellenőrizze, hogy a forrás e-mailek tartalmaznak-e mellékleteket.
+
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Igen, kompatibilis a .NET Framework és a .NET Core/5+ rendszerekkel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

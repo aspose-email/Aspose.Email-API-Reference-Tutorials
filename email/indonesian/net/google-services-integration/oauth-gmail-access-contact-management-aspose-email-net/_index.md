@@ -151,16 +151,21 @@ Dengan mengikuti panduan ini, Anda telah memperoleh pengetahuan untuk mengintegr
 **Langkah Berikutnya**Bereksperimenlah dengan fitur-fitur tambahan yang disediakan oleh Aspose.Email dan jelajahi integrasi lebih lanjut.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang bekerja dengan email di berbagai platform.
-2. **Bagaimana cara menangani token OAuth yang kedaluwarsa?**
-   - Gunakan token penyegaran untuk memperoleh token akses baru bila diperlukan.
-3. **Bisakah saya mengambil kontak dari beberapa akun Gmail secara bersamaan?**
-   - Ya, dengan menginisialisasi terpisah `IGmailClient` contoh untuk setiap akun.
-4. **Dalam format apa saya dapat menyimpan kontak?**
-   - MSG dan VCF adalah format umum yang didukung oleh Aspose.Email.
-5. **Apakah ada batasan jumlah kontak yang dapat saya ambil?**
-   - Google API memiliki batasan penggunaan; lihat dokumentasinya untuk informasi spesifik.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang bekerja dengan email di berbagai platform.
+
+**Bagaimana cara menangani token OAuth yang kedaluwarsa?**  
+Gunakan token penyegaran untuk memperoleh token akses baru bila diperlukan.
+
+**Bisakah saya mengambil kontak dari beberapa akun Gmail secara bersamaan?**  
+Ya, dengan menginisialisasi terpisah `IGmailClient` contoh untuk setiap akun.
+
+**Dalam format apa saya dapat menyimpan kontak?**  
+MSG dan VCF adalah format umum yang didukung oleh Aspose.Email.
+
+**Apakah ada batasan jumlah kontak yang dapat saya ambil?**  
+Google API memiliki batasan penggunaan; lihat dokumentasinya untuk informasi spesifik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

@@ -178,20 +178,20 @@ Javasoljuk, hogy próbálja ki ennek a megoldásnak a megvalósítását a proje
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, elérhető egy próbaverzió, amellyel felfedezhető a funkciói.
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, elérhető egy próbaverzió, amellyel felfedezhető a funkciói.
 
-2. **Hogyan kezeljem a hitelesítési hibákat az Exchange Serverhez való csatlakozáskor?**
-   - Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver engedélyezi a hálózatáról érkező kapcsolatokat.
+**Hogyan kezeljem a hitelesítési hibákat az Exchange Serverhez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver engedélyezi a hálózatáról érkező kapcsolatokat.
 
-3. **Mit tegyek, ha a találkozóm nem jelenik meg a címzettek naptárában?**
-   - Ellenőrizze, hogy az e-mail tartalmaz-e érvényes naptármeghívót alternatív nézetként.
+**Mit tegyek, ha a találkozóm nem jelenik meg a címzettek naptárában?**  
+Ellenőrizze, hogy az e-mail tartalmaz-e érvényes naptármeghívót alternatív nézetként.
 
-4. **Használható ez a módszer különböző típusú szerverekhez?**
-   - Ez az oktatóanyag az Exchange szerverekre összpontosít, de az Aspose.Email számos protokollt támogat.
+**Használható ez a módszer különböző típusú szerverekhez?**  
+Ez az oktatóanyag az Exchange szerverekre összpontosít, de az Aspose.Email számos protokollt támogat.
 
-5. **Hogyan kezelhetem a megbeszélések lemondását a kód segítségével?**
-   - Módosítsa az időpont részleteit, és küldje el újra a frissített információkkal a résztvevők értesítése érdekében.
+**Hogyan kezelhetem a megbeszélések lemondását a kód segítségével?**  
+Módosítsa az időpont részleteit, és küldje el újra a frissített információkkal a résztvevők értesítése érdekében.
 
 ## Erőforrás
 

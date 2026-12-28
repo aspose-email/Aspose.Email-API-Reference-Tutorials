@@ -188,20 +188,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u verbinding kunt maken met 
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om authenticatiefouten met IMAP af te handelen?**
-   - Zorg ervoor dat uw inloggegevens juist zijn en dat de instellingen voor tweefactorauthenticatie correct zijn geconfigureerd in uw e-mailaccount.
+**Wat is de beste manier om authenticatiefouten met IMAP af te handelen?**  
+Zorg ervoor dat uw inloggegevens juist zijn en dat de instellingen voor tweefactorauthenticatie correct zijn geconfigureerd in uw e-mailaccount.
 
-2. **Hoe kan ik de back-upprestaties voor grote mailboxen optimaliseren?**
-   - Gebruik de modus voor meerdere verbindingen, pas indien nodig de batchgroottes aan en houd rekening met beperkingen van de netwerkbandbreedte.
+**Hoe kan ik de back-upprestaties voor grote mailboxen optimaliseren?**  
+Gebruik de modus voor meerdere verbindingen, pas indien nodig de batchgroottes aan en houd rekening met beperkingen van de netwerkbandbreedte.
 
-3. **Kan Aspose.Email verschillende IMAP-serverconfiguraties verwerken?**
-   - Ja, er worden diverse beveiligingsopties en verbindingsinstellingen ondersteund om aan verschillende serververeisten te voldoen.
+**Kan Aspose.Email verschillende IMAP-serverconfiguraties verwerken?**  
+Ja, er worden diverse beveiligingsopties en verbindingsinstellingen ondersteund om aan verschillende serververeisten te voldoen.
 
-4. **Is het mogelijk om e-mails van meerdere accounts tegelijk te back-uppen?**
-   - Hoewel dit niet rechtstreeks in een enkele bewerking wordt ondersteund, kunt u parallelle verwerking voor elk account implementeren met behulp van multithreadingtechnieken.
+**Is het mogelijk om e-mails van meerdere accounts tegelijk te back-uppen?**  
+Hoewel dit niet rechtstreeks in een enkele bewerking wordt ondersteund, kunt u parallelle verwerking voor elk account implementeren met behulp van multithreadingtechnieken.
 
-5. **Wat moet ik doen als het back-upproces halverwege mislukt?**
-   - Controleer de foutlogboeken op specifieke problemen en zorg ervoor dat er voldoende schijfruimte beschikbaar is voor het genereren van het PST-bestand.
+**Wat moet ik doen als het back-upproces halverwege mislukt?**  
+Controleer de foutlogboeken op specifieke problemen en zorg ervoor dat er voldoende schijfruimte beschikbaar is voor het genereren van het PST-bestand.
 
 ## Bronnen
 

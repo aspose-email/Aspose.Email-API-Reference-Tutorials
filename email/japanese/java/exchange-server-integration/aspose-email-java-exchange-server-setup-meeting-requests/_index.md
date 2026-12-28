@@ -174,16 +174,21 @@ Aspose.Email for Java の主要機能に重点を置き、実装を管理しや�
 Aspose.Email for Javaのセットアップ、Exchange Serverへの接続、会議出席依頼の作成に成功しました。これらのスキルは、組織のコミュニケーション効率を高めるための様々な可能性を広げます。Aspose.Emailの他の機能については、以下のリンク先をご覧ください。 [ドキュメント](https://reference。aspose.com/email/java/).
 
 ## FAQセクション（H2）
-1. **Aspose.Email for Java とは何ですか?**
-   - 電子メールの自動化と Exchange などのサーバー プロトコルとの統合を簡素化するライブラリ。
-2. **Aspose.Email のライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeの購入サイト](https://purchase.aspose.com/buy) または、同じページから一時ライセンスを取得してください。
-3. **Exchange Server なしで Aspose.Email を使用できますか?**
-   - はい、SMTP や IMAP を含むさまざまな電子メール プロトコルをサポートしています。
-4. **セットアップ時によくある問題は何ですか？ `ExchangeClient`？**
-   - 接続エラーは、サーバーの URL または資格情報が正しくないことが原因で発生することがよくあります。
-5. **Aspose.Email でパフォーマンスを最適化するにはどうすればよいですか?**
-   - 定期的な更新と効率的なコーディングの実践により、最適なパフォーマンスを維持できます。
+
+**Aspose.Email for Java とは何ですか?**  
+電子メールの自動化と Exchange などのサーバー プロトコルとの統合を簡素化するライブラリ。
+
+**Aspose.Email のライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeの購入サイト](https://purchase.aspose.com/buy) または、同じページから一時ライセンスを取得してください。
+
+**Exchange Server なしで Aspose.Email を使用できますか?**  
+はい、SMTP や IMAP を含むさまざまな電子メール プロトコルをサポートしています。
+
+**セットアップ時によくある問題は何ですか？ `ExchangeClient`？**  
+接続エラーは、サーバーの URL または資格情報が正しくないことが原因で発生することがよくあります。
+
+**Aspose.Email でパフォーマンスを最適化するにはどうすればよいですか?**  
+定期的な更新と効率的なコーディングの実践により、最適なパフォーマンスを維持できます。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)

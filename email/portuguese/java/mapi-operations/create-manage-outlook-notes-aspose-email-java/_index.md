@@ -165,20 +165,20 @@ Agora, você já deve ter uma sólida compreensão de como criar e ler Notas do 
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma nota MAPI?**
-   - Uma nota MAPI é um tipo de mensagem usada no Microsoft Outlook para armazenar notas com formatação de texto avançado.
+**O que é uma nota MAPI?**  
+Uma nota MAPI é um tipo de mensagem usada no Microsoft Outlook para armazenar notas com formatação de texto avançado.
 
-2. **Como lidar com exceções ao salvar uma nota?**
-   - Use blocos try-catch para gerenciar possíveis IOExceptions durante operações de arquivo.
+**Como lidar com exceções ao salvar uma nota?**  
+Use blocos try-catch para gerenciar possíveis IOExceptions durante operações de arquivo.
 
-3. **Posso personalizar ainda mais a aparência das minhas notas?**
-   - Sim, explore propriedades e métodos adicionais disponíveis em `MapiNote` para personalização.
+**Posso personalizar ainda mais a aparência das minhas notas?**  
+Sim, explore propriedades e métodos adicionais disponíveis em `MapiNote` para personalização.
 
-4. **Quais são alguns problemas comuns com a integração do Aspose.Email?**
-   - Certifique-se de que todas as dependências estejam configuradas corretamente no seu caminho de compilação para evitar erros de tempo de execução.
+**Quais são alguns problemas comuns com a integração do Aspose.Email?**  
+Certifique-se de que todas as dependências estejam configuradas corretamente no seu caminho de compilação para evitar erros de tempo de execução.
 
-5. **Como posso obter suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade ou entre em contato com o atendimento ao cliente.
+**Como posso obter suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade ou entre em contato com o atendimento ao cliente.
 
 ## Recursos
 

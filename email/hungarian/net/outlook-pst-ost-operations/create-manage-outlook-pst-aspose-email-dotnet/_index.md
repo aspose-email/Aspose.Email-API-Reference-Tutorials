@@ -153,20 +153,20 @@ Az útmutató követésével mostantól rendelkezel az eszközökkel PST fájlok
 
 ## GYIK szekció
 
-1. **Mi az a PST fájl?**
-   - PST fájl a Microsoft Outlook személyes tárolótáblája, amelyet üzenetek, naptári események és egyéb elemek másolatainak tárolására használnak.
+**Mi az a PST fájl?**  
+PST fájl a Microsoft Outlook személyes tárolótáblája, amelyet üzenetek, naptári események és egyéb elemek másolatainak tárolására használnak.
 
-2. **Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat az Aspose.Email segítségével?**
-   - A teljesítmény optimalizálása érdekében érdemes lehet kötegelt feldolgozást és hatékony adatszerkezeteket használni.
+**Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat az Aspose.Email segítségével?**  
+A teljesítmény optimalizálása érdekében érdemes lehet kötegelt feldolgozást és hatékony adatszerkezeteket használni.
 
-3. **Hozzáadhatok mellékleteket az e-mailekhez a PST fájlban?**
-   - Igen, használhatod `MapiMessage` Módszerek mellékletek csatolására üzenetek hozzáadásakor.
+**Hozzáadhatok mellékleteket az e-mailekhez a PST fájlban?**  
+Igen, használhatod `MapiMessage` Módszerek mellékletek csatolására üzenetek hozzáadásakor.
 
-4. **Mi van, ha a licencem lejár fejlesztés közben?**
-   - Folytassa a tesztelést korlátozott ideig elérhető ingyenes próbaverzióval, és fontolja meg egy kiterjesztett licenc megvásárlását a megszakítás nélküli hozzáférés érdekében.
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Folytassa a tesztelést korlátozott ideig elérhető ingyenes próbaverzióval, és fontolja meg egy kiterjesztett licenc megvásárlását a megszakítás nélküli hozzáférés érdekében.
 
-5. **Hogyan migrálhatok adatokat egyik PST fájlból a másikba?**
-   - Töltsd be mind a forrás-, mind a cél PST fájlokat, majd vidd át az elemeket az Aspose.Email API metódusaival.
+**Hogyan migrálhatok adatokat egyik PST fájlból a másikba?**  
+Töltsd be mind a forrás-, mind a cél PST fájlokat, majd vidd át az elemeket az Aspose.Email API metódusaival.
 
 ## Erőforrás
 

@@ -131,16 +131,21 @@ Anda telah mempelajari cara terhubung ke Exchange Web Service menggunakan Aspose
 Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur tambahan yang ditawarkan oleh Aspose.Email, seperti mengirim email atau berinteraksi dengan item kalender.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka untuk mengelola fungsi email, termasuk menghubungkan ke EWS dalam aplikasi C#.
-2. **Bisakah saya menggunakan ini di Windows dan Linux?**
-   - Ya, Aspose.Email mendukung kedua platform karena bekerja dengan .NET.
-3. **Apa persyaratan sistem untuk menggunakan Aspose.Email?**
-   - Versi .NET Framework atau Core yang kompatibel diperlukan beserta akses ke IDE yang didukung seperti Visual Studio.
-4. **Apakah ada biaya yang dikenakan untuk menggunakan Aspose.Email?**
-   - Mulailah dengan uji coba gratis, tetapi pembelian lisensi diperlukan untuk penggunaan selanjutnya.
-5. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke EWS?**
-   - Pastikan kredensial Anda benar dan akun memiliki izin yang memadai di server Exchange.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka untuk mengelola fungsi email, termasuk menghubungkan ke EWS dalam aplikasi C#.
+
+**Bisakah saya menggunakan ini di Windows dan Linux?**  
+Ya, Aspose.Email mendukung kedua platform karena bekerja dengan .NET.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Email?**  
+Versi .NET Framework atau Core yang kompatibel diperlukan beserta akses ke IDE yang didukung seperti Visual Studio.
+
+**Apakah ada biaya yang dikenakan untuk menggunakan Aspose.Email?**  
+Mulailah dengan uji coba gratis, tetapi pembelian lisensi diperlukan untuk penggunaan selanjutnya.
+
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke EWS?**  
+Pastikan kredensial Anda benar dan akun memiliki izin yang memadai di server Exchange.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

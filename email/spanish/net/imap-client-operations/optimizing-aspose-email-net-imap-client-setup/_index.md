@@ -134,15 +134,21 @@ Siguiendo esta guía, ha aprendido a configurar y optimizar eficazmente el clien
 ### Próximos pasos
 Continúe explorando funcionalidades adicionales dentro de Aspose.Email para .NET revisando su extensa documentación y experimentando con diferentes configuraciones adaptadas a sus necesidades.
 ## Sección de preguntas frecuentes
-1. **¿Cómo obtengo una licencia para Aspose.Email?**
-   - Puede comenzar con una prueba gratuita o comprar una licencia completa en [Sitio web de Aspose](https://purchase.aspose.com/buy).
-2. **¿Cuáles son los problemas comunes al configurar clientes IMAP?**
-   - Los problemas comunes incluyen detalles de servidor incorrectos, protocolos de cifrado no compatibles y restricciones de red.
-3. **¿Puedo utilizar Aspose.Email para .NET en aplicaciones comerciales?**
-   - Sí, pero necesitarás comprar una licencia para entornos de producción.
-4. **¿Cómo mejora el modo de conexión múltiple el rendimiento?**
-   - Permite procesar múltiples operaciones de correo electrónico simultáneamente, reduciendo el tiempo necesario para tareas masivas.
-5. **¿Qué debo hacer si falla mi conexión IMAP?**
-   - Verifique la configuración de red y asegúrese de que los datos del servidor sean correctos. Revise los registros para ver si hay mensajes de error específicos.
+
+**¿Cómo obtengo una licencia para Aspose.Email?**  
+Puede comenzar con una prueba gratuita o comprar una licencia completa en [Sitio web de Aspose](https://purchase.aspose.com/buy).
+
+**¿Cuáles son los problemas comunes al configurar clientes IMAP?**  
+Los problemas comunes incluyen detalles de servidor incorrectos, protocolos de cifrado no compatibles y restricciones de red.
+
+**¿Puedo utilizar Aspose.Email para .NET en aplicaciones comerciales?**  
+Sí, pero necesitarás comprar una licencia para entornos de producción.
+
+**¿Cómo mejora el modo de conexión múltiple el rendimiento?**  
+Permite procesar múltiples operaciones de correo electrónico simultáneamente, reduciendo el tiempo necesario para tareas masivas.
+
+**¿Qué debo hacer si falla mi conexión IMAP?**  
+Verifique la configuración de red y asegúrese de que los datos del servidor sean correctos. Revise los registros para ver si hay mensajes de error específicos.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net)

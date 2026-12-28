@@ -134,16 +134,20 @@ Artık Aspose.Email for Java kullanarak bir dağıtım listesinin nasıl oluştu
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Email nedir?**
-   - Java uygulamalarında e-posta işleme görevleri için kapsamlı bir kütüphane.
-2. **Maven kullanarak Java için Aspose.Email'i nasıl yüklerim?**
-   - Bağımlılığınızı ekleyin `pom.xml` Yukarıda gösterildiği gibi.
-3. **Büyük ölçekli e-posta yönetimi için Aspose.Email'i kullanabilir miyim?**
-   - Evet, toplu operasyonları etkin bir şekilde yönetecek şekilde tasarlanmıştır.
-4. **Performansı optimize etmek için nelere dikkat etmeliyim?**
-   - Bellek kullanımını yönetin ve liste boyutlarını makul tutun.
-5. **Aspose.Email for Java kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) ve detaylı rehberler ve güncellemeler için indirme sayfasını ziyaret edin.
+**Java için Aspose.Email nedir?**  
+Java uygulamalarında e-posta işleme görevleri için kapsamlı bir kütüphane.
+
+**Maven kullanarak Java için Aspose.Email'i nasıl yüklerim?**  
+Bağımlılığınızı ekleyin `pom.xml` Yukarıda gösterildiği gibi.
+
+**Büyük ölçekli e-posta yönetimi için Aspose.Email'i kullanabilir miyim?**  
+Evet, toplu operasyonları etkin bir şekilde yönetecek şekilde tasarlanmıştır.
+
+**Performansı optimize etmek için nelere dikkat etmeliyim?**  
+Bellek kullanımını yönetin ve liste boyutlarını makul tutun.
+
+**Aspose.Email for Java kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) ve detaylı rehberler ve güncellemeler için indirme sayfasını ziyaret edin.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose E-posta Java Belgeleri](https://reference.aspose.com/email/java/).

@@ -238,21 +238,19 @@ A2: Có, bạn có thể bắt đầu với bản dùng thử miễn phí. Tuy n
 A3: Aspose.Email hỗ trợ chuyển đổi giữa hầu hết các định dạng phổ biến — bao gồm EML, MSG và MHTML — nhưng hãy kiểm tra hỗ trợ định dạng cụ thể trong [documentation](https://reference.aspose.com/email/java/).
 
 **Q4: Làm thế nào để khắc phục lỗi file‑not‑found với Aspose.Email?**  
-A5: Kiểm tra lại các đường dẫn tệp bạn truyền vào API, đảm bảo các tệp tồn tại và quá trình thực thi có quyền đọc/ghi đối với các thư mục đó.
+A4: Kiểm tra lại các đường dẫn tệp bạn truyền vào API, đảm bảo các tệp tồn tại và quá trình thực thi có quyền đọc/ghi đối với các thư mục đó.
 
 **Q5: Cách tốt nhất để xử lý các tệp đính kèm lớn với Aspose.Email là gì?**  
 A5: Xử lý các tệp đính kèm bằng các stream hoặc phần nhỏ hơn, và luôn luôn đóng stream kịp thời. Điều này giảm áp lực bộ nhớ và ngăn ngừa `OutOfMemoryError`.
 
-## Các câu hỏi thường gặp (bổ sung)
+**Q6: Aspose.Email có tự động loại bỏ TNEF khi chuyển đổi sang EML không?**  
+A6: Không. Mặc định, dữ liệu TNEF được bảo tồn. Bạn có thể điều khiển hành vi này bằng `MailConversionOptions.setConvertAsTnef`.
 
-**Q: Aspose.Email có tự động loại bỏ TNEF khi chuyển đổi sang EML không?**  
-A: Không. Mặc định, dữ liệu TNEF được bảo tồn. Bạn có thể điều khiển hành vi này bằng `MailConversionOptions.setConvertAsTnef`.
+**Q7: Tôi có thể lập trình liệt kê tất cả các tệp đính kèm trong một tin nhắn đã tải không?**  
+A7: Có — sử dụng `mail.getAttachments()` để trả về một collection bạn có thể duyệt.
 
-**Q: Tôi có thể lập trình liệt kê tất cả các tệp đính kèm trong một tin nhắn đã tải không?**  
-A: Có — sử dụng `mail.getAttachments()` để trả về một collection bạn có thể duyệt.
-
-**Q: Có cách nào để chuyển đổi hàng loạt các tệp msg sang eml trong một lần chạy không?**  
-A: Chắc chắn. Lặp qua các tệp, áp dụng các bước chuyển đổi đã trình bày ở trên, và lưu mỗi kết quả.
+**Q8: Có cách nào để chuyển đổi hàng loạt các tệp msg sang eml trong một lần chạy không?**  
+A8: Chắc chắn. Lặp qua các tệp, áp dụng các bước chuyển đổi đã trình bày ở trên, và lưu mỗi kết quả.
 
 **Các tài nguyên liên quan:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Download a temporary license from the Aspose.Email Java releases page: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 

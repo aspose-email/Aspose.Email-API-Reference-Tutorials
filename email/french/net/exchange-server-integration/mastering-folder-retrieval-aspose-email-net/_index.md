@@ -104,16 +104,22 @@ Lorsque vous travaillez avec Aspose.Email, il est important de prendre en compte
 Dans ce tutoriel, vous avez appris à récupérer efficacement les informations d'un dossier sur un serveur Exchange à l'aide d'Aspose.Email pour .NET avec prise en charge de la pagination. Vous avez exploré la configuration de l'environnement, la connexion au serveur et la mise en œuvre de la pagination pour des performances optimales. 
 **Prochaines étapes :** Expérimentez davantage en intégrant ces fonctionnalités dans des applications plus grandes ou en explorant des fonctionnalités supplémentaires au sein de la bibliothèque Aspose.Email.
 ## Section FAQ
-1. **Comment Aspose.Email gère-t-il les grands ensembles de données ?**
-   - En utilisant la prise en charge de la pagination, il gère efficacement les grandes listes de dossiers pour éviter la surcharge de la mémoire.
-2. **Puis-je utiliser Aspose.Email pour .NET dans une application Web ?**
-   - Oui, il est suffisamment polyvalent pour les applications de bureau et Web.
-3. **Quelle est la configuration système requise pour utiliser Aspose.Email ?**
-   - Il nécessite .NET Framework 4.6 ou supérieur ou .NET Core/5+.
-4. **Existe-t-il un moyen de tester Aspose.Email sans acheter ?**
-   - Une licence temporaire vous permet d'évaluer ses fonctionnalités avant de vous engager dans un achat.
-5. **Comment puis-je résoudre les problèmes de connexion avec le serveur Exchange ?**
-   - Assurez-vous que les URL de serveur, les informations d’identification et les configurations réseau correctes sont utilisées.
+
+**Comment Aspose.Email gère-t-il les grands ensembles de données ?**  
+En utilisant la prise en charge de la pagination, il gère efficacement les grandes listes de dossiers pour éviter la surcharge de la mémoire.
+
+**Puis-je utiliser Aspose.Email pour .NET dans une application Web ?**  
+Oui, il est suffisamment polyvalent pour les applications de bureau et Web.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Email ?**  
+Il nécessite .NET Framework 4.6 ou supérieur ou .NET Core/5+.
+
+**Existe-t-il un moyen de tester Aspose.Email sans acheter ?**  
+Une licence temporaire vous permet d'évaluer ses fonctionnalités avant de vous engager dans un achat.
+
+**Comment puis-je résoudre les problèmes de connexion avec le serveur Exchange ?**  
+Assurez-vous que les URL de serveur, les informations d’identification et les configurations réseau correctes sont utilisées.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
 - [Télécharger Aspose.Email pour .NET](https://releases.aspose.com/email/net/)

@@ -176,11 +176,15 @@ Sikeresen elvégezted a POP3 kliens inicializálását, az üzenetek listázás�
 Készen áll a megoldás bevezetésére? Látogassa meg a következőt: [Aspose letöltési oldal](https://releases.aspose.com/email/java/) hogy elkezdhesd!
 
 ## GYIK szekció
-1. **Mi a POP3, és miért érdemes használni Javával?**
-   A POP3 (Post Office Protocol 3) lehetővé teszi az e-mail kliensek számára, hogy üzeneteket kérjenek le egy szerverről. Az Aspose.Email használata Java-ban robusztus és biztonságos módszereket kínál az e-mailek programozott kezelésére.
-2. **Lekérhetem az összes e-mailt egyszerre sorszámok vagy egyedi azonosítók használatával?**
-   Igen, kötegelt kéréseket is küldhetsz a rendelkezésre álló azonosítók alapján, hogy egyszerre több e-mailt is lekérj, de vedd figyelembe a hálózati és memóriakorlátokat.
-3. **Milyen korlátai vannak a POP3-nak az IMAP-hoz képest?**
-   Az IMAP-pal ellentétben a POP3-at jellemzően üzenetek letöltésére használják a szerverrel való kapcsolat fenntartása nélkül; nem támogatja a mappaszinkronizálást vagy az üzenetek eszközök közötti szálkezelését.
-4. **Hogyan kezeljem a hibákat az e-mailek lekérése során?**
-   Implementáljon try-catch blokkokat a hálózati műveletek köré a kivételek szabályos kezelése és a hibaadatok naplózása érdekében.
+
+**Mi a POP3, és miért érdemes használni Javával?**  
+A POP3 (Post Office Protocol 3) lehetővé teszi az e-mail kliensek számára, hogy üzeneteket kérjenek le egy szerverről. Az Aspose.Email használata Java-ban robusztus és biztonságos módszereket kínál az e-mailek programozott kezelésére.
+
+**Lekérhetem az összes e-mailt egyszerre sorszámok vagy egyedi azonosítók használatával?**  
+Igen, kötegelt kéréseket is küldhetsz a rendelkezésre álló azonosítók alapján, hogy egyszerre több e-mailt is lekérj, de vedd figyelembe a hálózati és memóriakorlátokat.
+
+**Milyen korlátai vannak a POP3-nak az IMAP-hoz képest?**  
+Az IMAP-pal ellentétben a POP3-at jellemzően üzenetek letöltésére használják a szerverrel való kapcsolat fenntartása nélkül; nem támogatja a mappaszinkronizálást vagy az üzenetek eszközök közötti szálkezelését.
+
+**Hogyan kezeljem a hibákat az e-mailek lekérése során?**  
+Implementáljon try-catch blokkokat a hálózati műveletek köré a kivételek szabályos kezelése és a hibaadatok naplózása érdekében.

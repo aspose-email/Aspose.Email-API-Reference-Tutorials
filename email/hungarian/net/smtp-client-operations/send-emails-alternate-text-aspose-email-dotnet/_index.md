@@ -153,20 +153,20 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektedben? Prób�
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek licencet az Aspose.Emailhez?**
-   - Az Aspose weboldalán keresztül vásárolhat, ideiglenes próbaverziót igényelhet, vagy ingyenes ideiglenes licencet kérhet.
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Az Aspose weboldalán keresztül vásárolhat, ideiglenes próbaverziót igényelhet, vagy ingyenes ideiglenes licencet kérhet.
 
-2. **Küldhetek HTML e-maileket az Aspose.Email segítségével?**
-   - Igen, egy létrehozásával `AlternateView` HTML tartalommal és az e-mail üzenetbe való beillesztéssel.
+**Küldhetek HTML e-maileket az Aspose.Email segítségével?**  
+Igen, egy létrehozásával `AlternateView` HTML tartalommal és az e-mail üzenetbe való beillesztéssel.
 
-3. **Milyen gyakori problémák merülnek fel az SmtpClient konfigurálásakor?**
-   - A helytelen szerveradatok vagy hitelesítési adatok gyakran kapcsolódási hibákhoz vezetnek.
+**Milyen gyakori problémák merülnek fel az SmtpClient konfigurálásakor?**  
+A helytelen szerveradatok vagy hitelesítési adatok gyakran kapcsolódási hibákhoz vezetnek.
 
-4. **Alkalmas az Aspose.Email nagy mennyiségű e-mail küldésére?**
-   - Igen, megfelelő konfigurációval és optimalizálással hatékonyan képes kezelni a nagy mennyiségeket.
+**Alkalmas az Aspose.Email nagy mennyiségű e-mail küldésére?**  
+Igen, megfelelő konfigurációval és optimalizálással hatékonyan képes kezelni a nagy mennyiségeket.
 
-5. **Hogyan tudok hibakeresni a sikertelen e-mail-küldéseket?**
-   - Ellenőrizze a kivételnaplókat, és győződjön meg arról, hogy az SMTP-beállításai helyesek. Szükség szerint módosítsa a konfigurációkat.
+**Hogyan tudok hibakeresni a sikertelen e-mail-küldéseket?**  
+Ellenőrizze a kivételnaplókat, és győződjön meg arról, hogy az SMTP-beállításai helyesek. Szükség szerint módosítsa a konfigurációkat.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

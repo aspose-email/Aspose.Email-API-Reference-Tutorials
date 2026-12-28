@@ -187,9 +187,12 @@ Siguiendo este tutorial, aprendió a implementar excepciones personalizadas para
 ¿Listo para dar el siguiente paso? ¡Implementa estas estrategias en tus proyectos y disfruta de una gestión de correo electrónico optimizada!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una excepción personalizada en .NET?**
-   - Un mecanismo de manejo de errores definido por el usuario y adaptado a escenarios específicos.
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET para agregar el paquete a su proyecto.
-3. **¿Puedo usar Aspose.Email con versiones anteriores de .NET Framework?**
-   - Sí, pero asegúrese de la compatibilidad consultando la documentación de la biblioteca.
+
+**¿Qué es una excepción personalizada en .NET?**  
+Un mecanismo de manejo de errores definido por el usuario y adaptado a escenarios específicos.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET para agregar el paquete a su proyecto.
+
+**¿Puedo usar Aspose.Email con versiones anteriores de .NET Framework?**  
+Sí, pero asegúrese de la compatibilidad consultando la documentación de la biblioteca.

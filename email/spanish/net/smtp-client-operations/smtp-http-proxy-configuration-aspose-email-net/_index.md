@@ -126,16 +126,22 @@ mailMessage.Dispose();
 Siguiendo esta guía, ha configurado correctamente un proxy HTTP para la comunicación SMTP mediante Aspose.Email en .NET. Esta configuración permite que sus aplicaciones envíen correos electrónicos de forma fiable incluso en redes con restricciones.
 Para mejorar aún más sus habilidades, considere explorar características adicionales de la biblioteca Aspose.Email e integrarlas en flujos de trabajo de correo electrónico más complejos.
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo la autenticación del proxy?**
-   - Si su proxy requiere autenticación, especifique las credenciales del usuario al crear el proxy. `HttpProxy` instancia.
-2. **¿Qué debo hacer si no se envían los correos electrónicos?**
-   - Verifique los detalles del servidor SMTP, verifique la conectividad de la red y asegúrese de que la configuración del proxy sea correcta.
-3. **¿Puede Aspose.Email gestionar archivos adjuntos en correos electrónicos?**
-   - Sí, puedes agregar archivos adjuntos a tu `MailMessage` instancias antes de enviarlas.
-4. **¿Hay alguna manera de enviar correos electrónicos masivos de manera eficiente?**
-   - Considere técnicas de procesamiento por lotes y monitoree el uso de la red para lograr un rendimiento óptimo.
-5. **¿Cuáles son las opciones de licencia disponibles con Aspose.Email?**
-   - Puede comenzar con una prueba gratuita, obtener una licencia temporal o comprar una licencia completa según sus necesidades.
+
+**¿Cómo manejo la autenticación del proxy?**  
+Si su proxy requiere autenticación, especifique las credenciales del usuario al crear el proxy. `HttpProxy` instancia.
+
+**¿Qué debo hacer si no se envían los correos electrónicos?**  
+Verifique los detalles del servidor SMTP, verifique la conectividad de la red y asegúrese de que la configuración del proxy sea correcta.
+
+**¿Puede Aspose.Email gestionar archivos adjuntos en correos electrónicos?**  
+Sí, puedes agregar archivos adjuntos a tu `MailMessage` instancias antes de enviarlas.
+
+**¿Hay alguna manera de enviar correos electrónicos masivos de manera eficiente?**  
+Considere técnicas de procesamiento por lotes y monitoree el uso de la red para lograr un rendimiento óptimo.
+
+**¿Cuáles son las opciones de licencia disponibles con Aspose.Email?**  
+Puede comenzar con una prueba gratuita, obtener una licencia temporal o comprar una licencia completa según sus necesidades.
+
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
 - [Descargar la última versión](https://releases.aspose.com/email/net/)

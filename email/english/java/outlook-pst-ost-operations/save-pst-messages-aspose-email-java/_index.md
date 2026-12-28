@@ -185,20 +185,20 @@ Experiment with different configurations and explore additional features of Aspo
 
 ## FAQ Section
 
-1. **How do I handle large PST files efficiently?**
-   - Use streaming techniques to process messages in batches, reducing memory overhead.
+**How do I handle large PST files efficiently?**  
+Use streaming techniques to process messages in batches, reducing memory overhead.
 
-2. **Can I save emails from folders other than 'myInbox'?**
-   - Yes, adjust the folder path in your code to access different subfolders.
+**Can I save emails from folders other than 'myInbox'?**  
+Yes, adjust the folder path in your code to access different subfolders.
 
-3. **What if a message subject contains invalid file name characters?**
-   - Implement sanitization logic to replace or remove invalid characters before using them as filenames.
+**What if a message subject contains invalid file name characters?**  
+Implement sanitization logic to replace or remove invalid characters before using them as filenames.
 
-4. **How do I handle exceptions when saving messages?**
-   - Use try-catch blocks around file operations and log errors for troubleshooting.
+**How do I handle exceptions when saving messages?**  
+Use try-catch blocks around file operations and log errors for troubleshooting.
 
-5. **Is Aspose.Email suitable for enterprise applications?**
-   - Absolutely, its scalable architecture makes it ideal for large-scale email processing tasks.
+**Is Aspose.Email suitable for enterprise applications?**  
+Absolutely, its scalable architecture makes it ideal for large-scale email processing tasks.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

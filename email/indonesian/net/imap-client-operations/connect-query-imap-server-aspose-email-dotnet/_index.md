@@ -208,20 +208,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan be
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani batas waktu server IMAP?**
-   - Pastikan pengaturan jaringan memungkinkan koneksi yang stabil; sesuaikan nilai batas waktu jika perlu.
+**Bagaimana cara menangani batas waktu server IMAP?**  
+Pastikan pengaturan jaringan memungkinkan koneksi yang stabil; sesuaikan nilai batas waktu jika perlu.
 
-2. **Bisakah Aspose.Email digunakan dengan server IMAP nonstandar?**
-   - Ya, selama mereka mendukung protokol IMAP standar.
+**Bisakah Aspose.Email digunakan dengan server IMAP nonstandar?**  
+Ya, selama mereka mendukung protokol IMAP standar.
 
-3. **Apa keuntungan menggunakan Aspose.Email dibandingkan pustaka .NET asli?**
-   - Ia menawarkan serangkaian fitur yang lebih komprehensif dan lebih mudah diintegrasikan untuk tugas-tugas kompleks seperti pembuatan kueri.
+**Apa keuntungan menggunakan Aspose.Email dibandingkan pustaka .NET asli?**  
+Ia menawarkan serangkaian fitur yang lebih komprehensif dan lebih mudah diintegrasikan untuk tugas-tugas kompleks seperti pembuatan kueri.
 
-4. **Apakah ada dukungan untuk koneksi SSL/TLS?**
-   - Ya, Anda dapat mengonfigurasi `ImapClient` untuk menggunakan koneksi yang aman.
+**Apakah ada dukungan untuk koneksi SSL/TLS?**  
+Ya, Anda dapat mengonfigurasi `ImapClient` untuk menggunakan koneksi yang aman.
 
-5. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan pagination dan batasi jumlah pesan yang diproses per kueri.
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan pagination dan batasi jumlah pesan yang diproses per kueri.
 
 ## Sumber daya
 

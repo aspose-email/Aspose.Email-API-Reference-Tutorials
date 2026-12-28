@@ -143,11 +143,21 @@ Ao longo deste tutorial, você aprendeu a inicializar uma mensagem de e-mail usa
 Explore mais recursos do Aspose.Email mergulhando em seu [documentação](https://reference.aspose.com/email/net/). Tente implementar configurações diferentes para ver como elas afetam a entrega e o processamento de e-mails.
 
 ## Seção de perguntas frequentes
-1. **Como adiciono vários cabeçalhos personalizados?** Use o `Headers.Add` método para cada cabeçalho que você deseja incluir, garantindo nomes exclusivos.
-2. **O Aspose.Email pode manipular anexos?** Sim, ele suporta adicionar vários tipos de anexos por meio de seus recursos de gerenciamento de anexos.
-3. **Existe um limite para o tamanho do e-mail ao salvar com o Aspose.Email?** Embora os arquivos .msg tenham limites inerentes, geralmente em torno de 20-25 MB, gerenciar e-mails grandes com eficiência pode exigir técnicas de divisão ou compactação.
-4. **Como lidar com exceções no processamento de e-mails?** Implemente blocos try-catch para gerenciar erros com elegância durante os processos de criação e salvamento de e-mails.
-5. **Quais são algumas práticas recomendadas para usar o Aspose.Email com cabeçalhos personalizados?** Garanta que os cabeçalhos estejam em conformidade com os padrões RFC quando aplicável, evite a exposição de dados confidenciais e teste cuidadosamente em diferentes clientes de e-mail.
+
+**Como adiciono vários cabeçalhos personalizados?**  
+Use o `Headers.Add` método para cada cabeçalho que você deseja incluir, garantindo nomes exclusivos.
+
+**O Aspose.Email pode manipular anexos?**  
+Sim, ele suporta adicionar vários tipos de anexos por meio de seus recursos de gerenciamento de anexos.
+
+**Existe um limite para o tamanho do e-mail ao salvar com o Aspose.Email?**  
+Embora os arquivos .msg tenham limites inerentes, geralmente em torno de 20-25 MB, gerenciar e-mails grandes com eficiência pode exigir técnicas de divisão ou compactação.
+
+**Como lidar com exceções no processamento de e-mails?**  
+Implemente blocos try-catch para gerenciar erros com elegância durante os processos de criação e salvamento de e-mails.
+
+**Quais são algumas práticas recomendadas para usar o Aspose.Email com cabeçalhos personalizados?**  
+Garanta que os cabeçalhos estejam em conformidade com os padrões RFC quando aplicável, evite a exposição de dados confidenciais e teste cuidadosamente em diferentes clientes de e-mail.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

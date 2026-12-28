@@ -152,16 +152,20 @@ Bu kılavuzda, Aspose.Email for .NET kullanarak OLM dosyalarından mesajları na
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans edinmeyi düşünün.
-2. **Büyük OLM dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Nesneleri derhal elden çıkarmak ve verileri parçalar halinde işlemek gibi bellek yönetimi tekniklerini kullanın.
-3. **Aspose.Email'i diğer sistemlerle entegre etmenin en iyi yolu nedir?**
-   - Kusursuz entegrasyon için .NET'i destekleyen API'leri ve kütüphaneleri kullanın.
-4. **Alt klasörleri okurken herhangi bir sınırlama var mı?**
-   - Erişilen OLM dosyalarında uygun izinlerin ayarlandığından emin olun.
-5. **E-posta mesajlarını çıkardıktan sonra değiştirebilir miyim?**
-   - Evet, gerektiğinde değişiklikleri düzenlemek ve depolamaya geri kaydetmek için MapiMessage nesnelerini kullanın.
+**Lisans olmadan Aspose.Email'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans edinmeyi düşünün.
+
+**Büyük OLM dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Nesneleri derhal elden çıkarmak ve verileri parçalar halinde işlemek gibi bellek yönetimi tekniklerini kullanın.
+
+**Aspose.Email'i diğer sistemlerle entegre etmenin en iyi yolu nedir?**  
+Kusursuz entegrasyon için .NET'i destekleyen API'leri ve kütüphaneleri kullanın.
+
+**Alt klasörleri okurken herhangi bir sınırlama var mı?**  
+Erişilen OLM dosyalarında uygun izinlerin ayarlandığından emin olun.
+
+**E-posta mesajlarını çıkardıktan sonra değiştirebilir miyim?**  
+Evet, gerektiğinde değişiklikleri düzenlemek ve depolamaya geri kaydetmek için MapiMessage nesnelerini kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

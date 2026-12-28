@@ -136,9 +136,12 @@ Dans ce tutoriel, vous avez appris à charger et à accéder aux fichiers PST Ou
 **Prochaines étapes**:Implémentez cette solution dans vos propres projets ou explorez les fonctionnalités avancées offertes par Aspose.Email pour Java.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier PST ?**
-   - Un fichier PST (Personal Storage Table) est un format de données utilisé par Microsoft Outlook pour stocker des e-mails, des pièces jointes et d'autres éléments localement sur votre ordinateur.
-2. **Puis-je traiter plusieurs fichiers PST simultanément à l'aide d'Aspose.Email pour Java ?**
-   - Oui, gérez plusieurs fichiers PST en créant des fichiers séparés `PersonalStorage` instances pour chaque fichier et les traiter indépendamment.
-3. **Comment gérer des fichiers PST volumineux sans manquer de mémoire ?**
-   - Implémentez des stratégies de chargement paresseux et optimisez votre code pour traiter les données en morceaux plus petits plutôt que de tout charger en mémoire en une seule fois.
+
+**Qu'est-ce qu'un fichier PST ?**  
+Un fichier PST (Personal Storage Table) est un format de données utilisé par Microsoft Outlook pour stocker des e-mails, des pièces jointes et d'autres éléments localement sur votre ordinateur.
+
+**Puis-je traiter plusieurs fichiers PST simultanément à l'aide d'Aspose.Email pour Java ?**  
+Oui, gérez plusieurs fichiers PST en créant des fichiers séparés `PersonalStorage` instances pour chaque fichier et les traiter indépendamment.
+
+**Comment gérer des fichiers PST volumineux sans manquer de mémoire ?**  
+Implémentez des stratégies de chargement paresseux et optimisez votre code pour traiter les données en morceaux plus petits plutôt que de tout charger en mémoire en une seule fois.

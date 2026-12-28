@@ -122,16 +122,20 @@ Ontdek de verdere functies van Aspose.Email voor .NET om de mogelijkheden van uw
 
 ## FAQ-sectie
 
-1. **Wat is een OFT-bestand?**
-   - Een Outlook-sjabloonbestand dat wordt gebruikt voor het maken van gestandaardiseerde e-mailsjablonen.
-2. **Kan ik de geladen sjabloon programmatisch wijzigen?**
-   - Ja, eenmaal geladen in een `MailMessage`, kunt u velden en eigenschappen naar wens bewerken.
-3. **Hoe ga ik om met fouten bij het laden van sjablonen?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren die verband houden met toegang tot bestanden of problemen met de opmaak.
-4. **Is Aspose.Email voor .NET compatibel met alle Outlook-versies?**
-   - Het ondersteunt verschillende e-mailformaten, maar de compatibiliteit kan variëren afhankelijk van de specifieke functies die in uw OFT-bestanden worden gebruikt.
-5. **Waar kan ik meer informatie over Aspose.Email vinden?**
-   - Bezoek hun [documentatiepagina](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en API-referenties.
+**Wat is een OFT-bestand?**  
+Een Outlook-sjabloonbestand dat wordt gebruikt voor het maken van gestandaardiseerde e-mailsjablonen.
+
+**Kan ik de geladen sjabloon programmatisch wijzigen?**  
+Ja, eenmaal geladen in een `MailMessage`, kunt u velden en eigenschappen naar wens bewerken.
+
+**Hoe ga ik om met fouten bij het laden van sjablonen?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren die verband houden met toegang tot bestanden of problemen met de opmaak.
+
+**Is Aspose.Email voor .NET compatibel met alle Outlook-versies?**  
+Het ondersteunt verschillende e-mailformaten, maar de compatibiliteit kan variëren afhankelijk van de specifieke functies die in uw OFT-bestanden worden gebruikt.
+
+**Waar kan ik meer informatie over Aspose.Email vinden?**  
+Bezoek hun [documentatiepagina](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 

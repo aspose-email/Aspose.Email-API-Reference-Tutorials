@@ -177,20 +177,20 @@ Bu çözümleri uygulamaya hazır mısınız? Bugün Aspose.Email kütüphanesin
 
 ## SSS Bölümü
 
-1. **MAPI eki nedir?**
-   - MAPI eki, gömülü mesajlar veya belgeler de dahil olmak üzere çeşitli veri türlerini içerebilen bir e-posta mesajının bir parçasıdır.
-  
-2. **Aspose.Email ile çok sayıda e-postayı verimli bir şekilde nasıl yönetebilirim?**
-   - Kaynakları etkili bir şekilde yönetmek için toplu işleme tekniklerini kullanın ve dosya işlemeyi optimize edin.
+**MAPI eki nedir?**  
+MAPI eki, gömülü mesajlar veya belgeler de dahil olmak üzere çeşitli veri türlerini içerebilen bir e-posta mesajının bir parçasıdır.
 
-3. **Aspose.Email kullanarak gömülü olmayan ekleri okuyabilir miyim?**
-   - Evet, Aspose.Email MAPI mesajlarındaki her türlü eki okumayı destekler.
-  
-4. **Aspose.Email için ücretsiz deneme lisansının sınırlamaları nelerdir?**
-   - Ücretsiz deneme, söz konusu süre içinde erişilebilen API çağrıları ve özellikler üzerinde kullanım sınırlamaları getirebilir.
+**Aspose.Email ile çok sayıda e-postayı verimli bir şekilde nasıl yönetebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için toplu işleme tekniklerini kullanın ve dosya işlemeyi optimize edin.
 
-5. **Aspose.Email'i diğer sistemlerle nasıl entegre edebilirim?**
-   - Mevcut e-posta işleme, CRM veya veri yönetim sistemleriyle entegrasyonlar oluşturmak için Aspose'un güçlü .NET API'lerini kullanın.
+**Aspose.Email kullanarak gömülü olmayan ekleri okuyabilir miyim?**  
+Evet, Aspose.Email MAPI mesajlarındaki her türlü eki okumayı destekler.
+
+**Aspose.Email için ücretsiz deneme lisansının sınırlamaları nelerdir?**  
+Ücretsiz deneme, söz konusu süre içinde erişilebilen API çağrıları ve özellikler üzerinde kullanım sınırlamaları getirebilir.
+
+**Aspose.Email'i diğer sistemlerle nasıl entegre edebilirim?**  
+Mevcut e-posta işleme, CRM veya veri yönetim sistemleriyle entegrasyonlar oluşturmak için Aspose'un güçlü .NET API'lerini kullanın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

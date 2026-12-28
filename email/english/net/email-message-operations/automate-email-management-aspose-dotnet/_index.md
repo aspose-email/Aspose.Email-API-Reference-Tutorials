@@ -174,20 +174,20 @@ For further exploration, consider integrating these functionalities with CRM sys
 
 ## FAQ Section
 
-**Q1: How do I authenticate if my credentials are incorrect?**
-- Ensure you have the correct username and password. Use a secure method to store and retrieve credentials.
+**Q1: How do I authenticate if my credentials are incorrect?**  
+Ensure you have the correct username and password. Use a secure method to store and retrieve credentials.
 
-**Q2: What should I do if `MoveMessageToFolder` fails?**
-- Verify that both source and destination URIs are valid, and check for sufficient permissions.
+**Q2: What should I do if `MoveMessageToFolder` fails?**  
+Verify that both source and destination URIs are valid, and check for sufficient permissions.
 
-**Q3: Can I filter emails by date using Aspose.Email?**
-- Yes, use properties like `ReceivedTime` to filter messages based on the received date.
+**Q3: Can I filter emails by date using Aspose.Email?**  
+Yes, use properties like `ReceivedTime` to filter messages based on the received date.
 
-**Q4: Is there a limit to how many emails I can process at once?**
-- While there is no hard limit, optimizing batch sizes helps in managing performance effectively.
+**Q4: Is there a limit to how many emails I can process at once?**  
+While there is no hard limit, optimizing batch sizes helps in managing performance effectively.
 
-**Q5: Where can I find more examples of Aspose.Email capabilities?**
-- Visit [Aspose Documentation](https://reference.aspose.com/email/net/) for comprehensive guides and code samples.
+**Q5: Where can I find more examples of Aspose.Email capabilities?**  
+Visit [Aspose Documentation](https://reference.aspose.com/email/net/) for comprehensive guides and code samples.
 
 ## Resources
 To delve deeper into Aspose.Email's functionalities, explore the following resources:

@@ -137,20 +137,21 @@ Daha fazla keşif için, [Aspose belgeleri](https://reference.aspose.com/email/n
 - İş akışınızı otomatikleştirmek için bu çözümü daha büyük uygulamalara entegre edin.
 
 ## SSS Bölümü
-**S1: Gmail dışındaki IMAP sunucularına bağlanabilir miyim?**
-- Evet, yapabilirsiniz. Sadece şunu değiştirin: `Host` parametre içinde `ImapClient` yapılandırma.
 
-**S2: Ağ sorunları nedeniyle bağlantım kesilirse ne olur?**
-- İnternet bağlantınızın kararlı olduğundan emin olun. Sorunlar devam ederse, sunucu kullanılabilirliğini doğrulayın.
+**S1: Gmail dışındaki IMAP sunucularına bağlanabilir miyim?**  
+Evet, yapabilirsiniz. Sadece şunu değiştirin: `Host` parametre içinde `ImapClient` yapılandırma.
 
-**S3: SSL/TLS bağlantılarını manuel olarak nasıl yönetebilirim?**
-- Kullanmak `SecurityOptions.SSLImplicit` veya `SecurityOptions.SSLOnConnect` Güvenlik ayarlarının manuel olarak kontrol edilebilmesi için.
+**S2: Ağ sorunları nedeniyle bağlantım kesilirse ne olur?**  
+İnternet bağlantınızın kararlı olduğundan emin olun. Sorunlar devam ederse, sunucu kullanılabilirliğini doğrulayın.
 
-**S4: Aynı anda silebileceğim klasör sayısında bir sınırlama var mı?**
-- Belirli bir sınır yok ancak toplu işlemler gerçekleştirirken sunucu yükünü ve yanıt sürelerini göz önünde bulundurun.
+**S3: SSL/TLS bağlantılarını manuel olarak nasıl yönetebilirim?**  
+Kullanmak `SecurityOptions.SSLImplicit` veya `SecurityOptions.SSLOnConnect` Güvenlik ayarlarının manuel olarak kontrol edilebilmesi için.
 
-**S5: Aspose.Email'i ticari projelerde kullanabilir miyim?**
-- Evet. Uygun bir lisans edinin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
+**S4: Aynı anda silebileceğim klasör sayısında bir sınırlama var mı?**  
+Belirli bir sınır yok ancak toplu işlemler gerçekleştirirken sunucu yükünü ve yanıt sürelerini göz önünde bulundurun.
+
+**S5: Aspose.Email'i ticari projelerde kullanabilir miyim?**  
+Evet. Uygun bir lisans edinin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

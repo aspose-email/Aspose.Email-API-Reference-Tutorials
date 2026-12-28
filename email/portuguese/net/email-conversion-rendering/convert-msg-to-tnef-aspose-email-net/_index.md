@@ -134,20 +134,20 @@ Pronto para começar a implementar? Mergulhe mais fundo no [Documentação do As
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o formato TNEF?**
-   - TNEF é um formato que encapsula mensagens de e-mail para manter propriedades em diferentes clientes de e-mail, garantindo uma aparência consistente.
+**Para que é usado o formato TNEF?**  
+TNEF é um formato que encapsula mensagens de e-mail para manter propriedades em diferentes clientes de e-mail, garantindo uma aparência consistente.
 
-2. **O Aspose.Email pode lidar com grandes lotes de e-mails com eficiência?**
-   - Sim, com gerenciamento de memória adequado e processamento assíncrono, ele pode lidar com grandes volumes de forma eficaz.
+**O Aspose.Email pode lidar com grandes lotes de e-mails com eficiência?**  
+Sim, com gerenciamento de memória adequado e processamento assíncrono, ele pode lidar com grandes volumes de forma eficaz.
 
-3. **A versão de teste gratuita é suficiente para fins de teste?**
-   - Com certeza! O teste gratuito oferece acesso total aos recursos, tornando-o ideal para avaliação.
+**A versão de teste gratuita é suficiente para fins de teste?**  
+Com certeza! O teste gratuito oferece acesso total aos recursos, tornando-o ideal para avaliação.
 
-4. **Como faço para solicitar uma licença temporária?**
-   - Aplique sua licença temporária seguindo as instruções no [Documentação Aspose](https://purchase.aspose.com/temporary-license/).
+**Como faço para solicitar uma licença temporária?**  
+Aplique sua licença temporária seguindo as instruções no [Documentação Aspose](https://purchase.aspose.com/temporary-license/).
 
-5. **Quais são algumas armadilhas comuns durante a conversão?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e trate as exceções para detectar quaisquer problemas com acesso ou conteúdo dos arquivos.
+**Quais são algumas armadilhas comuns durante a conversão?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e trate as exceções para detectar quaisquer problemas com acesso ou conteúdo dos arquivos.
 
 ## Recursos
 

@@ -144,11 +144,21 @@ Az Aspose.Email for Java többkapcsolatos és egykapcsolatos módjai közötti k
 A következő lépések magukban foglalhatják ezen optimalizálások integrálását nagyobb rendszerekbe, vagy az Aspose.Email egyéb funkcióinak feltárását a teljesítmény további növelése érdekében.
 
 ## GYIK szekció
-1. **Mi a különbség a többkapcsolatos és az egykapcsolatos módok között?** A többkapcsolatos mód egyszerre több kapcsolatot használ a gyorsabb adatlekérés érdekében, míg az egykapcsolatos mód egyszerre csak egy kapcsolatot használ.
-2. **Hogyan tudom beállítani az Aspose.Emailt Mavennel?** Adja hozzá a megadott függőséget a `pom.xml`.
-3. **Kipróbálhatom az Aspose.Emailt a vásárlás előtt?** Igen, tölts le egy ingyenes próbaverziót a kiadási oldalukról.
-4. **Milyen teljesítménynövekedésre számíthatok a többkapcsolatos móddal?** Ez a szerver és a hálózati feltételektől függ, de általában gyorsabb adathozzáférést eredményez.
-5. **Vannak-e speciális követelmények a többkapcsolatos mód használatára?** A POP3-kiszolgálónak támogatnia kell több egyidejű kapcsolatot.
+
+**Mi a különbség a többkapcsolatos és az egykapcsolatos módok között?**  
+A többkapcsolatos mód egyszerre több kapcsolatot használ a gyorsabb adatlekérés érdekében, míg az egykapcsolatos mód egyszerre csak egy kapcsolatot használ.
+
+**Hogyan tudom beállítani az Aspose.Emailt Mavennel?**  
+Adja hozzá a megadott függőséget a `pom.xml`.
+
+**Kipróbálhatom az Aspose.Emailt a vásárlás előtt?**  
+Igen, tölts le egy ingyenes próbaverziót a kiadási oldalukról.
+
+**Milyen teljesítménynövekedésre számíthatok a többkapcsolatos móddal?**  
+Ez a szerver és a hálózati feltételektől függ, de általában gyorsabb adathozzáférést eredményez.
+
+**Vannak-e speciális követelmények a többkapcsolatos mód használatára?**  
+A POP3-kiszolgálónak támogatnia kell több egyidejű kapcsolatot.
 
 ## Erőforrás
 - [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)

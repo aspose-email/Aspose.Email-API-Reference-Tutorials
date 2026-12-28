@@ -100,16 +100,22 @@ Bạn đã học thành công cách tạo và chuyển đổi email bằng Aspos
 - Hãy thử tích hợp giải pháp này vào ứng dụng .NET hiện tại của bạn.
 - Khám phá các chức năng bổ sung do Aspose.Email cung cấp để nâng cao khả năng xử lý email của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp đính kèm lớn như thế nào?**
-   - Sử dụng `Attachment` phân loại và quản lý tài nguyên một cách khôn ngoan.
-2. **Aspose.Email có thể hoạt động với email HTML không?**
-   - Vâng, thiết lập `IsBodyHtml = true` trên `MailMessage`.
-3. **Còn vấn đề mã hóa email thì sao?**
-   - Chỉ định mã hóa ký tự nếu bạn gặp sự cố với các ký tự không chuẩn.
-4. **Làm thế nào để khắc phục lỗi chuyển đổi?**
-   - Kiểm tra xem có bất kỳ sự phụ thuộc nào bị thiếu hoặc đường dẫn tệp không chính xác không.
-5. **Aspose.Email có thể xử lý hoạt động gửi email hàng loạt không?**
-   - Có, nó được tối ưu hóa để xử lý khối lượng email lớn một cách hiệu quả.
+
+**Tôi phải xử lý các tệp đính kèm lớn như thế nào?**  
+Sử dụng `Attachment` phân loại và quản lý tài nguyên một cách khôn ngoan.
+
+**Aspose.Email có thể hoạt động với email HTML không?**  
+Vâng, thiết lập `IsBodyHtml = true` trên `MailMessage`.
+
+**Còn vấn đề mã hóa email thì sao?**  
+Chỉ định mã hóa ký tự nếu bạn gặp sự cố với các ký tự không chuẩn.
+
+**Làm thế nào để khắc phục lỗi chuyển đổi?**  
+Kiểm tra xem có bất kỳ sự phụ thuộc nào bị thiếu hoặc đường dẫn tệp không chính xác không.
+
+**Aspose.Email có thể xử lý hoạt động gửi email hàng loạt không?**  
+Có, nó được tối ưu hóa để xử lý khối lượng email lớn một cách hiệu quả.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
 - [Tải xuống Aspose.Email](https://releases.aspose.com/email/net/)

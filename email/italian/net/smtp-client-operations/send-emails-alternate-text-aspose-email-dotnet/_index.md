@@ -153,20 +153,20 @@ Pronti a implementare questa soluzione nel vostro progetto? Provatela oggi stess
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza per Aspose.Email?**
-   - È possibile acquistare, richiedere una prova temporanea o richiedere una licenza temporanea gratuita tramite il sito web di Aspose.
+**Come posso ottenere una licenza per Aspose.Email?**  
+È possibile acquistare, richiedere una prova temporanea o richiedere una licenza temporanea gratuita tramite il sito web di Aspose.
 
-2. **Posso inviare email HTML con Aspose.Email?**
-   - Sì, creando un `AlternateView` con contenuto HTML e aggiungendolo al messaggio di posta elettronica.
+**Posso inviare email HTML con Aspose.Email?**  
+Sì, creando un `AlternateView` con contenuto HTML e aggiungendolo al messaggio di posta elettronica.
 
-3. **Quali sono i problemi più comuni durante la configurazione di SmtpClient?**
-   - Dettagli del server o credenziali di autenticazione errati causano spesso errori di connessione.
+**Quali sono i problemi più comuni durante la configurazione di SmtpClient?**  
+Dettagli del server o credenziali di autenticazione errati causano spesso errori di connessione.
 
-4. **Aspose.Email è adatto all'invio di grandi volumi di email?**
-   - Sì, con la configurazione e le ottimizzazioni appropriate, è possibile gestire grandi volumi in modo efficiente.
+**Aspose.Email è adatto all'invio di grandi volumi di email?**  
+Sì, con la configurazione e le ottimizzazioni appropriate, è possibile gestire grandi volumi in modo efficiente.
 
-5. **Come posso eseguire il debug degli invii di email non riusciti?**
-   - Controlla i registri delle eccezioni e assicurati che le impostazioni SMTP siano corrette. Modifica le configurazioni se necessario.
+**Come posso eseguire il debug degli invii di email non riusciti?**  
+Controlla i registri delle eccezioni e assicurati che le impostazioni SMTP siano corrette. Modifica le configurazioni se necessario.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

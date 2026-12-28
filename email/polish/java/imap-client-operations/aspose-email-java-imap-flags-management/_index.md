@@ -108,20 +108,21 @@ Aby zapewnić optymalną wydajność:
 Dzięki integracji Aspose.Email for Java ze swoimi projektami możesz sprawnie zarządzać flagami e-mail w skrzynce pocztowej IMAP. Ten samouczek obejmował ustawianie i usuwanie flag wiadomości z praktycznymi przykładami i dostarczył informacji na temat optymalizacji wydajności. Następne kroki obejmują eksplorację większej liczby funkcji biblioteki lub rozważenie integracji z innymi systemami w celu zwiększenia funkcjonalności.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla Java?**
-   - Potężny interfejs API do przetwarzania wiadomości e-mail, obsługujący różne protokoły, w tym IMAP.
 
-2. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Użyj przetwarzania wsadowego i zoptymalizuj ustawienia połączenia.
+**Czym jest Aspose.Email dla Java?**  
+Potężny interfejs API do przetwarzania wiadomości e-mail, obsługujący różne protokoły, w tym IMAP.
 
-3. **Czy mogę używać Aspose.Email z innymi językami programowania?**
-   - Tak, jest również dostępny na platformę .NET i inne.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Użyj przetwarzania wsadowego i zoptymalizuj ustawienia połączenia.
 
-4. **Jakie są konsekwencje bezpieczeństwa stosowania protokołu IMAP w aplikacjach Java?**
-   - Zawsze korzystaj z bezpiecznych połączeń (SSL/TLS) i dbaj o bezpieczeństwo danych uwierzytelniających.
+**Czy mogę używać Aspose.Email z innymi językami programowania?**  
+Tak, jest również dostępny na platformę .NET i inne.
 
-5. **Jak zarządzać licencjami Aspose.Email?**
-   - Odwiedź ich stronę internetową, aby zapisać się na okres próbny lub wykupić subskrypcję.
+**Jakie są konsekwencje bezpieczeństwa stosowania protokołu IMAP w aplikacjach Java?**  
+Zawsze korzystaj z bezpiecznych połączeń (SSL/TLS) i dbaj o bezpieczeństwo danych uwierzytelniających.
+
+**Jak zarządzać licencjami Aspose.Email?**  
+Odwiedź ich stronę internetową, aby zapisać się na okres próbny lub wykupić subskrypcję.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/)

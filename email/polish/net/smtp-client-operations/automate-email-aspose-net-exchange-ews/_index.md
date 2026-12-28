@@ -144,20 +144,20 @@ Gotowy do wdrożenia tych rozwiązań w swoim projekcie? Poznaj możliwości Asp
 
 ## Sekcja FAQ
 
-**P1: Jaka jest minimalna wersja platformy .NET wymagana do korzystania z Aspose.Email?**
-- A1: Co najmniej .NET Framework 4.5 lub .NET Core 2.0.
+**P1: Jaka jest minimalna wersja platformy .NET wymagana do korzystania z Aspose.Email?**  
+Co najmniej .NET Framework 4.5 lub .NET Core 2.0.
 
-**P2: Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z serwerem Exchange?**
-- A2: Zweryfikuj dane uwierzytelniające i poprawność domeny, sprawdź łączność sieciową.
+**P2: Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z serwerem Exchange?**  
+Zweryfikuj dane uwierzytelniające i poprawność domeny, sprawdź łączność sieciową.
 
-**P3: Czy mogę wysyłać wiadomości e-mail z załącznikami za pomocą Aspose.Email dla platformy .NET?**
-- A3: Tak, dodaj pliki do `Attachments` kolekcja a `MailMessage`.
+**P3: Czy mogę wysyłać wiadomości e-mail z załącznikami za pomocą Aspose.Email dla platformy .NET?**  
+Tak, dodaj pliki do `Attachments` kolekcja a `MailMessage`.
 
-**P4: Czy możliwe jest zintegrowanie tego rozwiązania z aplikacją internetową ASP.NET Core?**
-- A4: Oczywiście! Ta konfiguracja działa w każdym środowisku .NET, w tym ASP.NET Core.
+**P4: Czy możliwe jest zintegrowanie tego rozwiązania z aplikacją internetową ASP.NET Core?**  
+Oczywiście! Ta konfiguracja działa w każdym środowisku .NET, w tym ASP.NET Core.
 
-**P5: Jak obsługiwać wielu odbiorców wysyłając wiadomości e-mail?**
-- A5: Użyj ciągu rozdzielonego średnikami lub dodaj każdego odbiorcę za pomocą `msg.To.Add()` metoda.
+**P5: Jak obsługiwać wielu odbiorców wysyłając wiadomości e-mail?**  
+Użyj ciągu rozdzielonego średnikami lub dodaj każdego odbiorcę za pomocą `msg.To.Add()` metoda.
 
 ## Zasoby
 

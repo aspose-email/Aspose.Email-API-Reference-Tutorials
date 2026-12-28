@@ -141,20 +141,20 @@ Mostanra már alaposan ismernie kell a PST fájlok kezelését az Aspose.Email f
 
 ## GYIK szekció
 
-1. **Mi az a PST fájl?**
-   - személyes tárolótábla (PST) fájl e-maileket, névjegyeket és naptári eseményeket tárol a Microsoft Outlookban.
+**Mi az a PST fájl?**  
+személyes tárolótábla (PST) fájl e-maileket, névjegyeket és naptári eseményeket tárol a Microsoft Outlookban.
 
-2. **Az Aspose.Email képes nagy PST fájlokat kezelni?**
-   - Igen, hatékonyan kezeli a nagy fájlokat optimalizált memóriahasználattal.
+**Az Aspose.Email képes nagy PST fájlokat kezelni?**  
+Igen, hatékonyan kezeli a nagy fájlokat optimalizált memóriahasználattal.
 
-3. **Van támogatás más e-mail formátumokhoz?**
-   - Abszolút! Az Aspose.Email számos formátumot támogat, például az EML-t, az MSG-t és egyebeket.
+**Van támogatás más e-mail formátumokhoz?**  
+Abszolút! Az Aspose.Email számos formátumot támogat, például az EML-t, az MSG-t és egyebeket.
 
-4. **Hogyan oldhatom meg a PST betöltése során felmerülő problémákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a rendszer rendelkezik a fájl eléréséhez szükséges jogosultságokkal.
+**Hogyan oldhatom meg a PST betöltése során felmerülő problémákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a rendszer rendelkezik a fájl eléréséhez szükséges jogosultságokkal.
 
-5. **Visszavonhatók a frissítések?**
-   - Bár a frissítések általában véglegesek, a módosítások elvégzése előtti biztonsági mentések segíthetnek a visszaállításban, ha szükséges.
+**Visszavonhatók a frissítések?**  
+Bár a frissítések általában véglegesek, a módosítások elvégzése előtti biztonsági mentések segíthetnek a visszaállításban, ha szükséges.
 
 ## Erőforrás
 

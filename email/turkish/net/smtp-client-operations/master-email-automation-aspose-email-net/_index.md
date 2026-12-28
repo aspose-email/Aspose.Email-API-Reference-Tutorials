@@ -119,20 +119,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak EWS'ye nasıl bağla
 Entegrasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Email kullanarak EWS ile ilgili bağlantı sorunlarını nasıl giderebilirim?**
-   - Kimlik bilgilerinin ve URI'lerin doğru olduğundan emin olun ve ağ bağlantısını kontrol edin.
 
-2. **Özel dağıtım listelerini de genişletebilir miyim?**
-   - Evet, kullan `ExpandDistributionList` Gerekli izinlere sahipseniz hem herkese açık hem de özel listeler için.
+**Aspose.Email kullanarak EWS ile ilgili bağlantı sorunlarını nasıl giderebilirim?**  
+Kimlik bilgilerinin ve URI'lerin doğru olduğundan emin olun ve ağ bağlantısını kontrol edin.
 
-3. **Bir listeyi genişletirken yapılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış kimlik bilgileri veya listeye erişim için yetersiz izinler yer alır.
+**Özel dağıtım listelerini de genişletebilir miyim?**  
+Evet, kullan `ExpandDistributionList` Gerekli izinlere sahipseniz hem herkese açık hem de özel listeler için.
 
-4. **Büyük dağıtım listeleriyle çalışırken performansı nasıl optimize edebilirim?**
-   - Kaynakları etkili bir şekilde yönetmek için verimli veri yapıları kullanın, toplu isteklerde bulunun ve nesneleri derhal elden çıkarın.
+**Bir listeyi genişletirken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış kimlik bilgileri veya listeye erişim için yetersiz izinler yer alır.
 
-5. **Aspose.Email for .NET, Exchange dışındaki diğer e-posta sunucularıyla uyumlu mudur?**
-   - Aspose.Email öncelikli olarak EWS için tasarlanmış olsa da daha geniş uyumluluk için IMAP ve POP3 gibi çeşitli protokolleri destekler.
+**Büyük dağıtım listeleriyle çalışırken performansı nasıl optimize edebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için verimli veri yapıları kullanın, toplu isteklerde bulunun ve nesneleri derhal elden çıkarın.
+
+**Aspose.Email for .NET, Exchange dışındaki diğer e-posta sunucularıyla uyumlu mudur?**  
+Aspose.Email öncelikli olarak EWS için tasarlanmış olsa da daha geniş uyumluluk için IMAP ve POP3 gibi çeşitli protokolleri destekler.
 
 ## Kaynaklar
 - [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)

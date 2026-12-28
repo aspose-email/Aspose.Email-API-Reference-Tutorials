@@ -168,16 +168,21 @@ Sau đây là một số trường hợp sử dụng thực tế:
 Bây giờ bạn đã có nền tảng vững chắc để xử lý dữ liệu email bằng Aspose.Email cho .NET. Từ việc tải và hiển thị các tệp EML đến lưu chúng ở nhiều định dạng khác nhau, bạn được trang bị để tích hợp các chức năng này vào ứng dụng của mình một cách hiệu quả. Hãy cân nhắc khám phá thêm các tính năng của Aspose.Email hoặc tích hợp nó với các hệ thống khác để nâng cao giải pháp của bạn. Khả năng là rất lớn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp đính kèm email lớn bằng Aspose.Email?**
-   - Sử dụng `message.Attachments` thu thập và xử lý từng tệp đính kèm riêng lẻ để quản lý bộ nhớ tốt hơn.
-2. **Tôi có thể sử dụng Aspose.Email với .NET Core không?**
-   - Có, Aspose.Email tương thích với cả ứng dụng .NET Framework và .NET Core.
-3. **Có giới hạn số lượng email tôi có thể xử lý cùng một lúc không?**
-   - Mặc dù không có giới hạn cứng, việc xử lý các lô lớn có thể yêu cầu cân nhắc thêm về quản lý bộ nhớ.
-4. **Làm thế nào để khắc phục sự cố chuyển đổi định dạng tệp?**
-   - Đảm bảo rằng các tệp nguồn được định dạng đúng và kiểm tra thông báo lỗi để tìm các sự cố cụ thể liên quan đến phương thức Aspose.Email.
-5. **Nếu email chứa các ký tự không phải ASCII thì sao?**
-   - Aspose.Email hỗ trợ nhiều mã hóa khác nhau, đảm bảo xử lý chính xác các ký tự quốc tế.
+
+**Làm thế nào để xử lý các tệp đính kèm email lớn bằng Aspose.Email?**  
+Sử dụng `message.Attachments` thu thập và xử lý từng tệp đính kèm riêng lẻ để quản lý bộ nhớ tốt hơn.
+
+**Tôi có thể sử dụng Aspose.Email với .NET Core không?**  
+Có, Aspose.Email tương thích với cả ứng dụng .NET Framework và .NET Core.
+
+**Có giới hạn số lượng email tôi có thể xử lý cùng một lúc không?**  
+Mặc dù không có giới hạn cứng, việc xử lý các lô lớn có thể yêu cầu cân nhắc thêm về quản lý bộ nhớ.
+
+**Làm thế nào để khắc phục sự cố chuyển đổi định dạng tệp?**  
+Đảm bảo rằng các tệp nguồn được định dạng đúng và kiểm tra thông báo lỗi để tìm các sự cố cụ thể liên quan đến phương thức Aspose.Email.
+
+**Nếu email chứa các ký tự không phải ASCII thì sao?**  
+Aspose.Email hỗ trợ nhiều mã hóa khác nhau, đảm bảo xử lý chính xác các ký tự quốc tế.
 
 ## Tài nguyên
 Để khám phá thêm:

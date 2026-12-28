@@ -141,20 +141,20 @@ Siap menerapkan solusi ini? Mulailah mengonversi email dengan percaya diri hari 
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi beberapa file EML sekaligus?**
-   - Ya, Anda dapat melakukan pengulangan melalui direktori file EML dan menerapkan logika pemuatan dan penyimpanan yang sama.
+**Bisakah saya mengonversi beberapa file EML sekaligus?**  
+Ya, Anda dapat melakukan pengulangan melalui direktori file EML dan menerapkan logika pemuatan dan penyimpanan yang sama.
 
-2. **Apakah mungkin untuk menyimpan lampiran selama konversi?**
-   - Tentu saja, Aspose.Email menangani lampiran dengan lancar selama konversi.
+**Apakah mungkin untuk menyimpan lampiran selama konversi?**  
+Tentu saja, Aspose.Email menangani lampiran dengan lancar selama konversi.
 
-3. **Bagaimana cara menangani pengecualian dalam konversi email?**
-   - Gunakan blok try-catch untuk mengelola potensi kesalahan seperti file tidak ditemukan atau skenario akses ditolak.
+**Bagaimana cara menangani pengecualian dalam konversi email?**  
+Gunakan blok try-catch untuk mengelola potensi kesalahan seperti file tidak ditemukan atau skenario akses ditolak.
 
-4. **Bisakah metode ini digunakan untuk memproses email secara batch?**
-   - Ya, otomatisasi proses dengan skrip yang mengulangi kumpulan data besar file EML.
+**Bisakah metode ini digunakan untuk memproses email secara batch?**  
+Ya, otomatisasi proses dengan skrip yang mengulangi kumpulan data besar file EML.
 
-5. **Apa persyaratan sistem untuk menjalankan Aspose.Email?**
-   - Pastikan Anda memiliki kerangka kerja .NET yang kompatibel dan izin yang diperlukan untuk membaca/menulis berkas.
+**Apa persyaratan sistem untuk menjalankan Aspose.Email?**  
+Pastikan Anda memiliki kerangka kerja .NET yang kompatibel dan izin yang diperlukan untuk membaca/menulis berkas.
 
 ## Sumber daya
 

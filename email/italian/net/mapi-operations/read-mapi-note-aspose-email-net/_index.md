@@ -132,20 +132,20 @@ Pronti a provarlo? Sperimentate diversi tipi di messaggi e scoprite cos'altro po
 
 ## Sezione FAQ
 
-1. **Che cosa è una nota MAPI?**  
-   Una nota MAPI è una parte di un messaggio di posta elettronica che memorizza informazioni definite dall'utente nel formato utilizzato da Microsoft Outlook.
+**Che cosa è una nota MAPI?**  
+Una nota MAPI è una parte di un messaggio di posta elettronica che memorizza informazioni definite dall'utente nel formato utilizzato da Microsoft Outlook.
 
-2. **Come gestisco gli errori durante la lettura di una nota MAPI?**  
-   Utilizza blocchi try-catch per gestire le eccezioni e garantire che l'applicazione gestisca correttamente i problemi di accesso ai file.
+**Come gestisco gli errori durante la lettura di una nota MAPI?**  
+Utilizza blocchi try-catch per gestire le eccezioni e garantire che l'applicazione gestisca correttamente i problemi di accesso ai file.
 
-3. **Aspose.Email può leggere altri tipi di messaggi oltre alle note?**  
-   Sì, supporta vari tipi di messaggi come e-mail, allegati, voci di calendario, ecc.
+**Aspose.Email può leggere altri tipi di messaggi oltre alle note?**  
+Sì, supporta vari tipi di messaggi come e-mail, allegati, voci di calendario, ecc.
 
-4. **Quali sono i requisiti di sistema per utilizzare Aspose.Email in .NET?**  
-   È necessario un ambiente .NET compatibile e assicurarsi che tutte le dipendenze siano installate correttamente.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email in .NET?**  
+È necessario un ambiente .NET compatibile e assicurarsi che tutte le dipendenze siano installate correttamente.
 
-5. **È disponibile assistenza se riscontro problemi con Aspose.Email?**  
-   Sì, puoi accedere al supporto tramite il forum Aspose o contattare direttamente il team di supporto.
+**È disponibile assistenza se riscontro problemi con Aspose.Email?**  
+Sì, puoi accedere al supporto tramite il forum Aspose o contattare direttamente il team di supporto.
 
 ## Risorse
 

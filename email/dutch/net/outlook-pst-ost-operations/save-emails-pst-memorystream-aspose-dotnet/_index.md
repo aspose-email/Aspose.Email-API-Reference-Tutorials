@@ -112,16 +112,21 @@ Je hebt geleerd hoe je e-mails uit PST-bestanden kunt opslaan in `MemoryStream` 
 - Overweeg om deze functionaliteit te integreren in uw bestaande e-mailbeheeroplossingen.
 
 ## FAQ-sectie
-1. **Kan ik e-mails opslaan uit andere mappen dan Postvak IN?**
-   - Ja, wijzig het mappad in `GetSubFolder("Inbox")` naar elke gewenste mapnaam.
-2. **Wat gebeurt er als een PST-bestand met een wachtwoord is beveiligd?**
-   - U moet uw inloggegevens opgeven of de beveiliging verwijderen voordat u toegang krijgt tot de inhoud.
-3. **Hoe ga ik om met uitzonderingen tijdens het extraheren van e-mails?**
-   - Implementeer try-catch-blokken rond kritieke bewerkingen zoals `FromFile` En `SaveMessageToStream`.
-4. **Is het mogelijk om e-mails op schijf op te slaan vanuit een MemoryStream?**
-   - Ja, door het schrijven van de `MemoryStream` inhoud naar een bestand kopiëren met behulp van standaard .NET-methoden.
-5. **Kan Aspose.Email grote PST-bestanden efficiënt verwerken?**
-   - Ja, maar overweeg om uw code te optimaliseren voor prestaties en geheugengebruik, zoals eerder besproken.
+
+**Kan ik e-mails opslaan uit andere mappen dan Postvak IN?**  
+Ja, wijzig het mappad in `GetSubFolder("Inbox")` naar elke gewenste mapnaam.
+
+**Wat gebeurt er als een PST-bestand met een wachtwoord is beveiligd?**  
+U moet uw inloggegevens opgeven of de beveiliging verwijderen voordat u toegang krijgt tot de inhoud.
+
+**Hoe ga ik om met uitzonderingen tijdens het extraheren van e-mails?**  
+Implementeer try-catch-blokken rond kritieke bewerkingen zoals `FromFile` En `SaveMessageToStream`.
+
+**Is het mogelijk om e-mails op schijf op te slaan vanuit een MemoryStream?**  
+Ja, door het schrijven van de `MemoryStream` inhoud naar een bestand kopiëren met behulp van standaard .NET-methoden.
+
+**Kan Aspose.Email grote PST-bestanden efficiënt verwerken?**  
+Ja, maar overweeg om uw code te optimaliseren voor prestaties en geheugengebruik, zoals eerder besproken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

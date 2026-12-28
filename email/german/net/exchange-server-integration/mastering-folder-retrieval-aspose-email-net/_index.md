@@ -104,16 +104,22 @@ Bei der Arbeit mit Aspose.Email ist es wichtig, Leistungsoptimierungen zu berüc
 In diesem Tutorial haben Sie gelernt, wie Sie mithilfe von Aspose.Email für .NET mit Paging-Unterstützung effizient Ordnerinformationen von einem Exchange-Server abrufen. Sie haben die Einrichtung der Umgebung, die Verbindung zum Server und die Implementierung der Paginierung für optimale Leistung kennengelernt. 
 **Nächste Schritte:** Experimentieren Sie weiter, indem Sie diese Funktionen in größere Anwendungen integrieren oder zusätzliche Funktionen innerhalb der Aspose.Email-Bibliothek erkunden.
 ## FAQ-Bereich
-1. **Wie verarbeitet Aspose.Email große Datensätze?**
-   - Durch die Nutzung der Paging-Unterstützung werden große Ordnerlisten effizient verwaltet, um eine Speicherüberlastung zu verhindern.
-2. **Kann ich Aspose.Email für .NET in einer Webanwendung verwenden?**
-   - Ja, es ist vielseitig genug für Desktop- und Webanwendungen.
-3. **Was sind die Systemanforderungen für die Verwendung von Aspose.Email?**
-   - Es erfordert .NET Framework 4.6 oder höher oder .NET Core/5+.
-4. **Gibt es eine Möglichkeit, Aspose.Email zu testen, ohne es zu kaufen?**
-   - Mit einer temporären Lizenz können Sie die Funktionen testen, bevor Sie sich zum Kauf verpflichten.
-5. **Wie kann ich Verbindungsprobleme mit dem Exchange-Server beheben?**
-   - Stellen Sie sicher, dass die richtigen Server-URLs, Anmeldeinformationen und Netzwerkkonfigurationen verwendet werden.
+
+**Wie verarbeitet Aspose.Email große Datensätze?**  
+Durch die Nutzung der Paging-Unterstützung werden große Ordnerlisten effizient verwaltet, um eine Speicherüberlastung zu verhindern.
+
+**Kann ich Aspose.Email für .NET in einer Webanwendung verwenden?**  
+Ja, es ist vielseitig genug für Desktop- und Webanwendungen.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Email?**  
+Es erfordert .NET Framework 4.6 oder höher oder .NET Core/5+.
+
+**Gibt es eine Möglichkeit, Aspose.Email zu testen, ohne es zu kaufen?**  
+Mit einer temporären Lizenz können Sie die Funktionen testen, bevor Sie sich zum Kauf verpflichten.
+
+**Wie kann ich Verbindungsprobleme mit dem Exchange-Server beheben?**  
+Stellen Sie sicher, dass die richtigen Server-URLs, Anmeldeinformationen und Netzwerkkonfigurationen verwendet werden.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)
 - [Laden Sie Aspose.Email für .NET herunter](https://releases.aspose.com/email/net/)

@@ -205,11 +205,15 @@ U hebt nu de robuuste functies van Aspose.Email voor .NET voor het ophalen en be
 Ontdek meer door andere Aspose.Email-mogelijkheden te integreren of door geavanceerde querytechnieken te gebruiken.
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Email voor .NET voornamelijk gebruikt?**
-   - Het maakt naadloos ophalen en beheren van e-mail mogelijk via IMAP-, POP3- en SMTP-protocollen.
-2. **Kan ik via Aspose.Email verbinding maken met een beveiligde IMAP-server?**
-   - Ja, configureer uw `ImapClient` met SSL/TLS-opties indien nodig.
-3. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Gebruik batchverwerking en efficiënte querystructuren om resources effectief te beheren.
-4. **Wat zijn de alternatieven voor Aspose.Email voor het ophalen van e-mails in .NET?**
-   - Denk aan bibliotheken als MailKit of System.Net.Mail, maar Aspose.Email biedt bredere functionaliteit.
+
+**Waarvoor wordt Aspose.Email voor .NET voornamelijk gebruikt?**  
+Het maakt naadloos ophalen en beheren van e-mail mogelijk via IMAP-, POP3- en SMTP-protocollen.
+
+**Kan ik via Aspose.Email verbinding maken met een beveiligde IMAP-server?**  
+Ja, configureer uw `ImapClient` met SSL/TLS-opties indien nodig.
+
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Gebruik batchverwerking en efficiënte querystructuren om resources effectief te beheren.
+
+**Wat zijn de alternatieven voor Aspose.Email voor het ophalen van e-mails in .NET?**  
+Denk aan bibliotheken als MailKit of System.Net.Mail, maar Aspose.Email biedt bredere functionaliteit.

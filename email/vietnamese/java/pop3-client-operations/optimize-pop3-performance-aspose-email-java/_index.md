@@ -144,11 +144,21 @@ Bằng cách hiểu được sự khác biệt giữa chế độ đa kết nố
 Các bước tiếp theo có thể bao gồm tích hợp những tối ưu hóa này vào các hệ thống lớn hơn hoặc khám phá các tính năng khác của Aspose.Email để tăng cường hiệu suất hơn nữa.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa chế độ kết nối nhiều và kết nối đơn là gì?** Chế độ đa kết nối sử dụng nhiều kết nối cùng lúc để truy xuất dữ liệu nhanh hơn, trong khi chế độ kết nối đơn chỉ sử dụng một kết nối tại một thời điểm.
-2. **Làm thế nào để thiết lập Aspose.Email với Maven?** Thêm sự phụ thuộc đã chỉ định vào `pom.xml`.
-3. **Tôi có thể dùng thử Aspose.Email trước khi mua không?** Có, hãy tải xuống bản dùng thử miễn phí từ trang phát hành của họ.
-4. **Tôi có thể mong đợi hiệu suất tăng lên như thế nào ở chế độ đa kết nối?** Điều này phụ thuộc vào máy chủ và điều kiện mạng nhưng thường mang lại tốc độ truy cập dữ liệu nhanh hơn.
-5. **Có yêu cầu cụ thể nào khi sử dụng chế độ đa kết nối không?** Máy chủ POP3 của bạn phải hỗ trợ nhiều kết nối cùng lúc.
+
+**Sự khác biệt giữa chế độ kết nối nhiều và kết nối đơn là gì?**  
+Chế độ đa kết nối sử dụng nhiều kết nối cùng lúc để truy xuất dữ liệu nhanh hơn, trong khi chế độ kết nối đơn chỉ sử dụng một kết nối tại một thời điểm.
+
+**Làm thế nào để thiết lập Aspose.Email với Maven?**  
+Thêm sự phụ thuộc đã chỉ định vào `pom.xml`.
+
+**Tôi có thể dùng thử Aspose.Email trước khi mua không?**  
+Có, hãy tải xuống bản dùng thử miễn phí từ trang phát hành của họ.
+
+**Tôi có thể mong đợi hiệu suất tăng lên như thế nào ở chế độ đa kết nối?**  
+Điều này phụ thuộc vào máy chủ và điều kiện mạng nhưng thường mang lại tốc độ truy cập dữ liệu nhanh hơn.
+
+**Có yêu cầu cụ thể nào khi sử dụng chế độ đa kết nối không?**  
+Máy chủ POP3 của bạn phải hỗ trợ nhiều kết nối cùng lúc.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)

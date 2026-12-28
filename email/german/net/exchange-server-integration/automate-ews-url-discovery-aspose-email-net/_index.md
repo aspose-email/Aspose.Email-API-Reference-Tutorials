@@ -143,17 +143,20 @@ Zu den nächsten Schritten könnte die Erkundung anderer Funktionen der Aspose.E
 
 ## FAQ-Bereich
 
-1. **Was ist eine EWS-URL?**
-   - Es handelt sich um einen Uniform Resource Locator (URL), der zum Verbinden von Anwendungen mit Microsoft Exchange-Servern über Exchange Web Services verwendet wird.
-   
-2. **Wie verbessert die automatische Erkennung die E-Mail-Verwaltung?**
-   - Es automatisiert den Abruf von Serververbindungsdetails und minimiert so die manuelle Einrichtung und Fehler.
-3. **Kann ich Aspose.Email für mehrere Konten gleichzeitig verwenden?**
-   - Ja, Sie können separate Instanzen initialisieren von `AutodiscoverService` für verschiedene Konten.
-4. **Was passiert, wenn meine Netzwerkanmeldeinformationen falsch sind?**
-   - Stellen Sie sicher, dass Ihre E-Mail-Adresse und Ihr Kennwort korrekt sind und dass Sie über die erforderlichen Berechtigungen für den Zugriff auf Exchange-Dienste verfügen.
-5. **Gibt es eine Möglichkeit, Ausnahmen während der automatischen Erkennung zu behandeln?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihre AutoErmittlungslogik, um potenzielle Ausnahmen ordnungsgemäß zu verarbeiten.
+**Was ist eine EWS-URL?**  
+Es handelt sich um einen Uniform Resource Locator (URL), der zum Verbinden von Anwendungen mit Microsoft Exchange-Servern über Exchange Web Services verwendet wird.
+
+**Wie verbessert die automatische Erkennung die E-Mail-Verwaltung?**  
+Es automatisiert den Abruf von Serververbindungsdetails und minimiert so die manuelle Einrichtung und Fehler.
+
+**Kann ich Aspose.Email für mehrere Konten gleichzeitig verwenden?**  
+Ja, Sie können separate Instanzen initialisieren von `AutodiscoverService` für verschiedene Konten.
+
+**Was passiert, wenn meine Netzwerkanmeldeinformationen falsch sind?**  
+Stellen Sie sicher, dass Ihre E-Mail-Adresse und Ihr Kennwort korrekt sind und dass Sie über die erforderlichen Berechtigungen für den Zugriff auf Exchange-Dienste verfügen.
+
+**Gibt es eine Möglichkeit, Ausnahmen während der automatischen Erkennung zu behandeln?**  
+Implementieren Sie Try-Catch-Blöcke um Ihre AutoErmittlungslogik, um potenzielle Ausnahmen ordnungsgemäß zu verarbeiten.
 
 ## Ressourcen
 

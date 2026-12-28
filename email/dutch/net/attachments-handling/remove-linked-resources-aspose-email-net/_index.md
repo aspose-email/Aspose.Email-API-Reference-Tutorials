@@ -120,16 +120,21 @@ Voor verdere verkenning kunt u overwegen deze werkwijzen te integreren in groter
 - Ontdek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor meer geavanceerde gebruiksgevallen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars e-mailindelingen in .NET-toepassingen kunnen verwerken en manipuleren.
-2. **Kan ik alleen specifieke typen bijlagen verwijderen?**
-   - Ja, u kunt bijlagen filteren op type voordat u ze verwijdert.
-3. **Hoe verwerk ik e-mails zonder gekoppelde bronnen?**
-   - De code wordt zonder problemen uitgevoerd. Er worden alleen geen bronnen gevonden om te verwijderen.
-4. **Is Aspose.Email gratis te gebruiken voor commerciële doeleinden?**
-   - Er is een proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
-5. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email op .NET?**
-   - Elke .NET-omgeving die NuGet-pakketten ondersteunt, kan Aspose.Email gebruiken.
+
+**Wat is Aspose.Email voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars e-mailindelingen in .NET-toepassingen kunnen verwerken en manipuleren.
+
+**Kan ik alleen specifieke typen bijlagen verwijderen?**  
+Ja, u kunt bijlagen filteren op type voordat u ze verwijdert.
+
+**Hoe verwerk ik e-mails zonder gekoppelde bronnen?**  
+De code wordt zonder problemen uitgevoerd. Er worden alleen geen bronnen gevonden om te verwijderen.
+
+**Is Aspose.Email gratis te gebruiken voor commerciële doeleinden?**  
+Er is een proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email op .NET?**  
+Elke .NET-omgeving die NuGet-pakketten ondersteunt, kan Aspose.Email gebruiken.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/email/net/)

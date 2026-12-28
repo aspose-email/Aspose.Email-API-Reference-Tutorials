@@ -146,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 Aspose.Email의 캘린더 통합이나 연락처 관리 등의 추가 기능을 살펴보고 애플리케이션에서 잠재력을 최대한 활용하세요.
 
 ## FAQ 섹션
-1. **Aspose.Email에 대한 임시 라이선스를 어떻게 설정합니까?**
-   - 방문하세요 [임시 면허](https://purchase.aspose.com/temporary-license/) 페이지로 이동하여 제공된 지침을 따르세요.
 
-2. **Aspose.Email과 호환되는 .NET 버전은 무엇입니까?**
-   - Aspose.Email은 .NET Framework 4.0 이상 및 .NET Core를 지원합니다.
+**Aspose.Email에 대한 임시 라이선스를 어떻게 설정합니까?**  
+방문하세요 [임시 면허](https://purchase.aspose.com/temporary-license/) 페이지로 이동하여 제공된 지침을 따르세요.
 
-3. **Aspose.Email을 사용하여 Exchange Server의 일정을 관리할 수 있나요?**
-   - 네, Aspose.Email은 캘린더 이벤트 관리를 위한 광범위한 지원을 제공합니다.
+**Aspose.Email과 호환되는 .NET 버전은 무엇입니까?**  
+Aspose.Email은 .NET Framework 4.0 이상 및 .NET Core를 지원합니다.
 
-4. **Aspose.Email을 사용하여 이메일 작업 중에 발생하는 오류를 어떻게 처리할 수 있나요?**
-   - 코드 주위에 try-catch 블록을 구현하고 다음을 참조하세요. [선적 서류 비치](https://reference.aspose.com/email/net/) 특정 오류 처리 기술에 대해서.
+**Aspose.Email을 사용하여 Exchange Server의 일정을 관리할 수 있나요?**  
+네, Aspose.Email은 캘린더 이벤트 관리를 위한 광범위한 지원을 제공합니다.
 
-5. **Aspose.Email을 웹 애플리케이션에 통합하는 것이 가능합니까?**
-   - 물론입니다. Aspose.Email은 ASP.NET 애플리케이션에 완벽하게 통합될 수 있습니다.
+**Aspose.Email을 사용하여 이메일 작업 중에 발생하는 오류를 어떻게 처리할 수 있나요?**  
+코드 주위에 try-catch 블록을 구현하고 다음을 참조하세요. [선적 서류 비치](https://reference.aspose.com/email/net/) 특정 오류 처리 기술에 대해서.
+
+**Aspose.Email을 웹 애플리케이션에 통합하는 것이 가능합니까?**  
+물론입니다. Aspose.Email은 ASP.NET 애플리케이션에 완벽하게 통합될 수 있습니다.
 
 ## 자원
 - **선적 서류 비치:** 자세한 가이드와 API 참조를 살펴보세요. [Aspose 문서](https://reference.aspose.com/email/net/).

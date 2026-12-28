@@ -133,16 +133,21 @@ Agora você tem uma base sólida para acessar e gerenciar mensagens armazenadas 
 - Experimente integrar o Aspose.Email em projetos maiores.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Email para .NET em qualquer sistema operacional?**
-   - Sim, desde que você tenha um ambiente .NET compatível instalado.
-2. **Qual é a melhor maneira de lidar com arquivos NSF grandes?**
-   - Considere processar mensagens em pedaços e otimizar o uso de memória.
-3. **Como soluciono problemas de caminho de arquivo ao acessar arquivos NSF?**
-   - Verifique novamente os caminhos dos diretórios e certifique-se de que as permissões necessárias estejam definidas.
-4. **O Aspose.Email para .NET é gratuito?**
-   - Ele oferece um teste gratuito, mas você precisará de uma licença para uso prolongado.
-5. **Posso acessar anexos em mensagens NSF usando esta biblioteca?**
-   - Sim, `MailMessage` fornece métodos para lidar com anexos de mensagens de forma eficaz.
+
+**Posso usar o Aspose.Email para .NET em qualquer sistema operacional?**  
+Sim, desde que você tenha um ambiente .NET compatível instalado.
+
+**Qual é a melhor maneira de lidar com arquivos NSF grandes?**  
+Considere processar mensagens em pedaços e otimizar o uso de memória.
+
+**Como soluciono problemas de caminho de arquivo ao acessar arquivos NSF?**  
+Verifique novamente os caminhos dos diretórios e certifique-se de que as permissões necessárias estejam definidas.
+
+**O Aspose.Email para .NET é gratuito?**  
+Ele oferece um teste gratuito, mas você precisará de uma licença para uso prolongado.
+
+**Posso acessar anexos em mensagens NSF usando esta biblioteca?**  
+Sim, `MailMessage` fornece métodos para lidar com anexos de mensagens de forma eficaz.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/email/net/)

@@ -158,16 +158,20 @@ Siguiendo esta guía, has aprendido a usar Aspose.Email para .NET de forma efici
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores crear, manipular y enviar correos electrónicos mediante programación.
-2. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, comience con una licencia temporal de [El sitio de Aspose](https://purchase.aspose.com/temporary-license/).
-3. **¿Cómo personalizo el cuerpo HTML de un correo electrónico?**
-   - Utilice marcadores de posición dentro de su contenido HTML y combínelos dinámicamente utilizando el motor de plantillas de Aspose.Email.
-4. **¿Cuáles son los errores SMTP más comunes y cómo puedo solucionarlos?**
-   - Los problemas suelen incluir credenciales o configuraciones de servidor incorrectas. Asegúrese de que todas las configuraciones sean correctas y consulte [Guías de solución de problemas de SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **¿Es posible enviar correos electrónicos de forma asincrónica?**
-   - Sí, implemente patrones asincrónicos para un mejor rendimiento durante las operaciones de correo electrónico masivo.
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca que permite a los desarrolladores crear, manipular y enviar correos electrónicos mediante programación.
+
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, comience con una licencia temporal de [El sitio de Aspose](https://purchase.aspose.com/temporary-license/).
+
+**¿Cómo personalizo el cuerpo HTML de un correo electrónico?**  
+Utilice marcadores de posición dentro de su contenido HTML y combínelos dinámicamente utilizando el motor de plantillas de Aspose.Email.
+
+**¿Cuáles son los errores SMTP más comunes y cómo puedo solucionarlos?**  
+Los problemas suelen incluir credenciales o configuraciones de servidor incorrectas. Asegúrese de que todas las configuraciones sean correctas y consulte [Guías de solución de problemas de SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**¿Es posible enviar correos electrónicos de forma asincrónica?**  
+Sí, implemente patrones asincrónicos para un mejor rendimiento durante las operaciones de correo electrónico masivo.
 
 ## Recursos
 

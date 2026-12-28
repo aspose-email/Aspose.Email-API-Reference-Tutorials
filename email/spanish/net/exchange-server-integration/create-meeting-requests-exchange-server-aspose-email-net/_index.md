@@ -178,20 +178,20 @@ Ya ha aprendido a conectarse a un servidor Exchange mediante WebDAV, crear solic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, hay una versión de prueba disponible para explorar sus funciones.
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, hay una versión de prueba disponible para explorar sus funciones.
 
-2. **¿Cómo manejo los errores de autenticación al conectarme a Exchange Server?**
-   - Asegúrese de que sus credenciales sean correctas y que el servidor permita conexiones desde su red.
+**¿Cómo manejo los errores de autenticación al conectarme a Exchange Server?**  
+Asegúrese de que sus credenciales sean correctas y que el servidor permita conexiones desde su red.
 
-3. **¿Qué debo hacer si mi cita no aparece en los calendarios de los destinatarios?**
-   - Verifique que su correo electrónico incluya una invitación de calendario válida como vista alternativa.
+**¿Qué debo hacer si mi cita no aparece en los calendarios de los destinatarios?**  
+Verifique que su correo electrónico incluya una invitación de calendario válida como vista alternativa.
 
-4. **¿Se puede utilizar este método para diferentes tipos de servidores?**
-   - Este tutorial se centra en los servidores Exchange, pero Aspose.Email admite varios protocolos.
+**¿Se puede utilizar este método para diferentes tipos de servidores?**  
+Este tutorial se centra en los servidores Exchange, pero Aspose.Email admite varios protocolos.
 
-5. **¿Cómo puedo gestionar las cancelaciones de reuniones a través del código?**
-   - Modificar los detalles de la cita y reenviarlos con información actualizada para notificar a los asistentes.
+**¿Cómo puedo gestionar las cancelaciones de reuniones a través del código?**  
+Modificar los detalles de la cita y reenviarlos con información actualizada para notificar a los asistentes.
 
 ## Recursos
 

@@ -181,16 +181,21 @@ By following this guide, you have gained the knowledge to initialize and configu
 Explore further features of Aspose.Email or integrate it with other systems for enhanced functionality. Check out [Aspose's documentation](https://reference.aspose.com/email/net/) for more in-depth guides and examples.
 
 ## FAQ
-1. **What are the prerequisites for using Aspose.Email?**
-   - .NET Core SDK, an IMAP-enabled email account, and basic C# knowledge.
-2. **How do I handle security options for IMAP connections?**
-   - Use `SecurityOptions.Auto` for automatic SSL/TLS negotiation.
-3. **Can this setup be used with providers other than Gmail?**
-   - Yes, simply adjust the host, port, and credentials accordingly.
-4. **What is a good practice for handling exceptions in email operations?**
-   - Implement try-catch blocks around network operations to manage potential connectivity issues.
-5. **How can I optimize performance when dealing with large volumes of emails?**
-   - Consider using streaming techniques and managing connections efficiently.
+
+**What are the prerequisites for using Aspose.Email?**  
+.NET Core SDK, an IMAP-enabled email account, and basic C# knowledge.
+
+**How do I handle security options for IMAP connections?**  
+Use `SecurityOptions.Auto` for automatic SSL/TLS negotiation.
+
+**Can this setup be used with providers other than Gmail?**  
+Yes, simply adjust the host, port, and credentials accordingly.
+
+**What is a good practice for handling exceptions in email operations?**  
+Implement try-catch blocks around network operations to manage potential connectivity issues.
+
+**How can I optimize performance when dealing with large volumes of emails?**  
+Consider using streaming techniques and managing connections efficiently.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

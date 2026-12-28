@@ -199,20 +199,20 @@ Daha fazla araştırma için Aspose.Email tarafından sunulan daha gelişmiş i�
 
 ## SSS Bölümü
 
-1. **MAPI Nedir?**
-   - MAPI (Mesajlaşma Uygulama Programlama Arayüzü), uygulamaların e-posta gönderip almasını ve kişileri yönetmesini sağlayan bir protokoldür.
-   
-2. **Aspose.Email for .NET'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak Aspose'dan lisans almanız gerekecek.
+**MAPI Nedir?**  
+MAPI (Mesajlaşma Uygulama Programlama Arayüzü), uygulamaların e-posta gönderip almasını ve kişileri yönetmesini sağlayan bir protokoldür.
 
-3. **Büyük miktardaki iletişim verilerini nasıl işlerim?**
-   - Verimli bellek yönetim tekniklerini kullanın ve asenkron işlemleri göz önünde bulundurun.
+**Aspose.Email for .NET'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak Aspose'dan lisans almanız gerekecek.
 
-4. **Aspose.Email ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**
-   - Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
+**Büyük miktardaki iletişim verilerini nasıl işlerim?**  
+Verimli bellek yönetim tekniklerini kullanın ve asenkron işlemleri göz önünde bulundurun.
 
-5. **MAPI kişisindeki kullanıcı tanımlı alanları özelleştirebilir miyim?**
-   - Kesinlikle! İhtiyacınıza göre herhangi bir özel alanı ekleyebilirsiniz. `OtherFields`.
+**Aspose.Email ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**  
+Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
+
+**MAPI kişisindeki kullanıcı tanımlı alanları özelleştirebilir miyim?**  
+Kesinlikle! İhtiyacınıza göre herhangi bir özel alanı ekleyebilirsiniz. `OtherFields`.
 
 ## Kaynaklar
 

@@ -246,8 +246,6 @@ R: Envuelve tu código en un bloque try‑catch, registra la traza de la excepci
 **Q: ¿Qué buenas prácticas de seguridad debo seguir?**  
 R: Valida todas las direcciones de correo, sanitiza las rutas de archivo y nunca incrustes datos proporcionados por el usuario directamente en el cuerpo del correo sin escaparlos.
 
-## Preguntas frecuentes (Adicionales)
-
 **Q: ¿Puedo usar este enfoque sin un servidor SMTP?**  
 R: Sí—Aspose.Email te permite crear y guardar mensajes (p.ej., MSG, EML) sin enviarlos a través de SMTP.
 

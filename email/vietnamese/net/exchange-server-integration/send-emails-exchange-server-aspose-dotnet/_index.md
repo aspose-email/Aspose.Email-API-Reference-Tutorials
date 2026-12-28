@@ -144,9 +144,12 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách gửi email qua má
 - Khám phá các chức năng bổ sung như quản lý lịch bằng Aspose.Email.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ được thiết kế để xử lý các hoạt động email, bao gồm gửi và nhận qua nhiều giao thức khác nhau.
-2. **Làm thế nào để khắc phục sự cố kết nối với máy chủ Exchange?**
-   - Đảm bảo cài đặt mạng của bạn cho phép kết nối đến URL máy chủ. Xác minh thông tin xác thực là chính xác.
-3. **Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp từ Aspose.
+
+**Aspose.Email cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ được thiết kế để xử lý các hoạt động email, bao gồm gửi và nhận qua nhiều giao thức khác nhau.
+
+**Làm thế nào để khắc phục sự cố kết nối với máy chủ Exchange?**  
+Đảm bảo cài đặt mạng của bạn cho phép kết nối đến URL máy chủ. Xác minh thông tin xác thực là chính xác.
+
+**Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp từ Aspose.

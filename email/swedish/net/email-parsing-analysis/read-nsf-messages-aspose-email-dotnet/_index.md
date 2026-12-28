@@ -133,16 +133,21 @@ Du har nu en solid grund för att komma åt och hantera meddelanden som lagras i
 - Experimentera med att integrera Aspose.Email i större projekt.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Email för .NET på vilket operativsystem som helst?**
-   - Ja, så länge du har en kompatibel .NET-miljö installerad.
-2. **Vilket är det bästa sättet att hantera stora NSF-filer?**
-   - Överväg att bearbeta meddelanden i bitar och optimera minnesanvändningen.
-3. **Hur felsöker jag problem med filsökvägar när jag öppnar NSF-filer?**
-   - Dubbelkolla katalogsökvägarna och se till att nödvändiga behörigheter är angivna.
-4. **Är Aspose.Email för .NET gratis att använda?**
-   - Den erbjuder en gratis provperiod, men du behöver en licens för längre tids användning.
-5. **Kan jag komma åt bilagor i NSF-meddelanden med hjälp av det här biblioteket?**
-   - Ja, `MailMessage` tillhandahåller metoder för att hantera meddelandebilagor effektivt.
+
+**Kan jag använda Aspose.Email för .NET på vilket operativsystem som helst?**  
+Ja, så länge du har en kompatibel .NET-miljö installerad.
+
+**Vilket är det bästa sättet att hantera stora NSF-filer?**  
+Överväg att bearbeta meddelanden i bitar och optimera minnesanvändningen.
+
+**Hur felsöker jag problem med filsökvägar när jag öppnar NSF-filer?**  
+Dubbelkolla katalogsökvägarna och se till att nödvändiga behörigheter är angivna.
+
+**Är Aspose.Email för .NET gratis att använda?**  
+Den erbjuder en gratis provperiod, men du behöver en licens för längre tids användning.
+
+**Kan jag komma åt bilagor i NSF-meddelanden med hjälp av det här biblioteket?**  
+Ja, `MailMessage` tillhandahåller metoder för att hantera meddelandebilagor effektivt.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/email/net/)

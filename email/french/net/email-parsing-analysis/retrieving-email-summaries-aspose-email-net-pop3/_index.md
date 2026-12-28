@@ -132,16 +132,21 @@ Vous avez appris à récupérer des résumés d'e-mails avec le client POP3 d'As
 - Implémentez la solution dans votre projet pour transformer les capacités de gestion des e-mails !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?** 
-   Une bibliothèque puissante simplifiant la gestion des e-mails dans les applications .NET, prenant en charge les protocoles POP3, IMAP et SMTP.
-2. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   Postulez via le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour plus d'accès pendant les tests.
-3. **Puis-je récupérer les pièces jointes des e-mails en utilisant cette méthode ?**
-   Non, il récupère uniquement des informations récapitulatives telles que le sujet et la date.
-4. **Que dois-je faire si ma connexion POP3 échoue ?**
-   Vérifiez les informations d’identification du serveur et assurez l’accessibilité du serveur depuis votre réseau.
-5. **Est-il possible d'intégrer Aspose.Email avec d'autres protocoles de messagerie ?**
-   Oui, Aspose.Email prend en charge IMAP et SMTP pour des solutions de gestion de messagerie polyvalentes.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante simplifiant la gestion des e-mails dans les applications .NET, prenant en charge les protocoles POP3, IMAP et SMTP.
+
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Postulez via le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour plus d'accès pendant les tests.
+
+**Puis-je récupérer les pièces jointes des e-mails en utilisant cette méthode ?**  
+Non, il récupère uniquement des informations récapitulatives telles que le sujet et la date.
+
+**Que dois-je faire si ma connexion POP3 échoue ?**  
+Vérifiez les informations d’identification du serveur et assurez l’accessibilité du serveur depuis votre réseau.
+
+**Est-il possible d'intégrer Aspose.Email avec d'autres protocoles de messagerie ?**  
+Oui, Aspose.Email prend en charge IMAP et SMTP pour des solutions de gestion de messagerie polyvalentes.
 
 ## Ressources
 - [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)

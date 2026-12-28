@@ -129,20 +129,20 @@ För att ytterligare förbättra dina kunskaper, utforska ytterligare funktioner
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Det är ett omfattande bibliotek utformat för att fungera med e-postmeddelanden i .NET-applikationer.
+**Vad är Aspose.Email för .NET?**  
+Det är ett omfattande bibliotek utformat för att fungera med e-postmeddelanden i .NET-applikationer.
 
-2. **Kan jag skapa distributionslistor programmatiskt?**
-   - Ja, med hjälp av stegen som beskrivs ovan.
+**Kan jag skapa distributionslistor programmatiskt?**  
+Ja, med hjälp av stegen som beskrivs ovan.
 
-3. **Hur hanterar jag stora e-postlistor?**
-   - Implementera batchbehandling och effektiva minneshanteringstekniker.
+**Hur hanterar jag stora e-postlistor?**  
+Implementera batchbehandling och effektiva minneshanteringstekniker.
 
-4. **Var kan jag hitta fler resurser om Aspose.Email för .NET?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/email/net/).
+**Var kan jag hitta fler resurser om Aspose.Email för .NET?**  
+Besök [officiell dokumentation](https://reference.aspose.com/email/net/).
 
-5. **Vad ska jag göra om min licens går ut?**
-   - Överväg att köpa en ny licens eller förnya din befintliga via [Aspose-platsen](https://purchase.aspose.com/buy).
+**Vad ska jag göra om min licens går ut?**  
+Överväg att köpa en ny licens eller förnya din befintliga via [Aspose-platsen](https://purchase.aspose.com/buy).
 
 ## Resurser
 - **Dokumentation**: [Läs mer om Aspose.Email för .NET](https://reference.aspose.com/email/net/)

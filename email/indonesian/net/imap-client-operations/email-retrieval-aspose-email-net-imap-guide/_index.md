@@ -205,11 +205,15 @@ Anda kini telah menjelajahi fitur-fitur canggih Aspose.Email untuk .NET dalam me
 Jelajahi lebih jauh dengan mengintegrasikan kemampuan Aspose.Email lainnya atau pelajari teknik kueri tingkat lanjut.
 
 ## Bagian FAQ
-1. **Apa kegunaan utama Aspose.Email untuk .NET?**
-   - Memfasilitasi pengambilan dan pengelolaan email yang lancar melalui protokol IMAP, POP3, dan SMTP.
-2. **Dapatkah saya terhubung ke server IMAP aman menggunakan Aspose.Email?**
-   - Ya, konfigurasikan Anda `ImapClient` dengan opsi SSL/TLS sesuai kebutuhan.
-3. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan pemrosesan batch dan struktur kueri yang efisien untuk mengelola sumber daya secara efektif.
-4. **Apa saja alternatif Aspose.Email untuk pengambilan email dalam .NET?**
-   - Pertimbangkan pustaka seperti MailKit atau System.Net.Mail, tetapi Aspose.Email menawarkan fungsionalitas yang lebih luas.
+
+**Apa kegunaan utama Aspose.Email untuk .NET?**  
+Memfasilitasi pengambilan dan pengelolaan email yang lancar melalui protokol IMAP, POP3, dan SMTP.
+
+**Dapatkah saya terhubung ke server IMAP aman menggunakan Aspose.Email?**  
+Ya, konfigurasikan Anda `ImapClient` dengan opsi SSL/TLS sesuai kebutuhan.
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan pemrosesan batch dan struktur kueri yang efisien untuk mengelola sumber daya secara efektif.
+
+**Apa saja alternatif Aspose.Email untuk pengambilan email dalam .NET?**  
+Pertimbangkan pustaka seperti MailKit atau System.Net.Mail, tetapi Aspose.Email menawarkan fungsionalitas yang lebih luas.

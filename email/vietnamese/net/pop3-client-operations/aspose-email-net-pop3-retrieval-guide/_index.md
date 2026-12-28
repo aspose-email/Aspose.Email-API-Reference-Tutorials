@@ -173,11 +173,15 @@ Các bước tiếp theo:
 - Tích hợp các chức năng này vào các ứng dụng hoặc quy trình làm việc lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố kết nối với máy chủ POP3?**
-   - Đảm bảo cài đặt mạng của bạn cho phép kết nối đi đến cổng đã chỉ định (thường là 110 đối với cổng không được mã hóa). Kiểm tra xem thông tin đăng nhập có đúng không và xác minh tính khả dụng của máy chủ.
-2. **Aspose.Email có thể xử lý các kết nối được mã hóa không?**
-   - Có, hãy cấu hình Pop3Client của bạn để sử dụng SSL/TLS bằng cách thiết lập các thuộc tính phù hợp.
-3. **Tôi có thể áp dụng những biện pháp tối ưu hóa hiệu suất nào khi truy xuất email?**
-   - Sử dụng tiêu chí truy vấn hiệu quả và xử lý tin nhắn theo từng đợt. Xử lý các đối tượng một cách thích hợp để quản lý tài nguyên hiệu quả.
-4. **Tôi phải xử lý khối lượng lớn email như thế nào?**
-   - Triển khai xử lý không đồng bộ và phân trang kết quả khi có thể để duy trì khả năng phản hồi của ứng dụng.
+
+**Làm thế nào để khắc phục sự cố kết nối với máy chủ POP3?**  
+Đảm bảo cài đặt mạng của bạn cho phép kết nối đi đến cổng đã chỉ định (thường là 110 đối với cổng không được mã hóa). Kiểm tra xem thông tin đăng nhập có đúng không và xác minh tính khả dụng của máy chủ.
+
+**Aspose.Email có thể xử lý các kết nối được mã hóa không?**  
+Có, hãy cấu hình Pop3Client của bạn để sử dụng SSL/TLS bằng cách thiết lập các thuộc tính phù hợp.
+
+**Tôi có thể áp dụng những biện pháp tối ưu hóa hiệu suất nào khi truy xuất email?**  
+Sử dụng tiêu chí truy vấn hiệu quả và xử lý tin nhắn theo từng đợt. Xử lý các đối tượng một cách thích hợp để quản lý tài nguyên hiệu quả.
+
+**Tôi phải xử lý khối lượng lớn email như thế nào?**  
+Triển khai xử lý không đồng bộ và phân trang kết quả khi có thể để duy trì khả năng phản hồi của ứng dụng.

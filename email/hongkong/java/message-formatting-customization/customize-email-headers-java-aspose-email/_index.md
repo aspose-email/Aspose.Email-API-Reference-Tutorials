@@ -138,20 +138,20 @@ message.addHeader("X-Custom-Header", "HeaderValue");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for Java？**
-   - 一個用於在 Java 應用程式中建立、傳送和管理電子郵件的綜合庫。
+**什麼是 Aspose.Email for Java？**  
+一個用於在 Java 應用程式中建立、傳送和管理電子郵件的綜合庫。
 
-2. **如何在電子郵件中設定自訂標題？**
-   - 使用 `addHeader` 方法 `MailMessage` 類別包含任何額外的元資料。
+**如何在電子郵件中設定自訂標題？**  
+使用 `addHeader` 方法 `MailMessage` 類別包含任何額外的元資料。
 
-3. **我可以使用 Aspose.Email 進行大量電子郵件操作嗎？**
-   - 是的，但請確保優化效能並有效管理資源。
+**我可以使用 Aspose.Email 進行大量電子郵件操作嗎？**  
+是的，但請確保優化效能並有效管理資源。
 
-4. **在哪裡可以找到有關使用 Aspose.Email 的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 以取得詳細指南和 API 參考。
+**在哪裡可以找到有關使用 Aspose.Email 的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 以取得詳細指南和 API 參考。
 
-5. **如果我的電子郵件發送不正確怎麼辦？**
-   - 檢查所有必填欄位是否已設定並遵循有效格式，尤其是電子郵件地址和標題。
+**如果我的電子郵件發送不正確怎麼辦？**  
+檢查所有必填欄位是否已設定並遵循有效格式，尤其是電子郵件地址和標題。
 
 ## 資源
 

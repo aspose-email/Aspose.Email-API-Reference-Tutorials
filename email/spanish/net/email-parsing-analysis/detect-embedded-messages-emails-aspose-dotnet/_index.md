@@ -143,16 +143,20 @@ En esta guía, aprendió a detectar mensajes incrustados en archivos adjuntos de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Email para .NET con versiones anteriores de .NET Frameworks?**
-   - Sí, pero asegúrese de la compatibilidad consultando la documentación de Aspose para conocer los marcos compatibles.
-2. **¿Cómo puedo gestionar varios mensajes incrustados en un correo electrónico?**
-   - Iterar a través de la colección de archivos adjuntos y aplicar la lógica de detección a cada archivo adjunto.
-3. **¿Existe un límite en la cantidad de correos electrónicos que puedo procesar con Aspose.Email?**
-   - No, pero el rendimiento puede variar según los recursos del sistema y la complejidad de los correos electrónicos.
-4. **¿Qué debo hacer si la verificación del mensaje incrustado devuelve falso pero sospecho que hay un correo electrónico anidado?**
-   - Verifique que el tipo de contenido del archivo adjunto coincida con los estándares esperados para los mensajes incrustados.
-5. **¿Puedo usar Aspose.Email para administrar archivos adjuntos además de detectar mensajes?**
-   - ¡Por supuesto! Aspose.Email ofrece una amplia gama de funciones para gestionar diversos tipos de archivos adjuntos y funcionalidades de correo electrónico.
+**¿Puedo usar Aspose.Email para .NET con versiones anteriores de .NET Frameworks?**  
+Sí, pero asegúrese de la compatibilidad consultando la documentación de Aspose para conocer los marcos compatibles.
+
+**¿Cómo puedo gestionar varios mensajes incrustados en un correo electrónico?**  
+Iterar a través de la colección de archivos adjuntos y aplicar la lógica de detección a cada archivo adjunto.
+
+**¿Existe un límite en la cantidad de correos electrónicos que puedo procesar con Aspose.Email?**  
+No, pero el rendimiento puede variar según los recursos del sistema y la complejidad de los correos electrónicos.
+
+**¿Qué debo hacer si la verificación del mensaje incrustado devuelve falso pero sospecho que hay un correo electrónico anidado?**  
+Verifique que el tipo de contenido del archivo adjunto coincida con los estándares esperados para los mensajes incrustados.
+
+**¿Puedo usar Aspose.Email para administrar archivos adjuntos además de detectar mensajes?**  
+¡Por supuesto! Aspose.Email ofrece una amplia gama de funciones para gestionar diversos tipos de archivos adjuntos y funcionalidades de correo electrónico.
 
 ## Recursos
 - **Documentación**: [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)

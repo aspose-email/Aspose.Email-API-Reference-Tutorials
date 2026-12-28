@@ -147,16 +147,21 @@ In diesem Handbuch haben Sie gelernt, wie Sie mit Aspose.Email für Java E-Mails
 **Handlungsaufforderung:** Versuchen Sie, diese Schritte in Ihrem Projekt zu implementieren, um die Leistung des programmgesteuerten Sendens von E-Mails mit Java und Aspose.Email zu nutzen!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.Email Massen-E-Mails versenden?**
-   - Ja, indem Sie eine Empfängerliste durchlaufen und Ihren SMTP-Client für den Versand großer Mengen konfigurieren.
-2. **Was passiert, wenn bei meinem SMTP-Server Authentifizierungsfehler auftreten?**
-   - Überprüfen Sie Ihre Benutzernamen- und Kennworteinstellungen und stellen Sie sicher, dass Ihr SMTP-Server so konfiguriert ist, dass er Verbindungen von der IP-Adresse Ihrer Anwendung akzeptiert.
-3. **Wie gehe ich mit Anhängen in E-Mails um?**
-   - Verwenden `message.getAttachments().add()` um vor dem Senden der E-Mail Dateien anzuhängen.
-4. **Ist es möglich, Nachrichten im HTML-Format zu senden?**
-   - Absolut! Legen Sie Ihren Nachrichtentext fest mit `setHtmlBody()` und fügen Sie nach Bedarf HTML-Tags ein.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Community-Unterstützung oder konsultieren Sie die offizielle Dokumentation zur Anleitung.
+
+**Kann ich mit Aspose.Email Massen-E-Mails versenden?**  
+Ja, indem Sie eine Empfängerliste durchlaufen und Ihren SMTP-Client für den Versand großer Mengen konfigurieren.
+
+**Was passiert, wenn bei meinem SMTP-Server Authentifizierungsfehler auftreten?**  
+Überprüfen Sie Ihre Benutzernamen- und Kennworteinstellungen und stellen Sie sicher, dass Ihr SMTP-Server so konfiguriert ist, dass er Verbindungen von der IP-Adresse Ihrer Anwendung akzeptiert.
+
+**Wie gehe ich mit Anhängen in E-Mails um?**  
+Verwenden `message.getAttachments().add()` um vor dem Senden der E-Mail Dateien anzuhängen.
+
+**Ist es möglich, Nachrichten im HTML-Format zu senden?**  
+Absolut! Legen Sie Ihren Nachrichtentext fest mit `setHtmlBody()` und fügen Sie nach Bedarf HTML-Tags ein.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Community-Unterstützung oder konsultieren Sie die offizielle Dokumentation zur Anleitung.
 
 ## Ressourcen
 - **Dokumentation:** [Offizielle Dokumentation](https://reference.aspose.com/email/java/)

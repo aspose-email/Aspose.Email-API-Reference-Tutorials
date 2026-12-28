@@ -127,20 +127,20 @@ Spróbuj zastosować te techniki w swoich projektach i podziel się swoimi dośw
 
 ## Sekcja FAQ
 
-1. **Czym jest plik PST?**
-   - Plik PST (Personal Storage Table) jest używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, wydarzeń w kalendarzu i innych elementów lokalnie na komputerze użytkownika.
+**Czym jest plik PST?**  
+Plik PST (Personal Storage Table) jest używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, wydarzeń w kalendarzu i innych elementów lokalnie na komputerze użytkownika.
 
-2. **Czy mogę utworzyć zagnieżdżone foldery w pliku PST?**
-   - Tak, możesz zdefiniować wiele poziomów hierarchii folderów, używając notacji ciągu, jak pokazano w tym samouczku.
+**Czy mogę utworzyć zagnieżdżone foldery w pliku PST?**  
+Tak, możesz zdefiniować wiele poziomów hierarchii folderów, używając notacji ciągu, jak pokazano w tym samouczku.
 
-3. **Czy Aspose.Email dla .NET jest bezpłatny?**
-   - Aspose.Email oferuje bezpłatną wersję próbną z ograniczoną funkcjonalnością. Aby uzyskać pełny dostęp, musisz kupić licencję lub poprosić o tymczasową.
+**Czy Aspose.Email dla .NET jest bezpłatny?**  
+Aspose.Email oferuje bezpłatną wersję próbną z ograniczoną funkcjonalnością. Aby uzyskać pełny dostęp, musisz kupić licencję lub poprosić o tymczasową.
 
-4. **Jak zapewnić integralność danych podczas tworzenia plików PST?**
-   - Zawsze obsługuj wyjątki prawidłowo i sprawdzaj ścieżki przed operacjami. Usuń zasoby za pomocą `Dispose()` metoda.
+**Jak zapewnić integralność danych podczas tworzenia plików PST?**  
+Zawsze obsługuj wyjątki prawidłowo i sprawdzaj ścieżki przed operacjami. Usuń zasoby za pomocą `Dispose()` metoda.
 
-5. **Czy Aspose.Email można używać w aplikacjach internetowych?**
-   - Tak, jest on zaprojektowany tak, aby bezproblemowo działać w różnych środowiskach .NET, w tym w aplikacjach internetowych.
+**Czy Aspose.Email można używać w aplikacjach internetowych?**  
+Tak, jest on zaprojektowany tak, aby bezproblemowo działać w różnych środowiskach .NET, w tym w aplikacjach internetowych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

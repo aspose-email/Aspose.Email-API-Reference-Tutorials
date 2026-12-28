@@ -132,20 +132,20 @@ Selanjutnya, cobalah menerapkan konsep-konsep ini dalam sebuah proyek dan jelaja
 
 ## Bagian FAQ
 
-1. **Apa itu IMAP?**
-   - Internet Message Access Protocol (IMAP) memungkinkan klien email untuk mengakses pesan yang disimpan di server email.
+**Apa itu IMAP?**  
+Internet Message Access Protocol (IMAP) memungkinkan klien email untuk mengakses pesan yang disimpan di server email.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk protokol email lainnya?**
-   - Ya, Aspose.Email juga mendukung POP3 dan SMTP.
+**Dapatkah saya menggunakan Aspose.Email untuk protokol email lainnya?**  
+Ya, Aspose.Email juga mendukung POP3 dan SMTP.
 
-3. **Bagaimana cara menangani kesalahan saat menghubungkan ke server IMAP?**
-   - Terapkan blok try-catch di sekitar logika koneksi Anda untuk menangkap pengecualian seperti `ImapException`.
+**Bagaimana cara menangani kesalahan saat menghubungkan ke server IMAP?**  
+Terapkan blok try-catch di sekitar logika koneksi Anda untuk menangkap pengecualian seperti `ImapException`.
 
-4. **Apakah perlu menggunakan SSL/TLS untuk koneksi aman?**
-   - Sangat disarankan untuk menggunakan SSL/TLS untuk memastikan keamanan data selama transmisi.
+**Apakah perlu menggunakan SSL/TLS untuk koneksi aman?**  
+Sangat disarankan untuk menggunakan SSL/TLS untuk memastikan keamanan data selama transmisi.
 
-5. **Bisakah saya memproses email bervolume besar secara efisien?**
-   - Ya, pertimbangkan untuk menggunakan operasi batch dan mengoptimalkan panggilan jaringan seperti yang dibahas di bagian pertimbangan kinerja.
+**Bisakah saya memproses email bervolume besar secara efisien?**  
+Ya, pertimbangkan untuk menggunakan operasi batch dan mengoptimalkan panggilan jaringan seperti yang dibahas di bagian pertimbangan kinerja.
 
 ## Sumber daya
 

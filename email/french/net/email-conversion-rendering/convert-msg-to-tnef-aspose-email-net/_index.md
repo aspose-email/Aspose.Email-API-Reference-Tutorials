@@ -134,20 +134,20 @@ Prêt à commencer la mise en œuvre ? Plongez plus en profondeur dans [Documen
 
 ## Section FAQ
 
-1. **À quoi sert le format TNEF ?**
-   - TNEF est un format qui encapsule les messages électroniques pour conserver les propriétés sur différents clients de messagerie, garantissant ainsi une apparence cohérente.
+**À quoi sert le format TNEF ?**  
+TNEF est un format qui encapsule les messages électroniques pour conserver les propriétés sur différents clients de messagerie, garantissant ainsi une apparence cohérente.
 
-2. **Aspose.Email peut-il gérer efficacement de gros lots d'e-mails ?**
-   - Oui, avec une gestion appropriée de la mémoire et un traitement asynchrone, il peut gérer efficacement de gros volumes.
+**Aspose.Email peut-il gérer efficacement de gros lots d'e-mails ?**  
+Oui, avec une gestion appropriée de la mémoire et un traitement asynchrone, il peut gérer efficacement de gros volumes.
 
-3. **La version d’essai gratuite est-elle suffisante à des fins de test ?**
-   - Absolument ! L'essai gratuit offre un accès complet aux fonctionnalités, ce qui en fait un outil idéal pour une évaluation.
+**La version d’essai gratuite est-elle suffisante à des fins de test ?**  
+Absolument ! L'essai gratuit offre un accès complet aux fonctionnalités, ce qui en fait un outil idéal pour une évaluation.
 
-4. **Comment puis-je demander une licence temporaire ?**
-   - Appliquez votre permis temporaire en suivant les instructions dans le [Documentation Aspose](https://purchase.aspose.com/temporary-license/).
+**Comment puis-je demander une licence temporaire ?**  
+Appliquez votre permis temporaire en suivant les instructions dans le [Documentation Aspose](https://purchase.aspose.com/temporary-license/).
 
-5. **Quels sont les pièges courants lors d’une conversion ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects et gérez les exceptions pour détecter tout problème d'accès aux fichiers ou de contenu.
+**Quels sont les pièges courants lors d’une conversion ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects et gérez les exceptions pour détecter tout problème d'accès aux fichiers ou de contenu.
 
 ## Ressources
 

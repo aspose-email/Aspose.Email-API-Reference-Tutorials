@@ -122,15 +122,20 @@ Ora hai una solida conoscenza di come gestire la paginazione dei messaggi utiliz
 - Integrazione con altri sistemi come CRM o strumenti di analisi per funzionalità avanzate.
 
 ## Sezione FAQ
-1. **Qual è il numero massimo di elementi che posso impostare per pagina?**
+
+**Qual è il numero massimo di elementi che posso impostare per pagina?**  
 Il limite dipende dalla configurazione del server Exchange, ma impostare un numero ragionevole, ad esempio 10-50, aiuta a gestire le prestazioni in modo efficace.
-2. **Come posso gestire le interruzioni di rete durante la chiamata?**
+
+**Come posso gestire le interruzioni di rete durante la chiamata?**  
 Implementare la logica di ripetizione e la gestione delle eccezioni per garantire la robustezza in caso di problemi di connettività temporanei.
-3. **Posso utilizzare Aspose.Email con altri protocolli di posta elettronica oltre a EWS?**
+
+**Posso utilizzare Aspose.Email con altri protocolli di posta elettronica oltre a EWS?**  
 Sì, Aspose.Email supporta IMAP, POP3 e altri protocolli, consentendo opzioni di integrazione versatili.
-4. **È necessario il cercapersone se la mia casella di posta è piccola?**
+
+**È necessario il cercapersone se la mia casella di posta è piccola?**  
 Sebbene non sia sempre necessario, il paging può comunque offrire vantaggi in termini di gestione coerente delle prestazioni.
-5. **Cosa succede se l'URL del server cambia dopo la configurazione iniziale?**
+
+**Cosa succede se l'URL del server cambia dopo la configurazione iniziale?**  
 Aggiorna il tuo `IEWSClient` istanza con il nuovo URL per mantenere la connettività.
 
 ## Risorse

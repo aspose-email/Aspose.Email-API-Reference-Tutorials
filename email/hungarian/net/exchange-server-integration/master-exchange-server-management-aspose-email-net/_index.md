@@ -185,20 +185,20 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a saját k�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy olyan könyvtár, amely megkönnyíti az e-mailek kezelését különféle protokollokon, például az EWS-en keresztül.
-   
-2. **Hogyan szerezhetek licencet az Aspose.Emailhez?**
-   - Ingyenes próbaverzióval kezdhet, ideiglenes licencet igényelhet, vagy teljes licencet vásárolhat.
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan könyvtár, amely megkönnyíti az e-mailek kezelését különféle protokollokon, például az EWS-en keresztül.
 
-3. **Használhatom az Aspose.Emailt Exchange szerver nélkül?**
-   - Igen, az Exchange szervereken túl számos e-mail protokollt és szolgáltatást is támogat.
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Ingyenes próbaverzióval kezdhet, ideiglenes licencet igényelhet, vagy teljes licencet vásárolhat.
 
-4. **Milyen előnyei vannak az EWS és az Aspose.Email együttes használatának?**
-   - Részletes hozzáférést biztosít az Exchange postaláda adataihoz, lehetővé téve a fejlett kezelési lehetőségeket.
+**Használhatom az Aspose.Emailt Exchange szerver nélkül?**  
+Igen, az Exchange szervereken túl számos e-mail protokollt és szolgáltatást is támogat.
 
-5. **Hogyan oldhatom meg az Exchange-kiszolgálóval kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizze a hálózati hitelesítő adatait, a szerver elérhetőségét, és győződjön meg arról, hogy a megfelelő URI-t használja a beállításhoz.
+**Milyen előnyei vannak az EWS és az Aspose.Email együttes használatának?**  
+Részletes hozzáférést biztosít az Exchange postaláda adataihoz, lehetővé téve a fejlett kezelési lehetőségeket.
+
+**Hogyan oldhatom meg az Exchange-kiszolgálóval kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze a hálózati hitelesítő adatait, a szerver elérhetőségét, és győződjön meg arról, hogy a megfelelő URI-t használja a beállításhoz.
 
 ## Erőforrás
 

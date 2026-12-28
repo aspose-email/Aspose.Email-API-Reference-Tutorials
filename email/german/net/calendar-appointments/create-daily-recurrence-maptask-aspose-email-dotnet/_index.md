@@ -133,16 +133,21 @@ Sie wissen nun, wie Sie ein `MapiTask` mit täglicher Wiederholung mithilfe von 
 Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie noch heute, diese Konzepte in einem Projekt umzusetzen!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Email für .NET verwendet?**
-   - Es handelt sich um eine umfassende Bibliothek zur programmgesteuerten Handhabung von E-Mail-, Kalender- und aufgabenbezogenen Vorgängen in .NET-Anwendungen.
-2. **Kann ich neben „täglich“ auch andere Wiederholungsmuster festlegen?**
-   - Ja, Sie können wöchentliche, monatliche oder benutzerdefinierte Wiederholungsmuster konfigurieren, indem Sie `MapiCalendarRecurrencePatternType`.
-3. **Ist es möglich, Aufgaben in anderen Formaten als .msg zu speichern?**
-   - Aspose.Email unterstützt verschiedene Formate; siehe [TaskSaveFormat](https://reference.aspose.com/email/net/) für weitere Optionen.
-4. **Wie gehe ich mit Ausnahmen beim Speichern von Aufgaben um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihre Task-Speicherlogik, um etwaige Fehler elegant zu bewältigen.
-5. **Wo kann ich eine temporäre Lizenz für Aspose.Email erhalten?**
-   - Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+
+**Wofür wird Aspose.Email für .NET verwendet?**  
+Es handelt sich um eine umfassende Bibliothek zur programmgesteuerten Handhabung von E-Mail-, Kalender- und aufgabenbezogenen Vorgängen in .NET-Anwendungen.
+
+**Kann ich neben „täglich“ auch andere Wiederholungsmuster festlegen?**  
+Ja, Sie können wöchentliche, monatliche oder benutzerdefinierte Wiederholungsmuster konfigurieren, indem Sie `MapiCalendarRecurrencePatternType`.
+
+**Ist es möglich, Aufgaben in anderen Formaten als .msg zu speichern?**  
+Aspose.Email unterstützt verschiedene Formate; siehe [TaskSaveFormat](https://reference.aspose.com/email/net/) für weitere Optionen.
+
+**Wie gehe ich mit Ausnahmen beim Speichern von Aufgaben um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihre Task-Speicherlogik, um etwaige Fehler elegant zu bewältigen.
+
+**Wo kann ich eine temporäre Lizenz für Aspose.Email erhalten?**  
+Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

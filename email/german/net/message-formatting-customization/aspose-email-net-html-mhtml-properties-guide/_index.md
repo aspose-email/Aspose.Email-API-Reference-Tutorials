@@ -164,20 +164,20 @@ Sie verfügen nun über ein fundiertes Verständnis für die Verwendung von Aspo
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Probleme mit der E-Mail-Formatierung in HTML?**
-   - Stellen Sie sicher, dass Ihr HTML wohlgeformt ist, und testen Sie es in verschiedenen E-Mail-Clients, um die Kompatibilität zu überprüfen.
+**Wie behebe ich Probleme mit der E-Mail-Formatierung in HTML?**  
+Stellen Sie sicher, dass Ihr HTML wohlgeformt ist, und testen Sie es in verschiedenen E-Mail-Clients, um die Kompatibilität zu überprüfen.
 
-2. **Kann ich mit Aspose.Email E-Mails aus anderen Formaten als EML konvertieren?**
-   - Ja, Aspose.Email unterstützt verschiedene Formate wie MSG, MHTML usw.
+**Kann ich mit Aspose.Email E-Mails aus anderen Formaten als EML konvertieren?**  
+Ja, Aspose.Email unterstützt verschiedene Formate wie MSG, MHTML usw.
 
-3. **Wie hoch sind die Lizenzkosten für Aspose.Email?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um aktuelle Preise und Optionen zu prüfen.
+**Wie hoch sind die Lizenzkosten für Aspose.Email?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um aktuelle Preise und Optionen zu prüfen.
 
-4. **Ist es möglich, Aspose.Email in einer Webanwendung zu verwenden?**
-   - Absolut! Es lässt sich nahtlos in Desktop- und Webanwendungen integrieren.
+**Ist es möglich, Aspose.Email in einer Webanwendung zu verwenden?**  
+Absolut! Es lässt sich nahtlos in Desktop- und Webanwendungen integrieren.
 
-5. **Wie verarbeite ich große E-Mail-Anhänge mit Aspose.Email?**
-   - Nutzen Sie Streaming-Funktionen, um den Speicher beim Umgang mit großen Dateien effizient zu verwalten.
+**Wie verarbeite ich große E-Mail-Anhänge mit Aspose.Email?**  
+Nutzen Sie Streaming-Funktionen, um den Speicher beim Umgang mit großen Dateien effizient zu verwalten.
 
 ## Ressourcen
 

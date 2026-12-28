@@ -144,16 +144,21 @@ Agora você domina a criação de tarefas recorrentes anuais com o Aspose.Email 
 Pronto para implementar esta solução? Experimente no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com diferentes fusos horários para tarefas recorrentes?**
-   - Ajuste as datas de início das tarefas com `TimeZone` métodos para garantir que eles se alinhem corretamente em todas as regiões.
-2. **Posso criar padrões de recorrência mensal usando o Aspose.Email?**
-   - Sim, use `MapiCalendarMonthlyRecurrencePattern` para programações mensais personalizadas.
-3. **Quais são as armadilhas comuns ao configurar tarefas anuais?**
-   - Manuseio incorreto de fusos horários e configuração inadequada de datas finais ou intervalos.
-4. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Inscreva-se pelo site da Aspose para avaliar todos os seus recursos sem limitações.
-5. **Onde posso encontrar mais recursos sobre como usar o Aspose.Email para .NET?**
-   - Visite o site oficial [Documentação Aspose](https://reference.aspose.com/email/net/) e [Fórum de Suporte](https://forum.aspose.com/c/email/10) para guias detalhados e ajuda da comunidade.
+
+**Como lidar com diferentes fusos horários para tarefas recorrentes?**  
+Ajuste as datas de início das tarefas com `TimeZone` métodos para garantir que eles se alinhem corretamente em todas as regiões.
+
+**Posso criar padrões de recorrência mensal usando o Aspose.Email?**  
+Sim, use `MapiCalendarMonthlyRecurrencePattern` para programações mensais personalizadas.
+
+**Quais são as armadilhas comuns ao configurar tarefas anuais?**  
+Manuseio incorreto de fusos horários e configuração inadequada de datas finais ou intervalos.
+
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Inscreva-se pelo site da Aspose para avaliar todos os seus recursos sem limitações.
+
+**Onde posso encontrar mais recursos sobre como usar o Aspose.Email para .NET?**  
+Visite o site oficial [Documentação Aspose](https://reference.aspose.com/email/net/) e [Fórum de Suporte](https://forum.aspose.com/c/email/10) para guias detalhados e ajuda da comunidade.
 
 ## Recursos
 - **Documentação**: Explore em [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)

@@ -180,7 +180,8 @@ Redo att omsätta dina nya kunskaper i praktiken? Fördjupa dig i mer komplexa s
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att använda flera SMTP-anslutningar?**
-   - Flera anslutningar kan minska tiden det tar att skicka stora volymer e-postmeddelanden genom att tillåta samtidiga utskick.
-2. **Kan jag använda Aspose.Email för applikationer bortom .NET?**
-   - Ja, Aspose erbjuder bibliotek för Java, C++ och andra plattformar, alla med liknande funktioner.
+**Vad är fördelen med att använda flera SMTP-anslutningar?**  
+Flera anslutningar kan minska tiden det tar att skicka stora volymer e-postmeddelanden genom att tillåta samtidiga utskick.
+
+**Kan jag använda Aspose.Email för applikationer bortom .NET?**  
+Ja, Aspose erbjuder bibliotek för Java, C++ och andra plattformar, alla med liknande funktioner.

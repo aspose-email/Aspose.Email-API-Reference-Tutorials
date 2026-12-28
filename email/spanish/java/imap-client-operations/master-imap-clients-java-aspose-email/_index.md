@@ -193,11 +193,11 @@ En este tutorial, hemos explorado cómo configurar un cliente IMAP con Aspose.Em
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro Aspose.Email en un proyecto que no es Maven?**
-   Puede descargar manualmente los archivos JAR del sitio web de Aspose y agregarlos a la ruta de compilación de su proyecto.
+**¿Cómo configuro Aspose.Email en un proyecto que no es Maven?**  
+Puede descargar manualmente los archivos JAR del sitio web de Aspose y agregarlos a la ruta de compilación de su proyecto.
 
-2. **¿Qué pasa si mi servidor IMAP utiliza un puerto diferente al 993?**
-   Modificar el `setPort` método con el número de puerto apropiado proporcionado por su proveedor de servicios de correo electrónico.
+**¿Qué pasa si mi servidor IMAP utiliza un puerto diferente al 993?**  
+Modificar el `setPort` método con el número de puerto apropiado proporcionado por su proveedor de servicios de correo electrónico.
 
-3. **¿Puedo utilizar esta configuración para cuentas de Gmail?**
-   Sí, pero asegúrate de habilitar “Permitir aplicaciones menos seguras” en la configuración de tu cuenta de Google o usar la autenticación OAuth 2.0.
+**¿Puedo utilizar esta configuración para cuentas de Gmail?**  
+Sí, pero asegúrate de habilitar “Permitir aplicaciones menos seguras” en la configuración de tu cuenta de Google o usar la autenticación OAuth 2.0.

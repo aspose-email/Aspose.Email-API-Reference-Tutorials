@@ -141,16 +141,21 @@ Sie verfügen nun über umfassende Kenntnisse zum Erstellen von Outlook-Kalender
 Sind Sie bereit, Ihre Kalenderverwaltungsfähigkeiten auf die nächste Stufe zu heben? Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Email .NET?**
-   - Sie benötigen eine .NET-Umgebung (z. B. Visual Studio) und Zugriff auf die Aspose.Email-Bibliothek.
-2. **Wie gehe ich mit Fehlern beim Einrichten von Erinnerungen um?**
-   - Stellen Sie sicher, dass Ihre Eingabedaten gültig sind, insbesondere Datums- und Uhrzeitangaben, um häufige Fehler zu vermeiden.
-3. **Kann ich mit diesem Ansatz wiederkehrende Ereignisse erstellen?**
-   - Ja, durch die Änderung der `Appointment` Objekteigenschaften, bevor Sie es in ein `MapiMessage`.
-4. **Ist es möglich, diese Funktion in eine vorhandene Anwendung zu integrieren?**
-   - Absolut! Aspose.Email kann in verschiedene .NET-Anwendungen integriert werden.
-5. **Was passiert, wenn ich auf Lizenzprobleme stoße?**
-   - Hinweise zum Erwerb und zur Fehlerbehebung von Lizenzen finden Sie auf der offiziellen Aspose-Site.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Email .NET?**  
+Sie benötigen eine .NET-Umgebung (z. B. Visual Studio) und Zugriff auf die Aspose.Email-Bibliothek.
+
+**Wie gehe ich mit Fehlern beim Einrichten von Erinnerungen um?**  
+Stellen Sie sicher, dass Ihre Eingabedaten gültig sind, insbesondere Datums- und Uhrzeitangaben, um häufige Fehler zu vermeiden.
+
+**Kann ich mit diesem Ansatz wiederkehrende Ereignisse erstellen?**  
+Ja, durch die Änderung der `Appointment` Objekteigenschaften, bevor Sie es in ein `MapiMessage`.
+
+**Ist es möglich, diese Funktion in eine vorhandene Anwendung zu integrieren?**  
+Absolut! Aspose.Email kann in verschiedene .NET-Anwendungen integriert werden.
+
+**Was passiert, wenn ich auf Lizenzprobleme stoße?**  
+Hinweise zum Erwerb und zur Fehlerbehebung von Lizenzen finden Sie auf der offiziellen Aspose-Site.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

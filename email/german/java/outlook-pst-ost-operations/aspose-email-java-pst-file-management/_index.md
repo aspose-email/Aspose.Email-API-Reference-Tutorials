@@ -96,16 +96,22 @@ Durch die Einhaltung dieser Best Practices verbessern Sie die Effizienz und Reak
 Wir haben erläutert, wie Sie mit Aspose.Email für Java auf eine PST-Datei zugreifen, in ihren Unterordnern navigieren und bestimmte Nachrichten extrahieren. Mit diesem Wissen können Sie diese Funktionalitäten nun erweitern, um verschiedene Geschäftsanforderungen zu erfüllen – vom einfachen Datenabruf bis hin zur komplexen E-Mail-Verarbeitung.
 Um die Möglichkeiten von Aspose.Email weiter zu erkunden, sollten Sie mit zusätzlichen Funktionen wie Nachrichtenkonvertierung oder Ordnermanipulation experimentieren. Bei Fragen lesen Sie bitte den FAQ-Bereich weiter unten oder besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/email/10).
 ## FAQ-Bereich
-**F: Kann ich Aspose.Email kostenlos nutzen?**
+
+**F: Kann ich Aspose.Email kostenlos nutzen?**  
 A: Ja, es ist eine Testversion verfügbar, mit der Sie alle Funktionen mit einigen Einschränkungen testen können.
-**F: Wie gehe ich effizient mit großen PST-Dateien um?**
+
+**F: Wie gehe ich effizient mit großen PST-Dateien um?**  
 A: Verarbeiten Sie Daten in Blöcken und stellen Sie eine ordnungsgemäße Speicherverwaltung sicher, um Leistungsprobleme zu vermeiden.
-**F: Ist es möglich, PST-Dateien mit Aspose.Email in andere Formate zu konvertieren?**
+
+**F: Ist es möglich, PST-Dateien mit Aspose.Email in andere Formate zu konvertieren?**  
 A: Ja, Aspose.Email unterstützt die Konvertierung in verschiedene Formate wie EML, MSG und mehr.
-**F: Welche Java-Versionen sind mit Aspose.Email für Java kompatibel?**
+
+**F: Welche Java-Versionen sind mit Aspose.Email für Java kompatibel?**  
 A: JDK 16 oder höher ist erforderlich. Stellen Sie sicher, dass Ihre Umgebung diese Anforderung erfüllt.
-**F: Kann ich mit Aspose.Email Anhänge aus E-Mails extrahieren?**
+
+**F: Kann ich mit Aspose.Email Anhänge aus E-Mails extrahieren?**  
 A: Absolut! Die Bibliothek bietet Methoden zum einfachen Abrufen und Speichern von E-Mail-Anhängen.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose Email Java-Dokumentation](https://reference.aspose.com/email/java/)
 - **Downloads**: [Neuerscheinungen](https://releases.aspose.com/email/java/)

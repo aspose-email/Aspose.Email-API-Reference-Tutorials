@@ -156,20 +156,20 @@ En este tutorial, cubrimos los aspectos básicos de la configuración de un clie
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario del Administrador de paquetes NuGet como se describe anteriormente.
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario del Administrador de paquetes NuGet como se describe anteriormente.
 
-2. **¿Para qué se utilizan los identificadores de mensajes MIME?**
-   - Identifican de forma única cada mensaje en un servidor IMAP, lo que resulta útil para tareas de procesamiento de correo electrónico.
+**¿Para qué se utilizan los identificadores de mensajes MIME?**  
+Identifican de forma única cada mensaje en un servidor IMAP, lo que resulta útil para tareas de procesamiento de correo electrónico.
 
-3. **¿Puedo utilizar Aspose.Email sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de evaluación.
+**¿Puedo utilizar Aspose.Email sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de evaluación.
 
-4. **¿Cuáles son los problemas comunes al enumerar identificaciones MIME?**
-   - Los problemas comunes incluyen credenciales incorrectas o errores de red; asegúrese de que los detalles de su servidor sean precisos.
+**¿Cuáles son los problemas comunes al enumerar identificaciones MIME?**  
+Los problemas comunes incluyen credenciales incorrectas o errores de red; asegúrese de que los detalles de su servidor sean precisos.
 
-5. **¿Cómo mejora Aspose.Email la gestión del correo electrónico en aplicaciones .NET?**
-   - Proporciona herramientas robustas y eficientes para gestionar correos electrónicos en diversos protocolos, agilizando las tareas de integración y procesamiento.
+**¿Cómo mejora Aspose.Email la gestión del correo electrónico en aplicaciones .NET?**  
+Proporciona herramientas robustas y eficientes para gestionar correos electrónicos en diversos protocolos, agilizando las tareas de integración y procesamiento.
 
 ## Recursos
 

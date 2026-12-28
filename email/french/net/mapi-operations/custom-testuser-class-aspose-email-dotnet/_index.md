@@ -182,20 +182,20 @@ En suivant ce tutoriel, vous avez appris à concevoir un site personnalisé. `Te
 
 ## Section FAQ
 
-1. **Qu'est-ce que la surcharge d'opérateur en C# ?**
-   - La surcharge d'opérateurs permet de personnaliser le comportement des opérateurs standard (par exemple, `==`) pour vos propres cours.
+**Qu'est-ce que la surcharge d'opérateur en C# ?**  
+La surcharge d'opérateurs permet de personnaliser le comportement des opérateurs standard (par exemple, `==`) pour vos propres cours.
 
-2. **Comment installer Aspose.Email à l'aide de NuGet ?**
-   - Ouvrez l’interface utilisateur du gestionnaire de packages NuGet, recherchez « Aspose.Email » et cliquez sur Installer.
+**Comment installer Aspose.Email à l'aide de NuGet ?**  
+Ouvrez l’interface utilisateur du gestionnaire de packages NuGet, recherchez « Aspose.Email » et cliquez sur Installer.
 
-3. **Puis-je utiliser Aspose.Email dans un projet commercial ?**
-   - Oui, mais vous devez acheter une licence une fois votre période d’essai gratuite terminée.
+**Puis-je utiliser Aspose.Email dans un projet commercial ?**  
+Oui, mais vous devez acheter une licence une fois votre période d’essai gratuite terminée.
 
-4. **Qu'est-ce que la conversion implicite en C# ?**
-   - La conversion implicite permet à un objet d'un type d'être utilisé comme un autre sans conversion explicite.
+**Qu'est-ce que la conversion implicite en C# ?**  
+La conversion implicite permet à un objet d'un type d'être utilisé comme un autre sans conversion explicite.
 
-5. **Comment gérer les valeurs nulles dans les comparaisons d'utilisateurs ?**
-   - Assurez-vous que votre `Equals` la méthode gère les vérifications nulles avec élégance, renvoyant false si l'un des opérandes est nul.
+**Comment gérer les valeurs nulles dans les comparaisons d'utilisateurs ?**  
+Assurez-vous que votre `Equals` la méthode gère les vérifications nulles avec élégance, renvoyant false si l'un des opérandes est nul.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)

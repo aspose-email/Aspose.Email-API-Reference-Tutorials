@@ -146,20 +146,20 @@ Sonra, e-posta dönüştürme veya ek işleme gibi daha gelişmiş özellikleri 
 
 ## SSS Bölümü
 
-1. **Ölçülü lisans nedir?**
-   - Ölçülen lisans, uygulamanız içindeki API kullanımını izlemenize ve kontrol etmenize olanak tanır.
+**Ölçülü lisans nedir?**  
+Ölçülen lisans, uygulamanız içindeki API kullanımını izlemenize ve kontrol etmenize olanak tanır.
 
-2. **Aspose.Email for .NET'i kullanmaya nasıl başlarım?**
-   - Öncelikle NuGet üzerinden kurulumunu yapın, bir lisans edinin ve projenizde başlatın.
+**Aspose.Email for .NET'i kullanmaya nasıl başlarım?**  
+Öncelikle NuGet üzerinden kurulumunu yapın, bir lisans edinin ve projenizde başlatın.
 
-3. **Aspose.Email kullanarak ekleri işleyebilir miyim?**
-   - Evet, e-posta eklerine kolaylıkla ulaşabilir ve bunları düzenleyebilirsiniz.
+**Aspose.Email kullanarak ekleri işleyebilir miyim?**  
+Evet, e-posta eklerine kolaylıkla ulaşabilir ve bunları düzenleyebilirsiniz.
 
-4. **API kullanımım ölçülen limiti aşarsa ne olur?**
-   - Ek lisanslar edinmeniz veya kullanım sınırlarınızı buna göre ayarlamanız gerekecektir.
+**API kullanımım ölçülen limiti aşarsa ne olur?**  
+Ek lisanslar edinmeniz veya kullanım sınırlarınızı buna göre ayarlamanız gerekecektir.
 
-5. **Aspose.Email sorunlarıyla ilgili desteği nereden alabilirim?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) Uzmanlardan ve toplum üyelerinden yardım isteyin.
+**Aspose.Email sorunlarıyla ilgili desteği nereden alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) Uzmanlardan ve toplum üyelerinden yardım isteyin.
 
 ## Kaynaklar
 

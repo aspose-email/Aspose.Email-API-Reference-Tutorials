@@ -150,16 +150,21 @@ Gotowy do wdrożenia tych rozwiązań? Wypróbuj kod w swoim systemie i odkryj d
 ## Sekcja FAQ
 
 ### Często zadawane pytania
-1. **Czym jest EWS i dlaczego warto go używać z Aspose.Email?**
-   - Exchange Web Services (EWS) to oparty na protokole SOAP protokół umożliwiający programistom interakcję ze skrzynkami pocztowymi Microsoft Exchange.
-2. **Czy mogę wyświetlić listę podfolderów w folderach publicznych?**
-   - Tak, przeglądaj zawartość każdego folderu korzystając z metod rekurencyjnych lub określając adres URI folderu nadrzędnego.
-3. **Co powinienem zrobić, jeśli połączenie z EWS zostanie zerwane?**
-   - Zweryfikuj poświadczenia i łączność sieciową. Sprawdź reguły zapory wpływające na dostęp do serwera Exchange.
-4. **Jak mogę wydajnie obsługiwać dużą liczbę folderów?**
-   - Wprowadź paginację do logiki wyszukiwania w celu lepszego zarządzania zasobami.
-5. **Czy istnieją inne sposoby interakcji z pocztą elektroniczną za pomocą Aspose.Email?**
-   - Tak, możesz zapoznać się z takimi funkcjami jak wysyłanie i odbieranie wiadomości e-mail oraz wykonywanie złożonych zadań zarządzania, jakie są dostępne w bibliotece.
+
+**Czym jest EWS i dlaczego warto go używać z Aspose.Email?**  
+Exchange Web Services (EWS) to oparty na protokole SOAP protokół umożliwiający programistom interakcję ze skrzynkami pocztowymi Microsoft Exchange.
+
+**Czy mogę wyświetlić listę podfolderów w folderach publicznych?**  
+Tak, przeglądaj zawartość każdego folderu korzystając z metod rekurencyjnych lub określając adres URI folderu nadrzędnego.
+
+**Co powinienem zrobić, jeśli połączenie z EWS zostanie zerwane?**  
+Zweryfikuj poświadczenia i łączność sieciową. Sprawdź reguły zapory wpływające na dostęp do serwera Exchange.
+
+**Jak mogę wydajnie obsługiwać dużą liczbę folderów?**  
+Wprowadź paginację do logiki wyszukiwania w celu lepszego zarządzania zasobami.
+
+**Czy istnieją inne sposoby interakcji z pocztą elektroniczną za pomocą Aspose.Email?**  
+Tak, możesz zapoznać się z takimi funkcjami jak wysyłanie i odbieranie wiadomości e-mail oraz wykonywanie złożonych zadań zarządzania, jakie są dostępne w bibliotece.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

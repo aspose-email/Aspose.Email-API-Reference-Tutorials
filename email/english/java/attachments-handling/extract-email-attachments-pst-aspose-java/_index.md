@@ -219,8 +219,6 @@ A: Absolutely. Before calling `extractAttachments`, you can inspect each `MapiMe
 **Q:** *Do I need a license for development?*  
 A: A temporary license is sufficient for testing. For production, purchase a full license to remove evaluation limitations.
 
-## Additional FAQ (AI‑friendly)
-
 **Q: How can I extract only PDF attachments (java extract pdf attachments)?**  
 A: After retrieving each `MapiAttachment`, check the file extension with `attachment.getLongFileName().endsWith(".pdf")` before saving.
 

@@ -132,20 +132,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan menyimpan janji temu
 
 ## Bagian FAQ
 
-1. **Apa itu berkas ICS?**
-   - Berkas ICS adalah format kalender universal yang digunakan untuk menyimpan rincian acara seperti waktu mulai/berakhir dan lokasi, kompatibel dengan sebagian besar aplikasi kalender.
+**Apa itu berkas ICS?**  
+Berkas ICS adalah format kalender universal yang digunakan untuk menyimpan rincian acara seperti waktu mulai/berakhir dan lokasi, kompatibel dengan sebagian besar aplikasi kalender.
 
-2. **Bagaimana cara memecahkan masalah instalasi dengan Aspose.Email untuk .NET?**
-   - Pastikan Anda telah menginstal versi yang benar melalui NuGet atau Package Manager Console, dan periksa dependensi proyek Anda.
+**Bagaimana cara memecahkan masalah instalasi dengan Aspose.Email untuk .NET?**  
+Pastikan Anda telah menginstal versi yang benar melalui NuGet atau Package Manager Console, dan periksa dependensi proyek Anda.
 
-3. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam proyek komersial?**
-   - Ya, tetapi pastikan Anda memperoleh lisensi yang valid jika menggunakannya di luar masa uji coba.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam proyek komersial?**  
+Ya, tetapi pastikan Anda memperoleh lisensi yang valid jika menggunakannya di luar masa uji coba.
 
-4. **Apa saja kesalahan umum saat menyimpan berkas ICS?**
-   - Masalah yang umum terjadi meliputi jalur file yang salah atau izin yang tidak memadai untuk menulis file.
+**Apa saja kesalahan umum saat menyimpan berkas ICS?**  
+Masalah yang umum terjadi meliputi jalur file yang salah atau izin yang tidak memadai untuk menulis file.
 
-5. **Bagaimana cara memperluas fungsionalitas untuk acara berulang?**
-   - Jelajahi dokumentasi Aspose.Email untuk menangani janji temu berulang, memanfaatkan metode dan properti tambahan yang disediakan oleh pustaka.
+**Bagaimana cara memperluas fungsionalitas untuk acara berulang?**  
+Jelajahi dokumentasi Aspose.Email untuk menangani janji temu berulang, memanfaatkan metode dan properti tambahan yang disediakan oleh pustaka.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

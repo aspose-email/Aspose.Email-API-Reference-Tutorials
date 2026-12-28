@@ -144,9 +144,12 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan küldhetünk e-maileket Exc
 - Fedezzen fel további funkciókat, például a naptárkezelést az Aspose.Email segítségével.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy robusztus könyvtár, amelyet e-mail műveletek kezelésére terveztek, beleértve a különféle protokollokon keresztüli küldést és fogadást.
-2. **Hogyan oldhatom meg az Exchange szerverrel kapcsolatos kapcsolódási problémákat?**
-   - Győződjön meg arról, hogy a hálózati beállítások engedélyezik a szerver URL-címéhez való kapcsolódást. Ellenőrizze, hogy a hitelesítési adatok helyesek-e.
-3. **Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásban?**
-   - Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.
+
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy robusztus könyvtár, amelyet e-mail műveletek kezelésére terveztek, beleértve a különféle protokollokon keresztüli küldést és fogadást.
+
+**Hogyan oldhatom meg az Exchange szerverrel kapcsolatos kapcsolódási problémákat?**  
+Győződjön meg arról, hogy a hálózati beállítások engedélyezik a szerver URL-címéhez való kapcsolódást. Ellenőrizze, hogy a hitelesítési adatok helyesek-e.
+
+**Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásban?**  
+Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.

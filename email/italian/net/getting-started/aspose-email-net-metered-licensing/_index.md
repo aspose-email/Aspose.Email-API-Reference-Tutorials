@@ -146,20 +146,20 @@ Successivamente, valuta l'opportunità di esplorare funzionalità più avanzate 
 
 ## Sezione FAQ
 
-1. **Che cosa è una licenza a consumo?**
-   - Una licenza a consumo consente di monitorare e controllare l'utilizzo delle API all'interno della propria applicazione.
+**Che cosa è una licenza a consumo?**  
+Una licenza a consumo consente di monitorare e controllare l'utilizzo delle API all'interno della propria applicazione.
 
-2. **Come posso iniziare a usare Aspose.Email per .NET?**
-   - Per prima cosa installalo tramite NuGet, acquista una licenza e inizializza il tuo progetto.
+**Come posso iniziare a usare Aspose.Email per .NET?**  
+Per prima cosa installalo tramite NuGet, acquista una licenza e inizializza il tuo progetto.
 
-3. **Posso elaborare gli allegati utilizzando Aspose.Email?**
-   - Sì, puoi accedere e gestire facilmente gli allegati e-mail.
+**Posso elaborare gli allegati utilizzando Aspose.Email?**  
+Sì, puoi accedere e gestire facilmente gli allegati e-mail.
 
-4. **Cosa succede se l'utilizzo della mia API supera il limite misurato?**
-   - Sarà necessario acquistare licenze aggiuntive o modificare di conseguenza i limiti di utilizzo.
+**Cosa succede se l'utilizzo della mia API supera il limite misurato?**  
+Sarà necessario acquistare licenze aggiuntive o modificare di conseguenza i limiti di utilizzo.
 
-5. **Dove posso trovare supporto per i problemi relativi ad Aspose.Email?**
-   - Visita [Forum di supporto Aspose](https://forum.aspose.com/c/email/10) per ricevere assistenza da esperti e membri della comunità.
+**Dove posso trovare supporto per i problemi relativi ad Aspose.Email?**  
+Visita [Forum di supporto Aspose](https://forum.aspose.com/c/email/10) per ricevere assistenza da esperti e membri della comunità.
 
 ## Risorse
 

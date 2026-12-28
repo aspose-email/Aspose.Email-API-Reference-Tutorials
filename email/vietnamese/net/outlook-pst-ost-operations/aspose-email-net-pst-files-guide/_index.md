@@ -112,16 +112,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về tải và truy
 **Các bước tiếp theo**:Thử nghiệm các tính năng khác nhau do Aspose.Email cung cấp và tích hợp chúng vào ứng dụng của bạn để giải quyết các nhu cầu kinh doanh phức tạp.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố truy cập tệp?**
-   - Xác minh đường dẫn tệp PST, quyền và đảm bảo tệp không bị hỏng.
-2. **Aspose.Email có thể xử lý các tệp PST lớn một cách hiệu quả không?**
-   - Có, với khả năng quản lý tài nguyên phù hợp, bạn có thể xử lý cả những tệp PST lớn.
-3. **Có cách nào để lọc email theo ngày khi truy cập chúng từ tệp PST không?**
-   - Triển khai logic tùy chỉnh bằng cách sử dụng `MailMessage` thuộc tính để lọc dựa trên ngày tháng.
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**
-   - Đảm bảo môi trường của bạn đáp ứng các điều kiện tiên quyết và kiểm tra các sự cố mạng hoặc xung đột gói.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp khó khăn với Aspose.Email?**
-   - Sử dụng [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với nhóm kỹ thuật của họ.
+
+**Làm thế nào để khắc phục sự cố truy cập tệp?**  
+Xác minh đường dẫn tệp PST, quyền và đảm bảo tệp không bị hỏng.
+
+**Aspose.Email có thể xử lý các tệp PST lớn một cách hiệu quả không?**  
+Có, với khả năng quản lý tài nguyên phù hợp, bạn có thể xử lý cả những tệp PST lớn.
+
+**Có cách nào để lọc email theo ngày khi truy cập chúng từ tệp PST không?**  
+Triển khai logic tùy chỉnh bằng cách sử dụng `MailMessage` thuộc tính để lọc dựa trên ngày tháng.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**  
+Đảm bảo môi trường của bạn đáp ứng các điều kiện tiên quyết và kiểm tra các sự cố mạng hoặc xung đột gói.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp khó khăn với Aspose.Email?**  
+Sử dụng [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với nhóm kỹ thuật của họ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

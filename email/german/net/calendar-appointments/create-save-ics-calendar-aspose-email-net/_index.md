@@ -132,20 +132,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Kalendertermine mit Aspose.Email f
 
 ## FAQ-Bereich
 
-1. **Was ist eine ICS-Datei?**
-   - Eine ICS-Datei ist ein universelles Kalenderformat zum Speichern von Ereignisdetails wie Start-/Endzeiten und Orten und ist mit den meisten Kalenderanwendungen kompatibel.
+**Was ist eine ICS-Datei?**  
+Eine ICS-Datei ist ein universelles Kalenderformat zum Speichern von Ereignisdetails wie Start-/Endzeiten und Orten und ist mit den meisten Kalenderanwendungen kompatibel.
 
-2. **Wie behebe ich Installationsprobleme mit Aspose.Email für .NET?**
-   - Stellen Sie sicher, dass Sie die richtige Version über NuGet oder die Package Manager-Konsole installiert haben, und überprüfen Sie die Abhängigkeiten Ihres Projekts.
+**Wie behebe ich Installationsprobleme mit Aspose.Email für .NET?**  
+Stellen Sie sicher, dass Sie die richtige Version über NuGet oder die Package Manager-Konsole installiert haben, und überprüfen Sie die Abhängigkeiten Ihres Projekts.
 
-3. **Kann ich Aspose.Email für .NET in kommerziellen Projekten verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie eine gültige Lizenz erwerben, wenn Sie es über den Testzeitraum hinaus verwenden.
+**Kann ich Aspose.Email für .NET in kommerziellen Projekten verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie eine gültige Lizenz erwerben, wenn Sie es über den Testzeitraum hinaus verwenden.
 
-4. **Welche häufigen Fehler treten beim Speichern einer ICS-Datei auf?**
-   - Häufige Probleme sind falsche Dateipfade oder unzureichende Berechtigungen zum Schreiben von Dateien.
+**Welche häufigen Fehler treten beim Speichern einer ICS-Datei auf?**  
+Häufige Probleme sind falsche Dateipfade oder unzureichende Berechtigungen zum Schreiben von Dateien.
 
-5. **Wie erweitere ich die Funktionalität für wiederkehrende Ereignisse?**
-   - Sehen Sie sich die Dokumentation von Aspose.Email zur Handhabung wiederkehrender Termine an und nutzen Sie zusätzliche Methoden und Eigenschaften der Bibliothek.
+**Wie erweitere ich die Funktionalität für wiederkehrende Ereignisse?**  
+Sehen Sie sich die Dokumentation von Aspose.Email zur Handhabung wiederkehrender Termine an und nutzen Sie zusätzliche Methoden und Eigenschaften der Bibliothek.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

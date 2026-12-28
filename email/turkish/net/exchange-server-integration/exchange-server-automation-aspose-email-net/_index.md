@@ -149,16 +149,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak bir Exchange sunucusuna nasıl ba
 **Sonraki Adımlar**:Uygulamanızın yeteneklerini daha da geliştirmek için e-posta gönderme veya takvimleri yönetme gibi Aspose.Email tarafından sağlanan diğer özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**
-   - Kimlik bilgilerinizin doğru olduğundan ve gerekli izinlere sahip olduğunuzdan emin olun.
-2. **Aspose.Email üretim ortamlarında ücretsiz kullanılabilir mi?**
-   - Ücretsiz deneme sürümü mevcuttur, ancak tam üretim kullanımı için lisans satın alınması gerekir.
-3. **Aspose.Email'i .NET ile kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET 4.5 veya üzeri ve EWS etkinleştirilmiş bir Exchange sunucusu gerektirir.
-4. **Büyük gelen kutusu kurallarını nasıl etkili bir şekilde yönetebilirim?**
-   - Kaynak tüketimini en aza indirmek için toplu işleme ve verimli sorgulama tekniklerini kullanın.
-5. **Aspose.Email'i Exchange haricindeki diğer e-posta istemcileriyle entegre etmek mümkün müdür?**
-   - Evet, Aspose.Email IMAP, POP3 ve SMTP dahil olmak üzere birden fazla protokolü destekler.
+
+**Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**  
+Kimlik bilgilerinizin doğru olduğundan ve gerekli izinlere sahip olduğunuzdan emin olun.
+
+**Aspose.Email üretim ortamlarında ücretsiz kullanılabilir mi?**  
+Ücretsiz deneme sürümü mevcuttur, ancak tam üretim kullanımı için lisans satın alınması gerekir.
+
+**Aspose.Email'i .NET ile kullanmak için sistem gereksinimleri nelerdir?**  
+.NET 4.5 veya üzeri ve EWS etkinleştirilmiş bir Exchange sunucusu gerektirir.
+
+**Büyük gelen kutusu kurallarını nasıl etkili bir şekilde yönetebilirim?**  
+Kaynak tüketimini en aza indirmek için toplu işleme ve verimli sorgulama tekniklerini kullanın.
+
+**Aspose.Email'i Exchange haricindeki diğer e-posta istemcileriyle entegre etmek mümkün müdür?**  
+Evet, Aspose.Email IMAP, POP3 ve SMTP dahil olmak üzere birden fazla protokolü destekler.
 
 ## Kaynaklar
 - [Aspose E-posta .NET Belgeleri](https://reference.aspose.com/email/net/)

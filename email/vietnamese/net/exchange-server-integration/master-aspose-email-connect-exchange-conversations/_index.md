@@ -135,16 +135,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Email cho .
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác và kiểm tra xem có vấn đề mạng nào không.
-2. **Có thể sử dụng phương pháp này để kết nối với Office 365 không?**
-   - Có, cách tiếp cận tương tự cũng áp dụng khi kết nối với Office 365 Exchange Online của Microsoft.
-3. **Có thể lọc cuộc trò chuyện theo ngày không?**
-   - Triển khai các bộ lọc bổ sung bằng phương pháp API của Aspose.Email.
-4. **Giấy phép dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí thường có một số hạn chế về tính năng và có thể hết hạn sau một thời gian nhất định.
-5. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng phân trang và xử lý hàng loạt để quản lý việc sử dụng tài nguyên hiệu quả.
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và kiểm tra xem có vấn đề mạng nào không.
+
+**Có thể sử dụng phương pháp này để kết nối với Office 365 không?**  
+Có, cách tiếp cận tương tự cũng áp dụng khi kết nối với Office 365 Exchange Online của Microsoft.
+
+**Có thể lọc cuộc trò chuyện theo ngày không?**  
+Triển khai các bộ lọc bổ sung bằng phương pháp API của Aspose.Email.
+
+**Giấy phép dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí thường có một số hạn chế về tính năng và có thể hết hạn sau một thời gian nhất định.
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng phân trang và xử lý hàng loạt để quản lý việc sử dụng tài nguyên hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

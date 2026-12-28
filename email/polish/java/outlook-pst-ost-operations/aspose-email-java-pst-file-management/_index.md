@@ -96,16 +96,22 @@ Stosowanie się do tych najlepszych praktyk zwiększy wydajność i szybkość r
 Omówiliśmy, jak uzyskać dostęp do pliku PST, poruszać się po jego podfolderach i wyodrębniać określone wiadomości za pomocą Aspose.Email for Java. Dzięki tej wiedzy możesz teraz rozszerzyć te funkcjonalności, aby spełnić różne potrzeby biznesowe, od prostego pobierania danych po złożone zadania przetwarzania wiadomości e-mail.
 Aby lepiej poznać możliwości Aspose.Email, rozważ eksperymentowanie z dodatkowymi funkcjami, takimi jak konwersja wiadomości lub manipulacja folderami. Jeśli masz jakieś pytania, sprawdź sekcję FAQ poniżej lub odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10).
 ## Sekcja FAQ
-**P: Czy mogę używać Aspose.Email za darmo?**
-O: Tak, dostępna jest wersja próbna umożliwiająca przetestowanie wszystkich funkcji, jednak z pewnymi ograniczeniami.
-**P: Jak wydajnie obsługiwać duże pliki PST?**
-A: Przetwarzaj dane w blokach i zapewnij odpowiednie zarządzanie pamięcią, aby uniknąć problemów z wydajnością.
-**P: Czy można konwertować pliki PST do innych formatów za pomocą Aspose.Email?**
-O: Tak, Aspose.Email obsługuje konwersję do różnych formatów, takich jak EML, MSG i inne.
-**P: Które wersje Java są kompatybilne z Aspose.Email dla Java?**
-A: Wymagany jest JDK 16 lub nowszy. Upewnij się, że Twoje środowisko spełnia to wymaganie.
-**P: Czy mogę wyodrębnić załączniki z wiadomości e-mail za pomocą Aspose.Email?**
-A: Oczywiście! Biblioteka udostępnia metody łatwego pobierania i zapisywania załączników e-mail.
+
+**P: Czy mogę używać Aspose.Email za darmo?**  
+Tak, dostępna jest wersja próbna umożliwiająca przetestowanie wszystkich funkcji, jednak z pewnymi ograniczeniami.
+
+**P: Jak wydajnie obsługiwać duże pliki PST?**  
+Przetwarzaj dane w blokach i zapewnij odpowiednie zarządzanie pamięcią, aby uniknąć problemów z wydajnością.
+
+**P: Czy można konwertować pliki PST do innych formatów za pomocą Aspose.Email?**  
+Tak, Aspose.Email obsługuje konwersję do różnych formatów, takich jak EML, MSG i inne.
+
+**P: Które wersje Java są kompatybilne z Aspose.Email dla Java?**  
+Wymagany jest JDK 16 lub nowszy. Upewnij się, że Twoje środowisko spełnia to wymaganie.
+
+**P: Czy mogę wyodrębnić załączniki z wiadomości e-mail za pomocą Aspose.Email?**  
+Oczywiście! Biblioteka udostępnia metody łatwego pobierania i zapisywania załączników e-mail.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email Java](https://reference.aspose.com/email/java/)
 - **Pobieranie**: [Najnowsze wydania](https://releases.aspose.com/email/java/)

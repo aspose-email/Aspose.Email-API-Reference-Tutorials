@@ -206,13 +206,17 @@ This guide explored how to use Aspose.Email for Java to effectively manage IMAP 
 
 ## FAQ Section
 
-1. **How do I handle IMAP connection errors?**
-   - Ensure correct server credentials and check network connectivity.
-2. **Can I use this library with other email protocols like SMTP?**
-   - Yes, Aspose.Email also supports SMTP among other protocols.
-3. **What if my server requires OAuth authentication?**
-   - Refer to the [Aspose documentation](https://reference.aspose.com/email/java/) for setting up OAuth.
-4. **How can I manage large volumes of emails efficiently?**
-   - Implement batch processing and optimize connection reuse.
-5. **Is Aspose.Email suitable for enterprise applications?**
-   - Yes, it's designed to scale with business needs and supports various advanced features.
+**How do I handle IMAP connection errors?**  
+Ensure correct server credentials and check network connectivity.
+
+**Can I use this library with other email protocols like SMTP?**  
+Yes, Aspose.Email also supports SMTP among other protocols.
+
+**What if my server requires OAuth authentication?**  
+Refer to the [Aspose documentation](https://reference.aspose.com/email/java/) for setting up OAuth.
+
+**How can I manage large volumes of emails efficiently?**  
+Implement batch processing and optimize connection reuse.
+
+**Is Aspose.Email suitable for enterprise applications?**  
+Yes, it's designed to scale with business needs and supports various advanced features.

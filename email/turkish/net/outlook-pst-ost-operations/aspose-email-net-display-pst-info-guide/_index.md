@@ -138,20 +138,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bir sonraki projenizde uy
 
 ## SSS Bölümü
 
-1. **PST dosyası nedir?** 
-   PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-postaları, kişileri ve diğer öğeleri yerel olarak bilgisayarınızda depolamak için kullanılır.
+**PST dosyası nedir?**  
+PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-postaları, kişileri ve diğer öğeleri yerel olarak bilgisayarınızda depolamak için kullanılır.
 
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   Bu kılavuzda daha önce gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Bu kılavuzda daha önce gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-3. **Aspose.Email kullanarak bir PST dosyasının içindeki alt klasörlere erişebilir miyim?**
-   Evet, bir PST dosyası içindeki tüm alt klasörleri kullanarak alabilir ve bunlarla etkileşim kurabilirsiniz. `GetSubFolders()` yöntem.
+**Aspose.Email kullanarak bir PST dosyasının içindeki alt klasörlere erişebilir miyim?**  
+Evet, bir PST dosyası içindeki tüm alt klasörleri kullanarak alabilir ve bunlarla etkileşim kurabilirsiniz. `GetSubFolders()` yöntem.
 
-4. **PST klasöründen ne tür bilgiler çıkarılabilir?**
-   Klasörün adı, toplam öğe sayısı ve okunmamış öğe sayısı gibi ayrıntıları çıkarabilirsiniz.
+**PST klasöründen ne tür bilgiler çıkarılabilir?**  
+Klasörün adı, toplam öğe sayısı ve okunmamış öğe sayısı gibi ayrıntıları çıkarabilirsiniz.
 
-5. **Büyük PST dosyalarına erişimde herhangi bir sınırlama var mı?**
-   Büyük PST dosyaları performans sorunlarını önlemek için etkili bellek yönetimi gerektirebilir.
+**Büyük PST dosyalarına erişimde herhangi bir sınırlama var mı?**  
+Büyük PST dosyaları performans sorunlarını önlemek için etkili bellek yönetimi gerektirebilir.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

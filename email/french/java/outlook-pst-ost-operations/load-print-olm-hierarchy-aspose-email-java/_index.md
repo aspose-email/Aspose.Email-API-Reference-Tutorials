@@ -131,17 +131,20 @@ Explorez davantage en expérimentant d'autres fonctionnalités d'Aspose.Email, t
 
 ## Section FAQ
 
-1. **Puis-je utiliser cette méthode pour plusieurs fichiers OLM ?**
-   - Oui, vous pouvez parcourir une collection de chemins de fichiers OLM et appliquer la même logique.
-   
-2. **Que faire si mon fichier OLM est corrompu ?**
-   - Assurez-vous que votre fichier n'est pas endommagé avant de tenter de le charger. Aspose.Email peut générer des exceptions si le fichier n'est pas valide.
-3. **Comment gérer efficacement les fichiers OLM volumineux ?**
-   - Envisagez de traiter les dossiers de manière incrémentielle et d’utiliser des techniques économes en mémoire.
-4. **Existe-t-il des limitations avec cette fonctionnalité ?**
-   - Soyez conscient des contraintes de ressources de votre système lorsque vous traitez de très grands ensembles de données.
-5. **Cela peut-il être utilisé dans une application Web ?**
-   - Absolument, assurez-vous simplement que l’environnement du serveur a accès aux dépendances nécessaires.
+**Puis-je utiliser cette méthode pour plusieurs fichiers OLM ?**  
+Oui, vous pouvez parcourir une collection de chemins de fichiers OLM et appliquer la même logique.
+
+**Que faire si mon fichier OLM est corrompu ?**  
+Assurez-vous que votre fichier n'est pas endommagé avant de tenter de le charger. Aspose.Email peut générer des exceptions si le fichier n'est pas valide.
+
+**Comment gérer efficacement les fichiers OLM volumineux ?**  
+Envisagez de traiter les dossiers de manière incrémentielle et d’utiliser des techniques économes en mémoire.
+
+**Existe-t-il des limitations avec cette fonctionnalité ?**  
+Soyez conscient des contraintes de ressources de votre système lorsque vous traitez de très grands ensembles de données.
+
+**Cela peut-il être utilisé dans une application Web ?**  
+Absolument, assurez-vous simplement que l’environnement du serveur a accès aux dépendances nécessaires.
 
 ## Ressources
 

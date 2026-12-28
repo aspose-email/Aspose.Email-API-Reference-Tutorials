@@ -134,16 +134,20 @@ Most már értenie kell, hogyan hozhat létre és menthet elosztási listákat a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Átfogó könyvtár Java alkalmazásokban végzett e-mail-feldolgozási feladatokhoz.
-2. **Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**
-   - Adja hozzá a függőséget a `pom.xml` ahogy fentebb látható.
-3. **Használhatom az Aspose.Emailt nagyméretű e-mail-kezeléshez?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
-4. **Mit kell figyelembe vennem a teljesítmény optimalizálása érdekében?**
-   - Kezelje a memóriahasználatot, és tartsa ésszerű értéken a listaméreteket.
-5. **Hol találok további forrásokat az Aspose.Email Java-ban való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és a részletes útmutatókért és frissítésekért látogasson el a letöltési oldalra.
+**Mi az Aspose.Email Java-hoz?**  
+Átfogó könyvtár Java alkalmazásokban végzett e-mail-feldolgozási feladatokhoz.
+
+**Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**  
+Adja hozzá a függőséget a `pom.xml` ahogy fentebb látható.
+
+**Használhatom az Aspose.Emailt nagyméretű e-mail-kezeléshez?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
+
+**Mit kell figyelembe vennem a teljesítmény optimalizálása érdekében?**  
+Kezelje a memóriahasználatot, és tartsa ésszerű értéken a listaméreteket.
+
+**Hol találok további forrásokat az Aspose.Email Java-ban való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és a részletes útmutatókért és frissítésekért látogasson el a letöltési oldalra.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose Email Java dokumentáció](https://reference.aspose.com/email/java/).

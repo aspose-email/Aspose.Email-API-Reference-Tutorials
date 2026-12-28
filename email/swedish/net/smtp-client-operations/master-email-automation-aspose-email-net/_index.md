@@ -119,20 +119,21 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till EWS och u
 Redo att ta dina integrationsfärdigheter till nästa nivå? Implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur felsöker jag anslutningsproblem med EWS med Aspose.Email?**
-   - Se till att autentiseringsuppgifter och URI:er är korrekta och kontrollera nätverksanslutningen.
 
-2. **Kan jag även utöka privata distributionslistor?**
-   - Ja, använd `ExpandDistributionList` för både offentliga och privata listor om du har nödvändiga behörigheter.
+**Hur felsöker jag anslutningsproblem med EWS med Aspose.Email?**  
+Se till att autentiseringsuppgifter och URI:er är korrekta och kontrollera nätverksanslutningen.
 
-3. **Vilka är några vanliga fel när man utökar en lista?**
-   - Vanliga problem inkluderar felaktiga inloggningsuppgifter eller otillräckliga behörigheter för att komma åt listan.
+**Kan jag även utöka privata distributionslistor?**  
+Ja, använd `ExpandDistributionList` för både offentliga och privata listor om du har nödvändiga behörigheter.
 
-4. **Hur kan jag optimera prestandan när jag hanterar stora distributionslistor?**
-   - Använd effektiva datastrukturer, batchförfrågningar och kassera objekt snabbt för att hantera resurser effektivt.
+**Vilka är några vanliga fel när man utökar en lista?**  
+Vanliga problem inkluderar felaktiga inloggningsuppgifter eller otillräckliga behörigheter för att komma åt listan.
 
-5. **Är Aspose.Email för .NET kompatibelt med andra e-postservrar förutom Exchange?**
-   - Även om Aspose.Email främst är utformat för EWS, stöder det olika protokoll som IMAP och POP3 för bredare kompatibilitet.
+**Hur kan jag optimera prestandan när jag hanterar stora distributionslistor?**  
+Använd effektiva datastrukturer, batchförfrågningar och kassera objekt snabbt för att hantera resurser effektivt.
+
+**Är Aspose.Email för .NET kompatibelt med andra e-postservrar förutom Exchange?**  
+Även om Aspose.Email främst är utformat för EWS, stöder det olika protokoll som IMAP och POP3 för bredare kompatibilitet.
 
 ## Resurser
 - [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)

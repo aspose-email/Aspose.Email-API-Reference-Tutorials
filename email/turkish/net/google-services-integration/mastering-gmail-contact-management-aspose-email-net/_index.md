@@ -166,16 +166,20 @@ Bunu bir adım öteye taşımaya hazır mısınız? Bu çözümleri bugün proje
 
 ## SSS Bölümü
 
-1. **Token'ın son kullanma tarihini nasıl yönetirim?**
-   - Gerektiğinde yeni erişim belirteçleri almak için yenileme belirtecini kullanın.
-2. **Özel alanlarla kişiler oluşturabilir miyim?**
-   - Evet, Aspose.Email çok çeşitli iletişim niteliklerini destekler.
-3. **API çağrılarım aralıklı olarak başarısız olursa ne olur?**
-   - İstekleri yürütmeden önce yeniden deneme mantığını uygulayın ve ağ kararlılığını sağlayın.
-4. **Çoklu dil ortamları için destek var mı?**
-   - Aspose.Email farklı geliştirme platformlarında çok yönlü olacak şekilde tasarlanmıştır.
-5. **Müşteri kimlik bilgilerimi nasıl güvence altına alabilirim?**
-   - Bunları ortam değişkenlerini veya güvenli bir kasa sistemini kullanarak güvenli bir şekilde saklayın.
+**Token'ın son kullanma tarihini nasıl yönetirim?**  
+Gerektiğinde yeni erişim belirteçleri almak için yenileme belirtecini kullanın.
+
+**Özel alanlarla kişiler oluşturabilir miyim?**  
+Evet, Aspose.Email çok çeşitli iletişim niteliklerini destekler.
+
+**API çağrılarım aralıklı olarak başarısız olursa ne olur?**  
+İstekleri yürütmeden önce yeniden deneme mantığını uygulayın ve ağ kararlılığını sağlayın.
+
+**Çoklu dil ortamları için destek var mı?**  
+Aspose.Email farklı geliştirme platformlarında çok yönlü olacak şekilde tasarlanmıştır.
+
+**Müşteri kimlik bilgilerimi nasıl güvence altına alabilirim?**  
+Bunları ortam değişkenlerini veya güvenli bir kasa sistemini kullanarak güvenli bir şekilde saklayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

@@ -152,16 +152,20 @@ Khi xử lý email, đặc biệt là email được mã hóa, điều quan tr�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện để quản lý email, bao gồm tải, gửi và nhận tin nhắn trong các ứng dụng .NET.
-2. **Làm thế nào để khắc phục lỗi mã hóa?**
-   - Đảm bảo chứng chỉ hợp lệ và chưa hết hạn. Kiểm tra đường dẫn tệp và quyền của bạn.
-3. **Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho nhiều nền tảng bao gồm Java và Android.
-4. **Tôi có thể mã hóa những loại email nào bằng Aspose.Email?**
-   - Bạn có thể mã hóa bất kỳ email nào tuân thủ MIME.
-5. **Có thể xử lý hàng loạt nhiều email để mã hóa hoặc giải mã không?**
-   - Có, lặp lại một tập hợp các thông điệp và áp dụng cùng một logic trong một vòng lặp.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện để quản lý email, bao gồm tải, gửi và nhận tin nhắn trong các ứng dụng .NET.
+
+**Làm thế nào để khắc phục lỗi mã hóa?**  
+Đảm bảo chứng chỉ hợp lệ và chưa hết hạn. Kiểm tra đường dẫn tệp và quyền của bạn.
+
+**Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều nền tảng bao gồm Java và Android.
+
+**Tôi có thể mã hóa những loại email nào bằng Aspose.Email?**  
+Bạn có thể mã hóa bất kỳ email nào tuân thủ MIME.
+
+**Có thể xử lý hàng loạt nhiều email để mã hóa hoặc giải mã không?**  
+Có, lặp lại một tập hợp các thông điệp và áp dụng cùng một logic trong một vòng lặp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

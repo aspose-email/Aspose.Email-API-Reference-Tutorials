@@ -156,20 +156,20 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui pour rationaliser 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme indiqué ci-dessus.
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme indiqué ci-dessus.
 
-2. **À quoi servent les identifiants de message MIME ?**
-   - Ils identifient de manière unique chaque message dans un serveur IMAP, utile pour les tâches de traitement des e-mails.
+**À quoi servent les identifiants de message MIME ?**  
+Ils identifient de manière unique chaque message dans un serveur IMAP, utile pour les tâches de traitement des e-mails.
 
-3. **Puis-je utiliser Aspose.Email sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins d’évaluation.
+**Puis-je utiliser Aspose.Email sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins d’évaluation.
 
-4. **Quels sont les problèmes courants lors de l’énumération des identifiants MIME ?**
-   - Les problèmes courants incluent des informations d'identification incorrectes ou des erreurs réseau ; assurez-vous que les détails de votre serveur sont exacts.
+**Quels sont les problèmes courants lors de l’énumération des identifiants MIME ?**  
+Les problèmes courants incluent des informations d'identification incorrectes ou des erreurs réseau ; assurez-vous que les détails de votre serveur sont exacts.
 
-5. **Comment Aspose.Email améliore-t-il la gestion des e-mails dans les applications .NET ?**
-   - Il fournit des outils robustes et efficaces pour gérer les e-mails sur différents protocoles, simplifiant ainsi les tâches d'intégration et de traitement.
+**Comment Aspose.Email améliore-t-il la gestion des e-mails dans les applications .NET ?**  
+Il fournit des outils robustes et efficaces pour gérer les e-mails sur différents protocoles, simplifiant ainsi les tâches d'intégration et de traitement.
 
 ## Ressources
 

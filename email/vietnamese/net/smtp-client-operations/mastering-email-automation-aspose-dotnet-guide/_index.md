@@ -134,20 +134,20 @@ Bây giờ bạn đã thành thạo việc tạo và gửi email có thông báo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý việc tạo và quản lý email theo chương trình trong các ứng dụng .NET.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý việc tạo và quản lý email theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi phải xử lý thế nào khi gửi email không thành công?**
-   - Sử dụng các tùy chọn thông báo giao hàng được thiết lập trong `MailMessage` để cảnh báo bạn về những thất bại.
+**Tôi phải xử lý thế nào khi gửi email không thành công?**  
+Sử dụng các tùy chọn thông báo giao hàng được thiết lập trong `MailMessage` để cảnh báo bạn về những thất bại.
 
-3. **Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**
-   - Có, hãy cấu hình máy khách SMTP của bạn để gửi hàng loạt và quản lý tài nguyên một cách hiệu quả.
+**Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**  
+Có, hãy cấu hình máy khách SMTP của bạn để gửi hàng loạt và quản lý tài nguyên một cách hiệu quả.
 
-4. **Tiêu đề MIME được sử dụng để làm gì?**
-   - Chúng cung cấp thông tin bổ sung về email, chẳng hạn như thông báo gửi hoặc siêu dữ liệu tùy chỉnh.
+**Tiêu đề MIME được sử dụng để làm gì?**  
+Chúng cung cấp thông tin bổ sung về email, chẳng hạn như thông báo gửi hoặc siêu dữ liệu tùy chỉnh.
 
-5. **Làm thế nào để tôi có thể dùng thử Aspose.Email miễn phí?**
-   - Truy cập trang web của họ để yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá.
+**Làm thế nào để tôi có thể dùng thử Aspose.Email miễn phí?**  
+Truy cập trang web của họ để yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)

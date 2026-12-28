@@ -144,8 +144,9 @@ Sie sollten nun wissen, wie Sie Aspose.Email für den .NET Pop3Client mit Multi-
 Zu den nächsten Schritten gehört es, tiefer in die erweiterten Funktionen von Aspose.Email einzutauchen oder das POP3-Client-Setup an die spezifischen Anforderungen Ihrer Projekte anzupassen.
 
 ## FAQ-Bereich
-1. **Was ist der Mehrfachverbindungsmodus in Aspose.Email für .NET?**
-   - Der Mehrfachverbindungsmodus ermöglicht mehrere gleichzeitige Verbindungen zu einem POP3-Server und verbessert so die Geschwindigkeit und Effizienz des Datenabrufs.
-   
-2. **Wie installiere ich Aspose.Email für .NET?**
-   - Verwenden Sie die bereitgestellten Installationsbefehle über .NET CLI oder Package Manager, um Aspose.Email zu Ihrem Projekt hinzuzufügen.
+
+**Was ist der Mehrfachverbindungsmodus in Aspose.Email für .NET?**  
+Der Mehrfachverbindungsmodus ermöglicht mehrere gleichzeitige Verbindungen zu einem POP3-Server und verbessert so die Geschwindigkeit und Effizienz des Datenabrufs.
+
+**Wie installiere ich Aspose.Email für .NET?**  
+Verwenden Sie die bereitgestellten Installationsbefehle über .NET CLI oder Package Manager, um Aspose.Email zu Ihrem Projekt hinzuzufügen.

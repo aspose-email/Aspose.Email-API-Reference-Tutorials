@@ -153,20 +153,21 @@ Este tutorial ofrece una guía completa sobre la implementación de la combinaci
 ¿Listo para llevar la automatización de tu correo electrónico al siguiente nivel? Explora [Documentación de Aspose.Email](https://reference.aspose.com/email/net/) ¡Para más información y consejos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar errores de conexión SMTP en Aspose.Email?**
-   - Asegúrese de que la configuración del servidor, las credenciales y la conectividad de red sean correctas.
 
-2. **¿Puedo usar Aspose.Email para enviar correos electrónicos con archivos adjuntos?**
-   - Sí, puedes adjuntar archivos usando el `Attachments` propiedad de `MailMessage`.
+**¿Cómo puedo solucionar errores de conexión SMTP en Aspose.Email?**  
+Asegúrese de que la configuración del servidor, las credenciales y la conectividad de red sean correctas.
 
-3. **¿Es posible formatear el contenido del correo electrónico utilizando HTML en Aspose.Email?**
-   - ¡Por supuesto! Usa el `HtmlBody` propiedad para incluir contenido HTML.
+**¿Puedo usar Aspose.Email para enviar correos electrónicos con archivos adjuntos?**  
+Sí, puedes adjuntar archivos usando el `Attachments` propiedad de `MailMessage`.
 
-4. **¿Cuáles son algunos problemas comunes con las operaciones de combinación de correspondencia?**
-   - Las vinculaciones de datos o la sintaxis de plantilla incorrectas pueden generar errores.
+**¿Es posible formatear el contenido del correo electrónico utilizando HTML en Aspose.Email?**  
+¡Por supuesto! Usa el `HtmlBody` propiedad para incluir contenido HTML.
 
-5. **¿Cómo gestionar grandes volúmenes de correos electrónicos de forma eficiente?**
-   - Implemente el procesamiento por lotes y optimice sus consultas de fuentes de datos para obtener un mejor rendimiento.
+**¿Cuáles son algunos problemas comunes con las operaciones de combinación de correspondencia?**  
+Las vinculaciones de datos o la sintaxis de plantilla incorrectas pueden generar errores.
+
+**¿Cómo gestionar grandes volúmenes de correos electrónicos de forma eficiente?**  
+Implemente el procesamiento por lotes y optimice sus consultas de fuentes de datos para obtener un mejor rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

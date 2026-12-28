@@ -181,20 +181,20 @@ W tym samouczku nauczysz się, jak tworzyć i konfigurować wiadomości e-mail p
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Email dla .NET?**
-   - Użyj Menedżera pakietów NuGet w programie Visual Studio lub polecenia .NET CLI `dotnet add package Aspose.Email`.
+**Jak zainstalować Aspose.Email dla .NET?**  
+Użyj Menedżera pakietów NuGet w programie Visual Studio lub polecenia .NET CLI `dotnet add package Aspose.Email`.
 
-2. **Czy mogę zapisywać wiadomości e-mail w formatach innych niż EML?**
-   - Tak, Aspose.Email obsługuje m.in. MSG i MHTML.
+**Czy mogę zapisywać wiadomości e-mail w formatach innych niż EML?**  
+Tak, Aspose.Email obsługuje m.in. MSG i MHTML.
 
-3. **Czym jest format pliku EML?**
-   - EML to format przechowywania wiadomości e-mail, który może być odczytany przez większość klientów poczty e-mail.
+**Czym jest format pliku EML?**  
+EML to format przechowywania wiadomości e-mail, który może być odczytany przez większość klientów poczty e-mail.
 
-4. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Należy rozważyć przetwarzanie wsadowe i efektywne zarządzanie pamięcią.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Należy rozważyć przetwarzanie wsadowe i efektywne zarządzanie pamięcią.
 
-5. **Czy za Aspose.Email obowiązują opłaty licencyjne?**
-   - Dostępna jest bezpłatna wersja próbna; można również dokonać zakupu w celu uzyskania pełnej funkcjonalności.
+**Czy za Aspose.Email obowiązują opłaty licencyjne?**  
+Dostępna jest bezpłatna wersja próbna; można również dokonać zakupu w celu uzyskania pełnej funkcjonalności.
 
 ## Zasoby
 

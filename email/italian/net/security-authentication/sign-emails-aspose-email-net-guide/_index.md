@@ -119,16 +119,21 @@ In questo tutorial abbiamo spiegato come caricare certificati X.509 e firmare le
 **Prossimi passi**: Esplora le funzionalità aggiuntive di Aspose.Email, come l'invio di e-mail firmate tramite SMTP o l'integrazione con altre applicazioni.
 
 ## Sezione FAQ
-1. **Che cosa è una firma digitale?**
-   - Una firma digitale verifica l'autenticità e l'integrità di un messaggio di posta elettronica.
-2. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, puoi iniziare con una versione di prova e acquistare le licenze per le funzionalità estese.
-3. **Come posso risolvere gli errori dei certificati?**
-   - Controllare attentamente i percorsi dei file, le password e assicurarsi che i certificati siano validi.
-4. **Quali sono i problemi più comuni quando si firmano le email?**
-   - Tra i problemi più comuni rientrano configurazioni errate e problemi di rete durante l'invio.
-5. **Aspose.Email può essere integrato con altri sistemi?**
-   - Sì, può essere integrato con diverse piattaforme per migliorarne le funzionalità.
+
+**Che cosa è una firma digitale?**  
+Una firma digitale verifica l'autenticità e l'integrità di un messaggio di posta elettronica.
+
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, puoi iniziare con una versione di prova e acquistare le licenze per le funzionalità estese.
+
+**Come posso risolvere gli errori dei certificati?**  
+Controllare attentamente i percorsi dei file, le password e assicurarsi che i certificati siano validi.
+
+**Quali sono i problemi più comuni quando si firmano le email?**  
+Tra i problemi più comuni rientrano configurazioni errate e problemi di rete durante l'invio.
+
+**Aspose.Email può essere integrato con altri sistemi?**  
+Sì, può essere integrato con diverse piattaforme per migliorarne le funzionalità.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

@@ -146,20 +146,20 @@ Następnie rozważ zbadanie bardziej zaawansowanych funkcji, takich jak konwersj
 
 ## Sekcja FAQ
 
-1. **Czym jest licencja licznikowa?**
-   - Licencja licznikowa umożliwia śledzenie i kontrolowanie wykorzystania interfejsu API w aplikacji.
+**Czym jest licencja licznikowa?**  
+Licencja licznikowa umożliwia śledzenie i kontrolowanie wykorzystania interfejsu API w aplikacji.
 
-2. **Jak rozpocząć korzystanie z Aspose.Email dla platformy .NET?**
-   - Zacznij od zainstalowania go za pomocą NuGet, nabycia licencji i zainicjowania w swoim projekcie.
+**Jak rozpocząć korzystanie z Aspose.Email dla platformy .NET?**  
+Zacznij od zainstalowania go za pomocą NuGet, nabycia licencji i zainicjowania w swoim projekcie.
 
-3. **Czy mogę przetwarzać załączniki za pomocą Aspose.Email?**
-   - Tak, możesz łatwo uzyskać dostęp do załączników e-mail i nimi zarządzać.
+**Czy mogę przetwarzać załączniki za pomocą Aspose.Email?**  
+Tak, możesz łatwo uzyskać dostęp do załączników e-mail i nimi zarządzać.
 
-4. **Co się stanie, jeśli moje wykorzystanie interfejsu API przekroczy limit?**
-   - Będziesz musiał nabyć dodatkowe licencje lub odpowiednio dostosować limity użytkowania.
+**Co się stanie, jeśli moje wykorzystanie interfejsu API przekroczy limit?**  
+Będziesz musiał nabyć dodatkowe licencje lub odpowiednio dostosować limity użytkowania.
 
-5. **Gdzie mogę uzyskać pomoc w kwestiach związanych z Aspose.Email?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) aby uzyskać pomoc od ekspertów i członków społeczności.
+**Gdzie mogę uzyskać pomoc w kwestiach związanych z Aspose.Email?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) aby uzyskać pomoc od ekspertów i członków społeczności.
 
 ## Zasoby
 

@@ -157,16 +157,20 @@ By now, you should have a solid understanding of how to load, encrypt, and decry
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - A library for managing emails, including loading, sending, and receiving messages within .NET applications.
-2. **How do I troubleshoot an encryption error?**
-   - Ensure the certificates are valid and have not expired. Check your file paths and permissions.
-3. **Can I use Aspose.Email with other programming languages?**
-   - Yes, Aspose provides libraries for multiple platforms including Java and Android.
-4. **What types of emails can I encrypt using Aspose.Email?**
-   - You can encrypt any MIME-compliant email message.
-5. **Is it possible to batch process multiple emails for encryption or decryption?**
-   - Yes, iterate over a collection of messages and apply the same logic in a loop.
+**What is Aspose.Email for .NET?**  
+A library for managing emails, including loading, sending, and receiving messages within .NET applications.
+
+**How do I troubleshoot an encryption error?**  
+Ensure the certificates are valid and have not expired. Check your file paths and permissions.
+
+**Can I use Aspose.Email with other programming languages?**  
+Yes, Aspose provides libraries for multiple platforms including Java and Android.
+
+**What types of emails can I encrypt using Aspose.Email?**  
+You can encrypt any MIME-compliant email message.
+
+**Is it possible to batch process multiple emails for encryption or decryption?**  
+Yes, iterate over a collection of messages and apply the same logic in a loop.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)

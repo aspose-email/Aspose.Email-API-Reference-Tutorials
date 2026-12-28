@@ -128,20 +128,20 @@ Hãy thoải mái áp dụng các bước này vào dự án của bạn và kh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nhiệm vụ MAPI là gì?** 
-   Tác vụ MAPI biểu thị các tác vụ theo lịch trình hoặc lời nhắc trong các ứng dụng email hỗ trợ giao thức MAPI, thường được lưu trữ trong tệp MSG.
+**Nhiệm vụ MAPI là gì?**  
+Tác vụ MAPI biểu thị các tác vụ theo lịch trình hoặc lời nhắc trong các ứng dụng email hỗ trợ giao thức MAPI, thường được lưu trữ trong tệp MSG.
 
-2. **Aspose.Email có thể xử lý khối lượng lớn tệp .msg một cách hiệu quả không?**
-   Có, với việc quản lý tài nguyên và tối ưu hóa phù hợp như đã nêu ở trên.
+**Aspose.Email có thể xử lý khối lượng lớn tệp .msg một cách hiệu quả không?**  
+Có, với việc quản lý tài nguyên và tối ưu hóa phù hợp như đã nêu ở trên.
 
-3. **Tôi có cần giấy phép thương mại để sử dụng Aspose.Email cho mục đích sản xuất không?**
-   Cần phải có giấy phép thương mại cho môi trường sản xuất sau thời gian dùng thử.
+**Tôi có cần giấy phép thương mại để sử dụng Aspose.Email cho mục đích sản xuất không?**  
+Cần phải có giấy phép thương mại cho môi trường sản xuất sau thời gian dùng thử.
 
-4. **Tôi phải làm sao để khắc phục sự cố nếu tệp .msg của tôi không tải đúng cách?**
-   Xác minh đường dẫn tệp và đảm bảo đó là tệp tin nhắn MAPI hợp lệ.
+**Tôi phải làm sao để khắc phục sự cố nếu tệp .msg của tôi không tải đúng cách?**  
+Xác minh đường dẫn tệp và đảm bảo đó là tệp tin nhắn MAPI hợp lệ.
 
-5. **Một số tích hợp phổ biến với Aspose.Email là gì?**
-   Tích hợp với hệ thống CRM, trình lập lịch tác vụ hoặc các ứng dụng tùy chỉnh để nâng cao khả năng tự động hóa quy trình làm việc.
+**Một số tích hợp phổ biến với Aspose.Email là gì?**  
+Tích hợp với hệ thống CRM, trình lập lịch tác vụ hoặc các ứng dụng tùy chỉnh để nâng cao khả năng tự động hóa quy trình làm việc.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

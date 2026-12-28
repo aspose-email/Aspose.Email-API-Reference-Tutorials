@@ -180,20 +180,20 @@ Kísérletezz különböző konfigurációkkal, és fedezd fel az Aspose.Email t
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**
-   - Használjon streamelési technikákat az üzenetek kötegelt feldolgozásához, csökkentve a memória terhelését.
+**Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**  
+Használjon streamelési technikákat az üzenetek kötegelt feldolgozásához, csökkentve a memória terhelését.
 
-2. **Menthetek e-maileket a „SajátBeérkezett üzenetek” mappán kívül más mappákból is?**
-   - Igen, módosítsd a mappa elérési útját a kódodban, hogy különböző almappákhoz férhess hozzá.
+**Menthetek e-maileket a „SajátBeérkezett üzenetek” mappán kívül más mappákból is?**  
+Igen, módosítsd a mappa elérési útját a kódodban, hogy különböző almappákhoz férhess hozzá.
 
-3. **Mi van, ha az üzenet tárgya érvénytelen fájlnév karaktereket tartalmaz?**
-   - Alkalmazzon fertőtlenítő logikát az érvénytelen karakterek fájlnévként való felhasználása előtti cseréjére vagy eltávolítására.
+**Mi van, ha az üzenet tárgya érvénytelen fájlnév karaktereket tartalmaz?**  
+Alkalmazzon fertőtlenítő logikát az érvénytelen karakterek fájlnévként való felhasználása előtti cseréjére vagy eltávolítására.
 
-4. **Hogyan kezeljem a kivételeket üzenetek mentésekor?**
-   - Használj try-catch blokkokat a fájlműveletek és a naplóhibák körül a hibaelhárításhoz.
+**Hogyan kezeljem a kivételeket üzenetek mentésekor?**  
+Használj try-catch blokkokat a fájlműveletek és a naplóhibák körül a hibaelhárításhoz.
 
-5. **Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**
-   - Skálázható architektúrájának köszönhetően abszolút ideális nagyméretű e-mail-feldolgozási feladatokhoz.
+**Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**  
+Skálázható architektúrájának köszönhetően abszolút ideális nagyméretű e-mail-feldolgozási feladatokhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)

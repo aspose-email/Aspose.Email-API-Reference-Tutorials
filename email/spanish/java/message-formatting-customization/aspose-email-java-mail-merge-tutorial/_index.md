@@ -200,16 +200,20 @@ Siguiendo este tutorial, ha aprendido a configurar Aspose.Email para Java y a re
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Una potente biblioteca para gestionar correos electrónicos dentro de aplicaciones Java.
-2. **¿Cómo manejo grandes conjuntos de datos en la combinación de correspondencia?**
-   - Considere utilizar API de transmisión y optimizar su estructura de datos.
-3. **¿Puedo utilizar marcadores de posición distintos de texto en la plantilla?**
-   - Sí, puedes usar rutinas personalizadas para generar contenido dinámico.
-4. **¿Cuáles son los problemas comunes durante la configuración de la combinación de correspondencia?**
-   - Compruebe si hay nombres de marcadores de posición incorrectos o columnas de fuentes de datos que no coinciden.
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Visita los foros de Aspose o sus canales de soporte oficiales.
+**¿Qué es Aspose.Email para Java?**  
+Una potente biblioteca para gestionar correos electrónicos dentro de aplicaciones Java.
+
+**¿Cómo manejo grandes conjuntos de datos en la combinación de correspondencia?**  
+Considere utilizar API de transmisión y optimizar su estructura de datos.
+
+**¿Puedo utilizar marcadores de posición distintos de texto en la plantilla?**  
+Sí, puedes usar rutinas personalizadas para generar contenido dinámico.
+
+**¿Cuáles son los problemas comunes durante la configuración de la combinación de correspondencia?**  
+Compruebe si hay nombres de marcadores de posición incorrectos o columnas de fuentes de datos que no coinciden.
+
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita los foros de Aspose o sus canales de soporte oficiales.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/java/)

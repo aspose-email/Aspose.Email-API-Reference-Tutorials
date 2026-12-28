@@ -135,20 +135,20 @@ Pronti a metterlo in pratica? Consultate la sezione risorse qui sotto e iniziate
 
 ## Sezione FAQ
 
-1. **Che cos'è un certificato SSL?**
-   - Un certificato SSL garantisce la comunicazione sicura tra un client e un server crittografando i dati.
+**Che cos'è un certificato SSL?**  
+Un certificato SSL garantisce la comunicazione sicura tra un client e un server crittografando i dati.
 
-2. **Quando dovrei ignorare i certificati SSL?**
-   - Si consiglia di ignorarli solo in ambienti non di produzione, per scopi di test o sviluppo.
+**Quando dovrei ignorare i certificati SSL?**  
+Si consiglia di ignorarli solo in ambienti non di produzione, per scopi di test o sviluppo.
 
-3. **È sicuro bypassare la convalida SSL in produzione?**
-   - No, per garantire la sicurezza, è sempre consigliabile applicare una rigorosa convalida SSL nelle applicazioni attive.
+**È sicuro bypassare la convalida SSL in produzione?**  
+No, per garantire la sicurezza, è sempre consigliabile applicare una rigorosa convalida SSL nelle applicazioni attive.
 
-4. **Come posso acquistare una licenza Aspose.Email?**
-   - Visita il sito ufficiale di Aspose per scoprire le opzioni di prova e di acquisto.
+**Come posso acquistare una licenza Aspose.Email?**  
+Visita il sito ufficiale di Aspose per scoprire le opzioni di prova e di acquisto.
 
-5. **Cosa succede se riscontro altri problemi di rete?**
-   - Verifica la configurazione della tua rete e contatta il supporto di Aspose per ulteriore assistenza.
+**Cosa succede se riscontro altri problemi di rete?**  
+Verifica la configurazione della tua rete e contatta il supporto di Aspose per ulteriore assistenza.
 
 ## Risorse
 - **Documentazione:** [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/)

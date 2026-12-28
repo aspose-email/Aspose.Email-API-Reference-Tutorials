@@ -149,16 +149,20 @@ Utforska fler funktioner genom att besöka [Aspose Email för Java-dokumentation
 
 ## FAQ-sektion
 
-1. **Vad är EWS?**
-   - Exchange Web Services (EWS) är ett protokoll som möjliggör programmatisk interaktion med Microsoft Exchange-servrar.
-2. **Kan jag använda Aspose.Email för Java utan att köpa en licens?**
-   - Ja, börja med en gratis provperiod för att utforska dess funktioner.
-3. **Hur hanterar jag autentiseringsfel?**
-   - Se till att din server-URL och dina inloggningsuppgifter är korrekta. Kontrollera nätverksanslutningen om problemen kvarstår.
-4. **Finns det stöd för andra protokoll förutom EWS?**
-   - Aspose.Email stöder flera protokoll som IMAP, POP3 och SMTP utöver EWS.
-5. **Kan jag integrera Aspose.Email med andra Java-ramverk?**
-   - Ja, det kan integreras sömlöst i Spring Boot-applikationer eller alla Java-baserade projekt.
+**Vad är EWS?**  
+Exchange Web Services (EWS) är ett protokoll som möjliggör programmatisk interaktion med Microsoft Exchange-servrar.
+
+**Kan jag använda Aspose.Email för Java utan att köpa en licens?**  
+Ja, börja med en gratis provperiod för att utforska dess funktioner.
+
+**Hur hanterar jag autentiseringsfel?**  
+Se till att din server-URL och dina inloggningsuppgifter är korrekta. Kontrollera nätverksanslutningen om problemen kvarstår.
+
+**Finns det stöd för andra protokoll förutom EWS?**  
+Aspose.Email stöder flera protokoll som IMAP, POP3 och SMTP utöver EWS.
+
+**Kan jag integrera Aspose.Email med andra Java-ramverk?**  
+Ja, det kan integreras sömlöst i Spring Boot-applikationer eller alla Java-baserade projekt.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email för Java-dokumentation](https://reference.aspose.com/email/java/)

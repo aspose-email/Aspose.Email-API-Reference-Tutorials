@@ -156,17 +156,20 @@ Próbálja ki a megoldás bevezetését projektjeiben még ma, és tapasztalja m
 
 ## GYIK szekció
 
-1. **Milyen fájlformátumokat támogat az Aspose.Email?**
-   - Támogatja az EML-t, HTML-t, MHTML-t, MSG-t és egyebeket.
-   
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-3. **Használhatom az Aspose.Emailt kereskedelmi alkalmazásokban?**
-   - Igen, a licenc megvásárlása után kereskedelmi célokra is felhasználható.
-4. **Milyen gyakori problémák merülhetnek fel az e-mailek betöltésekor?**
-   - A helytelen fájlelérési utak vagy a hiányzó függőségek gyakran problémákat okoznak.
-5. **Hogyan integrálhatom az Aspose.Emailt más rendszerekkel?**
-   - Használja kiterjedt API-ját a különböző platformok közötti csatlakozáshoz és adatcseréhez.
+**Milyen fájlformátumokat támogat az Aspose.Email?**  
+Támogatja az EML-t, HTML-t, MHTML-t, MSG-t és egyebeket.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Használhatom az Aspose.Emailt kereskedelmi alkalmazásokban?**  
+Igen, a licenc megvásárlása után kereskedelmi célokra is felhasználható.
+
+**Milyen gyakori problémák merülhetnek fel az e-mailek betöltésekor?**  
+A helytelen fájlelérési utak vagy a hiányzó függőségek gyakran problémákat okoznak.
+
+**Hogyan integrálhatom az Aspose.Emailt más rendszerekkel?**  
+Használja kiterjedt API-ját a különböző platformok közötti csatlakozáshoz és adatcseréhez.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

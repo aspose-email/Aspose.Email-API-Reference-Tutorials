@@ -151,20 +151,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và lư
 
 ## Phần Câu hỏi thường gặp
 
-1. **MHTML là gì?**
-   - MHTML (MIME HTML) là định dạng lưu trữ trang web được sử dụng để kết hợp các tài nguyên được liên kết từ trang đó thành một tệp duy nhất.
+**MHTML là gì?**  
+MHTML (MIME HTML) là định dạng lưu trữ trang web được sử dụng để kết hợp các tài nguyên được liên kết từ trang đó thành một tệp duy nhất.
 
-2. **Tôi có thể tải email trực tiếp từ máy chủ bằng Aspose.Email cho .NET không?**
-   - Có, Aspose.Email hỗ trợ tải email từ nhiều nguồn khác nhau bao gồm máy chủ IMAP và POP3.
+**Tôi có thể tải email trực tiếp từ máy chủ bằng Aspose.Email cho .NET không?**  
+Có, Aspose.Email hỗ trợ tải email từ nhiều nguồn khác nhau bao gồm máy chủ IMAP và POP3.
 
-3. **Tôi phải xử lý các tệp đính kèm email có dung lượng lớn như thế nào khi lưu dưới dạng MHTML?**
-   - Hãy cân nhắc xử lý các tệp đính kèm riêng biệt để quản lý việc sử dụng tài nguyên một cách hiệu quả.
+**Tôi phải xử lý các tệp đính kèm email có dung lượng lớn như thế nào khi lưu dưới dạng MHTML?**  
+Hãy cân nhắc xử lý các tệp đính kèm riêng biệt để quản lý việc sử dụng tài nguyên một cách hiệu quả.
 
-4. **Có thể tùy chỉnh thêm giao diện của tệp MHT không?**
-   - Có, bạn có thể định dạng email của mình bằng CSS trong tệp MHT để có giao diện phù hợp.
+**Có thể tùy chỉnh thêm giao diện của tệp MHT không?**  
+Có, bạn có thể định dạng email của mình bằng CSS trong tệp MHT để có giao diện phù hợp.
 
-5. **Một số vấn đề thường gặp khi lưu email dưới dạng MHTML là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn không chính xác và quyền không đủ; hãy đảm bảo những khía cạnh này được cấu hình đúng.
+**Một số vấn đề thường gặp khi lưu email dưới dạng MHTML là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn không chính xác và quyền không đủ; hãy đảm bảo những khía cạnh này được cấu hình đúng.
 
 ## Tài nguyên
 

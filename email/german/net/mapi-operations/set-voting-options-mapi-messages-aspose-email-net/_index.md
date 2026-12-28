@@ -146,16 +146,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Abstimmungsoptionen in MAPI-Nachr
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Konfigurationen und erkunden Sie die zusätzlichen Funktionen von Aspose.Email.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen zu testen.
-2. **Wie steigern Abstimmungsoptionen die Kommunikationseffizienz?**
-   - Sie ermöglichen eine schnelle Erfassung von Feedback, ohne dass separate Besprechungen oder Formulare erforderlich sind.
-3. **Wie hoch sind die Lizenzkosten für Aspose.Email?**
-   - Lizenzdetails und Preise variieren; aktuelle Angebote finden Sie auf der offiziellen Website von Aspose.
-4. **Ist Aspose.Email mit allen E-Mail-Clients kompatibel?**
-   - Es unterstützt eine große Bandbreite an MAPI-kompatiblen Clients, die Funktionen können jedoch leicht variieren.
-5. **Wie behebe ich Probleme bei der Nachrichtenübermittlung?**
-   - Überprüfen Sie die Netzwerkeinstellungen und stellen Sie sicher, dass Ihr Code die richtigen Konfigurationen für eine reibungslose Nachrichtenverarbeitung enthält.
+
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen zu testen.
+
+**Wie steigern Abstimmungsoptionen die Kommunikationseffizienz?**  
+Sie ermöglichen eine schnelle Erfassung von Feedback, ohne dass separate Besprechungen oder Formulare erforderlich sind.
+
+**Wie hoch sind die Lizenzkosten für Aspose.Email?**  
+Lizenzdetails und Preise variieren; aktuelle Angebote finden Sie auf der offiziellen Website von Aspose.
+
+**Ist Aspose.Email mit allen E-Mail-Clients kompatibel?**  
+Es unterstützt eine große Bandbreite an MAPI-kompatiblen Clients, die Funktionen können jedoch leicht variieren.
+
+**Wie behebe ich Probleme bei der Nachrichtenübermittlung?**  
+Überprüfen Sie die Netzwerkeinstellungen und stellen Sie sicher, dass Ihr Code die richtigen Konfigurationen für eine reibungslose Nachrichtenverarbeitung enthält.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email .NET Dokumentation](https://reference.aspose.com/email/net/)

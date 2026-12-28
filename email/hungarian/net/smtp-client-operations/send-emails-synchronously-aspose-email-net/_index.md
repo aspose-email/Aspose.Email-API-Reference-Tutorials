@@ -151,20 +151,21 @@ Most már megtanultad, hogyan küldhetsz szinkron e-maileket az Aspose.Email for
 Próbáld meg alkalmazni ezeket a készségeket a következő projektedben, hogy javítsd az alkalmazásod kommunikációs funkcióit!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**  
-   Egy nagy teljesítményű függvénytár, amely .NET alkalmazásokon belüli e-mail-létrehozás, -konfigurálás és -kézbesítés kezelésére szolgál.
 
-2. **Hogyan oldhatom meg az SMTP-kapcsolattal kapcsolatos problémákat?**  
-   Ellenőrizze a szerver beállításait, a hálózati kapcsolatot, és győződjön meg arról, hogy a hitelesítő adatok helyesek.
+**Mi az Aspose.Email .NET-hez?**  
+Egy nagy teljesítményű függvénytár, amely .NET alkalmazásokon belüli e-mail-létrehozás, -konfigurálás és -kézbesítés kezelésére szolgál.
 
-3. **Küldhetek tömeges e-maileket az Aspose.Email segítségével?**  
-   Igen, beállíthatja az alkalmazását úgy, hogy hatékonyan kezeljen több e-mail küldést.
+**Hogyan oldhatom meg az SMTP-kapcsolattal kapcsolatos problémákat?**  
+Ellenőrizze a szerver beállításait, a hálózati kapcsolatot, és győződjön meg arról, hogy a hitelesítő adatok helyesek.
 
-4. **Ingyenesen használható az Aspose.Email?**  
-   Létezik próbaverzió, azonban a korlátozások nélküli teljes funkcionalitás eléréséhez licenc szükséges.
+**Küldhetek tömeges e-maileket az Aspose.Email segítségével?**  
+Igen, beállíthatja az alkalmazását úgy, hogy hatékonyan kezeljen több e-mail küldést.
 
-5. **Hogyan biztosíthatom az e-mailjeim biztonságát?**  
-   Használjon SSL/TLS beállításokat és ellenőrizze a szerver tanúsítványait a konfigurálás során. `SmtpClient`.
+**Ingyenesen használható az Aspose.Email?**  
+Létezik próbaverzió, azonban a korlátozások nélküli teljes funkcionalitás eléréséhez licenc szükséges.
+
+**Hogyan biztosíthatom az e-mailjeim biztonságát?**  
+Használjon SSL/TLS beállításokat és ellenőrizze a szerver tanúsítványait a konfigurálás során. `SmtpClient`.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

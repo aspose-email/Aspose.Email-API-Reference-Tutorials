@@ -172,20 +172,20 @@ Java e-posta işleme becerilerinizi bir üst seviyeye taşımaya hazır mısın�
 
 ## SSS Bölümü
 
-1. **MBOX dosyası nedir?**
-   - MBOX dosyası, bazı e-posta istemcileri tarafından mesajları tek bir metin dosyasında saklamak için kullanılan standart bir biçimdir.
+**MBOX dosyası nedir?**  
+MBOX dosyası, bazı e-posta istemcileri tarafından mesajları tek bir metin dosyasında saklamak için kullanılan standart bir biçimdir.
 
-2. **Aspose.Email'i ticari amaçlarla kullanabilir miyim?**
-   - Evet, ücretsiz denemeyi değerlendirdikten sonra ticari kullanım için lisans satın alabilirsiniz.
+**Aspose.Email'i ticari amaçlarla kullanabilir miyim?**  
+Evet, ücretsiz denemeyi değerlendirdikten sonra ticari kullanım için lisans satın alabilirsiniz.
 
-3. **Büyük MBOX dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Performansı optimize etmek için e-postaları gruplar halinde işleyin ve kaynakları dikkatli bir şekilde yönetin.
+**Büyük MBOX dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Performansı optimize etmek için e-postaları gruplar halinde işleyin ve kaynakları dikkatli bir şekilde yönetin.
 
-4. **MBOX dosyalarını okurken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolunun doğru olduğundan ve dosyaya erişmek için yeterli izinlere sahip olduğunuzdan emin olun.
+**MBOX dosyalarını okurken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolunun doğru olduğundan ve dosyaya erişmek için yeterli izinlere sahip olduğunuzdan emin olun.
 
-5. **Aspose.Email diğer Java kütüphaneleriyle entegre olabilir mi?**
-   - Evet, gelişmiş işlevsellik için çeşitli Java çerçeveleri ve kütüphaneleriyle entegre edilebilir.
+**Aspose.Email diğer Java kütüphaneleriyle entegre olabilir mi?**  
+Evet, gelişmiş işlevsellik için çeşitli Java çerçeveleri ve kütüphaneleriyle entegre edilebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)

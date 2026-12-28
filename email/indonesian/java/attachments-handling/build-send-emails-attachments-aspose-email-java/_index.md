@@ -250,8 +250,6 @@ J: Bungkus kode Anda dalam blok try‑catch, log jejak stack exception, dan akti
 **T: Praktik keamanan apa yang harus saya ikuti?**  
 J: Validasi semua alamat email, sanitasi jalur file, dan jangan pernah menyisipkan data yang diberikan pengguna langsung ke dalam isi email tanpa escaping.
 
-## FAQ (Tambahan)
-
 **T: Bisakah saya menggunakan pendekatan ini tanpa server SMTP?**  
 J: Ya—Aspose.Email memungkinkan Anda membuat dan menyimpan pesan (misalnya MSG, EML) tanpa mengirimnya melalui SMTP.
 

@@ -171,20 +171,20 @@ Siguiendo esta guía, ha aprendido a modificar diversas propiedades de un correo
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Email para Java?**
-   - Asegúrese de tener JDK 16 o posterior e incluya la dependencia de la biblioteca en su proyecto.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Email para Java?**  
+Asegúrese de tener JDK 16 o posterior e incluya la dependencia de la biblioteca en su proyecto.
 
-2. **¿Cómo manejo las excepciones al cargar un archivo de correo electrónico?**
-   - Utilice bloques try-catch para gestionar posibles IOExceptions durante las operaciones de archivos.
+**¿Cómo manejo las excepciones al cargar un archivo de correo electrónico?**  
+Utilice bloques try-catch para gestionar posibles IOExceptions durante las operaciones de archivos.
 
-3. **¿Puedo modificar archivos adjuntos con Aspose.Email para Java?**
-   - Sí, puedes manipular archivos adjuntos utilizando los métodos proporcionados por la biblioteca.
+**¿Puedo modificar archivos adjuntos con Aspose.Email para Java?**  
+Sí, puedes manipular archivos adjuntos utilizando los métodos proporcionados por la biblioteca.
 
-4. **¿Es posible enviar correos electrónicos directamente a través de Aspose.Email?**
-   - Si bien Aspose.Email se centra en la manipulación y el análisis, es posible la integración con clientes SMTP para las capacidades de envío.
+**¿Es posible enviar correos electrónicos directamente a través de Aspose.Email?**  
+Si bien Aspose.Email se centra en la manipulación y el análisis, es posible la integración con clientes SMTP para las capacidades de envío.
 
-5. **¿Cómo resuelvo problemas de memoria al procesar archivos de correo electrónico grandes?**
-   - Optimice su código administrando cuidadosamente los ciclos de vida de los objetos y considere procesar correos electrónicos en lotes más pequeños.
+**¿Cómo resuelvo problemas de memoria al procesar archivos de correo electrónico grandes?**  
+Optimice su código administrando cuidadosamente los ciclos de vida de los objetos y considere procesar correos electrónicos en lotes más pequeños.
 
 ## Recursos
 

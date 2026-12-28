@@ -116,16 +116,21 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 准备好进一步提升您的应用程序功能了吗？立即尝试实施此解决方案！
 
 ## 常见问题解答部分
-1. **Aspose.Email for .NET 用于什么？**
-   - 它是一个用于管理 .NET 应用程序中的电子邮件消息和相关项目的强大的库。
-2. **我可以免费使用 Aspose.Email 吗？**
-   - 您可以先免费试用来测试其功能，但需要许可证才能继续使用。
-3. **如何有效地处理大型 MSG 文件？**
-   - 使用批处理和异步操作来有效地管理性能。
-4. **加载 MSG 文件时常见问题有哪些？**
-   - 确保文件路径正确，并且 Aspose.Email for .NET 已正确配置并具有有效许可证。
-5. **我可以使用 Aspose.Email 转换其他类型的电子邮件文件吗？**
-   - 是的，Aspose.Email 支持各种格式，如 EML、PST 等。
+
+**Aspose.Email for .NET 用于什么？**  
+它是一个用于管理 .NET 应用程序中的电子邮件消息和相关项目的强大的库。
+
+**我可以免费使用 Aspose.Email 吗？**  
+您可以先免费试用来测试其功能，但需要许可证才能继续使用。
+
+**如何有效地处理大型 MSG 文件？**  
+使用批处理和异步操作来有效地管理性能。
+
+**加载 MSG 文件时常见问题有哪些？**  
+确保文件路径正确，并且 Aspose.Email for .NET 已正确配置并具有有效许可证。
+
+**我可以使用 Aspose.Email 转换其他类型的电子邮件文件吗？**  
+是的，Aspose.Email 支持各种格式，如 EML、PST 等。
 
 ## 资源
 - [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)

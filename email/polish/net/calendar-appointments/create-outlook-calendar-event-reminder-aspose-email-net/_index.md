@@ -141,16 +141,21 @@ Teraz powinieneś mieć solidne zrozumienie tworzenia wydarzeń kalendarza Outlo
 Gotowy, aby przenieść swoje umiejętności zarządzania kalendarzem na wyższy poziom? Spróbuj wdrożyć to rozwiązanie w swoich projektach!
 
 ## Sekcja FAQ
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Email .NET?**
-   - Potrzebne jest środowisko .NET (np. Visual Studio) i dostęp do biblioteki Aspose.Email.
-2. **Jak radzić sobie z błędami podczas ustawiania przypomnień?**
-   - Upewnij się, że dane wejściowe są prawidłowe, zwłaszcza daty i godziny, aby uniknąć typowych błędów.
-3. **Czy mogę utworzyć wydarzenia cykliczne, używając tego podejścia?**
-   - Tak, poprzez modyfikację `Appointment` właściwości obiektu przed jego konwersją na `MapiMessage`.
-4. **Czy możliwe jest zintegrowanie tej funkcji z istniejącą aplikacją?**
-   - Oczywiście! Aspose.Email można zintegrować z różnymi aplikacjami .NET.
-5. **Co zrobić, jeśli wystąpią problemy z licencją?**
-   - Aby uzyskać wskazówki dotyczące uzyskiwania licencji i rozwiązywania problemów, zapoznaj się z oficjalną witryną Aspose.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Email .NET?**  
+Potrzebne jest środowisko .NET (np. Visual Studio) i dostęp do biblioteki Aspose.Email.
+
+**Jak radzić sobie z błędami podczas ustawiania przypomnień?**  
+Upewnij się, że dane wejściowe są prawidłowe, zwłaszcza daty i godziny, aby uniknąć typowych błędów.
+
+**Czy mogę utworzyć wydarzenia cykliczne, używając tego podejścia?**  
+Tak, poprzez modyfikację `Appointment` właściwości obiektu przed jego konwersją na `MapiMessage`.
+
+**Czy możliwe jest zintegrowanie tej funkcji z istniejącą aplikacją?**  
+Oczywiście! Aspose.Email można zintegrować z różnymi aplikacjami .NET.
+
+**Co zrobić, jeśli wystąpią problemy z licencją?**  
+Aby uzyskać wskazówki dotyczące uzyskiwania licencji i rozwiązywania problemów, zapoznaj się z oficjalną witryną Aspose.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

@@ -171,20 +171,20 @@ Az útmutató követésével megtanultad, hogyan módosíthatod egy e-mail kül�
 
 ## GYIK szekció (H2)
 
-1. **Milyen rendszerkövetelmények vannak az Aspose.Email Java-ban való használatához?**
-   - Győződjön meg róla, hogy JDK 16-os vagy újabb verzióval rendelkezik, és a projektben szerepelteti a könyvtárfüggőséget.
+**Milyen rendszerkövetelmények vannak az Aspose.Email Java-ban való használatához?**  
+Győződjön meg róla, hogy JDK 16-os vagy újabb verzióval rendelkezik, és a projektben szerepelteti a könyvtárfüggőséget.
 
-2. **Hogyan kezeljem a kivételeket egy e-mail fájl betöltésekor?**
-   - A fájlműveletek során fellépő lehetséges IOException kivételek kezelésére try-catch blokkokat használhat.
+**Hogyan kezeljem a kivételeket egy e-mail fájl betöltésekor?**  
+A fájlműveletek során fellépő lehetséges IOException kivételek kezelésére try-catch blokkokat használhat.
 
-3. **Módosíthatom a mellékleteket az Aspose.Email for Java segítségével?**
-   - Igen, a mellékleteket a könyvtár által biztosított metódusokkal lehet módosítani.
+**Módosíthatom a mellékleteket az Aspose.Email for Java segítségével?**  
+Igen, a mellékleteket a könyvtár által biztosított metódusokkal lehet módosítani.
 
-4. **Lehetséges közvetlenül e-maileket küldeni az Aspose.Email-en keresztül?**
-   - Míg az Aspose.Email a manipulációra és az elemzésre összpontosít, az SMTP kliensekkel való integráció a küldési funkciók tekintetében lehetséges.
+**Lehetséges közvetlenül e-maileket küldeni az Aspose.Email-en keresztül?**  
+Míg az Aspose.Email a manipulációra és az elemzésre összpontosít, az SMTP kliensekkel való integráció a küldési funkciók tekintetében lehetséges.
 
-5. **Hogyan oldhatom meg a memóriaproblémákat nagyméretű e-mail fájlok feldolgozásakor?**
-   - Optimalizáld a kódodat az objektumok életciklusainak gondos kezelésével, és fontold meg az e-mailek kisebb kötegekben történő feldolgozását.
+**Hogyan oldhatom meg a memóriaproblémákat nagyméretű e-mail fájlok feldolgozásakor?**  
+Optimalizáld a kódodat az objektumok életciklusainak gondos kezelésével, és fontold meg az e-mailek kisebb kötegekben történő feldolgozását.
 
 ## Erőforrás
 

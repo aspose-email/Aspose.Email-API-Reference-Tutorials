@@ -132,20 +132,20 @@ Denemeye hazır mısınız? Farklı mesaj türlerini deneyin ve başka neler ba�
 
 ## SSS Bölümü
 
-1. **MAPI notu nedir?**  
-   MAPI notu, Microsoft Outlook tarafından kullanılan biçimde kullanıcı tanımlı bilgileri depolayan bir e-posta mesajının bir parçasıdır.
+**MAPI notu nedir?**  
+MAPI notu, Microsoft Outlook tarafından kullanılan biçimde kullanıcı tanımlı bilgileri depolayan bir e-posta mesajının bir parçasıdır.
 
-2. **MAPI notunu okurken hataları nasıl halledebilirim?**  
-   İstisnaları yönetmek ve uygulamanızın dosya erişim sorunlarını zarif bir şekilde ele almasını sağlamak için try-catch bloklarını kullanın.
+**MAPI notunu okurken hataları nasıl halledebilirim?**  
+İstisnaları yönetmek ve uygulamanızın dosya erişim sorunlarını zarif bir şekilde ele almasını sağlamak için try-catch bloklarını kullanın.
 
-3. **Aspose.Email notların dışında başka türdeki mesajları da okuyabilir mi?**  
-   Evet, e-postalar, ekler, takvim kayıtları vb. gibi çeşitli mesaj türlerini destekler.
+**Aspose.Email notların dışında başka türdeki mesajları da okuyabilir mi?**  
+Evet, e-postalar, ekler, takvim kayıtları vb. gibi çeşitli mesaj türlerini destekler.
 
-4. **Aspose.Email'i .NET'te kullanmak için sistem gereksinimleri nelerdir?**  
-   Uyumlu bir .NET ortamına ihtiyacınız var ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olmalısınız.
+**Aspose.Email'i .NET'te kullanmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir .NET ortamına ihtiyacınız var ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olmalısınız.
 
-5. **Aspose.Email ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
-   Evet, Aspose forumundan destek alabilir veya doğrudan destek ekibiyle iletişime geçebilirsiniz.
+**Aspose.Email ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose forumundan destek alabilir veya doğrudan destek ekibiyle iletişime geçebilirsiniz.
 
 ## Kaynaklar
 

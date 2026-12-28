@@ -157,20 +157,20 @@ Bu eğitimde, Aspose.Email for Java kullanarak Microsoft Exchange Web Hizmetleri
 
 ## SSS Bölümü
 
-1. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un lisanslama sayfası](https://purchase.aspose.com/temporary-license/) Ücretsiz deneme lisansı için başvuruda bulunun.
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un lisanslama sayfası](https://purchase.aspose.com/temporary-license/) Ücretsiz deneme lisansı için başvuruda bulunun.
 
-2. **Aspose.Email'i Exchange dışındaki diğer e-posta sunucularında kullanabilir miyim?**
-   - Evet, Aspose.Email EWS'nin yanı sıra IMAP, POP3 ve SMTP gibi çeşitli protokolleri destekler.
+**Aspose.Email'i Exchange dışındaki diğer e-posta sunucularında kullanabilir miyim?**  
+Evet, Aspose.Email EWS'nin yanı sıra IMAP, POP3 ve SMTP gibi çeşitli protokolleri destekler.
 
-3. **Bağlantı sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Ağ ayarlarını doğrulayın, doğru kimlik bilgilerinin kullanıldığından emin olun ve sunucu URL'sine erişimi engelleyebilecek güvenlik duvarı yapılandırmalarını kontrol edin.
+**Bağlantı sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Ağ ayarlarını doğrulayın, doğru kimlik bilgilerinin kullanıldığından emin olun ve sunucu URL'sine erişimi engelleyebilecek güvenlik duvarı yapılandırmalarını kontrol edin.
 
-4. **Büyük miktardaki e-postaları etkin bir şekilde nasıl yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için Aspose.Email tarafından sağlanan sayfalama veya toplu işlem tekniklerini kullanın.
+**Büyük miktardaki e-postaları etkin bir şekilde nasıl yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için Aspose.Email tarafından sağlanan sayfalama veya toplu işlem tekniklerini kullanın.
 
-5. **Aspose.Email for Java kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Kapsamlı keşfedin [belgeleme](https://reference.aspose.com/email/java/) ve ek rehberlik için topluluk forumları.
+**Aspose.Email for Java kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kapsamlı keşfedin [belgeleme](https://reference.aspose.com/email/java/) ve ek rehberlik için topluluk forumları.
 
 ## Kaynaklar
 - Belgeler: [Aspose E-posta Java Referansı](https://reference.aspose.com/email/java/)

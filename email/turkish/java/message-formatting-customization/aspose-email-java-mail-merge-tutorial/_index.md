@@ -200,16 +200,20 @@ Bu öğreticiyi takip ederek, Aspose.Email for Java'yı nasıl kuracağınızı 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Email nedir?**
-   - Java uygulamaları içerisinde e-postaları yönetmek için güçlü bir kütüphane.
-2. **Posta Birleştirmede büyük veri kümelerini nasıl işlerim?**
-   - Akış API'lerini kullanmayı ve veri yapınızı optimize etmeyi düşünün.
-3. **Şablonda metin dışında yer tutucular kullanabilir miyim?**
-   - Evet, dinamik içerik üretmek için özel rutinleri kullanabilirsiniz.
-4. **Posta Birleştirme kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı yer tutucu adlarını veya eşleşmeyen veri kaynağı sütunlarını kontrol edin.
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Aspose forumlarını veya resmi destek kanallarını ziyaret edin.
+**Java için Aspose.Email nedir?**  
+Java uygulamaları içerisinde e-postaları yönetmek için güçlü bir kütüphane.
+
+**Posta Birleştirmede büyük veri kümelerini nasıl işlerim?**  
+Akış API'lerini kullanmayı ve veri yapınızı optimize etmeyi düşünün.
+
+**Şablonda metin dışında yer tutucular kullanabilir miyim?**  
+Evet, dinamik içerik üretmek için özel rutinleri kullanabilirsiniz.
+
+**Posta Birleştirme kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı yer tutucu adlarını veya eşleşmeyen veri kaynağı sütunlarını kontrol edin.
+
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Aspose forumlarını veya resmi destek kanallarını ziyaret edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/java/)

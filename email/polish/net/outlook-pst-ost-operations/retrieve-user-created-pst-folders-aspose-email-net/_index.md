@@ -137,16 +137,21 @@ W tym samouczku nauczyłeś się, jak skutecznie używać Aspose.Email dla .NET 
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Email lub zintegrowanie go z innymi systemami, np. bazami danych, w celu uzyskania kompleksowych rozwiązań do zarządzania danymi.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email?**
-   - Aby dodać bibliotekę, użyj Menedżera pakietów NuGet w programie Visual Studio.
-2. **Czy mogę używać Aspose.Email w systemach Windows i Linux?**
-   - Tak, obsługuje wiele platform kompatybilnych z .NET Core.
-3. **Jaki jest najlepszy sposób zarządzania pamięcią podczas korzystania z Aspose.Email?**
-   - Po wykorzystaniu zawsze utylizuj przedmioty w odpowiedni sposób, aby uwolnić zasoby.
-4. **Czy do użytku produkcyjnego wymagana jest licencja?**
-   - Po zakończeniu okresu próbnego konieczna jest zakupiona lub tymczasowa licencja.
-5. **Jak mogę filtrować foldery według innych kryteriów?**
-   - Modyfikować `PersonalStorageQueryBuilder` warunki dostosowane do Twoich potrzeb.
+
+**Jak zainstalować Aspose.Email?**  
+Aby dodać bibliotekę, użyj Menedżera pakietów NuGet w programie Visual Studio.
+
+**Czy mogę używać Aspose.Email w systemach Windows i Linux?**  
+Tak, obsługuje wiele platform kompatybilnych z .NET Core.
+
+**Jaki jest najlepszy sposób zarządzania pamięcią podczas korzystania z Aspose.Email?**  
+Po wykorzystaniu zawsze utylizuj przedmioty w odpowiedni sposób, aby uwolnić zasoby.
+
+**Czy do użytku produkcyjnego wymagana jest licencja?**  
+Po zakończeniu okresu próbnego konieczna jest zakupiona lub tymczasowa licencja.
+
+**Jak mogę filtrować foldery według innych kryteriów?**  
+Modyfikować `PersonalStorageQueryBuilder` warunki dostosowane do Twoich potrzeb.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)

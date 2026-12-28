@@ -149,11 +149,21 @@ private static SmtpClient GetSmtpClient()
 下一步可以包括探索 Aspose.Email 的其他功能，或将这些电子邮件功能集成到更大的应用程序中。我们鼓励您进行实验，并扩展您在这里学到的知识。
 
 ## 常见问题解答部分
-1. **什么是分离证书？** 分离的证书签名无需在电子邮件内容中嵌入数字签名即可提供真实性。
-2. **发送电子邮件时如何处理异常？** 使用 try-catch 块捕获并记录 SMTP 操作期间的任何错误。
-3. **我可以将 Aspose.Email 与其他编程语言一起使用吗？** 是的，Aspose.Email 适用于多个平台，包括 Java 和 C++。
-4. **配置 SMTP 设置时有哪些常见问题？** 不正确的凭据或端口配置通常会导致连接失败。
-5. **如何获得 Aspose.Email 的临时许可证？** 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并申请免费的临时许可证。
+
+**什么是分离证书？**  
+分离的证书签名无需在电子邮件内容中嵌入数字签名即可提供真实性。
+
+**发送电子邮件时如何处理异常？**  
+使用 try-catch 块捕获并记录 SMTP 操作期间的任何错误。
+
+**我可以将 Aspose.Email 与其他编程语言一起使用吗？**  
+是的，Aspose.Email 适用于多个平台，包括 Java 和 C++。
+
+**配置 SMTP 设置时有哪些常见问题？**  
+不正确的凭据或端口配置通常会导致连接失败。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并申请免费的临时许可证。
 
 ## 资源
 - **文档：** https://reference.aspose.com/email/net/

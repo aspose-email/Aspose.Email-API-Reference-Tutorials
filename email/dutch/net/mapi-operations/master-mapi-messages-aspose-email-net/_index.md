@@ -167,16 +167,21 @@ U hebt nu onderzocht hoe u MAPI-berichten kunt maken en beheren met **Aspose.E-m
 Zet de volgende stap door deze oplossingen in uw projecten te integreren of ontdek de meer geavanceerde functies die beschikbaar zijn in Aspose.Email!
 
 ## FAQ-sectie
-1. **Wat is een MapiMessage?**
-   - Een MAPI-bericht is een object dat een e-mailbericht vertegenwoordigt, waarmee verschillende eigenschappen, zoals vlaggen en stemopties, kunnen worden ingesteld.
-2. **Kan ik Aspose.Email gebruiken zonder meteen een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie om eerst de functies te verkennen.
-3. **Hoe verwijder ik specifieke stemknoppen uit een bericht?**
-   - Gebruik `FollowUpManager.RemoveVotingButton()` methode, waarbij het berichtobject en de knoptekst worden doorgegeven.
-4. **Is het mogelijk om met deze bibliotheek concepten van e-mails te maken?**
-   - Ja, door de `MSGFLAG_UNSENT` vlag op de juiste manier.
-5. **Wat zijn enkele prestatieoverwegingen bij het gebruik van Aspose.Email?**
-   - Efficiënt geheugenbeheer is van cruciaal belang: verwijder objecten die niet langer nodig zijn en overweeg asynchrone bewerkingen om de responsiviteit van applicaties te verbeteren.
+
+**Wat is een MapiMessage?**  
+Een MAPI-bericht is een object dat een e-mailbericht vertegenwoordigt, waarmee verschillende eigenschappen, zoals vlaggen en stemopties, kunnen worden ingesteld.
+
+**Kan ik Aspose.Email gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie om eerst de functies te verkennen.
+
+**Hoe verwijder ik specifieke stemknoppen uit een bericht?**  
+Gebruik `FollowUpManager.RemoveVotingButton()` methode, waarbij het berichtobject en de knoptekst worden doorgegeven.
+
+**Is het mogelijk om met deze bibliotheek concepten van e-mails te maken?**  
+Ja, door de `MSGFLAG_UNSENT` vlag op de juiste manier.
+
+**Wat zijn enkele prestatieoverwegingen bij het gebruik van Aspose.Email?**  
+Efficiënt geheugenbeheer is van cruciaal belang: verwijder objecten die niet langer nodig zijn en overweeg asynchrone bewerkingen om de responsiviteit van applicaties te verbeteren.
 
 ## Bronnen
 - [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)

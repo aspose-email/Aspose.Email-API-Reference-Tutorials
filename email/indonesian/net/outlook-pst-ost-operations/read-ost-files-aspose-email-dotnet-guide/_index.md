@@ -135,20 +135,20 @@ Dalam panduan ini, kami membahas cara menyiapkan dan menggunakan Aspose.Email un
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET di proyek saya?**
-   - Gunakan .NET CLI atau Package Manager seperti yang dijelaskan sebelumnya untuk menambahkannya ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Email untuk .NET di proyek saya?**  
+Gunakan .NET CLI atau Package Manager seperti yang dijelaskan sebelumnya untuk menambahkannya ke proyek Anda.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET dengan format file lain selain OST?**
-   - Ya, Aspose.Email mendukung berbagai format email dan penyimpanan data termasuk PST dan MSG.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dengan format file lain selain OST?**  
+Ya, Aspose.Email mendukung berbagai format email dan penyimpanan data termasuk PST dan MSG.
 
-3. **Apa yang harus saya lakukan jika aplikasi saya mogok saat membaca file OST berukuran besar?**
-   - Pastikan manajemen memori yang tepat dengan membuang objek dengan benar dan pertimbangkan pemrosesan dalam potongan yang lebih kecil.
+**Apa yang harus saya lakukan jika aplikasi saya mogok saat membaca file OST berukuran besar?**  
+Pastikan manajemen memori yang tepat dengan membuang objek dengan benar dan pertimbangkan pemrosesan dalam potongan yang lebih kecil.
 
-4. **Apakah ada dukungan untuk operasi asinkron dengan Aspose.Email?**
-   - Ya, Aspose.Email menawarkan metode asinkron untuk meningkatkan kinerja.
+**Apakah ada dukungan untuk operasi asinkron dengan Aspose.Email?**  
+Ya, Aspose.Email menawarkan metode asinkron untuk meningkatkan kinerja.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang pemecahan masalah dengan Aspose.Email?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan masyarakat dan resmi.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang pemecahan masalah dengan Aspose.Email?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan masyarakat dan resmi.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi API Aspose Email .NET](https://reference.aspose.com/email/net/)

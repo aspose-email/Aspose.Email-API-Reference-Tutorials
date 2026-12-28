@@ -118,11 +118,21 @@ Khi làm việc với Aspose.Email cho .NET, hãy cân nhắc những mẹo tố
 Bây giờ, bạn đã hiểu rõ cách lấy các thuộc tính MAPI từ các tệp MSG bằng Aspose.Email cho .NET. Thư viện mạnh mẽ này đơn giản hóa các tác vụ phức tạp và cung cấp chức năng mở rộng có thể được điều chỉnh theo nhu cầu cụ thể của bạn. Để tiếp tục nâng cao kỹ năng của bạn, hãy khám phá thêm các tính năng trong [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/). Hãy cân nhắc tích hợp các chức năng khác hoặc tối ưu hóa hiệu suất hơn nữa dựa trên nhu cầu của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Nếu tôi không có giấy phép thì sao?** Bạn có thể bắt đầu dùng thử miễn phí để đánh giá khả năng của Aspose.Email trước khi mua giấy phép.
-2. **Làm thế nào để xử lý các tệp MSG lớn một cách hiệu quả?** Sử dụng xử lý hàng loạt và phương pháp không đồng bộ để quản lý tài nguyên hiệu quả.
-3. **Tôi có thể trích xuất các thuộc tính khác ngoài chủ thể không?** Có, bạn có thể truy xuất nhiều thuộc tính MAPI khác nhau bằng cách tham chiếu đến các thuộc tính tương ứng của chúng `MapiPropertyTag`.
-4. **Hệ điều hành nào được hỗ trợ cho Aspose.Email .NET?** Nó hỗ trợ các môi trường Windows, Linux và MacOS.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?** Các [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) là nơi tuyệt vời để đặt câu hỏi và nhận được sự hỗ trợ từ cộng đồng hoặc chính thức.
+
+**Nếu tôi không có giấy phép thì sao?**  
+Bạn có thể bắt đầu dùng thử miễn phí để đánh giá khả năng của Aspose.Email trước khi mua giấy phép.
+
+**Làm thế nào để xử lý các tệp MSG lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và phương pháp không đồng bộ để quản lý tài nguyên hiệu quả.
+
+**Tôi có thể trích xuất các thuộc tính khác ngoài chủ thể không?**  
+Có, bạn có thể truy xuất nhiều thuộc tính MAPI khác nhau bằng cách tham chiếu đến các thuộc tính tương ứng của chúng `MapiPropertyTag`.
+
+**Hệ điều hành nào được hỗ trợ cho Aspose.Email .NET?**  
+Nó hỗ trợ các môi trường Windows, Linux và MacOS.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Các [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) là nơi tuyệt vời để đặt câu hỏi và nhận được sự hỗ trợ từ cộng đồng hoặc chính thức.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

@@ -226,25 +226,25 @@ Optymalizacja wydajności jest kluczowa przy obsłudze dużych wolumenów danych
 ## Sekcja FAQ
 
 **Q1: Jaki jest najlepszy sposób obsługi ParseException w filtrach dat?**  
-- **A:** Zawsze otaczaj wywołania `sdf.parse()` blokami try‑catch, aby łagodnie obsługiwać wyjątki parsowania.
+Zawsze otaczaj wywołania `sdf.parse()` blokami try‑catch, aby łagodnie obsługiwać wyjątki parsowania.
 
 **Q2: Czy mogę używać Aspose.Email dla Javy z innymi protokołami e‑mail niż Exchange?**  
-- **A:** Tak, Aspose.Email obsługuje różne protokoły, w tym IMAP i POP3. Zapoznaj się z dokumentacją po szczegóły.
+Tak, Aspose.Email obsługuje różne protokoły, w tym IMAP i POP3. Zapoznaj się z dokumentacją po szczegóły.
 
 **Q3: Jak mogę zoptymalizować wydajność zapytań w dużych skrzynkach?**  
-- **A:** Optymalizuj, ograniczając warunki filtrów tak bardzo, jak to możliwe, i rozważ użycie mechanizmów stronicowania.
+Optymalizuj, ograniczając warunki filtrów tak bardzo, jak to możliwe, i rozważ użycie mechanizmów stronicowania.
 
 **Q4: Czy konieczne jest natychmiastowe zakupienie licencji po wypróbowaniu wersji próbnej?**  
-- **A:** Chociaż wersja próbna jest doskonała do oceny, zakup licencji odblokowuje wszystkie funkcje bez ograniczeń.
+Chociaż wersja próbna jest doskonała do oceny, zakup licencji odblokowuje wszystkie funkcje bez ograniczeń.
 
 **Q5: Jak zintegrować Aspose.Email z innymi aplikacjami Java?**  
-- **A:** Użyj Aspose.Email jako biblioteki w swoich projektach Java. Oferuje prostą integrację.
+Użyj Aspose.Email jako biblioteki w swoich projektach Java. Oferuje prostą integrację.
 
 **Q6: Czy mogę połączyć więcej niż dwa warunki przy użyciu logiki AND/OR?**  
-- **A:** Tak — łańcuchuj dodatkowe warunki na tym samym `MailQueryBuilder` lub zagnieżdżaj wywołania OR w razie potrzeby.
+Tak — łańcuchuj dodatkowe warunki na tym samym `MailQueryBuilder` lub zagnieżdżaj wywołania OR w razie potrzeby.
 
 **Q7: Czy filtrowanie rozróżniające wielkość liter działa również dla tematu?**  
-- **A:** Zdecydowanie tak. Przekaż `true` do metody `contains` dla dowolnego pola, które chcesz dopasować rozróżniając wielkość liter.
+Zdecydowanie tak. Przekaż `true` do metody `contains` dla dowolnego pola, które chcesz dopasować rozróżniając wielkość liter.
 
 ---
 

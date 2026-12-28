@@ -138,20 +138,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções no seu próx
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo PST?** 
-   Um arquivo PST (Tabela de Armazenamento Pessoal) é usado pelo Microsoft Outlook para armazenar e-mails, contatos e outros itens localmente no seu computador.
+**O que é um arquivo PST?**  
+Um arquivo PST (Tabela de Armazenamento Pessoal) é usado pelo Microsoft Outlook para armazenar e-mails, contatos e outros itens localmente no seu computador.
 
-2. **Como instalo o Aspose.Email para .NET?**
-   Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado anteriormente neste guia.
+**Como instalo o Aspose.Email para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado anteriormente neste guia.
 
-3. **Posso acessar subpastas dentro de um arquivo PST usando o Aspose.Email?**
-   Sim, você pode recuperar e interagir com todas as subpastas dentro de um arquivo PST usando `GetSubFolders()` método.
+**Posso acessar subpastas dentro de um arquivo PST usando o Aspose.Email?**  
+Sim, você pode recuperar e interagir com todas as subpastas dentro de um arquivo PST usando `GetSubFolders()` método.
 
-4. **Que tipo de informação pode ser extraída de uma pasta PST?**
-   Você pode extrair detalhes como o nome da pasta, contagem total de itens e contagem de itens não lidos.
+**Que tipo de informação pode ser extraída de uma pasta PST?**  
+Você pode extrair detalhes como o nome da pasta, contagem total de itens e contagem de itens não lidos.
 
-5. **Há alguma limitação ao acessar arquivos PST grandes?**
-   Arquivos PST grandes podem exigir gerenciamento de memória eficiente para evitar problemas de desempenho.
+**Há alguma limitação ao acessar arquivos PST grandes?**  
+Arquivos PST grandes podem exigir gerenciamento de memória eficiente para evitar problemas de desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

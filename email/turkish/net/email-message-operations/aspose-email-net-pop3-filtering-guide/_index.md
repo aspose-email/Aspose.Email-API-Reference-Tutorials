@@ -102,16 +102,22 @@ Aspose.Email kullanırken en iyi performansı sağlamak için:
 Artık .NET'te Aspose.Email kullanarak bir POP3 sunucusuna bağlanmak ve e-postaları filtrelemek için gereken temel becerilere hakimsiniz. Bu teknikleri uygulayarak e-posta yönetim süreçlerinizi önemli ölçüde geliştirebilirsiniz.
 Aspose.Email'in yeteneklerini daha fazla keşfetmek için e-posta ayrıştırma veya IMAP gibi farklı protokollerle entegrasyon gibi diğer özellikleri denemeyi düşünün. Uygulamayı bir test ortamında denemekten çekinmeyin!
 ## SSS Bölümü
-1. **POP3 nedir?**
-   - POP3 (Post Office Protocol 3), yerel e-posta istemcilerinin uzak bir sunucudan e-postaları almak için kullandığı bir internet standardı protokolüdür.
-2. **Aspose.Email'i hem .NET Framework hem de .NET Core için kullanabilir miyim?**
-   - Evet, Aspose.Email her iki platformu da destekler ve bu sayede geliştirme ortamınızda esneklik sağlar.
-3. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
-4. **E-postaları gönderene göre filtrelemek mümkün mü?**
-   - Evet, kullanabilirsiniz `builder.From.Contains("sender@example.com")` Belirli göndericilerden gelen mesajları filtrelemek için.
-5. **E-posta yönetimi için Aspose.Email kullanmanın faydaları nelerdir?**
-   - Aspose.Email, sunucu bağlantısı, e-posta filtreleme ve ayrıştırma yetenekleri gibi güçlü özellikler sunarak e-posta işleme görevlerinizi verimli bir şekilde kolaylaştırır.
+
+**POP3 nedir?**  
+POP3 (Post Office Protocol 3), yerel e-posta istemcilerinin uzak bir sunucudan e-postaları almak için kullandığı bir internet standardı protokolüdür.
+
+**Aspose.Email'i hem .NET Framework hem de .NET Core için kullanabilir miyim?**  
+Evet, Aspose.Email her iki platformu da destekler ve bu sayede geliştirme ortamınızda esneklik sağlar.
+
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+
+**E-postaları gönderene göre filtrelemek mümkün mü?**  
+Evet, kullanabilirsiniz `builder.From.Contains("sender@example.com")` Belirli göndericilerden gelen mesajları filtrelemek için.
+
+**E-posta yönetimi için Aspose.Email kullanmanın faydaları nelerdir?**  
+Aspose.Email, sunucu bağlantısı, e-posta filtreleme ve ayrıştırma yetenekleri gibi güçlü özellikler sunarak e-posta işleme görevlerinizi verimli bir şekilde kolaylaştırır.
+
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
 - [En Son Sürümü İndirin](https://releases.aspose.com/email/net/)

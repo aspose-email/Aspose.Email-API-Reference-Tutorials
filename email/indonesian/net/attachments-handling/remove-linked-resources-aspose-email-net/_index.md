@@ -120,16 +120,21 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan praktik ini 
 - Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk kasus penggunaan yang lebih lanjut.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk memproses dan memanipulasi format email dalam aplikasi .NET.
-2. **Bisakah saya melepas jenis lampiran tertentu saja?**
-   - Ya, Anda dapat memfilter lampiran berdasarkan jenisnya sebelum menghapusnya.
-3. **Bagaimana cara menangani email tanpa sumber daya yang terhubung?**
-   - Kode akan dijalankan tanpa masalah; hanya saja tidak akan menemukan sumber daya untuk dihapus.
-4. **Apakah Aspose.Email gratis digunakan untuk tujuan komersial?**
-   - Versi uji coba tersedia, tetapi lisensi harus dibeli untuk penggunaan komersial.
-5. **Apa persyaratan sistem untuk menggunakan Aspose.Email di .NET?**
-   - Lingkungan .NET mana pun yang mendukung paket NuGet dapat menggunakan Aspose.Email.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk memproses dan memanipulasi format email dalam aplikasi .NET.
+
+**Bisakah saya melepas jenis lampiran tertentu saja?**  
+Ya, Anda dapat memfilter lampiran berdasarkan jenisnya sebelum menghapusnya.
+
+**Bagaimana cara menangani email tanpa sumber daya yang terhubung?**  
+Kode akan dijalankan tanpa masalah; hanya saja tidak akan menemukan sumber daya untuk dihapus.
+
+**Apakah Aspose.Email gratis digunakan untuk tujuan komersial?**  
+Versi uji coba tersedia, tetapi lisensi harus dibeli untuk penggunaan komersial.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Email di .NET?**  
+Lingkungan .NET mana pun yang mendukung paket NuGet dapat menggunakan Aspose.Email.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/email/net/)

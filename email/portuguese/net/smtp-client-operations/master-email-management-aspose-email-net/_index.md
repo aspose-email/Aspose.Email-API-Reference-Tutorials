@@ -181,13 +181,18 @@ Otimizar o desempenho é fundamental ao trabalhar com grandes volumes de dados d
 Ao dominar o ExchangeClient do Aspose.Email, você pode aprimorar significativamente seus recursos de gerenciamento de e-mails. Este guia equipou você com as ferramentas e técnicas necessárias para filtrar e-mails com eficácia em diversos cenários. Para explorar melhor o que o Aspose.Email para .NET oferece, consulte a documentação ou tente implementar essas soluções em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email?**
-   - Aspose.Email para .NET é uma biblioteca que simplifica a criação e o gerenciamento de e-mails e caixas de correio usando C#.
-2. **Como instalo o Aspose.Email?**
-   - Use o Gerenciador de Pacotes NuGet, comandos CLI ou instalação direta do IDE para adicioná-lo ao seu projeto.
-3. **Quais são alguns usos comuns do ExchangeClient?**
-   - Automatizar a filtragem de e-mail com base em vários critérios, como data, remetente e destinatário.
-4. **Posso filtrar e-mails por tipo de conteúdo?**
-   - Sim, usando construtores de consultas como `ExchangeQueryBuilder`, você pode especificar tipos de conteúdo, incluindo notificações de entrega.
-5. **E se meu aplicativo travar ao acessar caixas de correio grandes?**
-   - Garanta o gerenciamento eficiente da memória e o tratamento da conexão, conforme descrito na seção de considerações de desempenho.
+
+**O que é Aspose.Email?**  
+Aspose.Email para .NET é uma biblioteca que simplifica a criação e o gerenciamento de e-mails e caixas de correio usando C#.
+
+**Como instalo o Aspose.Email?**  
+Use o Gerenciador de Pacotes NuGet, comandos CLI ou instalação direta do IDE para adicioná-lo ao seu projeto.
+
+**Quais são alguns usos comuns do ExchangeClient?**  
+Automatizar a filtragem de e-mail com base em vários critérios, como data, remetente e destinatário.
+
+**Posso filtrar e-mails por tipo de conteúdo?**  
+Sim, usando construtores de consultas como `ExchangeQueryBuilder`, você pode especificar tipos de conteúdo, incluindo notificações de entrega.
+
+**E se meu aplicativo travar ao acessar caixas de correio grandes?**  
+Garanta o gerenciamento eficiente da memória e o tratamento da conexão, conforme descrito na seção de considerações de desempenho.

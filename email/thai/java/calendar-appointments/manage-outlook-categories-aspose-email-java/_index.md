@@ -188,18 +188,17 @@ A4: ใช้การจัดการหน่วยความจำที�
 **Q5: Where can I find more documentation on Aspose.Email features?**  
 A5: เยี่ยมชม [Aspose Email Documentation](https://reference.aspose.com/email/java/) เพื่อดูคู่มือและอ้างอิง API อย่างละเอียด.
 
-## คำถามที่พบบ่อยเพิ่มเติม
-**Q: Does Aspose.Email support other email formats like EML or PST?**  
-A: ใช่, ไลบรารีสามารถอ่านและเขียน EML, MSG, PST, และรูปแบบทั่วไปอื่น ๆ.
+**Q6: Does Aspose.Email support other email formats like EML or PST?**  
+A6: ใช่, ไลบรารีสามารถอ่านและเขียน EML, MSG, PST, และรูปแบบทั่วไปอื่น ๆ.
 
-**Q: Can I programmatically assign colors to categories?**  
-A: สีของหมวดหมู่จัดการโดย Outlook; คุณสามารถตั้งชื่อหมวดหมู่และ Outlook จะใช้สีที่เชื่อมโยงหากมี.
+**Q7: Can I programmatically assign colors to categories?**  
+A7: สีของหมวดหมู่จัดการโดย Outlook; คุณสามารถตั้งชื่อหมวดหมู่และ Outlook จะใช้สีที่เชื่อมโยงหากมี.
 
-**Q: How do I work with categories in a multi‑threaded environment?**  
-A: สร้างอินสแตนซ์ `MapiMessage` แยกแต่ละเธรดหรือซิงโครไนซ์การเข้าถึงอ็อบเจ็กต์ที่แชร์เพื่อหลีกเลี่ยงปัญหาการทำงานพร้อมกัน.
+**Q8: How do I work with categories in a multi‑threaded environment?**  
+A8: สร้างอินสแตนซ์ `MapiMessage` แยกแต่ละเธรดหรือซิงโครไนซ์การเข้าถึงอ็อบเจ็กต์ที่แชร์เพื่อหลีกเลี่ยงปัญหาการทำงานพร้อมกัน.
 
-**Q: Is there a way to list all available categories in the Outlook profile?**  
-A: คุณสามารถดึงรายการหมวดหมู่เริ่มต้นผ่านเมธอด `FollowUpManager.getAllCategories()` (พร้อมใช้งานในเวอร์ชันใหม่)
+**Q9: Is there a way to list all available categories in the Outlook profile?**  
+A9: คุณสามารถดึงรายการหมวดหมู่เริ่มต้นผ่านเมธอด `FollowUpManager.getAllCategories()` (พร้อมใช้งานในเวอร์ชันใหม่)
 
 ---
 

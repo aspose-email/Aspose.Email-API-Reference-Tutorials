@@ -166,16 +166,20 @@ catch (Exception ex)
 
 ## 常见问题解答部分
 
-1. **如果我在连接 SMTP 服务器时遇到超时错误怎么办？**
-   - 确保网络设置允许指定端口上的传出连接并且没有防火墙限制。
-2. **Aspose.Email for .NET 可以用于商业应用吗？**
-   - 是的，但是您需要在免费试用评估后购买生产使用的许可证。
-3. **如何处理连接时出现的 SSL 证书验证错误？**
-   - 确保系统的日期和时间准确，并考虑在必要时实施自定义证书验证逻辑。
-4. **Aspose.Email 支持哪些版本的 .NET Framework 或 Core？**
-   - Aspose.Email for .NET 支持多种 .NET 版本；请参阅 [文档](https://reference.aspose.com/email/net/) 了解详情。
-5. **如果我遇到 Aspose.Email for .NET 的问题，可以获得支持吗？**
-   - 是的，你可以向他们寻求帮助 [支持论坛](https://forum。aspose.com/c/email/10).
+**如果我在连接 SMTP 服务器时遇到超时错误怎么办？**  
+确保网络设置允许指定端口上的传出连接并且没有防火墙限制。
+
+**Aspose.Email for .NET 可以用于商业应用吗？**  
+是的，但是您需要在免费试用评估后购买生产使用的许可证。
+
+**如何处理连接时出现的 SSL 证书验证错误？**  
+确保系统的日期和时间准确，并考虑在必要时实施自定义证书验证逻辑。
+
+**Aspose.Email 支持哪些版本的 .NET Framework 或 Core？**  
+Aspose.Email for .NET 支持多种 .NET 版本；请参阅 [文档](https://reference.aspose.com/email/net/) 了解详情。
+
+**如果我遇到 Aspose.Email for .NET 的问题，可以获得支持吗？**  
+是的，你可以向他们寻求帮助 [支持论坛](https://forum。aspose.com/c/email/10).
 
 ## 资源
 

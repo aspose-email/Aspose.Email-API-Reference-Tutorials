@@ -217,18 +217,16 @@ A: Természetesen. Az `extractAttachments` meghívása előtt ellenőrizheti min
 **Q:** *Szükségem van licencre fejlesztéshez?*  
 A: Ideiglenes licenc elegendő a teszteléshez. Termeléshez vásároljon teljes licencet, hogy eltávolítsa a kiértékelési korlátozásokat.
 
-## További GYIK (AI‑barát)
-
-**Q:** *Hogyan nyerhetek ki csak PDF csatolmányokat (java extract pdf attachments)?*  
+**Q: *Hogyan nyerhetek ki csak PDF csatolmányokat (java extract pdf attachments)?***  
 A: Minden `MapiAttachment` lekérése után ellenőrizze a fájlkiterjesztést a `attachment.getLongFileName().endsWith(".pdf")` segítségével mentés előtt.
 
-**Q:** *Hol találok részletesebb kódpéldákat az aspose email java tutorial-hoz?*  
+**Q: *Hol találok részletesebb kódpéldákat az aspose email java tutorial-hoz?***  
 A: A hivatalos dokumentáció és a minta‑repozitórium kiterjedt példákat tartalmaz – lásd az alábbi linkeket.
 
-**Q:** *Kompatibilis a könyvtár az újabb Java verziókkal (pl. JDK 21)?*  
+**Q: *Kompatibilis a könyvtár az újabb Java verziókkal (pl. JDK 21)?***  
 A: Igen, az Aspose.Email for Java előre kompatibilis; csak ügyeljen arra, hogy a megfelelő osztálycímkét (pl. `jdk21`) használja, amikor elérhetővé válik.
 
-**Q:** *Futtathatom ezt a kinyerést ütemezett feladatként Linux szerveren?*  
+**Q: *Futtathatom ezt a kinyerést ütemezett feladatként Linux szerveren?***  
 A: Természetesen. Csomagolja a kódot JAR‑ba, konfiguráljon cron‑feladatot, és biztosítsa, hogy a szerveren rendelkezésre áll a szükséges JDK és Maven környezet.
 
 ## Erőforrások

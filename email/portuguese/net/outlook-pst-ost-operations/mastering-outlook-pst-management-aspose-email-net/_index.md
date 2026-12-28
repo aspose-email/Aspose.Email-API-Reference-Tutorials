@@ -156,20 +156,21 @@ Ao seguir este tutorial, você adquiriu habilidades valiosas para carregar, ler 
 Incentivamos você a implementar o que aprendeu hoje e explorar todo o potencial do Aspose.Email em seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Email?** 
-   Instale via .NET CLI, Gerenciador de Pacotes ou UI do Gerenciador de Pacotes NuGet, conforme descrito anteriormente.
 
-2. **Posso excluir mensagens sem carregar o arquivo PST inteiro?**
-   Embora o carregamento seja necessário para acessar o conteúdo da mensagem, as operações podem ser otimizadas concentrando-se em pastas específicas.
+**Como instalo o Aspose.Email?**  
+Instale via .NET CLI, Gerenciador de Pacotes ou UI do Gerenciador de Pacotes NuGet, conforme descrito anteriormente.
 
-3. **O que devo fazer se meu aplicativo travar ao gerenciar arquivos PST grandes?**
-   Tente processar em lotes menores e garanta que haja recursos de sistema suficientes disponíveis.
+**Posso excluir mensagens sem carregar o arquivo PST inteiro?**  
+Embora o carregamento seja necessário para acessar o conteúdo da mensagem, as operações podem ser otimizadas concentrando-se em pastas específicas.
 
-4. **Existe uma maneira de manipular arquivos PST criptografados com o Aspose.Email?**
-   Sim, mas etapas adicionais podem ser necessárias para descriptografar ou autenticar o acesso com base no seu ambiente.
+**O que devo fazer se meu aplicativo travar ao gerenciar arquivos PST grandes?**  
+Tente processar em lotes menores e garanta que haja recursos de sistema suficientes disponíveis.
 
-5. **Como posso otimizar o desempenho ao trabalhar com grandes volumes de e-mails?**
-   Utilize técnicas eficientes de processamento em lote e loop enquanto gerencia recursos de forma eficaz.
+**Existe uma maneira de manipular arquivos PST criptografados com o Aspose.Email?**  
+Sim, mas etapas adicionais podem ser necessárias para descriptografar ou autenticar o acesso com base no seu ambiente.
+
+**Como posso otimizar o desempenho ao trabalhar com grandes volumes de e-mails?**  
+Utilize técnicas eficientes de processamento em lote e loop enquanto gerencia recursos de forma eficaz.
 
 ## Recursos
 - [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net/)

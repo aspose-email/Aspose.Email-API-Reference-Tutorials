@@ -96,16 +96,22 @@ Wanneer u zich aan deze best practices houdt, worden de efficiëntie en responsi
 We hebben behandeld hoe u toegang krijgt tot een PST-bestand, door de submappen navigeert en specifieke berichten extraheert met Aspose.Email voor Java. Met deze kennis kunt u deze functionaliteiten nu uitbreiden om te voldoen aan diverse zakelijke behoeften, van eenvoudig gegevens ophalen tot complexe e-mailverwerkingstaken.
 Om de mogelijkheden van Aspose.Email verder te verkennen, kunt u experimenteren met extra functies zoals berichtconversie of mapmanipulatie. Heeft u vragen? Bekijk dan de FAQ hieronder of bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/email/10).
 ## FAQ-sectie
-**V: Kan ik Aspose.Email gratis gebruiken?**
+
+**V: Kan ik Aspose.Email gratis gebruiken?**  
 A: Ja, er is een proefversie beschikbaar waarmee u alle functies kunt uitproberen, zij het met enkele beperkingen.
-**V: Hoe kan ik grote PST-bestanden efficiënt verwerken?**
+
+**V: Hoe kan ik grote PST-bestanden efficiënt verwerken?**  
 A: Verwerk gegevens in delen en zorg voor goed geheugenbeheer om prestatieproblemen te voorkomen.
-**V: Is het mogelijk om PST-bestanden naar andere formaten te converteren met Aspose.Email?**
+
+**V: Is het mogelijk om PST-bestanden naar andere formaten te converteren met Aspose.Email?**  
 A: Ja, Aspose.Email ondersteunt conversie naar verschillende formaten, zoals EML, MSG en meer.
-**V: Welke Java-versies zijn compatibel met Aspose.Email voor Java?**
+
+**V: Welke Java-versies zijn compatibel met Aspose.Email voor Java?**  
 A: JDK 16 of hoger is vereist. Zorg ervoor dat uw omgeving aan deze vereiste voldoet.
-**V: Kan ik bijlagen uit e-mails halen met Aspose.Email?**
+
+**V: Kan ik bijlagen uit e-mails halen met Aspose.Email?**  
 A: Absoluut! De bibliotheek biedt methoden om e-mailbijlagen eenvoudig op te halen en op te slaan.
+
 ## Bronnen
 - **Documentatie**: [Aspose Email Java-documentatie](https://reference.aspose.com/email/java/)
 - **Downloaden**: [Nieuwste releases](https://releases.aspose.com/email/java/)

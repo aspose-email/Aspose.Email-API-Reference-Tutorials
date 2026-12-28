@@ -139,16 +139,22 @@ Integrate Aspose.Email with other systems like databases or cloud storage for en
 By following this guide, you've learned how to use Aspose.Email for Java to delete items from PST files both individually and in bulk. Experiment with different conditions and queries to tailor the solution to your needs. Explore further by integrating these capabilities into larger email management systems.
 Ready to take your email management skills to the next level? Try implementing this solution today!
 ## FAQ Section
-**Q: What is Aspose.Email for Java?**
+
+**Q: What is Aspose.Email for Java?**  
 A: It's a library that allows developers to manipulate and process emails in various formats, including PST files.
-**Q: How do I set up my environment for using Aspose.Email?**
+
+**Q: How do I set up my environment for using Aspose.Email?**  
 A: Install JDK 16 or later, add Aspose.Email as a Maven dependency, and configure your IDE.
-**Q: Can I delete items based on other criteria besides the email subject?**
+
+**Q: Can I delete items based on other criteria besides the email subject?**  
 A: Yes, you can modify queries to filter by sender, date, or other attributes.
-**Q: What are some common issues when deleting emails from PST files?**
+
+**Q: What are some common issues when deleting emails from PST files?**  
 A: Ensure correct path definitions and handle exceptions for file access errors.
-**Q: How do I obtain a license for Aspose.Email?**
+
+**Q: How do I obtain a license for Aspose.Email?**  
 A: Visit the Aspose website to purchase a license or request a temporary one for evaluation purposes.
+
 ## Resources
 - **Documentation:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/)
 - **Download:** [Aspose Email Java Releases](https://releases.aspose.com/email/java/)

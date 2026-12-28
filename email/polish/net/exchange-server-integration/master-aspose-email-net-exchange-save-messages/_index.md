@@ -145,16 +145,21 @@ W tym samouczku przyjrzeliśmy się, jak skonfigurować klienta Exchange przy u�
 Gotowy, aby przenieść swoje umiejętności automatyzacji poczty e-mail na wyższy poziom? Spróbuj wdrożyć te funkcje w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Email dla .NET?**
-   - Jest to biblioteka zaprojektowana w celu ułatwienia obsługi i przetwarzania poczty elektronicznej w aplikacjach .NET.
-2. **Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**
-   - Upewnij się, że dane uwierzytelniające są prawidłowe; sprawdź łączność z serwerem i ustawienia zapory sieciowej.
-3. **Czy mogę używać Aspose.Email w przypadku wdrożeń na dużą skalę?**
-   - Tak, jest skalowalne, ale upewnij się, że Twoja infrastruktura jest w stanie obsłużyć obciążenie.
-4. **W jakich formatach można zapisywać wiadomości e-mail za pomocą Aspose.Email?**
-   - Głównie pliki MSG, z możliwością konwersji do innych formatów, takich jak EML lub PST.
-5. **Jak uzyskać tymczasową licencję na rozszerzone testy?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać szczegółowe informacje na temat uzyskania tymczasowej licencji.
+
+**Do czego służy Aspose.Email dla .NET?**  
+Jest to biblioteka zaprojektowana w celu ułatwienia obsługi i przetwarzania poczty elektronicznej w aplikacjach .NET.
+
+**Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**  
+Upewnij się, że dane uwierzytelniające są prawidłowe; sprawdź łączność z serwerem i ustawienia zapory sieciowej.
+
+**Czy mogę używać Aspose.Email w przypadku wdrożeń na dużą skalę?**  
+Tak, jest skalowalne, ale upewnij się, że Twoja infrastruktura jest w stanie obsłużyć obciążenie.
+
+**W jakich formatach można zapisywać wiadomości e-mail za pomocą Aspose.Email?**  
+Głównie pliki MSG, z możliwością konwersji do innych formatów, takich jak EML lub PST.
+
+**Jak uzyskać tymczasową licencję na rozszerzone testy?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać szczegółowe informacje na temat uzyskania tymczasowej licencji.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/email/net/)

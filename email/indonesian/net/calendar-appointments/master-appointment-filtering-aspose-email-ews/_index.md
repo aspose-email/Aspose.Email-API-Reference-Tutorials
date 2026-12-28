@@ -148,20 +148,20 @@ Anda kini telah mempelajari cara terhubung ke EWS menggunakan Aspose.Email untuk
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengelola zona waktu yang berbeda saat memfilter janji temu?**
-   Pastikan bahwa `DateTime` Objek yang digunakan dalam kueri memperhitungkan perbedaan zona waktu dengan menggunakan format UTC atau mengonversi waktu setempat sebagaimana mestinya.
+**Bagaimana cara mengelola zona waktu yang berbeda saat memfilter janji temu?**  
+Pastikan bahwa `DateTime` Objek yang digunakan dalam kueri memperhitungkan perbedaan zona waktu dengan menggunakan format UTC atau mengonversi waktu setempat sebagaimana mestinya.
 
-2. **Apa yang harus saya lakukan jika saya menemukan kesalahan autentikasi dengan EWS?**
-   Periksa ulang kredensial Anda dan pastikan mereka memiliki izin yang diperlukan untuk mengakses data kotak surat dan kalender.
+**Apa yang harus saya lakukan jika saya menemukan kesalahan autentikasi dengan EWS?**  
+Periksa ulang kredensial Anda dan pastikan mereka memiliki izin yang diperlukan untuk mengakses data kotak surat dan kalender.
 
-3. **Bisakah Aspose.Email digunakan dengan layanan email lain selain Exchange?**
-   Meskipun dirancang terutama untuk EWS, periksa [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk dukungan layanan lainnya.
+**Bisakah Aspose.Email digunakan dengan layanan email lain selain Exchange?**  
+Meskipun dirancang terutama untuk EWS, periksa [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk dukungan layanan lainnya.
 
-4. **Bagaimana cara menangani data janji temu dalam jumlah besar secara efisien?**
-   Terapkan teknik pagination atau pemrosesan batch untuk mengelola sumber daya dan meningkatkan kinerja.
+**Bagaimana cara menangani data janji temu dalam jumlah besar secara efisien?**  
+Terapkan teknik pagination atau pemrosesan batch untuk mengelola sumber daya dan meningkatkan kinerja.
 
-5. **Apakah ada cara untuk menguji penyaringan tanpa memengaruhi data langsung?**
-   Pertimbangkan untuk menggunakan kotak surat pengembangan dengan contoh janji temu untuk tujuan pengujian.
+**Apakah ada cara untuk menguji penyaringan tanpa memengaruhi data langsung?**  
+Pertimbangkan untuk menggunakan kotak surat pengembangan dengan contoh janji temu untuk tujuan pengujian.
 
 ## Sumber daya
 

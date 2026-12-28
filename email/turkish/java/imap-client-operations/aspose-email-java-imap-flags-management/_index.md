@@ -108,20 +108,21 @@ En iyi performansı sağlamak için:
 Aspose.Email for Java'yı projelerinize entegre ederek, bir IMAP posta kutusundaki e-posta işaretlerini verimli bir şekilde yönetebilirsiniz. Bu eğitim, pratik örneklerle mesaj işaretlerini ayarlamayı ve kaldırmayı ele aldı ve performansı optimize etme konusunda içgörüler sağladı. Sonraki adımlar, kütüphanenin daha fazla özelliğini keşfetmeyi veya işlevselliği artırmak için diğer sistemlerle entegrasyonu değerlendirmeyi içerir.
 
 ## SSS Bölümü
-1. **Java için Aspose.Email nedir?**
-   - IMAP dahil olmak üzere çeşitli protokolleri destekleyen güçlü bir e-posta işleme API'si.
 
-2. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
-   - Toplu işlemeyi kullanın ve bağlantı ayarlarını optimize edin.
+**Java için Aspose.Email nedir?**  
+IMAP dahil olmak üzere çeşitli protokolleri destekleyen güçlü bir e-posta işleme API'si.
 
-3. **Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, .NET ve diğer platformlar için de mevcuttur.
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
+Toplu işlemeyi kullanın ve bağlantı ayarlarını optimize edin.
 
-4. **Java uygulamalarında IMAP kullanımının güvenlik açısından etkileri nelerdir?**
-   - Her zaman güvenli bağlantılar (SSL/TLS) kullanın ve kimlik bilgilerinizi güvenli bir şekilde işleyin.
+**Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, .NET ve diğer platformlar için de mevcuttur.
 
-5. **Aspose.Email için lisansları nasıl yönetebilirim?**
-   - Deneme başvurusunda bulunmak veya abonelik satın almak için web sitelerini ziyaret edin.
+**Java uygulamalarında IMAP kullanımının güvenlik açısından etkileri nelerdir?**  
+Her zaman güvenli bağlantılar (SSL/TLS) kullanın ve kimlik bilgilerinizi güvenli bir şekilde işleyin.
+
+**Aspose.Email için lisansları nasıl yönetebilirim?**  
+Deneme başvurusunda bulunmak veya abonelik satın almak için web sitelerini ziyaret edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/)

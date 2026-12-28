@@ -155,16 +155,20 @@ Hemos explicado cómo cargar y analizar archivos MSG de Outlook con Aspose.Email
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro Aspose.Email con Maven?**
-   - Agregue el bloque de dependencia que se mostró anteriormente a su `pom.xml`.
-2. **¿Qué pasa si mi aplicación necesita manejar varios archivos MSG simultáneamente?**
-   - Considere utilizar procesamiento multihilo o asincrónico para lograr mayor eficiencia.
-3. **¿Puedo utilizar Aspose.Email sin una licencia?**
-   - Sí, pero con limitaciones de evaluación a menos que solicite una licencia temporal.
-4. **¿Cómo manejo las excepciones al cargar archivos MSG?**
-   - Utilice bloques try-catch alrededor de su código de carga de archivos para gestionar errores potenciales de manera efectiva.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Email para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) y [Página de descarga](https://releases.aspose.com/email/java/).
+**¿Cómo configuro Aspose.Email con Maven?**  
+Agregue el bloque de dependencia que se mostró anteriormente a su `pom.xml`.
+
+**¿Qué pasa si mi aplicación necesita manejar varios archivos MSG simultáneamente?**  
+Considere utilizar procesamiento multihilo o asincrónico para lograr mayor eficiencia.
+
+**¿Puedo utilizar Aspose.Email sin una licencia?**  
+Sí, pero con limitaciones de evaluación a menos que solicite una licencia temporal.
+
+**¿Cómo manejo las excepciones al cargar archivos MSG?**  
+Utilice bloques try-catch alrededor de su código de carga de archivos para gestionar errores potenciales de manera efectiva.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Email para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/email/java/) y [Página de descarga](https://releases.aspose.com/email/java/).
 
 ## Recursos
 

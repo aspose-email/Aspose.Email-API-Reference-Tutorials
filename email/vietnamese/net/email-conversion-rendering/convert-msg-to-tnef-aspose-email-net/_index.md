@@ -134,20 +134,20 @@ Sẵn sàng để bắt đầu thực hiện? Hãy tìm hiểu sâu hơn [Tài l
 
 ## Phần Câu hỏi thường gặp
 
-1. **Định dạng TNEF được sử dụng để làm gì?**
-   - TNEF là định dạng đóng gói các thông điệp email để duy trì các thuộc tính trên nhiều ứng dụng email khác nhau, đảm bảo giao diện nhất quán.
+**Định dạng TNEF được sử dụng để làm gì?**  
+TNEF là định dạng đóng gói các thông điệp email để duy trì các thuộc tính trên nhiều ứng dụng email khác nhau, đảm bảo giao diện nhất quán.
 
-2. **Aspose.Email có thể xử lý hiệu quả khối lượng email lớn không?**
-   - Có, với khả năng quản lý bộ nhớ phù hợp và xử lý không đồng bộ, nó có thể xử lý khối lượng lớn một cách hiệu quả.
+**Aspose.Email có thể xử lý hiệu quả khối lượng email lớn không?**  
+Có, với khả năng quản lý bộ nhớ phù hợp và xử lý không đồng bộ, nó có thể xử lý khối lượng lớn một cách hiệu quả.
 
-3. **Phiên bản dùng thử miễn phí có đủ cho mục đích thử nghiệm không?**
-   - Chắc chắn rồi! Bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng, rất lý tưởng để đánh giá.
+**Phiên bản dùng thử miễn phí có đủ cho mục đích thử nghiệm không?**  
+Chắc chắn rồi! Bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng, rất lý tưởng để đánh giá.
 
-4. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   - Áp dụng giấy phép tạm thời của bạn bằng cách làm theo hướng dẫn trong [Tài liệu Aspose](https://purchase.aspose.com/temporary-license/).
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Áp dụng giấy phép tạm thời của bạn bằng cách làm theo hướng dẫn trong [Tài liệu Aspose](https://purchase.aspose.com/temporary-license/).
 
-5. **Một số sai lầm thường gặp trong quá trình chuyển đổi là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và xử lý các ngoại lệ để phát hiện mọi sự cố về quyền truy cập hoặc nội dung tệp.
+**Một số sai lầm thường gặp trong quá trình chuyển đổi là gì?**  
+Đảm bảo đường dẫn tệp chính xác và xử lý các ngoại lệ để phát hiện mọi sự cố về quyền truy cập hoặc nội dung tệp.
 
 ## Tài nguyên
 

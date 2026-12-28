@@ -168,16 +168,21 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 探索 Aspose.Email 的其他功能或尝试不同的重复规则，以进一步根据您的要求定制解决方案。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 用于 .NET 应用程序中电子邮件处理的综合库。
-2. **如何设置 Aspose.Email 的试用版？**
-   - 访问 [Aspose 的免费试用页面](https://releases.aspose.com/email/net/) 开始无限制测试全部功能。
-3. **我可以自定义每月间隔以外的重复模式吗？**
-   - 是的，Aspose.Email 支持各种重复规则，包括每日、每周和每年模式。
-4. **如果我的任务在设置重复后需要调整怎么办？**
-   - 您可以直接在 Outlook 中修改任务详细信息或调整代码逻辑以反映您的计划变化。
-5. **Aspose.Email 如何处理不同的时区？**
-   - 它允许您指定本地时区偏移量，确保您的任务与区域设置一致。
+
+**什么是 Aspose.Email for .NET？**  
+用于 .NET 应用程序中电子邮件处理的综合库。
+
+**如何设置 Aspose.Email 的试用版？**  
+访问 [Aspose 的免费试用页面](https://releases.aspose.com/email/net/) 开始无限制测试全部功能。
+
+**我可以自定义每月间隔以外的重复模式吗？**  
+是的，Aspose.Email 支持各种重复规则，包括每日、每周和每年模式。
+
+**如果我的任务在设置重复后需要调整怎么办？**  
+您可以直接在 Outlook 中修改任务详细信息或调整代码逻辑以反映您的计划变化。
+
+**Aspose.Email 如何处理不同的时区？**  
+它允许您指定本地时区偏移量，确保您的任务与区域设置一致。
 
 ## 资源
 - **文档：** [Aspose Email .NET 文档](https://reference.aspose.com/email/net/)

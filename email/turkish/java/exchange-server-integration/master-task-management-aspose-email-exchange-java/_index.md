@@ -189,8 +189,8 @@ Becerilerinizi daha da geliştirmek için Aspose.Email tarafından sunulan ek i�
 
 ## SSS Bölümü
 
-1. **Aspose.Email Java Nedir?**  
-   Aspose.Email for Java, Java kullanarak Microsoft Exchange sunucuları ile e-posta iletişimini kolaylaştıran bir kütüphanedir.
+**Aspose.Email Java Nedir?**  
+Aspose.Email for Java, Java kullanarak Microsoft Exchange sunucuları ile e-posta iletişimini kolaylaştıran bir kütüphanedir.
 
-2. **Projemde Aspose.Email'i nasıl kurarım?**  
-   Maven bağımlılığını ekleyin `pom.xml` ve ortamınızı yukarıda açıklandığı şekilde yapılandırın.
+**Projemde Aspose.Email'i nasıl kurarım?**  
+Maven bağımlılığını ekleyin `pom.xml` ve ortamınızı yukarıda açıklandığı şekilde yapılandırın.

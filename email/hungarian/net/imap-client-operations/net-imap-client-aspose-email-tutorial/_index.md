@@ -141,20 +141,20 @@ Következő lépések: Kísérletezz az IMAP kliens beállításainak integrál�
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg a hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a hitelesítő adatok helyesek, és hogy a szerver támogatja az SSL/TLS-t a 993-as porton.
-   
-2. **Használhatom ezt a kódot más IMAP-kiszolgálókhoz?**
-   - Igen, cserélje ki `"imap.gmail.com"` a szerver címével, és ennek megfelelően módosítsa a beállításokat.
+**Hogyan oldhatom meg a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatok helyesek, és hogy a szerver támogatja az SSL/TLS-t a 993-as porton.
 
-3. **Mit jelent `SecurityOptions.Auto` csinálni?**
-   - Automatikusan egyezteti a legjobb elérhető biztonsági protokollt (SSL/TLS).
-   
-4. **Hogyan menthetek el üzeneteket az EML-től eltérő formátumban?**
-   - Használd az Aspose.Email konverziós metódusait a mentett e-mailek különböző formátumokba, például MSG-be vagy PDF-be való átalakításához.
+**Használhatom ezt a kódot más IMAP-kiszolgálókhoz?**  
+Igen, cserélje ki `"imap.gmail.com"` a szerver címével, és ennek megfelelően módosítsa a beállításokat.
 
-5. **Mit tegyek, ha `client.ListMessages()` üres gyűjteményt ad vissza?**
-   - Ellenőrizze, hogy rendelkezik-e hozzáférési jogosultságokkal a beérkezett üzenetek mappájához, és ellenőrizze, hogy nincsenek-e hálózati problémák.
+**Mit jelent `SecurityOptions.Auto` csinálni?**  
+Automatikusan egyezteti a legjobb elérhető biztonsági protokollt (SSL/TLS).
+
+**Hogyan menthetek el üzeneteket az EML-től eltérő formátumban?**  
+Használd az Aspose.Email konverziós metódusait a mentett e-mailek különböző formátumokba, például MSG-be vagy PDF-be való átalakításához.
+
+**Mit tegyek, ha `client.ListMessages()` üres gyűjteményt ad vissza?**  
+Ellenőrizze, hogy rendelkezik-e hozzáférési jogosultságokkal a beérkezett üzenetek mappájához, és ellenőrizze, hogy nincsenek-e hálózati problémák.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

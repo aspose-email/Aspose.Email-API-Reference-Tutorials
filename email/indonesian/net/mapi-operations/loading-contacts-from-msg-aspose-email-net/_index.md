@@ -116,16 +116,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 Siap untuk meningkatkan kemampuan aplikasi Anda lebih jauh? Cobalah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   - Ini adalah pustaka yang ampuh untuk mengelola pesan email dan item terkait dalam aplikasi .NET.
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya, tetapi Anda memerlukan lisensi untuk penggunaan berkelanjutan.
-3. **Bagaimana cara menangani berkas MSG berukuran besar secara efisien?**
-   - Gunakan pemrosesan batch dan operasi asinkron untuk mengelola kinerja secara efektif.
-4. **Apa saja masalah umum saat memuat file MSG?**
-   - Pastikan jalur berkas benar dan Aspose.Email untuk .NET dikonfigurasi dengan benar dengan lisensi yang valid.
-5. **Bisakah saya mengonversi jenis file email lain menggunakan Aspose.Email?**
-   - Ya, Aspose.Email mendukung berbagai format seperti EML, PST, dan banyak lagi.
+
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka yang ampuh untuk mengelola pesan email dan item terkait dalam aplikasi .NET.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya, tetapi Anda memerlukan lisensi untuk penggunaan berkelanjutan.
+
+**Bagaimana cara menangani berkas MSG berukuran besar secara efisien?**  
+Gunakan pemrosesan batch dan operasi asinkron untuk mengelola kinerja secara efektif.
+
+**Apa saja masalah umum saat memuat file MSG?**  
+Pastikan jalur berkas benar dan Aspose.Email untuk .NET dikonfigurasi dengan benar dengan lisensi yang valid.
+
+**Bisakah saya mengonversi jenis file email lain menggunakan Aspose.Email?**  
+Ya, Aspose.Email mendukung berbagai format seperti EML, PST, dan banyak lagi.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

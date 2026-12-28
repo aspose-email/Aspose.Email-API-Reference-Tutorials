@@ -138,20 +138,20 @@ Siap untuk meningkatkan keterampilan Anda ke tingkat berikutnya? Cobalah menerap
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Ini adalah pustaka yang menyediakan kemampuan manipulasi email yang komprehensif, termasuk dukungan POP3.
+**Apa itu Aspose.Email untuk Java?**  
+Ini adalah pustaka yang menyediakan kemampuan manipulasi email yang komprehensif, termasuk dukungan POP3.
 
-2. **Bagaimana cara menangani kesalahan saat menghubungkan ke server POP3?**
-   - Terapkan penanganan kesalahan menggunakan blok try-catch dan periksa pengecualian spesifik yang terkait dengan masalah jaringan atau kegagalan autentikasi.
+**Bagaimana cara menangani kesalahan saat menghubungkan ke server POP3?**  
+Terapkan penanganan kesalahan menggunakan blok try-catch dan periksa pengecualian spesifik yang terkait dengan masalah jaringan atau kegagalan autentikasi.
 
-3. **Bisakah Aspose.Email bekerja dengan server IMAP juga?**
-   - Ya, Aspose.Email mendukung beberapa protokol termasuk IMAP, SMTP, dan Exchange Web Services (EWS).
+**Bisakah Aspose.Email bekerja dengan server IMAP juga?**  
+Ya, Aspose.Email mendukung beberapa protokol termasuk IMAP, SMTP, dan Exchange Web Services (EWS).
 
-4. **Apa saja pilihan lisensi untuk Aspose.Email?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara untuk pengujian lanjutan, dan lisensi pembelian penuh untuk penggunaan produksi.
+**Apa saja pilihan lisensi untuk Aspose.Email?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara untuk pengujian lanjutan, dan lisensi pembelian penuh untuk penggunaan produksi.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja pengambilan email dengan Aspose.Email?**
-   - Gunakan pengumpulan koneksi, batasi ukuran pengambilan pesan, dan kelola sumber daya secara efisien untuk meningkatkan kinerja.
+**Bagaimana saya dapat mengoptimalkan kinerja pengambilan email dengan Aspose.Email?**  
+Gunakan pengumpulan koneksi, batasi ukuran pengambilan pesan, dan kelola sumber daya secara efisien untuk meningkatkan kinerja.
 
 ## Sumber daya
 

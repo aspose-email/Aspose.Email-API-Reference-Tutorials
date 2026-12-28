@@ -134,20 +134,20 @@ Bereit für die Umsetzung? Tauchen Sie tiefer ein in die [Aspose.Email-Dokumenta
 
 ## FAQ-Bereich
 
-1. **Wofür wird das TNEF-Format verwendet?**
-   - TNEF ist ein Format, das E-Mail-Nachrichten kapselt, um die Eigenschaften über verschiedene E-Mail-Clients hinweg beizubehalten und so ein einheitliches Erscheinungsbild sicherzustellen.
+**Wofür wird das TNEF-Format verwendet?**  
+TNEF ist ein Format, das E-Mail-Nachrichten kapselt, um die Eigenschaften über verschiedene E-Mail-Clients hinweg beizubehalten und so ein einheitliches Erscheinungsbild sicherzustellen.
 
-2. **Kann Aspose.Email große E-Mail-Stapel effizient verarbeiten?**
-   - Ja, mit der richtigen Speicherverwaltung und asynchroner Verarbeitung können große Mengen effektiv verarbeitet werden.
+**Kann Aspose.Email große E-Mail-Stapel effizient verarbeiten?**  
+Ja, mit der richtigen Speicherverwaltung und asynchroner Verarbeitung können große Mengen effektiv verarbeitet werden.
 
-3. **Reicht die kostenlose Testversion zum Testen aus?**
-   - Absolut! Die kostenlose Testversion bietet vollen Zugriff auf alle Funktionen und ist somit ideal für die Evaluierung.
+**Reicht die kostenlose Testversion zum Testen aus?**  
+Absolut! Die kostenlose Testversion bietet vollen Zugriff auf alle Funktionen und ist somit ideal für die Evaluierung.
 
-4. **Wie beantrage ich eine vorläufige Lizenz?**
-   - Beantragen Sie Ihre vorläufige Lizenz, indem Sie den Anweisungen in der [Aspose-Dokumentation](https://purchase.aspose.com/temporary-license/).
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Beantragen Sie Ihre vorläufige Lizenz, indem Sie den Anweisungen in der [Aspose-Dokumentation](https://purchase.aspose.com/temporary-license/).
 
-5. **Welche Fallstricke gibt es häufig bei der Konvertierung?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, und behandeln Sie Ausnahmen, um etwaige Probleme mit dem Dateizugriff oder -inhalt zu erkennen.
+**Welche Fallstricke gibt es häufig bei der Konvertierung?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, und behandeln Sie Ausnahmen, um etwaige Probleme mit dem Dateizugriff oder -inhalt zu erkennen.
 
 ## Ressourcen
 

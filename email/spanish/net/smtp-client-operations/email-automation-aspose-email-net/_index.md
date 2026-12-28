@@ -138,16 +138,21 @@ En este tutorial, aprendiste a conectarte a un servidor IMAP usando Aspose.Email
 Los próximos pasos podrían incluir explorar características adicionales ofrecidas por Aspose.Email, como el manejo de archivos adjuntos o el envío de correos electrónicos a través de SMTP.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cuál es el propósito principal de utilizar Aspose.Email para .NET?**
-   - Se utiliza para administrar operaciones de correo electrónico mediante programación dentro de aplicaciones .NET.
-2. **¿Cómo manejo múltiples servidores IMAP con Aspose.Email?**
-   - Puedes crear instancias separadas `ImapClient` objetos para cada conexión al servidor.
-3. **¿Puedo utilizar Aspose.Email también para enviar correos electrónicos?**
-   - Sí, Aspose.Email también admite SMTP para enviar correos electrónicos.
-4. **¿Qué debo hacer si falla mi conexión IMAP?**
-   - Verifique sus credenciales y configuración de red; consulte la [Foro de Aspose](https://forum.aspose.com/c/email/10) para soporte.
-5. **¿Cómo puedo ampliar este tutorial para gestionar archivos adjuntos en correos electrónicos?**
-   - Explore las funciones de manejo de archivos adjuntos de Aspose.Email en su documentación.
+
+**¿Cuál es el propósito principal de utilizar Aspose.Email para .NET?**  
+Se utiliza para administrar operaciones de correo electrónico mediante programación dentro de aplicaciones .NET.
+
+**¿Cómo manejo múltiples servidores IMAP con Aspose.Email?**  
+Puedes crear instancias separadas `ImapClient` objetos para cada conexión al servidor.
+
+**¿Puedo utilizar Aspose.Email también para enviar correos electrónicos?**  
+Sí, Aspose.Email también admite SMTP para enviar correos electrónicos.
+
+**¿Qué debo hacer si falla mi conexión IMAP?**  
+Verifique sus credenciales y configuración de red; consulte la [Foro de Aspose](https://forum.aspose.com/c/email/10) para soporte.
+
+**¿Cómo puedo ampliar este tutorial para gestionar archivos adjuntos en correos electrónicos?**  
+Explore las funciones de manejo de archivos adjuntos de Aspose.Email en su documentación.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose Email .NET](https://reference.aspose.com/email/net/)

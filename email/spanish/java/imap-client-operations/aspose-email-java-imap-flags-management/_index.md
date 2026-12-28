@@ -108,20 +108,21 @@ Para garantizar un rendimiento óptimo:
 Al integrar Aspose.Email para Java en sus proyectos, podrá gestionar eficientemente las marcas de correo electrónico en un buzón IMAP. Este tutorial abordó la configuración y eliminación de marcas de mensajes con ejemplos prácticos y ofreció información sobre cómo optimizar el rendimiento. Los próximos pasos incluyen explorar más funciones de la biblioteca o considerar la integración con otros sistemas para mejorar la funcionalidad.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para Java?**
-   - Una potente API de procesamiento de correo electrónico que admite varios protocolos, incluido IMAP.
 
-2. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Utilice el procesamiento por lotes y optimice la configuración de conexión.
+**¿Qué es Aspose.Email para Java?**  
+Una potente API de procesamiento de correo electrónico que admite varios protocolos, incluido IMAP.
 
-3. **¿Puedo utilizar Aspose.Email con otros lenguajes de programación?**
-   - Sí, también está disponible para .NET y otras plataformas.
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Utilice el procesamiento por lotes y optimice la configuración de conexión.
 
-4. **¿Cuáles son las implicaciones de seguridad del uso de IMAP en aplicaciones Java?**
-   - Utilice siempre conexiones seguras (SSL/TLS) y maneje las credenciales de forma segura.
+**¿Puedo utilizar Aspose.Email con otros lenguajes de programación?**  
+Sí, también está disponible para .NET y otras plataformas.
 
-5. **¿Cómo administro las licencias de Aspose.Email?**
-   - Visite su sitio web para solicitar una prueba o comprar una suscripción.
+**¿Cuáles son las implicaciones de seguridad del uso de IMAP en aplicaciones Java?**  
+Utilice siempre conexiones seguras (SSL/TLS) y maneje las credenciales de forma segura.
+
+**¿Cómo administro las licencias de Aspose.Email?**  
+Visite su sitio web para solicitar una prueba o comprar una suscripción.
 
 ## Recursos
 - **Documentación**: [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/)

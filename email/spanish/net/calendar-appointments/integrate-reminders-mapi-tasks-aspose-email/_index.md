@@ -109,20 +109,21 @@ En este tutorial, aprendió a agregar recordatorios a las tareas MAPI con Aspose
 Explore más características de Aspose.Email para .NET y considere integrarlo con otros sistemas para obtener soluciones integrales de automatización de correo electrónico.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo puedo configurar un recordatorio para una hora específica?**
-- Establezca el `ReminderTime` propiedad a la hora de notificación deseada.
 
-**P2: ¿Puedo desactivar los recordatorios después de configurarlos?**
-- Sí, simplemente configúrelo `ReminderSet` a falso.
+**P1: ¿Cómo puedo configurar un recordatorio para una hora específica?**  
+Establezca el `ReminderTime` propiedad a la hora de notificación deseada.
 
-**P3: ¿Cuáles son algunos errores comunes al utilizar Aspose.Email?**
-- Los problemas comunes incluyen rutas de directorio incorrectas y versiones de biblioteca incompatibles.
+**P2: ¿Puedo desactivar los recordatorios después de configurarlos?**  
+Sí, simplemente configúrelo `ReminderSet` a falso.
 
-**P4: ¿Cómo integro esto con otros sistemas?**
-- Utilice la API de Aspose.Email para conectarse con varios clientes y servicios de correo electrónico.
+**P3: ¿Cuáles son algunos errores comunes al utilizar Aspose.Email?**  
+Los problemas comunes incluyen rutas de directorio incorrectas y versiones de biblioteca incompatibles.
 
-**P5: ¿Existe algún límite en la cantidad de recordatorios?**
-- No existen limitaciones específicas, pero se garantiza una gestión eficiente de la memoria.
+**P4: ¿Cómo integro esto con otros sistemas?**  
+Utilice la API de Aspose.Email para conectarse con varios clientes y servicios de correo electrónico.
+
+**P5: ¿Existe algún límite en la cantidad de recordatorios?**  
+No existen limitaciones específicas, pero se garantiza una gestión eficiente de la memoria.
 
 ## Recursos
 Para obtener más información y recursos, visite:

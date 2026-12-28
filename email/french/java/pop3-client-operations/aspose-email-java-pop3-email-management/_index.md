@@ -176,11 +176,15 @@ Vous avez réussi à initialiser un client POP3, à lister les messages, à extr
 Prêt à mettre en œuvre cette solution ? Visitez le [Page de téléchargement d'Aspose](https://releases.aspose.com/email/java/) pour commencer !
 
 ## Section FAQ
-1. **Qu'est-ce que POP3 et pourquoi l'utiliser avec Java ?**
-   POP3 (Post Office Protocol 3) permet aux clients de messagerie de récupérer les messages d'un serveur. L'utilisation d'Aspose.Email en Java offre des méthodes robustes et sécurisées pour gérer les e-mails par programmation.
-2. **Puis-je récupérer tous les e-mails à la fois à l'aide de numéros de séquence ou d'identifiants uniques ?**
-   Oui, vous pouvez regrouper les requêtes en fonction des identifiants disponibles pour récupérer plusieurs e-mails simultanément, mais soyez attentif aux contraintes de réseau et de mémoire.
-3. **Quelles sont les limites de POP3 par rapport à IMAP ?**
-   Contrairement à IMAP, POP3 est généralement utilisé pour télécharger des messages sans maintenir de connexion avec le serveur ; il ne prend pas en charge la synchronisation des dossiers ni le partage des messages entre les appareils.
-4. **Comment gérer les erreurs lors de la récupération des e-mails ?**
-   Implémentez des blocs try-catch autour de vos opérations réseau pour gérer avec élégance les exceptions et consigner les détails des erreurs pour le dépannage.
+
+**Qu'est-ce que POP3 et pourquoi l'utiliser avec Java ?**  
+POP3 (Post Office Protocol 3) permet aux clients de messagerie de récupérer les messages d'un serveur. L'utilisation d'Aspose.Email en Java offre des méthodes robustes et sécurisées pour gérer les e-mails par programmation.
+
+**Puis-je récupérer tous les e-mails à la fois à l'aide de numéros de séquence ou d'identifiants uniques ?**  
+Oui, vous pouvez regrouper les requêtes en fonction des identifiants disponibles pour récupérer plusieurs e-mails simultanément, mais soyez attentif aux contraintes de réseau et de mémoire.
+
+**Quelles sont les limites de POP3 par rapport à IMAP ?**  
+Contrairement à IMAP, POP3 est généralement utilisé pour télécharger des messages sans maintenir de connexion avec le serveur ; il ne prend pas en charge la synchronisation des dossiers ni le partage des messages entre les appareils.
+
+**Comment gérer les erreurs lors de la récupération des e-mails ?**  
+Implémentez des blocs try-catch autour de vos opérations réseau pour gérer avec élégance les exceptions et consigner les détails des erreurs pour le dépannage.

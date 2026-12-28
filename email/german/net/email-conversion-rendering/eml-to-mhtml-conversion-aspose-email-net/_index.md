@@ -118,16 +118,21 @@ In dieser Anleitung erfahren Sie, wie Sie EML-Dateien mit Aspose.Email für .NET
 Nächste Schritte? Entdecken Sie weitere Funktionen von Aspose.Email, z. B. das Erstellen neuer E-Mail-Nachrichten oder die Integration in Systeme wie Outlook und Exchange.
 
 ## FAQ-Bereich
-1. **Kann ich mehrere EML-Dateien gleichzeitig konvertieren?** 
-   Ja, Sie können ein Verzeichnis mit EML-Dateien durchlaufen und den Konvertierungsprozess auf jede einzelne Datei anwenden.
-2. **Was passiert, wenn meine E-Mails Anhänge enthalten?**
-   Das MHTML-Format behält Anhänge als Teil des HTML-Inhalts bei, sodass sie in Ihre Ausgabedatei aufgenommen werden.
-3. **Fallen für die Verwendung von Aspose.Email für .NET Kosten an?**
-   Obwohl eine kostenlose Testversion verfügbar ist, ist für die weitere Nutzung der Kauf einer Lizenz erforderlich.
-4. **Kann ich EML in andere Formate als MHTML konvertieren?**
-   Ja, Aspose.Email unterstützt verschiedene E-Mail-Formate, einschließlich MSG und EMLX.
-5. **Welche Plattformen unterstützt Aspose.Email?**
-   Es ist mit .NET Framework und .NET Core auf mehreren Betriebssystemen kompatibel.
+
+**Kann ich mehrere EML-Dateien gleichzeitig konvertieren?**  
+Ja, Sie können ein Verzeichnis mit EML-Dateien durchlaufen und den Konvertierungsprozess auf jede einzelne Datei anwenden.
+
+**Was passiert, wenn meine E-Mails Anhänge enthalten?**  
+Das MHTML-Format behält Anhänge als Teil des HTML-Inhalts bei, sodass sie in Ihre Ausgabedatei aufgenommen werden.
+
+**Fallen für die Verwendung von Aspose.Email für .NET Kosten an?**  
+Obwohl eine kostenlose Testversion verfügbar ist, ist für die weitere Nutzung der Kauf einer Lizenz erforderlich.
+
+**Kann ich EML in andere Formate als MHTML konvertieren?**  
+Ja, Aspose.Email unterstützt verschiedene E-Mail-Formate, einschließlich MSG und EMLX.
+
+**Welche Plattformen unterstützt Aspose.Email?**  
+Es ist mit .NET Framework und .NET Core auf mehreren Betriebssystemen kompatibel.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Email für .NET-Dokumentation](https://reference.aspose.com/email/net/)

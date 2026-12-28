@@ -159,17 +159,21 @@ As next steps, consider exploring additional features of Aspose.Email for .NET s
 
 ## FAQ Section
 
-1. **What are the benefits of using Aspose.Email for .NET?**
-   - Provides robust email management capabilities.
-   - Integrates seamlessly with EWS, offering comprehensive control over Exchange mailboxes.
-2. **Can I use this library for Outlook 365?**
-   - Yes, Aspose.Email supports connecting to various versions of Outlook, including Outlook 365.
-3. **What are the system requirements for Aspose.Email .NET?**
-   - Compatible with any environment supporting .NET Framework or .NET Core.
-4. **How do I handle authentication errors when setting up EWS client connections?**
-   - Ensure your credentials and domain are correctly configured, and verify network access to your Exchange server.
-5. **Is there support for multi-threaded email processing?**
-   - Yes, Aspose.Email supports asynchronous operations, allowing efficient handling of multiple email tasks concurrently.
+**What are the benefits of using Aspose.Email for .NET?**  
+Provides robust email management capabilities.
+- Integrates seamlessly with EWS, offering comprehensive control over Exchange mailboxes.
+
+**Can I use this library for Outlook 365?**  
+Yes, Aspose.Email supports connecting to various versions of Outlook, including Outlook 365.
+
+**What are the system requirements for Aspose.Email .NET?**  
+Compatible with any environment supporting .NET Framework or .NET Core.
+
+**How do I handle authentication errors when setting up EWS client connections?**  
+Ensure your credentials and domain are correctly configured, and verify network access to your Exchange server.
+
+**Is there support for multi-threaded email processing?**  
+Yes, Aspose.Email supports asynchronous operations, allowing efficient handling of multiple email tasks concurrently.
 
 ## Resources
 - **Documentation:** [Aspose Email Documentation](https://reference.aspose.com/email/net/)

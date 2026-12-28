@@ -111,16 +111,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie E-Mail-Nachrichten laden und deren
 Um die Möglichkeiten von Aspose.Email weiter zu erkunden, sollten Sie sich mit erweiterten Funktionen wie dem Senden von E-Mails mit Anhängen oder dem Parsen komplexer MIME-Typen befassen. Implementieren Sie diese Lösung noch heute und optimieren Sie Ihre E-Mail-Prozesse!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Email für .NET?**
-   - Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche, um die Bibliothek zu Ihrem Projekt hinzuzufügen.
-2. **Kann ich Aspose.Email ohne Volllizenz verwenden?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
-3. **Welche Dateiformate kann Aspose.Email verarbeiten?**
-   - Es unterstützt verschiedene E-Mail-Formate wie EML, MSG und MHTML.
-4. **Wie behebe ich Probleme mit fehlenden Anhängen?**
-   - Überprüfen Sie vor der Verarbeitung, ob die Quell-E-Mails Anhänge enthalten.
-5. **Ist Aspose.Email mit allen .NET-Versionen kompatibel?**
-   - Ja, es ist mit .NET Framework und .NET Core/5+ kompatibel.
+
+**Wie installiere ich Aspose.Email für .NET?**  
+Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche, um die Bibliothek zu Ihrem Projekt hinzuzufügen.
+
+**Kann ich Aspose.Email ohne Volllizenz verwenden?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
+
+**Welche Dateiformate kann Aspose.Email verarbeiten?**  
+Es unterstützt verschiedene E-Mail-Formate wie EML, MSG und MHTML.
+
+**Wie behebe ich Probleme mit fehlenden Anhängen?**  
+Überprüfen Sie vor der Verarbeitung, ob die Quell-E-Mails Anhänge enthalten.
+
+**Ist Aspose.Email mit allen .NET-Versionen kompatibel?**  
+Ja, es ist mit .NET Framework und .NET Core/5+ kompatibel.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

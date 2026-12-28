@@ -153,16 +153,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zarządzać zada
 Gotowy do wdrożenia tych rozwiązań? Przejdź do [Dokumentacja Aspose'a](https://reference.aspose.com/email/net/) aby dowiedzieć się więcej i rozpocząć swoją podróż już dziś!
 
 ## Sekcja FAQ
-1. **Jaki jest główny cel Aspose.Email dla .NET?**
-   - Ułatwia zarządzanie pocztą elektroniczną, w tym obsługę zadań na serwerach Exchange.
-2. **Jak poradzić sobie z problemami uwierzytelniania podczas łączenia się z serwerem Exchange?**
-   - Upewnij się, że używasz prawidłowych danych uwierzytelniających i sprawdź połączenie sieciowe z serwerem.
-3. **Czy tę metodę można stosować także w przypadku innych usług pocztowych poza Microsoft Exchange?**
-   - Aspose.Email został zaprojektowany głównie dla Exchange, ale obsługuje różne protokoły, które mogą współpracować z różnymi usługami.
-4. **Co mam zrobić, jeśli moje zadania nie aktualizują się prawidłowo?**
-   - Sprawdź połączenie sieciowe i upewnij się, że identyfikatory URI zadań są poprawne.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email?**
-   - Odwiedzać [Strona z przykładami Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe samouczki.
+
+**Jaki jest główny cel Aspose.Email dla .NET?**  
+Ułatwia zarządzanie pocztą elektroniczną, w tym obsługę zadań na serwerach Exchange.
+
+**Jak poradzić sobie z problemami uwierzytelniania podczas łączenia się z serwerem Exchange?**  
+Upewnij się, że używasz prawidłowych danych uwierzytelniających i sprawdź połączenie sieciowe z serwerem.
+
+**Czy tę metodę można stosować także w przypadku innych usług pocztowych poza Microsoft Exchange?**  
+Aspose.Email został zaprojektowany głównie dla Exchange, ale obsługuje różne protokoły, które mogą współpracować z różnymi usługami.
+
+**Co mam zrobić, jeśli moje zadania nie aktualizują się prawidłowo?**  
+Sprawdź połączenie sieciowe i upewnij się, że identyfikatory URI zadań są poprawne.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email?**  
+Odwiedzać [Strona z przykładami Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe samouczki.
 
 ## Zasoby
 - **Dokumentacja**:Zanurz się głębiej w możliwościach dzięki [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/).

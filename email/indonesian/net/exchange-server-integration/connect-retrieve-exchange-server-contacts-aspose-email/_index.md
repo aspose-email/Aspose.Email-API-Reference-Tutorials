@@ -121,16 +121,21 @@ Saat bekerja dengan Aspose.Email dan Exchange Server, pertimbangkan:
 Anda sekarang telah mempelajari cara menghubungkan ke Exchange Server menggunakan Aspose.Email untuk .NET dan mengambil kontak. Fungsionalitas ini dapat meningkatkan aplikasi seperti sistem CRM atau alat manajemen email. Jelajahi lebih lanjut dengan memeriksa [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) untuk fitur tambahan.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang memungkinkan manajemen email, termasuk menghubungkan ke Exchange Server.
-2. **Bagaimana cara menangani kegagalan autentikasi?**
-   - Periksa kembali kredensial dan pengaturan domain Anda. Pastikan izin yang diperlukan telah diberikan.
-3. **Bisakah saya mengambil kontak dari beberapa akun secara bersamaan?**
-   - Ya, inisialisasi terpisah `ExchangeClient` contoh untuk setiap akun.
-4. **Apa masalah kinerja umum dengan Aspose.Email?**
-   - Penggunaan memori yang tidak efisien saat memproses data dalam jumlah besar. Optimalkan dengan operasi batch dan gunakan metode asinkron.
-5. **Di mana saya dapat menemukan dukungan jika mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas atau periksa dokumentasi resmi untuk panduan pemecahan masalah.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang memungkinkan manajemen email, termasuk menghubungkan ke Exchange Server.
+
+**Bagaimana cara menangani kegagalan autentikasi?**  
+Periksa kembali kredensial dan pengaturan domain Anda. Pastikan izin yang diperlukan telah diberikan.
+
+**Bisakah saya mengambil kontak dari beberapa akun secara bersamaan?**  
+Ya, inisialisasi terpisah `ExchangeClient` contoh untuk setiap akun.
+
+**Apa masalah kinerja umum dengan Aspose.Email?**  
+Penggunaan memori yang tidak efisien saat memproses data dalam jumlah besar. Optimalkan dengan operasi batch dan gunakan metode asinkron.
+
+**Di mana saya dapat menemukan dukungan jika mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas atau periksa dokumentasi resmi untuk panduan pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

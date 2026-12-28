@@ -140,16 +140,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola tugas Exchan
 Pertimbangkan untuk menjelajahi fitur-fitur lebih canggih yang ditawarkan oleh Aspose.Email atau mengintegrasikannya dengan solusi perusahaan lain untuk lebih meningkatkan kemampuan Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Instal melalui NuGet menggunakan perintah yang disediakan sebelumnya.
-2. **Dapatkah saya menggunakan Aspose.Email dengan layanan email lainnya?**
-   - Ya, ia mendukung banyak protokol termasuk IMAP, POP3, dan SMTP.
-3. **Apa saja masalah umum dengan penghapusan tugas?**
-   - Pastikan Anda memiliki izin yang sesuai; periksa konektivitas server.
-4. **Apakah ada cara untuk memfilter tugas berdasarkan rentang tanggal?**
-   - Gunakan kondisi penyaringan tambahan di `FilterAndDeleteTasks` metode untuk kriteria tanggal.
-5. **Bagaimana saya dapat menangani sejumlah besar tugas secara efisien?**
-   - Optimalkan kode Anda untuk pemrosesan batch dan pertimbangkan pagination untuk pengambilan tugas.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Instal melalui NuGet menggunakan perintah yang disediakan sebelumnya.
+
+**Dapatkah saya menggunakan Aspose.Email dengan layanan email lainnya?**  
+Ya, ia mendukung banyak protokol termasuk IMAP, POP3, dan SMTP.
+
+**Apa saja masalah umum dengan penghapusan tugas?**  
+Pastikan Anda memiliki izin yang sesuai; periksa konektivitas server.
+
+**Apakah ada cara untuk memfilter tugas berdasarkan rentang tanggal?**  
+Gunakan kondisi penyaringan tambahan di `FilterAndDeleteTasks` metode untuk kriteria tanggal.
+
+**Bagaimana saya dapat menangani sejumlah besar tugas secara efisien?**  
+Optimalkan kode Anda untuk pemrosesan batch dan pertimbangkan pagination untuk pengambilan tugas.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

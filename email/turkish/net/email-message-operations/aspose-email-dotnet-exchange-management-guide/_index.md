@@ -128,16 +128,21 @@ Bu kılavuzda, bir Exchange istemcisini başlatmayı, dosyalardan e-postaları y
 Bir sonraki adımı atmaya hazır mısınız? Bu stratejileri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Exchange sunucularındaki kimlik doğrulama sorunlarını nasıl giderebilirim?**
-   - Doğru kimlik bilgilerini ve sunucu URL'sini sağlayın.
-2. **Aspose.Email büyük e-posta eklerini etkili bir şekilde işleyebilir mi?**
-   - Evet, büyük dosyaları işlemek için akış işlemeyi kullanın.
-3. **Aspose.Email kullanırken karşılaşılan yaygın performans darboğazları nelerdir?**
-   - Uygunsuz bellek yönetimi ve büyük eklerin işlenmesi performansı etkileyebilir.
-4. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Core ve Framework dahil olmak üzere geniş bir .NET ortamı yelpazesini destekler.
-5. **E-posta yükleme seçeneklerini nasıl daha fazla özelleştirebilirim?**
-   - Ek parametreleri keşfedin `EmlLoadOptions` ince ayar için.
+
+**Exchange sunucularındaki kimlik doğrulama sorunlarını nasıl giderebilirim?**  
+Doğru kimlik bilgilerini ve sunucu URL'sini sağlayın.
+
+**Aspose.Email büyük e-posta eklerini etkili bir şekilde işleyebilir mi?**  
+Evet, büyük dosyaları işlemek için akış işlemeyi kullanın.
+
+**Aspose.Email kullanırken karşılaşılan yaygın performans darboğazları nelerdir?**  
+Uygunsuz bellek yönetimi ve büyük eklerin işlenmesi performansı etkileyebilir.
+
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Core ve Framework dahil olmak üzere geniş bir .NET ortamı yelpazesini destekler.
+
+**E-posta yükleme seçeneklerini nasıl daha fazla özelleştirebilirim?**  
+Ek parametreleri keşfedin `EmlLoadOptions` ince ayar için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

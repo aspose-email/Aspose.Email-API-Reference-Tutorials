@@ -171,20 +171,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực như thế nào?**  
-   Đảm bảo thông tin đăng nhập của bạn là chính xác và tài khoản của bạn có quyền truy cập vào EWS.
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và tài khoản của bạn có quyền truy cập vào EWS.
 
-2. **Tôi có thể lấy tin nhắn từ các thư mục con không?**  
-   Có, hãy chỉ định URI thư mục trong `ListMessages` phương pháp.
+**Tôi có thể lấy tin nhắn từ các thư mục con không?**  
+Có, hãy chỉ định URI thư mục trong `ListMessages` phương pháp.
 
-3. **Nếu kết nối của tôi hết thời gian thì sao?**  
-   Kiểm tra kết nối mạng và cân nhắc tăng cài đặt thời gian chờ.
+**Nếu kết nối của tôi hết thời gian thì sao?**  
+Kiểm tra kết nối mạng và cân nhắc tăng cài đặt thời gian chờ.
 
-4. **Làm thế nào để lọc email theo ngày hoặc người gửi?**  
-   Sử dụng tùy chọn lọc EWS để thu hẹp danh sách trước khi tải tin nhắn.
+**Làm thế nào để lọc email theo ngày hoặc người gửi?**  
+Sử dụng tùy chọn lọc EWS để thu hẹp danh sách trước khi tải tin nhắn.
 
-5. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
-   Có, nó hỗ trợ nhiều nền tảng .NET từ phiên bản 2.0 trở đi.
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều nền tảng .NET từ phiên bản 2.0 trở đi.
 
 ## Tài nguyên
 

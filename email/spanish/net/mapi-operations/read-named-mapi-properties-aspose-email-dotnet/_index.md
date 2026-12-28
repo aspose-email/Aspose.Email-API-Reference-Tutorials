@@ -133,16 +133,21 @@ Siguiendo este tutorial, aprendió a leer eficientemente propiedades MAPI con no
 ¿Listo para poner en práctica estas habilidades? ¡Intenta implementar esta solución en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, puedes comenzar con una prueba gratuita para evaluar sus capacidades.
-2. **¿Cuáles son algunos problemas comunes al leer propiedades MAPI?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas e identificadores de propiedad faltantes.
-3. **¿Cómo manejo grandes volúmenes de mensajes de correo electrónico?**
-   - Procese los mensajes en lotes y utilice técnicas de gestión de memoria eficientes.
-4. **¿Aspose.Email es compatible con todas las versiones .NET?**
-   - Admite una amplia gama de entornos .NET; consulte siempre las notas de compatibilidad más recientes.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email?**
-   - La documentación oficial proporciona ejemplos y guías completos.
+
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar sus capacidades.
+
+**¿Cuáles son algunos problemas comunes al leer propiedades MAPI?**  
+Los problemas comunes incluyen rutas de archivos incorrectas e identificadores de propiedad faltantes.
+
+**¿Cómo manejo grandes volúmenes de mensajes de correo electrónico?**  
+Procese los mensajes en lotes y utilice técnicas de gestión de memoria eficientes.
+
+**¿Aspose.Email es compatible con todas las versiones .NET?**  
+Admite una amplia gama de entornos .NET; consulte siempre las notas de compatibilidad más recientes.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email?**  
+La documentación oficial proporciona ejemplos y guías completos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

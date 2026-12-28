@@ -143,20 +143,21 @@ Du har nu bemästrat hur man skapar och sparar MAPI-anteckningar i en PST-fil me
 Redo att utveckla dina kunskaper ytterligare? Implementera den här lösningen i ett litet projekt och se fördelarna i realtid!
 
 ## FAQ-sektion
-**F1: Kan jag använda Aspose.Email för .NET på Linux?**
-- Ja, Aspose.Email är kompatibelt med plattformsoberoende miljöer som .NET Core.
 
-**F2: Är det möjligt att ändra anteckningsfärger dynamiskt baserat på innehåll?**
-- Absolut! Du kan implementera logik för att ställa in färgegenskapen för anteckningar baserat på deras innehåll eller andra kriterier.
+**F1: Kan jag använda Aspose.Email för .NET på Linux?**  
+Ja, Aspose.Email är kompatibelt med plattformsoberoende miljöer som .NET Core.
 
-**F3: Hur hanterar jag stora PST-filer effektivt?**
-- Överväg chunking-operationer och användning av strömningstekniker för att hantera minnesanvändningen effektivt.
+**F2: Är det möjligt att ändra anteckningsfärger dynamiskt baserat på innehåll?**  
+Absolut! Du kan implementera logik för att ställa in färgegenskapen för anteckningar baserat på deras innehåll eller andra kriterier.
 
-**F4: Kan Aspose.Email skapa flera PST-filer samtidigt?**
-- Ja, men det rekommenderas att använda separata trådar eller processer för varje fil för att förhindra resurskonflikt.
+**F3: Hur hanterar jag stora PST-filer effektivt?**  
+Överväg chunking-operationer och användning av strömningstekniker för att hantera minnesanvändningen effektivt.
 
-**F5: Var kan jag hitta ytterligare resurser om Aspose.Email?**
-- Utforska [Aspose-dokumentation](https://reference.aspose.com/email/net/) och [Gemenskapsforum](https://forum.aspose.com/c/email/10) för omfattande guider och stöd.
+**F4: Kan Aspose.Email skapa flera PST-filer samtidigt?**  
+Ja, men det rekommenderas att använda separata trådar eller processer för varje fil för att förhindra resurskonflikt.
+
+**F5: Var kan jag hitta ytterligare resurser om Aspose.Email?**  
+Utforska [Aspose-dokumentation](https://reference.aspose.com/email/net/) och [Gemenskapsforum](https://forum.aspose.com/c/email/10) för omfattande guider och stöd.
 
 ## Resurser
 - **Dokumentation**: [Besök här](https://reference.aspose.com/email/net/)

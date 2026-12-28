@@ -135,16 +135,20 @@ Megtanultad, hogyan csatlakozhatsz egy Exchange szerverhez az Aspose.Email for J
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Egy könyvtár, amely leegyszerűsíti az e-mail szerverekkel való munkát Java alkalmazásokban.
-2. **Hogyan kezeljem a nagy mennyiségű beszélgetést?**
-   - Az adatokat kezelhető darabokban dolgozza fel a memóriaproblémák elkerülése érdekében.
-3. **Használhatom ezt a funkciót megvásárolt licenc nélkül?**
-   - Kezdj egy ingyenes próbaverzióval vagy egy ideiglenes licenccel kiértékelési célokra.
-4. **Mi van, ha megszakad a kapcsolatom az Exchange szerverrel?**
-   - Ellenőrizze a hálózati beállításokat és a szerver hitelesítő adatait.
-5. **Hogyan integrálhatom az Aspose.Email-t más Java keretrendszerekkel?**
-   - Használd az API-ját a meglévő projektjeidben, biztosítva a kompatibilitást a build rendszereddel, például a Mavennel.
+**Mi az Aspose.Email Java-hoz?**  
+Egy könyvtár, amely leegyszerűsíti az e-mail szerverekkel való munkát Java alkalmazásokban.
+
+**Hogyan kezeljem a nagy mennyiségű beszélgetést?**  
+Az adatokat kezelhető darabokban dolgozza fel a memóriaproblémák elkerülése érdekében.
+
+**Használhatom ezt a funkciót megvásárolt licenc nélkül?**  
+Kezdj egy ingyenes próbaverzióval vagy egy ideiglenes licenccel kiértékelési célokra.
+
+**Mi van, ha megszakad a kapcsolatom az Exchange szerverrel?**  
+Ellenőrizze a hálózati beállításokat és a szerver hitelesítő adatait.
+
+**Hogyan integrálhatom az Aspose.Email-t más Java keretrendszerekkel?**  
+Használd az API-ját a meglévő projektjeidben, biztosítva a kompatibilitást a build rendszereddel, például a Mavennel.
 
 ## Erőforrás
 

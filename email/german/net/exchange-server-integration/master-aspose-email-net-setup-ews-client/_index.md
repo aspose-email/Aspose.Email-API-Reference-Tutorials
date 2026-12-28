@@ -181,16 +181,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung noch heute 
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email für .NET ohne Lizenz verwenden?** 
-   Ja, Sie können mit einer kostenlosen Testversion beginnen, werden jedoch nach 30 Tagen auf Einschränkungen stoßen.
-2. **Was sind die wichtigsten Methoden zur Installation von Aspose.Email?**
-   Verwenden Sie entweder die .NET-CLI oder die Package Manager-Konsole, um es Ihrem Projekt hinzuzufügen.
-3. **Wie stelle ich die Zeitzone für meinen EWS-Client ein?**
-   Vergeben Sie einen gültigen `TimezoneId` Zeichenfolge an die `client.TimezoneId` Eigentum.
-4. **Was soll ich tun, wenn meine Verbindung fehlschlägt?**
-   Überprüfen Sie Ihre Netzwerkanmeldeinformationen, Server-URL und Internetverbindung.
-5. **Wie kann ich die Leistung bei der Verwendung von Aspose.Email optimieren?**
-   Führen Sie Stapelverarbeitungen durch, verwalten Sie Ressourcen effizient und filtern Sie Abfragen effektiv.
+**Kann ich Aspose.Email für .NET ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, werden jedoch nach 30 Tagen auf Einschränkungen stoßen.
+
+**Was sind die wichtigsten Methoden zur Installation von Aspose.Email?**  
+Verwenden Sie entweder die .NET-CLI oder die Package Manager-Konsole, um es Ihrem Projekt hinzuzufügen.
+
+**Wie stelle ich die Zeitzone für meinen EWS-Client ein?**  
+Vergeben Sie einen gültigen `TimezoneId` Zeichenfolge an die `client.TimezoneId` Eigentum.
+
+**Was soll ich tun, wenn meine Verbindung fehlschlägt?**  
+Überprüfen Sie Ihre Netzwerkanmeldeinformationen, Server-URL und Internetverbindung.
+
+**Wie kann ich die Leistung bei der Verwendung von Aspose.Email optimieren?**  
+Führen Sie Stapelverarbeitungen durch, verwalten Sie Ressourcen effizient und filtern Sie Abfragen effektiv.
 
 ## Ressourcen
 

@@ -144,20 +144,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie Exchange-Aufgaben mit Aspose.Emai
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Email für .NET?**
-   - Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche, um es Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.Email für .NET?**  
+Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche, um es Ihrem Projekt hinzuzufügen.
 
-2. **Was ist eine vorläufige Lizenz?**
-   - Eine temporäre Lizenz ermöglicht den vollständigen Zugriff auf Funktionen ohne Kauf, ideal zur Evaluierung.
+**Was ist eine vorläufige Lizenz?**  
+Eine temporäre Lizenz ermöglicht den vollständigen Zugriff auf Funktionen ohne Kauf, ideal zur Evaluierung.
 
-3. **Kann ich Aspose.Email in kommerziellen Projekten verwenden?**
-   - Ja, aber Sie müssen eine entsprechende Lizenz von Aspose erwerben.
+**Kann ich Aspose.Email in kommerziellen Projekten verwenden?**  
+Ja, aber Sie müssen eine entsprechende Lizenz von Aspose erwerben.
 
-4. **Wie speichere ich Aufgaben als .msg-Dateien?**
-   - Verwenden Sie die `Save` Methode mit einem gültigen Dateipfad auf Ihrem System.
+**Wie speichere ich Aufgaben als .msg-Dateien?**  
+Verwenden Sie die `Save` Methode mit einem gültigen Dateipfad auf Ihrem System.
 
-5. **Welche Probleme treten häufig bei der Verwendung von Aspose.Email auf?**
-   - Überprüfen Sie die korrekte Lizenzierung, stellen Sie sicher, dass Pfade zum Speichern von Dateien vorhanden sind, und überprüfen Sie die API-Kompatibilität.
+**Welche Probleme treten häufig bei der Verwendung von Aspose.Email auf?**  
+Überprüfen Sie die korrekte Lizenzierung, stellen Sie sicher, dass Pfade zum Speichern von Dateien vorhanden sind, und überprüfen Sie die API-Kompatibilität.
 
 ## Ressourcen
 

@@ -158,16 +158,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt använder Asp
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek som låter utvecklare skapa, manipulera och skicka e-postmeddelanden programmatiskt.
-2. **Kan jag använda Aspose.Email gratis?**
-   - Ja, börja med en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
-3. **Hur anpassar jag HTML-texten i ett e-postmeddelande?**
-   - Använd platshållare i ditt HTML-innehåll och sammanfoga dem dynamiskt med hjälp av Aspose.Emails mallmotor.
-4. **Vilka är vanliga SMTP-fel, och hur kan jag felsöka dem?**
-   - Problemen innefattar ofta felaktiga inloggningsuppgifter eller serverkonfigurationer. Se till att alla inställningar är korrekta och kontakta [SMTP-felsökningsguider](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Är det möjligt att skicka e-postmeddelanden asynkront?**
-   - Ja, implementera asynkrona mönster för bättre prestanda vid massutskick av e-post.
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare skapa, manipulera och skicka e-postmeddelanden programmatiskt.
+
+**Kan jag använda Aspose.Email gratis?**  
+Ja, börja med en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
+
+**Hur anpassar jag HTML-texten i ett e-postmeddelande?**  
+Använd platshållare i ditt HTML-innehåll och sammanfoga dem dynamiskt med hjälp av Aspose.Emails mallmotor.
+
+**Vilka är vanliga SMTP-fel, och hur kan jag felsöka dem?**  
+Problemen innefattar ofta felaktiga inloggningsuppgifter eller serverkonfigurationer. Se till att alla inställningar är korrekta och kontakta [SMTP-felsökningsguider](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Är det möjligt att skicka e-postmeddelanden asynkront?**  
+Ja, implementera asynkrona mönster för bättre prestanda vid massutskick av e-post.
 
 ## Resurser
 

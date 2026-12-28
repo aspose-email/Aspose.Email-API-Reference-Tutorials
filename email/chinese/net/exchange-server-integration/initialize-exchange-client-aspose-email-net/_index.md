@@ -151,20 +151,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Email .NET 的先决条件是什么？**
-   - 您需要一个兼容的 .NET 环境和访问 Exchange 服务器的凭据。
+**使用 Aspose.Email .NET 的先决条件是什么？**  
+您需要一个兼容的 .NET 环境和访问 Exchange 服务器的凭据。
 
-2. **如何处理 ExchangeClient 的身份验证问题？**
-   - 确保您输入了正确的凭据，并检查是否有任何网络限制阻止访问。
+**如何处理 ExchangeClient 的身份验证问题？**  
+确保您输入了正确的凭据，并检查是否有任何网络限制阻止访问。
 
-3. **Aspose.Email 可以管理来自不同版本 Exchange 服务器的电子邮件吗？**
-   - 是的，Aspose.Email 支持多种 Microsoft Exchange 服务器版本。
+**Aspose.Email 可以管理来自不同版本 Exchange 服务器的电子邮件吗？**  
+是的，Aspose.Email 支持多种 Microsoft Exchange 服务器版本。
 
-4. **是否可以根据 ID 以外的标准来过滤消息？**
-   - 虽然本教程重点介绍消息 ID，但 Aspose.Email 提供了按日期、发件人等进行过滤的其他方法。
+**是否可以根据 ID 以外的标准来过滤消息？**  
+虽然本教程重点介绍消息 ID，但 Aspose.Email 提供了按日期、发件人等进行过滤的其他方法。
 
-5. **如果 ListMessagesById 方法没有返回结果，该怎么办？**
-   - 验证消息 ID 是否正确并检查收件箱 URI 的有效性。
+**如果 ListMessagesById 方法没有返回结果，该怎么办？**  
+验证消息 ID 是否正确并检查收件箱 URI 的有效性。
 
 ## 资源
 

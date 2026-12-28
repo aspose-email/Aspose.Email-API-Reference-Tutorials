@@ -157,20 +157,20 @@ Aspose.Email을 사용하여 기존 Google 캘린더를 가져와서 정보를 �
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - OAuth 인증 및 Google 캘린더 관리를 포함한 이메일 처리 기능을 제공하는 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+OAuth 인증 및 Google 캘린더 관리를 포함한 이메일 처리 기능을 제공하는 라이브러리입니다.
 
-2. **새로고침 토큰은 어떻게 얻을 수 있나요?**
-   - 사용하세요 `GoogleOAuthHelper.GetAccessToken` 액세스 토큰과 새로 고침 토큰을 모두 검색하는 방법입니다.
+**새로고침 토큰은 어떻게 얻을 수 있나요?**  
+사용하세요 `GoogleOAuthHelper.GetAccessToken` 액세스 토큰과 새로 고침 토큰을 모두 검색하는 방법입니다.
 
-3. **여러 개의 캘린더를 동시에 업데이트할 수 있나요?**
-   - Aspose.Email은 작업당 하나의 캘린더를 처리하지만, 일괄 업데이트를 위해 캘린더 ID를 반복할 수 있습니다.
+**여러 개의 캘린더를 동시에 업데이트할 수 있나요?**  
+Aspose.Email은 작업당 하나의 캘린더를 처리하지만, 일괄 업데이트를 위해 캘린더 ID를 반복할 수 있습니다.
 
-4. **액세스 토큰이 만료되면 어떻게 해야 하나요?**
-   - 새로 고침 토큰을 사용하여 호출하여 새 액세스 토큰을 얻습니다. `GoogleOAuthHelper.GetAccessToken` 다시.
+**액세스 토큰이 만료되면 어떻게 해야 하나요?**  
+새로 고침 토큰을 사용하여 호출하여 새 액세스 토큰을 얻습니다. `GoogleOAuthHelper.GetAccessToken` 다시.
 
-5. **Aspose.Email 기능에 대한 더 많은 예를 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**Aspose.Email 기능에 대한 더 많은 예를 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 

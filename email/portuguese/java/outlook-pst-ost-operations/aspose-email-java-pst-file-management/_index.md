@@ -96,16 +96,22 @@ A adesão a essas práticas recomendadas aumentará a eficiência e a capacidade
 Abordamos como acessar um arquivo PST, navegar em suas subpastas e extrair mensagens específicas usando o Aspose.Email para Java. Com esse conhecimento, você pode estender essas funcionalidades para atender a diversas necessidades empresariais, desde a simples recuperação de dados até tarefas complexas de processamento de e-mails.
 Para explorar ainda mais os recursos do Aspose.Email, considere experimentar recursos adicionais, como conversão de mensagens ou manipulação de pastas. Se tiver alguma dúvida, consulte a seção de perguntas frequentes abaixo ou visite o site. [Fórum de suporte Aspose](https://forum.aspose.com/c/email/10).
 ## Seção de perguntas frequentes
-**P: Posso usar o Aspose.Email gratuitamente?**
+
+**P: Posso usar o Aspose.Email gratuitamente?**  
 R: Sim, está disponível uma versão de teste que permite testar todos os recursos com algumas limitações.
-**P: Como posso lidar com arquivos PST grandes de forma eficiente?**
+
+**P: Como posso lidar com arquivos PST grandes de forma eficiente?**  
 R: Processe os dados em blocos e garanta o gerenciamento adequado da memória para evitar problemas de desempenho.
-**P: É possível converter arquivos PST para outros formatos usando o Aspose.Email?**
+
+**P: É possível converter arquivos PST para outros formatos usando o Aspose.Email?**  
 R: Sim, o Aspose.Email suporta conversão para vários formatos, como EML, MSG e mais.
-**P: Quais versões do Java são compatíveis com o Aspose.Email para Java?**
+
+**P: Quais versões do Java são compatíveis com o Aspose.Email para Java?**  
 R: É necessário o JDK 16 ou posterior. Certifique-se de que seu ambiente atenda a esse requisito.
-**P: Posso extrair anexos de e-mails usando o Aspose.Email?**
+
+**P: Posso extrair anexos de e-mails usando o Aspose.Email?**  
 R: Com certeza! A biblioteca oferece métodos para recuperar e salvar anexos de e-mail facilmente.
+
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose Email](https://reference.aspose.com/email/java/)
 - **Transferências**: [Últimos lançamentos](https://releases.aspose.com/email/java/)

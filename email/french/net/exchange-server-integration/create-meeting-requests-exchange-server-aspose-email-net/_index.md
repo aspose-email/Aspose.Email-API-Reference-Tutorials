@@ -178,20 +178,20 @@ Nous vous encourageons à essayer d’implémenter cette solution dans vos proje
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, une version d'essai est disponible pour explorer ses fonctionnalités.
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, une version d'essai est disponible pour explorer ses fonctionnalités.
 
-2. **Comment gérer les erreurs d’authentification lors de la connexion à Exchange Server ?**
-   - Assurez-vous que vos informations d’identification sont correctes et que le serveur autorise les connexions depuis votre réseau.
+**Comment gérer les erreurs d’authentification lors de la connexion à Exchange Server ?**  
+Assurez-vous que vos informations d’identification sont correctes et que le serveur autorise les connexions depuis votre réseau.
 
-3. **Que dois-je faire si mon rendez-vous n'apparaît pas dans les calendriers des destinataires ?**
-   - Vérifiez que votre e-mail inclut une invitation de calendrier valide comme vue alternative.
+**Que dois-je faire si mon rendez-vous n'apparaît pas dans les calendriers des destinataires ?**  
+Vérifiez que votre e-mail inclut une invitation de calendrier valide comme vue alternative.
 
-4. **Cette méthode peut-elle être utilisée pour différents types de serveurs ?**
-   - Ce didacticiel se concentre sur les serveurs Exchange, mais Aspose.Email prend en charge divers protocoles.
+**Cette méthode peut-elle être utilisée pour différents types de serveurs ?**  
+Ce didacticiel se concentre sur les serveurs Exchange, mais Aspose.Email prend en charge divers protocoles.
 
-5. **Comment puis-je gérer les annulations de réunions via le code ?**
-   - Modifiez les détails du rendez-vous et renvoyez-le avec les informations mises à jour pour informer les participants.
+**Comment puis-je gérer les annulations de réunions via le code ?**  
+Modifiez les détails du rendez-vous et renvoyez-le avec les informations mises à jour pour informer les participants.
 
 ## Ressources
 

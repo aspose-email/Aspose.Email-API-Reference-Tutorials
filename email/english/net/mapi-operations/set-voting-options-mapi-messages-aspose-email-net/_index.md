@@ -151,16 +151,21 @@ By following this guide, you've learned how to set voting options in MAPI messag
 **Next Steps**: Experiment with different configurations and explore additional functionalities offered by Aspose.Email.
 
 ## FAQ Section
-1. **Can I use Aspose.Email for free?**
-   - Yes, you can start with a free trial to test its basic features.
-2. **How do voting options enhance communication efficiency?**
-   - They allow quick feedback collection without needing separate meetings or forms.
-3. **What are the licensing costs for Aspose.Email?**
-   - Licensing details and pricing vary; check Aspose's official website for current offers.
-4. **Is Aspose.Email compatible with all email clients?**
-   - It supports a wide range of MAPI-compatible clients, though features may vary slightly.
-5. **How do I troubleshoot issues with message delivery?**
-   - Check network settings and ensure correct configurations within your code for seamless message processing.
+
+**Can I use Aspose.Email for free?**  
+Yes, you can start with a free trial to test its basic features.
+
+**How do voting options enhance communication efficiency?**  
+They allow quick feedback collection without needing separate meetings or forms.
+
+**What are the licensing costs for Aspose.Email?**  
+Licensing details and pricing vary; check Aspose's official website for current offers.
+
+**Is Aspose.Email compatible with all email clients?**  
+It supports a wide range of MAPI-compatible clients, though features may vary slightly.
+
+**How do I troubleshoot issues with message delivery?**  
+Check network settings and ensure correct configurations within your code for seamless message processing.
 
 ## Resources
 - **Documentation**: [Aspose.Email .NET Documentation](https://reference.aspose.com/email/net/)

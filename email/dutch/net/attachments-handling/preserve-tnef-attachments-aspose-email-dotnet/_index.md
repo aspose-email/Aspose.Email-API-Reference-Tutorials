@@ -119,16 +119,21 @@ Het behouden van TNEF-bijlagen in e-mailberichten is essentieel voor ontwikkelaa
 Ontdek de aanvullende functies van Aspose.Email voor .NET en overweeg deze te integreren in uw projecten om de functionaliteit verder te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is TNEF?**
-   - TNEF staat voor Transport Neutral Encapsulation Format en wordt voornamelijk gebruikt in Outlook-e-mails om bijlagen te encapsuleren.
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals eerder beschreven.
-3. **Kan ik een gratis proefversie van Aspose.Email gebruiken?**
-   - Ja, u kunt een gratis proefversie downloaden en uitproberen vanaf de Aspose-website.
-4. **Wat moet ik doen als er nog steeds bijlagen ontbreken nadat ik PreserveTnefAttachments op true heb ingesteld?**
-   - Controleer de directorypaden nogmaals en zorg ervoor dat alle configuraties correct zijn toegepast.
-5. **Zijn er alternatieven voor het gebruik van Aspose.Email voor het bewaren van TNEF-bijlagen?**
-   - Hoewel andere bibliotheken mogelijk vergelijkbare functionaliteit bieden, biedt Aspose.Email een uitgebreide oplossing met robuuste ondersteuning en documentatie.
+
+**Wat is TNEF?**  
+TNEF staat voor Transport Neutral Encapsulation Format en wordt voornamelijk gebruikt in Outlook-e-mails om bijlagen te encapsuleren.
+
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals eerder beschreven.
+
+**Kan ik een gratis proefversie van Aspose.Email gebruiken?**  
+Ja, u kunt een gratis proefversie downloaden en uitproberen vanaf de Aspose-website.
+
+**Wat moet ik doen als er nog steeds bijlagen ontbreken nadat ik PreserveTnefAttachments op true heb ingesteld?**  
+Controleer de directorypaden nogmaals en zorg ervoor dat alle configuraties correct zijn toegepast.
+
+**Zijn er alternatieven voor het gebruik van Aspose.Email voor het bewaren van TNEF-bijlagen?**  
+Hoewel andere bibliotheken mogelijk vergelijkbare functionaliteit bieden, biedt Aspose.Email een uitgebreide oplossing met robuuste ondersteuning en documentatie.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

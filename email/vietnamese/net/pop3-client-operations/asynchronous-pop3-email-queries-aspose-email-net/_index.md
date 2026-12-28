@@ -146,20 +146,20 @@ Bây giờ bạn đã biết cách triển khai tính năng truy vấn email POP
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm nó dưới dạng một gói.
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm nó dưới dạng một gói.
 
-2. **Những vấn đề thường gặp khi thiết lập máy khách POP3 là gì?**
-   - Đảm bảo thông tin chi tiết và thông tin đăng nhập máy chủ chính xác. Xác minh cài đặt bảo mật như cấu hình SSL/TLS.
+**Những vấn đề thường gặp khi thiết lập máy khách POP3 là gì?**  
+Đảm bảo thông tin chi tiết và thông tin đăng nhập máy chủ chính xác. Xác minh cài đặt bảo mật như cấu hình SSL/TLS.
 
-3. **Tôi có thể sử dụng Aspose.Email cho mục đích thương mại không?**
-   - Có, hãy mua giấy phép từ trang web Aspose để sử dụng cho mục đích thương mại.
+**Tôi có thể sử dụng Aspose.Email cho mục đích thương mại không?**  
+Có, hãy mua giấy phép từ trang web Aspose để sử dụng cho mục đích thương mại.
 
-4. **Truy vấn không đồng bộ cải thiện hiệu suất như thế nào?**
-   - Nó cho phép ứng dụng của bạn thực hiện các tác vụ khác trong khi chờ dữ liệu email, tăng cường khả năng phản hồi.
+**Truy vấn không đồng bộ cải thiện hiệu suất như thế nào?**  
+Nó cho phép ứng dụng của bạn thực hiện các tác vụ khác trong khi chờ dữ liệu email, tăng cường khả năng phản hồi.
 
-5. **Một số khả năng tích hợp với Aspose.Email là gì?**
-   - Tích hợp với hệ thống CRM, tự động hóa quy trình làm việc hoặc cải thiện ứng dụng email tùy chỉnh.
+**Một số khả năng tích hợp với Aspose.Email là gì?**  
+Tích hợp với hệ thống CRM, tự động hóa quy trình làm việc hoặc cải thiện ứng dụng email tùy chỉnh.
 
 ## Tài nguyên
 

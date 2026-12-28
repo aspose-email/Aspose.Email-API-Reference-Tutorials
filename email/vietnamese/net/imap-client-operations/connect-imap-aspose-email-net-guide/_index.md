@@ -138,16 +138,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng khác do Aspose.E
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email là gì?**
-   Một thư viện cung cấp nhiều chức năng để xử lý và tích hợp email trong các ứng dụng .NET.
-2. **Tôi phải xử lý lỗi kết nối với máy chủ IMAP như thế nào?**
-   Kiểm tra thông tin chi tiết về máy chủ, kết nối mạng và thông tin xác thực.
-3. **Tôi có thể sử dụng ứng dụng này để gửi email không?**
-   Có, Aspose.Email cũng hỗ trợ gửi email thông qua SMTP.
-4. **Tôi phải làm gì nếu danh sách tin nhắn trống?**
-   Xác minh rằng bạn đã chọn đúng thư mục và thư mục đó có chứa tin nhắn.
-5. **Có hỗ trợ các giao thức email khác không?**
-   Bên cạnh IMAP, Aspose.Email còn hỗ trợ POP3 và SMTP.
+**Aspose.Email là gì?**  
+Một thư viện cung cấp nhiều chức năng để xử lý và tích hợp email trong các ứng dụng .NET.
+
+**Tôi phải xử lý lỗi kết nối với máy chủ IMAP như thế nào?**  
+Kiểm tra thông tin chi tiết về máy chủ, kết nối mạng và thông tin xác thực.
+
+**Tôi có thể sử dụng ứng dụng này để gửi email không?**  
+Có, Aspose.Email cũng hỗ trợ gửi email thông qua SMTP.
+
+**Tôi phải làm gì nếu danh sách tin nhắn trống?**  
+Xác minh rằng bạn đã chọn đúng thư mục và thư mục đó có chứa tin nhắn.
+
+**Có hỗ trợ các giao thức email khác không?**  
+Bên cạnh IMAP, Aspose.Email còn hỗ trợ POP3 và SMTP.
 
 ## Tài nguyên
 

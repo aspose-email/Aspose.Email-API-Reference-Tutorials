@@ -120,16 +120,21 @@ Anda telah mempelajari cara menerapkan fitur yang memeriksa perlindungan kata sa
 Untuk lebih meningkatkan keterampilan Anda, jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Email dan integrasikan ke dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu berkas PST?**
-   - File Tabel Penyimpanan Pribadi (PST) menyimpan semua item dalam Microsoft Outlook, termasuk email, kontak, dan acara kalender.
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan .NET CLI atau Manajer Paket untuk menambahkan paket Aspose.Email ke proyek Anda.
-3. **Dapatkah saya menggunakan fitur ini dalam aplikasi komersial?**
-   - Ya, Anda dapat memanfaatkan fitur Aspose.Email dalam aplikasi komersial dengan lisensi yang sesuai.
-4. **Apa yang harus saya lakukan jika berkas PST saya tidak dapat dibuka?**
-   - Pastikan jalur berkas sudah benar dan periksa apakah ada masalah izin baca pada sistem Anda.
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi forum Aspose untuk dukungan komunitas atau hubungi layanan pelanggan mereka untuk bantuan.
+
+**Apa itu berkas PST?**  
+File Tabel Penyimpanan Pribadi (PST) menyimpan semua item dalam Microsoft Outlook, termasuk email, kontak, dan acara kalender.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI atau Manajer Paket untuk menambahkan paket Aspose.Email ke proyek Anda.
+
+**Dapatkah saya menggunakan fitur ini dalam aplikasi komersial?**  
+Ya, Anda dapat memanfaatkan fitur Aspose.Email dalam aplikasi komersial dengan lisensi yang sesuai.
+
+**Apa yang harus saya lakukan jika berkas PST saya tidak dapat dibuka?**  
+Pastikan jalur berkas sudah benar dan periksa apakah ada masalah izin baca pada sistem Anda.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi forum Aspose untuk dukungan komunitas atau hubungi layanan pelanggan mereka untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)

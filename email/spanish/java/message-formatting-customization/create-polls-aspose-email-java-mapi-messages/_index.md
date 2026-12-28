@@ -155,20 +155,20 @@ Siguiendo este tutorial, aprendiste a crear encuestas interactivas en correos el
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.Email en Java para encuestas?**  
-   Aspose.Email le permite integrar encuestas interactivas dentro de los mensajes MAPI, mejorando la participación y los procesos de toma de decisiones.
+**¿Cuál es el uso principal de Aspose.Email en Java para encuestas?**  
+Aspose.Email le permite integrar encuestas interactivas dentro de los mensajes MAPI, mejorando la participación y los procesos de toma de decisiones.
 
-2. **¿Puedo personalizar las opciones de encuesta más allá de las opciones básicas?**  
-   Sí, puede especificar cualquier número de botones de votación personalizados ajustando el `setVotingButtons` parámetro.
+**¿Puedo personalizar las opciones de encuesta más allá de las opciones básicas?**  
+Sí, puede especificar cualquier número de botones de votación personalizados ajustando el `setVotingButtons` parámetro.
 
-3. **¿Es necesario tener una licencia para Aspose.Email?**  
-   Si bien puede utilizar la versión de prueba gratuita para evaluar, obtener una licencia elimina las limitaciones y desbloquea todas las funciones.
+**¿Es necesario tener una licencia para Aspose.Email?**  
+Si bien puede utilizar la versión de prueba gratuita para evaluar, obtener una licencia elimina las limitaciones y desbloquea todas las funciones.
 
-4. **¿Cómo puedo solucionar problemas al guardar mensajes MAPI?**  
-   Asegúrese de que la ruta del directorio de salida sea correcta y que tenga permisos de escritura para la ubicación especificada.
+**¿Cómo puedo solucionar problemas al guardar mensajes MAPI?**  
+Asegúrese de que la ruta del directorio de salida sea correcta y que tenga permisos de escritura para la ubicación especificada.
 
-5. **¿Puedo integrar el sondeo con otros sistemas usando Aspose.Email?**  
-   ¡Por supuesto! Los resultados de las encuestas se pueden extraer e integrar en CRM o plataformas de análisis para obtener información más detallada.
+**¿Puedo integrar el sondeo con otros sistemas usando Aspose.Email?**  
+¡Por supuesto! Los resultados de las encuestas se pueden extraer e integrar en CRM o plataformas de análisis para obtener información más detallada.
 
 ## Recursos
 - **Documentación**: [Documentación de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)

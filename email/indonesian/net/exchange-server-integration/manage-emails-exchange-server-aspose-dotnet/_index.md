@@ -178,12 +178,15 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur tambahan sepe
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah koneksi dengan Exchange Server?**
-   - Verifikasi apakah URL server, nama pengguna, kata sandi, dan domain sudah benar.
-   - Periksa konektivitas jaringan ke server Exchange.
-2. **Bisakah Aspose.Email menangani email bervolume besar secara efisien?**
-   - Ya, dengan menggunakan pemrosesan batch dan operasi asinkron, ia dapat mengelola kumpulan data besar secara efektif.
-3. **Dalam format apa saya dapat menyimpan pesan?**
-   - Selain EML, Aspose.Email mendukung berbagai format seperti MSG, MHTML, dll.
-4. **Apakah ada dukungan untuk berbagai versi Exchange Server?**
-   - Ya, Aspose.Email kompatibel dengan beberapa versi Microsoft Exchange Server.
+**Bagaimana cara memecahkan masalah koneksi dengan Exchange Server?**  
+Verifikasi apakah URL server, nama pengguna, kata sandi, dan domain sudah benar.
+- Periksa konektivitas jaringan ke server Exchange.
+
+**Bisakah Aspose.Email menangani email bervolume besar secara efisien?**  
+Ya, dengan menggunakan pemrosesan batch dan operasi asinkron, ia dapat mengelola kumpulan data besar secara efektif.
+
+**Dalam format apa saya dapat menyimpan pesan?**  
+Selain EML, Aspose.Email mendukung berbagai format seperti MSG, MHTML, dll.
+
+**Apakah ada dukungan untuk berbagai versi Exchange Server?**  
+Ya, Aspose.Email kompatibel dengan beberapa versi Microsoft Exchange Server.

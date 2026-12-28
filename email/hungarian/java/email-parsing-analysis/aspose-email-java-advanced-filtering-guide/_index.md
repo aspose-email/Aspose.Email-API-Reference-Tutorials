@@ -214,25 +214,25 @@ A teljesítmény optimalizálása kritikus nagy mennyiségű e-mail adat kezelé
 ## Gyakran Ismételt Kérdések
 
 **Q1: Mi a legjobb módja a ParseException kezelésének dátumszűrőkben?**  
-- **A:** Mindig tedd try‑catch blokkba az `sdf.parse()` hívásokat, hogy elegánsan kezeld a feldolgozási kivételeket.
+Mindig tedd try‑catch blokkba az `sdf.parse()` hívásokat, hogy elegánsan kezeld a feldolgozási kivételeket.
 
 **Q2: Használhatom az Aspose.Email for Java-t más e-mail protokollokkal is, mint az Exchange?**  
-- **A:** Igen, az Aspose.Email számos protokollt támogat, többek között az IMAP-et és a POP3-at. Tekintsd meg a dokumentációt a részletekért.
+Igen, az Aspose.Email számos protokollt támogat, többek között az IMAP-et és a POP3-at. Tekintsd meg a dokumentációt a részletekért.
 
 **Q3: Hogyan optimalizálhatom a lekérdezés teljesítményét nagy postafiókokban?**  
-- **A:** Optimalizáld a szűrőfeltételek szűkítésével, amennyire csak lehetséges, és fontold meg a lapozási mechanizmusok használatát.
+Optimalizáld a szűrőfeltételek szűkítésével, amennyire csak lehetséges, és fontold meg a lapozási mechanizmusok használatát.
 
 **Q4: Szükséges-e azonnal licencet vásárolni a ingyenes próba után?**  
-- **A:** Bár az ingyenes próba kiváló értékelésre, a licenc megvásárlása minden funkciót korlátozás nélkül felold.
+Bár az ingyenes próba kiváló értékelésre, a licenc megvásárlása minden funkciót korlátozás nélkül felold.
 
 **Q5: Hogyan integrálhatom az Aspose.Email-t más Java alkalmazásokkal?**  
-- **A:** Használd az Aspose.Email-t könyvtárként a Java projektjeidben. Egyszerű integrációt biztosít.
+Használd az Aspose.Email-t könyvtárként a Java projektjeidben. Egyszerű integrációt biztosít.
 
 **Q6: Kombinálhatok-e kétnél több feltételt AND/OR logikával?**  
-- **A:** Igen—láncolj további feltételeket ugyanazon a `MailQueryBuilder`-en, vagy szükség szerint ágyazz OR hívásokat.
+Igen—láncolj további feltételeket ugyanazon a `MailQueryBuilder`-en, vagy szükség szerint ágyazz OR hívásokat.
 
 **Q7: Működik a kis- és nagybetű érzékeny szűrés a tárgy sorra is?**  
-- **A:** Teljesen. Add meg a `true` értéket a `contains` metódusnak bármely mezőnél, amelyet kis- és nagybetű érzékenyen szeretnél egyezni.
+Teljesen. Add meg a `true` értéket a `contains` metódusnak bármely mezőnél, amelyet kis- és nagybetű érzékenyen szeretnél egyezni.
 
 ---
 

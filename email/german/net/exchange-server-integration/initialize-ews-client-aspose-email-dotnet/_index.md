@@ -139,20 +139,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie einen EWS-Client initialisie
 Um die Angebote von Aspose.Email genauer zu erkunden, können Sie in die umfangreiche Dokumentation eintauchen oder mit zusätzlichen Funktionen wie Kalenderverwaltung oder Kontaktsynchronisierung experimentieren.
 
 ## FAQ-Bereich
-**F1: Wie gehe ich mit Ausnahmen bei der Initialisierung des EWS-Clients um?**
-- Verwenden Sie Try-Catch-Blöcke, um Ausnahmen effektiv zu verwalten und aussagekräftige Fehlermeldungen bereitzustellen.
 
-**F2: Kann Aspose.Email mit E-Mail-Servern anderer Hersteller als Microsoft funktionieren?**
-- In erster Linie für Microsoft Exchange konzipiert, es sind jedoch möglicherweise Erweiterungen oder Alternativen von Drittanbietern für andere Plattformen verfügbar.
+**F1: Wie gehe ich mit Ausnahmen bei der Initialisierung des EWS-Clients um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen effektiv zu verwalten und aussagekräftige Fehlermeldungen bereitzustellen.
 
-**F3: Was ist eine Unified Messaging-Konfiguration?**
-- Die Unified Messaging (UM)-Konfiguration ermöglicht die Integration von Sprach- und E-Mail-Diensten und aktiviert Funktionen wie Voicemail-to-E-Mail.
+**F2: Kann Aspose.Email mit E-Mail-Servern anderer Hersteller als Microsoft funktionieren?**  
+In erster Linie für Microsoft Exchange konzipiert, es sind jedoch möglicherweise Erweiterungen oder Alternativen von Drittanbietern für andere Plattformen verfügbar.
 
-**F4: Wie optimiere ich die Leistung von Aspose.Email in einer groß angelegten Anwendung?**
-- Befolgen Sie bewährte Methoden zur Speicherverwaltung und ziehen Sie die asynchrone Verarbeitung in Betracht, um die Ladezeiten zu verkürzen.
+**F3: Was ist eine Unified Messaging-Konfiguration?**  
+Die Unified Messaging (UM)-Konfiguration ermöglicht die Integration von Sprach- und E-Mail-Diensten und aktiviert Funktionen wie Voicemail-to-E-Mail.
 
-**F5: Welche Vorteile bietet die Verwendung von Aspose.Email gegenüber anderen Bibliotheken?**
-- Es bietet umfassende Unterstützung für Exchange-spezifische Funktionen, einschließlich nahtloser Kalender- und Kontaktintegrationen.
+**F4: Wie optimiere ich die Leistung von Aspose.Email in einer groß angelegten Anwendung?**  
+Befolgen Sie bewährte Methoden zur Speicherverwaltung und ziehen Sie die asynchrone Verarbeitung in Betracht, um die Ladezeiten zu verkürzen.
+
+**F5: Welche Vorteile bietet die Verwendung von Aspose.Email gegenüber anderen Bibliotheken?**  
+Es bietet umfassende Unterstützung für Exchange-spezifische Funktionen, einschließlich nahtloser Kalender- und Kontaktintegrationen.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen:

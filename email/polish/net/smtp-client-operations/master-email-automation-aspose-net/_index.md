@@ -159,20 +159,20 @@ Gotowy, aby przenieść swoje umiejętności automatyzacji poczty e-mail na wyż
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email dla .NET?**
-   - Wykorzystaj przetwarzanie wsadowe i asynchroniczne do efektywnego zarządzania wydajnością.
+**Jak obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email dla .NET?**  
+Wykorzystaj przetwarzanie wsadowe i asynchroniczne do efektywnego zarządzania wydajnością.
 
-2. **Czy mogę zintegrować Aspose.Email z innymi aplikacjami?**
-   - Tak, obsługuje integrację z różnymi systemami poprzez swoje kompleksowe API.
+**Czy mogę zintegrować Aspose.Email z innymi aplikacjami?**  
+Tak, obsługuje integrację z różnymi systemami poprzez swoje kompleksowe API.
 
-3. **Jakie są najczęstsze problemy przy programowym wysyłaniu wiadomości e-mail?**
-   - Upewnij się, że masz prawidłowe dane uwierzytelniające i uprawnienia. Sprawdź również łączność sieciową.
+**Jakie są najczęstsze problemy przy programowym wysyłaniu wiadomości e-mail?**  
+Upewnij się, że masz prawidłowe dane uwierzytelniające i uprawnienia. Sprawdź również łączność sieciową.
 
-4. **Czy istnieje sposób na dynamiczne dostosowywanie treści wiadomości e-mail?**
-   - Aspose.Email umożliwia dynamiczne generowanie treści przy użyciu szablonów i zmiennych.
+**Czy istnieje sposób na dynamiczne dostosowywanie treści wiadomości e-mail?**  
+Aspose.Email umożliwia dynamiczne generowanie treści przy użyciu szablonów i zmiennych.
 
-5. **Jak rozwiązywać problemy z synchronizacją w programie Exchange?**
-   - Sprawdź uprawnienia użytkowników, stabilność sieci i upewnij się, że wersja biblioteki jest aktualna.
+**Jak rozwiązywać problemy z synchronizacją w programie Exchange?**  
+Sprawdź uprawnienia użytkowników, stabilność sieci i upewnij się, że wersja biblioteki jest aktualna.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

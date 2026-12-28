@@ -139,16 +139,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie E-Mails direkt auf der Festplatte 
 - Entdecken Sie weitere Funktionen von Aspose.Email für .NET, wie z. B. E-Mail-Parsing und -Bearbeitung.
 
 ## FAQ-Bereich
-1. **Welchen Vorteil bietet das Speichern von E-Mails ohne Parsen?**
-   - Dabei bleiben die komplette Struktur und die Metadaten der E-Mail erhalten.
-2. **Kann ich mit dieser Methode mehrere E-Mails gleichzeitig speichern?**
-   - Ja, durch Iteration durch die Nachrichtensequenznummern.
-3. **Wie gehe ich mit Ausnahmen beim Speichern von E-Mails um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Fehler effektiv zu verwalten.
-4. **Was ist, wenn mein POP-Server andere Authentifizierungsmethoden erfordert?**
-   - Passen Sie die `SecurityOptions` Eigentum entsprechend.
-5. **Ist es möglich, E-Mails in anderen Formaten als .eml zu speichern?**
-   - Während sich dieses Tutorial auf das Speichern als konzentriert `.eml`Aspose.Email unterstützt verschiedene E-Mail-Formate für den Export und die Konvertierung.
+
+**Welchen Vorteil bietet das Speichern von E-Mails ohne Parsen?**  
+Dabei bleiben die komplette Struktur und die Metadaten der E-Mail erhalten.
+
+**Kann ich mit dieser Methode mehrere E-Mails gleichzeitig speichern?**  
+Ja, durch Iteration durch die Nachrichtensequenznummern.
+
+**Wie gehe ich mit Ausnahmen beim Speichern von E-Mails um?**  
+Implementieren Sie Try-Catch-Blöcke, um Fehler effektiv zu verwalten.
+
+**Was ist, wenn mein POP-Server andere Authentifizierungsmethoden erfordert?**  
+Passen Sie die `SecurityOptions` Eigentum entsprechend.
+
+**Ist es möglich, E-Mails in anderen Formaten als .eml zu speichern?**  
+Während sich dieses Tutorial auf das Speichern als konzentriert `.eml`Aspose.Email unterstützt verschiedene E-Mail-Formate für den Export und die Konvertierung.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

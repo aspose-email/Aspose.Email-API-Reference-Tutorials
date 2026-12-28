@@ -172,16 +172,20 @@ By now, you should have a solid understanding of connecting to EWS and managing 
 
 ## FAQ Section
 
-1. **Can I use a trial version of Aspose.Email for Java?**
-   - Yes, you can access all features using a free trial available on Aspose's website.
-2. **What are the key benefits of custom email properties?**
-   - They allow you to attach additional metadata for better data management and integration.
-3. **Is it possible to send emails asynchronously with Aspose.Email?**
-   - While direct asynchronous support may require additional handling, you can manage message processing in non-blocking threads.
-4. **How do I troubleshoot connection issues with EWS?**
-   - Verify your server URL, credentials, and ensure network connectivity.
-5. **What should I consider for performance optimization?**
-   - Consider connection reuse, efficient memory management, and asynchronous processing techniques.
+**Can I use a trial version of Aspose.Email for Java?**  
+Yes, you can access all features using a free trial available on Aspose's website.
+
+**What are the key benefits of custom email properties?**  
+They allow you to attach additional metadata for better data management and integration.
+
+**Is it possible to send emails asynchronously with Aspose.Email?**  
+While direct asynchronous support may require additional handling, you can manage message processing in non-blocking threads.
+
+**How do I troubleshoot connection issues with EWS?**  
+Verify your server URL, credentials, and ensure network connectivity.
+
+**What should I consider for performance optimization?**  
+Consider connection reuse, efficient memory management, and asynchronous processing techniques.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

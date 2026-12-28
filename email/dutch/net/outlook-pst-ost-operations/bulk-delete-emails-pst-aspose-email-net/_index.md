@@ -131,16 +131,21 @@ Het implementeren van bulk-e-mailverwijdering met Aspose.Email voor .NET kan uw 
 Ontdek meer functies van Aspose.Email, zoals e-mailconversie of geavanceerde zoekfuncties om uw e-mailbeheeroplossingen verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik e-mails verwijderen uit andere mappen dan de Inbox?**
-   - Ja, vervang 'Inbox' eenvoudigweg door een geldige mapnaam in `GetSubFolder`.
-2. **Hoe kan ik grote PST-bestanden efficiënt verwerken?**
-   - Verwerk verwijderingen in kleinere delen en bewaak de systeembronnen.
-3. **Wat gebeurt er met verwijderde e-mails? Zijn ze nog te herstellen?**
-   - Verwijderde e-mails kunnen niet worden hersteld, tenzij er vooraf een back-up van is gemaakt.
-4. **Is Aspose.Email compatibel met alle versies van .NET Framework?**
-   - Het is compatibel met de meeste moderne versies van .NET Framework. Controleer de compatibiliteit voor specifieke use cases.
-5. **Hoe ga ik om met fouten tijdens het verwijderingsproces?**
-   - Implementeer try-catch-blokken om uitzonderingen te beheren en eventuele problemen te loggen.
+
+**Kan ik e-mails verwijderen uit andere mappen dan de Inbox?**  
+Ja, vervang 'Inbox' eenvoudigweg door een geldige mapnaam in `GetSubFolder`.
+
+**Hoe kan ik grote PST-bestanden efficiënt verwerken?**  
+Verwerk verwijderingen in kleinere delen en bewaak de systeembronnen.
+
+**Wat gebeurt er met verwijderde e-mails? Zijn ze nog te herstellen?**  
+Verwijderde e-mails kunnen niet worden hersteld, tenzij er vooraf een back-up van is gemaakt.
+
+**Is Aspose.Email compatibel met alle versies van .NET Framework?**  
+Het is compatibel met de meeste moderne versies van .NET Framework. Controleer de compatibiliteit voor specifieke use cases.
+
+**Hoe ga ik om met fouten tijdens het verwijderingsproces?**  
+Implementeer try-catch-blokken om uitzonderingen te beheren en eventuele problemen te loggen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

@@ -137,16 +137,22 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és kezelhet 
 - Fedezze fel az Aspose.Email további képességeit a további automatizálás érdekében.
 Készen állsz a cselekvésre? Kezdd el alkalmazni a tanultakat még ma!
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**
-   - Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
-2. **Mi a testtömörítés az MSG fájlokban, és miért érdemes használni?**
-   - A fájltörzs tömörítése az RTF-tartalom tömörítésével csökkenti a fájlméretet, így hatékonyabbá téve a tárolást.
-3. **Átalakíthatok bármilyen Outlook üzenetet MIME formátumba?**
-   - Igen, az Aspose.Email támogatja az Outlook üzenetek MIME formátumra konvertálását a szélesebb körű kompatibilitás érdekében.
-4. **Mi van, ha a licencem lejár fejlesztés közben?**
-   - Használjon ideiglenes licencet a fejlesztési folyamat megszakításainak elkerülése érdekében.
-5. **Hol találok részletesebb dokumentációt?**
-   - Látogatás [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/) átfogó útmutatókért és API-referenciákért.
+
+**Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
+
+**Mi a testtömörítés az MSG fájlokban, és miért érdemes használni?**  
+A fájltörzs tömörítése az RTF-tartalom tömörítésével csökkenti a fájlméretet, így hatékonyabbá téve a tárolást.
+
+**Átalakíthatok bármilyen Outlook üzenetet MIME formátumba?**  
+Igen, az Aspose.Email támogatja az Outlook üzenetek MIME formátumra konvertálását a szélesebb körű kompatibilitás érdekében.
+
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Használjon ideiglenes licencet a fejlesztési folyamat megszakításainak elkerülése érdekében.
+
+**Hol találok részletesebb dokumentációt?**  
+Látogatás [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/) átfogó útmutatókért és API-referenciákért.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email Java referencia](https://reference.aspose.com/email/java/)
 - **Aspose.Email letöltése:** [Aspose kiadások](https://releases.aspose.com/email/java/)

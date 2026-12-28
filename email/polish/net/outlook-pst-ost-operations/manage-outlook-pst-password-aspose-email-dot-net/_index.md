@@ -144,20 +144,20 @@ Gotowy, aby to wypróbować? Wdróż te rozwiązania w swoich projektach już dz
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, zacznij od 30-dniowego bezpłatnego okresu próbnego, a następnie poproś o tymczasową licencję na potrzeby dłuższej oceny.
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, zacznij od 30-dniowego bezpłatnego okresu próbnego, a następnie poproś o tymczasową licencję na potrzeby dłuższej oceny.
 
-2. **Jak wydajnie obsługiwać duże pliki PST?**
-   - Wykorzystuj metody asynchroniczne i przetwarzanie wsadowe w celu optymalizacji wydajności.
+**Jak wydajnie obsługiwać duże pliki PST?**  
+Wykorzystuj metody asynchroniczne i przetwarzanie wsadowe w celu optymalizacji wydajności.
 
-3. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje zarówno .NET Core, jak i pełny .NET Framework. Sprawdź zgodność z nowszymi wersjami na oficjalnej stronie.
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje zarówno .NET Core, jak i pełny .NET Framework. Sprawdź zgodność z nowszymi wersjami na oficjalnej stronie.
 
-4. **Co zrobić, jeśli wystąpi błąd licencjonowania?**
-   - Upewnij się, że plik licencji jest prawidłowo umieszczony w katalogu projektu i zawiera właściwe odwołania.
+**Co zrobić, jeśli wystąpi błąd licencjonowania?**  
+Upewnij się, że plik licencji jest prawidłowo umieszczony w katalogu projektu i zawiera właściwe odwołania.
 
-5. **Czy mogę usuwać hasła z plików PST bez użycia Aspose.Email?**
-   - Choć możliwe jest to przy użyciu narzędzi innych firm, Aspose.Email oferuje programowe podejście dostosowane do aplikacji .NET.
+**Czy mogę usuwać hasła z plików PST bez użycia Aspose.Email?**  
+Choć możliwe jest to przy użyciu narzędzi innych firm, Aspose.Email oferuje programowe podejście dostosowane do aplikacji .NET.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

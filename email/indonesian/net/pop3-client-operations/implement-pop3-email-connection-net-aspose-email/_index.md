@@ -129,20 +129,20 @@ Anda kini telah mempelajari cara terhubung ke server POP3 menggunakan Aspose.Ema
 
 ## Bagian FAQ
 
-1. **Apa itu POP3?**
-   - POP3 adalah singkatan dari Post Office Protocol versi 3, yang digunakan untuk mengambil email dari server.
+**Apa itu POP3?**  
+POP3 adalah singkatan dari Post Office Protocol versi 3, yang digunakan untuk mengambil email dari server.
 
-2. **Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**
-   - Gunakan blok try-catch di sekitar logika koneksi Anda dan periksa pesan kesalahan server.
+**Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**  
+Gunakan blok try-catch di sekitar logika koneksi Anda dan periksa pesan kesalahan server.
 
-3. **Bisakah Aspose.Email digunakan dalam aplikasi lintas platform?**
-   - Ya, mendukung .NET Core/Standard, membuatnya cocok untuk pengembangan lintas-platform.
+**Bisakah Aspose.Email digunakan dalam aplikasi lintas platform?**  
+Ya, mendukung .NET Core/Standard, membuatnya cocok untuk pengembangan lintas-platform.
 
-4. **Apa saja pertimbangan keamanan saat menggunakan POP3?**
-   - Selalu gunakan port aman (seperti 995) dan aktifkan SSL/TLS untuk melindungi kredensial dan data Anda.
+**Apa saja pertimbangan keamanan saat menggunakan POP3?**  
+Selalu gunakan port aman (seperti 995) dan aktifkan SSL/TLS untuk melindungi kredensial dan data Anda.
 
-5. **Bagaimana cara menyesuaikan pengambilan email dengan Aspose.Email?**
-   - Gunakan filter atau kriteria pencarian yang disediakan oleh perpustakaan untuk menyesuaikan email yang Anda unduh.
+**Bagaimana cara menyesuaikan pengambilan email dengan Aspose.Email?**  
+Gunakan filter atau kriteria pencarian yang disediakan oleh perpustakaan untuk menyesuaikan email yang Anda unduh.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)

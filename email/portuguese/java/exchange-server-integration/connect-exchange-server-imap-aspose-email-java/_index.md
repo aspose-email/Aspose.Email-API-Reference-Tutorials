@@ -176,20 +176,20 @@ Este guia equipou você com o conhecimento necessário para se conectar a um Exc
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email Java?**
-   - Ele é utilizado para tarefas de gerenciamento de e-mail, como conexão a servidores via IMAP e processamento de e-mails.
+**Para que é usado o Aspose.Email Java?**  
+Ele é utilizado para tarefas de gerenciamento de e-mail, como conexão a servidores via IMAP e processamento de e-mails.
 
-2. **Como lidar com erros durante a conexão?**
-   - Use blocos try-catch em torno do seu código de conexão para gerenciar exceções e problemas de log com elegância.
+**Como lidar com erros durante a conexão?**  
+Use blocos try-catch em torno do seu código de conexão para gerenciar exceções e problemas de log com elegância.
 
-3. **O Aspose.Email Java pode ser usado com outros protocolos além do IMAP?**
-   - Sim, ele também suporta POP3 e SMTP para diferentes tarefas de gerenciamento de e-mail.
+**O Aspose.Email Java pode ser usado com outros protocolos além do IMAP?**  
+Sim, ele também suporta POP3 e SMTP para diferentes tarefas de gerenciamento de e-mail.
 
-4. **Existe um limite para o número de mensagens que posso buscar de uma vez?**
-   - Embora não haja um limite rígido, considere o desempenho e a carga do servidor ao buscar grandes quantidades de e-mails.
+**Existe um limite para o número de mensagens que posso buscar de uma vez?**  
+Embora não haja um limite rígido, considere o desempenho e a carga do servidor ao buscar grandes quantidades de e-mails.
 
-5. **Como gerencio licenças para Aspose.Email Java?**
-   - Obtenha uma avaliação gratuita ou compre uma licença no site deles e aplique-a usando o `License` classe em sua aplicação.
+**Como gerencio licenças para Aspose.Email Java?**  
+Obtenha uma avaliação gratuita ou compre uma licença no site deles e aplique-a usando o `License` classe em sua aplicação.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)

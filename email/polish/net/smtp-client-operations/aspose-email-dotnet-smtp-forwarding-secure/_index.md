@@ -148,16 +148,21 @@ Gotowy wdrożyć to, czego się nauczyłeś? Spróbuj skonfigurować zautomatyzo
 ## Sekcja FAQ
 
 Poniżej przedstawiono kilka typowych pytań i odpowiedzi związanych z korzystaniem z Aspose.Email dla platformy .NET:
-1. **Jak obsługiwać wyjątki podczas operacji SMTP?**
-   - Użyj bloków try-catch `SmtpClient` metody umożliwiające sprawne zarządzanie błędami związanymi z siecią.
-2. **Co zrobić, jeśli mój serwer SMTP używa innego portu?**
-   - Dostosuj `Port` nieruchomość w twoim `SmtpClient` odpowiednią konfigurację.
-3. **Czy mogę przesyłać dalej wiadomości e-mail z załącznikami?**
-   - Tak, dodaj załączniki do wiadomości e-mail i użyj tej samej metody przekazywania, która została pokazana powyżej.
-4. **Jak zabezpieczyć moje dane uwierzytelniające SMTP?**
-   - Unikaj kodowania ich bezpośrednio w kodzie źródłowym; rozważ użycie zmiennych środowiskowych lub bezpiecznej usługi repozytorium.
-5. **Jakie są alternatywy dla protokołu SSLExplicit pod względem zabezpieczeń?**
-   - Inne opcje obejmują `Auto`, `SSLImplicit`, I `None`, w zależności od możliwości i wymagań serwera.
+
+**Jak obsługiwać wyjątki podczas operacji SMTP?**  
+Użyj bloków try-catch `SmtpClient` metody umożliwiające sprawne zarządzanie błędami związanymi z siecią.
+
+**Co zrobić, jeśli mój serwer SMTP używa innego portu?**  
+Dostosuj `Port` nieruchomość w twoim `SmtpClient` odpowiednią konfigurację.
+
+**Czy mogę przesyłać dalej wiadomości e-mail z załącznikami?**  
+Tak, dodaj załączniki do wiadomości e-mail i użyj tej samej metody przekazywania, która została pokazana powyżej.
+
+**Jak zabezpieczyć moje dane uwierzytelniające SMTP?**  
+Unikaj kodowania ich bezpośrednio w kodzie źródłowym; rozważ użycie zmiennych środowiskowych lub bezpiecznej usługi repozytorium.
+
+**Jakie są alternatywy dla protokołu SSLExplicit pod względem zabezpieczeń?**  
+Inne opcje obejmują `Auto`, `SSLImplicit`, I `None`, w zależności od możliwości i wymagań serwera.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Email .NET Dokumentacja](https://reference.aspose.com/email/net/)

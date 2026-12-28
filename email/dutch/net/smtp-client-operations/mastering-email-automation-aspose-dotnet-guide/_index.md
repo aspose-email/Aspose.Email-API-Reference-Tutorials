@@ -134,20 +134,20 @@ U beheerst nu het maken en verzenden van e-mails met bezorgingsmeldingen met Asp
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch verwerken van e-mailcreatie en -beheer binnen .NET-toepassingen.
+**Wat is Aspose.Email voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch verwerken van e-mailcreatie en -beheer binnen .NET-toepassingen.
 
-2. **Hoe ga ik om met mislukte e-mailbezorgingen?**
-   - Gebruik de opties voor bezorgmeldingen die in uw `MailMessage` om u te waarschuwen voor storingen.
+**Hoe ga ik om met mislukte e-mailbezorgingen?**  
+Gebruik de opties voor bezorgmeldingen die in uw `MailMessage` om u te waarschuwen voor storingen.
 
-3. **Kan ik bulk-e-mails versturen met Aspose.Email?**
-   - Ja, configureer uw SMTP-client voor batchverzending en beheer bronnen efficiënt.
+**Kan ik bulk-e-mails versturen met Aspose.Email?**  
+Ja, configureer uw SMTP-client voor batchverzending en beheer bronnen efficiënt.
 
-4. **Waarvoor worden MIME-headers gebruikt?**
-   - Ze bieden aanvullende informatie over de e-mail, zoals bezorgingsmeldingen of aangepaste metagegevens.
+**Waarvoor worden MIME-headers gebruikt?**  
+Ze bieden aanvullende informatie over de e-mail, zoals bezorgingsmeldingen of aangepaste metagegevens.
 
-5. **Hoe krijg ik een gratis proefversie van Aspose.Email?**
-   - Bezoek hun website om een tijdelijke licentie aan te vragen voor evaluatiedoeleinden.
+**Hoe krijg ik een gratis proefversie van Aspose.Email?**  
+Bezoek hun website om een tijdelijke licentie aan te vragen voor evaluatiedoeleinden.
 
 ## Bronnen
 - **Documentatie**: [Aspose Email .NET-documentatie](https://reference.aspose.com/email/net/)

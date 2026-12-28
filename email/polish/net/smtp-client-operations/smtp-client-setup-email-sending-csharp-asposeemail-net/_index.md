@@ -161,16 +161,20 @@ Eksperymentuj z dodatkowymi funkcjami Aspose.Email, takimi jak załączniki, zaw
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między `SmtpClient` I `MailMessage`?**
-   - `SmtpClient` obsługuje połączenie i transmisję przez SMTP, podczas gdy `MailMessage` konstruuje treść wiadomości e-mail.
-2. **Czy mogę używać Aspose.Email w projektach komercyjnych?**
-   - Tak, Aspose.Email obsługuje zarówno bezpłatne wersje próbne, jak i płatne licencje do użytku komercyjnego.
-3. **Jak skutecznie obsługiwać masową wysyłkę wiadomości e-mail?**
-   - Rozważ użycie przetwarzania wsadowego i metod asynchronicznych w celu zarządzania dużymi wolumenami wiadomości e-mail.
-4. **Co zrobić, jeśli mój serwer SMTP wymaga uwierzytelniania dwuskładnikowego (2FA)?**
-   - Może być konieczne wygenerowanie i używanie hasła aplikacji zamiast zwykłego hasła do konta.
-5. **Jak rozwiązywać problemy z wysyłaniem wiadomości e-mail?**
-   - Sprawdź logi pod kątem wyjątków, zweryfikuj łączność sieciową i upewnij się, że ustawienia SMTP są prawidłowe.
+**Jaka jest różnica między `SmtpClient` I `MailMessage`?**  
+`SmtpClient` obsługuje połączenie i transmisję przez SMTP, podczas gdy `MailMessage` konstruuje treść wiadomości e-mail.
+
+**Czy mogę używać Aspose.Email w projektach komercyjnych?**  
+Tak, Aspose.Email obsługuje zarówno bezpłatne wersje próbne, jak i płatne licencje do użytku komercyjnego.
+
+**Jak skutecznie obsługiwać masową wysyłkę wiadomości e-mail?**  
+Rozważ użycie przetwarzania wsadowego i metod asynchronicznych w celu zarządzania dużymi wolumenami wiadomości e-mail.
+
+**Co zrobić, jeśli mój serwer SMTP wymaga uwierzytelniania dwuskładnikowego (2FA)?**  
+Może być konieczne wygenerowanie i używanie hasła aplikacji zamiast zwykłego hasła do konta.
+
+**Jak rozwiązywać problemy z wysyłaniem wiadomości e-mail?**  
+Sprawdź logi pod kątem wyjątków, zweryfikuj łączność sieciową i upewnij się, że ustawienia SMTP są prawidłowe.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

@@ -172,16 +172,21 @@ You've now explored how to create and manage MAPI messages with **Aspose.Email**
 Take the next step by integrating these solutions into your projects or exploring more advanced features available in Aspose.Email!
 
 ## FAQ Section
-1. **What is a MapiMessage?**
-   - A MAPI message is an object representing an email, which allows setting various properties like flags and voting options.
-2. **Can I use Aspose.Email without purchasing a license immediately?**
-   - Yes, start with a free trial or temporary license to explore its features first.
-3. **How do I remove specific voting buttons from a message?**
-   - Use `FollowUpManager.RemoveVotingButton()` method, passing the message object and button text.
-4. **Is it possible to create draft emails using this library?**
-   - Yes, by toggling the `MSGFLAG_UNSENT` flag appropriately.
-5. **What are some performance considerations when using Aspose.Email?**
-   - Efficient memory management is crucial; dispose of objects that are no longer needed and consider asynchronous operations for better application responsiveness.
+
+**What is a MapiMessage?**  
+A MAPI message is an object representing an email, which allows setting various properties like flags and voting options.
+
+**Can I use Aspose.Email without purchasing a license immediately?**  
+Yes, start with a free trial or temporary license to explore its features first.
+
+**How do I remove specific voting buttons from a message?**  
+Use `FollowUpManager.RemoveVotingButton()` method, passing the message object and button text.
+
+**Is it possible to create draft emails using this library?**  
+Yes, by toggling the `MSGFLAG_UNSENT` flag appropriately.
+
+**What are some performance considerations when using Aspose.Email?**  
+Efficient memory management is crucial; dispose of objects that are no longer needed and consider asynchronous operations for better application responsiveness.
 
 ## Resources
 - [Aspose Email Documentation](https://reference.aspose.com/email/net/)

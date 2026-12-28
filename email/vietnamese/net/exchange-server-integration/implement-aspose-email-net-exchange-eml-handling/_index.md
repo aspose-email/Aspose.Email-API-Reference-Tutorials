@@ -165,16 +165,20 @@ Sẵn sàng để thực hiện thử thách? Hãy đến [Tài liệu của Asp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực như thế nào khi khởi tạo máy khách Exchange?**
-   - Kiểm tra lại URL máy chủ, tên người dùng, mật khẩu và thông tin đăng nhập tên miền của bạn.
-2. **Tôi nên làm gì nếu `ListMessages` trả về một bộ sưu tập rỗng?**
-   - Xác minh rằng bạn có quyền truy cập vào hộp thư đã chỉ định và kiểm tra xem có vấn đề mạng nào không.
-3. **Tôi có thể lưu tin nhắn ở định dạng khác ngoài EML không?**
-   - Có, Aspose.Email hỗ trợ lưu tin nhắn ở nhiều định dạng khác nhau như MSG, MHTML, v.v.
-4. **Làm thế nào để cải thiện hiệu suất khi xử lý số lượng lớn email?**
-   - Triển khai xử lý hàng loạt và xem xét các hoạt động không đồng bộ để nâng cao hiệu quả.
-5. **Tôi có thể tìm thêm tài nguyên để khắc phục sự cố ở đâu?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ và tư vấn chuyên môn.
+**Tôi phải xử lý lỗi xác thực như thế nào khi khởi tạo máy khách Exchange?**  
+Kiểm tra lại URL máy chủ, tên người dùng, mật khẩu và thông tin đăng nhập tên miền của bạn.
+
+**Tôi nên làm gì nếu `ListMessages` trả về một bộ sưu tập rỗng?**  
+Xác minh rằng bạn có quyền truy cập vào hộp thư đã chỉ định và kiểm tra xem có vấn đề mạng nào không.
+
+**Tôi có thể lưu tin nhắn ở định dạng khác ngoài EML không?**  
+Có, Aspose.Email hỗ trợ lưu tin nhắn ở nhiều định dạng khác nhau như MSG, MHTML, v.v.
+
+**Làm thế nào để cải thiện hiệu suất khi xử lý số lượng lớn email?**  
+Triển khai xử lý hàng loạt và xem xét các hoạt động không đồng bộ để nâng cao hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên để khắc phục sự cố ở đâu?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ và tư vấn chuyên môn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)

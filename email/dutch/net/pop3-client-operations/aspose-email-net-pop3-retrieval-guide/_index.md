@@ -173,11 +173,15 @@ Volgende stappen:
 - Integreer deze functionaliteiten in grotere applicaties of workflows.
 
 ## FAQ-sectie
-1. **Hoe los ik verbindingsproblemen met een POP3-server op?**
-   - Zorg ervoor dat uw netwerkinstellingen uitgaande verbindingen naar de opgegeven poort toestaan (meestal 110 voor niet-versleutelde verbindingen). Controleer of de inloggegevens correct zijn en controleer de beschikbaarheid van de server.
-2. **Kan Aspose.Email versleutelde verbindingen verwerken?**
-   - Ja, configureer uw Pop3Client voor het gebruik van SSL/TLS door de juiste eigenschappen in te stellen.
-3. **Welke prestatie-optimalisaties kan ik toepassen bij het ophalen van e-mails?**
-   - Gebruik efficiënte querycriteria en verwerk berichten in batches. Verwijder objecten op de juiste manier om resources effectief te beheren.
-4. **Hoe kan ik grote hoeveelheden e-mailberichten ophalen?**
-   - Implementeer asynchrone verwerking en pagineer resultaten waar mogelijk om de responsiviteit van de applicatie te behouden.
+
+**Hoe los ik verbindingsproblemen met een POP3-server op?**  
+Zorg ervoor dat uw netwerkinstellingen uitgaande verbindingen naar de opgegeven poort toestaan (meestal 110 voor niet-versleutelde verbindingen). Controleer of de inloggegevens correct zijn en controleer de beschikbaarheid van de server.
+
+**Kan Aspose.Email versleutelde verbindingen verwerken?**  
+Ja, configureer uw Pop3Client voor het gebruik van SSL/TLS door de juiste eigenschappen in te stellen.
+
+**Welke prestatie-optimalisaties kan ik toepassen bij het ophalen van e-mails?**  
+Gebruik efficiënte querycriteria en verwerk berichten in batches. Verwijder objecten op de juiste manier om resources effectief te beheren.
+
+**Hoe kan ik grote hoeveelheden e-mailberichten ophalen?**  
+Implementeer asynchrone verwerking en pagineer resultaten waar mogelijk om de responsiviteit van de applicatie te behouden.

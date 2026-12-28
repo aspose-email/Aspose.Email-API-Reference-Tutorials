@@ -153,20 +153,20 @@ Redo att implementera den här lösningen i ditt projekt? Testa den idag!
 
 ## FAQ-sektion
 
-1. **Hur får jag en licens för Aspose.Email?**
-   - Du kan köpa, ansöka om en tillfällig testversion eller begära en gratis tillfällig licens via Asposes webbplats.
+**Hur får jag en licens för Aspose.Email?**  
+Du kan köpa, ansöka om en tillfällig testversion eller begära en gratis tillfällig licens via Asposes webbplats.
 
-2. **Kan jag skicka HTML-e-postmeddelanden med Aspose.Email?**
-   - Ja, genom att skapa en `AlternateView` med HTML-innehåll och lägga till det i ditt e-postmeddelande.
+**Kan jag skicka HTML-e-postmeddelanden med Aspose.Email?**  
+Ja, genom att skapa en `AlternateView` med HTML-innehåll och lägga till det i ditt e-postmeddelande.
 
-3. **Vilka är vanliga problem när man konfigurerar SmtpClient?**
-   - Felaktiga serveruppgifter eller autentiseringsuppgifter leder ofta till anslutningsfel.
+**Vilka är vanliga problem när man konfigurerar SmtpClient?**  
+Felaktiga serveruppgifter eller autentiseringsuppgifter leder ofta till anslutningsfel.
 
-4. **Är Aspose.Email lämpligt för att skicka e-post med stora volymer?**
-   - Ja, med korrekt konfiguration och optimeringar kan den hantera stora volymer effektivt.
+**Är Aspose.Email lämpligt för att skicka e-post med stora volymer?**  
+Ja, med korrekt konfiguration och optimeringar kan den hantera stora volymer effektivt.
 
-5. **Hur felsöker jag misslyckade e-postutskick?**
-   - Kontrollera undantagsloggarna och se till att dina SMTP-inställningar är korrekta. Justera konfigurationerna efter behov.
+**Hur felsöker jag misslyckade e-postutskick?**  
+Kontrollera undantagsloggarna och se till att dina SMTP-inställningar är korrekta. Justera konfigurationerna efter behov.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

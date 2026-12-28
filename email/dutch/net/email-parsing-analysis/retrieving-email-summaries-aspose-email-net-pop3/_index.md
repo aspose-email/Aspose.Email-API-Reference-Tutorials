@@ -132,16 +132,21 @@ Je hebt geleerd hoe je e-mailsamenvattingen kunt ophalen met de POP3-client van 
 - Implementeer de oplossing in uw project om de mogelijkheden voor e-mailverwerking te transformeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?** 
-   Een krachtige bibliotheek die e-mailbeheer binnen .NET-toepassingen vereenvoudigt, met ondersteuning voor POP3-, IMAP- en SMTP-protocollen.
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**
-   Solliciteer via de [Aspose-website](https://purchase.aspose.com/temporary-license/) voor meer toegang tijdens het testen.
-3. **Kan ik e-mailbijlagen op deze manier ophalen?**
-   Nee, er wordt alleen samenvattende informatie opgehaald, zoals onderwerp en datum.
-4. **Wat moet ik doen als mijn POP3-verbinding mislukt?**
-   Controleer de serverreferenties en zorg ervoor dat de server toegankelijk is vanaf uw netwerk.
-5. **Is het mogelijk om Aspose.Email te integreren met andere e-mailprotocollen?**
-   Ja, Aspose.Email ondersteunt IMAP en SMTP voor veelzijdige e-mailbeheeroplossingen.
+
+**Wat is Aspose.Email voor .NET?**  
+Een krachtige bibliotheek die e-mailbeheer binnen .NET-toepassingen vereenvoudigt, met ondersteuning voor POP3-, IMAP- en SMTP-protocollen.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Solliciteer via de [Aspose-website](https://purchase.aspose.com/temporary-license/) voor meer toegang tijdens het testen.
+
+**Kan ik e-mailbijlagen op deze manier ophalen?**  
+Nee, er wordt alleen samenvattende informatie opgehaald, zoals onderwerp en datum.
+
+**Wat moet ik doen als mijn POP3-verbinding mislukt?**  
+Controleer de serverreferenties en zorg ervoor dat de server toegankelijk is vanaf uw netwerk.
+
+**Is het mogelijk om Aspose.Email te integreren met andere e-mailprotocollen?**  
+Ja, Aspose.Email ondersteunt IMAP en SMTP voor veelzijdige e-mailbeheeroplossingen.
 
 ## Bronnen
 - [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)

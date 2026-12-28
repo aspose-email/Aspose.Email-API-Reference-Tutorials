@@ -135,20 +135,20 @@ In deze handleiding hebben we het instellen en gebruiken van Aspose.Email voor .
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Email voor .NET in mijn project?**
-   - Gebruik de .NET CLI of Package Manager zoals eerder beschreven om het aan uw project toe te voegen.
+**Hoe installeer ik Aspose.Email voor .NET in mijn project?**  
+Gebruik de .NET CLI of Package Manager zoals eerder beschreven om het aan uw project toe te voegen.
 
-2. **Kan ik Aspose.Email voor .NET gebruiken met andere bestandsformaten dan OST?**
-   - Ja, Aspose.Email ondersteunt een breed scala aan e-mail- en gegevensopslagformaten, waaronder PST en MSG.
+**Kan ik Aspose.Email voor .NET gebruiken met andere bestandsformaten dan OST?**  
+Ja, Aspose.Email ondersteunt een breed scala aan e-mail- en gegevensopslagformaten, waaronder PST en MSG.
 
-3. **Wat moet ik doen als mijn applicatie crasht tijdens het lezen van grote OST-bestanden?**
-   - Zorg voor goed geheugenbeheer door objecten op de juiste manier te verwijderen en overweeg om het geheugen in kleinere stukken te verwerken.
+**Wat moet ik doen als mijn applicatie crasht tijdens het lezen van grote OST-bestanden?**  
+Zorg voor goed geheugenbeheer door objecten op de juiste manier te verwijderen en overweeg om het geheugen in kleinere stukken te verwerken.
 
-4. **Is er ondersteuning voor asynchrone bewerkingen met Aspose.Email?**
-   - Ja, Aspose.Email biedt asynchrone methoden om de prestaties te verbeteren.
+**Is er ondersteuning voor asynchrone bewerkingen met Aspose.Email?**  
+Ja, Aspose.Email biedt asynchrone methoden om de prestaties te verbeteren.
 
-5. **Waar kan ik meer informatie vinden over het oplossen van problemen met Aspose.Email?**
-   - Bezoek de [Aspose Forums](https://forum.aspose.com/c/email/10) voor steun van de gemeenschap en de overheid.
+**Waar kan ik meer informatie vinden over het oplossen van problemen met Aspose.Email?**  
+Bezoek de [Aspose Forums](https://forum.aspose.com/c/email/10) voor steun van de gemeenschap en de overheid.
 
 ## Bronnen
 - **Documentatie:** [Aspose Email .NET API-referentie](https://reference.aspose.com/email/net/)

@@ -119,20 +119,21 @@ Seguindo este guia, você aprendeu como se conectar ao EWS e expandir listas de 
 Pronto para levar suas habilidades de integração para o próximo nível? Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como posso solucionar problemas de conexão com o EWS usando o Aspose.Email?**
-   - Certifique-se de que as credenciais e os URIs estejam precisos e verifique a conectividade de rede.
 
-2. **Posso expandir listas de distribuição privadas também?**
-   - Sim, use `ExpandDistributionList` para listas públicas e privadas, se você tiver as permissões necessárias.
+**Como posso solucionar problemas de conexão com o EWS usando o Aspose.Email?**  
+Certifique-se de que as credenciais e os URIs estejam precisos e verifique a conectividade de rede.
 
-3. **Quais são alguns erros comuns ao expandir uma lista?**
-   - Problemas comuns incluem credenciais incorretas ou permissões insuficientes para acessar a lista.
+**Posso expandir listas de distribuição privadas também?**  
+Sim, use `ExpandDistributionList` para listas públicas e privadas, se você tiver as permissões necessárias.
 
-4. **Como posso otimizar o desempenho ao lidar com grandes listas de distribuição?**
-   - Use estruturas de dados eficientes, solicitações em lote e descarte objetos imediatamente para gerenciar recursos de forma eficaz.
+**Quais são alguns erros comuns ao expandir uma lista?**  
+Problemas comuns incluem credenciais incorretas ou permissões insuficientes para acessar a lista.
 
-5. **O Aspose.Email for .NET é compatível com outros servidores de e-mail além do Exchange?**
-   - Embora projetado principalmente para EWS, o Aspose.Email oferece suporte a vários protocolos, como IMAP e POP3, para maior compatibilidade.
+**Como posso otimizar o desempenho ao lidar com grandes listas de distribuição?**  
+Use estruturas de dados eficientes, solicitações em lote e descarte objetos imediatamente para gerenciar recursos de forma eficaz.
+
+**O Aspose.Email for .NET é compatível com outros servidores de e-mail além do Exchange?**  
+Embora projetado principalmente para EWS, o Aspose.Email oferece suporte a vários protocolos, como IMAP e POP3, para maior compatibilidade.
 
 ## Recursos
 - [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)

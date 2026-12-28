@@ -132,20 +132,20 @@ Pronti a metterlo in pratica? Iniziate subito a provare una semplice implementaz
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria completa per la gestione delle operazioni di posta elettronica, inclusa la convalida, all'interno delle applicazioni .NET.
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria completa per la gestione delle operazioni di posta elettronica, inclusa la convalida, all'interno delle applicazioni .NET.
 
-2. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, è disponibile una prova gratuita per testare le funzionalità prima dell'acquisto o dell'acquisizione di una licenza temporanea.
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, è disponibile una prova gratuita per testare le funzionalità prima dell'acquisto o dell'acquisizione di una licenza temporanea.
 
-3. **Come gestisco gli indirizzi email non validi?**
-   - Utilizzare il `ValidationResult` oggetto per ottenere messaggi di errore dettagliati e risolvere i problemi di conseguenza.
+**Come gestisco gli indirizzi email non validi?**  
+Utilizzare il `ValidationResult` oggetto per ottenere messaggi di errore dettagliati e risolvere i problemi di conseguenza.
 
-4. **È necessaria la ricerca DNS durante la convalida?**
-   - Per una convalida completa, è possibile eseguire delle ricerche DNS come passaggio facoltativo per verificare l'esistenza del dominio.
+**È necessaria la ricerca DNS durante la convalida?**  
+Per una convalida completa, è possibile eseguire delle ricerche DNS come passaggio facoltativo per verificare l'esistenza del dominio.
 
-5. **Quali sono alcune delle insidie più comuni nella convalida delle email?**
-   - Ignorare i domini internazionalizzati o non controllare gli indirizzi email usa e getta sono sviste tipiche.
+**Quali sono alcune delle insidie più comuni nella convalida delle email?**  
+Ignorare i domini internazionalizzati o non controllare gli indirizzi email usa e getta sono sviste tipiche.
 
 ## Risorse
 

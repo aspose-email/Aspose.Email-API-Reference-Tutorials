@@ -141,20 +141,21 @@ A continuación se muestran algunos casos de uso para configurar un cliente IMAP
 En esta guía, ha aprendido a configurar un cliente IMAP con Aspose.Email para .NET y a listar correos electrónicos de forma eficiente con la configuración de página. Estas habilidades son cruciales para desarrollar aplicaciones robustas de gestión de correo electrónico. Para explorar más a fondo las capacidades de Aspose.Email, considere consultar su extensa documentación o experimentar con diferentes configuraciones.
 
 ## Sección de preguntas frecuentes (H2)
-**1. ¿Cómo manejo los tiempos de espera de conexión?**
-- Asegúrese de que la dirección de su servidor sea correcta y verifique la conectividad de la red.
 
-**2. ¿Qué pasa si mis credenciales son incorrectas?**
-- Verifique nuevamente el nombre de usuario y la contraseña para detectar errores tipográficos.
+**1. ¿Cómo manejo los tiempos de espera de conexión?**  
+Asegúrese de que la dirección de su servidor sea correcta y verifique la conectividad de la red.
 
-**3. ¿Puedo usar IMAP en puertos no estándar?**
-- Sí, pero asegúrese de que su proveedor de correo electrónico lo admita.
+**2. ¿Qué pasa si mis credenciales son incorrectas?**  
+Verifique nuevamente el nombre de usuario y la contraseña para detectar errores tipográficos.
 
-**4. ¿Cómo implemento la paginación en la recuperación de correo electrónico?**
-- Usar `PageSettings` para especificar cuántos mensajes se deben recuperar por página.
+**3. ¿Puedo usar IMAP en puertos no estándar?**  
+Sí, pero asegúrese de que su proveedor de correo electrónico lo admita.
 
-**5. ¿Qué protocolos de cifrado admite Aspose.Email?**
-- Aspose.Email admite TLS/SSL para una comunicación segura.
+**4. ¿Cómo implemento la paginación en la recuperación de correo electrónico?**  
+Usar `PageSettings` para especificar cuántos mensajes se deben recuperar por página.
+
+**5. ¿Qué protocolos de cifrado admite Aspose.Email?**  
+Aspose.Email admite TLS/SSL para una comunicación segura.
 
 ## Recursos
 - **Documentación**: [Correo electrónico Aspose .NET](https://reference.aspose.com/email/net/)

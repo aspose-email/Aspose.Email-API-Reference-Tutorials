@@ -188,20 +188,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý lỗi xác thực với IMAP là gì?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác và cài đặt xác thực hai yếu tố được cấu hình đúng trên tài khoản email của bạn.
+**Cách tốt nhất để xử lý lỗi xác thực với IMAP là gì?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và cài đặt xác thực hai yếu tố được cấu hình đúng trên tài khoản email của bạn.
 
-2. **Làm thế nào để tối ưu hóa hiệu suất sao lưu cho các hộp thư lớn?**
-   - Sử dụng chế độ kết nối đa dạng, điều chỉnh kích thước lô nếu có thể và cân nhắc đến hạn chế về băng thông mạng.
+**Làm thế nào để tối ưu hóa hiệu suất sao lưu cho các hộp thư lớn?**  
+Sử dụng chế độ kết nối đa dạng, điều chỉnh kích thước lô nếu có thể và cân nhắc đến hạn chế về băng thông mạng.
 
-3. **Aspose.Email có thể xử lý các cấu hình máy chủ IMAP khác nhau không?**
-   - Có, nó hỗ trợ nhiều tùy chọn bảo mật và cài đặt kết nối khác nhau để đáp ứng các yêu cầu khác nhau của máy chủ.
+**Aspose.Email có thể xử lý các cấu hình máy chủ IMAP khác nhau không?**  
+Có, nó hỗ trợ nhiều tùy chọn bảo mật và cài đặt kết nối khác nhau để đáp ứng các yêu cầu khác nhau của máy chủ.
 
-4. **Có thể sao lưu email từ nhiều tài khoản cùng lúc không?**
-   - Mặc dù không được hỗ trợ trực tiếp trong một thao tác duy nhất, bạn có thể triển khai xử lý song song cho từng tài khoản bằng các kỹ thuật đa luồng.
+**Có thể sao lưu email từ nhiều tài khoản cùng lúc không?**  
+Mặc dù không được hỗ trợ trực tiếp trong một thao tác duy nhất, bạn có thể triển khai xử lý song song cho từng tài khoản bằng các kỹ thuật đa luồng.
 
-5. **Tôi phải làm gì nếu quá trình sao lưu bị lỗi giữa chừng?**
-   - Xem lại nhật ký lỗi để tìm ra các vấn đề cụ thể và đảm bảo có đủ dung lượng đĩa để tạo tệp PST.
+**Tôi phải làm gì nếu quá trình sao lưu bị lỗi giữa chừng?**  
+Xem lại nhật ký lỗi để tìm ra các vấn đề cụ thể và đảm bảo có đủ dung lượng đĩa để tạo tệp PST.
 
 ## Tài nguyên
 

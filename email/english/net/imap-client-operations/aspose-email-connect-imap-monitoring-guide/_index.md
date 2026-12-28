@@ -186,20 +186,20 @@ For further exploration, consider integrating additional features such as attach
 
 ## FAQ Section
 
-**Q1: How do I handle connection errors with Aspose.Email?**
-- Ensure that your server address and credentials are correct. Implement try-catch blocks around connection logic to gracefully handle exceptions.
+**Q1: How do I handle connection errors with Aspose.Email?**  
+Ensure that your server address and credentials are correct. Implement try-catch blocks around connection logic to gracefully handle exceptions.
 
-**Q2: Can I monitor multiple IMAP folders simultaneously?**
-- Yes, you can start monitoring different folders by calling `StartMonitoring` for each folder.
+**Q2: Can I monitor multiple IMAP folders simultaneously?**  
+Yes, you can start monitoring different folders by calling `StartMonitoring` for each folder.
 
-**Q3: What if my application doesn't receive email notifications immediately?**
-- Check network connectivity and ensure your server supports real-time notification protocols like IDLE.
+**Q3: What if my application doesn't receive email notifications immediately?**  
+Check network connectivity and ensure your server supports real-time notification protocols like IDLE.
 
-**Q4: How do I secure SMTP connections with Aspose.Email?**
-- Use SSL/TLS settings available in the `SmtpClient` configuration to secure communications.
+**Q4: How do I secure SMTP connections with Aspose.Email?**  
+Use SSL/TLS settings available in the `SmtpClient` configuration to secure communications.
 
-**Q5: Is there a way to pause email monitoring temporarily?**
-- While not directly supported, you can stop monitoring and restart it as needed using `StopMonitoring` and `StartMonitoring`.
+**Q5: Is there a way to pause email monitoring temporarily?**  
+While not directly supported, you can stop monitoring and restart it as needed using `StopMonitoring` and `StartMonitoring`.
 
 ## Resources
 

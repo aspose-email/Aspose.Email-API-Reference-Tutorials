@@ -165,20 +165,20 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 
 ## 常见问题解答部分
 
-1. **什么是 MAPI 注释？**
-   - MAPI 注释是 Microsoft Outlook 中用于存储富文本格式注释的一种消息类型。
+**什么是 MAPI 注释？**  
+MAPI 注释是 Microsoft Outlook 中用于存储富文本格式注释的一种消息类型。
 
-2. **保存笔记时如何处理异常？**
-   - 使用 try-catch 块来管理文件操作期间可能出现的 IOException。
+**保存笔记时如何处理异常？**  
+使用 try-catch 块来管理文件操作期间可能出现的 IOException。
 
-3. **我可以进一步自定义笔记的外观吗？**
-   - 是的，探索可用的其他属性和方法 `MapiNote` 进行定制。
+**我可以进一步自定义笔记的外观吗？**  
+是的，探索可用的其他属性和方法 `MapiNote` 进行定制。
 
-4. **Aspose.Email 集成有哪些常见问题？**
-   - 确保在构建路径中正确配置所有依赖项以避免运行时错误。
+**Aspose.Email 集成有哪些常见问题？**  
+确保在构建路径中正确配置所有依赖项以避免运行时错误。
 
-5. **如果遇到问题，如何获得支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 寻求社区支持或联系他们的客户服务。
+**如果遇到问题，如何获得支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 寻求社区支持或联系他们的客户服务。
 
 ## 资源
 

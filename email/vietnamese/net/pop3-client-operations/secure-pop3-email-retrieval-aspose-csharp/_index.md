@@ -139,20 +139,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Máy chủ POP3 là gì?**
-   - Máy chủ Giao thức Bưu điện 3 (POP3) quản lý việc truy xuất email từ nhà cung cấp dịch vụ email.
+**Máy chủ POP3 là gì?**  
+Máy chủ Giao thức Bưu điện 3 (POP3) quản lý việc truy xuất email từ nhà cung cấp dịch vụ email.
 
-2. **Làm thế nào để xử lý kết nối SSL trong Aspose.Email cho .NET?**
-   - Sử dụng `SecurityOptions.Auto` để cho phép tự động lựa chọn các giao thức bảo mật hoặc chỉ định `SecurityOptions.SSLExplicit`.
+**Làm thế nào để xử lý kết nối SSL trong Aspose.Email cho .NET?**  
+Sử dụng `SecurityOptions.Auto` để cho phép tự động lựa chọn các giao thức bảo mật hoặc chỉ định `SecurityOptions.SSLExplicit`.
 
-3. **Tôi có thể tải xuống tệp đính kèm cùng với email không?**
-   - Vâng, sử dụng `SaveMessage` phương pháp và trích xuất tệp đính kèm từ các mục email.
+**Tôi có thể tải xuống tệp đính kèm cùng với email không?**  
+Vâng, sử dụng `SaveMessage` phương pháp và trích xuất tệp đính kèm từ các mục email.
 
-4. **Phải làm sao nếu kết nối của tôi không thành công do thông tin đăng nhập không đúng?**
-   - Đảm bảo tên người dùng và mật khẩu của bạn là chính xác và trùng khớp với thông tin do nhà cung cấp dịch vụ email cung cấp.
+**Phải làm sao nếu kết nối của tôi không thành công do thông tin đăng nhập không đúng?**  
+Đảm bảo tên người dùng và mật khẩu của bạn là chính xác và trùng khớp với thông tin do nhà cung cấp dịch vụ email cung cấp.
 
-5. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Triển khai kỹ thuật phân trang hoặc xử lý hàng loạt khi truy xuất tin nhắn.
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Triển khai kỹ thuật phân trang hoặc xử lý hàng loạt khi truy xuất tin nhắn.
 
 ## Tài nguyên
 

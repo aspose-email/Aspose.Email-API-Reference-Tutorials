@@ -170,20 +170,20 @@ Per ulteriori approfondimenti, ti consigliamo di approfondire le funzionalità c
 
 ## Sezione FAQ
 
-1. **Come posso ottenere le credenziali OAuth2 per un utente di prova di Google?**
-   - Crea un progetto in [Console per sviluppatori Google](https://console.developers.google.com/), abilitare l'API di Gmail e creare le credenziali OAuth 2.0.
+**Come posso ottenere le credenziali OAuth2 per un utente di prova di Google?**  
+Crea un progetto in [Console per sviluppatori Google](https://console.developers.google.com/), abilitare l'API di Gmail e creare le credenziali OAuth 2.0.
 
-2. **Aspose.Email può essere utilizzato con altri provider di posta elettronica oltre a Google?**
-   - Sì, supporta vari protocolli come IMAP, POP3, SMTP per più servizi di posta elettronica.
+**Aspose.Email può essere utilizzato con altri provider di posta elettronica oltre a Google?**  
+Sì, supporta vari protocolli come IMAP, POP3, SMTP per più servizi di posta elettronica.
 
-3. **Qual è il significato di un token di aggiornamento in questo contesto?**
-   - Un token di aggiornamento consente all'applicazione di accedere ai dati utente senza dover effettuare ripetutamente l'accesso, facilitando ambienti di test più fluidi.
+**Qual è il significato di un token di aggiornamento in questo contesto?**  
+Un token di aggiornamento consente all'applicazione di accedere ai dati utente senza dover effettuare ripetutamente l'accesso, facilitando ambienti di test più fluidi.
 
-4. **Come posso risolvere i problemi più comuni con l'inizializzazione di Aspose.Email?**
-   - Controlla la tua connessione di rete, verifica le chiavi API e i token e fai riferimento a [Documentazione di Aspose](https://reference.aspose.com/email/net/) per istruzioni dettagliate sulla risoluzione dei problemi.
+**Come posso risolvere i problemi più comuni con l'inizializzazione di Aspose.Email?**  
+Controlla la tua connessione di rete, verifica le chiavi API e i token e fai riferimento a [Documentazione di Aspose](https://reference.aspose.com/email/net/) per istruzioni dettagliate sulla risoluzione dei problemi.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Email?**
-   - Visita il [Repository GitHub di Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) ed esplorare vari esempi di codice.
+**Dove posso trovare altri esempi di utilizzo di Aspose.Email?**  
+Visita il [Repository GitHub di Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) ed esplorare vari esempi di codice.
 
 ## Risorse
 

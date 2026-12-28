@@ -153,16 +153,21 @@ En suivant ce guide, vous avez appris à gérer les tâches sur un serveur Excha
 Prêt à mettre en œuvre ces solutions ? Rendez-vous sur [Documentation d'Aspose](https://reference.aspose.com/email/net/) pour en savoir plus et commencer votre voyage dès aujourd'hui !
 
 ## Section FAQ
-1. **Quel est l’objectif principal d’Aspose.Email pour .NET ?**
-   - Il facilite la gestion des e-mails, y compris la gestion des tâches sur les serveurs Exchange.
-2. **Comment gérer les problèmes d’authentification lors de la connexion à un serveur Exchange ?**
-   - Assurez-vous d’utiliser les informations d’identification correctes et vérifiez votre connexion réseau au serveur.
-3. **Cette méthode peut-elle être utilisée avec d’autres services de messagerie en plus de Microsoft Exchange ?**
-   - Principalement conçu pour Exchange, Aspose.Email prend en charge divers protocoles pouvant fonctionner avec différents services.
-4. **Que dois-je faire si mes tâches ne se mettent pas à jour correctement ?**
-   - Vérifiez votre connexion réseau et assurez-vous que les URI des tâches sont corrects.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**
-   - Visite [Page d'exemples d'Aspose](https://reference.aspose.com/email/net/) pour des tutoriels complets.
+
+**Quel est l’objectif principal d’Aspose.Email pour .NET ?**  
+Il facilite la gestion des e-mails, y compris la gestion des tâches sur les serveurs Exchange.
+
+**Comment gérer les problèmes d’authentification lors de la connexion à un serveur Exchange ?**  
+Assurez-vous d’utiliser les informations d’identification correctes et vérifiez votre connexion réseau au serveur.
+
+**Cette méthode peut-elle être utilisée avec d’autres services de messagerie en plus de Microsoft Exchange ?**  
+Principalement conçu pour Exchange, Aspose.Email prend en charge divers protocoles pouvant fonctionner avec différents services.
+
+**Que dois-je faire si mes tâches ne se mettent pas à jour correctement ?**  
+Vérifiez votre connexion réseau et assurez-vous que les URI des tâches sont corrects.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**  
+Visite [Page d'exemples d'Aspose](https://reference.aspose.com/email/net/) pour des tutoriels complets.
 
 ## Ressources
 - **Documentation**: Plongez plus profondément dans les capacités avec [Documentation de messagerie d'Aspose](https://reference.aspose.com/email/net/).

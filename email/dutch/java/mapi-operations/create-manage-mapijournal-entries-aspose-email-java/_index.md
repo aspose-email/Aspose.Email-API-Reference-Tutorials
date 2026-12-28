@@ -173,16 +173,21 @@ Je hebt nu geleerd hoe je Aspose.Email voor Java kunt gebruiken om MAPI-journaal
 Overweeg om andere functies van Aspose.Email te verkennen, zoals het bewerken van agenda-afspraken of integratie met Outlook-services.
 
 ## FAQ-sectie
-1. **Hoe los ik problemen met bijlagen op?**
-   - Zorg ervoor dat de bestandspaden juist zijn en dat de bestanden op de opgegeven locaties staan.
-2. **Wat als mijn PST-bestand groot is?**
-   - Overweeg om vermeldingen te splitsen in meerdere PST's voor betere prestaties.
-3. **Kan ik dit met andere e-mailformaten gebruiken?**
-   - Ja, Aspose.Email ondersteunt verschillende formaten. Raadpleeg de documentatie voor meer informatie.
-4. **Zit er een limiet aan het aantal bijlagen?**
-   - De praktische limiet hangt af van de geheugencapaciteit van uw systeem en de bestandsgroottes.
-5. **Hoe ga ik om met uitzonderingen in Aspose.Email?**
-   - Gebruik try-catch-blokken om potentiële IOExceptions of andere uitzonderingen te beheren.
+
+**Hoe los ik problemen met bijlagen op?**  
+Zorg ervoor dat de bestandspaden juist zijn en dat de bestanden op de opgegeven locaties staan.
+
+**Wat als mijn PST-bestand groot is?**  
+Overweeg om vermeldingen te splitsen in meerdere PST's voor betere prestaties.
+
+**Kan ik dit met andere e-mailformaten gebruiken?**  
+Ja, Aspose.Email ondersteunt verschillende formaten. Raadpleeg de documentatie voor meer informatie.
+
+**Zit er een limiet aan het aantal bijlagen?**  
+De praktische limiet hangt af van de geheugencapaciteit van uw systeem en de bestandsgroottes.
+
+**Hoe ga ik om met uitzonderingen in Aspose.Email?**  
+Gebruik try-catch-blokken om potentiële IOExceptions of andere uitzonderingen te beheren.
 
 ## Bronnen
 - **Documentatie**: [Aspose E-mail Java API](https://reference.aspose.com/email/java/)

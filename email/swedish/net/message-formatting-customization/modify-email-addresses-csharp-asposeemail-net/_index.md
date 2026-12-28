@@ -138,20 +138,20 @@ För att ta detta vidare, utforska ytterligare funktioner i Aspose.Email, såsom
 
 ## FAQ-sektion
 
-1. **Vilken är den främsta fördelen med att använda Aspose.Email för .NET?**
-   - Den förenklar komplexa e-postoperationer med sitt robusta API, vilket gör uppgifter som adressändring enkla och effektiva.
+**Vilken är den främsta fördelen med att använda Aspose.Email för .NET?**  
+Den förenklar komplexa e-postoperationer med sitt robusta API, vilket gör uppgifter som adressändring enkla och effektiva.
 
-2. **Kan jag använda Aspose.Email för .NET i en kommersiell applikation?**
-   - Ja, du kan köpa en licens för att använda den kommersiellt. Besök [köpsida](https://purchase.aspose.com/buy) för detaljer.
+**Kan jag använda Aspose.Email för .NET i en kommersiell applikation?**  
+Ja, du kan köpa en licens för att använda den kommersiellt. Besök [köpsida](https://purchase.aspose.com/buy) för detaljer.
 
-3. **Hur hanterar jag fel när jag ändrar e-postadresser?**
-   - Implementera undantagshantering runt dina kodblock och kontrollera Aspose.Email-dokumentationen för specifika felkoder.
+**Hur hanterar jag fel när jag ändrar e-postadresser?**  
+Implementera undantagshantering runt dina kodblock och kontrollera Aspose.Email-dokumentationen för specifika felkoder.
 
-4. **Finns det stöd för icke-engelska tecken i användarvänliga namn?**
-   - Ja, Aspose.Email stöder UTF-8-kodning, vilket tillåter användning av internationella tecken i e-postrubriker.
+**Finns det stöd för icke-engelska tecken i användarvänliga namn?**  
+Ja, Aspose.Email stöder UTF-8-kodning, vilket tillåter användning av internationella tecken i e-postrubriker.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Email .NET?**
-   - Kolla in [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Email .NET?**  
+Kolla in [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**Läs mer på [Aspose-dokumentation](https://reference.aspose.com/email/net/)

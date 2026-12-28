@@ -100,16 +100,22 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere sumergirse
 - Intente integrar esta solución en su aplicación .NET existente.
 - Explore las funcionalidades adicionales que ofrece Aspose.Email para mejorar sus capacidades de manejo de correo electrónico.
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos adjuntos de gran tamaño?**
-   - Utilice el `Attachment` Clase y administrar los recursos de manera inteligente.
-2. **¿Puede Aspose.Email funcionar con correos electrónicos HTML?**
-   - Sí, listo `IsBodyHtml = true` en el `MailMessage`.
-3. **¿Qué pasa con los problemas de codificación del correo electrónico?**
-   - Especifique las codificaciones de caracteres si encuentra problemas con caracteres no estándar.
-4. **¿Cómo puedo solucionar errores de conversión?**
-   - Verifique si faltan dependencias o rutas de archivos incorrectas.
-5. **¿Puede Aspose.Email gestionar operaciones de correo electrónico masivo?**
-   - Sí, está optimizado para gestionar grandes volúmenes de correos electrónicos de manera eficiente.
+
+**¿Cómo manejo archivos adjuntos de gran tamaño?**  
+Utilice el `Attachment` Clase y administrar los recursos de manera inteligente.
+
+**¿Puede Aspose.Email funcionar con correos electrónicos HTML?**  
+Sí, listo `IsBodyHtml = true` en el `MailMessage`.
+
+**¿Qué pasa con los problemas de codificación del correo electrónico?**  
+Especifique las codificaciones de caracteres si encuentra problemas con caracteres no estándar.
+
+**¿Cómo puedo solucionar errores de conversión?**  
+Verifique si faltan dependencias o rutas de archivos incorrectas.
+
+**¿Puede Aspose.Email gestionar operaciones de correo electrónico masivo?**  
+Sí, está optimizado para gestionar grandes volúmenes de correos electrónicos de manera eficiente.
+
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
 - [Descargar Aspose.Email](https://releases.aspose.com/email/net/)

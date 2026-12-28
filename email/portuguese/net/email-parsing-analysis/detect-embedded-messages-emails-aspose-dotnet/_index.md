@@ -143,16 +143,20 @@ Pronto para aprimorar suas habilidades? Experimente implementar esta solução e
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Email para .NET com versões mais antigas do .NET Frameworks?**
-   - Sim, mas garanta a compatibilidade verificando a documentação do Aspose para estruturas suportadas.
-2. **Como lidar com várias mensagens incorporadas em um e-mail?**
-   - Percorra a coleção de anexos e aplique a lógica de detecção a cada anexo.
-3. **Existe um limite para o número de e-mails que posso processar com o Aspose.Email?**
-   - Não, mas o desempenho pode variar dependendo dos recursos do sistema e da complexidade dos e-mails.
-4. **O que devo fazer se a verificação de mensagem incorporada retornar falso, mas eu suspeitar que um e-mail esteja aninhado?**
-   - Verifique se o tipo de conteúdo do anexo corresponde aos padrões esperados para mensagens incorporadas.
-5. **Posso usar o Aspose.Email para gerenciar anexos além de detectar mensagens?**
-   - Com certeza! O Aspose.Email oferece uma ampla gama de recursos para lidar com diversos tipos de anexos e funcionalidades de e-mail.
+**Posso usar o Aspose.Email para .NET com versões mais antigas do .NET Frameworks?**  
+Sim, mas garanta a compatibilidade verificando a documentação do Aspose para estruturas suportadas.
+
+**Como lidar com várias mensagens incorporadas em um e-mail?**  
+Percorra a coleção de anexos e aplique a lógica de detecção a cada anexo.
+
+**Existe um limite para o número de e-mails que posso processar com o Aspose.Email?**  
+Não, mas o desempenho pode variar dependendo dos recursos do sistema e da complexidade dos e-mails.
+
+**O que devo fazer se a verificação de mensagem incorporada retornar falso, mas eu suspeitar que um e-mail esteja aninhado?**  
+Verifique se o tipo de conteúdo do anexo corresponde aos padrões esperados para mensagens incorporadas.
+
+**Posso usar o Aspose.Email para gerenciar anexos além de detectar mensagens?**  
+Com certeza! O Aspose.Email oferece uma ampla gama de recursos para lidar com diversos tipos de anexos e funcionalidades de e-mail.
 
 ## Recursos
 - **Documentação**: [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)

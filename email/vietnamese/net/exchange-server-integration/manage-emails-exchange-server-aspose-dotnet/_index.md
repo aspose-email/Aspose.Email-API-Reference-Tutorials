@@ -178,12 +178,15 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung như
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục sự cố kết nối với Exchange Server?**
-   - Xác minh URL máy chủ, tên người dùng, mật khẩu và tên miền là chính xác.
-   - Kiểm tra kết nối mạng với máy chủ Exchange.
-2. **Aspose.Email có thể xử lý khối lượng email lớn một cách hiệu quả không?**
-   - Có, bằng cách sử dụng xử lý hàng loạt và hoạt động không đồng bộ, nó có thể quản lý các tập dữ liệu lớn một cách hiệu quả.
-3. **Tôi có thể lưu tin nhắn ở những định dạng nào?**
-   - Bên cạnh EML, Aspose.Email còn hỗ trợ nhiều định dạng khác như MSG, MHTML, v.v.
-4. **Có hỗ trợ cho các phiên bản khác nhau của Exchange Server không?**
-   - Có, Aspose.Email tương thích với nhiều phiên bản của Microsoft Exchange Server.
+**Làm thế nào để khắc phục sự cố kết nối với Exchange Server?**  
+Xác minh URL máy chủ, tên người dùng, mật khẩu và tên miền là chính xác.
+- Kiểm tra kết nối mạng với máy chủ Exchange.
+
+**Aspose.Email có thể xử lý khối lượng email lớn một cách hiệu quả không?**  
+Có, bằng cách sử dụng xử lý hàng loạt và hoạt động không đồng bộ, nó có thể quản lý các tập dữ liệu lớn một cách hiệu quả.
+
+**Tôi có thể lưu tin nhắn ở những định dạng nào?**  
+Bên cạnh EML, Aspose.Email còn hỗ trợ nhiều định dạng khác như MSG, MHTML, v.v.
+
+**Có hỗ trợ cho các phiên bản khác nhau của Exchange Server không?**  
+Có, Aspose.Email tương thích với nhiều phiên bản của Microsoft Exchange Server.

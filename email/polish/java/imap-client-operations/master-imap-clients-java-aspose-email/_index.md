@@ -193,11 +193,11 @@ Gotowy, aby przenieść automatyzację poczty e-mail Java na wyższy poziom? Zac
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Email w projekcie nieobsługującym Mavena?**
-   Możesz ręcznie pobrać pliki JAR ze strony internetowej Aspose i dodać je do ścieżki kompilacji swojego projektu.
+**Jak skonfigurować Aspose.Email w projekcie nieobsługującym Mavena?**  
+Możesz ręcznie pobrać pliki JAR ze strony internetowej Aspose i dodać je do ścieżki kompilacji swojego projektu.
 
-2. **Co zrobić, jeśli mój serwer IMAP używa innego portu niż 993?**
-   Modyfikuj `setPort` metodę z odpowiednim numerem portu dostarczonym przez dostawcę usług poczty e-mail.
+**Co zrobić, jeśli mój serwer IMAP używa innego portu niż 993?**  
+Modyfikuj `setPort` metodę z odpowiednim numerem portu dostarczonym przez dostawcę usług poczty e-mail.
 
-3. **Czy mogę użyć tej konfiguracji dla kont Gmail?**
-   Tak, ale upewnij się, że w ustawieniach konta Google włączona jest opcja „Zezwalaj na mniej bezpieczne aplikacje” lub użyj uwierzytelniania OAuth 2.0.
+**Czy mogę użyć tej konfiguracji dla kont Gmail?**  
+Tak, ale upewnij się, że w ustawieniach konta Google włączona jest opcja „Zezwalaj na mniej bezpieczne aplikacje” lub użyj uwierzytelniania OAuth 2.0.

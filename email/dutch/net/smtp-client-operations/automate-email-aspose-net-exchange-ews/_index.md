@@ -144,20 +144,20 @@ Klaar om deze oplossingen in uw project te implementeren? Ontdek vandaag nog de 
 
 ## FAQ-sectie
 
-**V1: Welke minimale versie van .NET is vereist om Aspose.Email te kunnen gebruiken?**
-- A1: Minimaal .NET Framework 4.5 of .NET Core 2.0.
+**Welke minimale versie van .NET is vereist om Aspose.Email te kunnen gebruiken?**  
+Minimaal .NET Framework 4.5 of .NET Core 2.0.
 
-**Vraag 2: Hoe ga ik om met authenticatiefouten bij het verbinden met een Exchange-server?**
-- A2: Controleer de inloggegevens en de nauwkeurigheid van het domein en controleer de netwerkconnectiviteit.
+**Hoe ga ik om met authenticatiefouten bij het verbinden met een Exchange-server?**  
+Controleer de inloggegevens en de nauwkeurigheid van het domein en controleer de netwerkconnectiviteit.
 
-**V3: Kan ik e-mails met bijlagen versturen met Aspose.Email voor .NET?**
-- A3: Ja, voeg bestanden toe aan de `Attachments` verzameling van een `MailMessage`.
+**Kan ik e-mails met bijlagen versturen met Aspose.Email voor .NET?**  
+Ja, voeg bestanden toe aan de `Attachments` verzameling van een `MailMessage`.
 
-**V4: Is het mogelijk om deze oplossing te integreren in een ASP.NET Core-webtoepassing?**
-- A4: Absoluut! Deze configuratie werkt in elke .NET-omgeving, inclusief ASP.NET Core.
+**Is het mogelijk om deze oplossing te integreren in een ASP.NET Core-webtoepassing?**  
+Absoluut! Deze configuratie werkt in elke .NET-omgeving, inclusief ASP.NET Core.
 
-**V5: Hoe ga ik om met meerdere ontvangers bij het versturen van e-mails?**
-- A5: Gebruik een door puntkomma's gescheiden tekenreeks of voeg elke ontvanger toe met `msg.To.Add()` methode.
+**Hoe ga ik om met meerdere ontvangers bij het versturen van e-mails?**  
+Gebruik een door puntkomma's gescheiden tekenreeks of voeg elke ontvanger toe met `msg.To.Add()` methode.
 
 ## Bronnen
 

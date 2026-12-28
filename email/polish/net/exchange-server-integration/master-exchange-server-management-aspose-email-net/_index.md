@@ -185,20 +185,20 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoim środowisku i
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka ułatwiająca zarządzanie pocztą e-mail za pomocą różnych protokołów, np. EWS.
-   
-2. **Jak uzyskać licencję na Aspose.Email?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, złożyć wniosek o licencję tymczasową lub zakupić pełną licencję.
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka ułatwiająca zarządzanie pocztą e-mail za pomocą różnych protokołów, np. EWS.
 
-3. **Czy mogę używać Aspose.Email bez serwera Exchange?**
-   - Tak, obsługuje wiele protokołów i usług poczty e-mail poza serwerami Exchange.
+**Jak uzyskać licencję na Aspose.Email?**  
+Możesz zacząć od bezpłatnego okresu próbnego, złożyć wniosek o licencję tymczasową lub zakupić pełną licencję.
 
-4. **Jakie są korzyści ze stosowania EWS z Aspose.Email?**
-   - Zapewnia szczegółowy dostęp do danych skrzynek pocztowych Exchange, umożliwiając zaawansowane możliwości zarządzania.
+**Czy mogę używać Aspose.Email bez serwera Exchange?**  
+Tak, obsługuje wiele protokołów i usług poczty e-mail poza serwerami Exchange.
 
-5. **Jak rozwiązywać problemy z łącznością z serwerem Exchange?**
-   - Sprawdź swoje dane uwierzytelniające sieci, sprawdź dostępność serwera i upewnij się, że używasz prawidłowego adresu URI dla swojej konfiguracji.
+**Jakie są korzyści ze stosowania EWS z Aspose.Email?**  
+Zapewnia szczegółowy dostęp do danych skrzynek pocztowych Exchange, umożliwiając zaawansowane możliwości zarządzania.
+
+**Jak rozwiązywać problemy z łącznością z serwerem Exchange?**  
+Sprawdź swoje dane uwierzytelniające sieci, sprawdź dostępność serwera i upewnij się, że używasz prawidłowego adresu URI dla swojej konfiguracji.
 
 ## Zasoby
 

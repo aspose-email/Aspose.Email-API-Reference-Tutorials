@@ -152,16 +152,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Email für .NET Nachri
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für den Vollzugriff.
-2. **Wie verarbeite ich große OLM-Dateien effizient?**
-   - Verwenden Sie Speicherverwaltungstechniken wie das sofortige Entsorgen von Objekten und die Verarbeitung von Daten in Blöcken.
-3. **Wie kann Aspose.Email am besten in andere Systeme integriert werden?**
-   - Nutzen Sie APIs und Bibliotheken, die .NET für eine nahtlose Integration unterstützen.
-4. **Gibt es Einschränkungen beim Lesen von Unterordnern?**
-   - Stellen Sie sicher, dass für die OLM-Dateien, auf die zugegriffen wird, die richtigen Berechtigungen festgelegt sind.
-5. **Kann ich E-Mail-Nachrichten nach dem Extrahieren ändern?**
-   - Ja, verwenden Sie MapiMessage-Objekte zum Bearbeiten und speichern Sie Änderungen bei Bedarf wieder im Speicher.
+**Kann ich Aspose.Email ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für den Vollzugriff.
+
+**Wie verarbeite ich große OLM-Dateien effizient?**  
+Verwenden Sie Speicherverwaltungstechniken wie das sofortige Entsorgen von Objekten und die Verarbeitung von Daten in Blöcken.
+
+**Wie kann Aspose.Email am besten in andere Systeme integriert werden?**  
+Nutzen Sie APIs und Bibliotheken, die .NET für eine nahtlose Integration unterstützen.
+
+**Gibt es Einschränkungen beim Lesen von Unterordnern?**  
+Stellen Sie sicher, dass für die OLM-Dateien, auf die zugegriffen wird, die richtigen Berechtigungen festgelegt sind.
+
+**Kann ich E-Mail-Nachrichten nach dem Extrahieren ändern?**  
+Ja, verwenden Sie MapiMessage-Objekte zum Bearbeiten und speichern Sie Änderungen bei Bedarf wieder im Speicher.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

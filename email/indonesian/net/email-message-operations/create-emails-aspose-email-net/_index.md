@@ -181,20 +181,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan mengonfigurasi pesan
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan NuGet Package Manager di Visual Studio, atau perintah .NET CLI `dotnet add package Aspose.Email`.
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan NuGet Package Manager di Visual Studio, atau perintah .NET CLI `dotnet add package Aspose.Email`.
 
-2. **Bisakah saya menyimpan email dalam format selain EML?**
-   - Ya, Aspose.Email mendukung MSG dan MHTML antara lain.
+**Bisakah saya menyimpan email dalam format selain EML?**  
+Ya, Aspose.Email mendukung MSG dan MHTML antara lain.
 
-3. **Apa itu format file EML?**
-   - EML adalah format untuk menyimpan pesan email yang dapat dibaca oleh sebagian besar klien email.
+**Apa itu format file EML?**  
+EML adalah format untuk menyimpan pesan email yang dapat dibaca oleh sebagian besar klien email.
 
-4. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Pertimbangkan pemrosesan batch dan praktik manajemen memori yang efisien.
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Pertimbangkan pemrosesan batch dan praktik manajemen memori yang efisien.
 
-5. **Apakah ada biaya lisensi untuk Aspose.Email?**
-   - Versi uji coba gratis tersedia; opsi pembelian juga disediakan untuk fungsionalitas penuh.
+**Apakah ada biaya lisensi untuk Aspose.Email?**  
+Versi uji coba gratis tersedia; opsi pembelian juga disediakan untuk fungsionalitas penuh.
 
 ## Sumber daya
 

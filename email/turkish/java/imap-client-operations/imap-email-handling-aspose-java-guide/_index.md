@@ -143,16 +143,21 @@ Aspose.Email'in kapsamlı belgelerine dalarak Aspose.Email'in diğer özellikler
 Denemeye hazır mısınız? Bugün öğrendiklerinizi bir test projesinde uygulayın ve olasılıkları keşfedin!
 
 ## SSS Bölümü
-1. **Maven kullanmıyorsam Java için Aspose.Email'i nasıl kurarım?**
-   - JAR dosyasını şuradan indirin: [Aspose İndirmeleri](https://releases.aspose.com/email/java/) ve bunu projenizin sınıf yoluna ekleyin.
-2. **Aspose.Email for Java'yı SMTP veya POP3 gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Email SMTP, POP3 ve daha fazlası dahil olmak üzere birden fazla protokolü destekler.
-3. **Büyük miktardaki e-postaları etkili bir şekilde yönetmenin en iyi yolu nedir?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için sayfalandırmayı kullanın ve sıralama parametrelerini optimize edin.
-4. **E-posta alma sürecimi nasıl güvenli hale getirebilirim?**
-   - SSL/TLS şifrelemesini kullanın ve güvenlik ayarlarınızın güncel olduğundan emin olun. `ImapClient`.
-5. **Aspose.Email for Java'da performans sorunlarıyla karşılaşırsam ne olur?**
-   - Kaynak kullanımını inceleyin, yapılandırmaları optimize edin ve danışın [Aspose Forum](https://forum.aspose.com/c/email/10) destek için.
+
+**Maven kullanmıyorsam Java için Aspose.Email'i nasıl kurarım?**  
+JAR dosyasını şuradan indirin: [Aspose İndirmeleri](https://releases.aspose.com/email/java/) ve bunu projenizin sınıf yoluna ekleyin.
+
+**Aspose.Email for Java'yı SMTP veya POP3 gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Email SMTP, POP3 ve daha fazlası dahil olmak üzere birden fazla protokolü destekler.
+
+**Büyük miktardaki e-postaları etkili bir şekilde yönetmenin en iyi yolu nedir?**  
+Bellek kullanımını etkili bir şekilde yönetmek için sayfalandırmayı kullanın ve sıralama parametrelerini optimize edin.
+
+**E-posta alma sürecimi nasıl güvenli hale getirebilirim?**  
+SSL/TLS şifrelemesini kullanın ve güvenlik ayarlarınızın güncel olduğundan emin olun. `ImapClient`.
+
+**Aspose.Email for Java'da performans sorunlarıyla karşılaşırsam ne olur?**  
+Kaynak kullanımını inceleyin, yapılandırmaları optimize edin ve danışın [Aspose Forum](https://forum.aspose.com/c/email/10) destek için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Java Belgeleri](https://reference.aspose.com/email/java/)

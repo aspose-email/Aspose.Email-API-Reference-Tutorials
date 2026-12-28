@@ -109,16 +109,21 @@ Khám phá thêm nhiều tính năng của Aspose.Email, chẳng hạn như lấ
 Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sự dễ dàng khi xử lý email theo chương trình!
 
 ## Phần Câu hỏi thường gặp
-1. **Máy chủ IMAP là gì?**
-   - Máy chủ IMAP (Giao thức truy cập tin nhắn Internet) lưu trữ tin nhắn email trên máy chủ trung tâm, cho phép khách hàng xem và quản lý hộp thư của họ từ xa.
-2. **Làm thế nào để khắc phục sự cố kết nối với Aspose.Email?**
-   - Đảm bảo sử dụng đúng địa chỉ máy chủ, tên người dùng và mật khẩu. Kiểm tra các sự cố mạng hoặc hạn chế tường lửa có thể chặn kết nối.
-3. **Tôi có thể sử dụng Aspose.Email cho các ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại sau thời gian dùng thử.
-4. **Aspose.Email hỗ trợ những tính năng bảo mật nào khi kết nối với máy chủ IMAP?**
-   - Nó hỗ trợ mã hóa SSL/TLS để bảo mật thông tin liên lạc với máy chủ.
-5. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và phương pháp không đồng bộ do Aspose.Email cung cấp để quản lý tài nguyên hiệu quả.
+
+**Máy chủ IMAP là gì?**  
+Máy chủ IMAP (Giao thức truy cập tin nhắn Internet) lưu trữ tin nhắn email trên máy chủ trung tâm, cho phép khách hàng xem và quản lý hộp thư của họ từ xa.
+
+**Làm thế nào để khắc phục sự cố kết nối với Aspose.Email?**  
+Đảm bảo sử dụng đúng địa chỉ máy chủ, tên người dùng và mật khẩu. Kiểm tra các sự cố mạng hoặc hạn chế tường lửa có thể chặn kết nối.
+
+**Tôi có thể sử dụng Aspose.Email cho các ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại sau thời gian dùng thử.
+
+**Aspose.Email hỗ trợ những tính năng bảo mật nào khi kết nối với máy chủ IMAP?**  
+Nó hỗ trợ mã hóa SSL/TLS để bảo mật thông tin liên lạc với máy chủ.
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và phương pháp không đồng bộ do Aspose.Email cung cấp để quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net/)

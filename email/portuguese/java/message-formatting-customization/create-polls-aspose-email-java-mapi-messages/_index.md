@@ -155,20 +155,20 @@ Pronto para aprimorar seus e-mails? Comece a implementar esses recursos poderoso
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal do Aspose.Email em Java para enquetes?**  
-   O Aspose.Email permite que você incorpore enquetes interativas em mensagens MAPI, melhorando o engajamento e os processos de tomada de decisão.
+**Qual é o uso principal do Aspose.Email em Java para enquetes?**  
+O Aspose.Email permite que você incorpore enquetes interativas em mensagens MAPI, melhorando o engajamento e os processos de tomada de decisão.
 
-2. **Posso personalizar opções de enquete além das escolhas básicas?**  
-   Sim, você pode especificar qualquer número de botões de votação personalizados ajustando o `setVotingButtons` parâmetro.
+**Posso personalizar opções de enquete além das escolhas básicas?**  
+Sim, você pode especificar qualquer número de botões de votação personalizados ajustando o `setVotingButtons` parâmetro.
 
-3. **É necessário ter uma licença para o Aspose.Email?**  
-   Embora você possa usar a avaliação gratuita, obter uma licença remove limitações e desbloqueia todos os recursos.
+**É necessário ter uma licença para o Aspose.Email?**  
+Embora você possa usar a avaliação gratuita, obter uma licença remove limitações e desbloqueia todos os recursos.
 
-4. **Como soluciono problemas ao salvar mensagens MAPI?**  
-   Verifique se o caminho do diretório de saída está correto e se você tem permissões de gravação para o local especificado.
+**Como soluciono problemas ao salvar mensagens MAPI?**  
+Verifique se o caminho do diretório de saída está correto e se você tem permissões de gravação para o local especificado.
 
-5. **Posso integrar pesquisas com outros sistemas usando o Aspose.Email?**  
-   Com certeza! Os resultados das pesquisas podem ser extraídos e integrados a plataformas de CRM ou de análise para insights mais aprofundados.
+**Posso integrar pesquisas com outros sistemas usando o Aspose.Email?**  
+Com certeza! Os resultados das pesquisas podem ser extraídos e integrados a plataformas de CRM ou de análise para insights mais aprofundados.
 
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose Email](https://reference.aspose.com/email/java/)

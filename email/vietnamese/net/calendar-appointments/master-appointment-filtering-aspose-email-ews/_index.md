@@ -148,20 +148,20 @@ Bây giờ bạn đã học cách kết nối với EWS bằng Aspose.Email cho 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để quản lý các múi giờ khác nhau khi lọc cuộc hẹn?**
-   Đảm bảo rằng `DateTime` các đối tượng được sử dụng trong truy vấn sẽ tính đến sự khác biệt về múi giờ bằng cách sử dụng định dạng UTC hoặc chuyển đổi giờ địa phương cho phù hợp.
+**Làm thế nào để quản lý các múi giờ khác nhau khi lọc cuộc hẹn?**  
+Đảm bảo rằng `DateTime` các đối tượng được sử dụng trong truy vấn sẽ tính đến sự khác biệt về múi giờ bằng cách sử dụng định dạng UTC hoặc chuyển đổi giờ địa phương cho phù hợp.
 
-2. **Tôi phải làm gì nếu gặp lỗi xác thực với EWS?**
-   Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo họ có đủ quyền để truy cập vào hộp thư và dữ liệu lịch.
+**Tôi phải làm gì nếu gặp lỗi xác thực với EWS?**  
+Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo họ có đủ quyền để truy cập vào hộp thư và dữ liệu lịch.
 
-3. **Aspose.Email có thể sử dụng với các dịch vụ email khác ngoài Exchange không?**
-   Mặc dù được thiết kế chủ yếu cho EWS, hãy kiểm tra [Tài liệu Aspose](https://reference.aspose.com/email/net/) để được hỗ trợ các dịch vụ khác.
+**Aspose.Email có thể sử dụng với các dịch vụ email khác ngoài Exchange không?**  
+Mặc dù được thiết kế chủ yếu cho EWS, hãy kiểm tra [Tài liệu Aspose](https://reference.aspose.com/email/net/) để được hỗ trợ các dịch vụ khác.
 
-4. **Làm thế nào để xử lý khối lượng lớn dữ liệu cuộc hẹn một cách hiệu quả?**
-   Triển khai các kỹ thuật phân trang hoặc xử lý hàng loạt để quản lý tài nguyên và cải thiện hiệu suất.
+**Làm thế nào để xử lý khối lượng lớn dữ liệu cuộc hẹn một cách hiệu quả?**  
+Triển khai các kỹ thuật phân trang hoặc xử lý hàng loạt để quản lý tài nguyên và cải thiện hiệu suất.
 
-5. **Có cách nào để kiểm tra bộ lọc mà không ảnh hưởng đến dữ liệu trực tiếp không?**
-   Hãy cân nhắc sử dụng hộp thư phát triển có các cuộc hẹn mẫu cho mục đích thử nghiệm.
+**Có cách nào để kiểm tra bộ lọc mà không ảnh hưởng đến dữ liệu trực tiếp không?**  
+Hãy cân nhắc sử dụng hộp thư phát triển có các cuộc hẹn mẫu cho mục đích thử nghiệm.
 
 ## Tài nguyên
 

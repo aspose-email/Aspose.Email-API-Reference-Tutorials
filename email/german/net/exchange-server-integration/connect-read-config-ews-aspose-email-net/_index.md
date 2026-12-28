@@ -173,16 +173,20 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbin
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine Bibliothek, die für die Arbeit mit E-Mail-Protokollen wie EWS, POP3 und IMAP entwickelt wurde.
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**
-   - Überprüfen Sie Ihre Anmeldeinformationen noch einmal und stellen Sie sicher, dass sie über die erforderlichen Berechtigungen verfügen.
-3. **Kann Aspose.Email mit lokalen Exchange-Servern verwendet werden?**
-   - Ja, aber stellen Sie sicher, dass der Server EWS unterstützt und dass Sie die richtigen URI-Details angeben.
-4. **Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.Email auf?**
-   - Netzwerklatenz, unsachgemäße Ressourcenverteilung und ineffiziente Datenverarbeitung können die Leistung beeinträchtigen.
-5. **Wo finde ich Support für Aspose.Email?**
-   - Besuchen Sie ihre [Support-Forum](https://forum.aspose.com/c/email/10) oder konsultieren Sie die offizielle Dokumentation.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die für die Arbeit mit E-Mail-Protokollen wie EWS, POP3 und IMAP entwickelt wurde.
+
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**  
+Überprüfen Sie Ihre Anmeldeinformationen noch einmal und stellen Sie sicher, dass sie über die erforderlichen Berechtigungen verfügen.
+
+**Kann Aspose.Email mit lokalen Exchange-Servern verwendet werden?**  
+Ja, aber stellen Sie sicher, dass der Server EWS unterstützt und dass Sie die richtigen URI-Details angeben.
+
+**Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.Email auf?**  
+Netzwerklatenz, unsachgemäße Ressourcenverteilung und ineffiziente Datenverarbeitung können die Leistung beeinträchtigen.
+
+**Wo finde ich Support für Aspose.Email?**  
+Besuchen Sie ihre [Support-Forum](https://forum.aspose.com/c/email/10) oder konsultieren Sie die offizielle Dokumentation.
 
 ## Ressourcen
 

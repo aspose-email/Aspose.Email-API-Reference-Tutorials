@@ -115,16 +115,22 @@ In this tutorial, you've learned how to create Outlook MSG files with RTF bodies
 As next steps, explore additional features of Aspose.Email, such as reading and modifying existing MSG files or integrating with other systems like SharePoint or databases.
 Try implementing this solution in your projects to streamline email handling processes!
 ## FAQ Section
-1. **Can I use Aspose.Email for free?**
-   - Yes, you can download a temporary license to explore its full features without limitations.
-2. **How do I handle attachments when creating MSG files?**
-   - Use the `Attachments` property of `MailMessage` to add any necessary attachments before converting it to `MapiMessage`.
-3. **Is Aspose.Email compatible with .NET Core and .NET 5/6?**
-   - Yes, Aspose.Email is fully compatible with modern .NET versions.
-4. **What are the file size limitations for MSG files?**
-   - MSG files can be quite large, but practical limits depend on the email content and attachments.
-5. **Can I convert MSG files back to HTML?**
-   - Yes, you can use Aspose.Email's methods to read MSG files and extract their HTML body content.
+
+**Can I use Aspose.Email for free?**  
+Yes, you can download a temporary license to explore its full features without limitations.
+
+**How do I handle attachments when creating MSG files?**  
+Use the `Attachments` property of `MailMessage` to add any necessary attachments before converting it to `MapiMessage`.
+
+**Is Aspose.Email compatible with .NET Core and .NET 5/6?**  
+Yes, Aspose.Email is fully compatible with modern .NET versions.
+
+**What are the file size limitations for MSG files?**  
+MSG files can be quite large, but practical limits depend on the email content and attachments.
+
+**Can I convert MSG files back to HTML?**  
+Yes, you can use Aspose.Email's methods to read MSG files and extract their HTML body content.
+
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)
 - [Download Aspose.Email for .NET](https://releases.aspose.com/email/net/)

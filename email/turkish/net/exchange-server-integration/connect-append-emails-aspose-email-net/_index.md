@@ -164,16 +164,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak bir IMAP sunucusuna nasıl bağla
 Aspose.Email'in özelliklerini keşfetmeye devam etmek için sunuculardan e-postaları getirme ve işleme gibi ek işlevlere göz atmayı düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Email'i kullanmak için ön koşullar nelerdir?**
-   - Temel C# bilgisine ve .NET geliştirme ortamına sahip olmanız gerekiyor.
-2. **Aspose.Email için lisans nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Geçici lisans satın almak veya talep etmek.
-3. **Aspose.Email'i POP3 gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Email POP3 ve SMTP dahil olmak üzere çeşitli protokolleri destekler.
-4. **Bağlantı sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Ağ ayarlarınızı doğrulayın ve IMAP sunucusunun 993 numaralı bağlantı noktasında erişilebilir olduğundan emin olun.
-5. **Aspose.Email ile büyük hacimli e-postaları nasıl yönetebilirim?**
-   - En iyi performans için toplu işleme ve verimli kaynak yönetimini göz önünde bulundurun.
+
+**Aspose.Email'i kullanmak için ön koşullar nelerdir?**  
+Temel C# bilgisine ve .NET geliştirme ortamına sahip olmanız gerekiyor.
+
+**Aspose.Email için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Geçici lisans satın almak veya talep etmek.
+
+**Aspose.Email'i POP3 gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Email POP3 ve SMTP dahil olmak üzere çeşitli protokolleri destekler.
+
+**Bağlantı sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Ağ ayarlarınızı doğrulayın ve IMAP sunucusunun 993 numaralı bağlantı noktasında erişilebilir olduğundan emin olun.
+
+**Aspose.Email ile büyük hacimli e-postaları nasıl yönetebilirim?**  
+En iyi performans için toplu işleme ve verimli kaynak yönetimini göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)

@@ -127,20 +127,20 @@ Próbáld ki ezeket a technikákat a projektjeidben, és oszd meg a tapasztalata
 
 ## GYIK szekció
 
-1. **Mi az a PST fájl?**
-   - A Microsoft Outlook egy PST (Personal Storage Table) fájlt használ e-mailek, naptári események és egyéb elemek helyi tárolására a felhasználó számítógépén.
+**Mi az a PST fájl?**  
+A Microsoft Outlook egy PST (Personal Storage Table) fájlt használ e-mailek, naptári események és egyéb elemek helyi tárolására a felhasználó számítógépén.
 
-2. **Létrehozhatok beágyazott mappákat a PST fájlon belül?**
-   - Igen, a mappahierarchia több szintjét is meghatározhatja karakterlánc-jelöléssel, ahogy az ebben az oktatóanyagban is látható.
+**Létrehozhatok beágyazott mappákat a PST fájlon belül?**  
+Igen, a mappahierarchia több szintjét is meghatározhatja karakterlánc-jelöléssel, ahogy az ebben az oktatóanyagban is látható.
 
-3. **Ingyenes az Aspose.Email .NET-hez?**
-   - Az Aspose.Email ingyenes próbaverziót kínál korlátozott funkciókkal. A teljes hozzáféréshez licencet kell vásárolnia, vagy ideigleneset kell kérnie.
+**Ingyenes az Aspose.Email .NET-hez?**  
+Az Aspose.Email ingyenes próbaverziót kínál korlátozott funkciókkal. A teljes hozzáféréshez licencet kell vásárolnia, vagy ideigleneset kell kérnie.
 
-4. **Hogyan biztosíthatom az adatok integritását PST fájlok létrehozásakor?**
-   - A kivételeket mindig megfelelően kezelje, és a műveletek előtt ellenőrizze az elérési utakat. Az erőforrásokat a következő használatával semmisítse meg: `Dispose()` módszer.
+**Hogyan biztosíthatom az adatok integritását PST fájlok létrehozásakor?**  
+A kivételeket mindig megfelelően kezelje, és a műveletek előtt ellenőrizze az elérési utakat. Az erőforrásokat a következő használatával semmisítse meg: `Dispose()` módszer.
 
-5. **Használható az Aspose.Email webes alkalmazásokban?**
-   - Igen, úgy tervezték, hogy zökkenőmentesen működjön különféle .NET környezetekben, beleértve a webes alkalmazásokat is.
+**Használható az Aspose.Email webes alkalmazásokban?**  
+Igen, úgy tervezték, hogy zökkenőmentesen működjön különféle .NET környezetekben, beleértve a webes alkalmazásokat is.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

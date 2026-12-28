@@ -167,11 +167,15 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách triển khai Google
 Lặn sâu hơn bằng cách truy cập [Tài liệu Aspose](https://reference.aspose.com/email/net/) để mở khóa nhiều công dụng tiềm năng và tính năng nâng cao hơn. Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện giúp đơn giản hóa việc quản lý email trong các ứng dụng .NET, cung cấp khả năng tích hợp liền mạch với nhiều giao thức và dịch vụ email khác nhau.
-2. **Tôi phải xử lý mã thông báo truy cập đã hết hạn như thế nào?**
-   - Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới mà không cần xác thực lại người dùng.
-3. **Thiết lập này có thể sử dụng cho các tài khoản không phải Gmail không?**
-   - Có, tuy nhiên bạn cần đảm bảo khả năng tương thích bằng cách cấu hình thông tin xác thực OAuth phù hợp với các nhà cung cấp email khác.
-4. **Những vấn đề thường gặp với Google OAuth trong .NET là gì?**
-   - Những thách thức thường gặp bao gồm cấu hình máy khách không chính xác và xử lý hết hạn mã thông báo.
+
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện giúp đơn giản hóa việc quản lý email trong các ứng dụng .NET, cung cấp khả năng tích hợp liền mạch với nhiều giao thức và dịch vụ email khác nhau.
+
+**Tôi phải xử lý mã thông báo truy cập đã hết hạn như thế nào?**  
+Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới mà không cần xác thực lại người dùng.
+
+**Thiết lập này có thể sử dụng cho các tài khoản không phải Gmail không?**  
+Có, tuy nhiên bạn cần đảm bảo khả năng tương thích bằng cách cấu hình thông tin xác thực OAuth phù hợp với các nhà cung cấp email khác.
+
+**Những vấn đề thường gặp với Google OAuth trong .NET là gì?**  
+Những thách thức thường gặp bao gồm cấu hình máy khách không chính xác và xử lý hết hạn mã thông báo.

@@ -142,16 +142,21 @@ Ahora domina la configuración de un cliente SMTP y el reenvío de correos elect
 ¿Listo para implementar estas soluciones? ¡Empieza por configurar tu entorno y explora las posibilidades de Aspose.Email!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza SMTP en las configuraciones de correo electrónico?**
-   - SMTP (Protocolo simple de transferencia de correo) se utiliza para enviar correos electrónicos a través de redes, lo que garantiza una entrega segura del remitente al receptor.
-2. **¿Cómo puedo solucionar problemas de autenticación con Aspose.Email?**
-   - Verifique que su nombre de usuario y contraseña sean correctos. Verifique si el servidor requiere opciones de seguridad o puertos específicos.
-3. **¿Puede Aspose.Email gestionar archivos adjuntos en mensajes reenviados?**
-   - Sí, Aspose.Email admite la gestión de archivos adjuntos de correo electrónico sin problemas durante las operaciones de reenvío.
-4. **¿Cuál es el papel de SecurityOptions.SSLExplicit en la configuración SMTP?**
-   - Especifica que el cifrado SSL debe ser iniciado explícitamente por el cliente, lo que garantiza una comunicación segura con el servidor.
-5. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal de acceso extendido sin limitaciones de evaluación.
+
+**¿Para qué se utiliza SMTP en las configuraciones de correo electrónico?**  
+SMTP (Protocolo simple de transferencia de correo) se utiliza para enviar correos electrónicos a través de redes, lo que garantiza una entrega segura del remitente al receptor.
+
+**¿Cómo puedo solucionar problemas de autenticación con Aspose.Email?**  
+Verifique que su nombre de usuario y contraseña sean correctos. Verifique si el servidor requiere opciones de seguridad o puertos específicos.
+
+**¿Puede Aspose.Email gestionar archivos adjuntos en mensajes reenviados?**  
+Sí, Aspose.Email admite la gestión de archivos adjuntos de correo electrónico sin problemas durante las operaciones de reenvío.
+
+**¿Cuál es el papel de SecurityOptions.SSLExplicit en la configuración SMTP?**  
+Especifica que el cifrado SSL debe ser iniciado explícitamente por el cliente, lo que garantiza una comunicación segura con el servidor.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal de acceso extendido sin limitaciones de evaluación.
 
 ## Recursos
 - **Documentación**: [Referencia de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)

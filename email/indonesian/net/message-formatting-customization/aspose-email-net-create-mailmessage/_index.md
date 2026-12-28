@@ -151,20 +151,20 @@ Langkah selanjutnya dapat mencakup penjelajahan konfigurasi pesan email tingkat 
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani pengecualian saat mengonfigurasi MailMessage?**
-- Gunakan blok try-catch di sekitar operasi kritis dan catat kesalahan untuk analisis.
+**Q1: Bagaimana cara menangani pengecualian saat mengonfigurasi MailMessage?**  
+Gunakan blok try-catch di sekitar operasi kritis dan catat kesalahan untuk analisis.
 
-**Q2: Dapatkah Aspose.Email digunakan dalam lingkungan multi-threaded?**
-- Ya, pastikan keamanan thread dengan mengelola sumber daya bersama secara tepat.
+**Q2: Dapatkah Aspose.Email digunakan dalam lingkungan multi-threaded?**  
+Ya, pastikan keamanan thread dengan mengelola sumber daya bersama secara tepat.
 
-**Q3: Bagaimana jika alamat email saya dibuat secara dinamis?**
-- Validasi alamat yang diambil secara dinamis sebelum menambahkannya ke properti MailMessage.
+**Q3: Bagaimana jika alamat email saya dibuat secara dinamis?**  
+Validasi alamat yang diambil secara dinamis sebelum menambahkannya ke properti MailMessage.
 
-**Q4: Bagaimana cara menyesuaikan baris subjek atau isi email?**
-- Menggunakan `message.Subject` Dan `message.Body` properti untuk mengatur konten khusus.
+**Q4: Bagaimana cara menyesuaikan baris subjek atau isi email?**  
+Menggunakan `message.Subject` Dan `message.Body` properti untuk mengatur konten khusus.
 
-**Q5: Apakah ada batasan jumlah penerima di kolom Kepada, CC, atau BCC?**
-- Meskipun Aspose.Email tidak memberlakukan batasan yang ketat, pertimbangkan pembatasan server saat mengirim email massal.
+**Q5: Apakah ada batasan jumlah penerima di kolom Kepada, CC, atau BCC?**  
+Meskipun Aspose.Email tidak memberlakukan batasan yang ketat, pertimbangkan pembatasan server saat mengirim email massal.
 
 ## Sumber daya
 

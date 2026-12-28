@@ -155,25 +155,20 @@ Pronti ad approfondire? Provate a implementare questa soluzione in un ambiente d
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Email per .NET?**
-   
-   Aspose.Email per .NET fornisce strumenti efficaci per l'elaborazione e la gestione della posta elettronica, inclusa la connessione ai server Microsoft Exchange.
+**A cosa serve Aspose.Email per .NET?**  
+Aspose.Email per .NET fornisce strumenti efficaci per l'elaborazione e la gestione della posta elettronica, inclusa la connessione ai server Microsoft Exchange.
 
-2. **Come gestire gli errori di autenticazione durante la connessione a EWS?**
-   
-   Assicurati che le tue credenziali siano corrette e che l'URL del server corrisponda alle impostazioni del tuo ambiente.
+**Come gestire gli errori di autenticazione durante la connessione a EWS?**  
+Assicurati che le tue credenziali siano corrette e che l'URL del server corrisponda alle impostazioni del tuo ambiente.
 
-3. **Posso usare questo tutorial con qualsiasi versione di .NET?**
-   
-   Sì, a patto che si utilizzi una versione compatibile (ad esempio, .NET Framework 4.x o versione successiva, .NET Core/5+/6+).
+**Posso usare questo tutorial con qualsiasi versione di .NET?**  
+Sì, a patto che si utilizzi una versione compatibile (ad esempio, .NET Framework 4.x o versione successiva, .NET Core/5+/6+).
 
-4. **Cosa devo fare se l'aggiornamento della lista di distribuzione non riesce?**
-   
-   Controllare che il `ChangeKey` sia aggiornato e valido prima di apportare modifiche.
+**Cosa devo fare se l'aggiornamento della lista di distribuzione non riesce?**  
+Controllare che il `ChangeKey` sia aggiornato e valido prima di apportare modifiche.
 
-5. **Come posso ottenere supporto per i problemi relativi ad Aspose.Email?**
-   
-   Visita il loro [forum di supporto](https://forum.aspose.com/c/email/10) per ricevere assistenza per qualsiasi problema tu riscontri.
+**Come posso ottenere supporto per i problemi relativi ad Aspose.Email?**  
+Visita il loro [forum di supporto](https://forum.aspose.com/c/email/10) per ricevere assistenza per qualsiasi problema tu riscontri.
 
 ## Risorse
 

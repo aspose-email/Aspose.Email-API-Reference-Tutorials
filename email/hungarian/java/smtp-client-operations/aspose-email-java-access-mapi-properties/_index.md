@@ -189,13 +189,17 @@ Az oktatóanyag követésével megtanultad, hogyan érheted el és kezelheted ha
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg a hiányzó tulajdonságokkal kapcsolatos hibákat?**
-   - Győződjön meg arról, hogy az MSG fájl nem sérült, és hogy a megfelelő tulajdonságcímkéket használja.
-2. **Az Aspose.Email hatékonyan tudja kezelni a nagyméretű mellékleteket?**
-   - Igen, de a teljesítmény optimalizálása érdekében érdemes lehet darabokban feldolgozni.
-3. **Milyen gyakori problémák vannak az e-mail automatizálással?**
-   - Különböző e-mail formátumok kezelése és az adatok integritásának biztosítása a manipuláció során.
-4. **Van támogatás nem Microsoft e-mail kliensekhez?**
-   - Az Aspose.Email elsősorban a Microsoft Outlook MSG fájljaira összpontosít.
-5. **Hogyan tudom ezt integrálni a meglévő rendszerekbe?**
-   - Használjon API-kat a CRM-hez vagy más platformokhoz való csatlakozáshoz, kihasználva a Java integrációs képességeit.
+**Hogyan oldhatom meg a hiányzó tulajdonságokkal kapcsolatos hibákat?**  
+Győződjön meg arról, hogy az MSG fájl nem sérült, és hogy a megfelelő tulajdonságcímkéket használja.
+
+**Az Aspose.Email hatékonyan tudja kezelni a nagyméretű mellékleteket?**  
+Igen, de a teljesítmény optimalizálása érdekében érdemes lehet darabokban feldolgozni.
+
+**Milyen gyakori problémák vannak az e-mail automatizálással?**  
+Különböző e-mail formátumok kezelése és az adatok integritásának biztosítása a manipuláció során.
+
+**Van támogatás nem Microsoft e-mail kliensekhez?**  
+Az Aspose.Email elsősorban a Microsoft Outlook MSG fájljaira összpontosít.
+
+**Hogyan tudom ezt integrálni a meglévő rendszerekbe?**  
+Használjon API-kat a CRM-hez vagy más platformokhoz való csatlakozáshoz, kihasználva a Java integrációs képességeit.

@@ -165,16 +165,20 @@ Siap untuk menghadapi tantangan? Kunjungi [Dokumentasi Aspose](https://reference
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi saat menginisialisasi klien Exchange?**
-   - Periksa kembali URL server, nama pengguna, kata sandi, dan kredensial domain Anda.
-2. **Apa yang harus saya lakukan jika `ListMessages` mengembalikan koleksi kosong?**
-   - Verifikasi bahwa Anda memiliki akses ke kotak surat yang ditentukan dan periksa apakah ada masalah jaringan.
-3. **Bisakah saya menyimpan pesan dalam format selain EML?**
-   - Ya, Aspose.Email mendukung penyimpanan pesan dalam berbagai format seperti MSG, MHTML, dll.
-4. **Bagaimana saya dapat meningkatkan kinerja saat memproses sejumlah besar email?**
-   - Terapkan pemrosesan batch dan pertimbangkan operasi asinkron untuk meningkatkan efisiensi.
-5. **Di mana saya dapat menemukan sumber daya tambahan untuk pemecahan masalah?**
-   - Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat dan saran ahli.
+**Bagaimana cara menangani kesalahan autentikasi saat menginisialisasi klien Exchange?**  
+Periksa kembali URL server, nama pengguna, kata sandi, dan kredensial domain Anda.
+
+**Apa yang harus saya lakukan jika `ListMessages` mengembalikan koleksi kosong?**  
+Verifikasi bahwa Anda memiliki akses ke kotak surat yang ditentukan dan periksa apakah ada masalah jaringan.
+
+**Bisakah saya menyimpan pesan dalam format selain EML?**  
+Ya, Aspose.Email mendukung penyimpanan pesan dalam berbagai format seperti MSG, MHTML, dll.
+
+**Bagaimana saya dapat meningkatkan kinerja saat memproses sejumlah besar email?**  
+Terapkan pemrosesan batch dan pertimbangkan operasi asinkron untuk meningkatkan efisiensi.
+
+**Di mana saya dapat menemukan sumber daya tambahan untuk pemecahan masalah?**  
+Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat dan saran ahli.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)

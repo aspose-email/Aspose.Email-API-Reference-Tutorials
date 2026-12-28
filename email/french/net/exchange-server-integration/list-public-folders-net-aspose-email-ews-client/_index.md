@@ -150,16 +150,21 @@ Prêt à mettre en œuvre ces solutions ? Testez le code sur votre système et 
 ## Section FAQ
 
 ### Questions courantes
-1. **Qu'est-ce qu'EWS et pourquoi l'utiliser avec Aspose.Email ?**
-   - Exchange Web Services (EWS) est un protocole basé sur SOAP permettant aux développeurs d'interagir avec les boîtes aux lettres Microsoft Exchange.
-2. **Puis-je répertorier les sous-dossiers dans les dossiers publics ?**
-   - Oui, explorez le contenu de chaque dossier à l’aide de méthodes récursives ou en spécifiant l’URI du dossier parent.
-3. **Que dois-je faire si ma connexion à EWS échoue ?**
-   - Vérifiez les identifiants et la connectivité réseau. Vérifiez les règles de pare-feu affectant l'accès au serveur Exchange.
-4. **Comment puis-je gérer efficacement un grand nombre de dossiers ?**
-   - Implémentez la pagination dans votre logique de récupération pour une meilleure gestion des ressources.
-5. **Existe-t-il d’autres moyens d’interagir avec les e-mails à l’aide d’Aspose.Email ?**
-   - Oui, explorez les fonctionnalités telles que l'envoi et la réception d'e-mails et les tâches de gestion complexes disponibles via la bibliothèque.
+
+**Qu'est-ce qu'EWS et pourquoi l'utiliser avec Aspose.Email ?**  
+Exchange Web Services (EWS) est un protocole basé sur SOAP permettant aux développeurs d'interagir avec les boîtes aux lettres Microsoft Exchange.
+
+**Puis-je répertorier les sous-dossiers dans les dossiers publics ?**  
+Oui, explorez le contenu de chaque dossier à l’aide de méthodes récursives ou en spécifiant l’URI du dossier parent.
+
+**Que dois-je faire si ma connexion à EWS échoue ?**  
+Vérifiez les identifiants et la connectivité réseau. Vérifiez les règles de pare-feu affectant l'accès au serveur Exchange.
+
+**Comment puis-je gérer efficacement un grand nombre de dossiers ?**  
+Implémentez la pagination dans votre logique de récupération pour une meilleure gestion des ressources.
+
+**Existe-t-il d’autres moyens d’interagir avec les e-mails à l’aide d’Aspose.Email ?**  
+Oui, explorez les fonctionnalités telles que l'envoi et la réception d'e-mails et les tâches de gestion complexes disponibles via la bibliothèque.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

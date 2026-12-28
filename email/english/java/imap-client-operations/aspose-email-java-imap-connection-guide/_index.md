@@ -146,16 +146,21 @@ You've now learned how to connect to an IMAP server using Aspose.Email for Java.
 
 ## FAQ Section
 ### Common Questions about Connecting to an IMAP Server with Java
-1. **What is the best way to handle connection failures?**
-   - Implement retry logic and log detailed error messages for troubleshooting.
-2. **Can I use Aspose.Email for Java in a commercial application?**
-   - Yes, but you must obtain a valid license from [Aspose's purchase page](https://purchase.aspose.com/buy).
-3. **How do I handle large volumes of emails efficiently?**
-   - Use batch processing and asynchronous operations to manage load effectively.
-4. **What security measures should I consider when connecting to an IMAP server?**
-   - Always use SSL/TLS for encryption, and follow best practices for credential management.
-5. **Is it possible to integrate Aspose.Email with other Java frameworks?**
-   - Yes, you can seamlessly integrate it with frameworks like Spring or Hibernate for enhanced functionality.
+
+**What is the best way to handle connection failures?**  
+Implement retry logic and log detailed error messages for troubleshooting.
+
+**Can I use Aspose.Email for Java in a commercial application?**  
+Yes, but you must obtain a valid license from [Aspose's purchase page](https://purchase.aspose.com/buy).
+
+**How do I handle large volumes of emails efficiently?**  
+Use batch processing and asynchronous operations to manage load effectively.
+
+**What security measures should I consider when connecting to an IMAP server?**  
+Always use SSL/TLS for encryption, and follow best practices for credential management.
+
+**Is it possible to integrate Aspose.Email with other Java frameworks?**  
+Yes, you can seamlessly integrate it with frameworks like Spring or Hibernate for enhanced functionality.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/java/)

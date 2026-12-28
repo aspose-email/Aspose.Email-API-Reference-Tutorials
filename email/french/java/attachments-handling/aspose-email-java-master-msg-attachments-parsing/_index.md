@@ -254,18 +254,6 @@ Pour optimiser les performances lors de l'utilisation d'Aspose.Email :
 - **Problème :** La conversion de MSG en EML perd le formatage.  
   **Solution :** Utilisez la dernière version d'Aspose.Email et évitez de modifier l'objet message avant d'appeler `save`.
 
-## Section FAQ
-1. **Qu'est‑ce qu'Aspose.Email pour Java ?**  
-   - Une bibliothèque qui vous permet de travailler avec des formats d'e‑mail comme MSG et EML dans les applications Java.  
-2. **Comment installer Aspose.Email avec Maven ?**  
-   - Ajoutez la dépendance spécifiée à votre `pom.xml`.  
-3. **Puis‑je analyser les pièces jointes des e‑mails sans les enregistrer localement ?**  
-   - Oui, vous pouvez traiter les pièces jointes directement en mémoire.  
-4. **Est‑il possible d'intégrer plusieurs messages dans un même e‑mail ?**  
-   - Absolument ! Vous pouvez ajouter autant de messages intégrés que nécessaire.  
-5. **Que faire si mon message intégré ne s'affiche pas correctement ?**  
-   - Assurez‑vous que la pièce jointe est ajoutée correctement et vérifiez d'éventuels problèmes de formatage.
-
 ## Questions fréquemment posées
 
 **Q : Comment charger un fichier MSG avec Aspose.Email pour Java ?**  
@@ -282,6 +270,21 @@ R : Une licence valide est requise pour une utilisation en production ; un essai
 
 **Q : Existe‑t‑il des pièges courants lors de la lecture de messages intégrés ?**  
 R : Assurez‑vous de référencer le bon index de pièce jointe et vérifiez que le contenu intégré est un fichier MSG valide.
+
+**Q: Qu'est‑ce qu'Aspose.Email pour Java ?**  
+R: Une bibliothèque qui vous permet de travailler avec des formats d'e‑mail comme MSG et EML dans les applications Java.  
+
+**Q: Comment installer Aspose.Email avec Maven ?**  
+R: Ajoutez la dépendance spécifiée à votre `pom.xml`.  
+
+**Q: Puis‑je analyser les pièces jointes des e‑mails sans les enregistrer localement ?**  
+R: Oui, vous pouvez traiter les pièces jointes directement en mémoire.  
+
+**Q: Est‑il possible d'intégrer plusieurs messages dans un même e‑mail ?**  
+R: Absolument ! Vous pouvez ajouter autant de messages intégrés que nécessaire.  
+
+**Q: Que faire si mon message intégré ne s'affiche pas correctement ?**  
+R: Assurez‑vous que la pièce jointe est ajoutée correctement et vérifiez d'éventuels problèmes de formatage.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/java/)  

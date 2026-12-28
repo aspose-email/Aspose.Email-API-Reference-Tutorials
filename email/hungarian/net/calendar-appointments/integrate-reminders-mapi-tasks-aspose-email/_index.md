@@ -109,20 +109,21 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá emlékeztető inform
 Fedezze fel az Aspose.Email for .NET további funkcióit, és fontolja meg más rendszerekkel való integrálását az átfogó e-mail-automatizálási megoldások érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan állíthatok be emlékeztetőt egy adott időpontra?**
-- Állítsa be a `ReminderTime` a kívánt értesítési időpontra.
 
-**2. kérdés: Letilthatom az emlékeztetőket a beállításuk után?**
-- Igen, egyszerűen beállítható `ReminderSet` hamisnak.
+**1. kérdés: Hogyan állíthatok be emlékeztetőt egy adott időpontra?**  
+Állítsa be a `ReminderTime` a kívánt értesítési időpontra.
 
-**3. kérdés: Milyen gyakori hibák fordulnak elő az Aspose.Email használatakor?**
-- Gyakori problémák közé tartoznak a helytelen könyvtárelérési utak és az inkompatibilis függvénytár-verziók.
+**2. kérdés: Letilthatom az emlékeztetőket a beállításuk után?**  
+Igen, egyszerűen beállítható `ReminderSet` hamisnak.
 
-**4. kérdés: Hogyan integrálhatom ezt más rendszerekkel?**
-- Használd az Aspose.Email API-ját a különféle e-mail kliensekhez és szolgáltatásokhoz való csatlakozáshoz.
+**3. kérdés: Milyen gyakori hibák fordulnak elő az Aspose.Email használatakor?**  
+Gyakori problémák közé tartoznak a helytelen könyvtárelérési utak és az inkompatibilis függvénytár-verziók.
 
-**5. kérdés: Vannak-e korlátozások az emlékeztetők számára vonatkozóan?**
-- Nincsenek konkrét korlátozások, de biztosítsa a hatékony memóriakezelést.
+**4. kérdés: Hogyan integrálhatom ezt más rendszerekkel?**  
+Használd az Aspose.Email API-ját a különféle e-mail kliensekhez és szolgáltatásokhoz való csatlakozáshoz.
+
+**5. kérdés: Vannak-e korlátozások az emlékeztetők számára vonatkozóan?**  
+Nincsenek konkrét korlátozások, de biztosítsa a hatékony memóriakezelést.
 
 ## Erőforrás
 További információkért és forrásokért látogasson el ide:

@@ -109,16 +109,21 @@ Esplora altre funzionalità di Aspose.Email, come il recupero di email o la gest
 Prova a implementare questa soluzione nel tuo prossimo progetto e scopri la semplicità di gestione delle email a livello di programmazione!
 
 ## Sezione FAQ
-1. **Che cos'è un server IMAP?**
-   - Un server IMAP (Internet Message Access Protocol) archivia i messaggi di posta elettronica su un server centrale, consentendo ai clienti di visualizzare e gestire le proprie caselle di posta in remoto.
-2. **Come posso risolvere i problemi di connessione con Aspose.Email?**
-   - Assicurati di utilizzare l'indirizzo del server, il nome utente e la password corretti. Verifica la presenza di problemi di rete o restrizioni del firewall che potrebbero bloccare le connessioni.
-3. **Posso utilizzare Aspose.Email per applicazioni commerciali?**
-   - Sì, ma per un utilizzo commerciale oltre il periodo di prova sarà necessario acquistare una licenza.
-4. **Quali funzionalità di sicurezza supporta Aspose.Email quando si connette ai server IMAP?**
-   - Supporta la crittografia SSL/TLS per proteggere le comunicazioni con il server.
-5. **Come posso gestire in modo efficiente grandi volumi di email?**
-   - Utilizzare l'elaborazione batch e i metodi asincroni forniti da Aspose.Email per gestire le risorse in modo efficace.
+
+**Che cos'è un server IMAP?**  
+Un server IMAP (Internet Message Access Protocol) archivia i messaggi di posta elettronica su un server centrale, consentendo ai clienti di visualizzare e gestire le proprie caselle di posta in remoto.
+
+**Come posso risolvere i problemi di connessione con Aspose.Email?**  
+Assicurati di utilizzare l'indirizzo del server, il nome utente e la password corretti. Verifica la presenza di problemi di rete o restrizioni del firewall che potrebbero bloccare le connessioni.
+
+**Posso utilizzare Aspose.Email per applicazioni commerciali?**  
+Sì, ma per un utilizzo commerciale oltre il periodo di prova sarà necessario acquistare una licenza.
+
+**Quali funzionalità di sicurezza supporta Aspose.Email quando si connette ai server IMAP?**  
+Supporta la crittografia SSL/TLS per proteggere le comunicazioni con il server.
+
+**Come posso gestire in modo efficiente grandi volumi di email?**  
+Utilizzare l'elaborazione batch e i metodi asincroni forniti da Aspose.Email per gestire le risorse in modo efficace.
 
 ## Risorse
 - [Aspose.Email per la documentazione .NET](https://reference.aspose.com/email/net/)

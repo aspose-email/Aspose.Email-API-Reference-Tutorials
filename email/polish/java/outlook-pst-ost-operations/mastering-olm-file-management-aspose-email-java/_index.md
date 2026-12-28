@@ -165,20 +165,20 @@ Gotowy, aby wykorzystać swoje umiejętności w praktyce? Zanurz się głębiej 
 
 ## Sekcja FAQ
 
-1. **Czym jest przechowywanie OLM w programie Outlook?**
-   - Pliki OLM to pliki przechowywania danych offline używane przez program Microsoft Outlook do archiwizacji danych e-mail.
+**Czym jest przechowywanie OLM w programie Outlook?**  
+Pliki OLM to pliki przechowywania danych offline używane przez program Microsoft Outlook do archiwizacji danych e-mail.
 
-2. **Czy mogę używać Aspose.Email Java z innymi formatami plików?**
-   - Tak, Aspose.Email obsługuje szeroką gamę formatów poczty e-mail i kalendarzy wykraczających poza OLM.
+**Czy mogę używać Aspose.Email Java z innymi formatami plików?**  
+Tak, Aspose.Email obsługuje szeroką gamę formatów poczty e-mail i kalendarzy wykraczających poza OLM.
 
-3. **Jak wydajnie obsługiwać duże pliki OLM?**
-   - Rozważ przetwarzanie wiadomości e-mail w partiach, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Jak wydajnie obsługiwać duże pliki OLM?**  
+Rozważ przetwarzanie wiadomości e-mail w partiach, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-4. **Czy Aspose.Email Java obsługuje dostęp wielowątkowy?**
-   - Chociaż Aspose.Email jest bezpieczny pod względem wątków, należy odpowiednio zarządzać równoczesnym dostępem do współdzielonych zasobów.
+**Czy Aspose.Email Java obsługuje dostęp wielowątkowy?**  
+Chociaż Aspose.Email jest bezpieczny pod względem wątków, należy odpowiednio zarządzać równoczesnym dostępem do współdzielonych zasobów.
 
-5. **Czy mogę dostosować proces pobierania hierarchii folderów?**
-   - Tak, rozszerz i zmodyfikuj `OlmFolder` zajęcia w zależności od potrzeb, aby spełnić konkretne wymagania.
+**Czy mogę dostosować proces pobierania hierarchii folderów?**  
+Tak, rozszerz i zmodyfikuj `OlmFolder` zajęcia w zależności od potrzeb, aby spełnić konkretne wymagania.
 
 ## Zasoby
 

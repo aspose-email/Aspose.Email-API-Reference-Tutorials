@@ -157,16 +157,20 @@ Gotowy podjąć wyzwanie? Zacznij wdrażać już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak sobie radzić z przekroczeniem limitu czasu połączenia IMAP?**
-   - Zwiększ ustawienia limitu czasu w `ImapClient` jeśli to konieczne.
-2. **Czy mogę używać Aspose.Email do przetwarzania poczty elektronicznej na dużą skalę?**
-   - Tak, ale należy wziąć pod uwagę optymalizację wydajności i praktyki zarządzania pamięcią.
-3. **Czy istnieje sposób na filtrowanie wiadomości e-mail według tematu lub nadawcy za pomocą Aspose.Email?**
-   - Użyj dostępnych metod kryteriów wyszukiwania `ImapClient` do filtrowania.
-4. **Jak radzić sobie z błędami uzgadniania SSL/TLS?**
-   - Upewnij się, że Twój serwer obsługuje wymagane protokoły i sprawdź ważność certyfikatu bezpieczeństwa.
-5. **Jakie są najczęstsze powody nieudanych uwierzytelnień na serwerach IMAP?**
-   - Nieprawidłowe dane uwierzytelniające lub ustawienia konta wymagające podania hasła specyficznego dla aplikacji mogą być przyczyną awarii.
+**Jak sobie radzić z przekroczeniem limitu czasu połączenia IMAP?**  
+Zwiększ ustawienia limitu czasu w `ImapClient` jeśli to konieczne.
+
+**Czy mogę używać Aspose.Email do przetwarzania poczty elektronicznej na dużą skalę?**  
+Tak, ale należy wziąć pod uwagę optymalizację wydajności i praktyki zarządzania pamięcią.
+
+**Czy istnieje sposób na filtrowanie wiadomości e-mail według tematu lub nadawcy za pomocą Aspose.Email?**  
+Użyj dostępnych metod kryteriów wyszukiwania `ImapClient` do filtrowania.
+
+**Jak radzić sobie z błędami uzgadniania SSL/TLS?**  
+Upewnij się, że Twój serwer obsługuje wymagane protokoły i sprawdź ważność certyfikatu bezpieczeństwa.
+
+**Jakie są najczęstsze powody nieudanych uwierzytelnień na serwerach IMAP?**  
+Nieprawidłowe dane uwierzytelniające lub ustawienia konta wymagające podania hasła specyficznego dla aplikacji mogą być przyczyną awarii.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)

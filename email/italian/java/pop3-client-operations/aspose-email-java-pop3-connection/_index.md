@@ -97,16 +97,22 @@ Ora sai come connetterti ai server POP3 utilizzando diverse configurazioni con A
 - Si consiglia di integrare questa configurazione in applicazioni più grandi per la gestione automatizzata della posta elettronica.
 **Invito all'azione:** Implementa queste soluzioni nei tuoi progetti oggi stesso e ottimizza la connettività della tua posta elettronica!
 ## Sezione FAQ
-1. **Come gestire gli errori di autenticazione con i server POP3?**
-   - Assicurarsi che le credenziali fornite siano corrette e che dispongano delle autorizzazioni necessarie.
-2. **Cosa succede se il mio server utilizza una porta non standard per le connessioni SSL?**
-   - Specificare la porta corretta utilizzando `client.setPort(portNumber);`.
-3. **Aspose.Email può essere utilizzato nelle applicazioni web?**
-   - Sì, può essere integrato in servlet o in qualsiasi applicazione web basata su Java.
-4. **Come posso risolvere i problemi di autenticazione proxy con Aspose.Email?**
-   - Configurare le impostazioni proxy per includere le credenziali, se richiesto dalla configurazione di rete.
-5. **Quali sono alcune alternative per gestire le email in Java?**
-   - Si consiglia di utilizzare JavaMail API o altre librerie come Apache Commons Email, anche se Aspose.Email offre funzionalità e supporto avanzati.
+
+**Come gestire gli errori di autenticazione con i server POP3?**  
+Assicurarsi che le credenziali fornite siano corrette e che dispongano delle autorizzazioni necessarie.
+
+**Cosa succede se il mio server utilizza una porta non standard per le connessioni SSL?**  
+Specificare la porta corretta utilizzando `client.setPort(portNumber);`.
+
+**Aspose.Email può essere utilizzato nelle applicazioni web?**  
+Sì, può essere integrato in servlet o in qualsiasi applicazione web basata su Java.
+
+**Come posso risolvere i problemi di autenticazione proxy con Aspose.Email?**  
+Configurare le impostazioni proxy per includere le credenziali, se richiesto dalla configurazione di rete.
+
+**Quali sono alcune alternative per gestire le email in Java?**  
+Si consiglia di utilizzare JavaMail API o altre librerie come Apache Commons Email, anche se Aspose.Email offre funzionalità e supporto avanzati.
+
 ## Risorse
 - **Documentazione:** [Documentazione Java di Aspose.Email](https://reference.aspose.com/email/java/)
 - **Scaricamento:** [Versioni Java di Aspose.Email](https://releases.aspose.com/email/java/)

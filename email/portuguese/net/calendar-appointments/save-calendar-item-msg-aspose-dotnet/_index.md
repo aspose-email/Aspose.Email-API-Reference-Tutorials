@@ -137,16 +137,21 @@ Seguindo este guia, você aprendeu a salvar um item de calendário como um arqui
 Pronto para implementar isso em seus projetos? Experimente e veja como isso pode otimizar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca que permite que desenvolvedores trabalhem com mensagens de e-mail, itens de calendário e muito mais de forma integrada.
-2. **Como lidar com permissões de arquivo ao salvar arquivos MSG?**
-   - Certifique-se de que o diretório tenha permissões de gravação; ajuste os direitos de acesso, se necessário.
-3. **Posso modificar um arquivo MSG existente com o Aspose.Email?**
-   - Sim, use `MapiMessage` métodos de classe para carregar e atualizar arquivos MSG.
-4. **Quais são alguns problemas comuns ao salvar itens de calendário como MSG?**
-   - Os problemas incluem caminhos incorretos ou licenças não aplicadas que limitam a funcionalidade.
-5. **Existe uma maneira de automatizar exportações de MSG em massa?**
-   - Sim, itere sobre `MapiCalendar` coleções de objetos e salvar cada uma delas usando uma lógica de código semelhante.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca que permite que desenvolvedores trabalhem com mensagens de e-mail, itens de calendário e muito mais de forma integrada.
+
+**Como lidar com permissões de arquivo ao salvar arquivos MSG?**  
+Certifique-se de que o diretório tenha permissões de gravação; ajuste os direitos de acesso, se necessário.
+
+**Posso modificar um arquivo MSG existente com o Aspose.Email?**  
+Sim, use `MapiMessage` métodos de classe para carregar e atualizar arquivos MSG.
+
+**Quais são alguns problemas comuns ao salvar itens de calendário como MSG?**  
+Os problemas incluem caminhos incorretos ou licenças não aplicadas que limitam a funcionalidade.
+
+**Existe uma maneira de automatizar exportações de MSG em massa?**  
+Sim, itere sobre `MapiCalendar` coleções de objetos e salvar cada uma delas usando uma lógica de código semelhante.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

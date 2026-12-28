@@ -163,20 +163,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## 常見問題部分
 
-1. **Aspose.Email 所需的最低 .NET 版本是多少？**
-   - Aspose.Email 支援 .NET Framework 4.6.1 及更高版本，包括 .NET Core 和 .NET Standard。
+**Aspose.Email 所需的最低 .NET 版本是多少？**  
+Aspose.Email 支援 .NET Framework 4.6.1 及更高版本，包括 .NET Core 和 .NET Standard。
 
-2. **連線到 Exchange 時如何處理身份驗證錯誤？**
-   - 確保您的憑證正確並且可以從您的網路存取伺服器 URI。
+**連線到 Exchange 時如何處理身份驗證錯誤？**  
+確保您的憑證正確並且可以從您的網路存取伺服器 URI。
 
-3. **我可以列出收件匣以外的信箱中的郵件嗎？**
-   - 是的，修改 `MailboxInfo` 使用所需資料夾的 URI。
+**我可以列出收件匣以外的信箱中的郵件嗎？**  
+是的，修改 `MailboxInfo` 使用所需資料夾的 URI。
 
-4. **如果我的應用程式在處理電子郵件時記憶體不足，我該怎麼辦？**
-   - 考慮以較小的批次處理電子郵件或最佳化程式碼以有效處理大型資料集。
+**如果我的應用程式在處理電子郵件時記憶體不足，我該怎麼辦？**  
+考慮以較小的批次處理電子郵件或最佳化程式碼以有效處理大型資料集。
 
-5. **如何將 Aspose.Email 與其他 Microsoft 服務（如 Azure Active Directory）整合？**
-   - 使用 Aspose.Email 提供的適當連接器和驗證機制與其他 Microsoft 生態系統整合。
+**如何將 Aspose.Email 與其他 Microsoft 服務（如 Azure Active Directory）整合？**  
+使用 Aspose.Email 提供的適當連接器和驗證機制與其他 Microsoft 生態系統整合。
 
 ## 資源
 

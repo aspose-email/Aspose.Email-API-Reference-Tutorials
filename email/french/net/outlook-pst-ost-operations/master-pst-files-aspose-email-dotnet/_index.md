@@ -151,11 +151,15 @@ Suivre ces bonnes pratiques vous aidera à maintenir une utilisation efficace de
 Dans ce tutoriel, nous avons exploré le chargement, la navigation et le traitement des fichiers PST avec Aspose.Email pour .NET. La maîtrise de ces techniques vous permettra de gérer les données Outlook de manière robuste et programmatique, ouvrant ainsi de nouvelles perspectives pour la gestion et le traitement des e-mails.
 Pour approfondir votre expertise, envisagez d’explorer des fonctionnalités plus avancées d’Aspose.Email ou de l’intégrer à d’autres outils commerciaux.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email ?**
-   - Une bibliothèque .NET qui fournit une API pour gérer les e-mails et les fichiers PST sans avoir besoin d'installer Microsoft Outlook.
-2. **Puis-je traiter efficacement des fichiers PST volumineux ?**
-   - Oui, en chargeant uniquement les parties nécessaires du fichier et en gérant soigneusement les ressources.
-3. **Comment gérer les erreurs lors de l’accès à un dossier inexistant dans un fichier PST ?**
-   - Utiliser la gestion des exceptions pour intercepter `FolderNotFoundException` et gérez-le avec élégance au sein de votre application.
-4. **L'utilisation d'Aspose.Email est-elle gratuite ?**
-   - Il propose un essai gratuit, mais l'achat d'une licence est nécessaire pour une utilisation à long terme ou commerciale.
+
+**Qu'est-ce qu'Aspose.Email ?**  
+Une bibliothèque .NET qui fournit une API pour gérer les e-mails et les fichiers PST sans avoir besoin d'installer Microsoft Outlook.
+
+**Puis-je traiter efficacement des fichiers PST volumineux ?**  
+Oui, en chargeant uniquement les parties nécessaires du fichier et en gérant soigneusement les ressources.
+
+**Comment gérer les erreurs lors de l’accès à un dossier inexistant dans un fichier PST ?**  
+Utiliser la gestion des exceptions pour intercepter `FolderNotFoundException` et gérez-le avec élégance au sein de votre application.
+
+**L'utilisation d'Aspose.Email est-elle gratuite ?**  
+Il propose un essai gratuit, mais l'achat d'une licence est nécessaire pour une utilisation à long terme ou commerciale.

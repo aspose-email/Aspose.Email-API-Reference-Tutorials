@@ -174,16 +174,21 @@ Je hebt nu geleerd hoe je een EWS-client instelt met Aspose.Email voor .NET en t
 Probeer deze oplossingen vandaag nog in uw projecten te implementeren en zie hoe ze uw taakbeheerprocessen stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met authenticatiefouten met Aspose.Email?**
-   - Zorg ervoor dat de opgegeven inloggegevens juist zijn en dat u over de juiste machtigingen beschikt om toegang te krijgen tot EWS.
-2. **Kan ik met deze configuratie taken uit meerdere mailboxen ophalen?**
-   - Ja, door het aanpassen van de `mailboxUri` om naar verschillende mailboxen te verwijzen.
-3. **Wat als mijn server SSL/TLS-verbindingen nodig heeft?**
-   - Configureer uw netwerkclient om indien nodig beveiligde verbindingen af te dwingen.
-4. **Is Aspose.Email voor .NET compatibel met alle Exchange-versies?**
-   - Er worden meerdere versies ondersteund, maar controleer altijd de specifieke versiecompatibiliteit in de documentatie.
-5. **Hoe los ik verbindingsproblemen met EWS op?**
-   - Controleer de beschikbaarheid van de server en de netwerkconfiguraties; controleer logboeken op gedetailleerde foutmeldingen.
+
+**Hoe ga ik om met authenticatiefouten met Aspose.Email?**  
+Zorg ervoor dat de opgegeven inloggegevens juist zijn en dat u over de juiste machtigingen beschikt om toegang te krijgen tot EWS.
+
+**Kan ik met deze configuratie taken uit meerdere mailboxen ophalen?**  
+Ja, door het aanpassen van de `mailboxUri` om naar verschillende mailboxen te verwijzen.
+
+**Wat als mijn server SSL/TLS-verbindingen nodig heeft?**  
+Configureer uw netwerkclient om indien nodig beveiligde verbindingen af te dwingen.
+
+**Is Aspose.Email voor .NET compatibel met alle Exchange-versies?**  
+Er worden meerdere versies ondersteund, maar controleer altijd de specifieke versiecompatibiliteit in de documentatie.
+
+**Hoe los ik verbindingsproblemen met EWS op?**  
+Controleer de beschikbaarheid van de server en de netwerkconfiguraties; controleer logboeken op gedetailleerde foutmeldingen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

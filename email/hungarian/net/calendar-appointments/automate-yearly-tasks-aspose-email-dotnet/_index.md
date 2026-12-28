@@ -140,20 +140,20 @@ Fedezze fel az Aspose.Email további funkcióit, vagy próbálja meg integrálni
 
 ## GYIK szekció
 
-1. **Megváltoztathatom az ismétlődési gyakoriságot?**
-   Igen, állítsa be a `Period` tulajdonság az ismétlődési mintában a különböző gyakoriságok beállításához.
+**Megváltoztathatom az ismétlődési gyakoriságot?**  
+Igen, állítsa be a `Period` tulajdonság az ismétlődési mintában a különböző gyakoriságok beállításához.
 
-2. **Mi van, ha megváltozik az időzónám?**
-   Frissítse a `localZone` és újraszámítja az időtartamot a pontos dátum-idő beállítások tükrözése érdekében.
+**Mi van, ha megváltozik az időzónám?**  
+Frissítse a `localZone` és újraszámítja az időtartamot a pontos dátum-idő beállítások tükrözése érdekében.
 
-3. **Hogyan állíthatok le egy ismétlődő feladatot?**
-   Módosítsa a `EndType` tulajdonságot, vagy törölje a feladatot a tárolórendszerből.
+**Hogyan állíthatok le egy ismétlődő feladatot?**  
+Módosítsa a `EndType` tulajdonságot, vagy törölje a feladatot a tárolórendszerből.
 
-4. **Ingyenesen használható az Aspose.Email .NET?**
-   Ingyenes próbaverzióként elérhető, de kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
+**Ingyenesen használható az Aspose.Email .NET?**  
+Ingyenes próbaverzióként elérhető, de kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
 
-5. **Ez integrálható más rendszerekkel?**
-   Igen, a CRM és a projektmenedzsment eszközök mellett használható az átfogó feladatütemezéshez.
+**Ez integrálható más rendszerekkel?**  
+Igen, a CRM és a projektmenedzsment eszközök mellett használható az átfogó feladatütemezéshez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

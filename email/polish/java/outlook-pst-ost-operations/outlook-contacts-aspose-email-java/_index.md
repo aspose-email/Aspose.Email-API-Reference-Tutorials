@@ -152,11 +152,15 @@ Teraz wiesz, jak tworzyć i zarządzać kontaktami Outlook za pomocą Aspose.Ema
 Gotowy do rozpoczęcia? Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jak mogą usprawnić procesy zarządzania kontaktami!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email dla Java za pomocą Maven?**
-   - Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml` plik i uruchom aktualizację Maven.
-2. **Czy mogę utworzyć kontakty VCard 4.0 przy użyciu tej biblioteki?**
-   - Tak, dostosuj `VCardSaveOptions.setVersion()` metoda użycia `VCardVersion.V40`.
-3. **Co zrobić, jeśli moje prawo jazdy nie zostanie uznane?**
-   - Przed utworzeniem jakichkolwiek obiektów sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy została zastosowana.
-4. **Jak obsługiwać wyjątki podczas zapisywania kontaktów?**
-   - Umieść operację zapisywania w bloku try-catch, aby zarządzać `IOException` lub inne powiązane wyjątki.
+
+**Jak zainstalować Aspose.Email dla Java za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml` plik i uruchom aktualizację Maven.
+
+**Czy mogę utworzyć kontakty VCard 4.0 przy użyciu tej biblioteki?**  
+Tak, dostosuj `VCardSaveOptions.setVersion()` metoda użycia `VCardVersion.V40`.
+
+**Co zrobić, jeśli moje prawo jazdy nie zostanie uznane?**  
+Przed utworzeniem jakichkolwiek obiektów sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy została zastosowana.
+
+**Jak obsługiwać wyjątki podczas zapisywania kontaktów?**  
+Umieść operację zapisywania w bloku try-catch, aby zarządzać `IOException` lub inne powiązane wyjątki.

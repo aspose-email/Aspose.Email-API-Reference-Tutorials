@@ -122,16 +122,21 @@ Seguindo este guia, você aprendeu a preservar anexos TNEF ao converter e-mails 
 Pronto para colocar isso em prática? Experimente implementar estas soluções e veja como elas aprimoram seus processos de gerenciamento de e-mail!
 
 ## Seção de perguntas frequentes
-1. **O que é TNEF e por que preservá-lo?**
-   *TNEF significa Formato de Encapsulamento Neutro de Transporte, usado principalmente pelo Microsoft Outlook. Preservá-lo garante que o conteúdo rico dos anexos permaneça intacto.*
-2. **Posso usar o Aspose.Email com .NET Core ou .NET 5/6+?**
-   *Sim, o Aspose.Email suporta as versões mais recentes do .NET.*
-3. **Como soluciono problemas com preservação de anexos TNEF?**
-   *Garantir `PreserveTnefAttachments` está definido como verdadeiro e verifique se os caminhos dos arquivos estão corretos.*
-4. **O que devo fazer se meus arquivos EML ainda estiverem corrompidos após a conversão?**
-   *Verifique se há atualizações no Aspose.Email, pois versões mais recentes podem conter correções. Considere também ajustar as opções de carregamento e salvamento.*
-5. **Existe uma maneira de automatizar esse processo para e-mails em massa?**
-   *Sim, você pode implementar o processamento em lote iterando sobre arquivos de e-mail dentro da lógica do seu aplicativo.*
+
+**O que é TNEF e por que preservá-lo?**  
+*TNEF significa Formato de Encapsulamento Neutro de Transporte, usado principalmente pelo Microsoft Outlook. Preservá-lo garante que o conteúdo rico dos anexos permaneça intacto.*
+
+**Posso usar o Aspose.Email com .NET Core ou .NET 5/6+?**  
+*Sim, o Aspose.Email suporta as versões mais recentes do .NET.*
+
+**Como soluciono problemas com preservação de anexos TNEF?**  
+*Garantir `PreserveTnefAttachments` está definido como verdadeiro e verifique se os caminhos dos arquivos estão corretos.*
+
+**O que devo fazer se meus arquivos EML ainda estiverem corrompidos após a conversão?**  
+*Verifique se há atualizações no Aspose.Email, pois versões mais recentes podem conter correções. Considere também ajustar as opções de carregamento e salvamento.*
+
+**Existe uma maneira de automatizar esse processo para e-mails em massa?**  
+*Sim, você pode implementar o processamento em lote iterando sobre arquivos de e-mail dentro da lógica do seu aplicativo.*
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

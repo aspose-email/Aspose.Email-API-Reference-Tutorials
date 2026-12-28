@@ -144,16 +144,21 @@ Aspose.Email을 사용할 때 성능 최적화:
 이 솔루션을 구현할 준비가 되셨나요? 다음 프로젝트에서 사용해 보세요!
 
 ## FAQ 섹션
-1. **반복되는 작업에 대해 서로 다른 시간대를 어떻게 처리합니까?**
-   - 작업 시작 날짜를 조정하세요. `TimeZone` 지역 전체에서 올바르게 정렬되도록 하는 방법.
-2. **Aspose.Email을 사용하여 월별 반복 패턴을 만들 수 있나요?**
-   - 네, 사용하세요 `MapiCalendarMonthlyRecurrencePattern` 맞춤형 월별 일정을 원하시면.
-3. **연간 업무를 설정할 때 흔히 빠지기 쉬운 함정은 무엇인가요?**
-   - 시간대를 잘못 처리하고 종료 날짜나 간격을 잘못 구성했습니다.
-4. **Aspose.Email에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 제한 없이 Aspose의 모든 기능을 평가하려면 Aspose 웹사이트를 통해 신청하세요.
-5. **.NET에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/email/10) 자세한 가이드와 커뮤니티 도움말을 확인하세요.
+
+**반복되는 작업에 대해 서로 다른 시간대를 어떻게 처리합니까?**  
+작업 시작 날짜를 조정하세요. `TimeZone` 지역 전체에서 올바르게 정렬되도록 하는 방법.
+
+**Aspose.Email을 사용하여 월별 반복 패턴을 만들 수 있나요?**  
+네, 사용하세요 `MapiCalendarMonthlyRecurrencePattern` 맞춤형 월별 일정을 원하시면.
+
+**연간 업무를 설정할 때 흔히 빠지기 쉬운 함정은 무엇인가요?**  
+시간대를 잘못 처리하고 종료 날짜나 간격을 잘못 구성했습니다.
+
+**Aspose.Email에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?**  
+제한 없이 Aspose의 모든 기능을 평가하려면 Aspose 웹사이트를 통해 신청하세요.
+
+**.NET에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/email/10) 자세한 가이드와 커뮤니티 도움말을 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 탐색하세요 [Aspose 이메일 문서](https://reference.aspose.com/email/net/)

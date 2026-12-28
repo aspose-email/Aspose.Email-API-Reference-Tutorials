@@ -100,16 +100,22 @@ För att utforska funktionerna i Aspose.Email ytterligare, överväg att dyka ne
 - Försök att integrera den här lösningen i din befintliga .NET-applikation.
 - Utforska ytterligare funktioner som erbjuds av Aspose.Email för att förbättra dina e-posthanteringsmöjligheter.
 ## FAQ-sektion
-1. **Hur hanterar jag stora bilagor?**
-   - Använd `Attachment` klass och hantera resurser klokt.
-2. **Kan Aspose.Email fungera med HTML-e-postmeddelanden?**
-   - Ja, ställ in `IsBodyHtml = true` på `MailMessage`.
-3. **Vad gäller problem med e-postkodning?**
-   - Ange teckenkodningar om du stöter på problem med tecken som inte är standard.
-4. **Hur felsöker jag konverteringsfel?**
-   - Kontrollera om det finns några saknade beroenden eller felaktiga filsökvägar.
-5. **Kan Aspose.Email hantera massutskick av e-post?**
-   - Ja, den är optimerad för att hantera stora volymer e-postmeddelanden effektivt.
+
+**Hur hanterar jag stora bilagor?**  
+Använd `Attachment` klass och hantera resurser klokt.
+
+**Kan Aspose.Email fungera med HTML-e-postmeddelanden?**  
+Ja, ställ in `IsBodyHtml = true` på `MailMessage`.
+
+**Vad gäller problem med e-postkodning?**  
+Ange teckenkodningar om du stöter på problem med tecken som inte är standard.
+
+**Hur felsöker jag konverteringsfel?**  
+Kontrollera om det finns några saknade beroenden eller felaktiga filsökvägar.
+
+**Kan Aspose.Email hantera massutskick av e-post?**  
+Ja, den är optimerad för att hantera stora volymer e-postmeddelanden effektivt.
+
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
 - [Ladda ner Aspose.Email](https://releases.aspose.com/email/net/)

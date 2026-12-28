@@ -129,15 +129,20 @@ Seguendo questo tutorial, hai imparato come connetterti a un server IMAP, selezi
 Pronti a spingervi oltre? Esplorate l'integrazione di queste funzionalità in applicazioni più grandi o automatizzate attività più complesse con funzionalità aggiuntive di Aspose.Email.
 
 ## Sezione FAQ
-1. **Qual è il numero di porta predefinito per IMAP?**
+
+**Qual è il numero di porta predefinito per IMAP?**  
 La porta predefinita è 143, ma le connessioni sicure in genere utilizzano la porta 993.
-2. **Come gestisco SSL/TLS con Aspose.Email?**
+
+**Come gestisco SSL/TLS con Aspose.Email?**  
 Configura il tuo `ImapClient` per abilitare SSL secondo necessità: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Posso cercare email più vecchie di oggi?**
+
+**Posso cercare email più vecchie di oggi?**  
 Sì, regola il `InternalDate.On` metodo o utilizzare intervalli di date in `ImapQueryBuilder`.
-4. **Cosa succede se il mio server IMAP richiede l'autenticazione tramite OAuth2?**
+
+**Cosa succede se il mio server IMAP richiede l'autenticazione tramite OAuth2?**  
 Aspose.Email supporta OAuth2. Implementare i passaggi necessari per l'autenticazione tramite token OAuth.
-5. **Come posso gestire in modo efficiente grandi volumi di email?**
+
+**Come posso gestire in modo efficiente grandi volumi di email?**  
 Utilizza l'elaborazione in batch e ottimizza le tue query per elaborare le email in blocchi gestibili.
 
 ## Risorse

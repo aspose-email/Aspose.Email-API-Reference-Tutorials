@@ -139,20 +139,20 @@ hebt geleerd hoe u e-mailberichten kunt laden en opslaan als MHT-bestanden met A
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een uitgebreide bibliotheek voor het verwerken van e-mails, agenda-items en Outlook-gegevensbestanden in .NET-toepassingen.
+**Wat is Aspose.Email voor .NET?**  
+Een uitgebreide bibliotheek voor het verwerken van e-mails, agenda-items en Outlook-gegevensbestanden in .NET-toepassingen.
 
-2. **Hoe sla ik een e-mail op als PDF met Aspose.Email?**
-   - Gebruik de `SaveOptions.SaveFormat.Pdf` optie met de `MailMessage.Save()` methode.
+**Hoe sla ik een e-mail op als PDF met Aspose.Email?**  
+Gebruik de `SaveOptions.SaveFormat.Pdf` optie met de `MailMessage.Save()` methode.
 
-3. **Kan ik aanpassen welke onderdelen van de e-mail worden opgeslagen?**
-   - Ja, via gedetailleerde configuratie in `MhtSaveOptions`.
+**Kan ik aanpassen welke onderdelen van de e-mail worden opgeslagen?**  
+Ja, via gedetailleerde configuratie in `MhtSaveOptions`.
 
-4. **Welke soorten e-mails kunnen met Aspose.Email worden geladen?**
-   - Het ondersteunt verschillende formaten, waaronder `.msg`, `.eml`, en meer.
+**Welke soorten e-mails kunnen met Aspose.Email worden geladen?**  
+Het ondersteunt verschillende formaten, waaronder `.msg`, `.eml`, en meer.
 
-5. **Zit er een limiet aan de grootte van de e-mails die ik kan opslaan?**
-   - Prestaties kunnen variëren afhankelijk van de systeembronnen, maar grotere e-mails worden over het algemeen ondersteund.
+**Zit er een limiet aan de grootte van de e-mails die ik kan opslaan?**  
+Prestaties kunnen variëren afhankelijk van de systeembronnen, maar grotere e-mails worden over het algemeen ondersteund.
 
 ## Bronnen
 

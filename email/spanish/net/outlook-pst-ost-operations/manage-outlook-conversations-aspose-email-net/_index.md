@@ -154,17 +154,21 @@ Como próximos pasos, considere explorar funciones adicionales de Aspose.Email p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los beneficios de utilizar Aspose.Email para .NET?**
-   - Proporciona sólidas capacidades de gestión de correo electrónico.
-   - Se integra perfectamente con EWS, ofreciendo un control integral sobre los buzones de correo de Exchange.
-2. **¿Puedo usar esta biblioteca para Outlook 365?**
-   - Sí, Aspose.Email admite la conexión a varias versiones de Outlook, incluido Outlook 365.
-3. **¿Cuáles son los requisitos del sistema para Aspose.Email .NET?**
-   - Compatible con cualquier entorno que soporte .NET Framework o .NET Core.
-4. **¿Cómo manejo los errores de autenticación al configurar conexiones de cliente EWS?**
-   - Asegúrese de que sus credenciales y dominio estén configurados correctamente y verifique el acceso de red a su servidor Exchange.
-5. **¿Existe soporte para el procesamiento de correo electrónico multiproceso?**
-   - Sí, Aspose.Email admite operaciones asincrónicas, lo que permite el manejo eficiente de múltiples tareas de correo electrónico simultáneamente.
+**¿Cuáles son los beneficios de utilizar Aspose.Email para .NET?**  
+Proporciona sólidas capacidades de gestión de correo electrónico.
+- Se integra perfectamente con EWS, ofreciendo un control integral sobre los buzones de correo de Exchange.
+
+**¿Puedo usar esta biblioteca para Outlook 365?**  
+Sí, Aspose.Email admite la conexión a varias versiones de Outlook, incluido Outlook 365.
+
+**¿Cuáles son los requisitos del sistema para Aspose.Email .NET?**  
+Compatible con cualquier entorno que soporte .NET Framework o .NET Core.
+
+**¿Cómo manejo los errores de autenticación al configurar conexiones de cliente EWS?**  
+Asegúrese de que sus credenciales y dominio estén configurados correctamente y verifique el acceso de red a su servidor Exchange.
+
+**¿Existe soporte para el procesamiento de correo electrónico multiproceso?**  
+Sí, Aspose.Email admite operaciones asincrónicas, lo que permite el manejo eficiente de múltiples tareas de correo electrónico simultáneamente.
 
 ## Recursos
 - **Documentación:** [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)

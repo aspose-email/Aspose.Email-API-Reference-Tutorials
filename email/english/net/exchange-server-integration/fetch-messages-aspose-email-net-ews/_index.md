@@ -178,20 +178,20 @@ By following this tutorial, you've learned how to effectively connect to an Exch
 
 ## FAQ Section
 
-1. **How do I handle authentication errors?**  
-   Ensure your credentials are correct and that your account has access to EWS.
+**How do I handle authentication errors?**  
+Ensure your credentials are correct and that your account has access to EWS.
 
-2. **Can I fetch messages from subfolders?**  
-   Yes, specify the folder URI in `ListMessages` method.
+**Can I fetch messages from subfolders?**  
+Yes, specify the folder URI in `ListMessages` method.
 
-3. **What if my connection times out?**  
-   Check network connectivity and consider increasing timeout settings.
+**What if my connection times out?**  
+Check network connectivity and consider increasing timeout settings.
 
-4. **How do I filter emails by date or sender?**  
-   Use EWS filtering options to narrow down the list before fetching messages.
+**How do I filter emails by date or sender?**  
+Use EWS filtering options to narrow down the list before fetching messages.
 
-5. **Is Aspose.Email compatible with all .NET versions?**  
-   Yes, it supports a range of .NET frameworks from 2.0 onwards.
+**Is Aspose.Email compatible with all .NET versions?**  
+Yes, it supports a range of .NET frameworks from 2.0 onwards.
 
 ## Resources
 

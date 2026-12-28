@@ -151,20 +151,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak tworzyć i zarz�
 - Podziel się tą wiedzą ze współpracownikami, aby zwiększyć efektywność zespołu.
 
 ## Sekcja FAQ
-1. **Czym jest zadanie MAPI?**
-   Zadanie MAPI to element programu Microsoft Outlook służący do śledzenia działań i terminów.
 
-2. **Jak wydajnie zarządzać dużymi plikami PST?**
-   Regularnie archiwizuj stare zadania, optymalizuj strukturę folderów i monitoruj wykorzystanie pamięci.
+**Czym jest zadanie MAPI?**  
+Zadanie MAPI to element programu Microsoft Outlook służący do śledzenia działań i terminów.
 
-3. **Czy Aspose.Email obsługuje wiele formatów plików?**
-   Tak, obsługuje różne formaty wiadomości e-mail i plików danych, w tym EML, MSG i PST.
+**Jak wydajnie zarządzać dużymi plikami PST?**  
+Regularnie archiwizuj stare zadania, optymalizuj strukturę folderów i monitoruj wykorzystanie pamięci.
 
-4. **Czy liczba zadań w pliku PST jest ograniczona?**
-   Limity zależą od zasobów systemowych; kluczowe znaczenie ma efektywne zarządzanie dużą ilością danych.
+**Czy Aspose.Email obsługuje wiele formatów plików?**  
+Tak, obsługuje różne formaty wiadomości e-mail i plików danych, w tym EML, MSG i PST.
 
-5. **Jakie są najczęstsze błędy występujące przy ustawianiu właściwości zadania?**
-   Do typowych problemów zaliczają się nieprawidłowe formaty dat lub wartości null w polach obowiązkowych.
+**Czy liczba zadań w pliku PST jest ograniczona?**  
+Limity zależą od zasobów systemowych; kluczowe znaczenie ma efektywne zarządzanie dużą ilością danych.
+
+**Jakie są najczęstsze błędy występujące przy ustawianiu właściwości zadania?**  
+Do typowych problemów zaliczają się nieprawidłowe formaty dat lub wartości null w polach obowiązkowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)

@@ -236,21 +236,19 @@ A2: 可以，您可以先使用免费试用版。不过，试用版会施加某�
 A3: Aspose.Email 支持大多数流行格式之间的转换，包括 EML、MSG 和 MHTML，但请在[文档](https://reference.aspose.com/email/java/)中确认具体格式支持情况。
 
 **Q4: How do I troubleshoot file‑not‑found errors with Aspose.Email?**  
-A5: 仔细检查您传递给 API 的文件路径是否正确，文件是否存在，以及执行进程是否对这些目录具有读写权限。
+A4: 仔细检查您传递给 API 的文件路径是否正确，文件是否存在，以及执行进程是否对这些目录具有读写权限。
 
 **Q5: What is the best way to handle large attachments with Aspose.Email?**  
 A5: 将附件分成更小的流或块进行处理，并始终及时关闭流。这可以降低内存压力，防止 `OutOfMemoryError`。
 
-## Frequently asked questions (additional)
+**Q6: Does Aspose.Email automatically strip TNEF when converting to EML?**  
+A6: 不会。默认情况下，TNEF 数据会被保留。您可以使用 `MailConversionOptions.setConvertAsTnef` 来控制此行为。
 
-**Q: Does Aspose.Email automatically strip TNEF when converting to EML?**  
-A: 不会。默认情况下，TNEF 数据会被保留。您可以使用 `MailConversionOptions.setConvertAsTnef` 来控制此行为。
+**Q7: Can I programmatically list all attachments in a loaded message?**  
+A7: 可以——使用 `mail.getAttachments()` 可获取一个集合，您可以遍历它。
 
-**Q: Can I programmatically list all attachments in a loaded message?**  
-A: 可以——使用 `mail.getAttachments()` 可获取一个集合，您可以遍历它。
-
-**Q: Is there a way to batch convert msg files to eml in one run?**  
-A: 当然。遍历文件，应用上面展示的转换步骤，并保存每个结果。
+**Q8: Is there a way to batch convert msg files to eml in one run?**  
+A8: 当然。遍历文件，应用上面展示的转换步骤，并保存每个结果。
 
 **Related resources:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | 从 Aspose.Email Java 发布页面下载临时许可证: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 

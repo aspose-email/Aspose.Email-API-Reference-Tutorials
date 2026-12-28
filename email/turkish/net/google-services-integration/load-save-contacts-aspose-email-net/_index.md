@@ -134,16 +134,20 @@ Bir sonraki adımda Aspose.Email'in daha fazla özelliğini keşfetmeyi veya pot
 
 ## SSS Bölümü
 
-1. **Aspose.Email ile büyük VCF dosyalarını yönetmenin en iyi yolu nedir?**
-   - İşlemi daha küçük partiler halinde gerçekleştirin ve kaynakları derhal bertaraf edin.
-2. **VCF kayıtlarını ara adımlara gerek kalmadan doğrudan MSG'ye dönüştürebilir miyim?**
-   - Evet, bir VCF yükleyerek ve hemen MSG olarak kaydederek.
-3. **Kullanım sırasında lisansım sona ererse ne olur?**
-   - İşlemlere başlamadan önce uygulamanızın lisans geçerliliğini kontrol ettiğinden emin olun.
-4. **Kişi dönüştürmeyle ilgili sorunları nasıl giderebilirim?**
-   - Yaygın sorunlar ve çözümler için Aspose belgelerini veya forumlarını inceleyin.
-5. **Aspose.Email birden fazla VCF formatını işleyebilir mi?**
-   - Evet, vCard spesifikasyonlarının çeşitli versiyonlarını destekler.
+**Aspose.Email ile büyük VCF dosyalarını yönetmenin en iyi yolu nedir?**  
+İşlemi daha küçük partiler halinde gerçekleştirin ve kaynakları derhal bertaraf edin.
+
+**VCF kayıtlarını ara adımlara gerek kalmadan doğrudan MSG'ye dönüştürebilir miyim?**  
+Evet, bir VCF yükleyerek ve hemen MSG olarak kaydederek.
+
+**Kullanım sırasında lisansım sona ererse ne olur?**  
+İşlemlere başlamadan önce uygulamanızın lisans geçerliliğini kontrol ettiğinden emin olun.
+
+**Kişi dönüştürmeyle ilgili sorunları nasıl giderebilirim?**  
+Yaygın sorunlar ve çözümler için Aspose belgelerini veya forumlarını inceleyin.
+
+**Aspose.Email birden fazla VCF formatını işleyebilir mi?**  
+Evet, vCard spesifikasyonlarının çeşitli versiyonlarını destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

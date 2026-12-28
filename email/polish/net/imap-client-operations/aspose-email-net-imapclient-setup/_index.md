@@ -155,20 +155,20 @@ Gotowy, żeby to wypróbować? Przejdź do [Dokumentacja Aspose.Email](https://r
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Email w moim projekcie?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano wcześniej.
+**Jak zainstalować Aspose.Email w moim projekcie?**  
+Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano wcześniej.
 
-2. **Czy mogę używać tej konfiguracji z dowolnym serwerem pocztowym?**
-   - Tak, ale upewnij się, że Twój serwer obsługuje protokół SSL na porcie 993 w celu zapewnienia bezpiecznych połączeń.
+**Czy mogę używać tej konfiguracji z dowolnym serwerem pocztowym?**  
+Tak, ale upewnij się, że Twój serwer obsługuje protokół SSL na porcie 993 w celu zapewnienia bezpiecznych połączeń.
 
-3. **Czym jest tryb wielokrotnego połączenia?**
-   - Konfiguracja umożliwiająca jednoczesne nawiązywanie wielu połączeń IMAP, co zwiększa wydajność podczas operacji masowych.
+**Czym jest tryb wielokrotnego połączenia?**  
+Konfiguracja umożliwiająca jednoczesne nawiązywanie wielu połączeń IMAP, co zwiększa wydajność podczas operacji masowych.
 
-4. **Jak sobie radzić z błędami połączenia?**
-   - Wdrażaj bloki try-catch i rejestruj szczegółowe komunikaty o błędach, aby skutecznie rozwiązywać problemy.
+**Jak sobie radzić z błędami połączenia?**  
+Wdrażaj bloki try-catch i rejestruj szczegółowe komunikaty o błędach, aby skutecznie rozwiązywać problemy.
 
-5. **Czy Aspose.Email nadaje się do zastosowań komercyjnych?**
-   - Tak, ale upewnij się, że posiadasz odpowiednią licencję na użytkowanie długoterminowe.
+**Czy Aspose.Email nadaje się do zastosowań komercyjnych?**  
+Tak, ale upewnij się, że posiadasz odpowiednią licencję na użytkowanie długoterminowe.
 
 Odkryj więcej dzięki [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/) lub zdobądź [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/). Jeśli masz pytania, odwiedź ich stronę [Forum wsparcia](https://forum.aspose.com/c/email/10).
 

@@ -232,16 +232,20 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn của A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục sự cố kết nối với máy chủ Exchange?**
-   - Đảm bảo thông tin đăng nhập và URI máy chủ của bạn là chính xác.
-2. **Tôi có thể sử dụng Aspose.Email for Java với bất kỳ phiên bản Exchange Server nào không?**
-   - Có, nhưng tốt nhất là nên kiểm tra khả năng tương thích vì các tính năng có thể khác nhau.
-3. **Tôi phải làm sao nếu gặp phải tình trạng rò rỉ bộ nhớ khi sử dụng Aspose.Email?**
-   - Theo dõi mức sử dụng bộ nhớ của ứng dụng và tối ưu hóa cách xử lý dữ liệu.
-4. **Làm thế nào tôi có thể tự động cập nhật danh bạ trên máy chủ?**
-   - Lên lịch các tập lệnh thường xuyên sử dụng phương pháp cập nhật của Aspose.Email.
-5. **Có cách nào để xác thực địa chỉ email trước khi thêm chúng không?**
-   - Triển khai logic xác thực tùy chỉnh hoặc sử dụng thư viện của bên thứ ba để xác thực trước.
+**Làm thế nào để khắc phục sự cố kết nối với máy chủ Exchange?**  
+Đảm bảo thông tin đăng nhập và URI máy chủ của bạn là chính xác.
+
+**Tôi có thể sử dụng Aspose.Email for Java với bất kỳ phiên bản Exchange Server nào không?**  
+Có, nhưng tốt nhất là nên kiểm tra khả năng tương thích vì các tính năng có thể khác nhau.
+
+**Tôi phải làm sao nếu gặp phải tình trạng rò rỉ bộ nhớ khi sử dụng Aspose.Email?**  
+Theo dõi mức sử dụng bộ nhớ của ứng dụng và tối ưu hóa cách xử lý dữ liệu.
+
+**Làm thế nào tôi có thể tự động cập nhật danh bạ trên máy chủ?**  
+Lên lịch các tập lệnh thường xuyên sử dụng phương pháp cập nhật của Aspose.Email.
+
+**Có cách nào để xác thực địa chỉ email trước khi thêm chúng không?**  
+Triển khai logic xác thực tùy chỉnh hoặc sử dụng thư viện của bên thứ ba để xác thực trước.
 
 ## Tài nguyên
 

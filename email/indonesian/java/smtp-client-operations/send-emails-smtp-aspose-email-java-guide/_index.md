@@ -150,16 +150,20 @@ Untuk mengambil langkah berikutnya, jelajahi lebih banyak fitur yang ditawarkan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani lampiran dalam email menggunakan Aspose.Email?**
-   - Menggunakan `MailMessage`'S `addAttachment()` metode untuk menyertakan file dalam email Anda.
-2. **Dapatkah saya menggunakan OAuth 2.0 untuk autentikasi, sebagai pengganti kata sandi?**
-   - Ya, konfigurasikan klien SMTP dengan kredensial OAuth mengikuti pedoman Gmail.
-3. **Apa saja kesalahan umum saat mengirim email melalui Aspose.Email?**
-   - Masalah umum meliputi pengaturan server yang salah dan masalah konektivitas jaringan.
-4. **Bisakah saya mengirim email berformat HTML?**
-   - Mengatur `message.isBodyHtml(true);` untuk mengaktifkan konten HTML di badan email Anda.
-5. **Bagaimana saya dapat menangani email bervolume besar secara efisien?**
-   - Pertimbangkan untuk menerapkan sistem antrean dan mengirim email secara asinkron.
+**Bagaimana cara menangani lampiran dalam email menggunakan Aspose.Email?**  
+Menggunakan `MailMessage`'S `addAttachment()` metode untuk menyertakan file dalam email Anda.
+
+**Dapatkah saya menggunakan OAuth 2.0 untuk autentikasi, sebagai pengganti kata sandi?**  
+Ya, konfigurasikan klien SMTP dengan kredensial OAuth mengikuti pedoman Gmail.
+
+**Apa saja kesalahan umum saat mengirim email melalui Aspose.Email?**  
+Masalah umum meliputi pengaturan server yang salah dan masalah konektivitas jaringan.
+
+**Bisakah saya mengirim email berformat HTML?**  
+Mengatur `message.isBodyHtml(true);` untuk mengaktifkan konten HTML di badan email Anda.
+
+**Bagaimana saya dapat menangani email bervolume besar secara efisien?**  
+Pertimbangkan untuk menerapkan sistem antrean dan mengirim email secara asinkron.
 
 ## Sumber daya
 

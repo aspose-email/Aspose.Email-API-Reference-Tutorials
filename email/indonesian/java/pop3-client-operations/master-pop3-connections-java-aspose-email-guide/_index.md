@@ -139,20 +139,21 @@ Untuk eksplorasi lebih lanjut:
 Jika Anda menikmati panduan ini, jangan ragu untuk membagikannya dengan rekan-rekan yang mungkin dapat memperoleh manfaat darinya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka lengkap untuk manajemen email dalam aplikasi Java, mendukung berbagai protokol seperti POP3, IMAP, dan SMTP.
 
-2. **Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**
-   - Pastikan kredensial yang diberikan benar dan akun Anda memiliki izin untuk mengakses server.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka lengkap untuk manajemen email dalam aplikasi Java, mendukung berbagai protokol seperti POP3, IMAP, dan SMTP.
 
-3. **Bisakah saya menggunakan Aspose.Email tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk mengevaluasi kemampuannya.
+**Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**  
+Pastikan kredensial yang diberikan benar dan akun Anda memiliki izin untuk mengakses server.
 
-4. **Apakah ada dukungan untuk protokol email lain di Aspose.Email?**
-   - Tentu saja! Selain POP3, ia mendukung IMAP dan SMTP.
+**Bisakah saya menggunakan Aspose.Email tanpa lisensi?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk mengevaluasi kemampuannya.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email di Java?**
-   - Jelajahi [Halaman contoh Aspose](https://reference.aspose.com/email/java/) untuk berbagai kasus penggunaan dan cuplikan kode.
+**Apakah ada dukungan untuk protokol email lain di Aspose.Email?**  
+Tentu saja! Selain POP3, ia mendukung IMAP dan SMTP.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email di Java?**  
+Jelajahi [Halaman contoh Aspose](https://reference.aspose.com/email/java/) untuk berbagai kasus penggunaan dan cuplikan kode.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/)

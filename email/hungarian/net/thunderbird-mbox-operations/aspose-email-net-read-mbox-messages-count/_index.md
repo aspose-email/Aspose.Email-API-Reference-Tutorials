@@ -118,11 +118,21 @@ Megtanultad, hogyan használhatod az Aspose.Email for .NET programot az MBOX fá
 - Integrálja ezt a megoldást nagyobb e-mail-kezelő rendszerekbe.
 
 ## GYIK szekció
-1. **Mi az a MBOX fájl?** Az MBOX fájl egy szabványos formátum az e-mail üzenetek egyetlen fájlban történő tárolására, amelyet számos e-mail kliens használ.
-2. **Használhatom az Aspose.Email for .NET-et egyedi e-mailek elemzésére?** Igen, kiterjesztheti a funkciókat úgy, hogy az archívumon belül minden üzenetet külön-külön is olvashasson és feldolgozhasson.
-3. **Hogyan kezelhetem hatékonyan a nagyon nagy MBOX fájlokat?** A memóriahasználat hatékony kezelése érdekében érdemes lehet üzeneteket kötegekben feldolgozni, vagy aszinkron módszereket használni.
-4. **Az Aspose.Email for .NET kompatibilis a .NET összes verziójával?** Igen, különféle környezeteket támogat, beleértve a .NET Core-t és a .NET Framework-öt.
-5. **Hol találok további forrásokat az Aspose.Email funkcióiról?** Látogassa meg a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és példákért.
+
+**Mi az a MBOX fájl?**  
+Az MBOX fájl egy szabványos formátum az e-mail üzenetek egyetlen fájlban történő tárolására, amelyet számos e-mail kliens használ.
+
+**Használhatom az Aspose.Email for .NET-et egyedi e-mailek elemzésére?**  
+Igen, kiterjesztheti a funkciókat úgy, hogy az archívumon belül minden üzenetet külön-külön is olvashasson és feldolgozhasson.
+
+**Hogyan kezelhetem hatékonyan a nagyon nagy MBOX fájlokat?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet üzeneteket kötegekben feldolgozni, vagy aszinkron módszereket használni.
+
+**Az Aspose.Email for .NET kompatibilis a .NET összes verziójával?**  
+Igen, különféle környezeteket támogat, beleértve a .NET Core-t és a .NET Framework-öt.
+
+**Hol találok további forrásokat az Aspose.Email funkcióiról?**  
+Látogassa meg a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

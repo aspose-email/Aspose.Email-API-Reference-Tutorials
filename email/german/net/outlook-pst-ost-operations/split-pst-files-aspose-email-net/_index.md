@@ -138,16 +138,21 @@ Wir empfehlen Ihnen, die Implementierung dieser Lösung auszuprobieren und zu se
 ## FAQ-Bereich
 
 ### Häufig gestellte Fragen
-1. **Wie gehe ich mit Ausnahmen während des Aufteilungsprozesses um?**
-   - Verwenden Sie Try-Catch-Blöcke, um unerwartete Fehler ordnungsgemäß zu bewältigen.
-2. **Kann ich die Blockgröße dynamisch basierend auf dem Dateiinhalt anpassen?**
-   - Ja, passen Sie die `SplitInto` Methodenparameter nach Bedarf für Ihre spezifischen Anforderungen.
-3. **Ist es möglich, den Fortschritt beim Teilen einer PST-Datei zu verfolgen?**
-   - Abonnieren Sie Veranstaltungen wie `StorageProcessed` Und `ItemMoved` um den Fortschritt zu überwachen.
-4. **Was soll ich tun, wenn meiner Anwendung während der Aufteilung der Speicher ausgeht?**
-   - Optimieren Sie Ihren Code für eine bessere Speichernutzung, möglicherweise durch die schrittweise Verarbeitung kleinerer Teile.
-5. **Wie kann ich die Datenintegrität nach dem Aufteilen einer PST-Datei sicherstellen?**
-   - Überprüfen Sie jeden Block, um sicherzustellen, dass alle E-Mails und Anhänge korrekt übertragen wurden.
+
+**Wie gehe ich mit Ausnahmen während des Aufteilungsprozesses um?**  
+Verwenden Sie Try-Catch-Blöcke, um unerwartete Fehler ordnungsgemäß zu bewältigen.
+
+**Kann ich die Blockgröße dynamisch basierend auf dem Dateiinhalt anpassen?**  
+Ja, passen Sie die `SplitInto` Methodenparameter nach Bedarf für Ihre spezifischen Anforderungen.
+
+**Ist es möglich, den Fortschritt beim Teilen einer PST-Datei zu verfolgen?**  
+Abonnieren Sie Veranstaltungen wie `StorageProcessed` Und `ItemMoved` um den Fortschritt zu überwachen.
+
+**Was soll ich tun, wenn meiner Anwendung während der Aufteilung der Speicher ausgeht?**  
+Optimieren Sie Ihren Code für eine bessere Speichernutzung, möglicherweise durch die schrittweise Verarbeitung kleinerer Teile.
+
+**Wie kann ich die Datenintegrität nach dem Aufteilen einer PST-Datei sicherstellen?**  
+Überprüfen Sie jeden Block, um sicherzustellen, dass alle E-Mails und Anhänge korrekt übertragen wurden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

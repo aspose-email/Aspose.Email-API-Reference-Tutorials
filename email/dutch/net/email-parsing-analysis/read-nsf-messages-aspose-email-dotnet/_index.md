@@ -133,16 +133,21 @@ U beschikt nu over een solide basis voor het openen en beheren van berichten die
 - Experimenteer met de integratie van Aspose.Email in grotere projecten.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Email voor .NET op elk besturingssysteem gebruiken?**
-   - Ja, zolang u een compatibele .NET-omgeving hebt geïnstalleerd.
-2. **Wat is de beste manier om grote NSF-bestanden te verwerken?**
-   - Overweeg om berichten in delen te verwerken en het geheugengebruik te optimaliseren.
-3. **Hoe los ik problemen met het bestandspad op bij het openen van NSF-bestanden?**
-   - Controleer de directorypaden nogmaals en zorg dat de benodigde machtigingen zijn ingesteld.
-4. **Is Aspose.Email voor .NET gratis te gebruiken?**
-   - Er is een gratis proefperiode beschikbaar, maar voor uitgebreid gebruik hebt u een licentie nodig.
-5. **Heb ik via deze bibliotheek toegang tot bijlagen in NSF-berichten?**
-   - Ja, `MailMessage` biedt methoden om effectief met berichtbijlagen om te gaan.
+
+**Kan ik Aspose.Email voor .NET op elk besturingssysteem gebruiken?**  
+Ja, zolang u een compatibele .NET-omgeving hebt geïnstalleerd.
+
+**Wat is de beste manier om grote NSF-bestanden te verwerken?**  
+Overweeg om berichten in delen te verwerken en het geheugengebruik te optimaliseren.
+
+**Hoe los ik problemen met het bestandspad op bij het openen van NSF-bestanden?**  
+Controleer de directorypaden nogmaals en zorg dat de benodigde machtigingen zijn ingesteld.
+
+**Is Aspose.Email voor .NET gratis te gebruiken?**  
+Er is een gratis proefperiode beschikbaar, maar voor uitgebreid gebruik hebt u een licentie nodig.
+
+**Heb ik via deze bibliotheek toegang tot bijlagen in NSF-berichten?**  
+Ja, `MailMessage` biedt methoden om effectief met berichtbijlagen om te gaan.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/email/net/)

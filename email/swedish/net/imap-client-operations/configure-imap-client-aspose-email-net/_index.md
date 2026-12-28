@@ -141,20 +141,21 @@ Här är några användningsfall för att konfigurera en IMAP-klient med Aspose.
 I den här guiden har du lärt dig hur du konfigurerar en IMAP-klient med Aspose.Email för .NET och effektivt listar e-postmeddelanden med sidinställningar. Dessa färdigheter är avgörande för att utveckla robusta e-posthanteringsprogram. För att utforska Aspose.Emails funktioner ytterligare kan du överväga att fördjupa dig i dess omfattande dokumentation eller experimentera med olika konfigurationer.
 
 ## Vanliga frågor (H2)
-**1. Hur hanterar jag timeouts för anslutning?**
-- Se till att din serveradress är korrekt och kontrollera nätverksanslutningen.
 
-**2. Vad händer om mina inloggningsuppgifter är felaktiga?**
-- Dubbelkolla användarnamn och lösenord för stavfel.
+**1. Hur hanterar jag timeouts för anslutning?**  
+Se till att din serveradress är korrekt och kontrollera nätverksanslutningen.
 
-**3. Kan jag använda IMAP över icke-standardiserade portar?**
-- Ja, men se till att din e-postleverantör stöder det.
+**2. Vad händer om mina inloggningsuppgifter är felaktiga?**  
+Dubbelkolla användarnamn och lösenord för stavfel.
 
-**4. Hur implementerar jag paginering vid hämtning av e-post?**
-- Använda `PageSettings` för att ange hur många meddelanden som ska hämtas per sida.
+**3. Kan jag använda IMAP över icke-standardiserade portar?**  
+Ja, men se till att din e-postleverantör stöder det.
 
-**5. Vilka krypteringsprotokoll stöds av Aspose.Email?**
-- Aspose.Email stöder TLS/SSL för säker kommunikation.
+**4. Hur implementerar jag paginering vid hämtning av e-post?**  
+Använda `PageSettings` för att ange hur många meddelanden som ska hämtas per sida.
+
+**5. Vilka krypteringsprotokoll stöds av Aspose.Email?**  
+Aspose.Email stöder TLS/SSL för säker kommunikation.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email .NET](https://reference.aspose.com/email/net/)

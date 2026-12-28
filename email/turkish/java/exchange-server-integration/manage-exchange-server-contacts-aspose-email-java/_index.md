@@ -232,16 +232,20 @@ Daha sonra, Aspose.Email'in daha gelişmiş özelliklerini keşfetmeyi veya işl
 
 ## SSS Bölümü
 
-1. **Exchange sunucusuyla bağlantı sorunlarını nasıl giderebilirim?**
-   - Kimlik bilgilerinizin ve sunucu URI'nizin doğru olduğundan emin olun.
-2. **Aspose.Email for Java'yı Exchange Server'ın herhangi bir sürümüyle kullanabilir miyim?**
-   - Evet, ancak özellikler değişebileceğinden uyumluluğu test etmek en iyisidir.
-3. **Aspose.Email kullanırken bellek sızıntılarıyla karşılaşırsam ne olur?**
-   - Uygulamanızın bellek kullanımını izleyin ve veri işleme uygulamalarını optimize edin.
-4. **Sunucudaki iletişim güncellemelerini nasıl otomatikleştirebilirim?**
-   - Aspose.Email'in güncelleme yöntemlerini kullanan düzenli komut dosyaları planlayın.
-5. **E-posta adreslerini eklemeden önce doğrulamanın bir yolu var mı?**
-   - Özel doğrulama mantığını uygulayın veya ön doğrulama için üçüncü taraf kitaplıklarını kullanın.
+**Exchange sunucusuyla bağlantı sorunlarını nasıl giderebilirim?**  
+Kimlik bilgilerinizin ve sunucu URI'nizin doğru olduğundan emin olun.
+
+**Aspose.Email for Java'yı Exchange Server'ın herhangi bir sürümüyle kullanabilir miyim?**  
+Evet, ancak özellikler değişebileceğinden uyumluluğu test etmek en iyisidir.
+
+**Aspose.Email kullanırken bellek sızıntılarıyla karşılaşırsam ne olur?**  
+Uygulamanızın bellek kullanımını izleyin ve veri işleme uygulamalarını optimize edin.
+
+**Sunucudaki iletişim güncellemelerini nasıl otomatikleştirebilirim?**  
+Aspose.Email'in güncelleme yöntemlerini kullanan düzenli komut dosyaları planlayın.
+
+**E-posta adreslerini eklemeden önce doğrulamanın bir yolu var mı?**  
+Özel doğrulama mantığını uygulayın veya ön doğrulama için üçüncü taraf kitaplıklarını kullanın.
 
 ## Kaynaklar
 

@@ -149,16 +149,20 @@ Następnym krokiem będzie zintegrowanie tych umiejętności ze swoimi projektam
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programową obsługę wiadomości e-mail w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Email z innymi językami programowania?**
-   - Tak, jest dostępny na wiele platform, w tym Java i C++.
-3. **Czy do korzystania z Aspose.Email wymagana jest licencja?**
-   - Wymagana jest licencja na pełen zakres funkcji; zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej.
-4. **Jak rozwiązywać typowe problemy z Aspose.Email?**
-   - Skonsultuj się z [Fora Aspose](https://forum.aspose.com/c/email/10) i dokumentację pomocniczą.
-5. **Jakie inne funkcje poczty e-mail oferuje Aspose.Email?**
-   - Obsługuje m.in. tworzenie, czytanie i wysyłanie wiadomości e-mail.
+**Czym jest Aspose.Email dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programową obsługę wiadomości e-mail w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Email z innymi językami programowania?**  
+Tak, jest dostępny na wiele platform, w tym Java i C++.
+
+**Czy do korzystania z Aspose.Email wymagana jest licencja?**  
+Wymagana jest licencja na pełen zakres funkcji; zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej.
+
+**Jak rozwiązywać typowe problemy z Aspose.Email?**  
+Skonsultuj się z [Fora Aspose](https://forum.aspose.com/c/email/10) i dokumentację pomocniczą.
+
+**Jakie inne funkcje poczty e-mail oferuje Aspose.Email?**  
+Obsługuje m.in. tworzenie, czytanie i wysyłanie wiadomości e-mail.
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/).

@@ -128,16 +128,21 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.E-mail:
 Deze handleiding behandelde het verbinden met Microsoft Exchange Server en het weergeven van berichten in de inbox met Aspose.Email voor .NET. We hebben uitgelegd hoe u de bibliotheek kunt instellen, verbinding kunt maken met de server en e-mailgegevens programmatisch kunt ophalen. Ontdek aanvullende functies zoals het verzenden van e-mails of het beheren van agenda-items met Aspose.Email om uw kennis te vergroten.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met authenticatiefouten?**
-   - Zorg ervoor dat de inloggegevens juist zijn en dat de gebruiker over de juiste rechten beschikt.
-2. **Wat moet ik doen als ik geen verbinding kan maken met de Exchange-server?**
-   - Controleer uw netwerkverbinding en ga na of de server-URL toegankelijk is.
-3. **Kan Aspose.Email gebruikt worden voor andere e-maildiensten dan Exchange?**
-   - Ja, het ondersteunt POP3, IMAP, SMTP en meer.
-4. **Zit er een limiet aan het aantal e-mails dat ik tegelijk kan ophalen?**
-   - De bibliotheek haalt berichten op in beheersbare batches om prestatieproblemen te voorkomen.
-5. **Hoe kan ik verbindingsproblemen met Aspose.Email oplossen?**
-   - Schakel gedetailleerde logging in uw toepassing in om foutdetails vast te leggen voor probleemoplossing.
+
+**Hoe ga ik om met authenticatiefouten?**  
+Zorg ervoor dat de inloggegevens juist zijn en dat de gebruiker over de juiste rechten beschikt.
+
+**Wat moet ik doen als ik geen verbinding kan maken met de Exchange-server?**  
+Controleer uw netwerkverbinding en ga na of de server-URL toegankelijk is.
+
+**Kan Aspose.Email gebruikt worden voor andere e-maildiensten dan Exchange?**  
+Ja, het ondersteunt POP3, IMAP, SMTP en meer.
+
+**Zit er een limiet aan het aantal e-mails dat ik tegelijk kan ophalen?**  
+De bibliotheek haalt berichten op in beheersbare batches om prestatieproblemen te voorkomen.
+
+**Hoe kan ik verbindingsproblemen met Aspose.Email oplossen?**  
+Schakel gedetailleerde logging in uw toepassing in om foutdetails vast te leggen voor probleemoplossing.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

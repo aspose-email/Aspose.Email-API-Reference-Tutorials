@@ -142,16 +142,20 @@ Ahora tienes el conocimiento para incrustar correos electrónicos como archivos 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo incrustar varios correos electrónicos como archivos adjuntos?**
-   - Sí, puedes agregar varios `MapiMessage` objetos como archivos adjuntos a un único mensaje principal.
-2. **¿Aspose.Email para .NET es compatible con todos los formatos de correo electrónico?**
-   - Admite muchos formatos de correo electrónico populares, incluidos MSG, EML y MHTML.
-3. **¿Cómo manejo los problemas de licencia durante el desarrollo?**
-   - Utilice la prueba gratuita u obtenga una licencia temporal de Aspose para realizar pruebas exhaustivas.
-4. **¿Cuáles son algunos errores comunes al insertar correos electrónicos?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y no desechar los objetos correctamente después de su uso.
-5. **¿Puede esta funcionalidad integrarse con otros sistemas?**
-   - Sí, se puede integrar con sistemas CRM o aplicaciones personalizadas para una mejor gestión del correo electrónico.
+**¿Puedo incrustar varios correos electrónicos como archivos adjuntos?**  
+Sí, puedes agregar varios `MapiMessage` objetos como archivos adjuntos a un único mensaje principal.
+
+**¿Aspose.Email para .NET es compatible con todos los formatos de correo electrónico?**  
+Admite muchos formatos de correo electrónico populares, incluidos MSG, EML y MHTML.
+
+**¿Cómo manejo los problemas de licencia durante el desarrollo?**  
+Utilice la prueba gratuita u obtenga una licencia temporal de Aspose para realizar pruebas exhaustivas.
+
+**¿Cuáles son algunos errores comunes al insertar correos electrónicos?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y no desechar los objetos correctamente después de su uso.
+
+**¿Puede esta funcionalidad integrarse con otros sistemas?**  
+Sí, se puede integrar con sistemas CRM o aplicaciones personalizadas para una mejor gestión del correo electrónico.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

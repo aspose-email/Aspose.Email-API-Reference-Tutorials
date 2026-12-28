@@ -178,12 +178,15 @@ Aspose.Email for .NET을 사용하여 Exchange Server에 연결하고, 받은 �
 
 ## FAQ 섹션
 
-1. **Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 서버 URL, 사용자 이름, 비밀번호, 도메인이 올바른지 확인하세요.
-   - Exchange 서버에 대한 네트워크 연결을 확인하세요.
-2. **Aspose.Email은 대량의 이메일을 효율적으로 처리할 수 있나요?**
-   - 네, 일괄 처리와 비동기 작업을 사용하면 대규모 데이터 세트를 효과적으로 관리할 수 있습니다.
-3. **어떤 형식으로 메시지를 저장할 수 있나요?**
-   - EML 외에도 Aspose.Email은 MSG, MHTML 등 다양한 형식을 지원합니다.
-4. **Exchange Server의 다양한 버전에 대한 지원이 있나요?**
-   - 네, Aspose.Email은 여러 버전의 Microsoft Exchange Server와 호환됩니다.
+**Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+서버 URL, 사용자 이름, 비밀번호, 도메인이 올바른지 확인하세요.
+- Exchange 서버에 대한 네트워크 연결을 확인하세요.
+
+**Aspose.Email은 대량의 이메일을 효율적으로 처리할 수 있나요?**  
+네, 일괄 처리와 비동기 작업을 사용하면 대규모 데이터 세트를 효과적으로 관리할 수 있습니다.
+
+**어떤 형식으로 메시지를 저장할 수 있나요?**  
+EML 외에도 Aspose.Email은 MSG, MHTML 등 다양한 형식을 지원합니다.
+
+**Exchange Server의 다양한 버전에 대한 지원이 있나요?**  
+네, Aspose.Email은 여러 버전의 Microsoft Exchange Server와 호환됩니다.

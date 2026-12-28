@@ -132,20 +132,20 @@ Dans ce tutoriel, vous avez appris à créer et enregistrer des rendez-vous de c
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier ICS ?**
-   - Un fichier ICS est un format de calendrier universel utilisé pour stocker les détails des événements tels que les heures de début/fin et les lieux, compatible avec la plupart des applications de calendrier.
+**Qu'est-ce qu'un fichier ICS ?**  
+Un fichier ICS est un format de calendrier universel utilisé pour stocker les détails des événements tels que les heures de début/fin et les lieux, compatible avec la plupart des applications de calendrier.
 
-2. **Comment résoudre les problèmes d’installation avec Aspose.Email pour .NET ?**
-   - Assurez-vous que la bonne version est installée via NuGet ou Package Manager Console et vérifiez les dépendances de votre projet.
+**Comment résoudre les problèmes d’installation avec Aspose.Email pour .NET ?**  
+Assurez-vous que la bonne version est installée via NuGet ou Package Manager Console et vérifiez les dépendances de votre projet.
 
-3. **Puis-je utiliser Aspose.Email pour .NET dans des projets commerciaux ?**
-   - Oui, mais assurez-vous d’acquérir une licence valide si vous l’utilisez au-delà de la période d’essai.
+**Puis-je utiliser Aspose.Email pour .NET dans des projets commerciaux ?**  
+Oui, mais assurez-vous d’acquérir une licence valide si vous l’utilisez au-delà de la période d’essai.
 
-4. **Quelles sont les erreurs courantes lors de l’enregistrement d’un fichier ICS ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des autorisations insuffisantes pour écrire des fichiers.
+**Quelles sont les erreurs courantes lors de l’enregistrement d’un fichier ICS ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des autorisations insuffisantes pour écrire des fichiers.
 
-5. **Comment étendre les fonctionnalités des événements récurrents ?**
-   - Explorez la documentation d'Aspose.Email pour gérer les rendez-vous récurrents, en tirant parti des méthodes et propriétés supplémentaires fournies par la bibliothèque.
+**Comment étendre les fonctionnalités des événements récurrents ?**  
+Explorez la documentation d'Aspose.Email pour gérer les rendez-vous récurrents, en tirant parti des méthodes et propriétés supplémentaires fournies par la bibliothèque.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

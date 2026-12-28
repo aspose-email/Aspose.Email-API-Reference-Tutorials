@@ -155,25 +155,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümü bugün bir test ortamında 
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET ne için kullanılır?**
-   
-   Aspose.Email for .NET, Microsoft Exchange Sunucularına bağlanma da dahil olmak üzere e-posta işleme ve yönetimi için sağlam araçlar sağlar.
+**Aspose.Email for .NET ne için kullanılır?**  
+Aspose.Email for .NET, Microsoft Exchange Sunucularına bağlanma da dahil olmak üzere e-posta işleme ve yönetimi için sağlam araçlar sağlar.
 
-2. **EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   
-   Kimlik bilgilerinizin doğru olduğundan ve sunucu URL'sinin ortam ayarlarınızla eşleştiğinden emin olun.
+**EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan ve sunucu URL'sinin ortam ayarlarınızla eşleştiğinden emin olun.
 
-3. **Bu eğitimi herhangi bir .NET sürümüyle kullanabilir miyim?**
-   
-   Evet, uyumlu bir sürüm kullandığınız sürece (örneğin, .NET Framework 4.x veya üzeri, .NET Core/5+/6+).
+**Bu eğitimi herhangi bir .NET sürümüyle kullanabilir miyim?**  
+Evet, uyumlu bir sürüm kullandığınız sürece (örneğin, .NET Framework 4.x veya üzeri, .NET Core/5+/6+).
 
-4. **Dağıtım listesi güncellemesi başarısız olursa ne yapmalıyım?**
-   
-   Şunu kontrol edin: `ChangeKey` Değişiklik yapılmadan önce güncel ve geçerli olduğundan emin olun.
+**Dağıtım listesi güncellemesi başarısız olursa ne yapmalıyım?**  
+Şunu kontrol edin: `ChangeKey` Değişiklik yapılmadan önce güncel ve geçerli olduğundan emin olun.
 
-5. **Aspose.Email sorunlarıyla ilgili desteği nasıl alabilirim?**
-   
-   Onları ziyaret edin [destek forumu](https://forum.aspose.com/c/email/10) Karşılaştığınız herhangi bir sorunda yardım için.
+**Aspose.Email sorunlarıyla ilgili desteği nasıl alabilirim?**  
+Onları ziyaret edin [destek forumu](https://forum.aspose.com/c/email/10) Karşılaştığınız herhangi bir sorunda yardım için.
 
 ## Kaynaklar
 

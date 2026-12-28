@@ -163,11 +163,15 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Email, pertimbangkan untuk memp
 Siap untuk mencobanya? Terapkan teknik-teknik ini dalam proyek Anda berikutnya dan sederhanakan proses pengelolaan email Anda!
 
 ## Bagian FAQ
-1. **Apa itu IMAP, dan apa bedanya dengan POP3?**
-   - IMAP (Internet Message Access Protocol) memungkinkan Anda mengakses email langsung di server, mendukung beberapa perangkat mengakses akun yang sama. POP3 (Post Office Protocol 3), sebaliknya, mengunduh pesan untuk penyimpanan lokal dan biasanya menghapusnya dari server.
-2. **Bagaimana cara memfilter email berdasarkan pengirim menggunakan Aspose.Email?**
-   - Memanfaatkan `builder.From.Contains("sender@example.com")` di dalam kamu `ImapQueryBuilder` untuk memfilter email yang dikirim dari alamat tertentu.
-3. **Apa yang harus saya lakukan jika koneksi IMAP saya gagal berulang kali?**
-   - Periksa konektivitas jaringan, verifikasi detail dan kredensial server, dan pastikan tidak ada batasan firewall yang memblokir port (biasanya 143 untuk IMAP).
-4. **Bisakah Aspose.Email menangani email bervolume besar secara efisien?**
-   - Ya, dengan menggunakan teknik pembuatan kueri dan manajemen sumber daya yang efisien.
+
+**Apa itu IMAP, dan apa bedanya dengan POP3?**  
+IMAP (Internet Message Access Protocol) memungkinkan Anda mengakses email langsung di server, mendukung beberapa perangkat mengakses akun yang sama. POP3 (Post Office Protocol 3), sebaliknya, mengunduh pesan untuk penyimpanan lokal dan biasanya menghapusnya dari server.
+
+**Bagaimana cara memfilter email berdasarkan pengirim menggunakan Aspose.Email?**  
+Memanfaatkan `builder.From.Contains("sender@example.com")` di dalam kamu `ImapQueryBuilder` untuk memfilter email yang dikirim dari alamat tertentu.
+
+**Apa yang harus saya lakukan jika koneksi IMAP saya gagal berulang kali?**  
+Periksa konektivitas jaringan, verifikasi detail dan kredensial server, dan pastikan tidak ada batasan firewall yang memblokir port (biasanya 143 untuk IMAP).
+
+**Bisakah Aspose.Email menangani email bervolume besar secara efisien?**  
+Ya, dengan menggunakan teknik pembuatan kueri dan manajemen sumber daya yang efisien.

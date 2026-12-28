@@ -119,16 +119,20 @@ Ontdek meer over Aspose.Email door de website te raadplegen [uitgebreide documen
 
 ## FAQ-sectie
 
-1. **Kan ik deze bibliotheek gebruiken voor andere e-mailformaten?**
-   - Ja, Aspose.Email ondersteunt formaten zoals MSG, MHT, etc.
-2. **Wat zijn veelvoorkomende problemen bij het opslaan van e-mails met bijlagen?**
-   - Zorg ervoor dat de bestandspaden en machtigingen correct zijn om toegangsfouten te voorkomen.
-3. **Hoe kan ik grote bijlagen efficiënt verwerken?**
-   - Stream bijlagen rechtstreeks om geheugen te besparen in plaats van ze volledig in het geheugen te laden.
-4. **Is Aspose.Email compatibel met alle .NET-versies?**
-   - Het ondersteunt een breed scala aan .NET-frameworks; controleer de nieuwste compatibiliteit op hun [releasepagina](https://releases.aspose.com/email/net/).
-5. **Wat moet ik doen als mijn TNEF-bijlagen niet bewaard zijn gebleven?**
-   - Controleer uw `EmlSaveOptions` configuratie om ervoor te zorgen dat u alles hebt ingesteld `FileCompatibilityMode` correct.
+**Kan ik deze bibliotheek gebruiken voor andere e-mailformaten?**  
+Ja, Aspose.Email ondersteunt formaten zoals MSG, MHT, etc.
+
+**Wat zijn veelvoorkomende problemen bij het opslaan van e-mails met bijlagen?**  
+Zorg ervoor dat de bestandspaden en machtigingen correct zijn om toegangsfouten te voorkomen.
+
+**Hoe kan ik grote bijlagen efficiënt verwerken?**  
+Stream bijlagen rechtstreeks om geheugen te besparen in plaats van ze volledig in het geheugen te laden.
+
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Het ondersteunt een breed scala aan .NET-frameworks; controleer de nieuwste compatibiliteit op hun [releasepagina](https://releases.aspose.com/email/net/).
+
+**Wat moet ik doen als mijn TNEF-bijlagen niet bewaard zijn gebleven?**  
+Controleer uw `EmlSaveOptions` configuratie om ervoor te zorgen dat u alles hebt ingesteld `FileCompatibilityMode` correct.
 
 ## Bronnen
 

@@ -131,16 +131,21 @@ Att implementera massborttagning av e-postmeddelanden med Aspose.Email för .NET
 Utforska fler funktioner i Aspose.Email, som e-postkonvertering eller avancerade sökfunktioner för att ytterligare förbättra dina e-posthanteringslösningar.
 
 ## FAQ-sektion
-1. **Kan jag ta bort e-postmeddelanden från andra mappar än Inkorgen?**
-   - Ja, ersätt bara "Inkorg" med valfritt giltigt mappnamn i `GetSubFolder`.
-2. **Hur hanterar jag stora PST-filer effektivt?**
-   - Bearbeta borttagningar i mindre delar och övervaka systemresurser.
-3. **Vad händer med raderade e-postmeddelanden? Går de att återställa?**
-   - Raderade e-postmeddelanden kan inte återställas om de inte säkerhetskopieras i förväg.
-4. **Är Aspose.Email kompatibelt med alla versioner av .NET Framework?**
-   - Den är kompatibel med de flesta moderna .NET Framework-versioner; kontrollera kompatibiliteten för specifika användningsfall.
-5. **Hur hanterar jag fel under raderingsprocessen?**
-   - Implementera try-catch-block för att hantera undantag och logga eventuella problem.
+
+**Kan jag ta bort e-postmeddelanden från andra mappar än Inkorgen?**  
+Ja, ersätt bara "Inkorg" med valfritt giltigt mappnamn i `GetSubFolder`.
+
+**Hur hanterar jag stora PST-filer effektivt?**  
+Bearbeta borttagningar i mindre delar och övervaka systemresurser.
+
+**Vad händer med raderade e-postmeddelanden? Går de att återställa?**  
+Raderade e-postmeddelanden kan inte återställas om de inte säkerhetskopieras i förväg.
+
+**Är Aspose.Email kompatibelt med alla versioner av .NET Framework?**  
+Den är kompatibel med de flesta moderna .NET Framework-versioner; kontrollera kompatibiliteten för specifika användningsfall.
+
+**Hur hanterar jag fel under raderingsprocessen?**  
+Implementera try-catch-block för att hantera undantag och logga eventuella problem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

@@ -139,16 +139,21 @@ Vous maîtrisez désormais la mise en œuvre du transfert d'e-mails SMTP avec As
 Prêt à améliorer vos compétences en automatisation des e-mails ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète qui facilite diverses opérations liées au courrier électronique, y compris le transfert SMTP.
-2. **Comment configurer Aspose.Email pour .NET ?**
-   - Installez via NuGet Package Manager ou utilisez les commandes CLI fournies dans la section de configuration.
-3. **Puis-je transférer des e-mails de manière asynchrone ?**
-   - Oui, envisagez d’explorer des méthodes asynchrones pour améliorer les performances des applications.
-4. **Que dois-je faire si ma connexion SMTP échoue ?**
-   - Vérifiez les détails de votre serveur, les paramètres réseau et assurez-vous qu'aucun pare-feu ne bloque la connexion.
-5. **Existe-t-il des limitations sur la taille des e-mails lors du transfert avec Aspose.Email ?**
-   - Soyez attentif aux restrictions de taille de votre serveur SMTP ; les e-mails volumineux peuvent devoir être traités différemment.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète qui facilite diverses opérations liées au courrier électronique, y compris le transfert SMTP.
+
+**Comment configurer Aspose.Email pour .NET ?**  
+Installez via NuGet Package Manager ou utilisez les commandes CLI fournies dans la section de configuration.
+
+**Puis-je transférer des e-mails de manière asynchrone ?**  
+Oui, envisagez d’explorer des méthodes asynchrones pour améliorer les performances des applications.
+
+**Que dois-je faire si ma connexion SMTP échoue ?**  
+Vérifiez les détails de votre serveur, les paramètres réseau et assurez-vous qu'aucun pare-feu ne bloque la connexion.
+
+**Existe-t-il des limitations sur la taille des e-mails lors du transfert avec Aspose.Email ?**  
+Soyez attentif aux restrictions de taille de votre serveur SMTP ; les e-mails volumineux peuvent devoir être traités différemment.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)

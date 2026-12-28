@@ -128,16 +128,21 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Email:
 Esta guía abordó la conexión a Microsoft Exchange Server y la visualización de mensajes de la bandeja de entrada con Aspose.Email para .NET. Explicamos cómo configurar la biblioteca, conectarnos al servidor y recuperar los detalles del correo electrónico mediante programación. Explore funciones adicionales, como el envío de correos electrónicos o la gestión de eventos del calendario, con Aspose.Email para profundizar su comprensión.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores de autenticación?**
-   - Asegúrese de que las credenciales sean correctas y que el usuario tenga los permisos necesarios.
-2. **¿Qué pasa si no puedo conectarme al servidor Exchange?**
-   - Verifique su conexión de red y verifique que la URL del servidor sea accesible.
-3. **¿Se puede utilizar Aspose.Email para otros servicios de correo electrónico además de Exchange?**
-   - Sí, es compatible con POP3, IMAP, SMTP y más.
-4. **¿Existe un límite en la cantidad de correos electrónicos que puedo recuperar a la vez?**
-   - La biblioteca recupera mensajes en lotes manejables para evitar problemas de rendimiento.
-5. **¿Cómo puedo depurar problemas de conexión con Aspose.Email?**
-   - Habilite el registro detallado dentro de su aplicación para capturar detalles de errores para la solución de problemas.
+
+**¿Cómo manejo los errores de autenticación?**  
+Asegúrese de que las credenciales sean correctas y que el usuario tenga los permisos necesarios.
+
+**¿Qué pasa si no puedo conectarme al servidor Exchange?**  
+Verifique su conexión de red y verifique que la URL del servidor sea accesible.
+
+**¿Se puede utilizar Aspose.Email para otros servicios de correo electrónico además de Exchange?**  
+Sí, es compatible con POP3, IMAP, SMTP y más.
+
+**¿Existe un límite en la cantidad de correos electrónicos que puedo recuperar a la vez?**  
+La biblioteca recupera mensajes en lotes manejables para evitar problemas de rendimiento.
+
+**¿Cómo puedo depurar problemas de conexión con Aspose.Email?**  
+Habilite el registro detallado dentro de su aplicación para capturar detalles de errores para la solución de problemas.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)

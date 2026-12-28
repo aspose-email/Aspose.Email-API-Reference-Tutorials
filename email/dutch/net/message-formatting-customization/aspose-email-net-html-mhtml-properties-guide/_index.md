@@ -164,20 +164,20 @@ begrijpt nu goed hoe u Aspose.Email voor .NET kunt gebruiken om e-mailfunctional
 
 ## FAQ-sectie
 
-1. **Hoe los ik problemen op met de opmaak van e-mails in HTML?**
-   - Zorg ervoor dat uw HTML goed is opgemaakt en test deze in verschillende e-mailclients om de compatibiliteit te controleren.
+**Hoe los ik problemen op met de opmaak van e-mails in HTML?**  
+Zorg ervoor dat uw HTML goed is opgemaakt en test deze in verschillende e-mailclients om de compatibiliteit te controleren.
 
-2. **Kan ik e-mails van andere formaten dan EML converteren met Aspose.Email?**
-   - Ja, Aspose.Email ondersteunt verschillende formaten zoals MSG, MHTML, etc.
+**Kan ik e-mails van andere formaten dan EML converteren met Aspose.Email?**  
+Ja, Aspose.Email ondersteunt verschillende formaten zoals MSG, MHTML, etc.
 
-3. **Wat zijn de licentiekosten voor Aspose.Email?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om de huidige prijzen en opties te bekijken.
+**Wat zijn de licentiekosten voor Aspose.Email?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om de huidige prijzen en opties te bekijken.
 
-4. **Is het mogelijk om Aspose.Email te gebruiken in een webapplicatie?**
-   - Absoluut! Het kan naadloos worden geïntegreerd in zowel desktop- als webapplicaties.
+**Is het mogelijk om Aspose.Email te gebruiken in een webapplicatie?**  
+Absoluut! Het kan naadloos worden geïntegreerd in zowel desktop- als webapplicaties.
 
-5. **Hoe verwerk ik grote e-mailbijlagen met Aspose.Email?**
-   - Maak gebruik van streamingmogelijkheden om het geheugen efficiënt te beheren bij het werken met grote bestanden.
+**Hoe verwerk ik grote e-mailbijlagen met Aspose.Email?**  
+Maak gebruik van streamingmogelijkheden om het geheugen efficiënt te beheren bij het werken met grote bestanden.
 
 ## Bronnen
 

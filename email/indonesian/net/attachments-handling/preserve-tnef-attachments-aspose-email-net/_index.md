@@ -122,16 +122,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyimpan lampiran TNE
 Siap untuk menerapkannya? Cobalah terapkan solusi ini dan lihat bagaimana solusi ini meningkatkan proses pengelolaan email Anda!
 
 ## Bagian FAQ
-1. **Apa itu TNEF, dan mengapa melestarikannya?**
-   *TNEF adalah singkatan dari Transport Neutral Encapsulation Format, yang terutama digunakan oleh Microsoft Outlook. Mempertahankannya memastikan bahwa konten yang kaya dalam lampiran tetap utuh.*
-2. **Dapatkah saya menggunakan Aspose.Email dengan .NET Core atau .NET 5/6+?**
-   *Ya, Aspose.Email mendukung versi terbaru .NET.*
-3. **Bagaimana cara memecahkan masalah pada pelestarian pemasangan TNEF?**
-   *Memastikan `PreserveTnefAttachments` diatur ke benar dan verifikasi bahwa jalur berkas Anda benar.*
-4. **Apa yang harus saya lakukan jika file EML saya masih rusak setelah konversi?**
-   *Periksa pembaruan di Aspose.Email, karena versi yang lebih baru mungkin berisi perbaikan. Pertimbangkan juga untuk menyesuaikan opsi muat dan simpan.*
-5. **Apakah ada cara untuk mengotomatiskan proses ini untuk email massal?**
-   *Ya, Anda dapat menerapkan pemrosesan batch dengan mengulangi file email dalam logika aplikasi Anda.*
+
+**Apa itu TNEF, dan mengapa melestarikannya?**  
+*TNEF adalah singkatan dari Transport Neutral Encapsulation Format, yang terutama digunakan oleh Microsoft Outlook. Mempertahankannya memastikan bahwa konten yang kaya dalam lampiran tetap utuh.*
+
+**Dapatkah saya menggunakan Aspose.Email dengan .NET Core atau .NET 5/6+?**  
+*Ya, Aspose.Email mendukung versi terbaru .NET.*
+
+**Bagaimana cara memecahkan masalah pada pelestarian pemasangan TNEF?**  
+*Memastikan `PreserveTnefAttachments` diatur ke benar dan verifikasi bahwa jalur berkas Anda benar.*
+
+**Apa yang harus saya lakukan jika file EML saya masih rusak setelah konversi?**  
+*Periksa pembaruan di Aspose.Email, karena versi yang lebih baru mungkin berisi perbaikan. Pertimbangkan juga untuk menyesuaikan opsi muat dan simpan.*
+
+**Apakah ada cara untuk mengotomatiskan proses ini untuk email massal?**  
+*Ya, Anda dapat menerapkan pemrosesan batch dengan mengulangi file email dalam logika aplikasi Anda.*
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)

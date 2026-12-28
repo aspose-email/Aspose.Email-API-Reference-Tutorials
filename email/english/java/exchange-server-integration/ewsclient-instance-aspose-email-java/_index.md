@@ -88,16 +88,22 @@ In this tutorial, you've learned how to set up and create an EWSClient instance 
 **Next Steps:**
 Explore additional functionalities within the Aspose.Email library, such as managing calendar events or handling attachments. Consider integrating these features into your projects to further extend your application's capabilities.
 ## FAQ Section
-1. **What is EWS?**
-   - Exchange Web Services (EWS) allows programmatic access to Microsoft Exchange mailboxes and related services.
-2. **Can I use Aspose.Email for Java in a commercial project?**
-   - Yes, but you'll need to acquire the appropriate license.
-3. **What are common issues when connecting to EWS?**
-   - Incorrect credentials or server URLs are common culprits.
-4. **How do I handle exceptions in my code?**
-   - Use try-catch blocks around your network operations to manage exceptions gracefully.
-5. **Is Aspose.Email compatible with all Java versions?**
-   - It's recommended to use JDK 16 or higher for compatibility with the latest library features.
+
+**What is EWS?**  
+Exchange Web Services (EWS) allows programmatic access to Microsoft Exchange mailboxes and related services.
+
+**Can I use Aspose.Email for Java in a commercial project?**  
+Yes, but you'll need to acquire the appropriate license.
+
+**What are common issues when connecting to EWS?**  
+Incorrect credentials or server URLs are common culprits.
+
+**How do I handle exceptions in my code?**  
+Use try-catch blocks around your network operations to manage exceptions gracefully.
+
+**Is Aspose.Email compatible with all Java versions?**  
+It's recommended to use JDK 16 or higher for compatibility with the latest library features.
+
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/java/)
 - [Download Aspose.Email for Java](https://releases.aspose.com/email/java/)

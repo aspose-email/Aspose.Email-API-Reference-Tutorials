@@ -139,20 +139,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Ema
 
 ## GYIK szekció
 
-1. **Mi az a POP3 szerver?**
-   - A Post Office Protocol 3 (POP3) szerver kezeli az e-mailek lekérését egy e-mail szolgáltatótól.
+**Mi az a POP3 szerver?**  
+A Post Office Protocol 3 (POP3) szerver kezeli az e-mailek lekérését egy e-mail szolgáltatótól.
 
-2. **Hogyan kezelhetem az SSL-kapcsolatokat az Aspose.Email for .NET-ben?**
-   - Használat `SecurityOptions.Auto` a biztonsági protokollok automatikus kiválasztásának engedélyezéséhez, vagy adja meg `SecurityOptions.SSLExplicit`.
+**Hogyan kezelhetem az SSL-kapcsolatokat az Aspose.Email for .NET-ben?**  
+Használat `SecurityOptions.Auto` a biztonsági protokollok automatikus kiválasztásának engedélyezéséhez, vagy adja meg `SecurityOptions.SSLExplicit`.
 
-3. **Letölthetem a mellékleteket az e-mailekkel együtt?**
-   - Igen, használd a `SaveMessage` módszer és mellékletek kinyerése e-mail elemekből.
+**Letölthetem a mellékleteket az e-mailekkel együtt?**  
+Igen, használd a `SaveMessage` módszer és mellékletek kinyerése e-mail elemekből.
 
-4. **Mi van, ha a kapcsolatom helytelen hitelesítő adatok miatt megszakad?**
-   - Győződjön meg arról, hogy a felhasználóneve és jelszava helyes, és megegyezik az e-mail szolgáltatója által megadottal.
+**Mi van, ha a kapcsolatom helytelen hitelesítő adatok miatt megszakad?**  
+Győződjön meg arról, hogy a felhasználóneve és jelszava helyes, és megegyezik az e-mail szolgáltatója által megadottal.
 
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Üzenetek lekérésekor alkalmazzon lapozási vagy kötegelt feldolgozási technikákat.
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Üzenetek lekérésekor alkalmazzon lapozási vagy kötegelt feldolgozási technikákat.
 
 ## Erőforrás
 

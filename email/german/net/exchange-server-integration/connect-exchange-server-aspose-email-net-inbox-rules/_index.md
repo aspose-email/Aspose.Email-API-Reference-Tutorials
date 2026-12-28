@@ -146,16 +146,21 @@ Gehen Sie noch weiter, indem Sie Regeln basierend auf komplexeren Bedingungen an
 **Handlungsaufforderung:** Versuchen Sie, diese Lösungen in Ihrer Umgebung zu implementieren, um die Vorteile aus erster Hand zu erleben!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine Bibliothek, die E-Mail-Verwaltungsaufgaben ermöglicht, darunter das Senden, Empfangen und Organisieren von E-Mails über Exchange-Server.
-2. **Kann ich mit dieser Methode eine Verbindung zu jedem Exchange-Server herstellen?**
-   - Ja, solange Sie über die richtigen Anmeldeinformationen und die richtige URL verfügen.
-3. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit dem Server um?**
-   - Überprüfen Sie Ihren Benutzernamen, Ihr Passwort, Ihre Domäne und Ihre Netzwerkkonnektivität.
-4. **Welche Probleme treten häufig bei der Regelerstellung auf?**
-   - Stellen Sie sicher, dass Ordner-IDs vorhanden sind. Überprüfen Sie, ob die Bedingungen entsprechend dem E-Mail-Inhalt oder Absender richtig eingerichtet sind.
-5. **Gibt es eine Begrenzung für die Anzahl der Regeln, die ich erstellen kann?**
-   - Obwohl Aspose.Email keine Beschränkungen auferlegt, prüfen Sie die Richtlinien Ihres Exchange-Servers auf etwaige Einschränkungen.
+
+**Was ist Aspose.Email für .NET?**  
+Eine Bibliothek, die E-Mail-Verwaltungsaufgaben ermöglicht, darunter das Senden, Empfangen und Organisieren von E-Mails über Exchange-Server.
+
+**Kann ich mit dieser Methode eine Verbindung zu jedem Exchange-Server herstellen?**  
+Ja, solange Sie über die richtigen Anmeldeinformationen und die richtige URL verfügen.
+
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit dem Server um?**  
+Überprüfen Sie Ihren Benutzernamen, Ihr Passwort, Ihre Domäne und Ihre Netzwerkkonnektivität.
+
+**Welche Probleme treten häufig bei der Regelerstellung auf?**  
+Stellen Sie sicher, dass Ordner-IDs vorhanden sind. Überprüfen Sie, ob die Bedingungen entsprechend dem E-Mail-Inhalt oder Absender richtig eingerichtet sind.
+
+**Gibt es eine Begrenzung für die Anzahl der Regeln, die ich erstellen kann?**  
+Obwohl Aspose.Email keine Beschränkungen auferlegt, prüfen Sie die Richtlinien Ihres Exchange-Servers auf etwaige Einschränkungen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

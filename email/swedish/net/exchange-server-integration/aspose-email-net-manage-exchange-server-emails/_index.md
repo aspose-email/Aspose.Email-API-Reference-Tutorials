@@ -146,20 +146,21 @@ Genom att följa den här handledningen har du nu verktygen för att skapa, veri
 Utforska ytterligare funktioner i Aspose.Email, såsom kalenderintegration eller kontakthantering, för att fullt utnyttja dess potential i dina applikationer.
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag en tillfällig licens för Aspose.Email?**
-   - Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sidan och följ de angivna instruktionerna.
 
-2. **Vilka versioner av .NET är kompatibla med Aspose.Email?**
-   - Aspose.Email stöder .NET Framework 4.0 eller senare och .NET Core.
+**Hur konfigurerar jag en tillfällig licens för Aspose.Email?**  
+Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sidan och följ de angivna instruktionerna.
 
-3. **Kan jag använda Aspose.Email för att hantera kalendrar på Exchange Server?**
-   - Ja, Aspose.Email erbjuder omfattande stöd för att hantera kalenderhändelser.
+**Vilka versioner av .NET är kompatibla med Aspose.Email?**  
+Aspose.Email stöder .NET Framework 4.0 eller senare och .NET Core.
 
-4. **Hur kan jag hantera fel under e-poståtgärder med Aspose.Email?**
-   - Implementera try-catch-block runt din kod och hänvisa till [dokumentation](https://reference.aspose.com/email/net/) för specifika felhanteringstekniker.
+**Kan jag använda Aspose.Email för att hantera kalendrar på Exchange Server?**  
+Ja, Aspose.Email erbjuder omfattande stöd för att hantera kalenderhändelser.
 
-5. **Är det möjligt att integrera Aspose.Email i en webbapplikation?**
-   - Absolut, Aspose.Email kan integreras sömlöst i ASP.NET-applikationer.
+**Hur kan jag hantera fel under e-poståtgärder med Aspose.Email?**  
+Implementera try-catch-block runt din kod och hänvisa till [dokumentation](https://reference.aspose.com/email/net/) för specifika felhanteringstekniker.
+
+**Är det möjligt att integrera Aspose.Email i en webbapplikation?**  
+Absolut, Aspose.Email kan integreras sömlöst i ASP.NET-applikationer.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/email/net/).

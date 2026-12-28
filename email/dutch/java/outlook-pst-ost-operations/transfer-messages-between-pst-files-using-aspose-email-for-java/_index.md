@@ -164,16 +164,21 @@ In deze tutorial heb je geleerd hoe je berichten kunt overbrengen tussen PST-bes
 Wij moedigen u aan om deze oplossing in uw projecten te implementeren en de verdere mogelijkheden met Aspose.Email voor Java te verkennen!
 
 ## FAQ-sectie
-1. **Kan ik berichten overbrengen tussen PST-bestanden op verschillende machines?**
-   - Ja, zolang de PST-bestanden toegankelijk zijn vanuit de omgeving van uw applicatie.
-2. **Wat moet ik doen als een bericht niet wordt overgebracht?**
-   - Controleer of er fouten in uw code zitten en zorg dat het bronbericht niet beschadigd is.
-3. **Hoe kan ik grote PST-bestanden efficiënt verwerken?**
-   - Maak gebruik van batchverwerking en houd het geheugengebruik nauwlettend in de gaten om uitputting van de bronnen te voorkomen.
-4. **Is het mogelijk om berichten te filteren voordat ze worden verzonden?**
-   - Ja, u kunt aangepaste logica implementeren om berichten te filteren op basis van criteria zoals datum of afzender.
-5. **Kan ik Aspose.Email voor Java gebruiken in een commerciële applicatie?**
-   - Jazeker, maar zorg er dan wel voor dat je de juiste licentie van Aspose krijgt.
+
+**Kan ik berichten overbrengen tussen PST-bestanden op verschillende machines?**  
+Ja, zolang de PST-bestanden toegankelijk zijn vanuit de omgeving van uw applicatie.
+
+**Wat moet ik doen als een bericht niet wordt overgebracht?**  
+Controleer of er fouten in uw code zitten en zorg dat het bronbericht niet beschadigd is.
+
+**Hoe kan ik grote PST-bestanden efficiënt verwerken?**  
+Maak gebruik van batchverwerking en houd het geheugengebruik nauwlettend in de gaten om uitputting van de bronnen te voorkomen.
+
+**Is het mogelijk om berichten te filteren voordat ze worden verzonden?**  
+Ja, u kunt aangepaste logica implementeren om berichten te filteren op basis van criteria zoals datum of afzender.
+
+**Kan ik Aspose.Email voor Java gebruiken in een commerciële applicatie?**  
+Jazeker, maar zorg er dan wel voor dat je de juiste licentie van Aspose krijgt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

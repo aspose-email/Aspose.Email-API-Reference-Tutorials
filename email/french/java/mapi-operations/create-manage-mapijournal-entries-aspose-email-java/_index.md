@@ -173,16 +173,21 @@ Vous savez maintenant comment utiliser Aspose.Email pour Java pour créer des en
 Envisagez d’explorer d’autres fonctionnalités d’Aspose.Email, telles que la manipulation d’événements de calendrier ou l’intégration avec les services Outlook.
 
 ## Section FAQ
-1. **Comment résoudre les problèmes de pièces jointes ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les fichiers existent aux emplacements spécifiés.
-2. **Que faire si mon fichier PST est volumineux ?**
-   - Envisagez de diviser les entrées en plusieurs PST pour de meilleures performances.
-3. **Puis-je l'utiliser avec d'autres formats de courrier électronique ?**
-   - Oui, Aspose.Email prend en charge différents formats ; consultez la documentation pour plus de détails.
-4. **Y a-t-il une limite au nombre de pièces jointes ?**
-   - La limite pratique dépend de la capacité de mémoire de votre système et de la taille des fichiers.
-5. **Comment gérer les exceptions dans Aspose.Email ?**
-   - Utilisez des blocs try-catch pour gérer les IOExceptions potentielles ou d’autres exceptions.
+
+**Comment résoudre les problèmes de pièces jointes ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les fichiers existent aux emplacements spécifiés.
+
+**Que faire si mon fichier PST est volumineux ?**  
+Envisagez de diviser les entrées en plusieurs PST pour de meilleures performances.
+
+**Puis-je l'utiliser avec d'autres formats de courrier électronique ?**  
+Oui, Aspose.Email prend en charge différents formats ; consultez la documentation pour plus de détails.
+
+**Y a-t-il une limite au nombre de pièces jointes ?**  
+La limite pratique dépend de la capacité de mémoire de votre système et de la taille des fichiers.
+
+**Comment gérer les exceptions dans Aspose.Email ?**  
+Utilisez des blocs try-catch pour gérer les IOExceptions potentielles ou d’autres exceptions.
 
 ## Ressources
 - **Documentation**: [API Java de messagerie Aspose](https://reference.aspose.com/email/java/)

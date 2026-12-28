@@ -152,16 +152,21 @@ Agora você domina a conexão com o EWS e a criação de consultas complexas usa
 - Integre sua solução em aplicativos maiores.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com erros de autenticação?**
-   - Certifique-se de que suas credenciais estejam corretas e que você tenha as permissões necessárias para acessar o EWS.
-2. **Posso usar isso para caixas de correio grandes?**
-   - Sim, mas considere otimizar consultas para melhorar o desempenho.
-3. **E se minha consulta não retornar resultados?**
-   - Verifique novamente suas condições e certifique-se de que elas correspondem aos e-mails que você está procurando.
-4. **Como gerencio os limites de taxa da API?**
-   - Implemente a lógica de repetição e respeite todas as diretrizes de limite de taxa fornecidas pela Microsoft.
-5. **Posso usar o Aspose.Email com outros provedores de e-mail?**
-   - Sim, o Aspose.Email suporta vários protocolos além do EWS.
+
+**Como lidar com erros de autenticação?**  
+Certifique-se de que suas credenciais estejam corretas e que você tenha as permissões necessárias para acessar o EWS.
+
+**Posso usar isso para caixas de correio grandes?**  
+Sim, mas considere otimizar consultas para melhorar o desempenho.
+
+**E se minha consulta não retornar resultados?**  
+Verifique novamente suas condições e certifique-se de que elas correspondem aos e-mails que você está procurando.
+
+**Como gerencio os limites de taxa da API?**  
+Implemente a lógica de repetição e respeite todas as diretrizes de limite de taxa fornecidas pela Microsoft.
+
+**Posso usar o Aspose.Email com outros provedores de e-mail?**  
+Sim, o Aspose.Email suporta vários protocolos além do EWS.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Email para .NET](https://reference.aspose.com/email/net/)

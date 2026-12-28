@@ -142,16 +142,21 @@ Sie beherrschen nun die Konfiguration eines SMTP-Clients und die Weiterleitung v
 Bereit, diese Lösungen zu implementieren? Beginnen Sie mit der Einrichtung Ihrer Umgebung und tauchen Sie ein in die Möglichkeiten mit Aspose.Email!
 
 ## FAQ-Bereich
-1. **Wofür wird SMTP in E-Mail-Konfigurationen verwendet?**
-   - SMTP (Simple Mail Transfer Protocol) wird zum Senden von E-Mails über Netzwerke verwendet und gewährleistet eine sichere Zustellung vom Absender zum Empfänger.
-2. **Wie behebe ich Authentifizierungsprobleme mit Aspose.Email?**
-   - Überprüfen Sie die Richtigkeit Ihres Benutzernamens und Passworts. Überprüfen Sie, ob der Server bestimmte Sicherheitsoptionen oder Ports erfordert.
-3. **Kann Aspose.Email Anhänge in weitergeleiteten Nachrichten verarbeiten?**
-   - Ja, Aspose.Email unterstützt die nahtlose Verwaltung von E-Mail-Anhängen während Weiterleitungsvorgängen.
-4. **Welche Rolle spielt SecurityOptions.SSLExplicit in der SMTP-Konfiguration?**
-   - Es legt fest, dass die SSL-Verschlüsselung explizit vom Client initiiert werden soll, um eine sichere Kommunikation mit dem Server zu gewährleisten.
-5. **Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) um eine temporäre Lizenz für erweiterten Zugriff ohne Evaluierungsbeschränkungen anzufordern.
+
+**Wofür wird SMTP in E-Mail-Konfigurationen verwendet?**  
+SMTP (Simple Mail Transfer Protocol) wird zum Senden von E-Mails über Netzwerke verwendet und gewährleistet eine sichere Zustellung vom Absender zum Empfänger.
+
+**Wie behebe ich Authentifizierungsprobleme mit Aspose.Email?**  
+Überprüfen Sie die Richtigkeit Ihres Benutzernamens und Passworts. Überprüfen Sie, ob der Server bestimmte Sicherheitsoptionen oder Ports erfordert.
+
+**Kann Aspose.Email Anhänge in weitergeleiteten Nachrichten verarbeiten?**  
+Ja, Aspose.Email unterstützt die nahtlose Verwaltung von E-Mail-Anhängen während Weiterleitungsvorgängen.
+
+**Welche Rolle spielt SecurityOptions.SSLExplicit in der SMTP-Konfiguration?**  
+Es legt fest, dass die SSL-Verschlüsselung explizit vom Client initiiert werden soll, um eine sichere Kommunikation mit dem Server zu gewährleisten.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) um eine temporäre Lizenz für erweiterten Zugriff ohne Evaluierungsbeschränkungen anzufordern.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Email Java-Referenz](https://reference.aspose.com/email/java/)

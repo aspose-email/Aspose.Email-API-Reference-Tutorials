@@ -145,16 +145,21 @@ In deze tutorial hebben we uitgelegd hoe je een Exchange-client instelt met Aspo
 Klaar om je vaardigheden op het gebied van e-mailautomatisering naar een hoger niveau te tillen? Probeer deze functies vandaag nog in je projecten te implementeren!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?**
-   - Het is een bibliotheek die is ontworpen om het verwerken en afhandelen van e-mail binnen .NET-toepassingen te vergemakkelijken.
-2. **Hoe ga ik om met authenticatiefouten met Aspose.Email?**
-   - Zorg ervoor dat de inloggegevens juist zijn en controleer de serverconnectiviteit en firewallinstellingen.
-3. **Kan ik Aspose.Email gebruiken voor grootschalige implementaties?**
-   - Ja, het is schaalbaar, maar zorg ervoor dat uw infrastructuur de belasting aankan.
-4. **In welke formaten kunnen e-mails worden opgeslagen met Aspose.Email?**
-   - Voornamelijk MSG-bestanden, met opties voor conversie naar andere formaten, zoals EML of PST.
-5. **Hoe verkrijg ik een tijdelijke licentie voor uitgebreide tests?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) voor meer informatie over het verkrijgen van een tijdelijke licentie.
+
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Het is een bibliotheek die is ontworpen om het verwerken en afhandelen van e-mail binnen .NET-toepassingen te vergemakkelijken.
+
+**Hoe ga ik om met authenticatiefouten met Aspose.Email?**  
+Zorg ervoor dat de inloggegevens juist zijn en controleer de serverconnectiviteit en firewallinstellingen.
+
+**Kan ik Aspose.Email gebruiken voor grootschalige implementaties?**  
+Ja, het is schaalbaar, maar zorg ervoor dat uw infrastructuur de belasting aankan.
+
+**In welke formaten kunnen e-mails worden opgeslagen met Aspose.Email?**  
+Voornamelijk MSG-bestanden, met opties voor conversie naar andere formaten, zoals EML of PST.
+
+**Hoe verkrijg ik een tijdelijke licentie voor uitgebreide tests?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) voor meer informatie over het verkrijgen van een tijdelijke licentie.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/email/net/)

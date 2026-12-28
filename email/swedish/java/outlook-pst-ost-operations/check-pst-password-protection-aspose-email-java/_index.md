@@ -166,16 +166,20 @@ Redo att implementera den här lösningen? Testa den och se hur Aspose.Email fö
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att kontrollera om en PST-fil är lösenordsskyddad?**
-   - För att säkerställa datasäkerhet och verifiera åtkomstkontrollåtgärder för e-postarkiv.
-2. **Hur hanterar jag flera PST-filer i en katalog?**
-   - Använd Javas filhanteringsfunktioner för att iterera igenom filer och tillämpa samma logik för var och en.
-3. **Kan Aspose.Email fungera med krypterade e-postmeddelanden i PST-filer?**
-   - Ja, den kan hantera olika aspekter av e-postlagring och kryptering.
-4. **Vad ska jag göra om `isPasswordValid()` returnerar falskt?**
-   - Verifiera lösenordsinmatningen eller kontrollera om PST-filen är skyddad av en annan mekanism.
-5. **Var kan jag hitta mer dokumentation om Aspose.Email för Java?**
-   - Besök [Asposes officiella dokumentation](https://reference.aspose.com/email/java/) för detaljerade guider och API-referenser.
+**Vad är syftet med att kontrollera om en PST-fil är lösenordsskyddad?**  
+För att säkerställa datasäkerhet och verifiera åtkomstkontrollåtgärder för e-postarkiv.
+
+**Hur hanterar jag flera PST-filer i en katalog?**  
+Använd Javas filhanteringsfunktioner för att iterera igenom filer och tillämpa samma logik för var och en.
+
+**Kan Aspose.Email fungera med krypterade e-postmeddelanden i PST-filer?**  
+Ja, den kan hantera olika aspekter av e-postlagring och kryptering.
+
+**Vad ska jag göra om `isPasswordValid()` returnerar falskt?**  
+Verifiera lösenordsinmatningen eller kontrollera om PST-filen är skyddad av en annan mekanism.
+
+**Var kan jag hitta mer dokumentation om Aspose.Email för Java?**  
+Besök [Asposes officiella dokumentation](https://reference.aspose.com/email/java/) för detaljerade guider och API-referenser.
 
 ## Resurser
 

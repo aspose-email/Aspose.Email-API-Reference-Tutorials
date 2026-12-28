@@ -147,16 +147,21 @@ W tym przewodniku przyjrzeliśmy się sposobom tworzenia i zapisywania zadań pr
 **Wezwanie do działania:** Wypróbuj rozwiązanie w swoim projekcie już dziś i przekonaj się, jak usprawniona jest automatyzacja zadań!
 
 ## Sekcja FAQ
-1. **Jak rozpocząć korzystanie z Aspose.Email dla platformy .NET?**
-   - Zainstaluj bibliotekę za pomocą NuGet, zainicjuj ją w swoim projekcie i zapoznaj się z jej możliwościami [dokumentacja](https://reference.aspose.com/email/net/).
-2. **Jakie są opcje licencjonowania dla Aspose.Email?**
-   - Opcje obejmują bezpłatne wersje próbne, tymczasowe licencje i subskrypcje. Odwiedź [strona zakupu](https://purchase.aspose.com/buy) Więcej szczegółów.
-3. **Czy mogę zintegrować Aspose.Email z innymi systemami?**
-   - Tak, oferuje szerokie wsparcie integracji z różnymi klientami poczty e-mail i systemami.
-4. **Jak radzić sobie z błędami podczas zapisywania zadań?**
-   - Upewnij się, że ścieżki są poprawne i sprawdź uprawnienia plików. Zapoznaj się z [forum wsparcia](https://forum.aspose.com/c/email/10) po pomoc.
-5. **Na co zwrócić uwagę, aby uzyskać optymalną wydajność?**
-   - Zarządzaj zasobami w sposób efektywny, korzystaj z metod asynchronicznych i postępuj zgodnie z praktykami zarządzania pamięcią .NET.
+
+**Jak rozpocząć korzystanie z Aspose.Email dla platformy .NET?**  
+Zainstaluj bibliotekę za pomocą NuGet, zainicjuj ją w swoim projekcie i zapoznaj się z jej możliwościami [dokumentacja](https://reference.aspose.com/email/net/).
+
+**Jakie są opcje licencjonowania dla Aspose.Email?**  
+Opcje obejmują bezpłatne wersje próbne, tymczasowe licencje i subskrypcje. Odwiedź [strona zakupu](https://purchase.aspose.com/buy) Więcej szczegółów.
+
+**Czy mogę zintegrować Aspose.Email z innymi systemami?**  
+Tak, oferuje szerokie wsparcie integracji z różnymi klientami poczty e-mail i systemami.
+
+**Jak radzić sobie z błędami podczas zapisywania zadań?**  
+Upewnij się, że ścieżki są poprawne i sprawdź uprawnienia plików. Zapoznaj się z [forum wsparcia](https://forum.aspose.com/c/email/10) po pomoc.
+
+**Na co zwrócić uwagę, aby uzyskać optymalną wydajność?**  
+Zarządzaj zasobami w sposób efektywny, korzystaj z metod asynchronicznych i postępuj zgodnie z praktykami zarządzania pamięcią .NET.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Email dla .NET](https://reference.aspose.com/email/net/)

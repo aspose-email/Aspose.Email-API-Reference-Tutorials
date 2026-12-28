@@ -134,15 +134,21 @@ Az útmutató követésével megtanultad, hogyan konfigurálhatod és optimaliz�
 ### Következő lépések
 Folytassa az Aspose.Email for .NET további funkcióinak felfedezését a kiterjedt dokumentáció áttekintésével és az igényeire szabott különböző konfigurációk kísérletezésével.
 ## GYIK szekció
-1. **Hogyan szerezhetek licencet az Aspose.Emailhez?**
-   - Ingyenes próbaverzióval kezdheted, vagy teljes licencet vásárolhatsz a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
-2. **Milyen gyakori problémák merülnek fel az IMAP-kliensek beállításakor?**
-   - Gyakori problémák közé tartoznak a helytelen szerveradatok, a nem támogatott titkosítási protokollok és a hálózati korlátozások.
-3. **Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásokban?**
-   - Igen, de éles környezetekhez licencet kell vásárolnia.
-4. **Hogyan javítja a teljesítményt a többkapcsolatos mód?**
-   - Lehetővé teszi több e-mail művelet egyidejű feldolgozását, csökkentve a tömeges feladatokhoz szükséges időt.
-5. **Mit tegyek, ha az IMAP-kapcsolatom megszakad?**
-   - Ellenőrizd a hálózati beállításokat, és győződj meg arról, hogy a szerver adatai helyesek. Tekintsd át a naplókat a konkrét hibaüzenetekért.
+
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Ingyenes próbaverzióval kezdheted, vagy teljes licencet vásárolhatsz a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
+
+**Milyen gyakori problémák merülnek fel az IMAP-kliensek beállításakor?**  
+Gyakori problémák közé tartoznak a helytelen szerveradatok, a nem támogatott titkosítási protokollok és a hálózati korlátozások.
+
+**Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásokban?**  
+Igen, de éles környezetekhez licencet kell vásárolnia.
+
+**Hogyan javítja a teljesítményt a többkapcsolatos mód?**  
+Lehetővé teszi több e-mail művelet egyidejű feldolgozását, csökkentve a tömeges feladatokhoz szükséges időt.
+
+**Mit tegyek, ha az IMAP-kapcsolatom megszakad?**  
+Ellenőrizd a hálózati beállításokat, és győződj meg arról, hogy a szerver adatai helyesek. Tekintsd át a naplókat a konkrét hibaüzenetekért.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net)

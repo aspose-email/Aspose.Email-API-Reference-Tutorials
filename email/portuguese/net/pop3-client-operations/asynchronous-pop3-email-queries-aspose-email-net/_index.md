@@ -146,20 +146,20 @@ Para aprimorar ainda mais suas habilidades, explore a integração desta soluç�
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Email para .NET?**
-   - Use o .NET CLI, o Package Manager Console ou a NuGet UI para adicioná-lo como um pacote.
+**Como instalo o Aspose.Email para .NET?**  
+Use o .NET CLI, o Package Manager Console ou a NuGet UI para adicioná-lo como um pacote.
 
-2. **Quais são os problemas comuns ao configurar um cliente POP3?**
-   - Certifique-se de que os detalhes e credenciais do servidor estejam corretos. Verifique as configurações de segurança, como SSL/TLS.
+**Quais são os problemas comuns ao configurar um cliente POP3?**  
+Certifique-se de que os detalhes e credenciais do servidor estejam corretos. Verifique as configurações de segurança, como SSL/TLS.
 
-3. **Posso usar o Aspose.Email para fins comerciais?**
-   - Sim, adquira uma licença no site da Aspose para uso comercial.
+**Posso usar o Aspose.Email para fins comerciais?**  
+Sim, adquira uma licença no site da Aspose para uso comercial.
 
-4. **Como a consulta assíncrona melhora o desempenho?**
-   - Ele permite que seu aplicativo execute outras tarefas enquanto aguarda dados de e-mail, melhorando a capacidade de resposta.
+**Como a consulta assíncrona melhora o desempenho?**  
+Ele permite que seu aplicativo execute outras tarefas enquanto aguarda dados de e-mail, melhorando a capacidade de resposta.
 
-5. **Quais são algumas possibilidades de integração com o Aspose.Email?**
-   - Integre com sistemas de CRM, automatize fluxos de trabalho ou aprimore clientes de e-mail personalizados.
+**Quais são algumas possibilidades de integração com o Aspose.Email?**  
+Integre com sistemas de CRM, automatize fluxos de trabalho ou aprimore clientes de e-mail personalizados.
 
 ## Recursos
 

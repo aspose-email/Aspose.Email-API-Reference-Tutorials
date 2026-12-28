@@ -124,20 +124,20 @@ Bu özellikleri daha büyük uygulamalara entegre ederek veya e-posta iş akış
 
 ## SSS Bölümü
 
-1. **Outlook şablonlarımın farklı Outlook sürümleriyle uyumlu olduğundan nasıl emin olabilirim?**
-   - Aspose.Email, standart e-posta formatlarına bağlı kalarak çeşitli Outlook sürümleri arasında uyumluluğu garanti eder.
+**Outlook şablonlarımın farklı Outlook sürümleriyle uyumlu olduğundan nasıl emin olabilirim?**  
+Aspose.Email, standart e-posta formatlarına bağlı kalarak çeşitli Outlook sürümleri arasında uyumluluğu garanti eder.
 
-2. **Mevcut bir şablonu OFT olarak kaydettikten sonra değiştirebilir miyim?**
-   - Evet, OFT dosyasını tekrar yükleyin `MapiMessage` nesneyi seçin ve yeniden kaydetmeden önce değişikliklerinizi yapın.
+**Mevcut bir şablonu OFT olarak kaydettikten sonra değiştirebilir miyim?**  
+Evet, OFT dosyasını tekrar yükleyin `MapiMessage` nesneyi seçin ve yeniden kaydetmeden önce değişikliklerinizi yapın.
 
-3. **Aspose.Email for .NET'i Outlook şablonlarıyla kullanırken sık karşılaşılan hatalar nelerdir?**
-   - Dosya yollarının doğru şekilde belirtildiğinden emin olun ve dosya işlemleri sırasında istisnaları işleyin.
+**Aspose.Email for .NET'i Outlook şablonlarıyla kullanırken sık karşılaşılan hatalar nelerdir?**  
+Dosya yollarının doğru şekilde belirtildiğinden emin olun ve dosya işlemleri sırasında istisnaları işleyin.
 
-4. **Bu çözümü Outlook haricindeki diğer e-posta istemcileriyle entegre etmek mümkün müdür?**
-   - Aspose.Email Outlook için optimize edilmiş olsa da, pek çok işlevi SMTP veya IMAP gibi diğer e-posta protokolleriyle birlikte kullanıma uyarlanabilir.
+**Bu çözümü Outlook haricindeki diğer e-posta istemcileriyle entegre etmek mümkün müdür?**  
+Aspose.Email Outlook için optimize edilmiş olsa da, pek çok işlevi SMTP veya IMAP gibi diğer e-posta protokolleriyle birlikte kullanıma uyarlanabilir.
 
-5. **Aspose.Email'in büyük ölçekli dağıtımları için lisansları nasıl yönetirim?**
-   - Kurumsal çözümler için ihtiyaçlarınıza uygun toplu lisanslama ve destek seçeneklerini görüşmek üzere Aspose ile iletişime geçin.
+**Aspose.Email'in büyük ölçekli dağıtımları için lisansları nasıl yönetirim?**  
+Kurumsal çözümler için ihtiyaçlarınıza uygun toplu lisanslama ve destek seçeneklerini görüşmek üzere Aspose ile iletişime geçin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)

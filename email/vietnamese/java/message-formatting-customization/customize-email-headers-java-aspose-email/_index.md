@@ -138,20 +138,20 @@ Bây giờ, bạn đã hiểu rõ cách thiết lập và tùy chỉnh tiêu đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện toàn diện để tạo, gửi và quản lý email trong các ứng dụng Java.
+**Aspose.Email cho Java là gì?**  
+Một thư viện toàn diện để tạo, gửi và quản lý email trong các ứng dụng Java.
 
-2. **Làm thế nào để thiết lập tiêu đề tùy chỉnh trong email?**
-   - Sử dụng `addHeader` phương pháp của `MailMessage` lớp để bao gồm bất kỳ siêu dữ liệu bổ sung nào.
+**Làm thế nào để thiết lập tiêu đề tùy chỉnh trong email?**  
+Sử dụng `addHeader` phương pháp của `MailMessage` lớp để bao gồm bất kỳ siêu dữ liệu bổ sung nào.
 
-3. **Tôi có thể sử dụng Aspose.Email cho hoạt động gửi email hàng loạt không?**
-   - Có, nhưng hãy đảm bảo bạn tối ưu hóa hiệu suất và quản lý tài nguyên một cách hiệu quả.
+**Tôi có thể sử dụng Aspose.Email cho hoạt động gửi email hàng loạt không?**  
+Có, nhưng hãy đảm bảo bạn tối ưu hóa hiệu suất và quản lý tài nguyên một cách hiệu quả.
 
-4. **Tôi có thể tìm thêm thông tin về cách sử dụng Aspose.Email ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm thông tin về cách sử dụng Aspose.Email ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
-5. **Nếu email của tôi không được gửi đúng cách thì sao?**
-   - Kiểm tra xem tất cả các trường bắt buộc đã được thiết lập và tuân theo định dạng hợp lệ chưa, đặc biệt là địa chỉ email và tiêu đề.
+**Nếu email của tôi không được gửi đúng cách thì sao?**  
+Kiểm tra xem tất cả các trường bắt buộc đã được thiết lập và tuân theo định dạng hợp lệ chưa, đặc biệt là địa chỉ email và tiêu đề.
 
 ## Tài nguyên
 

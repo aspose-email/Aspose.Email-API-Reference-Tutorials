@@ -178,12 +178,15 @@ Következő lépésként érdemes lehet további funkciókat is megvizsgálni, p
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizd a szerver URL-címének, felhasználónevének, jelszavának és domainjének helyességét.
-   - Ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
-2. **Az Aspose.Email hatékonyan tudja kezelni a nagy mennyiségű e-mailt?**
-   - Igen, a kötegelt feldolgozás és az aszinkron műveletek használatával hatékonyan képes kezelni a nagy adathalmazokat.
-3. **Milyen formátumokban menthetem el az üzeneteket?**
-   - Az EML mellett az Aspose.Email számos formátumot támogat, például az MSG-t, az MHTML-t stb.
-4. **Van támogatás az Exchange Server különböző verzióihoz?**
-   - Igen, az Aspose.Email kompatibilis a Microsoft Exchange Server több verziójával.
+**Hogyan oldhatom meg az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizd a szerver URL-címének, felhasználónevének, jelszavának és domainjének helyességét.
+- Ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
+
+**Az Aspose.Email hatékonyan tudja kezelni a nagy mennyiségű e-mailt?**  
+Igen, a kötegelt feldolgozás és az aszinkron műveletek használatával hatékonyan képes kezelni a nagy adathalmazokat.
+
+**Milyen formátumokban menthetem el az üzeneteket?**  
+Az EML mellett az Aspose.Email számos formátumot támogat, például az MSG-t, az MHTML-t stb.
+
+**Van támogatás az Exchange Server különböző verzióihoz?**  
+Igen, az Aspose.Email kompatibilis a Microsoft Exchange Server több verziójával.

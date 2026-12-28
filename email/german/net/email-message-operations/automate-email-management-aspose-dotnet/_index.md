@@ -168,20 +168,20 @@ Erwägen Sie zur weiteren Erkundung die Integration dieser Funktionen in CRM-Sys
 
 ## FAQ-Bereich
 
-**F1: Wie authentifiziere ich mich, wenn meine Anmeldeinformationen falsch sind?**
-- Stellen Sie sicher, dass Sie den richtigen Benutzernamen und das richtige Passwort haben. Verwenden Sie eine sichere Methode zum Speichern und Abrufen von Anmeldeinformationen.
+**F1: Wie authentifiziere ich mich, wenn meine Anmeldeinformationen falsch sind?**  
+Stellen Sie sicher, dass Sie den richtigen Benutzernamen und das richtige Passwort haben. Verwenden Sie eine sichere Methode zum Speichern und Abrufen von Anmeldeinformationen.
 
-**F2: Was soll ich tun, wenn `MoveMessageToFolder` schlägt fehl?**
-- Überprüfen Sie, ob sowohl die Quell- als auch die Ziel-URIs gültig sind, und prüfen Sie, ob ausreichende Berechtigungen vorhanden sind.
+**F2: Was soll ich tun, wenn `MoveMessageToFolder` schlägt fehl?**  
+Überprüfen Sie, ob sowohl die Quell- als auch die Ziel-URIs gültig sind, und prüfen Sie, ob ausreichende Berechtigungen vorhanden sind.
 
-**F3: Kann ich mit Aspose.Email E-Mails nach Datum filtern?**
-- Ja, verwenden Sie Eigenschaften wie `ReceivedTime` um Nachrichten basierend auf dem Empfangsdatum zu filtern.
+**F3: Kann ich mit Aspose.Email E-Mails nach Datum filtern?**  
+Ja, verwenden Sie Eigenschaften wie `ReceivedTime` um Nachrichten basierend auf dem Empfangsdatum zu filtern.
 
-**F4: Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich gleichzeitig verarbeiten kann?**
-- Obwohl es keine feste Grenze gibt, trägt die Optimierung der Batchgrößen zu einer effektiven Leistungsverwaltung bei.
+**F4: Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich gleichzeitig verarbeiten kann?**  
+Obwohl es keine feste Grenze gibt, trägt die Optimierung der Batchgrößen zu einer effektiven Leistungsverwaltung bei.
 
-**F5: Wo finde ich weitere Beispiele für die Funktionen von Aspose.Email?**
-- Besuchen [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
+**F5: Wo finde ich weitere Beispiele für die Funktionen von Aspose.Email?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 Um tiefer in die Funktionen von Aspose.Email einzutauchen, erkunden Sie die folgenden Ressourcen:

@@ -122,13 +122,18 @@ hebt nu geleerd hoe u MAPI-taken met jaarlijkse herhaling kunt maken en opslaan 
 - Ontdek de verdere functionaliteiten die Aspose.Email voor .NET biedt op het gebied van taakbeheer en meer.
 **Oproep tot actie**: Probeer deze oplossing in uw volgende project te implementeren om de taakplanning te vereenvoudigen!
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Een krachtige bibliotheek waarmee u e-mailberichten, agenda's en taken binnen .NET-toepassingen kunt bewerken.
-2. **Hoe ga ik om met licentieproblemen met Aspose.Email?**
-   - Begin met een gratis proefversie of schaf een tijdelijke licentie aan voor volledige functionaliteit tijdens de testfases.
-3. **Kan ik dit gebruiken in niet-Windows-omgevingen?**
-   - Ja, Aspose.Email is platformonafhankelijk en werkt op zowel Linux als Windows.
-4. **Wat als mijn herhalingspatroon niet overeenkomt met wat ik verwacht?**
-   - Controleer uw `DayOfMonth` En `MonthOfYear` instellingen aanpassen om ervoor te zorgen dat ze overeenkomen met uw beoogde schema.
-5. **Waar kan ik meer informatie over MapiTasks vinden?**
-   - Bezoek de [Aspose.Email Documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is Aspose.Email voor .NET?**  
+Een krachtige bibliotheek waarmee u e-mailberichten, agenda's en taken binnen .NET-toepassingen kunt bewerken.
+
+**Hoe ga ik om met licentieproblemen met Aspose.Email?**  
+Begin met een gratis proefversie of schaf een tijdelijke licentie aan voor volledige functionaliteit tijdens de testfases.
+
+**Kan ik dit gebruiken in niet-Windows-omgevingen?**  
+Ja, Aspose.Email is platformonafhankelijk en werkt op zowel Linux als Windows.
+
+**Wat als mijn herhalingspatroon niet overeenkomt met wat ik verwacht?**  
+Controleer uw `DayOfMonth` En `MonthOfYear` instellingen aanpassen om ervoor te zorgen dat ze overeenkomen met uw beoogde schema.
+
+**Waar kan ik meer informatie over MapiTasks vinden?**  
+Bezoek de [Aspose.Email Documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en API-referenties.

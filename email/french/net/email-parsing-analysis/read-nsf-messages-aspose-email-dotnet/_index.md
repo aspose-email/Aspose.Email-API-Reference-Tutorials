@@ -133,16 +133,21 @@ Vous disposez désormais de bases solides pour accéder aux messages stockés da
 - Expérimentez l’intégration d’Aspose.Email dans des projets plus vastes.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Email pour .NET sur n'importe quel système d'exploitation ?**
-   - Oui, à condition que vous disposiez d’un environnement .NET compatible installé.
-2. **Quelle est la meilleure façon de gérer les fichiers NSF volumineux ?**
-   - Envisagez de traiter les messages par morceaux et d’optimiser l’utilisation de la mémoire.
-3. **Comment résoudre les problèmes de chemin de fichier lors de l'accès aux fichiers NSF ?**
-   - Vérifiez les chemins d’accès aux répertoires et assurez-vous que les autorisations nécessaires sont définies.
-4. **Aspose.Email pour .NET est-il gratuit à utiliser ?**
-   - Il propose un essai gratuit, mais vous aurez besoin d'une licence pour une utilisation prolongée.
-5. **Puis-je accéder aux pièces jointes des messages NSF à l'aide de cette bibliothèque ?**
-   - Oui, `MailMessage` fournit des méthodes pour gérer efficacement les pièces jointes aux messages.
+
+**Puis-je utiliser Aspose.Email pour .NET sur n'importe quel système d'exploitation ?**  
+Oui, à condition que vous disposiez d’un environnement .NET compatible installé.
+
+**Quelle est la meilleure façon de gérer les fichiers NSF volumineux ?**  
+Envisagez de traiter les messages par morceaux et d’optimiser l’utilisation de la mémoire.
+
+**Comment résoudre les problèmes de chemin de fichier lors de l'accès aux fichiers NSF ?**  
+Vérifiez les chemins d’accès aux répertoires et assurez-vous que les autorisations nécessaires sont définies.
+
+**Aspose.Email pour .NET est-il gratuit à utiliser ?**  
+Il propose un essai gratuit, mais vous aurez besoin d'une licence pour une utilisation prolongée.
+
+**Puis-je accéder aux pièces jointes des messages NSF à l'aide de cette bibliothèque ?**  
+Oui, `MailMessage` fournit des méthodes pour gérer efficacement les pièces jointes aux messages.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/email/net/)

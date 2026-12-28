@@ -231,16 +231,20 @@ Vyzkoušejte implementaci těchto řešení ve svých projektech ještě dnes a 
 
 ## Sekce FAQ
 
-1. **What is Aspose.Email for Java?**  
-   - Co je Aspose.Email pro Javu? – Výkonná knihovna, která umožňuje vývojářům programově spravovat e‑mailové zprávy, včetně jejich vytváření, úprav a odesílání.
-2. **How do I handle attachments when replying or forwarding messages?**  
-   - Jak zacházet s přílohami při odpovídání nebo přeposílání zpráv? – Třída `MapiMessage` poskytuje metody pro přístup a manipulaci s přílohami zprávy. Použijte tyto metody k zahrnutí nebo úpravě příloh podle potřeby.
-3. **Can I customize the reply text further?**  
-   - Mohu dále přizpůsobit text odpovědi? – Ano, můžete v metodě `setResponseText` použít HTML značky pro kreativní formátování odpovědí.
-4. **What if my Java version is different from JDK 16?**  
-   - Co když je má verze Javy odlišná od JDK 16? – Ujistěte se, že ve své Maven závislosti uvedete správný `<classifier>` nebo si stáhněte kompatibilní JAR soubor pro vaši verzi Javy.
-5. **Are there any limitations with the free trial license?**  
-   - Existují nějaká omezení u bezplatné zkušební licence? – Bezplatná zkušební verze poskytuje plný přístup ke všem funkcím, ale může obsahovat vodoznaky nebo časová omezení bez zakoupení licence.
+**What is Aspose.Email for Java?**  
+Co je Aspose.Email pro Javu? – Výkonná knihovna, která umožňuje vývojářům programově spravovat e‑mailové zprávy, včetně jejich vytváření, úprav a odesílání.
+
+**How do I handle attachments when replying or forwarding messages?**  
+Jak zacházet s přílohami při odpovídání nebo přeposílání zpráv? – Třída `MapiMessage` poskytuje metody pro přístup a manipulaci s přílohami zprávy. Použijte tyto metody k zahrnutí nebo úpravě příloh podle potřeby.
+
+**Can I customize the reply text further?**  
+Mohu dále přizpůsobit text odpovědi? – Ano, můžete v metodě `setResponseText` použít HTML značky pro kreativní formátování odpovědí.
+
+**What if my Java version is different from JDK 16?**  
+Co když je má verze Javy odlišná od JDK 16? – Ujistěte se, že ve své Maven závislosti uvedete správný `<classifier>` nebo si stáhněte kompatibilní JAR soubor pro vaši verzi Javy.
+
+**Are there any limitations with the free trial license?**  
+Existují nějaká omezení u bezplatné zkušební licence? – Bezplatná zkušební verze poskytuje plný přístup ke všem funkcím, ale může obsahovat vodoznaky nebo časová omezení bez zakoupení licence.
 
 ## Často kladené otázky
 

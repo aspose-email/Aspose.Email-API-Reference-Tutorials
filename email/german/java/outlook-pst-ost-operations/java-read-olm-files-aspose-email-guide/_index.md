@@ -174,14 +174,17 @@ Entdecken Sie weitere Funktionen der Aspose.Email-Bibliothek, indem Sie deren [D
 
 ## FAQ-Bereich
 
-1. **Was ist eine OLM-Datei?**
-   - Eine OLM-Datei ist eine Datendatei, die von Mac Outlook zum Speichern von E-Mails, Kontakten, Kalendern usw. verwendet wird.
-   
-2. **Wie verarbeite ich große OLM-Dateien effizient?**
-   - Verwenden Sie Stapelverarbeitung und effiziente Speicherverwaltungstechniken, um große Datensätze zu verarbeiten.
-3. **Kann Aspose.Email in andere E-Mail-Clients integriert werden?**
-   - Ja, Aspose.Email unterstützt eine Vielzahl von Formaten für die Integration in verschiedene Systeme.
-4. **Was passiert, wenn meine Anwendung während der Verarbeitung abstürzt?**
-   - Sicherstellen der ordnungsgemäßen Ausnahmebehandlung und -verwendung `try-finally` Blöcke, um Ressourcen effektiv zu verwalten.
-5. **Wie aktualisiere ich die Bibliotheksversion in Maven?**
-   - Ändern Sie die `<version>` Tag in Ihrem `pom.xml` Datei mit der neuesten verfügbaren Versionsnummer von Aspose's [Maven-Repository](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
+**Was ist eine OLM-Datei?**  
+Eine OLM-Datei ist eine Datendatei, die von Mac Outlook zum Speichern von E-Mails, Kontakten, Kalendern usw. verwendet wird.
+
+**Wie verarbeite ich große OLM-Dateien effizient?**  
+Verwenden Sie Stapelverarbeitung und effiziente Speicherverwaltungstechniken, um große Datensätze zu verarbeiten.
+
+**Kann Aspose.Email in andere E-Mail-Clients integriert werden?**  
+Ja, Aspose.Email unterstützt eine Vielzahl von Formaten für die Integration in verschiedene Systeme.
+
+**Was passiert, wenn meine Anwendung während der Verarbeitung abstürzt?**  
+Sicherstellen der ordnungsgemäßen Ausnahmebehandlung und -verwendung `try-finally` Blöcke, um Ressourcen effektiv zu verwalten.
+
+**Wie aktualisiere ich die Bibliotheksversion in Maven?**  
+Ändern Sie die `<version>` Tag in Ihrem `pom.xml` Datei mit der neuesten verfügbaren Versionsnummer von Aspose's [Maven-Repository](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).

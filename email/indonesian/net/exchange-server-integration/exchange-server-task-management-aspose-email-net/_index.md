@@ -153,16 +153,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola tugas di Exc
 Siap untuk menerapkan solusi ini? Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk mempelajari lebih lanjut dan memulai perjalanan Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa tujuan utama Aspose.Email untuk .NET?**
-   - Memfasilitasi manajemen email, termasuk penanganan tugas pada server Exchange.
-2. **Bagaimana cara menangani masalah autentikasi saat menghubungkan ke server Exchange?**
-   - Pastikan Anda menggunakan kredensial yang benar dan verifikasi koneksi jaringan Anda ke server.
-3. **Bisakah metode ini digunakan dengan layanan email lain selain Microsoft Exchange?**
-   - Terutama dirancang untuk Exchange, tetapi Aspose.Email mendukung berbagai protokol yang dapat berfungsi dengan layanan yang berbeda.
-4. **Apa yang harus saya lakukan jika tugas saya tidak diperbarui dengan benar?**
-   - Periksa koneksi jaringan Anda dan pastikan URI tugas sudah benar.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**
-   - Mengunjungi [Halaman contoh Aspose](https://reference.aspose.com/email/net/) untuk tutorial yang komprehensif.
+
+**Apa tujuan utama Aspose.Email untuk .NET?**  
+Memfasilitasi manajemen email, termasuk penanganan tugas pada server Exchange.
+
+**Bagaimana cara menangani masalah autentikasi saat menghubungkan ke server Exchange?**  
+Pastikan Anda menggunakan kredensial yang benar dan verifikasi koneksi jaringan Anda ke server.
+
+**Bisakah metode ini digunakan dengan layanan email lain selain Microsoft Exchange?**  
+Terutama dirancang untuk Exchange, tetapi Aspose.Email mendukung berbagai protokol yang dapat berfungsi dengan layanan yang berbeda.
+
+**Apa yang harus saya lakukan jika tugas saya tidak diperbarui dengan benar?**  
+Periksa koneksi jaringan Anda dan pastikan URI tugas sudah benar.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**  
+Mengunjungi [Halaman contoh Aspose](https://reference.aspose.com/email/net/) untuk tutorial yang komprehensif.
 
 ## Sumber daya
 - **Dokumentasi**: Selami lebih dalam kemampuan dengan [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/).

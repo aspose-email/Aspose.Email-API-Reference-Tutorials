@@ -150,16 +150,20 @@ Prêt à implémenter cette solution dans votre projet ? Essayez-la et découvr
 
 ## Section FAQ
 
-1. **Qu'est-ce que POP3 SSL et pourquoi l'utiliser ?**
-   - Récupère en toute sécurité les e-mails du serveur à l'aide du cryptage.
-2. **Comment gérer les erreurs de connexion avec Aspose.Email ?**
-   - Vérifiez les paramètres réseau et assurez-vous que les informations d’identification sont correctes.
-3. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, une version d'essai est disponible, mais certaines fonctionnalités peuvent être limitées sans licence.
-4. **Quels sont les avantages de l’utilisation de .NET pour les applications de messagerie ?**
-   - Propose des bibliothèques robustes comme Aspose.Email pour un développement efficace.
-5. **Comment puis-je optimiser les performances lors de la récupération d'e-mails en masse ?**
-   - Utilisez le traitement par lots et gérez efficacement la mémoire.
+**Qu'est-ce que POP3 SSL et pourquoi l'utiliser ?**  
+Récupère en toute sécurité les e-mails du serveur à l'aide du cryptage.
+
+**Comment gérer les erreurs de connexion avec Aspose.Email ?**  
+Vérifiez les paramètres réseau et assurez-vous que les informations d’identification sont correctes.
+
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, une version d'essai est disponible, mais certaines fonctionnalités peuvent être limitées sans licence.
+
+**Quels sont les avantages de l’utilisation de .NET pour les applications de messagerie ?**  
+Propose des bibliothèques robustes comme Aspose.Email pour un développement efficace.
+
+**Comment puis-je optimiser les performances lors de la récupération d'e-mails en masse ?**  
+Utilisez le traitement par lots et gérez efficacement la mémoire.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)

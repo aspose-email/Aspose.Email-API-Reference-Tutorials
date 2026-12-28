@@ -135,20 +135,20 @@ Siap untuk mempraktikkannya? Kunjungi bagian sumber daya di bawah ini dan mulail
 
 ## Bagian FAQ
 
-1. **Apa itu sertifikat SSL?**
-   - Sertifikat SSL memastikan komunikasi yang aman antara klien dan server dengan mengenkripsi data.
+**Apa itu sertifikat SSL?**  
+Sertifikat SSL memastikan komunikasi yang aman antara klien dan server dengan mengenkripsi data.
 
-2. **Kapan saya harus mengabaikan sertifikat SSL?**
-   - Pertimbangkan untuk mengabaikannya hanya di lingkungan non-produksi untuk tujuan pengujian atau pengembangan.
+**Kapan saya harus mengabaikan sertifikat SSL?**  
+Pertimbangkan untuk mengabaikannya hanya di lingkungan non-produksi untuk tujuan pengujian atau pengembangan.
 
-3. **Apakah aman untuk melewati validasi SSL dalam produksi?**
-   - Tidak, selalu terapkan validasi SSL yang ketat dalam aplikasi langsung untuk menjaga keamanan.
+**Apakah aman untuk melewati validasi SSL dalam produksi?**  
+Tidak, selalu terapkan validasi SSL yang ketat dalam aplikasi langsung untuk menjaga keamanan.
 
-4. **Bagaimana saya bisa memperoleh lisensi Aspose.Email?**
-   - Kunjungi situs resmi Aspose untuk mencoba pilihan uji coba dan pembelian.
+**Bagaimana saya bisa memperoleh lisensi Aspose.Email?**  
+Kunjungi situs resmi Aspose untuk mencoba pilihan uji coba dan pembelian.
 
-5. **Bagaimana jika saya mengalami masalah jaringan lainnya?**
-   - Verifikasi konfigurasi jaringan Anda dan konsultasikan dengan dukungan Aspose untuk bantuan lebih lanjut.
+**Bagaimana jika saya mengalami masalah jaringan lainnya?**  
+Verifikasi konfigurasi jaringan Anda dan konsultasikan dengan dukungan Aspose untuk bantuan lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)

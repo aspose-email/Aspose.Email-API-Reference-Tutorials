@@ -187,9 +187,12 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak implementować nie
 Gotowy na kolejny krok? Wdróż te strategie w swoich projektach i doświadcz usprawnionego zarządzania pocztą e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest wyjątek niestandardowy w .NET?**
-   - Zdefiniowany przez użytkownika mechanizm obsługi błędów dostosowany do konkretnych scenariuszy.
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   - Dodaj pakiet do projektu, korzystając z Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET.
-3. **Czy mogę używać Aspose.Email ze starszymi wersjami .NET Framework?**
-   - Tak, ale sprawdź dokumentację biblioteki, aby zapewnić zgodność.
+
+**Czym jest wyjątek niestandardowy w .NET?**  
+Zdefiniowany przez użytkownika mechanizm obsługi błędów dostosowany do konkretnych scenariuszy.
+
+**Jak zainstalować Aspose.Email dla .NET?**  
+Dodaj pakiet do projektu, korzystając z Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET.
+
+**Czy mogę używać Aspose.Email ze starszymi wersjami .NET Framework?**  
+Tak, ale sprawdź dokumentację biblioteki, aby zapewnić zgodność.

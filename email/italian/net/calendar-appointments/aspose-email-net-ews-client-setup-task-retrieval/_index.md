@@ -174,16 +174,21 @@ Ora hai imparato come configurare un client EWS con Aspose.Email per .NET e recu
 Prova a implementare queste soluzioni nei tuoi progetti oggi stesso e scopri come semplificano i processi di gestione delle attività!
 
 ## Sezione FAQ
-1. **Come gestisco gli errori di autenticazione con Aspose.Email?**
-   - Assicurarsi che le credenziali fornite siano corrette e che dispongano delle autorizzazioni necessarie per accedere a EWS.
-2. **Posso recuperare attività da più caselle di posta utilizzando questa configurazione?**
-   - Sì, modificando il `mailboxUri` per puntare a diverse caselle di posta.
-3. **Cosa succede se il mio server richiede connessioni SSL/TLS?**
-   - Configura il tuo client di rete per applicare connessioni sicure in base alle necessità.
-4. **Aspose.Email per .NET è compatibile con tutte le versioni di Exchange?**
-   - Supporta più versioni, ma verifica sempre la compatibilità della versione specifica nella documentazione.
-5. **Come posso risolvere i problemi di connessione con EWS?**
-   - Verificare la disponibilità del server e le configurazioni di rete; esaminare i registri per messaggi di errore dettagliati.
+
+**Come gestisco gli errori di autenticazione con Aspose.Email?**  
+Assicurarsi che le credenziali fornite siano corrette e che dispongano delle autorizzazioni necessarie per accedere a EWS.
+
+**Posso recuperare attività da più caselle di posta utilizzando questa configurazione?**  
+Sì, modificando il `mailboxUri` per puntare a diverse caselle di posta.
+
+**Cosa succede se il mio server richiede connessioni SSL/TLS?**  
+Configura il tuo client di rete per applicare connessioni sicure in base alle necessità.
+
+**Aspose.Email per .NET è compatibile con tutte le versioni di Exchange?**  
+Supporta più versioni, ma verifica sempre la compatibilità della versione specifica nella documentazione.
+
+**Come posso risolvere i problemi di connessione con EWS?**  
+Verificare la disponibilità del server e le configurazioni di rete; esaminare i registri per messaggi di errore dettagliati.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

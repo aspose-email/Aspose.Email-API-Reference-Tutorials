@@ -177,20 +177,20 @@ Sẵn sàng triển khai các giải pháp này? Hãy khám phá thư viện Asp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp đính kèm MAPI là gì?**
-   - Tệp đính kèm MAPI là một phần của email có thể chứa nhiều loại dữ liệu khác nhau, bao gồm cả tin nhắn hoặc tài liệu nhúng.
-  
-2. **Làm thế nào để xử lý số lượng lớn email một cách hiệu quả bằng Aspose.Email?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc xử lý tệp để quản lý tài nguyên hiệu quả.
+**Tệp đính kèm MAPI là gì?**  
+Tệp đính kèm MAPI là một phần của email có thể chứa nhiều loại dữ liệu khác nhau, bao gồm cả tin nhắn hoặc tài liệu nhúng.
 
-3. **Tôi có thể đọc các tệp đính kèm không được nhúng bằng Aspose.Email không?**
-   - Có, Aspose.Email hỗ trợ đọc mọi loại tệp đính kèm trong tin nhắn MAPI.
-  
-4. **Giấy phép dùng thử miễn phí của Aspose.Email có những hạn chế gì?**
-   - Bản dùng thử miễn phí có thể áp dụng giới hạn sử dụng đối với các lệnh gọi API và tính năng có thể truy cập trong thời gian đó.
+**Làm thế nào để xử lý số lượng lớn email một cách hiệu quả bằng Aspose.Email?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc xử lý tệp để quản lý tài nguyên hiệu quả.
 
-5. **Làm thế nào tôi có thể tích hợp Aspose.Email với các hệ thống khác?**
-   - Sử dụng API .NET mạnh mẽ của Aspose để tích hợp với các hệ thống xử lý email, CRM hoặc quản lý dữ liệu hiện có.
+**Tôi có thể đọc các tệp đính kèm không được nhúng bằng Aspose.Email không?**  
+Có, Aspose.Email hỗ trợ đọc mọi loại tệp đính kèm trong tin nhắn MAPI.
+
+**Giấy phép dùng thử miễn phí của Aspose.Email có những hạn chế gì?**  
+Bản dùng thử miễn phí có thể áp dụng giới hạn sử dụng đối với các lệnh gọi API và tính năng có thể truy cập trong thời gian đó.
+
+**Làm thế nào tôi có thể tích hợp Aspose.Email với các hệ thống khác?**  
+Sử dụng API .NET mạnh mẽ của Aspose để tích hợp với các hệ thống xử lý email, CRM hoặc quản lý dữ liệu hiện có.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

@@ -128,16 +128,20 @@ Daha detaylı araştırma için projelerinize e-posta dönüştürme veya ek iş
 
 ## SSS Bölümü
 
-1. **Aspose.Email için gereken minimum Java sürümü nedir?**
-   - Aspose.Email özellikleriyle uyumluluğun sağlanması için JDK 16 veya üzeri önerilir.
-2. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/email/java/) Kütüphaneyi indirip test etmek için.
-3. **PST dosyaları oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dizin yolları veya lisanssız kullanım dosya oluşturma sırasında hatalara yol açabilir.
-4. **Üç seviyeden daha derine iç içe klasörler oluşturabilir miyim?**
-   - Evet, Aspose.Email uygulamanızın ihtiyacına göre derin iç içe klasör yapılarını destekler.
-5. **Bunu diğer sistemlerle nasıl entegre edebilirim?**
-   - Aspose.Email, çeşitli e-posta istemcileri ve platformlarıyla entegrasyon yetenekleri sunarak kesintisiz veri alışverişine olanak tanır.
+**Aspose.Email için gereken minimum Java sürümü nedir?**  
+Aspose.Email özellikleriyle uyumluluğun sağlanması için JDK 16 veya üzeri önerilir.
+
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/email/java/) Kütüphaneyi indirip test etmek için.
+
+**PST dosyaları oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dizin yolları veya lisanssız kullanım dosya oluşturma sırasında hatalara yol açabilir.
+
+**Üç seviyeden daha derine iç içe klasörler oluşturabilir miyim?**  
+Evet, Aspose.Email uygulamanızın ihtiyacına göre derin iç içe klasör yapılarını destekler.
+
+**Bunu diğer sistemlerle nasıl entegre edebilirim?**  
+Aspose.Email, çeşitli e-posta istemcileri ve platformlarıyla entegrasyon yetenekleri sunarak kesintisiz veri alışverişine olanak tanır.
 
 ## Kaynaklar
 

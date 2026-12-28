@@ -134,20 +134,20 @@ Redo att börja implementera? Fördjupa dig i [Aspose.Email-dokumentation](https
 
 ## FAQ-sektion
 
-1. **Vad används TNEF-formatet till?**
-   - TNEF är ett format som inkapslar e-postmeddelanden för att bibehålla egenskaper över olika e-postklienter, vilket säkerställer ett enhetligt utseende.
+**Vad används TNEF-formatet till?**  
+TNEF är ett format som inkapslar e-postmeddelanden för att bibehålla egenskaper över olika e-postklienter, vilket säkerställer ett enhetligt utseende.
 
-2. **Kan Aspose.Email hantera stora mängder e-postmeddelanden effektivt?**
-   - Ja, med korrekt minneshantering och asynkron bearbetning kan den hantera stora volymer effektivt.
+**Kan Aspose.Email hantera stora mängder e-postmeddelanden effektivt?**  
+Ja, med korrekt minneshantering och asynkron bearbetning kan den hantera stora volymer effektivt.
 
-3. **Räcker den kostnadsfria testversionen för teständamål?**
-   - Absolut! Den kostnadsfria provperioden ger fullständig tillgång till funktioner, vilket gör den idealisk för utvärdering.
+**Räcker den kostnadsfria testversionen för teständamål?**  
+Absolut! Den kostnadsfria provperioden ger fullständig tillgång till funktioner, vilket gör den idealisk för utvärdering.
 
-4. **Hur ansöker jag om en tillfällig licens?**
-   - Ansök om ditt tillfälliga körkort genom att följa instruktionerna i [Aspose-dokumentation](https://purchase.aspose.com/temporary-license/).
+**Hur ansöker jag om en tillfällig licens?**  
+Ansök om ditt tillfälliga körkort genom att följa instruktionerna i [Aspose-dokumentation](https://purchase.aspose.com/temporary-license/).
 
-5. **Vilka är några vanliga fallgropar vid konvertering?**
-   - Se till att filsökvägarna är korrekta och hantera undantag för att upptäcka eventuella problem med filåtkomst eller innehåll.
+**Vilka är några vanliga fallgropar vid konvertering?**  
+Se till att filsökvägarna är korrekta och hantera undantag för att upptäcka eventuella problem med filåtkomst eller innehåll.
 
 ## Resurser
 

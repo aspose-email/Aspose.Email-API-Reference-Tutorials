@@ -132,17 +132,22 @@ Du har lärt dig hur du ansluter till en Exchange-server och listar meddelanden 
 Försök att implementera dessa lösningar i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur felsöker jag anslutningsproblem med Aspose.Email?**
-   - Säkerställ korrekta server-URL:er och inloggningsuppgifter.
-   - Kontrollera nätverksanslutningen till Exchange-servern.
-2. **Kan Aspose.Email hantera stora brevlådor effektivt?**
-   - Ja, genom att använda paginering och filtreringstekniker för att hantera datainläsningar effektivt.
-3. **Är det möjligt att använda Aspose.Email med servrar som inte är Exchange-servrar?**
-   - Främst utformad för Exchange-servrar; utforska dock alternativa API:er för andra servertyper.
-4. **Vad kostar licensen för Aspose.Email?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för detaljerade priser och alternativ.
-5. **Hur bidrar jag till Asposes supportforum?**
-   - Dela dina insikter eller sök hjälp på [Aspose-forumet](https://forum.aspose.com/c/email/10).
+
+**Hur felsöker jag anslutningsproblem med Aspose.Email?**  
+Säkerställ korrekta server-URL:er och inloggningsuppgifter.
+- Kontrollera nätverksanslutningen till Exchange-servern.
+
+**Kan Aspose.Email hantera stora brevlådor effektivt?**  
+Ja, genom att använda paginering och filtreringstekniker för att hantera datainläsningar effektivt.
+
+**Är det möjligt att använda Aspose.Email med servrar som inte är Exchange-servrar?**  
+Främst utformad för Exchange-servrar; utforska dock alternativa API:er för andra servertyper.
+
+**Vad kostar licensen för Aspose.Email?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för detaljerade priser och alternativ.
+
+**Hur bidrar jag till Asposes supportforum?**  
+Dela dina insikter eller sök hjälp på [Aspose-forumet](https://forum.aspose.com/c/email/10).
 
 ## Resurser
 - **Dokumentation:** Utforska djupgående guider om [Aspose-dokumentation](https://reference.aspose.com/email/net/)

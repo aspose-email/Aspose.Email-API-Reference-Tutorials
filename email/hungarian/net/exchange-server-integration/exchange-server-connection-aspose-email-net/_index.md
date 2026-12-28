@@ -154,20 +154,20 @@ Próbáld ki ezt a kapcsolatot a projektedben még ma, és nézd meg, hogyan ala
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy olyan könyvtár, amely megkönnyíti az e-mail automatizálást az Exchange szervereken .NET használatával.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely megkönnyíti az e-mail automatizálást az Exchange szervereken .NET használatával.
 
-2. **Használhatom az Aspose.Emailt a .NET különböző verzióival?**
-   - Igen, támogatja a .NET Framework és a .NET Core/5+/6+ rendszereket.
+**Használhatom az Aspose.Emailt a .NET különböző verzióival?**  
+Igen, támogatja a .NET Framework és a .NET Core/5+/6+ rendszereket.
 
-3. **Szükségem van internetkapcsolatra ahhoz, hogy csatlakozzak a helyi Exchange-kiszolgálómhoz?**
-   - Internetkapcsolat csak akkor szükséges, ha a szerver webes hitelesítést igényel.
+**Szükségem van internetkapcsolatra ahhoz, hogy csatlakozzak a helyi Exchange-kiszolgálómhoz?**  
+Internetkapcsolat csak akkor szükséges, ha a szerver webes hitelesítést igényel.
 
-4. **Hogyan kezelhetem az Aspose.Email licencének lejáratát?**
-   - Újítsa meg jogosítványát a következőn keresztül: [Aspose vásárlási oldal](https://purchase.aspose.com/buy) mielőtt lejár.
+**Hogyan kezelhetem az Aspose.Email licencének lejáratát?**  
+Újítsa meg jogosítványát a következőn keresztül: [Aspose vásárlási oldal](https://purchase.aspose.com/buy) mielőtt lejár.
 
-5. **Milyen gyakori problémák merülhetnek fel az Exchange Serverhez való csatlakozáskor?**
-   - Gyakori problémák közé tartoznak a helytelen szerver URL-ek, az érvénytelen hitelesítő adatok és a hálózati kapcsolódási problémák.
+**Milyen gyakori problémák merülhetnek fel az Exchange Serverhez való csatlakozáskor?**  
+Gyakori problémák közé tartoznak a helytelen szerver URL-ek, az érvénytelen hitelesítő adatok és a hálózati kapcsolódási problémák.
 
 ## Erőforrás
 

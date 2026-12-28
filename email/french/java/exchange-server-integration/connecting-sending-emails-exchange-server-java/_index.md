@@ -164,16 +164,20 @@ Découvrez les fonctionnalités supplémentaires offertes par Aspose.Email, tell
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Une bibliothèque complète pour la gestion des e-mails qui prend en charge l'envoi, la réception et le traitement des e-mails à l'aide de différents protocoles, notamment EWS.
-2. **Comment puis-je obtenir une licence d'essai pour Aspose.Email ?**
-   - Visitez le [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/java/) pour télécharger une licence temporaire.
-3. **Puis-je utiliser cette bibliothèque avec d’autres frameworks Java comme Spring ou Hibernate ?**
-   - Oui, vous pouvez intégrer Aspose.Email de manière transparente dans n’importe quel framework d’application basé sur Java.
-4. **Quels sont les problèmes courants lors de la connexion à un serveur Exchange ?**
-   - Des URL de serveur incorrectes, des informations d'identification non valides et des problèmes de connectivité réseau sont des problèmes typiques rencontrés.
-5. **Comment résoudre les problèmes de livraison d’e-mails qui ont échoué ?**
-   - Vérifiez les messages d’erreur dans les journaux, vérifiez l’état du serveur et assurez-vous que le contenu de votre courrier électronique respecte les formats standard.
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Une bibliothèque complète pour la gestion des e-mails qui prend en charge l'envoi, la réception et le traitement des e-mails à l'aide de différents protocoles, notamment EWS.
+
+**Comment puis-je obtenir une licence d'essai pour Aspose.Email ?**  
+Visitez le [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/java/) pour télécharger une licence temporaire.
+
+**Puis-je utiliser cette bibliothèque avec d’autres frameworks Java comme Spring ou Hibernate ?**  
+Oui, vous pouvez intégrer Aspose.Email de manière transparente dans n’importe quel framework d’application basé sur Java.
+
+**Quels sont les problèmes courants lors de la connexion à un serveur Exchange ?**  
+Des URL de serveur incorrectes, des informations d'identification non valides et des problèmes de connectivité réseau sont des problèmes typiques rencontrés.
+
+**Comment résoudre les problèmes de livraison d’e-mails qui ont échoué ?**  
+Vérifiez les messages d’erreur dans les journaux, vérifiez l’état du serveur et assurez-vous que le contenu de votre courrier électronique respecte les formats standard.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)

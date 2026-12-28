@@ -131,16 +131,21 @@ L'implementazione dell'eliminazione massiva delle email tramite Aspose.Email per
 Esplora altre funzionalità di Aspose.Email, come la conversione delle email o le funzionalità di ricerca avanzata, per migliorare ulteriormente le tue soluzioni di gestione della posta elettronica.
 
 ## Sezione FAQ
-1. **Posso eliminare le email da cartelle diverse dalla Posta in arrivo?**
-   - Sì, basta sostituire "Posta in arrivo" con qualsiasi nome di cartella valido in `GetSubFolder`.
-2. **Come posso gestire in modo efficiente i file PST di grandi dimensioni?**
-   - Elaborare le eliminazioni in blocchi più piccoli e monitorare le risorse di sistema.
-3. **Cosa succede alle email eliminate? Sono recuperabili?**
-   - Le email eliminate non possono essere recuperate se non si esegue prima un backup.
-4. **Aspose.Email è compatibile con tutte le versioni di .NET Framework?**
-   - È compatibile con la maggior parte delle versioni moderne di .NET Framework; verificare la compatibilità per casi d'uso specifici.
-5. **Come gestisco gli errori durante il processo di eliminazione?**
-   - Implementare blocchi try-catch per gestire le eccezioni e registrare eventuali problemi riscontrati.
+
+**Posso eliminare le email da cartelle diverse dalla Posta in arrivo?**  
+Sì, basta sostituire "Posta in arrivo" con qualsiasi nome di cartella valido in `GetSubFolder`.
+
+**Come posso gestire in modo efficiente i file PST di grandi dimensioni?**  
+Elaborare le eliminazioni in blocchi più piccoli e monitorare le risorse di sistema.
+
+**Cosa succede alle email eliminate? Sono recuperabili?**  
+Le email eliminate non possono essere recuperate se non si esegue prima un backup.
+
+**Aspose.Email è compatibile con tutte le versioni di .NET Framework?**  
+È compatibile con la maggior parte delle versioni moderne di .NET Framework; verificare la compatibilità per casi d'uso specifici.
+
+**Come gestisco gli errori durante il processo di eliminazione?**  
+Implementare blocchi try-catch per gestire le eccezioni e registrare eventuali problemi riscontrati.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)

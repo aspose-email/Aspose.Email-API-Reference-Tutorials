@@ -138,20 +138,20 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nel vostro pross
 
 ## Sezione FAQ
 
-1. **Che cos'è un file PST?** 
-   Un file PST (Personal Storage Table) viene utilizzato da Microsoft Outlook per archiviare e-mail, contatti e altri elementi localmente sul computer.
+**Che cos'è un file PST?**  
+Un file PST (Personal Storage Table) viene utilizzato da Microsoft Outlook per archiviare e-mail, contatti e altri elementi localmente sul computer.
 
-2. **Come faccio a installare Aspose.Email per .NET?**
-   Utilizzare .NET CLI o Package Manager come mostrato in precedenza in questa guida.
+**Come faccio a installare Aspose.Email per .NET?**  
+Utilizzare .NET CLI o Package Manager come mostrato in precedenza in questa guida.
 
-3. **Posso accedere alle sottocartelle all'interno di un file PST utilizzando Aspose.Email?**
-   Sì, puoi recuperare e interagire con tutte le sottocartelle all'interno di un file PST utilizzando `GetSubFolders()` metodo.
+**Posso accedere alle sottocartelle all'interno di un file PST utilizzando Aspose.Email?**  
+Sì, puoi recuperare e interagire con tutte le sottocartelle all'interno di un file PST utilizzando `GetSubFolders()` metodo.
 
-4. **Che tipo di informazioni possono essere estratte da una cartella PST?**
-   È possibile estrarre dettagli quali il nome della cartella, il numero totale di elementi e il numero di elementi non letti.
+**Che tipo di informazioni possono essere estratte da una cartella PST?**  
+È possibile estrarre dettagli quali il nome della cartella, il numero totale di elementi e il numero di elementi non letti.
 
-5. **Esistono delle limitazioni per l'accesso a file PST di grandi dimensioni?**
-   I file PST di grandi dimensioni potrebbero richiedere una gestione efficiente della memoria per evitare problemi di prestazioni.
+**Esistono delle limitazioni per l'accesso a file PST di grandi dimensioni?**  
+I file PST di grandi dimensioni potrebbero richiedere una gestione efficiente della memoria per evitare problemi di prestazioni.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)

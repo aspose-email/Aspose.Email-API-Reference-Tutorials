@@ -166,16 +166,20 @@ Készen áll az alkalmazása fejlesztésére? Próbálja ki ezt a megoldást mé
 
 ## GYIK szekció
 
-1. **Mi van, ha időtúllépési hibát tapasztalok az SMTP-kiszolgálóhoz való csatlakozáskor?**
-   - Győződjön meg arról, hogy a hálózati beállítások engedélyezik a kimenő kapcsolatokat a megadott porton, és hogy nincsenek tűzfalkorlátozások.
-2. **Használható az Aspose.Email for .NET kereskedelmi alkalmazásokban?**
-   - Igen, de az ingyenes próbaverzió után licencet kell vásárolnia éles használatra.
-3. **Hogyan kezeljem az SSL tanúsítvány-érvényesítési hibákat csatlakozáskor?**
-   - Győződjön meg arról, hogy a rendszer dátuma és ideje pontos, és szükség esetén fontolja meg egyéni tanúsítvány-érvényesítési logika megvalósítását.
-4. **A .NET Framework vagy a Core mely verzióit támogatja az Aspose.Email?**
-   - Az Aspose.Email for .NET számos .NET verziót támogat; lásd a [dokumentáció](https://reference.aspose.com/email/net/) a részletekért.
-5. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Email for .NET használatával?**
-   - Igen, kérhetsz segítséget tőlük [támogatási fórum](https://forum.aspose.com/c/email/10).
+**Mi van, ha időtúllépési hibát tapasztalok az SMTP-kiszolgálóhoz való csatlakozáskor?**  
+Győződjön meg arról, hogy a hálózati beállítások engedélyezik a kimenő kapcsolatokat a megadott porton, és hogy nincsenek tűzfalkorlátozások.
+
+**Használható az Aspose.Email for .NET kereskedelmi alkalmazásokban?**  
+Igen, de az ingyenes próbaverzió után licencet kell vásárolnia éles használatra.
+
+**Hogyan kezeljem az SSL tanúsítvány-érvényesítési hibákat csatlakozáskor?**  
+Győződjön meg arról, hogy a rendszer dátuma és ideje pontos, és szükség esetén fontolja meg egyéni tanúsítvány-érvényesítési logika megvalósítását.
+
+**A .NET Framework vagy a Core mely verzióit támogatja az Aspose.Email?**  
+Az Aspose.Email for .NET számos .NET verziót támogat; lásd a [dokumentáció](https://reference.aspose.com/email/net/) a részletekért.
+
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Email for .NET használatával?**  
+Igen, kérhetsz segítséget tőlük [támogatási fórum](https://forum.aspose.com/c/email/10).
 
 ## Erőforrás
 

@@ -156,16 +156,21 @@ By now, you should have a solid understanding of how to authenticate users using
 What next? Explore further features in the [Aspose documentation](https://reference.aspose.com/email/net/) or consider integrating more advanced functionalities like calendar sharing or event notifications.
 
 ## FAQ Section
-1. **How do I handle OAuth token expiration?**
-   - Use the refresh token to obtain a new access token without user intervention.
-2. **Can I update multiple appointments at once?**
-   - Yes, you can loop through appointment IDs and apply updates accordingly, though be mindful of API rate limits.
-3. **What if my application needs to handle different calendar services?**
-   - Aspose.Email supports various email clients; refer to the documentation for specific implementations.
-4. **How secure is using OAuth with Aspose.Email?**
-   - Google OAuth provides robust security, and Aspose ensures safe data handling in its library methods.
-5. **What are some common issues when integrating Gmail APIs?**
-   - Common pitfalls include incorrect scope definitions or missing permissions; ensure your API setup aligns with the required scopes for operations.
+
+**How do I handle OAuth token expiration?**  
+Use the refresh token to obtain a new access token without user intervention.
+
+**Can I update multiple appointments at once?**  
+Yes, you can loop through appointment IDs and apply updates accordingly, though be mindful of API rate limits.
+
+**What if my application needs to handle different calendar services?**  
+Aspose.Email supports various email clients; refer to the documentation for specific implementations.
+
+**How secure is using OAuth with Aspose.Email?**  
+Google OAuth provides robust security, and Aspose ensures safe data handling in its library methods.
+
+**What are some common issues when integrating Gmail APIs?**  
+Common pitfalls include incorrect scope definitions or missing permissions; ensure your API setup aligns with the required scopes for operations.
 
 ## Resources
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/net/)

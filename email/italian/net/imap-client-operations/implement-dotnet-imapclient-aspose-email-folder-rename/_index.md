@@ -124,20 +124,21 @@ Ora hai imparato come impostare un `ImapClient` e rinominare le cartelle utilizz
 Come passaggi successivi, valuta la possibilità di esplorare funzionalità più avanzate della libreria Aspose.Email o di integrare queste funzionalità in applicazioni più grandi.
 
 ## Sezione FAQ
-**D1: Che cos'è Aspose.Email per .NET?**
-- **UN**: È una libreria completa che semplifica l'utilizzo dei protocolli di posta elettronica negli ambienti .NET.
 
-**D2: Come gestisco le eccezioni quando rinomino le cartelle?**
-- **UN**: Utilizzare blocchi try-catch per catturare e risolvere in modo elegante eventuali problemi durante le operazioni sulle cartelle.
+**D1: Che cos'è Aspose.Email per .NET?**  
+**UN**: È una libreria completa che semplifica l'utilizzo dei protocolli di posta elettronica negli ambienti .NET.
 
-**D3: Aspose.Email per .NET può funzionare anche con altri provider di posta elettronica oltre a Gmail?**
-- **UN**: Sì, supporta vari server IMAP; assicurati solo di fornire i dettagli corretti del server.
+**D2: Come gestisco le eccezioni quando rinomino le cartelle?**  
+**UN**: Utilizzare blocchi try-catch per catturare e risolvere in modo elegante eventuali problemi durante le operazioni sulle cartelle.
 
-**D4: Cosa succede se durante la ridenominazione viene visualizzato l'errore "Cartella non trovata"?**
-- **UN**: Prima di provare a rinominarla, verifica che il nome della cartella sia scritto correttamente e che esista nella tua casella di posta.
+**D3: Aspose.Email per .NET può funzionare anche con altri provider di posta elettronica oltre a Gmail?**  
+**UN**: Sì, supporta vari server IMAP; assicurati solo di fornire i dettagli corretti del server.
 
-**D5: Esiste un modo per testare queste funzionalità senza utilizzare le mie credenziali di posta elettronica effettive?**
-- **UN**: Valuta la possibilità di impostare un account di test dedicato sul tuo server IMAP o di utilizzare servizi fittizi per scopi di sviluppo.
+**D4: Cosa succede se durante la ridenominazione viene visualizzato l'errore "Cartella non trovata"?**  
+**UN**: Prima di provare a rinominarla, verifica che il nome della cartella sia scritto correttamente e che esista nella tua casella di posta.
+
+**D5: Esiste un modo per testare queste funzionalità senza utilizzare le mie credenziali di posta elettronica effettive?**  
+**UN**: Valuta la possibilità di impostare un account di test dedicato sul tuo server IMAP o di utilizzare servizi fittizi per scopi di sviluppo.
 
 ## Risorse
 Per ulteriori letture e risorse, consulta i seguenti link:

@@ -149,16 +149,20 @@ Exchange 서버 폴더를 관리할 때 최적의 성능을 얻으려면:
 
 ## FAQ 섹션
 
-1. **EWS란 무엇인가요?**
-   - Exchange Web Services(EWS)는 Microsoft Exchange 서버와의 프로그래밍 방식 상호작용을 허용하는 프로토콜입니다.
-2. **라이선스를 구매하지 않고도 Aspose.Email for Java를 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기능을 살펴보세요.
-3. **인증 오류를 어떻게 처리하나요?**
-   - 서버 URL과 사용자 인증 정보가 올바른지 확인하세요. 문제가 지속되면 네트워크 연결을 확인하세요.
-4. **EWS 외에 다른 프로토콜도 지원되나요?**
-   - Aspose.Email은 EWS 외에도 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
-5. **Aspose.Email을 다른 Java 프레임워크와 통합할 수 있나요?**
-   - 네, Spring Boot 애플리케이션이나 Java 기반 프로젝트에 완벽하게 통합될 수 있습니다.
+**EWS란 무엇인가요?**  
+Exchange Web Services(EWS)는 Microsoft Exchange 서버와의 프로그래밍 방식 상호작용을 허용하는 프로토콜입니다.
+
+**라이선스를 구매하지 않고도 Aspose.Email for Java를 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 살펴보세요.
+
+**인증 오류를 어떻게 처리하나요?**  
+서버 URL과 사용자 인증 정보가 올바른지 확인하세요. 문제가 지속되면 네트워크 연결을 확인하세요.
+
+**EWS 외에 다른 프로토콜도 지원되나요?**  
+Aspose.Email은 EWS 외에도 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
+
+**Aspose.Email을 다른 Java 프레임워크와 통합할 수 있나요?**  
+네, Spring Boot 애플리케이션이나 Java 기반 프로젝트에 완벽하게 통합될 수 있습니다.
 
 ## 자원
 - **선적 서류 비치**: [Java용 Aspose 이메일 문서](https://reference.aspose.com/email/java/)

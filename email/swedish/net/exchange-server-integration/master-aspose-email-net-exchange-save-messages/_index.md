@@ -145,16 +145,21 @@ I den här handledningen utforskade vi hur man konfigurerar en Exchange-klient m
 Redo att ta dina kunskaper om e-postautomation till nästa nivå? Försök att implementera dessa funktioner i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Email för .NET till?**
-   - Det är ett bibliotek utformat för att underlätta e-posthantering och bearbetning inom .NET-applikationer.
-2. **Hur hanterar jag autentiseringsfel med Aspose.Email?**
-   - Se till att inloggningsuppgifterna är korrekta; kontrollera serveranslutningen och brandväggsinställningarna.
-3. **Kan jag använda Aspose.Email för storskaliga distributioner?**
-   - Ja, det är skalbart, men se till att din infrastruktur kan hantera belastningen.
-4. **I vilka format kan e-postmeddelanden sparas med Aspose.Email?**
-   - Främst MSG-filer, med alternativ för att konvertera till andra format som EML eller PST.
-5. **Hur får jag en tillfällig licens för utökad provkörning?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) för detaljer om hur man får ett tillfälligt körkort.
+
+**Vad används Aspose.Email för .NET till?**  
+Det är ett bibliotek utformat för att underlätta e-posthantering och bearbetning inom .NET-applikationer.
+
+**Hur hanterar jag autentiseringsfel med Aspose.Email?**  
+Se till att inloggningsuppgifterna är korrekta; kontrollera serveranslutningen och brandväggsinställningarna.
+
+**Kan jag använda Aspose.Email för storskaliga distributioner?**  
+Ja, det är skalbart, men se till att din infrastruktur kan hantera belastningen.
+
+**I vilka format kan e-postmeddelanden sparas med Aspose.Email?**  
+Främst MSG-filer, med alternativ för att konvertera till andra format som EML eller PST.
+
+**Hur får jag en tillfällig licens för utökad provkörning?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) för detaljer om hur man får ett tillfälligt körkort.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/email/net/)

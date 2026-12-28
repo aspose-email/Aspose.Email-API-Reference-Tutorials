@@ -143,17 +143,20 @@ A következő lépések magukban foglalhatják az Aspose.Email könyvtár egyéb
 
 ## GYIK szekció
 
-1. **Mi az az EWS URL?**
-   - Ez egy egységes erőforrás-azonosító (URL), amelyet alkalmazások Microsoft Exchange-kiszolgálókhoz való csatlakoztatására használnak az Exchange webszolgáltatásokon keresztül.
-   
-2. **Hogyan javítja az automatikus észlelés az e-mail-kezelést?**
-   - Automatizálja a szerverkapcsolat adatainak lekérését, minimalizálva a manuális beállítást és a hibákat.
-3. **Használhatom az Aspose.Emailt egyszerre több fiókhoz?**
-   - Igen, inicializálhatja a különálló példányokat `AutodiscoverService` különböző fiókokhoz.
-4. **Mi van, ha a hálózati hitelesítő adataim helytelenek?**
-   - Győződjön meg arról, hogy az e-mail-címe és jelszava helyes, és hogy rendelkezik a szükséges engedélyekkel az Exchange-szolgáltatások eléréséhez.
-5. **Van mód a kivételek kezelésére az automatikus felderítés során?**
-   - Implementáljon try-catch blokkokat az automatikus észlelési logikája köré a lehetséges kivételek szabályos kezelése érdekében.
+**Mi az az EWS URL?**  
+Ez egy egységes erőforrás-azonosító (URL), amelyet alkalmazások Microsoft Exchange-kiszolgálókhoz való csatlakoztatására használnak az Exchange webszolgáltatásokon keresztül.
+
+**Hogyan javítja az automatikus észlelés az e-mail-kezelést?**  
+Automatizálja a szerverkapcsolat adatainak lekérését, minimalizálva a manuális beállítást és a hibákat.
+
+**Használhatom az Aspose.Emailt egyszerre több fiókhoz?**  
+Igen, inicializálhatja a különálló példányokat `AutodiscoverService` különböző fiókokhoz.
+
+**Mi van, ha a hálózati hitelesítő adataim helytelenek?**  
+Győződjön meg arról, hogy az e-mail-címe és jelszava helyes, és hogy rendelkezik a szükséges engedélyekkel az Exchange-szolgáltatások eléréséhez.
+
+**Van mód a kivételek kezelésére az automatikus felderítés során?**  
+Implementáljon try-catch blokkokat az automatikus észlelési logikája köré a lehetséges kivételek szabályos kezelése érdekében.
 
 ## Erőforrás
 

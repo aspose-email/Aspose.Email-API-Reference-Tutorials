@@ -149,20 +149,20 @@ Dieses Tutorial führt Sie durch die Verbindung zu einem Exchange-Server mit Asp
 
 ## FAQ-Bereich
 
-1. **Was ist EWS in Exchange?**
-   - Exchange Web Services (EWS) ist eine API, die den Zugriff auf E-Mail-, Kalender- und Kontaktinformationen auf Microsoft Exchange-Servern ermöglicht.
+**Was ist EWS in Exchange?**  
+Exchange Web Services (EWS) ist eine API, die den Zugriff auf E-Mail-, Kalender- und Kontaktinformationen auf Microsoft Exchange-Servern ermöglicht.
 
-2. **Wie behandle ich Authentifizierungsfehler mit Aspose.Email für .NET?**
-   - Überprüfen Sie Ihre Anmeldeinformationen und die Server-URL. Stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen für EWS-Vorgänge verfügen.
+**Wie behandle ich Authentifizierungsfehler mit Aspose.Email für .NET?**  
+Überprüfen Sie Ihre Anmeldeinformationen und die Server-URL. Stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen für EWS-Vorgänge verfügen.
 
-3. **Kann ich Aspose.Email in einer Webanwendung verwenden?**
-   - Ja, Aspose.Email kann in ASP.NET-Anwendungen integriert werden.
+**Kann ich Aspose.Email in einer Webanwendung verwenden?**  
+Ja, Aspose.Email kann in ASP.NET-Anwendungen integriert werden.
 
-4. **Wie verwalte ich große Mengen an E-Mails effizient?**
-   - Implementieren Sie die Paginierung oder Stapelverarbeitung, um große Datensätze zu verarbeiten, ohne die Systemressourcen zu überlasten.
+**Wie verwalte ich große Mengen an E-Mails effizient?**  
+Implementieren Sie die Paginierung oder Stapelverarbeitung, um große Datensätze zu verarbeiten, ohne die Systemressourcen zu überlasten.
 
-5. **Was ist ein In-Place-Archiv?**
-   - Ein In-Place-Archiv ermöglicht Ihnen das Speichern älterer Nachrichten, ohne sie aus dem Postfach zu löschen, und hilft so bei der Organisation und Einhaltung von Vorschriften.
+**Was ist ein In-Place-Archiv?**  
+Ein In-Place-Archiv ermöglicht Ihnen das Speichern älterer Nachrichten, ohne sie aus dem Postfach zu löschen, und hilft so bei der Organisation und Einhaltung von Vorschriften.
 
 ## Ressourcen
 

@@ -151,20 +151,21 @@ Seguendo questa guida, hai imparato a creare e gestire attività MAPI in un file
 - Condividi queste conoscenze con i colleghi per aumentare l'efficienza del team.
 
 ## Sezione FAQ
-1. **Che cos'è un'attività MAPI?**
-   Un'attività MAPI è un elemento di Microsoft Outlook utilizzato per tenere traccia di attività e scadenze.
 
-2. **Come posso gestire in modo efficiente i file PST di grandi dimensioni?**
-   Archiviare regolarmente le vecchie attività, ottimizzare la struttura delle cartelle e monitorare l'utilizzo della memoria.
+**Che cos'è un'attività MAPI?**  
+Un'attività MAPI è un elemento di Microsoft Outlook utilizzato per tenere traccia di attività e scadenze.
 
-3. **Aspose.Email può gestire più formati di file?**
-   Sì, supporta vari formati di posta elettronica e di archiviazione, tra cui EML, MSG e PST.
+**Come posso gestire in modo efficiente i file PST di grandi dimensioni?**  
+Archiviare regolarmente le vecchie attività, ottimizzare la struttura delle cartelle e monitorare l'utilizzo della memoria.
 
-4. **Esiste un limite al numero di attività in un PST?**
-   I limiti dipendono dalle risorse del sistema; gestire efficacemente grandi quantità di dati è fondamentale.
+**Aspose.Email può gestire più formati di file?**  
+Sì, supporta vari formati di posta elettronica e di archiviazione, tra cui EML, MSG e PST.
 
-5. **Quali sono gli errori più comuni durante l'impostazione delle proprietà delle attività?**
-   Tra i problemi più comuni rientrano formati di data errati o valori nulli per i campi obbligatori.
+**Esiste un limite al numero di attività in un PST?**  
+I limiti dipendono dalle risorse del sistema; gestire efficacemente grandi quantità di dati è fondamentale.
+
+**Quali sono gli errori più comuni durante l'impostazione delle proprietà delle attività?**  
+Tra i problemi più comuni rientrano formati di data errati o valori nulli per i campi obbligatori.
 
 ## Risorse
 - [Documentazione Java di Aspose.Email](https://reference.aspose.com/email/java/)

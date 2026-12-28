@@ -139,16 +139,21 @@ In deze tutorial heb je geleerd hoe je e-mails rechtstreeks op schijf kunt opsla
 - Ontdek andere functies van Aspose.Email voor .NET, zoals het parsen en bewerken van e-mails.
 
 ## FAQ-sectie
-1. **Wat is het voordeel van het opslaan van e-mails zonder ze te parseren?**
-   - De volledige structuur en metagegevens van de e-mail blijven behouden.
-2. **Kan ik met deze methode meerdere e-mails tegelijk opslaan?**
-   - Ja, door te itereren door de berichtenvolgnummers.
-3. **Hoe ga ik om met uitzonderingen tijdens het opslaan van e-mails?**
-   - Implementeer try-catch-blokken om fouten effectief te beheren.
-4. **Wat als mijn POP-server andere authenticatiemethoden vereist?**
-   - Pas de `SecurityOptions` eigendom dienovereenkomstig.
-5. **Is het mogelijk om e-mails op te slaan in andere formaten dan .eml?**
-   - Hoewel deze tutorial zich richt op het opslaan als `.eml`Aspose.Email ondersteunt verschillende e-mailformaten voor export en conversie.
+
+**Wat is het voordeel van het opslaan van e-mails zonder ze te parseren?**  
+De volledige structuur en metagegevens van de e-mail blijven behouden.
+
+**Kan ik met deze methode meerdere e-mails tegelijk opslaan?**  
+Ja, door te itereren door de berichtenvolgnummers.
+
+**Hoe ga ik om met uitzonderingen tijdens het opslaan van e-mails?**  
+Implementeer try-catch-blokken om fouten effectief te beheren.
+
+**Wat als mijn POP-server andere authenticatiemethoden vereist?**  
+Pas de `SecurityOptions` eigendom dienovereenkomstig.
+
+**Is het mogelijk om e-mails op te slaan in andere formaten dan .eml?**  
+Hoewel deze tutorial zich richt op het opslaan als `.eml`Aspose.Email ondersteunt verschillende e-mailformaten voor export en conversie.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)

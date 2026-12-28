@@ -124,20 +124,21 @@ Bây giờ bạn đã thành thạo cách thiết lập một `ImapClient` và �
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn của thư viện Aspose.Email hoặc tích hợp các chức năng này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Email cho .NET là gì?**
-- **MỘT**:Đây là một thư viện toàn diện giúp đơn giản hóa việc làm việc với các giao thức email trong môi trường .NET.
 
-**Câu hỏi 2: Tôi phải xử lý những trường hợp ngoại lệ khi đổi tên thư mục như thế nào?**
-- **MỘT**: Sử dụng các khối try-catch để nắm bắt và giải quyết mọi sự cố trong quá trình hoạt động của thư mục một cách trơn tru.
+**Câu hỏi 1: Aspose.Email cho .NET là gì?**  
+**MỘT**:Đây là một thư viện toàn diện giúp đơn giản hóa việc làm việc với các giao thức email trong môi trường .NET.
 
-**Câu hỏi 3: Aspose.Email cho .NET có thể hoạt động với các nhà cung cấp email khác ngoài Gmail không?**
-- **MỘT**: Có, nó hỗ trợ nhiều máy chủ IMAP; chỉ cần đảm bảo bạn cung cấp thông tin máy chủ chính xác.
+**Câu hỏi 2: Tôi phải xử lý những trường hợp ngoại lệ khi đổi tên thư mục như thế nào?**  
+**MỘT**: Sử dụng các khối try-catch để nắm bắt và giải quyết mọi sự cố trong quá trình hoạt động của thư mục một cách trơn tru.
 
-**Câu hỏi 4: Tôi phải làm sao nếu gặp lỗi "Không tìm thấy thư mục" khi đổi tên?**
-- **MỘT**: Hãy kiểm tra xem tên thư mục được viết đúng chính tả và có tồn tại trong hộp thư của bạn hay không trước khi thử đổi tên.
+**Câu hỏi 3: Aspose.Email cho .NET có thể hoạt động với các nhà cung cấp email khác ngoài Gmail không?**  
+**MỘT**: Có, nó hỗ trợ nhiều máy chủ IMAP; chỉ cần đảm bảo bạn cung cấp thông tin máy chủ chính xác.
 
-**Câu hỏi 5: Có cách nào để kiểm tra các chức năng này mà không cần sử dụng thông tin đăng nhập email thực tế của tôi không?**
-- **MỘT**:Hãy cân nhắc thiết lập một tài khoản thử nghiệm chuyên dụng trên máy chủ IMAP của bạn hoặc sử dụng các dịch vụ mô phỏng cho mục đích phát triển.
+**Câu hỏi 4: Tôi phải làm sao nếu gặp lỗi "Không tìm thấy thư mục" khi đổi tên?**  
+**MỘT**: Hãy kiểm tra xem tên thư mục được viết đúng chính tả và có tồn tại trong hộp thư của bạn hay không trước khi thử đổi tên.
+
+**Câu hỏi 5: Có cách nào để kiểm tra các chức năng này mà không cần sử dụng thông tin đăng nhập email thực tế của tôi không?**  
+**MỘT**:Hãy cân nhắc thiết lập một tài khoản thử nghiệm chuyên dụng trên máy chủ IMAP của bạn hoặc sử dụng các dịch vụ mô phỏng cho mục đích phát triển.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài liệu tham khảo, hãy truy cập các liên kết sau:

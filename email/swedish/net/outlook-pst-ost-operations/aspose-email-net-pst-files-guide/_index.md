@@ -112,16 +112,21 @@ Du har nu bemästrat grunderna i att ladda och komma åt PST-filer med Aspose.Em
 **Nästa steg**Experimentera med olika funktioner som erbjuds av Aspose.Email och integrera dem i dina applikationer för att lösa komplexa affärsbehov.
 
 ## FAQ-sektion
-1. **Hur felsöker jag problem med filåtkomst?**
-   - Kontrollera PST-filens sökväg och behörigheter och se till att den inte är skadad.
-2. **Kan Aspose.Email hantera stora PST-filer effektivt?**
-   - Ja, med korrekt resurshantering kan du bearbeta även stora PST-filer.
-3. **Finns det ett sätt att filtrera e-postmeddelanden efter datum när man öppnar dem från en PST-fil?**
-   - Implementera anpassad logik med hjälp av `MailMessage` egenskaper att filtrera baserat på datum.
-4. **Vad händer om jag stöter på fel under installationen?**
-   - Se till att din miljö uppfyller kraven och kontrollera om det finns nätverksproblem eller paketkonflikter.
-5. **Hur kan jag få support om jag stöter på problem med Aspose.Email?**
-   - Använd [Aspose-forum](https://forum.aspose.com/c/email/10) för communitysupport eller kontakta deras tekniska team direkt.
+
+**Hur felsöker jag problem med filåtkomst?**  
+Kontrollera PST-filens sökväg och behörigheter och se till att den inte är skadad.
+
+**Kan Aspose.Email hantera stora PST-filer effektivt?**  
+Ja, med korrekt resurshantering kan du bearbeta även stora PST-filer.
+
+**Finns det ett sätt att filtrera e-postmeddelanden efter datum när man öppnar dem från en PST-fil?**  
+Implementera anpassad logik med hjälp av `MailMessage` egenskaper att filtrera baserat på datum.
+
+**Vad händer om jag stöter på fel under installationen?**  
+Se till att din miljö uppfyller kraven och kontrollera om det finns nätverksproblem eller paketkonflikter.
+
+**Hur kan jag få support om jag stöter på problem med Aspose.Email?**  
+Använd [Aspose-forum](https://forum.aspose.com/c/email/10) för communitysupport eller kontakta deras tekniska team direkt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)

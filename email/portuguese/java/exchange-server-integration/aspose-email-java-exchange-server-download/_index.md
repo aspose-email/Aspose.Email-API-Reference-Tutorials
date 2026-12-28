@@ -152,16 +152,21 @@ Agora você domina como baixar mensagens das pastas do Exchange Server usando **
 Para obter informações mais detalhadas e suporte, consulte os recursos abaixo.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com grandes volumes de e-mails?**
-   - Considere paginar solicitações ou usar filtros para gerenciar dados com eficiência.
-2. **Este script pode ser executado de forma programada?**
-   - Sim, integre-o com agendadores de tarefas como tarefas cron para execução regular.
-3. **E se meu servidor Exchange estiver atrás de uma VPN?**
-   - Certifique-se de que suas configurações de rede permitem conectividade por meio da VPN.
-4. **Como posso personalizar os formatos de salvamento de mensagens?**
-   - Modificar o `save` parâmetros do método para atender a diferentes requisitos de formato de arquivo.
-5. **O Aspose.Email Java é gratuito para uso comercial?**
-   - Requer uma licença; no entanto, você pode começar com uma avaliação e comprar uma licença completa, conforme necessário.
+
+**Como lidar com grandes volumes de e-mails?**  
+Considere paginar solicitações ou usar filtros para gerenciar dados com eficiência.
+
+**Este script pode ser executado de forma programada?**  
+Sim, integre-o com agendadores de tarefas como tarefas cron para execução regular.
+
+**E se meu servidor Exchange estiver atrás de uma VPN?**  
+Certifique-se de que suas configurações de rede permitem conectividade por meio da VPN.
+
+**Como posso personalizar os formatos de salvamento de mensagens?**  
+Modificar o `save` parâmetros do método para atender a diferentes requisitos de formato de arquivo.
+
+**O Aspose.Email Java é gratuito para uso comercial?**  
+Requer uma licença; no entanto, você pode começar com uma avaliação e comprar uma licença completa, conforme necessário.
 
 ## Recursos
 - [Documentação de e-mail Aspose](https://reference.aspose.com/email/java/)

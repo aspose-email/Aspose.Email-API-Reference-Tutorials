@@ -188,20 +188,20 @@ En suivant ce guide, vous avez appris à vous connecter à un serveur IMAP et à
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de gérer les erreurs d’authentification avec IMAP ?**
-   - Assurez-vous que vos informations d’identification sont correctes et que les paramètres d’authentification à deux facteurs sont correctement configurés sur votre compte de messagerie.
+**Quelle est la meilleure façon de gérer les erreurs d’authentification avec IMAP ?**  
+Assurez-vous que vos informations d’identification sont correctes et que les paramètres d’authentification à deux facteurs sont correctement configurés sur votre compte de messagerie.
 
-2. **Comment puis-je optimiser les performances de sauvegarde pour les boîtes aux lettres volumineuses ?**
-   - Utilisez le mode multi-connexion, ajustez la taille des lots si nécessaire et tenez compte des contraintes de bande passante du réseau.
+**Comment puis-je optimiser les performances de sauvegarde pour les boîtes aux lettres volumineuses ?**  
+Utilisez le mode multi-connexion, ajustez la taille des lots si nécessaire et tenez compte des contraintes de bande passante du réseau.
 
-3. **Aspose.Email peut-il gérer différentes configurations de serveur IMAP ?**
-   - Oui, il prend en charge diverses options de sécurité et paramètres de connexion pour répondre aux différentes exigences du serveur.
+**Aspose.Email peut-il gérer différentes configurations de serveur IMAP ?**  
+Oui, il prend en charge diverses options de sécurité et paramètres de connexion pour répondre aux différentes exigences du serveur.
 
-4. **Est-il possible de sauvegarder les e-mails de plusieurs comptes simultanément ?**
-   - Bien que cela ne soit pas directement pris en charge dans une seule opération, vous pouvez implémenter un traitement parallèle pour chaque compte à l'aide de techniques multithreading.
+**Est-il possible de sauvegarder les e-mails de plusieurs comptes simultanément ?**  
+Bien que cela ne soit pas directement pris en charge dans une seule opération, vous pouvez implémenter un traitement parallèle pour chaque compte à l'aide de techniques multithreading.
 
-5. **Que dois-je faire si le processus de sauvegarde échoue à mi-chemin ?**
-   - Consultez les journaux d’erreurs pour des problèmes spécifiques et assurez-vous que suffisamment d’espace disque est disponible pour la génération du fichier PST.
+**Que dois-je faire si le processus de sauvegarde échoue à mi-chemin ?**  
+Consultez les journaux d’erreurs pour des problèmes spécifiques et assurez-vous que suffisamment d’espace disque est disponible pour la génération du fichier PST.
 
 ## Ressources
 

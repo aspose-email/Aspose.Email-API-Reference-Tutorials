@@ -119,20 +119,21 @@ Az útmutató követésével megtanulta, hogyan csatlakozhat az EWS-hez és hogy
 Készen állsz arra, hogy integrációs készségeidet a következő szintre emeld? Vezesd be ezt a megoldást a projektjeidbe még ma!
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg az EWS csatlakozási problémáit az Aspose.Email használatával?**
-   - Győződjön meg arról, hogy a hitelesítő adatok és az URI-k pontosak, és ellenőrizze a hálózati kapcsolatot.
 
-2. **Bővíthetem a privát terjesztési listákat is?**
-   - Igen, használom `ExpandDistributionList` mind a nyilvános, mind a privát listákhoz, ha rendelkezik a szükséges engedélyekkel.
+**Hogyan oldhatom meg az EWS csatlakozási problémáit az Aspose.Email használatával?**  
+Győződjön meg arról, hogy a hitelesítő adatok és az URI-k pontosak, és ellenőrizze a hálózati kapcsolatot.
 
-3. **Milyen gyakori hibákat követhetek el egy lista bővítésekor?**
-   - Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a lista eléréséhez nem elegendő jogosultság.
+**Bővíthetem a privát terjesztési listákat is?**  
+Igen, használom `ExpandDistributionList` mind a nyilvános, mind a privát listákhoz, ha rendelkezik a szükséges engedélyekkel.
 
-4. **Hogyan optimalizálhatom a teljesítményt nagy terjesztési listák kezelésekor?**
-   - Használjon hatékony adatszerkezeteket, kötegelt kéréseket, és selejtezzen objektumokat azonnal az erőforrások hatékony kezelése érdekében.
+**Milyen gyakori hibákat követhetek el egy lista bővítésekor?**  
+Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a lista eléréséhez nem elegendő jogosultság.
 
-5. **Az Aspose.Email for .NET kompatibilis más levelezőszerverekkel az Exchange-en kívül?**
-   - Bár elsősorban EWS-hez tervezték, az Aspose.Email számos protokollt támogat, mint például az IMAP és a POP3, a szélesebb körű kompatibilitás érdekében.
+**Hogyan optimalizálhatom a teljesítményt nagy terjesztési listák kezelésekor?**  
+Használjon hatékony adatszerkezeteket, kötegelt kéréseket, és selejtezzen objektumokat azonnal az erőforrások hatékony kezelése érdekében.
+
+**Az Aspose.Email for .NET kompatibilis más levelezőszerverekkel az Exchange-en kívül?**  
+Bár elsősorban EWS-hez tervezték, az Aspose.Email számos protokollt támogat, mint például az IMAP és a POP3, a szélesebb körű kompatibilitás érdekében.
 
 ## Erőforrás
 - [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

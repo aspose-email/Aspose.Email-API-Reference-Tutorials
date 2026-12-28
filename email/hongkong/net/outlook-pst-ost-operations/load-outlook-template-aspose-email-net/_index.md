@@ -122,16 +122,20 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 
 ## 常見問題部分
 
-1. **什麼是 OFT 檔？**
-   - 用於建立標準化電子郵件範本的 Outlook 範本檔案。
-2. **我可以透過程式修改已載入的模板嗎？**
-   - 是的，一旦裝入 `MailMessage`，您可以根據需要編輯欄位和屬性。
-3. **如何處理載入模板時的錯誤？**
-   - 使用 try-catch 區塊來管理與文件存取或格式問題相關的異常。
-4. **Aspose.Email for .NET 是否與所有 Outlook 版本相容？**
-   - 它支援各種電子郵件格式，但相容性可能會因 OFT 檔案中使用的特定功能而異。
-5. **在哪裡可以找到有關 Aspose.Email 的更多資源？**
-   - 參觀他們的 [文件頁面](https://reference.aspose.com/email/net/) 以獲得全面的指南和 API 參考。
+**什麼是 OFT 檔？**  
+用於建立標準化電子郵件範本的 Outlook 範本檔案。
+
+**我可以透過程式修改已載入的模板嗎？**  
+是的，一旦裝入 `MailMessage`，您可以根據需要編輯欄位和屬性。
+
+**如何處理載入模板時的錯誤？**  
+使用 try-catch 區塊來管理與文件存取或格式問題相關的異常。
+
+**Aspose.Email for .NET 是否與所有 Outlook 版本相容？**  
+它支援各種電子郵件格式，但相容性可能會因 OFT 檔案中使用的特定功能而異。
+
+**在哪裡可以找到有關 Aspose.Email 的更多資源？**  
+參觀他們的 [文件頁面](https://reference.aspose.com/email/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 

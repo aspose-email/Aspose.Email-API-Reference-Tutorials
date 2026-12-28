@@ -173,16 +173,21 @@ Teraz nauczyłeś się, jak używać Aspose.Email for Java do tworzenia wpisów 
 Rozważ zapoznanie się z innymi funkcjami Aspose.Email, takimi jak zarządzanie wydarzeniami w kalendarzu lub integracja z usługami Outlook.
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy z załącznikami?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy pliki znajdują się w określonych lokalizacjach.
-2. **Co zrobić, jeśli mój plik PST jest duży?**
-   - Aby uzyskać lepszą wydajność, rozważ podzielenie wpisów na kilka plików PST.
-3. **Czy mogę używać tego również w innych formatach wiadomości e-mail?**
-   - Tak, Aspose.Email obsługuje różne formaty. Więcej szczegółów znajdziesz w dokumentacji.
-4. **Czy liczba załączników jest ograniczona?**
-   - Praktyczny limit zależy od pojemności pamięci systemu i rozmiarów plików.
-5. **Jak obsługiwać wyjątki w Aspose.Email?**
-   - Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami IOException i innymi wyjątkami.
+
+**Jak rozwiązywać problemy z załącznikami?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy pliki znajdują się w określonych lokalizacjach.
+
+**Co zrobić, jeśli mój plik PST jest duży?**  
+Aby uzyskać lepszą wydajność, rozważ podzielenie wpisów na kilka plików PST.
+
+**Czy mogę używać tego również w innych formatach wiadomości e-mail?**  
+Tak, Aspose.Email obsługuje różne formaty. Więcej szczegółów znajdziesz w dokumentacji.
+
+**Czy liczba załączników jest ograniczona?**  
+Praktyczny limit zależy od pojemności pamięci systemu i rozmiarów plików.
+
+**Jak obsługiwać wyjątki w Aspose.Email?**  
+Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami IOException i innymi wyjątkami.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose E-mail Java API](https://reference.aspose.com/email/java/)

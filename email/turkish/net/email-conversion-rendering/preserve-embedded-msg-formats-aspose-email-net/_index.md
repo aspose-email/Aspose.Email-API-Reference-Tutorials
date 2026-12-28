@@ -117,20 +117,20 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü projelerinize uygulayın
 
 ## SSS Bölümü
 
-1. **Aspose.Email büyük e-posta dosyalarını nasıl verimli bir şekilde işler?**
-   - Aspose.Email, büyük veri kümelerini optimize edilmiş kaynak kullanımıyla yönetmek ve minimum bellek ayak izi sağlamak üzere tasarlanmıştır.
+**Aspose.Email büyük e-posta dosyalarını nasıl verimli bir şekilde işler?**  
+Aspose.Email, büyük veri kümelerini optimize edilmiş kaynak kullanımıyla yönetmek ve minimum bellek ayak izi sağlamak üzere tasarlanmıştır.
 
-2. **E-postaların toplu işlenmesi için Aspose.Email'i kullanabilir miyim?**
-   - Evet, ihtiyaç duyulduğunda planlanabilen veya tetiklenebilen toplu işlemleri destekler.
+**E-postaların toplu işlenmesi için Aspose.Email'i kullanabilir miyim?**  
+Evet, ihtiyaç duyulduğunda planlanabilen veya tetiklenebilen toplu işlemleri destekler.
 
-3. **MSG ve EML dışında başka e-posta formatları için destek var mı?**
-   - Kesinlikle! Aspose.Email, PST, OST ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+**MSG ve EML dışında başka e-posta formatları için destek var mı?**  
+Kesinlikle! Aspose.Email, PST, OST ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
 
-4. **Gömülü mesajların korunmasıyla ilgili sorunlarla karşılaşırsam ne olur?**
-   - En son sürümü kullandığınızdan emin olun ve kontrol edin. [destek forumu](https://forum.aspose.com/c/email/10) rehberlik için.
+**Gömülü mesajların korunmasıyla ilgili sorunlarla karşılaşırsam ne olur?**  
+En son sürümü kullandığınızdan emin olun ve kontrol edin. [destek forumu](https://forum.aspose.com/c/email/10) rehberlik için.
 
-5. **Aspose.Email diğer .NET kütüphaneleri veya framework'leriyle entegre olabilir mi?**
-   - Evet, popüler .NET kütüphaneleriyle son derece uyumludur ve daha geniş sistem mimarilerine entegre edilebilir.
+**Aspose.Email diğer .NET kütüphaneleri veya framework'leriyle entegre olabilir mi?**  
+Evet, popüler .NET kütüphaneleriyle son derece uyumludur ve daha geniş sistem mimarilerine entegre edilebilir.
 
 ## Kaynaklar
 

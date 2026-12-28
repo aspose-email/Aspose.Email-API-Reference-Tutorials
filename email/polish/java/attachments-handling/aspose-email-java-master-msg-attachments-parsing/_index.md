@@ -261,16 +261,21 @@ Aby zoptymalizować wydajność przy użyciu Aspose.Email:
   **Solution:** Użyj najnowszej wersji Aspose.Email i unikaj modyfikacji obiektu wiadomości przed wywołaniem `save`.
 
 ## Sekcja FAQ
-1. **Co to jest Aspose.Email dla Javy?**  
-   - Biblioteka umożliwiająca pracę z formatami e‑mail, takimi jak MSG i EML, w aplikacjach Java.  
-2. **Jak zainstalować Aspose.Email przy użyciu Maven?**  
-   - Dodaj określoną zależność do swojego `pom.xml`.  
-3. **Czy mogę parsować załączniki z e‑maili bez ich zapisywania lokalnie?**  
-   - Tak, możesz przetwarzać załączniki bezpośrednio w pamięci.  
-4. **Czy można osadzić wiele wiadomości w jednym e‑mailu?**  
-   - Oczywiście! Możesz dodać dowolną liczbę osadzonych wiadomości.  
-5. **Co zrobić, jeśli moja osadzona wiadomość nie wyświetla się poprawnie?**  
-   - Upewnij się, że załącznik został dodany prawidłowo i sprawdź ewentualne problemy z formatowaniem.
+
+**Co to jest Aspose.Email dla Javy?**  
+Biblioteka umożliwiająca pracę z formatami e‑mail, takimi jak MSG i EML, w aplikacjach Java.  
+
+**Jak zainstalować Aspose.Email przy użyciu Maven?**  
+Dodaj określoną zależność do swojego `pom.xml`.  
+
+**Czy mogę parsować załączniki z e‑maili bez ich zapisywania lokalnie?**  
+Tak, możesz przetwarzać załączniki bezpośrednio w pamięci.  
+
+**Czy można osadzić wiele wiadomości w jednym e‑mailu?**  
+Oczywiście! Możesz dodać dowolną liczbę osadzonych wiadomości.  
+
+**Co zrobić, jeśli moja osadzona wiadomość nie wyświetla się poprawnie?**  
+Upewnij się, że załącznik został dodany prawidłowo i sprawdź ewentualne problemy z formatowaniem.
 
 ## Często zadawane pytania
 

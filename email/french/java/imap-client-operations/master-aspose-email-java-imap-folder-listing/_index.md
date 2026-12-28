@@ -157,16 +157,20 @@ Prêt à relever le défi ? Commencez à mettre en œuvre dès aujourd'hui !
 
 ## Section FAQ
 
-1. **Comment gérer les délais d’expiration de connexion IMAP ?**
-   - Augmenter les paramètres de délai d'attente dans `ImapClient` si nécessaire.
-2. **Puis-je utiliser Aspose.Email pour le traitement des e-mails à grande échelle ?**
-   - Oui, mais pensez aux optimisations des performances et aux pratiques de gestion de la mémoire.
-3. **Existe-t-il un moyen de filtrer les e-mails par sujet ou par expéditeur à l'aide d'Aspose.Email ?**
-   - Utiliser les méthodes de critères de recherche disponibles dans `ImapClient` pour le filtrage.
-4. **Comment gérer les erreurs de négociation SSL/TLS ?**
-   - Assurez-vous que votre serveur prend en charge les protocoles requis et vérifiez la validité de votre certificat de sécurité.
-5. **Quelles sont les raisons courantes des échecs d’authentification avec les serveurs IMAP ?**
-   - Des informations d'identification ou des paramètres de compte incorrects nécessitant des mots de passe spécifiques à l'application peuvent entraîner des échecs.
+**Comment gérer les délais d’expiration de connexion IMAP ?**  
+Augmenter les paramètres de délai d'attente dans `ImapClient` si nécessaire.
+
+**Puis-je utiliser Aspose.Email pour le traitement des e-mails à grande échelle ?**  
+Oui, mais pensez aux optimisations des performances et aux pratiques de gestion de la mémoire.
+
+**Existe-t-il un moyen de filtrer les e-mails par sujet ou par expéditeur à l'aide d'Aspose.Email ?**  
+Utiliser les méthodes de critères de recherche disponibles dans `ImapClient` pour le filtrage.
+
+**Comment gérer les erreurs de négociation SSL/TLS ?**  
+Assurez-vous que votre serveur prend en charge les protocoles requis et vérifiez la validité de votre certificat de sécurité.
+
+**Quelles sont les raisons courantes des échecs d’authentification avec les serveurs IMAP ?**  
+Des informations d'identification ou des paramètres de compte incorrects nécessitant des mots de passe spécifiques à l'application peuvent entraîner des échecs.
 
 ## Ressources
 - [Documentation Java d'Aspose.Email](https://reference.aspose.com/email/java/)

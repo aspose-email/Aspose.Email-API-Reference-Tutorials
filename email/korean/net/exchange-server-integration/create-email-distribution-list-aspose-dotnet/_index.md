@@ -129,20 +129,20 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 이메일을 처리하도록 설계된 포괄적인 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 이메일을 처리하도록 설계된 포괄적인 라이브러리입니다.
 
-2. **프로그래밍 방식으로 배포 목록을 만들 수 있나요?**
-   - 네, 위에 설명된 단계를 사용하면 됩니다.
+**프로그래밍 방식으로 배포 목록을 만들 수 있나요?**  
+네, 위에 설명된 단계를 사용하면 됩니다.
 
-3. **대규모 이메일 목록을 어떻게 처리하나요?**
-   - 일괄 처리와 효율적인 메모리 관리 기술을 구현합니다.
+**대규모 이메일 목록을 어떻게 처리하나요?**  
+일괄 처리와 효율적인 메모리 관리 기술을 구현합니다.
 
-4. **Aspose.Email for .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/email/net/).
+**Aspose.Email for .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/email/net/).
 
-5. **면허가 만료되면 어떻게 해야 하나요?**
-   - 새로운 라이센스를 구매하거나 기존 라이센스를 갱신하는 것을 고려하십시오. [Aspose 사이트](https://purchase.aspose.com/buy).
+**면허가 만료되면 어떻게 해야 하나요?**  
+새로운 라이센스를 구매하거나 기존 라이센스를 갱신하는 것을 고려하십시오. [Aspose 사이트](https://purchase.aspose.com/buy).
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email for .NET에 대해 자세히 알아보세요](https://reference.aspose.com/email/net/)

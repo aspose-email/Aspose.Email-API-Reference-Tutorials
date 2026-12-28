@@ -117,16 +117,21 @@ Dengan mengikuti panduan ini, Anda kini memiliki keterampilan untuk mengekstrak 
 Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fungsionalitas Aspose.Email lainnya, seperti membuat atau memodifikasi email secara terprogram.
 
 ## Bagian FAQ
-1. **Apa penggunaan utama untuk mengekstrak hasil pemungutan suara dari pesan MAPI?**
-   - Ideal untuk mengotomatisasi proses survei dan pengumpulan umpan balik.
-2. **Dapatkah saya membaca tanggapan dari email non-voting menggunakan metode ini?**
-   - Fungsionalitas spesifik ini menargetkan properti pemungutan suara dalam pesan MAPI.
-3. **Bagaimana cara menangani kesalahan saat memuat pesan?**
-   - Terapkan blok try-catch untuk menangani pengecualian seperti file tidak ditemukan atau masalah akses dengan baik.
-4. **Apakah ada batasan jumlah tanggapan penerima yang dapat diproses?**
-   - Tidak ada batasan khusus, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas pesan.
-5. **Bagaimana cara memastikan privasi data saat menangani tanggapan email?**
-   - Selalu patuhi peraturan perlindungan data seperti GDPR, pastikan informasi sensitif ditangani dengan tepat.
+
+**Apa penggunaan utama untuk mengekstrak hasil pemungutan suara dari pesan MAPI?**  
+Ideal untuk mengotomatisasi proses survei dan pengumpulan umpan balik.
+
+**Dapatkah saya membaca tanggapan dari email non-voting menggunakan metode ini?**  
+Fungsionalitas spesifik ini menargetkan properti pemungutan suara dalam pesan MAPI.
+
+**Bagaimana cara menangani kesalahan saat memuat pesan?**  
+Terapkan blok try-catch untuk menangani pengecualian seperti file tidak ditemukan atau masalah akses dengan baik.
+
+**Apakah ada batasan jumlah tanggapan penerima yang dapat diproses?**  
+Tidak ada batasan khusus, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas pesan.
+
+**Bagaimana cara memastikan privasi data saat menangani tanggapan email?**  
+Selalu patuhi peraturan perlindungan data seperti GDPR, pastikan informasi sensitif ditangani dengan tepat.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)

@@ -151,20 +151,21 @@ Teraz wiesz, jak wysyłać wiadomości e-mail synchronicznie, używając Aspose.
 Spróbuj zastosować te umiejętności w swoim kolejnym projekcie, aby udoskonalić funkcje komunikacyjne swojej aplikacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**  
-   Potężna biblioteka przeznaczona do obsługi tworzenia, konfiguracji i dostarczania wiadomości e-mail w aplikacjach .NET.
 
-2. **Jak rozwiązywać problemy z połączeniem SMTP?**  
-   Sprawdź ustawienia serwera, sprawdź łączność sieciową i upewnij się, że dane uwierzytelniające są prawidłowe.
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka przeznaczona do obsługi tworzenia, konfiguracji i dostarczania wiadomości e-mail w aplikacjach .NET.
 
-3. **Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**  
-   Tak, możesz skonfigurować swoją aplikację tak, aby sprawnie obsługiwała wysyłanie wielu wiadomości e-mail.
+**Jak rozwiązywać problemy z połączeniem SMTP?**  
+Sprawdź ustawienia serwera, sprawdź łączność sieciową i upewnij się, że dane uwierzytelniające są prawidłowe.
 
-4. **Czy korzystanie z Aspose.Email jest bezpłatne?**  
-   Dostępna jest wersja próbna, jednak do korzystania z pełnej funkcjonalności bez ograniczeń wymagana jest licencja.
+**Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**  
+Tak, możesz skonfigurować swoją aplikację tak, aby sprawnie obsługiwała wysyłanie wielu wiadomości e-mail.
 
-5. **Jak mogę mieć pewność, że moje wiadomości e-mail są bezpieczne?**  
-   Podczas konfigurowania użyj ustawień SSL/TLS i sprawdź poprawność certyfikatów serwera. `SmtpClient`.
+**Czy korzystanie z Aspose.Email jest bezpłatne?**  
+Dostępna jest wersja próbna, jednak do korzystania z pełnej funkcjonalności bez ograniczeń wymagana jest licencja.
+
+**Jak mogę mieć pewność, że moje wiadomości e-mail są bezpieczne?**  
+Podczas konfigurowania użyj ustawień SSL/TLS i sprawdź poprawność certyfikatów serwera. `SmtpClient`.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)

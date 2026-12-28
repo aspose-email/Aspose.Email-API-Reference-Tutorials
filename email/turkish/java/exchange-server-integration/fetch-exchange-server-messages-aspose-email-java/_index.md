@@ -155,20 +155,20 @@ Sonraki adımlar arasında Aspose.Email içindeki diğer işlevleri keşfetmek v
 
 ## SSS Bölümü
 
-**S1: Birden fazla posta kutusu bağlantısını nasıl yapılandırabilirim?**
-- Ayrı örneklerini kullanın `IEWSClient` her posta kutusu için benzersiz kimlik bilgileri sağlayarak.
+**S1: Birden fazla posta kutusu bağlantısını nasıl yapılandırabilirim?**  
+Ayrı örneklerini kullanın `IEWSClient` her posta kutusu için benzersiz kimlik bilgileri sağlayarak.
 
-**S2: Aspose.Email dosya türüne göre ekleri farklı şekilde işleyebilir mi?**
-- Evet, yinelemeyi deneyin `msg.getAttachments()` Dosya uzantılarına veya MIME türlerine dayalı toplama ve uygulama mantığı.
+**S2: Aspose.Email dosya türüne göre ekleri farklı şekilde işleyebilir mi?**  
+Evet, yinelemeyi deneyin `msg.getAttachments()` Dosya uzantılarına veya MIME türlerine dayalı toplama ve uygulama mantığı.
 
-**S3: EWS ile bağlantı sorunlarını nasıl giderebilirim?**
-- Sunucu URL'nizin doğru olduğundan emin olun. Kimlik bilgilerinizi ve ağ ayarlarınızı doğrulayın.
+**S3: EWS ile bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu URL'nizin doğru olduğundan emin olun. Kimlik bilgilerinizi ve ağ ayarlarınızı doğrulayın.
 
-**S4: Sayfalama ile büyük veri kümelerini işlemek için en iyi uygulamalar nelerdir?**
-- Ayarla `itemsPerPage` Performans ve bellek kullanımı arasında denge sağlayan parametre.
+**S4: Sayfalama ile büyük veri kümelerini işlemek için en iyi uygulamalar nelerdir?**  
+Ayarla `itemsPerPage` Performans ve bellek kullanımı arasında denge sağlayan parametre.
 
-**S5: Exchange dışında başka e-posta sunucuları için destek var mı?**
-- Aspose.Email ayrıca IMAP, POP3 ve SMTP protokollerini de destekler; daha fazla ayrıntı için belgelerine bakın.
+**S5: Exchange dışında başka e-posta sunucuları için destek var mı?**  
+Aspose.Email ayrıca IMAP, POP3 ve SMTP protokollerini de destekler; daha fazla ayrıntı için belgelerine bakın.
 
 ## Kaynaklar
 

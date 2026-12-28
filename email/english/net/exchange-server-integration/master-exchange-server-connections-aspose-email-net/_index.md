@@ -137,20 +137,21 @@ To further explore, consider diving into more advanced features of the library o
 Ready to implement? [Download Aspose.Email](https://releases.aspose.com/email/net/) and start enhancing your applications today!
 
 ## FAQ Section
-1. **Can I use Aspose.Email for .NET with Exchange Online (Office 365)?**
-   - Yes, it supports both on-premises Exchange servers and Office 365.
 
-2. **What are some common issues when connecting to an Exchange server?**
-   - Ensure your credentials have the correct permissions; verify the mailbox URI is accurate.
+**Can I use Aspose.Email for .NET with Exchange Online (Office 365)?**  
+Yes, it supports both on-premises Exchange servers and Office 365.
 
-3. **Is there a limit to how many emails I can process at once with Aspose.Email for .NET?**
-   - While there's no hard limit, processing large volumes in batches improves performance and reliability.
+**What are some common issues when connecting to an Exchange server?**  
+Ensure your credentials have the correct permissions; verify the mailbox URI is accurate.
 
-4. **How do I handle exceptions when using Aspose.Email?**
-   - Use try-catch blocks to manage potential errors during operations like connection or deletion tasks.
+**Is there a limit to how many emails I can process at once with Aspose.Email for .NET?**  
+While there's no hard limit, processing large volumes in batches improves performance and reliability.
 
-5. **Can I customize the email formats processed by Aspose.Email for .NET?**
-   - Yes, it supports various formats including EML, MSG, and more, allowing customization as needed.
+**How do I handle exceptions when using Aspose.Email?**  
+Use try-catch blocks to manage potential errors during operations like connection or deletion tasks.
+
+**Can I customize the email formats processed by Aspose.Email for .NET?**  
+Yes, it supports various formats including EML, MSG, and more, allowing customization as needed.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)

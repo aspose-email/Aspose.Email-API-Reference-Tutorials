@@ -134,16 +134,22 @@ Integrálja az Aspose.Emailt más rendszerekkel, például adatbázisokkal vagy 
 Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Email for Java-t elemek PST-fájlokból történő egyenkénti és tömeges törlésére. Kísérletezz különböző feltételekkel és lekérdezésekkel, hogy a megoldást az igényeidhez igazítsd. Fedezz fel többet ezen képességek nagyobb e-mail-kezelő rendszerekbe való integrálásával.
 Készen állsz arra, hogy e-mail-kezelési készségeidet a következő szintre emeld? Próbáld ki ezt a megoldást még ma!
 ## GYIK szekció
-**K: Mi az Aspose.Email Java-hoz?**
-V: Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különböző formátumú e-maileket, beleértve a PST fájlokat is, kezeljenek és dolgozzanak fel.
-**K: Hogyan állíthatom be a környezetemet az Aspose.Email használatához?**
-A: Telepítsd a JDK 16-os vagy újabb verzióját, add hozzá az Aspose.Email-t Maven-függőségként, és konfiguráld az IDE-t.
-**K: Törölhetek elemeket az e-mail tárgyán kívül más kritériumok alapján is?**
-V: Igen, módosíthatja a lekérdezéseket úgy, hogy feladó, dátum vagy más attribútumok szerint szűrjenek.
-**K: Milyen gyakori problémák merülnek fel e-mailek PST fájlokból való törlésekor?**
-A: Gondoskodjon a helyes elérési út definíciókról, és kezelje a fájlhozzáférési hibák kivételeit.
-**K: Hogyan szerezhetek licencet az Aspose.Emailhez?**
-A: Látogasson el az Aspose weboldalára licenc vásárlásához, vagy ideiglenes licenc igényléséhez kiértékelési célokra.
+
+**K: Mi az Aspose.Email Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különböző formátumú e-maileket, beleértve a PST fájlokat is, kezeljenek és dolgozzanak fel.
+
+**K: Hogyan állíthatom be a környezetemet az Aspose.Email használatához?**  
+Telepítsd a JDK 16-os vagy újabb verzióját, add hozzá az Aspose.Email-t Maven-függőségként, és konfiguráld az IDE-t.
+
+**K: Törölhetek elemeket az e-mail tárgyán kívül más kritériumok alapján is?**  
+Igen, módosíthatja a lekérdezéseket úgy, hogy feladó, dátum vagy más attribútumok szerint szűrjenek.
+
+**K: Milyen gyakori problémák merülnek fel e-mailek PST fájlokból való törlésekor?**  
+Gondoskodjon a helyes elérési út definíciókról, és kezelje a fájlhozzáférési hibák kivételeit.
+
+**K: Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Látogasson el az Aspose weboldalára licenc vásárlásához, vagy ideiglenes licenc igényléséhez kiértékelési célokra.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email Java dokumentáció](https://reference.aspose.com/email/java/)
 - **Letöltés:** [Aspose Email Java kiadások](https://releases.aspose.com/email/java/)

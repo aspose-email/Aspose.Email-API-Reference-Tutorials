@@ -139,20 +139,20 @@ Sẵn sàng triển khai giải pháp này? Hãy đến phần tài nguyên củ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?** 
-   - Một thư viện toàn diện giúp thao tác tin nhắn email trong các ứng dụng .NET dễ dàng hơn.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện giúp thao tác tin nhắn email trong các ứng dụng .NET dễ dàng hơn.
 
-2. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Bắt đầu bằng bản dùng thử miễn phí và nhận giấy phép tạm thời để khám phá toàn bộ khả năng của nó.
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Bắt đầu bằng bản dùng thử miễn phí và nhận giấy phép tạm thời để khám phá toàn bộ khả năng của nó.
 
-3. **Có thể xử lý nhiều định dạng tệp khác nhau bằng Aspose.Email không?**
-   - Có, thư viện hỗ trợ nhiều định dạng email khác nhau bao gồm EML, MSG, MHTML, v.v.
+**Có thể xử lý nhiều định dạng tệp khác nhau bằng Aspose.Email không?**  
+Có, thư viện hỗ trợ nhiều định dạng email khác nhau bao gồm EML, MSG, MHTML, v.v.
 
-4. **Làm thế nào để quản lý tệp đính kèm trong email?**
-   - Sử dụng `MapiMessage.Attachments` bộ sưu tập để thêm, xóa hoặc thay thế tệp đính kèm trong tin nhắn.
+**Làm thế nào để quản lý tệp đính kèm trong email?**  
+Sử dụng `MapiMessage.Attachments` bộ sưu tập để thêm, xóa hoặc thay thế tệp đính kèm trong tin nhắn.
 
-5. **Một số biện pháp tốt nhất khi sử dụng Aspose.Email với .NET là gì?**
-   - Đảm bảo quản lý tài nguyên hợp lý bằng cách sắp xếp các luồng và đối tượng bộ nhớ một cách hợp lý.
+**Một số biện pháp tốt nhất khi sử dụng Aspose.Email với .NET là gì?**  
+Đảm bảo quản lý tài nguyên hợp lý bằng cách sắp xếp các luồng và đối tượng bộ nhớ một cách hợp lý.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

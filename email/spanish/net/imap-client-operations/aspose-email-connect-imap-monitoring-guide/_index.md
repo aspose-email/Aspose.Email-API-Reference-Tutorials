@@ -181,20 +181,20 @@ Para una mayor exploración, considere integrar funciones adicionales como admin
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo manejo los errores de conexión con Aspose.Email?**
-- Asegúrese de que la dirección y las credenciales de su servidor sean correctas. Implemente bloques try-catch en la lógica de conexión para gestionar las excepciones correctamente.
+**P1: ¿Cómo manejo los errores de conexión con Aspose.Email?**  
+Asegúrese de que la dirección y las credenciales de su servidor sean correctas. Implemente bloques try-catch en la lógica de conexión para gestionar las excepciones correctamente.
 
-**P2: ¿Puedo monitorear varias carpetas IMAP simultáneamente?**
-- Sí, puedes comenzar a monitorear diferentes carpetas llamando `StartMonitoring` para cada carpeta.
+**P2: ¿Puedo monitorear varias carpetas IMAP simultáneamente?**  
+Sí, puedes comenzar a monitorear diferentes carpetas llamando `StartMonitoring` para cada carpeta.
 
-**P3: ¿Qué pasa si mi aplicación no recibe notificaciones por correo electrónico de inmediato?**
-- Verifique la conectividad de la red y asegúrese de que su servidor admita protocolos de notificación en tiempo real como IDLE.
+**P3: ¿Qué pasa si mi aplicación no recibe notificaciones por correo electrónico de inmediato?**  
+Verifique la conectividad de la red y asegúrese de que su servidor admita protocolos de notificación en tiempo real como IDLE.
 
-**P4: ¿Cómo puedo proteger las conexiones SMTP con Aspose.Email?**
-- Utilice la configuración SSL/TLS disponible en el `SmtpClient` Configuración para asegurar las comunicaciones.
+**P4: ¿Cómo puedo proteger las conexiones SMTP con Aspose.Email?**  
+Utilice la configuración SSL/TLS disponible en el `SmtpClient` Configuración para asegurar las comunicaciones.
 
-**P5: ¿Hay alguna forma de pausar temporalmente el monitoreo del correo electrónico?**
-- Si bien no se admite directamente, puede detener la supervisión y reiniciarla según sea necesario utilizando `StopMonitoring` y `StartMonitoring`.
+**P5: ¿Hay alguna forma de pausar temporalmente el monitoreo del correo electrónico?**  
+Si bien no se admite directamente, puede detener la supervisión y reiniciarla según sea necesario utilizando `StopMonitoring` y `StartMonitoring`.
 
 ## Recursos
 

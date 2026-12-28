@@ -151,20 +151,20 @@ Redo att omsätta detta i praktiken? Försök att implementera en anpassad heade
 
 ## FAQ-sektion
 
-1. **Vilka är förutsättningarna för att använda Aspose.Email för .NET?**
-   - Grundläggande kunskaper i C# och förtrogenhet med Exchange Web Services (EWS).
+**Vilka är förutsättningarna för att använda Aspose.Email för .NET?**  
+Grundläggande kunskaper i C# och förtrogenhet med Exchange Web Services (EWS).
 
-2. **Hur installerar jag Aspose.Email i mitt projekt?**
-   - Använd NuGet, .NET CLI eller pakethanterarkonsolen som visas ovan.
+**Hur installerar jag Aspose.Email i mitt projekt?**  
+Använd NuGet, .NET CLI eller pakethanterarkonsolen som visas ovan.
 
-3. **Kan jag lägga till flera anpassade rubriker till en enda begäran?**
-   - Ja, lägg helt enkelt till varje rubrik i din samling innan du skickar begäran.
+**Kan jag lägga till flera anpassade rubriker till en enda begäran?**  
+Ja, lägg helt enkelt till varje rubrik i din samling innan du skickar begäran.
 
-4. **Vad ska jag göra om jag stöter på autentiseringsproblem?**
-   - Kontrollera att dina inloggningsuppgifter är korrekta och att du har rätt behörighet för att komma åt EWS-servern.
+**Vad ska jag göra om jag stöter på autentiseringsproblem?**  
+Kontrollera att dina inloggningsuppgifter är korrekta och att du har rätt behörighet för att komma åt EWS-servern.
 
-5. **Hur kan jag optimera prestandan när jag använder Aspose.Email?**
-   - Använd asynkrona metoder, hantera minne effektivt och begränsa onödiga förfrågningar.
+**Hur kan jag optimera prestandan när jag använder Aspose.Email?**  
+Använd asynkrona metoder, hantera minne effektivt och begränsa onödiga förfrågningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)

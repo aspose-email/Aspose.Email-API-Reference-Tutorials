@@ -126,16 +126,22 @@ mailMessage.Dispose();
 Dengan mengikuti panduan ini, Anda telah berhasil mengonfigurasi proxy HTTP untuk komunikasi SMTP menggunakan Aspose.Email di .NET. Pengaturan ini memungkinkan aplikasi Anda untuk mengirim email dengan andal bahkan melalui jaringan yang terbatas.
 Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitur tambahan dari pustaka Aspose.Email dan mengintegrasikannya ke dalam alur kerja email yang lebih kompleks.
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani autentikasi proksi?**
-   - Jika proxy Anda memerlukan autentikasi, tentukan kredensial pengguna saat membuat `HttpProxy` contoh.
-2. **Apa yang harus saya lakukan jika email tidak terkirim?**
-   - Verifikasi detail server SMTP, periksa konektivitas jaringan, dan pastikan pengaturan proksi sudah benar.
-3. **Bisakah Aspose.Email menangani lampiran dalam email?**
-   - Ya, Anda dapat menambahkan lampiran ke `MailMessage` contoh sebelum mengirimnya.
-4. **Apakah ada cara untuk mengirim email massal secara efisien?**
-   - Pertimbangkan teknik pemrosesan batch dan pantau penggunaan jaringan untuk kinerja optimal.
-5. **Apa saja pilihan lisensi yang tersedia dengan Aspose.Email?**
-   - Anda dapat memulai dengan uji coba gratis, memperoleh lisensi sementara, atau membeli lisensi penuh berdasarkan kebutuhan Anda.
+
+**Bagaimana cara menangani autentikasi proksi?**  
+Jika proxy Anda memerlukan autentikasi, tentukan kredensial pengguna saat membuat `HttpProxy` contoh.
+
+**Apa yang harus saya lakukan jika email tidak terkirim?**  
+Verifikasi detail server SMTP, periksa konektivitas jaringan, dan pastikan pengaturan proksi sudah benar.
+
+**Bisakah Aspose.Email menangani lampiran dalam email?**  
+Ya, Anda dapat menambahkan lampiran ke `MailMessage` contoh sebelum mengirimnya.
+
+**Apakah ada cara untuk mengirim email massal secara efisien?**  
+Pertimbangkan teknik pemrosesan batch dan pantau penggunaan jaringan untuk kinerja optimal.
+
+**Apa saja pilihan lisensi yang tersedia dengan Aspose.Email?**  
+Anda dapat memulai dengan uji coba gratis, memperoleh lisensi sementara, atau membeli lisensi penuh berdasarkan kebutuhan Anda.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
 - [Unduh Versi Terbaru](https://releases.aspose.com/email/net/)

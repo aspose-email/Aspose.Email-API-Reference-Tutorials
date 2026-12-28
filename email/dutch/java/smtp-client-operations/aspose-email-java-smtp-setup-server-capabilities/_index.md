@@ -128,20 +128,20 @@ Klaar om wat je hebt geleerd in de praktijk te brengen? Implementeer deze stappe
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor Java gebruikt?**
-   - Het is een krachtige bibliotheek voor het verwerken van e-mails met functies zoals SMTP-clientinstallatie en het ophalen van servermogelijkheden.
+**Waarvoor wordt Aspose.Email voor Java gebruikt?**  
+Het is een krachtige bibliotheek voor het verwerken van e-mails met functies zoals SMTP-clientinstallatie en het ophalen van servermogelijkheden.
 
-2. **Hoe zorg ik voor veilige e-mailverzending met Aspose.Email?**
-   - Gebruik `SecurityOptions.Auto` om automatisch het beste beschikbare beveiligingsprotocol te selecteren.
+**Hoe zorg ik voor veilige e-mailverzending met Aspose.Email?**  
+Gebruik `SecurityOptions.Auto` om automatisch het beste beschikbare beveiligingsprotocol te selecteren.
 
-3. **Kan ik servercapaciteiten van elke SMTP-server ophalen?**
-   - Ja, zolang uw SMTP-client correct is geconfigureerd en verbonden.
+**Kan ik servercapaciteiten van elke SMTP-server ophalen?**  
+Ja, zolang uw SMTP-client correct is geconfigureerd en verbonden.
 
-4. **Wat moet ik doen als mijn SMTP-client geen verbinding kan maken?**
-   - Controleer de netwerkinstellingen, zorg dat de inloggegevens correct zijn en controleer de toegankelijkheid van de poort.
+**Wat moet ik doen als mijn SMTP-client geen verbinding kan maken?**  
+Controleer de netwerkinstellingen, zorg dat de inloggegevens correct zijn en controleer de toegankelijkheid van de poort.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email voor Java?**
-   - Pas de aanbevolen procedures voor resourcebeheer toe en configureer uw SMTP-client effectief.
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email voor Java?**  
+Pas de aanbevolen procedures voor resourcebeheer toe en configureer uw SMTP-client effectief.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

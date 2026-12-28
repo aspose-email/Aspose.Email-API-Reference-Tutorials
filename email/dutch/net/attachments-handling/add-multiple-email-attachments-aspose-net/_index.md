@@ -144,16 +144,21 @@ Ontdek andere functies van Aspose.Email om uw e-mailverwerking verder te verbete
 **Oproep tot actie:** Probeer deze oplossing eens in uw volgende project!
 
 ## FAQ-sectie
-1. **Hoe verwerk ik grote bijlagen met Aspose.Email?**
-   - Overweeg het gebruik van streaming-API's en het comprimeren van bestanden voordat u ze bijvoegt.
-2. **Kan Aspose.Email verschillende bestandsformaten verwerken?**
-   - Ja, het ondersteunt een breed scala aan MIME-typen voor diverse bestandsformaten.
-3. **Wat zijn veelvoorkomende SMTP-fouten met Aspose.Email?**
-   - Veelvoorkomende problemen zijn verificatiefouten en onjuiste serverconfiguraties.
-4. **Zit er een limiet aan het aantal bijlagen dat ik kan toevoegen?**
-   - De limiet is afhankelijk van uw e-mailprovider, maar over het algemeen is het raadzaam om deze onder de 20 te houden.
-5. **Hoe los ik bijlagefouten op?**
-   - Zorg ervoor dat de bestandspaden correct zijn, controleer of er voldoende machtigingen zijn en controleer de SMTP-instellingen.
+
+**Hoe verwerk ik grote bijlagen met Aspose.Email?**  
+Overweeg het gebruik van streaming-API's en het comprimeren van bestanden voordat u ze bijvoegt.
+
+**Kan Aspose.Email verschillende bestandsformaten verwerken?**  
+Ja, het ondersteunt een breed scala aan MIME-typen voor diverse bestandsformaten.
+
+**Wat zijn veelvoorkomende SMTP-fouten met Aspose.Email?**  
+Veelvoorkomende problemen zijn verificatiefouten en onjuiste serverconfiguraties.
+
+**Zit er een limiet aan het aantal bijlagen dat ik kan toevoegen?**  
+De limiet is afhankelijk van uw e-mailprovider, maar over het algemeen is het raadzaam om deze onder de 20 te houden.
+
+**Hoe los ik bijlagefouten op?**  
+Zorg ervoor dat de bestandspaden correct zijn, controleer of er voldoende machtigingen zijn en controleer de SMTP-instellingen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)

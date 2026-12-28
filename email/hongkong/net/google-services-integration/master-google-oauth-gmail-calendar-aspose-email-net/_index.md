@@ -152,20 +152,21 @@ finally
 **後續步驟**：探索 Aspose.Email 的更多功能或將其與 Microsoft Outlook 或自訂 CRM 解決方案等系統整合。
 
 ## 常見問題部分
-1. **OAuth 中的存取權杖和刷新令牌有什麼區別？**
-   - 存取令牌用於 API 請求，而刷新令牌無需用戶幹預即可更新過期的存取令牌。
 
-2. **我可以使用 Aspose.Email 來管理 Gmail 以外的電子郵件嗎？**
-   - 是的，它支援各種電子郵件服務，如 Outlook、Yahoo Mail 等。
+**OAuth 中的存取權杖和刷新令牌有什麼區別？**  
+存取令牌用於 API 請求，而刷新令牌無需用戶幹預即可更新過期的存取令牌。
 
-3. **如何處理 Google API 的 OAuth 錯誤？**
-   - 確保您的憑證有效，並且在 Google 開發者控制台中啟用了必要的權限。
+**我可以使用 Aspose.Email 來管理 Gmail 以外的電子郵件嗎？**  
+是的，它支援各種電子郵件服務，如 Outlook、Yahoo Mail 等。
 
-4. **如果我遇到 Aspose.Email 的效能問題，該怎麼辦？**
-   - 優化 API 使用並有效管理資源，如效能注意事項部分所述。
+**如何處理 Google API 的 OAuth 錯誤？**  
+確保您的憑證有效，並且在 Google 開發者控制台中啟用了必要的權限。
 
-5. **是否可以使用 Aspose.Email 安排重複約會？**
-   - 是的，在建立約會對象時定義重複規則。
+**如果我遇到 Aspose.Email 的效能問題，該怎麼辦？**  
+優化 API 使用並有效管理資源，如效能注意事項部分所述。
+
+**是否可以使用 Aspose.Email 安排重複約會？**  
+是的，在建立約會對象時定義重複規則。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)

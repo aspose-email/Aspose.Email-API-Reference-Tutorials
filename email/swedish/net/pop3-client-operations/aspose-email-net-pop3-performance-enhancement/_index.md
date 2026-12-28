@@ -144,8 +144,9 @@ Vid det här laget bör du ha en tydlig förståelse för hur man konfigurerar A
 Nästa steg inkluderar att fördjupa sig i avancerade funktioner i Aspose.Email eller skräddarsy POP3-klientinställningarna för att möta specifika behov i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är multianslutningsläge i Aspose.Email för .NET?**
-   - Fleranslutningsläget möjliggör flera samtidiga anslutningar till en POP3-server, vilket förbättrar hastigheten och effektiviteten vid datahämtning.
-   
-2. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd de medföljande installationskommandona via .NET CLI eller pakethanteraren för att lägga till Aspose.Email i ditt projekt.
+
+**Vad är multianslutningsläge i Aspose.Email för .NET?**  
+Fleranslutningsläget möjliggör flera samtidiga anslutningar till en POP3-server, vilket förbättrar hastigheten och effektiviteten vid datahämtning.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd de medföljande installationskommandona via .NET CLI eller pakethanteraren för att lägga till Aspose.Email i ditt projekt.

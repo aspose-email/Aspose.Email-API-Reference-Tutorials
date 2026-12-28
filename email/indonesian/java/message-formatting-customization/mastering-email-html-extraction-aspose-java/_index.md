@@ -133,20 +133,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi sumber daya di bawah ini 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan teknik pemrosesan batch dan optimalkan pengaturan memori Java.
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan teknik pemrosesan batch dan optimalkan pengaturan memori Java.
 
-2. **Bisakah Aspose.Email mengekstrak badan teks biasa juga?**
-   - Ya, gunakan `getHtmlBodyText(false)` untuk mengubah HTML menjadi teks biasa tanpa tautan.
+**Bisakah Aspose.Email mengekstrak badan teks biasa juga?**  
+Ya, gunakan `getHtmlBodyText(false)` untuk mengubah HTML menjadi teks biasa tanpa tautan.
 
-3. **Bagaimana jika konten yang diekstrak mengandung HTML yang cacat?**
-   - Pertimbangkan untuk menggunakan pustaka tambahan seperti Jsoup untuk pembersihan HTML lebih lanjut.
+**Bagaimana jika konten yang diekstrak mengandung HTML yang cacat?**  
+Pertimbangkan untuk menggunakan pustaka tambahan seperti Jsoup untuk pembersihan HTML lebih lanjut.
 
-4. **Apakah mungkin untuk menyesuaikan perilaku ekstraksi URL?**
-   - Saat ini, Aspose.Email menyediakan penyertaan/pengecualian dasar melalui parameter boolean; penyesuaian lanjutan mungkin memerlukan pemrosesan pasca.
+**Apakah mungkin untuk menyesuaikan perilaku ekstraksi URL?**  
+Saat ini, Aspose.Email menyediakan penyertaan/pengecualian dasar melalui parameter boolean; penyesuaian lanjutan mungkin memerlukan pemrosesan pasca.
 
-5. **Bagaimana cara memecahkan masalah lisensi dengan Aspose.Email?**
-   - Pastikan berkas lisensi Anda ditempatkan dan dimuat dengan benar dalam konteks aplikasi Anda.
+**Bagaimana cara memecahkan masalah lisensi dengan Aspose.Email?**  
+Pastikan berkas lisensi Anda ditempatkan dan dimuat dengan benar dalam konteks aplikasi Anda.
 
 ## Sumber daya
 

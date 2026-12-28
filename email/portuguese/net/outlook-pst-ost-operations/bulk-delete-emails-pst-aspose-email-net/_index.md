@@ -131,16 +131,21 @@ Implementar a exclusão de e-mails em massa usando o Aspose.Email para .NET pode
 Explore mais recursos do Aspose.Email, como conversão de e-mail ou funcionalidades de pesquisa avançada para aprimorar ainda mais suas soluções de gerenciamento de e-mail.
 
 ## Seção de perguntas frequentes
-1. **Posso excluir e-mails de pastas diferentes da Caixa de entrada?**
-   - Sim, basta substituir "Caixa de entrada" por qualquer nome de pasta válido em `GetSubFolder`.
-2. **Como lidar com arquivos PST grandes de forma eficiente?**
-   - Processe exclusões em partes menores e monitore os recursos do sistema.
-3. **O que acontece com os e-mails excluídos? Eles podem ser recuperados?**
-   - E-mails excluídos são irrecuperáveis, a menos que seja feito um backup prévio.
-4. **O Aspose.Email é compatível com todas as versões do .NET Framework?**
-   - É compatível com a maioria das versões modernas do .NET Framework; verifique a compatibilidade para casos de uso específicos.
-5. **Como lidar com erros durante o processo de exclusão?**
-   - Implemente blocos try-catch para gerenciar exceções e registrar quaisquer problemas encontrados.
+
+**Posso excluir e-mails de pastas diferentes da Caixa de entrada?**  
+Sim, basta substituir "Caixa de entrada" por qualquer nome de pasta válido em `GetSubFolder`.
+
+**Como lidar com arquivos PST grandes de forma eficiente?**  
+Processe exclusões em partes menores e monitore os recursos do sistema.
+
+**O que acontece com os e-mails excluídos? Eles podem ser recuperados?**  
+E-mails excluídos são irrecuperáveis, a menos que seja feito um backup prévio.
+
+**O Aspose.Email é compatível com todas as versões do .NET Framework?**  
+É compatível com a maioria das versões modernas do .NET Framework; verifique a compatibilidade para casos de uso específicos.
+
+**Como lidar com erros durante o processo de exclusão?**  
+Implemente blocos try-catch para gerenciar exceções e registrar quaisquer problemas encontrados.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

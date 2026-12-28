@@ -156,16 +156,21 @@ Padroneggiare il rendering di collegamenti ipertestuali personalizzati nelle ema
 Pronto a potenziare ulteriormente le tue competenze? Esplora le funzionalità aggiuntive offerte da Aspose.Email e integrale nei tuoi progetti per ottenere capacità di elaborazione email ancora più potenti.
 
 ## Sezione FAQ
-1. **Come posso impostare una licenza temporanea per Aspose.Email?**
-   - Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea gratuita.
-2. **Posso visualizzare i collegamenti ipertestuali nelle e-mail inviate tramite SMTP con Aspose.Email?**
-   - Sì, puoi elaborare e personalizzare il contenuto dell'email prima di inviarlo tramite un server SMTP utilizzando Aspose.Email.
-3. **Quali sono i vantaggi dell'esclusione? `href` attributi nelle email?**
-   - Escludendo `href` Gli attributi migliorano la sicurezza impedendo agli utenti di cliccare su link potenzialmente dannosi senza un intento esplicito.
-4. **Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?**
-   - Implementa strutture dati efficienti e sfrutta le funzionalità di ottimizzazione delle prestazioni integrate di Aspose per gestire efficacemente l'utilizzo delle risorse.
-5. **Dove posso trovare altri esempi e documentazione per Aspose.Email?**
-   - Esplora il [Documentazione e-mail di Aspose](https://reference.aspose.com/email/java/) per guide complete ed esempi di codice.
+
+**Come posso impostare una licenza temporanea per Aspose.Email?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea gratuita.
+
+**Posso visualizzare i collegamenti ipertestuali nelle e-mail inviate tramite SMTP con Aspose.Email?**  
+Sì, puoi elaborare e personalizzare il contenuto dell'email prima di inviarlo tramite un server SMTP utilizzando Aspose.Email.
+
+**Quali sono i vantaggi dell'esclusione? `href` attributi nelle email?**  
+Escludendo `href` Gli attributi migliorano la sicurezza impedendo agli utenti di cliccare su link potenzialmente dannosi senza un intento esplicito.
+
+**Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?**  
+Implementa strutture dati efficienti e sfrutta le funzionalità di ottimizzazione delle prestazioni integrate di Aspose per gestire efficacemente l'utilizzo delle risorse.
+
+**Dove posso trovare altri esempi e documentazione per Aspose.Email?**  
+Esplora il [Documentazione e-mail di Aspose](https://reference.aspose.com/email/java/) per guide complete ed esempi di codice.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose Email](https://reference.aspose.com/email/java/)

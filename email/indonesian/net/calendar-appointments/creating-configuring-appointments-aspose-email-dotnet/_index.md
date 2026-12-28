@@ -129,16 +129,20 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk membuat dan mengonfigu
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email untuk menjadwalkan janji temu berulang?**
-   - Ya, dengan mengatur pola pengulangan dalam `Appointment` obyek.
-2. **Apakah mungkin untuk mengintegrasikan ini dengan kalender pihak ketiga?**
-   - Tentu saja! Gunakan format file ICS yang tersimpan untuk kompatibilitas.
-3. **Apa saja kendala umum saat membuat janji temu secara terprogram?**
-   - Pastikan zona waktu dan format tanggal konsisten di seluruh sistem.
-4. **Bagaimana cara menangani pembaruan janji temu di lingkungan multi-pengguna?**
-   - Terapkan logika untuk memeriksa janji temu yang ada sebelum memperbarui atau membuat yang baru.
-5. **Bisakah Aspose.Email menangani lampiran dalam acara kalender?**
-   - Lampiran dapat dikelola, tetapi memerlukan penanganan tambahan dalam `Appointment` obyek.
+**Dapatkah saya menggunakan Aspose.Email untuk menjadwalkan janji temu berulang?**  
+Ya, dengan mengatur pola pengulangan dalam `Appointment` obyek.
+
+**Apakah mungkin untuk mengintegrasikan ini dengan kalender pihak ketiga?**  
+Tentu saja! Gunakan format file ICS yang tersimpan untuk kompatibilitas.
+
+**Apa saja kendala umum saat membuat janji temu secara terprogram?**  
+Pastikan zona waktu dan format tanggal konsisten di seluruh sistem.
+
+**Bagaimana cara menangani pembaruan janji temu di lingkungan multi-pengguna?**  
+Terapkan logika untuk memeriksa janji temu yang ada sebelum memperbarui atau membuat yang baru.
+
+**Bisakah Aspose.Email menangani lampiran dalam acara kalender?**  
+Lampiran dapat dikelola, tetapi memerlukan penanganan tambahan dalam `Appointment` obyek.
 
 ## Sumber daya
 

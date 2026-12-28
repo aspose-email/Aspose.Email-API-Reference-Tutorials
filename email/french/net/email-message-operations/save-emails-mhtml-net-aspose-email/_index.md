@@ -139,20 +139,20 @@ Vous avez appris à charger et enregistrer des e-mails au format MHT avec Aspose
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète pour gérer les e-mails, les éléments de calendrier et les fichiers de données Outlook dans les applications .NET.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète pour gérer les e-mails, les éléments de calendrier et les fichiers de données Outlook dans les applications .NET.
 
-2. **Comment enregistrer un e-mail au format PDF à l'aide d'Aspose.Email ?**
-   - Utilisez le `SaveOptions.SaveFormat.Pdf` option avec le `MailMessage.Save()` méthode.
+**Comment enregistrer un e-mail au format PDF à l'aide d'Aspose.Email ?**  
+Utilisez le `SaveOptions.SaveFormat.Pdf` option avec le `MailMessage.Save()` méthode.
 
-3. **Puis-je personnaliser les parties de l’e-mail qui sont enregistrées ?**
-   - Oui, grâce à une configuration détaillée dans `MhtSaveOptions`.
+**Puis-je personnaliser les parties de l’e-mail qui sont enregistrées ?**  
+Oui, grâce à une configuration détaillée dans `MhtSaveOptions`.
 
-4. **Quels types d'e-mails peuvent être chargés avec Aspose.Email ?**
-   - Il prend en charge divers formats, notamment `.msg`, `.eml`, et plus encore.
+**Quels types d'e-mails peuvent être chargés avec Aspose.Email ?**  
+Il prend en charge divers formats, notamment `.msg`, `.eml`, et plus encore.
 
-5. **Existe-t-il une limite à la taille des e-mails que je peux enregistrer ?**
-   - Les performances peuvent varier en fonction des ressources système, mais les e-mails plus volumineux sont généralement pris en charge.
+**Existe-t-il une limite à la taille des e-mails que je peux enregistrer ?**  
+Les performances peuvent varier en fonction des ressources système, mais les e-mails plus volumineux sont généralement pris en charge.
 
 ## Ressources
 

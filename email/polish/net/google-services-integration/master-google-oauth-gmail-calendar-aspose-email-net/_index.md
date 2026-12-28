@@ -152,20 +152,21 @@ Nauczyłeś się, jak wdrożyć uwierzytelnianie Google OAuth i wykonywać opera
 **Następne kroki**: Poznaj więcej funkcji Aspose.Email lub zintegruj go z systemami takimi jak Microsoft Outlook lub niestandardowymi rozwiązaniami CRM.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między tokenami dostępu i tokenami odświeżania w protokole OAuth?**
-   - Tokeny dostępu służą do obsługi żądań API, natomiast tokeny odświeżania odnawiają wygasłe tokeny dostępu bez ingerencji użytkownika.
 
-2. **Czy mogę używać Aspose.Email do zarządzania wiadomościami e-mail innymi niż Gmail?**
-   - Tak, obsługuje różne usługi poczty e-mail, takie jak Outlook, Yahoo Mail i inne.
+**Jaka jest różnica między tokenami dostępu i tokenami odświeżania w protokole OAuth?**  
+Tokeny dostępu służą do obsługi żądań API, natomiast tokeny odświeżania odnawiają wygasłe tokeny dostępu bez ingerencji użytkownika.
 
-3. **Jak radzić sobie z błędami OAuth w interfejsach API Google?**
-   - Sprawdź, czy Twoje dane logowania są prawidłowe i czy w Google Developer Console włączono niezbędne uprawnienia.
+**Czy mogę używać Aspose.Email do zarządzania wiadomościami e-mail innymi niż Gmail?**  
+Tak, obsługuje różne usługi poczty e-mail, takie jak Outlook, Yahoo Mail i inne.
 
-4. **Co powinienem zrobić, jeśli wystąpią problemy z wydajnością Aspose.Email?**
-   - Zoptymalizuj wykorzystanie interfejsu API i efektywnie zarządzaj zasobami, zgodnie z opisem w sekcji poświęconej wydajności.
+**Jak radzić sobie z błędami OAuth w interfejsach API Google?**  
+Sprawdź, czy Twoje dane logowania są prawidłowe i czy w Google Developer Console włączono niezbędne uprawnienia.
 
-5. **Czy można zaplanować cykliczne spotkania za pomocą Aspose.Email?**
-   - Tak, zdefiniuj reguły powtarzania podczas tworzenia obiektu spotkania.
+**Co powinienem zrobić, jeśli wystąpią problemy z wydajnością Aspose.Email?**  
+Zoptymalizuj wykorzystanie interfejsu API i efektywnie zarządzaj zasobami, zgodnie z opisem w sekcji poświęconej wydajności.
+
+**Czy można zaplanować cykliczne spotkania za pomocą Aspose.Email?**  
+Tak, zdefiniuj reguły powtarzania podczas tworzenia obiektu spotkania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)

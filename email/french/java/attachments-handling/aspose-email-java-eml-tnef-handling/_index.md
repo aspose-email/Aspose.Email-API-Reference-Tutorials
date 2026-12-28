@@ -334,22 +334,20 @@ Commencez avec un essai gratuit, puis choisissez une licence temporaire ou compl
 **Comment dépanner les problèmes courants de gestion des fichiers EML ?**  
 Vérifiez les chemins de fichiers, assurez‑vous d’utiliser la bonne version de la bibliothèque, et confirmez que `FileCompatibilityMode` est défini pour préserver le TNEF.
 
-## Questions fréquemment posées
+**Comment déterminer programmatique si un fichier EML contient des données TNEF ?**  
+Inspectez la collection `MailMessage.getAttachments()` pour une pièce jointe dont le type de contenu est `application/ms‑tnef` ; la présence d’une telle pièce jointe indique que des informations spécifiques à Outlook sont intégrées.
 
-**Q : Comment déterminer programmatique si un fichier EML contient des données TNEF ?**  
-R : Inspectez la collection `MailMessage.getAttachments()` pour une pièce jointe dont le type de contenu est `application/ms‑tnef` ; la présence d’une telle pièce jointe indique que des informations spécifiques à Outlook sont intégrées.
+**Est‑il possible de convertir un EML riche en TNEF en un EML texte brut tout en conservant les pièces jointes d’origine ?**  
+Oui—définissez `FileCompatibilityMode.RemoveTnefAttachments` lors de l’enregistrement pour supprimer le TNEF tout en conservant les pièces jointes normales.
 
-**Q : Est‑il possible de convertir un EML riche en TNEF en un EML texte brut tout en conservant les pièces jointes d’origine ?**  
-R : Oui—définissez `FileCompatibilityMode.RemoveTnefAttachments` lors de l’enregistrement pour supprimer le TNEF tout en conservant les pièces jointes normales.
+**Aspose.Email prend‑il en charge les opérations asynchrones pour charger et enregistrer de gros e‑mails ?**  
+La bibliothèque fournit des API synchrones ; vous pouvez encapsuler les appels dans `CompletableFuture` ou utiliser votre propre pool de threads pour un comportement asynchrone.
 
-**Q : Aspose.Email prend‑il en charge les opérations asynchrones pour charger et enregistrer de gros e‑mails ?**  
-R : La bibliothèque fournit des API synchrones ; vous pouvez encapsuler les appels dans `CompletableFuture` ou utiliser votre propre pool de threads pour un comportement asynchrone.
+**Puis‑je mettre à jour une image intégrée sans modifier les limites MIME d’origine ?**  
+Mettre à jour le `ContentStream` d’un `LinkedResource` préserve les en‑têtes MIME et les limites d’origine.
 
-**Q : Puis‑je mettre à jour une image intégrée sans modifier les limites MIME d’origine ?**  
-R : Mettre à jour le `ContentStream` d’un `LinkedResource` préserve les en‑têtes MIME et les limites d’origine.
-
-**Q : Le fichier EML enregistré sera‑t‑il lisible par les clients de messagerie standards comme Thunderbird ?**  
-R : Oui—lorsqu’il est enregistré avec `PreserveTnefAttachments`, Outlook peut lire la partie TNEF, et les autres clients afficheront correctement les parties standard.
+**Le fichier EML enregistré sera‑t‑il lisible par les clients de messagerie standards comme Thunderbird ?**  
+Oui—lorsqu’il est enregistré avec `PreserveTnefAttachments`, Outlook peut lire la partie TNEF, et les autres clients afficheront correctement les parties standard.
 
 ## Ressources
 

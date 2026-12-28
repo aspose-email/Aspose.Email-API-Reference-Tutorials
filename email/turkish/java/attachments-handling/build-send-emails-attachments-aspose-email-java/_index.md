@@ -250,8 +250,6 @@ C: Wrap your code in a try‑catch block, log the exception stack trace, and ena
 **S: Hangi güvenlik en iyi uygulamalarını izlemeliyim?**  
 C: Validate all email addresses, sanitize file paths, and never embed user‑provided data directly into the email body without escaping.
 
-## SSS (Ek)
-
 **S: Bu yaklaşımı bir SMTP sunucusu olmadan kullanabilir miyim?**  
 C: Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
 

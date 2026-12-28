@@ -128,11 +128,21 @@ Gratulálunk! Sikeresen megtanultad, hogyan azonosíthatod és kategorizálhatod
 További információkért érdemes lehet mélyebben is megismerkedni az Aspose.Email által kínált egyéb funkciókkal, vagy további integrációs lehetőségeket felfedezni más rendszerekkel, hogy teljes mértékben kihasználhassa a képességeit.
 
 ## GYIK szekció
-1. **Mi a különbség a beágyazott és a normál mellékletek között?**  A beágyazott mellékletek az e-mail törzsébe vannak beágyazva (pl. a HTML e-mailekben lévő képek), míg a szokásos mellékletek különálló fájlok, amelyek az e-mailhez vannak csatolva.
-2. **Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?** Fontolja meg az e-mailek kötegelt feldolgozását, és ahol lehetséges, aszinkron műveletek használatát.
-3. **Az Aspose.Email az MSG-től eltérő e-mail formátumokkal is működik?** Igen, az Aspose.Email számos e-mail formátumot támogat, beleértve az EML-t, az MBOX-ot és egyebeket.
-4. **Mi van, ha hibát tapasztalok az üzenetek betöltése közben?** Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok eléréséhez szükséges jogosultságokkal.
-5. **Hogyan optimalizálhatom a memóriahasználatot nagyméretű mellékletek kezelésekor?** tárgyakat megfelelően selejtezzük, és streaming technikákat alkalmazzunk nagy adatmennyiségek kezelésére.
+
+**Mi a különbség a beágyazott és a normál mellékletek között?**  
+A beágyazott mellékletek az e-mail törzsébe vannak beágyazva (pl. a HTML e-mailekben lévő képek), míg a szokásos mellékletek különálló fájlok, amelyek az e-mailhez vannak csatolva.
+
+**Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?**  
+Fontolja meg az e-mailek kötegelt feldolgozását, és ahol lehetséges, aszinkron műveletek használatát.
+
+**Az Aspose.Email az MSG-től eltérő e-mail formátumokkal is működik?**  
+Igen, az Aspose.Email számos e-mail formátumot támogat, beleértve az EML-t, az MBOX-ot és egyebeket.
+
+**Mi van, ha hibát tapasztalok az üzenetek betöltése közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok eléréséhez szükséges jogosultságokkal.
+
+**Hogyan optimalizálhatom a memóriahasználatot nagyméretű mellékletek kezelésekor?**  
+tárgyakat megfelelően selejtezzük, és streaming technikákat alkalmazzunk nagy adatmennyiségek kezelésére.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

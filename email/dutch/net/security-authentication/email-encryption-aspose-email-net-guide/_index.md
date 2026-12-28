@@ -144,20 +144,20 @@ Klaar om uw e-mails te beveiligen? Probeer de oplossing vandaag nog en zorg ervo
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?**
-   - Het is een uitgebreide bibliotheek voor het beheren van e-mailbewerkingen, waaronder het verzenden, ontvangen en versleutelen van e-mails in .NET-toepassingen.
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Het is een uitgebreide bibliotheek voor het beheren van e-mailbewerkingen, waaronder het verzenden, ontvangen en versleutelen van e-mails in .NET-toepassingen.
 
-2. **Kan ik Aspose.Email zowel op Windows als Linux gebruiken?**
-   - Ja, Aspose.Email ondersteunt platformonafhankelijke ontwikkeling met .NET Core.
+**Kan ik Aspose.Email zowel op Windows als Linux gebruiken?**  
+Ja, Aspose.Email ondersteunt platformonafhankelijke ontwikkeling met .NET Core.
 
-3. **Hoe ga ik om met fouten tijdens het versleutelen?**
-   - Controleer op uitzonderingen met betrekking tot het laden van certificaten of problemen met de berichtopmaak.
+**Hoe ga ik om met fouten tijdens het versleutelen?**  
+Controleer op uitzonderingen met betrekking tot het laden van certificaten of problemen met de berichtopmaak.
 
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Email?**
-   - Er is een gratis proefversie beschikbaar. Hierna moet u mogelijk een licentie aanschaffen.
+**Zijn er kosten verbonden aan het gebruik van Aspose.Email?**  
+Er is een gratis proefversie beschikbaar. Hierna moet u mogelijk een licentie aanschaffen.
 
-5. **Waar kan ik meer informatie vinden over e-mailversleutelingsnormen?**
-   - Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/email/net/) voor gedetailleerde handleidingen en specificaties.
+**Waar kan ik meer informatie vinden over e-mailversleutelingsnormen?**  
+Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/email/net/) voor gedetailleerde handleidingen en specificaties.
 
 ## Bronnen
 - **Documentatie:** [Aspose Email .NET Referentie](https://reference.aspose.com/email/net/)

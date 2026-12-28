@@ -180,20 +180,20 @@ Expérimentez différentes configurations et explorez les fonctionnalités suppl
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers PST volumineux ?**
-   - Utilisez des techniques de streaming pour traiter les messages par lots, réduisant ainsi la surcharge de mémoire.
+**Comment gérer efficacement les fichiers PST volumineux ?**  
+Utilisez des techniques de streaming pour traiter les messages par lots, réduisant ainsi la surcharge de mémoire.
 
-2. **Puis-je enregistrer des e-mails à partir de dossiers autres que « maboîte de réception » ?**
-   - Oui, ajustez le chemin du dossier dans votre code pour accéder à différents sous-dossiers.
+**Puis-je enregistrer des e-mails à partir de dossiers autres que « maboîte de réception » ?**  
+Oui, ajustez le chemin du dossier dans votre code pour accéder à différents sous-dossiers.
 
-3. **Que faire si l’objet d’un message contient des caractères de nom de fichier non valides ?**
-   - Implémentez une logique de désinfection pour remplacer ou supprimer les caractères non valides avant de les utiliser comme noms de fichiers.
+**Que faire si l’objet d’un message contient des caractères de nom de fichier non valides ?**  
+Implémentez une logique de désinfection pour remplacer ou supprimer les caractères non valides avant de les utiliser comme noms de fichiers.
 
-4. **Comment gérer les exceptions lors de l’enregistrement des messages ?**
-   - Utilisez des blocs try-catch autour des opérations de fichiers et consignez les erreurs pour le dépannage.
+**Comment gérer les exceptions lors de l’enregistrement des messages ?**  
+Utilisez des blocs try-catch autour des opérations de fichiers et consignez les erreurs pour le dépannage.
 
-5. **Aspose.Email est-il adapté aux applications d'entreprise ?**
-   - Absolument, son architecture évolutive le rend idéal pour les tâches de traitement de courrier électronique à grande échelle.
+**Aspose.Email est-il adapté aux applications d'entreprise ?**  
+Absolument, son architecture évolutive le rend idéal pour les tâches de traitement de courrier électronique à grande échelle.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)

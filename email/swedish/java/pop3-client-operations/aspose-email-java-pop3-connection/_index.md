@@ -97,16 +97,22 @@ Nu vet du hur du ansluter till POP3-servrar med olika konfigurationer med Aspose
 - Överväg att integrera den här konfigurationen i större applikationer för automatiserad e-posthantering.
 **Uppmaning till handling:** Implementera dessa lösningar i dina projekt idag och effektivisera din e-postanslutning!
 ## FAQ-sektion
-1. **Hur hanterar jag autentiseringsfel med POP3-servrar?**
-   - Se till att de angivna inloggningsuppgifterna är korrekta och har nödvändiga behörigheter.
-2. **Vad händer om min server använder en icke-standardiserad port för SSL-anslutningar?**
-   - Ange rätt port med hjälp av `client.setPort(portNumber);`.
-3. **Kan Aspose.Email användas i webbapplikationer?**
-   - Ja, det kan integreras i servlets eller vilken Java-baserad webbapplikation som helst.
-4. **Hur löser jag problem med proxyautentisering med Aspose.Email?**
-   - Konfigurera proxyinställningarna så att de inkluderar inloggningsuppgifter om det krävs av din nätverkskonfiguration.
-5. **Vilka alternativ finns det för att hantera e-post i Java?**
-   - Överväg att använda JavaMail API eller andra bibliotek som Apache Commons Email, även om Aspose.Email erbjuder avancerade funktioner och support.
+
+**Hur hanterar jag autentiseringsfel med POP3-servrar?**  
+Se till att de angivna inloggningsuppgifterna är korrekta och har nödvändiga behörigheter.
+
+**Vad händer om min server använder en icke-standardiserad port för SSL-anslutningar?**  
+Ange rätt port med hjälp av `client.setPort(portNumber);`.
+
+**Kan Aspose.Email användas i webbapplikationer?**  
+Ja, det kan integreras i servlets eller vilken Java-baserad webbapplikation som helst.
+
+**Hur löser jag problem med proxyautentisering med Aspose.Email?**  
+Konfigurera proxyinställningarna så att de inkluderar inloggningsuppgifter om det krävs av din nätverkskonfiguration.
+
+**Vilka alternativ finns det för att hantera e-post i Java?**  
+Överväg att använda JavaMail API eller andra bibliotek som Apache Commons Email, även om Aspose.Email erbjuder avancerade funktioner och support.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Email Java-dokumentation](https://reference.aspose.com/email/java/)
 - **Ladda ner:** [Aspose.Email Java-utgåvor](https://releases.aspose.com/email/java/)

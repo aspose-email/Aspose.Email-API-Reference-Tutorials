@@ -139,20 +139,21 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 如果您喜欢本指南，请随时与可能从中受益的同行分享！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for Java？**
-   - Java 应用程序中电子邮件管理的综合库，支持 POP3、IMAP 和 SMTP 等各种协议。
 
-2. **如何使用 Aspose.Email 处理身份验证错误？**
-   - 确保提供的凭据正确并且您的帐户有权访问服务器。
+**什么是 Aspose.Email for Java？**  
+Java 应用程序中电子邮件管理的综合库，支持 POP3、IMAP 和 SMTP 等各种协议。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Email 吗？**
-   - 是的，您可以从免费试用许可证开始评估其功能。
+**如何使用 Aspose.Email 处理身份验证错误？**  
+确保提供的凭据正确并且您的帐户有权访问服务器。
 
-4. **Aspose.Email 是否支持其他电子邮件协议？**
-   - 当然！除了 POP3，它还支持 IMAP 和 SMTP。
+**我可以在没有许可证的情况下使用 Aspose.Email 吗？**  
+是的，您可以从免费试用许可证开始评估其功能。
 
-5. **在哪里可以找到更多在 Java 中使用 Aspose.Email 的示例？**
-   - 探索 [Aspose 示例页面](https://reference.aspose.com/email/java/) 适用于各种用例和代码片段。
+**Aspose.Email 是否支持其他电子邮件协议？**  
+当然！除了 POP3，它还支持 IMAP 和 SMTP。
+
+**在哪里可以找到更多在 Java 中使用 Aspose.Email 的示例？**  
+探索 [Aspose 示例页面](https://reference.aspose.com/email/java/) 适用于各种用例和代码片段。
 
 ## 资源
 - **文档：** [Aspose 电子邮件文档](https://reference.aspose.com/email/java/)

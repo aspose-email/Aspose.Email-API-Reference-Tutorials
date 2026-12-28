@@ -128,16 +128,20 @@ Trong hướng dẫn này, bạn đã học cách thiết lập Aspose.Email cho
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Email là bao nhiêu?**
-   - Nên sử dụng JDK 16 trở lên để đảm bảo khả năng tương thích với các tính năng của Aspose.Email.
-2. **Làm thế nào để tôi có thể nhận được giấy phép dùng thử miễn phí?**
-   - Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/email/java/) để tải xuống và kiểm tra thư viện.
-3. **Một số vấn đề thường gặp khi tạo tệp PST là gì?**
-   - Đường dẫn thư mục không chính xác hoặc sử dụng trái phép có thể dẫn đến lỗi trong quá trình tạo tệp.
-4. **Tôi có thể tạo các thư mục lồng nhau sâu hơn ba cấp không?**
-   - Có, Aspose.Email hỗ trợ các cấu trúc thư mục lồng nhau sâu tùy theo nhu cầu của ứng dụng của bạn.
-5. **Làm thế nào để tích hợp hệ thống này với các hệ thống khác?**
-   - Aspose.Email cung cấp khả năng tích hợp với nhiều nền tảng và ứng dụng email khác nhau, cho phép trao đổi dữ liệu liền mạch.
+**Phiên bản Java tối thiểu cần có cho Aspose.Email là bao nhiêu?**  
+Nên sử dụng JDK 16 trở lên để đảm bảo khả năng tương thích với các tính năng của Aspose.Email.
+
+**Làm thế nào để tôi có thể nhận được giấy phép dùng thử miễn phí?**  
+Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/email/java/) để tải xuống và kiểm tra thư viện.
+
+**Một số vấn đề thường gặp khi tạo tệp PST là gì?**  
+Đường dẫn thư mục không chính xác hoặc sử dụng trái phép có thể dẫn đến lỗi trong quá trình tạo tệp.
+
+**Tôi có thể tạo các thư mục lồng nhau sâu hơn ba cấp không?**  
+Có, Aspose.Email hỗ trợ các cấu trúc thư mục lồng nhau sâu tùy theo nhu cầu của ứng dụng của bạn.
+
+**Làm thế nào để tích hợp hệ thống này với các hệ thống khác?**  
+Aspose.Email cung cấp khả năng tích hợp với nhiều nền tảng và ứng dụng email khác nhau, cho phép trao đổi dữ liệu liền mạch.
 
 ## Tài nguyên
 

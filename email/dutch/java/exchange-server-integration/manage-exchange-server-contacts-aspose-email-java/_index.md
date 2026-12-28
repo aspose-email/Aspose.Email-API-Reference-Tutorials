@@ -232,16 +232,20 @@ Vervolgens kunt u overwegen om de meer geavanceerde functies van Aspose.Email te
 
 ## FAQ-sectie
 
-1. **Hoe los ik verbindingsproblemen met de Exchange-server op?**
-   - Zorg ervoor dat uw inloggegevens en server-URI correct zijn.
-2. **Kan ik Aspose.Email voor Java gebruiken met elke versie van Exchange Server?**
-   - Ja, maar het is verstandig om eerst de compatibiliteit te testen, aangezien de functies kunnen verschillen.
-3. **Wat moet ik doen als ik geheugenlekken tegenkom tijdens het gebruik van Aspose.Email?**
-   - Houd het geheugengebruik van uw applicatie in de gaten en optimaliseer de gegevensverwerking.
-4. **Hoe kan ik contactupdates op de server automatiseren?**
-   - Plan regelmatig scripts die gebruikmaken van de updatemethoden van Aspose.Email.
-5. **Is er een manier om e-mailadressen te valideren voordat ik ze toevoeg?**
-   - Implementeer aangepaste validatielogica of gebruik externe bibliotheken voor pre-validatie.
+**Hoe los ik verbindingsproblemen met de Exchange-server op?**  
+Zorg ervoor dat uw inloggegevens en server-URI correct zijn.
+
+**Kan ik Aspose.Email voor Java gebruiken met elke versie van Exchange Server?**  
+Ja, maar het is verstandig om eerst de compatibiliteit te testen, aangezien de functies kunnen verschillen.
+
+**Wat moet ik doen als ik geheugenlekken tegenkom tijdens het gebruik van Aspose.Email?**  
+Houd het geheugengebruik van uw applicatie in de gaten en optimaliseer de gegevensverwerking.
+
+**Hoe kan ik contactupdates op de server automatiseren?**  
+Plan regelmatig scripts die gebruikmaken van de updatemethoden van Aspose.Email.
+
+**Is er een manier om e-mailadressen te valideren voordat ik ze toevoeg?**  
+Implementeer aangepaste validatielogica of gebruik externe bibliotheken voor pre-validatie.
 
 ## Bronnen
 

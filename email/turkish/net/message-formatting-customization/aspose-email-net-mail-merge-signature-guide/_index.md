@@ -153,20 +153,21 @@ Bu eğitim, Aspose.Email for .NET kullanarak imza işlevselliğiyle posta birle�
 E-posta otomasyonunuzu bir üst seviyeye taşımaya hazır mısınız? Keşfedin [Aspose.E-posta belgeleri](https://reference.aspose.com/email/net/) Daha fazla bilgi ve ipucu için!
 
 ## SSS Bölümü
-1. **Aspose.Email'de SMTP bağlantı hatalarını nasıl giderebilirim?**
-   - Doğru sunucu ayarlarının, kimlik bilgilerinin ve ağ bağlantısının olduğundan emin olun.
 
-2. **Aspose.Email'i ekli dosya içeren e-postalar göndermek için kullanabilir miyim?**
-   - Evet, dosyaları kullanarak ekleyebilirsiniz. `Attachments` mülkiyeti `MailMessage`.
+**Aspose.Email'de SMTP bağlantı hatalarını nasıl giderebilirim?**  
+Doğru sunucu ayarlarının, kimlik bilgilerinin ve ağ bağlantısının olduğundan emin olun.
 
-3. **Aspose.Email'de e-posta içeriğini HTML kullanarak biçimlendirmek mümkün müdür?**
-   - Kesinlikle! Şunu kullanın: `HtmlBody` HTML içeriğini içerecek özellik.
+**Aspose.Email'i ekli dosya içeren e-postalar göndermek için kullanabilir miyim?**  
+Evet, dosyaları kullanarak ekleyebilirsiniz. `Attachments` mülkiyeti `MailMessage`.
 
-4. **Posta birleştirme işlemlerinde karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı veri bağlamaları veya şablon sözdizimi hatalara yol açabilir.
+**Aspose.Email'de e-posta içeriğini HTML kullanarak biçimlendirmek mümkün müdür?**  
+Kesinlikle! Şunu kullanın: `HtmlBody` HTML içeriğini içerecek özellik.
 
-5. **Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**
-   - Daha iyi performans için toplu işlemeyi uygulayın ve veri kaynağı sorgularınızı optimize edin.
+**Posta birleştirme işlemlerinde karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı veri bağlamaları veya şablon sözdizimi hatalara yol açabilir.
+
+**Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**  
+Daha iyi performans için toplu işlemeyi uygulayın ve veri kaynağı sorgularınızı optimize edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)

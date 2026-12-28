@@ -141,20 +141,20 @@ Bu çözümü uygulamaya hazır mısınız? E-postaları güvenle dönüştürme
 
 ## SSS Bölümü
 
-1. **Birden fazla EML dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, EML dosyalarının bulunduğu bir dizinde döngüye girebilir ve aynı yükleme ve kaydetme mantığını uygulayabilirsiniz.
+**Birden fazla EML dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, EML dosyalarının bulunduğu bir dizinde döngüye girebilir ve aynı yükleme ve kaydetme mantığını uygulayabilirsiniz.
 
-2. **Dönüştürme sırasında ekleri korumak mümkün müdür?**
-   - Kesinlikle, Aspose.Email dönüştürmeler sırasında ekleri sorunsuz bir şekilde işler.
+**Dönüştürme sırasında ekleri korumak mümkün müdür?**  
+Kesinlikle, Aspose.Email dönüştürmeler sırasında ekleri sorunsuz bir şekilde işler.
 
-3. **E-posta dönüşümünde istisnaları nasıl ele alırım?**
-   - Dosya bulunamadı veya erişim engellendi senaryoları gibi olası hataları yönetmek için try-catch bloklarını kullanın.
+**E-posta dönüşümünde istisnaları nasıl ele alırım?**  
+Dosya bulunamadı veya erişim engellendi senaryoları gibi olası hataları yönetmek için try-catch bloklarını kullanın.
 
-4. **Bu yöntem toplu e-posta işleme için kullanılabilir mi?**
-   - Evet, EML dosyalarının büyük veri kümeleri üzerinde yineleme yapan betiklerle süreci otomatikleştirin.
+**Bu yöntem toplu e-posta işleme için kullanılabilir mi?**  
+Evet, EML dosyalarının büyük veri kümeleri üzerinde yineleme yapan betiklerle süreci otomatikleştirin.
 
-5. **Aspose.Email'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Uyumlu bir .NET framework'ünüz olduğundan ve dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
+**Aspose.Email'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir .NET framework'ünüz olduğundan ve dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 

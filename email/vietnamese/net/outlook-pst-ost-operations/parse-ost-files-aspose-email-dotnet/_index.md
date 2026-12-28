@@ -173,16 +173,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách phân tích c
 Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình chưa? Hãy thử ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp OST là gì?**
-   - Tệp OST (Bảng lưu trữ ngoại tuyến) lưu trữ bản sao email Exchange cục bộ trên thiết bị của bạn.
-2. **Tôi có thể xử lý các thư mục lồng nhau trong một tệp OST không?**
-   - Vâng, phương pháp đệ quy `WalkFolders` xử lý các cấu trúc thư mục lồng nhau một cách hiệu quả.
-3. **Làm thế nào để xử lý các tệp OST lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật phân tích cú pháp hiệu quả và theo dõi việc sử dụng tài nguyên để tối ưu hóa hiệu suất.
-4. **Aspose.Email có yêu cầu giấy phép không?**
-   - Ban đầu, bản dùng thử miễn phí hoặc giấy phép tạm thời có thể đủ dùng, nhưng hãy cân nhắc mua để sử dụng lâu dài.
-5. **Một số vấn đề thường gặp khi làm việc với Aspose.Email là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và rò rỉ bộ nhớ; đảm bảo xử lý ngoại lệ và quản lý tài nguyên phù hợp.
+
+**Tệp OST là gì?**  
+Tệp OST (Bảng lưu trữ ngoại tuyến) lưu trữ bản sao email Exchange cục bộ trên thiết bị của bạn.
+
+**Tôi có thể xử lý các thư mục lồng nhau trong một tệp OST không?**  
+Vâng, phương pháp đệ quy `WalkFolders` xử lý các cấu trúc thư mục lồng nhau một cách hiệu quả.
+
+**Làm thế nào để xử lý các tệp OST lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật phân tích cú pháp hiệu quả và theo dõi việc sử dụng tài nguyên để tối ưu hóa hiệu suất.
+
+**Aspose.Email có yêu cầu giấy phép không?**  
+Ban đầu, bản dùng thử miễn phí hoặc giấy phép tạm thời có thể đủ dùng, nhưng hãy cân nhắc mua để sử dụng lâu dài.
+
+**Một số vấn đề thường gặp khi làm việc với Aspose.Email là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và rò rỉ bộ nhớ; đảm bảo xử lý ngoại lệ và quản lý tài nguyên phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)

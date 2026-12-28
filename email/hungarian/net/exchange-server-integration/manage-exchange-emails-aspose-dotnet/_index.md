@@ -142,20 +142,20 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Prób�
 
 ## GYIK szekció
 
-1. **Mi az EWS, és miért érdemes használni az Aspose.Email for .NET-tel?**
-   - Az EWS (Exchange Web Services) programozott hozzáférést biztosít az Exchange szerverekhez, így ideális automatizálási feladatokhoz.
+**Mi az EWS, és miért érdemes használni az Aspose.Email for .NET-tel?**  
+Az EWS (Exchange Web Services) programozott hozzáférést biztosít az Exchange szerverekhez, így ideális automatizálási feladatokhoz.
 
-2. **Csatlakozhatok a helyszíni Exchange-kiszolgálókhoz ezzel a módszerrel?**
-   - Igen, amennyiben a szerver támogatja az EWS-t, és rendelkezel a megfelelő URL-címmel és hitelesítő adatokkal.
+**Csatlakozhatok a helyszíni Exchange-kiszolgálókhoz ezzel a módszerrel?**  
+Igen, amennyiben a szerver támogatja az EWS-t, és rendelkezel a megfelelő URL-címmel és hitelesítő adatokkal.
 
-3. **Hogyan kezeljem a hitelesítési hibákat az Exchange-hez való csatlakozáskor?**
-   - Győződjön meg arról, hogy a felhasználóneve, jelszava és domainje helyes. Ellenőrizze azt is, hogy a hálózati házirendek engedélyezik-e a szerverhez való hozzáférést.
+**Hogyan kezeljem a hitelesítési hibákat az Exchange-hez való csatlakozáskor?**  
+Győződjön meg arról, hogy a felhasználóneve, jelszava és domainje helyes. Ellenőrizze azt is, hogy a hálózati házirendek engedélyezik-e a szerverhez való hozzáférést.
 
-4. **Lehetséges az e-maileket meghatározott kritériumok szerint szűrni az üzenetek listázásakor?**
-   - Igen, az Aspose.Email metódusokat biztosít szűrők alkalmazására dátum, feladó vagy egyéb attribútumok alapján.
+**Lehetséges az e-maileket meghatározott kritériumok szerint szűrni az üzenetek listázásakor?**  
+Igen, az Aspose.Email metódusokat biztosít szűrők alkalmazására dátum, feladó vagy egyéb attribútumok alapján.
 
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - A teljesítmény hatékony kezelése érdekében érdemes lehet személyhívózást bevezetni és optimalizálni a hálózati hívásokat.
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+A teljesítmény hatékony kezelése érdekében érdemes lehet személyhívózást bevezetni és optimalizálni a hálózati hívásokat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)

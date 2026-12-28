@@ -83,16 +83,22 @@ Aspose.Email 및 EWSClient를 사용할 때 다음 팁을 고려하세요.
 **다음 단계:**
 Aspose.Email 라이브러리에서 캘린더 일정 관리나 첨부 파일 처리 등 추가 기능을 살펴보세요. 이러한 기능을 프로젝트에 통합하여 애플리케이션의 기능을 더욱 확장해 보세요.
 ## FAQ 섹션
-1. **EWS란 무엇인가요?**
-   - Exchange Web Services(EWS)를 사용하면 Microsoft Exchange 사서함 및 관련 서비스에 프로그래밍 방식으로 액세스할 수 있습니다.
-2. **상업용 프로젝트에서 Aspose.Email for Java를 사용할 수 있나요?**
-   - 네, 하지만 적절한 라이센스를 취득해야 합니다.
-3. **EWS에 연결할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 잘못된 자격 증명이나 서버 URL이 일반적인 원인입니다.
-4. **코드에서 예외를 어떻게 처리하나요?**
-   - 네트워크 작업에서 try-catch 블록을 사용하여 예외를 우아하게 관리하세요.
-5. **Aspose.Email은 모든 Java 버전과 호환됩니까?**
-   - 최신 라이브러리 기능과의 호환성을 위해 JDK 16 이상을 사용하는 것이 좋습니다.
+
+**EWS란 무엇인가요?**  
+Exchange Web Services(EWS)를 사용하면 Microsoft Exchange 사서함 및 관련 서비스에 프로그래밍 방식으로 액세스할 수 있습니다.
+
+**상업용 프로젝트에서 Aspose.Email for Java를 사용할 수 있나요?**  
+네, 하지만 적절한 라이센스를 취득해야 합니다.
+
+**EWS에 연결할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+잘못된 자격 증명이나 서버 URL이 일반적인 원인입니다.
+
+**코드에서 예외를 어떻게 처리하나요?**  
+네트워크 작업에서 try-catch 블록을 사용하여 예외를 우아하게 관리하세요.
+
+**Aspose.Email은 모든 Java 버전과 호환됩니까?**  
+최신 라이브러리 기능과의 호환성을 위해 JDK 16 이상을 사용하는 것이 좋습니다.
+
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/java/)
 - [Java용 Aspose.Email 다운로드](https://releases.aspose.com/email/java/)

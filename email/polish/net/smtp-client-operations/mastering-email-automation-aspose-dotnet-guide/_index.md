@@ -134,20 +134,20 @@ Opanowałeś już tworzenie i wysyłanie wiadomości e-mail z powiadomieniami o 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie i zarządzanie wiadomościami e-mail w aplikacjach .NET.
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka umożliwiająca programowe tworzenie i zarządzanie wiadomościami e-mail w aplikacjach .NET.
 
-2. **Jak postępować w przypadku niedostarczenia wiadomości e-mail?**
-   - Skorzystaj z opcji powiadomień o dostawie ustawionych w Twoim urządzeniu `MailMessage` aby Cię powiadomić o awariach.
+**Jak postępować w przypadku niedostarczenia wiadomości e-mail?**  
+Skorzystaj z opcji powiadomień o dostawie ustawionych w Twoim urządzeniu `MailMessage` aby Cię powiadomić o awariach.
 
-3. **Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**
-   - Tak, skonfiguruj swojego klienta SMTP do wysyłania wsadowego i wydajnie zarządzaj zasobami.
+**Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**  
+Tak, skonfiguruj swojego klienta SMTP do wysyłania wsadowego i wydajnie zarządzaj zasobami.
 
-4. **Do czego służą nagłówki MIME?**
-   - Zawierają dodatkowe informacje o wiadomości e-mail, takie jak powiadomienia o dostarczeniu lub niestandardowe metadane.
+**Do czego służą nagłówki MIME?**  
+Zawierają dodatkowe informacje o wiadomości e-mail, takie jak powiadomienia o dostarczeniu lub niestandardowe metadane.
 
-5. **Jak mogę otrzymać bezpłatną wersję próbną Aspose.Email?**
-   - Odwiedź ich stronę internetową, aby poprosić o tymczasową licencję w celach ewaluacyjnych.
+**Jak mogę otrzymać bezpłatną wersję próbną Aspose.Email?**  
+Odwiedź ich stronę internetową, aby poprosić o tymczasową licencję w celach ewaluacyjnych.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)

@@ -149,11 +149,21 @@ Neste tutorial, você aprendeu a implementar o recurso de envio de e-mail com ce
 Os próximos passos podem incluir explorar recursos adicionais do Aspose.Email ou integrar esses recursos de e-mail a aplicativos maiores. Incentivamos você a experimentar e expandir o que aprendeu aqui.
 
 ## Seção de perguntas frequentes
-1. **O que é um certificado destacado?** Uma assinatura de certificado separada fornece autenticidade sem incorporar a assinatura digital no conteúdo do e-mail.
-2. **Como lidar com exceções ao enviar e-mails?** Use blocos try-catch para capturar e registrar quaisquer erros durante a operação SMTP.
-3. **Posso usar o Aspose.Email com outras linguagens de programação?** Sim, o Aspose.Email está disponível para diversas plataformas, incluindo Java e C++.
-4. **Quais são alguns problemas comuns ao configurar as definições de SMTP?** Credenciais ou configurações de porta incorretas geralmente levam a falhas de conexão.
-5. **Como obtenho uma licença temporária para o Aspose.Email?** Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) e solicite uma licença temporária gratuita.
+
+**O que é um certificado destacado?**  
+Uma assinatura de certificado separada fornece autenticidade sem incorporar a assinatura digital no conteúdo do e-mail.
+
+**Como lidar com exceções ao enviar e-mails?**  
+Use blocos try-catch para capturar e registrar quaisquer erros durante a operação SMTP.
+
+**Posso usar o Aspose.Email com outras linguagens de programação?**  
+Sim, o Aspose.Email está disponível para diversas plataformas, incluindo Java e C++.
+
+**Quais são alguns problemas comuns ao configurar as definições de SMTP?**  
+Credenciais ou configurações de porta incorretas geralmente levam a falhas de conexão.
+
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) e solicite uma licença temporária gratuita.
 
 ## Recursos
 - **Documentação:** https://reference.aspose.com/email/net/

@@ -145,20 +145,20 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie die zusätzlichen Funkti
 
 ## FAQ-Bereich
 
-**1. Wie installiere ich Aspose.Email für .NET?**
-- Verwenden des .NET CLI-Befehls `dotnet add package Aspose.Email`oder über den Paketmanager mit `Install-Package Aspose.Email`.
+**1. Wie installiere ich Aspose.Email für .NET?**  
+Verwenden des .NET CLI-Befehls `dotnet add package Aspose.Email`oder über den Paketmanager mit `Install-Package Aspose.Email`.
 
-**2. Was ist die Groß-/Kleinschreibung-sensitive E-Mail-Filterung?**
-- Es bezieht sich auf die Suche nach E-Mails, bei denen die Groß- und Kleinschreibung im Betreff oder Inhalt den Suchkriterien entspricht.
+**2. Was ist die Groß-/Kleinschreibung-sensitive E-Mail-Filterung?**  
+Es bezieht sich auf die Suche nach E-Mails, bei denen die Groß- und Kleinschreibung im Betreff oder Inhalt den Suchkriterien entspricht.
 
-**3. Kann ich Aspose.Email kostenlos nutzen?**
-- Ja, Sie können mit einer kostenlosen Testversion beginnen. Für eine längere Evaluierung erwerben Sie eine temporäre Lizenz.
+**3. Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen. Für eine längere Evaluierung erwerben Sie eine temporäre Lizenz.
 
-**4. Welche Probleme treten häufig bei der Verbindung mit einem Exchange-Server auf?**
-- Stellen Sie sicher, dass Ihre Anmeldeinformationen und die Server-URL korrekt sind. Überprüfen Sie die Netzwerkkonnektivität und die Firewall-Einstellungen, da diese die Verbindung blockieren könnten.
+**4. Welche Probleme treten häufig bei der Verbindung mit einem Exchange-Server auf?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen und die Server-URL korrekt sind. Überprüfen Sie die Netzwerkkonnektivität und die Firewall-Einstellungen, da diese die Verbindung blockieren könnten.
 
-**5. Wie gehe ich mit der Filterung großer Mengen von E-Mails um?**
-- Optimieren Sie Abfragen durch die Verwendung bestimmter Bedingungen und paginieren Sie die Ergebnisse bei Bedarf, um die Speichernutzung effektiv zu verwalten.
+**5. Wie gehe ich mit der Filterung großer Mengen von E-Mails um?**  
+Optimieren Sie Abfragen durch die Verwendung bestimmter Bedingungen und paginieren Sie die Ergebnisse bei Bedarf, um die Speichernutzung effektiv zu verwalten.
 
 ## Ressourcen
 

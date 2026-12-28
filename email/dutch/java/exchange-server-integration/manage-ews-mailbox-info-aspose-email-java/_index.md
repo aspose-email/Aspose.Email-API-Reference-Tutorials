@@ -126,16 +126,20 @@ Als u de mogelijkheden van Aspose.Email verder wilt verkennen, kunt u extra func
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email voor Java?**
-   - Een compatibele JDK (bij voorkeur 16 of later) en Maven voor afhankelijkheidsbeheer.
-2. **Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**
-   - Controleer uw referenties en zorg ervoor dat ze de benodigde machtigingen op de Exchange-server hebben.
-3. **Kan ik meerdere mailboxen tegelijkertijd beheren?**
-   - Ja, door aparte `EWSClient` instanties voor elke mailbox.
-4. **Wat moet ik doen als mijn applicatie traag presteert?**
-   - Optimaliseer netwerkaanroepen en controleer uw Java-geheugenbeheerpraktijken.
-5. **Hoe blijf ik op de hoogte van updates voor Aspose.Email voor Java?**
-   - Controleer regelmatig de officiële documentatie en download nieuwe releases van hun site.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email voor Java?**  
+Een compatibele JDK (bij voorkeur 16 of later) en Maven voor afhankelijkheidsbeheer.
+
+**Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**  
+Controleer uw referenties en zorg ervoor dat ze de benodigde machtigingen op de Exchange-server hebben.
+
+**Kan ik meerdere mailboxen tegelijkertijd beheren?**  
+Ja, door aparte `EWSClient` instanties voor elke mailbox.
+
+**Wat moet ik doen als mijn applicatie traag presteert?**  
+Optimaliseer netwerkaanroepen en controleer uw Java-geheugenbeheerpraktijken.
+
+**Hoe blijf ik op de hoogte van updates voor Aspose.Email voor Java?**  
+Controleer regelmatig de officiële documentatie en download nieuwe releases van hun site.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

@@ -152,20 +152,21 @@ Aprendió a implementar la autenticación OAuth de Google y a realizar operacion
 **Próximos pasos**:Explore más funcionalidades de Aspose.Email o intégrelo con sistemas como Microsoft Outlook o soluciones CRM personalizadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre los tokens de acceso y los tokens de actualización en OAuth?**
-   - Los tokens de acceso se utilizan para solicitudes de API, mientras que los tokens de actualización renuevan los tokens de acceso vencidos sin intervención del usuario.
 
-2. **¿Puedo usar Aspose.Email para administrar correos electrónicos distintos de Gmail?**
-   - Sí, es compatible con varios servicios de correo electrónico como Outlook, Yahoo Mail y más.
+**¿Cuál es la diferencia entre los tokens de acceso y los tokens de actualización en OAuth?**  
+Los tokens de acceso se utilizan para solicitudes de API, mientras que los tokens de actualización renuevan los tokens de acceso vencidos sin intervención del usuario.
 
-3. **¿Cómo manejo los errores de OAuth con las API de Google?**
-   - Asegúrese de que sus credenciales sean válidas y que los permisos necesarios estén habilitados en Google Developer Console.
+**¿Puedo usar Aspose.Email para administrar correos electrónicos distintos de Gmail?**  
+Sí, es compatible con varios servicios de correo electrónico como Outlook, Yahoo Mail y más.
 
-4. **¿Qué debo hacer si encuentro problemas de rendimiento con Aspose.Email?**
-   - Optimice el uso de la API y administre los recursos de manera eficiente como se analiza en la sección Consideraciones de rendimiento.
+**¿Cómo manejo los errores de OAuth con las API de Google?**  
+Asegúrese de que sus credenciales sean válidas y que los permisos necesarios estén habilitados en Google Developer Console.
 
-5. **¿Es posible programar citas recurrentes utilizando Aspose.Email?**
-   - Sí, defina reglas de recurrencia al crear un objeto de cita.
+**¿Qué debo hacer si encuentro problemas de rendimiento con Aspose.Email?**  
+Optimice el uso de la API y administre los recursos de manera eficiente como se analiza en la sección Consideraciones de rendimiento.
+
+**¿Es posible programar citas recurrentes utilizando Aspose.Email?**  
+Sí, defina reglas de recurrencia al crear un objeto de cita.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)

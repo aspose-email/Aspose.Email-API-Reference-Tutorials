@@ -122,16 +122,20 @@ Esplora ulteriori funzionalità di Aspose.Email per .NET per espandere le capaci
 
 ## Sezione FAQ
 
-1. **Che cos'è un file OFT?**
-   - Un file modello di Outlook utilizzato per creare modelli di posta elettronica standardizzati.
-2. **Posso modificare a livello di programmazione il modello caricato?**
-   - Sì, una volta caricato in un `MailMessage`, puoi modificare i campi e le proprietà in base alle tue esigenze.
-3. **Come gestisco gli errori durante il caricamento dei modelli?**
-   - Utilizzare blocchi try-catch per gestire le eccezioni relative all'accesso ai file o a problemi di formato.
-4. **Aspose.Email per .NET è compatibile con tutte le versioni di Outlook?**
-   - Supporta vari formati di posta elettronica, ma la compatibilità potrebbe variare in base alle funzionalità specifiche utilizzate nei file OFT.
-5. **Dove posso trovare altre risorse su Aspose.Email?**
-   - Visita il loro [pagina di documentazione](https://reference.aspose.com/email/net/) per guide complete e riferimenti API.
+**Che cos'è un file OFT?**  
+Un file modello di Outlook utilizzato per creare modelli di posta elettronica standardizzati.
+
+**Posso modificare a livello di programmazione il modello caricato?**  
+Sì, una volta caricato in un `MailMessage`, puoi modificare i campi e le proprietà in base alle tue esigenze.
+
+**Come gestisco gli errori durante il caricamento dei modelli?**  
+Utilizzare blocchi try-catch per gestire le eccezioni relative all'accesso ai file o a problemi di formato.
+
+**Aspose.Email per .NET è compatibile con tutte le versioni di Outlook?**  
+Supporta vari formati di posta elettronica, ma la compatibilità potrebbe variare in base alle funzionalità specifiche utilizzate nei file OFT.
+
+**Dove posso trovare altre risorse su Aspose.Email?**  
+Visita il loro [pagina di documentazione](https://reference.aspose.com/email/net/) per guide complete e riferimenti API.
 
 ## Risorse
 

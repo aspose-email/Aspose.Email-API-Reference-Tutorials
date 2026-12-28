@@ -120,16 +120,20 @@ Ez az útmutató bemutatta, hogyan lehet több eseményt beolvasni egy `.ics` f�
 
 ## GYIK szekció
 
-1. **Mi az az ICS fájl?**
-   - Egy `.ics` A fájl szabványosított formátumban tárolja az eseményinformációkat a digitális naptárak számára.
-2. **Hogyan kezelhetem hatékonyan a nagy .ics fájlokat?**
-   - Fontolja meg az események kisebb kötegekben történő feldolgozását és aszinkron metódusok használatát.
-3. **Az Aspose.Email más naptárformátumokat is tud olvasni?**
-   - Igen, a naptáron túl számos más, naptárral kapcsolatos funkciót is támogat. `.ics` fájlok.
-4. **Mit tegyek, ha a fájl elérési útja helytelen?**
-   - Ellenőrizze duplán a könyvtárak elérési útját, és győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel.
-5. **Vannak-e korlátozások az Aspose.Email ingyenes próbaverziójának használatára vonatkozóan?**
-   - Az ingyenes próbaverzió használati korlátokkal rendelkezhet; érdemes lehet frissíteni a teljes funkcionalitásért.
+**Mi az az ICS fájl?**  
+Egy `.ics` A fájl szabványosított formátumban tárolja az eseményinformációkat a digitális naptárak számára.
+
+**Hogyan kezelhetem hatékonyan a nagy .ics fájlokat?**  
+Fontolja meg az események kisebb kötegekben történő feldolgozását és aszinkron metódusok használatát.
+
+**Az Aspose.Email más naptárformátumokat is tud olvasni?**  
+Igen, a naptáron túl számos más, naptárral kapcsolatos funkciót is támogat. `.ics` fájlok.
+
+**Mit tegyek, ha a fájl elérési útja helytelen?**  
+Ellenőrizze duplán a könyvtárak elérési útját, és győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel.
+
+**Vannak-e korlátozások az Aspose.Email ingyenes próbaverziójának használatára vonatkozóan?**  
+Az ingyenes próbaverzió használati korlátokkal rendelkezhet; érdemes lehet frissíteni a teljes funkcionalitásért.
 
 ## Erőforrás
 

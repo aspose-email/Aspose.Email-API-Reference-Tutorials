@@ -139,20 +139,20 @@ imapClient.restore(pst, settings);
 
 ## 常見問題部分
 
-1. **使用 Aspose.Email 的系統需求是什麼？**
-   - 要有效運行 Aspose.Email，需要 Java Development Kit 16 或更高版本。
+**使用 Aspose.Email 的系統需求是什麼？**  
+要有效運行 Aspose.Email，需要 Java Development Kit 16 或更高版本。
 
-2. **如何解決 IMAP 伺服器的連線問題？**
-   - 檢查您的主機詳細資料、憑證，並確保防火牆設定中的連接埠 993 已開啟。
+**如何解決 IMAP 伺服器的連線問題？**  
+檢查您的主機詳細資料、憑證，並確保防火牆設定中的連接埠 993 已開啟。
 
-3. **我可以從 PST 檔案恢復非遞歸內容嗎？**
-   - 是的，調整 `ImapRestoreSettings` 如果需要，禁用遞歸恢復。
+**我可以從 PST 檔案恢復非遞歸內容嗎？**  
+是的，調整 `ImapRestoreSettings` 如果需要，禁用遞歸恢復。
 
-4. **使用 TLS 進行 IMAP 通訊有哪些好處？**
-   - 使用 TLS 可確保用戶端和伺服器之間交換的所有資料都經過加密，從而增強安全性。
+**使用 TLS 進行 IMAP 通訊有哪些好處？**  
+使用 TLS 可確保用戶端和伺服器之間交換的所有資料都經過加密，從而增強安全性。
 
-5. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請一個。
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請一個。
 
 ## 資源
 

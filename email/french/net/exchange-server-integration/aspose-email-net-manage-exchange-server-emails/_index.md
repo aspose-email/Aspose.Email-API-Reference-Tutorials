@@ -146,20 +146,21 @@ En suivant ce tutoriel, vous disposez désormais des outils nécessaires pour cr
 Explorez d'autres fonctionnalités d'Aspose.Email telles que l'intégration du calendrier ou la gestion des contacts pour exploiter pleinement son potentiel dans vos applications.
 
 ## Section FAQ
-1. **Comment configurer une licence temporaire pour Aspose.Email ?**
-   - Visitez le [Licence temporaire](https://purchase.aspose.com/temporary-license/) page et suivez les instructions fournies.
 
-2. **Quelles versions de .NET sont compatibles avec Aspose.Email ?**
-   - Aspose.Email prend en charge .NET Framework 4.0 ou version ultérieure et .NET Core.
+**Comment configurer une licence temporaire pour Aspose.Email ?**  
+Visitez le [Licence temporaire](https://purchase.aspose.com/temporary-license/) page et suivez les instructions fournies.
 
-3. **Puis-je utiliser Aspose.Email pour gérer les calendriers sur Exchange Server ?**
-   - Oui, Aspose.Email offre un support étendu pour la gestion des événements du calendrier.
+**Quelles versions de .NET sont compatibles avec Aspose.Email ?**  
+Aspose.Email prend en charge .NET Framework 4.0 ou version ultérieure et .NET Core.
 
-4. **Comment puis-je gérer les erreurs lors des opérations de messagerie avec Aspose.Email ?**
-   - Implémentez des blocs try-catch autour de votre code et faites référence aux [documentation](https://reference.aspose.com/email/net/) pour des techniques spécifiques de gestion des erreurs.
+**Puis-je utiliser Aspose.Email pour gérer les calendriers sur Exchange Server ?**  
+Oui, Aspose.Email offre un support étendu pour la gestion des événements du calendrier.
 
-5. **Est-il possible d'intégrer Aspose.Email dans une application Web ?**
-   - Absolument, Aspose.Email peut être intégré de manière transparente dans les applications ASP.NET.
+**Comment puis-je gérer les erreurs lors des opérations de messagerie avec Aspose.Email ?**  
+Implémentez des blocs try-catch autour de votre code et faites référence aux [documentation](https://reference.aspose.com/email/net/) pour des techniques spécifiques de gestion des erreurs.
+
+**Est-il possible d'intégrer Aspose.Email dans une application Web ?**  
+Absolument, Aspose.Email peut être intégré de manière transparente dans les applications ASP.NET.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés et des références API sur [Documentation Aspose](https://reference.aspose.com/email/net/).

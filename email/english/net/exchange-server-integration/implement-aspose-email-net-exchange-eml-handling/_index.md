@@ -170,16 +170,20 @@ Ready to take on the challenge? Head over to [Aspose's documentation](https://re
 
 ## FAQ Section
 
-1. **How do I handle authentication errors when initializing the Exchange client?**
-   - Double-check your server URL, username, password, and domain credentials.
-2. **What should I do if `ListMessages` returns an empty collection?**
-   - Verify that you have access to the mailbox specified and check for any network issues.
-3. **Can I save messages in formats other than EML?**
-   - Yes, Aspose.Email supports saving messages in various formats like MSG, MHTML, etc.
-4. **How can I improve performance when processing a large number of emails?**
-   - Implement batch processing and consider asynchronous operations to enhance efficiency.
-5. **Where do I find additional resources for troubleshooting?**
-   - Visit the [Aspose support forum](https://forum.aspose.com/c/email/10) for community assistance and expert advice.
+**How do I handle authentication errors when initializing the Exchange client?**  
+Double-check your server URL, username, password, and domain credentials.
+
+**What should I do if `ListMessages` returns an empty collection?**  
+Verify that you have access to the mailbox specified and check for any network issues.
+
+**Can I save messages in formats other than EML?**  
+Yes, Aspose.Email supports saving messages in various formats like MSG, MHTML, etc.
+
+**How can I improve performance when processing a large number of emails?**  
+Implement batch processing and consider asynchronous operations to enhance efficiency.
+
+**Where do I find additional resources for troubleshooting?**  
+Visit the [Aspose support forum](https://forum.aspose.com/c/email/10) for community assistance and expert advice.
 
 ## Resources
 - **Documentation:** [Aspose.Email .NET Documentation](https://reference.aspose.com/email/net/)

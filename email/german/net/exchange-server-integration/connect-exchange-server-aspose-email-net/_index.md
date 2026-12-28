@@ -150,16 +150,20 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren. Sollten
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?** 
-   Es ist eine leistungsstarke Bibliothek zur E-Mail-Verarbeitung und -Verwaltung innerhalb der .NET-Umgebung.
-2. **Wie installiere ich Aspose.Email in meinem Projekt?**
-   Verwenden Sie den NuGet-Paket-Manager oder CLI-Befehle, wie zuvor gezeigt.
-3. **Kann ich Aspose.Email mit jeder Version von Exchange Server verwenden?**
-   Ja, es werden verschiedene Versionen unterstützt, überprüfen Sie jedoch immer die Kompatibilität für bestimmte Funktionen.
-4. **Was passiert, wenn beim Verbinden mit dem Server Authentifizierungsfehler auftreten?**
-   Überprüfen Sie Ihre Anmeldeinformationen und stellen Sie sicher, dass das Benutzerkonto über ausreichende Berechtigungen verfügt.
-5. **Wie kann ich große Mengen an E-Mails effizient verwalten?**
-   Berücksichtigen Sie Stapelverarbeitung, asynchrone Vorgänge und effektive Speicherverwaltungstechniken.
+**Was ist Aspose.Email für .NET?**  
+Es ist eine leistungsstarke Bibliothek zur E-Mail-Verarbeitung und -Verwaltung innerhalb der .NET-Umgebung.
+
+**Wie installiere ich Aspose.Email in meinem Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager oder CLI-Befehle, wie zuvor gezeigt.
+
+**Kann ich Aspose.Email mit jeder Version von Exchange Server verwenden?**  
+Ja, es werden verschiedene Versionen unterstützt, überprüfen Sie jedoch immer die Kompatibilität für bestimmte Funktionen.
+
+**Was passiert, wenn beim Verbinden mit dem Server Authentifizierungsfehler auftreten?**  
+Überprüfen Sie Ihre Anmeldeinformationen und stellen Sie sicher, dass das Benutzerkonto über ausreichende Berechtigungen verfügt.
+
+**Wie kann ich große Mengen an E-Mails effizient verwalten?**  
+Berücksichtigen Sie Stapelverarbeitung, asynchrone Vorgänge und effektive Speicherverwaltungstechniken.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)

@@ -111,16 +111,21 @@ Trong hướng dẫn này, bạn đã học cách tải tin nhắn email và hi�
 Để tiếp tục khám phá các khả năng của Aspose.Email, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao như gửi email có tệp đính kèm hoặc phân tích các loại MIME phức tạp. Triển khai giải pháp này ngay hôm nay và hợp lý hóa quy trình xử lý email của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI để thêm thư viện vào dự án của bạn.
-2. **Tôi có thể sử dụng Aspose.Email mà không cần giấy phép đầy đủ không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá.
-3. **Aspose.Email có thể xử lý những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng email khác nhau như EML, MSG và MHTML.
-4. **Làm thế nào để khắc phục sự cố thiếu tệp đính kèm?**
-   - Xác minh email nguồn có chứa tệp đính kèm trước khi xử lý.
-5. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó tương thích với .NET Framework và .NET Core/5+.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI để thêm thư viện vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Email mà không cần giấy phép đầy đủ không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá.
+
+**Aspose.Email có thể xử lý những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng email khác nhau như EML, MSG và MHTML.
+
+**Làm thế nào để khắc phục sự cố thiếu tệp đính kèm?**  
+Xác minh email nguồn có chứa tệp đính kèm trước khi xử lý.
+
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó tương thích với .NET Framework và .NET Core/5+.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)

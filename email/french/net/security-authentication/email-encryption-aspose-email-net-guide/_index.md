@@ -144,20 +144,20 @@ Prêt à sécuriser vos e-mails ? Essayez la solution dès aujourd'hui et assur
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque complète pour la gestion des opérations de messagerie, notamment l'envoi, la réception et le cryptage des e-mails dans les applications .NET.
+**À quoi sert Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque complète pour la gestion des opérations de messagerie, notamment l'envoi, la réception et le cryptage des e-mails dans les applications .NET.
 
-2. **Puis-je utiliser Aspose.Email sur Windows et Linux ?**
-   - Oui, Aspose.Email prend en charge le développement multiplateforme avec .NET Core.
+**Puis-je utiliser Aspose.Email sur Windows et Linux ?**  
+Oui, Aspose.Email prend en charge le développement multiplateforme avec .NET Core.
 
-3. **Comment gérer les erreurs lors du chiffrement ?**
-   - Recherchez les exceptions liées au chargement du certificat ou aux problèmes de formatage des messages.
+**Comment gérer les erreurs lors du chiffrement ?**  
+Recherchez les exceptions liées au chargement du certificat ou aux problèmes de formatage des messages.
 
-4. **Y a-t-il un coût associé à l’utilisation d’Aspose.Email ?**
-   - Un essai gratuit est disponible ; au-delà, vous devrez peut-être acheter une licence.
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Email ?**  
+Un essai gratuit est disponible ; au-delà, vous devrez peut-être acheter une licence.
 
-5. **Où puis-je trouver plus d’informations sur les normes de cryptage des e-mails ?**
-   - Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des spécifications détaillés.
+**Où puis-je trouver plus d’informations sur les normes de cryptage des e-mails ?**  
+Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des spécifications détaillés.
 
 ## Ressources
 - **Documentation:** [Référence Aspose Email .NET](https://reference.aspose.com/email/net/)

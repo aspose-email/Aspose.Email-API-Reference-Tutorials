@@ -143,11 +143,21 @@ Ebben az oktatóanyagban megtanultad, hogyan inicializálhatsz egy e-mail üzene
 Fedezze fel az Aspose.Email további funkcióit a részletes elemzéssel [dokumentáció](https://reference.aspose.com/email/net/)Próbáljon ki különböző konfigurációkat, hogy lássa, hogyan befolyásolják az e-mailek kézbesítését és feldolgozását.
 
 ## GYIK szekció
-1. **Hogyan adhatok hozzá több egyéni fejlécet?** Használd a `Headers.Add` metódust minden egyes hozzáadni kívánt fejléchez, ügyelve az egyedi nevek biztosítására.
-2. **Az Aspose.Email képes mellékleteket kezelni?** Igen, támogatja a különféle mellékletek hozzáadását a mellékletkezelési funkcióin keresztül.
-3. **Van-e korlátozás az e-mailek méretére az Aspose.Email-lel történő mentéskor?** Bár az .msg fájloknak vannak korlátai, általában 20-25 MB körüliek, a nagy e-mailek hatékony kezeléséhez felosztási vagy tömörítési technikákra lehet szükség.
-4. **Hogyan kezeljem a kivételeket az e-mail feldolgozás során?** Implementáljon try-catch blokkokat az e-mailek létrehozása és mentése során előforduló hibák szabályos kezeléséhez.
-5. **Milyen bevált gyakorlatok vannak az Aspose.Email egyéni fejlécekkel való használatára?** Győződjön meg arról, hogy a fejlécek megfelelnek az RFC szabványoknak, ahol alkalmazható, kerülje az érzékeny adatok kiszivárgását, és alaposan tesztelje őket különböző e-mail klienseken.
+
+**Hogyan adhatok hozzá több egyéni fejlécet?**  
+Használd a `Headers.Add` metódust minden egyes hozzáadni kívánt fejléchez, ügyelve az egyedi nevek biztosítására.
+
+**Az Aspose.Email képes mellékleteket kezelni?**  
+Igen, támogatja a különféle mellékletek hozzáadását a mellékletkezelési funkcióin keresztül.
+
+**Van-e korlátozás az e-mailek méretére az Aspose.Email-lel történő mentéskor?**  
+Bár az .msg fájloknak vannak korlátai, általában 20-25 MB körüliek, a nagy e-mailek hatékony kezeléséhez felosztási vagy tömörítési technikákra lehet szükség.
+
+**Hogyan kezeljem a kivételeket az e-mail feldolgozás során?**  
+Implementáljon try-catch blokkokat az e-mailek létrehozása és mentése során előforduló hibák szabályos kezeléséhez.
+
+**Milyen bevált gyakorlatok vannak az Aspose.Email egyéni fejlécekkel való használatára?**  
+Győződjön meg arról, hogy a fejlécek megfelelnek az RFC szabványoknak, ahol alkalmazható, kerülje az érzékeny adatok kiszivárgását, és alaposan tesztelje őket különböző e-mail klienseken.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

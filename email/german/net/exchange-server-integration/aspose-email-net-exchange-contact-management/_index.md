@@ -172,20 +172,20 @@ Bereit zur Umsetzung? Entdecken Sie die unten stehenden Ressourcen und beginnen 
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Email für .NET verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von E-Mail-Clients, einschließlich Microsoft Exchange-Servern.
+**Wofür wird Aspose.Email für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von E-Mail-Clients, einschließlich Microsoft Exchange-Servern.
 
-2. **Wie gehe ich mit Verbindungsfehlern mit IEWSClient um?**
-   - Überprüfen Sie Ihre Server-URL und Anmeldeinformationen. Stellen Sie die Netzwerkkonnektivität sicher. Überprüfen Sie die Benutzerberechtigungen auf dem Exchange-Server.
+**Wie gehe ich mit Verbindungsfehlern mit IEWSClient um?**  
+Überprüfen Sie Ihre Server-URL und Anmeldeinformationen. Stellen Sie die Netzwerkkonnektivität sicher. Überprüfen Sie die Benutzerberechtigungen auf dem Exchange-Server.
 
-3. **Kann Aspose.Email neben Exchange auch für andere E-Mail-Dienste verwendet werden?**
-   - Ja, es unterstützt mehrere Protokolle, darunter IMAP, POP3 und SMTP.
+**Kann Aspose.Email neben Exchange auch für andere E-Mail-Dienste verwendet werden?**  
+Ja, es unterstützt mehrere Protokolle, darunter IMAP, POP3 und SMTP.
 
-4. **Was sind Best Practices für die Verwendung von Aspose.Email in einer .NET-Anwendung?**
-   - Verwalten Sie Ressourcen effizient, indem Sie Objekte ordnungsgemäß entsorgen. Speichern Sie Daten nach Möglichkeit im Cache, um die Anzahl der Serveranforderungen zu verringern.
+**Was sind Best Practices für die Verwendung von Aspose.Email in einer .NET-Anwendung?**  
+Verwalten Sie Ressourcen effizient, indem Sie Objekte ordnungsgemäß entsorgen. Speichern Sie Daten nach Möglichkeit im Cache, um die Anzahl der Serveranforderungen zu verringern.
 
-5. **Wie kann ich mit Aspose.Email beginnen, wenn ich neu in der E-Mail-Clientverwaltung bin?**
-   - Beginnen Sie mit der kostenlosen Testversion, erkunden Sie die Dokumentation und experimentieren Sie mit grundlegenden Beispielen wie diesem Tutorial.
+**Wie kann ich mit Aspose.Email beginnen, wenn ich neu in der E-Mail-Clientverwaltung bin?**  
+Beginnen Sie mit der kostenlosen Testversion, erkunden Sie die Dokumentation und experimentieren Sie mit grundlegenden Beispielen wie diesem Tutorial.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)

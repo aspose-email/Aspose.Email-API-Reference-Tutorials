@@ -120,16 +120,21 @@ Para una mayor exploración, considere integrar estas prácticas en aplicaciones
 - Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) para casos de uso más avanzados.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores procesar y manipular formatos de correo electrónico en aplicaciones .NET.
-2. **¿Puedo eliminar solo tipos específicos de archivos adjuntos?**
-   - Sí, puedes filtrar los archivos adjuntos por tipo antes de eliminarlos.
-3. **¿Cómo manejo correos electrónicos sin recursos vinculados?**
-   - El código se ejecutará sin problemas; simplemente no encontrará ningún recurso para eliminar.
-4. **¿Es gratuito el uso de Aspose.Email para fines comerciales?**
-   - Hay una versión de prueba disponible, pero se debe comprar una licencia para uso comercial.
-5. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Email en .NET?**
-   - Cualquier entorno .NET que admita paquetes NuGet puede utilizar Aspose.Email.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca que permite a los desarrolladores procesar y manipular formatos de correo electrónico en aplicaciones .NET.
+
+**¿Puedo eliminar solo tipos específicos de archivos adjuntos?**  
+Sí, puedes filtrar los archivos adjuntos por tipo antes de eliminarlos.
+
+**¿Cómo manejo correos electrónicos sin recursos vinculados?**  
+El código se ejecutará sin problemas; simplemente no encontrará ningún recurso para eliminar.
+
+**¿Es gratuito el uso de Aspose.Email para fines comerciales?**  
+Hay una versión de prueba disponible, pero se debe comprar una licencia para uso comercial.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Email en .NET?**  
+Cualquier entorno .NET que admita paquetes NuGet puede utilizar Aspose.Email.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/email/net/)

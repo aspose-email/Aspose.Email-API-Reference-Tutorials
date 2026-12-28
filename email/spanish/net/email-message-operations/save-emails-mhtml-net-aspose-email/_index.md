@@ -139,20 +139,20 @@ Ha aprendido a cargar y guardar mensajes de correo electrónico como archivos MH
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca completa para gestionar correos electrónicos, elementos de calendario y archivos de datos de Outlook en aplicaciones .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca completa para gestionar correos electrónicos, elementos de calendario y archivos de datos de Outlook en aplicaciones .NET.
 
-2. **¿Cómo puedo guardar un correo electrónico como PDF usando Aspose.Email?**
-   - Utilice el `SaveOptions.SaveFormat.Pdf` opción con el `MailMessage.Save()` método.
+**¿Cómo puedo guardar un correo electrónico como PDF usando Aspose.Email?**  
+Utilice el `SaveOptions.SaveFormat.Pdf` opción con el `MailMessage.Save()` método.
 
-3. **¿Puedo personalizar qué partes del correo electrónico se guardan?**
-   - Sí, a través de la configuración detallada en `MhtSaveOptions`.
+**¿Puedo personalizar qué partes del correo electrónico se guardan?**  
+Sí, a través de la configuración detallada en `MhtSaveOptions`.
 
-4. **¿Qué tipos de correos electrónicos se pueden cargar con Aspose.Email?**
-   - Admite varios formatos, incluidos `.msg`, `.eml`, y mucho más.
+**¿Qué tipos de correos electrónicos se pueden cargar con Aspose.Email?**  
+Admite varios formatos, incluidos `.msg`, `.eml`, y mucho más.
 
-5. **¿Existe un límite en el tamaño de los correos electrónicos que puedo guardar?**
-   - El rendimiento puede variar según los recursos del sistema, pero generalmente se admiten correos electrónicos de mayor tamaño.
+**¿Existe un límite en el tamaño de los correos electrónicos que puedo guardar?**  
+El rendimiento puede variar según los recursos del sistema, pero generalmente se admiten correos electrónicos de mayor tamaño.
 
 ## Recursos
 

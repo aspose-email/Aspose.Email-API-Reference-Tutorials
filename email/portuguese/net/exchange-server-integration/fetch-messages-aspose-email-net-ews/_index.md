@@ -171,20 +171,20 @@ Seguindo este tutorial, você aprendeu como se conectar efetivamente a um servid
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de autenticação?**  
-   Certifique-se de que suas credenciais estejam corretas e que sua conta tenha acesso ao EWS.
+**Como lidar com erros de autenticação?**  
+Certifique-se de que suas credenciais estejam corretas e que sua conta tenha acesso ao EWS.
 
-2. **Posso buscar mensagens de subpastas?**  
-   Sim, especifique o URI da pasta em `ListMessages` método.
+**Posso buscar mensagens de subpastas?**  
+Sim, especifique o URI da pasta em `ListMessages` método.
 
-3. **E se minha conexão expirar?**  
-   Verifique a conectividade de rede e considere aumentar as configurações de tempo limite.
+**E se minha conexão expirar?**  
+Verifique a conectividade de rede e considere aumentar as configurações de tempo limite.
 
-4. **Como posso filtrar e-mails por data ou remetente?**  
-   Use as opções de filtragem do EWS para restringir a lista antes de buscar mensagens.
+**Como posso filtrar e-mails por data ou remetente?**  
+Use as opções de filtragem do EWS para restringir a lista antes de buscar mensagens.
 
-5. **O Aspose.Email é compatível com todas as versões do .NET?**  
-   Sim, ele suporta uma variedade de frameworks .NET da versão 2.0 em diante.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma variedade de frameworks .NET da versão 2.0 em diante.
 
 ## Recursos
 

@@ -151,16 +151,21 @@ Seguindo este guia, você adquiriu o conhecimento necessário para integrar o ac
 **Próximos passos**Experimente recursos adicionais fornecidos pelo Aspose.Email e explore outras integrações.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores trabalhar com e-mails em várias plataformas.
-2. **Como lidar com tokens OAuth expirados?**
-   - Use o token de atualização para obter um novo token de acesso quando necessário.
-3. **Posso buscar contatos de várias contas do Gmail simultaneamente?**
-   - Sim, inicializando separadamente `IGmailClient` instâncias para cada conta.
-4. **Em quais formatos posso salvar contatos?**
-   - MSG e VCF são formatos comumente usados e suportados pelo Aspose.Email.
-5. **Existe um limite para o número de contatos que posso buscar?**
-   - As APIs do Google têm limites de uso; consulte a documentação para obter detalhes.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores trabalhar com e-mails em várias plataformas.
+
+**Como lidar com tokens OAuth expirados?**  
+Use o token de atualização para obter um novo token de acesso quando necessário.
+
+**Posso buscar contatos de várias contas do Gmail simultaneamente?**  
+Sim, inicializando separadamente `IGmailClient` instâncias para cada conta.
+
+**Em quais formatos posso salvar contatos?**  
+MSG e VCF são formatos comumente usados e suportados pelo Aspose.Email.
+
+**Existe um limite para o número de contatos que posso buscar?**  
+As APIs do Google têm limites de uso; consulte a documentação para obter detalhes.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)

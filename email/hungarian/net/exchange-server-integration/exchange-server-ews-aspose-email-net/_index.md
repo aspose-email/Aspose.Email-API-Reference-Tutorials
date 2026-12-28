@@ -149,20 +149,20 @@ Ez az oktatóanyag végigvezetett az Exchange szerverhez való csatlakozáson az
 
 ## GYIK szekció
 
-1. **Mi az EWS az Exchange-ben?**
-   - Az Exchange Web Services (EWS) egy API, amely hozzáférést biztosít az e-mailekhez, naptárhoz és névjegyadatokhoz a Microsoft Exchange szervereken.
+**Mi az EWS az Exchange-ben?**  
+Az Exchange Web Services (EWS) egy API, amely hozzáférést biztosít az e-mailekhez, naptárhoz és névjegyadatokhoz a Microsoft Exchange szervereken.
 
-2. **Hogyan kezeljem a hitelesítési hibákat az Aspose.Email for .NET használatával?**
-   - Ellenőrizze a hitelesítő adatait és a kiszolgáló URL-címét. Győződjön meg arról, hogy rendelkezik a szükséges engedélyekkel az EWS-műveletek végrehajtásához.
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Email for .NET használatával?**  
+Ellenőrizze a hitelesítő adatait és a kiszolgáló URL-címét. Győződjön meg arról, hogy rendelkezik a szükséges engedélyekkel az EWS-műveletek végrehajtásához.
 
-3. **Használhatom az Aspose.Emailt egy webes alkalmazásban?**
-   - Igen, az Aspose.Email integrálható ASP.NET alkalmazásokba.
+**Használhatom az Aspose.Emailt egy webes alkalmazásban?**  
+Igen, az Aspose.Email integrálható ASP.NET alkalmazásokba.
 
-4. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - A lapozás vagy a kötegelt feldolgozás megvalósításával nagy adathalmazokat kezelhet anélkül, hogy túlterhelné a rendszer erőforrásait.
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+A lapozás vagy a kötegelt feldolgozás megvalósításával nagy adathalmazokat kezelhet anélkül, hogy túlterhelné a rendszer erőforrásait.
 
-5. **Mi az a helyben tárolt archívum?**
-   - A helybeni archívum lehetővé teszi a régebbi üzenetek tárolását anélkül, hogy törölné azokat a postaládából, ami segíti a rendszerezést és a megfelelőséget.
+**Mi az a helyben tárolt archívum?**  
+A helybeni archívum lehetővé teszi a régebbi üzenetek tárolását anélkül, hogy törölné azokat a postaládából, ami segíti a rendszerezést és a megfelelőséget.
 
 ## Erőforrás
 

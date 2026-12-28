@@ -143,20 +143,20 @@ Ready to take your skills to the next level? Try implementing these techniques i
 
 ## FAQ Section
 
-1. **What is Aspose.Email for Java?**
-   - It's a library providing comprehensive email manipulation capabilities, including POP3 support.
+**What is Aspose.Email for Java?**  
+It's a library providing comprehensive email manipulation capabilities, including POP3 support.
 
-2. **How do I handle errors when connecting to a POP3 server?**
-   - Implement error handling using try-catch blocks and check for specific exceptions related to network issues or authentication failures.
+**How do I handle errors when connecting to a POP3 server?**  
+Implement error handling using try-catch blocks and check for specific exceptions related to network issues or authentication failures.
 
-3. **Can Aspose.Email work with IMAP servers as well?**
-   - Yes, Aspose.Email supports multiple protocols including IMAP, SMTP, and Exchange Web Services (EWS).
+**Can Aspose.Email work with IMAP servers as well?**  
+Yes, Aspose.Email supports multiple protocols including IMAP, SMTP, and Exchange Web Services (EWS).
 
-4. **What are the licensing options for Aspose.Email?**
-   - Options include a free trial, temporary licenses for extended testing, and full purchase licenses for production use.
+**What are the licensing options for Aspose.Email?**  
+Options include a free trial, temporary licenses for extended testing, and full purchase licenses for production use.
 
-5. **How can I optimize email retrieval performance with Aspose.Email?**
-   - Use connection pooling, limit message fetch sizes, and manage resources efficiently to improve performance.
+**How can I optimize email retrieval performance with Aspose.Email?**  
+Use connection pooling, limit message fetch sizes, and manage resources efficiently to improve performance.
 
 ## Resources
 

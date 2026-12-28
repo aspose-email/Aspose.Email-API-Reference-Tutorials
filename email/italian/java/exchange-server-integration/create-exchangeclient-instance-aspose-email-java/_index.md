@@ -137,20 +137,20 @@ Pronti a implementare questa soluzione? Provatela e scoprite come può semplific
 
 ## Sezione FAQ (H2)
 
-1. **Che cos'è Aspose.Email per Java?**
-   - È una libreria che consente alle applicazioni Java di interagire con vari server di posta elettronica, tra cui Microsoft Exchange.
+**Che cos'è Aspose.Email per Java?**  
+È una libreria che consente alle applicazioni Java di interagire con vari server di posta elettronica, tra cui Microsoft Exchange.
 
-2. **Come gestire gli errori di autenticazione durante la creazione di un `ExchangeClient` esempio?**
-   - Verifica le tue credenziali e assicurati che l'URL del server sia corretto.
+**Come gestire gli errori di autenticazione durante la creazione di un `ExchangeClient` esempio?**  
+Verifica le tue credenziali e assicurati che l'URL del server sia corretto.
 
-3. **Posso utilizzare Aspose.Email per Java in progetti commerciali?**
-   - Sì, ma è necessaria una licenza valida. Puoi iniziare con una prova gratuita o acquistare una licenza.
+**Posso utilizzare Aspose.Email per Java in progetti commerciali?**  
+Sì, ma è necessaria una licenza valida. Puoi iniziare con una prova gratuita o acquistare una licenza.
 
-4. **Quali sono alcuni problemi di prestazioni comuni quando si utilizza Aspose.Email?**
-   - La latenza di rete e l'utilizzo inefficiente della memoria sono problemi comuni. Ottimizzate le operazioni in batch e gestite le risorse in modo efficace.
+**Quali sono alcuni problemi di prestazioni comuni quando si utilizza Aspose.Email?**  
+La latenza di rete e l'utilizzo inefficiente della memoria sono problemi comuni. Ottimizzate le operazioni in batch e gestite le risorse in modo efficace.
 
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per il supporto della comunità o contatta direttamente Aspose.
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per il supporto della comunità o contatta direttamente Aspose.
 
 ## Risorse (H2)
 

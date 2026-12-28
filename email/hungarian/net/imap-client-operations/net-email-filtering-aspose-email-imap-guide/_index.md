@@ -163,11 +163,15 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes lehet áttanu
 Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő projektedben, és egyszerűsítsd az e-mail-kezelési folyamataidat!
 
 ## GYIK szekció
-1. **Mi az IMAP, és miben különbözik a POP3-tól?**
-   - Az IMAP (Internet Message Access Protocol) lehetővé teszi az e-mailek közvetlen elérését a szerveren, támogatva, hogy több eszköz is hozzáférjen ugyanahhoz a fiókhoz. A POP3 (Post Office Protocol 3) ezzel szemben letölti az üzeneteket a helyi tárhelyre, és jellemzően törli azokat a szerverről.
-2. **Hogyan szűrhetem az e-maileket a feladó alapján az Aspose.Email használatával?**
-   - Használd `builder.From.Contains("sender@example.com")` a te `ImapQueryBuilder` egy adott címről küldött e-mailek szűrésére.
-3. **Mit tegyek, ha az IMAP-kapcsolatom ismételten megszakad?**
-   - Ellenőrizd a hálózati kapcsolatot, ellenőrizd a szerver adatait és hitelesítő adatait, és győződj meg arról, hogy nincsenek tűzfalkorlátozások a port blokkolásában (IMAP esetén általában a 143-as).
-4. **Az Aspose.Email hatékonyan tudja kezelni a nagy mennyiségű e-mailt?**
-   - Igen, hatékony lekérdezés-építési és erőforrás-kezelési technikák alkalmazásával.
+
+**Mi az IMAP, és miben különbözik a POP3-tól?**  
+Az IMAP (Internet Message Access Protocol) lehetővé teszi az e-mailek közvetlen elérését a szerveren, támogatva, hogy több eszköz is hozzáférjen ugyanahhoz a fiókhoz. A POP3 (Post Office Protocol 3) ezzel szemben letölti az üzeneteket a helyi tárhelyre, és jellemzően törli azokat a szerverről.
+
+**Hogyan szűrhetem az e-maileket a feladó alapján az Aspose.Email használatával?**  
+Használd `builder.From.Contains("sender@example.com")` a te `ImapQueryBuilder` egy adott címről küldött e-mailek szűrésére.
+
+**Mit tegyek, ha az IMAP-kapcsolatom ismételten megszakad?**  
+Ellenőrizd a hálózati kapcsolatot, ellenőrizd a szerver adatait és hitelesítő adatait, és győződj meg arról, hogy nincsenek tűzfalkorlátozások a port blokkolásában (IMAP esetén általában a 143-as).
+
+**Az Aspose.Email hatékonyan tudja kezelni a nagy mennyiségű e-mailt?**  
+Igen, hatékony lekérdezés-építési és erőforrás-kezelési technikák alkalmazásával.

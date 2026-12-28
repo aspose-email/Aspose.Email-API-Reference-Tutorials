@@ -117,16 +117,21 @@ Seguindo este guia, você agora possui as habilidades necessárias para extrair 
 Como próximo passo, considere explorar outras funcionalidades do Aspose.Email, como criar ou modificar e-mails programaticamente.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal caso de uso para extrair resultados de votação de mensagens MAPI?**
-   - É ideal para automatizar processos de pesquisa e coleta de feedback.
-2. **Posso ler respostas de e-mails sem direito a voto usando esse método?**
-   - Essa funcionalidade específica tem como alvo propriedades de votação em mensagens MAPI.
-3. **Como lidar com erros durante o carregamento de mensagens?**
-   - Implemente blocos try-catch para lidar com exceções como arquivo não encontrado ou problemas de acesso.
-4. **Existe um limite no número de respostas de destinatários que podem ser processadas?**
-   - Não há limite específico, mas o desempenho pode variar com base nos recursos do sistema e na complexidade das mensagens.
-5. **Como posso garantir a privacidade dos dados ao lidar com respostas por e-mail?**
-   - Sempre cumpra as normas de proteção de dados, como o GDPR, garantindo que informações confidenciais sejam tratadas adequadamente.
+
+**Qual é o principal caso de uso para extrair resultados de votação de mensagens MAPI?**  
+É ideal para automatizar processos de pesquisa e coleta de feedback.
+
+**Posso ler respostas de e-mails sem direito a voto usando esse método?**  
+Essa funcionalidade específica tem como alvo propriedades de votação em mensagens MAPI.
+
+**Como lidar com erros durante o carregamento de mensagens?**  
+Implemente blocos try-catch para lidar com exceções como arquivo não encontrado ou problemas de acesso.
+
+**Existe um limite no número de respostas de destinatários que podem ser processadas?**  
+Não há limite específico, mas o desempenho pode variar com base nos recursos do sistema e na complexidade das mensagens.
+
+**Como posso garantir a privacidade dos dados ao lidar com respostas por e-mail?**  
+Sempre cumpra as normas de proteção de dados, como o GDPR, garantindo que informações confidenciais sejam tratadas adequadamente.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net/)

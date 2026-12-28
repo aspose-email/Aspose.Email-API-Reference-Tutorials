@@ -145,16 +145,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak bir Exchange istemcisinin nasıl 
 E-posta otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu özellikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET ne için kullanılır?**
-   - .NET uygulamaları içerisinde e-posta yönetimini ve işlenmesini kolaylaştırmak için tasarlanmış bir kütüphanedir.
-2. **Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**
-   - Kimlik bilgilerinizin doğru olduğundan emin olun; sunucu bağlantısını ve güvenlik duvarı ayarlarını kontrol edin.
-3. **Aspose.Email'i büyük ölçekli dağıtımlarda kullanabilir miyim?**
-   - Evet ölçeklenebilir ancak altyapınızın yükü destekleyebildiğinden emin olun.
-4. **Aspose.Email kullanılarak e-postalar hangi formatlarda kaydedilebilir?**
-   - Öncelikle MSG dosyaları, EML veya PST gibi diğer formatlara dönüştürme seçenekleri de mevcut.
-5. **Genişletilmiş test için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Geçici lisans alma hakkında ayrıntılı bilgi için.
+
+**Aspose.Email for .NET ne için kullanılır?**  
+.NET uygulamaları içerisinde e-posta yönetimini ve işlenmesini kolaylaştırmak için tasarlanmış bir kütüphanedir.
+
+**Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**  
+Kimlik bilgilerinizin doğru olduğundan emin olun; sunucu bağlantısını ve güvenlik duvarı ayarlarını kontrol edin.
+
+**Aspose.Email'i büyük ölçekli dağıtımlarda kullanabilir miyim?**  
+Evet ölçeklenebilir ancak altyapınızın yükü destekleyebildiğinden emin olun.
+
+**Aspose.Email kullanılarak e-postalar hangi formatlarda kaydedilebilir?**  
+Öncelikle MSG dosyaları, EML veya PST gibi diğer formatlara dönüştürme seçenekleri de mevcut.
+
+**Genişletilmiş test için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Geçici lisans alma hakkında ayrıntılı bilgi için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/email/net/)

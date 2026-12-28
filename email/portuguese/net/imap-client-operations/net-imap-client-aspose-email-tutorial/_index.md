@@ -141,20 +141,20 @@ Próximos passos: experimente integrar a configuração do cliente IMAP aos seus
 
 ## Seção de perguntas frequentes
 
-1. **Como soluciono falhas de autenticação?**
-   - Certifique-se de que as credenciais estejam corretas e que o servidor suporte SSL/TLS na porta 993.
-   
-2. **Posso usar este código para outros servidores IMAP?**
-   - Sim, substitua `"imap.gmail.com"` com o endereço do seu servidor e ajuste as configurações adequadamente.
+**Como soluciono falhas de autenticação?**  
+Certifique-se de que as credenciais estejam corretas e que o servidor suporte SSL/TLS na porta 993.
 
-3. **O que faz `SecurityOptions.Auto` fazer?**
-   - Ele negocia automaticamente o melhor protocolo de segurança disponível (SSL/TLS).
-   
-4. **Como posso salvar mensagens em formatos diferentes de EML?**
-   - Use os métodos de conversão do Aspose.Email para transformar e-mails salvos em diferentes formatos, como MSG ou PDF.
+**Posso usar este código para outros servidores IMAP?**  
+Sim, substitua `"imap.gmail.com"` com o endereço do seu servidor e ajuste as configurações adequadamente.
 
-5. **O que devo fazer se `client.ListMessages()` retorna uma coleção vazia?**
-   - Verifique se você tem direitos de acesso à caixa de entrada e verifique se há problemas de rede.
+**O que faz `SecurityOptions.Auto` fazer?**  
+Ele negocia automaticamente o melhor protocolo de segurança disponível (SSL/TLS).
+
+**Como posso salvar mensagens em formatos diferentes de EML?**  
+Use os métodos de conversão do Aspose.Email para transformar e-mails salvos em diferentes formatos, como MSG ou PDF.
+
+**O que devo fazer se `client.ListMessages()` retorna uma coleção vazia?**  
+Verifique se você tem direitos de acesso à caixa de entrada e verifique se há problemas de rede.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)

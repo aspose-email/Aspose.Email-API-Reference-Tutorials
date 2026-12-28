@@ -140,16 +140,20 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bugün projenize uygulay
 
 ## SSS Bölümü
 
-1. **Randevu oluştururken saat dilimlerini nasıl yönetebilirim?**
-   Ayarla `TimeZone` mülk kullanımı `TimeZoneInfo`.
-2. **Aynı anda birden fazla katılımcı ekleyebilir miyim?**
-   Evet, birden fazla eklemek için bir döngü veya koleksiyon kullanın `MailAddress` nesneler.
-3. **ICS dosyasını kaydederken dosya yolum yanlışsa ne olur?**
-   Uygulamanızın gerekli izinlere sahip olduğundan emin olun ve kaydetmeden önce dizinin mevcut olduğundan emin olun.
-4. **Farklı takvim uygulamalarıyla uyumluluğu nasıl sağlayabilirim?**
-   ICS standartlarını yakından takip edin ve mümkün olduğunca birden fazla platformda test yapın.
-5. **Aspose.Email tekrarlayan randevuları yönetebilir mi?**
-   Evet, keşfet `RecurrencePattern` tekrarlanan etkinliklerin ayarlanması için.
+**Randevu oluştururken saat dilimlerini nasıl yönetebilirim?**  
+Ayarla `TimeZone` mülk kullanımı `TimeZoneInfo`.
+
+**Aynı anda birden fazla katılımcı ekleyebilir miyim?**  
+Evet, birden fazla eklemek için bir döngü veya koleksiyon kullanın `MailAddress` nesneler.
+
+**ICS dosyasını kaydederken dosya yolum yanlışsa ne olur?**  
+Uygulamanızın gerekli izinlere sahip olduğundan emin olun ve kaydetmeden önce dizinin mevcut olduğundan emin olun.
+
+**Farklı takvim uygulamalarıyla uyumluluğu nasıl sağlayabilirim?**  
+ICS standartlarını yakından takip edin ve mümkün olduğunca birden fazla platformda test yapın.
+
+**Aspose.Email tekrarlayan randevuları yönetebilir mi?**  
+Evet, keşfet `RecurrencePattern` tekrarlanan etkinliklerin ayarlanması için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta .NET Belgeleri](https://reference.aspose.com/email/net/)

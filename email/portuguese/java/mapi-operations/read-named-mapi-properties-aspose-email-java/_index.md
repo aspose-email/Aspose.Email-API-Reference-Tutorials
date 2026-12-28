@@ -190,9 +190,11 @@ Por que não experimentar? Implementar esta solução pode melhorar significativ
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com e-mails grandes de forma eficiente com o Aspose.Email?**
-   - Utilize APIs de streaming para processar anexos sem carregar arquivos inteiros na memória.
-2. **Posso ler propriedades de vários anexos simultaneamente?**
-   - Sim, itere sobre a coleção de anexos e aplique lógica de extração de propriedade semelhante para cada item.
-3. **E se meu aplicativo precisar manipular e-mails em formatos diferentes de MSG ou EML?**
-   - Aspose.Email suporta vários formatos de e-mail; consulte [Documentação do Aspose](https://docs.aspose.com/email/java/) para mais detalhes.
+**Como lidar com e-mails grandes de forma eficiente com o Aspose.Email?**  
+Utilize APIs de streaming para processar anexos sem carregar arquivos inteiros na memória.
+
+**Posso ler propriedades de vários anexos simultaneamente?**  
+Sim, itere sobre a coleção de anexos e aplique lógica de extração de propriedade semelhante para cada item.
+
+**E se meu aplicativo precisar manipular e-mails em formatos diferentes de MSG ou EML?**  
+Aspose.Email suporta vários formatos de e-mail; consulte [Documentação do Aspose](https://docs.aspose.com/email/java/) para mais detalhes.

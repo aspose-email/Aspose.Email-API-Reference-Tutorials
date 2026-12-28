@@ -148,20 +148,20 @@ Aspose.Email for Java 的 PST 管理功能可以在各种实际场景中利用�
 
 ## 常见问题解答部分
 
-1. **如何有效地处理大型 PST 文件？**
-   - 使用批处理并优化内存使用来有效地管理大量数据。
+**如何有效地处理大型 PST 文件？**  
+使用批处理并优化内存使用来有效地管理大量数据。
 
-2. **我可以修改 PST 文件中现有的电子邮件吗？**
-   - 是的，使用 Aspose.Email 的功能来更新或操作 PST 中的消息。
+**我可以修改 PST 文件中现有的电子邮件吗？**  
+是的，使用 Aspose.Email 的功能来更新或操作 PST 中的消息。
 
-3. **Aspose.Email 有哪些许可选项？**
-   - 选项包括免费试用、临时许可证以及完整购买 [Aspose](https://purchase。aspose.com/buy).
+**Aspose.Email 有哪些许可选项？**  
+选项包括免费试用、临时许可证以及完整购买 [Aspose](https://purchase。aspose.com/buy).
 
-4. **如何将 PST 管理与其他 Java 应用程序集成？**
-   - 利用 Aspose.Email 的 API 无缝整合电子邮件处理功能。
+**如何将 PST 管理与其他 Java 应用程序集成？**  
+利用 Aspose.Email 的 API 无缝整合电子邮件处理功能。
 
-5. **在哪里可以找到有关 Aspose.Email for Java 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/email/java/) 和 [下载页面](https://releases。aspose.com/email/java/).
+**在哪里可以找到有关 Aspose.Email for Java 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/java/) 和 [下载页面](https://releases。aspose.com/email/java/).
 
 通过掌握这些技巧，您可以使用 Aspose.Email for Java 增强 Java 应用程序的电子邮件管理功能。祝您编码愉快！
 
