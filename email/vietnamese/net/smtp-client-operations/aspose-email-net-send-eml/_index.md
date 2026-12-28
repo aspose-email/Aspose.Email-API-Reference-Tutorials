@@ -12,9 +12,6 @@
 
 Bạn có muốn tích hợp liền mạch các chức năng email vào các ứng dụng .NET của mình không? Cho dù bạn đang tự động hóa việc gửi email hay quản lý quy trình làm việc liên lạc, việc xử lý email hiệu quả có thể tiết kiệm thời gian và giảm lỗi. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách tải và gửi email bằng định dạng EML với Aspose.Email cho .NET.
 
-**Từ khóa chính:** Aspose.Email .NET  
-**Từ khóa phụ:** Tự động hóa email, cấu hình máy khách SMTP, phát triển .NET
-
 ### Những gì bạn sẽ học được:
 - Cách tải tin nhắn email từ tệp EML
 - Cấu hình máy khách SMTP để gửi email

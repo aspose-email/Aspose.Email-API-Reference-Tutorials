@@ -255,9 +255,3 @@ try {
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/email/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email) 
-
-## कीवर्ड अनुशंसाएँ
-
-- "एक्सचेंज सर्वर संपर्क प्रबंधित करें"
-- "Aspose.Email जावा लाइब्रेरी"
-- "एक्सचेंज सर्वर एकीकरण"

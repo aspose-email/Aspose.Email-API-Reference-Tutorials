@@ -221,8 +221,3 @@ Quando si manipolano le proprietà MAPI, tenere presente quanto segue per ottimi
 Padroneggiando la manipolazione delle proprietà MAPI con Aspose.Email .NET, puoi migliorare significativamente i tuoi flussi di lavoro di gestione delle email. Questa guida fornisce esempi pratici e applicazioni per aiutarti a iniziare. Per ulteriori approfondimenti, valuta la possibilità di sperimentare diversi tipi di proprietà e scenari.
 
 Ricorda che la chiave per una gestione efficace della posta elettronica è comprendere gli strumenti a tua disposizione e applicarli in modo strategico.
-
-## Consigli per le parole chiave
-- "Aspose.Email .NET"
-- "Manipolazione delle proprietà MAPI"
-- "Ottimizzazione della gestione della posta elettronica"

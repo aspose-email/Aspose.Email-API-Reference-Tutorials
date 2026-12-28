@@ -12,8 +12,6 @@
 
 Vill du effektivisera din e-postkommunikation genom att automatisera skapandet av svar? Med Aspose.Email för .NET kan du automatisera den här processen utan ansträngning. Den här handledningen guidar dig genom att skapa och spara svarsmeddelanden från befintliga MAPI-e-postmeddelanden med hjälp av Aspose.Emails omfattande funktioner.
 
-**Nyckelord:** Aspose.Email för .NET, e-postautomation, svarsmeddelande, MAPI
-
 ### Vad du kommer att lära dig:
 - Konfigurera och använda Aspose.Email för .NET
 - Skapa ett svarsmeddelande från ett befintligt e-postmeddelande

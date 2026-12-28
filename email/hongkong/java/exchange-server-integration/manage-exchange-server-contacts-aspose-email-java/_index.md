@@ -255,9 +255,3 @@ try {
 - [免費試用版](https://releases.aspose.com/email/java/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email) 
-
-## 關鍵字推薦
-
-- “管理 Exchange 伺服器聯絡人”
-- “Aspose.Email Java 庫”
-- “Exchange 伺服器整合”

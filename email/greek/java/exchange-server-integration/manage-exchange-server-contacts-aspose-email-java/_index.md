@@ -251,9 +251,3 @@ try {
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/email/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email) 
-
-## Προτάσεις λέξεων-κλειδιών
-
-- "Διαχείριση επαφών του Exchange Server"
-- "Βιβλιοθήκη Java Aspose.Email"
-- "Ενσωμάτωση με Exchange Server"

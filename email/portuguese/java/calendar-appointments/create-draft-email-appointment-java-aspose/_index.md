@@ -68,8 +68,6 @@ weight: 1
 ## Introdução
 Se você precisa **gerar arquivo ics java** e automatizar rascunhos de reuniões do Outlook, está no lugar certo. Este tutorial orienta você na criação de um arquivo ICS compatível com padrões, anexando‑o a um rascunho .msg, e salvando tudo com Aspose.Email para Java. Ao final, você terá um fluxo completo de ponta a ponta — da instalação da dependência Maven até um pedido de compromisso pronto para envio.
 
-**Palavras‑chave:** Aspose.Email Java, Rascunho de Compromisso por Email, Programação Java
-
 Neste guia, abordaremos:
 - Configurar seu ambiente com Aspose.Email (incluindo a dependência Maven aspose email)
 - Escrever código para criar e **salvar rascunho Outlook msg**  

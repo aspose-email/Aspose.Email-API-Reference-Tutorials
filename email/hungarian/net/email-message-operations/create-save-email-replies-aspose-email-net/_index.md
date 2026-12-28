@@ -12,8 +12,6 @@
 
 Szeretnéd egyszerűsíteni az e-mail kommunikációdat a válaszok létrehozásának automatizálásával? Az Aspose.Email for .NET segítségével könnyedén automatizálhatod ezt a folyamatot. Ez az oktatóanyag végigvezet a válaszüzenetek létrehozásán és mentésén meglévő MAPI e-mailekből az Aspose.Email átfogó funkcióinak használatával.
 
-**Kulcsszavak:** Aspose.Email .NET-hez, E-mail automatizálás, Válaszüzenet, MAPI
-
 ### Amit tanulni fogsz:
 - Az Aspose.Email beállítása és használata .NET-hez
 - Válaszüzenet létrehozása egy meglévő e-mailből

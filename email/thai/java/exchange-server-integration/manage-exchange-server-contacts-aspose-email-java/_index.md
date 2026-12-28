@@ -251,9 +251,3 @@ try {
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/email/java/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email) 
-
-## คำแนะนำคีย์เวิร์ด
-
-- "จัดการรายชื่อผู้ติดต่อ Exchange Server"
-- "ไลบรารี Java Aspose.Email"
-- "การรวมระบบ Exchange Server"

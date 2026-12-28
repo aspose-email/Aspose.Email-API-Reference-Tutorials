@@ -11,9 +11,6 @@
 ## Wstęp
 Efektywne zarządzanie danymi e-mail jest kluczowe w dzisiejszym cyfrowym świecie, zwłaszcza w przypadku dużych ilości wiadomości e-mail przechowywanych w plikach Outlook PST. Ale co, jeśli można usprawnić ten proces programowo? Ten samouczek przeprowadzi Cię przez proces tworzenia nowego pliku PST i dodawania podfolderów za pomocą Aspose.Email for .NET API — dzięki czemu zadania związane z zarządzaniem pocztą e-mail będą płynne i zautomatyzowane.
 
-**Główne słowo kluczowe:** Aspose.Email .NET
-**Słowa kluczowe drugorzędne:** Tworzenie PST, dodawanie podfolderów, zarządzanie programem Outlook
-
 ### Czego się nauczysz:
 - Jak utworzyć nowy plik PST w formacie Unicode
 - Dodawanie podfolderów, takich jak „Skrzynka odbiorcza” lub „Elementy wysłane” w istniejącym pliku PST

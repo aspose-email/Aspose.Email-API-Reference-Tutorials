@@ -11,9 +11,6 @@
 ## Einführung
 Die effiziente Verwaltung von E-Mail-Daten ist in der heutigen digitalen Welt entscheidend, insbesondere bei großen Mengen an E-Mails in Outlook-PST-Dateien. Doch wie wäre es, wenn Sie diesen Prozess programmgesteuert optimieren könnten? Dieses Tutorial führt Sie durch die Erstellung einer neuen PST-Datei und das Hinzufügen von Unterordnern mithilfe der Aspose.Email für .NET API – für eine nahtlose und automatisierte E-Mail-Verwaltung.
 
-**Primäres Schlüsselwort:** Aspose.Email .NET
-**Sekundäre Schlüsselwörter:** PST erstellen, Unterordner hinzufügen, Outlook-Verwaltung
-
 ### Was Sie lernen werden:
 - So erstellen Sie eine neue PST-Datei im Unicode-Format
 - Hinzufügen von Unterordnern wie „Posteingang“ oder „Gesendete Elemente“ innerhalb einer vorhandenen PST

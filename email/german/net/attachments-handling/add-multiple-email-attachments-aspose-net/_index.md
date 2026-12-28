@@ -12,8 +12,6 @@
 
 In der heutigen digitalen Welt ist das Versenden von E-Mails mit Anhängen eine alltägliche Aufgabe – sei es beim Teilen von Dokumenten, Bildern oder Tabellen. Das manuelle Anhängen jeder einzelnen Datei kann jedoch mühsam und fehleranfällig sein. Diese umfassende Anleitung zeigt Ihnen, wie Sie diesen Prozess mit Aspose.Email für .NET optimieren, einer leistungsstarken Bibliothek, die die E-Mail-Verarbeitung vereinfacht.
 
-**Schlüsselwörter:** Aspose.Email .NET, Hinzufügen mehrerer Anhänge
-
 ### Was Sie lernen werden
 - So richten Sie Ihre Umgebung mit Aspose.Email für .NET ein.
 - Schritt-für-Schritt-Anleitung zum Hinzufügen mehrerer Anhänge zu einer E-Mail-Nachricht.

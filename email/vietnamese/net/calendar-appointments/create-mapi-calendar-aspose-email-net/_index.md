@@ -12,8 +12,6 @@
 
 Quản lý lịch và cuộc hẹn hiệu quả là điều cần thiết trong thế giới kinh doanh bận rộn ngày nay. Cho dù bạn đang tổ chức các cuộc họp, theo dõi sự kiện hay lập kế hoạch cho lịch trình của mình, việc có một hệ thống được tổ chức tốt có thể tiết kiệm thời gian và tránh bỏ lỡ các cơ hội. Hướng dẫn này sẽ hướng dẫn bạn cách tạo các cuộc hẹn lịch MAPI và thêm chúng vào các tệp PST mới bằng Aspose.Email cho .NET—một thư viện mạnh mẽ để quản lý các tin nhắn email và các định dạng dữ liệu liên quan.
 
-**Từ khóa:** Aspose.Email cho .NET, Lịch MAPI, Quản lý tệp PST
-
 ### Những gì bạn sẽ học được:
 - Thiết lập môi trường Aspose.Email
 - Tạo lịch hẹn MAPI theo chương trình

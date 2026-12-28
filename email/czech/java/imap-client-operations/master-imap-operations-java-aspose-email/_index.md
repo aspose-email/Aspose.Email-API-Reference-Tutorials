@@ -235,8 +235,3 @@ Pro optimální výkon při používání Aspose.Email:
 - Pro konzistentní komunikaci IMAP se ujistěte, že je vaše síťové připojení stabilní.
 - Omezte počet souběžných operací, abyste zabránili přetížení serveru a zkrátili dobu odezvy.
 - případě potřeby ukládat často používaná data do mezipaměti, čímž se snižuje počet opakovaných požadavků na server.
-
-### Doporučení klíčových slov
-- "Operace IMAP v Javě"
-- „Aspose.Email pro Javu“
-- "Správa e-mailů v Javě"

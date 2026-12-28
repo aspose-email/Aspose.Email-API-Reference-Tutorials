@@ -12,8 +12,6 @@
 
 Trong thế giới kỹ thuật số ngày nay, việc gửi email có tệp đính kèm là một nhiệm vụ phổ biến—cho dù đó là chia sẻ tài liệu, hình ảnh hay bảng tính. Tuy nhiên, việc đính kèm thủ công từng tệp có thể rất cồng kềnh và dễ xảy ra lỗi. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách hợp lý hóa quy trình này bằng Aspose.Email for .NET, một thư viện mạnh mẽ giúp đơn giản hóa việc xử lý email.
 
-**Từ khóa:** Aspose.Email .NET, thêm nhiều tệp đính kèm
-
 ### Những gì bạn sẽ học được
 - Cách thiết lập môi trường của bạn với Aspose.Email cho .NET.
 - Hướng dẫn từng bước về cách thêm nhiều tệp đính kèm vào một email.

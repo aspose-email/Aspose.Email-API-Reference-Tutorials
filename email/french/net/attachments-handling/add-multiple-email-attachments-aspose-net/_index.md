@@ -12,8 +12,6 @@
 
 Dans le monde numérique actuel, l'envoi d'e-mails avec pièces jointes est une tâche courante, qu'il s'agisse de partager des documents, des images ou des feuilles de calcul. Cependant, joindre manuellement chaque fichier peut s'avérer fastidieux et source d'erreurs. Ce guide complet vous explique comment optimiser ce processus grâce à Aspose.Email pour .NET, une puissante bibliothèque qui simplifie la gestion des e-mails.
 
-**Mots-clés:** Aspose.Email .NET, ajout de plusieurs pièces jointes
-
 ### Ce que vous apprendrez
 - Comment configurer votre environnement avec Aspose.Email pour .NET.
 - Instructions étape par étape sur l’ajout de plusieurs pièces jointes à un message électronique.

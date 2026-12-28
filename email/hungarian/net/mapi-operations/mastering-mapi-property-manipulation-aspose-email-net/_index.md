@@ -221,8 +221,3 @@ A MAPI tulajdonságok manipulálásakor a teljesítmény optimalizálása érdek
 Az Aspose.Email .NET MAPI tulajdonságkezelésének elsajátításával jelentősen javíthatja e-mail-kezelési munkafolyamatait. Ez az útmutató gyakorlati példákat és alkalmazásokat tartalmaz, amelyek segítenek az indulásban. További felfedezéshez érdemes lehet különböző tulajdonságtípusokkal és forgatókönyvekkel kísérletezni.
 
 Ne feledd, a hatékony e-mail-kezelés kulcsa a rendelkezésedre álló eszközök megértése és stratégiai alkalmazása.
-
-## Kulcsszóajánlások
-- "Aspose.Email .NET"
-- "MAPI tulajdonságok manipulálása"
-- "E-mail kezelés optimalizálása"

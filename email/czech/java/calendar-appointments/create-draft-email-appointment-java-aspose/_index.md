@@ -68,8 +68,6 @@ weight: 1
 ## Úvod
 Pokud potřebujete **generovat ics soubor v Javě** a automatizovat koncepty schůzek v Outlooku, jste na správném místě. Tento tutoriál vás provede vytvořením standardně kompatibilního ICS souboru, jeho připojením k konceptu .msg a uložením všeho pomocí Aspose.Email pro Java. Na konci budete mít kompletní end‑to‑end tok — od instalace Maven závislosti až po připravený koncept žádosti o schůzku připravený k odeslání.
 
-**Klíčová slova:** Aspose.Email Java, Draft Email Appointment, Java Programming
-
 V tomto průvodci se budeme věnovat:
 - Nastavení prostředí s Aspose.Email (včetně Maven závislosti aspose email)
 - Psání kódu pro vytvoření a **uložení konceptu Outlook msg** souborů

@@ -235,8 +235,3 @@ Para um desempenho ideal ao usar o Aspose.Email:
 - Certifique-se de que sua conexão de rede esteja estável para uma comunicação IMAP consistente.
 - Limite o número de operações simultâneas para evitar sobrecarga do servidor e melhorar os tempos de resposta.
 - Armazene em cache os dados acessados com frequência quando apropriado, reduzindo solicitações repetitivas ao servidor.
-
-### Recomendações de palavras-chave
-- "Operações IMAP em Java"
-- "Aspose.Email para Java"
-- "Gerenciamento de e-mail Java"

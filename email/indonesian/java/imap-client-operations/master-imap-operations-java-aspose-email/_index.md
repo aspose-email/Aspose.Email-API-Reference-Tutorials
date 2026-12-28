@@ -235,8 +235,3 @@ Untuk kinerja optimal saat menggunakan Aspose.Email:
 - Pastikan koneksi jaringan Anda stabil untuk komunikasi IMAP yang konsisten.
 - Batasi jumlah operasi simultan untuk mencegah kelebihan beban server dan meningkatkan waktu respons.
 - Cache data yang sering diakses bila diperlukan, mengurangi permintaan server yang berulang.
-
-### Rekomendasi Kata Kunci
-- “Operasi IMAP di Java”
-- "Aspose.Email untuk Java"
-- "Manajemen Email Java"

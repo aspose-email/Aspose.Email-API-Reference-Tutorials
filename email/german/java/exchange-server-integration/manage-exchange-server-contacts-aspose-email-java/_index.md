@@ -255,9 +255,3 @@ Implementieren Sie eine benutzerdefinierte Validierungslogik oder verwenden Sie 
 - [Kostenlose Testversion](https://releases.aspose.com/email/java/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email) 
-
-## Keyword-Empfehlungen
-
-- „Exchange Server-Kontakte verwalten“
-- „Aspose.Email Java-Bibliothek“
-- "Exchange Server Integration"

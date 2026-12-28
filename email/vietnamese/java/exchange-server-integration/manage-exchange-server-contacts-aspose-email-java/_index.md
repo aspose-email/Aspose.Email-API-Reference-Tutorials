@@ -255,9 +255,3 @@ Triển khai logic xác thực tùy chỉnh hoặc sử dụng thư viện của
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email) 
-
-## Khuyến nghị từ khóa
-
-- "Quản lý danh bạ máy chủ Exchange"
-- "Thư viện Java Aspose.Email"
-- "Tích hợp máy chủ Exchange"

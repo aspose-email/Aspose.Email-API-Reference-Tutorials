@@ -12,8 +12,6 @@
 
 Chcete zefektivnit svou e-mailovou komunikaci automatizací vytváření odpovědí? S Aspose.Email pro .NET můžete tento proces bez námahy automatizovat. Tento tutoriál vás provede vytvářením a ukládáním odpovědí z existujících e-mailů MAPI pomocí komplexních funkcí Aspose.Email.
 
-**Klíčová slova:** Aspose.Email pro .NET, automatizace e-mailů, odpověď na zprávu, MAPI
-
 ### Co se naučíte:
 - Nastavení a používání Aspose.Email pro .NET
 - Vytvoření odpovědi z existujícího e-mailu

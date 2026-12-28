@@ -11,9 +11,6 @@
 ## Introduktion
 Att hantera e-postdata effektivt är avgörande i dagens digitala värld, särskilt när man hanterar stora volymer e-postmeddelanden som lagras i Outlook PST-filer. Men tänk om du kunde effektivisera processen programmatiskt? Den här handledningen guidar dig genom att skapa en ny PST-fil och lägga till undermappar med Aspose.Email för .NET API – vilket gör dina e-posthanteringsuppgifter sömlösa och automatiserade.
 
-**Primärt nyckelord:** Aspose.Email .NET
-**Sekundära sökord:** Skapa PST, Lägg till undermappar, Outlook-hantering
-
 ### Vad du kommer att lära dig:
 - Hur man skapar en ny PST-fil med Unicode-format
 - Lägga till undermappar som "Inkorg" eller "Skickade objekt" i en befintlig PST-fil

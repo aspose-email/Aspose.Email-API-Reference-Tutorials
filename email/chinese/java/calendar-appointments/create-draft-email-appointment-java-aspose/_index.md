@@ -64,8 +64,6 @@ weight: 1
 ## 介绍
 如果您需要 **生成 ics 文件 java** 并自动化 Outlook 会议草稿，您来对地方了。本教程将手把手教您创建符合标准的 ICS 文件，将其附加到草稿 .msg 中，并使用 Aspose.Email for Java 保存所有内容。完成后，您将拥有完整的端到端流程——从 Maven 依赖安装到可发送的草稿约会请求。
 
-**关键字：** Aspose.Email Java、草稿邮件约会、Java 编程
-
 本指南将涵盖：
 - 使用 Aspose.Email 设置环境（包括 Maven 依赖 aspose email）
 - 编写代码创建并 **保存草稿 Outlook msg** 文件

@@ -12,8 +12,6 @@
 
 Skuteczne zarządzanie kalendarzami i spotkaniami jest niezbędne w dzisiejszym dynamicznym świecie biznesu. Niezależnie od tego, czy organizujesz spotkania, śledzisz wydarzenia czy planujesz swój harmonogram, posiadanie dobrze zorganizowanego systemu może zaoszczędzić czas i zapobiec przegapionym okazjom. Ten przewodnik przeprowadzi Cię przez proces tworzenia spotkań kalendarza MAPI i dodawania ich do nowych plików PST przy użyciu Aspose.Email dla .NET — solidnej biblioteki do zarządzania wiadomościami e-mail i powiązanymi formatami danych.
 
-**Słowa kluczowe:** Aspose.Email dla .NET, kalendarz MAPI, zarządzanie plikami PST
-
 ### Czego się nauczysz:
 - Konfigurowanie środowiska Aspose.Email
 - Tworzenie terminów kalendarza MAPI programowo

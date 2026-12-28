@@ -70,8 +70,6 @@ weight: 1
 ## Wprowadzenie
 Jeśli potrzebujesz **generować plik ics w Javie** i zautomatyzować szkice spotkań Outlook, jesteś we właściwym miejscu. Ten samouczek przeprowadzi Cię przez tworzenie zgodnego ze standardem ICS, dołączanie go do szkicu .msg oraz zapisywanie wszystkiego przy użyciu Aspose.Email dla Javy. Po zakończeniu będziesz mieć kompletny przepływ od instalacji zależności Maven po gotowy do wysyłki szkic żądania spotkania.
 
-**Słowa kluczowe:** Aspose.Email Java, Szkic wiadomości spotkania, Programowanie w Javie
-
 W tym przewodniku omówimy:
 - Konfigurację środowiska z Aspose.Email (w tym zależność Maven aspose email)
 - Pisanie kodu do tworzenia i **zapisywania szkiców wiadomości Outlook msg** plików

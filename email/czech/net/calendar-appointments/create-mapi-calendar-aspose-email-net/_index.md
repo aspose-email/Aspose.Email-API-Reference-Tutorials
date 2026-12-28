@@ -12,8 +12,6 @@
 
 Efektivní správa kalendářů a schůzek je v dnešním rychle se měnícím obchodním světě nezbytná. Ať už organizujete schůzky, sledujete události nebo plánujete svůj rozvrh, dobře organizovaný systém vám může ušetřit čas a zabránit promarněným příležitostem. Tato příručka vás provede vytvářením schůzek v kalendáři MAPI a jejich přidáváním do nových souborů PST pomocí Aspose.Email pro .NET – robustní knihovny pro správu e-mailových zpráv a souvisejících datových formátů.
 
-**Klíčová slova:** Aspose.Email pro .NET, kalendář MAPI, správu souborů PST
-
 ### Co se naučíte:
 - Nastavení prostředí Aspose.Email
 - Programové vytváření schůzek v kalendáři MAPI

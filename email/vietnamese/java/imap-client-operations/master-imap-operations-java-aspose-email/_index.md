@@ -235,8 +235,3 @@ Sau đây là một số tình huống thực tế mà bạn có thể áp dụn
 - Đảm bảo kết nối mạng của bạn ổn định để có thể giao tiếp IMAP liên tục.
 - Giới hạn số lượng hoạt động đồng thời để tránh quá tải máy chủ và cải thiện thời gian phản hồi.
 - Lưu trữ dữ liệu thường xuyên truy cập khi cần thiết, giảm các yêu cầu máy chủ lặp lại.
-
-### Khuyến nghị từ khóa
-- "Hoạt động IMAP trong Java"
-- "Aspose.Email cho Java"
-- "Quản lý Email Java"

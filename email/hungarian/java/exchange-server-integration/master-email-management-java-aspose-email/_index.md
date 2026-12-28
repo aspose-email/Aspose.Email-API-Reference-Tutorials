@@ -219,5 +219,3 @@ public class SaveAsMHTM {
 
 ### Következtetés
 Ebben az útmutatóban azt vizsgáltuk meg, hogyan kezelheti hatékonyan az olyan e-mail formátumokat, mint az EML és az MSG az Aspose.Email for Java használatával. Áttekintettük az e-mailek betöltését és mentését a kritikus funkciók, például a mellékletek és az eredeti határok megőrzése mellett, a formátumok közötti konvertálást, sőt az üzenetek MHTML formátumban történő renderelését is webes megtekintéshez. Ezeket a lépéseket követve zökkenőmentesen integrálhatja a fejlett e-mail-kezelési funkciókat Java-alkalmazásaiba.
-
-**Kulcsszóajánlások**: "Aspose.Email Java-ban", "EML-ből MSG-be konvertálás", "E-mail fájlkezelés Java-ban"

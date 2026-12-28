@@ -12,9 +12,6 @@
 
 Hledáte způsoby, jak bezproblémově integrovat e-mailové funkce do svých .NET aplikací? Ať už automatizujete odesílání e-mailů nebo spravujete komunikační pracovní postupy, efektivní zpracování e-mailů může ušetřit čas a snížit počet chyb. Tato komplexní příručka vám ukáže, jak načítat a odesílat e-mailové zprávy ve formátu EML s Aspose.Email pro .NET.
 
-**Primární klíčové slovo:** Aspose.Email .NET  
-**Sekundární klíčová slova:** Automatizace e-mailů, konfigurace SMTP klienta, vývoj v .NET
-
 ### Co se naučíte:
 - Jak načíst e-mailovou zprávu ze souboru EML
 - Konfigurace SMTP klienta pro odesílání e-mailů

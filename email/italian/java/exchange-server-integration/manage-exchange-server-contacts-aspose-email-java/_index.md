@@ -255,9 +255,3 @@ Implementare una logica di convalida personalizzata o utilizzare librerie di ter
 - [Versione di prova gratuita](https://releases.aspose.com/email/java/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email) 
-
-## Consigli per le parole chiave
-
-- "Gestisci i contatti di Exchange Server"
-- Libreria Java Aspose.Email
-- "Integrazione con Exchange Server"

@@ -219,5 +219,3 @@ public class SaveAsMHTM {
 
 ### Závěr
 této příručce jsme prozkoumali, jak efektivně spravovat e-mailové formáty, jako jsou EML a MSG, pomocí Aspose.Email pro Javu. Probrali jsme načítání a ukládání e-mailů se zachováním důležitých funkcí, jako jsou přílohy a původní ohraničení, převod mezi formáty a dokonce i vykreslování zpráv ve formátu MHTML pro prohlížení na webu. Dodržením těchto kroků můžete bezproblémově integrovat pokročilé funkce správy e-mailů do svých aplikací v Javě.
-
-**Doporučení klíčových slov**„Aspose.Email pro Javu“, „Převod EML do MSG“, „Správa e-mailových souborů v Javě“

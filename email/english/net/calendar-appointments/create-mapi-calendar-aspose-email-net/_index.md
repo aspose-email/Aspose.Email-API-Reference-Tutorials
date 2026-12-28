@@ -17,8 +17,6 @@ keywords:
 
 Efficiently managing calendars and appointments is essential in today's fast-paced business world. Whether you're organizing meetings, tracking events, or planning your schedule, having a well-organized system can save time and prevent missed opportunities. This guide will walk you through creating MAPI calendar appointments and adding them to new PST files using Aspose.Email for .NET—a robust library for managing email messages and related data formats.
 
-**Keywords:** Aspose.Email for .NET, MAPI Calendar, PST File Management
-
 ### What You'll Learn:
 - Setting up the Aspose.Email environment
 - Creating MAPI calendar appointments programmatically

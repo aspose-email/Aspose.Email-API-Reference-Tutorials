@@ -11,9 +11,6 @@
 ## Zavedení
 Efektivní správa e-mailových dat je v dnešním digitálním světě klíčová, zejména při práci s velkým množstvím e-mailů uložených v souborech PST aplikace Outlook. Co kdybyste ale tento proces mohli programově zjednodušit? Tento tutoriál vás provede vytvořením nového souboru PST a přidáním podsložek pomocí rozhraní Aspose.Email pro .NET API, čímž se vaše úkoly správy e-mailů stanou bezproblémovými a automatizovanými.
 
-**Primární klíčové slovo:** Aspose.Email .NET
-**Sekundární klíčová slova:** Vytvoření PST, přidání podsložek, správa Outlooku
-
 ### Co se naučíte:
 - Jak vytvořit nový soubor PST s formátem Unicode
 - Přidání podsložek, jako je „Doručená pošta“ nebo „Odeslaná pošta“, v rámci existujícího PST souboru

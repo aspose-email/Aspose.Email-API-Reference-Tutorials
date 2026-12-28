@@ -64,8 +64,6 @@ weight: 1
 ## 介紹
 如果您需要 **generate ics file java** 並自動化 Outlook 會議草稿，您來對地方了。本教學將帶您一步步建立符合標準的 ICS 檔案、將其附加至草稿 .msg，並使用 Aspose.Email for Java 儲存。完成後，您將擁有完整的端對端流程——從 Maven 依賴安裝到可直接發送的草稿會議請求。
 
-**Keywords:** Aspose.Email Java, Draft Email Appointment, Java Programming
-
 在本指南中，我們將說明：
 - 使用 Aspose.Email 設定開發環境（包含 Maven dependency aspose email）
 - 撰寫程式碼以建立並 **save draft Outlook msg** 檔案

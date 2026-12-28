@@ -251,9 +251,3 @@ try {
 - [Бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email) 
-
-## Рекомендации по ключевым словам
-
-- «Управление контактами сервера Exchange»
-- «Библиотека Java Aspose.Email»
-- «Интеграция с сервером Exchange»

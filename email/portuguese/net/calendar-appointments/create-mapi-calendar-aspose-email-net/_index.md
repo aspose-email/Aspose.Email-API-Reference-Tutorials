@@ -12,8 +12,6 @@
 
 Gerenciar calendários e compromissos com eficiência é essencial no mundo empresarial acelerado de hoje. Seja organizando reuniões, acompanhando eventos ou planejando sua agenda, ter um sistema bem organizado pode economizar tempo e evitar oportunidades perdidas. Este guia o orientará na criação de compromissos de calendário MAPI e na adição deles a novos arquivos PST usando o Aspose.Email para .NET — uma biblioteca robusta para gerenciar mensagens de e-mail e formatos de dados relacionados.
 
-**Palavras-chave:** Aspose.Email para .NET, calendário MAPI, gerenciamento de arquivos PST
-
 ### O que você aprenderá:
 - Configurando o ambiente Aspose.Email
 - Criação de compromissos de calendário MAPI programaticamente

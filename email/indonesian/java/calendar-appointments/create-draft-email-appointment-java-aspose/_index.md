@@ -68,8 +68,6 @@ weight: 1
 ## Pendahuluan
 Jika Anda perlu **generate ics file java** dan mengotomatisasi draf pertemuan Outlook, Anda berada di tempat yang tepat. Tutorial ini memandu Anda membuat file ICS yang sesuai standar, melampirkannya ke draf .msg, dan menyimpan semuanya dengan Aspose.Email untuk Java. Pada akhir tutorial Anda akan memiliki alur lengkap end‑to‑end—dari instalasi dependensi Maven hingga permintaan draf janji yang siap dikirim.
 
-**Kata Kunci:** Aspose.Email Java, Draft Email Appointment, Java Programming
-
 Dalam panduan ini, kita akan membahas:
 - Menyiapkan lingkungan Anda dengan Aspose.Email (termasuk dependensi Maven aspose email)
 - Menulis kode untuk membuat dan **save draft Outlook msg** file

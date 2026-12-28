@@ -12,8 +12,6 @@
 
 Efficiënt beheer van agenda's en afspraken is essentieel in de snelle zakenwereld van vandaag. Of u nu vergaderingen organiseert, evenementen bijhoudt of uw planning maakt, een goed georganiseerd systeem bespaart tijd en voorkomt gemiste kansen. Deze handleiding begeleidt u bij het maken van MAPI-agenda-afspraken en het toevoegen ervan aan nieuwe PST-bestanden met Aspose.Email voor .NET, een robuuste bibliotheek voor het beheren van e-mailberichten en bijbehorende gegevensformaten.
 
-**Trefwoorden:** Aspose.Email voor .NET, MAPI-agenda, PST-bestandsbeheer
-
 ### Wat je leert:
 - De Aspose.Email-omgeving instellen
 - MAPI-agenda-afspraken programmatisch aanmaken

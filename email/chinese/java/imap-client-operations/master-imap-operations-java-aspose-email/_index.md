@@ -235,8 +235,3 @@ public class DeleteFolder {
 - 确保您的网络连接稳定，以实现一致的 IMAP 通信。
 - 限制同时操作的数量，以防止服务器过载并提高响应时间。
 - 在适当的时候缓存经常访问的数据，减少重复的服务器请求。
-
-### 关键词推荐
-- “Java 中的 IMAP 操作”
-- “Aspose.Email for Java”
-- 《Java电子邮件管理》

@@ -219,5 +219,3 @@ public class SaveAsMHTM {
 
 ### Phần kết luận
 Trong hướng dẫn này, chúng tôi đã khám phá cách quản lý hiệu quả các định dạng email như EML và MSG bằng Aspose.Email for Java. Chúng tôi đã đề cập đến việc tải và lưu email trong khi vẫn giữ nguyên các tính năng quan trọng như tệp đính kèm và ranh giới gốc, chuyển đổi giữa các định dạng và thậm chí hiển thị tin nhắn ở định dạng MHTML để xem trên web. Bằng cách làm theo các bước này, bạn có thể tích hợp liền mạch các khả năng quản lý email nâng cao vào các ứng dụng Java của mình.
-
-**Khuyến nghị từ khóa**: "Aspose.Email cho Java", "Chuyển đổi EML sang MSG", "Quản lý tệp email trong Java"

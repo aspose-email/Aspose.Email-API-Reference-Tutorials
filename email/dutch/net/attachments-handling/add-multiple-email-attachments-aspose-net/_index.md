@@ -12,8 +12,6 @@
 
 In de digitale wereld van vandaag is het versturen van e-mails met bijlagen een veelvoorkomende taak, of het nu gaat om het delen van documenten, afbeeldingen of spreadsheets. Het handmatig toevoegen van elk bestand kan echter omslachtig en foutgevoelig zijn. Deze uitgebreide handleiding laat zien hoe u dit proces kunt stroomlijnen met Aspose.Email voor .NET, een krachtige bibliotheek die e-mailverwerking vereenvoudigt.
 
-**Trefwoorden:** Aspose.Email .NET, meerdere bijlagen toevoegen
-
 ### Wat je zult leren
 - Hoe u uw omgeving instelt met Aspose.Email voor .NET.
 - Stapsgewijze instructies voor het toevoegen van meerdere bijlagen aan een e-mailbericht.

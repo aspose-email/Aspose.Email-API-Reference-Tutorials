@@ -221,8 +221,3 @@ Při manipulaci s vlastnostmi MAPI zvažte pro optimalizaci výkonu následujíc
 Zvládnutím manipulace s vlastnostmi MAPI pomocí Aspose.Email .NET můžete výrazně vylepšit své pracovní postupy správy e-mailů. Tato příručka poskytuje praktické příklady a aplikace, které vám pomohou začít. Pro další zkoumání zvažte experimentování s různými typy vlastností a scénáři.
 
 Nezapomeňte, že klíčem k efektivní správě e-mailů je pochopení nástrojů, které máte k dispozici, a jejich strategické používání.
-
-## Doporučení klíčových slov
-- „Aspose.Email .NET“
-- Manipulace s vlastnostmi MAPI
-- "Optimalizace správy e-mailů"

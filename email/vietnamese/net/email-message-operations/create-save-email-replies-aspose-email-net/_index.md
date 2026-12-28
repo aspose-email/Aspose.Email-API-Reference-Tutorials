@@ -12,8 +12,6 @@
 
 Bạn có muốn hợp lý hóa giao tiếp email của mình bằng cách tự động tạo phản hồi không? Với Aspose.Email for .NET, bạn có thể tự động hóa quy trình này một cách dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và lưu tin nhắn phản hồi từ các email MAPI hiện có bằng các tính năng toàn diện của Aspose.Email.
 
-**Từ khóa:** Aspose.Email cho .NET, Tự động hóa Email, Trả lời Tin nhắn, MAPI
-
 ### Những gì bạn sẽ học được:
 - Thiết lập và sử dụng Aspose.Email cho .NET
 - Tạo tin nhắn trả lời từ email hiện có

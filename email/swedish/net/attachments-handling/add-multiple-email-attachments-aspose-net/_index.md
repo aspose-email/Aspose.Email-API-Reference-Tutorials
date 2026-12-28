@@ -12,8 +12,6 @@
 
 I dagens digitala värld är det vanligt att skicka e-postmeddelanden med bilagor – oavsett om det handlar om att dela dokument, bilder eller kalkylblad. Att manuellt bifoga varje fil kan dock vara besvärligt och felbenäget. Den här omfattande guiden visar dig hur du effektiviserar processen med Aspose.Email för .NET, ett kraftfullt bibliotek som förenklar e-posthanteringen.
 
-**Nyckelord:** Aspose.Email .NET, lägga till flera bilagor
-
 ### Vad du kommer att lära dig
 - Så här konfigurerar du din miljö med Aspose.Email för .NET.
 - Steg-för-steg-instruktioner för att lägga till flera bilagor i ett e-postmeddelande.

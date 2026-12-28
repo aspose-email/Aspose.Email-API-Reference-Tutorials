@@ -255,9 +255,3 @@ Egyéni validációs logika megvalósítása vagy harmadik féltől származó k
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email) 
-
-## Kulcsszóajánlások
-
-- "Exchange Server-kapcsolatok kezelése"
-- "Aspose.Email Java könyvtár"
-- "Exchange Server integráció"

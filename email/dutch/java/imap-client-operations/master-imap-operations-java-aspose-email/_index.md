@@ -235,8 +235,3 @@ Voor optimale prestaties tijdens het gebruik van Aspose.E-mail:
 - Zorg ervoor dat uw netwerkverbinding stabiel is voor consistente IMAP-communicatie.
 - Beperk het aantal gelijktijdige bewerkingen om serveroverbelasting te voorkomen en de responstijden te verbeteren.
 - Cache indien nodig regelmatig benaderde gegevens, waardoor het aantal herhaaldelijke serververzoeken wordt verminderd.
-
-### Aanbevelingen voor trefwoorden
-- "IMAP-bewerkingen in Java"
-- "Aspose.Email voor Java"
-- "Java e-mailbeheer"

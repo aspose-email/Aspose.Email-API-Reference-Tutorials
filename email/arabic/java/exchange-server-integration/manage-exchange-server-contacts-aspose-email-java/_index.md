@@ -255,9 +255,3 @@ try {
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email) 
-
-## توصيات الكلمات الرئيسية
-
-- "إدارة جهات اتصال Exchange Server"
-- "مكتبة Aspose.Email Java"
-- "تكامل خادم Exchange"

@@ -12,8 +12,6 @@
 
 您是否希望通过自动创建回复来简化电子邮件通信？使用 Aspose.Email for .NET，您可以轻松实现此过程的自动化。本教程将指导您如何使用 Aspose.Email 的全面功能，从现有的 MAPI 电子邮件创建和保存回复消息。
 
-**关键词：** Aspose.Email for .NET、电子邮件自动化、回复消息、MAPI
-
 ### 您将学到什么：
 - 设置和使用 Aspose.Email for .NET
 - 从现有电子邮件创建回复消息

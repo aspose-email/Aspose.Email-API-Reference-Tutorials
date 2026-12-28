@@ -12,8 +12,6 @@
 
 Mengelola kalender dan janji temu secara efisien sangat penting dalam dunia bisnis yang serba cepat saat ini. Baik Anda menyelenggarakan rapat, melacak acara, atau merencanakan jadwal, memiliki sistem yang terorganisasi dengan baik dapat menghemat waktu dan mencegah peluang yang terlewat. Panduan ini akan memandu Anda membuat janji temu kalender MAPI dan menambahkannya ke file PST baru menggunakan Aspose.Email for .NET—pustaka yang tangguh untuk mengelola pesan email dan format data terkait.
 
-**Kata kunci:** Aspose.Email untuk .NET, Kalender MAPI, Manajemen File PST
-
 ### Apa yang Akan Anda Pelajari:
 - Menyiapkan lingkungan Aspose.Email
 - Membuat janji temu kalender MAPI secara terprogram

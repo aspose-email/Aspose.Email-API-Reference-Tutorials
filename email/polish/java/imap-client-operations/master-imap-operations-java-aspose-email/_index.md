@@ -235,8 +235,3 @@ Aby uzyskać optymalną wydajność podczas korzystania z Aspose.Email:
 - Upewnij się, że Twoje połączenie sieciowe jest stabilne, by zapewnić spójną komunikację IMAP.
 - Ogranicz liczbę jednoczesnych operacji, aby zapobiec przeciążeniu serwera i skrócić czas reakcji.
 - razie potrzeby buforuj często używane dane, redukując liczbę powtarzających się żądań do serwera.
-
-### Rekomendacje słów kluczowych
-- „Operacje IMAP w Javie”
-- „Aspose.Email dla Java”
-- „Zarządzanie pocztą elektroniczną Java”

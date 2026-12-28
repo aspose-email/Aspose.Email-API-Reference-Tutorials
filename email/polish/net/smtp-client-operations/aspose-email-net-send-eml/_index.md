@@ -12,9 +12,6 @@
 
 Czy chcesz płynnie zintegrować funkcje poczty e-mail ze swoimi aplikacjami .NET? Niezależnie od tego, czy automatyzujesz wysyłanie wiadomości e-mail, czy zarządzasz przepływami pracy związanymi z komunikacją, sprawne zarządzanie wiadomościami e-mail może zaoszczędzić czas i zmniejszyć liczbę błędów. Ten kompleksowy przewodnik pokaże Ci, jak ładować i wysyłać wiadomości e-mail przy użyciu formatu EML z Aspose.Email dla .NET.
 
-**Główne słowo kluczowe:** Aspose.Email .NET  
-**Słowa kluczowe drugorzędne:** Automatyzacja poczty e-mail, konfiguracja klienta SMTP, rozwój .NET
-
 ### Czego się nauczysz:
 - Jak załadować wiadomość e-mail z pliku EML
 - Konfigurowanie klienta SMTP do wysyłania wiadomości e-mail

@@ -255,9 +255,3 @@ Wdróż niestandardową logikę walidacji lub wykorzystaj biblioteki zewnętrzne
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email) 
-
-## Rekomendacje słów kluczowych
-
-- „Zarządzaj kontaktami serwera Exchange”
-- „Biblioteka Java Aspose.Email”
-- „Integracja z serwerem Exchange”

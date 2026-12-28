@@ -11,9 +11,6 @@
 ## Perkenalan
 Mengelola data email secara efisien sangat penting di dunia digital saat ini, terutama saat menangani sejumlah besar email yang disimpan dalam file PST Outlook. Namun, bagaimana jika Anda dapat menyederhanakan proses ini secara terprogram? Tutorial ini akan memandu Anda membuat file PST baru dan menambahkan subfolder menggunakan Aspose.Email for .NET API—yang akan membuat tugas pengelolaan email Anda lancar dan otomatis.
 
-**Kata Kunci Utama:** Aspose.Email .NET
-**Kata Kunci Sekunder:** Buat PST, Tambahkan Subfolder, Manajemen Outlook
-
 ### Apa yang Akan Anda Pelajari:
 - Cara membuat file PST baru dengan format Unicode
 - Menambahkan subfolder seperti 'Kotak Masuk' atau 'Item Terkirim' dalam PST yang ada

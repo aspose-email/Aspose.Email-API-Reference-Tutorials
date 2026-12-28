@@ -12,8 +12,6 @@
 
 Yanıtların oluşturulmasını otomatikleştirerek e-posta iletişimlerinizi kolaylaştırmak mı istiyorsunuz? Aspose.Email for .NET ile bu süreci zahmetsizce otomatikleştirebilirsiniz. Bu eğitim, Aspose.Email'in kapsamlı özelliklerini kullanarak mevcut MAPI e-postalarından yanıt mesajları oluşturma ve kaydetme konusunda size rehberlik edecektir.
 
-**Anahtar kelimeler:** Aspose.Email for .NET, E-posta Otomasyonu, Yanıt Mesajı, MAPI
-
 ### Ne Öğreneceksiniz:
 - Aspose.Email for .NET'i kurma ve kullanma
 - Mevcut bir e-postadan yanıt mesajı oluşturma

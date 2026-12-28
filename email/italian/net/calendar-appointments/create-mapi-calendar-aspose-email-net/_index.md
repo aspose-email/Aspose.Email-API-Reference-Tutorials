@@ -12,8 +12,6 @@
 
 Gestire in modo efficiente calendari e appuntamenti è essenziale nel frenetico mondo aziendale odierno. Che si tratti di organizzare riunioni, monitorare eventi o pianificare la propria agenda, disporre di un sistema ben organizzato può far risparmiare tempo ed evitare di perdere opportunità. Questa guida vi guiderà nella creazione di appuntamenti del calendario MAPI e nella loro aggiunta a nuovi file PST utilizzando Aspose.Email per .NET, una solida libreria per la gestione di messaggi email e formati di dati correlati.
 
-**Parole chiave:** Aspose.Email per .NET, calendario MAPI, gestione file PST
-
 ### Cosa imparerai:
 - Impostazione dell'ambiente Aspose.Email
 - Creazione di appuntamenti del calendario MAPI a livello di programmazione

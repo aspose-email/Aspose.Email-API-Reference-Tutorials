@@ -255,9 +255,3 @@ Implemente lógica de validação personalizada ou use bibliotecas de terceiros 
 - [Versão de teste gratuita](https://releases.aspose.com/email/java/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email) 
-
-## Recomendações de palavras-chave
-
-- "Gerenciar contatos do Exchange Server"
-- "Biblioteca Java Aspose.Email"
-- "Integração do Exchange Server"

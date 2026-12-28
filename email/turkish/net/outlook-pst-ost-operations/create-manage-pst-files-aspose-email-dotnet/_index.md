@@ -11,9 +11,6 @@
 ## giriiş
 Günümüzün dijital dünyasında e-posta verilerini verimli bir şekilde yönetmek, özellikle Outlook PST dosyalarında depolanan büyük hacimli e-postalarla uğraşırken hayati önem taşır. Peki ya bu süreci programatik olarak kolaylaştırabilirseniz? Bu eğitim, Aspose.Email for .NET API'sini kullanarak yeni bir PST dosyası oluşturma ve alt klasörler ekleme konusunda size rehberlik edecek ve e-posta yönetimi görevlerinizi sorunsuz ve otomatik hale getirecektir.
 
-**Birincil Anahtar Kelime:** Aspose.E-posta .NET
-**İkincil Anahtar Sözcükler:** PST Oluşturma, Alt Klasörler Ekleme, Outlook Yönetimi
-
 ### Ne Öğreneceksiniz:
 - Unicode formatında yeni bir PST dosyası nasıl oluşturulur
 - Mevcut bir PST'ye 'Gelen Kutusu' veya 'Gönderilen Öğeler' gibi alt klasörler ekleme

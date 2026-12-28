@@ -66,8 +66,6 @@ weight: 1
 ## 소개
 **ics 파일을 Java로 생성**하고 Outlook 회의 초안을 자동화해야 한다면, 여기가 바로 적합한 곳입니다. 이 튜토리얼에서는 표준을 준수하는 ICS 파일을 만들고, 이를 초안 .msg에 첨부한 뒤 Aspose.Email for Java로 모든 것을 저장하는 과정을 안내합니다. 최종적으로 Maven 의존성 설치부터 보낼 준비가 된 초안 약속 요청까지 완전한 엔드‑투‑엔드 흐름을 갖게 됩니다.
 
-**키워드:** Aspose.Email Java, Draft Email Appointment, Java Programming
-
 이 가이드에서는 다음을 다룹니다:
 - Aspose.Email으로 환경 설정하기 (Maven 의존성 aspose email 포함)
 - 코드를 작성하여 **초안 Outlook msg** 파일을 저장하기

@@ -12,8 +12,6 @@
 
 Desideri semplificare le tue comunicazioni email automatizzando la creazione delle risposte? Con Aspose.Email per .NET, puoi automatizzare questo processo senza sforzo. Questo tutorial ti guiderà nella creazione e nel salvataggio di messaggi di risposta da email MAPI esistenti utilizzando le funzionalità complete di Aspose.Email.
 
-**Parole chiave:** Aspose.Email per .NET, automazione e-mail, messaggio di risposta, MAPI
-
 ### Cosa imparerai:
 - Configurazione e utilizzo di Aspose.Email per .NET
 - Creazione di un messaggio di risposta da un'email esistente

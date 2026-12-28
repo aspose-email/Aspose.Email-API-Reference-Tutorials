@@ -235,8 +235,3 @@ Az Aspose.Email használata közbeni optimális teljesítmény érdekében:
 - Győződjön meg arról, hogy a hálózati kapcsolata stabil a folyamatos IMAP-kommunikáció érdekében.
 - Korlátozza az egyidejű műveletek számát a szerver túlterhelésének elkerülése és a válaszidők javítása érdekében.
 - gyorsítótár gyakran használt adatokat, amikor szükséges volt, így csökkentve az ismétlődő szerverkéréseket.
-
-### Kulcsszóajánlások
-- "IMAP műveletek Java nyelven"
-- "Aspose.Email Java-hoz"
-- "Java e-mail kezelés"

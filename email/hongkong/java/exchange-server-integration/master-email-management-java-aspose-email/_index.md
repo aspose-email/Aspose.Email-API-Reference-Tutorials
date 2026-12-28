@@ -219,5 +219,3 @@ public class SaveAsMHTM {
 
 ### 結論
 在本指南中，我們探討如何使用 Aspose.Email for Java 高效管理 EML 和 MSG 等電子郵件格式。我們介紹如何在保留附件和原始邊界等關鍵功能的情況下載入和儲存電子郵件，如何在不同格式之間進行轉換，甚至將郵件渲染為 MHTML 格式以供 Web 查看。按照這些步驟，您可以將進階電子郵件管理功能無縫整合到您的 Java 應用程式中。
-
-**關鍵字推薦**：“Aspose.Email for Java”，“EML 到 MSG 的轉換”，“Java 中的電子郵件文件管理”

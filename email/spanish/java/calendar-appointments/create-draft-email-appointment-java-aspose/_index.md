@@ -68,8 +68,6 @@ weight: 1
 ## Introducción
 Si necesitas **generate ics file java** y automatizar borradores de reuniones de Outlook, estás en el lugar correcto. Este tutorial te guía a través de la creación de un archivo ICS compatible con los estándares, adjuntándolo a un borrador .msg, y guardando todo con Aspose.Email para Java. Al final tendrás un flujo completo de extremo a extremo—desde la instalación de la dependencia Maven hasta una solicitud de cita borrador lista para enviar.
 
-**Palabras clave:** Aspose.Email Java, Draft Email Appointment, Java Programming
-
 En esta guía, cubriremos:
 - Configurar tu entorno con Aspose.Email (incluyendo la dependencia Maven aspose email)
 - Escribir código para crear y **save draft Outlook msg** archivos

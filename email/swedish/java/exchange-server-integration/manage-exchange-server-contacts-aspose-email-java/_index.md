@@ -255,9 +255,3 @@ Implementera anpassad valideringslogik eller använd tredjepartsbibliotek för f
 - [Gratis provversion](https://releases.aspose.com/email/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email) 
-
-## Nyckelordsrekommendationer
-
-- "Hantera Exchange Server-kontakter"
-- "Aspose.Email Java-bibliotek"
-- "Exchange Server-integration"

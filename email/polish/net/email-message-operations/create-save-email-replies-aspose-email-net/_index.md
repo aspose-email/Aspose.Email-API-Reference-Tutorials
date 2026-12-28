@@ -12,8 +12,6 @@
 
 Czy chcesz usprawnić komunikację e-mailową, automatyzując tworzenie odpowiedzi? Dzięki Aspose.Email dla .NET możesz zautomatyzować ten proces bez wysiłku. Ten samouczek przeprowadzi Cię przez proces tworzenia i zapisywania odpowiedzi z istniejących wiadomości e-mail MAPI przy użyciu kompleksowych funkcji Aspose.Email.
 
-**Słowa kluczowe:** Aspose.Email dla .NET, automatyzacja poczty e-mail, wiadomość zwrotna, MAPI
-
 ### Czego się nauczysz:
 - Konfigurowanie i używanie Aspose.Email dla .NET
 - Tworzenie odpowiedzi na istniejącą wiadomość e-mail

@@ -17,8 +17,6 @@ keywords:
 
 In today's digital world, sending emails with attachments is a common task—be it sharing documents, images, or spreadsheets. However, manually attaching each file can be cumbersome and error-prone. This comprehensive guide will show you how to streamline this process using Aspose.Email for .NET, a powerful library that simplifies email handling.
 
-**Keywords:** Aspose.Email .NET, adding multiple attachments
-
 ### What You'll Learn
 - How to set up your environment with Aspose.Email for .NET.
 - Step-by-step instructions on adding multiple attachments to an email message.

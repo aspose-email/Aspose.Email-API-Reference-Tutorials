@@ -255,9 +255,3 @@ Aspose.Email の更新メソッドを利用する定期的なスクリプトを�
 - [無料試用版](https://releases.aspose.com/email/java/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email) 
-
-## キーワードの推奨事項
-
-- 「Exchange Server の連絡先の管理」
-- 「Aspose.Email Java ライブラリ」
-- 「Exchange Server統合」

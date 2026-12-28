@@ -12,8 +12,6 @@
 
 Nel mondo digitale odierno, inviare email con allegati è un'attività comune, che si tratti di condividere documenti, immagini o fogli di calcolo. Tuttavia, allegare manualmente ogni file può essere macchinoso e soggetto a errori. Questa guida completa vi mostrerà come semplificare questo processo utilizzando Aspose.Email per .NET, una potente libreria che semplifica la gestione delle email.
 
-**Parole chiave:** Aspose.Email .NET, aggiunta di più allegati
-
 ### Cosa imparerai
 - Come configurare il tuo ambiente con Aspose.Email per .NET.
 - Istruzioni dettagliate su come aggiungere più allegati a un messaggio di posta elettronica.

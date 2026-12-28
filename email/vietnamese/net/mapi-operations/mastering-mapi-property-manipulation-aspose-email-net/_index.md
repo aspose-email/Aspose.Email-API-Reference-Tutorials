@@ -221,8 +221,3 @@ Khi thao tác các thuộc tính MAPI, hãy cân nhắc những điều sau đ�
 Bằng cách thành thạo thao tác thuộc tính MAPI với Aspose.Email .NET, bạn có thể cải thiện đáng kể quy trình quản lý email của mình. Hướng dẫn này cung cấp các ví dụ và ứng dụng thực tế để giúp bạn bắt đầu. Để khám phá thêm, hãy cân nhắc thử nghiệm với các loại thuộc tính và kịch bản khác nhau.
 
 Hãy nhớ rằng, chìa khóa để quản lý email hiệu quả là hiểu các công cụ bạn có và áp dụng chúng một cách chiến lược.
-
-## Khuyến nghị từ khóa
-- "Aspose.Email .NET"
-- "Điều khiển thuộc tính MAPI"
-- "Tối ưu hóa quản lý email"

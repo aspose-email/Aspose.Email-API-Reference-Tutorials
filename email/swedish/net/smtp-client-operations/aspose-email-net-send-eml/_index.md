@@ -12,9 +12,6 @@
 
 Vill du sömlöst integrera e-postfunktioner i dina .NET-applikationer? Oavsett om du automatiserar e-postutskick eller hanterar kommunikationsarbetsflöden kan effektiv hantering av e-post spara tid och minska fel. Den här omfattande guiden visar dig hur du laddar och skickar e-postmeddelanden med EML-formatet med Aspose.Email för .NET.
 
-**Primärt nyckelord:** Aspose.Email .NET  
-**Sekundära sökord:** E-postautomation, konfiguration av SMTP-klienter, .NET-utveckling
-
 ### Vad du kommer att lära dig:
 - Hur man laddar ett e-postmeddelande från en EML-fil
 - Konfigurera en SMTP-klient för att skicka e-post

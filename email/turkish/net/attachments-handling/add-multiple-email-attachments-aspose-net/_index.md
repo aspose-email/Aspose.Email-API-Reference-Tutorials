@@ -12,8 +12,6 @@
 
 Günümüzün dijital dünyasında, ekleri olan e-postalar göndermek yaygın bir görevdir; ister belge, ister resim veya elektronik tablo paylaşımı olsun. Ancak, her dosyayı manuel olarak eklemek zahmetli ve hataya açık olabilir. Bu kapsamlı kılavuz, e-posta işlemeyi basitleştiren güçlü bir kitaplık olan Aspose.Email for .NET'i kullanarak bu süreci nasıl kolaylaştıracağınızı gösterecektir.
 
-**Anahtar kelimeler:** Aspose.Email .NET, birden fazla ek ekleme
-
 ### Ne Öğreneceksiniz
 - Aspose.Email for .NET ile ortamınızı nasıl kurarsınız.
 - Bir e-posta mesajına birden fazla ek eklemeye ilişkin adım adım talimatlar.

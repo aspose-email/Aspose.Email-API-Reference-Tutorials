@@ -12,9 +12,6 @@
 
 Szeretnéd zökkenőmentesen integrálni az e-mail funkciókat .NET alkalmazásaidba? Akár az e-mailek küldését automatizálod, akár a kommunikációs munkafolyamatokat kezeled, az e-mailek hatékony kezelése időt takaríthat meg és csökkentheti a hibákat. Ez az átfogó útmutató bemutatja, hogyan tölthetsz be és küldhetsz e-mail üzeneteket EML formátumban az Aspose.Email for .NET segítségével.
 
-**Elsődleges kulcsszó:** Aspose.Email .NET  
-**Másodlagos kulcsszavak:** E-mail automatizálás, SMTP kliens konfiguráció, .NET fejlesztés
-
 ### Amit tanulni fogsz:
 - Hogyan töltsünk be egy e-mailt egy EML fájlból
 - SMTP kliens konfigurálása e-mailek küldéséhez

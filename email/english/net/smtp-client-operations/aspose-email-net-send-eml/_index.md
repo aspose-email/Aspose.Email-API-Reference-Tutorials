@@ -17,9 +17,6 @@ keywords:
 
 Are you looking to seamlessly integrate email functionalities into your .NET applications? Whether you're automating email dispatches or managing communication workflows, handling emails efficiently can save time and reduce errors. This comprehensive guide will show you how to load and send email messages using the EML format with Aspose.Email for .NET.
 
-**Primary Keyword:** Aspose.Email .NET  
-**Secondary Keywords:** Email automation, SMTP client configuration, .NET development
-
 ### What You'll Learn:
 - How to load an email message from an EML file
 - Configuring an SMTP client for sending emails

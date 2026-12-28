@@ -12,8 +12,6 @@
 
 Di dunia digital saat ini, mengirim email dengan lampiran merupakan tugas yang umum—baik itu berbagi dokumen, gambar, atau spreadsheet. Namun, melampirkan setiap file secara manual dapat merepotkan dan rawan kesalahan. Panduan lengkap ini akan menunjukkan kepada Anda cara menyederhanakan proses ini menggunakan Aspose.Email for .NET, pustaka canggih yang menyederhanakan penanganan email.
 
-**Kata kunci:** Aspose.Email .NET, menambahkan beberapa lampiran
-
 ### Apa yang Akan Anda Pelajari
 - Cara mengatur lingkungan Anda dengan Aspose.Email untuk .NET.
 - Petunjuk langkah demi langkah tentang cara menambahkan beberapa lampiran ke pesan email.

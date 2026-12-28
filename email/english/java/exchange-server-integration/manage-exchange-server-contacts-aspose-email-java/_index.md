@@ -260,9 +260,3 @@ Implement custom validation logic or use third-party libraries for pre-validatio
 - [Free Trial Version](https://releases.aspose.com/email/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email) 
-
-## Keyword Recommendations
-
-- "Manage Exchange Server Contacts"
-- "Aspose.Email Java Library"
-- "Exchange Server Integration"

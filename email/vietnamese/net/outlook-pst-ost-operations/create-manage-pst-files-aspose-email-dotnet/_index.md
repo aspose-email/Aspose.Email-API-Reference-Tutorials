@@ -11,9 +11,6 @@
 ## Giới thiệu
 Quản lý dữ liệu email hiệu quả là điều tối quan trọng trong thế giới kỹ thuật số ngày nay, đặc biệt là khi xử lý khối lượng lớn email được lưu trữ trong các tệp Outlook PST. Nhưng nếu bạn có thể sắp xếp hợp lý quy trình này theo chương trình thì sao? Hướng dẫn này sẽ hướng dẫn bạn cách tạo tệp PST mới và thêm các thư mục con bằng Aspose.Email cho API .NET—giúp các tác vụ quản lý email của bạn trở nên liền mạch và tự động.
 
-**Từ khóa chính:** Aspose.Email .NET
-**Từ khóa phụ:** Tạo PST, Thêm Thư mục con, Quản lý Outlook
-
 ### Những gì bạn sẽ học được:
 - Cách tạo tệp PST mới với định dạng Unicode
 - Thêm các thư mục con như 'Hộp thư đến' hoặc 'Mục đã gửi' trong PST hiện có

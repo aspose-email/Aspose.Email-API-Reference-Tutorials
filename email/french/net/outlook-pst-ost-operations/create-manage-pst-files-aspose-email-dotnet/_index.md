@@ -11,9 +11,6 @@
 ## Introduction
 Gérer efficacement les données de messagerie est crucial dans le monde numérique actuel, notamment lorsqu'il s'agit de traiter d'importants volumes d'e-mails stockés dans des fichiers PST Outlook. Et si vous pouviez simplifier ce processus par programmation ? Ce tutoriel vous guidera dans la création d'un fichier PST et l'ajout de sous-dossiers à l'aide de l'API Aspose.Email pour .NET, rendant ainsi vos tâches de gestion des e-mails fluides et automatisées.
 
-**Mot-clé principal :** Aspose.Email .NET
-**Mots-clés secondaires :** Créer un PST, ajouter des sous-dossiers, gérer Outlook
-
 ### Ce que vous apprendrez :
 - Comment créer un nouveau fichier PST au format Unicode
 - Ajout de sous-dossiers tels que « Boîte de réception » ou « Éléments envoyés » dans un PST existant

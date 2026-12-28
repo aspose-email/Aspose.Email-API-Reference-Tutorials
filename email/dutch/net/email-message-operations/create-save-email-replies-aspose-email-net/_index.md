@@ -12,8 +12,6 @@
 
 Wilt u uw e-mailcommunicatie stroomlijnen door het aanmaken van antwoorden te automatiseren? Met Aspose.Email voor .NET kunt u dit proces moeiteloos automatiseren. Deze tutorial begeleidt u bij het aanmaken en opslaan van antwoordberichten vanuit bestaande MAPI-e-mails met behulp van de uitgebreide functies van Aspose.Email.
 
-**Trefwoorden:** Aspose.Email voor .NET, e-mailautomatisering, antwoordbericht, MAPI
-
 ### Wat je leert:
 - Aspose.Email voor .NET instellen en gebruiken
 - Een antwoordbericht maken vanuit een bestaand e-mailadres

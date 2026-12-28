@@ -12,9 +12,6 @@
 
 E-posta işlevlerini .NET uygulamalarınıza sorunsuz bir şekilde entegre etmek mi istiyorsunuz? İster e-posta gönderimlerini otomatikleştirin ister iletişim iş akışlarını yönetin, e-postaları verimli bir şekilde yönetmek zamandan tasarruf sağlayabilir ve hataları azaltabilir. Bu kapsamlı kılavuz, Aspose.Email for .NET ile EML biçimini kullanarak e-posta mesajlarını nasıl yükleyeceğinizi ve göndereceğinizi gösterecektir.
 
-**Birincil Anahtar Kelime:** Aspose.E-posta .NET  
-**İkincil Anahtar Sözcükler:** E-posta otomasyonu, SMTP istemci yapılandırması, .NET geliştirme
-
 ### Ne Öğreneceksiniz:
 - EML dosyasından e-posta mesajı nasıl yüklenir
 - E-posta göndermek için bir SMTP istemcisi yapılandırma

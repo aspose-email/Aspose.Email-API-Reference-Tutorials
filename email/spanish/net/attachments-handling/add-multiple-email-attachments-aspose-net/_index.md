@@ -12,8 +12,6 @@
 
 En el mundo digital actual, enviar correos electrónicos con archivos adjuntos es una tarea común, ya sea para compartir documentos, imágenes u hojas de cálculo. Sin embargo, adjuntar manualmente cada archivo puede ser engorroso y propenso a errores. Esta guía completa le mostrará cómo agilizar este proceso con Aspose.Email para .NET, una potente biblioteca que simplifica la gestión del correo electrónico.
 
-**Palabras clave:** Aspose.Email .NET, agregando múltiples archivos adjuntos
-
 ### Lo que aprenderás
 - Cómo configurar su entorno con Aspose.Email para .NET.
 - Instrucciones paso a paso sobre cómo agregar varios archivos adjuntos a un mensaje de correo electrónico.

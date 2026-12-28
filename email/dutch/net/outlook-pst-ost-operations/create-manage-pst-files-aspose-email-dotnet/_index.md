@@ -11,9 +11,6 @@
 ## Invoering
 Efficiënt e-mailbeheer is cruciaal in de digitale wereld van vandaag, vooral wanneer u te maken hebt met grote hoeveelheden e-mails die zijn opgeslagen in Outlook PST-bestanden. Maar wat als u dit proces programmatisch zou kunnen stroomlijnen? Deze tutorial begeleidt u bij het maken van een nieuw PST-bestand en het toevoegen van submappen met Aspose.Email voor .NET API, waardoor uw e-mailbeheertaken naadloos en geautomatiseerd verlopen.
 
-**Primair trefwoord:** Aspose.Email .NET
-**Secundaire trefwoorden:** PST maken, submappen toevoegen, Outlook-beheer
-
 ### Wat je leert:
 - Een nieuw PST-bestand met Unicode-indeling maken
 - Submappen toevoegen zoals 'Inbox' of 'Verzonden items' binnen een bestaande PST

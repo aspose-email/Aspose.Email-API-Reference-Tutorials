@@ -11,9 +11,6 @@
 ## Introduzione
 Gestire i dati email in modo efficiente è fondamentale nel mondo digitale odierno, soprattutto quando si gestiscono grandi volumi di email archiviate in file PST di Outlook. Ma cosa succederebbe se fosse possibile semplificare questo processo a livello di codice? Questo tutorial vi guiderà nella creazione di un nuovo file PST e nell'aggiunta di sottocartelle utilizzando l'API Aspose.Email per .NET, rendendo le vostre attività di gestione email fluide e automatizzate.
 
-**Parola chiave primaria:** Aspose.Email .NET
-**Parole chiave secondarie:** Crea PST, aggiungi sottocartelle, gestione di Outlook
-
 ### Cosa imparerai:
 - Come creare un nuovo file PST con formato Unicode
 - Aggiungere sottocartelle come "Posta in arrivo" o "Posta inviata" all'interno di un file PST esistente

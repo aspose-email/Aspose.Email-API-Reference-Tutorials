@@ -12,8 +12,6 @@
 
 Att effektivt hantera kalendrar och möten är avgörande i dagens snabba affärsvärld. Oavsett om du organiserar möten, spårar evenemang eller planerar ditt schema kan ett välorganiserat system spara tid och förhindra missade möjligheter. Den här guiden guidar dig genom att skapa MAPI-kalendermöten och lägga till dem i nya PST-filer med Aspose.Email för .NET – ett robust bibliotek för att hantera e-postmeddelanden och relaterade dataformat.
 
-**Nyckelord:** Aspose.Email för .NET, MAPI-kalender, PST-filhantering
-
 ### Vad du kommer att lära dig:
 - Konfigurera Aspose.Email-miljön
 - Skapa MAPI-kalendermöten programmatiskt

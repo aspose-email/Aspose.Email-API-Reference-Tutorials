@@ -11,9 +11,6 @@
 ## Bevezetés
 mai digitális világban kulcsfontosságú az e-mail adatok hatékony kezelése, különösen akkor, ha nagy mennyiségű, Outlook PST fájlokban tárolt e-mailről van szó. De mi lenne, ha ezt a folyamatot programozottan is egyszerűsíthetné? Ez az oktatóanyag végigvezeti Önt egy új PST fájl létrehozásán és almappák hozzáadásán az Aspose.Email for .NET API használatával – így az e-mail-kezelési feladatok zökkenőmentesek és automatizáltak lesznek.
 
-**Elsődleges kulcsszó:** Aspose.Email .NET
-**Másodlagos kulcsszavak:** PST létrehozása, almappák hozzáadása, Outlook kezelése
-
 ### Amit tanulni fogsz:
 - Hogyan hozhatok létre egy új PST fájlt Unicode formátumban
 - Almappák, például „Beérkezett üzenetek” vagy „Elküldött elemek” hozzáadása egy meglévő PST-hez

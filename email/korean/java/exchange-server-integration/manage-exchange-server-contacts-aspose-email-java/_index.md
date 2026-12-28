@@ -255,9 +255,3 @@ Aspose.Email의 업데이트 방법을 활용하는 정기적인 스크립트를
 - [무료 체험판](https://releases.aspose.com/email/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email) 
-
-## 키워드 추천
-
-- "Exchange Server 연락처 관리"
-- "Aspose.Email Java 라이브러리"
-- "Exchange 서버 통합"

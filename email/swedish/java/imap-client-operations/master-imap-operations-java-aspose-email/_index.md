@@ -235,8 +235,3 @@ För optimal prestanda vid användning av Aspose.Email:
 - Se till att din nätverksanslutning är stabil för konsekvent IMAP-kommunikation.
 - Begränsa antalet samtidiga operationer för att förhindra överbelastning av servern och förbättra svarstiderna.
 - Cachelagra data som används ofta när det är lämpligt, vilket minskar repetitiva serverförfrågningar.
-
-### Nyckelordsrekommendationer
-- "IMAP-operationer i Java"
-- "Aspose.Email för Java"
-- "Java e-posthantering"

@@ -255,9 +255,3 @@ Terapkan logika validasi khusus atau gunakan pustaka pihak ketiga untuk pra-vali
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email) 
-
-## Rekomendasi Kata Kunci
-
-- "Kelola Kontak Exchange Server"
-- "Perpustakaan Java Aspose.Email"
-- "Integrasi Server Exchange"

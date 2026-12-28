@@ -12,9 +12,6 @@
 
 Apakah Anda ingin mengintegrasikan fungsionalitas email dengan lancar ke dalam aplikasi .NET Anda? Baik Anda mengotomatiskan pengiriman email atau mengelola alur kerja komunikasi, penanganan email secara efisien dapat menghemat waktu dan mengurangi kesalahan. Panduan lengkap ini akan menunjukkan kepada Anda cara memuat dan mengirim pesan email menggunakan format EML dengan Aspose.Email untuk .NET.
 
-**Kata Kunci Utama:** Aspose.Email .NET  
-**Kata Kunci Sekunder:** Otomatisasi email, konfigurasi klien SMTP, pengembangan .NET
-
 ### Apa yang Akan Anda Pelajari:
 - Cara memuat pesan email dari file EML
 - Mengonfigurasi klien SMTP untuk mengirim email

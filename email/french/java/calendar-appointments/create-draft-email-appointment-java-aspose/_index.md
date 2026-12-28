@@ -68,8 +68,6 @@ weight: 1
 ## Introduction
 Si vous devez **generate ics file java** et automatiser les brouillons de réunions Outlook, vous êtes au bon endroit. Ce tutoriel vous guide dans la création d'un fichier ICS conforme aux normes, son attachement à un brouillon .msg, et l'enregistrement de l'ensemble avec Aspose.Email pour Java. À la fin, vous disposerez d'un flux complet de bout en bout — de l'installation de la dépendance Maven à une demande de rendez‑vous brouillon prête à être envoyée.
 
-**Mots‑clé :** Aspose.Email Java, Draft Email Appointment, Java Programming
-
 Dans ce guide, nous couvrirons :
 - Configurer votre environnement avec Aspose.Email (y compris la dépendance Maven aspose email)
 - Écrire du code pour créer et **save draft outlook msg** files

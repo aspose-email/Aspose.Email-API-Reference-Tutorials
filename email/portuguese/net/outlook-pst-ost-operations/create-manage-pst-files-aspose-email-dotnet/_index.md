@@ -11,9 +11,6 @@
 ## Introdução
 Gerenciar dados de e-mail com eficiência é crucial no mundo digital de hoje, especialmente ao lidar com grandes volumes de e-mails armazenados em arquivos PST do Outlook. Mas e se você pudesse simplificar esse processo programaticamente? Este tutorial o guiará pela criação de um novo arquivo PST e pela adição de subpastas usando a API Aspose.Email para .NET — tornando suas tarefas de gerenciamento de e-mail fluidas e automatizadas.
 
-**Palavra-chave primária:** Aspose.Email .NET
-**Palavras-chave secundárias:** Criar PST, adicionar subpastas, gerenciamento do Outlook
-
 ### O que você aprenderá:
 - Como criar um novo arquivo PST com formato Unicode
 - Adicionar subpastas como 'Caixa de entrada' ou 'Itens enviados' em um PST existente

@@ -66,8 +66,6 @@ weight: 1
 ## はじめに
 もし **generate ics file java** を行い、Outlook の会議ドラフトを自動化したい場合は、ここが適切な場所です。このチュートリアルでは、標準準拠の ICS ファイルを作成し、ドラフト .msg に添付し、Aspose.Email for Java を使用してすべてを保存する手順を説明します。最終的に、Maven 依存関係のインストールから送信準備が整ったドラフト アポイントメントリクエストまで、エンドツーエンドのフローが完成します。
 
-**Keywords:** Aspose.Email Java, Draft Email Appointment, Java Programming
-
 このガイドでは、以下をカバーします:
 - Aspose.Email を使用した環境設定（Maven 依存関係 aspose email を含む）
 - **save draft Outlook msg** ファイルを作成するコードの記述

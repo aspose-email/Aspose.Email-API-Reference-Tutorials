@@ -12,8 +12,6 @@
 
 naptárak és találkozók hatékony kezelése elengedhetetlen a mai gyors tempójú üzleti világban. Akár értekezleteket szervez, akár eseményeket követ nyomon, akár az ütemtervét tervezi, egy jól szervezett rendszer időt takaríthat meg és megelőzheti az elszalasztott lehetőségeket. Ez az útmutató végigvezeti Önt MAPI naptári találkozók létrehozásán és új PST fájlokhoz való hozzáadásán az Aspose.Email for .NET használatával – ez egy robusztus könyvtár az e-mail üzenetek és a kapcsolódó adatformátumok kezeléséhez.
 
-**Kulcsszavak:** Aspose.Email .NET-hez, MAPI naptár, PST fájlkezelés
-
 ### Amit tanulni fogsz:
 - Az Aspose.Email környezet beállítása
 - MAPI naptári időpontok programozott létrehozása

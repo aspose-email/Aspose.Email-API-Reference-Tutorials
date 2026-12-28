@@ -251,9 +251,3 @@ Dále zvažte prozkoumání pokročilejších funkcí Aspose.Email nebo jeho int
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email) 
-
-## Doporučení klíčových slov
-
-- „Správa kontaktů na Exchange serveru“
-- "Knihovna Aspose.Email v Javě"
-- „Integrace Exchange Serveru“

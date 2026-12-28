@@ -255,9 +255,3 @@ Aspose.Email'in güncelleme yöntemlerini kullanan düzenli komut dosyaları pla
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email) 
-
-## Anahtar Kelime Önerileri
-
-- "Exchange Server Kişilerini Yönet"
-- "Aspose.Email Java Kütüphanesi"
-- "Exchange Server Entegrasyonu"

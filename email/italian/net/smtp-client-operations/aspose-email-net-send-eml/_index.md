@@ -12,9 +12,6 @@
 
 Desideri integrare perfettamente le funzionalità di posta elettronica nelle tue applicazioni .NET? Che tu stia automatizzando l'invio di email o gestendo flussi di lavoro di comunicazione, gestire le email in modo efficiente può farti risparmiare tempo e ridurre gli errori. Questa guida completa ti mostrerà come caricare e inviare messaggi email utilizzando il formato EML con Aspose.Email per .NET.
 
-**Parola chiave primaria:** Aspose.Email .NET  
-**Parole chiave secondarie:** Automazione e-mail, configurazione client SMTP, sviluppo .NET
-
 ### Cosa imparerai:
 - Come caricare un messaggio di posta elettronica da un file EML
 - Configurazione di un client SMTP per l'invio di email

@@ -12,8 +12,6 @@
 
 W dzisiejszym cyfrowym świecie wysyłanie wiadomości e-mail z załącznikami jest powszechnym zadaniem — czy to udostępnianie dokumentów, obrazów czy arkuszy kalkulacyjnych. Jednak ręczne dołączanie każdego pliku może być uciążliwe i podatne na błędy. Ten kompleksowy przewodnik pokaże Ci, jak usprawnić ten proces, korzystając z Aspose.Email dla .NET, potężnej biblioteki, która upraszcza obsługę wiadomości e-mail.
 
-**Słowa kluczowe:** Aspose.Email .NET, dodawanie wielu załączników
-
 ### Czego się nauczysz
 - Jak skonfigurować środowisko z Aspose.Email dla .NET.
 - Instrukcje krok po kroku dotyczące dodawania wielu załączników do wiadomości e-mail.

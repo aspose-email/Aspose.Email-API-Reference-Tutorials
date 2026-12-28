@@ -12,9 +12,6 @@
 
 Wilt u e-mailfunctionaliteit naadloos integreren in uw .NET-applicaties? Of u nu e-mailverzendingen automatiseert of communicatieworkflows beheert, efficiënte e-mailverwerking kan tijd besparen en fouten verminderen. Deze uitgebreide handleiding laat zien hoe u e-mailberichten kunt laden en verzenden met behulp van de EML-indeling met Aspose.Email voor .NET.
 
-**Primair trefwoord:** Aspose.Email .NET  
-**Secundaire trefwoorden:** E-mailautomatisering, SMTP-clientconfiguratie, .NET-ontwikkeling
-
 ### Wat je leert:
 - Hoe laad je een e-mailbericht vanuit een EML-bestand?
 - Een SMTP-client configureren voor het verzenden van e-mails

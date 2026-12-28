@@ -12,8 +12,6 @@
 
 A mai digitális világban gyakori feladat a mellékletekkel ellátott e-mailek küldése – legyen szó dokumentumok, képek vagy táblázatok megosztásáról. Azonban az egyes fájlok manuális csatolása nehézkes és hibalehetőségekkel teli lehet. Ez az átfogó útmutató bemutatja, hogyan egyszerűsítheti ezt a folyamatot az Aspose.Email for .NET segítségével, amely egy hatékony könyvtár, amely leegyszerűsíti az e-mailek kezelését.
 
-**Kulcsszavak:** Aspose.Email .NET, több melléklet hozzáadása
-
 ### Amit tanulni fogsz
 - Hogyan állítsd be a környezetedet az Aspose.Email for .NET segítségével.
 - Lépésről lépésre útmutató több melléklet e-mailhez való hozzáadásához.

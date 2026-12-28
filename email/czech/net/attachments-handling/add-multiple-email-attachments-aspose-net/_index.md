@@ -12,8 +12,6 @@
 
 V dnešním digitálním světě je odesílání e-mailů s přílohami běžným úkolem – ať už se jedná o sdílení dokumentů, obrázků nebo tabulek. Ruční připojování jednotlivých souborů však může být těžkopádné a náchylné k chybám. Tato komplexní příručka vám ukáže, jak tento proces zefektivnit pomocí Aspose.Email pro .NET, výkonné knihovny, která zjednodušuje práci s e-maily.
 
-**Klíčová slova:** Aspose.Email .NET, přidání více příloh
-
 ### Co se naučíte
 - Jak nastavit prostředí s Aspose.Email pro .NET.
 - Podrobné pokyny pro přidání více příloh do e-mailové zprávy.
