@@ -132,7 +132,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Passo 1: Caricare il file PST
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Passo 2: Accedere alle cartelle predefinite
 - **Cartella Posta in arrivo**:  
@@ -140,7 +140,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **Cartella Elementi eliminati**:  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  

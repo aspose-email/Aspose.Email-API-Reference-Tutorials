@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 เพื่อให้แน่ใจว่ามีประสิทธิภาพสูงสุดในการดึงข้อมูลติดต่อ:
 - ใช้การแบ่งหน้าหากต้องจัดการกับรายชื่อผู้ติดต่อจำนวนมากเพื่อลดการใช้หน่วยความจำ
 - ปิด `IEWSClient` อินสแตนซ์หลังการดำเนินการเพื่อปลดปล่อยทรัพยากร:
-  ```java
+```java
 ลูกค้า.กำจัด();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

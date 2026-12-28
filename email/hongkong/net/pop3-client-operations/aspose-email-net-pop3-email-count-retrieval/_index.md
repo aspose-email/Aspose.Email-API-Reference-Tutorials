@@ -77,6 +77,7 @@ using Aspose.Email.Clients.Pop3;
 建立一個實例 `Pop3Client` 您的 POP3 伺服器詳細資訊：
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

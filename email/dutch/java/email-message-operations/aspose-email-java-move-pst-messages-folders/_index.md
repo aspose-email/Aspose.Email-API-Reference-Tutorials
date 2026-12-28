@@ -131,7 +131,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Stap 1: Laad het PST‑bestand
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Stap 2: Toegang tot vooraf gedefinieerde mappen
 - **Inbox‑map**:  
@@ -139,7 +139,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **Verwijderde items‑map**:  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  

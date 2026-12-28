@@ -129,6 +129,7 @@ Utilizzo `MailMessage.Save` con `SaveOptions.DefaultEml` per riscrivere in un fo
 ```csharp
 // Salva il MailMessage caricato in un file EML nel formato predefinito
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

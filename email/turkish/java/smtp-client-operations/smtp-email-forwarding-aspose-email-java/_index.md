@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // E-postayı SmtpClient örneği ve alıcılar koleksiyonunu kullanarak iletin.
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

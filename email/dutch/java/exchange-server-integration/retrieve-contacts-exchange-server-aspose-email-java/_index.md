@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Om optimale prestaties te garanderen bij het ophalen van contacten:
 - Gebruik paginering als u met grote contactenlijsten werkt om het geheugengebruik te minimaliseren.
 - Sluit de `IEWSClient` bijvoorbeeld na bewerkingen om bronnen vrij te maken:
-  ```java
+```java
 client.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

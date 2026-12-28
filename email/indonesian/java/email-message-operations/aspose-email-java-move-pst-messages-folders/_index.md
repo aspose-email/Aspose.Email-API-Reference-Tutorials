@@ -129,7 +129,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Langkah 1: Muat file PST
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Langkah 2: Akses folder yang telah ditentukan
 - **Inbox folder**:  
@@ -137,7 +137,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **Deleted Items folder**:  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  

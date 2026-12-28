@@ -166,22 +166,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Adım‑adım:**
 1. **Gerekli Sınıfları İçe Aktarın** – gerekli Aspose.Email ad alanlarını kapsam içine getirin.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Bir E-posta Mesajı Dosyasını Yükleyin** – dosya yolunu belirtin ve `MailMessage.load()` metodunu çağırın.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Bounce Durumunu Kontrol Edin** – `mailMessage.checkBounced()` metodunu çağırın; sonuç `null` değilse, e-posta bounce olmuştur.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Bounce Özelliklerine Erişin** – dönen nesneden `isBounced`, `action` ve `recipient` değerlerini okuyun.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

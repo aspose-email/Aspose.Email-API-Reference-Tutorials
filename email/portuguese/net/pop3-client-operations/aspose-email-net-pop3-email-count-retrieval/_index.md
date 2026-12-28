@@ -77,6 +77,7 @@ Conectar-se a um servidor de e-mail e obter contagens de e-mails pode automatiza
 Crie uma instância de `Pop3Client` com os detalhes do seu servidor POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

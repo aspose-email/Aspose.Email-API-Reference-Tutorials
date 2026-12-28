@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // 使用 SmtpClient 實例和收件者集合轉送電子郵件。
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -68,6 +68,7 @@ EWS (Exchange Web サービス) クライアント資格情報を使用して、
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

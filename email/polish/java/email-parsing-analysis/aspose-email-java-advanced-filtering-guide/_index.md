@@ -81,19 +81,25 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Ta funkcja filtruje e‑maile w skrzynce Exchange na podstawie konkretnych słów kluczowych w temacie oraz dat wewnętrznych.
 
 #### Implementacja krok po kroku:
-1. **Zainicjalizuj Query Builder:** ```java
+1. **Zainicjalizuj Query Builder:**
+
+```java
    SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
    ExchangeQueryBuilder builder = new ExchangeQueryBuilder();
    builder.getSubject().contains("Newsletter");
    ```
-2. **Ustaw filtr daty:** ```java
+2. **Ustaw filtr daty:**
+
+```java
    try {
        builder.getInternalDate().on(sdf.parse("10/05/2016 10:00:00"));
    } catch (ParseException e) {
        e.printStackTrace(); // Handle parsing errors gracefully
    }
    ```
-3. **Wykonaj zapytanie:** ```java
+3. **Wykonaj zapytanie:**
+
+```java
    MailQuery query = builder.getQuery();
    ExchangeMessageInfoCollection messages = client.listMessages(client.getMailboxInfo().getInboxUri(), query, false);
    ```
@@ -103,7 +109,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile, które dotarły dzisiaj.
 
 #### Implementacja:
-1. **Zbuduj zapytanie:** ```java
+1. **Zbuduj zapytanie:**
+
+```java
    MailQueryBuilder builderToday = new MailQueryBuilder();
    builderToday.getInternalDate().on(new Date());
    ```
@@ -115,7 +123,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Filtruj e‑maile otrzymane przed dzisiaj i od jednego dnia temu.
 
 #### Implementacja:
-1. **Skonfiguruj przedział dat:** ```java
+1. **Skonfiguruj przedział dat:**
+
+```java
    MailQueryBuilder builderDateRange = new MailQueryBuilder();
    builderDateRange.getInternalDate().beforeOrEqual(new Date());
    builderDateRange.getInternalDate().since(new Date(System.currentTimeMillis() - TimeUnit.DAYS.toMillis(1)));
@@ -126,7 +136,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile od określonego nadawcy.
 
 #### Implementacja:
-1. **Ustaw zapytanie:** ```java
+1. **Ustaw zapytanie:**
+
+```java
    MailQueryBuilder builderSender = new MailQueryBuilder();
    builderSender.getFrom().contains("saqib.razzaq@127.0.0.1");
    ```
@@ -136,7 +148,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile z określonej domeny.
 
 #### Implementacja:
-1. **Filtrowanie oparte na domenie:** ```java
+1. **Filtrowanie oparte na domenie:**
+
+```java
    MailQueryBuilder builderDomain = new MailQueryBuilder();
    builderDomain.getFrom().contains("SpecificHost.com");
    ```
@@ -146,7 +160,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile wysłane do określonego odbiorcy.
 
 #### Implementacja:
-1. **Ustawienie zapytania odbiorcy:** ```java
+1. **Ustawienie zapytania odbiorcy:**
+
+```java
    MailQueryBuilder builderRecipient = new MailQueryBuilder();
    builderRecipient.getTo().contains("recipient@example.com");
    ```
@@ -156,7 +172,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Użyj operacji logicznych AND, aby połączyć wiele warunków.
 
 #### Implementacja:
-1. **Ustaw połączone warunki:** ```java
+1. **Ustaw połączone warunki:**
+
+```java
    MailQueryBuilder builderAnd = new MailQueryBuilder();
    builderAnd.getFrom().contains("SpecificHost.com");
    builderAnd.getInternalDate().before(new Date());
@@ -168,7 +186,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile przy użyciu warunków logicznych OR.
 
 #### Implementacja:
-1. **Ustawienie warunku OR:** ```java
+1. **Ustawienie warunku OR:**
+
+```java
    MailQueryBuilder builderOr = new MailQueryBuilder();
    builderOr.or(builderOr.getSubject().contains("test"), builderOr.getFrom().contains("noreply@host.com"));
    ```
@@ -178,7 +198,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Wykorzystaj filtry rozróżniające wielkość liter dla adresów e‑mail.
 
 #### Implementacja:
-1. **Filtrowanie rozróżniające wielkość liter:** ```java
+1. **Filtrowanie rozróżniające wielkość liter:**
+
+```java
    MailQueryBuilder builderCaseSensitive = new MailQueryBuilder();
    builderCaseSensitive.getFrom().contains("tesT", true);
    ```

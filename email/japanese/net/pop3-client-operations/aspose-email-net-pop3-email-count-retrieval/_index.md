@@ -77,6 +77,7 @@ using Aspose.Email.Clients.Pop3;
 インスタンスを作成する `Pop3Client` POP3 サーバーの詳細:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

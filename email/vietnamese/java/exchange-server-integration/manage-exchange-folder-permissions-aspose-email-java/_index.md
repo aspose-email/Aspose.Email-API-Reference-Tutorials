@@ -67,6 +67,7 @@ import com.aspose.email.IEWSClient;
 
 IEWSClient client = EWSClient.getEWSClient(
     "https://triển vọng.office365.com/exchangeews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

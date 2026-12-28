@@ -166,22 +166,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Passo‑per‑passo:**
 1. **Importa le classi necessarie** – porta gli spazi dei nomi Aspose.Email richiesti nello scope.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Carica un file di messaggio email** – specifica il percorso del file e invoca `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Verifica lo stato di bounce** – chiama `mailMessage.checkBounced()`; se il risultato non è `null`, l'email è stata respinta.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Accedi alle proprietà del bounce** – leggi `isBounced`, `action` e `recipient` dall'oggetto restituito.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

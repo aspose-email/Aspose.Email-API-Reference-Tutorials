@@ -74,6 +74,7 @@ Tworzenie i wysyłanie żądań spotkania za pośrednictwem EWS obejmuje utworze
 Zacznij od umówienia się na spotkanie:
 ```csharp
 // Zainicjuj klienta EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

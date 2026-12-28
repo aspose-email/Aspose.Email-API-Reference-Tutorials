@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // 서버 자격 증명으로 ImapClient 초기화
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -113,7 +113,7 @@ task.setBilling("Tester les informations de facturation");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ Cette section couvre la lecture et la conversion d'un fichier ICS en une tâche 
 
 2. **Convertir et enregistrer la tâche :**
 
-   ```java
+```java
 task.save(VOTRE_RÉPERTOIRE_DE_SORTIE + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Créer une tâche avec rappel :**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(date);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(VOTRE_RÉPERTOIRES_DE_DOCUMENTS + "Alarm01.wav
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Améliorez vos tâches avec des pièces jointes pour un contexte et des informat
 
 3. **Enregistrer la tâche avec la pièce jointe :**
 
-   ```java
+```java
 task.save(VOTRE_RÉPERTOIRE_DE_SORTIE + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 

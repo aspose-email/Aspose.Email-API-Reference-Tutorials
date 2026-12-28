@@ -77,6 +77,7 @@ Kết nối với máy chủ email và lấy số lượng email có thể tự 
 Tạo một trường hợp của `Pop3Client` với thông tin chi tiết về máy chủ POP3 của bạn:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

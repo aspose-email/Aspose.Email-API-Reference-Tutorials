@@ -98,6 +98,7 @@ private static SmtpClient GetSmtpClient()
 {
     // Inicializálás a Gmail SMTP-szerverének adataival
     SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

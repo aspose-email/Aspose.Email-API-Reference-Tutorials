@@ -136,6 +136,7 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // สร้างโฟลเดอร์ 'บันทึก' เพื่อจัดเก็บบันทึกของคุณ
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

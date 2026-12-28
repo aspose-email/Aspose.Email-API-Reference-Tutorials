@@ -136,6 +136,7 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Δημιουργήστε έναν φάκελο με τις «Σημειώσεις» για να αποθηκεύσετε τις σημειώσεις σας.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

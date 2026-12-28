@@ -91,7 +91,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Αποθήκευση της εργασίας**
 Στη συνέχεια, αποθηκεύστε αυτήν την εργασία σε ένα αρχείο σε μορφή MSG χρησιμοποιώντας το `Save` μέθοδος:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Προσθήκη ημερήσιας επανάληψης σε μια εργασία MAPI
@@ -118,7 +119,8 @@ task.Recurrence = dailyRecurrence;
 **2. Αποθήκευση της εργασίας με επανάληψη**
 Αποθηκεύστε το όπως μια βασική εργασία:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Προσθήκη εβδομαδιαίας επανάληψης σε μια εργασία MAPI
@@ -143,7 +145,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Αποθήκευση της εργασίας**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Προσθήκη μηνιαίας επανάληψης σε μια εργασία MAPI
@@ -169,7 +172,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Αποθήκευση της εργασίας**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Προσθήκη ετήσιας επανάληψης σε μια εργασία MAPI
@@ -193,7 +197,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Αποθήκευση της εργασίας**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Πρακτικές Εφαρμογές

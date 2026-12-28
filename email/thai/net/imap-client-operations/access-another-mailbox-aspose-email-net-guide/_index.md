@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // เริ่มต้น ExchangeClient ด้วยข้อมูลประจำตัว
 ExchangeClient client = new ExchangeClient(
     "http://ชื่อเครื่อง/exchange/ชื่อผู้ใช้\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

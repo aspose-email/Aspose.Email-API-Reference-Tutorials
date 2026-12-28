@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 För att säkerställa optimal prestanda vid hämtning av kontakter:
 - Använd paginering om du har stora kontaktlistor för att minimera minnesanvändningen.
 - Stäng `IEWSClient` exempel efter operationer för att frigöra resurser:
-  ```java
+```java
 klient.avyttra();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

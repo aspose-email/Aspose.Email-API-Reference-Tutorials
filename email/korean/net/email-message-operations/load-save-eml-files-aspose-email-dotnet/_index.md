@@ -129,6 +129,7 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 ```csharp
 // 로드된 MailMessage를 기본 형식의 EML 파일로 다시 저장합니다.
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

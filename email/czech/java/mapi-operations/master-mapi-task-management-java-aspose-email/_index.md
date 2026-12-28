@@ -113,7 +113,7 @@ task.setBilling("Test fakturačních informací");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ Tato část popisuje čtení a převod souboru ICS do úlohy MAPI.
 
 2. **Převést a uložit úlohu:**
 
-   ```java
+```java
 task.save(VÁŠ_VÝSTUPNÍ_ADRESÁŘ + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Vytvořit úkol s připomenutím:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(date);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(ADRESÁŘ_VAŠEHO_DOKUMENTU + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Vylepšete své úkoly přílohami, které vám poskytnou další kontext a info
 
 3. **Uložit úkol s přílohou:**
 
-   ```java
+```java
 task.save(VÁŠ_VÝSTUPNÍ_ADRESÁŘ + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 

@@ -141,6 +141,7 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Create a 'Notes' folder to store your notes.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

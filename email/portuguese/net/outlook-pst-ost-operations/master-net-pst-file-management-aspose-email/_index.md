@@ -90,6 +90,7 @@ Use a biblioteca Aspose.Email para criar um novo arquivo PST com uma pasta Caixa
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -90,6 +90,7 @@ Aspose.Email 라이브러리를 사용하여 받은 편지함 폴더가 있는 �
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

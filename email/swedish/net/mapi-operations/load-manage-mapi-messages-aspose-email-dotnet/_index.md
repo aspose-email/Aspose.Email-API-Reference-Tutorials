@@ -136,6 +136,7 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Skapa en mapp med namnet "Anteckningar" för att lagra dina anteckningar.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

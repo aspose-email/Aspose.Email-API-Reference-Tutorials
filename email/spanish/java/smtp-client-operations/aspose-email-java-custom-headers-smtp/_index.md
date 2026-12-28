@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Agregar un encabezado personalizado
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

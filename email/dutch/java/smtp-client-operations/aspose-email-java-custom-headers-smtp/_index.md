@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Een aangepaste koptekst toevoegen
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

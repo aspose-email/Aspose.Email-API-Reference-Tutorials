@@ -79,19 +79,25 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 此功能根据特定主题关键字和内部日期过滤 Exchange 邮箱中的电子邮件。
 
 #### 步骤实现：
-1. **初始化查询构建器：** ```java
+1. **初始化查询构建器：**
+
+```java
    SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
    ExchangeQueryBuilder builder = new ExchangeQueryBuilder();
    builder.getSubject().contains("Newsletter");
    ```
-2. **设置日期过滤器：** ```java
+2. **设置日期过滤器：**
+
+```java
    try {
        builder.getInternalDate().on(sdf.parse("10/05/2016 10:00:00"));
    } catch (ParseException e) {
        e.printStackTrace(); // Handle parsing errors gracefully
    }
    ```
-3. **执行查询：** ```java
+3. **执行查询：**
+
+```java
    MailQuery query = builder.getQuery();
    ExchangeMessageInfoCollection messages = client.listMessages(client.getMailboxInfo().getInboxUri(), query, false);
    ```
@@ -101,7 +107,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 检索今天收到的电子邮件。
 
 #### 实现：
-1. **构建查询：** ```java
+1. **构建查询：**
+
+```java
    MailQueryBuilder builderToday = new MailQueryBuilder();
    builderToday.getInternalDate().on(new Date());
    ```
@@ -113,7 +121,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 过滤今天之前且自一天前收到的电子邮件。
 
 #### 实现：
-1. **配置日期范围：** ```java
+1. **配置日期范围：**
+
+```java
    MailQueryBuilder builderDateRange = new MailQueryBuilder();
    builderDateRange.getInternalDate().beforeOrEqual(new Date());
    builderDateRange.getInternalDate().since(new Date(System.currentTimeMillis() - TimeUnit.DAYS.toMillis(1)));
@@ -124,7 +134,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 获取来自特定发件人的电子邮件。
 
 #### 实现：
-1. **设置查询：** ```java
+1. **设置查询：**
+
+```java
    MailQueryBuilder builderSender = new MailQueryBuilder();
    builderSender.getFrom().contains("saqib.razzaq@127.0.0.1");
    ```
@@ -134,7 +146,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 检索来自特定域的电子邮件。
 
 #### 实现：
-1. **基于域的过滤：** ```java
+1. **基于域的过滤：**
+
+```java
    MailQueryBuilder builderDomain = new MailQueryBuilder();
    builderDomain.getFrom().contains("SpecificHost.com");
    ```
@@ -144,7 +158,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 获取发送给特定收件人的电子邮件。
 
 #### 实现：
-1. **收件人查询设置：** ```java
+1. **收件人查询设置：**
+
+```java
    MailQueryBuilder builderRecipient = new MailQueryBuilder();
    builderRecipient.getTo().contains("recipient@example.com");
    ```
@@ -154,7 +170,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 使用逻辑 AND 操作组合多个条件。
 
 #### 实现：
-1. **设置组合条件：** ```java
+1. **设置组合条件：**
+
+```java
    MailQueryBuilder builderAnd = new MailQueryBuilder();
    builderAnd.getFrom().contains("SpecificHost.com");
    builderAnd.getInternalDate().before(new Date());
@@ -166,7 +184,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 使用逻辑 OR 条件检索电子邮件。
 
 #### 实现：
-1. **OR 条件设置：** ```java
+1. **OR 条件设置：**
+
+```java
    MailQueryBuilder builderOr = new MailQueryBuilder();
    builderOr.or(builderOr.getSubject().contains("test"), builderOr.getFrom().contains("noreply@host.com"));
    ```
@@ -176,7 +196,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 为电子邮件地址使用大小写敏感过滤。
 
 #### 实现：
-1. **大小写敏感过滤：** ```java
+1. **大小写敏感过滤：**
+
+```java
    MailQueryBuilder builderCaseSensitive = new MailQueryBuilder();
    builderCaseSensitive.getFrom().contains("tesT", true);
    ```

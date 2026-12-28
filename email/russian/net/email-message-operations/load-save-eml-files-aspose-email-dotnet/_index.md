@@ -129,6 +129,7 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 ```csharp
 // Сохраните загруженное MailMessage обратно в файл EML в формате по умолчанию.
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

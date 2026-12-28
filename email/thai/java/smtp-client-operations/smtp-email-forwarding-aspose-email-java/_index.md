@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // ส่งต่ออีเมลโดยใช้อินสแตนซ์ SmtpClient และคอลเลกชันผู้รับ
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

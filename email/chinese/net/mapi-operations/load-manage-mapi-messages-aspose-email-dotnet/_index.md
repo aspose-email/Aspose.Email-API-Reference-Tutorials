@@ -136,6 +136,7 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // 创建一个“Notes”文件夹来存储您的笔记。
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

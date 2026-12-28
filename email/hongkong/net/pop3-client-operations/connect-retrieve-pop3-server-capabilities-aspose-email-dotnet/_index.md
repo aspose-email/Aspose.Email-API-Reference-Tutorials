@@ -81,6 +81,7 @@ using Aspose.Email.Clients.Pop3;
 
 // 建立 Pop3Client 類別的實例
 Pop3Client client = new Pop3Client("pop.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

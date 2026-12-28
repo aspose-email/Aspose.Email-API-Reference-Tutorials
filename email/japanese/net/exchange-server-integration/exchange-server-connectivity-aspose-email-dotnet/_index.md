@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // 資格情報とURIを使用してExchangeClientのインスタンスを作成する
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/管理者\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

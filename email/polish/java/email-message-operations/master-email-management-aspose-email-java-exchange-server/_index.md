@@ -268,7 +268,7 @@ Korzystając z tego przewodnika, teraz wiesz **jak używać exchange web service
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## Powiązane samouczki
 

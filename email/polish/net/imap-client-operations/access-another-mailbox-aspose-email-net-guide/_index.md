@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // Zainicjuj ExchangeClient z poświadczeniami
 ExchangeClient client = new ExchangeClient(
     "http://NazwaMaszyny/Exchange/NazwaUżytkownika\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

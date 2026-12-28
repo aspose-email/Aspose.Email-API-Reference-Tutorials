@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Egyéni fejléc hozzáadása
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

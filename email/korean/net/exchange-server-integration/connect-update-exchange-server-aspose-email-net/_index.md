@@ -72,6 +72,7 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // 네트워크 자격 증명 초기화\NetworkCredential 자격 증명 = new NetworkCredential("username@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

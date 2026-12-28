@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Hinzufügen einer benutzerdefinierten Kopfzeile
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

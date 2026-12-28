@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // Khởi tạo ExchangeClient với thông tin xác thực
 ExchangeClient client = new ExchangeClient(
     "http://Tên máy/trao đổi/Tên người dùng\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

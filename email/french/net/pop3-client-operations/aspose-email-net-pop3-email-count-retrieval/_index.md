@@ -77,6 +77,7 @@ Se connecter à un serveur de messagerie et récupérer le nombre d'e-mails reç
 Créer une instance de `Pop3Client` avec les détails de votre serveur POP3 :
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

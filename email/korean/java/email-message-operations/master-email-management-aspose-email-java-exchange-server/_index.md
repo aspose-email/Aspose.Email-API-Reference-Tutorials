@@ -266,7 +266,7 @@ A: 자격 증명을 다시 확인하고 계정이 잠겨 있지 않은지 확인
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## 관련 튜토리얼
 

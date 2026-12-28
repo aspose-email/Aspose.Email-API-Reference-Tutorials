@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Προωθήστε το email χρησιμοποιώντας την παρουσία SmtpClient και τη συλλογή παραληπτών.
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

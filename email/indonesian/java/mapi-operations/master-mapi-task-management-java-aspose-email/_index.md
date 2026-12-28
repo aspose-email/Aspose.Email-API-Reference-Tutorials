@@ -113,7 +113,7 @@ task.setBilling("Uji informasi penagihan");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ Bagian ini mencakup membaca dan mengonversi berkas ICS menjadi tugas MAPI.
 
 2. **Konversi dan Simpan Tugas:**
 
-   ```java
+```java
 tugas.simpan(DIREKTORI_KELUARAN_ANDA + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Buat Tugas dengan Pengingat:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(benar);
 testTask.setReminderTime(tanggal);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(DIREKTORI_DOKUMEN_ANDA + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Tingkatkan tugas Anda dengan lampiran untuk konteks dan informasi tambahan.
 
 3. **Simpan Tugas dengan Lampiran:**
 
-   ```java
+```java
 task.save(DIREKTORI_OUTPUT_ANDA + "MapiTask_dengan_Lampiran.msg", TaskSaveFormat.Msg);
 ```
 

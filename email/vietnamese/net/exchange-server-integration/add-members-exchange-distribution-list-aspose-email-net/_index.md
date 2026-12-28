@@ -68,6 +68,7 @@ Khởi tạo máy khách của bạn trước khi thêm thành viên:
 ```csharp
 IEWSClient client = EWSClient.GetEWSClient(
     "https://triển vọng.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

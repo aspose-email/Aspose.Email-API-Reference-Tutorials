@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Dodaj niestandardowy nagłówek
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

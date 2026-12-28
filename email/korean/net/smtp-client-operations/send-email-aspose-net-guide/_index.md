@@ -98,6 +98,7 @@ private static SmtpClient GetSmtpClient()
 {
     // Gmail의 SMTP 서버 세부 정보로 초기화
     SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

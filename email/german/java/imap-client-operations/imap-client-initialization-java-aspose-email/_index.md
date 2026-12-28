@@ -63,6 +63,7 @@ Erstellen Sie ein `ImapClient` Objekt, in dem Sie die Details und Anmeldeinforma
 ```java
 // Verbindung zum IMAP-Server herstellen
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

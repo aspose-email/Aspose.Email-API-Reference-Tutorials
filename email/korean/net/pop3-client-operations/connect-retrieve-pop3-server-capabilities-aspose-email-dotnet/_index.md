@@ -81,6 +81,7 @@ using Aspose.Email.Clients.Pop3;
 
 // Pop3Client 클래스의 인스턴스를 생성합니다.
 Pop3Client client = new Pop3Client("pop.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

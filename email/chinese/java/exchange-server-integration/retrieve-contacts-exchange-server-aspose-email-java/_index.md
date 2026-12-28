@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 为确保检索联系人时获得最佳性能：
 - 如果处理大型联系人列表，请使用分页来最大限度地减少内存使用。
 - 关闭 `IEWSClient` 实例经过操作释放资源：
-  ```java
+```java
 客户端.dispose()；
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

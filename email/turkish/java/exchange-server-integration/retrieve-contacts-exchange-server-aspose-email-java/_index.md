@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Kişileri alırken en iyi performansı sağlamak için:
 - Büyük kişi listeleriyle uğraşıyorsanız bellek kullanımını en aza indirmek için sayfalandırmayı kullanın.
 - Kapat `IEWSClient` Kaynakları serbest bırakmak için yapılan işlemlerden sonraki durum:
-  ```java
+```java
 istemci.at();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

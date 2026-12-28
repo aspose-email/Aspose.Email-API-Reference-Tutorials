@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Vidarebefordra e-postmeddelandet med hjälp av SmtpClient-instansen och mottagarsamlingen.
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

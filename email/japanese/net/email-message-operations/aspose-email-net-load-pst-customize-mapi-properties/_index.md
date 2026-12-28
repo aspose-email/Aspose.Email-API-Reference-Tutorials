@@ -132,6 +132,7 @@ class Program
 
         // カスタム名前付きプロパティの作成と追加
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

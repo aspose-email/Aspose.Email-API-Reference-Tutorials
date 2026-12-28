@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // ExchangeClient inicializálása hitelesítő adatokkal
 ExchangeClient client = new ExchangeClient(
     "http://Gépnév/exchange/Felhasználónév\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

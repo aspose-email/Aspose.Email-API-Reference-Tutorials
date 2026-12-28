@@ -84,6 +84,7 @@ RSACryptoServiceProvider rsa = PemReader.getPrivateKey(privateKeyFile);
 #### Создайте новый объект DKIMSignatureInfo
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

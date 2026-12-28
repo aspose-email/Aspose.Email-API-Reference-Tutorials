@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // 使用凭据和 URI 创建 ExchangeClient 实例
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/管理员\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

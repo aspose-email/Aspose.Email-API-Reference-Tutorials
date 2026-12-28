@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // Inicializace ImapClienta s přihlašovacími údaji serveru
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -65,6 +65,7 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // 자격 증명을 사용하여 EWS 클라이언트를 초기화합니다.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

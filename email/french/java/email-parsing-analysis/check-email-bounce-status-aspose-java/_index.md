@@ -164,22 +164,22 @@ license.setLicense("path_to_your_license.lic");
 
 Étape par étape :
 1. **Importer les classes requises** – amenez les espaces de noms Aspose.Email nécessaires dans le scope.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Charger un fichier de message e‑mail** – spécifiez le chemin du fichier et invoquez `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Vérifier le statut de rebond** – appelez `mailMessage.checkBounced()` ; si le résultat n’est pas `null`, l’e‑mail a rebondi.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Accéder aux propriétés du rebond** – lisez `isBounced`, `action` et `recipient` depuis l’objet retourné.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

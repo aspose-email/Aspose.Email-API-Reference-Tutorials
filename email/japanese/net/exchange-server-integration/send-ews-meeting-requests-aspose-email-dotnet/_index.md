@@ -74,6 +74,7 @@ EWS 経由で会議出席依頼を作成して送信するには、予定を作�
 まずは予約の設定から始めましょう:
 ```csharp
 // EWS クライアントを初期化します\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

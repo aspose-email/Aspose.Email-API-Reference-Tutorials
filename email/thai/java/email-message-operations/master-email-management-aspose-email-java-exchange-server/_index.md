@@ -264,7 +264,7 @@ A: ตรวจสอบข้อมูลประจำตัวอีกค�
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## บทแนะนำที่เกี่ยวข้อง
 

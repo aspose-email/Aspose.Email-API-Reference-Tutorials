@@ -63,6 +63,7 @@ Vytvořte `ImapClient` objekt s uvedením podrobností a přihlašovacích údaj
 ```java
 // Navázat připojení k serveru IMAP
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

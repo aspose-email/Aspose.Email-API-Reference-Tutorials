@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // Inizializza un ExchangeClient con credenziali
 ExchangeClient client = new ExchangeClient(
     "http://Nome macchina/exchange/Nome utente\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

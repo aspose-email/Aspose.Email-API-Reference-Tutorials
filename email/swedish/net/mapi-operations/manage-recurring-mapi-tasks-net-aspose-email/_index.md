@@ -91,7 +91,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Spara uppgiften**
 Spara sedan den här uppgiften till en fil i MSG-format med hjälp av `Save` metod:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till daglig upprepning till en MAPI-uppgift
@@ -118,7 +119,8 @@ task.Recurrence = dailyRecurrence;
 **2. Spara uppgiften med återkommande**
 Spara det precis som en grundläggande uppgift:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till veckovis återkommande händelse i en MAPI-uppgift
@@ -143,7 +145,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Spara uppgiften**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till månatlig återkommande händelse i en MAPI-uppgift
@@ -169,7 +172,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Spara uppgiften**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till årlig upprepning till en MAPI-uppgift
@@ -193,7 +197,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Spara uppgiften**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Praktiska tillämpningar

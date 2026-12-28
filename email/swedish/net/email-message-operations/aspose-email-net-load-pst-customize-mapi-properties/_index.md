@@ -132,6 +132,7 @@ class Program
 
         // Skapa och lägg till anpassade namngivna egenskaper
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -91,7 +91,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. 작업 저장**
 다음으로, 다음을 사용하여 이 작업을 MSG 형식의 파일에 저장합니다. `Save` 방법:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI 작업에 일일 반복 추가
@@ -118,7 +119,8 @@ task.Recurrence = dailyRecurrence;
 **2. 반복을 사용하여 작업 저장**
 기본 작업처럼 저장합니다.
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI 작업에 주간 반복 추가
@@ -143,7 +145,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. 작업 저장**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI 작업에 월별 반복 추가
@@ -169,7 +172,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. 작업 저장**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI 작업에 연간 반복 추가
@@ -193,7 +197,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. 작업 저장**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## 실제 응용 프로그램

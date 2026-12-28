@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // قم بإعادة توجيه البريد الإلكتروني باستخدام مثيل SmtpClient ومجموعة المستلمين.
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Για να διασφαλίσετε βέλτιστη απόδοση κατά την ανάκτηση επαφών:
 - Χρησιμοποιήστε σελιδοποίηση εάν έχετε να κάνετε με μεγάλες λίστες επαφών για να ελαχιστοποιήσετε τη χρήση μνήμης.
 - Κλείστε το `IEWSClient` παράδειγμα μετά από λειτουργίες για την απελευθέρωση πόρων:
-  ```java
+```java
 client.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

@@ -165,22 +165,22 @@ license.setLicense("path_to_your_license.lic");
 
 **단계별 진행:**
 1. **필요한 클래스 가져오기** – 필요한 Aspose.Email 네임스페이스를 스코프에 포함합니다.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **이메일 메시지 파일 로드** – 파일 경로를 지정하고 `MailMessage.load()`를 호출합니다.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **반송 상태 확인** – `mailMessage.checkBounced()`를 호출합니다; 결과가 `null`이 아니면 이메일이 반송된 것입니다.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **반송 속성 접근** – 반환된 객체에서 `isBounced`, `action`, `recipient` 등을 읽어냅니다.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

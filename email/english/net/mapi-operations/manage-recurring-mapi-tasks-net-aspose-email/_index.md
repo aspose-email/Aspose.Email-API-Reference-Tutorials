@@ -96,7 +96,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Save the Task**
 Next, save this task to a file in MSG format using the `Save` method:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Daily Recurrence to a MAPI Task
@@ -123,7 +124,8 @@ task.Recurrence = dailyRecurrence;
 **2. Save the Task with Recurrence**
 Save it just like a basic task:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Weekly Recurrence to a MAPI Task
@@ -148,7 +150,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Save the Task**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Monthly Recurrence to a MAPI Task
@@ -174,7 +177,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Save the Task**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Yearly Recurrence to a MAPI Task
@@ -198,7 +202,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Save the Task**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Practical Applications

@@ -65,6 +65,7 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Khởi tạo máy khách EWS với thông tin xác thực.\IEWSClient client = EWSClient.GetEWSClient(
     "https://triển vọng.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

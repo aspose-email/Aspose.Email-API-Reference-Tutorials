@@ -266,7 +266,7 @@ if (client != null) {
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## دروس ذات صلة
 

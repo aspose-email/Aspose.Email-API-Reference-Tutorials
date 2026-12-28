@@ -266,7 +266,7 @@ En suivant ce guide, vous savez maintenant **how to use exchange web services ja
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## Tutoriels associés
 

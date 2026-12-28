@@ -162,22 +162,22 @@ license.setLicense("path_to_your_license.lic");
 
 **कदम‑दर‑कदम:**
 1. **आवश्यक क्लासेस इम्पोर्ट करें** – आवश्यक Aspose.Email नेमस्पेस को स्कोप में लाएँ।  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **ईमेल संदेश फ़ाइल लोड करें** – फ़ाइल पाथ निर्दिष्ट करें और `MailMessage.load()` को कॉल करें।  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **बाउंस स्टेटस जांचें** – `mailMessage.checkBounced()` कॉल करें; यदि परिणाम `null` नहीं है, तो ईमेल बाउंस हुआ है।  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **बाउंस प्रॉपर्टीज़ एक्सेस करें** – लौटाए गए ऑब्जेक्ट से `isBounced`, `action`, और `recipient` पढ़ें।  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

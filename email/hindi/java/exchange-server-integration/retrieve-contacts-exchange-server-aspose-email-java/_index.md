@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 संपर्कों को पुनः प्राप्त करते समय इष्टतम प्रदर्शन सुनिश्चित करने के लिए:
 - यदि आप बड़ी संपर्क सूचियों पर काम कर रहे हैं तो मेमोरी उपयोग को न्यूनतम करने के लिए पृष्ठांकन का उपयोग करें।
 - बंद कर दो `IEWSClient` संसाधनों को मुक्त करने के लिए ऑपरेशन के बाद उदाहरण:
-  ```java
+```java
 क्लाइंट.डिस्पोज();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

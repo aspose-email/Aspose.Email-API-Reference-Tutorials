@@ -132,6 +132,7 @@ class Program
 
         // 사용자 지정 명명된 속성을 만들고 추가합니다.
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

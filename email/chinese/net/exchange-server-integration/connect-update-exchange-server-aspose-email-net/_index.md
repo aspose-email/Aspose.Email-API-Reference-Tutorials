@@ -72,6 +72,7 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // 初始化网络凭证\NetworkCredential credentials = new NetworkCredential("username@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

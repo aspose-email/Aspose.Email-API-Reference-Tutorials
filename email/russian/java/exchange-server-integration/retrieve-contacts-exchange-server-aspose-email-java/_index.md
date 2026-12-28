@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Для обеспечения оптимальной производительности при извлечении контактов:
 - При работе с большими списками контактов используйте разбиение на страницы, чтобы минимизировать использование памяти.
 - Закрыть `IEWSClient` пример после операций по освобождению ресурсов:
-  ```java
+```java
 клиент.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

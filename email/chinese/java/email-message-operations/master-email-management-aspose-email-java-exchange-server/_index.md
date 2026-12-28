@@ -266,7 +266,7 @@ A: 再次检查凭证，确保账户未被锁定，并确认 Exchange 服务器�
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## 相关教程
 

@@ -71,6 +71,7 @@ Aspose.Email을 사용하려면 라이선스가 필요합니다.
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://exchange.aspose.com/exchangeews/Exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -63,6 +63,7 @@ import com.aspose.email.SecurityOptions;
 ```java
 // Установить соединение с сервером IMAP
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

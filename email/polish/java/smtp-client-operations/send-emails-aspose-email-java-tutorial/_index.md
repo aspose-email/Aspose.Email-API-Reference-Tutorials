@@ -71,6 +71,7 @@ Po dodaniu zależności zainicjuj Aspose.Email przy użyciu swoich danych uwierz
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://exchange.aspose.com/exchangeews/Exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

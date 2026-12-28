@@ -68,6 +68,7 @@ Inicialize seu cliente antes de adicionar membros:
 ```csharp
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

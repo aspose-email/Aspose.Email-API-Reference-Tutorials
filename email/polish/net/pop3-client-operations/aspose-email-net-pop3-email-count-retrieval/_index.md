@@ -77,6 +77,7 @@ Funkcja ta koncentruje się na połączeniu z serwerem POP3 i pobraniu liczby wi
 Utwórz instancję `Pop3Client` ze szczegółami serwera POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

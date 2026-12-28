@@ -91,7 +91,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. احفظ المهمة**
 بعد ذلك، احفظ هذه المهمة في ملف بتنسيق MSG باستخدام `Save` طريقة:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار اليومي إلى مهمة MAPI
@@ -118,7 +119,8 @@ task.Recurrence = dailyRecurrence;
 **2. احفظ المهمة مع التكرار**
 احفظه كما هو الحال مع المهمة الأساسية:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار الأسبوعي إلى مهمة MAPI
@@ -143,7 +145,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. احفظ المهمة**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار الشهري إلى مهمة MAPI
@@ -169,7 +172,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. احفظ المهمة**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار السنوي إلى مهمة MAPI
@@ -193,7 +197,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. احفظ المهمة**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## التطبيقات العملية

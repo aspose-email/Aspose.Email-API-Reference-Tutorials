@@ -81,6 +81,7 @@ using Aspose.Email.Clients.Pop3;
 
 // Crea un'istanza della classe Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

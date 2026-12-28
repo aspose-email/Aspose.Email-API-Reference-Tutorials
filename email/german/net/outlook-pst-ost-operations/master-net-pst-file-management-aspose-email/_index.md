@@ -90,6 +90,7 @@ Verwenden Sie die Aspose.Email-Bibliothek, um eine neue PST-Datei mit einem Post
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

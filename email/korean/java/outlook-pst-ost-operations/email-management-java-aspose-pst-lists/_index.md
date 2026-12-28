@@ -74,6 +74,7 @@ Aspose.Email을 시작하려면 먼저 Maven을 사용하여 프로젝트에 Asp
        public static void main(String[] args) throws Exception {
            // 유니코드 형식으로 새 PST 파일을 만듭니다.
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

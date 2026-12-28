@@ -113,7 +113,7 @@ task.setBilling("Kiểm tra thông tin thanh toán");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ Phần này trình bày cách đọc và chuyển đổi tệp ICS thành tác v
 
 2. **Chuyển đổi và lưu tác vụ:**
 
-   ```java
+```java
 task.save(THƯ MỤC_ĐẦU_XUẤT_CỦA BẠN + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Tạo nhiệm vụ có lời nhắc:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(ngày);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(THƯ MỤC TÀI LIỆU CỦA BẠN + "Alarm01.
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Bổ sung thêm thông tin và ngữ cảnh cho nhiệm vụ của bạn bằng 
 
 3. **Lưu tác vụ với tệp đính kèm:**
 
-   ```java
+```java
 task.save(THƯ MỤC ĐẦU RA CỦA BẠN + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 

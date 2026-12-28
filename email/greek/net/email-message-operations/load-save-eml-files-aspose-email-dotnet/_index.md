@@ -129,6 +129,7 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 ```csharp
 // Αποθηκεύστε το φορτωμένο MailMessage σε ένα αρχείο EML στην προεπιλεγμένη μορφή
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

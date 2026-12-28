@@ -68,6 +68,7 @@ Thiết lập kết nối với máy chủ Exchange bằng thông tin đăng nh�
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://triển vọng.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 연락처를 검색할 때 최적의 성능을 보장하려면 다음을 수행하세요.
 - 대규모 연락처 목록을 다루는 경우 메모리 사용량을 최소화하기 위해 페이지 분할을 사용하세요.
 - 닫기 `IEWSClient` 리소스를 확보하기 위한 작업 후 인스턴스:
-  ```java
+```java
 클라이언트.폐기();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

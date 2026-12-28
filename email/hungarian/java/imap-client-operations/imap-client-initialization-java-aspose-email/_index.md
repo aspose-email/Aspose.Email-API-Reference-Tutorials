@@ -63,6 +63,7 @@ Hozz létre egy `ImapClient` objektum, megadva az e-mail szerver adatait és hit
 ```java
 // Kapcsolat létrehozása az IMAP-kiszolgálóval
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

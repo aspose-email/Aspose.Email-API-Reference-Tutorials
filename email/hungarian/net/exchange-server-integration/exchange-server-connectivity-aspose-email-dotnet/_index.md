@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // ExchangeClient példány létrehozása hitelesítő adatokkal és URI-val
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Adminisztrátor\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

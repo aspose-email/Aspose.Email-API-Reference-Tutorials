@@ -85,6 +85,7 @@ A POP3-kiszolgálóhoz való csatlakozás az első lépés az e-mailek programoz
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

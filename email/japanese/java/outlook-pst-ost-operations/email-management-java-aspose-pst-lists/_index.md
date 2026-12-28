@@ -74,6 +74,7 @@ Aspose.Emailを使い始めるには、まずMavenを使ってプロジェクト
        public static void main(String[] args) throws Exception {
            // Unicode形式で新しいPSTファイルを作成する
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

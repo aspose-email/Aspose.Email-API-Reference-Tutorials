@@ -90,6 +90,7 @@ Gunakan pustaka Aspose.Email untuk membuat file PST baru dengan folder Kotak Mas
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -63,6 +63,7 @@ Tạo một `ImapClient` đối tượng, chỉ định thông tin chi tiết v�
 ```java
 // Thiết lập kết nối tới máy chủ IMAP
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

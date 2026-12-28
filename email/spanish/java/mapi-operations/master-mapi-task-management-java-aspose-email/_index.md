@@ -113,7 +113,7 @@ task.setBilling("Probar información de facturación");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ Esta sección cubre la lectura y conversión de un archivo ICS en una tarea MAPI
 
 2. **Convertir y guardar la tarea:**
 
-   ```java
+```java
 tarea.save(SU_DIRECTORIO_DE_SALIDA + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Crear tarea con recordatorio:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet (verdadero);
 testTask.setReminderTime(fecha);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(SU_DIRECTORIO_DE_DOCUMENTOS + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Mejore sus tareas con archivos adjuntos para obtener contexto e información adi
 
 3. **Guardar la tarea con archivo adjunto:**
 
-   ```java
+```java
 tarea.guardar(SU_DIRECTORIO_DE_SALIDA + "MapiTask_con_Adjunto.msg", TaskSaveFormat.Msg);
 ```
 

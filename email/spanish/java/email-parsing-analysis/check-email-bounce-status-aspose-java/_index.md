@@ -167,22 +167,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Paso a paso:**
 1. **Importar clases requeridas** – trae los espacios de nombres necesarios de Aspose.Email al alcance.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Cargar un archivo de mensaje de correo** – especifica la ruta del archivo e invoca `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Comprobar el estado de rebote** – llama a `mailMessage.checkBounced()`; si el resultado no es `null`, el correo rebotó.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Acceder a las propiedades del rebote** – lee `isBounced`, `action` y `recipient` del objeto devuelto.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

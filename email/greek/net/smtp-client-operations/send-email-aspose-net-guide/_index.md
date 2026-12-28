@@ -98,6 +98,7 @@ private static SmtpClient GetSmtpClient()
 {
     // Αρχικοποίηση με τα στοιχεία του διακομιστή SMTP του Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -97,6 +97,7 @@ using System.Net;
 // Create instance of ExchangeClient class by providing credentials
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

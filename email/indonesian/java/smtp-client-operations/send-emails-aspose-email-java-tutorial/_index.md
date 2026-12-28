@@ -71,6 +71,7 @@ Setelah menambahkan dependensi, inisialisasi Aspose.Email dengan kredensial Anda
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://pertukaran.aspose.com/exchangeews/Exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

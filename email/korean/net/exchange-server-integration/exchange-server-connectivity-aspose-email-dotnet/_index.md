@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // 자격 증명과 URI를 사용하여 ExchangeClient 인스턴스를 만듭니다.
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/관리자\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

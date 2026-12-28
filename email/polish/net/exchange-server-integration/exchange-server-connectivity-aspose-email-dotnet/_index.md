@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // Utwórz wystąpienie ExchangeClient z poświadczeniami i URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrator\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

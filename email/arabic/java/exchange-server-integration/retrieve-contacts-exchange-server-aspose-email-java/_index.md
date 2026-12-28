@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 لضمان الأداء الأمثل عند استرداد جهات الاتصال:
 - استخدم الترقيم الصفحي إذا كنت تتعامل مع قوائم جهات اتصال كبيرة لتقليل استخدام الذاكرة.
 - اغلاق `IEWSClient` مثال بعد العمليات لتحرير الموارد:
-  ```java
+```java
 العميل.التخلص();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

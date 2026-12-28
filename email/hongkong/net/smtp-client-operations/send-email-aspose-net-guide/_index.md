@@ -98,6 +98,7 @@ private static SmtpClient GetSmtpClient()
 {
     // 使用 Gmail 的 SMTP 伺服器詳細資訊進行初始化
     SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

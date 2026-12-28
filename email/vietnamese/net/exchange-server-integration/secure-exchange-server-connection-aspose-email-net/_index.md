@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // Khởi tạo ImapClient với thông tin đăng nhập máy chủ
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

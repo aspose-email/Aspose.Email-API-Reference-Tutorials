@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // 使用服务器凭据初始化 ImapClient
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

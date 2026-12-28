@@ -113,7 +113,7 @@ task.setBilling("बिलिंग जानकारी का परीक्
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ MSG फ़ाइल से मौजूदा MAPI कार्य को पढ
 
 2. **कार्य को परिवर्तित करें और सहेजें:**
 
-   ```java
+```java
 कार्य.save(YOUR_OUTPUT_DIRECTORY + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **अनुस्मारक के साथ कार्य बनाएँ:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(सही);
 testTask.setReminderTime(दिनांक);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(YOUR_DOCUMENT_DIRECTORY + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 
 3. **कार्य को अनुलग्नक के साथ सहेजें:**
 
-   ```java
+```java
 कार्य.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 

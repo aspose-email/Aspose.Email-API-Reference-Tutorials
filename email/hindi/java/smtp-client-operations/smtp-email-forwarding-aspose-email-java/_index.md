@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // SmtpClient इंस्टैंस और प्राप्तकर्ता संग्रह का उपयोग करके ईमेल अग्रेषित करें।
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

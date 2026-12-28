@@ -85,6 +85,7 @@ Připojení k POP3 serveru je prvním krokem k programovému řízení e-mailů.
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

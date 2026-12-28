@@ -129,6 +129,7 @@ Használat `MailMessage.Save` -vel `SaveOptions.DefaultEml` EML formátumba viss
 ```csharp
 // A betöltött MailMessage visszamentése EML fájlba az alapértelmezett formátumban
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

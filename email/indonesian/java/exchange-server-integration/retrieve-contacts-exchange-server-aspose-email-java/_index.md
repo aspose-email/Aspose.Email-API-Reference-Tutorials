@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Untuk memastikan kinerja optimal saat mengambil kontak:
 - Gunakan pagination jika berurusan dengan daftar kontak yang besar untuk meminimalkan penggunaan memori.
 - Tutup `IEWSClient` contoh setelah operasi untuk membebaskan sumber daya:
-  ```java
+```java
 klien.buang();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

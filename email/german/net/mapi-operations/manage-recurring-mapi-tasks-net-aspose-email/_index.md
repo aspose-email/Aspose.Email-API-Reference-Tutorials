@@ -91,7 +91,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Speichern Sie die Aufgabe**
 Speichern Sie diese Aufgabe anschließend in einer Datei im MSG-Format mit dem `Save` Verfahren:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Tägliche Wiederholung zu einer MAPI-Aufgabe hinzufügen
@@ -118,7 +119,8 @@ task.Recurrence = dailyRecurrence;
 **2. Speichern Sie die Aufgabe mit Wiederholung**
 Speichern Sie es wie eine einfache Aufgabe:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Wöchentliche Wiederholung zu einer MAPI-Aufgabe hinzufügen
@@ -143,7 +145,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Speichern Sie die Aufgabe**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Hinzufügen einer monatlichen Wiederholung zu einer MAPI-Aufgabe
@@ -169,7 +172,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Speichern Sie die Aufgabe**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Jährliche Wiederholung zu einer MAPI-Aufgabe hinzufügen
@@ -193,7 +197,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Speichern Sie die Aufgabe**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Praktische Anwendungen

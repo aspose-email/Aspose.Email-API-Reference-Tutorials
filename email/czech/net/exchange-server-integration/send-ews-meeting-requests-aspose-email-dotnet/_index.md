@@ -74,6 +74,7 @@ Vytváření a odesílání žádostí o schůzku prostřednictvím EWS zahrnuje
 Začněte tím, že si domluvíte schůzku:
 ```csharp
 // Inicializace klienta EWS\IEWSClient = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

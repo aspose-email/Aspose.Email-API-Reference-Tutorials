@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Pro zajištění optimálního výkonu při načítání kontaktů:
 - Pokud pracujete s velkými seznamy kontaktů, použijte stránkování, abyste minimalizovali využití paměti.
 - Zavřete `IEWSClient` instance po operacích pro uvolnění zdrojů:
-  ```java
+```java
 klient.likvidovat();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

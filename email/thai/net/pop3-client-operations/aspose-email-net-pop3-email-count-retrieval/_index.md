@@ -77,6 +77,7 @@ using Aspose.Email.Clients.Pop3;
 สร้างอินสแตนซ์ของ `Pop3Client` พร้อมรายละเอียดเซิร์ฟเวอร์ POP3 ของคุณ:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

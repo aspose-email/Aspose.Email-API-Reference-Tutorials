@@ -90,6 +90,7 @@ Za pomocą biblioteki Aspose.Email utwórz nowy plik PST z folderem Skrzynka odb
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

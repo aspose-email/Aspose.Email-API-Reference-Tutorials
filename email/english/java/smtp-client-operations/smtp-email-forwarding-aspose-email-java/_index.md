@@ -132,6 +132,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Forward the email using the SmtpClient instance and recipients collection.
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

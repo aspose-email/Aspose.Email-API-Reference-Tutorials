@@ -113,7 +113,7 @@ task.setBilling("Test factureringsgegevens");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ In dit gedeelte wordt het lezen en converteren van een ICS-bestand naar een MAPI
 
 2. **Taak converteren en opslaan:**
 
-   ```java
+```java
 task.save(UW_UITVOERMAP + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Taak met herinnering maken:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(waar);
 testTask.setReminderTime(datum);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(UW_DOCUMENTMAP + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Verrijk uw taken met bijlagen voor extra context en informatie.
 
 3. **Taak opslaan met bijlage:**
 
-   ```java
+```java
 task.save(UW_UITVOERMAP + "MapiTask_met_Bijlage.msg", TaskSaveFormat.Msg);
 ```
 

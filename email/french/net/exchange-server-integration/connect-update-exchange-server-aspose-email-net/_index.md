@@ -72,6 +72,7 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Initialiser les informations d'identification réseau\NetworkCredential credentials = new NetworkCredential("username@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

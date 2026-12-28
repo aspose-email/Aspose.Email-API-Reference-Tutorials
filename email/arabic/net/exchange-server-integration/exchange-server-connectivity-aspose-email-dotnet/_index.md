@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // إنشاء مثيل لـ ExchangeClient باستخدام بيانات الاعتماد وURI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/المسؤول\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

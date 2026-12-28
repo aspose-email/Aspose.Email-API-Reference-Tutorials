@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Để đảm bảo hiệu suất tối ưu khi lấy danh bạ:
 - Sử dụng phân trang nếu xử lý danh sách liên hệ lớn để giảm thiểu việc sử dụng bộ nhớ.
 - Đóng lại `IEWSClient` ví dụ sau các hoạt động để giải phóng tài nguyên:
-  ```java
+```java
 client.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

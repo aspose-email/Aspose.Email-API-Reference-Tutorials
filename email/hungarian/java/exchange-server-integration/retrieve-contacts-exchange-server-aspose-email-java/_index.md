@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Az optimális teljesítmény biztosítása érdekében a névjegyek lekérésekor:
 - Nagy névjegyzékek kezelése esetén használjon lapozást a memóriahasználat minimalizálása érdekében.
 - Zárja be a `IEWSClient` példány a műveletek után az erőforrások felszabadítása érdekében:
-  ```java
+```java
 kliens.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

@@ -113,6 +113,7 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

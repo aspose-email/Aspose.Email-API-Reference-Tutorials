@@ -98,6 +98,7 @@ private static SmtpClient GetSmtpClient()
 {
     // Khởi tạo với thông tin chi tiết về máy chủ SMTP của Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

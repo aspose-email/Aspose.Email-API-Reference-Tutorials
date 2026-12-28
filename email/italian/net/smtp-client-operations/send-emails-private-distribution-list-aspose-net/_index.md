@@ -117,6 +117,7 @@ Seleziona una lista di distribuzione e prepara il tuo messaggio email:
 ```csharp
 MailAddress distributionListAddress = distributionLists[0].ToMailAddress();
 MailMessage message = new MailMessage("from@host.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -130,13 +130,13 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Étape 1 : Charger le fichier PST
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Étape 2 : Accéder aux dossiers prédéfinis
 - **Dossier Boîte de réception** :  
 ```java
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
-    ```  
+```
 - **Dossier Éléments supprimés** :  
 ```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);

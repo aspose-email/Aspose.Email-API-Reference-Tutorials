@@ -65,6 +65,7 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // 資格情報を使用してEWSクライアントを初期化します。\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

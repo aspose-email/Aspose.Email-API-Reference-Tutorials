@@ -266,7 +266,7 @@ A: क्रेडेंशियल्स दोबारा जांचें
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## संबंधित ट्यूटोरियल
 

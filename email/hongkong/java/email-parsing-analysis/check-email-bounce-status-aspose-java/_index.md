@@ -166,22 +166,22 @@ license.setLicense("path_to_your_license.lic");
 
 **步驟說明：**
 1. **匯入必要類別** – 將所需的 Aspose.Email 命名空間引入範圍。  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **載入電子郵件檔案** – 指定檔案路徑並呼叫 `MailMessage.load()`。  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **檢查退信狀態** – 呼叫 `mailMessage.checkBounced()`；若回傳結果非 `null`，即表示該郵件退信。  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **存取退信屬性** – 從回傳的物件中讀取 `isBounced`、`action` 與 `recipient`。  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

@@ -166,22 +166,22 @@ license.setLicense("path_to_your_license.lic");
 
 **خطوة بخطوة:**
 1. **استيراد الفئات المطلوبة** – أدرج مساحات الأسماء اللازمة من Aspose.Email.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **تحميل ملف رسالة البريد** – حدد مسار الملف واستدعِ `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **فحص حالة الارتداد** – استدعِ `mailMessage.checkBounced()`؛ إذا كانت النتيجة غير `null`، فإن البريد ارتد.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **الوصول إلى خصائص الارتداد** – اقرأ `isBounced`، `action`، و`recipient` من الكائن المرتجع.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

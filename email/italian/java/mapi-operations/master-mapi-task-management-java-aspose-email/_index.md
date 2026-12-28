@@ -113,7 +113,7 @@ task.setBilling("Verifica le informazioni di fatturazione");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ Questa sezione riguarda la lettura e la conversione di un file ICS in un'attivit
 
 2. **Converti e salva l'attività:**
 
-   ```java
+```java
 task.save(DIRECTORY_DI_OUTPUT + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Crea attività con promemoria:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(data);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(DIRECTORY_DEL_TUO_DOCUMENTO + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Arricchisci i tuoi compiti con allegati per ottenere contesto e informazioni agg
 
 3. **Salva l'attività con allegato:**
 
-   ```java
+```java
 task.save(DIRECTORY_DI_OUTPUT + "MapiTask_con_Allegato.msg", TaskSaveFormat.Msg);
 ```
 

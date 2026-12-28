@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 Aby zapewnić optymalną wydajność podczas pobierania kontaktów:
 - W przypadku dużych list kontaktów należy stosować podział na strony, aby zminimalizować zużycie pamięci.
 - Zamknij `IEWSClient` wystąpienie po operacjach zwalniania zasobów:
-  ```java
+```java
 klient.usuń();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

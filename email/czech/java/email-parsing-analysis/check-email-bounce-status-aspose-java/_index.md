@@ -166,22 +166,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Krok za krokem:**
 1. **Importovat požadované třídy** – přineste potřebné jmenné prostory Aspose.Email do rozsahu.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Načíst soubor e‑mailové zprávy** – zadejte cestu k souboru a zavolejte `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Zkontrolovat stav odrazu** – zavolejte `mailMessage.checkBounced()`; pokud výsledek není `null`, e‑mail odrazil.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Přistupovat k vlastnostem odrazu** – přečtěte `isBounced`, `action` a `recipient` z vráceného objektu.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

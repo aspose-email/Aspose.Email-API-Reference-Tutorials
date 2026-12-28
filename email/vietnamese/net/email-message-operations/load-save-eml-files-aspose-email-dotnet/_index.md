@@ -129,6 +129,7 @@ Sử dụng `MailMessage.Save` với `SaveOptions.DefaultEml` để viết lại
 ```csharp
 // Lưu MailMessage đã tải trở lại thành tệp EML theo định dạng mặc định
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

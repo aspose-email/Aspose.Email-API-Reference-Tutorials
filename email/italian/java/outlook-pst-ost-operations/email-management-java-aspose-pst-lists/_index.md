@@ -74,6 +74,7 @@ Una volta configurato, inizializza il progetto importando le classi necessarie e
        public static void main(String[] args) throws Exception {
            // Crea un nuovo file PST in formato Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
+   ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

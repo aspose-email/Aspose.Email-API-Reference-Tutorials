@@ -163,22 +163,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Các bước:**
 1. **Nhập các lớp cần thiết** – đưa các namespace của Aspose.Email vào phạm vi.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Tải tệp tin tin nhắn email** – chỉ định đường dẫn tệp và gọi `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Kiểm tra trạng thái bounce** – gọi `mailMessage.checkBounced()`; nếu kết quả không phải `null`, email đã bounce.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Truy cập các thuộc tính bounce** – đọc `isBounced`, `action` và `recipient` từ đối tượng trả về.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

@@ -72,6 +72,7 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Hálózati hitelesítő adatok inicializálása\NetworkCredential hitelesítő adatok = new NetworkCredential("felhasznalonev@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

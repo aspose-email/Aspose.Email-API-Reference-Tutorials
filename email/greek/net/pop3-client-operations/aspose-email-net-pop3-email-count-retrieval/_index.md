@@ -77,6 +77,7 @@ using Aspose.Email.Clients.Pop3;
 Δημιουργήστε μια παρουσία του `Pop3Client` με τα στοιχεία του διακομιστή POP3 σας:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // 使用憑證初始化 ExchangeClient
 ExchangeClient client = new ExchangeClient(
     "http://機器名稱/exchange/使用者名稱\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

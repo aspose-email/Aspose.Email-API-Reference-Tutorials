@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // 資格情報を使用して ExchangeClient を初期化する
 ExchangeClient client = new ExchangeClient(
     "http://マシン名/exchange/ユーザー名\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

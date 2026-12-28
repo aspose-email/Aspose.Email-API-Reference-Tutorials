@@ -90,6 +90,7 @@ Pomocí knihovny Aspose.Email vytvořte nový soubor PST se složkou Doručená 
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

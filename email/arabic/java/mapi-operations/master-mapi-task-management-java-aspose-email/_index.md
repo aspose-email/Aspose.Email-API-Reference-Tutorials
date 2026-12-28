@@ -113,7 +113,7 @@ task.setBilling("اختبار معلومات الفوترة");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 
 2. **تحويل وحفظ المهمة:**
 
-   ```java
+```java
 task.save(دليل الإخراج الخاص بك + "Test_out.msg"، TaskSaveFormat.Msg)؛
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **إنشاء مهمة مع تذكير:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(date);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(دليل المستندات الخاص بك + 
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 
 3. **حفظ المهمة مع المرفق:**
 
-   ```java
+```java
 task.save(دليل الإخراج الخاص بك + "MapiTask_with_Attachment.msg"، TaskSaveFormat.Msg)؛
 ```
 

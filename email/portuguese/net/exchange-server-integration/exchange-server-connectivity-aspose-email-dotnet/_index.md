@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // Crie uma instância do ExchangeClient com credenciais e URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrador\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

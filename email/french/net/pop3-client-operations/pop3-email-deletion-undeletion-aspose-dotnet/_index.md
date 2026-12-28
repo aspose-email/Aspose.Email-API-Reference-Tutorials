@@ -85,6 +85,7 @@ La connexion à un serveur POP3 est la première étape de la gestion programmat
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -266,7 +266,7 @@ A leírás követésével most már tudod, **hogyan használjuk az exchange web 
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## Kapcsolódó oktatóanyagok
 

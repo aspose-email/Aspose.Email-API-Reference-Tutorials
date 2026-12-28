@@ -65,6 +65,7 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Initialisez le client EWS avec les informations d'identification.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

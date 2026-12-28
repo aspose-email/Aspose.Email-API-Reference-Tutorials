@@ -112,7 +112,7 @@ for (Contact contact : contacts) {
 To ensure optimal performance when retrieving contacts:
 - Use pagination if dealing with large contact lists to minimize memory usage.
 - Close the `IEWSClient` instance after operations to free up resources:
-  ```java
+```java
 client.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

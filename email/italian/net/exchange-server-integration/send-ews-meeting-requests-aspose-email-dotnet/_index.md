@@ -74,6 +74,7 @@ Per creare e inviare richieste di riunione tramite EWS è necessario creare un a
 Inizia fissando il tuo appuntamento:
 ```csharp
 // Inizializza il client EWS\client IEWSClient = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

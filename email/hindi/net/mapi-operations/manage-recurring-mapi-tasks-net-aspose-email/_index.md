@@ -91,7 +91,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. कार्य को सहेजें**
 इसके बाद, इस कार्य को MSG प्रारूप में एक फ़ाइल में सहेजें `Save` तरीका:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में दैनिक पुनरावृत्ति जोड़ें
@@ -118,7 +119,8 @@ task.Recurrence = dailyRecurrence;
 **2. पुनरावृत्ति के साथ कार्य को सहेजें**
 इसे एक बुनियादी कार्य की तरह सेव करें:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में साप्ताहिक पुनरावृत्ति जोड़ें
@@ -143,7 +145,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. कार्य को सहेजें**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में मासिक पुनरावृत्ति जोड़ें
@@ -169,7 +172,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. कार्य को सहेजें**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में वार्षिक पुनरावृत्ति जोड़ें
@@ -193,7 +197,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. कार्य को सहेजें**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## व्यावहारिक अनुप्रयोगों

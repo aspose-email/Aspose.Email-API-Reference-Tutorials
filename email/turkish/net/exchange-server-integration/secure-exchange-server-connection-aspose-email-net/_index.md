@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // ImapClient'ı sunucu kimlik bilgileriyle başlatın
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

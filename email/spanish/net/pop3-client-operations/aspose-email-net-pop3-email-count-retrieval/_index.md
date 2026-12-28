@@ -77,6 +77,7 @@ Conectarse a un servidor de correo electrónico y obtener el recuento de correos
 Crear una instancia de `Pop3Client` con los detalles de su servidor POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

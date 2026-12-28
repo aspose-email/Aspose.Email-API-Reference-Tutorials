@@ -85,6 +85,7 @@ Nawiązanie połączenia z serwerem POP3 to pierwszy krok w programowym zarządz
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

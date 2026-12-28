@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 So gewährleisten Sie eine optimale Leistung beim Abrufen von Kontakten:
 - Verwenden Sie bei der Arbeit mit großen Kontaktlisten die Paginierung, um den Speicherverbrauch zu minimieren.
 - Schließen Sie die `IEWSClient` Instanz nach Operationen zum Freigeben von Ressourcen:
-  ```java
+```java
 client.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

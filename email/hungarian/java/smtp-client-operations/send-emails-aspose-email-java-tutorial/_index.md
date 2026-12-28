@@ -71,6 +71,7 @@ A függőség hozzáadása után inicializálja az Aspose.Emailt a hitelesítő 
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://exchange.aspose.com/exchangeews/Exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -79,6 +79,7 @@ using Aspose.Email.Clients.Pop3;
 
 // Initialize Pop3Client instance
 Pop3Client client = new Pop3Client("pop.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -127,6 +127,7 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Chuyển tiếp email bằng cách sử dụng bộ sưu tập người nhận và phiên bản SmtpClient.
     client.forward("Sender@domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

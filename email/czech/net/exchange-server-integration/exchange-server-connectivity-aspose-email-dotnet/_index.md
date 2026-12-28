@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // Vytvořte instanci ExchangeClient s přihlašovacími údaji a identifikátorem URI.
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrátor\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

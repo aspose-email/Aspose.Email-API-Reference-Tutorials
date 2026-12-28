@@ -74,6 +74,7 @@ license.SetLicense("Aspose.Email.lic");
 首先設定您的預約：
 ```csharp
 // 初始化EWS客戶端\IEWSClient客戶端=EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

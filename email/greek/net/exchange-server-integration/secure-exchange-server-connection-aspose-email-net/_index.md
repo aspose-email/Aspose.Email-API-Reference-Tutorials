@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // Αρχικοποίηση ImapClient με διαπιστευτήρια διακομιστή
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

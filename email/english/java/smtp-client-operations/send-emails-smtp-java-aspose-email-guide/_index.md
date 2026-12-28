@@ -72,6 +72,7 @@ import com.aspose.email.SmtpClient;
 
 // Initialize the SmtpClient.
 SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

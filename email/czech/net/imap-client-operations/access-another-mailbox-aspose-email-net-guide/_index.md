@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // Inicializace klienta Exchange s přihlašovacími údaji
 ExchangeClient client = new ExchangeClient(
     "http://Název_počítače/výměna/uživatelské_jméno\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

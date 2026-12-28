@@ -77,6 +77,7 @@ using Aspose.Email.Clients.Pop3;
 인스턴스를 생성합니다 `Pop3Client` POP3 서버 세부 정보 포함:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

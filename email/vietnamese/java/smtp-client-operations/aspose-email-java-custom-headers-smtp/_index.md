@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Thêm tiêu đề tùy chỉnh
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

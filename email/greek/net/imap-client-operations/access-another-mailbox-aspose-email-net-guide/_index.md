@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // Αρχικοποίηση ενός ExchangeClient με διαπιστευτήρια
 ExchangeClient client = new ExchangeClient(
     "http://Όνομα_υπολογιστή/ανταλλαγή/Όνομα_χρήστη\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

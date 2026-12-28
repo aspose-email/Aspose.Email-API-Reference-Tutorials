@@ -98,6 +98,7 @@ private static SmtpClient GetSmtpClient()
 {
     // Initialisieren Sie mit den SMTP-Serverdetails von Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

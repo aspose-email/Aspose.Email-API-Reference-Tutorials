@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // サーバーの資格情報を使用してImapClientを初期化する
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

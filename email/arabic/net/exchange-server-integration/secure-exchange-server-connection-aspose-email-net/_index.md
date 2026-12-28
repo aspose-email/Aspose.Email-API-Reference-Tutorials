@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // تهيئة ImapClient باستخدام بيانات اعتماد الخادم
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

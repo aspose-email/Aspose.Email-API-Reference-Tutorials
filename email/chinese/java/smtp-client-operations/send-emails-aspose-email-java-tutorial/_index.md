@@ -71,6 +71,7 @@ Aspose.Email 提供强大的功能，可高效管理与电子邮件相关的任�
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://exchange.aspose.com/exchangeews/Exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

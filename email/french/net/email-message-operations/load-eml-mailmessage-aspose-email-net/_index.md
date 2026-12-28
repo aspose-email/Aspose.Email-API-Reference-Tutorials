@@ -98,6 +98,7 @@ public class LoadEmailMessage
     {
         // Définissez le chemin d'accès à votre répertoire de documents
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

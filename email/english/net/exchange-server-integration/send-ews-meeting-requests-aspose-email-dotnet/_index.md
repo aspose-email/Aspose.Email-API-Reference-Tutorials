@@ -79,6 +79,7 @@ Creating and sending meeting requests via EWS involves creating an appointment, 
 Start by setting up your appointment:
 ```csharp
 // Initialize the EWS client\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

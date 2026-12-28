@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // Zainicjuj ImapClient z danymi uwierzytelniającymi serwera
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

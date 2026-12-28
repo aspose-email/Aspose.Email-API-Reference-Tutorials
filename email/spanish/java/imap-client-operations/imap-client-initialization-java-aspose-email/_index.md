@@ -63,6 +63,7 @@ Crear un `ImapClient` objeto, especificando los detalles y credenciales de su se
 ```java
 // Establecer conexión con el servidor IMAP
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

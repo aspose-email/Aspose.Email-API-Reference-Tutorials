@@ -68,6 +68,7 @@ Először hozzon létre egy példányt a következőből: `IEWSClient` a szerver
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -98,6 +98,7 @@ private static SmtpClient GetSmtpClient()
 {
     // قم بالتهيئة باستخدام تفاصيل خادم SMTP الخاص بـ Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

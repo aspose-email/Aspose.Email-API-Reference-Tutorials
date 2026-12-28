@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Προσθήκη προσαρμοσμένης κεφαλίδας
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

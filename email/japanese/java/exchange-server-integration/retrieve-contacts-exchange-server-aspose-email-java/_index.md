@@ -107,7 +107,7 @@ for (Contact contact : contacts) {
 連絡先を取得する際に最適なパフォーマンスを確保するには:
 - 大きな連絡先リストを扱う場合は、ページ区切りを使用してメモリ使用量を最小限に抑えます。
 - 閉じる `IEWSClient` リソースを解放する操作後のインスタンス:
-  ```java
+```java
 クライアントを破棄します。
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.

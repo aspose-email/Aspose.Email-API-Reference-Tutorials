@@ -90,6 +90,7 @@ Gelen Kutusu klasörü olan yeni bir PST dosyası oluşturmak için Aspose.Email
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

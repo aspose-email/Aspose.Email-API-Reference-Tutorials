@@ -262,7 +262,7 @@ A: 資格情報を再確認し、アカウントがロックされていない�
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## 関連チュートリアル
 

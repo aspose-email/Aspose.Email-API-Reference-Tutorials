@@ -68,6 +68,7 @@ Najpierw utwórz instancję `IEWSClient` podając adres URL serwera i dane uwier
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

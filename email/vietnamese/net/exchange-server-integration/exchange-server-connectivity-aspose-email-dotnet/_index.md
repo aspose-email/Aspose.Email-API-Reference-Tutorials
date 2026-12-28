@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // Tạo một phiên bản của ExchangeClient với thông tin xác thực và URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Quản trị viên\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

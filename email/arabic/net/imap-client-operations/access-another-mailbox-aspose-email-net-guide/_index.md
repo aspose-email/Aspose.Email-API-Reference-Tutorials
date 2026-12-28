@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // تهيئة ExchangeClient باستخدام بيانات الاعتماد
 ExchangeClient client = new ExchangeClient(
     "http://اسم الجهاز/التبادل/اسم المستخدم\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

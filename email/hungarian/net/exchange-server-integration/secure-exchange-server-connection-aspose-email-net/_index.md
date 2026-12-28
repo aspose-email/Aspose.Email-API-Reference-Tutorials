@@ -59,6 +59,7 @@ using Aspose.Email.Clients.Imap;
 
 // Az ImapClient inicializálása kiszolgálói hitelesítő adatokkal
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

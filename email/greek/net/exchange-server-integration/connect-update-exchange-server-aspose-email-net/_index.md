@@ -72,6 +72,7 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Αρχικοποίηση διαπιστευτηρίων δικτύου\Διαπιστευτήρια NetworkCredential = νέο NetworkCredential("όνομα χρήστη@domain.com\"
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

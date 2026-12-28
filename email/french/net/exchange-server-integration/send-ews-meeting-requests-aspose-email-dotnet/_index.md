@@ -74,6 +74,7 @@ La création et l'envoi de demandes de réunion via EWS impliquent la création 
 Commencez par prendre rendez-vous :
 ```csharp
 // Initialiser le client EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

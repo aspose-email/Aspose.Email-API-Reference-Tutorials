@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Lägg till en anpassad rubrik
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

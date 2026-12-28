@@ -92,6 +92,7 @@ using System.Net;
 // Δημιουργήστε μια παρουσία της κλάσης ExchangeClient παρέχοντας διαπιστευτήρια
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -90,6 +90,7 @@ Använd Aspose.Email-biblioteket för att skapa en ny PST-fil med en Inbox-mapp.
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

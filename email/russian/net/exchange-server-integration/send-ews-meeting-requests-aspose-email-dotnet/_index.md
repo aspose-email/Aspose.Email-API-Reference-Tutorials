@@ -74,6 +74,7 @@ license.SetLicense("Aspose.Email.lic");
 Начните с записи на прием:
 ```csharp
 // Инициализируйте клиент EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

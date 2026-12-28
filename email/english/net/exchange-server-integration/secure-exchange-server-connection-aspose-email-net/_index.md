@@ -64,6 +64,7 @@ using Aspose.Email.Clients.Imap;
 
 // Initialize ImapClient with server credentials
 ImapClient imapClient = new ImapClient("server\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -77,6 +77,7 @@ public static void ConnectToExchangeServer()
 {
     // Δημιουργήστε μια παρουσία του ExchangeClient με διαπιστευτήρια και URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrator\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

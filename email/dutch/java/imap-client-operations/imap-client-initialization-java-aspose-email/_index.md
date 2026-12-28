@@ -63,6 +63,7 @@ Maak een `ImapClient` object, waarbij u de gegevens en inloggegevens van uw e-ma
 ```java
 // Verbinding maken met de IMAP-server
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

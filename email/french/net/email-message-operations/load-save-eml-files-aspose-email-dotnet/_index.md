@@ -129,6 +129,7 @@ Utiliser `MailMessage.Save` avec `SaveOptions.DefaultEml` pour réécrire dans u
 ```csharp
 // Enregistrez le message électronique chargé dans un fichier EML au format par défaut
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

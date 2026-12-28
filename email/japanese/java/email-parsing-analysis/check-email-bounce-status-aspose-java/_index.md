@@ -166,22 +166,22 @@ license.setLicense("path_to_your_license.lic");
 
 ステップバイステップ:
 1. **Import Required Classes** – 必要な Aspose.Email 名前空間をスコープに持ち込みます。  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Load an Email Message File** – ファイルパスを指定し、`MailMessage.load()` を呼び出します。  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Check Bounce Status** – `mailMessage.checkBounced()` を呼び出します。結果が `null` でなければ、メールはバウンスしています。  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Access Bounce Properties** – 返されたオブジェクトから `isBounced`、`action`、`recipient` を読み取ります。  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());

@@ -265,7 +265,7 @@ A: 再次確認認證資訊，確保帳號未被鎖定，並確認 Exchange 伺�
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## 相關教學
 

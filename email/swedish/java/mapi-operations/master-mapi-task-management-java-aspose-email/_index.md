@@ -113,7 +113,7 @@ task.setBilling("Testa faktureringsinformation");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +153,7 @@ Det här avsnittet behandlar hur man läser och konverterar en ICS-fil till en M
 
 2. **Konvertera och spara uppgiften:**
 
-   ```java
+```java
 task.save(DIN_UTMATNINGSKATALOG + "Test_ut.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +164,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +176,7 @@ Date date = calendar.getTime();
 
 2. **Skapa uppgift med påminnelse:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(date);
@@ -185,7 +185,7 @@ testTask.setReminderFileParameter(DIN_DOKUMENTKATALOG + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +215,7 @@ Förbättra dina uppgifter med bilagor för ytterligare sammanhang och informati
 
 3. **Spara uppgiften med bilagan:**
 
-   ```java
+```java
 task.save(DIN_UTMATNINGSKATALOG + "MapiTask_med_Bifogat_Msg", TaskSaveFormat.Msg);
 ```
 

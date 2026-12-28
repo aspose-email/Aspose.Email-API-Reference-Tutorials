@@ -77,6 +77,7 @@ Connettersi a un server di posta elettronica e recuperare i conteggi delle email
 Crea un'istanza di `Pop3Client` con i dettagli del tuo server POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

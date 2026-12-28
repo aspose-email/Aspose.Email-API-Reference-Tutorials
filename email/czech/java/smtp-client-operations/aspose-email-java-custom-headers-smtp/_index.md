@@ -101,6 +101,7 @@ message.setSubject("test mail");
 
 // Přidat vlastní záhlaví
 message.getHeaders().add("secret-header\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

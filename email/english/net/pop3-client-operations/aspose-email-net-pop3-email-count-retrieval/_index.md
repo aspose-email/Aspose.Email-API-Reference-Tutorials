@@ -82,6 +82,7 @@ Connecting to an email server and fetching email counts can automate tasks such 
 Create an instance of `Pop3Client` with your POP3 server details:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

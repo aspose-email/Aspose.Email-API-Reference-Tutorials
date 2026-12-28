@@ -75,6 +75,7 @@ using Aspose.Email.Clients.Exchange;
 // 자격 증명으로 ExchangeClient 초기화
 ExchangeClient client = new ExchangeClient(
     "http://머신 이름/교환/사용자 이름\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

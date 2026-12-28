@@ -63,6 +63,7 @@ Utwórz `ImapClient` obiekt, określający szczegóły i dane uwierzytelniające
 ```java
 // Nawiąż połączenie z serwerem IMAP
 ImapClient client = new ImapClient("server.domain.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

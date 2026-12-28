@@ -77,6 +77,7 @@ Egy e-mail szerverhez való csatlakozás és az e-mail számlálók lekérése a
 Hozz létre egy példányt a következőből: `Pop3Client` a POP3-kiszolgáló adataival:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

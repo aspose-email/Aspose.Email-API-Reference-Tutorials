@@ -70,6 +70,7 @@ using Aspose.Email.Clients.Imap;
 
 // 서버 세부정보로 ImapClient를 만듭니다.
 ImapClient client = new ImapClient("your.imapserver.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

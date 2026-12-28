@@ -72,6 +72,7 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Ağ kimlik bilgilerini başlat\NetworkCredential kimlik bilgileri = new NetworkCredential("kullanıcıadı@alanadı.com\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
