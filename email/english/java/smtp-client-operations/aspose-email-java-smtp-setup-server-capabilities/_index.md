@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email Java&#58; Comprehensive Guide to SMTP Client Setup and Server Capabilities Retrieval"
+title: "Aspose.Email Java: Comprehensive Guide to SMTP Client Setup and Server Capabilities Retrieval"
 description: "Master Aspose.Email for Java with this detailed guide on setting up an SMTP client and retrieving server capabilities. Enhance secure email communication in your applications."
 date: "2025-05-29"
 weight: 1

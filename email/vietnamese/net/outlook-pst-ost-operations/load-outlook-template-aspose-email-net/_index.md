@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động tải mẫu Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố."
-"title": "Cách tải mẫu Outlook trong .NET bằng Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Cách tải mẫu Outlook trong .NET bằng Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---

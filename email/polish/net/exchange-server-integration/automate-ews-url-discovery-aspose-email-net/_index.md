@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zautomatyzować wykrywanie adresów URL usług Exchange Web Services przy użyciu Aspose.Email dla platformy .NET, co pozwoli Ci wydajnie usprawnić zadania związane z integracją poczty e-mail."
-"title": "Zautomatyzuj wykrywanie adresów URL EWS za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zautomatyzuj wykrywanie adresów URL EWS za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/automate-ews-url-discovery-aspose-email-net/"
 "weight": 1
 ---

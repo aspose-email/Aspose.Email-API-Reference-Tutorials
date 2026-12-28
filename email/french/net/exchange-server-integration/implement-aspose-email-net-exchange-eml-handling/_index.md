@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment intégrer Aspose.Email .NET aux serveurs Exchange, gérer vos e-mails et les enregistrer au format EML. Améliorez vos capacités de gestion des e-mails dès aujourd'hui."
-"title": "Aspose.Email .NET pour Exchange Server et gestion EML &#58; un guide complet"
+"title": "Aspose.Email .NET pour Exchange Server et gestion EML: un guide complet"
 "url": "/fr/net/exchange-server-integration/implement-aspose-email-net-exchange-eml-handling/"
 "weight": 1
 ---

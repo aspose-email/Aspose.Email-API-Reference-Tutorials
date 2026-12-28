@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du skapar en robust veckovis uppgiftsschemaläggare med Aspose.Email för .NET. Den här guiden beskriver hur du konfigurerar återkommande uppgifter, konfigurerar flerdagarsupprepningar och beräknar förekomster effektivt."
-"title": "Veckovis uppgiftsschemaläggare med Aspose.Email .NET &#5; Behärskar kalender och möten"
+"title": "Veckovis uppgiftsschemaläggare med Aspose.Email .NET: Behärskar kalender och möten"
 "url": "/sv/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---

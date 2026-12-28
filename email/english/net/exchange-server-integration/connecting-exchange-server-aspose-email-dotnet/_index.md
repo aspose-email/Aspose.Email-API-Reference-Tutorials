@@ -1,5 +1,5 @@
 ---
-title: "Connecting to Microsoft Exchange Server Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Connecting to Microsoft Exchange Server Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect to a Microsoft Exchange Server using Aspose.Email for .NET. This guide covers setup, authentication, and practical applications."
 date: "2025-05-30"
 weight: 1

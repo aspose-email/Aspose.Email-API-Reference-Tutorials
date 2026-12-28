@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment paginer efficacement des sous-dossiers dans Exchange avec Aspose.Email pour Java. Ce guide couvre les techniques de configuration, de connexion et de pagination."
-"title": "Paginer les sous-dossiers Exchange avec Aspose.Email Java &#58; un guide efficace"
+"title": "Paginer les sous-dossiers Exchange avec Aspose.Email Java: un guide efficace"
 "url": "/fr/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

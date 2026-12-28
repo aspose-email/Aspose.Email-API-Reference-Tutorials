@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách chuyển đổi tệp EML sang định dạng MSG bằng Aspose.Email cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, tải và lưu email hiệu quả."
-"title": "Chuyển đổi EML sang MSG dễ dàng với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi EML sang MSG dễ dàng với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/email-message-operations/convert-eml-msg-aspose-email-dotnet/"
 "weight": 1
 ---

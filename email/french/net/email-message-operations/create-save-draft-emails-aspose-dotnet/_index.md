@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment automatiser la création d'e-mails et enregistrer efficacement les brouillons avec Aspose.Email pour .NET. Ce guide couvre la configuration, la création d'e-mails, leur conversion en brouillons et le dépannage."
-"title": "Créer et enregistrer des brouillons d'e-mails à l'aide d'Aspose.Email pour .NET &#58; un guide étape par étape"
+"title": "Créer et enregistrer des brouillons d'e-mails à l'aide d'Aspose.Email pour .NET: un guide étape par étape"
 "url": "/fr/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके IMAP के माध्यम से Exchange सर्वर से कनेक्ट करना सीखें। यह मार्गदर्शिका ईमेल प्रबंधन के लिए सेटअप, कार्यान्वयन और प्रदर्शन अनुकूलन को कवर करती है।"
-"title": "Aspose.Email for Java का उपयोग करके Exchange Server को IMAP से कनेक्ट करना&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Email for Java का उपयोग करके Exchange Server को IMAP से कनेक्ट करना: एक संपूर्ण गाइड"
 "url": "/hi/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---

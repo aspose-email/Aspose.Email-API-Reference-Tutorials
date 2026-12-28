@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "이 포괄적인 가이드를 통해 Aspose.Email을 .NET의 IMAP 클라이언트로 설정하는 방법, 이메일 폴더를 효율적으로 관리하는 방법, .NET 애플리케이션을 최적화하는 방법을 알아보세요."
-"title": "Aspose.Email .NET&#58; IMAP 클라이언트 및 폴더 관리 설정을 위한 단계별 가이드"
+"title": "Aspose.Email .NET: IMAP 클라이언트 및 폴더 관리 설정을 위한 단계별 가이드"
 "url": "/ko/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

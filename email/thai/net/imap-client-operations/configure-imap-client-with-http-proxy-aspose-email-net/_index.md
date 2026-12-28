@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการกำหนดค่าไคลเอนต์ IMAP ด้วยพร็อกซี HTTP โดยใช้ Aspose.Email สำหรับ .NET คู่มือที่ครอบคลุมนี้ครอบคลุมถึงการตั้งค่า การกำหนดค่า และการใช้งานจริง"
-"title": "วิธีการกำหนดค่าไคลเอนต์ IMAP ด้วยพร็อกซี HTTP โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการกำหนดค่าไคลเอนต์ IMAP ด้วยพร็อกซี HTTP โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---

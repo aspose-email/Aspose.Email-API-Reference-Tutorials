@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके PST फ़ाइल में MAPI कार्य बनाने और प्रबंधित करने का तरीका जानें। अपनी कार्य प्रबंधन क्षमताओं को बढ़ाने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Email for Java के साथ PST में MAPI कार्य प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java के साथ PST में MAPI कार्य प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/mapi-operations/manage-mapi-tasks-pst-aspose-email-java/"
 "weight": 1
 ---

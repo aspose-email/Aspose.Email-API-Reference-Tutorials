@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u het maken van e-mails kunt automatiseren en concepten efficiënt kunt opslaan met Aspose.Email voor .NET. Deze handleiding behandelt het instellen en maken van e-mails, het converteren ervan naar concepten en het oplossen van problemen."
-"title": "Concept-e-mails maken en opslaan met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Concept-e-mails maken en opslaan met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---

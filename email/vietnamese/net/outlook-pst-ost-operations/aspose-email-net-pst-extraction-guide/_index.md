@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách trích xuất hiệu quả các tin nhắn từ tệp Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, các biện pháp thực hành tốt nhất và thông tin chuyên sâu về kỹ thuật."
-"title": "Làm chủ Aspose.Email .NET để trích xuất tin nhắn PST&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Làm chủ Aspose.Email .NET để trích xuất tin nhắn PST: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/outlook-pst-ost-operations/aspose-email-net-pst-extraction-guide/"
 "weight": 1
 ---

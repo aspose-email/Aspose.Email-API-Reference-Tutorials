@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Gestione tareas eficientemente en Microsoft Exchange Server con Aspose.Email para .NET. Aprenda a conectar, listar, analizar y eliminar tareas fácilmente."
-"title": "Domine Aspose.Email .NET para la gestión de tareas de Exchange&#58; integración y operaciones perfectas"
+"title": "Domine Aspose.Email .NET para la gestión de tareas de Exchange: integración y operaciones perfectas"
 "url": "/es/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

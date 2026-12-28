@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và quản lý hiệu quả các tệp Outlook PST bằng Aspose.Email cho .NET, bao gồm thêm các thư mục con như 'Hộp thư đến' hoặc 'Mục đã gửi'. Đơn giản hóa các tác vụ quản lý email của bạn theo chương trình."
-"title": "Tạo và quản lý tệp PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và quản lý tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

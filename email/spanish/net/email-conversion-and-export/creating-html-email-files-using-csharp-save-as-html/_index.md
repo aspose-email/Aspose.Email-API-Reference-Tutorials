@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a crear archivos de correo electrónico HTML con C# y Aspose.Email para .NET. Guía paso a paso con código fuente para una personalización fluida de sus correos electrónicos."
-"linktitle": "Creación de archivos de correo electrónico HTML con C#&#58; Guardar como HTML"
+"linktitle": "Creación de archivos de correo electrónico HTML con C#: Guardar como HTML"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Creación de archivos de correo electrónico HTML con C#&#58; Guardar como HTML"
+"title": "Creación de archivos de correo electrónico HTML con C#: Guardar como HTML"
 "url": "/es/net/email-conversion-and-export/creating-html-email-files-using-csharp-save-as-html/"
 "weight": 18
 ---

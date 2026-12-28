@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET에서 Aspose.Email과 EWS를 사용하여 이메일 배포 목록을 효율적으로 관리하는 방법을 알아보세요. 단계별 가이드로 시작해 보세요."
-"title": "마스터 이메일 관리&#58; Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에 연결"
+"title": "마스터 이메일 관리: Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에 연결"
 "url": "/ko/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange에서 작업 생성을 자동화하는 방법을 알아보세요. 워크플로를 간소화하고 생산성을 향상시키세요."
-"title": "Aspose.Email for Java를 사용하여 Microsoft Exchange에서 작업 만들기&#58; 완벽한 가이드"
+"title": "Aspose.Email for Java를 사용하여 Microsoft Exchange에서 작업 만들기: 완벽한 가이드"
 "url": "/ko/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/"
 "weight": 1
 ---

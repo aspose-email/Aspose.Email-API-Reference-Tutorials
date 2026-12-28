@@ -1,5 +1,5 @@
 ---
-title: "SMTP & Appointment Automation in Java&#58; Aspose.Email Tutorial"
+title: "SMTP & Appointment Automation in Java: Aspose.Email Tutorial"
 description: "Learn how to implement SMTP and create appointments in Java using the powerful Aspose.Email library. This guide covers initializing an SMTP client, creating mail messages, scheduling meetings, and sending email requests."
 date: "2025-05-29"
 weight: 1

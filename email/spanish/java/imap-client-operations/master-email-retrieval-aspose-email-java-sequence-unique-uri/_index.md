@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a recuperar correos electrónicos de forma eficiente con Aspose.Email para Java mediante números de secuencia o URI únicos. Siga esta guía detallada sobre cómo configurar, implementar y optimizar la recuperación de correos electrónicos."
-"title": "Domine la recuperación de correo electrónico con Aspose.Email Java&#58; uso de números de secuencia y URI únicos"
+"title": "Domine la recuperación de correo electrónico con Aspose.Email Java: uso de números de secuencia y URI únicos"
 "url": "/es/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---

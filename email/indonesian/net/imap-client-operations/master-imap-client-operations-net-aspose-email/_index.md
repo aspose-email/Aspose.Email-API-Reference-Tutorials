@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola operasi email secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan, menghapus, dan mengganti nama folder IMAP dengan aman."
-"title": "Kuasai Operasi Klien IMAP di .NET dengan Aspose.Email&#58; Hubungkan, Hapus, dan Ganti Nama Folder"
+"title": "Kuasai Operasi Klien IMAP di .NET dengan Aspose.Email: Hubungkan, Hapus, dan Ganti Nama Folder"
 "url": "/id/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

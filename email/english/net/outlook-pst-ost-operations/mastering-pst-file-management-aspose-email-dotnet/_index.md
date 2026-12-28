@@ -1,5 +1,5 @@
 ---
-title: "Mastering PST File Management&#58; A Comprehensive Guide to Aspose.Email for .NET"
+title: "Mastering PST File Management: A Comprehensive Guide to Aspose.Email for .NET"
 description: "Learn how to efficiently manage and convert Outlook PST files using Aspose.Email for .NET. This guide covers setup, practical applications, and performance optimization."
 date: "2025-05-30"
 weight: 1

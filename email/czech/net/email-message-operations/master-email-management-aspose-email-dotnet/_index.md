@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně importovat soubory EML do objektů MailMessage a konfigurovat klienty SMTP pomocí Aspose.Email pro .NET, což zefektivní úlohy správy e-mailů."
-"title": "Správa e-mailů v .NET&#58; import souborů EML a konfigurace SMTP pomocí Aspose.Email"
+"title": "Správa e-mailů v .NET: import souborů EML a konfigurace SMTP pomocí Aspose.Email"
 "url": "/cs/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

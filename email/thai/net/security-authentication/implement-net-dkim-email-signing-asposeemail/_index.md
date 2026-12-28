@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีนำการลงนาม DomainKeys Identified Mail (DKIM) ไปใช้ใน .NET โดยใช้ Aspose.Email เพื่อการสื่อสารทางอีเมลที่ปลอดภัย คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการโหลดคีย์ส่วนตัว การกำหนดค่าลายเซ็น DKIM และการส่งอีเมลที่ลงนามผ่าน SMTP"
-"title": "การนำการลงนาม DKIM ของ .NET ไปใช้กับ Aspose.Email&#58; คำแนะนำทีละขั้นตอน"
+"title": "การนำการลงนาม DKIM ของ .NET ไปใช้กับ Aspose.Email: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 連線和監控 IMAP 伺服器。本指南涵蓋連線、即時監控、使用 SMTP 發送電子郵件等內容。"
-"title": "Aspose.Email for .NET&#58; 連線和監控 IMAP 伺服器 - 綜合指南"
+"title": "Aspose.Email for .NET: 連線和監控 IMAP 伺服器 - 綜合指南"
 "url": "/zh-hant/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

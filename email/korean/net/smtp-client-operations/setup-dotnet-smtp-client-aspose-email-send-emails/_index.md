@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET SMTP 클라이언트를 설정하고 구성하는 방법을 알아보세요. 이 가이드에서는 초기화, 보안 설정, 이메일 전송 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.Email을 사용하여 이메일 전송을 위한 .NET SMTP 클라이언트 설정&#58; 종합 가이드"
+"title": "Aspose.Email을 사용하여 이메일 전송을 위한 .NET SMTP 클라이언트 설정: 종합 가이드"
 "url": "/ko/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---

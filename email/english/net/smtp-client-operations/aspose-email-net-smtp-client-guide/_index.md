@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET SMTP Client&#58; Build and Send Emails with Aspose.Email in C#"
+title: "Aspose.Email .NET SMTP Client: Build and Send Emails with Aspose.Email in C#"
 description: "Learn how to efficiently build and send emails using Aspose.Email .NET's SMTP client. This guide covers email creation, configuration, and troubleshooting for enhanced productivity."
 date: "2025-05-30"
 weight: 1

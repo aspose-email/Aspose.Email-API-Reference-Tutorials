@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente i file PST spostando sottocartelle e messaggi con Aspose.Email per .NET. Semplifica la tua gestione della posta elettronica con esempi di codice pratici."
-"title": "Gestione PST Master&#58; sposta sottocartelle e messaggi di Outlook utilizzando Aspose.Email per .NET"
+"title": "Gestione PST Master: sposta sottocartelle e messaggi di Outlook utilizzando Aspose.Email per .NET"
 "url": "/it/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

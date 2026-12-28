@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर पर विस्तारित ईमेल विशेषताओं को कनेक्ट और प्रबंधित करना सीखें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": ".NET के साथ Exchange Server में Aspose.Email&#58; कस्टम ईमेल विशेषताओं का प्रबंधन करना सीखें"
+"title": ".NET के साथ Exchange Server में Aspose.Email: कस्टम ईमेल विशेषताओं का प्रबंधन करना सीखें"
 "url": "/hi/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

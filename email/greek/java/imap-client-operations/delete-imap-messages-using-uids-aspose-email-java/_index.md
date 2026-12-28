@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαχειρίζεστε και να διαγράφετε αποτελεσματικά μηνύματα IMAP χρησιμοποιώντας UID με το Aspose.Email για Java. Κατακτήστε την εγκατάσταση, τις βασικές μεθόδους και τις συμβουλές απόδοσης."
-"title": "Αποτελεσματική διαγραφή μηνυμάτων IMAP χρησιμοποιώντας UID με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Αποτελεσματική διαγραφή μηνυμάτων IMAP χρησιμοποιώντας UID με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---

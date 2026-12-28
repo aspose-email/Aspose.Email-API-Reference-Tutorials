@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email dengan teks alternatif menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan konfigurasi SMTP untuk kompatibilitas email yang lebih baik."
-"title": "Cara Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/send-emails-alternate-text-aspose-email-dotnet/"
 "weight": 1
 ---

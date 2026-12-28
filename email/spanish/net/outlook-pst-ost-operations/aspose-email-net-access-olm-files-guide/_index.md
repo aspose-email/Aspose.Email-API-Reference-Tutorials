@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a acceder y leer archivos OLM de forma eficiente con Aspose.Email para .NET. Esta guía completa abarca todo, desde la configuración hasta las aplicaciones prácticas."
-"title": "Acceder y leer archivos OLM con Aspose.Email .NET&#58; una guía completa para desarrolladores"
+"title": "Acceder y leer archivos OLM con Aspose.Email .NET: una guía completa para desarrolladores"
 "url": "/es/net/outlook-pst-ost-operations/aspose-email-net-access-olm-files-guide/"
 "weight": 1
 ---

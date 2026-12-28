@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u het maken van gepersonaliseerde e-mails kunt automatiseren met Aspose.Email voor Java. Deze uitgebreide handleiding behandelt sjablonen voor samenvoegingen, gegevensvoorbereiding en efficiënte integratie."
-"title": "Master Mail Merge in Java&#58; gepersonaliseerde e-mails met Aspose.Email"
+"title": "Master Mail Merge in Java: gepersonaliseerde e-mails met Aspose.Email"
 "url": "/nl/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

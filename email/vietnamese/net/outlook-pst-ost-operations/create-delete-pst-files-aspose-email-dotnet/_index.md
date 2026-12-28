@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động tạo và xóa tệp Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm các bước thiết yếu, ví dụ mã và ứng dụng thực tế."
-"title": "Cách tạo và xóa tệp PST bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách tạo và xóa tệp PST bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/outlook-pst-ost-operations/create-delete-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

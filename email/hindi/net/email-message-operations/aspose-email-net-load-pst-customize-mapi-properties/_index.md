@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "PST फ़ाइलें लोड करके और MAPI गुणों को अनुकूलित करके .NET के लिए Aspose.Email का उपयोग करके ईमेल डेटा को प्रभावी ढंग से प्रबंधित करना सीखें। आज ही अपने .NET अनुप्रयोगों को बेहतर बनाएँ।"
-"title": "ईमेल प्रबंधन में महारत हासिल करें&#58; Aspose.Email .NET के साथ PST फ़ाइलें लोड करें और MAPI गुणधर्मों को अनुकूलित करें"
+"title": "ईमेल प्रबंधन में महारत हासिल करें: Aspose.Email .NET के साथ PST फ़ाइलें लोड करें और MAPI गुणधर्मों को अनुकूलित करें"
 "url": "/hi/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---

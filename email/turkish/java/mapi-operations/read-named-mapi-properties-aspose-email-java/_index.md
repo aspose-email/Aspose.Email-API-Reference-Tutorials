@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-postalardan ve eklerden adlandırılmış MAPI özelliklerini etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu adım adım kılavuz, kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Email ile Java'da Adlandırılmış MAPI Özelliklerini Okuyun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile Java'da Adlandırılmış MAPI Özelliklerini Okuyun: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

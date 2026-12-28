@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일을 쉽게 작성, 구성 및 전송하는 방법을 알아보세요. 메시지 형식 지정 및 사용자 지정에 대한 모범 사례를 살펴보세요."
-"title": "Aspose.Email for Java를 사용하여 이메일을 생성하고 구성하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 이메일을 생성하고 구성하는 방법: 종합 가이드"
 "url": "/ko/java/message-formatting-customization/create-configure-emails-aspose-java/"
 "weight": 1
 ---

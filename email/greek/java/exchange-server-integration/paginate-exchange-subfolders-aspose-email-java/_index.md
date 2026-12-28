@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να σελιδοποιείτε αποτελεσματικά τους υποφακέλους στο Exchange χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει τις τεχνικές εγκατάστασης, σύνδεσης και σελιδοποίησης."
-"title": "Σελιδοποίηση υποφακέλων Exchange χρησιμοποιώντας το Aspose.Email Java&#58; Ένας αποτελεσματικός οδηγός"
+"title": "Σελιδοποίηση υποφακέλων Exchange χρησιμοποιώντας το Aspose.Email Java: Ένας αποτελεσματικός οδηγός"
 "url": "/el/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

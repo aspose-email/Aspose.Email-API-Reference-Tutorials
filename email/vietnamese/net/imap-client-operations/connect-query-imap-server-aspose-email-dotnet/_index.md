@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và truy vấn máy chủ IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, kết nối, kỹ thuật truy vấn và các biện pháp thực hành tốt nhất."
-"title": "Kết nối và truy vấn máy chủ IMAP với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Kết nối và truy vấn máy chủ IMAP với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---

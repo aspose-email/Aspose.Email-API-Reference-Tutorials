@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαγράφετε αποτελεσματικά email από αρχεία PST χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει τόσο τις μεμονωμένες όσο και τις μαζικές διαγραφές με οδηγίες βήμα προς βήμα."
-"title": "Διαγραφή email από αρχεία PST χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Διαγραφή email από αρχεία PST χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---

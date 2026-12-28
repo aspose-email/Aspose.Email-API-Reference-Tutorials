@@ -1,5 +1,5 @@
 ---
-title: "How to Save Exchange Emails as MSG Using Aspose.Email .NET&#58; A Complete Guide"
+title: "How to Save Exchange Emails as MSG Using Aspose.Email .NET: A Complete Guide"
 description: "Learn how to use Aspose.Email for .NET to save emails from Microsoft Exchange Server as MSG files. This guide covers setup, message listing, and saving with practical examples."
 date: "2025-05-30"
 weight: 1

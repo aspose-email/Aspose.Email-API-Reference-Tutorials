@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "使用 Aspose.Email for .NET 掌握 Exchange Server 上的電子郵件管理。學習如何有效地建立、驗證和檢索電子郵件。"
-"title": "Aspose.Email .NET&#58; Exchange Server 上的高效率電子郵件管理"
+"title": "Aspose.Email .NET: Exchange Server 上的高效率電子郵件管理"
 "url": "/zh-hant/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---

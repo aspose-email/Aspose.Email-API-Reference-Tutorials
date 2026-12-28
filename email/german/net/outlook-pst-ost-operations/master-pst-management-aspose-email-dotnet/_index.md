@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie PST-Dateien effizient verwalten, indem Sie Unterordner und Nachrichten mit Aspose.Email für .NET verschieben. Optimieren Sie Ihre E-Mail-Organisation mit praktischen Codebeispielen."
-"title": "Master PST Management&#58; Verschieben Sie Outlook-Unterordner und Nachrichten mit Aspose.Email für .NET"
+"title": "Master PST Management: Verschieben Sie Outlook-Unterordner und Nachrichten mit Aspose.Email für .NET"
 "url": "/de/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

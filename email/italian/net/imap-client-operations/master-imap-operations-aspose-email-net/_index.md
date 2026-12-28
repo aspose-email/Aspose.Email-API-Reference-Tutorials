@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente le email a livello di programmazione utilizzando Aspose.Email per .NET. Connetti, aggiungi, elenca ed elimina messaggi su un server IMAP con facilità."
-"title": "Padroneggia le operazioni IMAP con Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggia le operazioni IMAP con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---

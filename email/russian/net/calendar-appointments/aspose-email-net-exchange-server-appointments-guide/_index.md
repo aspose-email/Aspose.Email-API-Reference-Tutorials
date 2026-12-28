@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для эффективного управления назначениями на сервере Exchange, с пошаговыми инструкциями по созданию и перечислению событий с поддержкой пейджинга."
-"title": "Освоение Aspose.Email .NET для управления назначениями на сервере Exchange&#58; подробное руководство"
+"title": "Освоение Aspose.Email .NET для управления назначениями на сервере Exchange: подробное руководство"
 "url": "/ru/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

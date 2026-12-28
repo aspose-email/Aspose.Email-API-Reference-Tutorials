@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange 사서함에 연결하고, 헤더를 사용자 지정하고, 메시지를 나열하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 이메일 관리 역량을 강화하세요."
-"title": "Java용 Aspose.Email 마스터하기&#58; EWS 요청 연결 및 사용자 지정"
+"title": "Java용 Aspose.Email 마스터하기: EWS 요청 연결 및 사용자 지정"
 "url": "/ko/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

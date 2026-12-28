@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggabungkan folder PST dengan Aspose.Email untuk .NET. Panduan ini menyediakan pendekatan langkah demi langkah, dari penyiapan hingga pelaksanaan, untuk meningkatkan manajemen Outlook PST & OST."
-"title": "Cara Menggabungkan Folder PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menggabungkan Folder PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---

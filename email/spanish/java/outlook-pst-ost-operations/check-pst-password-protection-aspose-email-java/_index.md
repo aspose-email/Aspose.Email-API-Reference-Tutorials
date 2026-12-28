@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a verificar y validar programáticamente la protección de contraseña de archivos PST usando Aspose.Email en Java, garantizando así la gestión segura de datos de correo electrónico."
-"title": "Cómo comprobar la protección de contraseñas PST con Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo comprobar la protección de contraseñas PST con Aspose.Email para Java: una guía completa"
 "url": "/es/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---

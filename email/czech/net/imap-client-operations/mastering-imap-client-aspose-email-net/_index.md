@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně konfigurovat a používat klienta IMAP v .NET pomocí Aspose.Email. Tato příručka se zabývá inicializací, načítáním zpráv a ukládáním e-mailů jako souborů EML."
-"title": "Zvládnutí operací s klienty IMAP v .NET s Aspose.Email&#58; Komplexní průvodce"
+"title": "Zvládnutí operací s klienty IMAP v .NET s Aspose.Email: Komplexní průvodce"
 "url": "/cs/net/imap-client-operations/mastering-imap-client-aspose-email-net/"
 "weight": 1
 ---

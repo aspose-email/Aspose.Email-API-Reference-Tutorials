@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Server에 이메일을 연결하고 관리하는 방법을 알아보세요. 이 가이드에서는 이메일을 효율적으로 연결, 검색 및 저장하는 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 이메일을 관리하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 이메일을 관리하는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/manage-emails-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

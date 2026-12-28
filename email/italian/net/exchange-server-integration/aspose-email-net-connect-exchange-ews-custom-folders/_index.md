@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come integrare le funzionalità di posta elettronica nelle tue applicazioni .NET connettendoti al servizio Web di Microsoft Exchange con Aspose.Email. Questa guida illustra la configurazione, la connessione e l'accesso alle cartelle personalizzate."
-"title": "Connessione al servizio Web di Exchange tramite Aspose.Email per .NET&#58; accesso alle cartelle personalizzate e gestione delle e-mail"
+"title": "Connessione al servizio Web di Exchange tramite Aspose.Email per .NET: accesso alle cartelle personalizzate e gestione delle e-mail"
 "url": "/it/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---

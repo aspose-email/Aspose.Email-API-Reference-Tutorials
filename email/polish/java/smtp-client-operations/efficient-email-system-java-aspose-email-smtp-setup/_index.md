@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skonfigurować wydajny system poczty e-mail w Javie za pomocą Aspose.Email. Ten przewodnik obejmuje konfigurację klienta SMTP, przetwarzanie wsadowe i tryb wielu połączeń w celu zwiększenia wydajności."
-"title": "Wydajny system poczty e-mail w Javie przy użyciu Aspose.Email&#58; Podręcznik konfiguracji klienta SMTP"
+"title": "Wydajny system poczty e-mail w Javie przy użyciu Aspose.Email: Podręcznik konfiguracji klienta SMTP"
 "url": "/pl/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---

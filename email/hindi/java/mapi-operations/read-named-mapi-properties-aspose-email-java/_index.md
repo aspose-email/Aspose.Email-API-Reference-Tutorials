@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके ईमेल और अनुलग्नकों से नामित MAPI गुणों को कुशलतापूर्वक निकालने का तरीका जानें। यह चरण-दर-चरण मार्गदर्शिका सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Email&#58; के साथ Java में नामित MAPI गुण पढ़ें एक व्यापक गाइड"
+"title": "Aspose.Email: के साथ Java में नामित MAPI गुण पढ़ें एक व्यापक गाइड"
 "url": "/hi/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

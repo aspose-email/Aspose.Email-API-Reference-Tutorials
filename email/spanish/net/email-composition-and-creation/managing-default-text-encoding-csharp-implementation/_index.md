@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a administrar la codificación de texto predeterminada en C# con Aspose.Email para .NET. Siga las instrucciones paso a paso con el código fuente y garantice una comunicación de datos precisa."
-"linktitle": "Administración de la codificación de texto predeterminada&#58; implementación de C#"
+"linktitle": "Administración de la codificación de texto predeterminada: implementación de C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Administración de la codificación de texto predeterminada&#58; implementación de C#"
+"title": "Administración de la codificación de texto predeterminada: implementación de C#"
 "url": "/es/net/email-composition-and-creation/managing-default-text-encoding-csharp-implementation/"
 "weight": 16
 ---

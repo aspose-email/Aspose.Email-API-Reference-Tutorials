@@ -1,5 +1,5 @@
 ---
-title: "Exchange Server Connectivity with Aspose.Email for .NET&#58; A Complete Guide"
+title: "Exchange Server Connectivity with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to connect, list folders, and manage emails on Microsoft Exchange Server using Aspose.Email for .NET. This guide covers step-by-step instructions, code examples, and best practices."
 date: "2025-05-30"
 weight: 1

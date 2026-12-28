@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email .NET&#58; Setup ImapClient and Restore Emails from PST Files"
+title: "Master Aspose.Email .NET: Setup ImapClient and Restore Emails from PST Files"
 description: "Learn how to set up Aspose.Email's ImapClient for IMAP operations, configure settings, and restore emails from PST files efficiently. Enhance your email management capabilities."
 date: "2025-05-30"
 weight: 1

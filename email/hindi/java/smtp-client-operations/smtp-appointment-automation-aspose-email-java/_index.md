@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि शक्तिशाली Aspose.Email लाइब्रेरी का उपयोग करके जावा में SMTP को कैसे लागू किया जाए और अपॉइंटमेंट कैसे बनाए जाएँ। यह गाइड SMTP क्लाइंट को आरंभ करने, मेल संदेश बनाने, मीटिंग शेड्यूल करने और ईमेल अनुरोध भेजने के बारे में बताती है।"
-"title": "जावा में SMTP और अपॉइंटमेंट ऑटोमेशन&#58; Aspose.Email ट्यूटोरियल"
+"title": "जावा में SMTP और अपॉइंटमेंट ऑटोमेशन: Aspose.Email ट्यूटोरियल"
 "url": "/hi/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---

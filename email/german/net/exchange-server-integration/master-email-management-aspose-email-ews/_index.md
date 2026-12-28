@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie E-Mail-Verteilerlisten mit Aspose.Email und EWS in .NET effizient verwalten. Beginnen Sie mit unserer Schritt-für-Schritt-Anleitung."
-"title": "Meistern Sie die E-Mail-Verwaltung&#58; Stellen Sie mit Aspose.Email für .NET eine Verbindung zu Exchange-Webdiensten her"
+"title": "Meistern Sie die E-Mail-Verwaltung: Stellen Sie mit Aspose.Email für .NET eine Verbindung zu Exchange-Webdiensten her"
 "url": "/de/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

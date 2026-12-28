@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET einen SMTP-Client mit Mehrfachverbindungsfunktionen konfigurieren und optimieren und so die Effizienz beim E-Mail-Versand steigern."
-"title": "Aspose.Email für .NET&#58; Installationshandbuch für den SMTP-Client mit mehreren Verbindungen"
+"title": "Aspose.Email für .NET: Installationshandbuch für den SMTP-Client mit mehreren Verbindungen"
 "url": "/de/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---

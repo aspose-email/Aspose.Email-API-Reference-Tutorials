@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "이 단계별 가이드에서는 코드 예제와 실제 응용 프로그램이 포함되어 있어 Aspose.Email for .NET을 사용하여 매년 반복되는 작업을 효율적으로 만드는 방법을 알아볼 수 있습니다."
-"title": "Aspose.Email for .NET을 사용하여 연간 반복 작업 만들기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 연간 반복 작업 만들기: 종합 가이드"
 "url": "/ko/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---

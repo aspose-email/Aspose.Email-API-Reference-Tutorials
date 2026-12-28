@@ -1,5 +1,5 @@
 ---
-title: "Master EWS Queries with AND/OR Logic Using Aspose.Email for .NET&#58; A Comprehensive Guide to Email Automation"
+title: "Master EWS Queries with AND/OR Logic Using Aspose.Email for .NET: A Comprehensive Guide to Email Automation"
 description: "Learn how to automate email management by mastering complex queries using logical AND/OR operations in Aspose.Email for .NET. Connect to Exchange Web Service (EWS) and optimize your workflow."
 date: "2025-05-30"
 weight: 1

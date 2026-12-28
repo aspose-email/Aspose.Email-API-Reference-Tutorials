@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à maîtriser la gestion des e-mails IMAP grâce à la puissante bibliothèque Aspose.Email pour .NET. Ce guide explique comment se connecter à un serveur IMAP, récupérer les informations de la boîte de réception (boîte de réception, éléments envoyés, etc.) et résoudre les problèmes courants."
-"title": "Maîtrisez la gestion des e-mails IMAP avec Aspose.Email .NET &#58; connectez-vous et récupérez les informations de votre boîte aux lettres"
+"title": "Maîtrisez la gestion des e-mails IMAP avec Aspose.Email .NET: connectez-vous et récupérez les informations de votre boîte aux lettres"
 "url": "/fr/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---

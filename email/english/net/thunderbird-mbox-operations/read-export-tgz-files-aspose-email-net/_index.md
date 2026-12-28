@@ -1,5 +1,5 @@
 ---
-title: "How to Read and Export TGZ Files Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Read and Export TGZ Files Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently read and export TGZ files using Aspose.Email for .NET with this step-by-step guide. Perfect for managing email archives and compressed formats."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java için Aspose.Email ile MAPI kişilerini etkili bir şekilde nasıl oluşturacağınızı ve yöneteceğinizi öğrenin. Bu kılavuz, temel kişi oluşturmadan profesyonel bilgiler ekleme dahil olmak üzere ayrıntılı yönetime kadar her şeyi kapsar."
-"title": "Aspose.Email Kullanarak Java'da MAPI Kişileri Oluşturma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak Java'da MAPI Kişileri Oluşturma: Adım Adım Kılavuz"
 "url": "/tr/java/mapi-operations/create-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---

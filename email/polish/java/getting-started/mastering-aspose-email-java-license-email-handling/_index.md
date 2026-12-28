@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naucz się stosować licencję mierzoną i zarządzać operacjami e-mailowymi za pomocą Aspose.Email dla Java. Optymalizuj swoje systemy wydajnie."
-"title": "Opanowanie Aspose.Email for Java&#58; Licencja i przewodnik po obsłudze poczty e-mail"
+"title": "Opanowanie Aspose.Email for Java: Licencja i przewodnik po obsłudze poczty e-mail"
 "url": "/pl/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u met Aspose.Email efficiënt e-mails met stemopties kunt verzenden in Java, waarmee u uw besluitvormings- en communicatiestrategieën kunt verbeteren."
-"title": "E-mails verzenden met stemopties met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "E-mails verzenden met stemopties met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---

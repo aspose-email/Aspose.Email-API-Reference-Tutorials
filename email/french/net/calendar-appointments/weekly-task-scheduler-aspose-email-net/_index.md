@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment créer un planificateur de tâches hebdomadaires performant avec Aspose.Email pour .NET. Ce guide explique comment configurer des tâches récurrentes, configurer des récurrences sur plusieurs jours et calculer efficacement les occurrences."
-"title": "Planificateur de tâches hebdomadaire avec Aspose.Email .NET &#58; Maîtriser le calendrier et les rendez-vous"
+"title": "Planificateur de tâches hebdomadaire avec Aspose.Email .NET: Maîtriser le calendrier et les rendez-vous"
 "url": "/fr/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---

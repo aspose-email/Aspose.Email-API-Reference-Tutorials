@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation with Aspose.Email for Java&#58; Comprehensive Guide on SMTP Client Operations"
+title: "Master Email Automation with Aspose.Email for Java: Comprehensive Guide on SMTP Client Operations"
 description: "Learn how to automate email processes using Aspose.Email for Java. This guide covers setting up, sending emails via EWSClient, and syncing messages efficiently."
 date: "2025-05-29"
 weight: 1

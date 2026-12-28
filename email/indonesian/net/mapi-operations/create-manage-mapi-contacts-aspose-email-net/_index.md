@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengelola kontak MAPI di aplikasi .NET menggunakan Aspose.Email. Panduan komprehensif ini mencakup penyiapan, penerapan, dan kasus penggunaan praktis."
-"title": "Cara Membuat dan Mengelola Kontak MAPI Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Mengelola Kontak MAPI Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---

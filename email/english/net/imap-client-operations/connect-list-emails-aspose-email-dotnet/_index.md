@@ -1,5 +1,5 @@
 ---
-title: "Connect and List Emails Using Aspose.Email for .NET&#58; A Comprehensive Guide to IMAP Client Operations"
+title: "Connect and List Emails Using Aspose.Email for .NET: A Comprehensive Guide to IMAP Client Operations"
 description: "Learn how to connect to Exchange Web Services with Aspose.Email for .NET. This guide covers setup, listing emails in your inbox, and handling common issues."
 date: "2025-05-30"
 weight: 1

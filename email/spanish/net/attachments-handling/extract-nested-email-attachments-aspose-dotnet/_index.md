@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a extraer archivos adjuntos de correo electrónico anidados de forma eficiente con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo extraer archivos adjuntos de correo electrónico anidados con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo extraer archivos adjuntos de correo electrónico anidados con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

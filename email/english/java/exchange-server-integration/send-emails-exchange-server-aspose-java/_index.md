@@ -1,5 +1,5 @@
 ---
-title: "Send Emails via Exchange Server Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Send Emails via Exchange Server Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to send emails through Microsoft's Exchange server using Aspose.Email for Java. This guide covers setup, code examples, and practical applications."
 date: "2025-05-29"
 weight: 1

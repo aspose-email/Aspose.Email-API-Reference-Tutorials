@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как использовать Aspose.Email с API SAAJ в Java для эффективного управления сообщениями Exchange. Подключайтесь, составляйте списки и автоматизируйте обработку электронной почты без проблем."
-"title": "Управление сообщениями Exchange с помощью Aspose.Email Java&#58; Полное руководство по интеграции API SAAJ"
+"title": "Управление сообщениями Exchange с помощью Aspose.Email Java: Полное руководство по интеграции API SAAJ"
 "url": "/ru/java/exchange-server-integration/aspose-email-java-saaj-api-exchange-messages/"
 "weight": 1
 ---

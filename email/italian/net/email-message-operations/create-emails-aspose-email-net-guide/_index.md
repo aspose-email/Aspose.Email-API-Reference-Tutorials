@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Impara a creare e gestire email a livello di programmazione con Aspose.Email per .NET. Scopri passo dopo passo come migliorare le funzionalità email della tua applicazione."
-"title": "Come creare email usando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come creare email usando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---

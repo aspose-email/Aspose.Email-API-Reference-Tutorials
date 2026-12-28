@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak bezproblemowo osadzać wiadomości e-mail jako załączniki za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Osadź wiadomość e-mail jako załącznik za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Osadź wiadomość e-mail jako załącznik za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---

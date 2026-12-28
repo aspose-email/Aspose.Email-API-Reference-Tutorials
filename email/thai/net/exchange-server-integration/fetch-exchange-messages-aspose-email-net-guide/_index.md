@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการดึงอีเมลจากเซิร์ฟเวอร์ Exchange อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การเชื่อมต่อ และการดึงข้อความ"
-"title": "วิธีการดึงข้อความ Exchange โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการดึงข้อความ Exchange โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

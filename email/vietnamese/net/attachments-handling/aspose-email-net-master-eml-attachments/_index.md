@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý tệp đính kèm email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm tải, trích xuất và hiển thị tệp đính kèm EML trong C#."
-"title": "Xử lý tệp đính kèm EML hiệu quả với Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Xử lý tệp đính kèm EML hiệu quả với Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-handling/aspose-email-net-master-eml-attachments/"
 "weight": 1
 ---

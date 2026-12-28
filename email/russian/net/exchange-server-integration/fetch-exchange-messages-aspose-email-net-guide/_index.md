@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать электронные письма с сервера Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, подключение и извлечение сообщений."
-"title": "Как извлечь сообщения Exchange с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как извлечь сообщения Exchange с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

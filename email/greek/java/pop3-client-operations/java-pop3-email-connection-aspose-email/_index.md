@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να υλοποιείτε συνδέσεις email Java POP3 χρησιμοποιώντας το Aspose.Email. Αυτός ο οδηγός καλύπτει τη ρύθμιση ενός προγράμματος-πελάτη, τη σύνδεση σε διακομιστές και την αποτελεσματική ανάκτηση κεφαλίδων email."
-"title": "Σύνδεση email Java POP3 με το Aspose.Email®&#58; Οδηγός βήμα προς βήμα"
+"title": "Σύνδεση email Java POP3 με το Aspose.Email®: Οδηγός βήμα προς βήμα"
 "url": "/el/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---

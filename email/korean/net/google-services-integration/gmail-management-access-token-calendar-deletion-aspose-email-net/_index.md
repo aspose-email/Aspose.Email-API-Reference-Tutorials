@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 액세스 토큰을 가져오고 캘린더 삭제를 자동화하여 Gmail 캘린더를 효율적으로 관리하는 방법을 알아보세요. 이메일 워크플로를 원활하게 최적화하세요."
-"title": "Aspose.Email .NET&#58; 액세스 토큰 검색 및 자동 삭제를 통한 Gmail 캘린더 관리"
+"title": "Aspose.Email .NET: 액세스 토큰 검색 및 자동 삭제를 통한 Gmail 캘린더 관리"
 "url": "/ko/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

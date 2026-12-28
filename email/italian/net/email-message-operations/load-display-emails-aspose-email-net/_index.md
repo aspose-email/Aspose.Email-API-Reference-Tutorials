@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come caricare e visualizzare efficacemente il testo delle email e il corpo dei messaggi RTF nelle applicazioni .NET utilizzando Aspose.Email. Questo tutorial illustra la configurazione, esempi di codice e casi d'uso pratici."
-"title": "Caricare e visualizzare il contenuto di un'e-mail utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Caricare e visualizzare il contenuto di un'e-mail utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-message-operations/load-display-emails-aspose-email-net/"
 "weight": 1
 ---

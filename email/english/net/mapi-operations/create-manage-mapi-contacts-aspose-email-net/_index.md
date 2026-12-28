@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Manage MAPI Contacts Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Create and Manage MAPI Contacts Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to create and manage MAPI contacts in .NET applications using Aspose.Email. This comprehensive guide covers setup, implementation, and practical use cases."
 date: "2025-05-30"
 weight: 1

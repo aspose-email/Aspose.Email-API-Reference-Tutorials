@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Aspose.Email voor Java gebruikt om eenvoudig e-mails te maken, configureren en verzenden. Ontdek best practices voor het opmaken en aanpassen van berichten."
-"title": "E-mails maken en configureren met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "E-mails maken en configureren met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/message-formatting-customization/create-configure-emails-aspose-java/"
 "weight": 1
 ---

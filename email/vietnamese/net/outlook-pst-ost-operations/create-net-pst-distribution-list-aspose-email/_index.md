@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động tạo danh sách phân phối trong Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách tạo danh sách phân phối .NET PST bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách tạo danh sách phân phối .NET PST bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/outlook-pst-ost-operations/create-net-pst-distribution-list-aspose-email/"
 "weight": 1
 ---

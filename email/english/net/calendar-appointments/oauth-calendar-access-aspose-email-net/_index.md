@@ -1,5 +1,5 @@
 ---
-title: "OAuth Authentication and Calendar Access Management with Aspose.Email for .NET&#58; A Complete Guide"
+title: "OAuth Authentication and Calendar Access Management with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to implement OAuth authentication and manage Google Calendar access using Aspose.Email for .NET. This comprehensive guide covers setup, code examples, and best practices."
 date: "2025-05-30"
 weight: 1

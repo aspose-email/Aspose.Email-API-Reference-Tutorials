@@ -1,5 +1,5 @@
 ---
-title: "Creating and Configuring Appointments with Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "Creating and Configuring Appointments with Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to create and configure appointments programmatically using Aspose.Email for .NET. This guide covers setup, configuration options, practical applications, and troubleshooting tips."
 date: "2025-05-29"
 weight: 1

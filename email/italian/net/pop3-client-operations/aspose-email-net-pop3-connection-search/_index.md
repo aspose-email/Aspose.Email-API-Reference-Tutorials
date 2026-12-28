@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente le email POP3 con Aspose.Email per .NET. Questa guida illustra come connettersi a un server, applicare filtri di ricerca con distinzione tra maiuscole e minuscole e ottimizzare il flusso di lavoro di gestione delle email."
-"title": "Come connettersi e cercare email POP3 utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come connettersi e cercare email POP3 utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/pop3-client-operations/aspose-email-net-pop3-connection-search/"
 "weight": 1
 ---

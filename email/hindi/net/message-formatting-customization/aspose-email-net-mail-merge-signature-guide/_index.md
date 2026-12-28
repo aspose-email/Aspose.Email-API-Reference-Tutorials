@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "मेल मर्ज ऑपरेशन को स्वचालित करने, हस्ताक्षरों के साथ ईमेल को निजीकृत करने और उन्हें SMTP के माध्यम से भेजने के लिए .NET के लिए Aspose.Email का उपयोग करना सीखें। आज ही अपनी ईमेल स्वचालन प्रक्रियाओं को बेहतर बनाएँ!"
-"title": "Aspose.Email .NET गाइड&#58; व्यक्तिगत ईमेल के लिए हस्ताक्षर के साथ मेल मर्ज को लागू करना"
+"title": "Aspose.Email .NET गाइड: व्यक्तिगत ईमेल के लिए हस्ताक्षर के साथ मेल मर्ज को लागू करना"
 "url": "/hi/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

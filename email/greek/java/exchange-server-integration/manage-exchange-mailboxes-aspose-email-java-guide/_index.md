@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να αυτοματοποιείτε και να διαχειρίζεστε τα γραμματοκιβώτια του Microsoft Exchange Server με το Aspose.Email για Java. Βελτιστοποιήστε την επεξεργασία email, ανακτήστε πληροφορίες γραμματοκιβωτίου, δημιουργήστε λίστα μηνυμάτων και διαγράψτε email χωρίς κόπο."
-"title": "Διαχείριση γραμματοκιβωτίων Exchange αποτελεσματικά χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Διαχείριση γραμματοκιβωτίων Exchange αποτελεσματικά χρησιμοποιώντας το Aspose.Email για Java: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---

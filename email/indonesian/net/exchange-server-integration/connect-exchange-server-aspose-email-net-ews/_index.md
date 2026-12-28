@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menghubungkan dan mencantumkan pesan dari server Exchange dengan lancar menggunakan Aspose.Email untuk .NET EWS. Ikuti panduan terperinci ini untuk manajemen email yang efisien di aplikasi .NET Anda."
-"title": "Integrasikan Exchange Server dengan Aspose.Email .NET EWS&#58; Panduan Langkah demi Langkah"
+"title": "Integrasikan Exchange Server dengan Aspose.Email .NET EWS: Panduan Langkah demi Langkah"
 "url": "/id/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---

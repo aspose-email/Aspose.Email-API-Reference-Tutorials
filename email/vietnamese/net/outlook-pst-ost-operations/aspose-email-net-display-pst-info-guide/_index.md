@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để hiển thị thông tin chi tiết về các thư mục trong tệp Outlook PST. Nâng cao nhiệm vụ quản lý email của bạn với hướng dẫn dễ làm theo này."
-"title": "Hiển thị thông tin tệp Outlook PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Hiển thị thông tin tệp Outlook PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET के लिए Aspose.Email के साथ ईमेल संदेश बनाने और कॉन्फ़िगर करने का तरीका जानें। यह मार्गदर्शिका ईमेल सेट अप करने, गुणों को कॉन्फ़िगर करने और कई प्रारूपों में सहेजने को कवर करती है।"
-"title": "Aspose.Email for .NET&#58; ईमेल को कुशलतापूर्वक कैसे बनाएं और कॉन्फ़िगर करें"
+"title": "Aspose.Email for .NET: ईमेल को कुशलतापूर्वक कैसे बनाएं और कॉन्फ़िगर करें"
 "url": "/hi/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

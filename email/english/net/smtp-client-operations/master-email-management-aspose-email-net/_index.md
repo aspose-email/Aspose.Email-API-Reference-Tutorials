@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management with Aspose.Email .NET&#58; Efficient SMTP Client Operations Guide"
+title: "Master Email Management with Aspose.Email .NET: Efficient SMTP Client Operations Guide"
 description: "Learn to manage emails effectively using Aspose.Email for .NET's ExchangeClient. Filter emails by date, sender, and more."
 date: "2025-05-30"
 weight: 1

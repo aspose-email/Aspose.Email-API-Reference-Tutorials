@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Microsoft Outlook MAPI गुणों तक पहुँच और उनमें हेरफेर करके Java के लिए Aspose.Email के साथ ईमेल प्रबंधन को स्वचालित करने का तरीका जानें।"
-"title": "मास्टर ईमेल स्वचालन&#58; Aspose.Email Java का उपयोग करके Outlook MAPI गुणों तक पहुँचें और उनका हेरफेर करें"
+"title": "मास्टर ईमेल स्वचालन: Aspose.Email Java का उपयोग करके Outlook MAPI गुणों तक पहुँचें और उनका हेरफेर करें"
 "url": "/hi/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối với máy chủ Exchange bằng EWS với Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Cách kết nối với Exchange Server bằng EWS với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối với Exchange Server bằng EWS với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/"
 "weight": 1
 ---

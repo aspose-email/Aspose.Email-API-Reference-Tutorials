@@ -1,5 +1,5 @@
 ---
-title: "Mastering IMAP Clients in Java&#58; A Comprehensive Guide Using Aspose.Email"
+title: "Mastering IMAP Clients in Java: A Comprehensive Guide Using Aspose.Email"
 description: "Learn how to configure and utilize IMAP clients in Java with Aspose.Email. Discover step-by-step guidance for setting up and managing email protocols efficiently."
 date: "2025-05-29"
 weight: 1

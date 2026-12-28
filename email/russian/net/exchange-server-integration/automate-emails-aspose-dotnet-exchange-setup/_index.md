@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать управление электронной почтой с помощью Aspose.Email для .NET. В этом руководстве описывается настройка, аутентификация и список сообщений из Microsoft Exchange Server."
-"title": "Автоматизация управления электронной почтой в .NET&#58; Руководство по интеграции Aspose.Email для Exchange Server"
+"title": "Автоматизация управления электронной почтой в .NET: Руководство по интеграции Aspose.Email для Exchange Server"
 "url": "/ru/net/exchange-server-integration/automate-emails-aspose-dotnet-exchange-setup/"
 "weight": 1
 ---

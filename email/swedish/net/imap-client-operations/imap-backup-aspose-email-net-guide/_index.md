@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt säkerhetskopierar e-postmeddelanden från en IMAP-server med Aspose.Email för .NET. Den här guiden behandlar anslutningsinställningar, säkerhetskopiering av mappar och prestandaoptimering."
-"title": "IMAP-säkerhetskopiering med Aspose.Email för .NET &#5; En utvecklarguide för säker e-postarkivering"
+"title": "IMAP-säkerhetskopiering med Aspose.Email för .NET: En utvecklarguide för säker e-postarkivering"
 "url": "/sv/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

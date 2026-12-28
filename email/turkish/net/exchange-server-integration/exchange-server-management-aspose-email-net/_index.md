@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir Exchange sunucusuna nasıl bağlanacağınızı ve konuşmaları programatik olarak nasıl yöneteceğinizi öğrenin. En iyi uygulamaları, kod örneklerini ve pratik uygulamaları keşfedin."
-"title": "Aspose.Email for .NET ile Master Exchange Server Yönetimi&#58; Kusursuz Entegrasyon ve Konuşma İşleme"
+"title": "Aspose.Email for .NET ile Master Exchange Server Yönetimi: Kusursuz Entegrasyon ve Konuşma İşleme"
 "url": "/tr/net/exchange-server-integration/exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

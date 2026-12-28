@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как сохранить вложения TNEF при сохранении писем в формате EML с помощью Aspose.Email для .NET. Это руководство предлагает пошаговые инструкции и практические примеры использования."
-"title": "Сохранение вложений TNEF с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Сохранение вложений TNEF с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---

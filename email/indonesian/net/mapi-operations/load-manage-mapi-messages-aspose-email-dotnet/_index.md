@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memuat dan mengelola pesan MAPI menggunakan Aspose.Email untuk .NET. Panduan lengkap ini mencakup pemuatan pesan MAPI, pembuatan catatan, dan pengelolaan file PST."
-"title": "Memuat dan Mengelola Pesan MAPI dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Mengelola Pesan MAPI dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---

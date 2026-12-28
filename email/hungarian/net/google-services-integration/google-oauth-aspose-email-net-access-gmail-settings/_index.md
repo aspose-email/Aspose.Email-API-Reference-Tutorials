@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan integrálhatja a Google OAuth szolgáltatást az Aspose.Email for .NET szolgáltatással a Gmail-beállítások biztonságos eléréséhez. Kövesse ezt az útmutatót a beállításhoz, a tokenek lekéréséhez és a gyakorlati alkalmazásokhoz."
-"title": "Google OAuth implementálása .NET-ben&#50; Gmail beállítások elérése az Aspose.Email for .NET használatával"
+"title": "Google OAuth implementálása .NET-ben: Gmail beállítások elérése az Aspose.Email for .NET használatával"
 "url": "/hu/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---

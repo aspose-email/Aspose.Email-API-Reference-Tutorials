@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как инициализировать ExchangeClient с помощью Aspose.Email для .NET и эффективно перечислять сообщения по идентификатору. Освойте управление электронной почтой в своих приложениях .NET."
-"title": "Как инициализировать ExchangeClient с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как инициализировать ExchangeClient с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/initialize-exchange-client-aspose-email-net/"
 "weight": 1
 ---

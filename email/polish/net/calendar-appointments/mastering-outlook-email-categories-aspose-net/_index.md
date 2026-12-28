@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać i kategoryzować wiadomości e-mail w programie Outlook przy użyciu Aspose.Email dla .NET. Postępuj zgodnie z tym przewodnikiem, aby zwiększyć organizację i produktywność wiadomości e-mail."
-"title": "Opanuj kategorie wiadomości e-mail programu Outlook za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj kategorie wiadomości e-mail programu Outlook za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

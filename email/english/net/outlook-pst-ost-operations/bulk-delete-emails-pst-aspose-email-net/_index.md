@@ -1,5 +1,5 @@
 ---
-title: "How to Bulk Delete Emails from PST Files Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Bulk Delete Emails from PST Files Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently bulk delete emails from Outlook PST files using Aspose.Email for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-05-30"
 weight: 1

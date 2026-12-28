@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить клиент IMAP с помощью Aspose.Email для .NET для эффективного управления непрочитанными письмами с помощью этого подробного руководства."
-"title": "Мастер Aspose.Email .NET&#58; эффективно извлекает непрочитанные письма через IMAP"
+"title": "Мастер Aspose.Email .NET: эффективно извлекает непрочитанные письма через IMAP"
 "url": "/ru/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

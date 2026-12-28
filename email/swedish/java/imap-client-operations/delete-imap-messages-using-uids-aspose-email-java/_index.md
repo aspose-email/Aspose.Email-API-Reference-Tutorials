@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
-"description": "Lär dig hur du effektivt hanterar och tar bort IMAP-meddelanden med hjälp av UID&#58;er med Aspose.Email för Java. Bemästra installationen, viktiga metoder och prestandatips."
-"title": "Ta bort IMAP-meddelanden effektivt med hjälp av UID&#58;er med Aspose.Email för Java – en omfattande guide"
+"description": "Lär dig hur du effektivt hanterar och tar bort IMAP-meddelanden med hjälp av UID:er med Aspose.Email för Java. Bemästra installationen, viktiga metoder och prestandatips."
+"title": "Ta bort IMAP-meddelanden effektivt med hjälp av UID:er med Aspose.Email för Java – en omfattande guide"
 "url": "/sv/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---

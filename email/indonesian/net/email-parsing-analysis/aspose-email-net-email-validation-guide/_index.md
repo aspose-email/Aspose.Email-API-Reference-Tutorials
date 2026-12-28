@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menerapkan validasi email menggunakan Aspose.Email untuk .NET untuk memastikan alamat email yang akurat dan dapat diandalkan di aplikasi Anda."
-"title": "Cara Memvalidasi Alamat Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memvalidasi Alamat Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---

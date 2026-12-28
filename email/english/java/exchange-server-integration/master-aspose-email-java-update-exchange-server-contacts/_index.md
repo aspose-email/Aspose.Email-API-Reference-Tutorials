@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email for Java&#58; Update Exchange Server Contacts Efficiently"
+title: "Master Aspose.Email for Java: Update Exchange Server Contacts Efficiently"
 description: "Learn how to update contacts on an Exchange server using Aspose.Email for Java. This guide covers connecting, retrieving, and modifying contact details with ease."
 date: "2025-05-29"
 weight: 1

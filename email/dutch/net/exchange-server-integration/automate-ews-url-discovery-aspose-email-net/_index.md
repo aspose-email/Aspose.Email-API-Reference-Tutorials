@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u de detectie van Exchange Web Services-URL's kunt automatiseren met Aspose.Email voor .NET, waardoor u uw e-mailintegratietaken efficiënt kunt stroomlijnen."
-"title": "Automatiseer EWS URL-detectie met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer EWS URL-detectie met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/automate-ews-url-discovery-aspose-email-net/"
 "weight": 1
 ---

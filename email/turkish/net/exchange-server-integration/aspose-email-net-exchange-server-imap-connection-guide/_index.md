@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "ImapClient kullanarak bir Exchange Server'a bağlanmak, e-posta konularını almak ve ekleri etkili bir şekilde indirmek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Email .NET&#58; IMAP Üzerinden Exchange Server'a Bağlanma - Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email .NET: IMAP Üzerinden Exchange Server'a Bağlanma - Eksiksiz Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

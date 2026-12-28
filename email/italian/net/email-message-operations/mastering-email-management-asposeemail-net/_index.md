@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire le email in modo efficiente utilizzando Aspose.Email per .NET. Questa guida illustra la creazione, l'aggiunta e la gestione di flag personalizzati nelle caselle di posta IMAP con esempi pratici in C#."
-"title": "Padroneggia la gestione della posta elettronica con Aspose.Email .NET&#58; crea, aggiungi e gestisci flag personalizzati nelle cassette postali IMAP"
+"title": "Padroneggia la gestione della posta elettronica con Aspose.Email .NET: crea, aggiungi e gestisci flag personalizzati nelle cassette postali IMAP"
 "url": "/it/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

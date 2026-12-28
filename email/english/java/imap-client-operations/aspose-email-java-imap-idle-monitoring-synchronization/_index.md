@@ -1,5 +1,5 @@
 ---
-title: "Mastering IMAP Idle Monitoring in Java with Aspose.Email&#58; A Comprehensive Guide"
+title: "Mastering IMAP Idle Monitoring in Java with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to implement real-time email notifications using Aspose.Email for Java. Streamline your application's efficiency with our detailed guide on IMAP idle monitoring and synchronization."
 date: "2025-05-29"
 weight: 1

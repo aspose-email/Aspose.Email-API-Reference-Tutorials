@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tận dụng phần mở rộng ID IMAP4 và hỗ trợ lệnh danh sách mở rộng với Aspose.Email cho Java. Tối ưu hóa việc quản lý email trong các ứng dụng Java của bạn."
-"title": "Làm chủ các tính năng IMAP4 ID và danh sách mở rộng trong Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các tính năng IMAP4 ID và danh sách mở rộng trong Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Exchange Server Automation with Aspose.Email for Java&#58; Connect and Archive Emails Efficiently"
+title: "Mastering Exchange Server Automation with Aspose.Email for Java: Connect and Archive Emails Efficiently"
 description: "Learn how to automate email management on an Exchange server using Aspose.Email for Java. This guide covers connecting, retrieving, and archiving emails."
 date: "2025-05-29"
 weight: 1

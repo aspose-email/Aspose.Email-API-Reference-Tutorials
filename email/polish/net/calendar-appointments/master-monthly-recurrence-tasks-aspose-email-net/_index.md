@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak automatyzować miesięczne zadania cykliczne w aplikacjach .NET przy użyciu Aspose.Email. Ten przewodnik zawiera instrukcje krok po kroku i najlepsze praktyki."
-"title": "Opanuj zadania powtarzania miesięcznego przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj zadania powtarzania miesięcznego przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---

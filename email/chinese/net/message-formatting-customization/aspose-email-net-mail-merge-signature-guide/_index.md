@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 实现邮件合并自动化、使用签名个性化邮件以及通过 SMTP 发送邮件。立即增强您的电子邮件自动化流程！"
-"title": "Aspose.Email .NET 指南&#58;实现个性化电子邮件签名邮件合并"
+"title": "Aspose.Email .NET 指南:实现个性化电子邮件签名邮件合并"
 "url": "/zh/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

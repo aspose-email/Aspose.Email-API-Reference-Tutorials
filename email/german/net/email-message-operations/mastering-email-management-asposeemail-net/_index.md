@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie E-Mails mit Aspose.Email für .NET effizient verwalten. Diese Anleitung behandelt das Erstellen, Anfügen und Verwalten benutzerdefinierter Flags in IMAP-Postfächern anhand praktischer C#-Beispiele."
-"title": "Meistern Sie die E-Mail-Verwaltung mit Aspose.Email .NET&#58; Erstellen, Anhängen und Verwalten von benutzerdefinierten Flags in IMAP-Postfächern"
+"title": "Meistern Sie die E-Mail-Verwaltung mit Aspose.Email .NET: Erstellen, Anhängen und Verwalten von benutzerdefinierten Flags in IMAP-Postfächern"
 "url": "/de/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

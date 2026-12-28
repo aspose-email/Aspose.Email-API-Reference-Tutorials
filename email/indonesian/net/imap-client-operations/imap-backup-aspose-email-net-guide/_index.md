@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mencadangkan email secara efisien dari server IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan koneksi, pencadangan folder, dan pengoptimalan kinerja."
-"title": "Pencadangan IMAP dengan Aspose.Email untuk .NET&#58; Panduan Pengembang untuk Pengarsipan Email yang Aman"
+"title": "Pencadangan IMAP dengan Aspose.Email untuk .NET: Panduan Pengembang untuk Pengarsipan Email yang Aman"
 "url": "/id/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

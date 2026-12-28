@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Microsoft Exchange Server से कनेक्ट और प्रबंधित करना सीखें। इस चरण-दर-चरण ट्यूटोरियल के साथ अपने ईमेल वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": "जावा के लिए Aspose.Email के साथ एक्सचेंज सर्वर प्रबंधन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Email के साथ एक्सचेंज सर्वर प्रबंधन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/manage-exchange-server-aspose-email-java/"
 "weight": 1
 ---

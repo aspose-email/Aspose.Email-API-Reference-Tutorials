@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как подключаться, настраивать заголовки и составлять списки сообщений в почтовом ящике Exchange с помощью Aspose.Email для Java. Расширьте свои возможности управления электронной почтой с помощью этого всеобъемлющего руководства."
-"title": "Освоение Aspose.Email для Java&#58; Подключение и настройка запросов EWS"
+"title": "Освоение Aspose.Email для Java: Подключение и настройка запросов EWS"
 "url": "/ru/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

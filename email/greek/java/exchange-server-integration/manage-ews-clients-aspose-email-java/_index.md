@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε και να διαχειρίζεστε αποτελεσματικά τους πελάτες Exchange Web Services χρησιμοποιώντας το Aspose.Email για Java. Αυτό το σεμινάριο καλύπτει την εγκατάσταση, την ενσωμάτωση και πρακτικές εφαρμογές."
-"title": "Πώς να διαχειριστείτε τους πελάτες EWS με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να διαχειριστείτε τους πελάτες EWS με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/manage-ews-clients-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung ke Microsoft Exchange Server menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, autentikasi, dan aplikasi praktis."
-"title": "Menghubungkan ke Microsoft Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menghubungkan ke Microsoft Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---

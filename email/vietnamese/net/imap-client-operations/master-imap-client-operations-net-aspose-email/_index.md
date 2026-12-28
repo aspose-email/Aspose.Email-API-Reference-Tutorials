@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả các hoạt động email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, xóa và đổi tên thư mục IMAP một cách an toàn."
-"title": "Làm chủ các hoạt động của máy khách IMAP trong .NET với Aspose.Email&#58; Kết nối, xóa và đổi tên thư mục"
+"title": "Làm chủ các hoạt động của máy khách IMAP trong .NET với Aspose.Email: Kết nối, xóa và đổi tên thư mục"
 "url": "/vi/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

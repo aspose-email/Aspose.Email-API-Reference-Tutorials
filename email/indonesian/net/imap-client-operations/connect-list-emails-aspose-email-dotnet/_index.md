@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung ke Exchange Web Services dengan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, pencantuman email di kotak masuk, dan penanganan masalah umum."
-"title": "Hubungkan dan Daftarkan Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap untuk Operasi Klien IMAP"
+"title": "Hubungkan dan Daftarkan Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap untuk Operasi Klien IMAP"
 "url": "/id/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

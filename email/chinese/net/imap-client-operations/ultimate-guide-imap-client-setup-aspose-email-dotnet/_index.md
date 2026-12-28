@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 设置和管理 IMAP 客户端。本指南涵盖连接、附加消息以及列出支持分页的电子邮件。"
-"title": "终极指南&#58;使用 Aspose.Email for .NET 设置 IMAP 客户端"
+"title": "终极指南:使用 Aspose.Email for .NET 设置 IMAP 客户端"
 "url": "/zh/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

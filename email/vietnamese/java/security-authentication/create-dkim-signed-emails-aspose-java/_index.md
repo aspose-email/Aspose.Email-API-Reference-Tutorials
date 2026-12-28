@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách triển khai và gửi email có chữ ký DKIM bằng Aspose.Email for Java. Tăng cường bảo mật email với hướng dẫn từng bước này."
-"title": "Cách tạo email có chữ ký DKIM bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo email có chữ ký DKIM bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-authentication/create-dkim-signed-emails-aspose-java/"
 "weight": 1
 ---

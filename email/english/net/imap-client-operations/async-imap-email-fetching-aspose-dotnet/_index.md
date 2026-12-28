@@ -1,5 +1,5 @@
 ---
-title: "Async IMAP Email Fetching with Aspose.Email .NET&#58; A Complete Guide"
+title: "Async IMAP Email Fetching with Aspose.Email .NET: A Complete Guide"
 description: "Learn how to efficiently fetch emails asynchronously using Aspose.Email for .NET, including thread pool utilization and best practices."
 date: "2025-05-30"
 weight: 1

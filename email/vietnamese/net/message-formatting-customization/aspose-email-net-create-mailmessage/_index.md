@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và cấu hình MailMessage bằng Aspose.Email cho .NET. Nắm vững thiết lập email, bao gồm người nhận, CC, BCC và tối ưu hóa hiệu suất."
-"title": "Tạo và cấu hình MailMessage với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và cấu hình MailMessage với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---

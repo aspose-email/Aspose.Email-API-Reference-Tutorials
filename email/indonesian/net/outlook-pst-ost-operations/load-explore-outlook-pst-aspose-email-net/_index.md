@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola file PST Outlook dengan mudah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penginstalan, pemuatan, pengambilan format, dan penjelajahan folder."
-"title": "Menguasai File Outlook PST&#58; Memuat dan Menjelajahi Menggunakan Aspose.Email untuk .NET"
+"title": "Menguasai File Outlook PST: Memuat dan Menjelajahi Menggunakan Aspose.Email untuk .NET"
 "url": "/id/net/outlook-pst-ost-operations/load-explore-outlook-pst-aspose-email-net/"
 "weight": 1
 ---

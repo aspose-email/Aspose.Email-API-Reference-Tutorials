@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come implementare l'elenco email IMAP asincrono utilizzando Aspose.Email per .NET. Aumenta le prestazioni della tua applicazione e migliora l'esperienza utente."
-"title": "Elenco email IMAP asincrono in .NET con Aspose.Email&#58; una guida passo passo"
+"title": "Elenco email IMAP asincrono in .NET con Aspose.Email: una guida passo passo"
 "url": "/it/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---

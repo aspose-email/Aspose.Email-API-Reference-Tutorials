@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zintegrować funkcje poczty e-mail z aplikacjami .NET, łącząc się z usługą Microsoft Exchange Web Service za pomocą Aspose.Email. Ten przewodnik obejmuje konfigurację, połączenie i dostęp do niestandardowych folderów."
-"title": "Łączenie się z usługą internetową Exchange przy użyciu Aspose.Email dla .NET&#58; Dostęp do niestandardowych folderów i zarządzanie wiadomościami e-mail"
+"title": "Łączenie się z usługą internetową Exchange przy użyciu Aspose.Email dla .NET: Dostęp do niestandardowych folderów i zarządzanie wiadomościami e-mail"
 "url": "/pl/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---

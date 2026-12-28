@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan pengelolaan email dengan menghubungkan ke server Exchange menggunakan Aspose.Email untuk .NET. Sederhanakan alur kerja Anda dengan membuat aturan kotak masuk dengan mudah."
-"title": "Otomatiskan Manajemen Email&#58; Hubungkan ke Exchange Server dengan Aspose.Email untuk .NET dan Buat Aturan Kotak Masuk"
+"title": "Otomatiskan Manajemen Email: Hubungkan ke Exchange Server dengan Aspose.Email untuk .NET dan Buat Aturan Kotak Masuk"
 "url": "/id/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

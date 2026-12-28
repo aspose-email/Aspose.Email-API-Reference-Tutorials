@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook 이메일 템플릿을 만들고 관리하는 방법을 알아보고, 이를 통해 비즈니스에서 효율적인 커뮤니케이션을 확보하세요."
-"title": "Aspose.Email for .NET을 사용하여 Outlook 템플릿 만들기&#58; 마스터 이메일 자동화"
+"title": "Aspose.Email for .NET을 사용하여 Outlook 템플릿 만들기: 마스터 이메일 자동화"
 "url": "/ko/net/outlook-pst-ost-operations/create-outlook-templates-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar calendarios eficientemente con Aspose.Email .NET. Esta guía explica cómo conectarse a EWS, delegar permisos de acceso y enviar invitaciones para compartir calendarios."
-"title": "Administración de calendarios con Aspose.Email .NET&#58; Conectar, delegar y compartir calendarios mediante EWS"
+"title": "Administración de calendarios con Aspose.Email .NET: Conectar, delegar y compartir calendarios mediante EWS"
 "url": "/es/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---

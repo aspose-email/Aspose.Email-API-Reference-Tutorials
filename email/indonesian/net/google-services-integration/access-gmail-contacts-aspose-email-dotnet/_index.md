@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan dan mengelola kontak Gmail secara mulus di aplikasi .NET Anda menggunakan pustaka Aspose.Email yang canggih."
-"title": "Mengakses Kontak Gmail Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Mengakses Kontak Gmail Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/google-services-integration/access-gmail-contacts-aspose-email-dotnet/"
 "weight": 1
 ---

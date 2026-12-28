@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 ExchangeClient를 초기화하고 ID별로 메시지를 효율적으로 나열하는 방법을 알아보세요. .NET 애플리케이션에서 이메일 관리를 완벽하게 익히세요."
-"title": "Aspose.Email for .NET을 사용하여 ExchangeClient를 초기화하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 ExchangeClient를 초기화하는 방법: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/initialize-exchange-client-aspose-email-net/"
 "weight": 1
 ---

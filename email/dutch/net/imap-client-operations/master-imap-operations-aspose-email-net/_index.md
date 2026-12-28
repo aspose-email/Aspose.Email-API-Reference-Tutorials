@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails efficiënt programmatisch kunt beheren met Aspose.Email voor .NET. Verbind, voeg berichten toe, bekijk ze en verwijder ze eenvoudig op een IMAP-server."
-"title": "Leer IMAP-bewerkingen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Leer IMAP-bewerkingen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---

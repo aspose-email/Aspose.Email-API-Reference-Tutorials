@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du automatiserar e-posthantering genom att ansluta till en Exchange-server med Aspose.Email för .NET. Effektivisera ditt arbetsflöde genom att enkelt skapa inkorgsregler."
-"title": "Automatisera e-posthantering &#59; Anslut till Exchange Server med Aspose.Email för .NET och skapa inkorgsregler"
+"title": "Automatisera e-posthantering: Anslut till Exchange Server med Aspose.Email för .NET och skapa inkorgsregler"
 "url": "/sv/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

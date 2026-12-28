@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять списками рассылки Exchange с помощью Aspose.Email для .NET. Подключайте, создавайте и обновляйте списки без усилий в своих проектах .NET."
-"title": "Как управлять списками рассылки Exchange с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как управлять списками рассылки Exchange с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---

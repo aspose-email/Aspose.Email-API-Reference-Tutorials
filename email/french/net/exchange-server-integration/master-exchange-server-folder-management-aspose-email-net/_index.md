@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer les dossiers sur votre serveur Exchange avec Aspose.Email pour .NET. Ce guide couvre la configuration, la création de dossiers et les techniques de gestion."
-"title": "Maîtrisez la gestion des dossiers Exchange Server avec Aspose.Email pour .NET &#58; un guide complet"
+"title": "Maîtrisez la gestion des dossiers Exchange Server avec Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

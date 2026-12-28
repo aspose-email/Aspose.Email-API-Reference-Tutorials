@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mencantumkan dan mengelola pesan di server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah untuk integrasi yang lancar."
-"title": "Cara Membuat Daftar Pesan Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat Daftar Pesan Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---

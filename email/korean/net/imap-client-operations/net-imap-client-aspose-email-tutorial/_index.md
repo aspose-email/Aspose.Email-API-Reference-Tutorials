@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET IMAP 클라이언트를 안전하게 초기화하고 구성하여 자동 이메일 검색을 수행하는 방법을 알아보세요. 커뮤니케이션 워크플로우를 간소화하려는 개발자에게 적합합니다."
-"title": "Aspose.Email&#58;을 사용하여 .NET IMAP 클라이언트로 이메일을 안전하게 검색하는 완벽한 가이드"
+"title": "Aspose.Email:을 사용하여 .NET IMAP 클라이언트로 이메일을 안전하게 검색하는 완벽한 가이드"
 "url": "/ko/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---

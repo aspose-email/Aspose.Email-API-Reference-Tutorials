@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du bemästrar IMAP-e-posthantering med hjälp av det kraftfulla Aspose.Email för .NET-biblioteket. Den här guiden beskriver hur du ansluter till en IMAP-server, hämtar information om postlådor som Inkorg och Skickat, och felsöker vanliga problem."
-"title": "Bemästra IMAP-e-posthantering med Aspose.Email .NET&#50; Connect och hämta e-postinformation"
+"title": "Bemästra IMAP-e-posthantering med Aspose.Email .NET: Connect och hämta e-postinformation"
 "url": "/sv/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---

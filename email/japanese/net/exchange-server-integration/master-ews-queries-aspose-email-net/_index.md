@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET で論理 AND/OR 演算を用いた複雑なクエリを習得し、メール管理を自動化する方法を学びます。Exchange Web サービス (EWS) に接続し、ワークフローを最適化します。"
-"title": "Aspose.Email for .NET を使用した AND/OR ロジックによる EWS クエリのマスター&#58; メール自動化の包括的なガイド"
+"title": "Aspose.Email for .NET を使用した AND/OR ロジックによる EWS クエリのマスター: メール自動化の包括的なガイド"
 "url": "/ja/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

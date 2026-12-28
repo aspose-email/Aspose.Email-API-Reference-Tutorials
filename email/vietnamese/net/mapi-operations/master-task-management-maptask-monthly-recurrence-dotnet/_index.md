@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách quản lý tác vụ hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách tạo MapiTask, điều chỉnh ngày tháng theo múi giờ và cấu hình các lần lặp lại hàng tháng vô tận."
-"title": "Quản lý tác vụ chính trong .NET&#58; Tạo MapiTask với tính năng lặp lại hàng tháng bằng Aspose.Email"
+"title": "Quản lý tác vụ chính trong .NET: Tạo MapiTask với tính năng lặp lại hàng tháng bằng Aspose.Email"
 "url": "/vi/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

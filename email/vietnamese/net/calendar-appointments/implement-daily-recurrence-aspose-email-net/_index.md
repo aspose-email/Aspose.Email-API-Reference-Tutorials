@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai các mẫu lặp lại hàng ngày bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách tạo các sự kiện lặp lại, xử lý ngoại lệ và lưu trữ sự kiện trong tệp PST."
-"title": "Triển khai các mẫu lặp lại hàng ngày với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Triển khai các mẫu lặp lại hàng ngày với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---

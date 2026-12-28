@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně spravovat distribuční seznamy e-mailů pomocí Aspose.Email a EWS v .NET. Začněte s naším podrobným návodem."
-"title": "Hlavní správa e-mailů&#58; Připojení k webovým službám Exchange pomocí Aspose.Email pro .NET"
+"title": "Hlavní správa e-mailů: Připojení k webovým službám Exchange pomocí Aspose.Email pro .NET"
 "url": "/cs/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

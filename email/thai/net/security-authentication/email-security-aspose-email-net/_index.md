@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีรักษาความปลอดภัยอีเมลของคุณด้วยการเข้ารหัสและถอดรหัสโดยใช้ Aspose.Email สำหรับ .NET เพื่อให้มั่นใจถึงความลับในการสื่อสารดิจิทัล"
-"title": "ความปลอดภัยอีเมล&#58; เข้ารหัสและถอดรหัสอีเมลโดยใช้ Aspose.Email สำหรับ .NET"
+"title": "ความปลอดภัยอีเมล: เข้ารหัสและถอดรหัสอีเมลโดยใช้ Aspose.Email สำหรับ .NET"
 "url": "/th/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---

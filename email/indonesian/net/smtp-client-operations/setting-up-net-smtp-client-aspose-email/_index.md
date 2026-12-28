@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi klien SMTP .NET menggunakan Aspose.Email, yang mencakup metode autentikasi, opsi pengiriman, dan pengaturan batas waktu untuk komunikasi email yang andal."
-"title": "Cara Menyiapkan Klien SMTP .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Cara Menyiapkan Klien SMTP .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---

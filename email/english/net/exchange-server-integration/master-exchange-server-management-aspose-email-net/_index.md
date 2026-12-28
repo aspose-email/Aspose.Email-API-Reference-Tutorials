@@ -1,5 +1,5 @@
 ---
-title: "Master Exchange Server Management with Aspose.Email .NET&#58; A Comprehensive Guide to EWS Integration and Folder Handling"
+title: "Master Exchange Server Management with Aspose.Email .NET: A Comprehensive Guide to EWS Integration and Folder Handling"
 description: "Learn how to master managing Exchange servers using Aspose.Email for .NET. This guide covers connecting via EWS, listing subfolders, and optimizing your email workflows."
 date: "2025-05-30"
 weight: 1

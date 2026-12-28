@@ -1,5 +1,5 @@
 ---
-title: "Email Security&#58; Encrypt and Decrypt Emails Using Aspose.Email for .NET"
+title: "Email Security: Encrypt and Decrypt Emails Using Aspose.Email for .NET"
 description: "Learn how to secure your emails with encryption and decryption using Aspose.Email for .NET, ensuring confidentiality in digital communications."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo một trình lập lịch tác vụ hàng tuần mạnh mẽ bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập các tác vụ định kỳ, cấu hình các tác vụ định kỳ nhiều ngày và tính toán các sự kiện một cách hiệu quả."
-"title": "Trình lập lịch tác vụ hàng tuần với Aspose.Email .NET&#58; Làm chủ lịch và cuộc hẹn"
+"title": "Trình lập lịch tác vụ hàng tuần với Aspose.Email .NET: Làm chủ lịch và cuộc hẹn"
 "url": "/vi/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---

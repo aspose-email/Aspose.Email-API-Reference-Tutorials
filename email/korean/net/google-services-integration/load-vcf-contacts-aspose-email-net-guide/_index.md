@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 VCF 연락처를 효율적으로 로드하고 관리하는 방법을 알아보세요. 이 가이드에서는 설정, 인코딩, 통합 및 성능 최적화에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 VCF 연락처 로드하기&#58; Google 서비스 통합을 위한 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 VCF 연락처 로드하기: Google 서비스 통합을 위한 단계별 가이드"
 "url": "/ko/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---

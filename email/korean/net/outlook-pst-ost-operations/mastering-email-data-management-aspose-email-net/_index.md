@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET을 사용하여 이메일 데이터를 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 OLM 파일의 하위 폴더를 로드, 추출 및 읽는 방법을 다룹니다."
-"title": "효율적인 이메일 데이터 관리&#58; Aspose.Email .NET을 사용한 OLM 파일 로드 및 추출"
+"title": "효율적인 이메일 데이터 관리: Aspose.Email .NET을 사용한 OLM 파일 로드 및 추출"
 "url": "/ko/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---

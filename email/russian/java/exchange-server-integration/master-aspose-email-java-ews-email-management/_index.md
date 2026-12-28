@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как использовать Aspose.Email с Java для подключения к веб-службам Exchange, управления электронной почтой и эффективной автоматизации задач по работе с электронной почтой."
-"title": "Master Aspose.Email Java для EWS&#58; Руководство по управлению и интеграции электронной почты"
+"title": "Master Aspose.Email Java для EWS: Руководство по управлению и интеграции электронной почты"
 "url": "/ru/java/exchange-server-integration/master-aspose-email-java-ews-email-management/"
 "weight": 1
 ---

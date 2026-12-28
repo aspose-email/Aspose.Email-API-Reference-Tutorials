@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak bezproblemowo łączyć i dołączać wiadomości e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie się z serwerami IMAP, tworzenie wiadomości e-mail i praktyczne zastosowania."
-"title": "Jak połączyć i dołączyć wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak połączyć i dołączyć wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---

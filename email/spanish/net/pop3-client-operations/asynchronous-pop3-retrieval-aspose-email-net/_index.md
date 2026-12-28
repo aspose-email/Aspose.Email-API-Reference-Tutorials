@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar la recuperación de correo electrónico POP3 asíncrona con Aspose.Email en .NET para aplicaciones responsivas. Esta guía abarca la configuración, la conexión y la gestión de excepciones."
-"title": "Recuperación asincrónica de POP3 en .NET mediante Aspose.Email&#58; una guía completa"
+"title": "Recuperación asincrónica de POP3 en .NET mediante Aspose.Email: una guía completa"
 "url": "/es/net/pop3-client-operations/asynchronous-pop3-retrieval-aspose-email-net/"
 "weight": 1
 ---

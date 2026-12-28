@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 이메일을 효율적으로 검색하는 방법을 알아보세요. 이 가이드에서는 설정, 연결 및 메시지 검색에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 메시지를 가져오는 방법&#58; 완전한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 메시지를 가져오는 방법: 완전한 가이드"
 "url": "/ko/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

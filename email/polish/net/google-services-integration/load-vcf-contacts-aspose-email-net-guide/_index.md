@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie ładować i zarządzać kontaktami VCF za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, kodowanie, integrację i optymalizację wydajności."
-"title": "Wczytaj kontakty VCF za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku po integracji usług Google"
+"title": "Wczytaj kontakty VCF za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku po integracji usług Google"
 "url": "/pl/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---

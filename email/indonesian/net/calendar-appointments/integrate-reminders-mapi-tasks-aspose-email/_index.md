@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan pengingat ke dalam tugas MAPI menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Menguasai Pengingat Tugas MAPI dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Pengingat Tugas MAPI dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---

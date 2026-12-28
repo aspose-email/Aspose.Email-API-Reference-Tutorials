@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar encabezados de correo electrónico personalizados como Responder a, De, CC y CCO con Aspose.Email para .NET. Esta guía abarca la instalación, configuración y aplicaciones prácticas."
-"title": "Cómo configurar encabezados de correo electrónico personalizados con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo configurar encabezados de correo electrónico personalizados con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일에 여러 첨부 파일을 효율적으로 추가하는 방법을 알아보세요. 이 가이드에서는 단계별 지침과 모범 사례를 제공합니다."
-"title": "Aspose.Email for .NET을 사용하여 여러 이메일 첨부 파일을 추가하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 여러 이메일 첨부 파일을 추가하는 방법: 종합 가이드"
 "url": "/ko/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---

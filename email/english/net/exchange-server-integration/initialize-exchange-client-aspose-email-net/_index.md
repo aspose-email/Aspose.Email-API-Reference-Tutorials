@@ -1,5 +1,5 @@
 ---
-title: "How to Initialize an ExchangeClient with Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Initialize an ExchangeClient with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to initialize an ExchangeClient using Aspose.Email for .NET and efficiently list messages by ID. Master email management in your .NET applications."
 date: "2025-05-30"
 weight: 1

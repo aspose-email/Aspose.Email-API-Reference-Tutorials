@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "EWS API के साथ Aspose.Email for Java का उपयोग करके अपने Java एप्लिकेशन को Exchange Server से कुशलतापूर्वक कनेक्ट करना सीखें। ईमेल प्रबंधन, कैलेंडर सिंक और बहुत कुछ अनुकूलित करें।"
-"title": "Aspose.Email for Java का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Email for Java का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/exchange-server-integration/connecting-exchange-server-aspose-email-java-guide/"
 "weight": 1
 ---

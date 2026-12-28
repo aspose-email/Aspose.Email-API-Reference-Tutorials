@@ -1,5 +1,5 @@
 ---
-title: "Implement Google OAuth in .NET&#58; Access Gmail Settings Using Aspose.Email for .NET"
+title: "Implement Google OAuth in .NET: Access Gmail Settings Using Aspose.Email for .NET"
 description: "Learn how to integrate Google OAuth with Aspose.Email for .NET to securely access Gmail settings. Follow this guide for setup, token retrieval, and practical applications."
 date: "2025-05-30"
 weight: 1

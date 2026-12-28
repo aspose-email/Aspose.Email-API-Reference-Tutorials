@@ -1,5 +1,5 @@
 ---
-title: "How to Implement a POP3 Client in .NET Using Aspose.Email&#58; A Step-by-Step Guide"
+title: "How to Implement a POP3 Client in .NET Using Aspose.Email: A Step-by-Step Guide"
 description: "Learn how to connect and fetch emails using a POP3 client in .NET with Aspose.Email. Follow this guide for secure email management."
 date: "2025-05-30"
 weight: 1

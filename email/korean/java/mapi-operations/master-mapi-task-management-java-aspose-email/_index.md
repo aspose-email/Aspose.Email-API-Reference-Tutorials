@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java에서 MAPI 작업을 관리하는 방법을 알아보세요. Outlook 스타일 작업을 효율적으로 생성하고, 읽고, 개선해 보세요."
-"title": "Aspose.Email을 사용한 Java에서의 MAPI 작업 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 사용한 Java에서의 MAPI 작업 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---

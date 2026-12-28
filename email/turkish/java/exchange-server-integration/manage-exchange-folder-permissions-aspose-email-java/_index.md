@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Microsoft Exchange Server'da Aspose.Email for Java kullanarak klasör izinlerini nasıl yöneteceğinizi öğrenin. Bu adım adım kılavuz, kurulumu, klasörleri listelemeyi ve izinleri yönetmeyi kapsar."
-"title": "Java için Aspose.Email ile Exchange Klasör İzinlerini Yönetin&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.Email ile Exchange Klasör İzinlerini Yönetin: Adım Adım Kılavuz"
 "url": "/tr/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---

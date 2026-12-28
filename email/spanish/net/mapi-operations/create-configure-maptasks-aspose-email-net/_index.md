@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar la gestión de tareas con Aspose.Email para .NET mediante la creación y configuración de MapiTasks. Mejore la productividad en aplicaciones C# sin esfuerzo."
-"title": "Crear y configurar MapiTasks con Aspose.Email para .NET&#58; una guía completa"
+"title": "Crear y configurar MapiTasks con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/mapi-operations/create-configure-maptasks-aspose-email-net/"
 "weight": 1
 ---

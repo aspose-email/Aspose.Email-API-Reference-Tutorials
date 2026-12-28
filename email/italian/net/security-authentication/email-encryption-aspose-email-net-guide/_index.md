@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come proteggere le comunicazioni email utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, i processi di crittografia e le best practice."
-"title": "Crittografia della posta elettronica in .NET con Aspose.Email&#58; una guida completa per sviluppatori"
+"title": "Crittografia della posta elettronica in .NET con Aspose.Email: una guida completa per sviluppatori"
 "url": "/it/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---

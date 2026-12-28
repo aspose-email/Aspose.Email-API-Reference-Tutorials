@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีเชื่อมต่อกับเซิร์ฟเวอร์ IMAP โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การเชื่อมต่อที่ปลอดภัย และการใช้งานจริง"
-"title": "เชื่อมต่อกับเซิร์ฟเวอร์ IMAP โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เชื่อมต่อกับเซิร์ฟเวอร์ IMAP โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/connect-imap-server-aspose-email-net/"
 "weight": 1
 ---

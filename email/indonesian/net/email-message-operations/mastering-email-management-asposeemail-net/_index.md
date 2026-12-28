@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola email secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini membahas pembuatan, penambahan, dan pengelolaan tanda khusus di kotak surat IMAP dengan contoh C# yang praktis."
-"title": "Kuasai Manajemen Email dengan Aspose.Email .NET&#58; Buat, Tambahkan, dan Kelola Bendera Kustom di Kotak Surat IMAP"
+"title": "Kuasai Manajemen Email dengan Aspose.Email .NET: Buat, Tambahkan, dan Kelola Bendera Kustom di Kotak Surat IMAP"
 "url": "/id/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

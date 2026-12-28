@@ -1,5 +1,5 @@
 ---
-title: "How to Backup IMAP Emails with Aspose.Email for Java&#58; A Step-by-Step Guide"
+title: "How to Backup IMAP Emails with Aspose.Email for Java: A Step-by-Step Guide"
 description: "Learn how to use Aspose.Email for Java to establish secure IMAP connections and back up your email folders. Comprehensive guide for developers."
 date: "2025-05-29"
 weight: 1

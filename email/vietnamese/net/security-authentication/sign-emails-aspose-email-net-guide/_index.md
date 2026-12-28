@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách ký email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm việc tải chứng chỉ X.509, tạo và ký kỹ thuật số các đối tượng MailMessage trong C#. Nâng cao bảo mật email ngay hôm nay."
-"title": "Cách ký email bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách ký email bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---

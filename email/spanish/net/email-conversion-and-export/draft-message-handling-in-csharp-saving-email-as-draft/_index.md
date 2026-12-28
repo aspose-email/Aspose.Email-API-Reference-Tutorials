@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a implementar la gestión de borradores de correo electrónico en C# con Aspose.Email para .NET. Cree, edite y guarde borradores sin problemas."
-"linktitle": "Manejo de borradores de mensajes en C#&#58; guardar un correo electrónico como borrador"
+"linktitle": "Manejo de borradores de mensajes en C#: guardar un correo electrónico como borrador"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Manejo de borradores de mensajes en C#&#58; guardar un correo electrónico como borrador"
+"title": "Manejo de borradores de mensajes en C#: guardar un correo electrónico como borrador"
 "url": "/es/net/email-conversion-and-export/draft-message-handling-in-csharp-saving-email-as-draft/"
 "weight": 17
 ---

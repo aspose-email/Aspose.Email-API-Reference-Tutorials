@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak tworzyć i wysyłać wiadomości e-mail w języku C# za pomocą Aspose.Email dla platformy .NET, w tym jak obsługiwać klienta SMTP i powiadomienia o dostarczeniu."
-"title": "Jak tworzyć i wysyłać wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć i wysyłać wiadomości e-mail za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/smtp-client-operations/create-send-emails-aspose-email-net/"
 "weight": 1
 ---

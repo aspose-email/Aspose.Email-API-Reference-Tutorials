@@ -1,5 +1,5 @@
 ---
-title: "Java Email Formatting with Aspose.Email&#58; Text & HTML Customization Guide"
+title: "Java Email Formatting with Aspose.Email: Text & HTML Customization Guide"
 description: "Learn how to format emails in Java using Aspose.Email for customizable text and HTML outputs. This guide covers step-by-step instructions, best practices, and practical applications."
 date: "2025-05-29"
 weight: 1

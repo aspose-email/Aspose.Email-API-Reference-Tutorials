@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailbewerkingen efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt het veilig verbinden, verwijderen en hernoemen van IMAP-mappen."
-"title": "Beheers IMAP-clientbewerkingen in .NET met Aspose.Email&#58; mappen verbinden, verwijderen en hernoemen"
+"title": "Beheers IMAP-clientbewerkingen in .NET met Aspose.Email: mappen verbinden, verwijderen en hernoemen"
 "url": "/nl/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

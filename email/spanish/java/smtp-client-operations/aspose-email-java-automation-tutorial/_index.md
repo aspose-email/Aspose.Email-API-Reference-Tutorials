@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar los procesos de correo electrónico con Aspose.Email para Java. Esta guía explica la configuración, el envío de correos electrónicos mediante EWSClient y la sincronización eficiente de mensajes."
-"title": "Domine la automatización del correo electrónico con Aspose.Email para Java&#58; Guía completa sobre operaciones de cliente SMTP"
+"title": "Domine la automatización del correo electrónico con Aspose.Email para Java: Guía completa sobre operaciones de cliente SMTP"
 "url": "/es/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---

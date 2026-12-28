@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie usuwać wiadomości e-mail z plików PST za pomocą Aspose.Email for Java. Ten przewodnik obejmuje zarówno pojedyncze, jak i zbiorcze usuwanie z instrukcjami krok po kroku."
-"title": "Usuwanie wiadomości e-mail z plików PST za pomocą Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Usuwanie wiadomości e-mail z plików PST za pomocą Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---

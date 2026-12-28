@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak bezpiecznie zainicjować i skonfigurować klienta .NET IMAP przy użyciu Aspose.Email w celu automatycznego pobierania wiadomości e-mail. Idealne dla programistów, którzy chcą usprawnić przepływy pracy związane z komunikacją."
-"title": "Bezpieczne pobieranie wiadomości e-mail za pomocą klienta .NET IMAP przy użyciu Aspose.Email&#58; — kompletny przewodnik"
+"title": "Bezpieczne pobieranie wiadomości e-mail za pomocą klienta .NET IMAP przy użyciu Aspose.Email: — kompletny przewodnik"
 "url": "/pl/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---

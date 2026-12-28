@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "تعرّف على كيفية تنفيذ اتصالات بريد إلكتروني Java POP3 باستخدام Aspose.Email. يتناول هذا الدليل إعداد عميل، والاتصال بالخوادم، واسترداد عناوين البريد الإلكتروني بكفاءة."
-"title": "ربط بريد Java POP3 الإلكتروني مع Aspose.Email&#58; دليل خطوة بخطوة"
+"title": "ربط بريد Java POP3 الإلكتروني مع Aspose.Email: دليل خطوة بخطوة"
 "url": "/ar/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---

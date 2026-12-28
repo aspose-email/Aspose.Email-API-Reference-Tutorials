@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Zvládněte vyhledávání e-mailů pomocí Aspose.Email pro .NET. Naučte se připojit a dotazovat se na server IMAP, filtrovat e-maily podle data, odesílatele nebo domény a optimalizovat výkon."
-"title": "Ultimátní průvodce&#58; Načítání e-mailů pomocí Aspose.Email pro .NET s klientskými operacemi IMAP"
+"title": "Ultimátní průvodce: Načítání e-mailů pomocí Aspose.Email pro .NET s klientskými operacemi IMAP"
 "url": "/cs/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

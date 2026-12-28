@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer efficacement vos e-mails avec Aspose.Email pour .NET. Ce guide explique comment créer, ajouter et gérer des indicateurs personnalisés dans les boîtes aux lettres IMAP, avec des exemples pratiques en C#."
-"title": "Maîtrisez la gestion des e-mails avec Aspose.Email .NET &#58; créez, ajoutez et gérez des indicateurs personnalisés dans les boîtes aux lettres IMAP"
+"title": "Maîtrisez la gestion des e-mails avec Aspose.Email .NET: créez, ajoutez et gérez des indicateurs personnalisés dans les boîtes aux lettres IMAP"
 "url": "/fr/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

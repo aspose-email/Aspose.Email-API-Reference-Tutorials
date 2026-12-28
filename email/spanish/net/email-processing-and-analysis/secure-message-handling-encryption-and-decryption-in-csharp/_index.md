@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a implementar la gestión segura de mensajes con cifrado y descifrado en C# usando Aspose.Email para .NET. Proteja eficazmente sus datos confidenciales."
-"linktitle": "Manejo seguro de mensajes&#58; cifrado y descifrado en C#"
+"linktitle": "Manejo seguro de mensajes: cifrado y descifrado en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Manejo seguro de mensajes&#58; cifrado y descifrado en C#"
+"title": "Manejo seguro de mensajes: cifrado y descifrado en C#"
 "url": "/es/net/email-processing-and-analysis/secure-message-handling-encryption-and-decryption-in-csharp/"
 "weight": 16
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Appointment Filtering in EWS with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master Appointment Filtering in EWS with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently filter appointments using Aspose.Email for .NET and Exchange Web Service (EWS) with this step-by-step guide."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u programmatisch berichten kunt downloaden uit openbare Microsoft Exchange-mappen met Aspose.Email voor .NET. Deze handleiding behandelt authenticatie, het weergeven en efficiënt downloaden van e-mails."
-"title": "Berichten downloaden uit openbare Exchange-mappen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Berichten downloaden uit openbare Exchange-mappen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/download-messages-exchange-public-folders-aspose-email/"
 "weight": 1
 ---

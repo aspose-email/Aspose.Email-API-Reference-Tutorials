@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak vytvořit robustní týdenní plánovač úloh pomocí Aspose.Email pro .NET. Tato příručka se zabývá nastavením opakujících se úloh, konfigurací vícedenních opakování a efektivním výpočtem výskytů."
-"title": "Týdenní plánovač úloh s Aspose.Email .NET&#58; Zvládnutí kalendáře a schůzek"
+"title": "Týdenní plánovač úloh s Aspose.Email .NET: Zvládnutí kalendáře a schůzek"
 "url": "/cs/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 ReplyTo, From, CC, BCC와 같은 사용자 지정 이메일 헤더를 설정하는 방법을 알아보세요. 이 가이드에서는 설정, 구성 및 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 사용자 지정 이메일 헤더를 설정하는 방법&#58; 전체 가이드"
+"title": "Aspose.Email for .NET을 사용하여 사용자 지정 이메일 헤더를 설정하는 방법: 전체 가이드"
 "url": "/ko/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---

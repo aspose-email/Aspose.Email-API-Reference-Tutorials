@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come inviare email tramite il server Microsoft Exchange utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
-"title": "Inviare e-mail tramite Exchange Server utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Inviare e-mail tramite Exchange Server utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---

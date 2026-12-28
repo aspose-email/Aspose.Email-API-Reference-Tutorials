@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u PST-berichten kunt opslaan en beheren met Aspose.Email voor Java. Deze handleiding behandelt het opslaan van e-mails als streams of bestanden, waarmee u uw e-mailbeheerworkflow kunt verbeteren."
-"title": "PST-berichten opslaan in streams en bestanden met Aspose.Email voor Java&#58; uitgebreide handleiding"
+"title": "PST-berichten opslaan in streams en bestanden met Aspose.Email voor Java: uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---

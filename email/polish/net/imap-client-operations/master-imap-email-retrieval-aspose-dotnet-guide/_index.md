@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET do bezpiecznego pobierania wiadomości e-mail za pośrednictwem IMAP. Ten przewodnik krok po kroku obejmuje konfigurację, inicjalizację i pobieranie wiadomości."
-"title": "Opanuj pobieranie wiadomości e-mail IMAP za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj pobieranie wiadomości e-mail IMAP za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---

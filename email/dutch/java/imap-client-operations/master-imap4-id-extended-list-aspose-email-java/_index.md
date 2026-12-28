@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u de IMAP4 ID-extensie en ondersteuning voor uitgebreide lijstopdrachten kunt benutten met Aspose.Email voor Java. Stroomlijn e-mailbeheer in uw Java-applicaties."
-"title": "Beheers IMAP4-ID en uitgebreide lijstfuncties in Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers IMAP4-ID en uitgebreide lijstfuncties in Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---

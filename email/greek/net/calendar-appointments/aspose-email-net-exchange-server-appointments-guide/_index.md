@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Email για .NET για να διαχειρίζεστε αποτελεσματικά τις συναντήσεις του Exchange Server, με αναλυτικές οδηγίες για τη δημιουργία και την καταχώριση συμβάντων με υποστήριξη σελιδοποίησης."
-"title": "Κατανόηση του Aspose.Email .NET για τη διαχείριση ραντεβού στον Exchange Server&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Κατανόηση του Aspose.Email .NET για τη διαχείριση ραντεβού στον Exchange Server: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

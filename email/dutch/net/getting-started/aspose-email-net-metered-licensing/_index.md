@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u gedoseerde licenties implementeert en e-mails laadt met Aspose.Email voor .NET. Volg deze stapsgewijze handleiding om e-mailfunctionaliteiten efficiënt te beheren."
-"title": "Implementatie van Metered Licensing in Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Implementatie van Metered Licensing in Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

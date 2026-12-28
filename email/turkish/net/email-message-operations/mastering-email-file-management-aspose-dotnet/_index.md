@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak e-posta dosyalarını etkili bir şekilde yönetmeyi, ekleri ve satır içi resimleri çıkarmayı öğrenin. Geliştirme iş akışınızı bugün hızlandırın!"
-"title": "Aspose.Email&#58; ile .NET'te E-posta Dosya Yönetiminde Ustalaşın&#58; Ekler ve Satır İçi Görüntü Çıkarma Kılavuzu"
+"title": "Aspose.Email: ile .NET'te E-posta Dosya Yönetiminde Ustalaşın: Ekler ve Satır İçi Görüntü Çıkarma Kılavuzu"
 "url": "/tr/net/email-message-operations/mastering-email-file-management-aspose-dotnet/"
 "weight": 1
 ---

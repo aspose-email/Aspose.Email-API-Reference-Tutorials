@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีเพิ่มประสิทธิภาพการดำเนินการอีเมลใน Microsoft Exchange โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการเริ่มต้น การโหลดข้อความ และการส่งอีเมล"
-"title": "เรียนรู้การจัดการอีเมล Exchange อย่างเชี่ยวชาญด้วย Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เรียนรู้การจัดการอีเมล Exchange อย่างเชี่ยวชาญด้วย Aspose.Email .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---

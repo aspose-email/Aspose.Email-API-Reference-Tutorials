@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer et à résoudre les contacts sur un serveur Exchange avec Aspose.Email pour .NET. Simplifiez la gestion des contacts grâce à une intégration transparente."
-"title": "Aspose.Email pour .NET &#58; gestion et résolution efficaces des contacts Exchange"
+"title": "Aspose.Email pour .NET: gestion et résolution efficaces des contacts Exchange"
 "url": "/fr/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---

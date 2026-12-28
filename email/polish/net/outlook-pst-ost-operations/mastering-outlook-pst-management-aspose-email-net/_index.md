@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak efektywnie zarządzać plikami Outlook PST za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje łatwe ładowanie, czytanie i usuwanie wiadomości e-mail."
-"title": "Opanuj zarządzanie plikami PST programu Outlook za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj zarządzanie plikami PST programu Outlook za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/outlook-pst-ost-operations/mastering-outlook-pst-management-aspose-email-net/"
 "weight": 1
 ---

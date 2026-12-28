@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Send Emails Using Aspose.Email for .NET: A Complete Guide"
 description: "Master sending emails with Aspose.Email in .NET using this comprehensive guide. Learn setup, configuration, and implementation."
 date: "2025-05-29"
 weight: 1

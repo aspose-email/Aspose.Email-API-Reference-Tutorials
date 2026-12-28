@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập tiêu đề email tùy chỉnh như ReplyTo, From, CC và BCC bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Cách thiết lập tiêu đề email tùy chỉnh bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập tiêu đề email tùy chỉnh bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Gmail takvim renklerini uygulamanıza nasıl entegre edeceğinizi ve görüntüleyeceğinizi öğrenin. Bu kılavuz kurulumu, OAuth2 kimlik doğrulamasını ve pratik kullanım durumlarını kapsar."
-"title": "Aspose.Email for .NET ile Gmail Takvim Renklerine Erişim&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email for .NET ile Gmail Takvim Renklerine Erişim: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/google-services-integration/access-gmail-calendar-colors-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil email secara asinkron secara efisien menggunakan Aspose.Email untuk .NET, termasuk pemanfaatan kumpulan utas dan praktik terbaik."
-"title": "Pengambilan Email IMAP Asinkron dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Pengambilan Email IMAP Asinkron dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---

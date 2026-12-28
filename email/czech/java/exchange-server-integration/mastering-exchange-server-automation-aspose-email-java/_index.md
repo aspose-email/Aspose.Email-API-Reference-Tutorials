@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak automatizovat správu e-mailů na serveru Exchange pomocí Aspose.Email pro Javu. Tato příručka se zabývá připojováním, načítáním a archivací e-mailů."
-"title": "Zvládnutí automatizace Exchange Serveru s Aspose.Email pro Javu&#58; Efektivní propojení a archivace e-mailů"
+"title": "Zvládnutí automatizace Exchange Serveru s Aspose.Email pro Javu: Efektivní propojení a archivace e-mailů"
 "url": "/cs/java/exchange-server-integration/mastering-exchange-server-automation-aspose-email-java/"
 "weight": 1
 ---

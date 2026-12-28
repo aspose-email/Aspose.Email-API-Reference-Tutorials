@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a extraer eficientemente propiedades MAPI, como líneas de asunto, de archivos MSG con Aspose.Email para .NET. Siga esta guía paso a paso para una integración y gestión fluidas."
-"title": "Extraer propiedades MAPI de archivos MSG con Aspose.Email para .NET&#58; una guía completa"
+"title": "Extraer propiedades MAPI de archivos MSG con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

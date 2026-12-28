@@ -1,5 +1,5 @@
 ---
-title: "Optimize IMAP Connections Using Aspose.Email Java&#58; A Comprehensive Guide"
+title: "Optimize IMAP Connections Using Aspose.Email Java: A Comprehensive Guide"
 description: "Learn how to connect and optimize IMAP server communications using Aspose.Email for Java. Enhance email operations with single and multi-connection modes."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET'i bir IMAP sunucusuna bağlanmak ve onun yeteneklerini almak için nasıl kullanacağınızı öğrenin. Sorunsuz e-posta yönetimi için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Email for .NET Kullanarak IMAP Yeteneklerini Alın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak IMAP Yeteneklerini Alın: Adım Adım Kılavuz"
 "url": "/tr/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---

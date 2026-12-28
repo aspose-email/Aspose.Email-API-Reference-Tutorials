@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Exchange सर्वर पर फ़ोल्डर्स को प्रबंधित करना सीखें। EWS के माध्यम से कनेक्ट करें, सबफ़ोल्डर्स को सूचीबद्ध करें, और फ़ोल्डर प्रकारों को कुशलतापूर्वक प्रबंधित करें।"
-"title": "Java के लिए Aspose.Email का उपयोग करके Exchange Server फ़ोल्डर्स प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.Email का उपयोग करके Exchange Server फ़ोल्डर्स प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung dengan aman ke server IMAP menggunakan SSL dengan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah ini untuk meningkatkan keamanan email di aplikasi Anda."
-"title": "Koneksi IMAP Aman Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Koneksi IMAP Aman Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/secure-imap-aspose-email-dotnet-ssl/"
 "weight": 1
 ---

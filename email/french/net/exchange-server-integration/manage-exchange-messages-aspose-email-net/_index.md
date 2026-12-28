@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Optimisez la gestion des e-mails dans un environnement Microsoft Exchange avec Aspose.Email .NET. Apprenez à connecter, répertorier et enregistrer efficacement vos messages."
-"title": "Maîtriser la gestion des e-mails Exchange &#58; utiliser Aspose.Email .NET pour une intégration transparente"
+"title": "Maîtriser la gestion des e-mails Exchange: utiliser Aspose.Email .NET pour une intégration transparente"
 "url": "/fr/net/exchange-server-integration/manage-exchange-messages-aspose-email-net/"
 "weight": 1
 ---

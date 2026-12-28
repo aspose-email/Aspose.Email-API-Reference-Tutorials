@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email .NET for Managing Exchange Server Appointments&#58; A Comprehensive Guide"
+title: "Mastering Aspose.Email .NET for Managing Exchange Server Appointments: A Comprehensive Guide"
 description: "Learn how to use Aspose.Email for .NET to manage Exchange server appointments effectively, with step-by-step guidance on creating and listing events with paging support."
 date: "2025-05-30"
 weight: 1

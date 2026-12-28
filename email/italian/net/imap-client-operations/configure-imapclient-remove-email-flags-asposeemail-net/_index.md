@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare ImapClient con Aspose.Email per .NET per gestire efficacemente i flag email. Segui questa guida passo passo per un'integrazione perfetta."
-"title": "Come configurare ImapClient e rimuovere i flag di posta elettronica utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come configurare ImapClient e rimuovere i flag di posta elettronica utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/configure-imapclient-remove-email-flags-asposeemail-net/"
 "weight": 1
 ---

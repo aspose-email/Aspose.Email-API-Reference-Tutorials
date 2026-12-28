@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj zarządzanie pocztą e-mail na serwerach Exchange dzięki Aspose.Email dla .NET. Naucz się skutecznie tworzyć, weryfikować i pobierać wiadomości e-mail."
-"title": "Aspose.Email .NET&#58; Efektywne zarządzanie pocztą e-mail na serwerze Exchange"
+"title": "Aspose.Email .NET: Efektywne zarządzanie pocztą e-mail na serwerze Exchange"
 "url": "/pl/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---

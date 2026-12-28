@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come creare e configurare appuntamenti a livello di codice utilizzando Aspose.Email per .NET. Questa guida illustra l'installazione, le opzioni di configurazione, le applicazioni pratiche e i suggerimenti per la risoluzione dei problemi."
-"title": "Creazione e configurazione di appuntamenti con Aspose.Email .NET&#58; una guida completa"
+"title": "Creazione e configurazione di appuntamenti con Aspose.Email .NET: una guida completa"
 "url": "/it/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và quản lý tệp Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế để nâng cao năng suất."
-"title": "Làm chủ các tệp PST với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện về cách tải và truy cập dữ liệu Outlook"
+"title": "Làm chủ các tệp PST với Aspose.Email cho .NET: Hướng dẫn toàn diện về cách tải và truy cập dữ liệu Outlook"
 "url": "/vi/net/outlook-pst-ost-operations/aspose-email-net-pst-files-guide/"
 "weight": 1
 ---

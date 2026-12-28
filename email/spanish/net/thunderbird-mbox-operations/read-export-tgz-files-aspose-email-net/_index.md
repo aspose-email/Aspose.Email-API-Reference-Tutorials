@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a leer y exportar archivos TGZ de forma eficiente con Aspose.Email para .NET con esta guía paso a paso. Ideal para gestionar archivos de correo electrónico y formatos comprimidos."
-"title": "Cómo leer y exportar archivos TGZ con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo leer y exportar archivos TGZ con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/thunderbird-mbox-operations/read-export-tgz-files-aspose-email-net/"
 "weight": 1
 ---

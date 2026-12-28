@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách chuyển đổi tệp EML sang HTML bằng Aspose.Email cho .NET với hướng dẫn chi tiết này. Khám phá các tùy chọn tùy chỉnh và nâng cao các dự án chuyển đổi email .NET của bạn."
-"title": "Chuyển đổi EML sang HTML bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi EML sang HTML bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/email-conversion-rendering/save-eml-as-html-using-aspose-email-dotnet/"
 "weight": 1
 ---

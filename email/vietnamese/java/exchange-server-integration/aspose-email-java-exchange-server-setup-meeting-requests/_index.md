@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tích hợp Aspose.Email với ứng dụng Java của bạn để tự động hóa các yêu cầu họp trên Microsoft Exchange Server. Làm theo hướng dẫn toàn diện của chúng tôi để thiết lập, cấu hình và các biện pháp thực hành tốt nhất."
-"title": "Thiết lập Aspose.Email cho Java&#58; và Yêu cầu họp trên Exchange Server"
+"title": "Thiết lập Aspose.Email cho Java: và Yêu cầu họp trên Exchange Server"
 "url": "/vi/java/exchange-server-integration/aspose-email-java-exchange-server-setup-meeting-requests/"
 "weight": 1
 ---

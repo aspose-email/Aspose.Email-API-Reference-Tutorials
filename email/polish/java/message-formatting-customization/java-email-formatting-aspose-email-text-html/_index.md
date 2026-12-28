@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak formatować wiadomości e-mail w Javie za pomocą Aspose.Email, aby uzyskać konfigurowalny tekst i wyniki HTML. Ten przewodnik obejmuje instrukcje krok po kroku, najlepsze praktyki i praktyczne zastosowania."
-"title": "Formatowanie wiadomości e-mail w języku Java za pomocą Aspose.Email&#58; Przewodnik dostosowywania tekstu i kodu HTML"
+"title": "Formatowanie wiadomości e-mail w języku Java za pomocą Aspose.Email: Przewodnik dostosowywania tekstu i kodu HTML"
 "url": "/pl/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---

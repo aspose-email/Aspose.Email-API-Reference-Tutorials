@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MAPI mesajlarının nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu kılavuz, alıcı ayrıntılarını, özel özellikleri ve mesaj işaretlerini ayarlamayı kapsar."
-"title": "Aspose.Email Kullanarak .NET'te MAPI Mesaj Özelliklerini Ustalaştırın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak .NET'te MAPI Mesaj Özelliklerini Ustalaştırın: Adım Adım Kılavuz"
 "url": "/tr/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---

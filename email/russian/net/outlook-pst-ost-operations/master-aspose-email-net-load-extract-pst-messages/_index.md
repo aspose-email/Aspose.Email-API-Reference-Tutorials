@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Научитесь эффективно загружать и извлекать электронные письма, включая элементы календаря, из файлов Outlook PST с помощью Aspose.Email для .NET."
-"title": "Освоение Aspose.Email .NET&#58; Загрузка и извлечение писем из файлов PST"
+"title": "Освоение Aspose.Email .NET: Загрузка и извлечение писем из файлов PST"
 "url": "/ru/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---

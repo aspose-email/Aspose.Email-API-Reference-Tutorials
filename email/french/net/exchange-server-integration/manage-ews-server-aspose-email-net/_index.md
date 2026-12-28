@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment vous connecter efficacement à un serveur Exchange Web Services (EWS) avec Aspose.Email pour .NET. Ce tutoriel couvre la configuration, la création et la suppression de connexions avec des listes de distribution."
-"title": "Maîtrisez la gestion EWS avec Aspose.Email pour .NET &#58; connectez et gérez les listes de distribution"
+"title": "Maîtrisez la gestion EWS avec Aspose.Email pour .NET: connectez et gérez les listes de distribution"
 "url": "/fr/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

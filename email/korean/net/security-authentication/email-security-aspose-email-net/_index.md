@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 암호화 및 복호화를 통해 이메일을 보호하는 방법을 알아보고, 디지털 커뮤니케이션에서 기밀성을 확보하세요."
-"title": "이메일 보안&#58; Aspose.Email for .NET을 사용하여 이메일 암호화 및 복호화"
+"title": "이메일 보안: Aspose.Email for .NET을 사용하여 이메일 암호화 및 복호화"
 "url": "/ko/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---

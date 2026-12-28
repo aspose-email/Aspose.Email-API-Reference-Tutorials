@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng cách tạo và cập nhật các quy tắc hộp thư đến Exchange bằng Aspose.Email for Java. Nâng cao năng suất trong quy trình làm việc kỹ thuật số của bạn."
-"title": "Tự động hóa email chuyên nghiệp&#58; Tạo và quản lý các quy tắc hộp thư đến Exchange với Aspose.Email cho Java"
+"title": "Tự động hóa email chuyên nghiệp: Tạo và quản lý các quy tắc hộp thư đến Exchange với Aspose.Email cho Java"
 "url": "/vi/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---

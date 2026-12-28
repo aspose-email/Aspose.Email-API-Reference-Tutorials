@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và quản lý mẫu email Outlook bằng Aspose.Email cho .NET, đảm bảo giao tiếp hiệu quả trong doanh nghiệp của bạn."
-"title": "Tạo mẫu Outlook với Aspose.Email cho .NET&#58; Tự động hóa email chính"
+"title": "Tạo mẫu Outlook với Aspose.Email cho .NET: Tự động hóa email chính"
 "url": "/vi/net/outlook-pst-ost-operations/create-outlook-templates-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengulang pesan MAPI secara efisien di Java menggunakan Aspose.Email. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis untuk otomatisasi email."
-"title": "Iterasi Pesan Java MAPI dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Iterasi Pesan Java MAPI dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---

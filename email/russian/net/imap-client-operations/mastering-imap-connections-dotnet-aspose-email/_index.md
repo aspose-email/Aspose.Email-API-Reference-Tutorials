@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключиться и пройти аутентификацию на сервере IMAP с помощью Aspose.Email для .NET. В этом руководстве рассматриваются советы по настройке, внедрению и устранению неполадок."
-"title": "Мастер подключений IMAP в .NET с помощью Aspose.Email&#58; Полное руководство"
+"title": "Мастер подключений IMAP в .NET с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/imap-client-operations/mastering-imap-connections-dotnet-aspose-email/"
 "weight": 1
 ---

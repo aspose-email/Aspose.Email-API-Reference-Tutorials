@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u het ophalen van e-mail in uw .NET-applicaties efficiënt kunt beheren met behulp van de Aspose.Email-bibliotheek en het POP3-protocol. Deze handleiding behandelt installatie, configuratie en praktische gebruiksscenario's."
-"title": "E-mail ophalen onder de knie krijgen met Aspose.Email .NET en POP3&#58; een handleiding voor ontwikkelaars"
+"title": "E-mail ophalen onder de knie krijgen met Aspose.Email .NET en POP3: een handleiding voor ontwikkelaars"
 "url": "/nl/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---

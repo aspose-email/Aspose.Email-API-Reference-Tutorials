@@ -1,5 +1,5 @@
 ---
-title: "Master Exchange Server Connections Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Master Exchange Server Connections Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently connect and manage user configurations on an Exchange server with Aspose.Email for .NET. This comprehensive guide covers setup, implementation, and best practices."
 date: "2025-05-30"
 weight: 1

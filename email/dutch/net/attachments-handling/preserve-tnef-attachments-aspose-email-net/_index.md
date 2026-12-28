@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u TNEF-bijlagen kunt behouden bij het opslaan van e-mails als EML met Aspose.Email voor .NET. Deze handleiding biedt stapsgewijze instructies en praktische gebruiksvoorbeelden."
-"title": "TNEF-bijlagen bewaren met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "TNEF-bijlagen bewaren met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách truy xuất email hiệu quả bằng Aspose.Email for Java theo số thứ tự hoặc URI duy nhất. Thực hiện theo hướng dẫn chi tiết này về thiết lập, triển khai và tối ưu hóa việc truy xuất email."
-"title": "Thu thập Email chính xác với Aspose.Email Java&#58; Sử dụng Số thứ tự và URI duy nhất"
+"title": "Thu thập Email chính xác với Aspose.Email Java: Sử dụng Số thứ tự và URI duy nhất"
 "url": "/vi/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Научитесь эффективно управлять электронной почтой с помощью Aspose.Email for .NET's ExchangeClient. Фильтруйте электронную почту по дате, отправителю и т. д."
-"title": "Мастер управления электронной почтой с помощью Aspose.Email .NET&#58; Эффективное руководство по работе с SMTP-клиентом"
+"title": "Мастер управления электронной почтой с помощью Aspose.Email .NET: Эффективное руководство по работе с SMTP-клиентом"
 "url": "/ru/net/smtp-client-operations/master-email-management-aspose-email-net/"
 "weight": 1
 ---

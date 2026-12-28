@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar correos electrónicos programáticamente en Java con Aspose.Email. Esta guía explica cómo crear archivos PST, añadir contactos y gestionar listas de distribución."
-"title": "Gestión de correo electrónico en Java&#58; creación de archivos PST y listas de distribución con Aspose.Email"
+"title": "Gestión de correo electrónico en Java: creación de archivos PST y listas de distribución con Aspose.Email"
 "url": "/es/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---

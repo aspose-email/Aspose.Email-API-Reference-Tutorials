@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for Java&#58; Setup and Meeting Requests on Exchange Server"
+title: "Aspose.Email for Java: Setup and Meeting Requests on Exchange Server"
 description: "Learn how to integrate Aspose.Email with your Java application to automate meeting requests on Microsoft Exchange Server. Follow our comprehensive guide for setup, configuration, and best practices."
 date: "2025-05-29"
 weight: 1

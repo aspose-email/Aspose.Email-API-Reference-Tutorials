@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать напоминания в задачи MAPI с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Освоение напоминаний о задачах MAPI с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Освоение напоминаний о задачах MAPI с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---

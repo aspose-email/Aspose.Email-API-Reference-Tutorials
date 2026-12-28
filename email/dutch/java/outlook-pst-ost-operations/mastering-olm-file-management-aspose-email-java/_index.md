@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Outlook Offline Storage Files (OLM) eenvoudig kunt beheren met Aspose.Email voor Java. Deze handleiding behandelt het laden en ophalen van maphiërarchieën en beproefde methoden."
-"title": "OLM-bestandsbeheer onder de knie krijgen met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "OLM-bestandsbeheer onder de knie krijgen met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management with Aspose.Email for .NET&#58; Load and Check Bounced Emails & Configure POP3"
+title: "Master Email Management with Aspose.Email for .NET: Load and Check Bounced Emails & Configure POP3"
 description: "Learn to manage bounced emails efficiently and configure a secure POP3 client using Aspose.Email for .NET. Enhance your email operations with this comprehensive guide."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как управлять задачами на сервере Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, фильтрацию задач и удаление."
-"title": "Как управлять задачами Exchange с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как управлять задачами Exchange с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

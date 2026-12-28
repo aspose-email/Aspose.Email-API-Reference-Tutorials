@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails Synchronously Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Send Emails Synchronously Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to send emails synchronously with Aspose.Email for .NET. This guide covers setup, configuration, and best practices for reliable email delivery."
 date: "2025-05-30"
 weight: 1

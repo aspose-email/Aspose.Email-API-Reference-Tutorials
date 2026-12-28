@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη διαχείριση email συνδέοντας τον χρήστη σε έναν διακομιστή Exchange χρησιμοποιώντας το Aspose.Email για .NET. Βελτιστοποιήστε τη ροή εργασίας σας δημιουργώντας κανόνες εισερχομένων χωρίς κόπο."
-"title": "Αυτοματοποιήστε τη διαχείριση email&#58; Σύνδεση με Exchange Server με Aspose.Email για .NET και δημιουργία κανόνων εισερχομένων"
+"title": "Αυτοματοποιήστε τη διαχείριση email: Σύνδεση με Exchange Server με Aspose.Email για .NET και δημιουργία κανόνων εισερχομένων"
 "url": "/el/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

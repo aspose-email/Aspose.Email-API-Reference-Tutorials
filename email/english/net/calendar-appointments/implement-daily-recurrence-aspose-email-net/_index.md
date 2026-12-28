@@ -1,5 +1,5 @@
 ---
-title: "Implement Daily Recurrence Patterns with Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Implement Daily Recurrence Patterns with Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to implement daily recurrence patterns using Aspose.Email for .NET. This guide covers creating recurring events, handling exceptions, and storing events in PST files."
 date: "2025-05-30"
 weight: 1

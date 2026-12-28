@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình máy khách SMTP .NET bằng Aspose.Email, bao gồm các phương thức xác thực, tùy chọn gửi và cài đặt thời gian chờ để liên lạc qua email đáng tin cậy."
-"title": "Cách thiết lập máy khách SMTP .NET với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập máy khách SMTP .NET với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---

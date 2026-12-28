@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать аутентификацию Google OAuth и управлять календарями Gmail с помощью Aspose.Email для .NET. Эффективно оптимизируйте управление календарем и процессы аутентификации пользователей."
-"title": "Google OAuth и управление календарем Gmail с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Google OAuth и управление календарем Gmail с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---

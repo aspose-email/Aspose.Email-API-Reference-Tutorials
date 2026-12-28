@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wydajnie pobierać wiadomości e-mail za pomocą Aspose.Email for Java według numerów sekwencyjnych lub unikalnych URI. Postępuj zgodnie z tym szczegółowym przewodnikiem dotyczącym konfigurowania, wdrażania i optymalizacji pobierania wiadomości e-mail."
-"title": "Główne pobieranie wiadomości e-mail za pomocą Aspose.Email Java&#58; przy użyciu numerów sekwencyjnych i unikalnych identyfikatorów URI"
+"title": "Główne pobieranie wiadomości e-mail za pomocą Aspose.Email Java: przy użyciu numerów sekwencyjnych i unikalnych identyfikatorów URI"
 "url": "/pl/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---

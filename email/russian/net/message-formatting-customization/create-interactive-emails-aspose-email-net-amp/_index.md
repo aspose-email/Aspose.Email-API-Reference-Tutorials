@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать интерактивные и увлекательные электронные письма с помощью технологии AMP Aspose.Email для .NET. Улучшите свою стратегию email-маркетинга с помощью динамического контента, например, анимации, карусели и формы."
-"title": "Создание интерактивных писем с помощью Aspose.Email .NET AMP&#58; Полное руководство"
+"title": "Создание интерактивных писем с помощью Aspose.Email .NET AMP: Полное руководство"
 "url": "/ru/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak tworzyć interaktywne i angażujące wiadomości e-mail przy użyciu technologii AMP Aspose.Email dla .NET. Ulepsz swoją strategię marketingu e-mailowego za pomocą dynamicznej zawartości, takiej jak animacje, karuzele i formularze."
-"title": "Tworzenie interaktywnych wiadomości e-mail za pomocą Aspose.Email .NET AMP&#58; Kompleksowy przewodnik"
+"title": "Tworzenie interaktywnych wiadomości e-mail za pomocą Aspose.Email .NET AMP: Kompleksowy przewodnik"
 "url": "/pl/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---

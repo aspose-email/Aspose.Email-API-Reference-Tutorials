@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả danh sách phân phối email bằng Aspose.Email và EWS trong .NET. Bắt đầu với hướng dẫn từng bước của chúng tôi."
-"title": "Quản lý Email chuyên nghiệp&#58; Kết nối với Dịch vụ Web Exchange với Aspose.Email cho .NET"
+"title": "Quản lý Email chuyên nghiệp: Kết nối với Dịch vụ Web Exchange với Aspose.Email cho .NET"
 "url": "/vi/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare l'eliminazione delle email POP3 tramite indice utilizzando Aspose.Email per .NET. Questa guida completa illustra configurazione, connessione e scripting con le migliori pratiche."
-"title": "Come eliminare le email POP3 tramite indice utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come eliminare le email POP3 tramite indice utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/pop3-client-operations/delete-pop3-emails-using-aspose-email-net/"
 "weight": 1
 ---

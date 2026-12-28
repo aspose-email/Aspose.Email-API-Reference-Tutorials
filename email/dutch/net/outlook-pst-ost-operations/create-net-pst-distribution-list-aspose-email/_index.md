@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u het maken van distributielijsten in Outlook kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Een .NET PST-distributielijst maken met Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "Een .NET PST-distributielijst maken met Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/create-net-pst-distribution-list-aspose-email/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Implement a Bayesian Spam Filter Using Aspose.Email .NET&#58; A Step-by-Step Guide"
+title: "Implement a Bayesian Spam Filter Using Aspose.Email .NET: A Step-by-Step Guide"
 description: "Learn how to set up and train a Bayesian spam filter with Aspose.Email for .NET. Enhance your email management by filtering spam effectively."
 date: "2025-05-29"
 weight: 1

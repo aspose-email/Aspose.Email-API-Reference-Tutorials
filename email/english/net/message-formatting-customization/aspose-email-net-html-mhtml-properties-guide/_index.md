@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for .NET&#58; Master HTML, MHTML & Email Properties Manipulation"
+title: "Aspose.Email for .NET: Master HTML, MHTML & Email Properties Manipulation"
 description: "Enhance your .NET applications with Aspose.Email. Learn to set HTML bodies, convert emails to MHTML, and manage email properties effortlessly."
 date: "2025-05-29"
 weight: 1

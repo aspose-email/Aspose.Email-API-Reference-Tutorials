@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente los correos electrónicos POP3 con Aspose.Email para .NET. Esta guía explica cómo conectarse a un servidor, aplicar filtros de búsqueda que distinguen entre mayúsculas y minúsculas y optimizar su flujo de trabajo de gestión de correo electrónico."
-"title": "Cómo conectar y buscar correos electrónicos POP3 con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo conectar y buscar correos electrónicos POP3 con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/pop3-client-operations/aspose-email-net-pop3-connection-search/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar a assinatura DomainKeys Identified Mail (DKIM) no .NET usando o Aspose.Email para comunicações seguras por e-mail. Este guia abrangente aborda o carregamento de chaves privadas, a configuração de assinaturas DKIM e o envio de e-mails assinados via SMTP."
-"title": "Implementando a assinatura .NET DKIM com Aspose.Email&#58; um guia passo a passo"
+"title": "Implementando a assinatura .NET DKIM com Aspose.Email: um guia passo a passo"
 "url": "/pt/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---

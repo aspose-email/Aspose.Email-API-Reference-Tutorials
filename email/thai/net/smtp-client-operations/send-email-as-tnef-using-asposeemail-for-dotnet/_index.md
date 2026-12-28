@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการส่งอีเมลพร้อมไฟล์แนบจำนวนมากโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การกำหนดค่า SMTP และการใช้งานจริง"
-"title": "วิธีการส่งอีเมลในรูปแบบ TNEF โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือสำหรับนักพัฒนา"
+"title": "วิธีการส่งอีเมลในรูปแบบ TNEF โดยใช้ Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---

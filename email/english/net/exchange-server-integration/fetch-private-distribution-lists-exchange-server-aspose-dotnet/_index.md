@@ -1,5 +1,5 @@
 ---
-title: "How to Fetch Private Distribution Lists from Exchange Server Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Fetch Private Distribution Lists from Exchange Server Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently fetch private distribution lists and their members from an Exchange server using Aspose.Email for .NET. Streamline email management in your applications with this step-by-step guide."
 date: "2025-05-30"
 weight: 1

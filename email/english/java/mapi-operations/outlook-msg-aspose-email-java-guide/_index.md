@@ -1,5 +1,5 @@
 ---
-title: "How to Load and Parse Outlook MSG Files Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to efficiently load and parse Outlook MSG files using Aspose.Email for Java. This guide covers setup, accessing email properties, and practical applications."
 date: "2025-05-29"
 weight: 1

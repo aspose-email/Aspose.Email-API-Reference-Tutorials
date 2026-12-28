@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีจัดการไฟล์แนบอีเมลโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมการโหลด การแยก และการแสดงไฟล์แนบ EML ใน C#"
-"title": "การจัดการไฟล์แนบ EML อย่างมีประสิทธิภาพด้วย Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การจัดการไฟล์แนบ EML อย่างมีประสิทธิภาพด้วย Aspose.Email .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/attachments-handling/aspose-email-net-master-eml-attachments/"
 "weight": 1
 ---

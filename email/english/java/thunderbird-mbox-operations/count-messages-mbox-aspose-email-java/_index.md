@@ -1,5 +1,5 @@
 ---
-title: "Count Messages in MBOX File Using Aspose.Email Java&#58; A Comprehensive Guide for Thunderbird & MBOX Operations"
+title: "Count Messages in MBOX File Using Aspose.Email Java: A Comprehensive Guide for Thunderbird & MBOX Operations"
 description: "Learn how to efficiently count messages in an MBOX file using the Aspose.Email library in Java. This guide covers setup, implementation, and practical applications."
 date: "2025-05-29"
 weight: 1

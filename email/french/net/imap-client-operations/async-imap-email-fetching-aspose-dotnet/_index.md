@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment récupérer efficacement des e-mails de manière asynchrone à l'aide d'Aspose.Email pour .NET, y compris l'utilisation du pool de threads et les meilleures pratiques."
-"title": "Récupération d'e-mails IMAP asynchrones avec Aspose.Email .NET &#58; un guide complet"
+"title": "Récupération d'e-mails IMAP asynchrones avec Aspose.Email .NET: un guide complet"
 "url": "/fr/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---

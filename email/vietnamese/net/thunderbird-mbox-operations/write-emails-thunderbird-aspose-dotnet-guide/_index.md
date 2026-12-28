@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách viết tin nhắn mới cho Thunderbird bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất để tích hợp email liền mạch."
-"title": "Cách viết email cho Thunderbird bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách viết email cho Thunderbird bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

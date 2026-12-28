@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Gmail takvimlerini erişim belirteçlerini alarak ve takvim silmeyi otomatikleştirerek verimli bir şekilde yönetmek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin. E-posta iş akışınızı sorunsuz bir şekilde optimize edin."
-"title": "Aspose.Email .NET&#58; Erişim Belirteci Alma ve Otomatik Silme ile Gmail Takvim Yönetimi"
+"title": "Aspose.Email .NET: Erişim Belirteci Alma ve Otomatik Silme ile Gmail Takvim Yönetimi"
 "url": "/tr/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

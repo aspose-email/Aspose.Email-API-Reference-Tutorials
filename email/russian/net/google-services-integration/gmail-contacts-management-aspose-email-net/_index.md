@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять контактами Gmail с помощью Aspose.Email для .NET. Это руководство охватывает настройку, аутентификацию OAuth, извлечение и удаление контактов."
-"title": "Освоение управления контактами Gmail с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Освоение управления контактами Gmail с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/google-services-integration/gmail-contacts-management-aspose-email-net/"
 "weight": 1
 ---

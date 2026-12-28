@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar la validación de correo electrónico utilizando Aspose.Email para .NET para garantizar direcciones de correo electrónico precisas y confiables en su aplicación."
-"title": "Cómo validar direcciones de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo validar direcciones de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---

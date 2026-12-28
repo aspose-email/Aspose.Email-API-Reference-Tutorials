@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Exchange sunucusu iletişim yönetimini kolaylaştırmayı öğrenin. İletişime geçin, iletişim bilgilerini alın ve silin."
-"title": "Exchange Server Kişilerini Aspose.Email for Java ile Yönetin&#58; Eksiksiz Bir Kılavuz"
+"title": "Exchange Server Kişilerini Aspose.Email for Java ile Yönetin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---

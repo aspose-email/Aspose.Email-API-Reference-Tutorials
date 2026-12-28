@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à vous connecter à un serveur POP3 avec Aspose.Email pour Java. Ce guide couvre la configuration, les connexions sécurisées et la récupération des informations de boîte aux lettres."
-"title": "Maîtriser les connexions POP3 en Java avec Aspose.Email &#58; guide étape par étape"
+"title": "Maîtriser les connexions POP3 en Java avec Aspose.Email: guide étape par étape"
 "url": "/fr/java/pop3-client-operations/master-pop3-connections-java-aspose-email-guide/"
 "weight": 1
 ---

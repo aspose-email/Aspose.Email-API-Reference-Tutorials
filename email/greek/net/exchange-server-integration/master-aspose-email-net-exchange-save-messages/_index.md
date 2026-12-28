@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Email για .NET για να αποθηκεύετε email από τον Microsoft Exchange Server ως αρχεία MSG. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την καταχώριση μηνυμάτων και την αποθήκευση με πρακτικά παραδείγματα."
-"title": "Πώς να αποθηκεύσετε τα μηνύματα ηλεκτρονικού ταχυδρομείου Exchange ως MSG χρησιμοποιώντας το Aspose.Email .NET™&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να αποθηκεύσετε τα μηνύματα ηλεκτρονικού ταχυδρομείου Exchange ως MSG χρησιμοποιώντας το Aspose.Email .NET™: Ένας πλήρης οδηγός"
 "url": "/el/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---

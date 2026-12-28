@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tanulja meg a Microsoft Exchange felhasználói konfigurációinak kezelését az Aspose.Email for Java segítségével. Egyszerűsítse a beállítások olvasását, létrehozását, frissítését és törlését a hatékony e-mail-kezelés érdekében."
-"title": "Az Aspose.Email Java elsajátítása&#58; Exchange felhasználói konfigurációk kezelése a hatékony e-mail-kezelés érdekében"
+"title": "Az Aspose.Email Java elsajátítása: Exchange felhasználói konfigurációk kezelése a hatékony e-mail-kezelés érdekében"
 "url": "/hu/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---

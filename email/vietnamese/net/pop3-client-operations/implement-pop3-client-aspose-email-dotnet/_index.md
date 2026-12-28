@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và lấy email bằng ứng dụng khách POP3 trong .NET với Aspose.Email. Làm theo hướng dẫn này để quản lý email an toàn."
-"title": "Cách triển khai POP3 Client trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai POP3 Client trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/pop3-client-operations/implement-pop3-client-aspose-email-dotnet/"
 "weight": 1
 ---

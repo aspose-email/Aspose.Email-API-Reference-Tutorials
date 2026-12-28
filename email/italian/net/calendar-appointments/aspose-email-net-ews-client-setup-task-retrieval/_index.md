@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare un client EWS efficiente utilizzando Aspose.Email per .NET per recuperare attività da Microsoft Exchange Server in base a criteri specifici."
-"title": "Gestione delle attività master con Aspose.Email per .NET&#58; configurazione efficiente del client EWS e recupero delle attività"
+"title": "Gestione delle attività master con Aspose.Email per .NET: configurazione efficiente del client EWS e recupero delle attività"
 "url": "/it/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

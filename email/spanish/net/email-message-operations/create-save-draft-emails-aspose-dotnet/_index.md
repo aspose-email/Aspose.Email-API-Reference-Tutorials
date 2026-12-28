@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la creación de correos electrónicos y guardar borradores de forma eficiente con Aspose.Email para .NET. Esta guía explica la configuración, la creación de correos electrónicos, su conversión a borradores y la solución de problemas."
-"title": "Cree y guarde borradores de correos electrónicos con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cree y guarde borradores de correos electrónicos con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---

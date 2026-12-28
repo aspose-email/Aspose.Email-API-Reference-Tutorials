@@ -1,5 +1,5 @@
 ---
-title: "Optimize POP3 Performance in Java with Aspose.Email&#58; Multi-Connection vs. Single Connection Guide"
+title: "Optimize POP3 Performance in Java with Aspose.Email: Multi-Connection vs. Single Connection Guide"
 description: "Learn how to boost your Java application's email retrieval performance using Aspose.Email for Java by comparing multi-connection and single-connection modes."
 date: "2025-05-29"
 weight: 1

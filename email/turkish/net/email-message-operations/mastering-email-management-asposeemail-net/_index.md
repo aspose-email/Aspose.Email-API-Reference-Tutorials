@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-postaları verimli bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, pratik C# örnekleriyle IMAP posta kutularında özel bayraklar oluşturmayı, eklemeyi ve yönetmeyi kapsar."
-"title": "Aspose.Email .NET ile E-posta Yönetiminde Ustalaşın&#58; IMAP Posta Kutularında Özel Bayraklar Oluşturun, Ekleyin ve Yönetin"
+"title": "Aspose.Email .NET ile E-posta Yönetiminde Ustalaşın: IMAP Posta Kutularında Özel Bayraklar Oluşturun, Ekleyin ve Yönetin"
 "url": "/tr/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

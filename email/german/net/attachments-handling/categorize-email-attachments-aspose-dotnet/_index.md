@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email .NET E-Mail-Anhänge effizient als Inline- oder Standardanhänge kategorisieren. Verbessern Sie Ihre E-Mail-Verwaltung mit dieser ausführlichen Anleitung."
-"title": "E-Mail-Anhänge mit Aspose.Email .NET kategorisieren&#58; Inline- und reguläre Anhänge identifizieren"
+"title": "E-Mail-Anhänge mit Aspose.Email .NET kategorisieren: Inline- und reguläre Anhänge identifizieren"
 "url": "/de/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

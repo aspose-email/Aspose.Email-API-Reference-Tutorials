@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come recuperare in modo efficiente i contatti da un server Exchange utilizzando la potente API Aspose.Email per .NET. Segui la nostra guida passo passo per un'integrazione e una gestione senza interruzioni."
-"title": "Come recuperare i contatti da Exchange Server utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come recuperare i contatti da Exchange Server utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---

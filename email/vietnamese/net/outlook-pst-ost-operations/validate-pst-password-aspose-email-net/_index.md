@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kiểm tra và xác thực mật khẩu trên các tệp PST được bảo vệ bằng mật khẩu bằng Aspose.Email cho .NET, đảm bảo quản lý email an toàn."
-"title": "Cách xác thực mật khẩu PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xác thực mật khẩu PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---

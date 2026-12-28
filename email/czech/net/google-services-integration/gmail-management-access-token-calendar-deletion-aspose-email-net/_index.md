@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak používat Aspose.Email pro .NET k efektivní správě kalendářů Gmailu načítáním přístupových tokenů a automatizací mazání kalendářů. Optimalizujte svůj e-mailový pracovní postup bez problémů."
-"title": "Správa kalendáře Gmail pomocí Aspose.Email .NET&#58; načítání přístupových tokenů a automatické mazání"
+"title": "Správa kalendáře Gmail pomocí Aspose.Email .NET: načítání přístupových tokenů a automatické mazání"
 "url": "/cs/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

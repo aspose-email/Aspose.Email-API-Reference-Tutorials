@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange Server에 연결하고 관리하는 방법을 알아보세요. 이 단계별 튜토리얼을 통해 이메일 워크플로를 간소화하세요."
-"title": "Aspose.Email for Java를 활용한 Exchange Server 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 활용한 Exchange Server 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/exchange-server-integration/manage-exchange-server-aspose-email-java/"
 "weight": 1
 ---

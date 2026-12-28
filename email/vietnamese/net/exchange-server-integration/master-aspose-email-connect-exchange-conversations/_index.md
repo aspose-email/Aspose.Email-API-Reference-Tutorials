@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để kết nối với máy chủ Exchange, quản lý hội thoại, tự động hóa tác vụ email và nâng cao năng suất."
-"title": "Làm chủ Aspose.Email .NET&#58; Kết nối và quản lý các cuộc hội thoại của Exchange Server một cách hiệu quả"
+"title": "Làm chủ Aspose.Email .NET: Kết nối và quản lý các cuộc hội thoại của Exchange Server một cách hiệu quả"
 "url": "/vi/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---

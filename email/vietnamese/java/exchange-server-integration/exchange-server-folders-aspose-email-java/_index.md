@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý thư mục trên máy chủ Exchange bằng Aspose.Email for Java. Kết nối qua EWS, liệt kê các thư mục con và xử lý các loại thư mục một cách hiệu quả."
-"title": "Quản lý thư mục Exchange Server bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý thư mục Exchange Server bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

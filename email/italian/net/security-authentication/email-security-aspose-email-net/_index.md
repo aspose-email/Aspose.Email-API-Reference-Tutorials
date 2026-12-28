@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come proteggere le tue e-mail tramite crittografia e decrittografia utilizzando Aspose.Email per .NET, garantendo la riservatezza nelle comunicazioni digitali."
-"title": "Sicurezza della posta elettronica&#58; crittografa e decrittografa le email utilizzando Aspose.Email per .NET"
+"title": "Sicurezza della posta elettronica: crittografa e decrittografa le email utilizzando Aspose.Email per .NET"
 "url": "/it/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---

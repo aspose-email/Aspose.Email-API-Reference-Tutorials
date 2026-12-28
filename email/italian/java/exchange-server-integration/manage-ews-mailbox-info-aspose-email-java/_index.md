@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connetterti e recuperare le informazioni delle cassette postali dai Servizi Web di Exchange utilizzando Aspose.Email per Java. Padroneggia l'automazione del recupero delle dimensioni delle cassette postali e della gestione degli URI."
-"title": "Gestire le informazioni della casella di posta EWS utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Gestire le informazioni della casella di posta EWS utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---

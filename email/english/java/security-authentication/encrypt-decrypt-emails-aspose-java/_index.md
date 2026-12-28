@@ -1,5 +1,5 @@
 ---
-title: "How to Encrypt and Decrypt Emails with Aspose.Email for Java&#58; A Step-by-Step Guide"
+title: "How to Encrypt and Decrypt Emails with Aspose.Email for Java: A Step-by-Step Guide"
 description: "Learn how to use Aspose.Email for Java to encrypt and decrypt email messages. Secure your communications with this comprehensive guide on email encryption."
 date: "2025-05-29"
 weight: 1

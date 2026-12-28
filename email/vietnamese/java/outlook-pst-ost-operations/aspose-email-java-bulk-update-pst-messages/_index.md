@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách cập nhật hàng loạt tin nhắn Outlook PST hiệu quả bằng Aspose.Email for Java. Hướng dẫn này bao gồm cập nhật chủ đề, mức độ quan trọng và thuộc tính tùy chỉnh."
-"title": "Cập nhật hàng loạt tin nhắn PST với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cập nhật hàng loạt tin nhắn PST với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---

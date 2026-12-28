@@ -1,5 +1,5 @@
 ---
-title: "Exchange Server Automation with Aspose.Email for .NET&#58; Connect and Retrieve Rules"
+title: "Exchange Server Automation with Aspose.Email for .NET: Connect and Retrieve Rules"
 description: "Learn how to automate Exchange server connections and retrieve inbox rules using Aspose.Email for .NET. Follow this step-by-step guide for efficient email management."
 date: "2025-05-30"
 weight: 1

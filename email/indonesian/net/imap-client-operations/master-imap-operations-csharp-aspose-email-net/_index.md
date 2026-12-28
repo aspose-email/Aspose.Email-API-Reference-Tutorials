@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan tugas pengelolaan email seperti menghubungkan, membuat folder, dan memindahkan pesan menggunakan Aspose.Email dengan C#. Sempurna bagi pengembang yang ingin menyederhanakan operasi email mereka."
-"title": "Menguasai Operasi IMAP di C# Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Operasi IMAP di C# Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/master-imap-operations-csharp-aspose-email-net/"
 "weight": 1
 ---

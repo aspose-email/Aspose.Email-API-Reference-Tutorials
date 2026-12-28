@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengelola templat email Outlook menggunakan Aspose.Email untuk .NET, memastikan komunikasi yang efisien dalam bisnis Anda."
-"title": "Buat Template Outlook dengan Aspose.Email untuk .NET&#58; Kuasai Otomatisasi Email"
+"title": "Buat Template Outlook dengan Aspose.Email untuk .NET: Kuasai Otomatisasi Email"
 "url": "/id/net/outlook-pst-ost-operations/create-outlook-templates-aspose-email-net/"
 "weight": 1
 ---

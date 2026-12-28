@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý danh bạ Gmail hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, xác thực OAuth, truy xuất và xóa danh bạ."
-"title": "Làm chủ quản lý danh bạ Gmail với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý danh bạ Gmail với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/google-services-integration/gmail-contacts-management-aspose-email-net/"
 "weight": 1
 ---

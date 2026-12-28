@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u programmatisch Outlook PST-bestanden kunt beheren met Aspose.Email voor Java. Deze handleiding behandelt het effectief laden, navigeren en wijzigen van PST-bestandsstructuren."
-"title": "Manipuleer PST-bestanden met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Manipuleer PST-bestanden met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/"
 "weight": 1
 ---

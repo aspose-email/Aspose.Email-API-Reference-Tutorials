@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email EWSクライアントを使用して、.NETアプリケーションでメールタスクを効率的に自動化する方法を学びましょう。このガイドでは、Exchangeサーバーへの接続、プログラムによるタスクの送信、パフォーマンスの最適化について説明します。"
-"title": "Aspose.Email EWS Client を使用した .NET でのメールタスク自動化のマスター&#58; Exchange Server 統合のステップバイステップ ガイド"
+"title": "Aspose.Email EWS Client を使用した .NET でのメールタスク自動化のマスター: Exchange Server 統合のステップバイステップ ガイド"
 "url": "/ja/net/exchange-server-integration/email-task-automation-dotnet-aspose-email-ews-client/"
 "weight": 1
 ---

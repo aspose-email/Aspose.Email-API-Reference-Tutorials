@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tingkatkan aplikasi .NET Anda dengan Aspose.Email. Pelajari cara mengatur isi HTML, mengonversi email ke MHTML, dan mengelola properti email dengan mudah."
-"title": "Aspose.Email untuk .NET&#58; Menguasai Manipulasi Properti HTML, MHTML & Email"
+"title": "Aspose.Email untuk .NET: Menguasai Manipulasi Properti HTML, MHTML & Email"
 "url": "/id/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

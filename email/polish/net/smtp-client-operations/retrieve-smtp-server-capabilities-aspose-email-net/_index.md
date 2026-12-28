@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET, aby bezpiecznie łączyć się i pobierać możliwości serwera SMTP. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać wydajną automatyzację poczty e-mail."
-"title": "Jak odzyskać możliwości serwera SMTP za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak odzyskać możliwości serwera SMTP za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---

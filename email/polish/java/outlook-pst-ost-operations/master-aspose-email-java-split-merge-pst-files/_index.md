@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak efektywnie dzielić duże pliki PST programu Outlook i scalać wiele plików za pomocą Aspose.Email for Java, usprawniając w ten sposób proces zarządzania pocztą e-mail."
-"title": "Opanowanie Aspose.Email Java&#58; Dzielenie i scalanie plików PST na potrzeby zarządzania programem Outlook"
+"title": "Opanowanie Aspose.Email Java: Dzielenie i scalanie plików PST na potrzeby zarządzania programem Outlook"
 "url": "/pl/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---

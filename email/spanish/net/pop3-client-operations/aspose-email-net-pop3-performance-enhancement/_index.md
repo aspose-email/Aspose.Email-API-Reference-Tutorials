@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a optimizar la velocidad de recuperación de correo electrónico con Aspose.Email para .NET mediante el modo multiconexión en POP3. Esta guía abarca la configuración y la comparación de rendimiento."
-"title": "Aumente la velocidad de recuperación de correo electrónico&#58; modo de conexión múltiple POP3 de Aspose.Email .NET"
+"title": "Aumente la velocidad de recuperación de correo electrónico: modo de conexión múltiple POP3 de Aspose.Email .NET"
 "url": "/es/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---

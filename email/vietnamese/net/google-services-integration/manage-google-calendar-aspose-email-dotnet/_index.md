@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý liền mạch các cuộc hẹn trên Google Calendar của bạn bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm xác thực, liệt kê lịch và quản lý cuộc hẹn."
-"title": "Quản lý các cuộc hẹn trên Google Calendar với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý các cuộc hẹn trên Google Calendar với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/google-services-integration/manage-google-calendar-aspose-email-dotnet/"
 "weight": 1
 ---

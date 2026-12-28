@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả nhiều thuộc tính trong tin nhắn MAPI bằng Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập float, double, long và nhiều loại khác."
-"title": "Thiết lập nhiều thuộc tính MAPI trong Java với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Thiết lập nhiều thuộc tính MAPI trong Java với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/aspose-email-java-set-mapi-properties/"
 "weight": 1
 ---

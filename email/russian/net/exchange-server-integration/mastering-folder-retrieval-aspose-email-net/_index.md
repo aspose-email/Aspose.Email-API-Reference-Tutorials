@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять и извлекать информацию о папках с сервера Exchange с помощью Aspose.Email для .NET, уделяя особое внимание поддержке разбиения на страницы."
-"title": "Эффективное извлечение папок из Exchange Server с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Эффективное извлечение папок из Exchange Server с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

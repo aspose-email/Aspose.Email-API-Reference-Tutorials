@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan klien IMAP menggunakan Aspose.Email untuk .NET untuk mengelola email yang belum terbaca secara efisien dengan panduan lengkap ini."
-"title": "Master Aspose.Email .NET&#58; Mengambil Email yang Belum Dibaca secara Efisien melalui IMAP"
+"title": "Master Aspose.Email .NET: Mengambil Email yang Belum Dibaca secara Efisien melalui IMAP"
 "url": "/id/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt laddar och hanterar VCF-kontakter med Aspose.Email för .NET. Den här guiden täcker installation, kodning, integration och prestandaoptimering."
-"title": "Ladda VCF-kontakter med Aspose.Email för .NET &#5; En steg-för-steg-guide till integration med Google-tjänster"
+"title": "Ladda VCF-kontakter med Aspose.Email för .NET: En steg-för-steg-guide till integration med Google-tjänster"
 "url": "/sv/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---

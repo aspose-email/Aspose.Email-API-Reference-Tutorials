@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a crear correos electrónicos dinámicos con C# y Aspose.Email para .NET. Guía paso a paso con ejemplos de código para una implementación fluida. ¡Impulse la automatización de sus comunicaciones hoy mismo!"
-"linktitle": "Creación de un nuevo correo electrónico&#58; implementación en C#"
+"linktitle": "Creación de un nuevo correo electrónico: implementación en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Creación de un nuevo correo electrónico&#58; implementación en C#"
+"title": "Creación de un nuevo correo electrónico: implementación en C#"
 "url": "/es/net/email-composition-and-creation/crafting-a-fresh-email-csharp-implementation/"
 "weight": 10
 ---

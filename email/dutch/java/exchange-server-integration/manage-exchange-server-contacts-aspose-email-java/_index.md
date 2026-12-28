@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u contactpersonen op een Exchange Server kunt verbinden en beheren met Aspose.Email voor Java. Deze handleiding behandelt het maken, bijwerken en synchroniseren van contactpersonen met gedetailleerde informatie."
-"title": "Beheer Exchange Server-contacten met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Beheer Exchange Server-contacten met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/exchange-server-integration/manage-exchange-server-contacts-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir POP3 sunucusuna nasıl bağlanacağınızı öğrenin. Bu kılavuz karmaşık e-posta sorguları ve pratik uygulamalar oluşturmayı kapsar."
-"title": "Aspose.Email for .NET ile E-posta Alımını Ustalaştırın&#58; POP3 Entegrasyonuna Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET ile E-posta Alımını Ustalaştırın: POP3 Entegrasyonuna Kapsamlı Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar eficazmente las listas de distribución de Exchange con Aspose.Email para .NET. Conecte, cree y actualice listas fácilmente en sus proyectos .NET."
-"title": "Cómo administrar listas de distribución de Exchange con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo administrar listas de distribución de Exchange con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---

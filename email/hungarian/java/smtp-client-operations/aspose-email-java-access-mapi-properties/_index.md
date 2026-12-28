@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan automatizálhatja az e-mail-kezelést az Aspose.Email for Java segítségével a Microsoft Outlook MAPI-tulajdonságainak elérésével és kezelésével."
-"title": "Mesterszintű e-mail automatizálás&#58; Outlook MAPI-tulajdonságok elérése és kezelése Aspose.Email Java használatával"
+"title": "Mesterszintű e-mail automatizálás: Outlook MAPI-tulajdonságok elérése és kezelése Aspose.Email Java használatával"
 "url": "/hu/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---

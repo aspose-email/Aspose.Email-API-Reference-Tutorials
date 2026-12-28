@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να συνδέεστε και να διαχειρίζεστε τον Microsoft Exchange Server χρησιμοποιώντας το Aspose.Email για Java. Βελτιστοποιήστε τις ροές εργασίας email σας με αυτό το βήμα προς βήμα σεμινάριο."
-"title": "Διαχείριση Master Exchange Server με Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Διαχείριση Master Exchange Server με Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/manage-exchange-server-aspose-email-java/"
 "weight": 1
 ---

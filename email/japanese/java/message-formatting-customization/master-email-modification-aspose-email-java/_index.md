@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使ってメールのプロパティを効率的に変更する方法を学びましょう。Java アプリケーションで件名、本文、受信者リストを更新します。"
-"title": "Aspose.Email for Java を使用したメール編集のマスター&#58; メッセージのフォーマットとカスタマイズの包括的なガイド"
+"title": "Aspose.Email for Java を使用したメール編集のマスター: メッセージのフォーマットとカスタマイズの包括的なガイド"
 "url": "/ja/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---

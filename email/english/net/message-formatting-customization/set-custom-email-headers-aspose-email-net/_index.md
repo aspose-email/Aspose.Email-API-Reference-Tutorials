@@ -1,5 +1,5 @@
 ---
-title: "How to Set Custom Email Headers Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Set Custom Email Headers Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to set custom email headers like ReplyTo, From, CC, and BCC using Aspose.Email for .NET. This guide covers setup, configuration, and practical applications."
 date: "2025-05-29"
 weight: 1

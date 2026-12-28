@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola email menggunakan pustaka Aspose.Email untuk Java. Panduan ini mencakup pengaturan klien POP3, pengambilan pesan, dan pengintegrasian fungsi-fungsi ini ke dalam aplikasi."
-"title": "Kuasai Manajemen Email POP3 di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Kuasai Manajemen Email POP3 di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/pop3-client-operations/aspose-email-java-pop3-email-management/"
 "weight": 1
 ---

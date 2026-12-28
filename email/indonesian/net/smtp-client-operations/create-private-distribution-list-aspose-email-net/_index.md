@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat daftar distribusi pribadi di Microsoft Exchange menggunakan Aspose.Email untuk .NET. Sederhanakan pengelolaan email Anda dengan tutorial lengkap ini."
-"title": "Membuat Daftar Distribusi Pribadi dengan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Daftar Distribusi Pribadi dengan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

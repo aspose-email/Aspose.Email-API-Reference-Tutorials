@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.EmailとEWSを.NETで使用して、メール配信リストを効率的に管理する方法を学びましょう。ステップバイステップガイドで始めましょう。"
-"title": "電子メール管理をマスターする&#58; Aspose.Email for .NET で Exchange Web サービスに接続する"
+"title": "電子メール管理をマスターする: Aspose.Email for .NET で Exchange Web サービスに接続する"
 "url": "/ja/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

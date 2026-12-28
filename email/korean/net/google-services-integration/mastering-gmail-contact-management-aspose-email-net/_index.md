@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Gmail 연락처 관리를 완벽하게 익히세요. OAuth 인증을 자동화하고 연락처를 효율적으로 관리하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET&#58; OAuth 인증 및 IGmailClient 통합을 통한 Gmail 연락처 관리"
+"title": "Aspose.Email for .NET: OAuth 인증 및 IGmailClient 통합을 통한 Gmail 연락처 관리"
 "url": "/ko/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---

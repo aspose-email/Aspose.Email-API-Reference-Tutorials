@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email ein effizientes E-Mail-System in Java einrichten. Diese Anleitung behandelt die SMTP-Client-Konfiguration, die Stapelverarbeitung und den Mehrfachverbindungsmodus für verbesserte Leistung."
-"title": "Effizientes E-Mail-System in Java mit Aspose.Email&#58; SMTP-Client-Setup-Handbuch"
+"title": "Effizientes E-Mail-System in Java mit Aspose.Email: SMTP-Client-Setup-Handbuch"
 "url": "/de/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---

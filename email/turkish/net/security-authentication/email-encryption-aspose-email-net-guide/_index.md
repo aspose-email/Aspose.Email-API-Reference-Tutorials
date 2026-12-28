@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak e-posta iletişimlerinin nasıl güvenli hale getirileceğini öğrenin. Bu kılavuz kurulum, şifreleme süreçleri ve en iyi uygulamaları kapsar."
-"title": "Aspose.Email ile .NET'te E-posta Şifrelemesi&#58; Geliştiricinin Kapsamlı Rehberi"
+"title": "Aspose.Email ile .NET'te E-posta Şifrelemesi: Geliştiricinin Kapsamlı Rehberi"
 "url": "/tr/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---

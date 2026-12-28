@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Aspose.Email voor Java gebruikt om veilige IMAP-verbindingen tot stand te brengen en een back-up van uw e-mailmappen te maken. Uitgebreide handleiding voor ontwikkelaars."
-"title": "Hoe u een back-up van IMAP-e-mails maakt met Aspose.Email voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u een back-up van IMAP-e-mails maakt met Aspose.Email voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/imap-client-operations/imap-backup-aspose-email-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come creare e gestire contatti MAPI nelle applicazioni .NET utilizzando Aspose.Email. Questa guida completa illustra la configurazione, l'implementazione e casi d'uso pratici."
-"title": "Come creare e gestire contatti MAPI utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come creare e gestire contatti MAPI utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---

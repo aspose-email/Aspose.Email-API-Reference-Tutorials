@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailautomatisering onder de knie krijgt met Aspose.Email voor Java. Deze uitgebreide handleiding behandelt het instellen en maken van e-mails, het configureren van SMTP-instellingen en het efficiënt verzenden van e-mails."
-"title": "Beheers e-mailautomatisering met Aspose.Email voor Java&#58; een uitgebreide handleiding voor SMTP-clients"
+"title": "Beheers e-mailautomatisering met Aspose.Email voor Java: een uitgebreide handleiding voor SMTP-clients"
 "url": "/nl/java/smtp-client-operations/aspose-email-java-tutorial/"
 "weight": 1
 ---

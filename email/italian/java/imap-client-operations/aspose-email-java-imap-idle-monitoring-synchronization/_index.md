@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come implementare notifiche email in tempo reale utilizzando Aspose.Email per Java. Ottimizza l'efficienza della tua applicazione con la nostra guida dettagliata sul monitoraggio e la sincronizzazione dei messaggi inattivi IMAP."
-"title": "Padroneggiare il monitoraggio inattivo IMAP in Java con Aspose.Email&#58; una guida completa"
+"title": "Padroneggiare il monitoraggio inattivo IMAP in Java con Aspose.Email: una guida completa"
 "url": "/it/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---

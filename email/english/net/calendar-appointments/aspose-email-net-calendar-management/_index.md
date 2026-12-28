@@ -1,5 +1,5 @@
 ---
-title: "Master Calendar Management with Aspose.Email .NET&#58; Connect, Delegate, and Share Calendars Using EWS"
+title: "Master Calendar Management with Aspose.Email .NET: Connect, Delegate, and Share Calendars Using EWS"
 description: "Learn how to efficiently manage calendars using Aspose.Email .NET. This guide covers connecting to EWS, delegating access permissions, and sending calendar sharing invitations."
 date: "2025-05-30"
 weight: 1

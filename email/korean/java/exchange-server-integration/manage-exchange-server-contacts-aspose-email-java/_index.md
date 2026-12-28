@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange Server에서 연락처를 연결하고 관리하는 방법을 알아보세요. 이 가이드에서는 연락처를 만들고, 업데이트하고, 동기화하는 방법을 자세한 정보와 함께 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange Server 연락처 관리하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange Server 연락처 관리하기: 완벽한 가이드"
 "url": "/ko/java/exchange-server-integration/manage-exchange-server-contacts-aspose-email-java/"
 "weight": 1
 ---

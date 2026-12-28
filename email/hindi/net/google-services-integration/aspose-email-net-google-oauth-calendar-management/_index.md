@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके Google कैलेंडर को सहजता से प्रबंधित करना सीखें। यह मार्गदर्शिका OAuth प्रमाणीकरण और कैलेंडर संचालन को कुशलतापूर्वक कवर करती है।"
-"title": "Aspose.Email for .NET&#58; OAuth एकीकरण के साथ Google कैलेंडर प्रबंधन में महारत हासिल करें"
+"title": "Aspose.Email for .NET: OAuth एकीकरण के साथ Google कैलेंडर प्रबंधन में महारत हासिल करें"
 "url": "/hi/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---

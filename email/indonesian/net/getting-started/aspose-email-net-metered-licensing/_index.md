@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan lisensi terukur dan memuat email dengan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengelola fungsionalitas email secara efisien."
-"title": "Menerapkan Lisensi Terukur di Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Lisensi Terukur di Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

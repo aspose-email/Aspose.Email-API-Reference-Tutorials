@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie zapisywać szablony wiadomości e-mail za pomocą Aspose.Email dla Java. Ten przewodnik zawiera instrukcje krok po kroku, rzeczywiste aplikacje i wskazówki dotyczące wydajności."
-"title": "Zapisz wiadomość e-mail jako szablon w Javie za pomocą Aspose.Email&#58; Przewodnik krok po kroku"
+"title": "Zapisz wiadomość e-mail jako szablon w Javie za pomocą Aspose.Email: Przewodnik krok po kroku"
 "url": "/pl/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---

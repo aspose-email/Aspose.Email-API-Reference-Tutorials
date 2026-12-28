@@ -1,5 +1,5 @@
 ---
-title: "How to Download Messages from Exchange Public Folders Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Download Messages from Exchange Public Folders Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to programmatically download messages from Microsoft Exchange public folders using Aspose.Email for .NET. This guide covers authentication, listing, and downloading emails efficiently."
 date: "2025-05-30"
 weight: 1

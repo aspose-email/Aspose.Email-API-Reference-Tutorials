@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan csatlakozhat és figyelhet egy IMAP-kiszolgálót az Aspose.Email for .NET használatával. Ez az útmutató a csatlakozást, a valós idejű figyelést, az e-mailek küldését SMTP-vel és egyebeket tárgyalja."
-"title": "Aspose.Email .NET-hez&#58; IMAP-kiszolgáló csatlakoztatása és monitorozása - Átfogó útmutató"
+"title": "Aspose.Email .NET-hez: IMAP-kiszolgáló csatlakoztatása és monitorozása - Átfogó útmutató"
 "url": "/hu/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

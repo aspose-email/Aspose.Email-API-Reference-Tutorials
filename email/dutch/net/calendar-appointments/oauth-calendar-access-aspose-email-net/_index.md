@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u OAuth-authenticatie implementeert en toegang tot Google Agenda beheert met Aspose.Email voor .NET. Deze uitgebreide handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "OAuth-authenticatie en agendatoegangsbeheer met Aspose.Email voor .NET&#58; een complete gids"
+"title": "OAuth-authenticatie en agendatoegangsbeheer met Aspose.Email voor .NET: een complete gids"
 "url": "/nl/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---

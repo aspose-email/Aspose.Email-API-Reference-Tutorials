@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-posta göndermeyi öğrenin. Bu kılavuz, SMTP istemcilerini kurmayı, yapılandırmayı ve istisnaları etkili bir şekilde yönetmeyi kapsar."
-"title": "Aspose.Email ile E-posta Göndermeye Yönelik Kapsamlı Kılavuz Java&#58; SMTP İstemci İşlemleri"
+"title": "Aspose.Email ile E-posta Göndermeye Yönelik Kapsamlı Kılavuz Java: SMTP İstemci İşlemleri"
 "url": "/tr/java/smtp-client-operations/send-emails-aspose-email-java-guide/"
 "weight": 1
 ---

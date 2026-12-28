@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно загрузить файл EML в объект MailMessage с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Загрузка EML в MailMessage с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Загрузка EML в MailMessage с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---

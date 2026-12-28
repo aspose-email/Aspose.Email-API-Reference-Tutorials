@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ontdek hoe u efficiënt jaarlijks terugkerende taken kunt maken met Aspose.Email voor .NET met deze stapsgewijze handleiding, compleet met codevoorbeelden en praktische toepassingen."
-"title": "Jaarlijks terugkerende taken maken met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Jaarlijks terugkerende taken maken met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---

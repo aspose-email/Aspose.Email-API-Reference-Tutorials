@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak bir .NET SMTP istemcisinin nasıl kurulacağını ve yapılandırılacağını öğrenin. Bu kılavuz başlatma, güvenlik ayarları, e-posta gönderme ve sorun giderme konularını kapsar."
-"title": "E-posta Göndermek İçin Aspose.Email ile .NET SMTP İstemcisini Kurma&#58; Kapsamlı Bir Kılavuz"
+"title": "E-posta Göndermek İçin Aspose.Email ile .NET SMTP İstemcisini Kurma: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---

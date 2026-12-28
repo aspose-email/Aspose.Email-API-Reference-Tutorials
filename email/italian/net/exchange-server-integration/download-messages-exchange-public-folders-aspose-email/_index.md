@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come scaricare i messaggi dalle cartelle pubbliche di Microsoft Exchange a livello di codice utilizzando Aspose.Email per .NET. Questa guida illustra come autenticare, elencare e scaricare le email in modo efficiente."
-"title": "Come scaricare messaggi dalle cartelle pubbliche di Exchange utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come scaricare messaggi dalle cartelle pubbliche di Exchange utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/download-messages-exchange-public-folders-aspose-email/"
 "weight": 1
 ---

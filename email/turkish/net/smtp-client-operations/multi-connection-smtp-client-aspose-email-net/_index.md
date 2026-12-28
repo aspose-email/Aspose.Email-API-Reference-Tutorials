@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak çoklu bağlantı yeteneklerine sahip bir SMTP istemcisini nasıl yapılandıracağınızı ve optimize edeceğinizi öğrenin; böylece e-posta gönderme verimliliğini artırın."
-"title": "Aspose.Email for .NET&#58; Çoklu Bağlantı SMTP İstemcisi Kurulum Kılavuzu"
+"title": "Aspose.Email for .NET: Çoklu Bağlantı SMTP İstemcisi Kurulum Kılavuzu"
 "url": "/tr/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---

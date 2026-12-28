@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectarse a los servicios web de Exchange con Aspose.Email para .NET. Esta guía abarca la configuración, el listado de correos electrónicos en su bandeja de entrada y la gestión de problemas comunes."
-"title": "Conectar y listar correos electrónicos con Aspose.Email para .NET&#58; una guía completa para las operaciones del cliente IMAP"
+"title": "Conectar y listar correos electrónicos con Aspose.Email para .NET: una guía completa para las operaciones del cliente IMAP"
 "url": "/es/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

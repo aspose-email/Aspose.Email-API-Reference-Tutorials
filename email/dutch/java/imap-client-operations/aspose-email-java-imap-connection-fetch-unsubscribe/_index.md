@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding maakt met een IMAP-server met Aspose.Email voor Java, e-mails ophaalt en abonnementen efficiënt beheert. Perfect voor e-mailautomatisering in zakelijke of persoonlijke applicaties."
-"title": "Verbinding maken met een IMAP-server met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Verbinding maken met een IMAP-server met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/imap-client-operations/aspose-email-java-imap-connection-fetch-unsubscribe/"
 "weight": 1
 ---

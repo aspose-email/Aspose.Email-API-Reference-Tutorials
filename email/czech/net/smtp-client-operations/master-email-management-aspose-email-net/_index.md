@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se efektivně spravovat e-maily pomocí ExchangeClientu v Aspose.Email pro .NET. Filtrujte e-maily podle data, odesílatele a dalších parametrů."
-"title": "Správa e-mailů pomocí Aspose.Email .NET&#58; Průvodce efektivním provozem SMTP klienta"
+"title": "Správa e-mailů pomocí Aspose.Email .NET: Průvodce efektivním provozem SMTP klienta"
 "url": "/cs/net/smtp-client-operations/master-email-management-aspose-email-net/"
 "weight": 1
 ---

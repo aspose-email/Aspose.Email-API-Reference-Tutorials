@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Exchange Server klasörlerini nasıl verimli bir şekilde bağlayacağınızı ve yedekleyeceğinizi öğrenin. BT profesyonelleri, geliştiriciler ve işletme sahipleri için idealdir."
-"title": "Aspose.Email for Java ile Exchange Klasörlerini Kolayca Yedekleyin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for Java ile Exchange Klasörlerini Kolayca Yedekleyin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---

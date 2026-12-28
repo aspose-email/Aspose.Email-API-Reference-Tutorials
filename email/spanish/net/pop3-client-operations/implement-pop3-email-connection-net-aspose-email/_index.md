@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectarse de forma segura a un servidor de correo electrónico POP3 con Aspose.Email para .NET. Esta guía paso a paso explica la configuración, la conexión y las prácticas recomendadas."
-"title": "Cómo implementar una conexión de correo electrónico POP3 en .NET con Aspose.Email&#58; guía paso a paso"
+"title": "Cómo implementar una conexión de correo electrónico POP3 en .NET con Aspose.Email: guía paso a paso"
 "url": "/es/net/pop3-client-operations/implement-pop3-email-connection-net-aspose-email/"
 "weight": 1
 ---

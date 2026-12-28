@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire e convertire in modo efficiente i file PST di Outlook utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, le applicazioni pratiche e l'ottimizzazione delle prestazioni."
-"title": "Padroneggiare la gestione dei file PST&#58; una guida completa ad Aspose.Email per .NET"
+"title": "Padroneggiare la gestione dei file PST: una guida completa ad Aspose.Email per .NET"
 "url": "/it/net/outlook-pst-ost-operations/mastering-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---

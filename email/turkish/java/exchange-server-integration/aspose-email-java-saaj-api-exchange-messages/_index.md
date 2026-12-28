@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Exchange mesajlarını verimli bir şekilde yönetmek için Java'da SAAJ API ile Aspose.Email'i nasıl kullanacağınızı öğrenin. E-posta işlemeyi sorunsuz bir şekilde bağlayın, listeleyin ve otomatikleştirin."
-"title": "Exchange Mesajlarını Aspose.Email Java Kullanarak Yönetin&#58; SAAJ API Entegrasyonu için Kapsamlı Bir Kılavuz"
+"title": "Exchange Mesajlarını Aspose.Email Java Kullanarak Yönetin: SAAJ API Entegrasyonu için Kapsamlı Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/aspose-email-java-saaj-api-exchange-messages/"
 "weight": 1
 ---

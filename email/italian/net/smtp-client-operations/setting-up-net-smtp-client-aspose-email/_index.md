@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare un client SMTP .NET utilizzando Aspose.Email, trattando i metodi di autenticazione, le opzioni di recapito e le impostazioni di timeout per comunicazioni e-mail affidabili."
-"title": "Come configurare un client SMTP .NET con Aspose.Email&#58; una guida completa"
+"title": "Come configurare un client SMTP .NET con Aspose.Email: una guida completa"
 "url": "/it/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---

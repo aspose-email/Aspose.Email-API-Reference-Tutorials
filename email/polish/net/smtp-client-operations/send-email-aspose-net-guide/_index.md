@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak programowo wysyłać wiadomości e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje tworzenie wiadomości e-mail, konfigurowanie klientów SMTP i efektywne radzenie sobie z wyjątkami."
-"title": "Wysyłaj e-maile programowo w .NET przy użyciu Aspose.Email&#58; Kompleksowy przewodnik"
+"title": "Wysyłaj e-maile programowo w .NET przy użyciu Aspose.Email: Kompleksowy przewodnik"
 "url": "/pl/net/smtp-client-operations/send-email-aspose-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u privédistributielijsten kunt maken in Microsoft Exchange met Aspose.Email voor .NET. Stroomlijn uw e-mailbeheer met deze uitgebreide tutorial."
-"title": "Een privédistributielijst maken met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een privédistributielijst maken met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

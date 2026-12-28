@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일에서 이메일을 대량으로 효율적으로 삭제하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 PST 파일에서 이메일을 대량으로 삭제하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 PST 파일에서 이메일을 대량으로 삭제하는 방법: 포괄적인 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---

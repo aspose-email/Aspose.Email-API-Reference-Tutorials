@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการสร้างและกำหนดค่าข้อความอีเมลด้วย Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่าอีเมล การกำหนดค่าคุณสมบัติ และการบันทึกในรูปแบบต่างๆ"
-"title": "Aspose.Email สำหรับ .NET&#58; วิธีการสร้างและกำหนดค่าอีเมลอย่างมีประสิทธิภาพ"
+"title": "Aspose.Email สำหรับ .NET: วิธีการสร้างและกำหนดค่าอีเมลอย่างมีประสิทธิภาพ"
 "url": "/th/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

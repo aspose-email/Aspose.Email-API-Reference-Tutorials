@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come caricare e analizzare in modo efficiente i file MSG di Outlook utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, l'accesso alle proprietà dell'email e applicazioni pratiche."
-"title": "Come caricare e analizzare i file MSG di Outlook utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come caricare e analizzare i file MSG di Outlook utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/mapi-operations/outlook-msg-aspose-email-java-guide/"
 "weight": 1
 ---

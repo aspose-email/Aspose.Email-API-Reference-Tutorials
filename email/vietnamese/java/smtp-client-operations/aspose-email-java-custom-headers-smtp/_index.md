@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập tiêu đề email tùy chỉnh và gửi email bằng SMTP với Aspose.Email for Java. Nâng cao chức năng và khả năng phân phối email của bạn."
-"title": "Làm chủ Aspose.Email Java&#58; Thiết lập Tiêu đề Email Tùy chỉnh và Gửi Email Bằng SMTP"
+"title": "Làm chủ Aspose.Email Java: Thiết lập Tiêu đề Email Tùy chỉnh và Gửi Email Bằng SMTP"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---

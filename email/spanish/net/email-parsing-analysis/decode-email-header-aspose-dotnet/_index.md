@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a decodificar encabezados de correo electrónico en aplicaciones .NET con Aspose.Email. Esta guía explica cómo cargar, decodificar e integrar valores de encabezado como \"Thread-Topic\"."
-"title": "Cómo decodificar valores de encabezado de correo electrónico con Aspose.Email para .NET&#58; guía completa"
+"title": "Cómo decodificar valores de encabezado de correo electrónico con Aspose.Email para .NET: guía completa"
 "url": "/es/net/email-parsing-analysis/decode-email-header-aspose-dotnet/"
 "weight": 1
 ---

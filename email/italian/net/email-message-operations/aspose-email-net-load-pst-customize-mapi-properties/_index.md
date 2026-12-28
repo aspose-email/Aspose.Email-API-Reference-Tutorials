@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire efficacemente i dati email utilizzando Aspose.Email per .NET caricando file PST e personalizzando le proprietà MAPI. Migliora le tue applicazioni .NET oggi stesso."
-"title": "Gestione della posta elettronica avanzata&#58; carica file PST e personalizza le proprietà MAPI con Aspose.Email .NET"
+"title": "Gestione della posta elettronica avanzata: carica file PST e personalizza le proprietà MAPI con Aspose.Email .NET"
 "url": "/it/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---

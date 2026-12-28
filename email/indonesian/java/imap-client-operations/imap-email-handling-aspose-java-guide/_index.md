@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola email secara efisien dengan Aspose.Email untuk Java. Panduan ini mencakup cara menghubungkan, mengambil, dan menampilkan email melalui IMAP, guna memastikan pemrosesan email yang aman dan optimal."
-"title": "Penanganan Email IMAP yang Efisien di Java menggunakan Aspose.Email&#58; Panduan untuk Pengambilan dan Tampilan Halaman"
+"title": "Penanganan Email IMAP yang Efisien di Java menggunakan Aspose.Email: Panduan untuk Pengambilan dan Tampilan Halaman"
 "url": "/id/java/imap-client-operations/imap-email-handling-aspose-java-guide/"
 "weight": 1
 ---

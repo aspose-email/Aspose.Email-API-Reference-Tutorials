@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear, proteger y administrar archivos PST de Outlook con Aspose.Email para .NET. Este tutorial explica cómo crear, proteger y eliminar contraseñas de archivos PST."
-"title": "Domine la gestión de archivos PST con Aspose.Email para .NET&#58; proteja sus datos de Outlook"
+"title": "Domine la gestión de archivos PST con Aspose.Email para .NET: proteja sus datos de Outlook"
 "url": "/es/net/outlook-pst-ost-operations/master-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email kullanarak .NET'te e-postalar için tutarlı metin kodlamasının nasıl sağlanacağını öğrenin. Bu kılavuz kurulum, yapılandırma ve uygulamayı kapsar."
-"title": "Aspose.Email Kullanarak .NET'te Varsayılan Metin Kodlamasını Ayarlama&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email Kullanarak .NET'te Varsayılan Metin Kodlamasını Ayarlama: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/message-formatting-customization/aspose-email-net-default-text-encoding-guide/"
 "weight": 1
 ---

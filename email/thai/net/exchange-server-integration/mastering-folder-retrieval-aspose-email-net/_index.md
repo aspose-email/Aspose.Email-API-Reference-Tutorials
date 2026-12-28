@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการจัดการและดึงข้อมูลโฟลเดอร์จาก Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET โดยเน้นที่การรองรับการแบ่งหน้า"
-"title": "การดึงโฟลเดอร์จาก Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การดึงโฟลเดอร์จาก Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

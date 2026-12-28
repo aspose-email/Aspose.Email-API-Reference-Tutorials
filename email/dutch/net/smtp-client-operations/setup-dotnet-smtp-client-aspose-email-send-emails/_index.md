@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een .NET SMTP-client instelt en configureert met Aspose.Email. Deze handleiding behandelt initialisatie, beveiligingsinstellingen, het verzenden van e-mails en probleemoplossing."
-"title": ".NET SMTP-client instellen met Aspose.Email voor het verzenden van e-mail&#58; een uitgebreide handleiding"
+"title": ".NET SMTP-client instellen met Aspose.Email voor het verzenden van e-mail: een uitgebreide handleiding"
 "url": "/nl/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---

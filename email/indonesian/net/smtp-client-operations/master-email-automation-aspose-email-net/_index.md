@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan operasi email dengan Aspose.Email untuk .NET. Kuasai cara menghubungkan ke EWS, memperluas daftar distribusi, dan mengelola email secara efisien."
-"title": "Master Email Automation&#58; Hubungkan dan Kelola Daftar Exchange Menggunakan Aspose.Email untuk .NET"
+"title": "Master Email Automation: Hubungkan dan Kelola Daftar Exchange Menggunakan Aspose.Email untuk .NET"
 "url": "/id/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---

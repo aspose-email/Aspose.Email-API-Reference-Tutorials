@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente i dati delle email utilizzando Aspose.Email .NET. Questa guida illustra come caricare, estrarre e leggere le sottocartelle nei file OLM."
-"title": "Gestione efficiente dei dati di posta elettronica&#58; caricamento ed estrazione di file OLM con Aspose.Email .NET"
+"title": "Gestione efficiente dei dati di posta elettronica: caricamento ed estrazione di file OLM con Aspose.Email .NET"
 "url": "/it/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET&#58; Efficient Email Management on Exchange Server"
+title: "Aspose.Email .NET: Efficient Email Management on Exchange Server"
 description: "Master email management on Exchange Servers with Aspose.Email for .NET. Learn to create, verify, and retrieve emails effectively."
 date: "2025-05-30"
 weight: 1

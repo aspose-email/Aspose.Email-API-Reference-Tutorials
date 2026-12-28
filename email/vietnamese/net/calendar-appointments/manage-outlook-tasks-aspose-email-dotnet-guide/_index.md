@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả các tác vụ Outlook bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm việc tạo, cấu hình và quản lý các tác vụ MAPI trong các ứng dụng .NET."
-"title": "Làm chủ Quản lý tác vụ Outlook với Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ của bạn"
+"title": "Làm chủ Quản lý tác vụ Outlook với Aspose.Email cho .NET: Hướng dẫn đầy đủ của bạn"
 "url": "/vi/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---

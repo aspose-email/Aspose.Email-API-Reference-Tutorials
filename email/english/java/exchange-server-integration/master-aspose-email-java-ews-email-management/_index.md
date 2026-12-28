@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email Java for EWS&#58; Email Management and Integration Guide"
+title: "Master Aspose.Email Java for EWS: Email Management and Integration Guide"
 description: "Learn how to use Aspose.Email with Java to connect to Exchange Web Services, manage emails, and automate email tasks efficiently."
 date: "2025-05-29"
 weight: 1

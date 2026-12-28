@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET을 사용하여 이메일 전송을 자동화하는 방법, 이벤트 처리 및 EWS 클라이언트 기능 통합 방법을 알아보세요."
-"title": "Aspose.Email .NET을 사용하여 이메일을 보내는 방법&#58; SMTP 클라이언트 작업을 위한 완벽한 가이드"
+"title": "Aspose.Email .NET을 사용하여 이메일을 보내는 방법: SMTP 클라이언트 작업을 위한 완벽한 가이드"
 "url": "/ko/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---

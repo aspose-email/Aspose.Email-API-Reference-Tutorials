@@ -1,5 +1,5 @@
 ---
-title: "Secure PST Files Using Aspose.Email for Java&#58; A Developer's Guide to Security & Authentication"
+title: "Secure PST Files Using Aspose.Email for Java: A Developer's Guide to Security & Authentication"
 description: "Learn how to secure PST files with Aspose.Email for Java, including password protection and management. This guide covers checking passwords, setting new ones, and more."
 date: "2025-05-29"
 weight: 1

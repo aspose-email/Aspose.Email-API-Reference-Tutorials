@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile e-posta işlemlerini nasıl otomatikleştireceğinizi öğrenin. EWS'ye bağlanma, dağıtım listelerini genişletme ve e-postaları verimli bir şekilde yönetme konusunda uzmanlaşın."
-"title": "Master E-posta Otomasyonu&#58; .NET için Aspose.Email'i Kullanarak Exchange Listelerini Bağlayın ve Yönetin"
+"title": "Master E-posta Otomasyonu: .NET için Aspose.Email'i Kullanarak Exchange Listelerini Bağlayın ve Yönetin"
 "url": "/tr/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Access Gmail Calendar Colors with Aspose.Email for .NET&#58; A Complete Guide"
+title: "Access Gmail Calendar Colors with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to integrate and display Gmail calendar colors in your application using Aspose.Email for .NET. This guide covers setup, OAuth2 authentication, and practical use cases."
 date: "2025-05-30"
 weight: 1

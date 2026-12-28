@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Exchange sunucusundaki kişileri nasıl güncelleyeceğinizi öğrenin. Bu kılavuz, kişi ayrıntılarını kolayca bağlamayı, almayı ve değiştirmeyi kapsar."
-"title": "Java için Aspose.Email'i Yönetin&#58; Exchange Server Kişilerini Verimli Şekilde Güncelleyin"
+"title": "Java için Aspose.Email'i Yönetin: Exchange Server Kişilerini Verimli Şekilde Güncelleyin"
 "url": "/tr/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---

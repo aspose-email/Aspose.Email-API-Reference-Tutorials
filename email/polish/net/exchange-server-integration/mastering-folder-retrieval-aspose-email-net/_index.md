@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak efektywnie zarządzać informacjami o folderach i pobierać je z serwera Exchange przy użyciu Aspose.Email dla platformy .NET, ze szczególnym uwzględnieniem obsługi paginacji."
-"title": "Efektywne pobieranie folderów z serwera Exchange przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Efektywne pobieranie folderów z serwera Exchange przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

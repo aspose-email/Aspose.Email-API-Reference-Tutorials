@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MAPI mesajlarını nasıl verimli bir şekilde yükleyeceğinizi, kaydedeceğinizi ve yöneteceğinizi öğrenin. Bu kapsamlı kılavuzla e-posta işleme iş akışlarınızı geliştirin."
-"title": "Aspose.Email for .NET ile MAPI Mesajlarında Ustalaşın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET ile MAPI Mesajlarında Ustalaşın: Adım Adım Kılavuz"
 "url": "/tr/net/mapi-operations/mastering-mapi-messages-aspose-email-net/"
 "weight": 1
 ---

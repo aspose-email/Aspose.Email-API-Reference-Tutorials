@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET&#58; Step-by-Step Guide to Setting Up an IMAP Client and Folder Management"
+title: "Aspose.Email .NET: Step-by-Step Guide to Setting Up an IMAP Client and Folder Management"
 description: "Learn how to set up Aspose.Email for .NET's IMAP client, manage email folders efficiently, and optimize your .NET applications with this comprehensive guide."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola acara berulang secara efisien di aplikasi .NET Anda menggunakan pustaka Aspose.Email. Panduan ini mencakup pembuatan acara kalender, penetapan aturan pengulangan, dan penanganan pengecualian."
-"title": "Cara Menerapkan Acara Berulang di .NET dengan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan Acara Berulang di .NET dengan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/calendar-appointments/implement-recurring-events-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email hấp dẫn trực quan với nội dung HTML bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, cấu hình SMTP và xử lý ngoại lệ."
-"title": "Cách thiết lập HTML Body trong Email bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập HTML Body trong Email bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---

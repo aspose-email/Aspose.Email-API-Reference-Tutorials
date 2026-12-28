@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP sunucusundan e-postaları nasıl etkili bir şekilde yedekleyeceğinizi öğrenin. Bu kılavuz bağlantı kurulumunu, klasör yedeklemesini ve performans optimizasyonunu kapsar."
-"title": "Aspose.Email for .NET ile IMAP Yedekleme&#58; Güvenli E-posta Arşivleme için Geliştirici Kılavuzu"
+"title": "Aspose.Email for .NET ile IMAP Yedekleme: Güvenli E-posta Arşivleme için Geliştirici Kılavuzu"
 "url": "/tr/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

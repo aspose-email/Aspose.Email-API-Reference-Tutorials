@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a importar de manera eficiente archivos EML en objetos MailMessage y a configurar clientes SMTP utilizando Aspose.Email para .NET, agilizando las tareas de administración de correo electrónico."
-"title": "Domine la gestión del correo electrónico en .NET&#58; importe archivos EML y configure SMTP con Aspose.Email"
+"title": "Domine la gestión del correo electrónico en .NET: importe archivos EML y configure SMTP con Aspose.Email"
 "url": "/es/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

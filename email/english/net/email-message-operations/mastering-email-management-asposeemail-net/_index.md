@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management with Aspose.Email .NET&#58; Create, Append, and Manage Custom Flags in IMAP Mailboxes"
+title: "Master Email Management with Aspose.Email .NET: Create, Append, and Manage Custom Flags in IMAP Mailboxes"
 description: "Learn how to efficiently manage emails using Aspose.Email for .NET. This guide covers creating, appending, and managing custom flags in IMAP mailboxes with practical C# examples."
 date: "2025-05-30"
 weight: 1

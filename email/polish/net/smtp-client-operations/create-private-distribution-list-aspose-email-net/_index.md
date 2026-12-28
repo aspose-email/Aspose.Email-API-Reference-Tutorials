@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak tworzyć prywatne listy dystrybucyjne w programie Microsoft Exchange przy użyciu Aspose.Email dla platformy .NET. Usprawnij zarządzanie pocztą e-mail dzięki temu kompleksowemu samouczkowi."
-"title": "Tworzenie prywatnej listy dystrybucyjnej z Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie prywatnej listy dystrybucyjnej z Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

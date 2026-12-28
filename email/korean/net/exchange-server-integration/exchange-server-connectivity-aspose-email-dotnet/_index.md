@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에서 연결, 폴더 목록 생성, 이메일 관리 방법을 알아보세요. 이 가이드에서는 단계별 지침, 코드 예제, 그리고 모범 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용한 Exchange Server 연결&#58; 완전 가이드"
+"title": "Aspose.Email for .NET을 사용한 Exchange Server 연결: 완전 가이드"
 "url": "/ko/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---

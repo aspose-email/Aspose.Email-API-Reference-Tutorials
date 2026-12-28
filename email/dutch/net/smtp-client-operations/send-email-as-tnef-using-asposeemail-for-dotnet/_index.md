@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails met uitgebreide bijlagen kunt versturen met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, SMTP-configuratie en praktische toepassingen."
-"title": "E-mails verzenden als TNEF met Aspose.Email voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "E-mails verzenden als TNEF met Aspose.Email voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---

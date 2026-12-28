@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Google 캘린더 약속을 원활하게 관리하는 방법을 알아보세요. 이 가이드에서는 인증, 캘린더 목록 작성, 약속 관리에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Google 캘린더 약속 관리하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Google 캘린더 약속 관리하기: 종합 가이드"
 "url": "/ko/net/google-services-integration/manage-google-calendar-aspose-email-dotnet/"
 "weight": 1
 ---

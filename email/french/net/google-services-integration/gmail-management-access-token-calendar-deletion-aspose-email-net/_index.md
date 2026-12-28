@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à utiliser Aspose.Email pour .NET pour gérer efficacement vos calendriers Gmail en récupérant les jetons d'accès et en automatisant la suppression des calendriers. Optimisez votre flux de messagerie en toute simplicité."
-"title": "Gestion du calendrier Gmail avec Aspose.Email .NET &#58; récupération et suppression automatique des jetons d'accès"
+"title": "Gestion du calendrier Gmail avec Aspose.Email .NET: récupération et suppression automatique des jetons d'accès"
 "url": "/fr/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

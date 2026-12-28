@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp xác thực Google OAuth và quản lý lịch Gmail bằng Aspose.Email cho .NET. Tối ưu hóa quy trình quản lý lịch và xác thực người dùng của bạn một cách hiệu quả."
-"title": "Quản lý Google OAuth & Gmail Calendar với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý Google OAuth & Gmail Calendar với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---

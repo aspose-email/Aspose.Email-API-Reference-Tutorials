@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как обеспечить единообразное кодирование текста для писем в .NET с помощью Aspose.Email. В этом руководстве рассматриваются установка, настройка и реализация."
-"title": "Установка кодировки текста по умолчанию в .NET с помощью Aspose.Email&#58; Полное руководство"
+"title": "Установка кодировки текста по умолчанию в .NET с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/message-formatting-customization/aspose-email-net-default-text-encoding-guide/"
 "weight": 1
 ---

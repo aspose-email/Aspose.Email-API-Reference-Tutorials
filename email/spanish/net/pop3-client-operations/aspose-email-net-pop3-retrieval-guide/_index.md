@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a recuperar correos electrónicos de manera eficiente utilizando la biblioteca Aspose.Email para .NET, incluida la conexión a un servidor POP3 y el filtrado por fecha, remitente, dominio y destinatario."
-"title": "Recuperación eficiente de correo electrónico POP3 con Aspose.Email .NET&#58; una guía completa"
+"title": "Recuperación eficiente de correo electrónico POP3 con Aspose.Email .NET: una guía completa"
 "url": "/es/net/pop3-client-operations/aspose-email-net-pop3-retrieval-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer e-mails versturen met Aspose.Email in .NET met behulp van deze uitgebreide handleiding. Leer hoe u deze kunt installeren, configureren en implementeren."
-"title": "E-mails verzenden met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "E-mails verzenden met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---

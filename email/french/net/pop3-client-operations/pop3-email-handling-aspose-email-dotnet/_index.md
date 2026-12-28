@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment connecter et gérer vos e-mails à l'aide de la bibliothèque Aspose.Email dans .NET. Ce guide couvre tous les aspects de la gestion des e-mails POP3, de la configuration aux applications pratiques."
-"title": "Maîtriser la gestion des e-mails POP3 avec Aspose.Email pour .NET &#58; un guide complet"
+"title": "Maîtriser la gestion des e-mails POP3 avec Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/pop3-client-operations/pop3-email-handling-aspose-email-dotnet/"
 "weight": 1
 ---

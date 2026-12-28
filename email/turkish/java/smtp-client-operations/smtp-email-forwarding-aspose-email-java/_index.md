@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java ile SMTP istemcilerini nasıl yapılandıracağınızı ve e-postaları nasıl verimli bir şekilde ileteceğinizi öğrenin. Kurumsal uygulamalardaki geliştiriciler için idealdir."
-"title": "Java için Aspose.Email Kullanarak SMTP E-posta Yönlendirmesi&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Email Kullanarak SMTP E-posta Yönlendirmesi: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/smtp-client-operations/smtp-email-forwarding-aspose-email-java/"
 "weight": 1
 ---

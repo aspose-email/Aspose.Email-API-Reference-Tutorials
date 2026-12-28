@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать, управлять и искать файлы PST с помощью Aspose.Email для .NET. Автоматизируйте рабочие процессы электронной почты без проблем."
-"title": "Мастер управления файлами .NET PST с помощью Aspose.Email&#58; Полное руководство"
+"title": "Мастер управления файлами .NET PST с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailbeheer kunt automatiseren door verbinding te maken met een Exchange-server met Aspose.Email voor .NET. Stroomlijn uw workflow door moeiteloos inboxregels te maken."
-"title": "Automatiseer e-mailbeheer&#58; maak verbinding met Exchange Server met Aspose.Email voor .NET en maak inboxregels"
+"title": "Automatiseer e-mailbeheer: maak verbinding met Exchange Server met Aspose.Email voor .NET en maak inboxregels"
 "url": "/nl/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-postaları eşzamansız olarak etkili bir şekilde nasıl alacağınızı öğrenin; iş parçacığı havuzunun kullanımı ve en iyi uygulamalar dahil."
-"title": "Aspose.Email .NET ile Async IMAP E-posta Alma&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email .NET ile Async IMAP E-posta Alma: Tam Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come convertire i file EML in formato MHTML utilizzando Aspose.Email per .NET, garantendo la completa conservazione delle email con allegati. Potenzia le tue capacità di archiviazione e condivisione delle email."
-"title": "Conversione da EML a MHTML con Aspose.Email per .NET&#58; una guida completa"
+"title": "Conversione da EML a MHTML con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-conversion-rendering/eml-to-mhtml-conversion-aspose-email-net/"
 "weight": 1
 ---

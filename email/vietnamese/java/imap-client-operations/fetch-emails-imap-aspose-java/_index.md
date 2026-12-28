@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách lập trình để lấy email từ máy chủ IMAP bằng Aspose.Email cho Java. Hướng dẫn từng bước này bao gồm thiết lập, kết nối và kỹ thuật lấy email."
-"title": "Lấy Email từ Máy chủ IMAP bằng Aspose.Email cho Java&#58; Hướng dẫn từng bước"
+"title": "Lấy Email từ Máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/imap-client-operations/fetch-emails-imap-aspose-java/"
 "weight": 1
 ---

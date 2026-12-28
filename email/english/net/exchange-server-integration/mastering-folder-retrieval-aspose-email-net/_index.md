@@ -1,5 +1,5 @@
 ---
-title: "Efficient Folder Retrieval from Exchange Server Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Efficient Folder Retrieval from Exchange Server Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manage and retrieve folder information from an Exchange Server using Aspose.Email for .NET, with a focus on pagination support."
 date: "2025-05-30"
 weight: 1

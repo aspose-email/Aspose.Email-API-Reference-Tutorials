@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come verificare se un file PST è protetto da password utilizzando Aspose.Email per .NET. Proteggi i tuoi dati email con questa guida passo passo."
-"title": "Come controllare la protezione della password PST utilizzando Aspose.Email .NET&#58; una guida completa"
+"title": "Come controllare la protezione della password PST utilizzando Aspose.Email .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-net/"
 "weight": 1
 ---

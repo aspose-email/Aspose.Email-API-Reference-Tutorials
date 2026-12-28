@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come eliminare un elenco di distribuzione di Exchange utilizzando Aspose.Email per .NET senza elencare i membri, garantendo privacy ed efficienza."
-"title": "Eliminare l'elenco di distribuzione di Exchange utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Eliminare l'elenco di distribuzione di Exchange utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

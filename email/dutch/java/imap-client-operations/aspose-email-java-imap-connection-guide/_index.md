@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u veilig verbinding kunt maken met een IMAP-server met Aspose.Email voor Java met deze uitgebreide handleiding. Ontdek stapsgewijze instructies, prestatietips en praktische toepassingen."
-"title": "Verbinding maken met een IMAP-server met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Verbinding maken met een IMAP-server met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/imap-client-operations/aspose-email-java-imap-connection-guide/"
 "weight": 1
 ---

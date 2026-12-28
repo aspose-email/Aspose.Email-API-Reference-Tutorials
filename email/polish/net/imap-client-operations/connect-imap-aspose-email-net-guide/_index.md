@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET do łączenia, zarządzania i wyświetlania wiadomości e-mail z serwera IMAP za pomocą języka C#. Idealne dla programistów poszukujących wydajnej integracji poczty e-mail."
-"title": "Łączenie się z serwerem IMAP za pomocą Aspose.Email dla .NET&#58; Podręcznik programisty"
+"title": "Łączenie się z serwerem IMAP za pomocą Aspose.Email dla .NET: Podręcznik programisty"
 "url": "/pl/net/imap-client-operations/connect-imap-aspose-email-net-guide/"
 "weight": 1
 ---

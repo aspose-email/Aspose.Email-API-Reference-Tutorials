@@ -1,5 +1,5 @@
 ---
-title: "Master Exchange Server Management with Aspose.Email .NET&#58; Complete Guide to Handling Distribution Lists"
+title: "Master Exchange Server Management with Aspose.Email .NET: Complete Guide to Handling Distribution Lists"
 description: "Learn how to manage Exchange server distribution lists using Aspose.Email .NET. This guide covers connection setup, list management, and automation techniques."
 date: "2025-05-30"
 weight: 1

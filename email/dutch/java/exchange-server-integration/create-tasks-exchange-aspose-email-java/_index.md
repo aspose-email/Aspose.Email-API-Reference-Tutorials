@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u het aanmaken van taken in Microsoft Exchange kunt automatiseren met Aspose.Email voor Java. Stroomlijn uw workflow en verbeter uw productiviteit."
-"title": "Taken maken in Microsoft Exchange met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Taken maken in Microsoft Exchange met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/"
 "weight": 1
 ---

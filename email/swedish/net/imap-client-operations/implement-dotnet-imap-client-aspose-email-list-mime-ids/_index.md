@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
-"description": "Lär dig hur du använder Aspose.Email för .NET för att implementera en IMAP-klient och lista MIME-meddelande-ID&#58;n effektivt. Den här guiden ger steg-för-steg-instruktioner och bästa praxis."
-"title": "Hur man implementerar en .NET IMAP-klient med Aspose.Email för att lista MIME-meddelande-ID&#58;n"
+"description": "Lär dig hur du använder Aspose.Email för .NET för att implementera en IMAP-klient och lista MIME-meddelande-ID:n effektivt. Den här guiden ger steg-för-steg-instruktioner och bästa praxis."
+"title": "Hur man implementerar en .NET IMAP-klient med Aspose.Email för att lista MIME-meddelande-ID:n"
 "url": "/sv/net/imap-client-operations/implement-dotnet-imap-client-aspose-email-list-mime-ids/"
 "weight": 1
 ---

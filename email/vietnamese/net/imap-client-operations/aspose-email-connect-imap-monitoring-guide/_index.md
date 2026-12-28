@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và giám sát máy chủ IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, giám sát thời gian thực, gửi email bằng SMTP và nhiều hơn nữa."
-"title": "Aspose.Email cho .NET&#58; Kết nối & Giám sát Máy chủ IMAP - Hướng dẫn toàn diện"
+"title": "Aspose.Email cho .NET: Kết nối & Giám sát Máy chủ IMAP - Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि कैसे EML फ़ाइलों को लोड करें और उन्हें मूल टाइमस्टैम्प को संरक्षित करते हुए .NET के लिए Aspose.Email का उपयोग करके MSG के रूप में सहेजें। आज ही अपने ईमेल प्रबंधन कौशल को बेहतर बनाएँ।"
-"title": "ईमेल हैंडलिंग में महारत हासिल करें&#58; Aspose.Email .NET के साथ ईमेल लोड करें और सहेजें"
+"title": "ईमेल हैंडलिंग में महारत हासिल करें: Aspose.Email .NET के साथ ईमेल लोड करें और सहेजें"
 "url": "/hi/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---

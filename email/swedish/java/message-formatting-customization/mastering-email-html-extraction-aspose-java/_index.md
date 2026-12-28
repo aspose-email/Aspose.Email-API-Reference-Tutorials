@@ -1,6 +1,6 @@
 ---
 "date": "2025-05-29"
-"description": "Lär dig hur du använder Aspose.Email för Java för att extrahera HTML-brödtext med eller utan URL&#58;er, vilket förbättrar dina arbetsflöden för e-postbehandling."
+"description": "Lär dig hur du använder Aspose.Email för Java för att extrahera HTML-brödtext med eller utan URL:er, vilket förbättrar dina arbetsflöden för e-postbehandling."
 "title": "Extrahera HTML-brödtext från e-postmeddelanden med Aspose.Email för Java"
 "url": "/sv/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/"
 "weight": 1

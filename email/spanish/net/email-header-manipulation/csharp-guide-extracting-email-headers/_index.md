@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a extraer encabezados de correo electrónico en C# con Aspose.Email para .NET. Guía paso a paso con código fuente para un análisis eficiente de correo electrónico."
-"linktitle": "Guía de C#&#58; Extracción de encabezados de correo electrónico"
+"linktitle": "Guía de C#: Extracción de encabezados de correo electrónico"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Guía de C#&#58; Extracción de encabezados de correo electrónico"
+"title": "Guía de C#: Extracción de encabezados de correo electrónico"
 "url": "/es/net/email-header-manipulation/csharp-guide-extracting-email-headers/"
 "weight": 15
 ---

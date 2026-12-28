@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hanterar och kategoriserar dina e-postmeddelanden i Outlook med Aspose.Email för .NET. Följ den här guiden för att förbättra organisationen och produktiviteten av e-post."
-"title": "Bemästra Outlook e-postkategorier med Aspose.Email .NET &#5; En omfattande guide"
+"title": "Bemästra Outlook e-postkategorier med Aspose.Email .NET: En omfattande guide"
 "url": "/sv/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

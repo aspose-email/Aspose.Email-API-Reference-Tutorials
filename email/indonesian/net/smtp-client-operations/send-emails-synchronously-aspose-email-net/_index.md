@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email secara sinkron dengan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, konfigurasi, dan praktik terbaik untuk pengiriman email yang andal."
-"title": "Cara Mengirim Email Secara Sinkron Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengirim Email Secara Sinkron Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/send-emails-synchronously-aspose-email-net/"
 "weight": 1
 ---

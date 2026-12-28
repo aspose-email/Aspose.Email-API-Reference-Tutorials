@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에서 작업을 효율적으로 관리하세요. 작업을 쉽게 연결, 나열, 분석 및 삭제하는 방법을 알아보세요."
-"title": "Exchange 작업 관리를 위한 Aspose.Email .NET 마스터하기&#58; 원활한 통합 및 운영"
+"title": "Exchange 작업 관리를 위한 Aspose.Email .NET 마스터하기: 원활한 통합 및 운영"
 "url": "/ko/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

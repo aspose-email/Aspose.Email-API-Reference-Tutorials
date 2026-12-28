@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook에서 이메일을 효율적으로 관리하고 분류하는 방법을 알아보세요. 이 가이드를 따라 이메일 정리 및 생산성을 향상하세요."
-"title": "Aspose.Email .NET&#58;을 사용한 Outlook 이메일 범주 마스터하기 - 종합 가이드"
+"title": "Aspose.Email .NET:을 사용한 Outlook 이메일 범주 마스터하기 - 종합 가이드"
 "url": "/ko/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

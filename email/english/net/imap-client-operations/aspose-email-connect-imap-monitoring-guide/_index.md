@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for .NET&#58; Connect & Monitor IMAP Server - Comprehensive Guide"
+title: "Aspose.Email for .NET: Connect & Monitor IMAP Server - Comprehensive Guide"
 description: "Learn how to connect and monitor an IMAP server using Aspose.Email for .NET. This guide covers connecting, real-time monitoring, sending emails with SMTP, and more."
 date: "2025-05-30"
 weight: 1

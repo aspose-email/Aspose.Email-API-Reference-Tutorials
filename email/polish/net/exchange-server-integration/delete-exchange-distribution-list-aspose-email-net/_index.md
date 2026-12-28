@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak usunąć listę dystrybucyjną programu Exchange za pomocą Aspose.Email dla platformy .NET bez konieczności wyświetlania listy jej członków, zapewniając w ten sposób prywatność i wydajność."
-"title": "Usuwanie listy dystrybucyjnej programu Exchange przy użyciu Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Usuwanie listy dystrybucyjnej programu Exchange przy użyciu Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

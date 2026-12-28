@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai cấp phép theo mét và tải email bằng Aspose.Email cho .NET. Thực hiện theo hướng dẫn từng bước này để quản lý hiệu quả các chức năng email."
-"title": "Triển khai cấp phép theo mét trong Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Triển khai cấp phép theo mét trong Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

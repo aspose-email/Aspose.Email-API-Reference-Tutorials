@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pembuatan daftar distribusi di Outlook dengan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Cara Membuat Daftar Distribusi .NET PST Menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Daftar Distribusi .NET PST Menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/outlook-pst-ost-operations/create-net-pst-distribution-list-aspose-email/"
 "weight": 1
 ---

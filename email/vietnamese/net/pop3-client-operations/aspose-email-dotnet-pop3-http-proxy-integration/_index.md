@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách truy cập hộp thư POP3 thông qua proxy HTTP với Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ mã và mẹo khắc phục sự cố."
-"title": "Truy cập hộp thư POP3 qua Proxy HTTP bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Truy cập hộp thư POP3 qua Proxy HTTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---

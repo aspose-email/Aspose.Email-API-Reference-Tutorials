@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Google OAuth kunt integreren en Gmail-contacten kunt bijwerken met Aspose.Email voor .NET. Deze handleiding behandelt authenticatie, tokenbeheer en het bijwerken van contacten."
-"title": "Integratie van Google OAuth en Gmail-contacten met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Integratie van Google OAuth en Gmail-contacten met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/google-services-integration/google-oauth-gmail-contacts-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memuat dan menampilkan teks email dan isi RTF secara efektif dalam aplikasi .NET menggunakan Aspose.Email. Tutorial ini mencakup penyiapan, contoh kode, dan kasus penggunaan praktis."
-"title": "Memuat dan Menampilkan Konten Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Menampilkan Konten Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-message-operations/load-display-emails-aspose-email-net/"
 "weight": 1
 ---

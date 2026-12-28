@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo hiệu quả các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET với hướng dẫn từng bước này, kèm theo các ví dụ về mã và ứng dụng thực tế."
-"title": "Tạo các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---

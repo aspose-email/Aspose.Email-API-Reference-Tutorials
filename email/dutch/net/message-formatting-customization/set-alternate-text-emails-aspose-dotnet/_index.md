@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u alternatieve tekst in e-mails kunt instellen met Aspose.Email voor .NET. Verbeter de toegankelijkheid en compatibiliteit van e-mails op verschillende clients."
-"title": "Hoe u alternatieve tekst in e-mails kunt instellen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Hoe u alternatieve tekst in e-mails kunt instellen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---

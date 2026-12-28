@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thêm nhiều tệp đính kèm vào email một cách hiệu quả bằng Aspose.Email for .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các biện pháp thực hành tốt nhất."
-"title": "Cách Thêm Nhiều Tệp Đính Kèm Email Sử Dụng Aspose.Email cho .NET&#58; Hướng Dẫn Toàn Diện"
+"title": "Cách Thêm Nhiều Tệp Đính Kèm Email Sử Dụng Aspose.Email cho .NET: Hướng Dẫn Toàn Diện"
 "url": "/vi/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---

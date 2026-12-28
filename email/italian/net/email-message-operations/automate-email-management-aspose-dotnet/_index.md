@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare la gestione delle email utilizzando Aspose.Email per .NET. Questa guida illustra come inizializzare un client Exchange, recuperare le informazioni delle caselle di posta, filtrare le email e spostare i messaggi in modo fluido."
-"title": "Automatizza la gestione della posta elettronica in .NET con Aspose.Email&#58; una guida completa per l'integrazione con Exchange Server"
+"title": "Automatizza la gestione della posta elettronica in .NET con Aspose.Email: una guida completa per l'integrazione con Exchange Server"
 "url": "/it/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---

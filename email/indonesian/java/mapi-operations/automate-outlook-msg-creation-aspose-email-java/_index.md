@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan pembuatan dan pengelolaan file MSG Outlook menggunakan Aspose.Email untuk Java. Kuasai teknik seperti kompresi isi dan konversi format."
-"title": "Otomatiskan Pembuatan MSG Outlook di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Otomatiskan Pembuatan MSG Outlook di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---

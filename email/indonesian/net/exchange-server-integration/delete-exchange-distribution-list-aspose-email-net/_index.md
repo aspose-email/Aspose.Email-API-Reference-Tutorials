@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghapus daftar distribusi Exchange menggunakan Aspose.Email untuk .NET tanpa mencantumkan anggota, memastikan privasi dan efisiensi."
-"title": "Hapus Daftar Distribusi Exchange Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Hapus Daftar Distribusi Exchange Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

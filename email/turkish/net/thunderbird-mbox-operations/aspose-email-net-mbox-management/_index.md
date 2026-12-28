@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MBOX dosyalarını verimli bir şekilde yönetmeyi öğrenin. Bu kılavuz, MBOX arşivlerini okuma ve yazma, performansı optimize etme ve uygulamalarınıza entegre etme konularını kapsar."
-"title": "Aspose.Email ile .NET'te MBOX Dosya Yönetiminde Ustalaşın&#58; Thunderbird Kullanıcıları İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile .NET'te MBOX Dosya Yönetiminde Ustalaşın: Thunderbird Kullanıcıları İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---

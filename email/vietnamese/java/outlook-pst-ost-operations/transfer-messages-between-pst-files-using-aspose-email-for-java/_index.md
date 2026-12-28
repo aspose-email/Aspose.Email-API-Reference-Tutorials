@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách chuyển tin nhắn liền mạch giữa các tệp Outlook PST bằng Aspose.Email for Java. Hướng dẫn này cung cấp hướng dẫn từng bước, các biện pháp thực hành tốt nhất và mẹo khắc phục sự cố."
-"title": "Chuyển tin nhắn giữa các tệp PST bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển tin nhắn giữa các tệp PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/"
 "weight": 1
 ---

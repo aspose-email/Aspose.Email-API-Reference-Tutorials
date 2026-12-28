@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj zarządzanie kontaktami w Gmailu za pomocą Aspose.Email dla .NET. Dowiedz się, jak zautomatyzować uwierzytelnianie OAuth i skutecznie zarządzać kontaktami."
-"title": "Zarządzanie kontaktami w Gmailu z Aspose.Email dla .NET&#58; Uwierzytelnianie OAuth i integracja z IGmailClient"
+"title": "Zarządzanie kontaktami w Gmailu z Aspose.Email dla .NET: Uwierzytelnianie OAuth i integracja z IGmailClient"
 "url": "/pl/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---

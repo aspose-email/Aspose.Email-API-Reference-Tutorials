@@ -1,5 +1,5 @@
 ---
-title: "Create Outlook Templates with Aspose.Email for .NET&#58; Master Email Automation"
+title: "Create Outlook Templates with Aspose.Email for .NET: Master Email Automation"
 description: "Learn how to create and manage Outlook email templates using Aspose.Email for .NET, ensuring efficient communication in your business."
 date: "2025-05-30"
 weight: 1

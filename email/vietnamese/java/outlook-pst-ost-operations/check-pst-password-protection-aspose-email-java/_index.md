@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kiểm tra và xác thực bảo vệ mật khẩu tệp PST theo chương trình bằng Aspose.Email trong Java, đảm bảo quản lý dữ liệu email an toàn."
-"title": "Kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---

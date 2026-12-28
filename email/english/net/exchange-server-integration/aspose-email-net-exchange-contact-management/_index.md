@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for .NET&#58; Efficient Exchange Contact Management and Resolution"
+title: "Aspose.Email for .NET: Efficient Exchange Contact Management and Resolution"
 description: "Learn how to manage and resolve contacts on an Exchange server using Aspose.Email for .NET. Streamline contact management with seamless integration."
 date: "2025-05-30"
 weight: 1

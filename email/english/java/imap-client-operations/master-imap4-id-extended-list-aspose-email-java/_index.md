@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP4 ID and Extended List Features in Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Master IMAP4 ID and Extended List Features in Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to leverage the IMAP4 ID extension and extended list command support with Aspose.Email for Java. Streamline email management in your Java applications."
 date: "2025-05-29"
 weight: 1

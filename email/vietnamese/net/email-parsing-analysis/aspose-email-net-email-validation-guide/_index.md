@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách triển khai xác thực email bằng Aspose.Email cho .NET để đảm bảo địa chỉ email chính xác và đáng tin cậy trong ứng dụng của bạn."
-"title": "Cách xác thực địa chỉ email bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xác thực địa chỉ email bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---

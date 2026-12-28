@@ -1,5 +1,5 @@
 ---
-title: "Access MAPI Properties in .NET with Aspose.Email&#58; A Comprehensive Guide"
+title: "Access MAPI Properties in .NET with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to access and retrieve named MAPI properties from email attachments using Aspose.Email for .NET. This guide simplifies the process, making it accessible for developers at all levels."
 date: "2025-05-30"
 weight: 1

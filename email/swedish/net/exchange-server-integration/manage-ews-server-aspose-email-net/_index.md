@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt ansluter till en Exchange Web Services (EWS)-server med hjälp av Aspose.Email för .NET. Den här handledningen behandlar anslutningskonfiguration, listning och borttagning av distributionslistor."
-"title": "Bemästra EWS-hantering med Aspose.Email för .NET&#50; Anslut och hantera distributionslistor"
+"title": "Bemästra EWS-hantering med Aspose.Email för .NET: Anslut och hantera distributionslistor"
 "url": "/sv/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách quản lý email hiệu quả bằng Aspose.Email cho ExchangeClient của .NET. Lọc email theo ngày, người gửi và nhiều thông tin khác."
-"title": "Quản lý Email chuyên nghiệp với Aspose.Email .NET&#58; Hướng dẫn vận hành máy khách SMTP hiệu quả"
+"title": "Quản lý Email chuyên nghiệp với Aspose.Email .NET: Hướng dẫn vận hành máy khách SMTP hiệu quả"
 "url": "/vi/net/smtp-client-operations/master-email-management-aspose-email-net/"
 "weight": 1
 ---

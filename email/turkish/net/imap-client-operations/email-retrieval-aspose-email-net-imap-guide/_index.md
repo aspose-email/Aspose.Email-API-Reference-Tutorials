@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta alma konusunda uzmanlaşın. Bir IMAP sunucusuna bağlanmayı ve sorgulamayı, e-postaları tarihe, gönderene veya etki alanına göre filtrelemeyi ve performansı optimize etmeyi öğrenin."
-"title": "Nihai Kılavuz&#58; IMAP İstemci İşlemleriyle .NET için Aspose.Email Kullanarak E-posta Alma"
+"title": "Nihai Kılavuz: IMAP İstemci İşlemleriyle .NET için Aspose.Email Kullanarak E-posta Alma"
 "url": "/tr/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

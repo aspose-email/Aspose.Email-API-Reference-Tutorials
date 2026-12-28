@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách quản lý lịch hẹn Exchange bằng Aspose.Email cho .NET, bao gồm tạo, cập nhật và xóa cuộc họp. Lý tưởng cho các nhà phát triển .NET tích hợp với Microsoft Exchange."
-"title": "Quản lý Lịch Exchange với Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý Lịch Exchange với Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---

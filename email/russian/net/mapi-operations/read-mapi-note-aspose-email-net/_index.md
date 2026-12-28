@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как читать заметки MAPI с помощью Aspose.Email для .NET. Это руководство содержит пошаговые инструкции, включая настройку и примеры кода."
-"title": "Как прочитать заметку MAPI с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Как прочитать заметку MAPI с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/mapi-operations/read-mapi-note-aspose-email-net/"
 "weight": 1
 ---

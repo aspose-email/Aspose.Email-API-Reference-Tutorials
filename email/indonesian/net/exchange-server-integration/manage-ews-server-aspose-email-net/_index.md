@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung secara efisien ke server Exchange Web Services (EWS) menggunakan Aspose.Email untuk .NET. Tutorial ini mencakup pengaturan koneksi, pencantuman, dan penghapusan daftar distribusi."
-"title": "Kuasai Manajemen EWS dengan Aspose.Email untuk .NET&#58; Hubungkan dan Kelola Daftar Distribusi"
+"title": "Kuasai Manajemen EWS dengan Aspose.Email untuk .NET: Hubungkan dan Kelola Daftar Distribusi"
 "url": "/id/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connetterti a un server IMAP con Aspose.Email per Java, recuperare le email e gestire le sottoscrizioni in modo efficiente. Perfetto per l'automazione delle email in applicazioni aziendali o personali."
-"title": "Come connettersi a un server IMAP utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come connettersi a un server IMAP utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/imap-client-operations/aspose-email-java-imap-connection-fetch-unsubscribe/"
 "weight": 1
 ---

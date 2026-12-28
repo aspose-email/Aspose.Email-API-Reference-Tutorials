@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan autentikasi OAuth dan mengelola akses Google Calendar menggunakan Aspose.Email untuk .NET. Panduan lengkap ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Otentikasi OAuth dan Manajemen Akses Kalender dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Otentikasi OAuth dan Manajemen Akses Kalender dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---

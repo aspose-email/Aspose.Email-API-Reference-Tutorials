@@ -1,5 +1,5 @@
 ---
-title: "Master MAPI Messages with Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Master MAPI Messages with Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently load, save, and manage MAPI messages using Aspose.Email for .NET. Enhance your email processing workflows with this comprehensive guide."
 date: "2025-05-30"
 weight: 1

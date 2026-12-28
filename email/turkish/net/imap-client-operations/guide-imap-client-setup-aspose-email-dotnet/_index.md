@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Bu kapsamlı kılavuzla Aspose.Email for .NET'in IMAP istemcisini nasıl kuracağınızı, e-posta klasörlerinizi nasıl verimli bir şekilde yöneteceğinizi ve .NET uygulamalarınızı nasıl optimize edeceğinizi öğrenin."
-"title": "Aspose.Email .NET&#58; IMAP İstemcisi ve Klasör Yönetimini Ayarlamaya Yönelik Adım Adım Kılavuz"
+"title": "Aspose.Email .NET: IMAP İstemcisi ve Klasör Yönetimini Ayarlamaya Yönelik Adım Adım Kılavuz"
 "url": "/tr/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

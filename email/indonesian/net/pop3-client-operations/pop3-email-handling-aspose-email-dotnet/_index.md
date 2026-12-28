@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan mengelola email menggunakan pustaka Aspose.Email di .NET. Panduan ini mencakup semua aspek penanganan email POP3, mulai dari pengaturan hingga aplikasi praktis."
-"title": "Menguasai Penanganan Email POP3 dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Penanganan Email POP3 dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/pop3-client-operations/pop3-email-handling-aspose-email-dotnet/"
 "weight": 1
 ---

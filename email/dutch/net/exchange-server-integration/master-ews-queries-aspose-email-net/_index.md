@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailbeheer kunt automatiseren door complexe query's te beheersen met logische EN/OF-bewerkingen in Aspose.Email voor .NET. Maak verbinding met Exchange Web Service (EWS) en optimaliseer uw workflow."
-"title": "Beheers EWS-query's met EN/OF-logica met Aspose.Email voor .NET&#58; een uitgebreide handleiding voor e-mailautomatisering"
+"title": "Beheers EWS-query's met EN/OF-logica met Aspose.Email voor .NET: een uitgebreide handleiding voor e-mailautomatisering"
 "url": "/nl/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

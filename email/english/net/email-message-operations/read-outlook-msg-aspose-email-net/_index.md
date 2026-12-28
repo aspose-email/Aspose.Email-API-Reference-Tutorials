@@ -1,5 +1,5 @@
 ---
-title: "How to Read Outlook .msg Files Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Read Outlook .msg Files Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to read and process Outlook .msg files using Aspose.Email for .NET. Discover step-by-step tutorials with code examples, covering setup, reading messages, and extracting data efficiently."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come estrarre in modo efficiente le intestazioni delle email utilizzando Aspose.Email per .NET. Questa guida completa fornisce istruzioni dettagliate, applicazioni pratiche e suggerimenti per migliorare le prestazioni."
-"title": "Estrazione dell'intestazione di posta elettronica con Aspose.Email per .NET&#58; una guida completa"
+"title": "Estrazione dell'intestazione di posta elettronica con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-parsing-analysis/mastering-email-header-extraction-aspose-email-net/"
 "weight": 1
 ---

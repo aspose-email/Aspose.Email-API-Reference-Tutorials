@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "学习如何使用 Aspose.Email for .NET 连接到 IMAP 服务器并使用区分大小写的搜索过滤邮件。本分步指南将帮助您提升电子邮件管理技能。"
-"title": "掌握电子邮件管理&#58;使用 Aspose.Email for .NET 连接和过滤 IMAP 电子邮件"
+"title": "掌握电子邮件管理:使用 Aspose.Email for .NET 连接和过滤 IMAP 电子邮件"
 "url": "/zh/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u interactieve en boeiende e-mails maakt met de AMP-technologie van Aspose.Email voor .NET. Verbeter uw e-mailmarketingstrategie met dynamische content zoals animaties, carrousels en formulieren."
-"title": "Interactieve e-mails maken met Aspose.Email .NET AMP&#58; een uitgebreide handleiding"
+"title": "Interactieve e-mails maken met Aspose.Email .NET AMP: een uitgebreide handleiding"
 "url": "/nl/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---

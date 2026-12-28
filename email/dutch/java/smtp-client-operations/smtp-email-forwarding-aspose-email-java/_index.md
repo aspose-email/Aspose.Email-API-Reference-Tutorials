@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u SMTP-clients configureert met Aspose.Email voor Java en e-mails efficiënt doorstuurt. Ideaal voor ontwikkelaars in bedrijfsapplicaties."
-"title": "SMTP-e-mail doorsturen met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "SMTP-e-mail doorsturen met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/smtp-client-operations/smtp-email-forwarding-aspose-email-java/"
 "weight": 1
 ---

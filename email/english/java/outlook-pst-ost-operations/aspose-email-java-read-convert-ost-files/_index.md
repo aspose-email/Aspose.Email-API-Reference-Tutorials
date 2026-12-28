@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email Java&#58; Read and Convert OST Files Efficiently for Outlook Management"
+title: "Aspose.Email Java: Read and Convert OST Files Efficiently for Outlook Management"
 description: "Learn how to use Aspose.Email for Java to read and convert OST files into PST format, streamlining your email management process with ease."
 date: "2025-05-29"
 weight: 1

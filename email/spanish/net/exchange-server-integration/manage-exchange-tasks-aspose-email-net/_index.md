@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar tareas en un servidor Exchange con Aspose.Email para .NET. Esta guía abarca la configuración, el filtrado y la eliminación de tareas."
-"title": "Cómo administrar tareas de Exchange con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo administrar tareas de Exchange con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

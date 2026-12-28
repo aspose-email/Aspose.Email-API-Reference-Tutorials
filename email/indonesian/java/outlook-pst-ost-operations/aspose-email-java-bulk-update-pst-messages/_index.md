@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memperbarui pesan PST Outlook secara massal secara efisien menggunakan Aspose.Email untuk Java. Panduan ini mencakup pembaruan subjek, tingkat kepentingan, dan properti kustom."
-"title": "Pembaruan Massal Pesan PST dengan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Pembaruan Massal Pesan PST dengan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---

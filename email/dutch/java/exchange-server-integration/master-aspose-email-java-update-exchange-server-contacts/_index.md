@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u contactpersonen op een Exchange-server kunt bijwerken met Aspose.Email voor Java. Deze handleiding behandelt hoe u eenvoudig contactgegevens kunt koppelen, ophalen en wijzigen."
-"title": "Master Aspose.Email voor Java&#58; Exchange Server-contacten efficiënt bijwerken"
+"title": "Master Aspose.Email voor Java: Exchange Server-contacten efficiënt bijwerken"
 "url": "/nl/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 MailMessage를 만들고 구성하는 방법을 알아보세요. 수신자, 참조, 숨은 참조를 포함한 이메일 설정을 완벽하게 숙지하고 성능을 최적화하세요."
-"title": "Aspose.Email for .NET을 사용하여 MailMessage 만들기 및 구성하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MailMessage 만들기 및 구성하기: 종합 가이드"
 "url": "/ko/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du integrerar e-postfunktioner i dina .NET-applikationer genom att ansluta till Microsoft Exchange Web Service med Aspose.Email. Den här guiden behandlar installation, anslutning och åtkomst till anpassade mappar."
-"title": "Ansluta till Exchange Web Service med Aspose.Email för .NET&#50; Åtkomst till anpassade mappar och hantera e-postmeddelanden"
+"title": "Ansluta till Exchange Web Service med Aspose.Email för .NET: Åtkomst till anpassade mappar och hantera e-postmeddelanden"
 "url": "/sv/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---

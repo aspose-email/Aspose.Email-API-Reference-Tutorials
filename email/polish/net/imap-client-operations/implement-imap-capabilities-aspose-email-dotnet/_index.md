@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET, aby połączyć się z serwerem IMAP i pobrać jego możliwości. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby płynnie zarządzać pocztą e-mail."
-"title": "Pobierz możliwości IMAP przy użyciu Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Pobierz możliwości IMAP przy użyciu Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---

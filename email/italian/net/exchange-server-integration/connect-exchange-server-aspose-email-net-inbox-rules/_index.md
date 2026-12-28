@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare la gestione della posta elettronica connettendoti a un server Exchange tramite Aspose.Email per .NET. Semplifica il tuo flusso di lavoro creando regole per la posta in arrivo senza sforzo."
-"title": "Automatizza la gestione della posta elettronica&#58; connettiti a Exchange Server con Aspose.Email per .NET e crea regole per la posta in arrivo"
+"title": "Automatizza la gestione della posta elettronica: connettiti a Exchange Server con Aspose.Email per .NET e crea regole per la posta in arrivo"
 "url": "/it/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

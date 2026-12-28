@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zintegrować swoją aplikację z usługą internetową Microsoft Exchange Web Service przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, połączenie i pobieranie wiadomości."
-"title": "Łączenie się z usługą internetową Exchange przy użyciu Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Łączenie się z usługą internetową Exchange przy użyciu Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a manipular eficientemente las propiedades MAPI con Aspose.Email .NET. Descubra técnicas para configurar propiedades con múltiples valores, personalizarlas con propiedades con nombre y optimizar los flujos de trabajo de correo electrónico."
-"title": "Aspose.Email .NET&#58; Domina la manipulación de propiedades MAPI para una mejor gestión del correo electrónico"
+"title": "Aspose.Email .NET: Domina la manipulación de propiedades MAPI para una mejor gestión del correo electrónico"
 "url": "/es/net/mapi-operations/mastering-mapi-property-manipulation-aspose-email-net/"
 "weight": 1
 ---

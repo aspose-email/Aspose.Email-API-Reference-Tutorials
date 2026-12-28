@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt konfigurerar en Exchange Web Service (EWS)-klient med Aspose.Email för .NET. Automatisera e-postarbetsflöden och hantera kalendrar sömlöst."
-"title": "Master Aspose.Email för .NET&#50; Konfigurera en EWS-klient för Exchange Server-integration"
+"title": "Master Aspose.Email för .NET: Konfigurera en EWS-klient för Exchange Server-integration"
 "url": "/sv/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---

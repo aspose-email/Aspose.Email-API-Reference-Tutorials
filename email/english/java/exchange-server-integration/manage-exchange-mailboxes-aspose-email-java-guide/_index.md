@@ -1,5 +1,5 @@
 ---
-title: "Manage Exchange Mailboxes Efficiently Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Manage Exchange Mailboxes Efficiently Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to automate and manage Microsoft Exchange Server mailboxes with Aspose.Email for Java. Streamline email processing, retrieve mailbox info, list messages, and delete emails effortlessly."
 date: "2025-05-29"
 weight: 1

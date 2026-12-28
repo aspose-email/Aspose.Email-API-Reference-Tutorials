@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Microsoft Exchange'de e-posta işlemlerini nasıl kolaylaştıracağınızı öğrenin. Bu kılavuz başlatma, mesaj yükleme ve e-posta gönderme konularını kapsar."
-"title": "Aspose.Email .NET ile Exchange E-posta Yönetiminde Ustalaşma&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email .NET ile Exchange E-posta Yönetiminde Ustalaşma: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak .NET IMAP istemcisinin nasıl uygulanacağını öğrenin. Bu kılavuz .NET uygulamalarında kurulum, yapılandırma ve mesaj listelemeyi kapsar."
-"title": ".NET IMAP İstemcisini Aspose.Email ile Uygulama&#58; Geliştiriciler için Adım Adım Kılavuz"
+"title": ".NET IMAP İstemcisini Aspose.Email ile Uygulama: Geliştiriciler için Adım Adım Kılavuz"
 "url": "/tr/net/imap-client-operations/implement-dotnet-imap-client-aspose-email-guide/"
 "weight": 1
 ---

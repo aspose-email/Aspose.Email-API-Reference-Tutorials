@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du automatiserar e-posthanteringsuppgifter med Aspose.Email för .NET. Anslut till IMAP-servrar, ställ in meddelandeflaggor och effektivisera dina arbetsflöden."
-"title": "Bemästra e-postautomation med Aspose.Email .NET&#50; Anslut och hantera e-post effektivt"
+"title": "Bemästra e-postautomation med Aspose.Email .NET: Anslut och hantera e-post effektivt"
 "url": "/sv/net/smtp-client-operations/email-automation-aspose-email-net/"
 "weight": 1
 ---

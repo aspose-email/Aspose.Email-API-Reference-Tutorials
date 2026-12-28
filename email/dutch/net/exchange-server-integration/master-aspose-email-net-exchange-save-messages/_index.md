@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET kunt gebruiken om e-mails van Microsoft Exchange Server op te slaan als MSG-bestanden. Deze handleiding behandelt de installatie, het weergeven van berichten en het opslaan ervan, met praktische voorbeelden."
-"title": "Hoe u Exchange-e-mails als MSG kunt opslaan met Aspose.Email .NET&#58; een complete handleiding"
+"title": "Hoe u Exchange-e-mails als MSG kunt opslaan met Aspose.Email .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---

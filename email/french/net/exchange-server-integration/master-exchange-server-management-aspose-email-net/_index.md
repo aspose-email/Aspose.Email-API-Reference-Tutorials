@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à maîtriser la gestion des serveurs Exchange avec Aspose.Email pour .NET. Ce guide aborde la connexion via EWS, la liste des sous-dossiers et l'optimisation de vos flux de messagerie."
-"title": "Maîtrisez la gestion d'Exchange Server avec Aspose.Email .NET &#58; un guide complet sur l'intégration EWS et la gestion des dossiers"
+"title": "Maîtrisez la gestion d'Exchange Server avec Aspose.Email .NET: un guide complet sur l'intégration EWS et la gestion des dossiers"
 "url": "/fr/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

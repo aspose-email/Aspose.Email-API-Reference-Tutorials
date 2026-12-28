@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mails beheert met de Aspose.Email-bibliotheek voor Java. Deze handleiding behandelt het instellen van een POP3-client, het ophalen van berichten en het integreren van deze functionaliteiten in applicaties."
-"title": "Word een meester in POP3-e-mailbeheer in Java met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Word een meester in POP3-e-mailbeheer in Java met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/java/pop3-client-operations/aspose-email-java-pop3-email-management/"
 "weight": 1
 ---

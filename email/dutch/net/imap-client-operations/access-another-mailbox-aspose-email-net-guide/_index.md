@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u meerdere e-mailaccounts kunt beheren met Aspose.Email .NET in uw .NET-toepassingen. Deze handleiding behandelt de installatie, toegang tot mailboxen en probleemoplossing."
-"title": "Toegang tot een andere mailbox met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Toegang tot een andere mailbox met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---

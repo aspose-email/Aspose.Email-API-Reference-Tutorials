@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectarse a un servidor POP3 con Aspose.Email para .NET. Esta guía explica cómo crear consultas de correo electrónico complejas y sus aplicaciones prácticas."
-"title": "Domine la recuperación de correo electrónico con Aspose.Email para .NET&#58; una guía completa para la integración con POP3"
+"title": "Domine la recuperación de correo electrónico con Aspose.Email para .NET: una guía completa para la integración con POP3"
 "url": "/es/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---

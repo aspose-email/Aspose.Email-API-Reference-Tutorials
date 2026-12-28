@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan lampiran email dengan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penambahan beberapa lampiran, dan penyimpanan email secara efisien."
-"title": "Otomatiskan Lampiran Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Otomatiskan Lampiran Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

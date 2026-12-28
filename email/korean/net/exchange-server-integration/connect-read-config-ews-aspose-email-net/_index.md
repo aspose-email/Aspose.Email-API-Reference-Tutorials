@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Web Services에 연결하는 방법을 알아보세요. 이 가이드에서는 EWS 클라이언트 설정, 사용자 구성 확인, 성능 최적화 방법을 다룹니다."
-"title": "Aspose.Email for .NET&#58; Exchange Server 통합 가이드를 사용하여 EWS에서 구성을 연결하고 읽는 방법"
+"title": "Aspose.Email for .NET: Exchange Server 통합 가이드를 사용하여 EWS에서 구성을 연결하고 읽는 방법"
 "url": "/ko/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---

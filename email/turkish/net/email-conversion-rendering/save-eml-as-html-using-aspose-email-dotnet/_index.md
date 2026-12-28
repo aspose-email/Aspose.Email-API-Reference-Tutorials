@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Bu ayrıntılı kılavuzla Aspose.Email for .NET kullanarak EML dosyalarını HTML'ye nasıl dönüştüreceğinizi öğrenin. Özelleştirme seçeneklerini keşfedin ve .NET e-posta dönüştürme projelerinizi geliştirin."
-"title": "Aspose.Email for .NET Kullanarak EML'yi HTML'ye Dönüştürme&#58; Tam Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak EML'yi HTML'ye Dönüştürme: Tam Kılavuz"
 "url": "/tr/net/email-conversion-rendering/save-eml-as-html-using-aspose-email-dotnet/"
 "weight": 1
 ---

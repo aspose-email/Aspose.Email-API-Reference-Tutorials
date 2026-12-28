@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a leer notas MAPI con Aspose.Email para .NET. Esta guía proporciona instrucciones paso a paso, incluyendo ejemplos de configuración y código."
-"title": "Cómo leer una nota MAPI con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo leer una nota MAPI con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/mapi-operations/read-mapi-note-aspose-email-net/"
 "weight": 1
 ---

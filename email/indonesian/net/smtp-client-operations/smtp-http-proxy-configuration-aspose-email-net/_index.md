@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi proksi HTTP dengan Aspose.Email untuk aplikasi .NET guna memastikan komunikasi email lancar di seluruh jaringan terbatas."
-"title": "Cara Menyiapkan Proxy HTTP untuk SMTP di .NET menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyiapkan Proxy HTTP untuk SMTP di .NET menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---

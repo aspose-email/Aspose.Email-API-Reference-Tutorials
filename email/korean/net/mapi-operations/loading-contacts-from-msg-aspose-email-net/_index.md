@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처를 로드하고 관리하는 방법을 알아보세요. 이 단계별 가이드를 따라 연락처 추출 기능을 .NET 애플리케이션에 통합하세요."
-"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처 로드하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처 로드하기: 포괄적인 가이드"
 "url": "/ko/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---

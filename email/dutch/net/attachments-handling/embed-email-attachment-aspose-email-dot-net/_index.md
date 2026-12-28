@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails naadloos als bijlage kunt insluiten met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "E-mail insluiten als bijlage met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "E-mail insluiten als bijlage met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear y automatizar tareas recurrentes en Microsoft Outlook con Aspose.Email para .NET. Esta guía abarca la instalación, la configuración y las aplicaciones prácticas."
-"title": "Cree tareas recurrentes de Outlook con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cree tareas recurrentes de Outlook con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---

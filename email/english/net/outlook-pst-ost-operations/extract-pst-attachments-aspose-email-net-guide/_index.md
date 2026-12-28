@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Attachments from Outlook PST Files Using Aspose.Email .NET&#58; A Step-by-Step Guide"
+title: "How to Extract Attachments from Outlook PST Files Using Aspose.Email .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently extract attachments from Outlook PST files using Aspose.Email for .NET. This guide provides a comprehensive walkthrough with code examples and best practices."
 date: "2025-05-30"
 weight: 1

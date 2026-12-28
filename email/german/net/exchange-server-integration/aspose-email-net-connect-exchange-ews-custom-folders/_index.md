@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie E-Mail-Funktionen in Ihre .NET-Anwendungen integrieren, indem Sie sich mit Aspose.Email mit dem Microsoft Exchange Web Service verbinden. Diese Anleitung behandelt die Einrichtung, Verbindung und den Zugriff auf benutzerdefinierte Ordner."
-"title": "Herstellen einer Verbindung zum Exchange-Webdienst mithilfe von Aspose.Email für .NET&#58; Zugriff auf benutzerdefinierte Ordner und Verwalten von E-Mails"
+"title": "Herstellen einer Verbindung zum Exchange-Webdienst mithilfe von Aspose.Email für .NET: Zugriff auf benutzerdefinierte Ordner und Verwalten von E-Mails"
 "url": "/de/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---

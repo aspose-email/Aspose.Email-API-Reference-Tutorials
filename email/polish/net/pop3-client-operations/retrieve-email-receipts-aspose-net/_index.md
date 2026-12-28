@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak efektywnie pobierać potwierdzenia przeczytania i dostarczenia wiadomości e-mail, korzystając z Aspose.Email dla platformy .NET. Udoskonal swoje strategie komunikacji e-mailowej dzięki temu szczegółowemu przewodnikowi."
-"title": "Pobieranie potwierdzeń wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik po operacjach klienta POP3"
+"title": "Pobieranie potwierdzeń wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik po operacjach klienta POP3"
 "url": "/pl/net/pop3-client-operations/retrieve-email-receipts-aspose-net/"
 "weight": 1
 ---

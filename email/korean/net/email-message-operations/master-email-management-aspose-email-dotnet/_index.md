@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 EML 파일을 MailMessage 객체로 효율적으로 가져오고 SMTP 클라이언트를 구성하는 방법을 알아보고 이메일 관리 작업을 간소화하세요."
-"title": ".NET에서 마스터 이메일 관리하기&#58; Aspose.Email을 사용하여 EML 파일 가져오기 및 SMTP 구성"
+"title": ".NET에서 마스터 이메일 관리하기: Aspose.Email을 사용하여 EML 파일 가져오기 및 SMTP 구성"
 "url": "/ko/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

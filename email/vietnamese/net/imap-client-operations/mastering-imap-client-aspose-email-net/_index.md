@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình và sử dụng hiệu quả máy khách IMAP trong .NET bằng Aspose.Email. Hướng dẫn này bao gồm khởi tạo, truy xuất tin nhắn và lưu email dưới dạng tệp EML."
-"title": "Làm chủ các hoạt động của IMAP Client trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các hoạt động của IMAP Client trong .NET với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/mastering-imap-client-aspose-email-net/"
 "weight": 1
 ---

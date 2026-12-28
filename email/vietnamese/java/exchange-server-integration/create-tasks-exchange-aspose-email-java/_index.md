@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động tạo tác vụ trên Microsoft Exchange với Aspose.Email for Java. Tối ưu hóa quy trình làm việc của bạn và cải thiện năng suất."
-"title": "Tạo tác vụ trong Microsoft Exchange bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Tạo tác vụ trong Microsoft Exchange bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "ImapClient का उपयोग करके Exchange सर्वर से कनेक्ट करने, ईमेल विषयों को पुनः प्राप्त करने और अनुलग्नकों को कुशलतापूर्वक डाउनलोड करने के लिए Aspose.Email for .NET का उपयोग करना सीखें।"
-"title": "Aspose.Email .NET&#58; IMAP के माध्यम से Exchange सर्वर से कनेक्ट करें - एक संपूर्ण गाइड"
+"title": "Aspose.Email .NET: IMAP के माध्यम से Exchange सर्वर से कनेक्ट करें - एक संपूर्ण गाइड"
 "url": "/hi/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

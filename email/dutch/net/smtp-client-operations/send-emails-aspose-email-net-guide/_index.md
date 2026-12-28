@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailverzending kunt automatiseren met Aspose.Email .NET, inclusief het verwerken van gebeurtenissen en het integreren van EWS-clientfuncties."
-"title": "E-mails verzenden met Aspose.Email .NET&#58; een complete handleiding voor SMTP-clientbewerkingen"
+"title": "E-mails verzenden met Aspose.Email .NET: een complete handleiding voor SMTP-clientbewerkingen"
 "url": "/nl/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何透過存取和操作 Microsoft Outlook MAPI 屬性，使用 Aspose.Email for Java 實現電子郵件管理自動化。"
-"title": "掌握電子郵件自動化&#58;使用 Aspose.Email Java 存取與操作 Outlook MAPI 屬性"
+"title": "掌握電子郵件自動化:使用 Aspose.Email Java 存取與操作 Outlook MAPI 屬性"
 "url": "/zh-hant/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---

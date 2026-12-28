@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使ってメールの取得をマスターしましょう。IMAP サーバーに接続してクエリを実行し、日付、送信者、ドメインでメールをフィルタリングし、パフォーマンスを最適化する方法を学習します。"
-"title": "究極ガイド&#58; Aspose.Email for .NET を使用した IMAP クライアント操作によるメール取得"
+"title": "究極ガイド: Aspose.Email for .NET を使用した IMAP クライアント操作によるメール取得"
 "url": "/ja/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

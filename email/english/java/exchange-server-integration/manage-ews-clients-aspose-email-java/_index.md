@@ -1,5 +1,5 @@
 ---
-title: "How to Manage EWS Clients with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "How to Manage EWS Clients with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to efficiently create and manage Exchange Web Services clients using Aspose.Email for Java. This tutorial covers setup, integration, and practical applications."
 date: "2025-05-29"
 weight: 1

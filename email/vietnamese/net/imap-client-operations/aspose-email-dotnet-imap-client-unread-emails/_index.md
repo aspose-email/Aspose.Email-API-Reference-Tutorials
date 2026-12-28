@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP bằng Aspose.Email cho .NET để quản lý hiệu quả các email chưa đọc với hướng dẫn toàn diện này."
-"title": "Master Aspose.Email .NET&#58; Lấy email chưa đọc hiệu quả qua IMAP"
+"title": "Master Aspose.Email .NET: Lấy email chưa đọc hiệu quả qua IMAP"
 "url": "/vi/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

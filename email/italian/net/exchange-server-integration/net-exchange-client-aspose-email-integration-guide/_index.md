@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Impara a integrare le tue applicazioni .NET con Microsoft Exchange Server utilizzando Aspose.Email. Questa guida illustra la configurazione, l'autenticazione e la gestione della posta elettronica."
-"title": "Integrazione di .NET Exchange Client con Aspose.Email&#58; una guida completa per gli sviluppatori"
+"title": "Integrazione di .NET Exchange Client con Aspose.Email: una guida completa per gli sviluppatori"
 "url": "/it/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно составлять списки писем с сервера Exchange с помощью Aspose.Email для Java. Это руководство охватывает настройку, составление списков сообщений в различных папках и практические приложения."
-"title": "Как составить список сообщений Exchange с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Как составить список сообщений Exchange с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/exchange-server-integration/list-exchange-messages-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để quản lý các cuộc hẹn trên máy chủ Exchange một cách hiệu quả, với hướng dẫn từng bước về cách tạo và liệt kê các sự kiện có hỗ trợ phân trang."
-"title": "Làm chủ Aspose.Email .NET để quản lý các cuộc hẹn trên Exchange Server&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Aspose.Email .NET để quản lý các cuộc hẹn trên Exchange Server: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

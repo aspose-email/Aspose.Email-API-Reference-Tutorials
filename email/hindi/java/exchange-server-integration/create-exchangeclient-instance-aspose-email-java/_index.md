@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email के साथ ExchangeClient इंस्टेंस बनाना और कॉन्फ़िगर करना सीखें। यह गाइड सेटअप, एकीकरण तकनीक और प्रदर्शन अनुकूलन युक्तियों को कवर करती है।"
-"title": "Java के लिए Aspose.Email का उपयोग करके ExchangeClient इंस्टेंस कैसे बनाएं&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.Email का उपयोग करके ExchangeClient इंस्टेंस कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/exchange-server-integration/create-exchangeclient-instance-aspose-email-java/"
 "weight": 1
 ---

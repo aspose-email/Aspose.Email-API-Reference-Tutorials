@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak automatizovat odesílání e-mailů pomocí Aspose.Email .NET, včetně zpracování událostí a integrace funkcí klienta EWS."
-"title": "Jak odesílat e-maily pomocí Aspose.Email .NET&#58; Kompletní průvodce operacemi s klienty SMTP"
+"title": "Jak odesílat e-maily pomocí Aspose.Email .NET: Kompletní průvodce operacemi s klienty SMTP"
 "url": "/cs/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---

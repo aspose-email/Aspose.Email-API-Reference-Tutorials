@@ -1,5 +1,5 @@
 ---
-title: "Weekly Task Scheduler with Aspose.Email .NET&#58; Mastering Calendar & Appointments"
+title: "Weekly Task Scheduler with Aspose.Email .NET: Mastering Calendar & Appointments"
 description: "Learn how to create a robust weekly task scheduler using Aspose.Email for .NET. This guide covers setting up recurring tasks, configuring multi-day recurrences, and calculating occurrences efficiently."
 date: "2025-05-30"
 weight: 1

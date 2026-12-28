@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET'te Aspose.Email ile bir POP3 istemcisi kullanarak e-postaları nasıl bağlayıp alacağınızı öğrenin. Güvenli e-posta yönetimi için bu kılavuzu izleyin."
-"title": "Aspose.Email Kullanarak .NET'te POP3 İstemcisi Nasıl Uygulanır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak .NET'te POP3 İstemcisi Nasıl Uygulanır: Adım Adım Kılavuz"
 "url": "/tr/net/pop3-client-operations/implement-pop3-client-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET E-Mails, einschließlich Kalenderelementen, effizient aus Outlook-PST-Dateien laden und extrahieren."
-"title": "Aspose.Email .NET&#58; Laden und Extrahieren von E-Mails aus PST-Dateien meistern"
+"title": "Aspose.Email .NET: Laden und Extrahieren von E-Mails aus PST-Dateien meistern"
 "url": "/de/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---

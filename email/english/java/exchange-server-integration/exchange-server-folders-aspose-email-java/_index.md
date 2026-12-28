@@ -1,5 +1,5 @@
 ---
-title: "Manage Exchange Server Folders Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Manage Exchange Server Folders Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to manage folders on an Exchange server using Aspose.Email for Java. Connect via EWS, list subfolders, and handle folder types efficiently."
 date: "2025-05-29"
 weight: 1

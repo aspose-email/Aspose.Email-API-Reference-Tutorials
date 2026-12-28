@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa giao tiếp email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập thông báo gửi và bảo mật hoạt động của máy khách SMTP."
-"title": "Tự động hóa Email với Aspose.Email cho .NET&#58; Gửi Email với Thông báo Giao hàng"
+"title": "Tự động hóa Email với Aspose.Email cho .NET: Gửi Email với Thông báo Giao hàng"
 "url": "/vi/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---

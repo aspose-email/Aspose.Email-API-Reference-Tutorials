@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java Verteilerlisten erstellen und verwalten. Optimieren Sie die E-Mail-Kommunikation mit dieser Schritt-für-Schritt-Anleitung."
-"title": "Erstellen einer Verteilerliste mit Aspose.Email für Java&#58; MAPI-Betriebshandbuch"
+"title": "Erstellen einer Verteilerliste mit Aspose.Email für Java: MAPI-Betriebshandbuch"
 "url": "/de/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---

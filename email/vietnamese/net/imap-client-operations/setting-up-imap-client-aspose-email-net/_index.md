@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình và sử dụng máy khách IMAP với Aspose.Email cho .NET, bao gồm cả việc lấy tiêu đề ListUnsubscribe. Hoàn hảo cho các nhà phát triển muốn tích hợp chức năng email."
-"title": "Cách thiết lập máy khách IMAP bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách thiết lập máy khách IMAP bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/setting-up-imap-client-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการนำเข้าไฟล์ EML ลงในวัตถุ MailMessage อย่างมีประสิทธิภาพและกำหนดค่าไคลเอนต์ SMTP โดยใช้ Aspose.Email สำหรับ .NET เพื่อปรับปรุงงานการจัดการอีเมลให้มีประสิทธิภาพ"
-"title": "เชี่ยวชาญการจัดการอีเมลใน .NET&#58; นำเข้าไฟล์ EML และกำหนดค่า SMTP ด้วย Aspose.Email"
+"title": "เชี่ยวชาญการจัดการอีเมลใน .NET: นำเข้าไฟล์ EML และกำหนดค่า SMTP ด้วย Aspose.Email"
 "url": "/th/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

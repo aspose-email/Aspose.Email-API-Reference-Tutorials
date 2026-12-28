@@ -1,5 +1,5 @@
 ---
-title: "How to Apply Aspose.Email License in Java&#58; Complete Guide & Tips"
+title: "How to Apply Aspose.Email License in Java: Complete Guide & Tips"
 description: "Master applying the Aspose.Email license in Java using two methods. Learn file and stream applications for seamless email processing."
 date: "2025-05-29"
 weight: 1

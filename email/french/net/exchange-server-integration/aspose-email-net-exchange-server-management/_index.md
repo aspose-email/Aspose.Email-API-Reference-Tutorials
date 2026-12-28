@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment gérer les listes de distribution du serveur Exchange avec Aspose.Email .NET. Ce guide couvre la configuration des connexions, la gestion des listes et les techniques d'automatisation."
-"title": "Maîtriser la gestion d'Exchange Server avec Aspose.Email .NET &#58; Guide complet de gestion des listes de distribution"
+"title": "Maîtriser la gestion d'Exchange Server avec Aspose.Email .NET: Guide complet de gestion des listes de distribution"
 "url": "/fr/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt Exchange Web Services-clients kunt maken en beheren met Aspose.Email voor Java. Deze tutorial behandelt de installatie, integratie en praktische toepassingen."
-"title": "Hoe u EWS-clients beheert met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u EWS-clients beheert met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/manage-ews-clients-aspose-email-java/"
 "weight": 1
 ---

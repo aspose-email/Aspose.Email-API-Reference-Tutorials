@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách trích xuất tiêu đề email hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này cung cấp hướng dẫn từng bước, ứng dụng thực tế và mẹo về hiệu suất."
-"title": "Trích xuất tiêu đề email chính với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất tiêu đề email chính với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/email-parsing-analysis/mastering-email-header-extraction-aspose-email-net/"
 "weight": 1
 ---

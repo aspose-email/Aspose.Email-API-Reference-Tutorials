@@ -1,5 +1,5 @@
 ---
-title: "Connecting to Exchange Web Service using Aspose.Email for .NET&#58; Access Custom Folders and Manage Emails"
+title: "Connecting to Exchange Web Service using Aspose.Email for .NET: Access Custom Folders and Manage Emails"
 description: "Learn how to integrate email functionalities into your .NET applications by connecting to Microsoft Exchange Web Service with Aspose.Email. This guide covers setup, connection, and accessing custom folders."
 date: "2025-05-29"
 weight: 1

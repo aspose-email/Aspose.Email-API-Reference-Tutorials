@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать загрузку шаблонов Outlook с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и устранение неполадок."
-"title": "Как загрузить шаблоны Outlook в .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Как загрузить шаблоны Outlook в .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---

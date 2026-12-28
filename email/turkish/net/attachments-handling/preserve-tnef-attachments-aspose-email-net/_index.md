@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET ile e-postaları EML olarak kaydederken TNEF eklerini nasıl koruyacağınızı öğrenin. Bu kılavuz adım adım talimatlar ve pratik kullanım örnekleri sunar."
-"title": "Aspose.Email for .NET Kullanarak TNEF Eklerini Koruyun&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak TNEF Eklerini Koruyun: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---

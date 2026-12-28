@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile VCF kişilerini nasıl verimli bir şekilde yükleyeceğinizi ve yöneteceğinizi öğrenin. Bu kılavuz kurulum, kodlama, entegrasyon ve performans optimizasyonunu kapsar."
-"title": "Aspose.Email for .NET Kullanarak VCF Kişilerini Yükleyin&#58; Google Hizmetleri Entegrasyonuna Yönelik Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak VCF Kişilerini Yükleyin: Google Hizmetleri Entegrasyonuna Yönelik Adım Adım Kılavuz"
 "url": "/tr/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---

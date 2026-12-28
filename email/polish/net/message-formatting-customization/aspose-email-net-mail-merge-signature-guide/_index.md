@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET do automatyzacji operacji korespondencji seryjnej, personalizowania wiadomości e-mail za pomocą podpisów i wysyłania ich za pośrednictwem SMTP. Ulepsz swoje procesy automatyzacji wiadomości e-mail już dziś!"
-"title": "Aspose.Email .NET Guide&#58; Implementacja korespondencji seryjnej z podpisem dla spersonalizowanych wiadomości e-mail"
+"title": "Aspose.Email .NET Guide: Implementacja korespondencji seryjnej z podpisem dla spersonalizowanych wiadomości e-mail"
 "url": "/pl/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

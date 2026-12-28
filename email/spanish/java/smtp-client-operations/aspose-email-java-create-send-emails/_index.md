@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y enviar correos electrónicos programáticamente con Aspose.Email para Java. Domine las operaciones del cliente SMTP con esta guía detallada, que incluye ejemplos de código y consejos de configuración."
-"title": "Aspose.Email para Java&#58; Guía completa para crear y enviar correos electrónicos mediante SMTP"
+"title": "Aspose.Email para Java: Guía completa para crear y enviar correos electrónicos mediante SMTP"
 "url": "/es/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---

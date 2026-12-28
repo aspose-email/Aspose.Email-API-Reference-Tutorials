@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan tugas pengelolaan email menggunakan Aspose.Email untuk .NET. Hubungkan ke server IMAP, atur tanda pesan, dan sederhanakan alur kerja Anda."
-"title": "Kuasai Otomatisasi Email dengan Aspose.Email .NET&#58; Hubungkan dan Kelola Email Secara Efisien"
+"title": "Kuasai Otomatisasi Email dengan Aspose.Email .NET: Hubungkan dan Kelola Email Secara Efisien"
 "url": "/id/net/smtp-client-operations/email-automation-aspose-email-net/"
 "weight": 1
 ---

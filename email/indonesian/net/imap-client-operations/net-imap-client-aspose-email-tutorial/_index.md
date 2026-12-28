@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menginisialisasi dan mengonfigurasi klien IMAP .NET dengan aman menggunakan Aspose.Email untuk pengambilan email otomatis. Sempurna bagi pengembang yang ingin menyederhanakan alur kerja komunikasi."
-"title": "Mengambil Email dengan Aman dengan Klien IMAP .NET Menggunakan Aspose.Email&#58; Panduan Lengkap"
+"title": "Mengambil Email dengan Aman dengan Klien IMAP .NET Menggunakan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---

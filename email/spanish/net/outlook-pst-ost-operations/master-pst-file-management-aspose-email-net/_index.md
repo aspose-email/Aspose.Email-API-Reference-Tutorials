@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar y actualizar archivos PST de forma eficiente con Aspose.Email para .NET. Esta guía explica cómo cargar, consultar y actualizar archivos PST siguiendo las prácticas recomendadas."
-"title": "Domine la gestión de archivos PST con Aspose.Email para .NET&#58; una guía paso a paso"
+"title": "Domine la gestión de archivos PST con Aspose.Email para .NET: una guía paso a paso"
 "url": "/es/net/outlook-pst-ost-operations/master-pst-file-management-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengekstrak properti MAPI seperti baris subjek dari file MSG secara efisien menggunakan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah ini untuk integrasi dan pengelolaan yang lancar."
-"title": "Ekstrak Properti MAPI dari File MSG Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Ekstrak Properti MAPI dari File MSG Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

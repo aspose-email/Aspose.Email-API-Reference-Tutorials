@@ -1,5 +1,5 @@
 ---
-title: "How to Implement POP3 Email Connection in .NET Using Aspose.Email&#58; A Step-by-Step Guide"
+title: "How to Implement POP3 Email Connection in .NET Using Aspose.Email: A Step-by-Step Guide"
 description: "Learn how to securely connect to a POP3 email server using Aspose.Email for .NET. This step-by-step guide covers setup, connection, and best practices."
 date: "2025-05-30"
 weight: 1

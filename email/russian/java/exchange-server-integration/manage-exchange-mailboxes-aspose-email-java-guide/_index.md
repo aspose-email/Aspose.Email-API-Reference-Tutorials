@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать и управлять почтовыми ящиками Microsoft Exchange Server с помощью Aspose.Email для Java. Оптимизируйте обработку электронной почты, извлекайте информацию из почтового ящика, просматривайте сообщения и удаляйте электронные письма без усилий."
-"title": "Эффективное управление почтовыми ящиками Exchange с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Эффективное управление почтовыми ящиками Exchange с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---

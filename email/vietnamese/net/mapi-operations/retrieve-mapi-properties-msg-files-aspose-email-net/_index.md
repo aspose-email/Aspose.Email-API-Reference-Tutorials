@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách trích xuất hiệu quả các thuộc tính MAPI như dòng chủ đề từ tệp MSG bằng Aspose.Email cho .NET. Làm theo hướng dẫn từng bước này để tích hợp và quản lý liền mạch."
-"title": "Trích xuất Thuộc tính MAPI từ Tệp MSG Sử dụng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Trích xuất Thuộc tính MAPI từ Tệp MSG Sử dụng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

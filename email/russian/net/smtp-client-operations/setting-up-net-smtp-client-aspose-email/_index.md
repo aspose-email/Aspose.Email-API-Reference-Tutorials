@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить клиент .NET SMTP с помощью Aspose.Email, включая методы аутентификации, параметры доставки и настройки времени ожидания для надежной связи по электронной почте."
-"title": "Как настроить SMTP-клиент .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Как настроить SMTP-клиент .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---

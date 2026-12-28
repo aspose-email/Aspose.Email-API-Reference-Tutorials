@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập hiệu quả máy khách Exchange Web Service (EWS) bằng Aspose.Email cho .NET. Tự động hóa quy trình làm việc email và quản lý lịch một cách liền mạch."
-"title": "Master Aspose.Email cho .NET&#58; Thiết lập Máy khách EWS để Tích hợp Máy chủ Exchange"
+"title": "Master Aspose.Email cho .NET: Thiết lập Máy khách EWS để Tích hợp Máy chủ Exchange"
 "url": "/vi/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách đọc và xử lý tệp Outlook .msg bằng Aspose.Email cho .NET. Khám phá hướng dẫn từng bước với các ví dụ về mã, bao gồm thiết lập, đọc tin nhắn và trích xuất dữ liệu hiệu quả."
-"title": "Cách đọc tệp Outlook .msg bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách đọc tệp Outlook .msg bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/email-message-operations/read-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sửa đổi thuộc tính email hiệu quả với Aspose.Email for Java. Cập nhật chủ đề, nội dung và danh sách người nhận trong ứng dụng Java của bạn."
-"title": "Sửa đổi Email chính bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện về định dạng và tùy chỉnh tin nhắn"
+"title": "Sửa đổi Email chính bằng Aspose.Email cho Java: Hướng dẫn toàn diện về định dạng và tùy chỉnh tin nhắn"
 "url": "/vi/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---

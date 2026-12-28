@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và quản lý hiệu quả cấu hình người dùng trên máy chủ Exchange với Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Kết nối Master Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Kết nối Master Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/exchange-server-integration/master-exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

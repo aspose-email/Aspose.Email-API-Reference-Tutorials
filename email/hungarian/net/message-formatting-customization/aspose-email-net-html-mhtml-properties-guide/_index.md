@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Fejleszd .NET alkalmazásaidat az Aspose.Email segítségével. Tanuld meg, hogyan állíts be HTML törzseket, hogyan konvertálj e-maileket MHTML-be, és hogyan kezeld könnyedén az e-mailek tulajdonságait."
-"title": "Aspose.Email .NET-hez&#58; HTML, MHTML és e-mail tulajdonságok mesterszintű kezelése"
+"title": "Aspose.Email .NET-hez: HTML, MHTML és e-mail tulajdonságok mesterszintű kezelése"
 "url": "/hu/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

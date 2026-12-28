@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola data email secara efektif menggunakan Aspose.Email untuk .NET dengan memuat file PST dan menyesuaikan properti MAPI. Tingkatkan aplikasi .NET Anda hari ini."
-"title": "Manajemen Email Master&#58; Muat File PST dan Sesuaikan Properti MAPI dengan Aspose.Email .NET"
+"title": "Manajemen Email Master: Muat File PST dan Sesuaikan Properti MAPI dengan Aspose.Email .NET"
 "url": "/id/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---

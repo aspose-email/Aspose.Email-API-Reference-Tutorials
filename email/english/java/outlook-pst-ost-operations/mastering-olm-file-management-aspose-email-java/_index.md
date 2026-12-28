@@ -1,5 +1,5 @@
 ---
-title: "Mastering OLM File Management with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Mastering OLM File Management with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to manage Outlook Offline Storage Files (OLM) with ease using Aspose.Email for Java. This guide covers loading, retrieving folder hierarchies, and best practices."
 date: "2025-05-29"
 weight: 1

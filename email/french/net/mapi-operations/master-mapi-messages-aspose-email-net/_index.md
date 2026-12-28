@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à créer, configurer et gérer des messages MAPI avec Aspose.Email pour .NET. Découvrez des techniques pour ajouter des boutons de vote et optimiser les flux de messagerie dans vos applications C#."
-"title": "Maîtrisez les messages MAPI avec Aspose.Email pour .NET &#58; créez et gérez vos e-mails par programmation"
+"title": "Maîtrisez les messages MAPI avec Aspose.Email pour .NET: créez et gérez vos e-mails par programmation"
 "url": "/fr/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---

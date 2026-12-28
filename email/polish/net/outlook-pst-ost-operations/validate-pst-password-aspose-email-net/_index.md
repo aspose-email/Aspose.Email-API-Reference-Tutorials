@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak sprawdzać i weryfikować hasła w zabezpieczonych hasłem plikach PST przy użyciu Aspose.Email dla platformy .NET, zapewniając bezpieczne zarządzanie pocztą e-mail."
-"title": "Jak weryfikować hasła PST za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak weryfikować hasła PST za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---

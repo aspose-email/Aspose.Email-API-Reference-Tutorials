@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola tugas di server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, pemfilteran tugas, dan penghapusan."
-"title": "Cara Mengelola Tugas Exchange dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengelola Tugas Exchange dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

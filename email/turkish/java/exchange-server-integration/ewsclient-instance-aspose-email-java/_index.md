@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java ile bir EWSClient örneğinin nasıl kurulacağını ve oluşturulacağını öğrenerek, sorunsuz Exchange sunucusu entegrasyonunu ve gelişmiş e-posta otomasyonunu etkinleştirin."
-"title": "Aspose.Email for Java Kullanarak EWSClient Örneği Nasıl Oluşturulur&#58; Exchange Server Entegrasyon Kılavuzu"
+"title": "Aspose.Email for Java Kullanarak EWSClient Örneği Nasıl Oluşturulur: Exchange Server Entegrasyon Kılavuzu"
 "url": "/tr/java/exchange-server-integration/ewsclient-instance-aspose-email-java/"
 "weight": 1
 ---

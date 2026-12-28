@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a convertir archivos VCF a MHTML de forma eficiente con Aspose.Email para .NET. Esta guía explica cómo cargar, convertir y optimizar los datos de contacto."
-"title": "Convertir VCF a MHTML con Aspose.Email para .NET&#58; una guía completa"
+"title": "Convertir VCF a MHTML con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-conversion-rendering/convert-vcf-to-mhtml-aspose-email-net/"
 "weight": 1
 ---

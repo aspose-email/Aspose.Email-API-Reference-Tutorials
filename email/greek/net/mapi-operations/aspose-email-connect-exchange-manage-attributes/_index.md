@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε να συνδέετε και να διαχειρίζεστε εκτεταμένα χαρακτηριστικά email σε διακομιστές Exchange χρησιμοποιώντας το Aspose.Email για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές."
-"title": "Εξοικείωση με το Aspose.Email&#58; Διαχείριση προσαρμοσμένων χαρακτηριστικών email στον Exchange Server με .NET"
+"title": "Εξοικείωση με το Aspose.Email: Διαχείριση προσαρμοσμένων χαρακτηριστικών email στον Exchange Server με .NET"
 "url": "/el/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

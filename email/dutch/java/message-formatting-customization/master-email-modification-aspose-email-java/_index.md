@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-maileigenschappen efficiënt kunt wijzigen met Aspose.Email voor Java. Werk onderwerpen, hoofdteksten en ontvangerslijsten bij in uw Java-applicaties."
-"title": "Beheers e-mailwijzigingen met Aspose.Email voor Java&#58; een uitgebreide handleiding voor het opmaken en aanpassen van berichten"
+"title": "Beheers e-mailwijzigingen met Aspose.Email voor Java: een uitgebreide handleiding voor het opmaken en aanpassen van berichten"
 "url": "/nl/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---

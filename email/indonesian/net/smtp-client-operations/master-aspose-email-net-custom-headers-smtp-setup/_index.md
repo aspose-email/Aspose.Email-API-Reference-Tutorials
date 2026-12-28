@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menambahkan header email khusus dan mengonfigurasi klien SMTP menggunakan Aspose.Email untuk .NET dengan panduan lengkap ini."
-"title": "Master Aspose.Email .NET&#58; Tambahkan Header Kustom & Konfigurasikan Klien SMTP"
+"title": "Master Aspose.Email .NET: Tambahkan Header Kustom & Konfigurasikan Klien SMTP"
 "url": "/id/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

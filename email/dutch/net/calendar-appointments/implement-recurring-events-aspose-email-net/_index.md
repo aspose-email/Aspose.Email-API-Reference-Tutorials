@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u terugkerende gebeurtenissen in uw .NET-toepassingen efficiënt kunt beheren met de Aspose.Email-bibliotheek. Deze handleiding behandelt het maken van agendagebeurtenissen, het definiëren van herhalingsregels en het afhandelen van uitzonderingen."
-"title": "Hoe u terugkerende gebeurtenissen in .NET implementeert met Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "Hoe u terugkerende gebeurtenissen in .NET implementeert met Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/net/calendar-appointments/implement-recurring-events-aspose-email-net/"
 "weight": 1
 ---

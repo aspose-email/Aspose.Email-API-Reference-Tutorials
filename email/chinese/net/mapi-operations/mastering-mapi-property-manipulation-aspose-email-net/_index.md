@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "学习如何使用 Aspose.Email .NET 高效地操作 MAPI 属性。探索设置多值属性、使用命名属性进行自定义以及优化电子邮件工作流程的技巧。"
-"title": "Aspose.Email .NET&#58; 掌握 MAPI 属性操作以增强电子邮件管理"
+"title": "Aspose.Email .NET: 掌握 MAPI 属性操作以增强电子邮件管理"
 "url": "/zh/net/mapi-operations/mastering-mapi-property-manipulation-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak zvýšit výkon načítání e-mailů vaší Java aplikace pomocí Aspose.Email pro Javu porovnáním režimů s více připojeními a jedním připojením."
-"title": "Optimalizace výkonu POP3 v Javě s Aspose.Email&#58; Průvodce vícenásobným vs. jedním připojením"
+"title": "Optimalizace výkonu POP3 v Javě s Aspose.Email: Průvodce vícenásobným vs. jedním připojením"
 "url": "/cs/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

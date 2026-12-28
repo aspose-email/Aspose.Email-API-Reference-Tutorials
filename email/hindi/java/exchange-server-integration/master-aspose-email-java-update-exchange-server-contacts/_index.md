@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर पर संपर्कों को अपडेट करना सीखें। यह गाइड आसानी से संपर्क विवरण को जोड़ने, पुनर्प्राप्त करने और संशोधित करने को कवर करती है।"
-"title": "जावा के लिए मास्टर Aspose.Email&#58; एक्सचेंज सर्वर संपर्कों को कुशलतापूर्वक अपडेट करें"
+"title": "जावा के लिए मास्टर Aspose.Email: एक्सचेंज सर्वर संपर्कों को कुशलतापूर्वक अपडेट करें"
 "url": "/hi/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---

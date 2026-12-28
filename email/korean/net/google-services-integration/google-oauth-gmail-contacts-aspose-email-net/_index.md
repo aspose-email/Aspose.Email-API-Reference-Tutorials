@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Google OAuth를 통합하고 Gmail 연락처를 업데이트하는 방법을 알아보세요. 이 가이드에서는 인증, 토큰 관리, 연락처 업데이트에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Google OAuth 및 Gmail 연락처 통합하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Google OAuth 및 Gmail 연락처 통합하기: 종합 가이드"
 "url": "/ko/net/google-services-integration/google-oauth-gmail-contacts-aspose-email-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Configure ImapClient and Remove Email Flags Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Configure ImapClient and Remove Email Flags Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to set up ImapClient with Aspose.Email for .NET to manage email flags effectively. Follow this step-by-step guide for seamless integration."
 date: "2025-05-30"
 weight: 1

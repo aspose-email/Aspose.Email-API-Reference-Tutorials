@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengatur dan menyesuaikan tajuk email menggunakan Aspose.Email untuk Java. Panduan ini mencakup penyiapan, praktik pengodean, dan aplikasi praktis."
-"title": "Menguasai Kustomisasi Header Email di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menguasai Kustomisasi Header Email di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---

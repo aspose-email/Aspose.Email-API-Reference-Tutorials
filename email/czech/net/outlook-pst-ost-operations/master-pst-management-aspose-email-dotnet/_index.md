@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně spravovat soubory PST přesouváním podsložek a zpráv pomocí Aspose.Email pro .NET. Zefektivněte organizaci e-mailů pomocí praktických příkladů kódu."
-"title": "Správa hlavních PST souborů&#58; Přesun podsložek a zpráv v Outlooku pomocí Aspose.Email pro .NET"
+"title": "Správa hlavních PST souborů: Přesun podsložek a zpráv v Outlooku pomocí Aspose.Email pro .NET"
 "url": "/cs/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

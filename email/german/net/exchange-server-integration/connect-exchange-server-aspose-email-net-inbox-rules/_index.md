@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie die E-Mail-Verwaltung automatisieren, indem Sie mit Aspose.Email für .NET eine Verbindung zu einem Exchange-Server herstellen. Optimieren Sie Ihren Workflow, indem Sie mühelos Posteingangsregeln erstellen."
-"title": "Automatisieren Sie die E-Mail-Verwaltung&#58; Stellen Sie mit Aspose.Email für .NET eine Verbindung zum Exchange-Server her und erstellen Sie Posteingangsregeln"
+"title": "Automatisieren Sie die E-Mail-Verwaltung: Stellen Sie mit Aspose.Email für .NET eine Verbindung zum Exchange-Server her und erstellen Sie Posteingangsregeln"
 "url": "/de/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

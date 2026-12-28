@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 계량형 라이선스를 구현하고 이메일을 로드하는 방법을 알아보세요. 이 단계별 가이드를 따라 이메일 기능을 효율적으로 관리하세요."
-"title": "Aspose.Email for .NET에서 계량형 라이선스 구현하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET에서 계량형 라이선스 구현하기: 종합 가이드"
 "url": "/ko/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

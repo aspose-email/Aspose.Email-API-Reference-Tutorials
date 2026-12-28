@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment intégrer votre application au service Web Exchange de Microsoft avec Aspose.Email pour .NET. Ce guide couvre la configuration, la connexion et la récupération des messages."
-"title": "Connexion au service Web Exchange à l'aide d'Aspose.Email pour .NET &#58; guide étape par étape"
+"title": "Connexion au service Web Exchange à l'aide d'Aspose.Email pour .NET: guide étape par étape"
 "url": "/fr/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

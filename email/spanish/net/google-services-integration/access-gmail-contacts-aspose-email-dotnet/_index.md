@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar y administrar sin problemas los contactos de Gmail en sus aplicaciones .NET utilizando la poderosa biblioteca Aspose.Email."
-"title": "Acceda a los contactos de Gmail mediante Aspose.Email para .NET&#58; una guía completa"
+"title": "Acceda a los contactos de Gmail mediante Aspose.Email para .NET: una guía completa"
 "url": "/es/net/google-services-integration/access-gmail-contacts-aspose-email-dotnet/"
 "weight": 1
 ---

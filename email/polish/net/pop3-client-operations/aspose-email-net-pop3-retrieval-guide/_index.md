@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak efektywnie pobierać wiadomości e-mail za pomocą biblioteki Aspose.Email dla platformy .NET, m.in. jak nawiązać połączenie z serwerem POP3 i filtrować je według daty, nadawcy, domeny i odbiorcy."
-"title": "Efektywne pobieranie wiadomości e-mail POP3 przy użyciu Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Efektywne pobieranie wiadomości e-mail POP3 przy użyciu Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/pop3-client-operations/aspose-email-net-pop3-retrieval-guide/"
 "weight": 1
 ---

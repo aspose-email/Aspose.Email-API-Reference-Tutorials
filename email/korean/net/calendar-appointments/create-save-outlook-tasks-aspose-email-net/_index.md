@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Outlook에서 작업 관리를 간소화하는 방법을 알아보세요. 이 포괄적인 가이드는 설정부터 프로그래밍 방식으로 작업을 저장하는 방법까지 모든 것을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Outlook 작업을 만들고 저장하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook 작업을 만들고 저장하는 방법: 종합 가이드"
 "url": "/ko/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda como aumentar o desempenho de recuperação de e-mail do seu aplicativo Java usando o Aspose.Email para Java comparando os modos de conexão única e múltipla."
-"title": "Otimize o desempenho do POP3 em Java com Aspose.Email&#58; Guia de conexões múltiplas vs. conexões únicas"
+"title": "Otimize o desempenho do POP3 em Java com Aspose.Email: Guia de conexões múltiplas vs. conexões únicas"
 "url": "/pt/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

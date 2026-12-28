@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar el envío seguro de correo electrónico con Aspose.Email en .NET, centrándose en la configuración de un cliente SMTP con SSL/TLS. Esta guía abarca la configuración, la creación segura de correos electrónicos y la optimización del rendimiento."
-"title": "Cómo enviar correos electrónicos seguros en .NET con Aspose.Email&#58; una guía para clientes SMTP SSL"
+"title": "Cómo enviar correos electrónicos seguros en .NET con Aspose.Email: una guía para clientes SMTP SSL"
 "url": "/es/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---

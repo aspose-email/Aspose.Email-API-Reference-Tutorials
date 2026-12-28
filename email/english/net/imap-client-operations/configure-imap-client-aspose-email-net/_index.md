@@ -1,5 +1,5 @@
 ---
-title: "How to Configure an IMAP Client with Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Configure an IMAP Client with Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to configure and optimize your IMAP client using Aspose.Email for .NET. This guide covers setup, configuration, and efficient email listing techniques."
 date: "2025-05-30"
 weight: 1

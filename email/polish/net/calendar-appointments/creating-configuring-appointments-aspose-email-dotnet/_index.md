@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak programowo tworzyć i konfigurować spotkania przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, opcje konfiguracji, praktyczne zastosowania i wskazówki dotyczące rozwiązywania problemów."
-"title": "Tworzenie i konfigurowanie spotkań za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i konfigurowanie spotkań za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---

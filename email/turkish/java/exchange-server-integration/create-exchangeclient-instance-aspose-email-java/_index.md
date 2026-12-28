@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java ile bir ExchangeClient örneğinin nasıl oluşturulacağını ve yapılandırılacağını öğrenin. Bu kılavuz kurulum, entegrasyon teknikleri ve performans optimizasyonu ipuçlarını kapsar."
-"title": "Aspose.Email for Java Kullanarak ExchangeClient Örneği Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for Java Kullanarak ExchangeClient Örneği Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/java/exchange-server-integration/create-exchangeclient-instance-aspose-email-java/"
 "weight": 1
 ---

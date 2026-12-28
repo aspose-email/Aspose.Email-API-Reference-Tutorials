@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET'te mantıksal VE/VEYA işlemlerini kullanarak karmaşık sorgularda ustalaşarak e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Exchange Web Service'e (EWS) bağlanın ve iş akışınızı optimize edin."
-"title": "Aspose.Email for .NET Kullanarak AND/OR Mantığıyla EWS Sorgularında Ustalaşın&#58; E-posta Otomasyonuna Yönelik Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak AND/OR Mantığıyla EWS Sorgularında Ustalaşın: E-posta Otomasyonuna Yönelik Kapsamlı Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Create Interactive Emails with Aspose.Email .NET AMP&#58; A Comprehensive Guide"
+title: "Create Interactive Emails with Aspose.Email .NET AMP: A Comprehensive Guide"
 description: "Learn how to create interactive and engaging emails using Aspose.Email for .NET's AMP technology. Enhance your email marketing strategy with dynamic content like animations, carousels, and forms."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir HTTP proxy'si ile bir IMAP istemcisini nasıl yapılandıracağınızı öğrenin. Bu kapsamlı kılavuz, kurulumu, yapılandırmayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Email for .NET Kullanarak HTTP Proxy'li Bir IMAP İstemcisini Yapılandırma&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak HTTP Proxy'li Bir IMAP İstemcisini Yapılandırma: Tam Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---

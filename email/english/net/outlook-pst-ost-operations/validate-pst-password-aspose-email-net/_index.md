@@ -1,5 +1,5 @@
 ---
-title: "How to Validate PST Passwords Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Validate PST Passwords Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to check and validate passwords on password-protected PST files using Aspose.Email for .NET, ensuring secure email management."
 date: "2025-05-30"
 weight: 1

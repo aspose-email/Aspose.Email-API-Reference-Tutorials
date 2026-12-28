@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie kategoryzować załączniki e-mail jako inline lub regularne, korzystając z Aspose.Email .NET. Udoskonal swoje umiejętności zarządzania pocztą e-mail dzięki temu szczegółowemu przewodnikowi."
-"title": "Kategoryzuj załączniki do wiadomości e-mail za pomocą Aspose.Email .NET&#58; Identyfikuj załączniki wbudowane i zwykłe"
+"title": "Kategoryzuj załączniki do wiadomości e-mail za pomocą Aspose.Email .NET: Identyfikuj załączniki wbudowane i zwykłe"
 "url": "/pl/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

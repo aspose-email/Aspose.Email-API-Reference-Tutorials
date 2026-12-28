@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zintegrować zarządzanie kontaktami z serwerami Exchange przy użyciu Aspose.Email dla .NET za pośrednictwem EWS. Ten przewodnik obejmuje konfigurację, połączenie i wydajne pobieranie kontaktów."
-"title": "Pobieranie kontaktów za pomocą Aspose.Email i EWS w .NET&#58; Kompleksowy przewodnik"
+"title": "Pobieranie kontaktów za pomocą Aspose.Email i EWS w .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---

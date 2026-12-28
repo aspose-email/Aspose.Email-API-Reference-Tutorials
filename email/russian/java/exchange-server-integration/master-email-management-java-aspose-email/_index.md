@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно управлять форматами электронной почты, такими как EML и MSG, используя мощную библиотеку Aspose.Email для Java. Откройте для себя методы бесшовной интеграции в ваши приложения."
-"title": "Мастер управления электронной почтой на Java&#58; Преобразование EML в MSG с помощью библиотеки Aspose.Email"
+"title": "Мастер управления электронной почтой на Java: Преобразование EML в MSG с помощью библиотеки Aspose.Email"
 "url": "/ru/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---

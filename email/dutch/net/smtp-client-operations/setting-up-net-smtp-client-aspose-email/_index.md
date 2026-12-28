@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een .NET SMTP-client configureert met Aspose.Email. Hierbij komen authenticatiemethoden, bezorgopties en time-outinstellingen voor betrouwbare e-mailcommunicatie aan bod."
-"title": "Een .NET SMTP-client instellen met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Een .NET SMTP-client instellen met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να συνδέεστε και να βελτιστοποιείτε τις επικοινωνίες διακομιστή IMAP χρησιμοποιώντας το Aspose.Email για Java. Βελτιώστε τις λειτουργίες email με λειτουργίες μίας και πολλαπλών συνδέσεων."
-"title": "Βελτιστοποίηση συνδέσεων IMAP χρησιμοποιώντας το Aspose.Email Java&#58; Ένας πλήρης οδηγός"
+"title": "Βελτιστοποίηση συνδέσεων IMAP χρησιμοποιώντας το Aspose.Email Java: Ένας πλήρης οδηγός"
 "url": "/el/java/imap-client-operations/aspose-email-java-imap-optimization-guide/"
 "weight": 1
 ---

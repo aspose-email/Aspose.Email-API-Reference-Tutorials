@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti, elencare cartelle e gestire le email su Microsoft Exchange Server utilizzando Aspose.Email per .NET. Questa guida include istruzioni dettagliate, esempi di codice e best practice."
-"title": "Connettività di Exchange Server con Aspose.Email per .NET&#58; una guida completa"
+"title": "Connettività di Exchange Server con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---

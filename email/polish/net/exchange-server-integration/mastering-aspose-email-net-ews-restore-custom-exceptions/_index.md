@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie zarządzać przywracaniem wiadomości e-mail za pomocą Aspose.Email dla platformy .NET, oferującego niestandardową obsługę wyjątków i integrację z usługami Exchange Web Services."
-"title": "Master Aspose.Email .NET&amp; Implementacja przywracania EWS z niestandardowymi wyjątkami"
+"title": "Master Aspose.Email .NET& Implementacja przywracania EWS z niestandardowymi wyjątkami"
 "url": "/pl/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

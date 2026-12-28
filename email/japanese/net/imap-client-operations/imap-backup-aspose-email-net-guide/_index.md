@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して、IMAP サーバーからメールを効率的にバックアップする方法を学びましょう。このガイドでは、接続の設定、フォルダーのバックアップ、パフォーマンスの最適化について説明します。"
-"title": "Aspose.Email for .NET による IMAP バックアップ&#58; 安全なメールアーカイブのための開発者ガイド"
+"title": "Aspose.Email for .NET による IMAP バックアップ: 安全なメールアーカイブのための開発者ガイド"
 "url": "/ja/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

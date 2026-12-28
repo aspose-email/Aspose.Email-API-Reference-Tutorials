@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các tác vụ email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, các tính năng chính và ứng dụng thực tế."
-"title": "Tự động hóa Email trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
+"title": "Tự động hóa Email trong .NET với Aspose.Email: Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
 "url": "/vi/net/smtp-client-operations/mastering-email-automation-aspose-email-net/"
 "weight": 1
 ---

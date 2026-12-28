@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và tự động hóa các tác vụ định kỳ trong Microsoft Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cài đặt, thiết lập và ứng dụng thực tế."
-"title": "Tạo các tác vụ Outlook định kỳ với Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tạo các tác vụ Outlook định kỳ với Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---

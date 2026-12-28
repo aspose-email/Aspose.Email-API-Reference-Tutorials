@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare un proxy HTTP con Aspose.Email per le applicazioni .NET per garantire comunicazioni e-mail fluide anche su reti con restrizioni."
-"title": "Come impostare un proxy HTTP per SMTP in .NET utilizzando Aspose.Email&#58; una guida passo passo"
+"title": "Come impostare un proxy HTTP per SMTP in .NET utilizzando Aspose.Email: una guida passo passo"
 "url": "/it/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---

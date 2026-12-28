@@ -1,5 +1,5 @@
 ---
-title: "Read Named MAPI Properties in Java with Aspose.Email&#58; A Comprehensive Guide"
+title: "Read Named MAPI Properties in Java with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to efficiently extract named MAPI properties from emails and attachments using Aspose.Email for Java. This step-by-step guide covers setup, code examples, and practical applications."
 date: "2025-05-29"
 weight: 1

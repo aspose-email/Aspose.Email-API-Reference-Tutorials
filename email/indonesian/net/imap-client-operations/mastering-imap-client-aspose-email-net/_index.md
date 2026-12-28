@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi dan menggunakan klien IMAP di .NET secara efisien menggunakan Aspose.Email. Panduan ini mencakup inisialisasi, pengambilan pesan, dan penyimpanan email sebagai file EML."
-"title": "Menguasai Operasi Klien IMAP di .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menguasai Operasi Klien IMAP di .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/mastering-imap-client-aspose-email-net/"
 "weight": 1
 ---

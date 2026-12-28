@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Quản lý email chuyên nghiệp trên Exchange Server với Aspose.Email cho .NET. Học cách tạo, xác minh và truy xuất email hiệu quả."
-"title": "Aspose.Email .NET&#58; Quản lý Email Hiệu quả trên Exchange Server"
+"title": "Aspose.Email .NET: Quản lý Email Hiệu quả trên Exchange Server"
 "url": "/vi/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---

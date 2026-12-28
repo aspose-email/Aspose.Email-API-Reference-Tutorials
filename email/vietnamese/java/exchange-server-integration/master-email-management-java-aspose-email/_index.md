@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả các định dạng email như EML và MSG bằng thư viện Aspose.Email for Java mạnh mẽ. Khám phá các kỹ thuật tích hợp liền mạch vào ứng dụng của bạn."
-"title": "Quản lý Email chuyên nghiệp bằng Java&#58; Chuyển đổi EML sang MSG với Thư viện Aspose.Email"
+"title": "Quản lý Email chuyên nghiệp bằng Java: Chuyển đổi EML sang MSG với Thư viện Aspose.Email"
 "url": "/vi/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---

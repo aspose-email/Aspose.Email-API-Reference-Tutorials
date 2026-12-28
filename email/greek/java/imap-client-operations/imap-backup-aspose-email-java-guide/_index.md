@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Email για Java για να δημιουργήσετε ασφαλείς συνδέσεις IMAP και να δημιουργήσετε αντίγραφα ασφαλείας των φακέλων email σας. Πλήρης οδηγός για προγραμματιστές."
-"title": "Πώς να δημιουργήσετε αντίγραφα ασφαλείας των email IMAP με το Aspose.Email για Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να δημιουργήσετε αντίγραφα ασφαλείας των email IMAP με το Aspose.Email για Java: Οδηγός βήμα προς βήμα"
 "url": "/el/java/imap-client-operations/imap-backup-aspose-email-java-guide/"
 "weight": 1
 ---

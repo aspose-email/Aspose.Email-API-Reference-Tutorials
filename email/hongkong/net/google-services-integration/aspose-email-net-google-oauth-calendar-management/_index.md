@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 無縫管理 Google 行事曆。本指南涵蓋 OAuth 身份驗證和高效的日曆操作。"
-"title": "Aspose.Email for .NET&#58; 透過 OAuth 整合掌握 Google 行事曆管理"
+"title": "Aspose.Email for .NET: 透過 OAuth 整合掌握 Google 行事曆管理"
 "url": "/zh-hant/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hämtar e-postmeddelanden asynkront med Aspose.Email för .NET, inklusive användning av trådpooler och bästa praxis."
-"title": "Async IMAP e-posthämtning med Aspose.Email .NET &#5; En komplett guide"
+"title": "Async IMAP e-posthämtning med Aspose.Email .NET: En komplett guide"
 "url": "/sv/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---

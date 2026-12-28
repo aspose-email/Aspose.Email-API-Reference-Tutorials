@@ -1,5 +1,5 @@
 ---
-title: "Automate Email Attachments Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Automate Email Attachments Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to automate email attachments with Aspose.Email for .NET. This guide covers setup, adding multiple attachments, and saving emails efficiently."
 date: "2025-05-29"
 weight: 1

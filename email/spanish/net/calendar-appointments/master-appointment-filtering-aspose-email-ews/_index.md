@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a filtrar citas de manera eficiente utilizando Aspose.Email para .NET y Exchange Web Service (EWS) con esta guía paso a paso."
-"title": "Filtrado de citas maestras en EWS con Aspose.Email para .NET&#58; una guía completa"
+"title": "Filtrado de citas maestras en EWS con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/master-appointment-filtering-aspose-email-ews/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và quản lý email bằng thư viện Aspose.Email trong .NET. Hướng dẫn này bao gồm tất cả các khía cạnh của việc xử lý email POP3, từ thiết lập đến các ứng dụng thực tế."
-"title": "Làm chủ việc xử lý email POP3 với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc xử lý email POP3 với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/pop3-email-handling-aspose-email-dotnet/"
 "weight": 1
 ---

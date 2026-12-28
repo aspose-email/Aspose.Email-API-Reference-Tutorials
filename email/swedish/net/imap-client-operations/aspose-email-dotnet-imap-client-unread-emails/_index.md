@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du konfigurerar en IMAP-klient med Aspose.Email för .NET för att effektivt hantera olästa e-postmeddelanden med den här omfattande guiden."
-"title": "Bemästra Aspose.Email .NET&#50; Hämta olästa e-postmeddelanden effektivt via IMAP"
+"title": "Bemästra Aspose.Email .NET: Hämta olästa e-postmeddelanden effektivt via IMAP"
 "url": "/sv/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

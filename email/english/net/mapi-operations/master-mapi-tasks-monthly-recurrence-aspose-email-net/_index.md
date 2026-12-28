@@ -1,5 +1,5 @@
 ---
-title: "Master MAPI Tasks with Monthly Recurrence Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master MAPI Tasks with Monthly Recurrence Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently create and manage MAPI tasks with monthly recurrence using Aspose.Email for .NET. This guide covers installation, task creation, and setting up recurrence patterns."
 date: "2025-05-30"
 weight: 1

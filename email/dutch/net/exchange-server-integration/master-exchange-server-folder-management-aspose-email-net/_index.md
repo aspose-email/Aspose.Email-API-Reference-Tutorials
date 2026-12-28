@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u mappen op uw Exchange-server beheert met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het maken van mappen en beheertechnieken."
-"title": "Beheer uw Exchange Server-map met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheer uw Exchange Server-map met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

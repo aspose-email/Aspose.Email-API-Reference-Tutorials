@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook görevlerini etkili bir şekilde nasıl yöneteceğinizi öğrenin. Bu kapsamlı kılavuz, .NET uygulamaları içinde MAPI görevlerinin oluşturulmasını, yapılandırılmasını ve yönetilmesini kapsar."
-"title": "Aspose.Email for .NET ile Outlook Görev Yönetiminde Ustalaşın&#58; Eksiksiz Kılavuzunuz"
+"title": "Aspose.Email for .NET ile Outlook Görev Yönetiminde Ustalaşın: Eksiksiz Kılavuzunuz"
 "url": "/tr/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---

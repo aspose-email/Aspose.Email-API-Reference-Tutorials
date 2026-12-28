@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy danh sách phân phối riêng tư và các thành viên của chúng một cách hiệu quả từ máy chủ Exchange bằng Aspose.Email cho .NET. Tối ưu hóa việc quản lý email trong ứng dụng của bạn với hướng dẫn từng bước này."
-"title": "Cách lấy danh sách phân phối riêng tư từ Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách lấy danh sách phân phối riêng tư từ Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

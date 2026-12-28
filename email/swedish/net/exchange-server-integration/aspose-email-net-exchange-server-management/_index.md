@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du hanterar distributionslistor för Exchange Server med Aspose.Email.NET. Den här guiden behandlar anslutningskonfiguration, listhantering och automatiseringstekniker."
-"title": "Master Exchange Server Management med Aspose.Email .NET &#50; Komplett guide till hantering av distributionslistor"
+"title": "Master Exchange Server Management med Aspose.Email .NET: Komplett guide till hantering av distributionslistor"
 "url": "/sv/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

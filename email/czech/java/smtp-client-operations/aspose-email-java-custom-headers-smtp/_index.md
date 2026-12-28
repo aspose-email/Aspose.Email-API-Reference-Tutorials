@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak nastavit vlastní záhlaví e-mailů a odesílat e-maily pomocí SMTP s Aspose.Email pro Javu. Vylepšete funkčnost a doručitelnost e-mailů."
-"title": "Zvládnutí Aspose.Email v Javě&#58; Nastavení vlastních záhlaví e-mailů a odesílání e-mailů pomocí SMTP"
+"title": "Zvládnutí Aspose.Email v Javě: Nastavení vlastních záhlaví e-mailů a odesílání e-mailů pomocí SMTP"
 "url": "/cs/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---

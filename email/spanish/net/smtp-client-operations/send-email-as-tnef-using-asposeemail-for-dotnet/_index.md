@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a enviar correos electrónicos con archivos adjuntos enriquecidos con Aspose.Email para .NET. Esta guía abarca la configuración, la configuración SMTP y aplicaciones prácticas."
-"title": "Cómo enviar correos electrónicos como TNEF usando Aspose.Email para .NET&#58; Guía para desarrolladores"
+"title": "Cómo enviar correos electrónicos como TNEF usando Aspose.Email para .NET: Guía para desarrolladores"
 "url": "/es/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---

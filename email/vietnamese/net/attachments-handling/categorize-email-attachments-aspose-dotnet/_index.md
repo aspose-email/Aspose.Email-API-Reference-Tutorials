@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách phân loại hiệu quả các tệp đính kèm email thành nội tuyến hoặc thông thường bằng Aspose.Email .NET. Nâng cao kỹ năng quản lý email của bạn với hướng dẫn chi tiết này."
-"title": "Phân loại tệp đính kèm email với Aspose.Email .NET&#58; Xác định tệp đính kèm nội tuyến và thông thường"
+"title": "Phân loại tệp đính kèm email với Aspose.Email .NET: Xác định tệp đính kèm nội tuyến và thông thường"
 "url": "/vi/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "PST dosyalarını yükleyerek ve MAPI özelliklerini özelleştirerek Aspose.Email for .NET kullanarak e-posta verilerini etkili bir şekilde nasıl yöneteceğinizi öğrenin. .NET uygulamalarınızı bugün geliştirin."
-"title": "Master E-posta Yönetimi&#58; PST Dosyalarını Yükleyin ve Aspose.Email .NET ile MAPI Özelliklerini Özelleştirin"
+"title": "Master E-posta Yönetimi: PST Dosyalarını Yükleyin ve Aspose.Email .NET ile MAPI Özelliklerini Özelleştirin"
 "url": "/tr/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---

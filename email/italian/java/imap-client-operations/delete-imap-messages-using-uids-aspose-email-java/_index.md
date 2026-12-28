@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire ed eliminare in modo efficiente i messaggi IMAP utilizzando gli UID con Aspose.Email per Java. Padroneggia la configurazione, i metodi chiave e i suggerimenti sulle prestazioni."
-"title": "Eliminare in modo efficiente i messaggi IMAP utilizzando gli UID con Aspose.Email per Java&#58; una guida completa"
+"title": "Eliminare in modo efficiente i messaggi IMAP utilizzando gli UID con Aspose.Email per Java: una guida completa"
 "url": "/it/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---

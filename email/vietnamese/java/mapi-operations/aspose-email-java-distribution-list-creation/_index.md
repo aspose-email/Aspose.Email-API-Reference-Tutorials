@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý danh sách phân phối bằng Aspose.Email for Java. Hợp lý hóa giao tiếp qua email với hướng dẫn từng bước này."
-"title": "Tạo danh sách phân phối với Aspose.Email cho Java&#58; Hướng dẫn hoạt động MAPI"
+"title": "Tạo danh sách phân phối với Aspose.Email cho Java: Hướng dẫn hoạt động MAPI"
 "url": "/vi/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---

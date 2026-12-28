@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar texto alternativo en correos electrónicos con Aspose.Email para .NET. Mejore la accesibilidad y la compatibilidad del correo electrónico entre varios clientes."
-"title": "Cómo configurar texto alternativo en correos electrónicos con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo configurar texto alternativo en correos electrónicos con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---

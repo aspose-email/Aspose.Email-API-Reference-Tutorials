@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Web Services(EWS) 서버에 효율적으로 연결하는 방법을 알아보세요. 이 자습서에서는 연결 설정, 메일 그룹 나열 및 삭제에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 EWS 관리 마스터하기&#58; 배포 목록 연결 및 관리"
+"title": "Aspose.Email for .NET을 사용하여 EWS 관리 마스터하기: 배포 목록 연결 및 관리"
 "url": "/ko/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

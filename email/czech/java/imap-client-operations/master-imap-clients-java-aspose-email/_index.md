@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak konfigurovat a používat klienty IMAP v Javě s Aspose.Email. Objevte podrobné pokyny pro efektivní nastavení a správu e-mailových protokolů."
-"title": "Zvládnutí IMAP klientů v Javě&#58; Komplexní průvodce používáním Aspose.Email"
+"title": "Zvládnutí IMAP klientů v Javě: Komplexní průvodce používáním Aspose.Email"
 "url": "/cs/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---

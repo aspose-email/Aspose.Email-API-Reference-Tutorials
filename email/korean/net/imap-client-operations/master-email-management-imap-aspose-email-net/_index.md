@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 서버에 연결하고 대소문자 구분 검색을 통해 이메일을 필터링하는 방법을 알아보세요. 이 단계별 가이드를 통해 이메일 관리 역량을 향상시켜 보세요."
-"title": "이메일 관리 마스터하기&#58; Aspose.Email for .NET을 사용하여 IMAP 이메일 연결 및 필터링"
+"title": "이메일 관리 마스터하기: Aspose.Email for .NET을 사용하여 IMAP 이메일 연결 및 필터링"
 "url": "/ko/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---

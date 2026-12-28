@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 EML 파일을 쉽게 로드하고 전송하는 방법을 알아보세요. 이메일 기능을 .NET 애플리케이션에 통합하는 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 EML 파일을 로드하고 보내는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 EML 파일을 로드하고 보내는 방법: 완벽한 가이드"
 "url": "/ko/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---

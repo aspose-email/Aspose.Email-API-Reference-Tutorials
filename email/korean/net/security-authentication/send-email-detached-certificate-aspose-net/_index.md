@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 분리된 인증서로 이메일을 전송하여 이메일 보안을 강화하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 분리된 인증서로 이메일을 보내는 방법&#58; 안전한 접근 방식"
+"title": "Aspose.Email for .NET을 사용하여 분리된 인증서로 이메일을 보내는 방법: 안전한 접근 방식"
 "url": "/ko/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---

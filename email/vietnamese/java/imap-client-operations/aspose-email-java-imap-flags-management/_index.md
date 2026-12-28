@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách quản lý hiệu quả các cờ email bằng Aspose.Email cho Java. Đặt và xóa cờ tin nhắn IMAP dễ dàng trong các ứng dụng Java của bạn."
-"title": "Làm chủ cờ IMAP với Aspose.Email Java&#58; Quản lý cờ email hiệu quả"
+"title": "Làm chủ cờ IMAP với Aspose.Email Java: Quản lý cờ email hiệu quả"
 "url": "/vi/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---

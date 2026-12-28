@@ -1,5 +1,5 @@
 ---
-title: "Mastering SMTP Automation&#58; Aspose.Email .NET for Efficient Email Queue Management"
+title: "Mastering SMTP Automation: Aspose.Email .NET for Efficient Email Queue Management"
 description: "Learn how to automate email sending using Aspose.Email .NET with efficient queue management and event handling. Master SMTP client operations today."
 date: "2025-05-30"
 weight: 1

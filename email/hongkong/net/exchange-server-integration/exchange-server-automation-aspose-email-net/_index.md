@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 自動化 Exchange 伺服器連線並擷取收件匣規則。按照本逐步指南，有效率地管理電子郵件。"
-"title": "使用 Aspose.Email for .NET 實現 Exchange Server 自動化&#58; 連線與擷取規則"
+"title": "使用 Aspose.Email for .NET 實現 Exchange Server 自動化: 連線與擷取規則"
 "url": "/zh-hant/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

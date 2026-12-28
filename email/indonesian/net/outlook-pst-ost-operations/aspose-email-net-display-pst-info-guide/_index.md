@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk menampilkan informasi terperinci tentang folder dalam file PST Outlook. Tingkatkan tugas pengelolaan email Anda dengan panduan yang mudah diikuti ini."
-"title": "Menampilkan Informasi File PST Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menampilkan Informasi File PST Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---

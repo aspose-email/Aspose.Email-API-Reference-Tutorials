@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη δημιουργία εργασιών στο Microsoft Exchange με το Aspose.Email για Java. Βελτιστοποιήστε τη ροή εργασίας σας και βελτιώστε την παραγωγικότητα."
-"title": "Δημιουργία εργασιών στο Microsoft Exchange χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Δημιουργία εργασιών στο Microsoft Exchange χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/"
 "weight": 1
 ---

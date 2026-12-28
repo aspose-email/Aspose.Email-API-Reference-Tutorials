@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengurai dan mengelola pesan Outlook menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara memuat email, mengekstrak properti, dan menangani lampiran secara efisien."
-"title": "Cara Memilah Pesan Outlook dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memilah Pesan Outlook dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-parsing-analysis/parse-outlook-messages-aspose-email-net/"
 "weight": 1
 ---

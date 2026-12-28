@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 사용자 지정 이메일 헤더를 설정하고 SMTP를 사용하여 이메일을 전송하는 방법을 알아보세요. 이메일 기능과 전달성을 향상시켜 보세요."
-"title": "Aspose.Email Java 마스터하기&#58; 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송"
+"title": "Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송"
 "url": "/ko/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---

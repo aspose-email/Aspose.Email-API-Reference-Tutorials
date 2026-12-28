@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u herinneringen kunt integreren in MAPI-taken met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "MAPI-taakherinneringen onder de knie krijgen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "MAPI-taakherinneringen onder de knie krijgen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---

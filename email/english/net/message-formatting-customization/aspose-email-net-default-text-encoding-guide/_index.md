@@ -1,5 +1,5 @@
 ---
-title: "Set Default Text Encoding in .NET Using Aspose.Email&#58; A Complete Guide"
+title: "Set Default Text Encoding in .NET Using Aspose.Email: A Complete Guide"
 description: "Learn how to ensure consistent text encoding for emails in .NET using Aspose.Email. This guide covers installation, configuration, and implementation."
 date: "2025-05-29"
 weight: 1

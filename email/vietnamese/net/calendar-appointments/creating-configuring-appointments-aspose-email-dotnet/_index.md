@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và cấu hình cuộc hẹn theo chương trình bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, tùy chọn cấu hình, ứng dụng thực tế và mẹo khắc phục sự cố."
-"title": "Tạo và cấu hình cuộc hẹn với Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và cấu hình cuộc hẹn với Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---

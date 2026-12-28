@@ -1,5 +1,5 @@
 ---
-title: "Implementing Appointment Reminders in .NET with Aspose.Email&#58; A Complete Guide"
+title: "Implementing Appointment Reminders in .NET with Aspose.Email: A Complete Guide"
 description: "Learn how to implement audio, display, email, and procedural appointment reminders in your .NET applications using Aspose.Email."
 date: "2025-05-30"
 weight: 1

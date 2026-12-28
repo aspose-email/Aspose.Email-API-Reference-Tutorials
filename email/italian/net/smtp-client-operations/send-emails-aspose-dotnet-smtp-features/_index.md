@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come inviare email a livello di codice utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione dell'ambiente, dei client SMTP e altro ancora."
-"title": "Come inviare email con Aspose.Email per .NET tramite SMTP&#58; una guida completa"
+"title": "Come inviare email con Aspose.Email per .NET tramite SMTP: una guida completa"
 "url": "/it/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---

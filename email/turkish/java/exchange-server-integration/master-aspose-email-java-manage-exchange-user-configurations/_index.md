@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Microsoft Exchange kullanıcı yapılandırmalarını Aspose.Email for Java ile yönetmeyi öğrenin. Etkili e-posta yönetimi için ayarları okumayı, oluşturmayı, güncellemeyi ve silmeyi basitleştirin."
-"title": "Aspose.Email Java&#58;da Ustalaşma Verimli E-posta Yönetimi için Exchange Kullanıcı Yapılandırmalarını Yönetme"
+"title": "Aspose.Email Java:da Ustalaşma Verimli E-posta Yönetimi için Exchange Kullanıcı Yapılandırmalarını Yönetme"
 "url": "/tr/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---

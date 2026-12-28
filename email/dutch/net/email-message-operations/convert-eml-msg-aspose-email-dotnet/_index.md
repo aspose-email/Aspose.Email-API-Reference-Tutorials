@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u EML-bestanden naar MSG-formaat converteert met Aspose.Email voor .NET. Deze stapsgewijze handleiding behandelt het efficiënt instellen, laden en opslaan van e-mails."
-"title": "Converteer EML eenvoudig naar MSG met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer EML eenvoudig naar MSG met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/email-message-operations/convert-eml-msg-aspose-email-dotnet/"
 "weight": 1
 ---

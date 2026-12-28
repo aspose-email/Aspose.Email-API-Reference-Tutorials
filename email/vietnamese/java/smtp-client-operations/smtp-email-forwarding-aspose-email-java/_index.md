@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách cấu hình máy khách SMTP với Aspose.Email cho Java và chuyển tiếp email hiệu quả. Lý tưởng cho các nhà phát triển trong các ứng dụng doanh nghiệp."
-"title": "Chuyển tiếp email SMTP bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển tiếp email SMTP bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/smtp-client-operations/smtp-email-forwarding-aspose-email-java/"
 "weight": 1
 ---

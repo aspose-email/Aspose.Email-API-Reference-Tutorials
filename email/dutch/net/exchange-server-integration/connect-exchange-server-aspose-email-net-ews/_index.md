@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u naadloos verbinding kunt maken met een Exchange-server en berichten van deze server kunt weergeven met Aspose.Email voor .NET EWS. Volg deze gedetailleerde handleiding voor efficiënt e-mailbeheer in uw .NET-toepassingen."
-"title": "Exchange Server integreren met Aspose.Email .NET EWS&#58; een stapsgewijze handleiding"
+"title": "Exchange Server integreren met Aspose.Email .NET EWS: een stapsgewijze handleiding"
 "url": "/nl/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---

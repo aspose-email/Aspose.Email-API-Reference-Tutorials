@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation&#58; Connect and Manage Exchange Lists Using Aspose.Email for .NET"
+title: "Master Email Automation: Connect and Manage Exchange Lists Using Aspose.Email for .NET"
 description: "Learn how to automate email operations with Aspose.Email for .NET. Master connecting to EWS, expanding distribution lists, and managing emails efficiently."
 date: "2025-05-30"
 weight: 1

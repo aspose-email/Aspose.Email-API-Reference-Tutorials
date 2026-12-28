@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να διαχειρίζεστε αποτελεσματικά την ανάκτηση email στις εφαρμογές .NET χρησιμοποιώντας τη βιβλιοθήκη Aspose.Email και το πρωτόκολλο POP3. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη διαμόρφωση και τις πρακτικές περιπτώσεις χρήσης."
-"title": "Ανάκτηση κύριου email χρησιμοποιώντας Aspose.Email .NET & POP3&#58; Οδηγός για προγραμματιστές"
+"title": "Ανάκτηση κύριου email χρησιμοποιώντας Aspose.Email .NET & POP3: Οδηγός για προγραμματιστές"
 "url": "/el/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---

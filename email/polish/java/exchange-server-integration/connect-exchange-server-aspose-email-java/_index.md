@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zintegrować swoje aplikacje Java z serwerem Exchange firmy Microsoft przy użyciu Aspose.Email for Java. Ten przewodnik obejmuje konfigurację, połączenie, uwierzytelnianie i optymalizację wydajności."
-"title": "Łączenie się z serwerem Exchange przy użyciu Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Łączenie się z serwerem Exchange przy użyciu Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/exchange-server-integration/connect-exchange-server-aspose-email-java/"
 "weight": 1
 ---

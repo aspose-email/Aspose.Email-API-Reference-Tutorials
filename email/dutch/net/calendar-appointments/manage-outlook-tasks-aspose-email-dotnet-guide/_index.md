@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Outlook-taken efficiënt kunt beheren met Aspose.Email voor .NET. Deze uitgebreide handleiding behandelt het maken, configureren en beheren van MAPI-taken in .NET-toepassingen."
-"title": "Beheers Outlook-taakbeheer met Aspose.Email voor .NET&#58; uw complete gids"
+"title": "Beheers Outlook-taakbeheer met Aspose.Email voor .NET: uw complete gids"
 "url": "/nl/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---

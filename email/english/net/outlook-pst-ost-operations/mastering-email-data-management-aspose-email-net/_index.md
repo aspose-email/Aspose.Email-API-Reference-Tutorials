@@ -1,5 +1,5 @@
 ---
-title: "Efficient Email Data Management&#58; Loading and Extracting OLM Files with Aspose.Email .NET"
+title: "Efficient Email Data Management: Loading and Extracting OLM Files with Aspose.Email .NET"
 description: "Learn how to manage email data efficiently using Aspose.Email .NET. This guide covers loading, extracting, and reading subfolders in OLM files."
 date: "2025-05-30"
 weight: 1

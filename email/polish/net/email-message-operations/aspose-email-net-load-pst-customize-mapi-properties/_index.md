@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać danymi e-mail za pomocą Aspose.Email dla .NET, ładując pliki PST i dostosowując właściwości MAPI. Ulepsz swoje aplikacje .NET już dziś."
-"title": "Zarządzanie pocztą elektroniczną&#58; ładowanie plików PST i dostosowywanie właściwości MAPI za pomocą Aspose.Email .NET"
+"title": "Zarządzanie pocztą elektroniczną: ładowanie plików PST i dostosowywanie właściwości MAPI za pomocą Aspose.Email .NET"
 "url": "/pl/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---

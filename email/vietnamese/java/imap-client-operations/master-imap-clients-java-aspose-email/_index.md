@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách cấu hình và sử dụng máy khách IMAP trong Java với Aspose.Email. Khám phá hướng dẫn từng bước để thiết lập và quản lý giao thức email hiệu quả."
-"title": "Làm chủ IMAP Client trong Java&#58; Hướng dẫn toàn diện sử dụng Aspose.Email"
+"title": "Làm chủ IMAP Client trong Java: Hướng dẫn toàn diện sử dụng Aspose.Email"
 "url": "/vi/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---

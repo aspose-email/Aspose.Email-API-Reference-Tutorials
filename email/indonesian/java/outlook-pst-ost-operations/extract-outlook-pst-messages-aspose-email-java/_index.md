@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengekstrak pesan dari file PST Outlook secara efisien menggunakan Aspose.Email untuk Java. Panduan ini mencakup pengaturan, contoh kode, dan aplikasi praktis."
-"title": "Cara Mengekstrak Pesan PST Outlook Menggunakan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengekstrak Pesan PST Outlook Menggunakan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/"
 "weight": 1
 ---

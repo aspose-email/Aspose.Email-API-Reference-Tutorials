@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java용 Aspose.Email 라이브러리를 사용하여 이메일을 관리하는 방법을 알아보세요. 이 가이드에서는 POP3 클라이언트 설정, 메시지 가져오기, 그리고 이러한 기능을 애플리케이션에 통합하는 방법을 다룹니다."
-"title": "Aspose.Email을 활용한 Java 기반 POP3 이메일 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 활용한 Java 기반 POP3 이메일 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/pop3-client-operations/aspose-email-java-pop3-email-management/"
 "weight": 1
 ---

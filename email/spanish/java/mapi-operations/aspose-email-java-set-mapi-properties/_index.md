@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar eficientemente varias propiedades en mensajes MAPI con Aspose.Email para Java. Esta guía explica la configuración de tipos float, double, long y otros."
-"title": "Configurar varias propiedades MAPI en Java con Aspose.Email&#58; una guía completa"
+"title": "Configurar varias propiedades MAPI en Java con Aspose.Email: una guía completa"
 "url": "/es/java/mapi-operations/aspose-email-java-set-mapi-properties/"
 "weight": 1
 ---

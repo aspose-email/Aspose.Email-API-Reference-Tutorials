@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Aspose.Email for Java के साथ IMAP4 ID एक्सटेंशन और विस्तारित सूची कमांड समर्थन का लाभ कैसे उठाया जाए। अपने Java अनुप्रयोगों में ईमेल प्रबंधन को सरल बनाएँ।"
-"title": "Aspose.Email for Java में IMAP4 ID और विस्तारित सूची सुविधाओं में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java में IMAP4 ID और विस्तारित सूची सुविधाओं में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for .NET 建立和設定電子郵件。本指南涵蓋設定電子郵件、設定屬性以及以多種格式儲存電子郵件。"
-"title": "Aspose.Email for .NET&#58; 如何有效率地建立和設定電子郵件"
+"title": "Aspose.Email for .NET: 如何有效率地建立和設定電子郵件"
 "url": "/zh-hant/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

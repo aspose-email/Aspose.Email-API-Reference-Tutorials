@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan pembuatan email dan menyimpan draf secara efisien dengan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, pembuatan email, mengubahnya menjadi draf, dan pemecahan masalah."
-"title": "Membuat & Menyimpan Draf Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat & Menyimpan Draf Email Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---

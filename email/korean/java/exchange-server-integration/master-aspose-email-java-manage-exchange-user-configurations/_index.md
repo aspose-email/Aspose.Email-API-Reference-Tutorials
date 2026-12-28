@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange 사용자 구성을 관리하는 방법을 알아보세요. 효과적인 이메일 관리를 위해 설정 읽기, 생성, 업데이트 및 삭제를 간소화합니다."
-"title": "Aspose.Email Java 마스터링&#58; 효율적인 이메일 관리를 위한 Exchange 사용자 구성 관리"
+"title": "Aspose.Email Java 마스터링: 효율적인 이메일 관리를 위한 Exchange 사용자 구성 관리"
 "url": "/ko/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---

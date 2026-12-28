@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để lưu email từ Microsoft Exchange Server dưới dạng tệp MSG. Hướng dẫn này bao gồm thiết lập, liệt kê tin nhắn và lưu với các ví dụ thực tế."
-"title": "Cách lưu email Exchange dưới dạng MSG bằng Aspose.Email .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách lưu email Exchange dưới dạng MSG bằng Aspose.Email .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---

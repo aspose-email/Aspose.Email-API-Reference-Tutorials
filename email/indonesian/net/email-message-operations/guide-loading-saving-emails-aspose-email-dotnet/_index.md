@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memuat file EML dan menyimpannya sebagai MSG menggunakan Aspose.Email untuk .NET sambil mempertahankan stempel waktu asli. Tingkatkan keterampilan manajemen email Anda hari ini."
-"title": "Penanganan Email Utama&#58; Memuat dan Menyimpan Email dengan Aspose.Email .NET"
+"title": "Penanganan Email Utama: Memuat dan Menyimpan Email dengan Aspose.Email .NET"
 "url": "/id/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menandatangani email menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pemuatan sertifikat X.509, pembuatan, dan penandatanganan objek MailMessage secara digital dalam C#. Tingkatkan keamanan email hari ini."
-"title": "Cara Menandatangani Email dengan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menandatangani Email dengan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---

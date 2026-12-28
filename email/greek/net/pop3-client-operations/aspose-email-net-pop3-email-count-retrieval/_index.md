@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να ανακτάτε αποτελεσματικά τον αριθμό των email χρησιμοποιώντας το Aspose.Email για .NET και το πρωτόκολλο POP3. Αυτοματοποιήστε τις ροές εργασίας και βελτιστοποιήστε τη διαχείριση του email σας."
-"title": "Ανάκτηση αριθμού email με το Aspose.Email .NET χρησιμοποιώντας POP3&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Ανάκτηση αριθμού email με το Aspose.Email .NET χρησιμοποιώντας POP3: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---

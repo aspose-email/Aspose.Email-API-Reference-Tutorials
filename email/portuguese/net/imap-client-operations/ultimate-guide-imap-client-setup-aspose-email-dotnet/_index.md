@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar e gerenciar clientes IMAP usando o Aspose.Email para .NET. Este guia aborda como conectar, anexar mensagens e listar e-mails com suporte para paginação."
-"title": "Guia definitivo&#58; como configurar um cliente IMAP com Aspose.Email para .NET"
+"title": "Guia definitivo: como configurar um cliente IMAP com Aspose.Email para .NET"
 "url": "/pt/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

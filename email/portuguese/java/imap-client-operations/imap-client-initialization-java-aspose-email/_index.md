@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a inicializar e configurar com eficiência um cliente IMAP usando o Aspose.Email para Java. Descubra técnicas de paginação para um processamento de e-mail otimizado."
-"title": "Inicialização de cliente IMAP em Java com Aspose.Email&#58; um guia completo"
+"title": "Inicialização de cliente IMAP em Java com Aspose.Email: um guia completo"
 "url": "/pt/java/imap-client-operations/imap-client-initialization-java-aspose-email/"
 "weight": 1
 ---

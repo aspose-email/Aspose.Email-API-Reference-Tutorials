@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động gửi email bằng Aspose.Email .NET, bao gồm xử lý sự kiện và tích hợp các tính năng của máy khách EWS."
-"title": "Cách gửi email bằng Aspose.Email .NET&#58; Hướng dẫn đầy đủ về hoạt động của máy khách SMTP"
+"title": "Cách gửi email bằng Aspose.Email .NET: Hướng dẫn đầy đủ về hoạt động của máy khách SMTP"
 "url": "/vi/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---

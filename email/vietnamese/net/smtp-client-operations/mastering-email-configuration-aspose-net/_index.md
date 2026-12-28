@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sắp xếp hợp lý việc xử lý email trong các ứng dụng .NET của bạn bằng Aspose.Email. Hướng dẫn này bao gồm việc tạo, cấu hình và tối ưu hóa email một cách dễ dàng."
-"title": "Làm chủ Aspose.Email cho .NET&#58; Cấu hình Thuộc tính Email một cách Dễ dàng"
+"title": "Làm chủ Aspose.Email cho .NET: Cấu hình Thuộc tính Email một cách Dễ dàng"
 "url": "/vi/net/smtp-client-operations/mastering-email-configuration-aspose-net/"
 "weight": 1
 ---

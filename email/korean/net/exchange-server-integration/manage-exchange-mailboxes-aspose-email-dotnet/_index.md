@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange 사서함을 연결하고 관리하는 방법을 알아보세요. 단계별 가이드를 통해 이메일 자동화를 간소화하세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 사서함을 관리하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 사서함을 관리하는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---

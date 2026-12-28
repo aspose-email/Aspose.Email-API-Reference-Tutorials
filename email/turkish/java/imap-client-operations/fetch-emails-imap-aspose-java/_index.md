@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir IMAP sunucusundan e-postaları programlı olarak nasıl alacağınızı öğrenin. Bu adım adım kılavuz kurulum, bağlantı ve e-posta alma tekniklerini kapsar."
-"title": "Aspose.Email for Java Kullanarak IMAP Sunucusundan E-postaları Alma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for Java Kullanarak IMAP Sunucusundan E-postaları Alma: Adım Adım Kılavuz"
 "url": "/tr/java/imap-client-operations/fetch-emails-imap-aspose-java/"
 "weight": 1
 ---

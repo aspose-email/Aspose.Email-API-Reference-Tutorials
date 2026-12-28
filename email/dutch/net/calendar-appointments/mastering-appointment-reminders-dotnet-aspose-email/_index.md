@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u audio-, weergave-, e-mail- en procedurele afspraakherinneringen in uw .NET-toepassingen implementeert met behulp van Aspose.Email."
-"title": "Implementatie van afspraakherinneringen in .NET met Aspose.Email&#58; een complete handleiding"
+"title": "Implementatie van afspraakherinneringen in .NET met Aspose.Email: een complete handleiding"
 "url": "/nl/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

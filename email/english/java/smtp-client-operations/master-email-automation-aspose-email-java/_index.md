@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation&#58; Create and Manage Exchange Inbox Rules with Aspose.Email for Java"
+title: "Master Email Automation: Create and Manage Exchange Inbox Rules with Aspose.Email for Java"
 description: "Learn how to automate email management by creating and updating Exchange inbox rules using Aspose.Email for Java. Enhance productivity in your digital workflow."
 date: "2025-05-29"
 weight: 1

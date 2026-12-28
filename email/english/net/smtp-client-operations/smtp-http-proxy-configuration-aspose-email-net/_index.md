@@ -1,5 +1,5 @@
 ---
-title: "How to Set Up an HTTP Proxy for SMTP in .NET using Aspose.Email&#58; A Step-by-Step Guide"
+title: "How to Set Up an HTTP Proxy for SMTP in .NET using Aspose.Email: A Step-by-Step Guide"
 description: "Learn how to configure an HTTP proxy with Aspose.Email for .NET applications to ensure seamless email communication across restrictive networks."
 date: "2025-05-30"
 weight: 1

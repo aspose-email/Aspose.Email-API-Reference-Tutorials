@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak používat Aspose.Email s rozhraním SAAJ API v Javě k efektivní správě zpráv Exchange. Bezproblémové propojení, zobrazení a automatizace zpracování e-mailů."
-"title": "Správa zpráv Exchange pomocí Aspose.Email v Javě&#58; Komplexní průvodce integrací SAAJ API"
+"title": "Správa zpráv Exchange pomocí Aspose.Email v Javě: Komplexní průvodce integrací SAAJ API"
 "url": "/cs/java/exchange-server-integration/aspose-email-java-saaj-api-exchange-messages/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare le attività ricorrenti mensili nelle tue applicazioni .NET utilizzando Aspose.Email. Questa guida fornisce istruzioni dettagliate e best practice."
-"title": "Padroneggia le attività ricorrenti mensili utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggia le attività ricorrenti mensili utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Email για .NET για την ασφαλή ανάκτηση email μέσω IMAP. Αυτός ο οδηγός βήμα προς βήμα καλύπτει την εγκατάσταση, την αρχικοποίηση και την ανάκτηση μηνυμάτων."
-"title": "Ανάκτηση email IMAP με Aspose.Email .NET™&#58; Ένας πλήρης οδηγός"
+"title": "Ανάκτηση email IMAP με Aspose.Email .NET™: Ένας πλήρης οδηγός"
 "url": "/el/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---

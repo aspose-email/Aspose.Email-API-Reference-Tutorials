@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan állíthat be egy IMAP-klienst az Aspose.Email for .NET használatával az olvasatlan e-mailek hatékony kezeléséhez ebből az átfogó útmutatóból."
-"title": "Aspose.Email .NET mesterprogram&#58; Hatékonyan lekérheti az olvasatlan e-maileket IMAP-on keresztül"
+"title": "Aspose.Email .NET mesterprogram: Hatékonyan lekérheti az olvasatlan e-maileket IMAP-on keresztül"
 "url": "/hu/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

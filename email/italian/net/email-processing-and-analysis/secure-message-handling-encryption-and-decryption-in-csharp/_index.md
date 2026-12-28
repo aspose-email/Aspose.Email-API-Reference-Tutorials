@@ -1,8 +1,8 @@
 ---
 "description": "Scopri come implementare la gestione sicura dei messaggi con crittografia e decrittografia in C# utilizzando Aspose.Email per .NET. Proteggi efficacemente i dati sensibili."
-"linktitle": "Gestione sicura dei messaggi&#58; crittografia e decrittografia in C#"
+"linktitle": "Gestione sicura dei messaggi: crittografia e decrittografia in C#"
 "second_title": "API di elaborazione e-mail Aspose.Email .NET"
-"title": "Gestione sicura dei messaggi&#58; crittografia e decrittografia in C#"
+"title": "Gestione sicura dei messaggi: crittografia e decrittografia in C#"
 "url": "/it/net/email-processing-and-analysis/secure-message-handling-encryption-and-decryption-in-csharp/"
 "weight": 16
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно настроить и использовать клиент IMAP в .NET с помощью Aspose.Email. Это руководство охватывает инициализацию, извлечение сообщений и сохранение писем в виде файлов EML."
-"title": "Освоение операций клиента IMAP в .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Освоение операций клиента IMAP в .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/imap-client-operations/mastering-imap-client-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके प्रोग्रामेटिक रूप से वैयक्तिकृत बल्क ईमेल बनाना और भेजना सीखें। HTML और SMTP एकीकरण के साथ अपने ईमेल अभियानों को कारगर बनाएँ।"
-"title": ".NET&#58; HTML और SMTP एकीकरण के लिए Aspose.Email के साथ थोक ईमेल निर्माण और भेजना सीखें"
+"title": ".NET: HTML और SMTP एकीकरण के लिए Aspose.Email के साथ थोक ईमेल निर्माण और भेजना सीखें"
 "url": "/hi/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---

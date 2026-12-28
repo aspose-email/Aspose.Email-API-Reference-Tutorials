@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "使用 Aspose.Email 增強您的 .NET 應用程式。學習如何設定 HTML 正文、將電子郵件轉換為 MHTML 以及輕鬆管理電子郵件屬性。"
-"title": "Aspose.Email for .NET&#58; 掌握 HTML、MHTML 和電子郵件屬性操作"
+"title": "Aspose.Email for .NET: 掌握 HTML、MHTML 和電子郵件屬性操作"
 "url": "/zh-hant/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

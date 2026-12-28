@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar consultas de correo electrónico POP3 asíncronas con Aspose.Email para .NET. Esta guía abarca la configuración y las prácticas recomendadas para mejorar el rendimiento de sus aplicaciones de correo electrónico."
-"title": "Consultas de correo electrónico POP3 asíncronas con Aspose.Email para .NET&#58; una guía completa"
+"title": "Consultas de correo electrónico POP3 asíncronas con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/pop3-client-operations/asynchronous-pop3-email-queries-aspose-email-net/"
 "weight": 1
 ---

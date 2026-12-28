@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải xuống tin nhắn theo chương trình từ thư mục công khai của Microsoft Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm xác thực, liệt kê và tải xuống email hiệu quả."
-"title": "Cách tải xuống tin nhắn từ thư mục công khai Exchange bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tải xuống tin nhắn từ thư mục công khai Exchange bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/download-messages-exchange-public-folders-aspose-email/"
 "weight": 1
 ---

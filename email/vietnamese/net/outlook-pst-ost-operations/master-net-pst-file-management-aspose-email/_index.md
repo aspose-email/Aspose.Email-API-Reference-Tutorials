@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, quản lý và tìm kiếm tệp PST hiệu quả bằng Aspose.Email cho .NET. Tự động hóa quy trình làm việc email của bạn một cách liền mạch."
-"title": "Làm chủ quản lý tệp .NET PST với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý tệp .NET PST với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---

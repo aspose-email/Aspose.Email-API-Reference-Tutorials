@@ -1,5 +1,5 @@
 ---
-title: "Display Outlook PST File Information Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Display Outlook PST File Information Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to use Aspose.Email for .NET to display detailed information about folders within an Outlook PST file. Enhance your email management tasks with this easy-to-follow guide."
 date: "2025-05-30"
 weight: 1

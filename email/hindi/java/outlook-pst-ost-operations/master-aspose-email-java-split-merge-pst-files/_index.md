@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Aspose.Email for Java का उपयोग करके बड़ी Outlook PST फ़ाइलों को कुशलतापूर्वक कैसे विभाजित करें और एकाधिक फ़ाइलों को कैसे मर्ज करें, जिससे आपकी ईमेल प्रबंधन प्रक्रिया में वृद्धि हो।"
-"title": "आउटलुक प्रबंधन के लिए Aspose.Email Java&#58; विभाजित और मर्ज PST फ़ाइलें मास्टरिंग"
+"title": "आउटलुक प्रबंधन के लिए Aspose.Email Java: विभाजित और मर्ज PST फ़ाइलें मास्टरिंग"
 "url": "/hi/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---

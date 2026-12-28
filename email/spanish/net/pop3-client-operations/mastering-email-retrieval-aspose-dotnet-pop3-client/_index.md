@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente la recuperación de correo electrónico en sus aplicaciones .NET mediante la biblioteca Aspose.Email y el protocolo POP3. Esta guía abarca la configuración y casos prácticos."
-"title": "Recuperación de correo electrónico avanzada con Aspose.Email .NET y POP3&#58; Guía para desarrolladores"
+"title": "Recuperación de correo electrónico avanzada con Aspose.Email .NET y POP3: Guía para desarrolladores"
 "url": "/es/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---

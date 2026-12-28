@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengimplementasikan koneksi email Java POP3 menggunakan Aspose.Email. Panduan ini mencakup pengaturan klien, koneksi ke server, dan pengambilan header email secara efisien."
-"title": "Koneksi Email Java POP3 dengan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Koneksi Email Java POP3 dengan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---

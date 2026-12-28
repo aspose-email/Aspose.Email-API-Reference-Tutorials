@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan tölthet be és kinyerhet hatékonyan e-maileket, beleértve a naptárelemeket is, az Outlook PST fájlokból az Aspose.Email for .NET használatával."
-"title": "Az Aspose.Email .NET elsajátítása&#58; E-mailek betöltése és kinyerése PST fájlokból"
+"title": "Az Aspose.Email .NET elsajátítása: E-mailek betöltése és kinyerése PST fájlokból"
 "url": "/hu/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---

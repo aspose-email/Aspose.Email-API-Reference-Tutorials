@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно извлекать именованные свойства MAPI из писем и вложений с помощью Aspose.Email для Java. Это пошаговое руководство охватывает настройку, примеры кода и практические приложения."
-"title": "Прочитайте именованные свойства MAPI в Java с помощью Aspose.Email&#58; Полное руководство"
+"title": "Прочитайте именованные свойства MAPI в Java с помощью Aspose.Email: Полное руководство"
 "url": "/ru/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

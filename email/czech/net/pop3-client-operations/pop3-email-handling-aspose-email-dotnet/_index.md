@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak se připojovat a spravovat e-maily pomocí knihovny Aspose.Email v .NET. Tato příručka pokrývá všechny aspekty práce s e-maily pomocí protokolu POP3, od nastavení až po praktické aplikace."
-"title": "Zvládnutí práce s e-maily POP3 pomocí Aspose.Email pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí práce s e-maily POP3 pomocí Aspose.Email pro .NET: Komplexní průvodce"
 "url": "/cs/net/pop3-client-operations/pop3-email-handling-aspose-email-dotnet/"
 "weight": 1
 ---

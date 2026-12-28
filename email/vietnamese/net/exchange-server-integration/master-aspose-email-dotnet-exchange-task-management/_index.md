@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Quản lý hiệu quả các tác vụ trên Microsoft Exchange Server bằng Aspose.Email cho .NET. Học cách kết nối, liệt kê, phân tích và xóa tác vụ một cách dễ dàng."
-"title": "Master Aspose.Email .NET for Exchange Task Management&#58; Tích hợp liền mạch & Hoạt động"
+"title": "Master Aspose.Email .NET for Exchange Task Management: Tích hợp liền mạch & Hoạt động"
 "url": "/vi/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

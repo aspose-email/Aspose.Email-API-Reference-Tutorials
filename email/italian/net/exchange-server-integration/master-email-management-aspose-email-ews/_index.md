@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire in modo efficiente le liste di distribuzione email utilizzando Aspose.Email ed EWS in .NET. Inizia con la nostra guida passo passo."
-"title": "Gestione della posta elettronica avanzata&#58; connessione ai servizi Web di Exchange con Aspose.Email per .NET"
+"title": "Gestione della posta elettronica avanzata: connessione ai servizi Web di Exchange con Aspose.Email per .NET"
 "url": "/it/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

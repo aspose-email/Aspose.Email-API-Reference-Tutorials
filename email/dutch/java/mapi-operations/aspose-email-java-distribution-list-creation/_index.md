@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u distributielijsten kunt maken en beheren met Aspose.Email voor Java. Stroomlijn e-mailcommunicatie met deze stapsgewijze handleiding."
-"title": "Een distributielijst maken met Aspose.Email voor Java&#58; MAPI-bewerkingshandleiding"
+"title": "Een distributielijst maken met Aspose.Email voor Java: MAPI-bewerkingshandleiding"
 "url": "/nl/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---

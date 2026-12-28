@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 配置和优化具有多连接功能的 SMTP 客户端，从而提高电子邮件发送效率。"
-"title": "Aspose.Email for .NET&#58; 多连接 SMTP 客户端设置指南"
+"title": "Aspose.Email for .NET: 多连接 SMTP 客户端设置指南"
 "url": "/zh/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---

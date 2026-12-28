@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να στέλνετε email μέσω του διακομιστή Exchange της Microsoft χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, παραδείγματα κώδικα και πρακτικές εφαρμογές."
-"title": "Αποστολή email μέσω Exchange Server χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Αποστολή email μέσω Exchange Server χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---

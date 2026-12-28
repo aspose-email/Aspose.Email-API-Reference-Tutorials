@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange에서 개인 메일 그룹을 만드는 방법을 알아보세요. 이 포괄적인 튜토리얼을 통해 이메일 관리를 간소화하세요."
-"title": "Aspose.Email for .NET을 사용하여 개인 배포 목록 만들기&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 개인 배포 목록 만들기: 단계별 가이드"
 "url": "/ko/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

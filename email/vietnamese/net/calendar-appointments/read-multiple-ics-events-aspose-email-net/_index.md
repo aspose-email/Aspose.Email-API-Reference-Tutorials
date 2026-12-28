@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách đọc hiệu quả nhiều sự kiện lịch từ tệp ICS bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và hiệu suất."
-"title": "Cách đọc nhiều sự kiện từ tệp ICS bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách đọc nhiều sự kiện từ tệp ICS bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/read-multiple-ics-events-aspose-email-net/"
 "weight": 1
 ---

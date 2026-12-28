@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come utilizzare Aspose.Email per Java per stabilire connessioni IMAP sicure ed eseguire il backup delle tue cartelle email. Guida completa per sviluppatori."
-"title": "Come eseguire il backup delle email IMAP con Aspose.Email per Java&#58; una guida passo passo"
+"title": "Come eseguire il backup delle email IMAP con Aspose.Email per Java: una guida passo passo"
 "url": "/it/java/imap-client-operations/imap-backup-aspose-email-java-guide/"
 "weight": 1
 ---

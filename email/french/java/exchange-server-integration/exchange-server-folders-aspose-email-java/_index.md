@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer les dossiers sur un serveur Exchange avec Aspose.Email pour Java. Connectez-vous via EWS, répertoriez les sous-dossiers et gérez efficacement les types de dossiers."
-"title": "Gérer les dossiers Exchange Server à l'aide d'Aspose.Email pour Java &#58; un guide complet"
+"title": "Gérer les dossiers Exchange Server à l'aide d'Aspose.Email pour Java: un guide complet"
 "url": "/fr/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

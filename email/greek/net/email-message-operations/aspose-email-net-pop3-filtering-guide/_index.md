@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη διαχείριση email με το Aspose.Email για .NET, συνδέοντας σε διακομιστές POP3 και φιλτράροντας αποτελεσματικά τα email."
-"title": "Εξοικείωση με τη διαχείριση email&#58; Σύνδεση και φιλτράρισμα email χρησιμοποιώντας το Aspose.Email για .NET"
+"title": "Εξοικείωση με τη διαχείριση email: Σύνδεση και φιλτράρισμα email χρησιμοποιώντας το Aspose.Email για .NET"
 "url": "/el/net/email-message-operations/aspose-email-net-pop3-filtering-guide/"
 "weight": 1
 ---

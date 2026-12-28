@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wyświetlać i zarządzać wiadomościami na serwerze Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik zawiera instrukcje krok po kroku dotyczące bezproblemowej integracji."
-"title": "Jak wyświetlić listę wiadomości serwera Exchange przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wyświetlić listę wiadomości serwera Exchange przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---

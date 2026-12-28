@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการทำซ้ำข้อความ MAPI ใน Java อย่างมีประสิทธิภาพโดยใช้ Aspose.Email คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันจริงสำหรับการจัดการอีเมลอัตโนมัติ"
-"title": "การวนซ้ำข้อความ Java MAPI ด้วย Aspose.Email&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "การวนซ้ำข้อความ Java MAPI ด้วย Aspose.Email: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Setting Up .NET SMTP Client with Aspose.Email for Email Sending&#58; A Comprehensive Guide"
+title: "Setting Up .NET SMTP Client with Aspose.Email for Email Sending: A Comprehensive Guide"
 description: "Learn how to set up and configure a .NET SMTP client using Aspose.Email. This guide covers initialization, security settings, sending emails, and troubleshooting."
 date: "2025-05-30"
 weight: 1

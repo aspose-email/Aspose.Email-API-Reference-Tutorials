@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectarse a un servidor IMAP, crear consultas de correo electrónico complejas y administrar correos electrónicos de manera eficiente utilizando Aspose.Email para .NET en esta guía paso a paso."
-"title": "Domine las conexiones y consultas IMAP con Aspose.Email para .NET&#58; una guía completa"
+"title": "Domine las conexiones y consultas IMAP con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---

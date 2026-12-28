@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak sprawnie obsługiwać pliki EML w .NET za pomocą Aspose.Email. Ten przewodnik obejmuje ładowanie, zapisywanie i śledzenie postępów w celu płynnego zarządzania danymi e-mail."
-"title": "Opanuj obsługę plików EML w .NET przy użyciu Aspose.Email&#58; Przewodnik krok po kroku"
+"title": "Opanuj obsługę plików EML w .NET przy użyciu Aspose.Email: Przewodnik krok po kroku"
 "url": "/pl/net/email-message-operations/master-eml-handling-net-aspose-email-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Exchange Email Management with Aspose.Email .NET&#58; A Complete Guide"
+title: "Mastering Exchange Email Management with Aspose.Email .NET: A Complete Guide"
 description: "Learn how to streamline email operations in Microsoft Exchange using Aspose.Email for .NET. This guide covers initialization, message loading, and sending emails."
 date: "2025-05-30"
 weight: 1

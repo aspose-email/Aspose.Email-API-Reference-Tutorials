@@ -1,5 +1,5 @@
 ---
-title: "How to Connect and Append Emails Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Connect and Append Emails Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to seamlessly connect and append emails using Aspose.Email for .NET. This guide covers connecting to IMAP servers, creating email messages, and practical applications."
 date: "2025-05-30"
 weight: 1

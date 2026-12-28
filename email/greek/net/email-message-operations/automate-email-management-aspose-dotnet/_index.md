@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη διαχείριση email χρησιμοποιώντας το Aspose.Email για .NET. Αυτός ο οδηγός καλύπτει την αρχικοποίηση ενός προγράμματος-πελάτη Exchange, την ανάκτηση πληροφοριών γραμματοκιβωτίου, το φιλτράρισμα email και την απρόσκοπτη μετακίνηση μηνυμάτων."
-"title": "Αυτοματοποιήστε τη διαχείριση email σε .NET με το Aspose.Email&#58; Ένας ολοκληρωμένος οδηγός για την ενσωμάτωση του Exchange Server"
+"title": "Αυτοματοποιήστε τη διαχείριση email σε .NET με το Aspose.Email: Ένας ολοκληρωμένος οδηγός για την ενσωμάτωση του Exchange Server"
 "url": "/el/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---

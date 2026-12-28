@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u met Aspose.Email een veilige IMAP-client in Java instelt, waarbij u TLS-codering en een modus voor meerdere verbindingen implementeert voor verbeterde beveiliging en prestaties."
-"title": "Veilige IMAP-clientinstallatie in Java met Aspose.E-mail&#58; TLS en handleiding voor meerdere verbindingen"
+"title": "Veilige IMAP-clientinstallatie in Java met Aspose.E-mail: TLS en handleiding voor meerdere verbindingen"
 "url": "/nl/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---

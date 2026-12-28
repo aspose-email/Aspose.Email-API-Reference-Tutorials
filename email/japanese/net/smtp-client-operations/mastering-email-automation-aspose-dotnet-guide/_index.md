@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用して電子メール通信を自動化する方法を学びましょう。このガイドでは、配信通知の設定と安全なSMTPクライアント操作について説明します。"
-"title": "Aspose.Email for .NET でメール自動化をマスターする&#58; 配信通知付きのメール送信"
+"title": "Aspose.Email for .NET でメール自動化をマスターする: 配信通知付きのメール送信"
 "url": "/ja/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---

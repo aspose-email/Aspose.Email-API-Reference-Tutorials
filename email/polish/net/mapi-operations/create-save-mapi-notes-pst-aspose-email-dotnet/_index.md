@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać cyfrowymi notatkami, tworząc je i zapisując w pliku PST przy użyciu języka C# z Aspose.Email. Postępuj zgodnie z tym samouczkiem krok po kroku."
-"title": "Tworzenie i zapisywanie notatek MAPI w plikach PST przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i zapisywanie notatek MAPI w plikach PST przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "C#에서 Aspose.Email for .NET을 사용하여 Outlook MSG 파일에서 첨부 파일을 효율적으로 추출하고 저장하는 방법을 알아보세요. 원활한 통합을 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 Outlook MSG 파일에서 첨부 파일을 추출하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook MSG 파일에서 첨부 파일을 추출하는 방법: 종합 가이드"
 "url": "/ko/net/attachments-handling/extract-attachments-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

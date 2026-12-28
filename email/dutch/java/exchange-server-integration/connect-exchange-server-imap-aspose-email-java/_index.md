@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding kunt maken met een Exchange-server via IMAP met Aspose.Email voor Java. Deze handleiding behandelt de installatie, implementatie en prestatie-optimalisatie van e-mailbeheer."
-"title": "Exchange Server verbinden met IMAP met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Exchange Server verbinden met IMAP met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---

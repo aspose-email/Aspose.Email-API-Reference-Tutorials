@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment implémenter des licences mesurées et charger des e-mails avec Aspose.Email pour .NET. Suivez ce guide étape par étape pour gérer efficacement les fonctionnalités de messagerie."
-"title": "Implémenter des licences mesurées dans Aspose.Email pour .NET &#58; un guide complet"
+"title": "Implémenter des licences mesurées dans Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

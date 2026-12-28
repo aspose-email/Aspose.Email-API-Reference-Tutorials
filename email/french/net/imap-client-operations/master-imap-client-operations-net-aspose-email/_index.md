@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer efficacement vos e-mails avec Aspose.Email pour .NET. Ce guide explique comment connecter, supprimer et renommer des dossiers IMAP en toute sécurité."
-"title": "Maîtrisez les opérations client IMAP dans .NET avec Aspose.Email &#58; connectez, supprimez et renommez les dossiers"
+"title": "Maîtrisez les opérations client IMAP dans .NET avec Aspose.Email: connectez, supprimez et renommez les dossiers"
 "url": "/fr/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

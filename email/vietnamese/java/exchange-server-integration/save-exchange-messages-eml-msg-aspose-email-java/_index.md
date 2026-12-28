@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách lưu tin nhắn Exchange dưới dạng EML hoặc MSG bằng Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách lưu tin nhắn trao đổi dưới dạng EML/MSG bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách lưu tin nhắn trao đổi dưới dạng EML/MSG bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/save-exchange-messages-eml-msg-aspose-email-java/"
 "weight": 1
 ---

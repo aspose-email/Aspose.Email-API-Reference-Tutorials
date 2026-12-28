@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP을 통해 이메일을 안전하게 가져오는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 초기화 및 메시지 가져오기에 대해 설명합니다."
-"title": "Aspose.Email .NET을 활용한 IMAP 이메일 검색 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email .NET을 활용한 IMAP 이메일 검색 마스터하기: 종합 가이드"
 "url": "/ko/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---

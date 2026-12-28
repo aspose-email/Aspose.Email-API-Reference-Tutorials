@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come convertire le email dal formato EML al formato MSG utilizzando Aspose.Email, assicurandoti che il corpo rimanga in HTML. Questa guida illustra la configurazione, le fasi di conversione e i suggerimenti per la risoluzione dei problemi."
-"title": "Convertire EML in MSG con corpo HTML utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Convertire EML in MSG con corpo HTML utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-message-operations/convert-eml-to-msg-html-aspose-email-net/"
 "weight": 1
 ---

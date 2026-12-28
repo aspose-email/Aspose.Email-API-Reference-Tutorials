@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và quản lý danh bạ VCF hiệu quả với Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, mã hóa, tích hợp và tối ưu hóa hiệu suất."
-"title": "Tải danh bạ VCF bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước để tích hợp dịch vụ Google"
+"title": "Tải danh bạ VCF bằng Aspose.Email cho .NET: Hướng dẫn từng bước để tích hợp dịch vụ Google"
 "url": "/vi/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "बहु-कनेक्शन और एकल-कनेक्शन मोड की तुलना करके Aspose.Email for Java का उपयोग करके अपने Java अनुप्रयोग के ईमेल पुनर्प्राप्ति प्रदर्शन को बढ़ाने का तरीका जानें।"
-"title": "Aspose.Email&#58; मल्टी-कनेक्शन बनाम सिंगल कनेक्शन गाइड के साथ Java में POP3 प्रदर्शन को अनुकूलित करें"
+"title": "Aspose.Email: मल्टी-कनेक्शन बनाम सिंगल कनेक्शन गाइड के साथ Java में POP3 प्रदर्शन को अनुकूलित करें"
 "url": "/hi/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

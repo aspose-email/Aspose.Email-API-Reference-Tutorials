@@ -1,5 +1,5 @@
 ---
-title: "Master Email Retrieval with Aspose.Email for .NET&#58; A Comprehensive Guide to POP3 Integration"
+title: "Master Email Retrieval with Aspose.Email for .NET: A Comprehensive Guide to POP3 Integration"
 description: "Learn how to connect to a POP3 server using Aspose.Email for .NET. This guide covers building complex email queries and practical applications."
 date: "2025-05-30"
 weight: 1

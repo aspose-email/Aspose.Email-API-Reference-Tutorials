@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare e utilizzare in modo efficiente il client IMAP in .NET utilizzando Aspose.Email. Questa guida illustra l'inizializzazione, il recupero dei messaggi e il salvataggio delle email come file EML."
-"title": "Padroneggiare le operazioni del client IMAP in .NET con Aspose.Email&#58; una guida completa"
+"title": "Padroneggiare le operazioni del client IMAP in .NET con Aspose.Email: una guida completa"
 "url": "/it/net/imap-client-operations/mastering-imap-client-aspose-email-net/"
 "weight": 1
 ---

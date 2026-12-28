@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và truy xuất thông tin hộp thư từ Exchange Web Services bằng Aspose.Email cho Java. Làm chủ tự động hóa việc truy xuất kích thước hộp thư và quản lý URI."
-"title": "Quản lý thông tin hộp thư EWS bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý thông tin hộp thư EWS bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---

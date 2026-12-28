@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java로 효율적인 이메일 시스템을 구축하는 방법을 알아보세요. 이 가이드에서는 SMTP 클라이언트 구성, 일괄 처리, 그리고 성능 향상을 위한 다중 연결 모드에 대해 다룹니다."
-"title": "Aspose.Email&#58; SMTP 클라이언트 설정 가이드를 사용한 Java 기반 효율적인 이메일 시스템"
+"title": "Aspose.Email: SMTP 클라이언트 설정 가이드를 사용한 Java 기반 효율적인 이메일 시스템"
 "url": "/ko/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---

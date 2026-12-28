@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Microsoft Exchange Server पर मीटिंग अनुरोधों को स्वचालित करने के लिए अपने Java एप्लिकेशन के साथ Aspose.Email को एकीकृत करने का तरीका जानें। सेटअप, कॉन्फ़िगरेशन और सर्वोत्तम प्रथाओं के लिए हमारी विस्तृत मार्गदर्शिका का पालन करें।"
-"title": "जावा के लिए Aspose.Email&#58; Exchange सर्वर पर सेटअप और मीटिंग अनुरोध"
+"title": "जावा के लिए Aspose.Email: Exchange सर्वर पर सेटअप और मीटिंग अनुरोध"
 "url": "/hi/java/exchange-server-integration/aspose-email-java-exchange-server-setup-meeting-requests/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET mithilfe von ImapClient eine Verbindung zu einem Exchange-Server herstellen, E-Mail-Betreffs abrufen und Anhänge effizient herunterladen."
-"title": "Aspose.Email .NET&#58; Verbindung zum Exchange Server über IMAP herstellen – Eine vollständige Anleitung"
+"title": "Aspose.Email .NET: Verbindung zum Exchange Server über IMAP herstellen – Eine vollständige Anleitung"
 "url": "/de/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

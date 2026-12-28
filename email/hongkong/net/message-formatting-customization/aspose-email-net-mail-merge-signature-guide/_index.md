@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 實現郵件合併自動化、使用簽署個人化郵件以及透過 SMTP 發送郵件。立即增強您的電子郵件自動化流程！"
-"title": "Aspose.Email .NET 指南&#58;實現個人化電子郵件簽署郵件合併"
+"title": "Aspose.Email .NET 指南:實現個人化電子郵件簽署郵件合併"
 "url": "/zh-hant/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

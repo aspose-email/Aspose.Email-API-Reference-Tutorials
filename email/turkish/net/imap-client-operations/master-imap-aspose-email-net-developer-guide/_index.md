@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak IMAP e-postalarını nasıl bağlayacağınızı ve yöneteceğinizi öğrenin. .NET uygulamalarınızı verimli e-posta yönetimi yetenekleriyle geliştirin."
-"title": "Aspose.Email for .NET ile IMAP İstemci İşlemlerinde Ustalaşın&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.Email for .NET ile IMAP İstemci İşlemlerinde Ustalaşın: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/imap-client-operations/master-imap-aspose-email-net-developer-guide/"
 "weight": 1
 ---

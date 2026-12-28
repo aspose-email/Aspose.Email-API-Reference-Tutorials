@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa tệp đính kèm email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, thêm nhiều tệp đính kèm và lưu email hiệu quả."
-"title": "Tự động hóa tệp đính kèm email bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa tệp đính kèm email bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách đọc và xuất tệp TGZ hiệu quả bằng Aspose.Email cho .NET với hướng dẫn từng bước này. Hoàn hảo để quản lý lưu trữ email và định dạng nén."
-"title": "Cách đọc và xuất tệp TGZ bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách đọc và xuất tệp TGZ bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/thunderbird-mbox-operations/read-export-tgz-files-aspose-email-net/"
 "weight": 1
 ---

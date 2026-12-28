@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 다중 연결과 단일 연결 모드를 비교하여 Java 애플리케이션의 이메일 검색 성능을 높이는 방법을 알아보세요."
-"title": "Aspose.Email을 사용하여 Java에서 POP3 성능 최적화하기&#58; 다중 연결 대 단일 연결 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 POP3 성능 최적화하기: 다중 연결 대 단일 연결 가이드"
 "url": "/ko/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

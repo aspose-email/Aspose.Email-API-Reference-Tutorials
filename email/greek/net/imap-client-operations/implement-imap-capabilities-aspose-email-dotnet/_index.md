@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Email για .NET για να συνδεθείτε σε έναν διακομιστή IMAP και να ανακτήσετε τις δυνατότητές του. Ακολουθήστε αυτόν τον ολοκληρωμένο οδηγό για απρόσκοπτη διαχείριση email."
-"title": "Ανάκτηση δυνατοτήτων IMAP χρησιμοποιώντας το Aspose.Email για .NET™&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Ανάκτηση δυνατοτήτων IMAP χρησιμοποιώντας το Aspose.Email για .NET™: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---

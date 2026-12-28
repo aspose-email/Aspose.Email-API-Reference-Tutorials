@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare la creazione e l'eliminazione di file PST di Outlook utilizzando Aspose.Email per .NET. Questa guida illustra i passaggi essenziali, gli esempi di codice e le applicazioni pratiche."
-"title": "Come creare ed eliminare file PST utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come creare ed eliminare file PST utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/create-delete-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

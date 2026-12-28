@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengunduh pesan secara terprogram dari folder publik Microsoft Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup autentikasi, pencatatan, dan pengunduhan email secara efisien."
-"title": "Cara Mengunduh Pesan dari Folder Publik Exchange Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengunduh Pesan dari Folder Publik Exchange Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/download-messages-exchange-public-folders-aspose-email/"
 "weight": 1
 ---

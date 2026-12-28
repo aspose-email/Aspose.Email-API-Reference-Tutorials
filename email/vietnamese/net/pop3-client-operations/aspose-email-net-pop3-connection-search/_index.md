@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý email POP3 hiệu quả với Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối với máy chủ, áp dụng bộ lọc tìm kiếm phân biệt chữ hoa chữ thường và tối ưu hóa quy trình quản lý email của bạn."
-"title": "Cách kết nối và tìm kiếm email POP3 bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối và tìm kiếm email POP3 bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/aspose-email-net-pop3-connection-search/"
 "weight": 1
 ---

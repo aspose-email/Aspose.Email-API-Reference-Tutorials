@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a fusionar carpetas PST con Aspose.Email para .NET. Esta guía ofrece un enfoque paso a paso, desde la configuración hasta la ejecución, para mejorar la gestión de archivos PST y OST de Outlook."
-"title": "Cómo fusionar carpetas PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo fusionar carpetas PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---

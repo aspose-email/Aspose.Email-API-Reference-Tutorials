@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u programmatisch e-mails kunt ophalen van een IMAP-server met Aspose.Email voor Java. Deze stapsgewijze handleiding behandelt de installatie, verbinding en technieken voor het ophalen van e-mails."
-"title": "E-mails ophalen van de IMAP-server met Aspose.Email voor Java&#58; een stapsgewijze handleiding"
+"title": "E-mails ophalen van de IMAP-server met Aspose.Email voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/imap-client-operations/fetch-emails-imap-aspose-java/"
 "weight": 1
 ---

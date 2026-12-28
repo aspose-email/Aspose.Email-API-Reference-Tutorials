@@ -1,5 +1,5 @@
 ---
-title: "Send Emails with Voting Options using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Send Emails with Voting Options using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to efficiently send emails with voting options in Java using Aspose.Email, enhancing decision-making and communication strategies."
 date: "2025-05-29"
 weight: 1

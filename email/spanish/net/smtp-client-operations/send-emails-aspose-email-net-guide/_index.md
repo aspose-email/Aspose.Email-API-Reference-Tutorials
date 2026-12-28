@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar el envío de correos electrónicos con Aspose.Email .NET, incluido el manejo de eventos y la integración de funciones del cliente EWS."
-"title": "Cómo enviar correos electrónicos con Aspose.Email .NET&#58; una guía completa para las operaciones del cliente SMTP"
+"title": "Cómo enviar correos electrónicos con Aspose.Email .NET: una guía completa para las operaciones del cliente SMTP"
 "url": "/es/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---

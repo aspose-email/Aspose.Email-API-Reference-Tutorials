@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 設定和管理 IMAP 用戶端。本指南涵蓋連線、附加訊息以及列出支援分頁的電子郵件。"
-"title": "終極指南&#58;使用 Aspose.Email for .NET 設定 IMAP 用戶端"
+"title": "終極指南:使用 Aspose.Email for .NET 設定 IMAP 用戶端"
 "url": "/zh-hant/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

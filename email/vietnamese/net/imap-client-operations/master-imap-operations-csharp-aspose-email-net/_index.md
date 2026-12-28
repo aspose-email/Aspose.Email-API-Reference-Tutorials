@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các tác vụ quản lý email như kết nối, tạo thư mục và di chuyển thư bằng Aspose.Email với C#. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa hoạt động email của họ."
-"title": "Làm chủ các hoạt động IMAP trong C# bằng cách sử dụng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các hoạt động IMAP trong C# bằng cách sử dụng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/master-imap-operations-csharp-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Outlook MSG फ़ाइलों को स्वचालित रूप से बनाना और प्रबंधित करना सीखें। बॉडी कम्प्रेशन और फ़ॉर्मेट रूपांतरण जैसी तकनीकों में महारत हासिल करें।"
-"title": "Aspose.Email&#58; के साथ जावा में Outlook MSG निर्माण को स्वचालित करें एक संपूर्ण गाइड"
+"title": "Aspose.Email: के साथ जावा में Outlook MSG निर्माण को स्वचालित करें एक संपूर्ण गाइड"
 "url": "/hi/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---

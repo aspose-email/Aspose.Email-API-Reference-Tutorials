@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-contacten in .NET-toepassingen kunt maken en beheren met Aspose.Email. Deze uitgebreide handleiding behandelt de installatie, implementatie en praktische use cases."
-"title": "MAPI-contacten maken en beheren met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "MAPI-contacten maken en beheren met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---

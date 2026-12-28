@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý tệp Outlook PST bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, tạo tệp PST, thêm thư mục và chèn tài liệu."
-"title": "Cách tạo và quản lý tệp PST bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và quản lý tệp PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/aspose-email-java-pst-management/"
 "weight": 1
 ---

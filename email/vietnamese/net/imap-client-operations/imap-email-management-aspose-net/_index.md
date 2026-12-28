@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách làm chủ quản lý email IMAP bằng thư viện Aspose.Email mạnh mẽ cho .NET. Hướng dẫn này bao gồm kết nối với máy chủ IMAP, truy xuất thông tin hộp thư như Hộp thư đến và Mục đã gửi và khắc phục sự cố thường gặp."
-"title": "Quản lý Email IMAP chuyên nghiệp với Aspose.Email .NET&#58; Kết nối và Truy xuất Thông tin Hộp thư"
+"title": "Quản lý Email IMAP chuyên nghiệp với Aspose.Email .NET: Kết nối và Truy xuất Thông tin Hộp thư"
 "url": "/vi/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti a un server IMAP utilizzando la potente libreria Aspose.Email in .NET. Questa guida completa illustra la configurazione dell'ambiente, la gestione delle connessioni e la risoluzione dei problemi."
-"title": "Come connettersi a un server IMAP utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come connettersi a un server IMAP utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/connecting-imap-server-aspose-email-net/"
 "weight": 1
 ---

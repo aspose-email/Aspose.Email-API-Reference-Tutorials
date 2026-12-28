@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar tareas eficientemente con Aspose.Email para .NET. Este tutorial explica cómo crear MapiTasks, ajustar fechas en diferentes zonas horarias y configurar recurrencias mensuales ilimitadas."
-"title": "Administración de tareas maestras en .NET&#58; Crear MapiTask con recurrencia mensual mediante Aspose.Email"
+"title": "Administración de tareas maestras en .NET: Crear MapiTask con recurrencia mensual mediante Aspose.Email"
 "url": "/es/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

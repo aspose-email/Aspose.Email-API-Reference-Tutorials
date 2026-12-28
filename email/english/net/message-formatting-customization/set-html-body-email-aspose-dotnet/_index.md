@@ -1,5 +1,5 @@
 ---
-title: "How to Set HTML Body in Email using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Set HTML Body in Email using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to send visually appealing emails with HTML content using Aspose.Email for .NET. This comprehensive guide covers setting up, configuring SMTP, and handling exceptions."
 date: "2025-05-30"
 weight: 1

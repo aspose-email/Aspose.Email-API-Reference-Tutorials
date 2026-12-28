@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối với Exchange Web Services bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, liệt kê email trong hộp thư đến của bạn và xử lý các sự cố thường gặp."
-"title": "Kết nối và liệt kê email bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện về hoạt động của máy khách IMAP"
+"title": "Kết nối và liệt kê email bằng Aspose.Email cho .NET: Hướng dẫn toàn diện về hoạt động của máy khách IMAP"
 "url": "/vi/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

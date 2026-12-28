@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email'in IMAP kılavuzunu kullanarak .NET uygulamalarında e-postaları etkili bir şekilde filtrelemeyi öğrenin. Bu kapsamlı eğitim kurulum, bağlantı ve karmaşık sorguları kapsar."
-"title": "Aspose.Email ile .NET E-posta Filtrelemede Ustalaşın&#58; Geliştiriciler için Kapsamlı IMAP Kılavuzu"
+"title": "Aspose.Email ile .NET E-posta Filtrelemede Ustalaşın: Geliştiriciler için Kapsamlı IMAP Kılavuzu"
 "url": "/tr/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---

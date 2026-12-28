@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menangani kedaluwarsa token OAuth2 dan menerapkan token pembaruan menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Menerapkan Akses Token Penyegaran di .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menerapkan Akses Token Penyegaran di .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---

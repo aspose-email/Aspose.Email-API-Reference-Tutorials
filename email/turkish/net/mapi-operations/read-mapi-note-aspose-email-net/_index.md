@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET için Aspose.Email ile MAPI notlarını nasıl okuyacağınızı öğrenin. Bu kılavuz, kurulum ve kod örnekleri de dahil olmak üzere adım adım talimatlar sağlar."
-"title": "Aspose.Email for .NET Kullanarak MAPI Notu Nasıl Okunur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak MAPI Notu Nasıl Okunur: Adım Adım Kılavuz"
 "url": "/tr/net/mapi-operations/read-mapi-note-aspose-email-net/"
 "weight": 1
 ---

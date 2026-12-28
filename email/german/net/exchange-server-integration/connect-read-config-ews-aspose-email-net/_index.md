@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbindung zu Microsoft Exchange Web Services herstellen. Diese Anleitung behandelt die Einrichtung eines EWS-Clients, das Lesen von Benutzerkonfigurationen und die Leistungsoptimierung."
-"title": "So stellen Sie eine Verbindung zu EWS her und lesen Konfigurationen aus dem EWS mithilfe des Aspose.Email für .NET&#58; Exchange Server-Integrationshandbuchs"
+"title": "So stellen Sie eine Verbindung zu EWS her und lesen Konfigurationen aus dem EWS mithilfe des Aspose.Email für .NET: Exchange Server-Integrationshandbuchs"
 "url": "/de/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---

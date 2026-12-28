@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come creare e inviare e-mail in C# con Aspose.Email per .NET, incluse le operazioni del client SMTP e la gestione delle notifiche di recapito."
-"title": "Come creare e inviare e-mail utilizzando Aspose.Email per .NET&#58; guida passo passo"
+"title": "Come creare e inviare e-mail utilizzando Aspose.Email per .NET: guida passo passo"
 "url": "/it/net/smtp-client-operations/create-send-emails-aspose-email-net/"
 "weight": 1
 ---

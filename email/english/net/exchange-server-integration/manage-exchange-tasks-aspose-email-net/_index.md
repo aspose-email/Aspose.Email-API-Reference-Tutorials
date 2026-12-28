@@ -1,5 +1,5 @@
 ---
-title: "How to Manage Exchange Tasks with Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Manage Exchange Tasks with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to manage tasks on an Exchange server using Aspose.Email for .NET. This guide covers setup, task filtering, and deletion."
 date: "2025-05-30"
 weight: 1

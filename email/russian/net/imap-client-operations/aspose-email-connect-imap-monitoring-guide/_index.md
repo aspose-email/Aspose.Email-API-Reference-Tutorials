@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключиться и контролировать сервер IMAP с помощью Aspose.Email для .NET. Это руководство охватывает подключение, мониторинг в реальном времени, отправку писем с помощью SMTP и многое другое."
-"title": "Aspose.Email для .NET&#58; Подключение и мониторинг сервера IMAP — подробное руководство"
+"title": "Aspose.Email для .NET: Подключение и мониторинг сервера IMAP — подробное руководство"
 "url": "/ru/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

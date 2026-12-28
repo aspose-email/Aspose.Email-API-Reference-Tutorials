@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengelola file PST Outlook secara efisien menggunakan Aspose.Email for .NET, termasuk menambahkan subfolder seperti 'Kotak Masuk' atau 'Item Terkirim'. Sederhanakan tugas pengelolaan email Anda secara terprogram."
-"title": "Membuat dan Mengelola File PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Mengelola File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

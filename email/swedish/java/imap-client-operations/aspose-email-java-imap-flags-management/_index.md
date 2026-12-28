@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig att effektivt hantera e-postflaggor med Aspose.Email för Java. Ställ in och ta bort IMAP-meddelandeflaggor utan problem i dina Java-applikationer."
-"title": "Bemästra IMAP-flaggor med Aspose.Email Java&#50; Effektiv hantering av e-postflaggor"
+"title": "Bemästra IMAP-flaggor med Aspose.Email Java: Effektiv hantering av e-postflaggor"
 "url": "/sv/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---

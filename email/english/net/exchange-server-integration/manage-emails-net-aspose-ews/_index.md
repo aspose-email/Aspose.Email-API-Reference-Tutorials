@@ -1,5 +1,5 @@
 ---
-title: "Manage Emails in .NET Using Aspose.Email EWS&#58; A Comprehensive Guide for Exchange Server Integration"
+title: "Manage Emails in .NET Using Aspose.Email EWS: A Comprehensive Guide for Exchange Server Integration"
 description: "Learn how to manage emails with Aspose.Email and Exchange Web Services (EWS) in .NET. This guide covers connecting to Exchange, creating, appending, and copying email messages."
 date: "2025-05-29"
 weight: 1

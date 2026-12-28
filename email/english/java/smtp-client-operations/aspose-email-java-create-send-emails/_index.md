@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for Java&#58; Comprehensive Guide to Creating and Sending Emails via SMTP"
+title: "Aspose.Email for Java: Comprehensive Guide to Creating and Sending Emails via SMTP"
 description: "Learn how to create and send emails programmatically using Aspose.Email for Java. Master SMTP client operations with this detailed guide, featuring code examples and configuration tips."
 date: "2025-05-29"
 weight: 1

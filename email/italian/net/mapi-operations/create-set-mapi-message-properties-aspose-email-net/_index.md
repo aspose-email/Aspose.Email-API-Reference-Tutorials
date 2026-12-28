@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come creare e personalizzare messaggi MAPI utilizzando Aspose.Email per .NET. Questa guida illustra come impostare i dettagli del destinatario, le proprietà personalizzate e i flag dei messaggi."
-"title": "Proprietà dei messaggi MAPI in .NET con Aspose.Email&#58; una guida passo passo"
+"title": "Proprietà dei messaggi MAPI in .NET con Aspose.Email: una guida passo passo"
 "url": "/it/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการและจัดหมวดหมู่อีเมลใน Outlook อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ปฏิบัติตามคำแนะนำนี้เพื่อปรับปรุงการจัดระเบียบและประสิทธิภาพการทำงานของอีเมล"
-"title": "เรียนรู้หมวดหมู่อีเมล Outlook อย่างเชี่ยวชาญด้วย Aspose.Email .NET&#58; คำแนะนำที่ครอบคลุม"
+"title": "เรียนรู้หมวดหมู่อีเมล Outlook อย่างเชี่ยวชาญด้วย Aspose.Email .NET: คำแนะนำที่ครอบคลุม"
 "url": "/th/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak obsługiwać wygaśnięcie tokena OAuth2 i implementować tokeny odświeżania za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Implementacja dostępu do tokena odświeżania w .NET za pomocą Aspose.Email&#58; Kompleksowy przewodnik"
+"title": "Implementacja dostępu do tokena odświeżania w .NET za pomocą Aspose.Email: Kompleksowy przewodnik"
 "url": "/pl/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---

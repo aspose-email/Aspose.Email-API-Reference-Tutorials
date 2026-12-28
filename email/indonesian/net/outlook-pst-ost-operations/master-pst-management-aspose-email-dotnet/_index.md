@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola file PST secara efisien dengan memindahkan subfolder dan pesan menggunakan Aspose.Email untuk .NET. Sederhanakan pengaturan email Anda dengan contoh kode praktis."
-"title": "Master PST Management&#58; Pindahkan Subfolder dan Pesan Outlook Menggunakan Aspose.Email untuk .NET"
+"title": "Master PST Management: Pindahkan Subfolder dan Pesan Outlook Menggunakan Aspose.Email untuk .NET"
 "url": "/id/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

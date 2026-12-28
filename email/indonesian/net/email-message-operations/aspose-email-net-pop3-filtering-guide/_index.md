@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan manajemen email dengan Aspose.Email untuk .NET dengan menghubungkan ke server POP3 dan memfilter email secara efisien."
-"title": "Menguasai Manajemen Email&#58; Menghubungkan dan Memfilter Email Menggunakan Aspose.Email untuk .NET"
+"title": "Menguasai Manajemen Email: Menghubungkan dan Memfilter Email Menggunakan Aspose.Email untuk .NET"
 "url": "/id/net/email-message-operations/aspose-email-net-pop3-filtering-guide/"
 "weight": 1
 ---

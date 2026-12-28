@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come eliminare in modo efficiente le email in blocco dai file PST di Outlook utilizzando Aspose.Email per .NET. Questa guida illustra configurazione, implementazione e best practice."
-"title": "Come eliminare in blocco le email dai file PST utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come eliminare in blocco le email dai file PST utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---

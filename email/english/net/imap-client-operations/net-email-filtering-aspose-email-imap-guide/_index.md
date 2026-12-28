@@ -1,5 +1,5 @@
 ---
-title: "Master .NET Email Filtering with Aspose.Email&#58; Comprehensive IMAP Guide for Developers"
+title: "Master .NET Email Filtering with Aspose.Email: Comprehensive IMAP Guide for Developers"
 description: "Learn to efficiently filter emails in .NET applications using Aspose.Email's IMAP guide. This comprehensive tutorial covers setup, connection, and complex queries."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mails kunt versturen via SMTP met Aspose.Email voor Java. Deze handleiding behandelt de installatie, configuratie en het veilig versturen van e-mails."
-"title": "E-mails verzenden via SMTP met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "E-mails verzenden via SMTP met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---

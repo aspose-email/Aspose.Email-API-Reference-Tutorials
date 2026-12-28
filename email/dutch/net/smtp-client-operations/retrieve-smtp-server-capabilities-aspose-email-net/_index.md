@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om veilig verbinding te maken en de mogelijkheden van een SMTP-server te benutten. Volg deze stapsgewijze handleiding voor efficiënte e-mailautomatisering."
-"title": "SMTP-servercapaciteiten ophalen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "SMTP-servercapaciteiten ophalen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---

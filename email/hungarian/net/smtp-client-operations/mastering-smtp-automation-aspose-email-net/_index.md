@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan automatizálhatja az e-mail küldést az Aspose.Email .NET segítségével hatékony sorkezeléssel és eseménykezeléssel. Sajátítsa el az SMTP kliens működését még ma!"
-"title": "SMTP automatizálás elsajátítása&#50; Aspose.Email .NET a hatékony e-mail sorkezeléshez"
+"title": "SMTP automatizálás elsajátítása: Aspose.Email .NET a hatékony e-mail sorkezeléshez"
 "url": "/hu/net/smtp-client-operations/mastering-smtp-automation-aspose-email-net/"
 "weight": 1
 ---

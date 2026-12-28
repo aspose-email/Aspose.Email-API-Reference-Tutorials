@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak používat Aspose.Email pro .NET k připojení k Exchange Serveru pomocí ImapClientu, efektivnímu načítání předmětů e-mailů a stahování příloh."
-"title": "Aspose.Email .NET&#58; Připojení k Exchange Serveru přes IMAP – Kompletní průvodce"
+"title": "Aspose.Email .NET: Připojení k Exchange Serveru přes IMAP – Kompletní průvodce"
 "url": "/cs/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

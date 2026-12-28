@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключаться и получать письма с помощью клиента POP3 в .NET с Aspose.Email. Следуйте этому руководству для безопасного управления электронной почтой."
-"title": "Как реализовать клиент POP3 в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Как реализовать клиент POP3 в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/pop3-client-operations/implement-pop3-client-aspose-email-dotnet/"
 "weight": 1
 ---

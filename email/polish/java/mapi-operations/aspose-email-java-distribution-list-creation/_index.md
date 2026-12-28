@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak tworzyć i zarządzać listami dystrybucyjnymi za pomocą Aspose.Email for Java. Usprawnij komunikację e-mailową dzięki temu przewodnikowi krok po kroku."
-"title": "Tworzenie listy dystrybucyjnej z Aspose.Email dla Java&#58; Przewodnik po operacjach MAPI"
+"title": "Tworzenie listy dystrybucyjnej z Aspose.Email dla Java: Przewodnik po operacjach MAPI"
 "url": "/pl/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---

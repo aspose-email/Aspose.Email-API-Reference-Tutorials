@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar y listar mensajes de un servidor Exchange sin problemas con Aspose.Email para .NET EWS. Siga esta guía detallada para una gestión eficiente del correo electrónico en sus aplicaciones .NET."
-"title": "Integrar Exchange Server con Aspose.Email .NET EWS&#58; una guía paso a paso"
+"title": "Integrar Exchange Server con Aspose.Email .NET EWS: una guía paso a paso"
 "url": "/es/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---

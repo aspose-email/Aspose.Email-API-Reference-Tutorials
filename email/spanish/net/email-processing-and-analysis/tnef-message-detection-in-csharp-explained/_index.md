@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a detectar y procesar mensajes TNEF en C# con Aspose.Email para .NET. Mejore la gestión del correo electrónico con texto enriquecido y archivos adjuntos."
-"linktitle": "Detección de mensajes TNEF en C#&#58; explicación"
+"linktitle": "Detección de mensajes TNEF en C#: explicación"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Detección de mensajes TNEF en C#&#58; explicación"
+"title": "Detección de mensajes TNEF en C#: explicación"
 "url": "/es/net/email-processing-and-analysis/tnef-message-detection-in-csharp-explained/"
 "weight": 15
 ---

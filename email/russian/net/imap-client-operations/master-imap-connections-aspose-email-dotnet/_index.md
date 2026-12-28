@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "В этом пошаговом руководстве вы узнаете, как подключиться к серверу IMAP, создавать сложные запросы электронной почты и эффективно управлять электронной почтой с помощью Aspose.Email для .NET."
-"title": "Мастер подключений и запросов IMAP с Aspose.Email для .NET&#58; Полное руководство"
+"title": "Мастер подключений и запросов IMAP с Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---

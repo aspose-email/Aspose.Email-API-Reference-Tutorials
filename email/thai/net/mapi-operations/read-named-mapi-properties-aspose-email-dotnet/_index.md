@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้คุณสมบัติ MAPI ของ .NET อย่างละเอียดด้วยคู่มือทีละขั้นตอนนี้โดยใช้ Aspose.Email เพิ่มประสิทธิภาพการประมวลผลอีเมลของคุณวันนี้"
-"title": "วิธีการอ่านคุณสมบัติ MAPI ที่ตั้งชื่อโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการอ่านคุณสมบัติ MAPI ที่ตั้งชื่อโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---

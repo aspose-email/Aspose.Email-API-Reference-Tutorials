@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zautomatyzować tworzenie spersonalizowanych wiadomości e-mail za pomocą Aspose.Email for Java. Ten kompleksowy przewodnik obejmuje szablony korespondencji seryjnej, przygotowywanie danych i efektywną integrację."
-"title": "Master Mail Merge w Java&#58; Spersonalizowane wiadomości e-mail z Aspose.Email"
+"title": "Master Mail Merge w Java: Spersonalizowane wiadomości e-mail z Aspose.Email"
 "url": "/pl/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

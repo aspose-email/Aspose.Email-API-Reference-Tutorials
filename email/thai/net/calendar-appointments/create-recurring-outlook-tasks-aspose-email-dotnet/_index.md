@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการสร้างและจัดการงานที่เกิดขึ้นซ้ำใน Microsoft Outlook โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการติดตั้ง การตั้งค่า และแอปพลิเคชันจริง"
-"title": "สร้างงาน Outlook ที่เกิดขึ้นซ้ำโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "สร้างงาน Outlook ที่เกิดขึ้นซ้ำโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---

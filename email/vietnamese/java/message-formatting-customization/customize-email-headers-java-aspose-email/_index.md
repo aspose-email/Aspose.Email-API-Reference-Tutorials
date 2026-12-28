@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập và tùy chỉnh tiêu đề email bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, thực hành mã hóa và ứng dụng thực tế."
-"title": "Làm chủ việc tùy chỉnh tiêu đề email trong Java với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc tùy chỉnh tiêu đề email trong Java với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---

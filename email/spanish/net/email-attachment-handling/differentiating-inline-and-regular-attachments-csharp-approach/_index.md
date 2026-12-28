@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a diferenciar entre archivos adjuntos de correo electrónico en línea y regulares con Aspose.Email para .NET. Guía completa con ejemplos de código."
-"linktitle": "Diferenciación entre archivos adjuntos en línea y regulares&#58; enfoque C#"
+"linktitle": "Diferenciación entre archivos adjuntos en línea y regulares: enfoque C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Diferenciación entre archivos adjuntos en línea y regulares&#58; enfoque C#"
+"title": "Diferenciación entre archivos adjuntos en línea y regulares: enfoque C#"
 "url": "/es/net/email-attachment-handling/differentiating-inline-and-regular-attachments-csharp-approach/"
 "weight": 17
 ---

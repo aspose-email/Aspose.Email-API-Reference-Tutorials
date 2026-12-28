@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come scrivere nuovi messaggi in Thunderbird utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le best practice per un'integrazione email ottimale."
-"title": "Come scrivere email su Thunderbird usando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come scrivere email su Thunderbird usando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm khởi tạo máy khách Exchange, truy xuất thông tin hộp thư, lọc email và di chuyển thư một cách liền mạch."
-"title": "Tự động hóa quản lý email trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện về tích hợp Exchange Server"
+"title": "Tự động hóa quản lý email trong .NET với Aspose.Email: Hướng dẫn toàn diện về tích hợp Exchange Server"
 "url": "/vi/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---

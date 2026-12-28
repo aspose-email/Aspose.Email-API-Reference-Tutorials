@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して Exchange Web Services (EWS) 受信トレイからのメッセージをページ分割し、大規模な電子メール データセットを効率的に管理する方法を学習します。"
-"title": "効率的な電子メール管理&#58; Aspose.Email for .NET を使用して EWS でページングによるメッセージを列挙する"
+"title": "効率的な電子メール管理: Aspose.Email for .NET を使用して EWS でページングによるメッセージを列挙する"
 "url": "/ja/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---

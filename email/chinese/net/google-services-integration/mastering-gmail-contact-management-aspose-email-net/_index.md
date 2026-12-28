@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "使用 Aspose.Email for .NET 掌握 Gmail 联系人管理。了解如何自动化 OAuth 身份验证并高效管理联系人。"
-"title": "使用 Aspose.Email for .NET&#58; OAuth 身份验证和 IGmailClient 集成进行 Gmail 联系人管理"
+"title": "使用 Aspose.Email for .NET: OAuth 身份验证和 IGmailClient 集成进行 Gmail 联系人管理"
 "url": "/zh/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---

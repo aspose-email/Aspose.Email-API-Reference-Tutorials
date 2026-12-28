@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как сохранять сообщения Exchange как EML или MSG с помощью Aspose.Email для Java. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Как сохранить сообщения Exchange в формате EML/MSG с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Как сохранить сообщения Exchange в формате EML/MSG с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/exchange-server-integration/save-exchange-messages-eml-msg-aspose-email-java/"
 "weight": 1
 ---

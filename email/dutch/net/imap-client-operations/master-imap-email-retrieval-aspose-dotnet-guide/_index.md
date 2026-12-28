@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om e-mails veilig op te halen via IMAP. Deze stapsgewijze handleiding behandelt de installatie, initialisatie en het ophalen van berichten."
-"title": "Leer IMAP-e-mail ophalen met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Leer IMAP-e-mail ophalen met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---

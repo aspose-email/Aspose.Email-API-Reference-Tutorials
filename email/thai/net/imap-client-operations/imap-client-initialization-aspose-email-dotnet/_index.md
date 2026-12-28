@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเริ่มต้นไคลเอนต์ IMAP โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการรับรองความถูกต้อง การเลือกโฟลเดอร์ การแสดงรายการข้อความ และเคล็ดลับในการแก้ไขปัญหา"
-"title": "วิธีการเริ่มต้นและกำหนดค่าไคลเอนต์ IMAP ด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการเริ่มต้นและกำหนดค่าไคลเอนต์ IMAP ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/imap-client-initialization-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Delete Exchange Distribution List Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "Delete Exchange Distribution List Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to delete an Exchange distribution list using Aspose.Email for .NET without listing members, ensuring privacy and efficiency."
 date: "2025-05-30"
 weight: 1

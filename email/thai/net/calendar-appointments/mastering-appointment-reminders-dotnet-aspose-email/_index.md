@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการนำการแจ้งเตือนการนัดหมายด้วยเสียง การแสดงอีเมล และขั้นตอนการดำเนินการไปใช้ในแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Email"
-"title": "การนำการแจ้งเตือนการนัดหมายไปใช้ใน .NET ด้วย Aspose.Email&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "การนำการแจ้งเตือนการนัดหมายไปใช้ใน .NET ด้วย Aspose.Email: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a listar y administrar mensajes en un servidor Exchange con Aspose.Email para .NET. Esta guía proporciona instrucciones paso a paso para una integración fluida."
-"title": "Cómo listar mensajes de Exchange Server con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo listar mensajes de Exchange Server con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---

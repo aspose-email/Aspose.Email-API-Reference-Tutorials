@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "이 종합 가이드를 통해 Java에서 Aspose.Email을 사용하여 이메일을 보내는 방법을 알아보세요. 효율적인 이메일 자동화를 위한 설정, 연결 및 통합 단계를 살펴보세요."
-"title": "Java에서 Aspose.Email을 사용하여 이메일을 보내는 방법&#58; SMTP 클라이언트 작업에 대한 포괄적인 가이드"
+"title": "Java에서 Aspose.Email을 사용하여 이메일을 보내는 방법: SMTP 클라이언트 작업에 대한 포괄적인 가이드"
 "url": "/ko/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/"
 "weight": 1
 ---

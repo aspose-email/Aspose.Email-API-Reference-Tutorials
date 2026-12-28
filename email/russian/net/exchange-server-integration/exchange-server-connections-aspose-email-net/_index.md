@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как легко подключиться к серверу Exchange с помощью Aspose.Email для .NET. В этом руководстве рассматривается подключение, управление электронными письмами в папках, таких как «Удаленные», и практические приложения."
-"title": "Интеграция Exchange Server с Aspose.Email .NET&#58; Легко подключайтесь и управляйте электронной почтой"
+"title": "Интеграция Exchange Server с Aspose.Email .NET: Легко подключайтесь и управляйте электронной почтой"
 "url": "/ru/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

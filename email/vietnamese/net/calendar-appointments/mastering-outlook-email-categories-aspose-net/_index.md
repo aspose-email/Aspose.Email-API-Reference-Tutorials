@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý và phân loại email hiệu quả trong Outlook bằng Aspose.Email cho .NET. Thực hiện theo hướng dẫn này để nâng cao khả năng tổ chức và năng suất email."
-"title": "Làm chủ danh mục email Outlook với Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ danh mục email Outlook với Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

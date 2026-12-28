@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결하는 방법을 알아보세요. 이 가이드에서는 설정, 인증 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결하기: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---

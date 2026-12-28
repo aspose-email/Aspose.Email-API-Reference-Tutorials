@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как обновить контакты на сервере Exchange с помощью Aspose.Email для Java. Это руководство охватывает подключение, извлечение и изменение контактных данных с легкостью."
-"title": "Мастер Aspose.Email для Java&#58; Эффективное обновление контактов Exchange Server"
+"title": "Мастер Aspose.Email для Java: Эффективное обновление контактов Exchange Server"
 "url": "/ru/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---

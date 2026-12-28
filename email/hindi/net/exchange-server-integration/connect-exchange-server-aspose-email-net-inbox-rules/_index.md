@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर से कनेक्ट करके ईमेल प्रबंधन को स्वचालित करने का तरीका जानें। आसानी से इनबॉक्स नियम बनाकर अपने वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": "ईमेल प्रबंधन को स्वचालित करें&#58; .NET के लिए Aspose.Email के साथ Exchange सर्वर से कनेक्ट करें और इनबॉक्स नियम बनाएं"
+"title": "ईमेल प्रबंधन को स्वचालित करें: .NET के लिए Aspose.Email के साथ Exchange सर्वर से कनेक्ट करें और इनबॉक्स नियम बनाएं"
 "url": "/hi/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

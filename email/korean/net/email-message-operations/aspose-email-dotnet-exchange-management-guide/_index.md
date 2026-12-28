@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange에서 이메일 작업을 간소화하는 방법을 알아보세요. 이 가이드에서는 초기화, 메시지 로딩, 이메일 전송에 대해 다룹니다."
-"title": "Aspose.Email .NET을 활용한 Exchange 이메일 관리 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Email .NET을 활용한 Exchange 이메일 관리 마스터하기: 완벽한 가이드"
 "url": "/ko/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---

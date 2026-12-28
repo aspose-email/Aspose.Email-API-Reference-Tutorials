@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar carpetas en su servidor Exchange con Aspose.Email para .NET. Esta guía abarca la configuración, la creación de carpetas y las técnicas de administración."
-"title": "Administración de carpetas de Exchange Server con Aspose.Email para .NET&#58; una guía completa"
+"title": "Administración de carpetas de Exchange Server con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

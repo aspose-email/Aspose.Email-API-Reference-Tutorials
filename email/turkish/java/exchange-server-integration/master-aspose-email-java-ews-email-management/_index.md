@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Exchange Web Hizmetlerine bağlanmak, e-postaları yönetmek ve e-posta görevlerini verimli bir şekilde otomatikleştirmek için Aspose.Email'i Java ile nasıl kullanacağınızı öğrenin."
-"title": "Master Aspose.Email Java for EWS&#58; E-posta Yönetimi ve Entegrasyon Kılavuzu"
+"title": "Master Aspose.Email Java for EWS: E-posta Yönetimi ve Entegrasyon Kılavuzu"
 "url": "/tr/java/exchange-server-integration/master-aspose-email-java-ews-email-management/"
 "weight": 1
 ---

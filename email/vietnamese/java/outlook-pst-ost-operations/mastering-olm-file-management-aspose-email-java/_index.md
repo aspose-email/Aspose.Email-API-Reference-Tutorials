@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý Tệp lưu trữ ngoại tuyến Outlook (OLM) dễ dàng bằng Aspose.Email cho Java. Hướng dẫn này bao gồm tải, truy xuất phân cấp thư mục và các biện pháp thực hành tốt nhất."
-"title": "Làm chủ quản lý tệp OLM với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý tệp OLM với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---

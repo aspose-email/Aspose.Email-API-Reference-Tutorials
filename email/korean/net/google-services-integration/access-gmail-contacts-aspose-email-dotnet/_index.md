@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "강력한 Aspose.Email 라이브러리를 사용하여 .NET 애플리케이션에서 Gmail 연락처를 원활하게 통합하고 관리하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET을 사용하여 Gmail 연락처에 액세스하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Gmail 연락처에 액세스하기: 종합 가이드"
 "url": "/ko/net/google-services-integration/access-gmail-contacts-aspose-email-dotnet/"
 "weight": 1
 ---

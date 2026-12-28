@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig att ansluta och hantera utökade e-postattribut på Exchange-servrar med hjälp av Aspose.Email för .NET. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Bemästra Aspose.Email &#50; Hantera anpassade e-postattribut i Exchange Server med .NET"
+"title": "Bemästra Aspose.Email: Hantera anpassade e-postattribut i Exchange Server med .NET"
 "url": "/sv/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

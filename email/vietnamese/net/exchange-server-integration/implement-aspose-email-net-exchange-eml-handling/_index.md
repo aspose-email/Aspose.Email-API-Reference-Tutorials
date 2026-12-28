@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp Aspose.Email .NET với Exchange Servers, quản lý email và lưu chúng dưới dạng tệp EML. Nâng cao khả năng xử lý email của bạn ngay hôm nay."
-"title": "Aspose.Email .NET cho Exchange Server và Xử lý EML&#58; Hướng dẫn toàn diện"
+"title": "Aspose.Email .NET cho Exchange Server và Xử lý EML: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/implement-aspose-email-net-exchange-eml-handling/"
 "weight": 1
 ---

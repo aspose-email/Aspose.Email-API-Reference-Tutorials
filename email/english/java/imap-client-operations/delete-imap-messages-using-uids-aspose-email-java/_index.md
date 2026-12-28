@@ -1,5 +1,5 @@
 ---
-title: "Efficiently Delete IMAP Messages Using UIDs with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Efficiently Delete IMAP Messages Using UIDs with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to efficiently manage and delete IMAP messages using UIDs with Aspose.Email for Java. Master the setup, key methods, and performance tips."
 date: "2025-05-29"
 weight: 1

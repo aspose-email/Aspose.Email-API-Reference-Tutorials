@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar recordatorios de citas mediante audio, pantalla, correo electrónico y procedimientos en sus aplicaciones .NET usando Aspose.Email."
-"title": "Implementación de recordatorios de citas en .NET con Aspose.Email&#58; una guía completa"
+"title": "Implementación de recordatorios de citas en .NET con Aspose.Email: una guía completa"
 "url": "/es/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

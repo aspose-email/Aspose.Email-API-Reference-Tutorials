@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zintegrować Aspose.Email z aplikacją Java, aby zautomatyzować żądania spotkań na serwerze Microsoft Exchange. Postępuj zgodnie z naszym kompleksowym przewodnikiem dotyczącym konfiguracji, konfiguracji i najlepszych praktyk."
-"title": "Aspose.Email dla Java&#58; Konfiguracja i żądania spotkań na serwerze Exchange"
+"title": "Aspose.Email dla Java: Konfiguracja i żądania spotkań na serwerze Exchange"
 "url": "/pl/java/exchange-server-integration/aspose-email-java-exchange-server-setup-meeting-requests/"
 "weight": 1
 ---

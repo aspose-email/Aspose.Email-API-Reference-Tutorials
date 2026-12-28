@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 이메일 텍스트와 RTF 본문을 효과적으로 로드하고 표시하는 방법을 알아보세요. 이 튜토리얼에서는 설정, 코드 예제, 그리고 실제 사용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 이메일 콘텐츠 로드 및 표시&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 콘텐츠 로드 및 표시: 종합 가이드"
 "url": "/ko/net/email-message-operations/load-display-emails-aspose-email-net/"
 "weight": 1
 ---

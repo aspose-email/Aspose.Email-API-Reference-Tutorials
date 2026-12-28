@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何将 Aspose.Email 与您的 Java 应用程序集成，以便在 Microsoft Exchange Server 上自动发送会议请求。请遵循我们全面的指南，了解设置、配置和最佳实践。"
-"title": "Aspose.Email for Java&#58; 在 Exchange Server 上设置和会议请求"
+"title": "Aspose.Email for Java: 在 Exchange Server 上设置和会议请求"
 "url": "/zh/java/exchange-server-integration/aspose-email-java-exchange-server-setup-meeting-requests/"
 "weight": 1
 ---

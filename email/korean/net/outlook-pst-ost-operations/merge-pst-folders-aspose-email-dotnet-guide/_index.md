@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 PST 폴더를 병합하는 방법을 알아보세요. 이 가이드는 설정부터 실행까지 단계별 접근 방식을 제공하여 Outlook PST 및 OST 관리를 향상시킵니다."
-"title": "Aspose.Email for .NET을 사용하여 PST 폴더를 병합하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 PST 폴더를 병합하는 방법: 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---

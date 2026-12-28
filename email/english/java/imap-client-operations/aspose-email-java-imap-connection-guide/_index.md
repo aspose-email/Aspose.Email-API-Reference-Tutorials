@@ -1,5 +1,5 @@
 ---
-title: "How to Connect to an IMAP Server Using Aspose.Email for Java&#58; A Complete Guide"
+title: "How to Connect to an IMAP Server Using Aspose.Email for Java: A Complete Guide"
 description: "Learn how to securely connect to an IMAP server using Aspose.Email for Java with this comprehensive guide. Discover step-by-step instructions, performance tips, and practical applications."
 date: "2025-05-29"
 weight: 1

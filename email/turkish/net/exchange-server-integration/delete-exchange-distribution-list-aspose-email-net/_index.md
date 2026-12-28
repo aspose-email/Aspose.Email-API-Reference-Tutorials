@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Üyeleri listelemeden, gizliliği ve verimliliği koruyarak Aspose.Email for .NET kullanarak bir Exchange dağıtım listesinin nasıl silineceğini öğrenin."
-"title": "Aspose.Email for .NET Kullanarak Exchange Dağıtım Listesini Silme&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Exchange Dağıtım Listesini Silme: Tam Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

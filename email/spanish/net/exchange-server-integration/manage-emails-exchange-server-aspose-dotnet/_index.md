@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectar y administrar correos electrónicos con Exchange Server mediante Aspose.Email para .NET. Esta guía explica cómo conectar, recuperar y guardar correos electrónicos de forma eficiente."
-"title": "Cómo administrar correos electrónicos en Exchange Server con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo administrar correos electrónicos en Exchange Server con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/manage-emails-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

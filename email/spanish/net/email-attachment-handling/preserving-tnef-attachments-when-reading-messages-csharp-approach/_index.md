@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a conservar archivos adjuntos TNEF usando Aspose.Email para .NET en esta guía paso a paso con código fuente."
-"linktitle": "Conservación de archivos adjuntos TNEF al leer mensajes&#58; enfoque en C#"
+"linktitle": "Conservación de archivos adjuntos TNEF al leer mensajes: enfoque en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Conservación de archivos adjuntos TNEF al leer mensajes&#58; enfoque en C#"
+"title": "Conservación de archivos adjuntos TNEF al leer mensajes: enfoque en C#"
 "url": "/es/net/email-attachment-handling/preserving-tnef-attachments-when-reading-messages-csharp-approach/"
 "weight": 15
 ---

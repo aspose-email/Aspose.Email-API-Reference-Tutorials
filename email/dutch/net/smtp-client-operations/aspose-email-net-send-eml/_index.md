@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails kunt verzenden via EML met Aspose.Email voor .NET. Deze handleiding behandelt het laden van berichten, het configureren van SMTP-clients en het automatiseren van e-mailverzendingen in een .NET-omgeving."
-"title": "E-mails verzenden via EML met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "E-mails verzenden via EML met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/smtp-client-operations/aspose-email-net-send-eml/"
 "weight": 1
 ---

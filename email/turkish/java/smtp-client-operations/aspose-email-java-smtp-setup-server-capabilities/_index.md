@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "SMTP istemcisi kurma ve sunucu yeteneklerini alma konusunda bu ayrıntılı kılavuzla Java için Aspose.Email'de ustalaşın. Uygulamalarınızda güvenli e-posta iletişimini geliştirin."
-"title": "Aspose.Email Java&#58; SMTP İstemci Kurulumu ve Sunucu Yetenekleri Alma için Kapsamlı Kılavuz"
+"title": "Aspose.Email Java: SMTP İstemci Kurulumu ve Sunucu Yetenekleri Alma için Kapsamlı Kılavuz"
 "url": "/tr/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

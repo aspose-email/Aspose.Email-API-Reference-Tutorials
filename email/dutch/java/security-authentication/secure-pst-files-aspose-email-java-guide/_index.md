@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u PST-bestanden beveiligt met Aspose.Email voor Java, inclusief wachtwoordbeveiliging en -beheer. Deze handleiding behandelt het controleren van wachtwoorden, het instellen van nieuwe wachtwoorden en meer."
-"title": "Beveilig PST-bestanden met Aspose.Email voor Java&#58; een handleiding voor ontwikkelaars over beveiliging en authenticatie"
+"title": "Beveilig PST-bestanden met Aspose.Email voor Java: een handleiding voor ontwikkelaars over beveiliging en authenticatie"
 "url": "/nl/java/security-authentication/secure-pst-files-aspose-email-java-guide/"
 "weight": 1
 ---

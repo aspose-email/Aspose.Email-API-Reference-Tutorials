@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wiadomości MAPI przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje ustawianie szczegółów odbiorcy, właściwości niestandardowych i flag wiadomości."
-"title": "Właściwości wiadomości MAPI w .NET przy użyciu Aspose.Email&#58; Przewodnik krok po kroku"
+"title": "Właściwości wiadomości MAPI w .NET przy użyciu Aspose.Email: Przewodnik krok po kroku"
 "url": "/pl/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Exchange-serververbindingen kunt automatiseren en inboxregels kunt ophalen met Aspose.Email voor .NET. Volg deze stapsgewijze handleiding voor efficiënt e-mailbeheer."
-"title": "Exchange Server-automatisering met Aspose.Email voor .NET&#58; verbinding maken en regels ophalen"
+"title": "Exchange Server-automatisering met Aspose.Email voor .NET: verbinding maken en regels ophalen"
 "url": "/nl/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

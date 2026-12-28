@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Gmail-agendakleuren kunt integreren en weergeven in uw applicatie met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, OAuth2-authenticatie en praktische use cases."
-"title": "Toegang tot Gmail-agendakleuren met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Toegang tot Gmail-agendakleuren met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/google-services-integration/access-gmail-calendar-colors-aspose-email-dotnet/"
 "weight": 1
 ---

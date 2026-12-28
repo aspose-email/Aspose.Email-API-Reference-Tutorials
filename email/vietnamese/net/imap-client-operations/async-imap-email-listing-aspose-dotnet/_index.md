@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai danh sách email IMAP không đồng bộ bằng Aspose.Email cho .NET. Tăng hiệu suất ứng dụng của bạn và nâng cao trải nghiệm người dùng."
-"title": "Danh sách Email IMAP không đồng bộ trong .NET với Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Danh sách Email IMAP không đồng bộ trong .NET với Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---

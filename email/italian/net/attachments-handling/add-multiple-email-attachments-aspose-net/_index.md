@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come aggiungere in modo efficiente più allegati alle email con Aspose.Email per .NET. Questa guida offre istruzioni dettagliate e best practice."
-"title": "Come aggiungere più allegati e-mail utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come aggiungere più allegati e-mail utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---

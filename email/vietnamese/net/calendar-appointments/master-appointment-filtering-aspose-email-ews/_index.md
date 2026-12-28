@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lọc cuộc hẹn hiệu quả bằng Aspose.Email cho .NET và Dịch vụ web Exchange (EWS) với hướng dẫn từng bước này."
-"title": "Lọc cuộc hẹn chính trong EWS với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Lọc cuộc hẹn chính trong EWS với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/master-appointment-filtering-aspose-email-ews/"
 "weight": 1
 ---

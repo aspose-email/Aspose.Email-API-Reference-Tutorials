@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak ustawić niestandardowe nagłówki wiadomości e-mail i wysyłać wiadomości e-mail za pomocą SMTP z Aspose.Email dla Java. Ulepsz funkcjonalność i dostarczalność wiadomości e-mail."
-"title": "Opanowanie Aspose.Email Java&#58; Ustawianie niestandardowych nagłówków wiadomości e-mail i wysyłanie wiadomości e-mail za pomocą protokołu SMTP"
+"title": "Opanowanie Aspose.Email Java: Ustawianie niestandardowych nagłówków wiadomości e-mail i wysyłanie wiadomości e-mail za pomocą protokołu SMTP"
 "url": "/pl/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---

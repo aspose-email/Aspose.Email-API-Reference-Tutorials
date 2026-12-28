@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการบัญชีอีเมลหลายบัญชีด้วย Aspose.Email .NET ในแอปพลิเคชัน .NET ของคุณ คู่มือนี้ครอบคลุมถึงการตั้งค่า การเข้าถึงกล่องจดหมาย และการแก้ไขปัญหา"
-"title": "เข้าถึงกล่องจดหมายอื่นโดยใช้ Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เข้าถึงกล่องจดหมายอื่นโดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---

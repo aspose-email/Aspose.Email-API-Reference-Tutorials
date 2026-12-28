@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách kết nối và quản lý các thuộc tính email mở rộng trên máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Làm chủ Aspose.Email&#58; Quản lý các thuộc tính email tùy chỉnh trong Exchange Server với .NET"
+"title": "Làm chủ Aspose.Email: Quản lý các thuộc tính email tùy chỉnh trong Exchange Server với .NET"
 "url": "/vi/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

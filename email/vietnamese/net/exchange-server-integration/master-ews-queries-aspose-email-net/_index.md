@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng cách thành thạo các truy vấn phức tạp sử dụng các phép toán AND/OR logic trong Aspose.Email cho .NET. Kết nối với Exchange Web Service (EWS) và tối ưu hóa quy trình làm việc của bạn."
-"title": "Làm chủ các truy vấn EWS với Logic AND/OR bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện về tự động hóa email"
+"title": "Làm chủ các truy vấn EWS với Logic AND/OR bằng Aspose.Email cho .NET: Hướng dẫn toàn diện về tự động hóa email"
 "url": "/vi/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

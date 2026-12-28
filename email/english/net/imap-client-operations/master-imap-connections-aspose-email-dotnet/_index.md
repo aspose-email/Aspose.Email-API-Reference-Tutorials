@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Connections and Queries with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master IMAP Connections and Queries with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect to an IMAP server, build complex email queries, and manage emails efficiently using Aspose.Email for .NET in this step-by-step guide."
 date: "2025-05-30"
 weight: 1

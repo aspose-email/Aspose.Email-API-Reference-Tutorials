@@ -1,5 +1,5 @@
 ---
-title: "Create Recurring Outlook Tasks with Aspose.Email for .NET&#58; A Complete Guide"
+title: "Create Recurring Outlook Tasks with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to create and automate recurring tasks in Microsoft Outlook using Aspose.Email for .NET. This guide covers installation, setup, and practical applications."
 date: "2025-05-30"
 weight: 1

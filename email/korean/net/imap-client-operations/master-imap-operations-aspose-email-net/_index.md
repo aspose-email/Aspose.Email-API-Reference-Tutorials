@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일을 프로그래밍 방식으로 효율적으로 관리하는 방법을 알아보세요. IMAP 서버에서 메시지를 쉽게 연결, 추가, 나열 및 삭제할 수 있습니다."
-"title": "Aspose.Email for .NET을 사용한 IMAP 작업 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용한 IMAP 작업 마스터하기: 종합 가이드"
 "url": "/ko/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně automatizovat e-mailové úlohy ve vašich .NET aplikacích pomocí klienta Aspose.Email EWS. Tato příručka popisuje připojení k serveru Exchange, programové odesílání úloh a optimalizaci výkonu."
-"title": "Automatizace úloh Master Email v .NET s klientem Aspose.Email EWS&#58; Podrobný návod k integraci Exchange Serveru"
+"title": "Automatizace úloh Master Email v .NET s klientem Aspose.Email EWS: Podrobný návod k integraci Exchange Serveru"
 "url": "/cs/net/exchange-server-integration/email-task-automation-dotnet-aspose-email-ews-client/"
 "weight": 1
 ---

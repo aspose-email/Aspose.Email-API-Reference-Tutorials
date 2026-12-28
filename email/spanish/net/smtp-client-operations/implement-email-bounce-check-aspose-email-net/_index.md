@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a comprobar eficazmente el estado de rebote de correo electrónico con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Implementar la comprobación de rebote de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Implementar la comprobación de rebote de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/smtp-client-operations/implement-email-bounce-check-aspose-email-net/"
 "weight": 1
 ---

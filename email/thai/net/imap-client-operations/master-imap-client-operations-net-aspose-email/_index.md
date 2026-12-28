@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการการดำเนินการอีเมลอย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการเชื่อมต่อ การลบ และการเปลี่ยนชื่อโฟลเดอร์ IMAP อย่างปลอดภัย"
-"title": "ควบคุมการทำงานของไคลเอนต์ IMAP ใน .NET ด้วย Aspose.Email&#58; เชื่อมต่อ ลบ และเปลี่ยนชื่อโฟลเดอร์"
+"title": "ควบคุมการทำงานของไคลเอนต์ IMAP ใน .NET ด้วย Aspose.Email: เชื่อมต่อ ลบ และเปลี่ยนชื่อโฟลเดอร์"
 "url": "/th/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

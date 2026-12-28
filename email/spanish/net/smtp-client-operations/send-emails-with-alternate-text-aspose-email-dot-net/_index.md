@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a enviar correos electrónicos accesibles con texto alternativo usando Aspose.Email para .NET. Esta guía abarca la configuración, la configuración de SMTP y aplicaciones prácticas."
-"title": "Cómo enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET&#58; Guía para desarrolladores"
+"title": "Cómo enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET: Guía para desarrolladores"
 "url": "/es/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---

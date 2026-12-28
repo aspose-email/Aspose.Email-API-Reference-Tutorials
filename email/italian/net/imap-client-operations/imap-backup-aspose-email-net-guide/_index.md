@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come eseguire in modo efficiente il backup delle email da un server IMAP utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione della connessione, il backup delle cartelle e l'ottimizzazione delle prestazioni."
-"title": "Backup IMAP con Aspose.Email per .NET&#58; guida per sviluppatori all'archiviazione sicura delle e-mail"
+"title": "Backup IMAP con Aspose.Email per .NET: guida per sviluppatori all'archiviazione sicura delle e-mail"
 "url": "/it/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

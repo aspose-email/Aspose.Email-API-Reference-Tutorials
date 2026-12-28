@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management&#58; Load PST Files and Customize MAPI Properties with Aspose.Email .NET"
+title: "Master Email Management: Load PST Files and Customize MAPI Properties with Aspose.Email .NET"
 description: "Learn how to effectively manage email data using Aspose.Email for .NET by loading PST files and customizing MAPI properties. Enhance your .NET applications today."
 date: "2025-05-30"
 weight: 1

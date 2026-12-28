@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak implementovat e-mailová upozornění v reálném čase pomocí Aspose.Email pro Javu. Zefektivnite efektivitu své aplikace s naším podrobným průvodcem monitorováním a synchronizací nečinnosti IMAP."
-"title": "Zvládnutí monitorování nečinnosti IMAP v Javě s Aspose.Email&#58; Komplexní průvodce"
+"title": "Zvládnutí monitorování nečinnosti IMAP v Javě s Aspose.Email: Komplexní průvodce"
 "url": "/cs/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Kuasai manajemen email di Exchange Server dengan Aspose.Email untuk .NET. Pelajari cara membuat, memverifikasi, dan mengambil email secara efektif."
-"title": "Aspose.Email .NET&#58; Manajemen Email Efisien di Exchange Server"
+"title": "Aspose.Email .NET: Manajemen Email Efisien di Exchange Server"
 "url": "/id/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---

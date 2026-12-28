@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать и управлять журналами MAPI в .NET с помощью Aspose.Email. Это пошаговое руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как создать журнал MAPI в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Как создать журнал MAPI в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---

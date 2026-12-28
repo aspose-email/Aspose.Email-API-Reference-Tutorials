@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wysyłać wiadomości e-mail z bogatymi załącznikami za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, konfigurację SMTP i praktyczne zastosowania."
-"title": "Jak wysyłać wiadomości e-mail w formacie TNEF za pomocą Aspose.Email dla .NET&#58; Podręcznik programisty"
+"title": "Jak wysyłać wiadomości e-mail w formacie TNEF za pomocą Aspose.Email dla .NET: Podręcznik programisty"
 "url": "/pl/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een HTTP-proxy met Aspose.Email voor .NET-toepassingen configureert om naadloze e-mailcommunicatie via beperkte netwerken te garanderen."
-"title": "Een HTTP-proxy voor SMTP instellen in .NET met behulp van Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "Een HTTP-proxy voor SMTP instellen in .NET met behulp van Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---

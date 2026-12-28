@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 작업을 자동화하는 방법을 알아보세요. EWS 연결, 메일링 리스트 확장, 효율적인 이메일 관리 방법을 익혀보세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일 자동화 마스터하기&#58; Exchange 목록 연결 및 관리"
+"title": "Aspose.Email for .NET을 사용하여 이메일 자동화 마스터하기: Exchange 목록 연결 및 관리"
 "url": "/ko/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---

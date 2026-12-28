@@ -1,8 +1,8 @@
 ---
 "description": "Découvrez comment implémenter la gestion des brouillons d'e-mails en C# avec Aspose.Email pour .NET. Créez, modifiez et enregistrez vos brouillons en toute simplicité."
-"linktitle": "Gestion des brouillons de messages en C# &#58; enregistrement d'un e-mail comme brouillon"
+"linktitle": "Gestion des brouillons de messages en C#: enregistrement d'un e-mail comme brouillon"
 "second_title": "API de traitement des e-mails Aspose.Email .NET"
-"title": "Gestion des brouillons de messages en C# &#58; enregistrement d'un e-mail comme brouillon"
+"title": "Gestion des brouillons de messages en C#: enregistrement d'un e-mail comme brouillon"
 "url": "/fr/net/email-conversion-and-export/draft-message-handling-in-csharp-saving-email-as-draft/"
 "weight": 17
 ---

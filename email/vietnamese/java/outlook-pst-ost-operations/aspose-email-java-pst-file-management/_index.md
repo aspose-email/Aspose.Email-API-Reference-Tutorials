@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý tệp Outlook PST bằng Aspose.Email for Java. Hướng dẫn này bao gồm cách truy cập, điều hướng, trích xuất dữ liệu và tối ưu hóa hiệu suất trong các ứng dụng Java của bạn."
-"title": "Aspose.Email Java&#58; Hướng dẫn toàn diện về quản lý và vận hành tệp PST"
+"title": "Aspose.Email Java: Hướng dẫn toàn diện về quản lý và vận hành tệp PST"
 "url": "/vi/java/outlook-pst-ost-operations/aspose-email-java-pst-file-management/"
 "weight": 1
 ---

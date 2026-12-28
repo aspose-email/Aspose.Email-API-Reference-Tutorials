@@ -1,5 +1,5 @@
 ---
-title: "How to Create an Outlook Contact Using Aspose.Email for Java&#58; A Step-by-Step Guide"
+title: "How to Create an Outlook Contact Using Aspose.Email for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently create and manage Outlook contacts using Aspose.Email for Java. Follow this step-by-step guide with code examples and best practices."
 date: "2025-05-29"
 weight: 1

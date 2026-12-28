@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối an toàn với máy chủ IMAP bằng SSL với Aspose.Email cho .NET. Thực hiện theo hướng dẫn từng bước này để tăng cường bảo mật email trong ứng dụng của bạn."
-"title": "Kết nối IMAP an toàn bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Kết nối IMAP an toàn bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/secure-imap-aspose-email-dotnet-ssl/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET Serienbriefe automatisieren, E-Mails mit Signaturen personalisieren und per SMTP versenden. Optimieren Sie Ihre E-Mail-Automatisierungsprozesse noch heute!"
-"title": "Aspose.Email .NET-Handbuch&#58; Implementieren von Serienbriefen mit Signatur für personalisierte E-Mails"
+"title": "Aspose.Email .NET-Handbuch: Implementieren von Serienbriefen mit Signatur für personalisierte E-Mails"
 "url": "/de/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

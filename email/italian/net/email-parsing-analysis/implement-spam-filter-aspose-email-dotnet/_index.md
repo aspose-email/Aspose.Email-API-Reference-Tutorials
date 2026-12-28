@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come configurare e addestrare un filtro antispam bayesiano con Aspose.Email per .NET. Migliora la gestione della tua posta elettronica filtrando efficacemente lo spam."
-"title": "Implementare un filtro antispam bayesiano utilizzando Aspose.Email .NET&#58; una guida passo passo"
+"title": "Implementare un filtro antispam bayesiano utilizzando Aspose.Email .NET: una guida passo passo"
 "url": "/it/net/email-parsing-analysis/implement-spam-filter-aspose-email-dotnet/"
 "weight": 1
 ---

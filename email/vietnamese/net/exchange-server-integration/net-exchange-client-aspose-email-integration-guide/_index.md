@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Làm chủ việc tích hợp các ứng dụng .NET của bạn với Microsoft Exchange Server bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập, xác thực và quản lý email."
-"title": "Tích hợp .NET Exchange Client với Aspose.Email&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Tích hợp .NET Exchange Client với Aspose.Email: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---

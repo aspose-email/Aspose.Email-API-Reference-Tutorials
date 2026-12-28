@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menambahkan lampiran ke acara kalender Outlook menggunakan Aspose.Email untuk .NET. Panduan lengkap ini mencakup kiat penyiapan, penerapan, dan pengoptimalan."
-"title": "Cara Menambahkan Lampiran ke Acara Kalender Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Lampiran ke Acara Kalender Outlook Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/calendar-appointments/add-attachments-outlook-calendar-aspose-email/"
 "weight": 1
 ---

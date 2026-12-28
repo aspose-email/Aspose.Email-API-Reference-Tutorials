@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET용 Aspose.Email을 사용하여 페이징 지원을 통해 이벤트를 만들고 나열하는 방법에 대한 단계별 가이드를 통해 Exchange 서버 약속을 효과적으로 관리하는 방법을 알아보세요."
-"title": "Exchange Server 약속 관리를 위한 Aspose.Email .NET 마스터하기&#58; 종합 가이드"
+"title": "Exchange Server 약속 관리를 위한 Aspose.Email .NET 마스터하기: 종합 가이드"
 "url": "/ko/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

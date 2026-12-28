@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook PST dosyalarından ekleri nasıl etkili bir şekilde çıkaracağınızı öğrenin. Bu kılavuz, kod örnekleri ve en iyi uygulamalarla kapsamlı bir inceleme sağlar."
-"title": "Aspose.Email .NET&#58;i Kullanarak Outlook PST Dosyalarından Ekleri Nasıl Çıkarırsınız Adım Adım Kılavuz"
+"title": "Aspose.Email .NET:i Kullanarak Outlook PST Dosyalarından Ekleri Nasıl Çıkarırsınız Adım Adım Kılavuz"
 "url": "/tr/net/outlook-pst-ost-operations/extract-pst-attachments-aspose-email-net-guide/"
 "weight": 1
 ---

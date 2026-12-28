@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gerenciar o Google Agenda com facilidade usando o Aspose.Email para .NET. Este guia aborda a autenticação OAuth e as operações de calendário de forma eficiente."
-"title": "Aspose.Email para .NET&#58; Domine o gerenciamento do Google Agenda com integração OAuth"
+"title": "Aspose.Email para .NET: Domine o gerenciamento do Google Agenda com integração OAuth"
 "url": "/pt/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---

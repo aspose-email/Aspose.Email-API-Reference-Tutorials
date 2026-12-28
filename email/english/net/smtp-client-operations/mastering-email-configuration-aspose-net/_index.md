@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email for .NET&#58; Configure Email Properties Effortlessly"
+title: "Master Aspose.Email for .NET: Configure Email Properties Effortlessly"
 description: "Learn how to streamline email handling in your .NET applications using Aspose.Email. This tutorial covers creating, configuring, and optimizing emails with ease."
 date: "2025-05-29"
 weight: 1

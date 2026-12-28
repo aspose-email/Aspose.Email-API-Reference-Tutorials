@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak tworzyć i zarządzać kontaktami MAPI w aplikacjach .NET przy użyciu Aspose.Email. Ten kompleksowy przewodnik obejmuje konfigurację, implementację i praktyczne przypadki użycia."
-"title": "Jak tworzyć i zarządzać kontaktami MAPI za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć i zarządzać kontaktami MAPI za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---

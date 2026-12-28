@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment gérer efficacement de grands ensembles de données de courrier électronique en paginant les messages d'une boîte de réception Exchange Web Services (EWS) à l'aide d'Aspose.Email pour .NET."
-"title": "Gestion efficace des e-mails &#58; énumération des messages avec pagination dans EWS à l'aide d'Aspose.Email pour .NET"
+"title": "Gestion efficace des e-mails: énumération des messages avec pagination dans EWS à l'aide d'Aspose.Email pour .NET"
 "url": "/fr/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---

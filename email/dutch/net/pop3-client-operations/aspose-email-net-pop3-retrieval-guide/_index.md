@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mails kunt ophalen met de Aspose.Email-bibliotheek voor .NET, inclusief het maken van verbinding met een POP3-server en het filteren op datum, afzender, domein en ontvanger."
-"title": "Efficiënt POP3-e-mail ophalen met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Efficiënt POP3-e-mail ophalen met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/pop3-client-operations/aspose-email-net-pop3-retrieval-guide/"
 "weight": 1
 ---

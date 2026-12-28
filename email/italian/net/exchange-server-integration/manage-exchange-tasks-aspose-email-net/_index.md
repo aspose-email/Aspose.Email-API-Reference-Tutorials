@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire le attività su un server Exchange utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, il filtraggio e l'eliminazione delle attività."
-"title": "Come gestire le attività di Exchange con Aspose.Email per .NET&#58; una guida completa"
+"title": "Come gestire le attività di Exchange con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

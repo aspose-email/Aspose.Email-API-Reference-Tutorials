@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan automatizálhatja az e-mail-kezelést az Aspose.Email for .NET segítségével. Ez az útmutató a Microsoft Exchange Serverből érkező üzenetek beállítását, hitelesítését és listázását ismerteti."
-"title": "E-mail-kezelés automatizálása .NET-ben&#58; Aspose.Email for Exchange Server integrációs útmutató"
+"title": "E-mail-kezelés automatizálása .NET-ben: Aspose.Email for Exchange Server integrációs útmutató"
 "url": "/hu/net/exchange-server-integration/automate-emails-aspose-dotnet-exchange-setup/"
 "weight": 1
 ---

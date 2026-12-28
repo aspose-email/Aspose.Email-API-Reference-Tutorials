@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการงานบนเซิร์ฟเวอร์ Exchange โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การกรองงาน และการลบ"
-"title": "วิธีจัดการงาน Exchange ด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีจัดการงาน Exchange ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

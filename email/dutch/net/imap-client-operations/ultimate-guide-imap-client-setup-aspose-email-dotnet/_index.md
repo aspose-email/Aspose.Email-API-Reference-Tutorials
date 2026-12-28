@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u IMAP-clients instelt en beheert met Aspose.Email voor .NET. Deze handleiding behandelt het verbinden, toevoegen van berichten en het weergeven van e-mails met pagineringsondersteuning."
-"title": "Ultieme handleiding&#58; een IMAP-client instellen met Aspose.Email voor .NET"
+"title": "Ultieme handleiding: een IMAP-client instellen met Aspose.Email voor .NET"
 "url": "/nl/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

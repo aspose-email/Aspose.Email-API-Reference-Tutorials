@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "透過本綜合指南了解如何使用 Aspose.Email for .NET 新增自訂電子郵件標題和設定 SMTP 用戶端。"
-"title": "掌握 Aspose.Email .NET&#58; 新增自訂標頭並配置 SMTP 用戶端"
+"title": "掌握 Aspose.Email .NET: 新增自訂標頭並配置 SMTP 用戶端"
 "url": "/zh-hant/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

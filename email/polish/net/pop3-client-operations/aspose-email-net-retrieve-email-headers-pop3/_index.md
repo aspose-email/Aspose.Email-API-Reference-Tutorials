@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj pobieranie nagłówków wiadomości e-mail za pomocą Aspose.Email przy użyciu protokołu POP3 w .NET. Ten przewodnik zawiera samouczek krok po kroku dla programistów."
-"title": "Jak pobrać nagłówki wiadomości e-mail za pomocą Aspose.Email i POP3 w .NET&#58; Kompleksowy przewodnik"
+"title": "Jak pobrać nagłówki wiadomości e-mail za pomocą Aspose.Email i POP3 w .NET: Kompleksowy przewodnik"
 "url": "/pl/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan használhatja az Aspose.Email for .NET-et a körlevelezési műveletek automatizálására, az e-mailek aláírásokkal való személyre szabására és SMTP-n keresztüli elküldésére. Fejlessze e-mail automatizálási folyamatait még ma!"
-"title": "Aspose.Email .NET útmutató&#58; Körlevél aláírással való megvalósítása személyre szabott e-mailekhez"
+"title": "Aspose.Email .NET útmutató: Körlevél aláírással való megvalósítása személyre szabott e-mailekhez"
 "url": "/hu/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

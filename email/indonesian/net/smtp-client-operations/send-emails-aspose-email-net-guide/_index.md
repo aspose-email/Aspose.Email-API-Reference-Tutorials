@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pengiriman email dengan Aspose.Email .NET, termasuk menangani peristiwa dan mengintegrasikan fitur klien EWS."
-"title": "Cara Mengirim Email Menggunakan Aspose.Email .NET&#58; Panduan Lengkap untuk Operasi Klien SMTP"
+"title": "Cara Mengirim Email Menggunakan Aspose.Email .NET: Panduan Lengkap untuk Operasi Klien SMTP"
 "url": "/id/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---

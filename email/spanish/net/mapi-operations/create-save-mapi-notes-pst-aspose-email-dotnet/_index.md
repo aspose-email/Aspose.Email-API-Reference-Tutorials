@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente notas digitales creándolas y guardándolas en un archivo PST con C# y Aspose.Email. Siga este tutorial paso a paso."
-"title": "Cree y guarde notas MAPI en archivos PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cree y guarde notas MAPI en archivos PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập và cấu hình máy khách IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập môi trường, tạo tin nhắn email và tối ưu hóa cấu hình đa kết nối."
-"title": "Cách cấu hình ImapClient với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách cấu hình ImapClient với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/aspose-email-net-imapclient-setup/"
 "weight": 1
 ---

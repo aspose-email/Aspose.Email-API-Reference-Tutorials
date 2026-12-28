@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat email interaktif dan menarik menggunakan teknologi AMP Aspose.Email untuk .NET. Tingkatkan strategi pemasaran email Anda dengan konten dinamis seperti animasi, korsel, dan formulir."
-"title": "Membuat Email Interaktif dengan Aspose.Email .NET AMP&#58; Panduan Lengkap"
+"title": "Membuat Email Interaktif dengan Aspose.Email .NET AMP: Panduan Lengkap"
 "url": "/id/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---

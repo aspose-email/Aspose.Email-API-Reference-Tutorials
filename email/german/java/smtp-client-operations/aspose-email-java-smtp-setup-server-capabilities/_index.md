@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Meistern Sie Aspose.Email für Java mit dieser ausführlichen Anleitung zum Einrichten eines SMTP-Clients und Abrufen von Serverfunktionen. Verbessern Sie die sichere E-Mail-Kommunikation in Ihren Anwendungen."
-"title": "Aspose.Email Java&#58; Umfassender Leitfaden zur Einrichtung des SMTP-Clients und zum Abrufen von Serverfunktionen"
+"title": "Aspose.Email Java: Umfassender Leitfaden zur Einrichtung des SMTP-Clients und zum Abrufen von Serverfunktionen"
 "url": "/de/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

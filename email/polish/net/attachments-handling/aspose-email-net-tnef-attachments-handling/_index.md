@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak sprawnie obsługiwać załączniki TNEF w aplikacjach .NET za pomocą Aspose.Email. Ten przewodnik obejmuje ładowanie, aktualizowanie i zapisywanie wiadomości e-mail przy jednoczesnym zachowaniu skomplikowanych załączników."
-"title": "Obsługa załączników TNEF w .NET&#58; Kompleksowy przewodnik dotyczący korzystania z Aspose.Email"
+"title": "Obsługa załączników TNEF w .NET: Kompleksowy przewodnik dotyczący korzystania z Aspose.Email"
 "url": "/pl/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---

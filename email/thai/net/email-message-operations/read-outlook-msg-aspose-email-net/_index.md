@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีอ่านและประมวลผลไฟล์ .msg ของ Outlook โดยใช้ Aspose.Email สำหรับ .NET ค้นพบบทช่วยสอนแบบทีละขั้นตอนพร้อมตัวอย่างโค้ด ครอบคลุมถึงการตั้งค่า การอ่านข้อความ และการดึงข้อมูลอย่างมีประสิทธิภาพ"
-"title": "วิธีการอ่านไฟล์ Outlook .msg โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการอ่านไฟล์ Outlook .msg โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/email-message-operations/read-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

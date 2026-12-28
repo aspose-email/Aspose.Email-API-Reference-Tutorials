@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à récupérer des e-mails depuis un serveur IMAP grâce à Aspose.Email pour Java. Ce guide étape par étape couvre la configuration, la connexion et les techniques de récupération des e-mails."
-"title": "Récupérer des e-mails depuis un serveur IMAP à l'aide d'Aspose.Email pour Java &#58; un guide étape par étape"
+"title": "Récupérer des e-mails depuis un serveur IMAP à l'aide d'Aspose.Email pour Java: un guide étape par étape"
 "url": "/fr/java/imap-client-operations/fetch-emails-imap-aspose-java/"
 "weight": 1
 ---

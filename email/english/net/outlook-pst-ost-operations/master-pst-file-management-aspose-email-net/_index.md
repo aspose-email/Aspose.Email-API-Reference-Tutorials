@@ -1,5 +1,5 @@
 ---
-title: "Master PST File Management Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Master PST File Management Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently manage and update PST files with Aspose.Email for .NET. This guide covers loading, querying, and updating PST files using best practices."
 date: "2025-05-30"
 weight: 1

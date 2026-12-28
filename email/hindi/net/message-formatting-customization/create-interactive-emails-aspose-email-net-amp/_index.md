@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET की AMP तकनीक के लिए Aspose.Email का उपयोग करके इंटरैक्टिव और आकर्षक ईमेल बनाने का तरीका जानें। एनिमेशन, कैरोसेल और फ़ॉर्म जैसी गतिशील सामग्री के साथ अपनी ईमेल मार्केटिंग रणनीति को बेहतर बनाएँ।"
-"title": "Aspose.Email .NET AMP&#58; के साथ इंटरैक्टिव ईमेल बनाएं एक व्यापक गाइड"
+"title": "Aspose.Email .NET AMP: के साथ इंटरैक्टिव ईमेल बनाएं एक व्यापक गाइड"
 "url": "/hi/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---

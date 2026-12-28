@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, điền và lưu danh bạ MAPI bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến các tính năng nâng cao."
-"title": "Tạo và quản lý danh bạ MAPI với Aspose.Email cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tạo và quản lý danh bạ MAPI với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/mapi-operations/manage-mapi-contacts-aspose-email-dotnet/"
 "weight": 1
 ---

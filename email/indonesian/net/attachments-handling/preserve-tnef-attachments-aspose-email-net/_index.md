@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menyimpan lampiran TNEF saat menyimpan email sebagai EML dengan Aspose.Email untuk .NET. Panduan ini menawarkan petunjuk langkah demi langkah dan kasus penggunaan praktis."
-"title": "Pertahankan Lampiran TNEF Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Pertahankan Lampiran TNEF Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Email Management with Aspose.Email .NET&#58; Connect and Retrieve Mailbox Information"
+title: "Master IMAP Email Management with Aspose.Email .NET: Connect and Retrieve Mailbox Information"
 description: "Learn how to master IMAP email management using the powerful Aspose.Email for .NET library. This guide covers connecting to an IMAP server, retrieving mailbox information like Inbox and Sent Items, and troubleshooting common issues."
 date: "2025-05-30"
 weight: 1

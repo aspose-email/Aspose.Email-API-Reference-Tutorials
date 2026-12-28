@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách phân tích cú pháp và quản lý tin nhắn Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách tải email, trích xuất thuộc tính và xử lý tệp đính kèm hiệu quả."
-"title": "Cách phân tích cú pháp tin nhắn Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách phân tích cú pháp tin nhắn Outlook bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/email-parsing-analysis/parse-outlook-messages-aspose-email-net/"
 "weight": 1
 ---

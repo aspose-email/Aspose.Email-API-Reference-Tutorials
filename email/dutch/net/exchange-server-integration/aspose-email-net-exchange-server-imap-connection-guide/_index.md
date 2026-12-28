@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Aspose.Email voor .NET kunt gebruiken om verbinding te maken met een Exchange-server via ImapClient, e-mailonderwerpen op te halen en bijlagen efficiënt te downloaden."
-"title": "Aspose.Email .NET&#58; verbinding maken met Exchange Server via IMAP - Een complete handleiding"
+"title": "Aspose.Email .NET: verbinding maken met Exchange Server via IMAP - Een complete handleiding"
 "url": "/nl/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

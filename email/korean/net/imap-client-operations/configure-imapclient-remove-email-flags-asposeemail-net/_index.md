@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET에서 ImapClient를 설정하여 이메일 플래그를 효과적으로 관리하는 방법을 알아보세요. 원활한 통합을 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 ImapClient를 구성하고 이메일 플래그를 제거하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 ImapClient를 구성하고 이메일 플래그를 제거하는 방법: 종합 가이드"
 "url": "/ko/net/imap-client-operations/configure-imapclient-remove-email-flags-asposeemail-net/"
 "weight": 1
 ---

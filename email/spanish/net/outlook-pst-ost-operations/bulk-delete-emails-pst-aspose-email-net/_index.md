@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a eliminar correos electrónicos de forma masiva y eficiente desde archivos PST de Outlook con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo eliminar correos electrónicos de forma masiva desde archivos PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo eliminar correos electrónicos de forma masiva desde archivos PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---

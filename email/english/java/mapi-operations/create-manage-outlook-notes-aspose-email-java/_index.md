@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Manage Outlook Notes with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "How to Create and Manage Outlook Notes with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to create and manage Outlook notes using Aspose.Email for Java. This guide covers setup, creating MAPI notes, saving them in MSG format, and reading existing notes."
 date: "2025-05-29"
 weight: 1

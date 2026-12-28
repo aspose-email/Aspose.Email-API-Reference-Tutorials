@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar un cliente EWS eficiente utilizando Aspose.Email para .NET para recuperar tareas de Microsoft Exchange Server según criterios específicos."
-"title": "Domine la gestión de tareas con Aspose.Email para .NET&#58; configuración eficiente del cliente EWS y recuperación de tareas"
+"title": "Domine la gestión de tareas con Aspose.Email para .NET: configuración eficiente del cliente EWS y recuperación de tareas"
 "url": "/es/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

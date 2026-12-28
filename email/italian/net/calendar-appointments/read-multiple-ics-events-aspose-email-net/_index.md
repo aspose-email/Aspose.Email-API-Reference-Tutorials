@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come leggere in modo efficiente più eventi del calendario da un file ICS utilizzando Aspose.Email per .NET. Questa guida include suggerimenti su configurazione, implementazione e prestazioni."
-"title": "Come leggere più eventi da un file ICS utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come leggere più eventi da un file ICS utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/calendar-appointments/read-multiple-ics-events-aspose-email-net/"
 "weight": 1
 ---

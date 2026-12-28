@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment configurer un client IMAP avec Aspose.Email pour .NET, configurer un proxy SOCKS et gérer les dossiers de messagerie en toute sécurité."
-"title": "Aspose.Email pour .NET &#58; configuration du client IMAP et du proxy"
+"title": "Aspose.Email pour .NET: configuration du client IMAP et du proxy"
 "url": "/fr/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---

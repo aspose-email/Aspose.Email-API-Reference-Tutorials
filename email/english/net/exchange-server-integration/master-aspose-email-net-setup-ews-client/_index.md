@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email for .NET&#58; Set Up an EWS Client for Exchange Server Integration"
+title: "Master Aspose.Email for .NET: Set Up an EWS Client for Exchange Server Integration"
 description: "Learn how to efficiently set up an Exchange Web Service (EWS) client using Aspose.Email for .NET. Automate email workflows and manage calendars seamlessly."
 date: "2025-05-30"
 weight: 1

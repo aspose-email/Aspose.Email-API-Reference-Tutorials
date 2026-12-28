@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email for Java&#58; Efficiently Manage Outlook PST Files"
+title: "Master Aspose.Email for Java: Efficiently Manage Outlook PST Files"
 description: "Learn how to efficiently manage Outlook PST files using Aspose.Email for Java. This guide covers setup, loading, exploring, and retrieving message details with ease."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skonfigurować bezpiecznego klienta IMAP w Javie z Aspose.Email, wdrażając szyfrowanie TLS i tryb wielu połączeń w celu zwiększenia bezpieczeństwa i wydajności."
-"title": "Bezpieczna konfiguracja klienta IMAP w Javie przy użyciu Aspose.Email&#58; TLS i przewodnik po połączeniach wielokrotnych"
+"title": "Bezpieczna konfiguracja klienta IMAP w Javie przy użyciu Aspose.Email: TLS i przewodnik po połączeniach wielokrotnych"
 "url": "/pl/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---

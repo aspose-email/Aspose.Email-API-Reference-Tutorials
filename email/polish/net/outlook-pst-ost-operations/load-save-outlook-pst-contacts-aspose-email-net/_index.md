@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać kontaktami Outlook PST przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje ładowanie, wyodrębnianie i zapisywanie danych kontaktowych w formacie vCard."
-"title": "Jak ładować i zapisywać kontakty Outlook PST za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak ładować i zapisywać kontakty Outlook PST za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---

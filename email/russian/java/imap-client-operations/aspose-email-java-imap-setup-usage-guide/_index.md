@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Освойте Aspose.Email для Java, настроив клиент IMAP с безопасными протоколами, создавая запросы и используя режим только для чтения. Идеально подходит для автоматизации задач электронной почты в приложениях Java."
-"title": "Aspose.Email Java IMAP Setup&#58; Руководство по безопасной настройке и использованию для разработчиков"
+"title": "Aspose.Email Java IMAP Setup: Руководство по безопасной настройке и использованию для разработчиков"
 "url": "/ru/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/"
 "weight": 1
 ---

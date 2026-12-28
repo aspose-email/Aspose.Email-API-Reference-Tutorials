@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для автоматизации операций слияния почты, персонализации писем с подписями и отправки их через SMTP. Улучшите свои процессы автоматизации электронной почты сегодня!"
-"title": "Aspose.Email .NET Guide&#58; Реализация слияния писем с подписью для персонализированных писем"
+"title": "Aspose.Email .NET Guide: Реализация слияния писем с подписью для персонализированных писем"
 "url": "/ru/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

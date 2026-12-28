@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir Exchange sunucusundaki klasörleri nasıl yöneteceğinizi öğrenin. EWS üzerinden bağlanın, alt klasörleri listeleyin ve klasör türlerini verimli bir şekilde yönetin."
-"title": "Java için Aspose.Email Kullanarak Exchange Server Klasörlerini Yönetin&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Email Kullanarak Exchange Server Klasörlerini Yönetin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

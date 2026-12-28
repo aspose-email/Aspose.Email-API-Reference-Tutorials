@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan klien IMAP dengan Aspose.Email untuk .NET, mengonfigurasi proksi SOCKS, dan mengelola folder email dengan aman."
-"title": "Aspose.Email untuk .NET&#58; Menyiapkan Klien IMAP dan Mengonfigurasi Proxy"
+"title": "Aspose.Email untuk .NET: Menyiapkan Klien IMAP dan Mengonfigurasi Proxy"
 "url": "/id/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---

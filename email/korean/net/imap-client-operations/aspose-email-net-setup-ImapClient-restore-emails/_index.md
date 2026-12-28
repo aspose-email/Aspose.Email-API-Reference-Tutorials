@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email의 ImapClient를 사용하여 IMAP 작업을 설정하고, 설정을 구성하고, PST 파일에서 이메일을 효율적으로 복원하는 방법을 알아보세요. 이메일 관리 역량을 강화하세요."
-"title": "Aspose.Email .NET&#58; 설치 ImapClient 마스터하고 PST 파일에서 이메일 복원"
+"title": "Aspose.Email .NET: 설치 ImapClient 마스터하고 PST 파일에서 이메일 복원"
 "url": "/ko/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---

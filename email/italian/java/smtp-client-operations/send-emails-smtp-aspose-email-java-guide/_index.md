@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come inviare email tramite SMTP con Aspose.Email per Java. Questa guida illustra l'installazione, la configurazione e l'invio sicuro di email."
-"title": "Come inviare email tramite SMTP utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come inviare email tramite SMTP utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---

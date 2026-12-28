@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du ansluter, anpassar rubriker och listar meddelanden i en Exchange-postlåda med Aspose.Email för Java. Förbättra dina e-posthanteringsfunktioner med den här omfattande guiden."
-"title": "Behärska Aspose.Email för Java &#50; Ansluta och anpassa EWS-förfrågningar"
+"title": "Behärska Aspose.Email för Java: Ansluta och anpassa EWS-förfrågningar"
 "url": "/sv/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

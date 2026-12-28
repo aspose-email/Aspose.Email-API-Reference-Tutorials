@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเชื่อมต่อและดึงอีเมลโดยใช้ไคลเอนต์ POP3 ใน .NET ด้วย Aspose.Email ปฏิบัติตามคู่มือนี้เพื่อการจัดการอีเมลที่ปลอดภัย"
-"title": "วิธีนำไคลเอนต์ POP3 มาใช้ใน .NET โดยใช้ Aspose.Email&#58; คำแนะนำทีละขั้นตอน"
+"title": "วิธีนำไคลเอนต์ POP3 มาใช้ใน .NET โดยใช้ Aspose.Email: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/pop3-client-operations/implement-pop3-client-aspose-email-dotnet/"
 "weight": 1
 ---

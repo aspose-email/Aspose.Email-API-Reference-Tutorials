@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email'in IMAP işlemleri için ImapClient'ını nasıl kuracağınızı, ayarları nasıl yapılandıracağınızı ve e-postaları PST dosyalarından nasıl etkili bir şekilde geri yükleyeceğinizi öğrenin. E-posta yönetimi yeteneklerinizi geliştirin."
-"title": "Aspose.Email .NET&#58;'i kurun ve PST Dosyalarından E-postaları Geri Yükleyin"
+"title": "Aspose.Email .NET:'i kurun ve PST Dosyalarından E-postaları Geri Yükleyin"
 "url": "/tr/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar un cliente IMAP seguro en Java con Aspose.Email, implementando encriptación TLS y modo de conexión múltiple para mejorar la seguridad y el rendimiento."
-"title": "Configuración de cliente IMAP seguro en Java con Aspose.Email&#58; Guía de TLS y conexiones múltiples"
+"title": "Configuración de cliente IMAP seguro en Java con Aspose.Email: Guía de TLS y conexiones múltiples"
 "url": "/es/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 클라이언트를 초기화하는 방법을 알아보세요. 이 가이드에서는 인증, 폴더 선택, 메시지 목록 작성 및 문제 해결 팁을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 IMAP 클라이언트를 초기화하고 구성하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 IMAP 클라이언트를 초기화하고 구성하는 방법: 완벽한 가이드"
 "url": "/ko/net/imap-client-operations/imap-client-initialization-aspose-email-dotnet/"
 "weight": 1
 ---

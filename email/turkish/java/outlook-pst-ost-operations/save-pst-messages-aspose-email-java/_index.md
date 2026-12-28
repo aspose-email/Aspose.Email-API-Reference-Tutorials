@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak PST mesajlarını nasıl kaydedeceğinizi ve yöneteceğinizi öğrenin. Bu kılavuz, e-postaları akışlar veya dosyalar olarak kaydetmeyi ve e-posta yönetimi iş akışınızı geliştirmeyi kapsar."
-"title": "PST Mesajlarını Aspose.Email for Java ile Akışlara ve Dosyalara Kaydedin&#58; Kapsamlı Kılavuz"
+"title": "PST Mesajlarını Aspose.Email for Java ile Akışlara ve Dosyalara Kaydedin: Kapsamlı Kılavuz"
 "url": "/tr/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---

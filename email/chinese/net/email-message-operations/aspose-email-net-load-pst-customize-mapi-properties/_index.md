@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 加载 PST 文件并自定义 MAPI 属性来高效管理电子邮件数据。立即增强您的 .NET 应用程序。"
-"title": "掌握电子邮件管理&#58;使用 Aspose.Email .NET 加载 PST 文件并自定义 MAPI 属性"
+"title": "掌握电子邮件管理:使用 Aspose.Email .NET 加载 PST 文件并自定义 MAPI 属性"
 "url": "/zh/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---

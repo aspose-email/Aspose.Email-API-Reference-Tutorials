@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và gửi tệp EML dễ dàng bằng Aspose.Email cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để tích hợp chức năng email vào ứng dụng .NET của bạn."
-"title": "Cách tải và gửi tệp EML bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách tải và gửi tệp EML bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---

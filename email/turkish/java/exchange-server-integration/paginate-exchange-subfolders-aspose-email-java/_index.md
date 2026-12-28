@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java için Aspose.Email kullanarak Exchange'de alt klasörleri verimli bir şekilde sayfalandırmayı öğrenin. Bu kılavuz kurulum, bağlantı ve sayfalandırma tekniklerini kapsar."
-"title": "Aspose.Email Java Kullanarak Exchange Alt Klasörlerini Sayfalandırma&#58; Verimli Bir Kılavuz"
+"title": "Aspose.Email Java Kullanarak Exchange Alt Klasörlerini Sayfalandırma: Verimli Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

@@ -1,8 +1,8 @@
 ---
 "description": "Aprende a convertir fácilmente el contenido de correos electrónicos HTML a texto plano con Aspose.Email para .NET. Guía y código detallados. ¡Explora ahora!"
-"linktitle": "Técnica de C#&#58; Convertir el cuerpo HTML en texto sin formato"
+"linktitle": "Técnica de C#: Convertir el cuerpo HTML en texto sin formato"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Técnica de C#&#58; Convertir el cuerpo HTML en texto sin formato"
+"title": "Técnica de C#: Convertir el cuerpo HTML en texto sin formato"
 "url": "/es/net/email-processing-and-analysis/csharp-technique-converting-html-body-to-plain-text/"
 "weight": 19
 ---

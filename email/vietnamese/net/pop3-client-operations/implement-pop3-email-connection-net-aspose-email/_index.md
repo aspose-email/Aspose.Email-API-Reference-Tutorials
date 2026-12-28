@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối an toàn với máy chủ email POP3 bằng Aspose.Email cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, kết nối và các biện pháp thực hành tốt nhất."
-"title": "Cách triển khai kết nối email POP3 trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai kết nối email POP3 trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/pop3-client-operations/implement-pop3-email-connection-net-aspose-email/"
 "weight": 1
 ---

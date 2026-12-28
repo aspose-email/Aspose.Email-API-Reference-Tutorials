@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีนำรายการอีเมล IMAP แบบอะซิงโครนัสไปใช้โดยใช้ Aspose.Email สำหรับ .NET เพิ่มประสิทธิภาพแอปพลิเคชันของคุณและปรับปรุงประสบการณ์ของผู้ใช้"
-"title": "การแสดงรายการอีเมล IMAP แบบอะซิงโครนัสใน .NET ด้วย Aspose.Email&#58; คำแนะนำทีละขั้นตอน"
+"title": "การแสดงรายการอีเมล IMAP แบบอะซิงโครนัสใน .NET ด้วย Aspose.Email: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---

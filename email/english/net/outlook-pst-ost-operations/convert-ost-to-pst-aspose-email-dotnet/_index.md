@@ -1,5 +1,5 @@
 ---
-title: "Convert OST to PST Using Aspose.Email for .NET&#58; A Developer's Guide"
+title: "Convert OST to PST Using Aspose.Email for .NET: A Developer's Guide"
 description: "Learn how to convert Outlook OST files to the universally compatible PST format using Aspose.Email for .NET. Follow our step-by-step guide and enhance your email data management capabilities."
 date: "2025-05-30"
 weight: 1

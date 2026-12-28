@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email .NET for Exchange Task Management&#58; Seamless Integration & Operations"
+title: "Master Aspose.Email .NET for Exchange Task Management: Seamless Integration & Operations"
 description: "Efficiently manage tasks on Microsoft Exchange Server using Aspose.Email for .NET. Learn to connect, list, parse, and delete tasks with ease."
 date: "2025-05-30"
 weight: 1

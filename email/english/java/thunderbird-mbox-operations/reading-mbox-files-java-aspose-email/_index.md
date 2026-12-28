@@ -1,5 +1,5 @@
 ---
-title: "How to Read MBOX Files in Java with Aspose.Email&#58; A Comprehensive Guide"
+title: "How to Read MBOX Files in Java with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to efficiently read and process MBOX files using Aspose.Email for Java. This guide covers setup, implementation, and troubleshooting tips."
 date: "2025-05-29"
 weight: 1

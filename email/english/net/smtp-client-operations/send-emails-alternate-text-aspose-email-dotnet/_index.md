@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails with Alternate Text Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Send Emails with Alternate Text Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to send emails with alternate text using Aspose.Email for .NET. This guide covers setup, implementation, and SMTP configuration for enhanced email compatibility."
 date: "2025-05-30"
 weight: 1

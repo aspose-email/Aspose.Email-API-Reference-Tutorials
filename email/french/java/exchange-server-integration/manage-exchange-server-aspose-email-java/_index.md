@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à connecter et à gérer Microsoft Exchange Server avec Aspose.Email pour Java. Optimisez vos flux de messagerie grâce à ce tutoriel étape par étape."
-"title": "Maîtrisez la gestion d'Exchange Server avec Aspose.Email pour Java &#58; un guide complet"
+"title": "Maîtrisez la gestion d'Exchange Server avec Aspose.Email pour Java: un guide complet"
 "url": "/fr/java/exchange-server-integration/manage-exchange-server-aspose-email-java/"
 "weight": 1
 ---

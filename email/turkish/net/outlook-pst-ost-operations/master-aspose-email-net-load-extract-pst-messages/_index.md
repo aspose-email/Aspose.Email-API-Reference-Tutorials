@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook PST dosyalarından takvim öğeleri de dahil olmak üzere e-postaları etkin bir şekilde yüklemeyi ve çıkarmayı öğrenin."
-"title": "Aspose.Email .NET&#58;te Ustalaşma PST Dosyalarından E-postaları Yükleme ve Çıkarma"
+"title": "Aspose.Email .NET:te Ustalaşma PST Dosyalarından E-postaları Yükleme ve Çıkarma"
 "url": "/tr/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---

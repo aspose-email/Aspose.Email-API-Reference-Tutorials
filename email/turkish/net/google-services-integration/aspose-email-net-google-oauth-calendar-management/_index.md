@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Google Takvimlerini sorunsuz bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, OAuth kimlik doğrulamasını ve takvim işlemlerini verimli bir şekilde ele alır."
-"title": "Aspose.Email for .NET&#58; OAuth Entegrasyonu ile Google Takvim Yönetiminde Ustalaşın"
+"title": "Aspose.Email for .NET: OAuth Entegrasyonu ile Google Takvim Yönetiminde Ustalaşın"
 "url": "/tr/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---

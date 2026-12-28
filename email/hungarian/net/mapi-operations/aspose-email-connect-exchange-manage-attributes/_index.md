@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan csatlakozhat és kezelheti a kiterjesztett e-mail attribútumokat Exchange szervereken az Aspose.Email for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
-"title": "Az Aspose.Email elsajátítása&#58; Egyéni e-mail attribútumok kezelése Exchange Serverben .NET-tel"
+"title": "Az Aspose.Email elsajátítása: Egyéni e-mail attribútumok kezelése Exchange Serverben .NET-tel"
 "url": "/hu/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

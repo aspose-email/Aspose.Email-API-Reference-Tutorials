@@ -1,5 +1,5 @@
 ---
-title: "Asynchronous POP3 Retrieval in .NET Using Aspose.Email&#58; A Comprehensive Guide"
+title: "Asynchronous POP3 Retrieval in .NET Using Aspose.Email: A Comprehensive Guide"
 description: "Learn how to implement asynchronous POP3 email retrieval with Aspose.Email in .NET for responsive applications. This guide covers setup, connection, and exception handling."
 date: "2025-05-30"
 weight: 1

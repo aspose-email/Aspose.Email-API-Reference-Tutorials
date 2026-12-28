@@ -1,5 +1,5 @@
 ---
-title: "Create and Save Outlook MSG Files with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Create and Save Outlook MSG Files with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to create and save Outlook MSG files using Aspose.Email for .NET. This guide covers setup, coding, and practical applications."
 date: "2025-05-30"
 weight: 1

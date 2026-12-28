@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyederhanakan operasi email di Microsoft Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup inisialisasi, pemuatan pesan, dan pengiriman email."
-"title": "Menguasai Manajemen Email Exchange dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Menguasai Manajemen Email Exchange dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---

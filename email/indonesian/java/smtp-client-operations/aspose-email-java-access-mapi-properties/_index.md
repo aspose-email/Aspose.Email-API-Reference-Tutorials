@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan manajemen email dengan Aspose.Email untuk Java dengan mengakses dan memanipulasi properti Microsoft Outlook MAPI."
-"title": "Otomatisasi Email Utama&#58; Mengakses dan Memanipulasi Properti Outlook MAPI menggunakan Aspose.Email Java"
+"title": "Otomatisasi Email Utama: Mengakses dan Memanipulasi Properti Outlook MAPI menggunakan Aspose.Email Java"
 "url": "/id/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---

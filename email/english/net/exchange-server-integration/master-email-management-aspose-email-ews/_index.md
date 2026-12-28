@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management&#58; Connect to Exchange Web Services with Aspose.Email for .NET"
+title: "Master Email Management: Connect to Exchange Web Services with Aspose.Email for .NET"
 description: "Learn how to efficiently manage email distribution lists using Aspose.Email and EWS in .NET. Get started with our step-by-step guide."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε να διαχειρίζεστε αποτελεσματικά τις σημαίες email χρησιμοποιώντας το Aspose.Email για Java. Ορίστε και καταργήστε σημαίες μηνυμάτων IMAP χωρίς κόπο στις εφαρμογές Java που χρησιμοποιείτε."
-"title": "Κύριος έλεγχος σημαιών IMAP με το Aspose.Email Java &#58; Αποτελεσματική διαχείριση σημαιών email"
+"title": "Κύριος έλεγχος σημαιών IMAP με το Aspose.Email Java: Αποτελεσματική διαχείριση σημαιών email"
 "url": "/el/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---

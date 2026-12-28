@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và quản lý Microsoft Exchange Server bằng Aspose.Email for Java. Tối ưu hóa quy trình làm việc email của bạn với hướng dẫn từng bước này."
-"title": "Quản lý Master Exchange Server với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý Master Exchange Server với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/manage-exchange-server-aspose-email-java/"
 "weight": 1
 ---

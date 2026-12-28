@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u PST-mappen kunt samenvoegen met Aspose.Email voor .NET. Deze handleiding biedt een stapsgewijze aanpak, van installatie tot uitvoering, en verbetert het beheer van Outlook PST en OST."
-"title": "PST-mappen samenvoegen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "PST-mappen samenvoegen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---

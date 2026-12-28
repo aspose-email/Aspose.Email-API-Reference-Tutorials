@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να συνδέετε αποτελεσματικά φακέλους Exchange Server και να δημιουργείτε αντίγραφα ασφαλείας χρησιμοποιώντας το Aspose.Email για Java. Ιδανικό για επαγγελματίες IT, προγραμματιστές και ιδιοκτήτες επιχειρήσεων."
-"title": "Δημιουργήστε εύκολα αντίγραφα ασφαλείας των φακέλων Exchange με το Aspose.Email για Java &#58; Ένας πλήρης οδηγός"
+"title": "Δημιουργήστε εύκολα αντίγραφα ασφαλείας των φακέλων Exchange με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---

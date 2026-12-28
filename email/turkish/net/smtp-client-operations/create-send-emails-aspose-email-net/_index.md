@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET için Aspose.Email ile C# dilinde e-posta oluşturmayı ve göndermeyi, SMTP istemci işlemlerini ve teslimat bildirimlerini yönetmeyi öğrenin."
-"title": "Aspose.Email for .NET Kullanarak E-postalar Nasıl Oluşturulur ve Gönderilir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak E-postalar Nasıl Oluşturulur ve Gönderilir: Adım Adım Kılavuz"
 "url": "/tr/net/smtp-client-operations/create-send-emails-aspose-email-net/"
 "weight": 1
 ---

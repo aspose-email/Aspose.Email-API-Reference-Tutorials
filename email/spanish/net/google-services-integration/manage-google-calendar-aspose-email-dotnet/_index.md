@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar fácilmente sus citas de Google Calendar con Aspose.Email para .NET. Esta guía abarca la autenticación, la creación de listas de calendarios y la gestión de citas."
-"title": "Administrar citas de Google Calendar con Aspose.Email para .NET&#58; una guía completa"
+"title": "Administrar citas de Google Calendar con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/google-services-integration/manage-google-calendar-aspose-email-dotnet/"
 "weight": 1
 ---

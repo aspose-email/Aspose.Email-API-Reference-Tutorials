@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно подключаться и управлять конфигурациями пользователей на сервере Exchange с помощью Aspose.Email для .NET. Это всеобъемлющее руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Подключения к главному серверу Exchange с использованием Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Подключения к главному серверу Exchange с использованием Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/exchange-server-integration/master-exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come unire le cartelle PST con Aspose.Email per .NET. Questa guida fornisce un approccio passo passo, dall'installazione all'esecuzione, migliorando la gestione di file PST e OST di Outlook."
-"title": "Come unire le cartelle PST utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come unire le cartelle PST utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---

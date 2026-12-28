@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Java के लिए Aspose.Email का उपयोग करके Outlook संपर्कों को कुशलतापूर्वक कैसे बनाया और प्रबंधित किया जाए। कोड उदाहरणों और सर्वोत्तम प्रथाओं के साथ इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "जावा के लिए Aspose.Email का उपयोग करके Outlook संपर्क कैसे बनाएं&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "जावा के लिए Aspose.Email का उपयोग करके Outlook संपर्क कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---

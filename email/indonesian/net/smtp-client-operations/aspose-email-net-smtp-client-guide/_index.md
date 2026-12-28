@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengirim email secara efisien menggunakan klien SMTP Aspose.Email .NET. Panduan ini membahas pembuatan, konfigurasi, dan pemecahan masalah email untuk meningkatkan produktivitas."
-"title": "Klien SMTP Aspose.Email .NET&#58; Membuat dan Mengirim Email dengan Aspose.Email dalam C#"
+"title": "Klien SMTP Aspose.Email .NET: Membuat dan Mengirim Email dengan Aspose.Email dalam C#"
 "url": "/id/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

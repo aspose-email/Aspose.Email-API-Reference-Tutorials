@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일에서 일정 항목을 포함한 이메일을 효율적으로 로드하고 추출하는 방법을 알아보세요."
-"title": "Aspose.Email .NET&#58; PST 파일에서 이메일 로드 및 추출 마스터하기"
+"title": "Aspose.Email .NET: PST 파일에서 이메일 로드 및 추출 마스터하기"
 "url": "/ko/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---

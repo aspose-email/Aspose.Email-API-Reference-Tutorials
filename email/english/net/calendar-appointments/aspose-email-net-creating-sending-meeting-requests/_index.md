@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Send Meeting Requests Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Create and Send Meeting Requests Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to automate meeting scheduling with Aspose.Email for .NET by creating and sending email invites. This guide covers installation, configuration, and integration."
 date: "2025-05-30"
 weight: 1

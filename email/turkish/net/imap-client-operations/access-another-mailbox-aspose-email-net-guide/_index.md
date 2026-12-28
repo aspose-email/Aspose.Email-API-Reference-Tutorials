@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET uygulamalarınızda Aspose.Email .NET ile birden fazla e-posta hesabını nasıl yöneteceğinizi öğrenin. Bu kılavuz kurulum, posta kutularına erişim ve sorun giderme konularını kapsar."
-"title": "Aspose.Email .NET&#58;i Kullanarak Başka Bir Posta Kutusuna Erişim Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email .NET:i Kullanarak Başka Bir Posta Kutusuna Erişim Kapsamlı Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---

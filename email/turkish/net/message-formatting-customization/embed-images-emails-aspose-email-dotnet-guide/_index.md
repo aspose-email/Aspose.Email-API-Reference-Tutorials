@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Bu kapsamlı kılavuzla Aspose.Email for .NET kullanarak e-postalara görsel yerleştirmeyi öğrenin. Görsel içeriği sorunsuz bir şekilde entegre ederek e-posta pazarlamanızı geliştirin."
-"title": "Aspose.Email for .NET Kullanarak E-postalara Resim Yerleştirme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak E-postalara Resim Yerleştirme: Adım Adım Kılavuz"
 "url": "/tr/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---

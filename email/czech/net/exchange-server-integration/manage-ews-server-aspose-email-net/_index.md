@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak se efektivně připojit k serveru Exchange Web Services (EWS) pomocí Aspose.Email pro .NET. Tento tutoriál se zabývá nastavením připojení, výpisem a mazáním distribučních seznamů."
-"title": "Zvládněte správu EWS s Aspose.Email pro .NET&#58; Připojení a správa distribučních seznamů"
+"title": "Zvládněte správu EWS s Aspose.Email pro .NET: Připojení a správa distribučních seznamů"
 "url": "/cs/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

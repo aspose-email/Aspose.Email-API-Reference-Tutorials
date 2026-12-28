@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเชื่อมต่อและอัปเดตการกำหนดค่าผู้ใช้บน Microsoft Exchange Server โดยใช้ Aspose.Email สำหรับ .NET เพื่อเพิ่มความสามารถในการจัดการอีเมลของแอปพลิเคชันของคุณ"
-"title": "วิธีเชื่อมต่อและอัปเดตการกำหนดค่า Exchange Server โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีเชื่อมต่อและอัปเดตการกำหนดค่า Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/connect-update-exchange-server-aspose-email-net/"
 "weight": 1
 ---

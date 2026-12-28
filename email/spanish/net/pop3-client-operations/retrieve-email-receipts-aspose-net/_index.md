@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a recuperar eficazmente las confirmaciones de lectura y entrega de correos electrónicos con Aspose.Email para .NET. Mejore sus estrategias de comunicación por correo electrónico con esta guía detallada."
-"title": "Recuperar recibos de correo electrónico con Aspose.Email para .NET&#58; una guía completa para las operaciones del cliente POP3"
+"title": "Recuperar recibos de correo electrónico con Aspose.Email para .NET: una guía completa para las operaciones del cliente POP3"
 "url": "/es/net/pop3-client-operations/retrieve-email-receipts-aspose-net/"
 "weight": 1
 ---

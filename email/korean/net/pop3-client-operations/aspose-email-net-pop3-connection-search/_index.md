@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 POP3 이메일을 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 서버 연결, 대소문자 구분 검색 필터 적용, 이메일 관리 워크플로 최적화 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 POP3 이메일을 연결하고 검색하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 POP3 이메일을 연결하고 검색하는 방법: 종합 가이드"
 "url": "/ko/net/pop3-client-operations/aspose-email-net-pop3-connection-search/"
 "weight": 1
 ---

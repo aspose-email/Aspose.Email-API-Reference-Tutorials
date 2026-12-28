@@ -1,5 +1,5 @@
 ---
-title: "How to Load and Send EML Files Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Load and Send EML Files Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to easily load and send EML files with Aspose.Email for .NET. Follow our step-by-step guide to integrate email functionalities into your .NET applications."
 date: "2025-05-30"
 weight: 1

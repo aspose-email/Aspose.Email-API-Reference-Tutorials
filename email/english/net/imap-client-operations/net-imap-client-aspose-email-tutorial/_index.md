@@ -1,5 +1,5 @@
 ---
-title: "Securely Retrieve Emails with .NET IMAP Client Using Aspose.Email&#58; A Complete Guide"
+title: "Securely Retrieve Emails with .NET IMAP Client Using Aspose.Email: A Complete Guide"
 description: "Learn how to securely initialize and configure a .NET IMAP client using Aspose.Email for automated email retrieval. Perfect for developers looking to streamline communication workflows."
 date: "2025-05-30"
 weight: 1

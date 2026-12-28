@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengekspor beberapa acara kalender secara efisien ke dalam satu file ICS menggunakan Aspose.Email for .NET. Ikuti panduan terperinci ini dengan contoh kode."
-"title": "Cara Menulis Beberapa Peristiwa ke File ICS Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menulis Beberapa Peristiwa ke File ICS Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/write-multiple-events-ics-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta eklerinden adlandırılmış MAPI özelliklerine nasıl erişeceğinizi ve bunları nasıl alacağınızı öğrenin. Bu kılavuz, süreci basitleştirerek her düzeydeki geliştirici için erişilebilir hale getirir."
-"title": "Aspose.Email ile .NET'te MAPI Özelliklerine Erişim&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile .NET'te MAPI Özelliklerine Erişim: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---

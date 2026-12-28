@@ -1,5 +1,5 @@
 ---
-title: "Load and Display Email Recipients Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Load and Display Email Recipients Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to use Aspose.Email for .NET to efficiently load and display email recipient information with this step-by-step guide."
 date: "2025-05-30"
 weight: 1

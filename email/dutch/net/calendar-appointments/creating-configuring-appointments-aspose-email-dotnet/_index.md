@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u programmatisch afspraken kunt maken en configureren met Aspose.Email voor .NET. Deze handleiding behandelt installatie, configuratieopties, praktische toepassingen en tips voor probleemoplossing."
-"title": "Afspraken maken en configureren met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Afspraken maken en configureren met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---

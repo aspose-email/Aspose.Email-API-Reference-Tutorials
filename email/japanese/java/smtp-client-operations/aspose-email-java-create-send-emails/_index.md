@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使用して、プログラムでメールを作成し、送信する方法を学びましょう。コード例や設定のヒントを紹介するこの詳細なガイドで、SMTP クライアントの操作をマスターしましょう。"
-"title": "Aspose.Email for Java&#58; SMTP 経由でメールを作成して送信するための包括的なガイド"
+"title": "Aspose.Email for Java: SMTP 経由でメールを作成して送信するための包括的なガイド"
 "url": "/ja/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---

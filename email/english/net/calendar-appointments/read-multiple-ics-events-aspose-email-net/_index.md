@@ -1,5 +1,5 @@
 ---
-title: "How to Read Multiple Events from an ICS File Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Read Multiple Events from an ICS File Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently read multiple calendar events from an ICS file using Aspose.Email for .NET. This guide covers setup, implementation, and performance tips."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook PST dosyalarının nasıl yükleneceğini ve yönetileceğini öğrenin. Bu kılavuz, üretkenliği artırmak için kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Email for .NET ile PST Dosyalarında Ustalaşma&#58; Outlook Verilerini Yükleme ve Erişime Yönelik Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET ile PST Dosyalarında Ustalaşma: Outlook Verilerini Yükleme ve Erişime Yönelik Kapsamlı Bir Kılavuz"
 "url": "/tr/net/outlook-pst-ost-operations/aspose-email-net-pst-files-guide/"
 "weight": 1
 ---

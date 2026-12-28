@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Güçlü Aspose.Email for .NET kütüphanesini kullanarak IMAP e-posta yönetiminde ustalaşmayı öğrenin. Bu kılavuz, bir IMAP sunucusuna bağlanmayı, Gelen Kutusu ve Gönderilen Öğeler gibi posta kutusu bilgilerini almayı ve yaygın sorunları gidermeyi kapsar."
-"title": "Aspose.Email .NET&#58; ile IMAP E-posta Yönetiminde Ustalaşın Posta Kutusu Bilgilerini Bağlayın ve Alın"
+"title": "Aspose.Email .NET: ile IMAP E-posta Yönetiminde Ustalaşın Posta Kutusu Bilgilerini Bağlayın ve Alın"
 "url": "/tr/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---

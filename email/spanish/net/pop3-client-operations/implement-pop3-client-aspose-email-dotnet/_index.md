@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectar y recuperar correos electrónicos mediante un cliente POP3 en .NET con Aspose.Email. Siga esta guía para una gestión segura del correo electrónico."
-"title": "Cómo implementar un cliente POP3 en .NET con Aspose.Email&#58; guía paso a paso"
+"title": "Cómo implementar un cliente POP3 en .NET con Aspose.Email: guía paso a paso"
 "url": "/es/net/pop3-client-operations/implement-pop3-client-aspose-email-dotnet/"
 "weight": 1
 ---

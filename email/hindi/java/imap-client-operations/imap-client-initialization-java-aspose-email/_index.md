@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके IMAP क्लाइंट को कुशलतापूर्वक आरंभ और कॉन्फ़िगर करना सीखें। इष्टतम ईमेल प्रोसेसिंग के लिए पेजिनेशन तकनीकें जानें।"
-"title": "Aspose.Email&#58; के साथ Java में IMAP क्लाइंट आरंभीकरण में महारत हासिल करें एक व्यापक गाइड"
+"title": "Aspose.Email: के साथ Java में IMAP क्लाइंट आरंभीकरण में महारत हासिल करें एक व्यापक गाइड"
 "url": "/hi/java/imap-client-operations/imap-client-initialization-java-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt Outlook PST-bestanden kunt maken en beheren met Aspose.Email voor .NET, inclusief het toevoegen van submappen zoals 'Inbox' of 'Verzonden items'. Stroomlijn uw e-mailbeheertaken programmatisch."
-"title": "PST-bestanden maken en beheren met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "PST-bestanden maken en beheren met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

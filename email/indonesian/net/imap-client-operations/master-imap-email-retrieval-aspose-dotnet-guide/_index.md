@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk mengambil email dengan aman melalui IMAP. Panduan langkah demi langkah ini mencakup penyiapan, inisialisasi, dan pengambilan pesan."
-"title": "Menguasai Pengambilan Email IMAP dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Menguasai Pengambilan Email IMAP dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---

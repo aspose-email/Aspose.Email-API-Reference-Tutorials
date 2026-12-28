@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a extraer eficientemente propiedades MAPI con nombre de correos electrónicos y archivos adjuntos con Aspose.Email para Java. Esta guía paso a paso abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Leer propiedades MAPI con nombre en Java con Aspose.Email&#58; una guía completa"
+"title": "Leer propiedades MAPI con nombre en Java con Aspose.Email: una guía completa"
 "url": "/es/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

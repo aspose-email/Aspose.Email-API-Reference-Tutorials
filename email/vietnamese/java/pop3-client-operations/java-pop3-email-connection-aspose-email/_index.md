@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách triển khai kết nối email Java POP3 bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập máy khách, kết nối với máy chủ và truy xuất tiêu đề email hiệu quả."
-"title": "Kết nối Email Java POP3 với Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Kết nối Email Java POP3 với Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---

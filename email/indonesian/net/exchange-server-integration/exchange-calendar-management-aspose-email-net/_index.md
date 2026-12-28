@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola janji temu kalender Exchange menggunakan Aspose.Email untuk .NET, termasuk membuat, memperbarui, dan menghapus rapat. Ideal untuk pengembang .NET yang terintegrasi dengan Microsoft Exchange."
-"title": "Manajemen Kalender Exchange dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Manajemen Kalender Exchange dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---

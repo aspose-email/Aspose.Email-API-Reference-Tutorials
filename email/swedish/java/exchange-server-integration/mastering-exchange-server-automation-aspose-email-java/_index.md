@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du automatiserar e-posthantering på en Exchange-server med Aspose.Email för Java. Den här guiden beskriver hur du ansluter, hämtar och arkiverar e-postmeddelanden."
-"title": "Bemästra Exchange Server-automation med Aspose.Email för Java&#50; Anslut och arkivera e-postmeddelanden effektivt"
+"title": "Bemästra Exchange Server-automation med Aspose.Email för Java: Anslut och arkivera e-postmeddelanden effektivt"
 "url": "/sv/java/exchange-server-integration/mastering-exchange-server-automation-aspose-email-java/"
 "weight": 1
 ---

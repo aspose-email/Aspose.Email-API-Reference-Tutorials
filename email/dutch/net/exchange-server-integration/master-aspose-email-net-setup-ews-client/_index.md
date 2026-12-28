@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt een Exchange Web Service (EWS)-client instelt met Aspose.Email voor .NET. Automatiseer e-mailworkflows en beheer agenda's naadloos."
-"title": "Master Aspose.Email voor .NET&#58; een EWS-client instellen voor Exchange Server-integratie"
+"title": "Master Aspose.Email voor .NET: een EWS-client instellen voor Exchange Server-integratie"
 "url": "/nl/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---

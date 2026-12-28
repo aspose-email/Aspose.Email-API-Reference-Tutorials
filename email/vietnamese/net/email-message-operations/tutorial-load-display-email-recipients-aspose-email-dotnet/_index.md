@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để tải và hiển thị thông tin người nhận email một cách hiệu quả với hướng dẫn từng bước này."
-"title": "Tải và Hiển thị Người nhận Email Sử dụng Aspose.Email cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Tải và Hiển thị Người nhận Email Sử dụng Aspose.Email cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email .NET&#58; Add Custom Headers & Configure SMTP Client"
+title: "Master Aspose.Email .NET: Add Custom Headers & Configure SMTP Client"
 description: "Learn how to add custom email headers and configure an SMTP client using Aspose.Email for .NET with this comprehensive guide."
 date: "2025-05-29"
 weight: 1

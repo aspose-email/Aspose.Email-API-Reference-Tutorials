@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengonfigurasi klien IMAP menggunakan Aspose.Email untuk Java, memastikan komunikasi server email yang aman dan efisien dalam aplikasi Anda."
-"title": "Mengonfigurasi Klien IMAP dengan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Mengonfigurasi Klien IMAP dengan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/imap-client-operations/configuring-imap-client-aspose-email-java-guide/"
 "weight": 1
 ---

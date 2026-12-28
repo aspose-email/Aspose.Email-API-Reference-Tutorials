@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีนำการตรวจสอบสิทธิ์ OAuth ไปใช้และจัดการการเข้าถึง Google Calendar โดยใช้ Aspose.Email สำหรับ .NET คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการตั้งค่า ตัวอย่างโค้ด และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "การตรวจสอบสิทธิ์ OAuth และการจัดการการเข้าถึงปฏิทินด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การตรวจสอบสิทธิ์ OAuth และการจัดการการเข้าถึงปฏิทินด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u visueel aantrekkelijke e-mails met HTML-inhoud kunt versturen met Aspose.Email voor .NET. Deze uitgebreide handleiding behandelt het instellen en configureren van SMTP en het afhandelen van uitzonderingen."
-"title": "HTML-body instellen in e-mail met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "HTML-body instellen in e-mail met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---

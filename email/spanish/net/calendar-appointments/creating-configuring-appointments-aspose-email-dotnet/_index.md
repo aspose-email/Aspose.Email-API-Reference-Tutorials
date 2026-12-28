@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y configurar citas programáticamente con Aspose.Email para .NET. Esta guía abarca la configuración, las opciones de configuración, las aplicaciones prácticas y consejos para la resolución de problemas."
-"title": "Creación y configuración de citas con Aspose.Email .NET&#58; una guía completa"
+"title": "Creación y configuración de citas con Aspose.Email .NET: una guía completa"
 "url": "/es/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---

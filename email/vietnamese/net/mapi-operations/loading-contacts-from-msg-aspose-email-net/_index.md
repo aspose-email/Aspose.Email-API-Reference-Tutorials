@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và quản lý danh bạ từ các tệp MSG bằng Aspose.Email cho .NET. Thực hiện theo hướng dẫn từng bước này để tích hợp trích xuất danh bạ vào các ứng dụng .NET của bạn."
-"title": "Tải danh bạ từ tệp MSG bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tải danh bạ từ tệp MSG bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---

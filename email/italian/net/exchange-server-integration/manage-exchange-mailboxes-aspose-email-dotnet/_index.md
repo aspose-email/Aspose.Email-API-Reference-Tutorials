@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connettere e gestire le caselle di posta di Microsoft Exchange utilizzando Aspose.Email per .NET. Semplifica l'automazione delle email con la nostra guida passo passo."
-"title": "Come gestire le cassette postali di Exchange con Aspose.Email per .NET&#58; una guida completa"
+"title": "Come gestire le cassette postali di Exchange con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---

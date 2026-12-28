@@ -1,5 +1,5 @@
 ---
-title: "Mastering MAPI Task Reminders with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Mastering MAPI Task Reminders with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to integrate reminders into MAPI tasks using Aspose.Email for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-05-30"
 weight: 1

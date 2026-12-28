@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak tworzyć i zarządzać szablonami wiadomości e-mail w programie Outlook przy użyciu Aspose.Email for .NET, zapewniając skuteczną komunikację w swojej firmie."
-"title": "Utwórz szablony programu Outlook za pomocą Aspose.Email dla .NET&#58; Master Email Automation"
+"title": "Utwórz szablony programu Outlook za pomocą Aspose.Email dla .NET: Master Email Automation"
 "url": "/pl/net/outlook-pst-ost-operations/create-outlook-templates-aspose-email-net/"
 "weight": 1
 ---

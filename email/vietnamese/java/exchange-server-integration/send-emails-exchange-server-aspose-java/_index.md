@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email qua máy chủ Exchange của Microsoft bằng Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Gửi Email qua Exchange Server Sử dụng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Gửi Email qua Exchange Server Sử dụng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---

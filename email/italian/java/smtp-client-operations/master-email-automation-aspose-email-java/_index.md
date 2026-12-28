@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare la gestione delle email creando e aggiornando le regole della posta in arrivo di Exchange utilizzando Aspose.Email per Java. Migliora la produttività del tuo flusso di lavoro digitale."
-"title": "Master Email Automation&#58; crea e gestisci le regole della posta in arrivo di Exchange con Aspose.Email per Java"
+"title": "Master Email Automation: crea e gestisci le regole della posta in arrivo di Exchange con Aspose.Email per Java"
 "url": "/it/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---

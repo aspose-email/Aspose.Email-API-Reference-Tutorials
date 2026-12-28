@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý danh sách phân phối Exchange hiệu quả với Aspose.Email cho .NET. Kết nối, tạo và cập nhật danh sách dễ dàng trong các dự án .NET của bạn."
-"title": "Cách quản lý danh sách phân phối Exchange bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách quản lý danh sách phân phối Exchange bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 MAPI 연락처를 만들고 관리하는 방법을 알아보세요. 이 포괄적인 가이드에서는 설정, 구현 및 실제 사용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 MAPI 연락처를 만들고 관리하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MAPI 연락처를 만들고 관리하는 방법: 단계별 가이드"
 "url": "/ko/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---

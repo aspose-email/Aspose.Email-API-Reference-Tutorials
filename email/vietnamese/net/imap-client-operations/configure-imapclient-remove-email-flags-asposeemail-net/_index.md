@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập ImapClient với Aspose.Email cho .NET để quản lý cờ email hiệu quả. Làm theo hướng dẫn từng bước này để tích hợp liền mạch."
-"title": "Cách cấu hình ImapClient và xóa cờ email bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách cấu hình ImapClient và xóa cờ email bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/configure-imapclient-remove-email-flags-asposeemail-net/"
 "weight": 1
 ---

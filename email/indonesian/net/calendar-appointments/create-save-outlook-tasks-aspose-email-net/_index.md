@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyederhanakan manajemen tugas di Microsoft Outlook dengan Aspose.Email untuk .NET. Panduan komprehensif ini mencakup semuanya mulai dari pengaturan hingga penyimpanan tugas secara terprogram."
-"title": "Cara Membuat dan Menyimpan Tugas Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat dan Menyimpan Tugas Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---

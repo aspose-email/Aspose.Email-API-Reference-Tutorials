@@ -1,5 +1,5 @@
 ---
-title: "Master POP3 Email Management in Java with Aspose.Email&#58; A Comprehensive Guide"
+title: "Master POP3 Email Management in Java with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to manage emails using the Aspose.Email library for Java. This guide covers setting up a POP3 client, fetching messages, and integrating these functionalities into applications."
 date: "2025-05-29"
 weight: 1

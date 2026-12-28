@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать частные списки рассылки на Microsoft Exchange с помощью Aspose.Email для .NET. Оптимизируйте управление электронной почтой с помощью этого всеобъемлющего руководства."
-"title": "Создание частного списка рассылки с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Создание частного списка рассылки с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

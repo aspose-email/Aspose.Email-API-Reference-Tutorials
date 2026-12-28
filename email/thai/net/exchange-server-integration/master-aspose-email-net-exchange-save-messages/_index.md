@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีใช้ Aspose.Email สำหรับ .NET เพื่อบันทึกอีเมลจาก Microsoft Exchange Server เป็นไฟล์ MSG คู่มือนี้ครอบคลุมถึงการตั้งค่า การแสดงรายการข้อความ และการบันทึกพร้อมตัวอย่างการใช้งานจริง"
-"title": "วิธีบันทึกอีเมล Exchange เป็น MSG โดยใช้ Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีบันทึกอีเมล Exchange เป็น MSG โดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---

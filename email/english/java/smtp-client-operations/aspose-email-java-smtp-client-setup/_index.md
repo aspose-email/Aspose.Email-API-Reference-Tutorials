@@ -1,5 +1,5 @@
 ---
-title: "How to Set Up an SMTP Client with Aspose.Email for Java&#58; Step-by-Step Guide"
+title: "How to Set Up an SMTP Client with Aspose.Email for Java: Step-by-Step Guide"
 description: "Learn how to configure an SMTP client using Aspose.Email for Java, including binding it to a specific IP address. Perfect for automated email systems and secure applications."
 date: "2025-05-29"
 weight: 1

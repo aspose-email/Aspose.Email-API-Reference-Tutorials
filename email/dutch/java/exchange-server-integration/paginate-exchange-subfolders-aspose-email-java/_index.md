@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u submappen efficiënt kunt pagineren in Exchange met Aspose.Email voor Java. Deze handleiding behandelt installatie-, verbindings- en pagineringstechnieken."
-"title": "Paginateer Exchange-submappen met Aspose.Email Java&#58; een efficiënte handleiding"
+"title": "Paginateer Exchange-submappen met Aspose.Email Java: een efficiënte handleiding"
 "url": "/nl/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

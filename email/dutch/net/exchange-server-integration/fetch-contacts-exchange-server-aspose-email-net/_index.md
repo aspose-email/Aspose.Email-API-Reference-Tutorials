@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt contacten kunt ophalen van een Exchange-server met de krachtige Aspose.Email voor .NET API. Volg onze stapsgewijze handleiding voor naadloze integratie en beheer."
-"title": "Contacten ophalen van Exchange Server met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Contacten ophalen van Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---

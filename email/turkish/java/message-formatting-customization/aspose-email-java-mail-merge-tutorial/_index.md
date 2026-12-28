@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak kişiselleştirilmiş e-posta oluşturmayı nasıl otomatikleştireceğinizi öğrenin. Bu kapsamlı kılavuz, posta birleştirme şablonlarını, veri hazırlamayı ve etkili entegrasyonu kapsar."
-"title": "Java'da Master Mail Merge&#58; Aspose.Email ile Kişiselleştirilmiş E-postalar"
+"title": "Java'da Master Mail Merge: Aspose.Email ile Kişiselleştirilmiş E-postalar"
 "url": "/tr/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

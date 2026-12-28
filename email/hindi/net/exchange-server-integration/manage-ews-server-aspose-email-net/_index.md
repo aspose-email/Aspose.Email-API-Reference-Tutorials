@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "जानें कि .NET के लिए Aspose.Email का उपयोग करके Exchange Web Services (EWS) सर्वर से कुशलतापूर्वक कैसे कनेक्ट किया जाए। यह ट्यूटोरियल कनेक्शन सेटअप, लिस्टिंग और वितरण सूचियों को हटाने को कवर करता है।"
-"title": ".NET&#58; कनेक्ट के लिए Aspose.Email के साथ EWS प्रबंधन में महारत हासिल करें और वितरण सूचियों का प्रबंधन करें"
+"title": ".NET: कनेक्ट के लिए Aspose.Email के साथ EWS प्रबंधन में महारत हासिल करें और वितरण सूचियों का प्रबंधन करें"
 "url": "/hi/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

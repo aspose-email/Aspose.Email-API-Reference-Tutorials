@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создать и настроить MailMessage с помощью Aspose.Email для .NET. Освойте настройку электронной почты, включая получателей, копии, скрытые копии и оптимизируйте производительность."
-"title": "Создание и настройка MailMessage с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Создание и настройка MailMessage с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---

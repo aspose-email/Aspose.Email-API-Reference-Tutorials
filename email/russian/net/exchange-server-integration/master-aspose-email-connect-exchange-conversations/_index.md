@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для подключения к серверу Exchange, управления беседами, автоматизации задач электронной почты и повышения производительности."
-"title": "Мастер Aspose.Email .NET&#58; эффективное подключение и управление разговорами на сервере Exchange"
+"title": "Мастер Aspose.Email .NET: эффективное подключение и управление разговорами на сервере Exchange"
 "url": "/ru/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---

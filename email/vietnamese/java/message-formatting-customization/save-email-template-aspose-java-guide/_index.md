@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách lưu mẫu email hiệu quả bằng Aspose.Email for Java. Hướng dẫn này cung cấp hướng dẫn từng bước, ứng dụng thực tế và mẹo về hiệu suất."
-"title": "Lưu Email dưới dạng Mẫu trong Java Sử dụng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Lưu Email dưới dạng Mẫu trong Java Sử dụng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---

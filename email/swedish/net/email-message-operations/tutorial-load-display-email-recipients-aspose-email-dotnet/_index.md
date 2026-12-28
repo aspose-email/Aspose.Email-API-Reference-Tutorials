@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du använder Aspose.Email för .NET för att effektivt ladda och visa information om e-postmottagare med den här steg-för-steg-guiden."
-"title": "Ladda och visa e-postmottagare med Aspose.Email för .NET &#5; En omfattande guide"
+"title": "Ladda och visa e-postmottagare med Aspose.Email för .NET: En omfattande guide"
 "url": "/sv/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---

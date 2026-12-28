@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer efficacement les indicateurs de messagerie avec Aspose.Email pour Java. Définissez et supprimez facilement les indicateurs de messages IMAP dans vos applications Java."
-"title": "Maîtrisez les indicateurs IMAP avec Aspose.Email Java &#58; gestion efficace des indicateurs d'e-mail"
+"title": "Maîtrisez les indicateurs IMAP avec Aspose.Email Java: gestion efficace des indicateurs d'e-mail"
 "url": "/fr/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---

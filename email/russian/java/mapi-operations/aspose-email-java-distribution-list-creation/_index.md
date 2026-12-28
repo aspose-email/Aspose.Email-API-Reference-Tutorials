@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать и управлять списками рассылки с помощью Aspose.Email для Java. Оптимизируйте общение по электронной почте с помощью этого пошагового руководства."
-"title": "Создание списка рассылки с помощью Aspose.Email для Java&#58; Руководство по эксплуатации MAPI"
+"title": "Создание списка рассылки с помощью Aspose.Email для Java: Руководство по эксплуатации MAPI"
 "url": "/ru/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---

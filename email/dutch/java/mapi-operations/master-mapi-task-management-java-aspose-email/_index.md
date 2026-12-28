@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u MAPI-taken in Java beheert met Aspose.Email. Maak, lees en verbeter taken in Outlook-stijl efficiënt."
-"title": "MAPI-taakbeheer in Java onder de knie krijgen met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "MAPI-taakbeheer in Java onder de knie krijgen met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---

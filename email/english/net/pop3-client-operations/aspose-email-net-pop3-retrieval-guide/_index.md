@@ -1,5 +1,5 @@
 ---
-title: "Efficient POP3 Email Retrieval Using Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "Efficient POP3 Email Retrieval Using Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to efficiently retrieve emails using the Aspose.Email library for .NET, including connecting to a POP3 server and filtering by date, sender, domain, and recipient."
 date: "2025-05-30"
 weight: 1

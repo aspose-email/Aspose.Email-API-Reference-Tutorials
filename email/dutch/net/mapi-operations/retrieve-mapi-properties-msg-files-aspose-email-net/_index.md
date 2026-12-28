@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-eigenschappen zoals onderwerpregels efficiënt uit MSG-bestanden kunt extraheren met Aspose.Email voor .NET. Volg deze stapsgewijze handleiding voor naadloze integratie en beheer."
-"title": "MAPI-eigenschappen uit MSG-bestanden extraheren met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "MAPI-eigenschappen uit MSG-bestanden extraheren met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

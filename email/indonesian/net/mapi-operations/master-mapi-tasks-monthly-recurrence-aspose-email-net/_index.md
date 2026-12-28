@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengelola tugas MAPI dengan pengulangan bulanan secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penginstalan, pembuatan tugas, dan pengaturan pola pengulangan."
-"title": "Tugas Master MAPI dengan Pengulangan Bulanan Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Tugas Master MAPI dengan Pengulangan Bulanan Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/master-mapi-tasks-monthly-recurrence-aspose-email-net/"
 "weight": 1
 ---

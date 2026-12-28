@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailheaders instelt en aanpast met Aspose.Email voor Java. Deze handleiding behandelt installatie, programmeertechnieken en praktische toepassingen."
-"title": "Leer e-mailheaders aanpassen in Java met Aspose.Email&#58; een complete gids"
+"title": "Leer e-mailheaders aanpassen in Java met Aspose.Email: een complete gids"
 "url": "/nl/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---

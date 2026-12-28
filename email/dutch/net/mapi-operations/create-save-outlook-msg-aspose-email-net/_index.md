@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Outlook MSG-bestanden kunt maken en opslaan met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, codering en praktische toepassingen."
-"title": "Outlook MSG-bestanden maken en opslaan met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Outlook MSG-bestanden maken en opslaan met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/mapi-operations/create-save-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

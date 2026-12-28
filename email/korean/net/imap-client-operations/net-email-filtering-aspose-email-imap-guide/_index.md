@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email의 IMAP 가이드를 사용하여 .NET 애플리케이션에서 이메일을 효율적으로 필터링하는 방법을 알아보세요. 이 포괄적인 튜토리얼에서는 설정, 연결 및 복잡한 쿼리에 대해 다룹니다."
-"title": "Aspose.Email을 사용한 .NET 이메일 필터링 마스터하기&#58; 개발자를 위한 포괄적인 IMAP 가이드"
+"title": "Aspose.Email을 사용한 .NET 이메일 필터링 마스터하기: 개발자를 위한 포괄적인 IMAP 가이드"
 "url": "/ko/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---

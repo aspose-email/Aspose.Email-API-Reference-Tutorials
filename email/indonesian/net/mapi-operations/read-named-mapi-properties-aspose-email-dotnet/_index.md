@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Kuasai pembacaan properti MAPI bernama di .NET dengan panduan langkah demi langkah ini menggunakan Aspose.Email. Tingkatkan kemampuan pemrosesan email Anda hari ini."
-"title": "Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---

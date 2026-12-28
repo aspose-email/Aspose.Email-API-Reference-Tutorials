@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come inviare email tramite EML con Aspose.Email per .NET. Questa guida illustra il caricamento dei messaggi, la configurazione dei client SMTP e l'automazione dell'invio di email in un ambiente .NET."
-"title": "Come inviare email tramite EML utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come inviare email tramite EML utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/smtp-client-operations/aspose-email-net-send-eml/"
 "weight": 1
 ---

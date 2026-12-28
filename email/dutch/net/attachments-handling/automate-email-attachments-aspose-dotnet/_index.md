@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailbijlagen kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het toevoegen van meerdere bijlagen en het efficiënt opslaan van e-mails."
-"title": "Automatiseer e-mailbijlagen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer e-mailbijlagen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

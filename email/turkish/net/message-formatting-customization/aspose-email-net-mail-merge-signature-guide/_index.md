@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Posta birleştirme işlemlerini otomatikleştirmek, e-postaları imzalarla kişiselleştirmek ve SMTP aracılığıyla göndermek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin. E-posta otomasyon süreçlerinizi bugün geliştirin!"
-"title": "Aspose.Email .NET Kılavuzu&#58; Kişiselleştirilmiş E-postalar için İmza ile Posta Birleştirmeyi Uygulama"
+"title": "Aspose.Email .NET Kılavuzu: Kişiselleştirilmiş E-postalar için İmza ile Posta Birleştirmeyi Uygulama"
 "url": "/tr/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

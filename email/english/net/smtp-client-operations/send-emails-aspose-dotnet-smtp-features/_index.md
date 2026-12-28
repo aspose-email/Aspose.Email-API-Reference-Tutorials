@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails with Aspose.Email for .NET Using SMTP&#58; A Comprehensive Guide"
+title: "How to Send Emails with Aspose.Email for .NET Using SMTP: A Comprehensive Guide"
 description: "Learn how to send emails programmatically using Aspose.Email for .NET. This guide covers setting up your environment, configuring SMTP clients, and more."
 date: "2025-05-29"
 weight: 1

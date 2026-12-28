@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a recuperar encabezados de correo electrónico con Aspose.Email mediante el protocolo POP3 en .NET. Esta guía ofrece un tutorial paso a paso para desarrolladores."
-"title": "Cómo recuperar encabezados de correo electrónico con Aspose.Email y POP3 en .NET&#58; una guía completa"
+"title": "Cómo recuperar encabezados de correo electrónico con Aspose.Email y POP3 en .NET: una guía completa"
 "url": "/es/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---

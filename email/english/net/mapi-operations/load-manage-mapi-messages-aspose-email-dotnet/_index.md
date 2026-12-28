@@ -1,5 +1,5 @@
 ---
-title: "Load and Manage MAPI Messages with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Load and Manage MAPI Messages with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to load and manage MAPI messages using Aspose.Email for .NET. This comprehensive guide covers loading MAPI messages, creating notes, and managing PST files."
 date: "2025-05-30"
 weight: 1

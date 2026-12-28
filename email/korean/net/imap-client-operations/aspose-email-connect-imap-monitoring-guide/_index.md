@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 서버에 연결하고 모니터링하는 방법을 알아보세요. 이 가이드에서는 연결, 실시간 모니터링, SMTP를 통한 이메일 전송 등에 대해 다룹니다."
-"title": "Aspose.Email for .NET&#58; IMAP 서버 연결 및 모니터링 - 종합 가이드"
+"title": "Aspose.Email for .NET: IMAP 서버 연결 및 모니터링 - 종합 가이드"
 "url": "/ko/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat, mengonfigurasi, dan mengelola pesan MAPI menggunakan Aspose.Email untuk .NET. Temukan teknik untuk menambahkan tombol pemungutan suara dan mengoptimalkan alur kerja email di aplikasi C# Anda."
-"title": "Pesan MAPI Master dengan Aspose.Email untuk .NET&#58; Buat dan Kelola Email Secara Terprogram"
+"title": "Pesan MAPI Master dengan Aspose.Email untuk .NET: Buat dan Kelola Email Secara Terprogram"
 "url": "/id/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---

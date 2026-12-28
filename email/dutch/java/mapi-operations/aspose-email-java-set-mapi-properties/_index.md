@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u meerdere eigenschappen in MAPI-berichten efficiënt kunt beheren met Aspose.Email voor Java. Deze handleiding behandelt het instellen van float, double, long en meer typen."
-"title": "Meerdere MAPI-eigenschappen instellen in Java met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Meerdere MAPI-eigenschappen instellen in Java met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/aspose-email-java-set-mapi-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Domine la lectura de propiedades MAPI en .NET con esta guía paso a paso usando Aspose.Email. Mejore sus capacidades de procesamiento de correo electrónico hoy mismo."
-"title": "Cómo leer propiedades MAPI con nombre mediante Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo leer propiedades MAPI con nombre mediante Aspose.Email para .NET: una guía completa"
 "url": "/es/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt verbinding kunt maken met een Exchange Web Services (EWS)-server met Aspose.Email voor .NET. Deze tutorial behandelt het instellen van de verbinding, het weergeven en verwijderen van distributielijsten."
-"title": "Beheer EWS-beheer met Aspose.Email voor .NET&#58; maak verbinding en beheer distributielijsten"
+"title": "Beheer EWS-beheer met Aspose.Email voor .NET: maak verbinding en beheer distributielijsten"
 "url": "/nl/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

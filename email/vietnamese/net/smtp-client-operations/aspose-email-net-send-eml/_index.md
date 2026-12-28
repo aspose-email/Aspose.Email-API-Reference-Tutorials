@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email qua EML với Aspose.Email cho .NET. Hướng dẫn này bao gồm tải tin nhắn, cấu hình máy khách SMTP và tự động gửi email trong môi trường .NET."
-"title": "Cách gửi email qua EML bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách gửi email qua EML bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/smtp-client-operations/aspose-email-net-send-eml/"
 "weight": 1
 ---

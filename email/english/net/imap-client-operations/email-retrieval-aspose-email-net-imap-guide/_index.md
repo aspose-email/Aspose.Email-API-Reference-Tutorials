@@ -1,5 +1,5 @@
 ---
-title: "Ultimate Guide&#58; Email Retrieval Using Aspose.Email for .NET with IMAP Client Operations"
+title: "Ultimate Guide: Email Retrieval Using Aspose.Email for .NET with IMAP Client Operations"
 description: "Master email retrieval using Aspose.Email for .NET. Learn to connect and query an IMAP server, filter emails by date, sender, or domain, and optimize performance."
 date: "2025-05-30"
 weight: 1

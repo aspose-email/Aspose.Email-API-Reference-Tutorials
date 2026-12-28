@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook 메모를 만들고 관리하는 방법을 알아보세요. 이 가이드에서는 설정, MAPI 메모 생성, MSG 형식으로 저장, 기존 메모 읽기 등의 방법을 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Outlook 메모를 만들고 관리하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 Outlook 메모를 만들고 관리하는 방법: 포괄적인 가이드"
 "url": "/ko/java/mapi-operations/create-manage-outlook-notes-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 PST 파일에서 이메일을 효율적으로 검색하는 방법을 알아보세요. 이 종합 가이드를 통해 중요도, 크기 등을 기준으로 필터링해 보세요."
-"title": "PST 파일에서 Java 이메일 검색&#58; Java용 Aspose.Email을 사용하여 최적화"
+"title": "PST 파일에서 Java 이메일 검색: Java용 Aspose.Email을 사용하여 최적화"
 "url": "/ko/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---

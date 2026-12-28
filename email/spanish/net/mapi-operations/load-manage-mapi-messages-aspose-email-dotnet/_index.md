@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a cargar y administrar mensajes MAPI con Aspose.Email para .NET. Esta guía completa explica cómo cargar mensajes MAPI, crear notas y administrar archivos PST."
-"title": "Cargar y administrar mensajes MAPI con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cargar y administrar mensajes MAPI con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---

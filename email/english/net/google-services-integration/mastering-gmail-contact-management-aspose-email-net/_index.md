@@ -1,5 +1,5 @@
 ---
-title: "Gmail Contact Management with Aspose.Email for .NET&#58; OAuth Authentication & IGmailClient Integration"
+title: "Gmail Contact Management with Aspose.Email for .NET: OAuth Authentication & IGmailClient Integration"
 description: "Master Gmail contact management using Aspose.Email for .NET. Learn how to automate OAuth authentication and manage contacts efficiently."
 date: "2025-05-30"
 weight: 1

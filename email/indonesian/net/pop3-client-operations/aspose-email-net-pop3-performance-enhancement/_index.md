@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara meningkatkan kecepatan pengambilan email dengan Aspose.Email untuk .NET menggunakan mode multikoneksi di POP3. Panduan ini mencakup penyiapan, konfigurasi, dan perbandingan kinerja."
-"title": "Meningkatkan Kecepatan Pengambilan Email&#58; Mode Multi-Koneksi POP3 Aspose.Email .NET"
+"title": "Meningkatkan Kecepatan Pengambilan Email: Mode Multi-Koneksi POP3 Aspose.Email .NET"
 "url": "/id/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---

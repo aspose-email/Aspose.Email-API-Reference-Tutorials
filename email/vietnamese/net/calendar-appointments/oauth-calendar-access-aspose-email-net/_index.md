@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai xác thực OAuth và quản lý quyền truy cập Google Calendar bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Xác thực OAuth và Quản lý quyền truy cập lịch với Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xác thực OAuth và Quản lý quyền truy cập lịch với Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---

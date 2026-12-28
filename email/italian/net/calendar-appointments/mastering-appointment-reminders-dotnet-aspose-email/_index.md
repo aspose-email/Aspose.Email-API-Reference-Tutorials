@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come implementare promemoria degli appuntamenti audio, video, via e-mail e procedurali nelle tue applicazioni .NET utilizzando Aspose.Email."
-"title": "Implementazione di promemoria per appuntamenti in .NET con Aspose.Email&#58; una guida completa"
+"title": "Implementazione di promemoria per appuntamenti in .NET con Aspose.Email: una guida completa"
 "url": "/it/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

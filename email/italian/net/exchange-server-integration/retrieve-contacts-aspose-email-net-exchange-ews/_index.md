@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come integrare la gestione dei contatti con i server Exchange utilizzando Aspose.Email per .NET tramite EWS. Questa guida illustra come configurare, connettere e recuperare i contatti in modo efficiente."
-"title": "Recupera i contatti utilizzando Aspose.Email ed EWS in .NET&#58; una guida completa"
+"title": "Recupera i contatti utilizzando Aspose.Email ed EWS in .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---

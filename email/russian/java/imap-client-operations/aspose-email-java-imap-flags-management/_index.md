@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Научитесь эффективно управлять флагами электронной почты с помощью Aspose.Email для Java. Устанавливайте и удаляйте флаги сообщений IMAP без усилий в своих приложениях Java."
-"title": "Мастер флагов IMAP с помощью Aspose.Email Java&#58; Эффективное управление флагами электронной почты"
+"title": "Мастер флагов IMAP с помощью Aspose.Email Java: Эффективное управление флагами электронной почты"
 "url": "/ru/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a guardar y administrar mensajes PST con Aspose.Email para Java. Esta guía explica cómo guardar correos electrónicos como secuencias o archivos, optimizando así su flujo de trabajo de gestión de correo electrónico."
-"title": "Guardar mensajes PST en secuencias y archivos con Aspose.Email para Java&#58; Guía completa"
+"title": "Guardar mensajes PST en secuencias y archivos con Aspose.Email para Java: Guía completa"
 "url": "/es/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---

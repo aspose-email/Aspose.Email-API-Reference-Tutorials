@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare la gestione dei contatti su Microsoft Exchange Server utilizzando Aspose.Email per .NET. Questa guida illustra le strategie di eliminazione, recupero e ottimizzazione per un'integrazione efficiente con EWS."
-"title": "Automatizza la gestione dei contatti di Exchange con Aspose.Email per .NET&#58; una guida completa"
+"title": "Automatizza la gestione dei contatti di Exchange con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/automate-exchange-contacts-management-aspose-email-dotnet/"
 "weight": 1
 ---

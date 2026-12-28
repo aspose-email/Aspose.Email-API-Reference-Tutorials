@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Làm chủ việc áp dụng giấy phép Aspose.Email trong Java bằng hai phương pháp. Tìm hiểu các ứng dụng tệp và luồng để xử lý email liền mạch."
-"title": "Cách áp dụng giấy phép Aspose.Email trong Java&#58; Hướng dẫn đầy đủ & Mẹo"
+"title": "Cách áp dụng giấy phép Aspose.Email trong Java: Hướng dẫn đầy đủ & Mẹo"
 "url": "/vi/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---

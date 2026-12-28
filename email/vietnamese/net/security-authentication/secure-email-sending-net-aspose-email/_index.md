@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai gửi email an toàn với Aspose.Email trong .NET, tập trung vào việc thiết lập máy khách SMTP hỗ trợ SSL/TLS. Hướng dẫn này bao gồm cấu hình, tạo email an toàn và tối ưu hóa hiệu suất."
-"title": "Cách gửi email an toàn trong .NET bằng Aspose.Email&#58; Hướng dẫn về máy khách SSL SMTP"
+"title": "Cách gửi email an toàn trong .NET bằng Aspose.Email: Hướng dẫn về máy khách SSL SMTP"
 "url": "/vi/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---

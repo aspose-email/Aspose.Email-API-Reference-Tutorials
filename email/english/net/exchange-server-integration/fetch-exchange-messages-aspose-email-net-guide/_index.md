@@ -1,5 +1,5 @@
 ---
-title: "How to Fetch Exchange Messages Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Fetch Exchange Messages Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to efficiently retrieve emails from an Exchange server using Aspose.Email for .NET. This guide covers setup, connection, and message retrieval."
 date: "2025-05-30"
 weight: 1

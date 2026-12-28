@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat penjadwal tugas mingguan yang tangguh menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan tugas berulang, konfigurasi pengulangan multi-hari, dan penghitungan kejadian secara efisien."
-"title": "Penjadwal Tugas Mingguan dengan Aspose.Email .NET&#58; Menguasai Kalender & Janji Temu"
+"title": "Penjadwal Tugas Mingguan dengan Aspose.Email .NET: Menguasai Kalender & Janji Temu"
 "url": "/id/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---

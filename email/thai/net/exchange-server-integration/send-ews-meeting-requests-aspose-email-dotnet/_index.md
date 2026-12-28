@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการจัดการคำขอประชุมโดยอัตโนมัติด้วย Aspose.Email สำหรับ .NET และ EWS ปรับปรุงการจัดตารางเวลา กำหนดรูปแบบการเกิดซ้ำ และปรับประสิทธิภาพให้เหมาะสม"
-"title": "ส่งคำขอประชุม EWS โดยใช้ Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์สำหรับการผสานรวม Exchange Server"
+"title": "ส่งคำขอประชุม EWS โดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์สำหรับการผสานรวม Exchange Server"
 "url": "/th/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u contactbeheer kunt integreren met Exchange-servers met Aspose.Email voor .NET via EWS. Deze handleiding behandelt het efficiënt instellen, verbinden en ophalen van contacten."
-"title": "Contacten ophalen met Aspose.Email en EWS in .NET&#58; een uitgebreide handleiding"
+"title": "Contacten ophalen met Aspose.Email en EWS in .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---

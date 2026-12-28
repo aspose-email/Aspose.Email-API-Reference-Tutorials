@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar y categorizar eficientemente sus correos electrónicos en Outlook con Aspose.Email para .NET. Siga esta guía para mejorar la organización y la productividad de su correo electrónico."
-"title": "Domine las categorías de correo electrónico de Outlook con Aspose.Email .NET&#58; una guía completa"
+"title": "Domine las categorías de correo electrónico de Outlook con Aspose.Email .NET: una guía completa"
 "url": "/es/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

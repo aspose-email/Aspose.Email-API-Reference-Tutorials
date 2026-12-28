@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengimplementasikan klien .NET IMAP menggunakan Aspose.Email. Panduan ini mencakup penyiapan, konfigurasi, dan pencantuman pesan dalam aplikasi .NET."
-"title": "Menerapkan Klien IMAP .NET dengan Aspose.Email&#58; Panduan Langkah demi Langkah untuk Pengembang"
+"title": "Menerapkan Klien IMAP .NET dengan Aspose.Email: Panduan Langkah demi Langkah untuk Pengembang"
 "url": "/id/net/imap-client-operations/implement-dotnet-imap-client-aspose-email-guide/"
 "weight": 1
 ---

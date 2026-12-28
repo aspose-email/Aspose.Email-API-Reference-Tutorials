@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengekstrak properti MAPI bernama dari email dan lampiran menggunakan Aspose.Email untuk Java secara efisien. Panduan langkah demi langkah ini mencakup penyiapan, contoh kode, dan aplikasi praktis."
-"title": "Membaca Properti MAPI Bernama di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Membaca Properti MAPI Bernama di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

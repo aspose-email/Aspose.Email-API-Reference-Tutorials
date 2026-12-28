@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt Outlook-contactpersonen kunt aanmaken en beheren met Aspose.Email voor Java. Volg deze stapsgewijze handleiding met codevoorbeelden en best practices."
-"title": "Hoe u een Outlook-contactpersoon maakt met Aspose.Email voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u een Outlook-contactpersoon maakt met Aspose.Email voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---

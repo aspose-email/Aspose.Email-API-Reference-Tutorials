@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprende a integrar Google OAuth con Aspose.Email para .NET y acceder de forma segura a la configuración de Gmail. Sigue esta guía para la configuración, la recuperación de tokens y aplicaciones prácticas."
-"title": "Implementar Google OAuth en .NET&#58; acceder a la configuración de Gmail mediante Aspose.Email para .NET"
+"title": "Implementar Google OAuth en .NET: acceder a la configuración de Gmail mediante Aspose.Email para .NET"
 "url": "/es/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---

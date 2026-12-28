@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come implementare in modo efficiente connessioni e query IMAP utilizzando Aspose.Email per .NET. Questa guida illustra le tecniche di configurazione, connessione, query e ottimizzazione."
-"title": "Padroneggia le connessioni e le query IMAP in .NET con Aspose.Email&#58; una guida completa"
+"title": "Padroneggia le connessioni e le query IMAP in .NET con Aspose.Email: una guida completa"
 "url": "/it/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---

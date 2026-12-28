@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails Using Aspose.Email .NET&#58; A Complete Guide for SMTP Client Operations"
+title: "How to Send Emails Using Aspose.Email .NET: A Complete Guide for SMTP Client Operations"
 description: "Learn how to automate email sending with Aspose.Email .NET, including handling events and integrating EWS client features."
 date: "2025-05-30"
 weight: 1

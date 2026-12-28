@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý email hiệu quả với Aspose.Email for Java. Hướng dẫn này bao gồm kết nối, truy xuất và hiển thị email qua IMAP, đảm bảo xử lý email an toàn và tối ưu."
-"title": "Xử lý Email IMAP hiệu quả trong Java bằng Aspose.Email&#58; Hướng dẫn về Hiển thị và Truy xuất Phân trang"
+"title": "Xử lý Email IMAP hiệu quả trong Java bằng Aspose.Email: Hướng dẫn về Hiển thị và Truy xuất Phân trang"
 "url": "/vi/java/imap-client-operations/imap-email-handling-aspose-java-guide/"
 "weight": 1
 ---

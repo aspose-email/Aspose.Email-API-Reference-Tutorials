@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gerenciar eventos recorrentes com eficiência em seus aplicativos .NET usando a biblioteca Aspose.Email. Este guia aborda a criação de eventos de calendário, a definição de regras de recorrência e o tratamento de exceções."
-"title": "Como implementar eventos recorrentes no .NET com Aspose.Email&#58; um guia passo a passo"
+"title": "Como implementar eventos recorrentes no .NET com Aspose.Email: um guia passo a passo"
 "url": "/pt/net/calendar-appointments/implement-recurring-events-aspose-email-net/"
 "weight": 1
 ---

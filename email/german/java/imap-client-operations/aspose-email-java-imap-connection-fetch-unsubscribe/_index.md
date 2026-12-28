@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java eine Verbindung zu einem IMAP-Server herstellen, E-Mails abrufen und Abonnements effizient verwalten. Perfekt für die E-Mail-Automatisierung in Unternehmens- oder Privatanwendungen."
-"title": "So stellen Sie mit Aspose.Email für Java eine Verbindung zu einem IMAP-Server her&#58; Ein umfassender Leitfaden"
+"title": "So stellen Sie mit Aspose.Email für Java eine Verbindung zu einem IMAP-Server her: Ein umfassender Leitfaden"
 "url": "/de/java/imap-client-operations/aspose-email-java-imap-connection-fetch-unsubscribe/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tanuld meg a mért licencek alkalmazását és az e-mail műveletek kezelését az Aspose.Email for Java segítségével. Optimalizáld hatékonyan a rendszereidet."
-"title": "Aspose.Email elsajátítása Java-hoz&#5; Licenc- és e-mail-kezelési útmutató"
+"title": "Aspose.Email elsajátítása Java-hoz: Licenc- és e-mail-kezelési útmutató"
 "url": "/hu/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

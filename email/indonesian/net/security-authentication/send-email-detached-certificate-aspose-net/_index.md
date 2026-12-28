@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara meningkatkan keamanan email dengan mengirim email dengan sertifikat terpisah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Mengirim Email dengan Sertifikat Terpisah menggunakan Aspose.Email untuk .NET&#58; Pendekatan yang Aman"
+"title": "Cara Mengirim Email dengan Sertifikat Terpisah menggunakan Aspose.Email untuk .NET: Pendekatan yang Aman"
 "url": "/id/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---

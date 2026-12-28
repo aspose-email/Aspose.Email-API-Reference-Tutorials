@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email for Java để thiết lập kết nối IMAP an toàn và sao lưu thư mục email của bạn. Hướng dẫn toàn diện dành cho nhà phát triển."
-"title": "Cách sao lưu email IMAP bằng Aspose.Email cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách sao lưu email IMAP bằng Aspose.Email cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/imap-client-operations/imap-backup-aspose-email-java-guide/"
 "weight": 1
 ---

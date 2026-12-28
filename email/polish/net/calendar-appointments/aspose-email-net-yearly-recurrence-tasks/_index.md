@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak efektywnie tworzyć roczne zadania cykliczne za pomocą Aspose.Email dla platformy .NET, korzystając z tego przewodnika krok po kroku, który zawiera przykłady kodu i praktyczne zastosowania."
-"title": "Tworzenie rocznych zadań powtarzających się przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie rocznych zadań powtarzających się przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách lặp lại hiệu quả các thông điệp MAPI trong Java bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập, triển khai và các ứng dụng thực tế cho tự động hóa email."
-"title": "Lặp lại tin nhắn Java MAPI với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Lặp lại tin nhắn Java MAPI với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---

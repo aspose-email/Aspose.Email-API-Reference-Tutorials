@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการแยกคุณสมบัติ MAPI เช่น บรรทัดหัวเรื่องจากไฟล์ MSG อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อการบูรณาการและการจัดการที่ราบรื่น"
-"title": "แยกคุณสมบัติ MAPI จากไฟล์ MSG โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "แยกคุณสมบัติ MAPI จากไฟล์ MSG โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

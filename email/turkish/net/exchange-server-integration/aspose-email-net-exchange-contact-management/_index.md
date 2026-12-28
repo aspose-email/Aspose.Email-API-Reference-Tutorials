@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir Exchange sunucusunda kişileri nasıl yöneteceğinizi ve çözeceğinizi öğrenin. Sorunsuz entegrasyonla kişi yönetimini kolaylaştırın."
-"title": "Aspose.Email for .NET&#58; Verimli Exchange İletişim Yönetimi ve Çözümü"
+"title": "Aspose.Email for .NET: Verimli Exchange İletişim Yönetimi ve Çözümü"
 "url": "/tr/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 효율적인 EWS 클라이언트를 설정하는 방법을 알아보고, 특정 기준에 따라 Microsoft Exchange Server에서 작업을 검색합니다."
-"title": "Aspose.Email for .NET을 통한 마스터 작업 관리&#58; 효율적인 EWS 클라이언트 설정 및 작업 검색"
+"title": "Aspose.Email for .NET을 통한 마스터 작업 관리: 효율적인 EWS 클라이언트 설정 및 작업 검색"
 "url": "/ko/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

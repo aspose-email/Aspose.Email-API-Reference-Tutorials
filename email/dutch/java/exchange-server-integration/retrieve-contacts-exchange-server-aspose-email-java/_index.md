@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u het ophalen van contacten van Microsoft Exchange-servers kunt automatiseren met Aspose.Email voor Java. Deze stapsgewijze handleiding behandelt de installatie, verbinding en aanbevolen procedures."
-"title": "Contacten ophalen van Exchange Server met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Contacten ophalen van Exchange Server met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/exchange-server-integration/retrieve-contacts-exchange-server-aspose-email-java/"
 "weight": 1
 ---

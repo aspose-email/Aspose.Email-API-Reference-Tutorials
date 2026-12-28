@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 발송을 자동화하고 Exchange 받은 편지함을 관리하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 워크플로를 간소화하세요."
-"title": "Aspose.Email for .NET&#58; SMTP 클라이언트 운영 가이드를 사용한 이메일 자동화 마스터하기"
+"title": "Aspose.Email for .NET: SMTP 클라이언트 운영 가이드를 사용한 이메일 자동화 마스터하기"
 "url": "/ko/net/smtp-client-operations/master-email-automation-aspose-net/"
 "weight": 1
 ---

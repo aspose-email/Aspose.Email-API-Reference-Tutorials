@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Thunderbird에 새 메시지를 작성하는 방법을 알아보세요. 이 가이드에서는 원활한 이메일 통합을 위한 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Thunderbird에 이메일을 작성하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Thunderbird에 이메일을 작성하는 방법: 단계별 가이드"
 "url": "/ko/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się, wyświetlić foldery i zarządzać wiadomościami e-mail na serwerze Microsoft Exchange Server przy użyciu Aspose.Email dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, przykłady kodu i najlepsze praktyki."
-"title": "Łączność z serwerem Exchange z Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Łączność z serwerem Exchange z Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---

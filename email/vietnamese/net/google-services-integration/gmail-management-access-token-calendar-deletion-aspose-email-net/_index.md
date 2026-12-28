@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để quản lý hiệu quả lịch Gmail bằng cách lấy mã thông báo truy cập và tự động xóa lịch. Tối ưu hóa quy trình làm việc email của bạn một cách liền mạch."
-"title": "Quản lý Lịch Gmail với Aspose.Email .NET&#58; Truy xuất Mã thông báo truy cập và Xóa tự động"
+"title": "Quản lý Lịch Gmail với Aspose.Email .NET: Truy xuất Mã thông báo truy cập và Xóa tự động"
 "url": "/vi/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

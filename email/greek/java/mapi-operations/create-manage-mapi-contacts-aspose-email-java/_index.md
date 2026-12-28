@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε, να αποθηκεύετε και να διαχειρίζεστε επαφές MAPI σε Java χρησιμοποιώντας το Aspose.Email. Βελτιώστε τις δυνατότητες διαχείρισης επαφών των εφαρμογών σας."
-"title": "Κύριος έλεγχος επαφών MAPI με Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Κύριος έλεγχος επαφών MAPI με Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/mapi-operations/create-manage-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---

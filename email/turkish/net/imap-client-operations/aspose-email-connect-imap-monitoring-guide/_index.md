@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP sunucusuna nasıl bağlanacağınızı ve izleyeceğinizi öğrenin. Bu kılavuz bağlanmayı, gerçek zamanlı izlemeyi, SMTP ile e-posta göndermeyi ve daha fazlasını kapsar."
-"title": "Aspose.Email for .NET&#58; IMAP Sunucusunu Bağlayın ve İzleyin - Kapsamlı Kılavuz"
+"title": "Aspose.Email for .NET: IMAP Sunucusunu Bağlayın ve İzleyin - Kapsamlı Kılavuz"
 "url": "/tr/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

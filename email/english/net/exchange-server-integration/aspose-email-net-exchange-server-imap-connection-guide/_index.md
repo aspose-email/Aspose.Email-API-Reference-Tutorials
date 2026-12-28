@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET&#58; Connect to Exchange Server via IMAP - A Complete Guide"
+title: "Aspose.Email .NET: Connect to Exchange Server via IMAP - A Complete Guide"
 description: "Learn how to use Aspose.Email for .NET to connect to an Exchange Server using ImapClient, retrieve email subjects, and download attachments efficiently."
 date: "2025-05-29"
 weight: 1

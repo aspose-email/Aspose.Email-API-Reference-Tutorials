@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a extraer encabezados de correo electrónico de forma eficiente con Aspose.Email para .NET. Esta guía completa ofrece instrucciones paso a paso, aplicaciones prácticas y consejos de rendimiento."
-"title": "Extracción de encabezados de correo electrónico maestros con Aspose.Email para .NET&#58; una guía completa"
+"title": "Extracción de encabezados de correo electrónico maestros con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-parsing-analysis/mastering-email-header-extraction-aspose-email-net/"
 "weight": 1
 ---

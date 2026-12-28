@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключать и управлять электронной почтой Exchange с помощью Aspose.Email для .NET. В этом руководстве рассматривается подключение к вашему серверу, вывод сообщений и сохранение их в виде файлов MSG."
-"title": "Master Exchange Email Management с Aspose.Email для .NET&#58; Руководство по интеграции EWS"
+"title": "Master Exchange Email Management с Aspose.Email для .NET: Руководство по интеграции EWS"
 "url": "/ru/net/exchange-server-integration/manage-exchange-emails-aspose-dotnet/"
 "weight": 1
 ---

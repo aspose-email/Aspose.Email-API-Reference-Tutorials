@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MSG dosyalarından konu satırları gibi MAPI özelliklerini nasıl verimli bir şekilde çıkaracağınızı öğrenin. Sorunsuz entegrasyon ve yönetim için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Email for .NET Kullanarak MSG Dosyalarından MAPI Özelliklerini Çıkarma&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak MSG Dosyalarından MAPI Özelliklerini Çıkarma: Tam Bir Kılavuz"
 "url": "/tr/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

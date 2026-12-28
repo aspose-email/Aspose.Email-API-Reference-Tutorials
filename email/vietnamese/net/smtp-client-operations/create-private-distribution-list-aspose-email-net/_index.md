@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo danh sách phân phối riêng tư trên Microsoft Exchange bằng Aspose.Email cho .NET. Tối ưu hóa việc quản lý email của bạn với hướng dẫn toàn diện này."
-"title": "Tạo danh sách phân phối riêng tư với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo danh sách phân phối riêng tư với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

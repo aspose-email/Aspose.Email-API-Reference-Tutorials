@@ -1,5 +1,5 @@
 ---
-title: "Java Email Retrieval from PST Files&#58; Optimize Using Aspose.Email for Java"
+title: "Java Email Retrieval from PST Files: Optimize Using Aspose.Email for Java"
 description: "Learn how to efficiently retrieve emails from PST files using Aspose.Email for Java. Filter by importance, size, and more with this comprehensive guide."
 date: "2025-05-29"
 weight: 1

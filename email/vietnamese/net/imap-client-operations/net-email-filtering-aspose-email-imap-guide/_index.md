@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách lọc email hiệu quả trong các ứng dụng .NET bằng hướng dẫn IMAP của Aspose.Email. Hướng dẫn toàn diện này bao gồm thiết lập, kết nối và truy vấn phức tạp."
-"title": "Làm chủ bộ lọc email .NET với Aspose.Email&#58; Hướng dẫn IMAP toàn diện dành cho nhà phát triển"
+"title": "Làm chủ bộ lọc email .NET với Aspose.Email: Hướng dẫn IMAP toàn diện dành cho nhà phát triển"
 "url": "/vi/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---

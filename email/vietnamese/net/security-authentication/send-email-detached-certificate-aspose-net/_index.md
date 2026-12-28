@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tăng cường bảo mật email bằng cách gửi email có chứng chỉ tách rời bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách gửi email với chứng chỉ tách rời bằng Aspose.Email cho .NET&#58; Một cách tiếp cận an toàn"
+"title": "Cách gửi email với chứng chỉ tách rời bằng Aspose.Email cho .NET: Một cách tiếp cận an toàn"
 "url": "/vi/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---

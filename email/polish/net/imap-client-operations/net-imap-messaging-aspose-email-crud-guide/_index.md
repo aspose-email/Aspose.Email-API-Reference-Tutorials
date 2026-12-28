@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj obsługę komunikatów .NET IMAP przy użyciu Aspose.Email. Ten przewodnik obejmuje sprawdzanie obsługi UID, dołączanie wiadomości i wiele więcej, aby udoskonalić swoje umiejętności zarządzania pocztą e-mail."
-"title": ".NET IMAP Messaging z Aspose.Email&#58; Kompletny przewodnik po operacjach CRUD dla efektywnego zarządzania pocztą e-mail"
+"title": ".NET IMAP Messaging z Aspose.Email: Kompletny przewodnik po operacjach CRUD dla efektywnego zarządzania pocztą e-mail"
 "url": "/pl/net/imap-client-operations/net-imap-messaging-aspose-email-crud-guide/"
 "weight": 1
 ---

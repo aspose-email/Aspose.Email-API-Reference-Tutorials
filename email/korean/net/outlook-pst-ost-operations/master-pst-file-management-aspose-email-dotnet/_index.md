@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일을 만들고, 보호하고, 관리하는 방법을 알아보세요. 이 튜토리얼에서는 PST 파일을 만들고, 암호로 보호하고, 암호를 제거하는 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 PST 파일 관리 마스터하기&#58; Outlook 데이터 보안"
+"title": "Aspose.Email for .NET을 사용하여 PST 파일 관리 마스터하기: Outlook 데이터 보안"
 "url": "/ko/net/outlook-pst-ost-operations/master-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---

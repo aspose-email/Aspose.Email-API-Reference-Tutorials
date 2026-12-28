@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách định dạng email trong Java bằng Aspose.Email để có đầu ra văn bản và HTML tùy chỉnh. Hướng dẫn này bao gồm hướng dẫn từng bước, các biện pháp thực hành tốt nhất và các ứng dụng thực tế."
-"title": "Định dạng Email Java với Aspose.Email&#58; Hướng dẫn tùy chỉnh văn bản & HTML"
+"title": "Định dạng Email Java với Aspose.Email: Hướng dẫn tùy chỉnh văn bản & HTML"
 "url": "/vi/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---

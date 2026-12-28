@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi dan mengoptimalkan klien IMAP Anda menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, konfigurasi, dan teknik pencantuman email yang efisien."
-"title": "Cara Mengonfigurasi Klien IMAP dengan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengonfigurasi Klien IMAP dengan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/imap-client-operations/configure-imap-client-aspose-email-net/"
 "weight": 1
 ---

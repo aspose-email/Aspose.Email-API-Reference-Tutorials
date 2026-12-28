@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email ile Java'da güvenli bir IMAP istemcisinin nasıl kurulacağını, gelişmiş güvenlik ve performans için TLS şifrelemesinin ve çoklu bağlantı modunun nasıl uygulanacağını öğrenin."
-"title": "Aspose.Email&#58; TLS ve Çoklu Bağlantı Kılavuzunu Kullanarak Java'da Güvenli IMAP İstemcisi Kurulumu"
+"title": "Aspose.Email: TLS ve Çoklu Bağlantı Kılavuzunu Kullanarak Java'da Güvenli IMAP İstemcisi Kurulumu"
 "url": "/tr/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---

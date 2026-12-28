@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả các tập dữ liệu email lớn bằng cách phân trang thư từ hộp thư đến của Dịch vụ web Exchange (EWS) bằng Aspose.Email cho .NET."
-"title": "Quản lý Email hiệu quả&#58; Liệt kê các tin nhắn có phân trang trong EWS bằng Aspose.Email cho .NET"
+"title": "Quản lý Email hiệu quả: Liệt kê các tin nhắn có phân trang trong EWS bằng Aspose.Email cho .NET"
 "url": "/vi/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---

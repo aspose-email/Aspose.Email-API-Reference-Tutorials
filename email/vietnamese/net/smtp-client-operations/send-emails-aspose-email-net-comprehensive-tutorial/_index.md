@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Làm chủ việc gửi email với Aspose.Email trong .NET bằng hướng dẫn toàn diện này. Tìm hiểu thiết lập, cấu hình và triển khai."
-"title": "Cách gửi email bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách gửi email bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---

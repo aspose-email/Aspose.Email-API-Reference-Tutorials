@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và quản lý hộp thư Microsoft Exchange bằng Aspose.Email cho .NET. Tối ưu hóa tự động hóa email với hướng dẫn từng bước của chúng tôi."
-"title": "Cách quản lý hộp thư Exchange bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách quản lý hộp thư Exchange bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---

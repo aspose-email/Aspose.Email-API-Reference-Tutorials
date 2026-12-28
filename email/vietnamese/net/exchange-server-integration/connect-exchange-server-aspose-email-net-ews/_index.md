@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và liệt kê tin nhắn liền mạch từ máy chủ Exchange bằng Aspose.Email cho .NET EWS. Thực hiện theo hướng dẫn chi tiết này để quản lý email hiệu quả trong các ứng dụng .NET của bạn."
-"title": "Tích hợp Exchange Server với Aspose.Email .NET EWS&#58; Hướng dẫn từng bước"
+"title": "Tích hợp Exchange Server với Aspose.Email .NET EWS: Hướng dẫn từng bước"
 "url": "/vi/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---

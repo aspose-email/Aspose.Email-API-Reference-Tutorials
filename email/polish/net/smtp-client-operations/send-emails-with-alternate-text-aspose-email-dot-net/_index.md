@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wysyłać dostępne wiadomości e-mail z tekstem alternatywnym za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, konfigurację SMTP i praktyczne zastosowania."
-"title": "Jak wysyłać wiadomości e-mail z alternatywnym tekstem za pomocą Aspose.Email dla .NET&#58; Podręcznik programisty"
+"title": "Jak wysyłać wiadomości e-mail z alternatywnym tekstem za pomocą Aspose.Email dla .NET: Podręcznik programisty"
 "url": "/pl/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---

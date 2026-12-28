@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat tugas berulang tahunan secara efisien menggunakan Aspose.Email untuk .NET dengan panduan langkah demi langkah ini, lengkap dengan contoh kode dan aplikasi praktis."
-"title": "Membuat Tugas Berulang Tahunan Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Tugas Berulang Tahunan Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---

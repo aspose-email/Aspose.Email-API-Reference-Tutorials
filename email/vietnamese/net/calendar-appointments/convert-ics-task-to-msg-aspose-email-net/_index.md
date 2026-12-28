@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách chuyển đổi tác vụ VCalendar (.ics) sang định dạng MSG bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp phương pháp từng bước để chuyển đổi tác vụ liền mạch."
-"title": "Chuyển đổi tác vụ ICS sang định dạng MSG bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi tác vụ ICS sang định dạng MSG bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/calendar-appointments/convert-ics-task-to-msg-aspose-email-net/"
 "weight": 1
 ---

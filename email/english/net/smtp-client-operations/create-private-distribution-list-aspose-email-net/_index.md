@@ -1,5 +1,5 @@
 ---
-title: "Creating a Private Distribution List with Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Creating a Private Distribution List with Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to create private distribution lists on Microsoft Exchange using Aspose.Email for .NET. Streamline your email management with this comprehensive tutorial."
 date: "2025-05-29"
 weight: 1

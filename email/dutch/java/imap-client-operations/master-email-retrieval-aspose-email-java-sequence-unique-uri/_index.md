@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt e-mails kunt ophalen met Aspose.Email voor Java op basis van volgnummers of unieke URI's. Volg deze gedetailleerde handleiding voor het instellen, implementeren en optimaliseren van e-mailophaling."
-"title": "Beheers e-mailophaling met Aspose.Email Java&#58; gebruik van volgnummers en unieke URI's"
+"title": "Beheers e-mailophaling met Aspose.Email Java: gebruik van volgnummers en unieke URI's"
 "url": "/nl/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---

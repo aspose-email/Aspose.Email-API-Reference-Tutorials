@@ -1,5 +1,5 @@
 ---
-title: "How to Write Multiple Events to an ICS File Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Write Multiple Events to an ICS File Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to efficiently create and export multiple calendar events into a single ICS file using Aspose.Email for .NET. Follow this detailed guide with code examples."
 date: "2025-05-30"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email for Java&#58; License & Email Handling Guide"
+title: "Mastering Aspose.Email for Java: License & Email Handling Guide"
 description: "Learn to apply a metered license and manage email operations with Aspose.Email for Java. Optimize your systems efficiently."
 date: "2025-05-29"
 weight: 1

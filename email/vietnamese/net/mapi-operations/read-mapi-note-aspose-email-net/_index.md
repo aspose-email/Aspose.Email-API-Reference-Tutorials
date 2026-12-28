@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách đọc ghi chú MAPI bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, bao gồm thiết lập và ví dụ về mã."
-"title": "Cách đọc ghi chú MAPI bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách đọc ghi chú MAPI bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/mapi-operations/read-mapi-note-aspose-email-net/"
 "weight": 1
 ---

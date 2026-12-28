@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tăng hiệu suất truy xuất email của ứng dụng Java bằng Aspose.Email for Java bằng cách so sánh chế độ kết nối đa và kết nối đơn."
-"title": "Tối ưu hóa hiệu suất POP3 trong Java với Aspose.Email&#58; Hướng dẫn kết nối đa kết nối so với kết nối đơn"
+"title": "Tối ưu hóa hiệu suất POP3 trong Java với Aspose.Email: Hướng dẫn kết nối đa kết nối so với kết nối đơn"
 "url": "/vi/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

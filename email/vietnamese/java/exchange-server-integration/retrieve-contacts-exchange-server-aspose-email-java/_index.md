@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động truy xuất danh bạ từ máy chủ Microsoft Exchange bằng Aspose.Email for Java. Hướng dẫn từng bước này bao gồm thiết lập, kết nối và các biện pháp thực hành tốt nhất."
-"title": "Cách lấy danh bạ từ Exchange Server bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách lấy danh bạ từ Exchange Server bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/retrieve-contacts-exchange-server-aspose-email-java/"
 "weight": 1
 ---

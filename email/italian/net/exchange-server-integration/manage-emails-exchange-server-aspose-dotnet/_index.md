@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti e gestire le email con Exchange Server utilizzando Aspose.Email per .NET. Questa guida illustra come connetterti, recuperare e salvare le email in modo efficiente."
-"title": "Come gestire le email su Exchange Server utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come gestire le email su Exchange Server utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/manage-emails-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

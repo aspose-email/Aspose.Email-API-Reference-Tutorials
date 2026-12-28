@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come garantire una codifica del testo coerente per le email in .NET utilizzando Aspose.Email. Questa guida illustra installazione, configurazione e implementazione."
-"title": "Impostare la codifica di testo predefinita in .NET utilizzando Aspose.Email&#58; una guida completa"
+"title": "Impostare la codifica di testo predefinita in .NET utilizzando Aspose.Email: una guida completa"
 "url": "/it/net/message-formatting-customization/aspose-email-net-default-text-encoding-guide/"
 "weight": 1
 ---

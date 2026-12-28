@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar SMTP y a crear citas en Java con la potente biblioteca Aspose.Email. Esta guía explica cómo inicializar un cliente SMTP, crear mensajes de correo, programar reuniones y enviar solicitudes de correo electrónico."
-"title": "Tutorial de SMTP y automatización de citas en Java&#58; Aspose.Email"
+"title": "Tutorial de SMTP y automatización de citas en Java: Aspose.Email"
 "url": "/es/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---

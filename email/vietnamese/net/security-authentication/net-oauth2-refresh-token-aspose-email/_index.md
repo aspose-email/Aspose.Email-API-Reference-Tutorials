@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách xử lý hết hạn mã thông báo OAuth2 và triển khai mã thông báo làm mới bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Triển khai Refresh Token Access trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Triển khai Refresh Token Access trong .NET với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---

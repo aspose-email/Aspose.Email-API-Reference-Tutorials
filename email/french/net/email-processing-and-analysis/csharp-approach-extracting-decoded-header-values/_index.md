@@ -1,8 +1,8 @@
 ---
 "description": "Apprenez à extraire les valeurs d'en-tête d'e-mail décodées en C# avec Aspose.Email pour .NET. Guide complet avec exemples de code."
-"linktitle": "Approche C# &#58; Extraction des valeurs d'en-tête décodées"
+"linktitle": "Approche C#: Extraction des valeurs d'en-tête décodées"
 "second_title": "API de traitement des e-mails Aspose.Email .NET"
-"title": "Approche C# &#58; Extraction des valeurs d'en-tête décodées"
+"title": "Approche C#: Extraction des valeurs d'en-tête décodées"
 "url": "/fr/net/email-processing-and-analysis/csharp-approach-extracting-decoded-header-values/"
 "weight": 17
 ---

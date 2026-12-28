@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET'te Aspose.Email ve EWS kullanarak e-posta dağıtım listelerini nasıl verimli bir şekilde yöneteceğinizi öğrenin. Adım adım kılavuzumuzla başlayın."
-"title": "Master E-posta Yönetimi&#58; .NET için Aspose.Email ile Exchange Web Hizmetlerine Bağlanın"
+"title": "Master E-posta Yönetimi: .NET için Aspose.Email ile Exchange Web Hizmetlerine Bağlanın"
 "url": "/tr/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

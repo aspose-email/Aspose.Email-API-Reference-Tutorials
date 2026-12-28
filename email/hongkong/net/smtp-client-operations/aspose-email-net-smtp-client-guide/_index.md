@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email .NET 的 SMTP 用戶端有效地建立和傳送電子郵件。本指南涵蓋電子郵件的建立、配置和故障排除，以提高工作效率。"
-"title": "Aspose.Email .NET SMTP 用戶端 &#58; 使用 C# 中的 Aspose.Email 建置和傳送電子郵件"
+"title": "Aspose.Email .NET SMTP 用戶端: 使用 C# 中的 Aspose.Email 建置和傳送電子郵件"
 "url": "/zh-hant/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

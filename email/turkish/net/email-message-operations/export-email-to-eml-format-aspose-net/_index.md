@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak e-postaları EML formatına verimli bir şekilde nasıl aktaracağınızı öğrenin. Bu adım adım kılavuz, kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Email for .NET Kullanarak E-postayı EML Formatına Aktarma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak E-postayı EML Formatına Aktarma: Adım Adım Kılavuz"
 "url": "/tr/net/email-message-operations/export-email-to-eml-format-aspose-net/"
 "weight": 1
 ---

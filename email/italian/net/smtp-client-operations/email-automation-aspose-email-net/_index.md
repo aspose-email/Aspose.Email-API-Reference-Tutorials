@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare le attività di gestione delle email utilizzando Aspose.Email per .NET. Connettiti ai server IMAP, imposta i flag dei messaggi e semplifica i tuoi flussi di lavoro."
-"title": "Padroneggia l'automazione delle email con Aspose.Email .NET&#58; connetti e gestisci le email in modo efficiente"
+"title": "Padroneggia l'automazione delle email con Aspose.Email .NET: connetti e gestisci le email in modo efficiente"
 "url": "/it/net/smtp-client-operations/email-automation-aspose-email-net/"
 "weight": 1
 ---

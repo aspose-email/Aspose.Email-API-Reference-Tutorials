@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola email yang tidak terkirim secara efisien dan mengonfigurasi klien POP3 yang aman menggunakan Aspose.Email untuk .NET. Tingkatkan operasi email Anda dengan panduan lengkap ini."
-"title": "Kuasai Manajemen Email dengan Aspose.Email untuk .NET&#58; Muat dan Periksa Email yang Tidak Terkirim & Konfigurasikan POP3"
+"title": "Kuasai Manajemen Email dengan Aspose.Email untuk .NET: Muat dan Periksa Email yang Tidak Terkirim & Konfigurasikan POP3"
 "url": "/id/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---

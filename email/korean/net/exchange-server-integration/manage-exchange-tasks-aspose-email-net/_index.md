@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 작업을 관리하는 방법을 알아보세요. 이 가이드에서는 설정, 작업 필터링 및 삭제에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 작업을 관리하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 작업을 관리하는 방법: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar carpetas en un servidor Exchange con Aspose.Email para Java. Conéctese mediante EWS, enumere subcarpetas y gestione los tipos de carpetas de forma eficiente."
-"title": "Administrar carpetas de Exchange Server con Aspose.Email para Java&#58; una guía completa"
+"title": "Administrar carpetas de Exchange Server con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

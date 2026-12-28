@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan hozhat létre és küldhet hatékonyan e-maileket az Aspose.Email .NET SMTP kliensével. Ez az útmutató az e-mailek létrehozását, konfigurálását és hibaelhárítását ismerteti a fokozott termelékenység érdekében."
-"title": "Aspose.Email .NET SMTP kliens&#58; E-mailek létrehozása és küldése az Aspose.Email segítségével C#-ban"
+"title": "Aspose.Email .NET SMTP kliens: E-mailek létrehozása és küldése az Aspose.Email segítségével C#-ban"
 "url": "/hu/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

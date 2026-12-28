@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как создавать, защищать и управлять файлами Outlook PST с помощью Aspose.Email для .NET. В этом руководстве рассматривается создание, защита паролем и удаление паролей из файлов PST."
-"title": "Мастер управления файлами PST с помощью Aspose.Email для .NET&#58; защитите свои данные Outlook"
+"title": "Мастер управления файлами PST с помощью Aspose.Email для .NET: защитите свои данные Outlook"
 "url": "/ru/net/outlook-pst-ost-operations/master-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---

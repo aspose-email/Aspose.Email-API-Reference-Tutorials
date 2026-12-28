@@ -1,5 +1,5 @@
 ---
-title: "Master Outlook Email Categories with Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "Master Outlook Email Categories with Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manage and categorize your emails in Outlook using Aspose.Email for .NET. Follow this guide to enhance email organization and productivity."
 date: "2025-05-30"
 weight: 1

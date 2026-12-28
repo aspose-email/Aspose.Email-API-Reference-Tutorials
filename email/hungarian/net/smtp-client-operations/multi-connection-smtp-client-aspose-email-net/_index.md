@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan konfigurálhat és optimalizálhat egy többkapcsolatos SMTP-klienst az Aspose.Email for .NET használatával, növelve az e-mail-küldés hatékonyságát."
-"title": "Aspose.Email .NET-hez&#58; Többkapcsolatos SMTP kliens beállítási útmutató"
+"title": "Aspose.Email .NET-hez: Többkapcsolatos SMTP kliens beállítási útmutató"
 "url": "/hu/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---

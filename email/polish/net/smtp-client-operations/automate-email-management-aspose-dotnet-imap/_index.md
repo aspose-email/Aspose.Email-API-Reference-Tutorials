@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie pocztą e-mail za pomocą Aspose.Email dla .NET. Łącz się z serwerami IMAP, wykonuj zapytania wyszukiwania i programowo usprawniaj działanie skrzynki odbiorczej."
-"title": "Zautomatyzuj zarządzanie pocztą e-mail dzięki Aspose.Email .NET&#58; Łącz się i przeszukuj serwery IMAP efektywnie"
+"title": "Zautomatyzuj zarządzanie pocztą e-mail dzięki Aspose.Email .NET: Łącz się i przeszukuj serwery IMAP efektywnie"
 "url": "/pl/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---

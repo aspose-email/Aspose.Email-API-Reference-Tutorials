@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp Google OAuth và cập nhật danh bạ Gmail với Aspose.Email cho .NET. Hướng dẫn này bao gồm xác thực, quản lý mã thông báo và cập nhật danh bạ."
-"title": "Tích hợp Google OAuth & Gmail Contacts bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tích hợp Google OAuth & Gmail Contacts bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/google-services-integration/google-oauth-gmail-contacts-aspose-email-net/"
 "weight": 1
 ---

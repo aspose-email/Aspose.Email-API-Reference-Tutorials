@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как реализовать клиент .NET IMAP с помощью Aspose.Email. Это руководство охватывает настройку, конфигурацию и список сообщений в приложениях .NET."
-"title": "Реализация клиента .NET IMAP с помощью Aspose.Email&#58; Пошаговое руководство для разработчиков"
+"title": "Реализация клиента .NET IMAP с помощью Aspose.Email: Пошаговое руководство для разработчиков"
 "url": "/ru/net/imap-client-operations/implement-dotnet-imap-client-aspose-email-guide/"
 "weight": 1
 ---

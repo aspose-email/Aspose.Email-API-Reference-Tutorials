@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý email hiệu quả theo chương trình bằng Aspose.Email cho .NET. Kết nối, thêm, liệt kê và xóa tin nhắn trên máy chủ IMAP một cách dễ dàng."
-"title": "Làm chủ hoạt động IMAP với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hoạt động IMAP với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Web Services(EWS) 받은 편지함에서 메시지를 페이지별로 나누어 대용량 이메일 데이터 세트를 효율적으로 관리하는 방법을 알아보세요."
-"title": "효율적인 이메일 관리&#58; Aspose.Email for .NET을 사용하여 EWS에서 페이징을 통해 메시지 열거"
+"title": "효율적인 이메일 관리: Aspose.Email for .NET을 사용하여 EWS에서 페이징을 통해 메시지 열거"
 "url": "/ko/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---

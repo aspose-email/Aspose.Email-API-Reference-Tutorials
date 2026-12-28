@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een IMAP-client met Aspose.Email voor .NET configureert en gebruikt, inclusief het ophalen van ListUnsubscribe-headers. Perfect voor ontwikkelaars die e-mailfunctionaliteit willen integreren."
-"title": "Een IMAP-client instellen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een IMAP-client instellen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/imap-client-operations/setting-up-imap-client-aspose-email-net/"
 "weight": 1
 ---

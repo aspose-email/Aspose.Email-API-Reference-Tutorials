@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách nhúng hình ảnh vào email bằng Aspose.Email cho .NET với hướng dẫn toàn diện này. Nâng cao tiếp thị qua email của bạn bằng cách tích hợp nội dung trực quan một cách liền mạch."
-"title": "Nhúng hình ảnh vào email bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Nhúng hình ảnh vào email bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---

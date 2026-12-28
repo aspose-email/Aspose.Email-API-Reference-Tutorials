@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Mejore sus aplicaciones .NET con Aspose.Email. Aprenda a configurar cuerpos HTML, convertir correos electrónicos a MHTML y administrar las propiedades del correo electrónico fácilmente."
-"title": "Aspose.Email para .NET&#58; Domine la manipulación de propiedades de HTML, MHTML y correo electrónico"
+"title": "Aspose.Email para .NET: Domine la manipulación de propiedades de HTML, MHTML y correo electrónico"
 "url": "/es/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

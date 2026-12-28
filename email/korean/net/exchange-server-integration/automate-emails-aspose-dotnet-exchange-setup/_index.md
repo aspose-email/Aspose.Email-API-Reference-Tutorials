@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 관리를 자동화하는 방법을 알아보세요. 이 가이드에서는 Microsoft Exchange Server에서 메시지를 설정, 인증 및 나열하는 방법을 다룹니다."
-"title": ".NET에서 이메일 관리 자동화&#58; Exchange Server용 Aspose.Email 통합 가이드"
+"title": ".NET에서 이메일 관리 자동화: Exchange Server용 Aspose.Email 통합 가이드"
 "url": "/ko/net/exchange-server-integration/automate-emails-aspose-dotnet-exchange-setup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email ile .NET uygulamalarında TNEF eklerini nasıl verimli bir şekilde işleyeceğinizi öğrenin. Bu kılavuz, karmaşık ekleri korurken e-posta mesajlarını yüklemeyi, güncellemeyi ve kaydetmeyi kapsar."
-"title": ".NET'te TNEF Eklerini İşleme&#58; Aspose.Email Kullanarak Kapsamlı Bir Kılavuz"
+"title": ".NET'te TNEF Eklerini İşleme: Aspose.Email Kullanarak Kapsamlı Bir Kılavuz"
 "url": "/tr/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---

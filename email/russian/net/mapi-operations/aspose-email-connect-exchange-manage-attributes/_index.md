@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключать и управлять расширенными атрибутами электронной почты на серверах Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Освоение Aspose.Email&#58; Управление пользовательскими атрибутами электронной почты в Exchange Server с помощью .NET"
+"title": "Освоение Aspose.Email: Управление пользовательскими атрибутами электронной почты в Exchange Server с помощью .NET"
 "url": "/ru/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

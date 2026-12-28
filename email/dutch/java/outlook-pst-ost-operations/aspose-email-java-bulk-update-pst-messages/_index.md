@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt bulksgewijs Outlook PST-berichten kunt bijwerken met Aspose.Email voor Java. Deze handleiding behandelt het bijwerken van onderwerpen, belangrijkheidsniveaus en aangepaste eigenschappen."
-"title": "Bulkupdate PST-berichten met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Bulkupdate PST-berichten met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---

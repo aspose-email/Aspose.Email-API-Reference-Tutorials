@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak nastavit klienta IMAP v Aspose.Email pro .NET, efektivně spravovat e-mailové složky a optimalizovat své .NET aplikace s tímto komplexním průvodcem."
-"title": "Aspose.Email .NET&#58; Podrobný návod k nastavení klienta IMAP a správy složek"
+"title": "Aspose.Email .NET: Podrobný návod k nastavení klienta IMAP a správy složek"
 "url": "/cs/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailcommunicatie kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van bezorgingsmeldingen en het beveiligen van SMTP-clientbewerkingen."
-"title": "Beheers e-mailautomatisering met Aspose.Email voor .NET&#58; e-mails verzenden met bezorgingsmeldingen"
+"title": "Beheers e-mailautomatisering met Aspose.Email voor .NET: e-mails verzenden met bezorgingsmeldingen"
 "url": "/nl/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Send Secure Emails in .NET Using Aspose.Email&#58; An SSL SMTP Client Guide"
+title: "How to Send Secure Emails in .NET Using Aspose.Email: An SSL SMTP Client Guide"
 description: "Learn how to implement secure email sending with Aspose.Email in .NET, focusing on setting up an SSL/TLS-enabled SMTP client. This guide covers configuration, creating emails securely, and optimizing for performance."
 date: "2025-05-30"
 weight: 1

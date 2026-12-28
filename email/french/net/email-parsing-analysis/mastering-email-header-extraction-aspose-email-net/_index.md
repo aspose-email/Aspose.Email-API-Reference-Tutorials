@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment extraire efficacement les en-têtes d'e-mails avec Aspose.Email pour .NET. Ce guide complet fournit des instructions étape par étape, des applications pratiques et des conseils de performance."
-"title": "Maîtriser l'extraction d'en-têtes d'e-mails avec Aspose.Email pour .NET &#58; un guide complet"
+"title": "Maîtriser l'extraction d'en-têtes d'e-mails avec Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/email-parsing-analysis/mastering-email-header-extraction-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать создание и управление файлами Outlook MSG с помощью Aspose.Email для Java. Освойте такие методы, как сжатие тела и преобразование формата."
-"title": "Автоматизация создания сообщений MSG Outlook на Java с помощью Aspose.Email&#58; Полное руководство"
+"title": "Автоматизация создания сообщений MSG Outlook на Java с помощью Aspose.Email: Полное руководство"
 "url": "/ru/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---

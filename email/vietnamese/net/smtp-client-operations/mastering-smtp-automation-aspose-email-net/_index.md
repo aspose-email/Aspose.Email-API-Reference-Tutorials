@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động gửi email bằng Aspose.Email .NET với quản lý hàng đợi và xử lý sự kiện hiệu quả. Làm chủ hoạt động của máy khách SMTP ngay hôm nay."
-"title": "Làm chủ SMTP Automation&#58; Aspose.Email .NET để quản lý hàng đợi email hiệu quả"
+"title": "Làm chủ SMTP Automation: Aspose.Email .NET để quản lý hàng đợi email hiệu quả"
 "url": "/vi/net/smtp-client-operations/mastering-smtp-automation-aspose-email-net/"
 "weight": 1
 ---

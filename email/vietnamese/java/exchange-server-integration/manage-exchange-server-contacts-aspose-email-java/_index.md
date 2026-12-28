@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và quản lý danh bạ trên Exchange Server bằng Aspose.Email for Java. Hướng dẫn này bao gồm việc tạo, cập nhật và đồng bộ danh bạ với thông tin chi tiết."
-"title": "Quản lý danh bạ Exchange Server bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Quản lý danh bạ Exchange Server bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/manage-exchange-server-contacts-aspose-email-java/"
 "weight": 1
 ---

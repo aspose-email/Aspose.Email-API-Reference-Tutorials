@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire le attività MAPI in Java con Aspose.Email. Crea, leggi e migliora le attività in stile Outlook in modo efficiente."
-"title": "Padroneggia la gestione delle attività MAPI in Java utilizzando Aspose.Email&#58; una guida completa"
+"title": "Padroneggia la gestione delle attività MAPI in Java utilizzando Aspose.Email: una guida completa"
 "url": "/it/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---

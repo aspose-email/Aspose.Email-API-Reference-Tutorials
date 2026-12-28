@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du konfigurerar en effektiv EWS-klient med Aspose.Email för .NET för att hämta uppgifter från Microsoft Exchange Server baserat på specifika kriterier."
-"title": "Bemästra uppgiftshantering med Aspose.Email för .NET&#50; Effektiv EWS-klientinstallation och uppgiftshämtning"
+"title": "Bemästra uppgiftshantering med Aspose.Email för .NET: Effektiv EWS-klientinstallation och uppgiftshämtning"
 "url": "/sv/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

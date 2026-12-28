@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, cấu hình và quản lý tin nhắn MAPI bằng Aspose.Email cho .NET. Khám phá các kỹ thuật để thêm nút bỏ phiếu và tối ưu hóa quy trình làm việc email trong các ứng dụng C# của bạn."
-"title": "Làm chủ tin nhắn MAPI với Aspose.Email cho .NET&#58; Tạo và quản lý email theo chương trình"
+"title": "Làm chủ tin nhắn MAPI với Aspose.Email cho .NET: Tạo và quản lý email theo chương trình"
 "url": "/vi/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---

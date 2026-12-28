@@ -1,5 +1,5 @@
 ---
-title: "Extract MAPI Properties from MSG Files Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "Extract MAPI Properties from MSG Files Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to efficiently extract MAPI properties like subject lines from MSG files using Aspose.Email for .NET. Follow this step-by-step guide for seamless integration and management."
 date: "2025-05-30"
 weight: 1

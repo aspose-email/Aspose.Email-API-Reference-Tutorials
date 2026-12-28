@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een robuuste wekelijkse taakplanner maakt met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van terugkerende taken, het configureren van meerdaagse herhalingen en het efficiënt berekenen van gebeurtenissen."
-"title": "Wekelijkse takenplanner met Aspose.Email .NET&#58; agenda en afspraken onder de knie krijgen"
+"title": "Wekelijkse takenplanner met Aspose.Email .NET: agenda en afspraken onder de knie krijgen"
 "url": "/nl/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---

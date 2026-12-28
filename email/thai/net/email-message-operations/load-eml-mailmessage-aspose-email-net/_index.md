@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการโหลดไฟล์ EML ลงในอ็อบเจ็กต์ MailMessage อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "การโหลด EML ลงใน MailMessage โดยใช้ Aspose.Email สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "การโหลด EML ลงใน MailMessage โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---

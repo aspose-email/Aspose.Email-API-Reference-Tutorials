@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar conexões de e-mail POP3 em Java usando o Aspose.Email. Este guia aborda a configuração de um cliente, a conexão com servidores e a recuperação eficiente de cabeçalhos de e-mail."
-"title": "Conexão de e-mail Java POP3 com Aspose.Email&#58; um guia passo a passo"
+"title": "Conexão de e-mail Java POP3 com Aspose.Email: um guia passo a passo"
 "url": "/pt/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---

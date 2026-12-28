@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak se připojovat a spravovat e-maily IMAP pomocí Aspose.Email pro .NET. Vylepšete své .NET aplikace o efektivní funkce pro správu e-mailů."
-"title": "Zvládnutí operací s klienty IMAP pomocí Aspose.Email pro .NET&#58; Průvodce pro vývojáře"
+"title": "Zvládnutí operací s klienty IMAP pomocí Aspose.Email pro .NET: Průvodce pro vývojáře"
 "url": "/cs/net/imap-client-operations/master-imap-aspose-email-net-developer-guide/"
 "weight": 1
 ---

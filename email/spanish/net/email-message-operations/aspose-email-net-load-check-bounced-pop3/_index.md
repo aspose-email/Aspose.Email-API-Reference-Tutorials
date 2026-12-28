@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar eficazmente los correos electrónicos rebotados y a configurar un cliente POP3 seguro con Aspose.Email para .NET. Optimice sus operaciones de correo electrónico con esta guía completa."
-"title": "Domine la gestión del correo electrónico con Aspose.Email para .NET&#58; cargue y compruebe correos electrónicos rebotados y configure POP3"
+"title": "Domine la gestión del correo electrónico con Aspose.Email para .NET: cargue y compruebe correos electrónicos rebotados y configure POP3"
 "url": "/es/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---

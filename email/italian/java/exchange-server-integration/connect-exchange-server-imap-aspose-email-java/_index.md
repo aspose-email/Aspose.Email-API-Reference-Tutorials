@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connettere un server Exchange tramite IMAP utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, l'implementazione e l'ottimizzazione delle prestazioni per la gestione della posta elettronica."
-"title": "Connessione di Exchange Server a IMAP tramite Aspose.Email per Java&#58; una guida completa"
+"title": "Connessione di Exchange Server a IMAP tramite Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---

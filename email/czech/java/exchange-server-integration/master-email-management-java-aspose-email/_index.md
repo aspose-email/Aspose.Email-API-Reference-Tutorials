@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně spravovat e-mailové formáty, jako jsou EML a MSG, pomocí výkonné knihovny Aspose.Email pro Javu. Objevte techniky pro bezproblémovou integraci do vašich aplikací."
-"title": "Správa e-mailů v Javě&#58; Převod EML na MSG pomocí knihovny Aspose.Email"
+"title": "Správa e-mailů v Javě: Převod EML na MSG pomocí knihovny Aspose.Email"
 "url": "/cs/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---

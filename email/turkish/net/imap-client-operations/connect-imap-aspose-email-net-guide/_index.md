@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "C# ile bir IMAP sunucusundan e-postaları bağlamak, yönetmek ve listelemek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin. Verimli e-posta entegrasyonu arayan geliştiriciler için idealdir."
-"title": "Aspose.Email for .NET kullanarak IMAP Sunucusuna Bağlanma&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.Email for .NET kullanarak IMAP Sunucusuna Bağlanma: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/imap-client-operations/connect-imap-aspose-email-net-guide/"
 "weight": 1
 ---

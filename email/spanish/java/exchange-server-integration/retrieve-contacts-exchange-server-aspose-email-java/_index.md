@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la recuperación de contactos de servidores Microsoft Exchange con Aspose.Email para Java. Esta guía paso a paso explica la configuración, la conexión y las prácticas recomendadas."
-"title": "Cómo recuperar contactos de Exchange Server con Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo recuperar contactos de Exchange Server con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/retrieve-contacts-exchange-server-aspose-email-java/"
 "weight": 1
 ---

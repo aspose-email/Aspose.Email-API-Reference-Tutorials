@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके Exchange Web Services (EWS) इनबॉक्स से संदेशों को पृष्ठांकित करके बड़े ईमेल डेटासेट को कुशलतापूर्वक प्रबंधित करना सीखें।"
-"title": "कुशल ईमेल प्रबंधन&#58; .NET के लिए Aspose.Email का उपयोग करके EWS में पेजिंग के साथ संदेशों की गणना करें"
+"title": "कुशल ईमेल प्रबंधन: .NET के लिए Aspose.Email का उपयोग करके EWS में पेजिंग के साथ संदेशों की गणना करें"
 "url": "/hi/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---

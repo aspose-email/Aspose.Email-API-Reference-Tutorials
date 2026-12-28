@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear de manera eficiente tareas recurrentes anuales utilizando Aspose.Email para .NET con esta guía paso a paso, completa con ejemplos de código y aplicaciones prácticas."
-"title": "Cree tareas recurrentes anuales con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cree tareas recurrentes anuales con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---

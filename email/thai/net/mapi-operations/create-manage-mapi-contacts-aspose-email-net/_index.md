@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการสร้างและจัดการรายชื่อผู้ติดต่อ MAPI ในแอปพลิเคชัน .NET โดยใช้ Aspose.Email คู่มือที่ครอบคลุมนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และกรณีการใช้งานจริง"
-"title": "วิธีการสร้างและจัดการผู้ติดต่อ MAPI โดยใช้ Aspose.Email สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "วิธีการสร้างและจัดการผู้ติดต่อ MAPI โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---

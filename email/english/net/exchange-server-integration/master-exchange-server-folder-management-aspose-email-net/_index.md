@@ -1,5 +1,5 @@
 ---
-title: "Master Exchange Server Folder Management with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master Exchange Server Folder Management with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to manage folders on your Exchange server using Aspose.Email for .NET. This guide covers setup, folder creation, and management techniques."
 date: "2025-05-29"
 weight: 1

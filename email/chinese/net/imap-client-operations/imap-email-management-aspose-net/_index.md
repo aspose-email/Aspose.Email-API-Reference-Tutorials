@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "学习如何使用强大的 Aspose.Email for .NET 库来掌握 IMAP 电子邮件管理。本指南涵盖如何连接 IMAP 服务器、检索邮箱信息（例如“收件箱”和“已发送邮件”）以及如何解决常见问题。"
-"title": "使用 Aspose.Email .NET 掌握 IMAP 电子邮件管理&#58; 连接并检索邮箱信息"
+"title": "使用 Aspose.Email .NET 掌握 IMAP 电子邮件管理: 连接并检索邮箱信息"
 "url": "/zh/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---

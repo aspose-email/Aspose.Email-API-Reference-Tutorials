@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET का उपयोग करके Microsoft Exchange Server पर कार्यों को कुशलतापूर्वक प्रबंधित करें। आसानी से कार्यों को कनेक्ट करना, सूचीबद्ध करना, पार्स करना और हटाना सीखें।"
-"title": "मास्टर Aspose.Email .NET for Exchange कार्य प्रबंधन&#58; निर्बाध एकीकरण और संचालन"
+"title": "मास्टर Aspose.Email .NET for Exchange कार्य प्रबंधन: निर्बाध एकीकरण और संचालन"
 "url": "/hi/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

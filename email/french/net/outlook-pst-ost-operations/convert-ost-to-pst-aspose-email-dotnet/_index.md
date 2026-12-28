@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment convertir des fichiers OST Outlook au format PST universellement compatible avec Aspose.Email pour .NET. Suivez notre guide étape par étape et optimisez la gestion de vos données de messagerie."
-"title": "Convertir un fichier OST en PST à l'aide d'Aspose.Email pour .NET &#58; Guide du développeur"
+"title": "Convertir un fichier OST en PST à l'aide d'Aspose.Email pour .NET: Guide du développeur"
 "url": "/fr/net/outlook-pst-ost-operations/convert-ost-to-pst-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak używać Aspose.Email for .NET do łączenia się z serwerem Exchange przy użyciu ImapClient, pobierania tematów wiadomości e-mail i wydajnego pobierania załączników."
-"title": "Aspose.Email .NET&#58; Połączenie z serwerem Exchange przez IMAP - Kompletny przewodnik"
+"title": "Aspose.Email .NET: Połączenie z serwerem Exchange przez IMAP - Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

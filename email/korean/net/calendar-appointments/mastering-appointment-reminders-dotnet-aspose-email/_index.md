@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 오디오, 디스플레이, 이메일 및 절차적 약속 알림을 구현하는 방법을 알아보세요."
-"title": "Aspose.Email을 사용하여 .NET에서 약속 알림 구현하기&#58; 완벽한 가이드"
+"title": "Aspose.Email을 사용하여 .NET에서 약속 알림 구현하기: 완벽한 가이드"
 "url": "/ko/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

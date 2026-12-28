@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir SMTP istemcisini nasıl yapılandıracağınızı öğrenin, bunu belirli bir IP adresine bağlamayı da içerir. Otomatik e-posta sistemleri ve güvenli uygulamalar için mükemmeldir."
-"title": "Aspose.Email for Java ile SMTP İstemcisi Nasıl Kurulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for Java ile SMTP İstemcisi Nasıl Kurulur: Adım Adım Kılavuz"
 "url": "/tr/java/smtp-client-operations/aspose-email-java-smtp-client-setup/"
 "weight": 1
 ---

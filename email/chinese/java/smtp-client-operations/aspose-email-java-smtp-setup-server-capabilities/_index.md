@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "通过本指南了解如何设置 SMTP 客户端并获取服务器功能，掌握 Aspose.Email for Java 的使用方法。增强您应用程序中电子邮件通信的安全性。"
-"title": "Aspose.Email Java&#58; SMTP 客户端设置和服务器功能检索综合指南"
+"title": "Aspose.Email Java: SMTP 客户端设置和服务器功能检索综合指南"
 "url": "/zh/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

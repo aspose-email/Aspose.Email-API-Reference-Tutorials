@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να διαχειρίζεστε αποτελεσματικά μεγάλα σύνολα δεδομένων email, σελιδοποιώντας μηνύματα από ένα φάκελο εισερχομένων των υπηρεσιών Exchange Web Services (EWS) χρησιμοποιώντας το Aspose.Email για .NET."
-"title": "Αποτελεσματική διαχείριση email&#58; Απαριθμήστε μηνύματα με σελιδοποίηση σε EWS χρησιμοποιώντας Aspose.Email για .NET"
+"title": "Αποτελεσματική διαχείριση email: Απαριθμήστε μηνύματα με σελιδοποίηση σε EWS χρησιμοποιώντας Aspose.Email για .NET"
 "url": "/el/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---

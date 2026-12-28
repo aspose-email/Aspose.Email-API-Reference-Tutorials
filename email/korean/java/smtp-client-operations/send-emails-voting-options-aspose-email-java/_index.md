@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java로 투표 옵션이 포함된 이메일을 효율적으로 보내는 방법을 배우고, 의사 결정과 커뮤니케이션 전략을 개선하세요."
-"title": "Aspose.Email for Java를 사용하여 투표 옵션이 포함된 이메일 보내기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 투표 옵션이 포함된 이메일 보내기: 종합 가이드"
 "url": "/ko/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---

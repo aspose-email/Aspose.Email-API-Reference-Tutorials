@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключиться к Microsoft Exchange Server с помощью Aspose.Email для .NET. Это руководство охватывает настройку, аутентификацию и практические приложения."
-"title": "Подключение к Microsoft Exchange Server с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Подключение к Microsoft Exchange Server с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---

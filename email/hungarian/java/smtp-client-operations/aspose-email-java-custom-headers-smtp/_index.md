@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tanuld meg, hogyan állíthatsz be egyéni e-mail fejléceket és hogyan küldhetsz e-maileket SMTP-n keresztül az Aspose.Email for Java segítségével. Javítsd az e-mail funkcionalitását és kézbesíthetőségét."
-"title": "Aspose.Email Java elsajátítása&#58; Egyéni e-mail fejlécek beállítása és e-mailek küldése SMTP használatával"
+"title": "Aspose.Email Java elsajátítása: Egyéni e-mail fejlécek beállítása és e-mailek küldése SMTP használatával"
 "url": "/hu/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---

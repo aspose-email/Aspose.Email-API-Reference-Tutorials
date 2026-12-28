@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a incluir archivos adjuntos en correos electrónicos con Aspose.Email para .NET. Guía paso a paso con un ejemplo de código en C#."
-"linktitle": "Incluir archivos adjuntos en un correo electrónico&#58; ejemplo en C#"
+"linktitle": "Incluir archivos adjuntos en un correo electrónico: ejemplo en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Incluir archivos adjuntos en un correo electrónico&#58; ejemplo en C#"
+"title": "Incluir archivos adjuntos en un correo electrónico: ejemplo en C#"
 "url": "/es/net/email-attachment-handling/including-attachments-in-email-csharp-example/"
 "weight": 10
 ---

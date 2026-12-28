@@ -1,5 +1,5 @@
 ---
-title: "How to Manage Exchange Mailboxes with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Manage Exchange Mailboxes with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect and manage Microsoft Exchange mailboxes using Aspose.Email for .NET. Streamline email automation with our step-by-step guide."
 date: "2025-05-30"
 weight: 1

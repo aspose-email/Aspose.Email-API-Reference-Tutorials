@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email kullanarak .NET uygulamalarınızda e-posta işlemeyi nasıl kolaylaştıracağınızı öğrenin. Bu eğitim, e-postaları kolaylıkla oluşturmayı, yapılandırmayı ve optimize etmeyi kapsar."
-"title": ".NET için Aspose.Email'i Ustalaştırın&#58; E-posta Özelliklerini Zahmetsizce Yapılandırın"
+"title": ".NET için Aspose.Email'i Ustalaştırın: E-posta Özelliklerini Zahmetsizce Yapılandırın"
 "url": "/tr/net/smtp-client-operations/mastering-email-configuration-aspose-net/"
 "weight": 1
 ---

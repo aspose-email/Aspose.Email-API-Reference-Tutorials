@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skonfigurować i zarządzać klientami IMAP przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie, dołączanie wiadomości i wyświetlanie wiadomości e-mail z obsługą stronicowania."
-"title": "Przewodnik Ultimate Guide&#58; Konfigurowanie klienta IMAP z Aspose.Email dla .NET"
+"title": "Przewodnik Ultimate Guide: Konfigurowanie klienta IMAP z Aspose.Email dla .NET"
 "url": "/pl/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

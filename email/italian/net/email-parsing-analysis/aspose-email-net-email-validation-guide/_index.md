@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come implementare la convalida delle email utilizzando Aspose.Email per .NET per garantire indirizzi email accurati e affidabili nella tua applicazione."
-"title": "Come convalidare gli indirizzi email utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come convalidare gli indirizzi email utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 관리를 자동화하는 방법을 알아보세요. 이 가이드에서는 Exchange 클라이언트 초기화, 사서함 정보 검색, 이메일 필터링, 메시지 원활한 이동 방법을 다룹니다."
-"title": "Aspose.Email을 사용하여 .NET에서 이메일 관리 자동화&#58; Exchange Server 통합을 위한 포괄적인 가이드"
+"title": "Aspose.Email을 사용하여 .NET에서 이메일 관리 자동화: Exchange Server 통합을 위한 포괄적인 가이드"
 "url": "/ko/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---

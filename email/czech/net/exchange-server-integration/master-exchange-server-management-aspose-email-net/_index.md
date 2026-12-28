@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak zvládnout správu serverů Exchange pomocí Aspose.Email pro .NET. Tato příručka se zabývá připojením přes EWS, zobrazením podsložek a optimalizací e-mailových pracovních postupů."
-"title": "Správa Exchange Serveru pomocí Aspose.Email .NET&#58; Komplexní průvodce integrací EWS a manipulací se složkami"
+"title": "Správa Exchange Serveru pomocí Aspose.Email .NET: Komplexní průvodce integrací EWS a manipulací se složkami"
 "url": "/cs/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

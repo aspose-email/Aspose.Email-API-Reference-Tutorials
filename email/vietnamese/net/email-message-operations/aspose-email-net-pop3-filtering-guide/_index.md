@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng Aspose.Email cho .NET bằng cách kết nối với máy chủ POP3 và lọc email hiệu quả."
-"title": "Làm chủ quản lý email&#58; Kết nối và lọc email bằng Aspose.Email cho .NET"
+"title": "Làm chủ quản lý email: Kết nối và lọc email bằng Aspose.Email cho .NET"
 "url": "/vi/net/email-message-operations/aspose-email-net-pop3-filtering-guide/"
 "weight": 1
 ---

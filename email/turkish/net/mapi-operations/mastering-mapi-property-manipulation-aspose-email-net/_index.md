@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET kullanarak MAPI özelliklerini etkili bir şekilde nasıl yöneteceğinizi öğrenin. Birden fazla değer özelliğini ayarlama, adlandırılmış özelliklerle özelleştirme ve e-posta iş akışlarını optimize etme tekniklerini keşfedin."
-"title": "Aspose.Email .NET&#58; Gelişmiş E-posta Yönetimi için MAPI Özellik Manipülasyonunda Ustalaşma"
+"title": "Aspose.Email .NET: Gelişmiş E-posta Yönetimi için MAPI Özellik Manipülasyonunda Ustalaşma"
 "url": "/tr/net/mapi-operations/mastering-mapi-property-manipulation-aspose-email-net/"
 "weight": 1
 ---

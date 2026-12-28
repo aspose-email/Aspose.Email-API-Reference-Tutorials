@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come incorporare perfettamente le email come allegati utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Incorporare un'e-mail come allegato con Aspose.Email per .NET&#58; una guida completa"
+"title": "Incorporare un'e-mail come allegato con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---

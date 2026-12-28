@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan manipulálhatja hatékonyan a MAPI tulajdonságokat az Aspose.Email .NET használatával. Ismerje meg a több érték tulajdonságának beállítására, a névvel ellátott tulajdonságokkal való testreszabásra és az e-mail munkafolyamatok optimalizálására szolgáló technikákat."
-"title": "Aspose.Email .NET&#58; MAPI tulajdonságmanipuláció elsajátítása a továbbfejlesztett e-mail-kezeléshez"
+"title": "Aspose.Email .NET: MAPI tulajdonságmanipuláció elsajátítása a továbbfejlesztett e-mail-kezeléshez"
 "url": "/hu/net/mapi-operations/mastering-mapi-property-manipulation-aspose-email-net/"
 "weight": 1
 ---

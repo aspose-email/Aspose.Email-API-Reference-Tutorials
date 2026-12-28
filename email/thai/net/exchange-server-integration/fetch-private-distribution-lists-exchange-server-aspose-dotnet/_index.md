@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการดึงรายชื่อการแจกจ่ายส่วนตัวและสมาชิกจากเซิร์ฟเวอร์ Exchange อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงการจัดการอีเมลในแอปพลิเคชันของคุณด้วยคู่มือทีละขั้นตอนนี้"
-"title": "วิธีการดึงรายชื่อการแจกจ่ายส่วนตัวจาก Exchange Server โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการดึงรายชื่อการแจกจ่ายส่วนตัวจาก Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

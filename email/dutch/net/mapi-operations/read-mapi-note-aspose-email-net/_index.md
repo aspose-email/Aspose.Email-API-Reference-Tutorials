@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-notities kunt lezen met Aspose.Email voor .NET. Deze handleiding biedt stapsgewijze instructies, inclusief installatie- en codevoorbeelden."
-"title": "Een MAPI-notitie lezen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een MAPI-notitie lezen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/mapi-operations/read-mapi-note-aspose-email-net/"
 "weight": 1
 ---

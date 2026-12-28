@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar y personalizar encabezados de correo electrónico con Aspose.Email para Java. Esta guía abarca la configuración, las prácticas de codificación y las aplicaciones prácticas."
-"title": "Domine la personalización de encabezados de correo electrónico en Java con Aspose.Email&#58; una guía completa"
+"title": "Domine la personalización de encabezados de correo electrónico en Java con Aspose.Email: una guía completa"
 "url": "/es/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---

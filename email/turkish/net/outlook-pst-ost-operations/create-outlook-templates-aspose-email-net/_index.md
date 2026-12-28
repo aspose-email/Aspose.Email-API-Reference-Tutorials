@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook e-posta şablonlarının nasıl oluşturulacağını ve yönetileceğini öğrenerek işletmenizde etkili iletişimi garantileyin."
-"title": "Aspose.Email for .NET ile Outlook Şablonları Oluşturun&#58; E-posta Otomasyonunda Ustalaşın"
+"title": "Aspose.Email for .NET ile Outlook Şablonları Oluşturun: E-posta Otomasyonunda Ustalaşın"
 "url": "/tr/net/outlook-pst-ost-operations/create-outlook-templates-aspose-email-net/"
 "weight": 1
 ---

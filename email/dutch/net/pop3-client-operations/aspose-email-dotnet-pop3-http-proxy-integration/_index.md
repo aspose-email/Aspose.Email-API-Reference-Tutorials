@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u toegang krijgt tot POP3-mailboxen via een HTTP-proxy met Aspose.Email voor .NET. Deze uitgebreide handleiding bevat installatie, codevoorbeelden en tips voor probleemoplossing."
-"title": "Toegang tot POP3-mailboxen via HTTP-proxy met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Toegang tot POP3-mailboxen via HTTP-proxy met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Sajátítsd el az Aspose.Email licenc alkalmazását Java nyelven két módszerrel. Ismerd meg a fájl- és streamalkalmazásokat a zökkenőmentes e-mail-feldolgozáshoz."
-"title": "Az Aspose.Email licenc alkalmazása Java nyelven&#58; Teljes körű útmutató és tippek"
+"title": "Az Aspose.Email licenc alkalmazása Java nyelven: Teljes körű útmutató és tippek"
 "url": "/hu/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---

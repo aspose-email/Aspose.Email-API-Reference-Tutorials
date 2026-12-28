@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u programmatisch e-mails kunt verzenden met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van uw omgeving, het configureren van SMTP-clients en meer."
-"title": "E-mails verzenden met Aspose.Email voor .NET met behulp van SMTP&#58; een uitgebreide handleiding"
+"title": "E-mails verzenden met Aspose.Email voor .NET met behulp van SMTP: een uitgebreide handleiding"
 "url": "/nl/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---

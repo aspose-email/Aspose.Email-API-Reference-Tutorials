@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีนำการเรียกค้นอีเมล POP3 แบบอะซิงโครนัสมาใช้กับ Aspose.Email ใน .NET สำหรับแอปพลิเคชันที่ตอบสนองได้ คู่มือนี้ครอบคลุมถึงการตั้งค่า การเชื่อมต่อ และการจัดการข้อยกเว้น"
-"title": "การดึงข้อมูล POP3 แบบอะซิงโครนัสใน .NET โดยใช้ Aspose.Email&#58; คู่มือฉบับสมบูรณ์"
+"title": "การดึงข้อมูล POP3 แบบอะซิงโครนัสใน .NET โดยใช้ Aspose.Email: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/pop3-client-operations/asynchronous-pop3-retrieval-aspose-email-net/"
 "weight": 1
 ---

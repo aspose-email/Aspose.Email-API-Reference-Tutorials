@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách xóa email khỏi tệp PST hiệu quả bằng Aspose.Email for Java. Hướng dẫn này bao gồm cả xóa từng email và xóa hàng loạt với hướng dẫn từng bước."
-"title": "Xóa Email khỏi Tệp PST bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xóa Email khỏi Tệp PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---

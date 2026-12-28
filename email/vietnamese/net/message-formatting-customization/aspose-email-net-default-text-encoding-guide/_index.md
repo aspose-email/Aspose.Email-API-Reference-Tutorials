@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách đảm bảo mã hóa văn bản nhất quán cho email trong .NET bằng Aspose.Email. Hướng dẫn này bao gồm cài đặt, cấu hình và triển khai."
-"title": "Thiết lập mã hóa văn bản mặc định trong .NET bằng Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Thiết lập mã hóa văn bản mặc định trong .NET bằng Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/net/message-formatting-customization/aspose-email-net-default-text-encoding-guide/"
 "weight": 1
 ---

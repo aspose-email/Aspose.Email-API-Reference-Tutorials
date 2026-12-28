@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan komunikasi email menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan pemberitahuan pengiriman dan operasi klien SMTP yang aman."
-"title": "Menguasai Otomatisasi Email dengan Aspose.Email untuk .NET&#58; Mengirim Email dengan Pemberitahuan Pengiriman"
+"title": "Menguasai Otomatisasi Email dengan Aspose.Email untuk .NET: Mengirim Email dengan Pemberitahuan Pengiriman"
 "url": "/id/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---

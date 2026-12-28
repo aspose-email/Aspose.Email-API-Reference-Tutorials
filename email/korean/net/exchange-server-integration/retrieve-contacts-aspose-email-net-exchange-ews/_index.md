@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "EWS를 통해 Aspose.Email for .NET을 사용하여 Exchange 서버와 연락처 관리를 통합하는 방법을 알아보세요. 이 가이드에서는 연락처를 효율적으로 설정, 연결 및 검색하는 방법을 다룹니다."
-"title": ".NET에서 Aspose.Email 및 EWS를 사용하여 연락처 검색하기&#58; 포괄적인 가이드"
+"title": ".NET에서 Aspose.Email 및 EWS를 사용하여 연락처 검색하기: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---

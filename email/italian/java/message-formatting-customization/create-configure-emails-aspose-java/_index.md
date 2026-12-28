@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come utilizzare Aspose.Email per Java per creare, configurare e inviare email con facilità. Scopri le best practice per la formattazione e la personalizzazione dei messaggi."
-"title": "Come creare e configurare email utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come creare e configurare email utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/message-formatting-customization/create-configure-emails-aspose-java/"
 "weight": 1
 ---

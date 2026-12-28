@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và xuất nhiều sự kiện lịch hiệu quả vào một tệp ICS duy nhất bằng Aspose.Email cho .NET. Làm theo hướng dẫn chi tiết này với các ví dụ về mã."
-"title": "Cách ghi nhiều sự kiện vào tệp ICS bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách ghi nhiều sự kiện vào tệp ICS bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/calendar-appointments/write-multiple-events-ics-aspose-email-net/"
 "weight": 1
 ---

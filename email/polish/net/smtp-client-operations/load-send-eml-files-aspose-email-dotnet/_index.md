@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak łatwo ładować i wysyłać pliki EML za pomocą Aspose.Email dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby zintegrować funkcje poczty e-mail z aplikacjami .NET."
-"title": "Jak ładować i wysyłać pliki EML za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak ładować i wysyłać pliki EML za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---

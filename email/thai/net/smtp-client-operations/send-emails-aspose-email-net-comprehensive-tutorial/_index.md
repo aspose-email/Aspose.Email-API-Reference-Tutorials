@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้การส่งอีเมลด้วย Aspose.Email ใน .NET โดยใช้คู่มือที่ครอบคลุมนี้ เรียนรู้การตั้งค่า การกำหนดค่า และการใช้งาน"
-"title": "วิธีการส่งอีเมลโดยใช้ Aspose.Email สำหรับ .NET&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "วิธีการส่งอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---

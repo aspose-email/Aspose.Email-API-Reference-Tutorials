@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment automatiser la gestion des e-mails avec Aspose.Email pour .NET en vous connectant aux serveurs POP3 et en filtrant efficacement les e-mails."
-"title": "Maîtriser la gestion des e-mails &#58; connecter et filtrer les e-mails avec Aspose.Email pour .NET"
+"title": "Maîtriser la gestion des e-mails: connecter et filtrer les e-mails avec Aspose.Email pour .NET"
 "url": "/fr/net/email-message-operations/aspose-email-net-pop3-filtering-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý email bằng Aspose.Email và Exchange Web Services (EWS) trong .NET. Hướng dẫn này bao gồm kết nối với Exchange, tạo, thêm và sao chép tin nhắn email."
-"title": "Quản lý Email trong .NET bằng Aspose.Email EWS&#58; Hướng dẫn toàn diện về tích hợp Exchange Server"
+"title": "Quản lý Email trong .NET bằng Aspose.Email EWS: Hướng dẫn toàn diện về tích hợp Exchange Server"
 "url": "/vi/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---

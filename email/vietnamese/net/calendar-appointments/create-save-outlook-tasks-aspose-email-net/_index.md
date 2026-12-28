@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sắp xếp hợp lý việc quản lý tác vụ của bạn trong Microsoft Outlook với Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm mọi thứ từ thiết lập đến lưu tác vụ theo chương trình."
-"title": "Cách tạo và lưu tác vụ Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và lưu tác vụ Outlook bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---

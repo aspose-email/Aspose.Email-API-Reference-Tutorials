@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके प्रोग्रामेटिक रूप से ईमेल बनाना और भेजना सीखें। कोड उदाहरणों और कॉन्फ़िगरेशन युक्तियों की विशेषता वाले इस विस्तृत गाइड के साथ SMTP क्लाइंट संचालन में महारत हासिल करें।"
-"title": "Aspose.Email for Java&#58; SMTP के माध्यम से ईमेल बनाने और भेजने के लिए व्यापक गाइड"
+"title": "Aspose.Email for Java: SMTP के माध्यम से ईमेल बनाने और भेजने के लिए व्यापक गाइड"
 "url": "/hi/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---

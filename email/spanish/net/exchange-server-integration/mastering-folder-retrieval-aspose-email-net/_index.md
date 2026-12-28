@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar y recuperar de manera eficiente información de carpetas de un servidor Exchange utilizando Aspose.Email para .NET, con un enfoque en el soporte de paginación."
-"title": "Recuperación eficiente de carpetas desde Exchange Server con Aspose.Email para .NET&#58; una guía completa"
+"title": "Recuperación eficiente de carpetas desde Exchange Server con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

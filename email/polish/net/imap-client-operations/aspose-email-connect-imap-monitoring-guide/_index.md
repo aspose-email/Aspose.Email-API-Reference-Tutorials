@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się i monitorować serwer IMAP za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie, monitorowanie w czasie rzeczywistym, wysyłanie wiadomości e-mail za pomocą SMTP i wiele więcej."
-"title": "Aspose.Email dla .NET&#58; Połącz i monitoruj serwer IMAP - kompleksowy przewodnik"
+"title": "Aspose.Email dla .NET: Połącz i monitoruj serwer IMAP - kompleksowy przewodnik"
 "url": "/pl/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak Microsoft Exchange'de özel dağıtım listelerinin nasıl oluşturulacağını öğrenin. Bu kapsamlı eğitimle e-posta yönetiminizi kolaylaştırın."
-"title": "Aspose.Email for .NET ile Özel Dağıtım Listesi Oluşturma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET ile Özel Dağıtım Listesi Oluşturma: Adım Adım Kılavuz"
 "url": "/tr/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

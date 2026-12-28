@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email .NET&#58; Loading and Extracting Emails from PST Files"
+title: "Mastering Aspose.Email .NET: Loading and Extracting Emails from PST Files"
 description: "Learn to efficiently load and extract emails, including calendar items, from Outlook PST files using Aspose.Email for .NET."
 date: "2025-05-30"
 weight: 1

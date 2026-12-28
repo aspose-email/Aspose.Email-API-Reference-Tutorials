@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 IMAP4 ID 확장 기능과 확장 목록 명령 지원을 활용하는 방법을 알아보세요. Java 애플리케이션에서 이메일 관리를 간소화하세요."
-"title": "Aspose.Email for Java의 IMAP4 ID 및 확장 목록 기능 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java의 IMAP4 ID 및 확장 목록 기능 마스터하기: 종합 가이드"
 "url": "/ko/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---

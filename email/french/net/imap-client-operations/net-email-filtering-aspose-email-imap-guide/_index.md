@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à filtrer efficacement les e-mails dans les applications .NET grâce au guide IMAP d'Aspose.Email. Ce tutoriel complet couvre la configuration, la connexion et les requêtes complexes."
-"title": "Maîtrisez le filtrage des e-mails .NET avec Aspose.Email &#58; Guide IMAP complet pour les développeurs"
+"title": "Maîtrisez le filtrage des e-mails .NET avec Aspose.Email: Guide IMAP complet pour les développeurs"
 "url": "/fr/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan memantau server IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan, memantau secara real-time, mengirim email dengan SMTP, dan banyak lagi."
-"title": "Aspose.Email untuk .NET&#58; Hubungkan & Pantau Server IMAP - Panduan Lengkap"
+"title": "Aspose.Email untuk .NET: Hubungkan & Pantau Server IMAP - Panduan Lengkap"
 "url": "/id/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak dağıtım listelerinin nasıl oluşturulacağını ve yönetileceğini öğrenin. Bu adım adım kılavuzla e-posta iletişimini kolaylaştırın."
-"title": "Java için Aspose.Email ile Dağıtım Listesi Oluşturun&#58; MAPI İşlemleri Kılavuzu"
+"title": "Java için Aspose.Email ile Dağıtım Listesi Oluşturun: MAPI İşlemleri Kılavuzu"
 "url": "/tr/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---

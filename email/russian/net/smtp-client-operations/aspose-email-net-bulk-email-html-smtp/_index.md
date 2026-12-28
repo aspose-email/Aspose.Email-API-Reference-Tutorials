@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как создавать и отправлять персонализированные массовые письма программно с помощью Aspose.Email для .NET. Оптимизируйте свои кампании по электронной почте с помощью интеграции HTML и SMTP."
-"title": "Мастер создания и отправки массовых писем с помощью Aspose.Email для интеграции .NET&#58; HTML и SMTP"
+"title": "Мастер создания и отправки массовых писем с помощью Aspose.Email для интеграции .NET: HTML и SMTP"
 "url": "/ru/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---

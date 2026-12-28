@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Outlook PST Messages Using Aspose.Email for Java&#58; A Complete Guide"
+title: "How to Extract Outlook PST Messages Using Aspose.Email for Java: A Complete Guide"
 description: "Learn how to efficiently extract messages from Outlook PST files using Aspose.Email for Java. This guide covers setup, code examples, and practical applications."
 date: "2025-05-29"
 weight: 1

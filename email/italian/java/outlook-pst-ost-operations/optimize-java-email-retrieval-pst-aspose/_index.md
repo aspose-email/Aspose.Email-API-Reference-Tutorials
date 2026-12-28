@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come recuperare in modo efficiente le email dai file PST utilizzando Aspose.Email per Java. Filtra per importanza, dimensione e altro con questa guida completa."
-"title": "Recupero email Java da file PST&#58; ottimizzazione tramite Aspose.Email per Java"
+"title": "Recupero email Java da file PST: ottimizzazione tramite Aspose.Email per Java"
 "url": "/it/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---

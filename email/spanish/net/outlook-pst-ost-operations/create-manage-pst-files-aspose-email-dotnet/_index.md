@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear y administrar eficientemente archivos PST de Outlook con Aspose.Email para .NET, incluyendo la adición de subcarpetas como \"Bandeja de entrada\" o \"Elementos enviados\". Optimice sus tareas de administración de correo electrónico mediante programación."
-"title": "Cree y administre archivos PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cree y administre archivos PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

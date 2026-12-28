@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u uw applicatie kunt integreren met Microsoft Exchange Web Service met behulp van Aspose.Email voor .NET. Deze handleiding behandelt de installatie, verbinding en het ophalen van berichten."
-"title": "Verbinding maken met Exchange Web Service met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Verbinding maken met Exchange Web Service met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

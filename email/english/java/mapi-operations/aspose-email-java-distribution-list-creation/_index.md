@@ -1,5 +1,5 @@
 ---
-title: "Create a Distribution List with Aspose.Email for Java&#58; MAPI Operations Guide"
+title: "Create a Distribution List with Aspose.Email for Java: MAPI Operations Guide"
 description: "Learn how to create and manage distribution lists using Aspose.Email for Java. Streamline email communication with this step-by-step guide."
 date: "2025-05-29"
 weight: 1

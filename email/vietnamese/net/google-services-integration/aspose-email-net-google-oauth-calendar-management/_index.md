@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý Google Calendars một cách liền mạch bằng Aspose.Email cho .NET. Hướng dẫn này đề cập đến xác thực OAuth và hoạt động lịch một cách hiệu quả."
-"title": "Aspose.Email cho .NET&#58; Quản lý Lịch Google Master với Tích hợp OAuth"
+"title": "Aspose.Email cho .NET: Quản lý Lịch Google Master với Tích hợp OAuth"
 "url": "/vi/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---

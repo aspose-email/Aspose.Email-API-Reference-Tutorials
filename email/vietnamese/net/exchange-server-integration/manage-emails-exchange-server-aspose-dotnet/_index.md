@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và quản lý email với Exchange Server bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, truy xuất và lưu email hiệu quả."
-"title": "Cách quản lý email trên Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách quản lý email trên Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/manage-emails-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

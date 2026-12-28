@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả việc truy xuất email trong các ứng dụng .NET của bạn bằng thư viện Aspose.Email và giao thức POP3. Hướng dẫn này bao gồm thiết lập, cấu hình và các trường hợp sử dụng thực tế."
-"title": "Thu thập Email chính bằng Aspose.Email .NET & POP3&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Thu thập Email chính bằng Aspose.Email .NET & POP3: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---

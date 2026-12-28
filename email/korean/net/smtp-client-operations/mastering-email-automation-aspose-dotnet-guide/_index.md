@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일 통신을 자동화하는 방법을 알아보세요. 이 가이드에서는 전송 알림 설정 및 안전한 SMTP 클라이언트 작업을 다룹니다."
-"title": "Aspose.Email for .NET을 사용한 이메일 자동화 마스터하기&#58; 배달 알림이 포함된 이메일 전송"
+"title": "Aspose.Email for .NET을 사용한 이메일 자동화 마스터하기: 배달 알림이 포함된 이메일 전송"
 "url": "/ko/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---

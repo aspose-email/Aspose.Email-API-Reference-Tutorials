@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar un cliente SMTP y a reenviar correos electrónicos con Aspose.Email para Java. Esta guía completa abarca la configuración, las opciones de seguridad y sus aplicaciones prácticas."
-"title": "Cómo configurar un cliente SMTP y reenviar correos electrónicos con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Cómo configurar un cliente SMTP y reenviar correos electrónicos con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/smtp-client-operations/smtp-client-email-forwarding-aspose-java/"
 "weight": 1
 ---

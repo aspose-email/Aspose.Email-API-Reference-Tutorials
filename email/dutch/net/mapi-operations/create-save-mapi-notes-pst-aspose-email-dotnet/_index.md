@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe je digitale notities efficiënt kunt beheren door ze te maken en op te slaan in een PST-bestand met C# en Aspose.Email. Volg deze stapsgewijze tutorial."
-"title": "MAPI-notities maken en opslaan in PST-bestanden met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "MAPI-notities maken en opslaan in PST-bestanden met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---

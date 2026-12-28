@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come implementare le licenze a consumo e caricare le email con Aspose.Email per .NET. Segui questa guida passo passo per gestire in modo efficiente le funzionalità email."
-"title": "Implementare le licenze a consumo in Aspose.Email per .NET&#58; una guida completa"
+"title": "Implementare le licenze a consumo in Aspose.Email per .NET: una guida completa"
 "url": "/it/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

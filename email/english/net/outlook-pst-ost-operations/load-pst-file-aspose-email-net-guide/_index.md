@@ -1,5 +1,5 @@
 ---
-title: "How to Load a PST File in .NET Using Aspose.Email&#58; A Developer's Guide"
+title: "How to Load a PST File in .NET Using Aspose.Email: A Developer's Guide"
 description: "Learn how to efficiently load Outlook PST files into your .NET applications using Aspose.Email for .NET. This guide provides step-by-step instructions and performance tips."
 date: "2025-05-30"
 weight: 1

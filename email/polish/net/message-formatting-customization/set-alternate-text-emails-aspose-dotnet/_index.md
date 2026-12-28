@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak ustawić tekst alternatywny w wiadomościach e-mail przy użyciu Aspose.Email dla platformy .NET. Zwiększ dostępność wiadomości e-mail i kompatybilność między różnymi klientami."
-"title": "Jak ustawić alternatywny tekst w wiadomościach e-mail za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak ustawić alternatywny tekst w wiadomościach e-mail za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---

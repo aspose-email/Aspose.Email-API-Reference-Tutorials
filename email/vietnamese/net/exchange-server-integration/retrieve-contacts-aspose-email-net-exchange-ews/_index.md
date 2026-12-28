@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp quản lý danh bạ với máy chủ Exchange bằng Aspose.Email cho .NET qua EWS. Hướng dẫn này bao gồm thiết lập, kết nối và truy xuất danh bạ hiệu quả."
-"title": "Truy xuất danh bạ bằng Aspose.Email và EWS trong .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy xuất danh bạ bằng Aspose.Email và EWS trong .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---

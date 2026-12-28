@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola beberapa properti secara efisien dalam pesan MAPI menggunakan Aspose.Email untuk Java. Panduan ini mencakup pengaturan tipe float, double, long, dan lainnya."
-"title": "Mengatur Beberapa Properti MAPI di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Mengatur Beberapa Properti MAPI di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/mapi-operations/aspose-email-java-set-mapi-properties/"
 "weight": 1
 ---

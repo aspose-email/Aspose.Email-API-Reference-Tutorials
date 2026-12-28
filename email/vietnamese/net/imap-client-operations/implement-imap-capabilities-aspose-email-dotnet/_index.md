@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để kết nối với máy chủ IMAP và truy xuất các chức năng của nó. Thực hiện theo hướng dẫn toàn diện này để quản lý email liền mạch."
-"title": "Truy xuất khả năng IMAP bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Truy xuất khả năng IMAP bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---

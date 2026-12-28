@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghapus email secara massal dari file PST Outlook secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Cara Menghapus Email Secara Massal dari File PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menghapus Email Secara Massal dari File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---

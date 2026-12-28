@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola format email seperti EML dan MSG secara efisien menggunakan pustaka Aspose.Email for Java yang canggih. Temukan teknik untuk integrasi yang lancar ke dalam aplikasi Anda."
-"title": "Kuasai Manajemen Email di Java&#58; Ubah EML ke MSG dengan Pustaka Aspose.Email"
+"title": "Kuasai Manajemen Email di Java: Ubah EML ke MSG dengan Pustaka Aspose.Email"
 "url": "/id/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---

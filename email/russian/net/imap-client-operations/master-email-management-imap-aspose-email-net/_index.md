@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Научитесь подключаться к серверу IMAP и фильтровать письма с учетом регистра, используя Aspose.Email для .NET. Улучшите свои навыки управления электронной почтой с помощью этого пошагового руководства."
-"title": "Master Email Management&#58; подключение и фильтрация писем IMAP с помощью Aspose.Email для .NET"
+"title": "Master Email Management: подключение и фильтрация писем IMAP с помощью Aspose.Email для .NET"
 "url": "/ru/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---

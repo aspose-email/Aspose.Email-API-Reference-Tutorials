@@ -1,5 +1,5 @@
 ---
-title: "Create Yearly Recurring Tasks Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Create Yearly Recurring Tasks Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently create yearly recurring tasks using Aspose.Email for .NET with this step-by-step guide, complete with code examples and practical applications."
 date: "2025-05-30"
 weight: 1

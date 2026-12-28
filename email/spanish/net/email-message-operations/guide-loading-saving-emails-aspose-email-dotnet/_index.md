@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a cargar archivos EML y guardarlos como MSG con Aspose.Email para .NET, conservando las marcas de tiempo originales. Mejore sus habilidades de gestión de correo electrónico hoy mismo."
-"title": "Domine el manejo del correo electrónico&#58; cargue y guarde correos electrónicos con Aspose.Email .NET"
+"title": "Domine el manejo del correo electrónico: cargue y guarde correos electrónicos con Aspose.Email .NET"
 "url": "/es/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a proteger archivos adjuntos TNEF con C# y Aspose.Email para .NET. Guía paso a paso con código fuente incluido."
-"linktitle": "Protección de archivos adjuntos TNEF&#58; método C#"
+"linktitle": "Protección de archivos adjuntos TNEF: método C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Protección de archivos adjuntos TNEF&#58; método C#"
+"title": "Protección de archivos adjuntos TNEF: método C#"
 "url": "/es/net/email-attachment-handling/safeguarding-tnef-attachments-csharp-method/"
 "weight": 19
 ---

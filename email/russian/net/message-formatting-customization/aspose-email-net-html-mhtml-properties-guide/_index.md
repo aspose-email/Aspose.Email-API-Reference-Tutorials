@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Улучшите свои приложения .NET с помощью Aspose.Email. Узнайте, как настраивать HTML-тела, конвертировать электронные письма в MHTML и управлять свойствами электронной почты без усилий."
-"title": "Aspose.Email для .NET&#58; Мастер HTML, MHTML и манипуляция свойствами электронной почты"
+"title": "Aspose.Email для .NET: Мастер HTML, MHTML и манипуляция свойствами электронной почты"
 "url": "/ru/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

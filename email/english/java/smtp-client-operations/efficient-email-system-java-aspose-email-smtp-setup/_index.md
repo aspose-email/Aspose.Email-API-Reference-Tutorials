@@ -1,5 +1,5 @@
 ---
-title: "Efficient Email System in Java Using Aspose.Email&#58; SMTP Client Setup Guide"
+title: "Efficient Email System in Java Using Aspose.Email: SMTP Client Setup Guide"
 description: "Learn how to set up an efficient email system in Java with Aspose.Email. This guide covers SMTP client configuration, batch processing, and multi-connection mode for enhanced performance."
 date: "2025-05-29"
 weight: 1

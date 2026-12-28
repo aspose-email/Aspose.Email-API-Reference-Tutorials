@@ -1,5 +1,5 @@
 ---
-title: "Integrate Exchange Server with Aspose.Email .NET EWS&#58; A Step-by-Step Guide"
+title: "Integrate Exchange Server with Aspose.Email .NET EWS: A Step-by-Step Guide"
 description: "Learn how to seamlessly connect and list messages from an Exchange server using Aspose.Email for .NET EWS. Follow this detailed guide for efficient email management in your .NET applications."
 date: "2025-05-29"
 weight: 1

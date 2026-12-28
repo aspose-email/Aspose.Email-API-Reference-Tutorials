@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να τροποποιείτε αποτελεσματικά τις ιδιότητες email με το Aspose.Email για Java. Ενημερώστε τα θέματα, τα σώματα και τις λίστες παραληπτών στις εφαρμογές Java σας."
-"title": "Τροποποίηση Κύριας Ηλεκτρονικής Διεύθυνσης (Master Email Modification) με το Aspose.Email για Java&#58; Ένας Πλήρης Οδηγός για τη Μορφοποίηση και την Προσαρμογή Μηνυμάτων"
+"title": "Τροποποίηση Κύριας Ηλεκτρονικής Διεύθυνσης (Master Email Modification) με το Aspose.Email για Java: Ένας Πλήρης Οδηγός για τη Μορφοποίηση και την Προσαρμογή Μηνυμάτων"
 "url": "/el/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---

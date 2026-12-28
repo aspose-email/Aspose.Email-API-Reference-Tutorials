@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyematkan email sebagai lampiran dengan mudah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Sematkan Email sebagai Lampiran dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Sematkan Email sebagai Lampiran dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---

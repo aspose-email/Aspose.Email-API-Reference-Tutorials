@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak PST dosyalarını nasıl etkili bir şekilde oluşturacağınızı, yöneteceğinizi ve arayacağınızı öğrenin. E-posta iş akışlarınızı sorunsuz bir şekilde otomatikleştirin."
-"title": "Aspose.Email ile .NET PST Dosya Yönetiminde Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile .NET PST Dosya Yönetiminde Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---

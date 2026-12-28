@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails van EML- naar MSG-formaat kunt converteren met Aspose.Email, waarbij u ervoor zorgt dat de tekst in HTML blijft. Deze handleiding behandelt de installatie, conversiestappen en tips voor probleemoplossing."
-"title": "Converteer EML naar MSG met HTML-body met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Converteer EML naar MSG met HTML-body met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/email-message-operations/convert-eml-to-msg-html-aspose-email-net/"
 "weight": 1
 ---

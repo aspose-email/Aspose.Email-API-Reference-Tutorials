@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách khởi tạo và cấu hình an toàn máy khách .NET IMAP bằng Aspose.Email để tự động truy xuất email. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa quy trình giao tiếp."
-"title": "Truy xuất email an toàn với .NET IMAP Client bằng Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Truy xuất email an toàn với .NET IMAP Client bằng Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---

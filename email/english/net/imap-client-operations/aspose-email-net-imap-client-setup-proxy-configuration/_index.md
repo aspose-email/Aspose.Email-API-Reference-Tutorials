@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for .NET&#58; Setup IMAP Client and Configure Proxy"
+title: "Aspose.Email for .NET: Setup IMAP Client and Configure Proxy"
 description: "Learn how to set up an IMAP client with Aspose.Email for .NET, configure a SOCKS proxy, and manage email folders securely."
 date: "2025-05-30"
 weight: 1

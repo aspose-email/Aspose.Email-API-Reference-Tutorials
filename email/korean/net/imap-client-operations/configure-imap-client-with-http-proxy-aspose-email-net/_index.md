@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법을 알아보세요. 이 포괄적인 가이드에서는 설정, 구성 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법&#58; 완전한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법: 완전한 가이드"
 "url": "/ko/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---

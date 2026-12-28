@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Web Services URL 검색을 자동화하고 이메일 통합 작업을 효율적으로 간소화하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET을 사용하여 EWS URL 검색 자동화하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 EWS URL 검색 자동화하기: 종합 가이드"
 "url": "/ko/net/exchange-server-integration/automate-ews-url-discovery-aspose-email-net/"
 "weight": 1
 ---

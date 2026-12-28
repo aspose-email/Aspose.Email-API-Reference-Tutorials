@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Flags with Aspose.Email Java&#58; Efficient Email Flag Management"
+title: "Master IMAP Flags with Aspose.Email Java: Efficient Email Flag Management"
 description: "Learn to efficiently manage email flags using Aspose.Email for Java. Set and remove IMAP message flags effortlessly in your Java applications."
 date: "2025-05-29"
 weight: 1

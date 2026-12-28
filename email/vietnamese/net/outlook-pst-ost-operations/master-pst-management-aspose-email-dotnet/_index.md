@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả các tệp PST bằng cách di chuyển các thư mục con và tin nhắn bằng Aspose.Email cho .NET. Tinh giản tổ chức email của bạn bằng các ví dụ mã thực tế."
-"title": "Quản lý PST chuyên nghiệp&#58; Di chuyển các thư mục con và tin nhắn Outlook bằng Aspose.Email cho .NET"
+"title": "Quản lý PST chuyên nghiệp: Di chuyển các thư mục con và tin nhắn Outlook bằng Aspose.Email cho .NET"
 "url": "/vi/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

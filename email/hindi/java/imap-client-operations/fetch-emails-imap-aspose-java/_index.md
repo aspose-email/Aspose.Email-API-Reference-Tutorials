@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके IMAP सर्वर से प्रोग्रामेटिक रूप से ईमेल प्राप्त करना सीखें। यह चरण-दर-चरण मार्गदर्शिका सेटअप, कनेक्शन और ईमेल प्राप्त करने की तकनीकों को कवर करती है।"
-"title": "Aspose.Email for Java का उपयोग करके IMAP सर्वर से ईमेल प्राप्त करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Email for Java का उपयोग करके IMAP सर्वर से ईमेल प्राप्त करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/imap-client-operations/fetch-emails-imap-aspose-java/"
 "weight": 1
 ---

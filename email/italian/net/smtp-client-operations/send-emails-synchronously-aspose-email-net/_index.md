@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come inviare email in modo sincrono con Aspose.Email per .NET. Questa guida illustra l'installazione, la configurazione e le best practice per un recapito email affidabile."
-"title": "Come inviare e-mail in modo sincrono utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come inviare e-mail in modo sincrono utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/smtp-client-operations/send-emails-synchronously-aspose-email-net/"
 "weight": 1
 ---

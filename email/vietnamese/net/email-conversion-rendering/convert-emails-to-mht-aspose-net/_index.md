@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách chuyển đổi email sang tệp MHT bằng Aspose.Email cho .NET với các cài đặt có thể tùy chỉnh, bao gồm tùy chọn loại trừ hình ảnh nội tuyến."
-"title": "Chuyển đổi Email sang Tệp MHT Sử dụng Aspose.Email .NET&#58; Hướng dẫn Toàn diện"
+"title": "Chuyển đổi Email sang Tệp MHT Sử dụng Aspose.Email .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/email-conversion-rendering/convert-emails-to-mht-aspose-net/"
 "weight": 1
 ---

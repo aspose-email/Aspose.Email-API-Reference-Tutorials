@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak .NET uygulamalarında MAPI kişileri oluşturmayı ve yönetmeyi öğrenin. Bu kapsamlı kılavuz, kurulum, uygulama ve pratik kullanım durumlarını kapsar."
-"title": "Aspose.Email for .NET Kullanarak MAPI Kişileri Nasıl Oluşturulur ve Yönetilir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak MAPI Kişileri Nasıl Oluşturulur ve Yönetilir: Adım Adım Kılavuz"
 "url": "/tr/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---

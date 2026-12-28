@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Özel istisna işleme ve Exchange Web Hizmetleri entegrasyonunu içeren Aspose.Email for .NET'i kullanarak e-posta geri yüklemesini etkili bir şekilde nasıl yöneteceğinizi öğrenin."
-"title": "Master Aspose.Email .NET&#58; Özel İstisnalarla EWS Restore'u Uygulayın"
+"title": "Master Aspose.Email .NET: Özel İstisnalarla EWS Restore'u Uygulayın"
 "url": "/tr/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment gérer et récupérer efficacement les informations des dossiers à partir d’un serveur Exchange à l’aide d’Aspose.Email pour .NET, en mettant l’accent sur la prise en charge de la pagination."
-"title": "Récupération efficace de dossiers à partir d'Exchange Server à l'aide d'Aspose.Email pour .NET &#58; un guide complet"
+"title": "Récupération efficace de dossiers à partir d'Exchange Server à l'aide d'Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

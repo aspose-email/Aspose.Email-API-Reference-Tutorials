@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε να διαχειρίζεστε τις ρυθμίσεις παραμέτρων χρηστών του Microsoft Exchange με το Aspose.Email για Java. Απλοποιήστε την ανάγνωση, τη δημιουργία, την ενημέρωση και τη διαγραφή ρυθμίσεων για αποτελεσματική διαχείριση email."
-"title": "Εξοικείωση με το Aspose.Email Java&#58; Διαχείριση ρυθμίσεων χρήστη Exchange για αποτελεσματική διαχείριση email"
+"title": "Εξοικείωση με το Aspose.Email Java: Διαχείριση ρυθμίσεων χρήστη Exchange για αποτελεσματική διαχείριση email"
 "url": "/el/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare un client IMAP con un proxy HTTP utilizzando Aspose.Email per .NET. Questa guida completa illustra installazione, configurazione e applicazioni pratiche."
-"title": "Come configurare un client IMAP con proxy HTTP utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come configurare un client IMAP con proxy HTTP utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---

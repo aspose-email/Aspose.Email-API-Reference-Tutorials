@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用して暗号化と復号化を行い、電子メールを保護し、デジタル通信の機密性を確保する方法を学習します。"
-"title": "メールセキュリティ&#58; Aspose.Email for .NET を使用したメールの暗号化と復号化"
+"title": "メールセキュリティ: Aspose.Email for .NET を使用したメールの暗号化と復号化"
 "url": "/ja/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---

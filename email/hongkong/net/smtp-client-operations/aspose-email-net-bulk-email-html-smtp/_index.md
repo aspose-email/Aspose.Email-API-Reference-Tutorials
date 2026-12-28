@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 以程式設計方式建立和傳送個人化大量電子郵件。透過 HTML 和 SMTP 整合簡化您的電子郵件行銷活動。"
-"title": "掌握使用 Aspose.Email for .NET&#58; HTML 和 SMTP 整合建立和傳送大量電子郵件"
+"title": "掌握使用 Aspose.Email for .NET: HTML 和 SMTP 整合建立和傳送大量電子郵件"
 "url": "/zh-hant/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---

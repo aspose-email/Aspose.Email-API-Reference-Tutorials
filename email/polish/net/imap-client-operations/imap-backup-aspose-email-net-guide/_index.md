@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie tworzyć kopie zapasowe wiadomości e-mail z serwera IMAP przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację połączenia, tworzenie kopii zapasowej folderów i optymalizację wydajności."
-"title": "Kopia zapasowa IMAP z Aspose.Email dla .NET&#58; Podręcznik programisty dotyczący bezpiecznej archiwizacji wiadomości e-mail"
+"title": "Kopia zapasowa IMAP z Aspose.Email dla .NET: Podręcznik programisty dotyczący bezpiecznej archiwizacji wiadomości e-mail"
 "url": "/pl/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

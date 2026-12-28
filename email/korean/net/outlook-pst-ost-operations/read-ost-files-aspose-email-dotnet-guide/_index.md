@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "이 포괄적인 개발자 가이드에서 Aspose.Email for .NET을 사용하여 Outlook OST 파일을 읽고 관리하는 방법을 알아보세요. 이메일 데이터 운영을 효과적으로 간소화하세요."
-"title": "Aspose.Email for .NET을 사용하여 OST 파일을 읽는 방법&#58; 개발자 가이드"
+"title": "Aspose.Email for .NET을 사용하여 OST 파일을 읽는 방법: 개발자 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/read-ost-files-aspose-email-dotnet-guide/"
 "weight": 1
 ---

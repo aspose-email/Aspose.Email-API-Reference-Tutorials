@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối với Microsoft Exchange Web Services bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập máy khách EWS, đọc cấu hình người dùng và tối ưu hóa hiệu suất."
-"title": "Cách kết nối và đọc cấu hình từ EWS bằng Aspose.Email cho .NET&#58; Hướng dẫn tích hợp Exchange Server"
+"title": "Cách kết nối và đọc cấu hình từ EWS bằng Aspose.Email cho .NET: Hướng dẫn tích hợp Exchange Server"
 "url": "/vi/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar y realizar copias de seguridad de carpetas de Exchange Server de forma eficiente con Aspose.Email para Java. Ideal para profesionales de TI, desarrolladores y propietarios de empresas."
-"title": "Copia de seguridad de carpetas de Exchange fácilmente con Aspose.Email para Java&#58; una guía completa"
+"title": "Copia de seguridad de carpetas de Exchange fácilmente con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---

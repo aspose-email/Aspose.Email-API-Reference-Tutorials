@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Outlook PST dosyaları arasında sorunsuz bir şekilde ileti aktarmayı öğrenin. Bu kılavuz adım adım talimatlar, en iyi uygulamalar ve sorun giderme ipuçları sağlar."
-"title": "Aspose.Email for Java Kullanarak PST Dosyaları Arasında Mesajları Aktarın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for Java Kullanarak PST Dosyaları Arasında Mesajları Aktarın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/"
 "weight": 1
 ---

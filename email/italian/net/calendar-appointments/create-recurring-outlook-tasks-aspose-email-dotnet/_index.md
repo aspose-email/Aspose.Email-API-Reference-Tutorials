@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come creare e automatizzare attività ricorrenti in Microsoft Outlook utilizzando Aspose.Email per .NET. Questa guida illustra installazione, configurazione e applicazioni pratiche."
-"title": "Creare attività ricorrenti di Outlook con Aspose.Email per .NET&#58; una guida completa"
+"title": "Creare attività ricorrenti di Outlook con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---

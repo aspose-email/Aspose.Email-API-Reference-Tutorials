@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Làm chủ Aspose.Email cho Java với hướng dẫn chi tiết này về cách thiết lập máy khách SMTP và truy xuất khả năng của máy chủ. Tăng cường giao tiếp email an toàn trong ứng dụng của bạn."
-"title": "Aspose.Email Java&#58; Hướng dẫn toàn diện về thiết lập máy khách SMTP và khả năng truy xuất máy chủ"
+"title": "Aspose.Email Java: Hướng dẫn toàn diện về thiết lập máy khách SMTP và khả năng truy xuất máy chủ"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

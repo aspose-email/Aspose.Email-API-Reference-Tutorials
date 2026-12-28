@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare e utilizzare un client IMAP con Aspose.Email per .NET, incluso il recupero delle intestazioni ListUnsubscribe. Perfetto per gli sviluppatori che desiderano integrare funzionalità di posta elettronica."
-"title": "Come configurare un client IMAP utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come configurare un client IMAP utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/imap-client-operations/setting-up-imap-client-aspose-email-net/"
 "weight": 1
 ---

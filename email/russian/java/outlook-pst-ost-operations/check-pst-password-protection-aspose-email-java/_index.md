@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как программно проверять и подтверждать защиту паролем PST-файла с помощью Aspose.Email на Java, обеспечивая безопасное управление данными электронной почты."
-"title": "Проверьте защиту пароля PST с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Проверьте защиту пароля PST с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---

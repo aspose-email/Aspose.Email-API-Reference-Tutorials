@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять папками на сервере Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, создание папок и методы управления."
-"title": "Управление папками главного сервера Exchange с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Управление папками главного сервера Exchange с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

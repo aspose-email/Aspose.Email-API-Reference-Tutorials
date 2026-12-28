@@ -1,5 +1,5 @@
 ---
-title: "Connecting and Querying an IMAP Server with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Connecting and Querying an IMAP Server with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect to and query an IMAP server using Aspose.Email for .NET. This guide covers setup, connection, querying techniques, and best practices."
 date: "2025-05-30"
 weight: 1

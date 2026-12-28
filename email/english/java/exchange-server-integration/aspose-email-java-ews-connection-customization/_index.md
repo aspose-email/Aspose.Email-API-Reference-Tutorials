@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email for Java&#58; Connecting and Customizing EWS Requests"
+title: "Mastering Aspose.Email for Java: Connecting and Customizing EWS Requests"
 description: "Learn how to connect, customize headers, and list messages in an Exchange mailbox using Aspose.Email for Java. Enhance your email management capabilities with this comprehensive guide."
 date: "2025-05-29"
 weight: 1

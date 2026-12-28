@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
-"description": "Lär dig hur du effektivt hämtar e-postmeddelanden med Aspose.Email för Java via sekvensnummer eller unika URI&#58;er. Följ den här detaljerade guiden för att konfigurera, implementera och optimera e-posthämtning."
-"title": "Master Email Retrieval med Aspose.Email Java med hjälp av sekvensnummer och unika URI&#58;er"
+"description": "Lär dig hur du effektivt hämtar e-postmeddelanden med Aspose.Email för Java via sekvensnummer eller unika URI:er. Följ den här detaljerade guiden för att konfigurera, implementera och optimera e-posthämtning."
+"title": "Master Email Retrieval med Aspose.Email Java med hjälp av sekvensnummer och unika URI:er"
 "url": "/sv/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---

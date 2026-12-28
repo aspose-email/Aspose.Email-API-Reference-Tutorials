@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy biên lai đã đọc và gửi email hiệu quả bằng Aspose.Email cho .NET. Nâng cao chiến lược giao tiếp qua email của bạn với hướng dẫn chi tiết này."
-"title": "Lấy biên lai email với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện về hoạt động của máy khách POP3"
+"title": "Lấy biên lai email với Aspose.Email cho .NET: Hướng dẫn toàn diện về hoạt động của máy khách POP3"
 "url": "/vi/net/pop3-client-operations/retrieve-email-receipts-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan aplikasi Anda dengan Layanan Web Exchange Microsoft menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, koneksi, dan pengambilan pesan."
-"title": "Menghubungkan ke Layanan Web Exchange Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menghubungkan ke Layanan Web Exchange Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

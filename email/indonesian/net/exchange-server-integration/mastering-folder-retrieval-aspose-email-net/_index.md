@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola dan mengambil informasi folder secara efisien dari Exchange Server menggunakan Aspose.Email untuk .NET, dengan fokus pada dukungan pagination."
-"title": "Pengambilan Folder yang Efisien dari Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Pengambilan Folder yang Efisien dari Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

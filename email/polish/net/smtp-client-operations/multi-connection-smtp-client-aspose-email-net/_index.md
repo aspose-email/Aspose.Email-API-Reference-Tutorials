@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skonfigurować i zoptymalizować klienta SMTP z obsługą wielu połączeń przy użyciu Aspose.Email dla platformy .NET, zwiększając wydajność wysyłania wiadomości e-mail."
-"title": "Aspose.Email dla .NET&#58; Instrukcja konfiguracji klienta SMTP z wieloma połączeniami"
+"title": "Aspose.Email dla .NET: Instrukcja konfiguracji klienta SMTP z wieloma połączeniami"
 "url": "/pl/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---

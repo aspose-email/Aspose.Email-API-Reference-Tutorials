@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a enviar correos electrónicos programáticamente con Aspose.Email para .NET. Esta guía explica cómo configurar su entorno, configurar clientes SMTP y mucho más."
-"title": "Cómo enviar correos electrónicos con Aspose.Email para .NET mediante SMTP&#58; una guía completa"
+"title": "Cómo enviar correos electrónicos con Aspose.Email para .NET mediante SMTP: una guía completa"
 "url": "/es/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---

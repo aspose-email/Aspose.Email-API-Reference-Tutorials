@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "पेजिंग समर्थन के साथ ईवेंट बनाने और सूचीबद्ध करने पर चरण-दर-चरण मार्गदर्शन के साथ, Exchange सर्वर अपॉइंटमेंट्स को प्रभावी ढंग से प्रबंधित करने के लिए .NET के लिए Aspose.Email का उपयोग करना सीखें।"
-"title": "एक्सचेंज सर्वर अपॉइंटमेंट्स के प्रबंधन के लिए Aspose.Email .NET में महारत हासिल करना&#58; एक व्यापक गाइड"
+"title": "एक्सचेंज सर्वर अपॉइंटमेंट्स के प्रबंधन के लिए Aspose.Email .NET में महारत हासिल करना: एक व्यापक गाइड"
 "url": "/hi/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Aspose.Email met de SAAJ API in Java kunt gebruiken om Exchange-berichten efficiënt te beheren. Verbind, inventariseer en automatiseer e-mailverwerking naadloos."
-"title": "Beheer Exchange-berichten met Aspose.Email Java&#58; een uitgebreide handleiding voor SAAJ API-integratie"
+"title": "Beheer Exchange-berichten met Aspose.Email Java: een uitgebreide handleiding voor SAAJ API-integratie"
 "url": "/nl/java/exchange-server-integration/aspose-email-java-saaj-api-exchange-messages/"
 "weight": 1
 ---

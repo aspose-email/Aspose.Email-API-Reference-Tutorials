@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connetterti e gestire i contatti su un server Exchange utilizzando Aspose.Email per Java. Questa guida illustra la creazione, l'aggiornamento e la sincronizzazione dei contatti con informazioni dettagliate."
-"title": "Gestire i contatti di Exchange Server utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Gestire i contatti di Exchange Server utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/manage-exchange-server-contacts-aspose-email-java/"
 "weight": 1
 ---

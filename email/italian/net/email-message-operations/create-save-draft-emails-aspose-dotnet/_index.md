@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare la creazione di email e salvare le bozze in modo efficiente con Aspose.Email per .NET. Questa guida illustra la configurazione, la creazione di email, la loro conversione in bozze e la risoluzione dei problemi."
-"title": "Creare e salvare bozze di email utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Creare e salvare bozze di email utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---

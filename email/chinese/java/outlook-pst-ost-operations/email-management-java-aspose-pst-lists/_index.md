@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email 在 Java 中以编程方式管理电子邮件。本指南涵盖创建 PST 文件、添加联系人以及管理分发列表。"
-"title": "Java 中的电子邮件管理 &#58; 使用 Aspose.Email 创建 PST 文件和分发列表"
+"title": "Java 中的电子邮件管理: 使用 Aspose.Email 创建 PST 文件和分发列表"
 "url": "/zh/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---

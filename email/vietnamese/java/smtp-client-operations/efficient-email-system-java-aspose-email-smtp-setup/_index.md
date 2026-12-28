@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập hệ thống email hiệu quả trong Java với Aspose.Email. Hướng dẫn này bao gồm cấu hình máy khách SMTP, xử lý hàng loạt và chế độ kết nối đa để nâng cao hiệu suất."
-"title": "Hệ thống Email hiệu quả trong Java sử dụng Aspose.Email&#58; Hướng dẫn thiết lập máy khách SMTP"
+"title": "Hệ thống Email hiệu quả trong Java sử dụng Aspose.Email: Hướng dẫn thiết lập máy khách SMTP"
 "url": "/vi/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---

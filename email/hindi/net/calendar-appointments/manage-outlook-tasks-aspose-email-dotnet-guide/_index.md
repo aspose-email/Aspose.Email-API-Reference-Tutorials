@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "जानें कि .NET के लिए Aspose.Email का उपयोग करके Outlook कार्यों को कुशलतापूर्वक कैसे प्रबंधित किया जाए। यह व्यापक गाइड .NET अनुप्रयोगों के भीतर MAPI कार्यों को बनाने, कॉन्फ़िगर करने और प्रबंधित करने को कवर करती है।"
-"title": ".NET के लिए Aspose.Email के साथ Outlook कार्य प्रबंधन में महारत हासिल करें&#58; आपकी संपूर्ण मार्गदर्शिका"
+"title": ".NET के लिए Aspose.Email के साथ Outlook कार्य प्रबंधन में महारत हासिल करें: आपकी संपूर्ण मार्गदर्शिका"
 "url": "/hi/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---

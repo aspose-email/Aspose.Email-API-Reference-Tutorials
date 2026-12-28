@@ -1,5 +1,5 @@
 ---
-title: "Automate Exchange Contacts Management with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Automate Exchange Contacts Management with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to automate contact management on Microsoft Exchange Server using Aspose.Email for .NET. This guide covers deletion, retrieval, and optimization strategies for efficient EWS integration."
 date: "2025-05-30"
 weight: 1

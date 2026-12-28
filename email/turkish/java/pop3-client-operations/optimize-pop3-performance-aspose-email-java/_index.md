@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java'yı kullanarak çoklu bağlantı ve tek bağlantı modlarını karşılaştırarak Java uygulamanızın e-posta alma performansını nasıl artıracağınızı öğrenin."
-"title": "Aspose.Email ile Java'da POP3 Performansını Optimize Edin&#58; Çoklu Bağlantı ve Tek Bağlantı Kılavuzu"
+"title": "Aspose.Email ile Java'da POP3 Performansını Optimize Edin: Çoklu Bağlantı ve Tek Bağlantı Kılavuzu"
 "url": "/tr/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

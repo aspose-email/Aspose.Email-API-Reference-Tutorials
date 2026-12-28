@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak bezproblemowo przesyłać wiadomości między plikami Outlook PST przy użyciu Aspose.Email for Java. Ten przewodnik zawiera instrukcje krok po kroku, najlepsze praktyki i wskazówki dotyczące rozwiązywania problemów."
-"title": "Przesyłanie wiadomości między plikami PST za pomocą Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Przesyłanie wiadomości między plikami PST za pomocą Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/"
 "weight": 1
 ---

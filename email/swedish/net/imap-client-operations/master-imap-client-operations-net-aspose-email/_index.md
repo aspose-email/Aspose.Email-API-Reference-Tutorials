@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hanterar e-poståtgärder med Aspose.Email för .NET. Den här guiden beskriver hur du ansluter, tar bort och byter namn på IMAP-mappar på ett säkert sätt."
-"title": "Bemästra IMAP-klientoperationer i .NET med Aspose.Email &#50; Anslut, ta bort och byt namn på mappar"
+"title": "Bemästra IMAP-klientoperationer i .NET med Aspose.Email: Anslut, ta bort och byt namn på mappar"
 "url": "/sv/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

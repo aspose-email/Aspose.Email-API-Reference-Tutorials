@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mails programmatisch kunt beheren in Java met Aspose.Email. Deze handleiding behandelt het maken van PST-bestanden, het toevoegen van contactpersonen en het beheren van distributielijsten."
-"title": "E-mailbeheer in Java&#58; maak PST-bestanden en distributielijsten met Aspose.Email"
+"title": "E-mailbeheer in Java: maak PST-bestanden en distributielijsten met Aspose.Email"
 "url": "/nl/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---

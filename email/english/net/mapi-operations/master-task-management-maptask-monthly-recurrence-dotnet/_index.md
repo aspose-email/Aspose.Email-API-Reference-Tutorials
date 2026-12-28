@@ -1,5 +1,5 @@
 ---
-title: "Master Task Management in .NET&#58; Create MapiTask with Monthly Recurrence Using Aspose.Email"
+title: "Master Task Management in .NET: Create MapiTask with Monthly Recurrence Using Aspose.Email"
 description: "Learn to manage tasks efficiently using Aspose.Email for .NET. This tutorial covers creating MapiTasks, adjusting dates across time zones, and configuring endless monthly recurrences."
 date: "2025-05-30"
 weight: 1

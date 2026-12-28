@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer de Aspose.Email-licentie in Java toepassen met behulp van twee methoden. Leer bestands- en streamtoepassingen voor naadloze e-mailverwerking."
-"title": "Hoe u de Aspose.Email-licentie in Java toepast&#58; complete gids en tips"
+"title": "Hoe u de Aspose.Email-licentie in Java toepast: complete gids en tips"
 "url": "/nl/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---

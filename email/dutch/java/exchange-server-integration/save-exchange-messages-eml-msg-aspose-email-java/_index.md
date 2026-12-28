@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Exchange-berichten kunt opslaan als EML of MSG met Aspose.Email voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u Exchange-berichten kunt opslaan als EML/MSG met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Hoe u Exchange-berichten kunt opslaan als EML/MSG met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/exchange-server-integration/save-exchange-messages-eml-msg-aspose-email-java/"
 "weight": 1
 ---

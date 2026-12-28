@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일 속성을 효율적으로 수정하는 방법을 알아보세요. Java 애플리케이션에서 제목, 본문, 수신자 목록을 업데이트하세요."
-"title": "Aspose.Email for Java를 활용한 이메일 수정 마스터하기&#58; 메시지 서식 및 사용자 지정에 대한 포괄적인 가이드"
+"title": "Aspose.Email for Java를 활용한 이메일 수정 마스터하기: 메시지 서식 및 사용자 지정에 대한 포괄적인 가이드"
 "url": "/ko/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---

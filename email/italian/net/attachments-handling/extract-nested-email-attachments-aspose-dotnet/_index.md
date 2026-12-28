@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come estrarre in modo efficiente gli allegati email nidificati utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come estrarre allegati e-mail nidificati utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come estrarre allegati e-mail nidificati utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 매월 반복되는 작업을 자동화하는 방법을 알아보세요. 이 가이드에서는 단계별 지침과 모범 사례를 제공합니다."
-"title": "Aspose.Email for .NET을 활용한 월별 반복 작업 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 활용한 월별 반복 작업 마스터하기: 종합 가이드"
 "url": "/ko/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---

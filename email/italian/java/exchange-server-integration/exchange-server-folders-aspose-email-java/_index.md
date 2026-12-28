@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire le cartelle su un server Exchange utilizzando Aspose.Email per Java. Connettiti tramite EWS, elenca le sottocartelle e gestisci i tipi di cartella in modo efficiente."
-"title": "Gestire le cartelle di Exchange Server utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Gestire le cartelle di Exchange Server utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

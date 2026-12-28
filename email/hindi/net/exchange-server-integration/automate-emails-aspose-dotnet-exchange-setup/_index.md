@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email के साथ ईमेल प्रबंधन को स्वचालित करने का तरीका जानें। यह मार्गदर्शिका Microsoft Exchange Server से संदेशों को सेट अप करना, प्रमाणित करना और सूचीबद्ध करना शामिल करती है।"
-"title": ".NET&#58; Aspose.Email for Exchange Server एकीकरण गाइड में ईमेल प्रबंधन को स्वचालित करें"
+"title": ".NET: Aspose.Email for Exchange Server एकीकरण गाइड में ईमेल प्रबंधन को स्वचालित करें"
 "url": "/hi/net/exchange-server-integration/automate-emails-aspose-dotnet-exchange-setup/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Write Emails to Thunderbird Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Write Emails to Thunderbird Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to write new messages to Thunderbird using Aspose.Email for .NET. This guide covers setup, implementation, and best practices for seamless email integration."
 date: "2025-05-30"
 weight: 1

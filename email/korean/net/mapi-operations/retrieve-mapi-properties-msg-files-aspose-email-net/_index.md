@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MSG 파일에서 제목 줄과 같은 MAPI 속성을 효율적으로 추출하는 방법을 알아보세요. 원활한 통합 및 관리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 MAPI 속성 추출하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 MAPI 속성 추출하기: 완벽한 가이드"
 "url": "/ko/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

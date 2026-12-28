@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar un cliente IMAP usando Aspose.Email para .NET para administrar de manera eficiente los correos electrónicos no leídos con esta guía completa."
-"title": "Domine Aspose.Email .NET®&#58; obtenga correos electrónicos no leídos de manera eficiente a través de IMAP"
+"title": "Domine Aspose.Email .NET®: obtenga correos electrónicos no leídos de manera eficiente a través de IMAP"
 "url": "/es/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

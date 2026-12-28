@@ -1,6 +1,6 @@
 ---
 "date": "2025-05-29"
-"description": "Lär dig hur du effektivt extraherar vanlig text från HTML-innehåll i e-postmeddelanden med Aspose.Email.NET, med alternativ för att inkludera eller exkludera URL&#58;er. Förbättra dina arbetsflöden för dataanalys och integration idag."
+"description": "Lär dig hur du effektivt extraherar vanlig text från HTML-innehåll i e-postmeddelanden med Aspose.Email.NET, med alternativ för att inkludera eller exkludera URL:er. Förbättra dina arbetsflöden för dataanalys och integration idag."
 "title": "Extrahera HTML-brödtext som vanlig text med Aspose.Email .NET för e-postdatabehandling"
 "url": "/sv/net/message-formatting-customization/extract-html-body-text-aspose-email-net/"
 "weight": 1

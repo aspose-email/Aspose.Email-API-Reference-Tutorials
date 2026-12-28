@@ -1,5 +1,5 @@
 ---
-title: "Save Email as Template in Java Using Aspose.Email&#58; A Step-by-Step Guide"
+title: "Save Email as Template in Java Using Aspose.Email: A Step-by-Step Guide"
 description: "Learn how to efficiently save email templates using Aspose.Email for Java. This guide provides step-by-step instructions, real-world applications, and performance tips."
 date: "2025-05-29"
 weight: 1

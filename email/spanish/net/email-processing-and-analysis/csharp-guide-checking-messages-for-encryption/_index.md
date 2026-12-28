@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a garantizar la seguridad del correo electrónico con Aspose.Email para .NET. Compruebe el cifrado, descifre los mensajes y mucho más."
-"linktitle": "Guía de C#&#58; Comprobación del cifrado de mensajes"
+"linktitle": "Guía de C#: Comprobación del cifrado de mensajes"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Guía de C#&#58; Comprobación del cifrado de mensajes"
+"title": "Guía de C#: Comprobación del cifrado de mensajes"
 "url": "/es/net/email-processing-and-analysis/csharp-guide-checking-messages-for-encryption/"
 "weight": 12
 ---

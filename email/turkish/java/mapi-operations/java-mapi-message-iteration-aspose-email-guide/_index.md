@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java'da Aspose.Email kullanarak MAPI mesajları üzerinde verimli bir şekilde yineleme yapmayı öğrenin. Bu kılavuz, e-posta otomasyonu için kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Email ile Java MAPI Mesaj Yinelemesi&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email ile Java MAPI Mesaj Yinelemesi: Tam Bir Kılavuz"
 "url": "/tr/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---

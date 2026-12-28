@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email .NET kullanarak e-posta eklerini satır içi veya normal olarak nasıl etkili bir şekilde kategorilere ayıracağınızı öğrenin. Bu ayrıntılı kılavuzla e-posta yönetimi becerilerinizi geliştirin."
-"title": "Aspose.Email .NET ile E-posta Eklerini Kategorilendirin&#58; Satır İçi ve Düzenli Ekleri Belirleyin"
+"title": "Aspose.Email .NET ile E-posta Eklerini Kategorilendirin: Satır İçi ve Düzenli Ekleri Belirleyin"
 "url": "/tr/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

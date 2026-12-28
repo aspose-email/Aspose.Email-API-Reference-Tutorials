@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menerapkan penandatanganan DomainKeys Identified Mail (DKIM) di .NET menggunakan Aspose.Email untuk komunikasi email yang aman. Panduan lengkap ini mencakup pemuatan kunci pribadi, konfigurasi tanda tangan DKIM, dan pengiriman email yang ditandatangani melalui SMTP."
-"title": "Menerapkan Penandatanganan DKIM .NET dengan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Menerapkan Penandatanganan DKIM .NET dengan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---

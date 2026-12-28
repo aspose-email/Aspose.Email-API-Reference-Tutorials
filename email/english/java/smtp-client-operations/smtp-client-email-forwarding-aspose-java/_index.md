@@ -1,5 +1,5 @@
 ---
-title: "How to Configure an SMTP Client and Forward Emails Using Aspose.Email for Java&#58; Step-by-Step Guide"
+title: "How to Configure an SMTP Client and Forward Emails Using Aspose.Email for Java: Step-by-Step Guide"
 description: "Learn how to configure an SMTP client and forward emails using Aspose.Email for Java. This comprehensive guide covers setup, security options, and practical applications."
 date: "2025-05-29"
 weight: 1

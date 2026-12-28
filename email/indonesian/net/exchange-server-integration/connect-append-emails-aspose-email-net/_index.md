@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan menambahkan email dengan mudah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan ke server IMAP, membuat pesan email, dan aplikasi praktis."
-"title": "Cara Menghubungkan dan Menambahkan Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menghubungkan dan Menambahkan Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---

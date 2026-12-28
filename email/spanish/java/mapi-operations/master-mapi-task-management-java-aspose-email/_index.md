@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar tareas MAPI en Java con Aspose.Email. Cree, lea y mejore tareas similares a las de Outlook de forma eficiente."
-"title": "Domine la gestión de tareas MAPI en Java con Aspose.Email&#58; una guía completa"
+"title": "Domine la gestión de tareas MAPI en Java con Aspose.Email: una guía completa"
 "url": "/es/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---

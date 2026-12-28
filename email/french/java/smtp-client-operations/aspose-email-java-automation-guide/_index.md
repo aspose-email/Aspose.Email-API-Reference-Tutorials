@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à automatiser la création et la configuration des e-mails en Java avec Aspose.Email. Optimisez les fonctionnalités de messagerie de votre application grâce à ce guide détaillé."
-"title": "Maîtriser Aspose.Email pour Java &#58; Guide complet sur l'automatisation des e-mails et les opérations client SMTP"
+"title": "Maîtriser Aspose.Email pour Java: Guide complet sur l'automatisation des e-mails et les opérations client SMTP"
 "url": "/fr/java/smtp-client-operations/aspose-email-java-automation-guide/"
 "weight": 1
 ---

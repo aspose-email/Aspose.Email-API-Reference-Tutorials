@@ -1,5 +1,5 @@
 ---
-title: "Master MAPI Message Properties in .NET Using Aspose.Email&#58; A Step-by-Step Guide"
+title: "Master MAPI Message Properties in .NET Using Aspose.Email: A Step-by-Step Guide"
 description: "Learn how to create and customize MAPI messages using Aspose.Email for .NET. This guide covers setting recipient details, custom properties, and message flags."
 date: "2025-05-30"
 weight: 1

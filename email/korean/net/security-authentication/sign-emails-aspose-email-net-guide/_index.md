@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일에 서명하는 방법을 알아보세요. 이 가이드에서는 C#에서 X.509 인증서 로드, MailMessage 객체 생성 및 디지털 서명 방법을 다룹니다. 지금 바로 이메일 보안을 강화하세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일에 서명하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일에 서명하는 방법: 단계별 가이드"
 "url": "/ko/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---

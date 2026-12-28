@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý và truy xuất thông tin thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET, tập trung vào hỗ trợ phân trang."
-"title": "Truy xuất thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy xuất thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

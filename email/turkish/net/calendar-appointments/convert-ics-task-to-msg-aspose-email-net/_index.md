@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "VCalendar (.ics) görevlerinin Aspose.Email for .NET ile MSG formatına nasıl dönüştürüleceğini öğrenin. Bu kılavuz, sorunsuz görev dönüşümüne adım adım bir yaklaşım sağlar."
-"title": "ICS Görevlerini Aspose.Email for .NET Kullanarak MSG Formatına Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "ICS Görevlerini Aspose.Email for .NET Kullanarak MSG Formatına Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/net/calendar-appointments/convert-ics-task-to-msg-aspose-email-net/"
 "weight": 1
 ---

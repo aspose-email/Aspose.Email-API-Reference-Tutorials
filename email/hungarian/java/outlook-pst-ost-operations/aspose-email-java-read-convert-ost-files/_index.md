@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Email-t Java-ban OST fájlok olvasására és PST formátumba konvertálására, könnyedén egyszerűsítve az e-mail-kezelési folyamatot."
-"title": "Aspose.Email Java&#58; OST fájlok hatékony olvasása és konvertálása az Outlook kezeléséhez"
+"title": "Aspose.Email Java: OST fájlok hatékony olvasása és konvertálása az Outlook kezeléséhez"
 "url": "/hu/java/outlook-pst-ost-operations/aspose-email-java-read-convert-ost-files/"
 "weight": 1
 ---

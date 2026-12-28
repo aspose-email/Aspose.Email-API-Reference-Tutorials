@@ -1,5 +1,5 @@
 ---
-title: "How to List Exchange Server Messages Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to List Exchange Server Messages Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to list and manage messages on an Exchange server using Aspose.Email for .NET. This guide provides step-by-step instructions for seamless integration."
 date: "2025-05-30"
 weight: 1

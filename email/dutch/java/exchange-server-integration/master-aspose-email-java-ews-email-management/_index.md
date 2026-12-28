@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Aspose.Email met Java kunt gebruiken om verbinding te maken met Exchange Web Services, e-mails te beheren en e-mailtaken efficiënt te automatiseren."
-"title": "Master Aspose.Email Java voor EWS&#58; handleiding voor e-mailbeheer en integratie"
+"title": "Master Aspose.Email Java voor EWS: handleiding voor e-mailbeheer en integratie"
 "url": "/nl/java/exchange-server-integration/master-aspose-email-java-ews-email-management/"
 "weight": 1
 ---

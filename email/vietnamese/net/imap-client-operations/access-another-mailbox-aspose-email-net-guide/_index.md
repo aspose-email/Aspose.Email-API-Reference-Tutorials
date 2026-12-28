@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý nhiều tài khoản email với Aspose.Email .NET trong các ứng dụng .NET của bạn. Hướng dẫn này bao gồm thiết lập, truy cập hộp thư và khắc phục sự cố."
-"title": "Truy cập hộp thư khác bằng Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy cập hộp thư khác bằng Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 管理和解析 Exchange 伺服器上的聯絡人。透過無縫整合簡化聯絡人管理。"
-"title": "Aspose.Email for .NET&#58; 高效率 Exchange 聯絡人管理與解析"
+"title": "Aspose.Email for .NET: 高效率 Exchange 聯絡人管理與解析"
 "url": "/zh-hant/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---

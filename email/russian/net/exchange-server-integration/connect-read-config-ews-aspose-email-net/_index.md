@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключиться к веб-службам Microsoft Exchange с помощью Aspose.Email для .NET. В этом руководстве рассматривается настройка клиента EWS, чтение пользовательских конфигураций и оптимизация производительности."
-"title": "Как подключиться и прочитать конфигурации из EWS с помощью Aspose.Email для .NET&#58; Руководство по интеграции Exchange Server"
+"title": "Как подключиться и прочитать конфигурации из EWS с помощью Aspose.Email для .NET: Руководство по интеграции Exchange Server"
 "url": "/ru/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---

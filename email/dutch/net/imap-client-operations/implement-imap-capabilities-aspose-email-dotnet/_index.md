@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om verbinding te maken met een IMAP-server en de functionaliteit ervan te benutten. Volg deze uitgebreide handleiding voor naadloos e-mailbeheer."
-"title": "IMAP-mogelijkheden ophalen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "IMAP-mogelijkheden ophalen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---

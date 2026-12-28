@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie E-Mail-Nachrichten mit Aspose.Email für .NET erstellen und konfigurieren. Diese Anleitung behandelt das Einrichten von E-Mails, das Konfigurieren von Eigenschaften und das Speichern in verschiedenen Formaten."
-"title": "Aspose.Email für .NET&#58; So erstellen und konfigurieren Sie E-Mails effizient"
+"title": "Aspose.Email für .NET: So erstellen und konfigurieren Sie E-Mails effizient"
 "url": "/de/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

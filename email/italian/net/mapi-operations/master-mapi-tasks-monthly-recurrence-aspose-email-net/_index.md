@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come creare e gestire in modo efficiente attività MAPI con ricorrenza mensile utilizzando Aspose.Email per .NET. Questa guida illustra l'installazione, la creazione di attività e la configurazione di modelli di ricorrenza."
-"title": "Padroneggia le attività MAPI con ricorrenza mensile utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggia le attività MAPI con ricorrenza mensile utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/mapi-operations/master-mapi-tasks-monthly-recurrence-aspose-email-net/"
 "weight": 1
 ---

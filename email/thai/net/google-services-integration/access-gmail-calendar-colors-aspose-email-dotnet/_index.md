@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการผสานรวมและแสดงสีปฏิทิน Gmail ในแอปพลิเคชันของคุณโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การตรวจสอบสิทธิ์ OAuth2 และกรณีการใช้งานจริง"
-"title": "เข้าถึงสีปฏิทิน Gmail ด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เข้าถึงสีปฏิทิน Gmail ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/google-services-integration/access-gmail-calendar-colors-aspose-email-dotnet/"
 "weight": 1
 ---

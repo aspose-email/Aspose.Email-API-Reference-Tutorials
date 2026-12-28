@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Освойте управление электронной почтой на серверах Exchange с помощью Aspose.Email для .NET. Научитесь эффективно создавать, проверять и извлекать электронные письма."
-"title": "Aspose.Email .NET&#58; Эффективное управление электронной почтой на сервере Exchange"
+"title": "Aspose.Email .NET: Эффективное управление электронной почтой на сервере Exchange"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---

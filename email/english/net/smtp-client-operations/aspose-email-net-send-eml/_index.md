@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails via EML Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Send Emails via EML Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to send emails via EML with Aspose.Email for .NET. This guide covers loading messages, configuring SMTP clients, and automating email dispatches in a .NET environment."
 date: "2025-05-30"
 weight: 1

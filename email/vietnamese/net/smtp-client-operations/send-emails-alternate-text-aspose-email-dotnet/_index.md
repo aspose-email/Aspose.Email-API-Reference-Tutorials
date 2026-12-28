@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email có văn bản thay thế bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và cấu hình SMTP để tăng cường khả năng tương thích email."
-"title": "Cách gửi email có văn bản thay thế bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách gửi email có văn bản thay thế bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/send-emails-alternate-text-aspose-email-dotnet/"
 "weight": 1
 ---

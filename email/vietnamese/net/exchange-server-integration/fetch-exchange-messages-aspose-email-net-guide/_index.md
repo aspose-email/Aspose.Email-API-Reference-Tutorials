@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy email hiệu quả từ máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, kết nối và lấy tin nhắn."
-"title": "Cách lấy tin nhắn trao đổi bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách lấy tin nhắn trao đổi bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

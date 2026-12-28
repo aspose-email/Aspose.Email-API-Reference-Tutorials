@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come semplificare la gestione delle email nelle tue applicazioni .NET utilizzando Aspose.Email. Questo tutorial illustra come creare, configurare e ottimizzare le email con facilità."
-"title": "Padroneggia Aspose.Email per .NET&#58; configura le proprietà della posta elettronica senza sforzo"
+"title": "Padroneggia Aspose.Email per .NET: configura le proprietà della posta elettronica senza sforzo"
 "url": "/it/net/smtp-client-operations/mastering-email-configuration-aspose-net/"
 "weight": 1
 ---

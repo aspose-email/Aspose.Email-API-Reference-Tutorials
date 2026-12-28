@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 연결 및 쿼리를 효율적으로 구현하는 방법을 알아보세요. 이 가이드에서는 설정, 연결, 쿼리 및 최적화 기술을 다룹니다."
-"title": "Aspose.Email을 사용한 .NET에서의 IMAP 연결 및 쿼리 마스터하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email을 사용한 .NET에서의 IMAP 연결 및 쿼리 마스터하기: 포괄적인 가이드"
 "url": "/ko/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---

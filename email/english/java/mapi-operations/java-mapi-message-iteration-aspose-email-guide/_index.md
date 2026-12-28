@@ -1,5 +1,5 @@
 ---
-title: "Java MAPI Message Iteration with Aspose.Email&#58; A Complete Guide"
+title: "Java MAPI Message Iteration with Aspose.Email: A Complete Guide"
 description: "Learn how to efficiently iterate over MAPI messages in Java using Aspose.Email. This guide covers setup, implementation, and practical applications for email automation."
 date: "2025-05-29"
 weight: 1

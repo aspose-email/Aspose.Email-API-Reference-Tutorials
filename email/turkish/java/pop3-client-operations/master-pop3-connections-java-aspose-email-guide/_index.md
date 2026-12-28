@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir POP3 sunucusuna nasıl bağlanacağınızı öğrenin. Bu kılavuz, kurulumu, güvenli bağlantıları ve posta kutusu bilgilerini almayı kapsar."
-"title": "Aspose.Email&#58;i Kullanarak Java'da POP3 Bağlantılarını Yönetme Adım Adım Kılavuzu"
+"title": "Aspose.Email:i Kullanarak Java'da POP3 Bağlantılarını Yönetme Adım Adım Kılavuzu"
 "url": "/tr/java/pop3-client-operations/master-pop3-connections-java-aspose-email-guide/"
 "weight": 1
 ---

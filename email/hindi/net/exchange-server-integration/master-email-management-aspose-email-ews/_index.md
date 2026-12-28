@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET में Aspose.Email और EWS का उपयोग करके ईमेल वितरण सूचियों को कुशलतापूर्वक प्रबंधित करना सीखें। हमारे चरण-दर-चरण मार्गदर्शिका के साथ आरंभ करें।"
-"title": "मास्टर ईमेल प्रबंधन&#58; .NET के लिए Aspose.Email के साथ Exchange वेब सेवाओं से कनेक्ट करें"
+"title": "मास्टर ईमेल प्रबंधन: .NET के लिए Aspose.Email के साथ Exchange वेब सेवाओं से कनेक्ट करें"
 "url": "/hi/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

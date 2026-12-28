@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как управлять списками рассылки сервера Exchange с помощью Aspose.Email .NET. В этом руководстве рассматриваются настройка подключения, управление списками и методы автоматизации."
-"title": "Управление главным сервером Exchange с помощью Aspose.Email .NET&#58; Полное руководство по работе со списками рассылки"
+"title": "Управление главным сервером Exchange с помощью Aspose.Email .NET: Полное руководство по работе со списками рассылки"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

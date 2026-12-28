@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a usar una licencia medida y a gestionar las operaciones de correo electrónico con Aspose.Email para Java. Optimice sus sistemas eficientemente."
-"title": "Dominando Aspose.Email para Java&#58; Guía de licencias y gestión de correo electrónico"
+"title": "Dominando Aspose.Email para Java: Guía de licencias y gestión de correo electrónico"
 "url": "/es/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

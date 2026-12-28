@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何有效地將 EML 檔案匯入 MailMessage 物件並使用 Aspose.Email for .NET 設定 SMTP 用戶端，從而簡化電子郵件管理任務。"
-"title": "掌握.NET中的電子郵件管理&#58;導入EML檔案並使用Aspose.Email設定SMTP"
+"title": "掌握.NET中的電子郵件管理:導入EML檔案並使用Aspose.Email設定SMTP"
 "url": "/zh-hant/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

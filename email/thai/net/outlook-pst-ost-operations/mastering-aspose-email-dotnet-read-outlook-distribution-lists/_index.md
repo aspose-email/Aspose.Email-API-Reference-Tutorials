@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการอ่านและจัดการรายชื่อการแจกจ่ายในไฟล์ PST ของ Outlook อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ด้วยคู่มือโดยละเอียดนี้ พัฒนาทักษะการจัดการอัตโนมัติของอีเมลของคุณวันนี้"
-"title": "วิธีการอ่านรายชื่อการแจกจ่าย Outlook โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการอ่านรายชื่อการแจกจ่าย Outlook โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---

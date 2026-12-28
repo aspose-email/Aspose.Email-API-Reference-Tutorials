@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide to Sending Emails with Aspose.Email Java&#58; SMTP Client Operations"
+title: "Comprehensive Guide to Sending Emails with Aspose.Email Java: SMTP Client Operations"
 description: "Learn how to send emails using Aspose.Email for Java. This guide covers setting up, configuring SMTP clients, and handling exceptions efficiently."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Microsoft Exchange Server'dan e-postaları MSG dosyaları olarak kaydetmek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin. Bu kılavuz, kurulumu, mesaj listelemeyi ve pratik örneklerle kaydetmeyi kapsar."
-"title": "Aspose.Email .NET&#58;i Kullanarak Exchange E-postalarını MSG Olarak Nasıl Kaydedebilirsiniz? Tam Bir Kılavuz"
+"title": "Aspose.Email .NET:i Kullanarak Exchange E-postalarını MSG Olarak Nasıl Kaydedebilirsiniz? Tam Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---

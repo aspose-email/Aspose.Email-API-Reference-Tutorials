@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment connecter et sauvegarder efficacement des dossiers Exchange Server avec Aspose.Email pour Java. Idéal pour les professionnels de l'informatique, les développeurs et les chefs d'entreprise."
-"title": "Sauvegardez facilement vos dossiers Exchange avec Aspose.Email pour Java &#58; un guide complet"
+"title": "Sauvegardez facilement vos dossiers Exchange avec Aspose.Email pour Java: un guide complet"
 "url": "/fr/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---

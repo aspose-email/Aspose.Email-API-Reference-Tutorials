@@ -1,5 +1,5 @@
 ---
-title: "Convert Emails to MHT Files Using Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "Convert Emails to MHT Files Using Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to convert emails to MHT files using Aspose.Email for .NET with customizable settings, including optional exclusion of inline images."
 date: "2025-05-29"
 weight: 1

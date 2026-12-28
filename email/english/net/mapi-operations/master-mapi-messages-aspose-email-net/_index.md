@@ -1,5 +1,5 @@
 ---
-title: "Master MAPI Messages with Aspose.Email for .NET&#58; Create and Manage Emails Programmatically"
+title: "Master MAPI Messages with Aspose.Email for .NET: Create and Manage Emails Programmatically"
 description: "Learn how to create, configure, and manage MAPI messages using Aspose.Email for .NET. Discover techniques for adding voting buttons and optimizing email workflows in your C# applications."
 date: "2025-05-30"
 weight: 1

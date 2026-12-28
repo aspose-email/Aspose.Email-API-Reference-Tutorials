@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить HTTP-прокси с помощью Aspose.Email для приложений .NET, чтобы обеспечить бесперебойную передачу электронной почты в сетях с ограничениями."
-"title": "Как настроить HTTP-прокси для SMTP в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Как настроить HTTP-прокси для SMTP в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi klien IMAP dengan proxy HTTP menggunakan Aspose.Email untuk .NET. Panduan lengkap ini mencakup penyiapan, konfigurasi, dan aplikasi praktis."
-"title": "Cara Mengonfigurasi Klien IMAP dengan Proxy HTTP Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengonfigurasi Klien IMAP dengan Proxy HTTP Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---

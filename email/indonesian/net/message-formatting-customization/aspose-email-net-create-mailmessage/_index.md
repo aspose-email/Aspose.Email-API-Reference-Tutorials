@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat dan mengonfigurasi MailMessage menggunakan Aspose.Email untuk .NET. Kuasai pengaturan email, termasuk penerima, CC, BCC, dan optimalkan kinerja."
-"title": "Membuat dan Mengonfigurasi MailMessage dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Mengonfigurasi MailMessage dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---

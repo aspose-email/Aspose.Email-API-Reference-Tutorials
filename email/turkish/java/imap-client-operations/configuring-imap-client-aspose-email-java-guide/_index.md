@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Uygulamalarınızda güvenli ve etkili e-posta sunucusu iletişimini garanti altına almak için Aspose.Email for Java kullanarak bir IMAP istemcisinin nasıl yapılandırılacağını öğrenin."
-"title": "Aspose.Email for Java ile IMAP İstemcisini Yapılandırma&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email for Java ile IMAP İstemcisini Yapılandırma: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/imap-client-operations/configuring-imap-client-aspose-email-java-guide/"
 "weight": 1
 ---

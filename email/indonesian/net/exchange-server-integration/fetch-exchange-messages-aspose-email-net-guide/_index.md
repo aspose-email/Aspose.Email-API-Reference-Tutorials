@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil email secara efisien dari server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, koneksi, dan pengambilan pesan."
-"title": "Cara Mengambil Pesan Exchange Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengambil Pesan Exchange Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

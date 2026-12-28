@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java로 보안 IMAP 클라이언트를 설정하는 방법을 알아보고, 향상된 보안과 성능을 위해 TLS 암호화와 다중 연결 모드를 구현합니다."
-"title": "Aspose.Email&#58; TLS 및 다중 연결 가이드를 사용하여 Java에서 보안 IMAP 클라이언트 설정"
+"title": "Aspose.Email: TLS 및 다중 연결 가이드를 사용하여 Java에서 보안 IMAP 클라이언트 설정"
 "url": "/ko/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---

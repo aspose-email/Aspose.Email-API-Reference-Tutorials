@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý dữ liệu email hiệu quả bằng Aspose.Email .NET. Hướng dẫn này bao gồm việc tải, trích xuất và đọc các thư mục con trong các tệp OLM."
-"title": "Quản lý dữ liệu email hiệu quả&#58; Tải và trích xuất các tệp OLM bằng Aspose.Email .NET"
+"title": "Quản lý dữ liệu email hiệu quả: Tải và trích xuất các tệp OLM bằng Aspose.Email .NET"
 "url": "/vi/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---

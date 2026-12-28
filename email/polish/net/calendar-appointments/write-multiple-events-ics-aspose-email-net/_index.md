@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie tworzyć i eksportować wiele wydarzeń kalendarzowych do jednego pliku ICS przy użyciu Aspose.Email dla .NET. Postępuj zgodnie z tym szczegółowym przewodnikiem z przykładami kodu."
-"title": "Jak zapisać wiele zdarzeń do pliku ICS przy użyciu Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak zapisać wiele zdarzeń do pliku ICS przy użyciu Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/calendar-appointments/write-multiple-events-ics-aspose-email-net/"
 "weight": 1
 ---

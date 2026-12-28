@@ -1,5 +1,5 @@
 ---
-title: "Master Email Retrieval Using Aspose.Email .NET & POP3&#58; A Developer's Guide"
+title: "Master Email Retrieval Using Aspose.Email .NET & POP3: A Developer's Guide"
 description: "Learn how to efficiently manage email retrieval in your .NET applications using the Aspose.Email library and the POP3 protocol. This guide covers setup, configuration, and practical use cases."
 date: "2025-05-30"
 weight: 1

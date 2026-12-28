@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập Aspose.Email cho máy khách IMAP của .NET, quản lý thư mục email hiệu quả và tối ưu hóa các ứng dụng .NET của bạn với hướng dẫn toàn diện này."
-"title": "Aspose.Email .NET&#58; Hướng dẫn từng bước để thiết lập máy khách IMAP và quản lý thư mục"
+"title": "Aspose.Email .NET: Hướng dẫn từng bước để thiết lập máy khách IMAP và quản lý thư mục"
 "url": "/vi/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

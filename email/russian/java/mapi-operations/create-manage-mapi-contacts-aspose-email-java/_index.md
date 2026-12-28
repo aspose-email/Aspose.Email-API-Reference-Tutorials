@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать, сохранять и управлять контактами MAPI в Java с помощью Aspose.Email. Расширьте возможности управления контактами ваших приложений."
-"title": "Освойте контакты MAPI с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Освойте контакты MAPI с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/mapi-operations/create-manage-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---

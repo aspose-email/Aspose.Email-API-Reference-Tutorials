@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일 파일을 효율적으로 관리하고, 첨부 파일과 인라인 이미지를 추출하는 방법을 알아보세요. 지금 바로 개발 워크플로우를 향상시키세요!"
-"title": "Aspose.Email을 활용한 .NET 기반 이메일 파일 관리 마스터하기&#58; 첨부 파일 및 인라인 이미지 추출 가이드"
+"title": "Aspose.Email을 활용한 .NET 기반 이메일 파일 관리 마스터하기: 첨부 파일 및 인라인 이미지 추출 가이드"
 "url": "/ko/net/email-message-operations/mastering-email-file-management-aspose-dotnet/"
 "weight": 1
 ---

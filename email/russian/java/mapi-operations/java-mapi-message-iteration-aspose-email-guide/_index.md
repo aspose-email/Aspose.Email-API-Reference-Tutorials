@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно перебирать сообщения MAPI в Java с помощью Aspose.Email. Это руководство охватывает настройку, реализацию и практические приложения для автоматизации электронной почты."
-"title": "Итерация сообщений Java MAPI с помощью Aspose.Email&#58; Полное руководство"
+"title": "Итерация сообщений Java MAPI с помощью Aspose.Email: Полное руководство"
 "url": "/ru/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---

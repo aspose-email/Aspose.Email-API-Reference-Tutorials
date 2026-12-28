@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire e recuperare in modo efficiente le informazioni sulle cartelle da un server Exchange utilizzando Aspose.Email per .NET, con particolare attenzione al supporto della paginazione."
-"title": "Recupero efficiente delle cartelle da Exchange Server utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Recupero efficiente delle cartelle da Exchange Server utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

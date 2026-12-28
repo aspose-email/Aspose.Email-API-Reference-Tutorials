@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 프로그래밍 방식으로 이메일을 만들고 관리하는 방법을 익혀보세요. 애플리케이션의 이메일 기능을 향상시키는 방법을 단계별로 학습하세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일을 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일을 만드는 방법: 종합 가이드"
 "url": "/ko/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---

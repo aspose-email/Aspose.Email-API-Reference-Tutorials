@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a obtener correos electrónicos de un servidor IMAP mediante programación con Aspose.Email para Java. Esta guía paso a paso explica la configuración, la conexión y las técnicas de obtención de correos electrónicos."
-"title": "Obtener correos electrónicos del servidor IMAP con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Obtener correos electrónicos del servidor IMAP con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/imap-client-operations/fetch-emails-imap-aspose-java/"
 "weight": 1
 ---

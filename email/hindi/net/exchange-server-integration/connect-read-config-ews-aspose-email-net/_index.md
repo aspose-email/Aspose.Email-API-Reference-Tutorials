@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "जानें कि .NET के लिए Aspose.Email का उपयोग करके Microsoft की Exchange वेब सेवाओं से कैसे कनेक्ट किया जाए। यह मार्गदर्शिका EWS क्लाइंट सेट अप करने, उपयोगकर्ता कॉन्फ़िगरेशन पढ़ने और प्रदर्शन को अनुकूलित करने के बारे में बताती है।"
-"title": ".NET&#58; Exchange Server एकीकरण गाइड के लिए Aspose.Email का उपयोग करके EWS से कॉन्फ़िगरेशन कैसे कनेक्ट करें और पढ़ें"
+"title": ".NET: Exchange Server एकीकरण गाइड के लिए Aspose.Email का उपयोग करके EWS से कॉन्फ़िगरेशन कैसे कनेक्ट करें और पढ़ें"
 "url": "/hi/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---

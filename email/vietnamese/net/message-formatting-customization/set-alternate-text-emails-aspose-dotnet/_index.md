@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập văn bản thay thế trong email bằng Aspose.Email cho .NET. Nâng cao khả năng truy cập và tương thích email trên nhiều máy khách khác nhau."
-"title": "Cách thiết lập văn bản thay thế trong email bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập văn bản thay thế trong email bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---

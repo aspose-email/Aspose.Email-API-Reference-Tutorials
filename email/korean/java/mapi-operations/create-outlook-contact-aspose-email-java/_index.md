@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook 연락처를 효율적으로 만들고 관리하는 방법을 알아보세요. 코드 예제와 모범 사례를 바탕으로 단계별 가이드를 따라 해 보세요."
-"title": "Aspose.Email for Java를 사용하여 Outlook 연락처를 만드는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for Java를 사용하여 Outlook 연락처를 만드는 방법: 단계별 가이드"
 "url": "/ko/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---

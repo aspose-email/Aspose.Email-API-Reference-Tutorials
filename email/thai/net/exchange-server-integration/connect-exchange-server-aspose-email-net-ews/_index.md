@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการเชื่อมต่อและแสดงรายการข้อความจากเซิร์ฟเวอร์ Exchange ได้อย่างราบรื่นโดยใช้ Aspose.Email สำหรับ .NET EWS ปฏิบัติตามคำแนะนำโดยละเอียดนี้เพื่อการจัดการอีเมลอย่างมีประสิทธิภาพในแอปพลิเคชัน .NET ของคุณ"
-"title": "บูรณาการ Exchange Server กับ Aspose.Email .NET EWS&#58; คำแนะนำทีละขั้นตอน"
+"title": "บูรณาการ Exchange Server กับ Aspose.Email .NET EWS: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---

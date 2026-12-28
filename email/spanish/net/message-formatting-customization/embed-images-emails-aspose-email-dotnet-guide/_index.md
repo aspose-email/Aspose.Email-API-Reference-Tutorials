@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a incrustar imágenes en correos electrónicos con Aspose.Email para .NET con esta guía completa. Mejore su email marketing integrando contenido visual a la perfección."
-"title": "Cómo incorporar imágenes en correos electrónicos con Aspose.Email para .NET&#58; una guía paso a paso"
+"title": "Cómo incorporar imágenes en correos electrónicos con Aspose.Email para .NET: una guía paso a paso"
 "url": "/es/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---

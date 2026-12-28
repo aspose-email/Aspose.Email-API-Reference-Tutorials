@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email theo chương trình bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập môi trường của bạn, cấu hình máy khách SMTP và nhiều hơn nữa."
-"title": "Cách gửi email bằng Aspose.Email cho .NET bằng SMTP&#58; Hướng dẫn toàn diện"
+"title": "Cách gửi email bằng Aspose.Email cho .NET bằng SMTP: Hướng dẫn toàn diện"
 "url": "/vi/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---

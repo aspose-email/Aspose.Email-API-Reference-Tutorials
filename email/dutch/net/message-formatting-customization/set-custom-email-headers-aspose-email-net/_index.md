@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u aangepaste e-mailheaders zoals ReplyTo, From, CC en BCC instelt met Aspose.Email voor .NET. Deze handleiding behandelt installatie, configuratie en praktische toepassingen."
-"title": "Aangepaste e-mailheaders instellen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Aangepaste e-mailheaders instellen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---

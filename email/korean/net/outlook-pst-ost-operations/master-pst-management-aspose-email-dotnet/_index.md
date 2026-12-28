@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 하위 폴더와 메시지를 이동하여 PST 파일을 효율적으로 관리하는 방법을 알아보세요. 실용적인 코드 예제를 통해 이메일 정리를 간소화하세요."
-"title": "Aspose.Email for .NET을 사용하여 PST 관리 마스터하기&#58; Outlook 하위 폴더 및 메시지 이동"
+"title": "Aspose.Email for .NET을 사용하여 PST 관리 마스터하기: Outlook 하위 폴더 및 메시지 이동"
 "url": "/ko/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

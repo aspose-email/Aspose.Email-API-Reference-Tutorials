@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailvalidatie implementeert met Aspose.Email voor .NET om nauwkeurige en betrouwbare e-mailadressen in uw toepassing te garanderen."
-"title": "Hoe u e-mailadressen kunt valideren met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u e-mailadressen kunt valideren met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---

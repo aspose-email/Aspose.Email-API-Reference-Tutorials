@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie in diesem umfassenden Handbuch, wie Sie benutzerdefinierte E-Mail-Header hinzufügen und einen SMTP-Client mit Aspose.Email für .NET konfigurieren."
-"title": "Master Aspose.Email .NET&#58; Benutzerdefinierte Header hinzufügen und SMTP-Client konfigurieren"
+"title": "Master Aspose.Email .NET: Benutzerdefinierte Header hinzufügen und SMTP-Client konfigurieren"
 "url": "/de/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

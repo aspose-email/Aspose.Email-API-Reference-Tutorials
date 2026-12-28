@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare un client IMAP utilizzando Aspose.Email per .NET per gestire in modo efficiente le email non lette con questa guida completa."
-"title": "Master Aspose.Email .NET&#58; recupera in modo efficiente le email non lette tramite IMAP"
+"title": "Master Aspose.Email .NET: recupera in modo efficiente le email non lette tramite IMAP"
 "url": "/it/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

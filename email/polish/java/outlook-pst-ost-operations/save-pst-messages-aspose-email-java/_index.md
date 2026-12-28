@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zapisywać i zarządzać wiadomościami PST za pomocą Aspose.Email for Java. Ten przewodnik obejmuje zapisywanie wiadomości e-mail jako strumieni lub plików, co usprawnia przepływ pracy w zakresie zarządzania wiadomościami e-mail."
-"title": "Zapisywanie wiadomości PST do strumieni i plików za pomocą Aspose.Email for Java&#58; Kompleksowy przewodnik"
+"title": "Zapisywanie wiadomości PST do strumieni i plików za pomocą Aspose.Email for Java: Kompleksowy przewodnik"
 "url": "/pl/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---

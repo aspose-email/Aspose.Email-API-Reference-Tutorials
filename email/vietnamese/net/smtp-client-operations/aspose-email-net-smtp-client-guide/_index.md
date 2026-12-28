@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách xây dựng và gửi email hiệu quả bằng cách sử dụng máy khách SMTP của Aspose.Email .NET. Hướng dẫn này bao gồm việc tạo email, cấu hình và khắc phục sự cố để nâng cao năng suất."
-"title": "Aspose.Email .NET SMTP Client&#58; Xây dựng và gửi email với Aspose.Email bằng C#"
+"title": "Aspose.Email .NET SMTP Client: Xây dựng và gửi email với Aspose.Email bằng C#"
 "url": "/vi/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a escribir mensajes nuevos en Thunderbird con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas para una integración fluida del correo electrónico."
-"title": "Cómo escribir correos electrónicos a Thunderbird usando Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo escribir correos electrónicos a Thunderbird usando Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

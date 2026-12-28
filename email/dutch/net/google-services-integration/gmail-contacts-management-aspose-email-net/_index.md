@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Gmail-contacten efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, OAuth-verificatie en het ophalen en verwijderen van contacten."
-"title": "Beheers Gmail-contacten met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheers Gmail-contacten met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/google-services-integration/gmail-contacts-management-aspose-email-net/"
 "weight": 1
 ---

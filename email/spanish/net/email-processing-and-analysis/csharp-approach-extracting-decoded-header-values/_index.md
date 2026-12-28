@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a extraer valores de encabezado de correo electrónico decodificados en C# con Aspose.Email para .NET. Guía completa con ejemplos de código."
-"linktitle": "Enfoque de C#&#58; extracción de valores de encabezado decodificados"
+"linktitle": "Enfoque de C#: extracción de valores de encabezado decodificados"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Enfoque de C#&#58; extracción de valores de encabezado decodificados"
+"title": "Enfoque de C#: extracción de valores de encabezado decodificados"
 "url": "/es/net/email-processing-and-analysis/csharp-approach-extracting-decoded-header-values/"
 "weight": 17
 ---

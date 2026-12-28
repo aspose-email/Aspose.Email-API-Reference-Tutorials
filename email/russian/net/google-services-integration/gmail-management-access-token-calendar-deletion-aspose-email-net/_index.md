@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для эффективного управления календарями Gmail, извлекая токены доступа и автоматизируя удаление календарей. Оптимизируйте свой рабочий процесс электронной почты без проблем."
-"title": "Управление календарем Gmail с помощью Aspose.Email .NET&#58; Извлечение токена доступа и автоматическое удаление"
+"title": "Управление календарем Gmail с помощью Aspose.Email .NET: Извлечение токена доступа и автоматическое удаление"
 "url": "/ru/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

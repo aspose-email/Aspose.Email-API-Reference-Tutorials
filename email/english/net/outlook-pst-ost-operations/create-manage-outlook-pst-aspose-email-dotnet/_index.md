@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Manage Outlook PST Files Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Create and Manage Outlook PST Files Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to create, modify, and manage Microsoft Outlook PST files using Aspose.Email for .NET. This guide covers everything from setup to advanced operations."
 date: "2025-05-30"
 weight: 1

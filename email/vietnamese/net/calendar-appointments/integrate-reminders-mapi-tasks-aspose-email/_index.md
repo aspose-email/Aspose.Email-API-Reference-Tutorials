@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp lời nhắc vào tác vụ MAPI bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Làm chủ lời nhắc tác vụ MAPI với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ lời nhắc tác vụ MAPI với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---

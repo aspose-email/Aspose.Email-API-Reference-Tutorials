@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa quy trình email bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, gửi email qua EWSClient và đồng bộ hóa tin nhắn hiệu quả."
-"title": "Tự động hóa email với Aspose.Email cho Java&#58; Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
+"title": "Tự động hóa email với Aspose.Email cho Java: Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt meerdere agenda-items kunt maken en exporteren naar één ICS-bestand met Aspose.Email voor .NET. Volg deze gedetailleerde handleiding met codevoorbeelden."
-"title": "Meerdere gebeurtenissen naar een ICS-bestand schrijven met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Meerdere gebeurtenissen naar een ICS-bestand schrijven met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/calendar-appointments/write-multiple-events-ics-aspose-email-net/"
 "weight": 1
 ---

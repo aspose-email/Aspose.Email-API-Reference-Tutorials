@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java'daki Aspose.Email kütüphanesini kullanarak bir MBOX dosyasındaki mesajları etkili bir şekilde nasıl sayacağınızı öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Email Java&#58;yı Kullanarak MBOX Dosyasındaki Mesajları Sayma Thunderbird ve MBOX İşlemleri İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email Java:yı Kullanarak MBOX Dosyasındaki Mesajları Sayma Thunderbird ve MBOX İşlemleri İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/thunderbird-mbox-operations/count-messages-mbox-aspose-email-java/"
 "weight": 1
 ---

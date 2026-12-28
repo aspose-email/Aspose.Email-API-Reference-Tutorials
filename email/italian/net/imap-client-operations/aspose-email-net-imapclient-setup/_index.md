@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come impostare e configurare un client IMAP utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione dell'ambiente, la creazione di messaggi email e l'ottimizzazione delle configurazioni multi-connessione."
-"title": "Come configurare ImapClient con Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come configurare ImapClient con Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/imap-client-operations/aspose-email-net-imapclient-setup/"
 "weight": 1
 ---

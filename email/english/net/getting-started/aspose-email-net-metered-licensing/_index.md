@@ -1,5 +1,5 @@
 ---
-title: "Implement Metered Licensing in Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Implement Metered Licensing in Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to implement metered licensing and load emails with Aspose.Email for .NET. Follow this step-by-step guide to efficiently manage email functionalities."
 date: "2025-05-30"
 weight: 1

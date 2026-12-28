@@ -1,5 +1,5 @@
 ---
-title: "Implementing .NET IMAP Client with Aspose.Email&#58; Step-by-Step Guide for Developers"
+title: "Implementing .NET IMAP Client with Aspose.Email: Step-by-Step Guide for Developers"
 description: "Learn how to implement a .NET IMAP client using Aspose.Email. This guide covers setup, configuration, and message listing in .NET applications."
 date: "2025-05-30"
 weight: 1

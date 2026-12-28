@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailberichten maakt en configureert met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van e-mails, het configureren van eigenschappen en het opslaan in verschillende formaten."
-"title": "Aspose.Email voor .NET&#58; Efficiënt e-mails maken en configureren"
+"title": "Aspose.Email voor .NET: Efficiënt e-mails maken en configureren"
 "url": "/nl/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

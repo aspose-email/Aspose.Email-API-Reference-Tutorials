@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om op efficiënte wijze informatie over e-mailontvangers te laden en weer te geven met deze stapsgewijze handleiding."
-"title": "E-mailontvangers laden en weergeven met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "E-mailontvangers laden en weergeven met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---

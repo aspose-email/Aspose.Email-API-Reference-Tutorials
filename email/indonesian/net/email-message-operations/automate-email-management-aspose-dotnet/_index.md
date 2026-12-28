@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan manajemen email menggunakan Aspose.Email untuk .NET. Panduan ini mencakup inisialisasi klien Exchange, pengambilan info kotak surat, pemfilteran email, dan pemindahan pesan dengan mudah."
-"title": "Otomatiskan Manajemen Email di .NET dengan Aspose.Email&#58; Panduan Lengkap untuk Integrasi Exchange Server"
+"title": "Otomatiskan Manajemen Email di .NET dengan Aspose.Email: Panduan Lengkap untuk Integrasi Exchange Server"
 "url": "/id/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---

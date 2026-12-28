@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar eficientemente los contactos PST de Outlook con Aspose.Email para .NET. Esta guía explica cómo cargar, extraer y guardar datos de contactos en formato vCard."
-"title": "Cómo cargar y guardar contactos PST de Outlook con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo cargar y guardar contactos PST de Outlook con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak usprawnić zarządzanie zadaniami w programie Microsoft Outlook za pomocą Aspose.Email dla .NET. Ten kompleksowy przewodnik obejmuje wszystko, od konfiguracji po programowe zapisywanie zadań."
-"title": "Jak tworzyć i zapisywać zadania programu Outlook za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak tworzyć i zapisywać zadania programu Outlook za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---

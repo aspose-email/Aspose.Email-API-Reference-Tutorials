@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire facilmente i file di archiviazione offline di Outlook (OLM) utilizzando Aspose.Email per Java. Questa guida illustra il caricamento, il recupero delle gerarchie di cartelle e le best practice."
-"title": "Padroneggiare la gestione dei file OLM con Aspose.Email per Java&#58; una guida completa"
+"title": "Padroneggiare la gestione dei file OLM con Aspose.Email per Java: una guida completa"
 "url": "/it/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---

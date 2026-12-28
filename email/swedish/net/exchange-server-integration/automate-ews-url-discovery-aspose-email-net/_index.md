@@ -1,6 +1,6 @@
 ---
 "date": "2025-05-29"
-"description": "Lär dig hur du automatiserar identifieringen av Exchange Web Services-URL&#58;er med Aspose.Email för .NET, vilket effektivt effektiviserar dina e-postintegrationsuppgifter."
+"description": "Lär dig hur du automatiserar identifieringen av Exchange Web Services-URL:er med Aspose.Email för .NET, vilket effektivt effektiviserar dina e-postintegrationsuppgifter."
 "title": "Automatisera EWS URL-upptäckt med Aspose.Email för .NET - En omfattande guide"
 "url": "/sv/net/exchange-server-integration/automate-ews-url-discovery-aspose-email-net/"
 "weight": 1

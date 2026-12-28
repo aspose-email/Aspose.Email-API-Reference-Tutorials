@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u afbeeldingen in e-mails kunt insluiten met Aspose.Email voor .NET met deze uitgebreide handleiding. Verbeter uw e-mailmarketing door visuele content naadloos te integreren."
-"title": "Afbeeldingen in e-mails insluiten met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen in e-mails insluiten met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---

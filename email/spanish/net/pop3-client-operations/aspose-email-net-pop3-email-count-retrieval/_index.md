@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a recuperar eficientemente los recuentos de correo electrónico con Aspose.Email para .NET y el protocolo POP3. Automatice los flujos de trabajo y agilice la gestión de su correo electrónico."
-"title": "Recuperar el recuento de correos electrónicos con Aspose.Email .NET mediante POP3&#58; una guía completa"
+"title": "Recuperar el recuento de correos electrónicos con Aspose.Email .NET mediante POP3: una guía completa"
 "url": "/es/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---

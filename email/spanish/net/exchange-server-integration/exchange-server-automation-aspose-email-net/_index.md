@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar las conexiones del servidor Exchange y a recuperar las reglas de la bandeja de entrada con Aspose.Email para .NET. Siga esta guía paso a paso para una gestión eficiente del correo electrónico."
-"title": "Automatización de Exchange Server con Aspose.Email para .NET&#58; reglas de conexión y recuperación"
+"title": "Automatización de Exchange Server con Aspose.Email para .NET: reglas de conexión y recuperación"
 "url": "/es/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

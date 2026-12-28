@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer het lezen van benoemde MAPI-eigenschappen in .NET met deze stapsgewijze handleiding met Aspose.Email. Verbeter vandaag nog uw e-mailverwerkingsmogelijkheden."
-"title": "Hoe u benoemde MAPI-eigenschappen kunt lezen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u benoemde MAPI-eigenschappen kunt lezen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---

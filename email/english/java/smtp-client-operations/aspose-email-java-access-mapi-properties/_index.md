@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation&#58; Access and Manipulate Outlook MAPI Properties using Aspose.Email Java"
+title: "Master Email Automation: Access and Manipulate Outlook MAPI Properties using Aspose.Email Java"
 description: "Learn how to automate email management with Aspose.Email for Java by accessing and manipulating Microsoft Outlook MAPI properties."
 date: "2025-05-29"
 weight: 1

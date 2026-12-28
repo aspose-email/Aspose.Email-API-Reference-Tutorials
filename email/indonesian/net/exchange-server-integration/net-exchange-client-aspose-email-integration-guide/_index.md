@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Kuasai pengintegrasian aplikasi .NET Anda dengan Microsoft Exchange Server menggunakan Aspose.Email. Panduan ini mencakup penyiapan, autentikasi, dan manajemen email."
-"title": "Mengintegrasikan Klien .NET Exchange dengan Aspose.Email&#58; Panduan Lengkap untuk Pengembang"
+"title": "Mengintegrasikan Klien .NET Exchange dengan Aspose.Email: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---

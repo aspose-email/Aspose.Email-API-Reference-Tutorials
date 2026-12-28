@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mails kunt maken en verzenden met de SMTP-client van Aspose.Email .NET. Deze handleiding behandelt het maken, configureren en oplossen van problemen met e-mails voor een verbeterde productiviteit."
-"title": "Aspose.Email .NET SMTP-client&#58; e-mails maken en verzenden met Aspose.Email in C#"
+"title": "Aspose.Email .NET SMTP-client: e-mails maken en verzenden met Aspose.Email in C#"
 "url": "/nl/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java ile e-postaları etkili bir şekilde yönetmeyi öğrenin. Bu kılavuz, güvenli ve optimize edilmiş e-posta işlemeyi garanti ederek IMAP üzerinden e-postaları bağlamayı, almayı ve görüntülemeyi kapsar."
-"title": "Java'da Aspose.Email Kullanarak Verimli IMAP E-posta İşleme&#58; Sayfalandırılmış Alma ve Görüntüleme Kılavuzu"
+"title": "Java'da Aspose.Email Kullanarak Verimli IMAP E-posta İşleme: Sayfalandırılmış Alma ve Görüntüleme Kılavuzu"
 "url": "/tr/java/imap-client-operations/imap-email-handling-aspose-java-guide/"
 "weight": 1
 ---

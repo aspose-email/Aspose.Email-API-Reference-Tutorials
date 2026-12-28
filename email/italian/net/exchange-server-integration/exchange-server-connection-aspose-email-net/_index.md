@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connettere il tuo server Exchange utilizzando Aspose.Email per .NET. Semplifica la gestione delle email e automatizza i processi con questo tutorial dettagliato."
-"title": "Come connettere Exchange Server con Aspose.Email per .NET&#58; una guida completa"
+"title": "Come connettere Exchange Server con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/exchange-server-connection-aspose-email-net/"
 "weight": 1
 ---

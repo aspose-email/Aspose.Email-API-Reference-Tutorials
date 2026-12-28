@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sao lưu email hiệu quả từ máy chủ IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập kết nối, sao lưu thư mục và tối ưu hóa hiệu suất."
-"title": "Sao lưu IMAP với Aspose.Email cho .NET&#58; Hướng dẫn dành cho nhà phát triển để lưu trữ email an toàn"
+"title": "Sao lưu IMAP với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển để lưu trữ email an toàn"
 "url": "/vi/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

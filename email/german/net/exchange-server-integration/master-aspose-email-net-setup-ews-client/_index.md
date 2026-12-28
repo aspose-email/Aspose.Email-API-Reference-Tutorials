@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET effizient einen Exchange Web Service (EWS)-Client einrichten. Automatisieren Sie E-Mail-Workflows und verwalten Sie Kalender nahtlos."
-"title": "Master Aspose.Email für .NET&#58; Einrichten eines EWS-Clients für die Exchange Server-Integration"
+"title": "Master Aspose.Email für .NET: Einrichten eines EWS-Clients für die Exchange Server-Integration"
 "url": "/de/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---

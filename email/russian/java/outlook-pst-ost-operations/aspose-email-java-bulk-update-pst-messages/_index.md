@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно массово обновлять сообщения Outlook PST с помощью Aspose.Email для Java. В этом руководстве рассматривается обновление тем, уровней важности и пользовательских свойств."
-"title": "Массовое обновление сообщений PST с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Массовое обновление сообщений PST с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---

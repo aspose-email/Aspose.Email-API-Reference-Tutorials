@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wdrożyć przypomnienia o spotkaniach w formie dźwiękowej, wyświetlanej, e-mailowej i proceduralnej w aplikacjach .NET przy użyciu Aspose.Email."
-"title": "Wdrażanie przypomnień o spotkaniach w .NET z Aspose.Email&#58; Kompletny przewodnik"
+"title": "Wdrażanie przypomnień o spotkaniach w .NET z Aspose.Email: Kompletny przewodnik"
 "url": "/pl/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

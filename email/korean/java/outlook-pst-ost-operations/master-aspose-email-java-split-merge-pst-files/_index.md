@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 대용량 Outlook PST 파일을 효율적으로 분할하고 여러 파일을 병합하는 방법을 알아보고 이메일 관리 프로세스를 개선하세요."
-"title": "Aspose.Email Java&#58;를 마스터하여 Outlook 관리를 위한 PST 파일 분할 및 병합"
+"title": "Aspose.Email Java:를 마스터하여 Outlook 관리를 위한 PST 파일 분할 및 병합"
 "url": "/ko/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---

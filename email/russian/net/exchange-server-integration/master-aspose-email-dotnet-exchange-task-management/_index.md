@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Эффективно управляйте задачами на Microsoft Exchange Server с помощью Aspose.Email для .NET. Научитесь подключать, перечислять, анализировать и удалять задачи с легкостью."
-"title": "Мастер Aspose.Email .NET для управления задачами Exchange&#58; бесшовная интеграция и операции"
+"title": "Мастер Aspose.Email .NET для управления задачами Exchange: бесшовная интеграция и операции"
 "url": "/ru/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

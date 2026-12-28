@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u programmatisch e-mails kunt maken en verzenden met Aspose.Email voor Java. Leer SMTP-clientbewerkingen met deze gedetailleerde handleiding, vol codevoorbeelden en configuratietips."
-"title": "Aspose.Email voor Java&#58; uitgebreide handleiding voor het maken en verzenden van e-mails via SMTP"
+"title": "Aspose.Email voor Java: uitgebreide handleiding voor het maken en verzenden van e-mails via SMTP"
 "url": "/nl/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---

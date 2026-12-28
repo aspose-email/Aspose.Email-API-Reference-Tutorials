@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "जानें कि C# में बेहतर सुरक्षा के साथ Aspose.Email IMAP क्लाइंट कैसे सेट करें। यह व्यापक गाइड आरंभीकरण, कॉन्फ़िगरेशन और समस्या निवारण को कवर करती है।"
-"title": "C# में Aspose.Email IMAP क्लाइंट सेट अप करना&#58; .NET डेवलपर्स के लिए एक संपूर्ण गाइड"
+"title": "C# में Aspose.Email IMAP क्लाइंट सेट अप करना: .NET डेवलपर्स के लिए एक संपूर्ण गाइड"
 "url": "/hi/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---

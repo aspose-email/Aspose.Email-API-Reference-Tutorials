@@ -1,5 +1,5 @@
 ---
-title: "Master PST File Management with Aspose.Email for .NET&#58; Secure Your Outlook Data"
+title: "Master PST File Management with Aspose.Email for .NET: Secure Your Outlook Data"
 description: "Learn how to create, secure, and manage Outlook PST files using Aspose.Email for .NET. This tutorial covers creating, password protecting, and removing passwords from PST files."
 date: "2025-05-30"
 weight: 1

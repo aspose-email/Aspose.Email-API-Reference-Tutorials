@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się z Exchange Web Services za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, wyświetlanie wiadomości e-mail w skrzynce odbiorczej i radzenie sobie z typowymi problemami."
-"title": "Łączenie i wyświetlanie wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik po operacjach klienta IMAP"
+"title": "Łączenie i wyświetlanie wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik po operacjach klienta IMAP"
 "url": "/pl/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

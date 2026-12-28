@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer efficacement vos données de messagerie avec Aspose.Email .NET. Ce guide explique le chargement, l'extraction et la lecture des sous-dossiers des fichiers OLM."
-"title": "Gestion efficace des données de messagerie &#58; chargement et extraction de fichiers OLM avec Aspose.Email .NET"
+"title": "Gestion efficace des données de messagerie: chargement et extraction de fichiers OLM avec Aspose.Email .NET"
 "url": "/fr/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---

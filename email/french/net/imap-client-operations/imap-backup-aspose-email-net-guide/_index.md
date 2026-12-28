@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment sauvegarder efficacement vos e-mails depuis un serveur IMAP avec Aspose.Email pour .NET. Ce guide couvre la configuration de la connexion, la sauvegarde des dossiers et l'optimisation des performances."
-"title": "Sauvegarde IMAP avec Aspose.Email pour .NET &#58; Guide du développeur pour l'archivage sécurisé des e-mails"
+"title": "Sauvegarde IMAP avec Aspose.Email pour .NET: Guide du développeur pour l'archivage sécurisé des e-mails"
 "url": "/fr/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

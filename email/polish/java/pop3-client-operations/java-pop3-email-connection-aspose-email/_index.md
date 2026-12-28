@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wdrożyć połączenia e-mailowe Java POP3 przy użyciu Aspose.Email. Ten przewodnik obejmuje konfigurację klienta, łączenie się z serwerami i wydajne pobieranie nagłówków e-mail."
-"title": "Połączenie poczty e-mail Java POP3 z Aspose.Email&#58; Przewodnik krok po kroku"
+"title": "Połączenie poczty e-mail Java POP3 z Aspose.Email: Przewodnik krok po kroku"
 "url": "/pl/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---

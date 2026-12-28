@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come implementare e inviare email firmate DKIM utilizzando Aspose.Email per Java. Migliora la sicurezza delle email con questa guida passo passo."
-"title": "Come creare email firmate DKIM utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come creare email firmate DKIM utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/security-authentication/create-dkim-signed-emails-aspose-java/"
 "weight": 1
 ---

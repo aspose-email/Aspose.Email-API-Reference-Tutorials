@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skonfigurować wydajnego klienta EWS przy użyciu Aspose.Email dla platformy .NET w celu pobierania zadań z serwera Microsoft Exchange na podstawie określonych kryteriów."
-"title": "Opanuj zarządzanie zadaniami dzięki Aspose.Email dla .NET&#58; Efektywna konfiguracja klienta EWS i pobieranie zadań"
+"title": "Opanuj zarządzanie zadaniami dzięki Aspose.Email dla .NET: Efektywna konfiguracja klienta EWS i pobieranie zadań"
 "url": "/pl/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

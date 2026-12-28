@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding kunt maken met en mailboxinformatie kunt ophalen uit Exchange Web Services met Aspose.Email voor Java. Beheers de automatisering van het ophalen van mailboxgroottes en URI-beheer."
-"title": "Beheer EWS-mailboxinformatie met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer EWS-mailboxinformatie met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---

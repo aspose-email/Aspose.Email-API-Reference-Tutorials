@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "이 상세 가이드를 통해 Aspose.Email for .NET을 사용하여 Outlook PST 파일의 메일링 리스트를 효율적으로 읽고 관리하는 방법을 알아보세요. 지금 바로 이메일 자동화 기술을 향상시키세요."
-"title": "Aspose.Email for .NET을 사용하여 Outlook 메일링 목록을 읽는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook 메일링 목록을 읽는 방법: 완벽한 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---

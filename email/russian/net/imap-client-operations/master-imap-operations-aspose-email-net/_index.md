@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять электронной почтой программно с помощью Aspose.Email для .NET. Подключайте, добавляйте, перечисляйте и удаляйте сообщения на сервере IMAP с легкостью."
-"title": "Освойте операции IMAP с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Освойте операции IMAP с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---

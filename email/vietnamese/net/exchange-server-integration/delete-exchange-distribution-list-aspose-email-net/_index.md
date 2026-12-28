@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách xóa danh sách phân phối Exchange bằng Aspose.Email cho .NET mà không liệt kê thành viên, đảm bảo quyền riêng tư và hiệu quả."
-"title": "Xóa danh sách phân phối Exchange bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xóa danh sách phân phối Exchange bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

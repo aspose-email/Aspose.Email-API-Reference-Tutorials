@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak načítat a spravovat soubory PST aplikace Outlook pomocí nástroje Aspose.Email pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi pro zvýšení produktivity."
-"title": "Zvládání souborů PST s Aspose.Email pro .NET&#58; Komplexní průvodce načítáním a přístupem k datům Outlooku"
+"title": "Zvládání souborů PST s Aspose.Email pro .NET: Komplexní průvodce načítáním a přístupem k datům Outlooku"
 "url": "/cs/net/outlook-pst-ost-operations/aspose-email-net-pst-files-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일을 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 실용적인 C# 예제를 사용하여 IMAP 사서함에서 사용자 지정 플래그를 생성, 추가 및 관리하는 방법을 다룹니다."
-"title": "Aspose.Email .NET을 사용한 이메일 관리 마스터하기&#58; IMAP 사서함에서 사용자 정의 플래그 생성, 추가 및 관리"
+"title": "Aspose.Email .NET을 사용한 이메일 관리 마스터하기: IMAP 사서함에서 사용자 정의 플래그 생성, 추가 및 관리"
 "url": "/ko/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

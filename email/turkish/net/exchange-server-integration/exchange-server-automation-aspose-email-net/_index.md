@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Exchange sunucusu bağlantılarını nasıl otomatikleştireceğinizi ve gelen kutusu kurallarını nasıl alacağınızı öğrenin. Etkili e-posta yönetimi için bu adım adım kılavuzu izleyin."
-"title": ".NET&#58; için Aspose.Email ile Exchange Server Otomasyonu Bağlan ve Kuralları Al"
+"title": ".NET: için Aspose.Email ile Exchange Server Otomasyonu Bağlan ve Kuralları Al"
 "url": "/tr/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange 공용 폴더에서 메시지를 프로그래밍 방식으로 다운로드하는 방법을 알아보세요. 이 가이드에서는 이메일을 효율적으로 인증, 나열 및 다운로드하는 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 공용 폴더에서 메시지를 다운로드하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 공용 폴더에서 메시지를 다운로드하는 방법: 종합 가이드"
 "url": "/ko/net/exchange-server-integration/download-messages-exchange-public-folders-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách quản lý cấu hình người dùng Microsoft Exchange bằng Aspose.Email for Java. Đơn giản hóa việc đọc, tạo, cập nhật và xóa cài đặt để quản lý email hiệu quả."
-"title": "Làm chủ Aspose.Email Java&#58; Quản lý cấu hình người dùng Exchange để quản lý email hiệu quả"
+"title": "Làm chủ Aspose.Email Java: Quản lý cấu hình người dùng Exchange để quản lý email hiệu quả"
 "url": "/vi/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---

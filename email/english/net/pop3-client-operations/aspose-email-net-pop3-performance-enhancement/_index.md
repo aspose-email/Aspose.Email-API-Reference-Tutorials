@@ -1,5 +1,5 @@
 ---
-title: "Boost Email Retrieval Speed&#58; Aspose.Email .NET's POP3 Multi-Connection Mode"
+title: "Boost Email Retrieval Speed: Aspose.Email .NET's POP3 Multi-Connection Mode"
 description: "Learn how to enhance email retrieval speeds with Aspose.Email for .NET using multi-connection mode in POP3. This guide covers setup, configuration, and performance comparison."
 date: "2025-05-30"
 weight: 1

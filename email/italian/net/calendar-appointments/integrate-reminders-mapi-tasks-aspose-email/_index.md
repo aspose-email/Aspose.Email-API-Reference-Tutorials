@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come integrare i promemoria nelle attività MAPI utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Padroneggiare i promemoria delle attività MAPI con Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggiare i promemoria delle attività MAPI con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---

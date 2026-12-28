@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-berichten kunt maken, configureren en beheren met Aspose.Email voor .NET. Ontdek technieken voor het toevoegen van stemknoppen en het optimaliseren van e-mailworkflows in uw C#-applicaties."
-"title": "MAPI-berichten beheren met Aspose.Email voor .NET&#58; e-mails programmatisch maken en beheren"
+"title": "MAPI-berichten beheren met Aspose.Email voor .NET: e-mails programmatisch maken en beheren"
 "url": "/nl/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να διαχειρίζεστε και να μετατρέπετε αποτελεσματικά αρχεία PST του Outlook χρησιμοποιώντας το Aspose.Email για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τις πρακτικές εφαρμογές και τη βελτιστοποίηση της απόδοσης."
-"title": "Εξοικείωση με τη διαχείριση αρχείων PST&#58; Ένας πλήρης οδηγός για το Aspose.Email για .NET"
+"title": "Εξοικείωση με τη διαχείριση αρχείων PST: Ένας πλήρης οδηγός για το Aspose.Email για .NET"
 "url": "/el/net/outlook-pst-ost-operations/mastering-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---

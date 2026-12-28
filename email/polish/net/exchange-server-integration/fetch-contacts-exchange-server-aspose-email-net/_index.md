@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie pobierać kontakty z serwera Exchange przy użyciu potężnego interfejsu API Aspose.Email dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby zapewnić bezproblemową integrację i zarządzanie."
-"title": "Jak pobrać kontakty z serwera Exchange przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak pobrać kontakty z serwera Exchange przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---

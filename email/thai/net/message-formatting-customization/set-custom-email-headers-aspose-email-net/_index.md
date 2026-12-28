@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีตั้งค่าส่วนหัวอีเมลแบบกำหนดเอง เช่น ReplyTo, From, CC และ BCC โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การกำหนดค่า และการใช้งานจริง"
-"title": "วิธีตั้งค่าส่วนหัวอีเมลแบบกำหนดเองโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีตั้งค่าส่วนหัวอีเมลแบบกำหนดเองโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---

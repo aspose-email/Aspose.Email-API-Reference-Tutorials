@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как подключиться к серверу POP3 с помощью Aspose.Email для Java. В этом руководстве рассматриваются настройка, безопасные соединения и получение информации о почтовом ящике."
-"title": "Освойте POP3-подключения в Java с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Освойте POP3-подключения в Java с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/java/pop3-client-operations/master-pop3-connections-java-aspose-email-guide/"
 "weight": 1
 ---

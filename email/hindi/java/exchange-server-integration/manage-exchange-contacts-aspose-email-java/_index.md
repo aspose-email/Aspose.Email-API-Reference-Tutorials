@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java का उपयोग करके Microsoft Exchange Server पर संपर्कों को सहजता से कनेक्ट और प्रबंधित करना सीखें। यह मार्गदर्शिका सेटअप से लेकर उन्नत संपर्क प्रबंधन तक सब कुछ कवर करती है।"
-"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज संपर्कों को कैसे प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज संपर्कों को कैसे प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1
 ---

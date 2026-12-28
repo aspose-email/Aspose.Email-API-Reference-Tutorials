@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u maandelijks terugkerende taken in uw .NET-toepassingen kunt automatiseren met Aspose.Email. Deze handleiding biedt stapsgewijze instructies en aanbevolen procedures."
-"title": "Beheers maandelijkse terugkerende taken met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheers maandelijkse terugkerende taken met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---

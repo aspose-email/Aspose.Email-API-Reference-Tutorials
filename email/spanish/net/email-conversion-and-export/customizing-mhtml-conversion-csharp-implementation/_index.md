@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a personalizar la conversión MHTML con Aspose.Email para .NET. Guía paso a paso con código fuente en C#."
-"linktitle": "Personalización de la conversión MHTML&#58; implementación en C#"
+"linktitle": "Personalización de la conversión MHTML: implementación en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Personalización de la conversión MHTML&#58; implementación en C#"
+"title": "Personalización de la conversión MHTML: implementación en C#"
 "url": "/es/net/email-conversion-and-export/customizing-mhtml-conversion-csharp-implementation/"
 "weight": 10
 ---

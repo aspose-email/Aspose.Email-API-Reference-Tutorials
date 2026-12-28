@@ -1,5 +1,5 @@
 ---
-title: "Automate EWS URL Discovery with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Automate EWS URL Discovery with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to automate the discovery of Exchange Web Services URLs using Aspose.Email for .NET, streamlining your email integration tasks efficiently."
 date: "2025-05-29"
 weight: 1

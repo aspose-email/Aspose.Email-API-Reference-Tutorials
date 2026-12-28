@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как добавлять пользовательские заголовки электронной почты и настраивать SMTP-клиент с помощью Aspose.Email для .NET с помощью этого подробного руководства."
-"title": "Мастер Aspose.Email .NET&#58; Добавление пользовательских заголовков и настройка SMTP-клиента"
+"title": "Мастер Aspose.Email .NET: Добавление пользовательских заголовков и настройка SMTP-клиента"
 "url": "/ru/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

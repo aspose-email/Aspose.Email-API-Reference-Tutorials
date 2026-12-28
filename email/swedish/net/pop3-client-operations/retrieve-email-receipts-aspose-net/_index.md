@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hämtar läs- och leveranskvitton från e-post med Aspose.Email för .NET. Förbättra dina strategier för e-postkommunikation med den här detaljerade guiden."
-"title": "Hämta e-postkvitton med Aspose.Email för .NET &#50; En omfattande guide till POP3-klientoperationer"
+"title": "Hämta e-postkvitton med Aspose.Email för .NET: En omfattande guide till POP3-klientoperationer"
 "url": "/sv/net/pop3-client-operations/retrieve-email-receipts-aspose-net/"
 "weight": 1
 ---

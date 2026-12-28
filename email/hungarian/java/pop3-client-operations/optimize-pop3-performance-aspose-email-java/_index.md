@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan növelheti Java-alkalmazása e-mail-lekérési teljesítményét az Aspose.Email for Java használatával a többkapcsolatos és az egykapcsolatos módok összehasonlításával."
-"title": "POP3 teljesítményének optimalizálása Java-ban az Aspose.Email segítségével&#58; Többkapcsolatos vs. egyetlen kapcsolattal kapcsolatos útmutató"
+"title": "POP3 teljesítményének optimalizálása Java-ban az Aspose.Email segítségével: Többkapcsolatos vs. egyetlen kapcsolattal kapcsolatos útmutató"
 "url": "/hu/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

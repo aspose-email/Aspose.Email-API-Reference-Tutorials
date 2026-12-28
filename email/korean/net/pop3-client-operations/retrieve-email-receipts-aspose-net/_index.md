@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 수신 및 전달 확인을 효율적으로 검색하는 방법을 알아보세요. 이 상세 가이드를 통해 이메일 커뮤니케이션 전략을 강화하세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일 영수증 검색&#58; POP3 클라이언트 작업에 대한 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 영수증 검색: POP3 클라이언트 작업에 대한 포괄적인 가이드"
 "url": "/ko/net/pop3-client-operations/retrieve-email-receipts-aspose-net/"
 "weight": 1
 ---

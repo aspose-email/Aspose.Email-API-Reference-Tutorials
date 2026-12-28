@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a realizar copias de seguridad de correos electrónicos de un servidor IMAP de forma eficiente con Aspose.Email para .NET. Esta guía abarca la configuración de la conexión, las copias de seguridad de carpetas y la optimización del rendimiento."
-"title": "Copia de seguridad IMAP con Aspose.Email para .NET&#58; Guía para desarrolladores sobre archivado seguro de correo electrónico"
+"title": "Copia de seguridad IMAP con Aspose.Email para .NET: Guía para desarrolladores sobre archivado seguro de correo electrónico"
 "url": "/es/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak uygulamanızı Microsoft'un Exchange Web Hizmeti ile nasıl entegre edeceğinizi öğrenin. Bu kılavuz kurulum, bağlantı ve mesaj alımını kapsar."
-"title": "Aspose.Email for .NET Kullanarak Exchange Web Hizmetine Bağlanma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Exchange Web Hizmetine Bağlanma: Adım Adım Kılavuz"
 "url": "/tr/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente archivos PST moviendo subcarpetas y mensajes con Aspose.Email para .NET. Optimice su organización de correo electrónico con ejemplos prácticos de código."
-"title": "Administración avanzada de PST&#58; mover subcarpetas y mensajes de Outlook con Aspose.Email para .NET"
+"title": "Administración avanzada de PST: mover subcarpetas y mensajes de Outlook con Aspose.Email para .NET"
 "url": "/es/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

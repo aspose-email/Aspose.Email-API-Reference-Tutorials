@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "दो तरीकों का उपयोग करके जावा में Aspose.Email लाइसेंस लागू करना सीखें। निर्बाध ईमेल प्रोसेसिंग के लिए फ़ाइल और स्ट्रीम एप्लिकेशन सीखें।"
-"title": "जावा में Aspose.Email लाइसेंस कैसे लागू करें&#58; संपूर्ण गाइड और टिप्स"
+"title": "जावा में Aspose.Email लाइसेंस कैसे लागू करें: संपूर्ण गाइड और टिप्स"
 "url": "/hi/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---

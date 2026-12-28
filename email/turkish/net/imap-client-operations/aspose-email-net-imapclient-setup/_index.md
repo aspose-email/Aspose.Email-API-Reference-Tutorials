@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP istemcisinin nasıl kurulacağını ve yapılandırılacağını öğrenin. Bu kılavuz, ortamın kurulmasını, e-posta iletilerinin oluşturulmasını ve çoklu bağlantı yapılandırmalarının optimize edilmesini kapsar."
-"title": "Aspose.Email for .NET ile ImapClient Nasıl Yapılandırılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET ile ImapClient Nasıl Yapılandırılır: Adım Adım Kılavuz"
 "url": "/tr/net/imap-client-operations/aspose-email-net-imapclient-setup/"
 "weight": 1
 ---

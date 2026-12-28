@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả việc khôi phục email bằng Aspose.Email cho .NET, có tính năng xử lý ngoại lệ tùy chỉnh và tích hợp Dịch vụ Web Exchange."
-"title": "Master Aspose.Email .NET&#58; Triển khai EWS Restore với các ngoại lệ tùy chỉnh"
+"title": "Master Aspose.Email .NET: Triển khai EWS Restore với các ngoại lệ tùy chỉnh"
 "url": "/vi/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

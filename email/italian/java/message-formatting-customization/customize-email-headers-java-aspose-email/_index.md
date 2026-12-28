@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come impostare e personalizzare le intestazioni delle email utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, le procedure di codifica e le applicazioni pratiche."
-"title": "Padroneggia la personalizzazione delle intestazioni email in Java con Aspose.Email&#58; una guida completa"
+"title": "Padroneggia la personalizzazione delle intestazioni email in Java con Aspose.Email: una guida completa"
 "url": "/it/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Научитесь применять лимитированную лицензию и управлять операциями электронной почты с помощью Aspose.Email для Java. Эффективно оптимизируйте свои системы."
-"title": "Освоение Aspose.Email для Java&#58; Руководство по лицензированию и обработке электронной почты"
+"title": "Освоение Aspose.Email для Java: Руководство по лицензированию и обработке электронной почты"
 "url": "/ru/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

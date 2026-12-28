@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 自动发送电子邮件和管理 Exchange 收件箱。本指南内容全面，助您简化工作流程。"
-"title": "使用 Aspose.Email for .NET 掌握电子邮件自动化&#58; SMTP 客户端操作指南"
+"title": "使用 Aspose.Email for .NET 掌握电子邮件自动化: SMTP 客户端操作指南"
 "url": "/zh/net/smtp-client-operations/master-email-automation-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email bằng Aspose.Email trong Java với hướng dẫn toàn diện này. Khám phá các bước thiết lập, kết nối và tích hợp để tự động hóa email hiệu quả."
-"title": "Cách gửi email bằng Aspose.Email trong Java&#58; Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
+"title": "Cách gửi email bằng Aspose.Email trong Java: Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
 "url": "/vi/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/"
 "weight": 1
 ---

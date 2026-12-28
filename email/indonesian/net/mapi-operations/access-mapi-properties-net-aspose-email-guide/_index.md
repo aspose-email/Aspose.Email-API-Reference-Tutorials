@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengakses dan mengambil properti MAPI bernama dari lampiran email menggunakan Aspose.Email untuk .NET. Panduan ini menyederhanakan proses, sehingga dapat diakses oleh pengembang di semua tingkatan."
-"title": "Mengakses Properti MAPI di .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Mengakses Properti MAPI di .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie Aspose.Email in Ihre Java-Anwendung integrieren, um Besprechungsanfragen auf Microsoft Exchange Server zu automatisieren. Folgen Sie unserer umfassenden Anleitung für Einrichtung, Konfiguration und Best Practices."
-"title": "Aspose.Email für Java&#58; Setup und Besprechungsanfragen auf Exchange Server"
+"title": "Aspose.Email für Java: Setup und Besprechungsanfragen auf Exchange Server"
 "url": "/de/java/exchange-server-integration/aspose-email-java-exchange-server-setup-meeting-requests/"
 "weight": 1
 ---

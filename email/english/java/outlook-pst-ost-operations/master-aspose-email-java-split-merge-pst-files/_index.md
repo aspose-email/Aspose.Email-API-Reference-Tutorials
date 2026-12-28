@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email Java&#58; Split and Merge PST Files for Outlook Management"
+title: "Mastering Aspose.Email Java: Split and Merge PST Files for Outlook Management"
 description: "Learn how to efficiently split large Outlook PST files and merge multiple ones using Aspose.Email for Java, enhancing your email management process."
 date: "2025-05-29"
 weight: 1

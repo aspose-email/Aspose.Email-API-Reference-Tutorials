@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Outlook MSG-bestanden efficiënt kunt laden en parseren met Aspose.Email voor Java. Deze handleiding behandelt de installatie, toegang tot e-maileigenschappen en praktische toepassingen."
-"title": "Outlook MSG-bestanden laden en parseren met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Outlook MSG-bestanden laden en parseren met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/outlook-msg-aspose-email-java-guide/"
 "weight": 1
 ---

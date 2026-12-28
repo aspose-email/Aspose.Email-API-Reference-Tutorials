@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách quản lý hiệu quả các tệp MBOX bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách đọc và ghi các tệp lưu trữ MBOX, tối ưu hóa hiệu suất và tích hợp vào các ứng dụng của bạn."
-"title": "Làm chủ quản lý tệp MBOX trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện cho người dùng Thunderbird"
+"title": "Làm chủ quản lý tệp MBOX trong .NET với Aspose.Email: Hướng dẫn toàn diện cho người dùng Thunderbird"
 "url": "/vi/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---

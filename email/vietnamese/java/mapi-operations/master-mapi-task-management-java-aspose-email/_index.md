@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý tác vụ MAPI trong Java với Aspose.Email. Tạo, đọc và cải thiện tác vụ theo phong cách Outlook một cách hiệu quả."
-"title": "Làm chủ quản lý tác vụ MAPI trong Java bằng Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý tác vụ MAPI trong Java bằng Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---

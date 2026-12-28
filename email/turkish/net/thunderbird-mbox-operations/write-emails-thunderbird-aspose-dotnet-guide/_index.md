@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Thunderbird'e yeni mesajlar yazmayı öğrenin. Bu kılavuz, sorunsuz e-posta entegrasyonu için kurulumu, uygulamayı ve en iyi uygulamaları kapsar."
-"title": "Aspose.Email for .NET Kullanarak Thunderbird'e E-posta Nasıl Yazılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Thunderbird'e E-posta Nasıl Yazılır: Adım Adım Kılavuz"
 "url": "/tr/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

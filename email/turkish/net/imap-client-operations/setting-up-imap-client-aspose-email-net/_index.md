@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile bir IMAP istemcisini nasıl yapılandıracağınızı ve kullanacağınızı öğrenin, ListUnsubscribe başlıklarını getirme dahil. E-posta işlevlerini entegre etmek isteyen geliştiriciler için mükemmel."
-"title": "Aspose.Email for .NET Kullanarak Bir IMAP İstemcisi Nasıl Kurulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Bir IMAP İstemcisi Nasıl Kurulur: Adım Adım Kılavuz"
 "url": "/tr/net/imap-client-operations/setting-up-imap-client-aspose-email-net/"
 "weight": 1
 ---

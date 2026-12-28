@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak görevleri verimli bir şekilde yönetmeyi öğrenin. Bu eğitim, MapiTasks oluşturmayı, zaman dilimleri arasında tarihleri ayarlamayı ve sonsuz aylık tekrarları yapılandırmayı kapsar."
-"title": ".NET'te Ana Görev Yönetimi&#58; Aspose.Email Kullanarak Aylık Tekrarlama ile MapiTask Oluşturun"
+"title": ".NET'te Ana Görev Yönetimi: Aspose.Email Kullanarak Aylık Tekrarlama ile MapiTask Oluşturun"
 "url": "/tr/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

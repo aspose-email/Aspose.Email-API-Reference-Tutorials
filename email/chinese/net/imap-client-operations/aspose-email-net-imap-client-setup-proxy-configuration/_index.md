@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 设置 IMAP 客户端、配置 SOCKS 代理以及安全地管理电子邮件文件夹。"
-"title": "Aspose.Email for .NET&#58; 设置 IMAP 客户端并配置代理"
+"title": "Aspose.Email for .NET: 设置 IMAP 客户端并配置代理"
 "url": "/zh/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---

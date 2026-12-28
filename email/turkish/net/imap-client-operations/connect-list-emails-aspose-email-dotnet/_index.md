@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile Exchange Web Hizmetlerine nasıl bağlanacağınızı öğrenin. Bu kılavuz, kurulumu, e-postaları gelen kutunuzda listelemeyi ve yaygın sorunları ele almayı kapsar."
-"title": "Aspose.Email for .NET Kullanarak E-postaları Bağlayın ve Listeleyin&#58; IMAP İstemci İşlemlerine İlişkin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak E-postaları Bağlayın ve Listeleyin: IMAP İstemci İşlemlerine İlişkin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

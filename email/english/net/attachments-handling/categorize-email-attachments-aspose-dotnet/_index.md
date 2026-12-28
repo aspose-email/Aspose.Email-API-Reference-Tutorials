@@ -1,5 +1,5 @@
 ---
-title: "Categorize Email Attachments with Aspose.Email .NET&#58; Identify Inline and Regular Attachments"
+title: "Categorize Email Attachments with Aspose.Email .NET: Identify Inline and Regular Attachments"
 description: "Learn how to efficiently categorize email attachments as inline or regular using Aspose.Email .NET. Enhance your email management skills with this detailed guide."
 date: "2025-05-29"
 weight: 1

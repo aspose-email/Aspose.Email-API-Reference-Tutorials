@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java, lấy email và quản lý đăng ký hiệu quả. Hoàn hảo cho tự động hóa email trong các ứng dụng doanh nghiệp hoặc cá nhân."
-"title": "Cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/imap-client-operations/aspose-email-java-imap-connection-fetch-unsubscribe/"
 "weight": 1
 ---

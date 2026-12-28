@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการผสานรวมแอปพลิเคชันของคุณกับ Exchange Web Service ของ Microsoft โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การเชื่อมต่อ และการดึงข้อความ"
-"title": "การเชื่อมต่อกับ Exchange Web Service โดยใช้ Aspose.Email สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "การเชื่อมต่อกับ Exchange Web Service โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

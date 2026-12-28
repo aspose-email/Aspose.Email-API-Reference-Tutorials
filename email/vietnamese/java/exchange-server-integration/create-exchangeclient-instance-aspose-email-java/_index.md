@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và cấu hình phiên bản ExchangeClient với Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập, kỹ thuật tích hợp và mẹo tối ưu hóa hiệu suất."
-"title": "Cách tạo một phiên bản ExchangeClient bằng Aspose.Email cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách tạo một phiên bản ExchangeClient bằng Aspose.Email cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/exchange-server-integration/create-exchangeclient-instance-aspose-email-java/"
 "weight": 1
 ---

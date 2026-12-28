@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 이메일 관리를 자동화하는 방법을 알아보세요. 이 가이드에서는 초기화, 메시지 목록 작성, 메모리 스트림에 이메일 저장에 대해 다룹니다."
-"title": "Aspose.Email for .NET&#58; SMTP 클라이언트 운영 가이드를 사용한 이메일 자동화 마스터링"
+"title": "Aspose.Email for .NET: SMTP 클라이언트 운영 가이드를 사용한 이메일 자동화 마스터링"
 "url": "/ko/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---

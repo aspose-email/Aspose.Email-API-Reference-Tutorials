@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 효율적으로 작업을 관리하는 방법을 알아보세요. 이 튜토리얼에서는 MapiTask 생성, 시간대별 날짜 조정, 무제한 월별 반복 설정 방법을 다룹니다."
-"title": ".NET에서 마스터 작업 관리하기&#58; Aspose.Email을 사용하여 월별 반복 기능을 갖춘 MapiTask 만들기"
+"title": ".NET에서 마스터 작업 관리하기: Aspose.Email을 사용하여 월별 반복 기능을 갖춘 MapiTask 만들기"
 "url": "/ko/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

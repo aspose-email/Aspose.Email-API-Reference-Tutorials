@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Outlook PST-bestanden kunt maken en beheren met Aspose.Email voor Java. Deze handleiding behandelt de installatie, het maken van PST-bestanden, het toevoegen van mappen en het invoegen van documenten."
-"title": "PST-bestanden maken en beheren met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "PST-bestanden maken en beheren met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/aspose-email-java-pst-management/"
 "weight": 1
 ---

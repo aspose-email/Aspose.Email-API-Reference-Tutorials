@@ -1,5 +1,5 @@
 ---
-title: "Master PST Management&#58; Move Outlook Subfolders and Messages Using Aspose.Email for .NET"
+title: "Master PST Management: Move Outlook Subfolders and Messages Using Aspose.Email for .NET"
 description: "Learn how to efficiently manage PST files by moving subfolders and messages using Aspose.Email for .NET. Streamline your email organization with practical code examples."
 date: "2025-05-30"
 weight: 1

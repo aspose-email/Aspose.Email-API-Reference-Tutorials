@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 실시간 이메일 알림을 구현하는 방법을 알아보세요. IMAP 유휴 모니터링 및 동기화에 대한 자세한 가이드를 통해 애플리케이션의 효율성을 높여보세요."
-"title": "Aspose.Email을 사용한 Java에서의 IMAP 유휴 모니터링 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 사용한 Java에서의 IMAP 유휴 모니터링 마스터하기: 종합 가이드"
 "url": "/ko/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---

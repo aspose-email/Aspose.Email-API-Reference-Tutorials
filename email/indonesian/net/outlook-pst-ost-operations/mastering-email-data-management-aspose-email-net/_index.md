@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola data email secara efisien menggunakan Aspose.Email .NET. Panduan ini mencakup pemuatan, ekstraksi, dan pembacaan subfolder dalam file OLM."
-"title": "Manajemen Data Email yang Efisien&#58; Memuat dan Mengekstrak File OLM dengan Aspose.Email .NET"
+"title": "Manajemen Data Email yang Efisien: Memuat dan Mengekstrak File OLM dengan Aspose.Email .NET"
 "url": "/id/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---

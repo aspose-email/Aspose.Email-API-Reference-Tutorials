@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно читать и управлять списками рассылки в файлах Outlook PST с помощью Aspose.Email для .NET с этим подробным руководством. Улучшите свои навыки автоматизации электронной почты сегодня."
-"title": "Как читать списки рассылки Outlook с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как читать списки рассылки Outlook с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---

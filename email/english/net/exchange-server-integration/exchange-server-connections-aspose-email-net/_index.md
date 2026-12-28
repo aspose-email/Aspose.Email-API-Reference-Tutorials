@@ -1,5 +1,5 @@
 ---
-title: "Exchange Server Integration with Aspose.Email .NET&#58; Connect and Manage Emails Easily"
+title: "Exchange Server Integration with Aspose.Email .NET: Connect and Manage Emails Easily"
 description: "Learn how to seamlessly connect to an Exchange server using Aspose.Email for .NET. This tutorial covers connecting, managing emails in folders like Deleted Items, and practical applications."
 date: "2025-05-30"
 weight: 1

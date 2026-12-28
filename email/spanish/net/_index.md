@@ -1,7 +1,7 @@
 ---
 "description": "Domine la redacción, conversión y procesamiento de correos electrónicos con tutoriales completos de Aspose.Email para .NET. Mejore sus aplicaciones de C# con potentes funciones de gestión de correo electrónico, desde la creación de mensajes personalizados hasta la gestión de archivos adjuntos y la integración con Exchange."
 "linktitle": "Tutoriales de Aspose.Email para .NET"
-"title": "Tutoriales de Aspose.Email para .NET&#58; Redacción, conversión y procesamiento de correos electrónicos"
+"title": "Tutoriales de Aspose.Email para .NET: Redacción, conversión y procesamiento de correos electrónicos"
 "url": "/es/net/"
 "weight": 10
 ---

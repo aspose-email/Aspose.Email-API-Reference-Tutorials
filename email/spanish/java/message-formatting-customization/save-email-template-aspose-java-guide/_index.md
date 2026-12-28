@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a guardar plantillas de correo electrónico de forma eficiente con Aspose.Email para Java. Esta guía ofrece instrucciones paso a paso, aplicaciones prácticas y consejos de rendimiento."
-"title": "Guardar un correo electrónico como plantilla en Java con Aspose.Email&#58; guía paso a paso"
+"title": "Guardar un correo electrónico como plantilla en Java con Aspose.Email: guía paso a paso"
 "url": "/es/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---

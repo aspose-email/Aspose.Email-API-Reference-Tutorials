@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 개인 메일링 리스트와 그 구성원을 효율적으로 가져오는 방법을 알아보세요. 이 단계별 가이드를 통해 애플리케이션에서 이메일 관리를 간소화하세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 개인 메일링 목록을 가져오는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 개인 메일링 목록을 가져오는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

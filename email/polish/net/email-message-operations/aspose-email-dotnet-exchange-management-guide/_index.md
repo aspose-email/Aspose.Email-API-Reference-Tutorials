@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak usprawnić operacje e-mail w programie Microsoft Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje inicjalizację, ładowanie wiadomości i wysyłanie wiadomości e-mail."
-"title": "Opanowanie zarządzania pocztą e-mail w programie Exchange za pomocą programu Aspose.Email .NET&#58; Kompletny przewodnik"
+"title": "Opanowanie zarządzania pocztą e-mail w programie Exchange za pomocą programu Aspose.Email .NET: Kompletny przewodnik"
 "url": "/pl/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---

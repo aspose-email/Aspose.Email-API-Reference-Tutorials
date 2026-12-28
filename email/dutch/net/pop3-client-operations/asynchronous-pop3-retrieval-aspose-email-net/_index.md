@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u asynchroon POP3-e-mail ophalen implementeert met Aspose.Email in .NET voor responsieve applicaties. Deze handleiding behandelt de installatie, verbinding en uitzonderingsafhandeling."
-"title": "Asynchrone POP3-ophaling in .NET met behulp van Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Asynchrone POP3-ophaling in .NET met behulp van Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/pop3-client-operations/asynchronous-pop3-retrieval-aspose-email-net/"
 "weight": 1
 ---

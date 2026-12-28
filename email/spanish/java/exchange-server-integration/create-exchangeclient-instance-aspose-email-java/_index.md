@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y configurar una instancia de ExchangeClient con Aspose.Email para Java. Esta guía abarca la configuración, las técnicas de integración y consejos para optimizar el rendimiento."
-"title": "Cómo crear una instancia de ExchangeClient con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Cómo crear una instancia de ExchangeClient con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/exchange-server-integration/create-exchangeclient-instance-aspose-email-java/"
 "weight": 1
 ---

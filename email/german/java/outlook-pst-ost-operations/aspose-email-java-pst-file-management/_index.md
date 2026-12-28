@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie Outlook-PST-Dateien mit Aspose.Email für Java verwalten. Diese Anleitung behandelt den Zugriff, die Navigation, das Extrahieren von Daten und die Leistungsoptimierung in Ihren Java-Anwendungen."
-"title": "Aspose.Email Java&#58; Umfassender Leitfaden zur Verwaltung und zum Betrieb von PST-Dateien"
+"title": "Aspose.Email Java: Umfassender Leitfaden zur Verwaltung und zum Betrieb von PST-Dateien"
 "url": "/de/java/outlook-pst-ost-operations/aspose-email-java-pst-file-management/"
 "weight": 1
 ---

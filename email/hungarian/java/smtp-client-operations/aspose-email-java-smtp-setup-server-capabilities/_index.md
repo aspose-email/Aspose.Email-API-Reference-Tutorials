@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Sajátítsa el az Aspose.Email használatát Java-ban ezzel a részletes útmutatóval az SMTP-kliens beállításáról és a szerver képességeinek lekéréséről. Javítsa az e-mail kommunikáció biztonságát az alkalmazásaiban."
-"title": "Aspose.Email Java&#58; Átfogó útmutató az SMTP kliens beállításához és a szerver képességeinek lekéréséhez"
+"title": "Aspose.Email Java: Átfogó útmutató az SMTP kliens beállításához és a szerver képességeinek lekéréséhez"
 "url": "/hu/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

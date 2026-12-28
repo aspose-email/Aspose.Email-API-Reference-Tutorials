@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách khởi tạo ExchangeClient bằng Aspose.Email cho .NET và liệt kê tin nhắn hiệu quả theo ID. Làm chủ quản lý email trong các ứng dụng .NET của bạn."
-"title": "Cách khởi tạo ExchangeClient với Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách khởi tạo ExchangeClient với Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/initialize-exchange-client-aspose-email-net/"
 "weight": 1
 ---

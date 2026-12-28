@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email hiệu quả với tùy chọn bỏ phiếu trong Java bằng Aspose.Email, nâng cao khả năng ra quyết định và chiến lược giao tiếp."
-"title": "Gửi email có tùy chọn bỏ phiếu bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Gửi email có tùy chọn bỏ phiếu bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---

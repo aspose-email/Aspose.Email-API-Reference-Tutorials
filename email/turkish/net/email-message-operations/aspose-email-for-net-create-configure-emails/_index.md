@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET ile e-posta mesajlarının nasıl oluşturulacağını ve yapılandırılacağını öğrenin. Bu kılavuz, e-postaları ayarlamayı, özellikleri yapılandırmayı ve birden fazla biçimde kaydetmeyi kapsar."
-"title": "Aspose.Email for .NET&#58; E-postaları Verimli Şekilde Nasıl Oluşturur ve Yapılandırırsınız"
+"title": "Aspose.Email for .NET: E-postaları Verimli Şekilde Nasıl Oluşturur ve Yapılandırırsınız"
 "url": "/tr/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

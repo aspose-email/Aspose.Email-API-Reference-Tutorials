@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Sajátítsa el az e-mailek lekérésének mesteri módját az Aspose.Email for .NET használatával. Tanulja meg, hogyan csatlakozhat egy IMAP-kiszolgálóhoz, hogyan kérdezhet le egyet róluk, hogyan szűrheti az e-maileket dátum, feladó vagy domain szerint, és hogyan optimalizálhatja a teljesítményt."
-"title": "Végső útmutató&#58; E-mail lekérése az Aspose.Email for .NET használatával IMAP kliensműveletekkel"
+"title": "Végső útmutató: E-mail lekérése az Aspose.Email for .NET használatával IMAP kliensműveletekkel"
 "url": "/hu/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

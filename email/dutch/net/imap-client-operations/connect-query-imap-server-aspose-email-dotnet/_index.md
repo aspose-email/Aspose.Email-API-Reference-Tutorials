@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken met een IMAP-server en hoe u deze kunt raadplegen met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, verbinding, querytechnieken en aanbevolen procedures."
-"title": "Verbinding maken en query's uitvoeren op een IMAP-server met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Verbinding maken en query's uitvoeren op een IMAP-server met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---

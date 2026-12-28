@@ -1,5 +1,5 @@
 ---
-title: "Connecting Exchange Server to IMAP Using Aspose.Email for Java&#58; A Complete Guide"
+title: "Connecting Exchange Server to IMAP Using Aspose.Email for Java: A Complete Guide"
 description: "Learn how to connect an Exchange server via IMAP using Aspose.Email for Java. This guide covers setup, implementation, and performance optimization for email management."
 date: "2025-05-29"
 weight: 1

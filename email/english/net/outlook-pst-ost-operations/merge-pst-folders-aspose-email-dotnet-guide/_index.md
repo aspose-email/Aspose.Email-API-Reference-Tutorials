@@ -1,5 +1,5 @@
 ---
-title: "How to Merge PST Folders Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Merge PST Folders Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to merge PST folders with Aspose.Email for .NET. This guide provides a step-by-step approach, from setup to execution, enhancing Outlook PST & OST management."
 date: "2025-05-30"
 weight: 1

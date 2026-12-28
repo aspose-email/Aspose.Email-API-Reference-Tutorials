@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u een ExchangeClient-instantie maakt en configureert met Aspose.Email voor Java. Deze handleiding behandelt installatie, integratietechnieken en tips voor prestatieoptimalisatie."
-"title": "Een ExchangeClient-instantie maken met Aspose.Email voor Java&#58; een stapsgewijze handleiding"
+"title": "Een ExchangeClient-instantie maken met Aspose.Email voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/exchange-server-integration/create-exchangeclient-instance-aspose-email-java/"
 "weight": 1
 ---

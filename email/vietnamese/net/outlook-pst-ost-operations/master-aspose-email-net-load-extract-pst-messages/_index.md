@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách tải và trích xuất email hiệu quả, bao gồm các mục lịch, từ các tệp Outlook PST bằng Aspose.Email cho .NET."
-"title": "Làm chủ Aspose.Email .NET&#58; Tải và Trích xuất Email từ Tệp PST"
+"title": "Làm chủ Aspose.Email .NET: Tải và Trích xuất Email từ Tệp PST"
 "url": "/vi/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập ImapClient của Aspose.Email cho các hoạt động IMAP, cấu hình cài đặt và khôi phục email từ tệp PST một cách hiệu quả. Nâng cao khả năng quản lý email của bạn."
-"title": "Master Aspose.Email .NET&#58; Thiết lập ImapClient và khôi phục email từ tệp PST"
+"title": "Master Aspose.Email .NET: Thiết lập ImapClient và khôi phục email từ tệp PST"
 "url": "/vi/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---

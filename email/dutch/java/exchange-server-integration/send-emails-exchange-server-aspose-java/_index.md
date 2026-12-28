@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mails kunt versturen via de Exchange-server van Microsoft met Aspose.Email voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "E-mails verzenden via Exchange Server met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "E-mails verzenden via Exchange Server met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email melalui EML dengan Aspose.Email untuk .NET. Panduan ini mencakup pemuatan pesan, konfigurasi klien SMTP, dan otomatisasi pengiriman email dalam lingkungan .NET."
-"title": "Cara Mengirim Email melalui EML Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengirim Email melalui EML Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/aspose-email-net-send-eml/"
 "weight": 1
 ---

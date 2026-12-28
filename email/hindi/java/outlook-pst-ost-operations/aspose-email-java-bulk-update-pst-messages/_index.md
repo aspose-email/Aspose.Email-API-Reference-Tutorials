@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Aspose.Email for Java का उपयोग करके Outlook PST संदेशों को कुशलतापूर्वक कैसे अपडेट किया जाए। यह मार्गदर्शिका विषयों, महत्व स्तरों और कस्टम गुणों को अपडेट करने के बारे में बताती है।"
-"title": "Aspose.Email के साथ Java के लिए PST संदेशों को बल्क अपडेट करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email के साथ Java के लिए PST संदेशों को बल्क अपडेट करें: एक व्यापक गाइड"
 "url": "/hi/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---

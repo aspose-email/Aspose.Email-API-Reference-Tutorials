@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách cập nhật danh bạ trên máy chủ Exchange bằng Aspose.Email for Java. Hướng dẫn này bao gồm kết nối, truy xuất và sửa đổi thông tin chi tiết danh bạ một cách dễ dàng."
-"title": "Làm chủ Aspose.Email cho Java&#58; Cập nhật danh bạ Exchange Server hiệu quả"
+"title": "Làm chủ Aspose.Email cho Java: Cập nhật danh bạ Exchange Server hiệu quả"
 "url": "/vi/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---

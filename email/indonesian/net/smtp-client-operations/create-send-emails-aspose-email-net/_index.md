@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat dan mengirim email dalam C# dengan Aspose.Email untuk .NET, termasuk operasi klien SMTP dan penanganan pemberitahuan pengiriman."
-"title": "Cara Membuat dan Mengirim Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Mengirim Email Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/create-send-emails-aspose-email-net/"
 "weight": 1
 ---

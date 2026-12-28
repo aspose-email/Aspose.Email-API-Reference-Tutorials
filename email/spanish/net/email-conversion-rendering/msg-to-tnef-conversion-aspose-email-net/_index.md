@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a convertir eficientemente archivos MSG de Outlook al formato TNEF con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Convertir MSG a TNEF con Aspose.Email para .NET&#58; una guía completa"
+"title": "Convertir MSG a TNEF con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-conversion-rendering/msg-to-tnef-conversion-aspose-email-net/"
 "weight": 1
 ---

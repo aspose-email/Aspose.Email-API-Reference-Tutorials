@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối, tùy chỉnh tiêu đề và liệt kê tin nhắn trong hộp thư Exchange bằng Aspose.Email for Java. Nâng cao khả năng quản lý email của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ Aspose.Email cho Java&#58; Kết nối và tùy chỉnh các yêu cầu EWS"
+"title": "Làm chủ Aspose.Email cho Java: Kết nối và tùy chỉnh các yêu cầu EWS"
 "url": "/vi/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

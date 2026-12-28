@@ -1,5 +1,5 @@
 ---
-title: "Create and Manage PST Files Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Create and Manage PST Files Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently create and manage Outlook PST files using Aspose.Email for .NET, including adding subfolders like 'Inbox' or 'Sent Items'. Streamline your email management tasks programmatically."
 date: "2025-05-30"
 weight: 1

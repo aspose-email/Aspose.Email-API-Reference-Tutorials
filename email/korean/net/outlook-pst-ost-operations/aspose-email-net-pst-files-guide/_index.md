@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일을 로드하고 관리하는 방법을 알아보세요. 이 가이드에서는 생산성 향상을 위한 설정, 구현 및 실제 활용 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용한 PST 파일 마스터링&#58; Outlook 데이터 로드 및 액세스를 위한 종합 가이드"
+"title": "Aspose.Email for .NET을 사용한 PST 파일 마스터링: Outlook 데이터 로드 및 액세스를 위한 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/aspose-email-net-pst-files-guide/"
 "weight": 1
 ---

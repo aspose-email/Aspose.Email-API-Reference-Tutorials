@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à classer efficacement les pièces jointes de vos e-mails (en ligne ou standard) avec Aspose.Email .NET. Améliorez vos compétences en gestion des e-mails grâce à ce guide détaillé."
-"title": "Catégoriser les pièces jointes des e-mails avec Aspose.Email .NET &#58; identifier les pièces jointes en ligne et standard"
+"title": "Catégoriser les pièces jointes des e-mails avec Aspose.Email .NET: identifier les pièces jointes en ligne et standard"
 "url": "/fr/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

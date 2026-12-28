@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar eficazmente las alertas de correo electrónico con Aspose.Email para Java. Configure y elimine fácilmente las alertas de mensajes IMAP en sus aplicaciones Java."
-"title": "Domine las banderas IMAP con Aspose.Email Java&#58; gestión eficiente de banderas de correo electrónico"
+"title": "Domine las banderas IMAP con Aspose.Email Java: gestión eficiente de banderas de correo electrónico"
 "url": "/es/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---

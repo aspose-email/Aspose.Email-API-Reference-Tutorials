@@ -1,5 +1,5 @@
 ---
-title: "Mastering POP3 Email Handling with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Mastering POP3 Email Handling with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect and manage emails using the Aspose.Email library in .NET. This guide covers all aspects of POP3 email handling, from setup to practical applications."
 date: "2025-05-30"
 weight: 1

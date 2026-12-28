@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java'da Aspose.Email kullanarak PST dosya parola korumasını programlı olarak nasıl kontrol edeceğinizi ve doğrulayacağınızı öğrenin ve güvenli e-posta veri yönetimini sağlayın."
-"title": "Aspose.Email for Java Kullanarak PST Şifre Korumasını Kontrol Edin&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email for Java Kullanarak PST Şifre Korumasını Kontrol Edin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Delete PST Files Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Create and Delete PST Files Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to automate the creation and deletion of Outlook PST files using Aspose.Email for .NET. This guide covers essential steps, code examples, and practical applications."
 date: "2025-05-30"
 weight: 1

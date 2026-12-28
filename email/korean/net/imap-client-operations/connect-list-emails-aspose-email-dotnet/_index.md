@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Web Services에 연결하는 방법을 알아보세요. 이 가이드에서는 설정, 받은 편지함의 이메일 목록, 그리고 일반적인 문제 해결 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 이메일 연결 및 목록 작성하기&#58; IMAP 클라이언트 작업에 대한 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 연결 및 목록 작성하기: IMAP 클라이언트 작업에 대한 포괄적인 가이드"
 "url": "/ko/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

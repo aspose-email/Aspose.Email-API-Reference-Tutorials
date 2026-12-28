@@ -1,8 +1,8 @@
 ---
 "description": "Scopri come gestire i file EML in C# utilizzando Aspose.Email per .NET. Guida dettagliata con esempi di codice per caricare, modificare e salvare messaggi email."
-"linktitle": "Gestione dei file EML&#58; operazioni di caricamento e salvataggio in C#"
+"linktitle": "Gestione dei file EML: operazioni di caricamento e salvataggio in C#"
 "second_title": "API di elaborazione e-mail Aspose.Email .NET"
-"title": "Gestione dei file EML&#58; operazioni di caricamento e salvataggio in C#"
+"title": "Gestione dei file EML: operazioni di caricamento e salvataggio in C#"
 "url": "/it/net/email-conversion-and-export/eml-file-handling-load-and-save-operations-in-csharp/"
 "weight": 13
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie kontaktami na serwerze Microsoft Exchange Server przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje strategie usuwania, pobierania i optymalizacji w celu wydajnej integracji EWS."
-"title": "Zautomatyzuj zarządzanie kontaktami Exchange za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zautomatyzuj zarządzanie kontaktami Exchange za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/automate-exchange-contacts-management-aspose-email-dotnet/"
 "weight": 1
 ---

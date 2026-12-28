@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Đọc thuộc tính MAPI có tên trong .NET với hướng dẫn từng bước này bằng Aspose.Email. Tăng cường khả năng xử lý email của bạn ngay hôm nay."
-"title": "Cách đọc các thuộc tính MAPI được đặt tên bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách đọc các thuộc tính MAPI được đặt tên bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---

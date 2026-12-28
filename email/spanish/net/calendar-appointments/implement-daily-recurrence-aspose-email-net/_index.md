@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar patrones de recurrencia diaria con Aspose.Email para .NET. Esta guía explica la creación de eventos recurrentes, la gestión de excepciones y el almacenamiento de eventos en archivos PST."
-"title": "Implementar patrones de recurrencia diaria con Aspose.Email para .NET&#58; una guía paso a paso"
+"title": "Implementar patrones de recurrencia diaria con Aspose.Email para .NET: una guía paso a paso"
 "url": "/es/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a identificar mensajes incrustados en archivos adjuntos de correo electrónico con Aspose.Email para .NET. Siga esta guía paso a paso para una integración fluida y un procesamiento de correo electrónico optimizado."
-"title": "Cómo detectar mensajes incrustados en correos electrónicos con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo detectar mensajes incrustados en correos electrónicos con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-parsing-analysis/detect-embedded-messages-emails-aspose-dotnet/"
 "weight": 1
 ---

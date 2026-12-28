@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 메시지를 나열하고 관리하는 방법을 알아보세요. 이 가이드에서는 원활한 통합을 위한 단계별 지침을 제공합니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server 메시지를 나열하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server 메시지를 나열하는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Email File Management in .NET with Aspose.Email&#58; Attachments and Inline Images Extraction Guide"
+title: "Master Email File Management in .NET with Aspose.Email: Attachments and Inline Images Extraction Guide"
 description: "Learn how to efficiently manage email files, extract attachments, and inline images using Aspose.Email for .NET. Boost your development workflow today!"
 date: "2025-05-29"
 weight: 1

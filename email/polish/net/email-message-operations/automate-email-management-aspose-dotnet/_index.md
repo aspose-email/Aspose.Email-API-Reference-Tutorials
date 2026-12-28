@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie pocztą e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje inicjowanie klienta Exchange, pobieranie informacji o skrzynce pocztowej, filtrowanie wiadomości e-mail i płynne przenoszenie wiadomości."
-"title": "Zautomatyzuj zarządzanie pocztą e-mail w .NET za pomocą Aspose.Email&#58; Kompleksowy przewodnik po integracji z serwerem Exchange"
+"title": "Zautomatyzuj zarządzanie pocztą e-mail w .NET za pomocą Aspose.Email: Kompleksowy przewodnik po integracji z serwerem Exchange"
 "url": "/pl/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---

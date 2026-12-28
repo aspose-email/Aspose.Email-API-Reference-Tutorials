@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan manajemen email dengan membuat dan memperbarui aturan kotak masuk Exchange menggunakan Aspose.Email untuk Java. Tingkatkan produktivitas dalam alur kerja digital Anda."
-"title": "Master Email Automation&#58; Buat dan Kelola Aturan Kotak Masuk Exchange dengan Aspose.Email untuk Java"
+"title": "Master Email Automation: Buat dan Kelola Aturan Kotak Masuk Exchange dengan Aspose.Email untuk Java"
 "url": "/id/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---

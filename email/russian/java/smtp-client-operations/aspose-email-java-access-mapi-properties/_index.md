@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать управление электронной почтой с помощью Aspose.Email для Java, получая доступ к свойствам Microsoft Outlook MAPI и управляя ими."
-"title": "Мастер автоматизации электронной почты&#58; доступ и управление свойствами Outlook MAPI с помощью Aspose.Email Java"
+"title": "Мастер автоматизации электронной почты: доступ и управление свойствами Outlook MAPI с помощью Aspose.Email Java"
 "url": "/ru/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---

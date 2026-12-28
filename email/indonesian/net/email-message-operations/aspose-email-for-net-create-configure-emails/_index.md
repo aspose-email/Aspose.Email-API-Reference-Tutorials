@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat dan mengonfigurasi pesan email dengan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan email, konfigurasi properti, dan penyimpanan dalam berbagai format."
-"title": "Aspose.Email untuk .NET&#58; Cara Membuat dan Mengonfigurasi Email Secara Efisien"
+"title": "Aspose.Email untuk .NET: Cara Membuat dan Mengonfigurasi Email Secara Efisien"
 "url": "/id/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

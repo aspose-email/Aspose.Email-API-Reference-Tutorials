@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách đọc và quản lý tin nhắn NSF hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, ứng dụng thực tế và mẹo khắc phục sự cố."
-"title": "Làm chủ việc đọc tin nhắn NSF với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc đọc tin nhắn NSF với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/email-parsing-analysis/read-nsf-messages-aspose-email-dotnet/"
 "weight": 1
 ---

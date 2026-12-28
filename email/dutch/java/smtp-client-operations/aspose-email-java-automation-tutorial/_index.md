@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailprocessen kunt automatiseren met Aspose.Email voor Java. Deze handleiding behandelt het instellen en verzenden van e-mails via EWSClient en het efficiënt synchroniseren van berichten."
-"title": "Beheers e-mailautomatisering met Aspose.Email voor Java&#58; uitgebreide handleiding over SMTP-clientbewerkingen"
+"title": "Beheers e-mailautomatisering met Aspose.Email voor Java: uitgebreide handleiding over SMTP-clientbewerkingen"
 "url": "/nl/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---

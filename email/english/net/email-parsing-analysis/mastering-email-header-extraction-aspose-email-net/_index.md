@@ -1,5 +1,5 @@
 ---
-title: "Master Email Header Extraction with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master Email Header Extraction with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract email headers using Aspose.Email for .NET. This comprehensive guide provides step-by-step instructions, practical applications, and performance tips."
 date: "2025-05-29"
 weight: 1

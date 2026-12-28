@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, cấu hình máy khách SMTP và xử lý ngoại lệ hiệu quả."
-"title": "Hướng dẫn toàn diện về cách gửi email bằng Aspose.Email Java&#58; SMTP Client Operations"
+"title": "Hướng dẫn toàn diện về cách gửi email bằng Aspose.Email Java: SMTP Client Operations"
 "url": "/vi/java/smtp-client-operations/send-emails-aspose-email-java-guide/"
 "weight": 1
 ---

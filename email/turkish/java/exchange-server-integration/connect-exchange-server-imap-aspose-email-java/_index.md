@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir Exchange sunucusuna IMAP üzerinden nasıl bağlanacağınızı öğrenin. Bu kılavuz, e-posta yönetimi için kurulum, uygulama ve performans optimizasyonunu kapsar."
-"title": "Exchange Server'ı Aspose.Email for Java Kullanarak IMAP'a Bağlama&#58; Eksiksiz Bir Kılavuz"
+"title": "Exchange Server'ı Aspose.Email for Java Kullanarak IMAP'a Bağlama: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---

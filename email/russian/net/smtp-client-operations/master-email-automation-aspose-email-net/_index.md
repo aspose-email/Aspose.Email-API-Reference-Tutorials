@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать операции с электронной почтой с помощью Aspose.Email для .NET. Освойте подключение к EWS, расширение списков рассылки и эффективное управление электронной почтой."
-"title": "Master Email Automation&#58; подключение и управление списками Exchange с помощью Aspose.Email для .NET"
+"title": "Master Email Automation: подключение и управление списками Exchange с помощью Aspose.Email для .NET"
 "url": "/ru/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---

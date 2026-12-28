@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare il caricamento dei modelli di Outlook utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e la risoluzione dei problemi."
-"title": "Come caricare i modelli di Outlook in .NET con Aspose.Email&#58; una guida completa"
+"title": "Come caricare i modelli di Outlook in .NET con Aspose.Email: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---

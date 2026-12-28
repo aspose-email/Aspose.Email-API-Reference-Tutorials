@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come inviare in modo efficiente e-mail con opzioni di voto in Java utilizzando Aspose.Email, migliorando le strategie di comunicazione e il processo decisionale."
-"title": "Invia email con opzioni di voto utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Invia email con opzioni di voto utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---

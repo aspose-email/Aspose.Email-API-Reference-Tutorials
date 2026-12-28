@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à utiliser Aspose.Email pour .NET pour automatiser les opérations de publipostage, personnaliser les e-mails avec des signatures et les envoyer via SMTP. Optimisez vos processus d'automatisation des e-mails dès aujourd'hui !"
-"title": "Guide Aspose.Email .NET &#58; Implémentation du publipostage avec signature pour les e-mails personnalisés"
+"title": "Guide Aspose.Email .NET: Implémentation du publipostage avec signature pour les e-mails personnalisés"
 "url": "/fr/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

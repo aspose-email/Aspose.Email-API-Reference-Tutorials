@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email for Java 管理 Outlook PST 文件。本指南涵盖了 Java 应用程序的访问、导航、数据提取以及性能优化。"
-"title": "Aspose.Email Java&#58; PST 文件管理和操作综合指南"
+"title": "Aspose.Email Java: PST 文件管理和操作综合指南"
 "url": "/zh/java/outlook-pst-ost-operations/aspose-email-java-pst-file-management/"
 "weight": 1
 ---

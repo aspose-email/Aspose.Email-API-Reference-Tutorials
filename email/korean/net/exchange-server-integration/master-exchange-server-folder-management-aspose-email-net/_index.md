@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버의 폴더를 관리하는 방법을 알아보세요. 이 가이드에서는 설정, 폴더 생성 및 관리 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 활용한 마스터 Exchange Server 폴더 관리&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 활용한 마스터 Exchange Server 폴더 관리: 종합 가이드"
 "url": "/ko/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

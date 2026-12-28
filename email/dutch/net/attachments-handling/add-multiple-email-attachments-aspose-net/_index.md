@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt meerdere bijlagen aan e-mails kunt toevoegen met Aspose.Email voor .NET. Deze handleiding biedt stapsgewijze instructies en aanbevolen procedures."
-"title": "Meerdere e-mailbijlagen toevoegen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Meerdere e-mailbijlagen toevoegen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP an toàn trong Java với Aspose.Email, triển khai mã hóa TLS và chế độ đa kết nối để tăng cường bảo mật và hiệu suất."
-"title": "Thiết lập máy khách IMAP an toàn trong Java bằng Aspose.Email&#58; TLS và Hướng dẫn kết nối đa"
+"title": "Thiết lập máy khách IMAP an toàn trong Java bằng Aspose.Email: TLS và Hướng dẫn kết nối đa"
 "url": "/vi/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---

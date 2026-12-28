@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come impaginare in modo efficiente le sottocartelle in Exchange utilizzando Aspose.Email per Java. Questa guida illustra le tecniche di configurazione, connessione e impaginazione."
-"title": "Come impaginare le sottocartelle di Exchange utilizzando Aspose.Email Java&#58; una guida efficiente"
+"title": "Come impaginare le sottocartelle di Exchange utilizzando Aspose.Email Java: una guida efficiente"
 "url": "/it/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

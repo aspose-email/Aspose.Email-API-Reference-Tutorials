@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y administrar contactos de Outlook de forma eficiente con Aspose.Email para Java. Siga esta guía paso a paso con ejemplos de código y prácticas recomendadas."
-"title": "Cómo crear un contacto de Outlook con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Cómo crear un contacto de Outlook con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---

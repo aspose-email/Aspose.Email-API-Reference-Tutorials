@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách trích xuất hiệu quả các tệp đính kèm email lồng nhau bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách trích xuất các tệp đính kèm email lồng nhau bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách trích xuất các tệp đính kèm email lồng nhau bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

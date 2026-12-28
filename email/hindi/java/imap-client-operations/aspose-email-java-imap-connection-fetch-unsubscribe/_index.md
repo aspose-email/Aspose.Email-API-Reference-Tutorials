@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java के साथ IMAP सर्वर से कनेक्ट करना, ईमेल प्राप्त करना और सब्सक्रिप्शन को कुशलतापूर्वक प्रबंधित करना सीखें। एंटरप्राइज़ या व्यक्तिगत अनुप्रयोगों में ईमेल स्वचालन के लिए बिल्कुल सही।"
-"title": "Aspose.Email for Java का उपयोग करके IMAP सर्वर से कैसे कनेक्ट करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java का उपयोग करके IMAP सर्वर से कैसे कनेक्ट करें: एक व्यापक गाइड"
 "url": "/hi/java/imap-client-operations/aspose-email-java-imap-connection-fetch-unsubscribe/"
 "weight": 1
 ---

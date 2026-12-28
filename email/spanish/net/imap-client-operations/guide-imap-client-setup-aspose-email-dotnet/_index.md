@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar Aspose.Email para el cliente IMAP de .NET, administrar carpetas de correo electrónico de manera eficiente y optimizar sus aplicaciones .NET con esta guía completa."
-"title": "Aspose.Email .NET&#58; Guía paso a paso para configurar un cliente IMAP y la administración de carpetas"
+"title": "Aspose.Email .NET: Guía paso a paso para configurar un cliente IMAP y la administración de carpetas"
 "url": "/es/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

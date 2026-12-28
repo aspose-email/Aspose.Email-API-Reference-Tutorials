@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Özelleştirilebilir metin ve HTML çıktıları için Aspose.Email kullanarak Java'da e-postaları nasıl biçimlendireceğinizi öğrenin. Bu kılavuz adım adım talimatları, en iyi uygulamaları ve pratik uygulamaları kapsar."
-"title": "Aspose.Email ile Java E-posta Biçimlendirme&#58; Metin ve HTML Özelleştirme Kılavuzu"
+"title": "Aspose.Email ile Java E-posta Biçimlendirme: Metin ve HTML Özelleştirme Kılavuzu"
 "url": "/tr/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---

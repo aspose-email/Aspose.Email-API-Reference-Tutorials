@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить SMTP-клиенты с Aspose.Email для Java и эффективно пересылать письма. Идеально подходит для разработчиков корпоративных приложений."
-"title": "Пересылка электронной почты SMTP с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Пересылка электронной почты SMTP с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/smtp-client-operations/smtp-email-forwarding-aspose-email-java/"
 "weight": 1
 ---

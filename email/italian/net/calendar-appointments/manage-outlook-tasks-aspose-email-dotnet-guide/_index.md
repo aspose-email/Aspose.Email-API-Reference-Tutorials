@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente le attività di Outlook utilizzando Aspose.Email per .NET. Questa guida completa illustra la creazione, la configurazione e la gestione delle attività MAPI nelle applicazioni .NET."
-"title": "Padroneggia la gestione delle attività di Outlook con Aspose.Email per .NET&#58; la tua guida completa"
+"title": "Padroneggia la gestione delle attività di Outlook con Aspose.Email per .NET: la tua guida completa"
 "url": "/it/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีตั้งค่าข้อความอื่นในอีเมลโดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงการเข้าถึงอีเมลและความเข้ากันได้ระหว่างไคลเอนต์ต่างๆ"
-"title": "วิธีตั้งค่าข้อความทางเลือกในอีเมลโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีตั้งค่าข้อความทางเลือกในอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---

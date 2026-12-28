@@ -1,5 +1,5 @@
 ---
-title: "Convert EML to MSG with HTML Body Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Convert EML to MSG with HTML Body Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to convert emails from EML to MSG format using Aspose.Email, ensuring the body remains in HTML. This guide covers setup, conversion steps, and troubleshooting tips."
 date: "2025-05-30"
 weight: 1

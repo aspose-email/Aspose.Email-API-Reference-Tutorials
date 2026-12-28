@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách phân trang hiệu quả các thư mục con trong Exchange bằng Aspose.Email for Java. Hướng dẫn này bao gồm các kỹ thuật thiết lập, kết nối và phân trang."
-"title": "Phân trang các thư mục con trao đổi bằng Aspose.Email Java&#58; Hướng dẫn hiệu quả"
+"title": "Phân trang các thư mục con trao đổi bằng Aspose.Email Java: Hướng dẫn hiệu quả"
 "url": "/vi/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

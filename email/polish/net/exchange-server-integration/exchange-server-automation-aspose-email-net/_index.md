@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak automatyzować połączenia z serwerem Exchange i pobierać reguły skrzynki odbiorczej za pomocą Aspose.Email dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby skutecznie zarządzać pocztą e-mail."
-"title": "Automatyzacja serwera Exchange z Aspose.Email dla .NET&#58; Reguły łączenia i pobierania"
+"title": "Automatyzacja serwera Exchange z Aspose.Email dla .NET: Reguły łączenia i pobierania"
 "url": "/pl/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

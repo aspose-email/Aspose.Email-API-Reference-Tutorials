@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý ghi chú kỹ thuật số hiệu quả bằng cách tạo và lưu chúng vào tệp PST bằng C# với Aspose.Email. Làm theo hướng dẫn từng bước này."
-"title": "Tạo và lưu ghi chú MAPI vào tệp PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và lưu ghi chú MAPI vào tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---

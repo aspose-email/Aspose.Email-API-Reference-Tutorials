@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengekstrak header email secara efisien menggunakan Aspose.Email for .NET. Panduan komprehensif ini menyediakan petunjuk langkah demi langkah, aplikasi praktis, dan kiat performa."
-"title": "Ekstraksi Header Email Utama dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Ekstraksi Header Email Utama dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-parsing-analysis/mastering-email-header-extraction-aspose-email-net/"
 "weight": 1
 ---

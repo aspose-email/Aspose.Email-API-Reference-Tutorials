@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email로 .NET 애플리케이션을 더욱 강화하세요. HTML 본문을 설정하고, 이메일을 MHTML로 변환하고, 이메일 속성을 손쉽게 관리하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET&#58; HTML, MHTML 및 이메일 속성 조작 마스터"
+"title": "Aspose.Email for .NET: HTML, MHTML 및 이메일 속성 조작 마스터"
 "url": "/ko/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

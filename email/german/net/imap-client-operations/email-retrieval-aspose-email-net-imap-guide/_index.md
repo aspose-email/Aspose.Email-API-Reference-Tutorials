@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Meistern Sie den E-Mail-Abruf mit Aspose.Email für .NET. Lernen Sie, einen IMAP-Server zu verbinden und abzufragen, E-Mails nach Datum, Absender oder Domäne zu filtern und die Leistung zu optimieren."
-"title": "Ultimativer Leitfaden&#58; E-Mail-Abruf mit Aspose.Email für .NET mit IMAP-Client-Operationen"
+"title": "Ultimativer Leitfaden: E-Mail-Abruf mit Aspose.Email für .NET mit IMAP-Client-Operationen"
 "url": "/de/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

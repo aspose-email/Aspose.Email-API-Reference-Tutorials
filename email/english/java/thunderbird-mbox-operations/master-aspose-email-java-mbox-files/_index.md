@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email Java for MBOX Files&#58; Read and Write Efficiently in Your Applications"
+title: "Master Aspose.Email Java for MBOX Files: Read and Write Efficiently in Your Applications"
 description: "Learn to efficiently read from and write to MBOX files using Aspose.Email for Java. This guide covers setting up, implementing, and optimizing your Java email applications."
 date: "2025-05-29"
 weight: 1

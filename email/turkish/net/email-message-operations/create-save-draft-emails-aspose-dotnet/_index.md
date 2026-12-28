@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET ile e-posta oluşturmayı otomatikleştirmeyi ve taslakları verimli bir şekilde kaydetmeyi öğrenin. Bu kılavuz, e-postaları kurmayı, oluşturmayı, taslaklara dönüştürmeyi ve sorun gidermeyi kapsar."
-"title": "Aspose.Email for .NET Kullanarak Taslak E-postalar Oluşturun ve Kaydedin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Taslak E-postalar Oluşturun ve Kaydedin: Adım Adım Kılavuz"
 "url": "/tr/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---

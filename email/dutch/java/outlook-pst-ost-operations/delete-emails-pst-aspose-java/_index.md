@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt e-mails uit PST-bestanden verwijdert met Aspose.Email voor Java. Deze handleiding behandelt zowel het verwijderen van afzonderlijke e-mails als het verwijderen van bulkberichten, met stapsgewijze instructies."
-"title": "E-mails verwijderen uit PST-bestanden met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "E-mails verwijderen uit PST-bestanden met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---

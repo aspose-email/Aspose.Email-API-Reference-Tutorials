@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u naadloos contacten kunt verbinden en beheren op Microsoft Exchange Server met Aspose.Email voor Java. Deze handleiding behandelt alles van installatie tot geavanceerd contactbeheer."
-"title": "Hoe u Exchange-contacten beheert met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u Exchange-contacten beheert met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1
 ---

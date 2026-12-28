@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak programově vytvářet a odesílat e-maily pomocí Aspose.Email pro Javu. Zvládněte operace s klientem SMTP s touto podrobnou příručkou, která obsahuje příklady kódu a tipy pro konfiguraci."
-"title": "Aspose.Email pro Javu&#58; Komplexní průvodce vytvářením a odesíláním e-mailů přes SMTP"
+"title": "Aspose.Email pro Javu: Komplexní průvodce vytvářením a odesíláním e-mailů přes SMTP"
 "url": "/cs/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---

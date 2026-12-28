@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Belirli ölçütlere göre Microsoft Exchange Server'dan görevleri almak için Aspose.Email for .NET kullanarak verimli bir EWS istemcisinin nasıl kurulacağını öğrenin."
-"title": "Aspose.Email for .NET ile Ana Görev Yönetimi&#58; Verimli EWS İstemcisi Kurulumu ve Görev Alma"
+"title": "Aspose.Email for .NET ile Ana Görev Yönetimi: Verimli EWS İstemcisi Kurulumu ve Görev Alma"
 "url": "/tr/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

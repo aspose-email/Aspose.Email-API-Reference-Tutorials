@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u MAPI-taken in een PST-bestand kunt maken en beheren met Aspose.Email voor Java. Volg deze stapsgewijze handleiding om uw taakbeheermogelijkheden te verbeteren."
-"title": "MAPI-taken beheren in PST met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "MAPI-taken beheren in PST met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/manage-mapi-tasks-pst-aspose-email-java/"
 "weight": 1
 ---

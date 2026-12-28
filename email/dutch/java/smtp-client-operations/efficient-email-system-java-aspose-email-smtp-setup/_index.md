@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u een efficiënt e-mailsysteem in Java opzet met Aspose.Email. Deze handleiding behandelt SMTP-clientconfiguratie, batchverwerking en de modus voor meerdere verbindingen voor verbeterde prestaties."
-"title": "Efficiënt e-mailsysteem in Java met Aspose.Email&#58; handleiding voor de SMTP-clientinstallatie"
+"title": "Efficiënt e-mailsysteem in Java met Aspose.Email: handleiding voor de SMTP-clientinstallatie"
 "url": "/nl/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---

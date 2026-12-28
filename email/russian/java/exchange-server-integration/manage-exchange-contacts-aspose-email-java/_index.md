@@ -1,6 +1,6 @@
 ---
 "date": "2025-05-29"
-"description": "Узнайте, как легко подключаться и управлять контактами на сервере Microsoft Exchange с помощью Aspose.Email для Java. Это руководство охватывает все&#58; от настройки до расширенного управления контактами."
+"description": "Узнайте, как легко подключаться и управлять контактами на сервере Microsoft Exchange с помощью Aspose.Email для Java. Это руководство охватывает все: от настройки до расширенного управления контактами."
 "title": "Как управлять контактами Exchange с помощью Aspose.Email для Java? Подробное руководство"
 "url": "/ru/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1

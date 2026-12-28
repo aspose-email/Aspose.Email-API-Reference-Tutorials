@@ -1,5 +1,5 @@
 ---
-title: "Secure IMAP Client Setup in Java using Aspose.Email&#58; TLS and Multi-Connection Guide"
+title: "Secure IMAP Client Setup in Java using Aspose.Email: TLS and Multi-Connection Guide"
 description: "Learn how to set up a secure IMAP client in Java with Aspose.Email, implementing TLS encryption and multi-connection mode for enhanced security and performance."
 date: "2025-05-29"
 weight: 1

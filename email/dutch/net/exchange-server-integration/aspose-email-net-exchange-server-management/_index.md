@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u distributielijsten voor Exchange Server beheert met Aspose.Email .NET. Deze handleiding behandelt verbindingsinstellingen, lijstbeheer en automatiseringstechnieken."
-"title": "Beheer Exchange Server met Aspose.Email .NET&#58; volledige handleiding voor het verwerken van distributielijsten"
+"title": "Beheer Exchange Server met Aspose.Email .NET: volledige handleiding voor het verwerken van distributielijsten"
 "url": "/nl/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

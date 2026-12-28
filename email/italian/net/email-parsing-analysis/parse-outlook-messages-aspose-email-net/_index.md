@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come analizzare e gestire i messaggi di Outlook utilizzando Aspose.Email per .NET. Questa guida illustra come caricare le email, estrarre le proprietà e gestire gli allegati in modo efficiente."
-"title": "Come analizzare i messaggi di Outlook con Aspose.Email per .NET&#58; una guida completa"
+"title": "Come analizzare i messaggi di Outlook con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-parsing-analysis/parse-outlook-messages-aspose-email-net/"
 "weight": 1
 ---

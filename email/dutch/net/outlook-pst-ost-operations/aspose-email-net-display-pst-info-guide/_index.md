@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om gedetailleerde informatie over mappen in een Outlook PST-bestand weer te geven. Verbeter uw e-mailbeheer met deze gebruiksvriendelijke handleiding."
-"title": "Outlook PST-bestandsinformatie weergeven met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Outlook PST-bestandsinformatie weergeven met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---

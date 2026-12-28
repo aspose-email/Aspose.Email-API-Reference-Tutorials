@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook 메시지를 구문 분석하고 관리하는 방법을 알아보세요. 이 가이드에서는 이메일 로드, 속성 추출, 첨부 파일 효율적인 처리 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Outlook 메시지를 구문 분석하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook 메시지를 구문 분석하는 방법: 완벽한 가이드"
 "url": "/ko/net/email-parsing-analysis/parse-outlook-messages-aspose-email-net/"
 "weight": 1
 ---

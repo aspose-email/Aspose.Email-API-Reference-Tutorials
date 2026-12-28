@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak utworzyć solidny tygodniowy harmonogram zadań przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurowanie zadań cyklicznych, konfigurowanie cykliczności wielodniowej i wydajne obliczanie wystąpień."
-"title": "Tygodniowy harmonogram zadań z Aspose.Email .NET&#58; Opanowanie kalendarza i spotkań"
+"title": "Tygodniowy harmonogram zadań z Aspose.Email .NET: Opanowanie kalendarza i spotkań"
 "url": "/pl/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---

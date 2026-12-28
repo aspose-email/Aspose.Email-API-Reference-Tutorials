@@ -1,5 +1,5 @@
 ---
-title: "Integrating .NET Exchange Client with Aspose.Email&#58; A Comprehensive Guide for Developers"
+title: "Integrating .NET Exchange Client with Aspose.Email: A Comprehensive Guide for Developers"
 description: "Master integrating your .NET applications with Microsoft Exchange Server using Aspose.Email. This guide covers setup, authentication, and email management."
 date: "2025-05-30"
 weight: 1

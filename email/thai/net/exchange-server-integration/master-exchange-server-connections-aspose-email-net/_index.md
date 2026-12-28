@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเชื่อมต่อและจัดการการกำหนดค่าผู้ใช้บนเซิร์ฟเวอร์ Exchange อย่างมีประสิทธิภาพด้วย Aspose.Email สำหรับ .NET คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "การเชื่อมต่อ Master Exchange Server โดยใช้ Aspose.Email สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "การเชื่อมต่อ Master Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/exchange-server-integration/master-exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

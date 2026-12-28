@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zarządzać folderami na serwerze Exchange za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, tworzenie folderów i techniki zarządzania."
-"title": "Zarządzanie folderami na serwerze Exchange Server za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zarządzanie folderami na serwerze Exchange Server za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

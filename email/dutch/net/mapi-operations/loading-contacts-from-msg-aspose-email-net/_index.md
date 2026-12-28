@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u contacten uit MSG-bestanden kunt laden en beheren met Aspose.Email voor .NET. Volg deze stapsgewijze handleiding om contactextractie te integreren in uw .NET-toepassingen."
-"title": "Contacten laden uit MSG-bestanden met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Contacten laden uit MSG-bestanden met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---

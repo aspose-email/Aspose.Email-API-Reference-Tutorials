@@ -1,5 +1,5 @@
 ---
-title: "Automate Email Management with Aspose.Email .NET&#58; Connect and Search IMAP Servers Efficiently"
+title: "Automate Email Management with Aspose.Email .NET: Connect and Search IMAP Servers Efficiently"
 description: "Learn how to automate email management using Aspose.Email for .NET. Connect to IMAP servers, execute search queries, and streamline your inbox programmatically."
 date: "2025-05-30"
 weight: 1

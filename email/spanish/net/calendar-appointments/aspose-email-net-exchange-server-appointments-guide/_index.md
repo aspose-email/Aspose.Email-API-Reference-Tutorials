@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a utilizar Aspose.Email para .NET para administrar citas del servidor Exchange de manera efectiva, con instrucciones paso a paso sobre cómo crear y enumerar eventos con soporte de paginación."
-"title": "Dominio de Aspose.Email .NET para la gestión de citas en Exchange Server&#58; una guía completa"
+"title": "Dominio de Aspose.Email .NET para la gestión de citas en Exchange Server: una guía completa"
 "url": "/es/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

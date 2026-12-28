@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java에서 IMAP 클라이언트를 구성하고 활용하는 방법을 알아보세요. 이메일 프로토콜을 효율적으로 설정하고 관리하는 단계별 가이드를 살펴보세요."
-"title": "Java로 IMAP 클라이언트 마스터하기&#58; Aspose.Email을 사용한 포괄적인 가이드"
+"title": "Java로 IMAP 클라이언트 마스터하기: Aspose.Email을 사용한 포괄적인 가이드"
 "url": "/ko/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---

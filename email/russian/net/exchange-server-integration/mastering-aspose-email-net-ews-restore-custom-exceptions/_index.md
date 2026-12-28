@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно управлять восстановлением электронной почты с помощью Aspose.Email для .NET, включающего настраиваемую обработку исключений и интеграцию с веб-службами Exchange."
-"title": "Мастер Aspose.Email .NET&#58; Реализуйте восстановление EWS с помощью пользовательских исключений"
+"title": "Мастер Aspose.Email .NET: Реализуйте восстановление EWS с помощью пользовательских исключений"
 "url": "/ru/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

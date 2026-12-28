@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du använder Aspose.Email för .NET för att ansluta till en Exchange Server med ImapClient, hämta e-postämnen och ladda ner bilagor effektivt."
-"title": "Aspose.Email .NET&#5; Anslut till Exchange Server via IMAP - En komplett guide"
+"title": "Aspose.Email .NET: Anslut till Exchange Server via IMAP - En komplett guide"
 "url": "/sv/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

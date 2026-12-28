@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a paginar subcarpetas de forma eficiente en Exchange con Aspose.Email para Java. Esta guía abarca la configuración, la conexión y las técnicas de paginación."
-"title": "Paginar subcarpetas de Exchange con Aspose.Email Java&#58; una guía eficaz"
+"title": "Paginar subcarpetas de Exchange con Aspose.Email Java: una guía eficaz"
 "url": "/es/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation with Aspose.Email .NET&#58; Connect and Manage Emails Efficiently"
+title: "Master Email Automation with Aspose.Email .NET: Connect and Manage Emails Efficiently"
 description: "Learn how to automate email management tasks using Aspose.Email for .NET. Connect to IMAP servers, set message flags, and streamline your workflows."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버 연결을 자동화하고 받은 편지함 규칙을 가져오는 방법을 알아보세요. 효율적인 이메일 관리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용한 Exchange Server 자동화&#58; 연결 및 규칙 검색"
+"title": "Aspose.Email for .NET을 사용한 Exchange Server 자동화: 연결 및 규칙 검색"
 "url": "/ko/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

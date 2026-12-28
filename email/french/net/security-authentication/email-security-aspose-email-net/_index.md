@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment sécuriser vos e-mails avec le chiffrement et le déchiffrement à l'aide d'Aspose.Email pour .NET, garantissant ainsi la confidentialité des communications numériques."
-"title": "Sécurité des e-mails &#58; chiffrement et déchiffrement des e-mails avec Aspose.Email pour .NET"
+"title": "Sécurité des e-mails: chiffrement et déchiffrement des e-mails avec Aspose.Email pour .NET"
 "url": "/fr/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---

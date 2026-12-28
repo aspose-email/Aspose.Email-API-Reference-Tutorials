@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý email hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm việc tạo, thêm và quản lý cờ tùy chỉnh trong hộp thư IMAP với các ví dụ thực tế về C#."
-"title": "Quản lý Email chuyên nghiệp với Aspose.Email .NET&#58; Tạo, Thêm và Quản lý Cờ tùy chỉnh trong Hộp thư IMAP"
+"title": "Quản lý Email chuyên nghiệp với Aspose.Email .NET: Tạo, Thêm và Quản lý Cờ tùy chỉnh trong Hộp thư IMAP"
 "url": "/vi/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

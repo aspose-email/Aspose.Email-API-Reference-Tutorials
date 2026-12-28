@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Impara a gestire le attività in modo efficiente utilizzando Aspose.Email per .NET. Questo tutorial illustra la creazione di MapiTask, la modifica delle date in base al fuso orario e la configurazione di ricorrenze mensili infinite."
-"title": "Gestione delle attività principali in .NET&#58; creazione di MapiTask con ricorrenza mensile tramite Aspose.Email"
+"title": "Gestione delle attività principali in .NET: creazione di MapiTask con ricorrenza mensile tramite Aspose.Email"
 "url": "/it/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

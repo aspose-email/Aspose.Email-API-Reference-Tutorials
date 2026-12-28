@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "ImapClient를 사용하여 Exchange Server에 연결하고, 이메일 제목을 검색하고, 첨부 파일을 효율적으로 다운로드하기 위해 Aspose.Email for .NET을 사용하는 방법을 알아보세요."
-"title": "Aspose.Email .NET&#58; IMAP을 통해 Exchange Server에 연결 - 완전 가이드"
+"title": "Aspose.Email .NET: IMAP을 통해 Exchange Server에 연결 - 완전 가이드"
 "url": "/ko/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "IMAP Backup with Aspose.Email for .NET&#58; A Developer's Guide to Secure Email Archiving"
+title: "IMAP Backup with Aspose.Email for .NET: A Developer's Guide to Secure Email Archiving"
 description: "Learn how to efficiently back up emails from an IMAP server using Aspose.Email for .NET. This guide covers connection setup, folder backup, and performance optimization."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak ładować pliki EML i zapisywać je jako MSG za pomocą Aspose.Email dla .NET, zachowując jednocześnie oryginalne znaczniki czasu. Udoskonal swoje umiejętności zarządzania pocztą e-mail już dziś."
-"title": "Zarządzanie pocztą elektroniczną&#58; ładowanie i zapisywanie wiadomości e-mail za pomocą Aspose.Email .NET"
+"title": "Zarządzanie pocztą elektroniczną: ładowanie i zapisywanie wiadomości e-mail za pomocą Aspose.Email .NET"
 "url": "/pl/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---

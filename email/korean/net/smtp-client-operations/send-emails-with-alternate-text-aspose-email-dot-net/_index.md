@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 접근성 높은 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 설정, SMTP 구성 및 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 이메일을 보내는 방법&#58; 개발자 가이드"
+"title": "Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 이메일을 보내는 방법: 개발자 가이드"
 "url": "/ko/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---

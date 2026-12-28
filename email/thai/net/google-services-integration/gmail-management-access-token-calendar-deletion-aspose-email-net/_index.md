@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีใช้ Aspose.Email สำหรับ .NET เพื่อจัดการปฏิทิน Gmail อย่างมีประสิทธิภาพด้วยการดึงโทเค็นการเข้าถึงและดำเนินการลบปฏิทินโดยอัตโนมัติ เพิ่มประสิทธิภาพเวิร์กโฟลว์อีเมลของคุณได้อย่างราบรื่น"
-"title": "การจัดการปฏิทิน Gmail ด้วย Aspose.Email .NET&#58; การดึงข้อมูลโทเค็นการเข้าถึงและการลบอัตโนมัติ"
+"title": "การจัดการปฏิทิน Gmail ด้วย Aspose.Email .NET: การดึงข้อมูลโทเค็นการเข้าถึงและการลบอัตโนมัติ"
 "url": "/th/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर पर ईमेल प्रबंधन को स्वचालित करने का तरीका जानें। यह मार्गदर्शिका आरंभीकरण, संदेश सूचीकरण और मेमोरी स्ट्रीम में ईमेल सहेजने को कवर करती है।"
-"title": ".NET&#58; SMTP क्लाइंट ऑपरेशन गाइड के लिए Aspose.Email के साथ ईमेल स्वचालन में महारत हासिल करना"
+"title": ".NET: SMTP क्लाइंट ऑपरेशन गाइड के लिए Aspose.Email के साथ ईमेल स्वचालन में महारत हासिल करना"
 "url": "/hi/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý danh bạ Outlook hiệu quả bằng Aspose.Email for Java. Thực hiện theo hướng dẫn từng bước này với các ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách tạo liên hệ Outlook bằng Aspose.Email cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách tạo liên hệ Outlook bằng Aspose.Email cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---

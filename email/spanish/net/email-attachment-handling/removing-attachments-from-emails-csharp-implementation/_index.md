@@ -1,8 +1,8 @@
 ---
 "description": "Aprende a eliminar archivos adjuntos de correo electrónico con Aspose.Email para .NET. Guía paso a paso con código fuente en C#."
-"linktitle": "Eliminar archivos adjuntos de correos electrónicos&#58; implementación en C#"
+"linktitle": "Eliminar archivos adjuntos de correos electrónicos: implementación en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Eliminar archivos adjuntos de correos electrónicos&#58; implementación en C#"
+"title": "Eliminar archivos adjuntos de correos electrónicos: implementación en C#"
 "url": "/es/net/email-attachment-handling/removing-attachments-from-emails-csharp-implementation/"
 "weight": 18
 ---

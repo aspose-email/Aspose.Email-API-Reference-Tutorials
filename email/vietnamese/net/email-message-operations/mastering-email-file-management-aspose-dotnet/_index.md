@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả các tệp email, trích xuất tệp đính kèm và hình ảnh nội tuyến bằng Aspose.Email cho .NET. Tăng cường quy trình phát triển của bạn ngay hôm nay!"
-"title": "Quản lý tập tin email chuyên nghiệp trong .NET với Aspose.Email&#58; Hướng dẫn trích xuất hình ảnh nội tuyến và tệp đính kèm"
+"title": "Quản lý tập tin email chuyên nghiệp trong .NET với Aspose.Email: Hướng dẫn trích xuất hình ảnh nội tuyến và tệp đính kèm"
 "url": "/vi/net/email-message-operations/mastering-email-file-management-aspose-dotnet/"
 "weight": 1
 ---

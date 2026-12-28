@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola folder di server Exchange Anda menggunakan Aspose.Email untuk .NET. Panduan ini mencakup teknik penyiapan, pembuatan folder, dan manajemen."
-"title": "Kuasai Manajemen Folder Exchange Server dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manajemen Folder Exchange Server dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

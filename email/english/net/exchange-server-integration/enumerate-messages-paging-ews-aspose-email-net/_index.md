@@ -1,5 +1,5 @@
 ---
-title: "Efficient Email Management&#58; Enumerate Messages with Paging in EWS using Aspose.Email for .NET"
+title: "Efficient Email Management: Enumerate Messages with Paging in EWS using Aspose.Email for .NET"
 description: "Learn how to efficiently manage large email datasets by paginating messages from an Exchange Web Services (EWS) inbox using Aspose.Email for .NET."
 date: "2025-05-30"
 weight: 1

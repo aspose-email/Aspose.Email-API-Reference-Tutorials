@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối qua EWS, liệt kê các thư mục con và tối ưu hóa quy trình làm việc email của bạn."
-"title": "Quản lý Master Exchange Server với Aspose.Email .NET&#58; Hướng dẫn toàn diện về tích hợp EWS và xử lý thư mục"
+"title": "Quản lý Master Exchange Server với Aspose.Email .NET: Hướng dẫn toàn diện về tích hợp EWS và xử lý thư mục"
 "url": "/vi/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối với máy chủ POP3 bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm việc xây dựng các truy vấn email phức tạp và các ứng dụng thực tế."
-"title": "Thu thập Email chuyên nghiệp với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện về tích hợp POP3"
+"title": "Thu thập Email chuyên nghiệp với Aspose.Email cho .NET: Hướng dẫn toàn diện về tích hợp POP3"
 "url": "/vi/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come modificare in modo efficiente le proprietà delle email con Aspose.Email per Java. Aggiorna oggetto, corpo ed elenchi di destinatari nelle tue applicazioni Java."
-"title": "Modifica delle e-mail con Aspose.Email per Java&#58; una guida completa alla formattazione e alla personalizzazione dei messaggi"
+"title": "Modifica delle e-mail con Aspose.Email per Java: una guida completa alla formattazione e alla personalizzazione dei messaggi"
 "url": "/it/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---

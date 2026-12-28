@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook PST 파일을 만들고 관리하는 방법을 알아보세요. 이 가이드에서는 설정, PST 파일 생성, 폴더 추가, 문서 삽입 방법을 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 PST 파일을 생성하고 관리하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 PST 파일을 생성하고 관리하는 방법: 포괄적인 가이드"
 "url": "/ko/java/outlook-pst-ost-operations/aspose-email-java-pst-management/"
 "weight": 1
 ---

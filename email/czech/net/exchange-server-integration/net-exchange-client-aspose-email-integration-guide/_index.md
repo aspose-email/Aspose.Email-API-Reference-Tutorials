@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Zvládněte integraci vašich .NET aplikací se serverem Microsoft Exchange pomocí Aspose.Email. Tato příručka se zabývá nastavením, ověřováním a správou e-mailů."
-"title": "Integrace klienta .NET Exchange s Aspose.Email&#58; Komplexní průvodce pro vývojáře"
+"title": "Integrace klienta .NET Exchange s Aspose.Email: Komplexní průvodce pro vývojáře"
 "url": "/cs/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---

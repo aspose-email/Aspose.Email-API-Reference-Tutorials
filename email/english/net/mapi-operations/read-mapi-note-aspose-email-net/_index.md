@@ -1,5 +1,5 @@
 ---
-title: "How to Read a MAPI Note Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Read a MAPI Note Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to read MAPI notes with Aspose.Email for .NET. This guide provides step-by-step instructions, including setup and code examples."
 date: "2025-05-30"
 weight: 1

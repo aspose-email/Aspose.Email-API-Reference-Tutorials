@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du automatiserar e-postutskick med Aspose.Email .NET, inklusive hantering av händelser och integrering av EWS-klientfunktioner."
-"title": "Hur man skickar e-postmeddelanden med Aspose.Email .NET &#5; En komplett guide för SMTP-klientoperationer"
+"title": "Hur man skickar e-postmeddelanden med Aspose.Email .NET: En komplett guide för SMTP-klientoperationer"
 "url": "/sv/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---

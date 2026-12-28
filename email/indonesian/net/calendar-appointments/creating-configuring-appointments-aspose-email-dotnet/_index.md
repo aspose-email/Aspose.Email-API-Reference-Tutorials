@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat dan mengonfigurasi janji temu secara terprogram menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, opsi konfigurasi, aplikasi praktis, dan kiat pemecahan masalah."
-"title": "Membuat dan Mengonfigurasi Janji Temu dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Mengonfigurasi Janji Temu dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---

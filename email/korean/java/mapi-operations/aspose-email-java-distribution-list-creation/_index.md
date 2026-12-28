@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 배포 목록을 만들고 관리하는 방법을 알아보세요. 이 단계별 가이드를 통해 이메일 커뮤니케이션을 간소화하세요."
-"title": "Aspose.Email for Java&#58; MAPI 운영 가이드를 사용하여 배포 목록 만들기"
+"title": "Aspose.Email for Java: MAPI 운영 가이드를 사용하여 배포 목록 만들기"
 "url": "/ko/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a inicializar y configurar de forma segura un cliente IMAP .NET con Aspose.Email para la recuperación automatizada de correos electrónicos. Ideal para desarrolladores que buscan optimizar sus flujos de trabajo de comunicación."
-"title": "Recupere correos electrónicos de forma segura con el cliente IMAP .NET usando Aspose.Email&#58; una guía completa"
+"title": "Recupere correos electrónicos de forma segura con el cliente IMAP .NET usando Aspose.Email: una guía completa"
 "url": "/es/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---

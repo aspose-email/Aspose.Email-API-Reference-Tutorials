@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java로 이메일 형식을 지정하고 사용자 정의 가능한 텍스트 및 HTML 출력을 만드는 방법을 알아보세요. 이 가이드에서는 단계별 지침, 모범 사례 및 실용적인 응용 프로그램을 다룹니다."
-"title": "Aspose.Email을 사용한 Java 이메일 서식 지정&#58; 텍스트 및 HTML 사용자 지정 가이드"
+"title": "Aspose.Email을 사용한 Java 이메일 서식 지정: 텍스트 및 HTML 사용자 지정 가이드"
 "url": "/ko/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---

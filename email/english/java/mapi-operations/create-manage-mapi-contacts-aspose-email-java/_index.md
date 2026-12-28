@@ -1,5 +1,5 @@
 ---
-title: "Master MAPI Contacts with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Master MAPI Contacts with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to create, save, and manage MAPI contacts in Java using Aspose.Email. Enhance your applications' contact management capabilities."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการตั้งค่าไคลเอนต์ IMAP ที่ปลอดภัยใน Java ด้วย Aspose.Email โดยใช้การเข้ารหัส TLS และโหมดการเชื่อมต่อหลายรายการเพื่อความปลอดภัยและประสิทธิภาพที่เพิ่มขึ้น"
-"title": "การตั้งค่าไคลเอนต์ IMAP ที่ปลอดภัยใน Java โดยใช้ Aspose.Email&#58; TLS และคู่มือการเชื่อมต่อหลายจุด"
+"title": "การตั้งค่าไคลเอนต์ IMAP ที่ปลอดภัยใน Java โดยใช้ Aspose.Email: TLS และคู่มือการเชื่อมต่อหลายจุด"
 "url": "/th/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---

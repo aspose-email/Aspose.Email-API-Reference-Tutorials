@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả danh bạ Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm việc tải, trích xuất và lưu dữ liệu danh bạ ở định dạng vCard."
-"title": "Cách tải và lưu danh bạ Outlook PST bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tải và lưu danh bạ Outlook PST bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---

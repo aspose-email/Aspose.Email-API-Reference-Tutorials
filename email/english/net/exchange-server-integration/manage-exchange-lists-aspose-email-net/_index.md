@@ -1,5 +1,5 @@
 ---
-title: "How to Manage Exchange Distribution Lists Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Manage Exchange Distribution Lists Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to manage Exchange distribution lists effectively with Aspose.Email for .NET. Connect, create, and update lists effortlessly in your .NET projects."
 date: "2025-05-30"
 weight: 1

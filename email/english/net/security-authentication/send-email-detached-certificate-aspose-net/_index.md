@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails with Detached Certificates using Aspose.Email for .NET&#58; A Secure Approach"
+title: "How to Send Emails with Detached Certificates using Aspose.Email for .NET: A Secure Approach"
 description: "Learn how to enhance email security by sending emails with detached certificates using Aspose.Email for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie tworzyć i zarządzać plikami Outlook PST przy użyciu Aspose.Email dla .NET, w tym dodawać podfoldery, takie jak „Skrzynka odbiorcza” lub „Elementy wysłane”. Usprawnij zadania związane z zarządzaniem pocztą e-mail programowo."
-"title": "Tworzenie i zarządzanie plikami PST za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i zarządzanie plikami PST za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

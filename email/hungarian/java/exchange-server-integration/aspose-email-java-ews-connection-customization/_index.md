@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan csatlakozhat, testreszabhatja a fejléceket és listázhatja az üzeneteket egy Exchange postaládában az Aspose.Email for Java használatával. Fejlessze e-mail-kezelési képességeit ezzel az átfogó útmutatóval."
-"title": "Az Aspose.Email Java-hoz való elsajátítása&#58; EWS-kérések csatlakoztatása és testreszabása"
+"title": "Az Aspose.Email Java-hoz való elsajátítása: EWS-kérések csatlakoztatása és testreszabása"
 "url": "/hu/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách chuyển đổi tệp EML sang định dạng MHTML bằng Aspose.Email cho .NET, đảm bảo lưu trữ email đầy đủ với tệp đính kèm. Tăng cường khả năng lưu trữ và chia sẻ email của bạn."
-"title": "Chuyển đổi EML sang MHTML bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi EML sang MHTML bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/email-conversion-rendering/eml-to-mhtml-conversion-aspose-email-net/"
 "weight": 1
 ---

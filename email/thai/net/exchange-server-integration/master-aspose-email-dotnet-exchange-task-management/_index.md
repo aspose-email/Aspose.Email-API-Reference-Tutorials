@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "จัดการงานบน Microsoft Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET เรียนรู้วิธีเชื่อมต่อ แสดงรายการ แยกวิเคราะห์ และลบงานได้อย่างง่ายดาย"
-"title": "เชี่ยวชาญ Aspose.Email .NET สำหรับการจัดการงาน Exchange &#58; การบูรณาการและการดำเนินการที่ราบรื่น"
+"title": "เชี่ยวชาญ Aspose.Email .NET สำหรับการจัดการงาน Exchange: การบูรณาการและการดำเนินการที่ราบรื่น"
 "url": "/th/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

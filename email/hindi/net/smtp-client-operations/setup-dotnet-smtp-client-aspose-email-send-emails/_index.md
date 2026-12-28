@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email का उपयोग करके .NET SMTP क्लाइंट को सेट अप और कॉन्फ़िगर करना सीखें। यह गाइड आरंभीकरण, सुरक्षा सेटिंग, ईमेल भेजना और समस्या निवारण को कवर करती है।"
-"title": "ईमेल भेजने के लिए Aspose.Email के साथ .NET SMTP क्लाइंट सेट अप करना&#58; एक व्यापक गाइड"
+"title": "ईमेल भेजने के लिए Aspose.Email के साथ .NET SMTP क्लाइंट सेट अप करना: एक व्यापक गाइड"
 "url": "/hi/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---

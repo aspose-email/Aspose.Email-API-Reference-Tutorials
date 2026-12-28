@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u de e-mailbeveiliging kunt verbeteren door e-mails te verzenden met losse certificaten met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "E-mails verzenden met losstaande certificaten met Aspose.Email voor .NET&#58; een veilige aanpak"
+"title": "E-mails verzenden met losstaande certificaten met Aspose.Email voor .NET: een veilige aanpak"
 "url": "/nl/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---

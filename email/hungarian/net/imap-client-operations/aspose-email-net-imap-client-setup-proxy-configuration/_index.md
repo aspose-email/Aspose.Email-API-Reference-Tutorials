@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan állíthat be IMAP klienst az Aspose.Email for .NET segítségével, hogyan konfigurálhat SOCKS proxyt, és hogyan kezelheti biztonságosan az e-mail mappákat."
-"title": "Aspose.Email .NET-hez&#5; IMAP kliens beállítása és proxy konfigurálása"
+"title": "Aspose.Email .NET-hez: IMAP kliens beállítása és proxy konfigurálása"
 "url": "/hu/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---

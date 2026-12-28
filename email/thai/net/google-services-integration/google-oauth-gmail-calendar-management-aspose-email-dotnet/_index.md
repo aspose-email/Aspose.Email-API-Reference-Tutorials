@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการผสานรวมการตรวจสอบสิทธิ์ Google OAuth และจัดการปฏิทิน Gmail โดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงกระบวนการจัดการปฏิทินและการตรวจสอบสิทธิ์ผู้ใช้ของคุณให้มีประสิทธิภาพ"
-"title": "การจัดการปฏิทิน Google OAuth และ Gmail พร้อม Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การจัดการปฏิทิน Google OAuth และ Gmail พร้อม Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---

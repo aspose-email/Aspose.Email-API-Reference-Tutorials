@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wykrywać formaty wiadomości e-mail, takie jak .msg i .eml, za pomocą Aspose.Email dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby ulepszyć przepływy pracy przetwarzania wiadomości e-mail."
-"title": "Wykrywanie formatów plików e-mail za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wykrywanie formatów plików e-mail za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/email-parsing-analysis/detect-email-formats-aspose-dotnet/"
 "weight": 1
 ---

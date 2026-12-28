@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come configurare un client SMTP e inoltrare email utilizzando Aspose.Email per Java. Questa guida completa illustra la configurazione, le opzioni di sicurezza e le applicazioni pratiche."
-"title": "Come configurare un client SMTP e inoltrare e-mail utilizzando Aspose.Email per Java&#58; guida passo passo"
+"title": "Come configurare un client SMTP e inoltrare e-mail utilizzando Aspose.Email per Java: guida passo passo"
 "url": "/it/java/smtp-client-operations/smtp-client-email-forwarding-aspose-java/"
 "weight": 1
 ---

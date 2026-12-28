@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a combinar varios archivos PST de Outlook de forma eficiente con Aspose.Email para .NET. Esta guía completa incluye instrucciones paso a paso y consejos para la gestión de eventos."
-"title": "Cómo fusionar varios archivos PST en uno solo con Aspose.Email para .NET&#58; guía completa"
+"title": "Cómo fusionar varios archivos PST en uno solo con Aspose.Email para .NET: guía completa"
 "url": "/es/net/outlook-pst-ost-operations/merge-pst-files-aspose-email-net/"
 "weight": 1
 ---

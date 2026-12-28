@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ve EWS ile toplantı isteklerini nasıl otomatikleştireceğinizi öğrenin. Planlamayı kolaylaştırın, tekrarlama kalıplarını tanımlayın ve performansı optimize edin."
-"title": "Aspose.Email .NET Kullanarak EWS Toplantı İstekleri Gönderin&#58; Exchange Server Entegrasyonu İçin Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email .NET Kullanarak EWS Toplantı İstekleri Gönderin: Exchange Server Entegrasyonu İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---

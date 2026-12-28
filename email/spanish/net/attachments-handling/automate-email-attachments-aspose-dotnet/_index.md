@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar los archivos adjuntos de correo electrónico con Aspose.Email para .NET. Esta guía explica cómo configurar, agregar varios archivos adjuntos y guardar correos electrónicos de forma eficiente."
-"title": "Automatizar archivos adjuntos de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Automatizar archivos adjuntos de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

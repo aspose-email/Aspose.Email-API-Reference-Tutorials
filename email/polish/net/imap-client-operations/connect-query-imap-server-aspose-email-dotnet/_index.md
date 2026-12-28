@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się z serwerem IMAP i wykonać zapytanie do niego za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, połączenie, techniki zapytań i najlepsze praktyki."
-"title": "Łączenie się i wysyłanie zapytań do serwera IMAP za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Łączenie się i wysyłanie zapytań do serwera IMAP za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---

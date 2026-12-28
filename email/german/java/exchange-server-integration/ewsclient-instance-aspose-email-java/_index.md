@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java eine EWSClient-Instanz einrichten und erstellen, um eine nahtlose Exchange-Server-Integration und verbesserte E-Mail-Automatisierung zu ermöglichen."
-"title": "So erstellen Sie eine EWSClient-Instanz mit Aspose.Email für Java&#58; Exchange Server Integration Guide"
+"title": "So erstellen Sie eine EWSClient-Instanz mit Aspose.Email für Java: Exchange Server Integration Guide"
 "url": "/de/java/exchange-server-integration/ewsclient-instance-aspose-email-java/"
 "weight": 1
 ---

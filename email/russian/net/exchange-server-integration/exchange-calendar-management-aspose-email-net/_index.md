@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Научитесь управлять встречами в календаре Exchange с помощью Aspose.Email для .NET, включая создание, обновление и удаление встреч. Идеально подходит для разработчиков .NET, интегрирующихся с Microsoft Exchange."
-"title": "Управление календарем Exchange с помощью Aspose.Email .NET&#58; Полное руководство"
+"title": "Управление календарем Exchange с помощью Aspose.Email .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---

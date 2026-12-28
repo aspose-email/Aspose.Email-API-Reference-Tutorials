@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan meminta informasi ke server IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, koneksi, teknik permintaan informasi, dan praktik terbaik."
-"title": "Menghubungkan dan Menanyakan Server IMAP dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menghubungkan dan Menanyakan Server IMAP dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---

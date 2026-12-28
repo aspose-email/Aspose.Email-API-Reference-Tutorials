@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать ваше приложение с веб-службой Microsoft Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, подключение и получение сообщений."
-"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

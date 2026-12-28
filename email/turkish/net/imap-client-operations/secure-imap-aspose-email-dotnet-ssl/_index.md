@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile SSL kullanarak bir IMAP sunucusuna güvenli bir şekilde nasıl bağlanacağınızı öğrenin. Uygulamalarınızdaki e-posta güvenliğini artırmak için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Email for .NET Kullanarak Güvenli IMAP Bağlantısı&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Güvenli IMAP Bağlantısı: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/secure-imap-aspose-email-dotnet-ssl/"
 "weight": 1
 ---

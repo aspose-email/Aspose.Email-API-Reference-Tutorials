@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie E-Mail-Vorgänge mit Aspose.Email für .NET automatisieren. Meistern Sie die Verbindung zu EWS, erweitern Sie Verteilerlisten und verwalten Sie E-Mails effizient."
-"title": "Meistern Sie die E-Mail-Automatisierung&#58; Verbinden und verwalten Sie Exchange-Listen mit Aspose.Email für .NET"
+"title": "Meistern Sie die E-Mail-Automatisierung: Verbinden und verwalten Sie Exchange-Listen mit Aspose.Email für .NET"
 "url": "/de/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---

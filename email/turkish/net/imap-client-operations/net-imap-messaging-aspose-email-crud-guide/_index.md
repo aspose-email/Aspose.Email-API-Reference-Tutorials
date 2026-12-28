@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak .NET IMAP mesajlaşmasında ustalaşın. Bu kılavuz, e-posta yönetimi becerilerinizi geliştirmek için UID desteğini kontrol etmeyi, mesajları eklemeyi ve daha fazlasını kapsar."
-"title": "Aspose.Email ile .NET IMAP Mesajlaşma&#58; Verimli E-posta Yönetimi için Eksiksiz Bir CRUD İşlemleri Kılavuzu"
+"title": "Aspose.Email ile .NET IMAP Mesajlaşma: Verimli E-posta Yönetimi için Eksiksiz Bir CRUD İşlemleri Kılavuzu"
 "url": "/tr/net/imap-client-operations/net-imap-messaging-aspose-email-crud-guide/"
 "weight": 1
 ---

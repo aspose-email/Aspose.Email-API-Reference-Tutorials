@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak dodawać niestandardowe nagłówki wiadomości e-mail i konfigurować klienta SMTP przy użyciu Aspose.Email dla platformy .NET, korzystając z tego kompleksowego przewodnika."
-"title": "Master Aspose.Email .NET&#58; Dodaj niestandardowe nagłówki i skonfiguruj klienta SMTP"
+"title": "Master Aspose.Email .NET: Dodaj niestandardowe nagłówki i skonfiguruj klienta SMTP"
 "url": "/pl/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

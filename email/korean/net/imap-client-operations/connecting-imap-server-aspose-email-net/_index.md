@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET에서 강력한 Aspose.Email 라이브러리를 사용하여 IMAP 서버에 연결하는 방법을 알아보세요. 이 종합 가이드에서는 환경 설정, 연결 처리 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 IMAP 서버에 연결하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 IMAP 서버에 연결하는 방법: 완벽한 가이드"
 "url": "/ko/net/imap-client-operations/connecting-imap-server-aspose-email-net/"
 "weight": 1
 ---

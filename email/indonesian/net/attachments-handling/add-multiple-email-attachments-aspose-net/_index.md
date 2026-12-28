@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menambahkan beberapa lampiran ke email secara efisien dengan Aspose.Email untuk .NET. Panduan ini menawarkan petunjuk langkah demi langkah dan praktik terbaik."
-"title": "Cara Menambahkan Beberapa Lampiran Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Beberapa Lampiran Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---

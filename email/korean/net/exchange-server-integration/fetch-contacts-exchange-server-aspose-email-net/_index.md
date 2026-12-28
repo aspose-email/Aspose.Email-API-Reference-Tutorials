@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "강력한 Aspose.Email for .NET API를 사용하여 Exchange 서버에서 연락처를 효율적으로 가져오는 방법을 알아보세요. 원활한 통합 및 관리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 연락처를 가져오는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 연락처를 가져오는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---

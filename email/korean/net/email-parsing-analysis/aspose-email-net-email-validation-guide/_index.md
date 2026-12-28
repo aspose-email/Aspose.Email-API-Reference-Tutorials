@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일 유효성 검사를 구현하고 애플리케이션에서 정확하고 신뢰할 수 있는 이메일 주소를 보장하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일 주소를 검증하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 주소를 검증하는 방법: 종합 가이드"
 "url": "/ko/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---

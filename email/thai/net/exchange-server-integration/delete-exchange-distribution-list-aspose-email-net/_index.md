@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการลบรายชื่อการแจกจ่าย Exchange โดยใช้ Aspose.Email สำหรับ .NET โดยไม่ต้องแสดงรายชื่อสมาชิก ช่วยให้มั่นใจถึงความเป็นส่วนตัวและมีประสิทธิภาพ"
-"title": "ลบรายชื่อการแจกจ่าย Exchange โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ลบรายชื่อการแจกจ่าย Exchange โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

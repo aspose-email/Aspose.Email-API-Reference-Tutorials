@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET Guide&#58; Implementing Mail Merge with Signature for Personalized Emails"
+title: "Aspose.Email .NET Guide: Implementing Mail Merge with Signature for Personalized Emails"
 description: "Learn how to use Aspose.Email for .NET to automate mail merge operations, personalize emails with signatures, and send them via SMTP. Enhance your email automation processes today!"
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u contactbeheer op Microsoft Exchange Server kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt strategieën voor verwijderen, ophalen en optimaliseren voor efficiënte EWS-integratie."
-"title": "Automatiseer Exchange-contactbeheer met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer Exchange-contactbeheer met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/automate-exchange-contacts-management-aspose-email-dotnet/"
 "weight": 1
 ---

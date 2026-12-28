@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la comunicación por correo electrónico con Aspose.Email para .NET. Esta guía explica cómo configurar las notificaciones de entrega y cómo proteger las operaciones del cliente SMTP."
-"title": "Domine la automatización del correo electrónico con Aspose.Email para .NET&#58; Envío de correos electrónicos con notificaciones de entrega"
+"title": "Domine la automatización del correo electrónico con Aspose.Email para .NET: Envío de correos electrónicos con notificaciones de entrega"
 "url": "/es/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---

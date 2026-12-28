@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailbeheertaken zoals verbinden, mappen aanmaken en berichten verplaatsen kunt automatiseren met Aspose.Email met C#. Perfect voor ontwikkelaars die hun e-mailprocessen willen stroomlijnen."
-"title": "Leer IMAP-bewerkingen in C# met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Leer IMAP-bewerkingen in C# met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/master-imap-operations-csharp-aspose-email-net/"
 "weight": 1
 ---

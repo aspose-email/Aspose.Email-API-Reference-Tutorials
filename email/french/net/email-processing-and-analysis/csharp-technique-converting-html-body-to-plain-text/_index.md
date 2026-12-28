@@ -1,8 +1,8 @@
 ---
 "description": "Apprenez à convertir facilement du contenu HTML en texte brut avec Aspose.Email pour .NET. Guide détaillé et code. Découvrez-le dès maintenant !"
-"linktitle": "Technique C# &#58; Conversion du corps HTML en texte brut"
+"linktitle": "Technique C#: Conversion du corps HTML en texte brut"
 "second_title": "API de traitement des e-mails Aspose.Email .NET"
-"title": "Technique C# &#58; Conversion du corps HTML en texte brut"
+"title": "Technique C#: Conversion du corps HTML en texte brut"
 "url": "/fr/net/email-processing-and-analysis/csharp-technique-converting-html-body-to-plain-text/"
 "weight": 19
 ---

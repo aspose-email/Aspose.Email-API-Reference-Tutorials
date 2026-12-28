@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Exchange सर्वर से कनेक्ट करने, वार्तालापों को प्रबंधित करने, ईमेल कार्यों को स्वचालित करने और उत्पादकता बढ़ाने के लिए .NET के लिए Aspose.Email का उपयोग करना सीखें।"
-"title": "मास्टर Aspose.Email .NET&#58; एक्सचेंज सर्वर वार्तालापों को कुशलतापूर्वक कनेक्ट और प्रबंधित करें"
+"title": "मास्टर Aspose.Email .NET: एक्सचेंज सर्वर वार्तालापों को कुशलतापूर्वक कनेक्ट और प्रबंधित करें"
 "url": "/hi/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---

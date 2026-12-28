@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować wysyłanie wiadomości e-mail i zarządzać skrzynkami odbiorczymi programu Exchange przy użyciu Aspose.Email dla platformy .NET. Usprawnij swoje przepływy pracy dzięki temu kompleksowemu przewodnikowi."
-"title": "Opanuj automatyzację poczty e-mail z Aspose.Email dla .NET&#58; Podręcznik operacji klienta SMTP"
+"title": "Opanuj automatyzację poczty e-mail z Aspose.Email dla .NET: Podręcznik operacji klienta SMTP"
 "url": "/pl/net/smtp-client-operations/master-email-automation-aspose-net/"
 "weight": 1
 ---

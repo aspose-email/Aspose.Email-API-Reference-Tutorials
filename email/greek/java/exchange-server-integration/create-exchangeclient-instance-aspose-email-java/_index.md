@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε και να ρυθμίζετε μια παρουσία ExchangeClient με το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τις τεχνικές ενσωμάτωσης και συμβουλές βελτιστοποίησης απόδοσης."
-"title": "Πώς να δημιουργήσετε μια παρουσία ExchangeClient χρησιμοποιώντας το Aspose.Email για Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να δημιουργήσετε μια παρουσία ExchangeClient χρησιμοποιώντας το Aspose.Email για Java: Οδηγός βήμα προς βήμα"
 "url": "/el/java/exchange-server-integration/create-exchangeclient-instance-aspose-email-java/"
 "weight": 1
 ---

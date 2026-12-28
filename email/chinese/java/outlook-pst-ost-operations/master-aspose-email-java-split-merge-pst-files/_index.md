@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for Java 有效地拆分大型 Outlook PST 文件并合并多个文件，从而增强您的电子邮件管理流程。"
-"title": "掌握 Aspose.Email Java&#58; 拆分和合并 Outlook 管理中的 PST 文件"
+"title": "掌握 Aspose.Email Java: 拆分和合并 Outlook 管理中的 PST 文件"
 "url": "/zh/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 EML 파일을 MailMessage 객체에 효율적으로 로드하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 MailMessage에 EML 로드하기&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MailMessage에 EML 로드하기: 단계별 가이드"
 "url": "/ko/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---

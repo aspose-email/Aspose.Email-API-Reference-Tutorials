@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "강력한 Aspose.Email for .NET 라이브러리를 사용하여 IMAP 이메일 관리를 완벽하게 익히는 방법을 알아보세요. 이 가이드에서는 IMAP 서버 연결, 받은 편지함 및 보낸 편지함 등의 사서함 정보 검색, 그리고 일반적인 문제 해결 방법을 다룹니다."
-"title": "Aspose.Email .NET을 사용한 IMAP 이메일 관리 마스터하기&#58; 사서함 정보 연결 및 검색"
+"title": "Aspose.Email .NET을 사용한 IMAP 이메일 관리 마스터하기: 사서함 정보 연결 및 검색"
 "url": "/ko/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---

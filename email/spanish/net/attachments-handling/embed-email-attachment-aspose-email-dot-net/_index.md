@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar correos electrónicos como archivos adjuntos sin problemas con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Incrustar correo electrónico como archivo adjunto con Aspose.Email para .NET&#58; una guía completa"
+"title": "Incrustar correo electrónico como archivo adjunto con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memuat dan mengelola kontak VCF secara efisien dengan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, pengodean, integrasi, dan pengoptimalan kinerja."
-"title": "Memuat Kontak VCF Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah untuk Integrasi Layanan Google"
+"title": "Memuat Kontak VCF Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah untuk Integrasi Layanan Google"
 "url": "/id/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à charger des fichiers EML et à les enregistrer au format MSG avec Aspose.Email pour .NET tout en préservant les horodatages d'origine. Améliorez vos compétences en gestion des e-mails dès aujourd'hui."
-"title": "Maîtrisez la gestion des e-mails &#58; chargez et enregistrez vos e-mails avec Aspose.Email .NET"
+"title": "Maîtrisez la gestion des e-mails: chargez et enregistrez vos e-mails avec Aspose.Email .NET"
 "url": "/fr/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---

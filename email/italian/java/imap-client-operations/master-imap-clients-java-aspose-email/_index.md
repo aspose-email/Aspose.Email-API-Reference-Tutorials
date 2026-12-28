@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come configurare e utilizzare i client IMAP in Java con Aspose.Email. Scopri una guida dettagliata per configurare e gestire i protocolli di posta elettronica in modo efficiente."
-"title": "Padroneggiare i client IMAP in Java&#58; una guida completa all'uso di Aspose.Email"
+"title": "Padroneggiare i client IMAP in Java: una guida completa all'uso di Aspose.Email"
 "url": "/it/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---

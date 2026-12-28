@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý liên hệ trên Microsoft Exchange Server bằng Aspose.Email cho .NET. Hướng dẫn này đề cập đến các chiến lược xóa, truy xuất và tối ưu hóa để tích hợp EWS hiệu quả."
-"title": "Tự động hóa quản lý danh bạ trao đổi với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa quản lý danh bạ trao đổi với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/automate-exchange-contacts-management-aspose-email-dotnet/"
 "weight": 1
 ---

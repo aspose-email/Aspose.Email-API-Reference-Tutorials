@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách hợp nhất các thư mục PST với Aspose.Email cho .NET. Hướng dẫn này cung cấp phương pháp từng bước, từ thiết lập đến thực hiện, nâng cao khả năng quản lý Outlook PST & OST."
-"title": "Cách hợp nhất các thư mục PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách hợp nhất các thư mục PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---

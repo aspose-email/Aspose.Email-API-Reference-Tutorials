@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectar y anexar correos electrónicos sin problemas con Aspose.Email para .NET. Esta guía explica la conexión a servidores IMAP, la creación de correos electrónicos y aplicaciones prácticas."
-"title": "Cómo conectar y anexar correos electrónicos con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo conectar y anexar correos electrónicos con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---

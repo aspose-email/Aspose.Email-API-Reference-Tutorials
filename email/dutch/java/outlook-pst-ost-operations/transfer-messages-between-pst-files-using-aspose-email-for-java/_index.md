@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u naadloos berichten kunt overbrengen tussen Outlook PST-bestanden met Aspose.Email voor Java. Deze handleiding biedt stapsgewijze instructies, aanbevolen procedures en tips voor probleemoplossing."
-"title": "Berichten overbrengen tussen PST-bestanden met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Berichten overbrengen tussen PST-bestanden met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/"
 "weight": 1
 ---

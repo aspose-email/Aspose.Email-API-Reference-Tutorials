@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come caricare, elaborare e salvare in modo efficiente i file EML utilizzando Aspose.Email per .NET. Questa guida copre tutto, dalla configurazione alle operazioni di posta elettronica avanzate."
-"title": "Come caricare e salvare file EML con Aspose.Email per .NET&#58; una guida completa"
+"title": "Come caricare e salvare file EML con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-message-operations/mastering-aspose-email-loading-saving-eml-files/"
 "weight": 1
 ---

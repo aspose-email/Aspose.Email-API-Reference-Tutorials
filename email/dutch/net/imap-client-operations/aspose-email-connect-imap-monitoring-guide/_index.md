@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken met een IMAP-server en deze kunt bewaken met Aspose.Email voor .NET. Deze handleiding behandelt het verbinden, realtime bewaken, e-mails verzenden met SMTP en meer."
-"title": "Aspose.Email voor .NET&#58; Connect & Monitor IMAP Server - Uitgebreide handleiding"
+"title": "Aspose.Email voor .NET: Connect & Monitor IMAP Server - Uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

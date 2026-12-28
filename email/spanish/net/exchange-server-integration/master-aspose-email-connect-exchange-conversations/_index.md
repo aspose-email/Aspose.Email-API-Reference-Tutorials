@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a utilizar Aspose.Email para .NET para conectarse a un servidor Exchange, administrar conversaciones, automatizar tareas de correo electrónico y mejorar la productividad."
-"title": "Domine Aspose.Email .NET&#58; conecte y administre conversaciones de Exchange Server de manera eficiente"
+"title": "Domine Aspose.Email .NET: conecte y administre conversaciones de Exchange Server de manera eficiente"
 "url": "/es/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---

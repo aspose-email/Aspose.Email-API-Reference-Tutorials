@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y administrar archivos PST de Outlook con Aspose.Email para Java. Esta guía abarca la configuración, la creación de archivos PST, la adición de carpetas y la inserción de documentos."
-"title": "Cómo crear y administrar archivos PST con Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo crear y administrar archivos PST con Aspose.Email para Java: una guía completa"
 "url": "/es/java/outlook-pst-ost-operations/aspose-email-java-pst-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengkategorikan lampiran email secara efisien sebagai inline atau regular menggunakan Aspose.Email .NET. Tingkatkan keterampilan manajemen email Anda dengan panduan terperinci ini."
-"title": "Kategorikan Lampiran Email dengan Aspose.Email .NET&#58; Identifikasi Lampiran Inline dan Reguler"
+"title": "Kategorikan Lampiran Email dengan Aspose.Email .NET: Identifikasi Lampiran Inline dan Reguler"
 "url": "/id/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

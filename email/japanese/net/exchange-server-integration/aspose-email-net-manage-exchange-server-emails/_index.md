@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET で Exchange Server 上のメール管理をマスターしましょう。メールを効率的に作成、検証、取得する方法を学びます。"
-"title": "Aspose.Email .NET&#58; Exchange Server 上での効率的な電子メール管理"
+"title": "Aspose.Email .NET: Exchange Server 上での効率的な電子メール管理"
 "url": "/ja/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come implementare modelli di ricorrenza giornaliera utilizzando Aspose.Email per .NET. Questa guida illustra la creazione di eventi ricorrenti, la gestione delle eccezioni e l'archiviazione degli eventi nei file PST."
-"title": "Implementare modelli di ricorrenza giornaliera con Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Implementare modelli di ricorrenza giornaliera con Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---

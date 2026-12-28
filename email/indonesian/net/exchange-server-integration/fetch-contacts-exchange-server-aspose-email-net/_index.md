@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil kontak dari server Exchange secara efisien menggunakan Aspose.Email for .NET API yang canggih. Ikuti panduan langkah demi langkah kami untuk integrasi dan pengelolaan yang lancar."
-"title": "Cara Mengambil Kontak dari Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengambil Kontak dari Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Email Management in Java&#58; Create PST Files & Distribution Lists with Aspose.Email"
+title: "Email Management in Java: Create PST Files & Distribution Lists with Aspose.Email"
 description: "Learn how to manage emails programmatically in Java using Aspose.Email. This guide covers creating PST files, adding contacts, and managing distribution lists."
 date: "2025-05-29"
 weight: 1

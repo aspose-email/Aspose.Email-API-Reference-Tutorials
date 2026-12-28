@@ -1,5 +1,5 @@
 ---
-title: "Master Exchange Server Management with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Master Exchange Server Management with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to connect and manage Microsoft Exchange Server using Aspose.Email for Java. Streamline your email workflows with this step-by-step tutorial."
 date: "2025-05-29"
 weight: 1

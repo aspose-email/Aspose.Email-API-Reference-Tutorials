@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menyiapkan dan membuat instans EWSClient dengan Aspose.Email untuk Java, yang memungkinkan integrasi server Exchange yang lancar dan otomatisasi email yang ditingkatkan."
-"title": "Cara Membuat Instansi EWSClient Menggunakan Aspose.Email untuk Panduan Integrasi Java&#58; Exchange Server"
+"title": "Cara Membuat Instansi EWSClient Menggunakan Aspose.Email untuk Panduan Integrasi Java: Exchange Server"
 "url": "/id/java/exchange-server-integration/ewsclient-instance-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET के लिए Aspose.Email के साथ C# में ईमेल बनाना और भेजना सीखें, जिसमें SMTP क्लाइंट संचालन और डिलीवरी नोटिफिकेशन को संभालना शामिल है।"
-"title": ".NET के लिए Aspose.Email का उपयोग करके ईमेल कैसे बनाएं और भेजें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": ".NET के लिए Aspose.Email का उपयोग करके ईमेल कैसे बनाएं और भेजें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/smtp-client-operations/create-send-emails-aspose-email-net/"
 "weight": 1
 ---

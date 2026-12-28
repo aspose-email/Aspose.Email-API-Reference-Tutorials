@@ -1,5 +1,5 @@
 ---
-title: "How to Connect and Search POP3 Emails Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Connect and Search POP3 Emails Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manage POP3 emails with Aspose.Email for .NET. This guide covers connecting to a server, applying case-sensitive search filters, and optimizing your email management workflow."
 date: "2025-05-30"
 weight: 1

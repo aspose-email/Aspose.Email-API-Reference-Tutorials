@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menangani file EML secara efisien di .NET dengan Aspose.Email. Panduan ini mencakup pemuatan, penyimpanan, dan pelacakan kemajuan untuk manajemen data email yang lancar."
-"title": "Menguasai Penanganan File EML di .NET Menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Menguasai Penanganan File EML di .NET Menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/email-message-operations/master-eml-handling-net-aspose-email-guide/"
 "weight": 1
 ---

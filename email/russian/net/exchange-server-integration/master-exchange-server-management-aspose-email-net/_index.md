@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как освоить управление серверами Exchange с помощью Aspose.Email для .NET. Это руководство охватывает подключение через EWS, перечисление подпапок и оптимизацию рабочих процессов электронной почты."
-"title": "Управление главным сервером Exchange с помощью Aspose.Email .NET&#58; Полное руководство по интеграции EWS и работе с папками"
+"title": "Управление главным сервером Exchange с помощью Aspose.Email .NET: Полное руководство по интеграции EWS и работе с папками"
 "url": "/ru/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

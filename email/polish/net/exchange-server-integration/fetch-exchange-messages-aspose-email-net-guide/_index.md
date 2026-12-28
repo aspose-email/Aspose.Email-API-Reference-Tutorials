@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie pobierać wiadomości e-mail z serwera Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, połączenie i pobieranie wiadomości."
-"title": "Jak pobierać wiadomości Exchange za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak pobierać wiadomości Exchange za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

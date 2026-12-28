@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy danh bạ hiệu quả từ máy chủ Exchange bằng cách sử dụng Aspose.Email mạnh mẽ cho API .NET. Làm theo hướng dẫn từng bước của chúng tôi để tích hợp và quản lý liền mạch."
-"title": "Cách lấy danh bạ từ Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách lấy danh bạ từ Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---

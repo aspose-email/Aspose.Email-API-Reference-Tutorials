@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar recordatorios en tareas MAPI con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo dominar los recordatorios de tareas MAPI con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo dominar los recordatorios de tareas MAPI con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách phân chia các tệp Outlook PST lớn và hợp nhất nhiều tệp một cách hiệu quả bằng Aspose.Email for Java, giúp nâng cao quy trình quản lý email của bạn."
-"title": "Làm chủ Aspose.Email Java&#58; Tách và Hợp nhất các Tệp PST để Quản lý Outlook"
+"title": "Làm chủ Aspose.Email Java: Tách và Hợp nhất các Tệp PST để Quản lý Outlook"
 "url": "/vi/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---

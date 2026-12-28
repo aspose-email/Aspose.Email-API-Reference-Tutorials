@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 POP3 서버에 연결하고 효율적으로 이메일을 필터링하여 이메일 관리를 자동화하는 방법을 알아보세요."
-"title": "이메일 관리 마스터하기&#58; Aspose.Email for .NET을 사용하여 이메일 연결 및 필터링"
+"title": "이메일 관리 마스터하기: Aspose.Email for .NET을 사용하여 이메일 연결 및 필터링"
 "url": "/ko/net/email-message-operations/aspose-email-net-pop3-filtering-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके ईमेल ऑटोमेशन में महारत हासिल करना सीखें। यह व्यापक गाइड ईमेल सेट अप करने, ईमेल बनाने, SMTP सेटिंग्स कॉन्फ़िगर करने और कुशलतापूर्वक ईमेल भेजने को कवर करती है।"
-"title": "Aspose.Email for Java के साथ ईमेल स्वचालन में महारत हासिल करें&#58; एक व्यापक SMTP क्लाइंट गाइड"
+"title": "Aspose.Email for Java के साथ ईमेल स्वचालन में महारत हासिल करें: एक व्यापक SMTP क्लाइंट गाइड"
 "url": "/hi/java/smtp-client-operations/aspose-email-java-tutorial/"
 "weight": 1
 ---

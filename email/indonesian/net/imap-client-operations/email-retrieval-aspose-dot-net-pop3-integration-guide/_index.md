@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung ke server POP3 menggunakan Aspose.Email untuk .NET. Panduan ini membahas pembuatan kueri email yang rumit dan aplikasi praktis."
-"title": "Master Email Retrieval dengan Aspose.Email untuk .NET&#58; Panduan Lengkap untuk Integrasi POP3"
+"title": "Master Email Retrieval dengan Aspose.Email untuk .NET: Panduan Lengkap untuk Integrasi POP3"
 "url": "/id/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---

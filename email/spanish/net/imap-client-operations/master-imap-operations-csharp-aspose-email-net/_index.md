@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar tareas de gestión de correo electrónico, como conectar, crear carpetas y mover mensajes, usando Aspose.Email con C#. Ideal para desarrolladores que buscan optimizar sus operaciones de correo electrónico."
-"title": "Domine las operaciones IMAP en C# con Aspose.Email para .NET&#58; una guía completa"
+"title": "Domine las operaciones IMAP en C# con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/imap-client-operations/master-imap-operations-csharp-aspose-email-net/"
 "weight": 1
 ---

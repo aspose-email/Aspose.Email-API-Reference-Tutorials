@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Ontdek hoe u de prestaties van uw Java-applicatie voor het ophalen van e-mailberichten kunt verbeteren met Aspose.Email voor Java, door de modi voor meerdere verbindingen en één verbinding met elkaar te vergelijken."
-"title": "Optimaliseer POP3-prestaties in Java met Aspose.Email&#58; handleiding voor meerdere verbindingen versus één verbinding"
+"title": "Optimaliseer POP3-prestaties in Java met Aspose.Email: handleiding voor meerdere verbindingen versus één verbinding"
 "url": "/nl/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

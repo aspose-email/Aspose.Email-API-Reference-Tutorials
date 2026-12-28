@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να ρυθμίζετε τις παραμέτρους των προγραμμάτων-πελατών SMTP με το Aspose.Email για Java και να προωθείτε αποτελεσματικά τα email. Ιδανικό για προγραμματιστές σε εταιρικές εφαρμογές."
-"title": "Προώθηση email SMTP χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Προώθηση email SMTP χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/smtp-client-operations/smtp-email-forwarding-aspose-email-java/"
 "weight": 1
 ---

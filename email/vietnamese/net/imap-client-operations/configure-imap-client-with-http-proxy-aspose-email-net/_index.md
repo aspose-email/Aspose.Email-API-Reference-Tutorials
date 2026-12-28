@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình máy khách IMAP với proxy HTTP bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Cách cấu hình máy khách IMAP với Proxy HTTP bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách cấu hình máy khách IMAP với Proxy HTTP bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---

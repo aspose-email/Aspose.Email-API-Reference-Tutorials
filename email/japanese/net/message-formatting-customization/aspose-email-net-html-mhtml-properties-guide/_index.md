@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email で .NET アプリケーションを強化しましょう。HTML 本文の設定、メールを MHTML に変換、メールのプロパティを簡単に管理する方法を学びましょう。"
-"title": "Aspose.Email for .NET&#58; HTML、MHTML、メールのプロパティ操作をマスター"
+"title": "Aspose.Email for .NET: HTML、MHTML、メールのプロパティ操作をマスター"
 "url": "/ja/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

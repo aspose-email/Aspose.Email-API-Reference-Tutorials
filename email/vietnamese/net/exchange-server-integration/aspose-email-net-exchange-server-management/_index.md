@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý danh sách phân phối máy chủ Exchange bằng Aspose.Email .NET. Hướng dẫn này bao gồm thiết lập kết nối, quản lý danh sách và kỹ thuật tự động hóa."
-"title": "Quản lý máy chủ Exchange chính với Aspose.Email .NET&#58; Hướng dẫn đầy đủ để xử lý danh sách phân phối"
+"title": "Quản lý máy chủ Exchange chính với Aspose.Email .NET: Hướng dẫn đầy đủ để xử lý danh sách phân phối"
 "url": "/vi/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak eşzamansız IMAP e-posta listelemeyi nasıl uygulayacağınızı öğrenin. Uygulamanızın performansını artırın ve kullanıcı deneyimini geliştirin."
-"title": "Aspose.Email ile .NET'te Async IMAP E-posta Listeleme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email ile .NET'te Async IMAP E-posta Listeleme: Adım Adım Kılavuz"
 "url": "/tr/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---

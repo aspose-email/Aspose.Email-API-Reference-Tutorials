@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk mengotomatiskan operasi gabungan surat, mempersonalisasi email dengan tanda tangan, dan mengirimkannya melalui SMTP. Tingkatkan proses otomatisasi email Anda hari ini!"
-"title": "Panduan Aspose.Email .NET&#58; Menerapkan Mail Merge dengan Tanda Tangan untuk Email yang Dipersonalisasi"
+"title": "Panduan Aspose.Email .NET: Menerapkan Mail Merge dengan Tanda Tangan untuk Email yang Dipersonalisasi"
 "url": "/id/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

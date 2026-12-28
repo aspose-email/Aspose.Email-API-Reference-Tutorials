@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일과 첨부 파일에서 명명된 MAPI 속성을 효율적으로 추출하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 코드 예제 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email을 사용하여 Java에서 명명된 MAPI 속성 읽기&#58; 포괄적인 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 명명된 MAPI 속성 읽기: 포괄적인 가이드"
 "url": "/ko/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

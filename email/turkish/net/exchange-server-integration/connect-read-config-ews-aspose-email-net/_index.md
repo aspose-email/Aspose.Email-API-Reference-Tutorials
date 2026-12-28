@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Microsoft'un Exchange Web Hizmetlerine nasıl bağlanacağınızı öğrenin. Bu kılavuz, bir EWS istemcisi kurmayı, kullanıcı yapılandırmalarını okumayı ve performansı optimize etmeyi kapsar."
-"title": "Aspose.Email for .NET&#58; Kullanarak EWS'den Yapılandırmalara Nasıl Bağlanılır ve Okunur? Exchange Server Entegrasyon Kılavuzu"
+"title": "Aspose.Email for .NET: Kullanarak EWS'den Yapılandırmalara Nasıl Bağlanılır ve Okunur? Exchange Server Entegrasyon Kılavuzu"
 "url": "/tr/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---

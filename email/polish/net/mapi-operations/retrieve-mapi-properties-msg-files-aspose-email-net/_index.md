@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie wyodrębniać właściwości MAPI, takie jak wiersze tematu, z plików MSG przy użyciu Aspose.Email dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zapewnić bezproblemową integrację i zarządzanie."
-"title": "Wyodrębnij właściwości MAPI z plików MSG za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Wyodrębnij właściwości MAPI z plików MSG za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

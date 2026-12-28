@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak se připojovat, upravovat záhlaví a vypisovat zprávy ve schránce Exchange pomocí Aspose.Email pro Javu. Vylepšete si možnosti správy e-mailů s tímto komplexním průvodcem."
-"title": "Zvládnutí Aspose.Email pro Javu&#58; Připojení a přizpůsobení požadavků EWS"
+"title": "Zvládnutí Aspose.Email pro Javu: Připojení a přizpůsobení požadavků EWS"
 "url": "/cs/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

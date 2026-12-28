@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการรายชื่อการแจกจ่าย Exchange อย่างมีประสิทธิภาพด้วย Aspose.Email สำหรับ .NET เชื่อมต่อ สร้าง และอัปเดตรายชื่อได้อย่างง่ายดายในโครงการ .NET ของคุณ"
-"title": "วิธีจัดการรายชื่อการแจกจ่าย Exchange โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีจัดการรายชื่อการแจกจ่าย Exchange โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email ile Java'da OLM dosyalarını okuma ve yönetme konusunda uzmanlaşın. Bu kılavuz, OLM dosyalarından veri yükleme, işleme ve çıkarma konusunda adım adım bir eğitim sağlar."
-"title": "Java Eğitimi&#58; Etkili E-posta Yönetimi için Aspose.Email Kullanarak OLM Dosyalarını Okuyun"
+"title": "Java Eğitimi: Etkili E-posta Yönetimi için Aspose.Email Kullanarak OLM Dosyalarını Okuyun"
 "url": "/tr/java/outlook-pst-ost-operations/java-read-olm-files-aspose-email-guide/"
 "weight": 1
 ---

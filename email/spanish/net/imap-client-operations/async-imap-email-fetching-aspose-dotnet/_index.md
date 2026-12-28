@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda cómo obtener correos electrónicos de forma eficiente y asincrónica usando Aspose.Email para .NET, incluida la utilización del grupo de subprocesos y las mejores prácticas."
-"title": "Obtención de correo electrónico IMAP asíncrono con Aspose.Email .NET&#58; una guía completa"
+"title": "Obtención de correo electrónico IMAP asíncrono con Aspose.Email .NET: una guía completa"
 "url": "/es/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---

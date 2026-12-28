@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp và quản lý danh bạ Gmail một cách liền mạch trong các ứng dụng .NET của bạn bằng thư viện Aspose.Email mạnh mẽ."
-"title": "Truy cập danh bạ Gmail bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy cập danh bạ Gmail bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/google-services-integration/access-gmail-contacts-aspose-email-dotnet/"
 "weight": 1
 ---

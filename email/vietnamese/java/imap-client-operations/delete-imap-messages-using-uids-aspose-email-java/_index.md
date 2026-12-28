@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý và xóa tin nhắn IMAP hiệu quả bằng UID với Aspose.Email for Java. Nắm vững thiết lập, phương pháp chính và mẹo về hiệu suất."
-"title": "Xóa tin nhắn IMAP hiệu quả bằng UID với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xóa tin nhắn IMAP hiệu quả bằng UID với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a extraer archivos adjuntos de Outlook PST de forma eficiente con Aspose.Email para .NET. Esta guía ofrece una guía completa con ejemplos de código y prácticas recomendadas."
-"title": "Cómo extraer archivos adjuntos de archivos PST de Outlook con Aspose.Email .NET&#58; guía paso a paso"
+"title": "Cómo extraer archivos adjuntos de archivos PST de Outlook con Aspose.Email .NET: guía paso a paso"
 "url": "/es/net/outlook-pst-ost-operations/extract-pst-attachments-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Client Operations in .NET with Aspose.Email&#58; Connect, Delete, and Rename Folders"
+title: "Master IMAP Client Operations in .NET with Aspose.Email: Connect, Delete, and Rename Folders"
 description: "Learn how to efficiently manage email operations using Aspose.Email for .NET. This guide covers connecting, deleting, and renaming IMAP folders securely."
 date: "2025-05-30"
 weight: 1

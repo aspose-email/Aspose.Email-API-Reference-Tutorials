@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola kontak Outlook PST secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pemuatan, ekstraksi, dan penyimpanan data kontak dalam format vCard."
-"title": "Cara Memuat dan Menyimpan Kontak PST Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memuat dan Menyimpan Kontak PST Outlook Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---

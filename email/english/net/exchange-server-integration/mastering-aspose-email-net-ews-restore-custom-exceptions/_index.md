@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email .NET&#58; Implement EWS Restore with Custom Exceptions"
+title: "Master Aspose.Email .NET: Implement EWS Restore with Custom Exceptions"
 description: "Learn how to efficiently manage email restoration using Aspose.Email for .NET, featuring custom exception handling and Exchange Web Services integration."
 date: "2025-05-29"
 weight: 1

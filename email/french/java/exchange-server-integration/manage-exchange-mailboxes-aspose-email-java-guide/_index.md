@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à automatiser et gérer vos boîtes aux lettres Microsoft Exchange Server avec Aspose.Email pour Java. Optimisez le traitement des e-mails, récupérez les informations de vos boîtes aux lettres, répertoriez les messages et supprimez-les facilement."
-"title": "Gérez efficacement vos boîtes aux lettres Exchange avec Aspose.Email pour Java &#58; un guide complet"
+"title": "Gérez efficacement vos boîtes aux lettres Exchange avec Aspose.Email pour Java: un guide complet"
 "url": "/fr/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---

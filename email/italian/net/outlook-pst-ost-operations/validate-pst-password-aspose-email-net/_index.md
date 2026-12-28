@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come controllare e convalidare le password sui file PST protetti da password utilizzando Aspose.Email per .NET, garantendo una gestione sicura della posta elettronica."
-"title": "Come convalidare le password PST utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come convalidare le password PST utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---

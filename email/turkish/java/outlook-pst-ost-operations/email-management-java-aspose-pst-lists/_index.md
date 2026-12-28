@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email kullanarak Java'da e-postaları programatik olarak nasıl yöneteceğinizi öğrenin. Bu kılavuz PST dosyaları oluşturmayı, kişileri eklemeyi ve dağıtım listelerini yönetmeyi kapsar."
-"title": "Java'da E-posta Yönetimi&#58; Aspose.Email ile PST Dosyaları ve Dağıtım Listeleri Oluşturun"
+"title": "Java'da E-posta Yönetimi: Aspose.Email ile PST Dosyaları ve Dağıtım Listeleri Oluşturun"
 "url": "/tr/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---

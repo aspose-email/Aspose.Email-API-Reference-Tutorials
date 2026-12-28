@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να ενσωματώσετε τις εφαρμογές Java με τον Exchange Server της Microsoft χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη σύνδεση, τον έλεγχο ταυτότητας και τη βελτιστοποίηση της απόδοσης."
-"title": "Σύνδεση με Exchange Server χρησιμοποιώντας Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Σύνδεση με Exchange Server χρησιμοποιώντας Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/connect-exchange-server-aspose-email-java/"
 "weight": 1
 ---

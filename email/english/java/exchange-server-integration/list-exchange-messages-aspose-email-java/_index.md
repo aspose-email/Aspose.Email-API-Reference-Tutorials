@@ -1,5 +1,5 @@
 ---
-title: "How to List Exchange Messages using Aspose.Email for Java&#58; A Complete Guide"
+title: "How to List Exchange Messages using Aspose.Email for Java: A Complete Guide"
 description: "Learn how to efficiently list emails from an Exchange server using Aspose.Email for Java. This guide covers setup, listing messages in various folders, and practical applications."
 date: "2025-05-29"
 weight: 1

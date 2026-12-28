@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET'in ExchangeClient'ını kullanarak e-postaları etkili bir şekilde yönetmeyi öğrenin. E-postaları tarihe, gönderene ve daha fazlasına göre filtreleyin."
-"title": "Aspose.Email .NET ile E-posta Yönetiminde Ustalaşın&#58; Verimli SMTP İstemci İşlemleri Kılavuzu"
+"title": "Aspose.Email .NET ile E-posta Yönetiminde Ustalaşın: Verimli SMTP İstemci İşlemleri Kılavuzu"
 "url": "/tr/net/smtp-client-operations/master-email-management-aspose-email-net/"
 "weight": 1
 ---

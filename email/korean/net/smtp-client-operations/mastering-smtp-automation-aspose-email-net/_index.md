@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "효율적인 큐 관리 및 이벤트 처리를 통해 Aspose.Email .NET을 사용하여 이메일 전송을 자동화하는 방법을 알아보세요. 지금 바로 SMTP 클라이언트 작업을 마스터하세요."
-"title": "SMTP 자동화 마스터링&#58; 효율적인 이메일 대기열 관리를 위한 Aspose.Email .NET"
+"title": "SMTP 자동화 마스터링: 효율적인 이메일 대기열 관리를 위한 Aspose.Email .NET"
 "url": "/ko/net/smtp-client-operations/mastering-smtp-automation-aspose-email-net/"
 "weight": 1
 ---

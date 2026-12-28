@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "تعرف على كيفية إدارة استعادة البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET، مع ميزة معالجة الاستثناءات المخصصة وتكامل خدمات Exchange Web Services."
-"title": "Master Aspose.Email .NET&#58; تنفيذ استعادة EWS مع استثناءات مخصصة"
+"title": "Master Aspose.Email .NET: تنفيذ استعادة EWS مع استثناءات مخصصة"
 "url": "/ar/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

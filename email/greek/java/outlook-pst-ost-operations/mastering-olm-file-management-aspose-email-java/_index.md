@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαχειρίζεστε εύκολα τα αρχεία αποθήκευσης εκτός σύνδεσης (OLM) του Outlook χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει τη φόρτωση, την ανάκτηση ιεραρχιών φακέλων και τις βέλτιστες πρακτικές."
-"title": "Εξοικείωση με τη διαχείριση αρχείων OLM με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Εξοικείωση με τη διαχείριση αρχείων OLM με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---

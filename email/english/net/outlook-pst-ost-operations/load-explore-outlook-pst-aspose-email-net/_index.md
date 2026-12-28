@@ -1,5 +1,5 @@
 ---
-title: "Master Outlook PST Files&#58; Load and Explore Using Aspose.Email for .NET"
+title: "Master Outlook PST Files: Load and Explore Using Aspose.Email for .NET"
 description: "Learn how to manage Outlook PST files with ease using Aspose.Email for .NET. This guide covers installation, loading, format retrieval, and folder exploration."
 date: "2025-05-30"
 weight: 1

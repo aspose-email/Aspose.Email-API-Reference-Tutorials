@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно читать и управлять сообщениями NSF с помощью Aspose.Email для .NET. Это руководство предлагает пошаговые инструкции, практические приложения и советы по устранению неполадок."
-"title": "Мастер чтения сообщений NSF с Aspose.Email для .NET&#58; Полное руководство"
+"title": "Мастер чтения сообщений NSF с Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/email-parsing-analysis/read-nsf-messages-aspose-email-dotnet/"
 "weight": 1
 ---

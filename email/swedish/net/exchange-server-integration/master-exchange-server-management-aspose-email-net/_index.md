@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du hanterar Exchange-servrar med Aspose.Email för .NET. Den här guiden beskriver hur du ansluter via EWS, listar undermappar och optimerar dina e-postarbetsflöden."
-"title": "Master Exchange Server Management med Aspose.Email .NET&#50; En omfattande guide till EWS-integration och mapphantering"
+"title": "Master Exchange Server Management med Aspose.Email .NET: En omfattande guide till EWS-integration och mapphantering"
 "url": "/sv/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

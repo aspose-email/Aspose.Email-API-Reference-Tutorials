@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding kunt maken met Microsoft Exchange Server en deze kunt beheren met Aspose.Email voor Java. Stroomlijn uw e-mailworkflows met deze stapsgewijze tutorial."
-"title": "Beheer Exchange Server Management met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer Exchange Server Management met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/manage-exchange-server-aspose-email-java/"
 "weight": 1
 ---

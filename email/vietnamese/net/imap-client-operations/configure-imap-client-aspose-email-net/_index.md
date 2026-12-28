@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình và tối ưu hóa máy khách IMAP của bạn bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và các kỹ thuật liệt kê email hiệu quả."
-"title": "Cách cấu hình máy khách IMAP với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách cấu hình máy khách IMAP với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/configure-imap-client-aspose-email-net/"
 "weight": 1
 ---

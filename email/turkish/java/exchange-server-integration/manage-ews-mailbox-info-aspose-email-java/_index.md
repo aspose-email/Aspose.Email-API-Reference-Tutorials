@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Exchange Web Servislerinden posta kutusu bilgilerini nasıl bağlayıp alacağınızı öğrenin. Posta kutusu boyutu alma ve URI yönetiminin otomasyonunda ustalaşın."
-"title": "Aspose.Email for Java Kullanarak EWS Posta Kutusu Bilgilerini Yönetin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for Java Kullanarak EWS Posta Kutusu Bilgilerini Yönetin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---

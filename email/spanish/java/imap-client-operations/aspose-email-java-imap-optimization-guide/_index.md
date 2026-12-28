@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar y optimizar las comunicaciones del servidor IMAP con Aspose.Email para Java. Mejore las operaciones de correo electrónico con modos de conexión única y múltiple."
-"title": "Optimizar las conexiones IMAP con Aspose.Email Java&#58; una guía completa"
+"title": "Optimizar las conexiones IMAP con Aspose.Email Java: una guía completa"
 "url": "/es/java/imap-client-operations/aspose-email-java-imap-optimization-guide/"
 "weight": 1
 ---

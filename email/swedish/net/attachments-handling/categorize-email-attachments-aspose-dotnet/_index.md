@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt kategoriserar e-postbilagor som inbäddade eller vanliga med hjälp av Aspose.Email .NET. Förbättra dina kunskaper inom e-posthantering med den här detaljerade guiden."
-"title": "Kategorisera e-postbilagor med Aspose.Email .NET&#5; Identifiera inbäddade och vanliga bilagor"
+"title": "Kategorisera e-postbilagor med Aspose.Email .NET: Identifiera inbäddade och vanliga bilagor"
 "url": "/sv/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

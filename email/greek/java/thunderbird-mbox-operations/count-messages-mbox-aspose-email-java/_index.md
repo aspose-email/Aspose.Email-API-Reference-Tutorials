@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να μετράτε αποτελεσματικά τα μηνύματα σε ένα αρχείο MBOX χρησιμοποιώντας τη βιβλιοθήκη Aspose.Email σε Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές."
-"title": "Καταμέτρηση μηνυμάτων σε αρχείο MBOX χρησιμοποιώντας το Aspose.Email Java&#58; Ένας ολοκληρωμένος οδηγός για λειτουργίες Thunderbird & MBOX"
+"title": "Καταμέτρηση μηνυμάτων σε αρχείο MBOX χρησιμοποιώντας το Aspose.Email Java: Ένας ολοκληρωμένος οδηγός για λειτουργίες Thunderbird & MBOX"
 "url": "/el/java/thunderbird-mbox-operations/count-messages-mbox-aspose-email-java/"
 "weight": 1
 ---

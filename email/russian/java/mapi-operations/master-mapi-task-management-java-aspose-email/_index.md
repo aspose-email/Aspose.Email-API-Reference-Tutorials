@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять задачами MAPI в Java с помощью Aspose.Email. Эффективно создавайте, читайте и улучшайте задачи в стиле Outlook."
-"title": "Освойте управление задачами MAPI в Java с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Освойте управление задачами MAPI в Java с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---

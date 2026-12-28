@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire gli allegati email utilizzando Aspose.Email per .NET. Questa guida illustra come caricare, estrarre e visualizzare gli allegati EML in C#."
-"title": "Gestione efficiente degli allegati EML con Aspose.Email .NET&#58; una guida completa"
+"title": "Gestione efficiente degli allegati EML con Aspose.Email .NET: una guida completa"
 "url": "/it/net/attachments-handling/aspose-email-net-master-eml-attachments/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u met Aspose.Email voor .NET een efficiënte EWS-client instelt om taken op te halen uit Microsoft Exchange Server op basis van specifieke criteria."
-"title": "Beheer taken met Aspose.Email voor .NET&#58; efficiënte EWS-clientinstallatie en taakophaling"
+"title": "Beheer taken met Aspose.Email voor .NET: efficiënte EWS-clientinstallatie en taakophaling"
 "url": "/nl/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

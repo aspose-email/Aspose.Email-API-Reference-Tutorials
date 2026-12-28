@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie pobierać liczbę adresów e-mail za pomocą Aspose.Email dla .NET i protokołu POP3. Zautomatyzuj przepływy pracy i usprawnij zarządzanie pocztą e-mail."
-"title": "Pobierz liczbę wiadomości e-mail za pomocą Aspose.Email .NET przy użyciu protokołu POP3&#58; Kompleksowy przewodnik"
+"title": "Pobierz liczbę wiadomości e-mail za pomocą Aspose.Email .NET przy użyciu protokołu POP3: Kompleksowy przewodnik"
 "url": "/pl/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---

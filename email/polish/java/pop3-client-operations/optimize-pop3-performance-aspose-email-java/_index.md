@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zwiększyć wydajność pobierania wiadomości e-mail w aplikacji Java przy użyciu Aspose.Email for Java, porównując tryby połączenia wielokrotnego i pojedynczego."
-"title": "Optymalizacja wydajności POP3 w Javie z Aspose.Email&#58; Przewodnik po połączeniach wielokrotnych i pojedynczych"
+"title": "Optymalizacja wydajności POP3 w Javie z Aspose.Email: Przewodnik po połączeniach wielokrotnych i pojedynczych"
 "url": "/pl/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---

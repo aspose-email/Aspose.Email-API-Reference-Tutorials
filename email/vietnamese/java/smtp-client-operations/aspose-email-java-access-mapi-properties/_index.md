@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng Aspose.Email for Java bằng cách truy cập và thao tác các thuộc tính MAPI của Microsoft Outlook."
-"title": "Tự động hóa email chuyên nghiệp&#58; Truy cập và thao tác các thuộc tính MAPI của Outlook bằng Aspose.Email Java"
+"title": "Tự động hóa email chuyên nghiệp: Truy cập và thao tác các thuộc tính MAPI của Outlook bằng Aspose.Email Java"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---

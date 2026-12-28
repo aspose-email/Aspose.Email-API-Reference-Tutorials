@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีโหลดไฟล์ EML และบันทึกเป็น MSG โดยใช้ Aspose.Email สำหรับ .NET โดยยังคงรักษาค่าประทับเวลาเดิมไว้ พัฒนาทักษะการจัดการอีเมลของคุณวันนี้"
-"title": "การจัดการอีเมลอย่างเชี่ยวชาญ&#58; โหลดและบันทึกอีเมลด้วย Aspose.Email .NET"
+"title": "การจัดการอีเมลอย่างเชี่ยวชาญ: โหลดและบันทึกอีเมลด้วย Aspose.Email .NET"
 "url": "/th/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно управлять списками рассылки электронной почты с помощью Aspose.Email и EWS в .NET. Начните с нашего пошагового руководства."
-"title": "Master Email Management&#58; подключение к веб-службам Exchange с помощью Aspose.Email для .NET"
+"title": "Master Email Management: подключение к веб-службам Exchange с помощью Aspose.Email для .NET"
 "url": "/ru/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

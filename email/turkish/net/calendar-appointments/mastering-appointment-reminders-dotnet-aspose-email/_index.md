@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak .NET uygulamalarınızda ses, görüntü, e-posta ve prosedürel randevu hatırlatıcılarının nasıl uygulanacağını öğrenin."
-"title": "Aspose.Email ile .NET'te Randevu Hatırlatıcılarının Uygulanması&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email ile .NET'te Randevu Hatırlatıcılarının Uygulanması: Tam Bir Kılavuz"
 "url": "/tr/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

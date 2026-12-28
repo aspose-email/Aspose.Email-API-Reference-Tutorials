@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να αξιοποιείτε την επέκταση IMAP4 ID και την υποστήριξη εντολών εκτεταμένης λίστας με το Aspose.Email για Java. Βελτιστοποιήστε τη διαχείριση email στις εφαρμογές Java."
-"title": "Κύριο IMAP4 ID και λειτουργίες εκτεταμένης λίστας στο Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Κύριο IMAP4 ID και λειτουργίες εκτεταμένης λίστας στο Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---

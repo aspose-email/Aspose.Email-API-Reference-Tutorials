@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "學習如何使用 Aspose.Email .NET 有效率地操作 MAPI 屬性。探索設定多值屬性、使用命名屬性進行自訂以及最佳化電子郵件工作流程的技巧。"
-"title": "Aspose.Email .NET&#58; 掌握 MAPI 屬性操作以增強電子郵件管理"
+"title": "Aspose.Email .NET: 掌握 MAPI 屬性操作以增強電子郵件管理"
 "url": "/zh-hant/net/mapi-operations/mastering-mapi-property-manipulation-aspose-email-net/"
 "weight": 1
 ---

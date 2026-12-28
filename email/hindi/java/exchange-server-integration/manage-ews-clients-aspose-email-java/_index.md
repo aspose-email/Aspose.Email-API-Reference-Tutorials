@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके Exchange वेब सेवा क्लाइंट को कुशलतापूर्वक बनाने और प्रबंधित करने का तरीका जानें। यह ट्यूटोरियल सेटअप, एकीकरण और व्यावहारिक अनुप्रयोगों को कवर करता है।"
-"title": "Aspose.Email for Java के साथ EWS क्लाइंट्स को कैसे प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java के साथ EWS क्लाइंट्स को कैसे प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/manage-ews-clients-aspose-email-java/"
 "weight": 1
 ---

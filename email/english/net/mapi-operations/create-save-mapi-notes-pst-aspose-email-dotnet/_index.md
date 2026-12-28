@@ -1,5 +1,5 @@
 ---
-title: "Create and Save MAPI Notes to PST Files Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Create and Save MAPI Notes to PST Files Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manage digital notes by creating and saving them into a PST file using C# with Aspose.Email. Follow this step-by-step tutorial."
 date: "2025-05-30"
 weight: 1

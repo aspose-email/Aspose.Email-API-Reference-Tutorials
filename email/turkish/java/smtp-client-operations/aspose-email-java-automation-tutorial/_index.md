@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-posta süreçlerini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, kurulumu, EWSClient üzerinden e-posta göndermeyi ve mesajları verimli bir şekilde senkronize etmeyi kapsar."
-"title": "Aspose.Email for Java ile E-posta Otomasyonunda Ustalaşın&#58; SMTP İstemci İşlemleri Hakkında Kapsamlı Kılavuz"
+"title": "Aspose.Email for Java ile E-posta Otomasyonunda Ustalaşın: SMTP İstemci İşlemleri Hakkında Kapsamlı Kılavuz"
 "url": "/tr/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---

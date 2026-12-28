@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và hiển thị hiệu quả văn bản email và nội dung RTF trong các ứng dụng .NET bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập, ví dụ mã và các trường hợp sử dụng thực tế."
-"title": "Tải và Hiển thị Nội dung Email Sử dụng Aspose.Email cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Tải và Hiển thị Nội dung Email Sử dụng Aspose.Email cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/email-message-operations/load-display-emails-aspose-email-net/"
 "weight": 1
 ---

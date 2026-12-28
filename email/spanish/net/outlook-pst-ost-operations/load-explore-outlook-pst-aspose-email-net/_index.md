@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar fácilmente archivos PST de Outlook con Aspose.Email para .NET. Esta guía abarca la instalación, la carga, la recuperación de formatos y la exploración de carpetas."
-"title": "Domine los archivos PST de Outlook&#58; cargue y explore con Aspose.Email para .NET"
+"title": "Domine los archivos PST de Outlook: cargue y explore con Aspose.Email para .NET"
 "url": "/es/net/outlook-pst-ost-operations/load-explore-outlook-pst-aspose-email-net/"
 "weight": 1
 ---

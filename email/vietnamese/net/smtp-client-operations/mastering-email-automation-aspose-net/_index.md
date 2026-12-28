@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý email trên máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm khởi tạo, liệt kê tin nhắn và lưu email trong luồng bộ nhớ."
-"title": "Làm chủ tự động hóa email với Aspose.Email cho Hướng dẫn vận hành máy khách SMTP .NET&#58;"
+"title": "Làm chủ tự động hóa email với Aspose.Email cho Hướng dẫn vận hành máy khách SMTP .NET:"
 "url": "/vi/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---

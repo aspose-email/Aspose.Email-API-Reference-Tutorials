@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключать и управлять электронной почтой с помощью Exchange Server с помощью Aspose.Email для .NET. Это руководство охватывает эффективное подключение, извлечение и сохранение электронной почты."
-"title": "Как управлять электронной почтой на сервере Exchange с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как управлять электронной почтой на сервере Exchange с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/manage-emails-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

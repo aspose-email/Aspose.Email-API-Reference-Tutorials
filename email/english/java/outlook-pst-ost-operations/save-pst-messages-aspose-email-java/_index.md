@@ -1,5 +1,5 @@
 ---
-title: "Save PST Messages to Streams & Files with Aspose.Email for Java&#58; Comprehensive Guide"
+title: "Save PST Messages to Streams & Files with Aspose.Email for Java: Comprehensive Guide"
 description: "Learn how to save and manage PST messages using Aspose.Email for Java. This guide covers saving emails as streams or files, enhancing your email management workflow."
 date: "2025-05-29"
 weight: 1

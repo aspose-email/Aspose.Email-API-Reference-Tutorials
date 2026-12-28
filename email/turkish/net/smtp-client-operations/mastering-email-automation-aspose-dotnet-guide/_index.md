@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak e-posta iletişimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, teslimat bildirimlerini ve güvenli SMTP istemci işlemlerini ayarlamayı kapsar."
-"title": "Aspose.Email for .NET ile E-posta Otomasyonunda Ustalaşın&#58; Teslimat Bildirimleriyle E-posta Gönderme"
+"title": "Aspose.Email for .NET ile E-posta Otomasyonunda Ustalaşın: Teslimat Bildirimleriyle E-posta Gönderme"
 "url": "/tr/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---

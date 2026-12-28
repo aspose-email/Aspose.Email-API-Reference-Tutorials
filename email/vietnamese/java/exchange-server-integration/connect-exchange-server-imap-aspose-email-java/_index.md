@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối máy chủ Exchange qua IMAP bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, triển khai và tối ưu hóa hiệu suất cho quản lý email."
-"title": "Kết nối Exchange Server với IMAP bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Kết nối Exchange Server với IMAP bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---

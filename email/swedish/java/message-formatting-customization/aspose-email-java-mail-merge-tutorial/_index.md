@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du automatiserar skapandet av personliga e-postmeddelanden med Aspose.Email för Java. Den här omfattande guiden täcker mallar för dokumentkoppling, dataförberedelse och effektiv integration."
-"title": "Behärska dokumentkoppling i Java &#50; personliga e-postmeddelanden med Aspose.Email"
+"title": "Behärska dokumentkoppling i Java: personliga e-postmeddelanden med Aspose.Email"
 "url": "/sv/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

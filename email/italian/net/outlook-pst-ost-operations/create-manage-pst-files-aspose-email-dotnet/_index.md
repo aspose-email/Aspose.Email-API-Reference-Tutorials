@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come creare e gestire in modo efficiente i file PST di Outlook utilizzando Aspose.Email per .NET, inclusa l'aggiunta di sottocartelle come \"Posta in arrivo\" o \"Posta inviata\". Semplifica le tue attività di gestione della posta elettronica a livello di programmazione."
-"title": "Creare e gestire file PST utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Creare e gestire file PST utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---

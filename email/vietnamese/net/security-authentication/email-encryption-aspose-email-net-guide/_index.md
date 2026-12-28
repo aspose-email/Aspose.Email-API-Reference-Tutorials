@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách bảo mật thông tin liên lạc qua email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, quy trình mã hóa và các biện pháp thực hành tốt nhất."
-"title": "Mã hóa Email trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Mã hóa Email trong .NET với Aspose.Email: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---

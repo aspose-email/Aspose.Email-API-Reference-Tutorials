@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à automatiser la gestion des e-mails en maîtrisant les requêtes complexes à l'aide d'opérations logiques ET/OU dans Aspose.Email pour .NET. Connectez-vous à Exchange Web Service (EWS) et optimisez votre flux de travail."
-"title": "Maîtrisez les requêtes EWS avec la logique ET/OU à l'aide d'Aspose.Email pour .NET &#58; un guide complet sur l'automatisation des e-mails"
+"title": "Maîtrisez les requêtes EWS avec la logique ET/OU à l'aide d'Aspose.Email pour .NET: un guide complet sur l'automatisation des e-mails"
 "url": "/fr/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

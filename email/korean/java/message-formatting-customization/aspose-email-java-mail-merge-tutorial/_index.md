@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 개인화된 이메일 생성을 자동화하는 방법을 알아보세요. 이 종합 가이드에서는 메일 병합 템플릿, 데이터 준비 및 효율적인 통합에 대해 다룹니다."
-"title": "Aspose.Email을 사용하여 Java로 메일 병합 마스터하기&#58; 개인화된 이메일 작성하기"
+"title": "Aspose.Email을 사용하여 Java로 메일 병합 마스터하기: 개인화된 이메일 작성하기"
 "url": "/ko/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

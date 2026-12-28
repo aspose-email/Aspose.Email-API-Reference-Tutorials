@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la gestión del correo electrónico conectándose a un servidor Exchange con Aspose.Email para .NET. Optimice su flujo de trabajo creando reglas de bandeja de entrada sin esfuerzo."
-"title": "Automatizar la gestión del correo electrónico&#58; conectarse a Exchange Server con Aspose.Email para .NET y crear reglas de bandeja de entrada"
+"title": "Automatizar la gestión del correo electrónico: conectarse a Exchange Server con Aspose.Email para .NET y crear reglas de bandeja de entrada"
 "url": "/es/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách hợp lý hóa việc quản lý danh bạ máy chủ Exchange bằng Aspose.Email cho Java. Kết nối, truy xuất và xóa danh bạ hiệu quả."
-"title": "Quản lý danh bạ Exchange Server bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Quản lý danh bạ Exchange Server bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---

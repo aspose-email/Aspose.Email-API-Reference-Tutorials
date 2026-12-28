@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come firmare le email utilizzando Aspose.Email per .NET. Questa guida illustra come caricare certificati X.509, creare e firmare digitalmente oggetti MailMessage in C#. Migliora la sicurezza delle email oggi stesso."
-"title": "Come firmare le email con Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come firmare le email con Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---

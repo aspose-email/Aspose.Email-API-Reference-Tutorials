@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak utworzyć i skonfigurować MailMessage przy użyciu Aspose.Email dla .NET. Opanuj konfigurację poczty e-mail, w tym odbiorców, DW, UDW i zoptymalizuj wydajność."
-"title": "Tworzenie i konfigurowanie MailMessage z Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i konfigurowanie MailMessage z Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---

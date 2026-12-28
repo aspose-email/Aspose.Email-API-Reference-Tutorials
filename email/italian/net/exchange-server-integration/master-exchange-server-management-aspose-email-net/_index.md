@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire al meglio i server Exchange utilizzando Aspose.Email per .NET. Questa guida illustra la connessione tramite EWS, l'elenco delle sottocartelle e l'ottimizzazione dei flussi di lavoro di posta elettronica."
-"title": "Padroneggia la gestione di Exchange Server con Aspose.Email .NET&#58; una guida completa all'integrazione di EWS e alla gestione delle cartelle"
+"title": "Padroneggia la gestione di Exchange Server con Aspose.Email .NET: una guida completa all'integrazione di EWS e alla gestione delle cartelle"
 "url": "/it/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

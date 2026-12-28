@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách liệt kê và quản lý tin nhắn trên máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước để tích hợp liền mạch."
-"title": "Cách liệt kê tin nhắn Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách liệt kê tin nhắn Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een .NET IMAP-client veilig initialiseert en configureert met Aspose.Email voor het automatisch ophalen van e-mails. Perfect voor ontwikkelaars die hun communicatieworkflows willen stroomlijnen."
-"title": "Haal e-mails veilig op met de .NET IMAP-client met Aspose.Email&#58; een complete handleiding"
+"title": "Haal e-mails veilig op met de .NET IMAP-client met Aspose.Email: een complete handleiding"
 "url": "/nl/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---

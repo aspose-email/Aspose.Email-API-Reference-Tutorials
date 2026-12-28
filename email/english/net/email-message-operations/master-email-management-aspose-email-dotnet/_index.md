@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management in .NET&#58; Import EML Files and Configure SMTP with Aspose.Email"
+title: "Master Email Management in .NET: Import EML Files and Configure SMTP with Aspose.Email"
 description: "Learn how to efficiently import EML files into MailMessage objects and configure SMTP clients using Aspose.Email for .NET, streamlining email management tasks."
 date: "2025-05-30"
 weight: 1

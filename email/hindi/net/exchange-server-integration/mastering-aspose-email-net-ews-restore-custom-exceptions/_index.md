@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "कस्टम अपवाद हैंडलिंग और एक्सचेंज वेब सेवा एकीकरण की विशेषता वाले .NET के लिए Aspose.Email का उपयोग करके ईमेल बहाली को कुशलतापूर्वक प्रबंधित करना सीखें।"
-"title": "मास्टर Aspose.Email .NET&#58; कस्टम अपवादों के साथ EWS पुनर्स्थापना लागू करें"
+"title": "मास्टर Aspose.Email .NET: कस्टम अपवादों के साथ EWS पुनर्स्थापना लागू करें"
 "url": "/hi/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

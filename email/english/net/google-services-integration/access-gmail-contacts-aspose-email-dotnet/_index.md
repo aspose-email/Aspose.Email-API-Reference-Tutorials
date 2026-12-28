@@ -1,5 +1,5 @@
 ---
-title: "Access Gmail Contacts Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Access Gmail Contacts Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly integrate and manage Gmail contacts in your .NET applications using the powerful Aspose.Email library."
 date: "2025-05-30"
 weight: 1

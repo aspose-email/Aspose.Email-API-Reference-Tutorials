@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP istemcisinin nasıl başlatılacağını öğrenin. Bu kılavuz kimlik doğrulama, klasör seçimi, mesaj listeleme ve sorun giderme ipuçlarını kapsar."
-"title": "Aspose.Email for .NET ile IMAP İstemcisini Başlatma ve Yapılandırma&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email for .NET ile IMAP İstemcisini Başlatma ve Yapılandırma: Tam Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/imap-client-initialization-aspose-email-dotnet/"
 "weight": 1
 ---

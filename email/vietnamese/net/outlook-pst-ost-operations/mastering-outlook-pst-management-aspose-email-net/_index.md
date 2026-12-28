@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý tệp Outlook PST hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách tải, đọc và xóa email dễ dàng."
-"title": "Quản lý tập tin Outlook PST với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý tập tin Outlook PST với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/mastering-outlook-pst-management-aspose-email-net/"
 "weight": 1
 ---

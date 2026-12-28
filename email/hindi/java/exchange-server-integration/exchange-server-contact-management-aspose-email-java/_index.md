@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Exchange सर्वर संपर्क प्रबंधन को सुव्यवस्थित करना सीखें। संपर्कों को कुशलतापूर्वक कनेक्ट करें, पुनर्प्राप्त करें और हटाएं।"
-"title": "Aspose.Email for Java के साथ Exchange Server संपर्कों को प्रबंधित करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Email for Java के साथ Exchange Server संपर्कों को प्रबंधित करें: एक संपूर्ण गाइड"
 "url": "/hi/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---

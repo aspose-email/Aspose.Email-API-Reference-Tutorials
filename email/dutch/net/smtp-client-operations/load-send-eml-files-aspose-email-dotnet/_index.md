@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u eenvoudig EML-bestanden kunt laden en verzenden met Aspose.Email voor .NET. Volg onze stapsgewijze handleiding om e-mailfunctionaliteiten te integreren in uw .NET-applicaties."
-"title": "Hoe u EML-bestanden kunt laden en verzenden met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Hoe u EML-bestanden kunt laden en verzenden met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---

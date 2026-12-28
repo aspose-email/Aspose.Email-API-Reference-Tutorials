@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη δημιουργία εξατομικευμένων email χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο ολοκληρωμένος οδηγός καλύπτει τα πρότυπα συγχώνευσης αλληλογραφίας, την προετοιμασία δεδομένων και την αποτελεσματική ενσωμάτωση."
-"title": "Master Mail Merge σε Java &#58; Εξατομικευμένα email με Aspose.Email"
+"title": "Master Mail Merge σε Java: Εξατομικευμένα email με Aspose.Email"
 "url": "/el/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

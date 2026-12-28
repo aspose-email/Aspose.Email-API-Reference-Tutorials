@@ -1,5 +1,5 @@
 ---
-title: "Exchange Calendar Management with Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "Exchange Calendar Management with Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn to manage Exchange calendar appointments using Aspose.Email for .NET, including creating, updating, and deleting meetings. Ideal for .NET developers integrating with Microsoft Exchange."
 date: "2025-05-29"
 weight: 1

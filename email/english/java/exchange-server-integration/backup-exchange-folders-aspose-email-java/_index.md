@@ -1,5 +1,5 @@
 ---
-title: "Backup Exchange Folders Easily with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Backup Exchange Folders Easily with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to efficiently connect and backup Exchange Server folders using Aspose.Email for Java. Ideal for IT professionals, developers, and business owners."
 date: "2025-05-29"
 weight: 1

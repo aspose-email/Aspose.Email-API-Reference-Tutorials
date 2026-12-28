@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối hiệu quả với máy chủ Exchange Web Services (EWS) bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập kết nối, liệt kê và xóa danh sách phân phối."
-"title": "Quản lý EWS chuyên nghiệp với Aspose.Email cho .NET&#58; Kết nối và quản lý danh sách phân phối"
+"title": "Quản lý EWS chuyên nghiệp với Aspose.Email cho .NET: Kết nối và quản lý danh sách phân phối"
 "url": "/vi/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

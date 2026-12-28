@@ -1,5 +1,5 @@
 ---
-title: "Java POP3 Email Connection with Aspose.Email&#58; A Step-by-Step Guide"
+title: "Java POP3 Email Connection with Aspose.Email: A Step-by-Step Guide"
 description: "Learn how to implement Java POP3 email connections using Aspose.Email. This guide covers setting up a client, connecting to servers, and retrieving email headers efficiently."
 date: "2025-05-29"
 weight: 1

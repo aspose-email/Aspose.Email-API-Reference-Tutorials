@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come caricare e gestire i contatti da file MSG utilizzando Aspose.Email per .NET. Segui questa guida passo passo per integrare l'estrazione dei contatti nelle tue applicazioni .NET."
-"title": "Caricare i contatti dai file MSG utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Caricare i contatti dai file MSG utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---

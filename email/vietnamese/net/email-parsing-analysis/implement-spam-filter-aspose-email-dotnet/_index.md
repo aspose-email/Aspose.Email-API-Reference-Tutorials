@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập và đào tạo bộ lọc thư rác Bayesian với Aspose.Email cho .NET. Nâng cao khả năng quản lý email của bạn bằng cách lọc thư rác hiệu quả."
-"title": "Triển khai Bộ lọc thư rác Bayesian bằng Aspose.Email .NET&#58; Hướng dẫn từng bước"
+"title": "Triển khai Bộ lọc thư rác Bayesian bằng Aspose.Email .NET: Hướng dẫn từng bước"
 "url": "/vi/net/email-parsing-analysis/implement-spam-filter-aspose-email-dotnet/"
 "weight": 1
 ---

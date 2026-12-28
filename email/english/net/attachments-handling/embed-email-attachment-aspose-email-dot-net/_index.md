@@ -1,5 +1,5 @@
 ---
-title: "Embed Email as an Attachment with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Embed Email as an Attachment with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly embed emails as attachments using Aspose.Email for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-05-30"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails as TNEF Using Aspose.Email for .NET&#58; A Developer's Guide"
+title: "How to Send Emails as TNEF Using Aspose.Email for .NET: A Developer's Guide"
 description: "Learn how to send emails with rich attachments using Aspose.Email for .NET. This guide covers setup, SMTP configuration, and practical applications."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối máy chủ Exchange của bạn bằng Aspose.Email cho .NET. Tối ưu hóa việc quản lý email và tự động hóa các quy trình với hướng dẫn chi tiết này."
-"title": "Cách kết nối Exchange Server với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối Exchange Server với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/exchange-server-connection-aspose-email-net/"
 "weight": 1
 ---

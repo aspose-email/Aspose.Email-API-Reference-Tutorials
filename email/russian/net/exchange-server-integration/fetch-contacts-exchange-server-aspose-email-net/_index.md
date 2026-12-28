@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать контакты с сервера Exchange с помощью мощного API Aspose.Email для .NET. Следуйте нашему пошаговому руководству для бесшовной интеграции и управления."
-"title": "Как извлечь контакты из Exchange Server с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как извлечь контакты из Exchange Server с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---

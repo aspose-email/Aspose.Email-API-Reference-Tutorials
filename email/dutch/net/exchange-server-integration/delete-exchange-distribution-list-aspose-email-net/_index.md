@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een Exchange-distributielijst verwijdert met Aspose.Email voor .NET zonder leden te vermelden, zodat uw privacy en efficiëntie worden gewaarborgd."
-"title": "Exchange-distributielijst verwijderen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Exchange-distributielijst verwijderen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

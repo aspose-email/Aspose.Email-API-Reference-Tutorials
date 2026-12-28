@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a cargar archivos PST de Outlook de forma eficiente en sus aplicaciones .NET con Aspose.Email para .NET. Esta guía ofrece instrucciones paso a paso y consejos de rendimiento."
-"title": "Cómo cargar un archivo PST en .NET con Aspose.Email&#58; Guía para desarrolladores"
+"title": "Cómo cargar un archivo PST en .NET con Aspose.Email: Guía para desarrolladores"
 "url": "/es/net/outlook-pst-ost-operations/load-pst-file-aspose-email-net-guide/"
 "weight": 1
 ---

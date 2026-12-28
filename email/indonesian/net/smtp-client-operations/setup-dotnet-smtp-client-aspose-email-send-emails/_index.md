@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan dan mengonfigurasi klien SMTP .NET menggunakan Aspose.Email. Panduan ini mencakup inisialisasi, pengaturan keamanan, pengiriman email, dan pemecahan masalah."
-"title": "Menyiapkan Klien SMTP .NET dengan Aspose.Email untuk Pengiriman Email&#58; Panduan Lengkap"
+"title": "Menyiapkan Klien SMTP .NET dengan Aspose.Email untuk Pengiriman Email: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---

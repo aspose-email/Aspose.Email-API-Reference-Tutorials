@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u omgaat met de vervaldatum van OAuth2-tokens en hoe u vernieuwingstokens implementeert met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Implementatie van Refresh Token Access in .NET met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Implementatie van Refresh Token Access in .NET met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come salvare in modo efficiente i modelli di email utilizzando Aspose.Email per Java. Questa guida fornisce istruzioni dettagliate, applicazioni pratiche e suggerimenti sulle prestazioni."
-"title": "Salvare un'email come modello in Java utilizzando Aspose.Email&#58; una guida passo passo"
+"title": "Salvare un'email come modello in Java utilizzando Aspose.Email: una guida passo passo"
 "url": "/it/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---

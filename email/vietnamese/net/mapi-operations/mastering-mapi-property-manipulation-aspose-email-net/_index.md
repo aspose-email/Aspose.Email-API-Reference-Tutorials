@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thao tác hiệu quả các thuộc tính MAPI bằng Aspose.Email .NET. Khám phá các kỹ thuật để thiết lập nhiều thuộc tính giá trị, tùy chỉnh bằng các thuộc tính được đặt tên và tối ưu hóa quy trình làm việc email."
-"title": "Aspose.Email .NET&#58; Làm chủ thao tác thuộc tính MAPI để quản lý email nâng cao"
+"title": "Aspose.Email .NET: Làm chủ thao tác thuộc tính MAPI để quản lý email nâng cao"
 "url": "/vi/net/mapi-operations/mastering-mapi-property-manipulation-aspose-email-net/"
 "weight": 1
 ---

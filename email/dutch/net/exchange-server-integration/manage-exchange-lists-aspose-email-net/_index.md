@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Exchange-distributielijsten effectief kunt beheren met Aspose.Email voor .NET. Verbind, maak en werk moeiteloos lijsten bij in uw .NET-projecten."
-"title": "Exchange-distributielijsten beheren met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Exchange-distributielijsten beheren met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---

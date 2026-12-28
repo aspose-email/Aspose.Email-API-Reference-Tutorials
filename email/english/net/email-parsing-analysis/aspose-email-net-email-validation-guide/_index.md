@@ -1,5 +1,5 @@
 ---
-title: "How to Validate Email Addresses Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Validate Email Addresses Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to implement email validation using Aspose.Email for .NET to ensure accurate and reliable email addresses in your application."
 date: "2025-05-29"
 weight: 1

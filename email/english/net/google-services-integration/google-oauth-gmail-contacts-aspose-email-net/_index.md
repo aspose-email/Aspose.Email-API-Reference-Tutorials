@@ -1,5 +1,5 @@
 ---
-title: "Integrating Google OAuth & Gmail Contacts using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Integrating Google OAuth & Gmail Contacts using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn to integrate Google OAuth and update Gmail contacts with Aspose.Email for .NET. This guide covers authentication, token management, and contact updates."
 date: "2025-05-30"
 weight: 1

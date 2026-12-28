@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Maîtrisez la lecture et la gestion des fichiers OLM en Java avec Aspose.Email. Ce guide propose un tutoriel étape par étape sur le chargement, le traitement et l'extraction de données à partir de fichiers OLM."
-"title": "Tutoriel Java &#58; Lire les fichiers OLM avec Aspose.Email pour une gestion efficace des e-mails"
+"title": "Tutoriel Java: Lire les fichiers OLM avec Aspose.Email pour une gestion efficace des e-mails"
 "url": "/fr/java/outlook-pst-ost-operations/java-read-olm-files-aspose-email-guide/"
 "weight": 1
 ---

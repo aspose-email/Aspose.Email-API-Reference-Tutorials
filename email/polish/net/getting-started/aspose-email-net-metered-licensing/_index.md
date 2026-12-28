@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wdrożyć licencjonowanie mierzone i ładować wiadomości e-mail za pomocą Aspose.Email dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby skutecznie zarządzać funkcjami poczty e-mail."
-"title": "Wdrażanie licencjonowania licznikowego w Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wdrażanie licencjonowania licznikowego w Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

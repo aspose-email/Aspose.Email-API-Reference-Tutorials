@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menggunakan Aspose.Email untuk Java guna membuat koneksi IMAP yang aman dan mencadangkan folder email Anda. Panduan lengkap untuk pengembang."
-"title": "Cara Mencadangkan Email IMAP dengan Aspose.Email untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mencadangkan Email IMAP dengan Aspose.Email untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/imap-client-operations/imap-backup-aspose-email-java-guide/"
 "weight": 1
 ---

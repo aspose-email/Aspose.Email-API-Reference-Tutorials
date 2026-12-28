@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 애플리케이션에 Gmail 캘린더 색상을 통합하고 표시하는 방법을 알아보세요. 이 가이드에서는 설정, OAuth2 인증 및 실제 사용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Gmail 캘린더 색상에 액세스하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Gmail 캘린더 색상에 액세스하기: 완벽한 가이드"
 "url": "/ko/net/google-services-integration/access-gmail-calendar-colors-aspose-email-dotnet/"
 "weight": 1
 ---

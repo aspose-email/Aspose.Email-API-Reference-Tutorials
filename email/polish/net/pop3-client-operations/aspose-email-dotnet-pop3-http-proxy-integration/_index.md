@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak uzyskać dostęp do skrzynek pocztowych POP3 za pośrednictwem serwera proxy HTTP z Aspose.Email dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, przykłady kodu i wskazówki dotyczące rozwiązywania problemów."
-"title": "Dostęp do skrzynek pocztowych POP3 za pośrednictwem serwera proxy HTTP przy użyciu Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Dostęp do skrzynek pocztowych POP3 za pośrednictwem serwera proxy HTTP przy użyciu Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---

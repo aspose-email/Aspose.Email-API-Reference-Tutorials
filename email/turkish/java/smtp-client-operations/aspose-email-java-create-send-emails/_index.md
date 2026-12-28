@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak programatik olarak e-posta oluşturmayı ve göndermeyi öğrenin. Kod örnekleri ve yapılandırma ipuçları içeren bu ayrıntılı kılavuzla SMTP istemci işlemlerinde ustalaşın."
-"title": "Aspose.Email for Java&#58; SMTP ile E-posta Oluşturma ve Gönderme Konusunda Kapsamlı Kılavuz"
+"title": "Aspose.Email for Java: SMTP ile E-posta Oluşturma ve Gönderme Konusunda Kapsamlı Kılavuz"
 "url": "/tr/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---

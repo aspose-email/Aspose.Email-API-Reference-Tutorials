@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een IMAP-client instelt en configureert met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van de omgeving, het maken van e-mailberichten en het optimaliseren van configuraties met meerdere verbindingen."
-"title": "ImapClient configureren met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "ImapClient configureren met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/imap-client-operations/aspose-email-net-imapclient-setup/"
 "weight": 1
 ---

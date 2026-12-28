@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook MSG 파일을 자동으로 생성하고 관리하는 방법을 알아보세요. 본문 압축 및 형식 변환과 같은 기술을 익혀보세요."
-"title": "Aspose.Email을 사용하여 Java에서 Outlook MSG 생성 자동화하기&#58; 완벽한 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 Outlook MSG 생성 자동화하기: 완벽한 가이드"
 "url": "/ko/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie łączyć i tworzyć kopie zapasowe folderów Exchange Server przy użyciu Aspose.Email for Java. Idealne dla profesjonalistów IT, deweloperów i właścicieli firm."
-"title": "Łatwe tworzenie kopii zapasowych folderów Exchange za pomocą Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Łatwe tworzenie kopii zapasowych folderów Exchange za pomocą Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---

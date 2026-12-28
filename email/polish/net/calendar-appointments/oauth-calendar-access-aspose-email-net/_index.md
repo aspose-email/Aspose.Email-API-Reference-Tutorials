@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wdrożyć uwierzytelnianie OAuth i zarządzać dostępem do Kalendarza Google przy użyciu Aspose.Email dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
-"title": "Uwierzytelnianie OAuth i zarządzanie dostępem do kalendarza za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Uwierzytelnianie OAuth i zarządzanie dostępem do kalendarza za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---

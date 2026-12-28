@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar la gestión del correo electrónico dominando consultas complejas mediante operaciones lógicas AND/OR en Aspose.Email para .NET. Conéctese al Servicio Web de Exchange (EWS) y optimice su flujo de trabajo."
-"title": "Domine las consultas EWS con lógica AND/OR usando Aspose.Email para .NET&#58; una guía completa para la automatización del correo electrónico"
+"title": "Domine las consultas EWS con lógica AND/OR usando Aspose.Email para .NET: una guía completa para la automatización del correo electrónico"
 "url": "/es/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

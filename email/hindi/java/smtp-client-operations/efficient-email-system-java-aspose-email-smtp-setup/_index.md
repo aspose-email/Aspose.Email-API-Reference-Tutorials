@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email के साथ जावा में एक कुशल ईमेल सिस्टम सेट अप करना सीखें। यह गाइड SMTP क्लाइंट कॉन्फ़िगरेशन, बैच प्रोसेसिंग और बेहतर प्रदर्शन के लिए मल्टी-कनेक्शन मोड को कवर करता है।"
-"title": "Aspose.Email&#58; SMTP क्लाइंट सेटअप गाइड का उपयोग करके जावा में कुशल ईमेल सिस्टम"
+"title": "Aspose.Email: SMTP क्लाइंट सेटअप गाइड का उपयोग करके जावा में कुशल ईमेल सिस्टम"
 "url": "/hi/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---

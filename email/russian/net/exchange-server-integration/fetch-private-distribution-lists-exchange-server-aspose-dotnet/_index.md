@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать частные списки рассылки и их участников с сервера Exchange с помощью Aspose.Email для .NET. Оптимизируйте управление электронной почтой в своих приложениях с помощью этого пошагового руководства."
-"title": "Как получить частные списки рассылки с сервера Exchange с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как получить частные списки рассылки с сервера Exchange с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

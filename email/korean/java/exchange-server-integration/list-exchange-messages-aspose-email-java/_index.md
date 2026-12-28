@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange 서버에서 이메일을 효율적으로 나열하는 방법을 알아보세요. 이 가이드에서는 설정, 다양한 폴더에 있는 메시지 나열, 그리고 실제 활용 방법을 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange 메시지를 나열하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange 메시지를 나열하는 방법: 완벽한 가이드"
 "url": "/ko/java/exchange-server-integration/list-exchange-messages-aspose-email-java/"
 "weight": 1
 ---

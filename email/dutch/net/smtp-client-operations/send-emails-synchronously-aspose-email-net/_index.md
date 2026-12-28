@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails synchroon kunt verzenden met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, configuratie en aanbevolen procedures voor betrouwbare e-mailbezorging."
-"title": "E-mails synchroon verzenden met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "E-mails synchroon verzenden met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/smtp-client-operations/send-emails-synchronously-aspose-email-net/"
 "weight": 1
 ---

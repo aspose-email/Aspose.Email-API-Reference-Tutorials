@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và gửi email hàng loạt được cá nhân hóa theo chương trình bằng Aspose.Email cho .NET. Tối ưu hóa các chiến dịch email của bạn với tích hợp HTML và SMTP."
-"title": "Tạo và gửi email hàng loạt với Aspose.Email để tích hợp .NET&#58; HTML & SMTP"
+"title": "Tạo và gửi email hàng loạt với Aspose.Email để tích hợp .NET: HTML & SMTP"
 "url": "/vi/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý lịch hiệu quả bằng Aspose.Email .NET. Hướng dẫn này bao gồm kết nối với EWS, phân quyền truy cập và gửi lời mời chia sẻ lịch."
-"title": "Quản lý Lịch chính với Aspose.Email .NET&#58; Kết nối, Ủy quyền và Chia sẻ Lịch bằng EWS"
+"title": "Quản lý Lịch chính với Aspose.Email .NET: Kết nối, Ủy quyền và Chia sẻ Lịch bằng EWS"
 "url": "/vi/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---

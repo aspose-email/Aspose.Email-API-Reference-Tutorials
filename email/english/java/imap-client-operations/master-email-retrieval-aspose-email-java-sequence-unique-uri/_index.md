@@ -1,5 +1,5 @@
 ---
-title: "Master Email Retrieval with Aspose.Email Java&#58; Using Sequence Numbers and Unique URIs"
+title: "Master Email Retrieval with Aspose.Email Java: Using Sequence Numbers and Unique URIs"
 description: "Learn how to efficiently retrieve emails using Aspose.Email for Java by sequence numbers or unique URIs. Follow this detailed guide on setting up, implementing, and optimizing email retrieval."
 date: "2025-05-29"
 weight: 1

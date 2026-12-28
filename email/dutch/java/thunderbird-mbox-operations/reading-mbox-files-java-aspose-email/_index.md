@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u MBOX-bestanden efficiënt kunt lezen en verwerken met Aspose.Email voor Java. Deze handleiding behandelt installatie-, implementatie- en probleemoplossingstips."
-"title": "Hoe u MBOX-bestanden in Java kunt lezen met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Hoe u MBOX-bestanden in Java kunt lezen met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/java/thunderbird-mbox-operations/reading-mbox-files-java-aspose-email/"
 "weight": 1
 ---

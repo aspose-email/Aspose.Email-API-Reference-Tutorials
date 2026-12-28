@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và quản lý email Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách kết nối với máy chủ của bạn, liệt kê tin nhắn và lưu chúng dưới dạng tệp MSG."
-"title": "Quản lý Email Exchange Master với Aspose.Email cho Hướng dẫn tích hợp .NET&#58; EWS"
+"title": "Quản lý Email Exchange Master với Aspose.Email cho Hướng dẫn tích hợp .NET: EWS"
 "url": "/vi/net/exchange-server-integration/manage-exchange-emails-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Detecting Email File Formats with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Detecting Email File Formats with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to detect email formats like .msg and .eml using Aspose.Email for .NET. Follow our step-by-step guide to enhance your email processing workflows."
 date: "2025-05-29"
 weight: 1

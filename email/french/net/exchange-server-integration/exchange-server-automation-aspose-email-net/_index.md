@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment automatiser les connexions au serveur Exchange et récupérer les règles de boîte de réception avec Aspose.Email pour .NET. Suivez ce guide étape par étape pour une gestion efficace des e-mails."
-"title": "Automatisation d'Exchange Server avec Aspose.Email pour .NET &#58; règles de connexion et de récupération"
+"title": "Automatisation d'Exchange Server avec Aspose.Email pour .NET: règles de connexion et de récupération"
 "url": "/fr/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

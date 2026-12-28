@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 연락처를 관리하고 해결하는 방법을 알아보세요. 원활한 통합을 통해 연락처 관리를 간소화하세요."
-"title": "Aspose.Email for .NET&#58; 효율적인 Exchange 연락처 관리 및 해결"
+"title": "Aspose.Email for .NET: 효율적인 Exchange 연락처 관리 및 해결"
 "url": "/ko/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách cấu hình máy khách IMAP bằng Aspose.Email cho Java, đảm bảo liên lạc máy chủ email an toàn và hiệu quả trong ứng dụng của bạn."
-"title": "Cấu hình IMAP Client với Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cấu hình IMAP Client với Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/imap-client-operations/configuring-imap-client-aspose-email-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi dan menggunakan klien IMAP dengan Aspose.Email untuk .NET, termasuk mengambil header ListUnsubscribe. Sempurna bagi pengembang yang ingin mengintegrasikan fungsi email."
-"title": "Cara Menyiapkan Klien IMAP Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyiapkan Klien IMAP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/imap-client-operations/setting-up-imap-client-aspose-email-net/"
 "weight": 1
 ---

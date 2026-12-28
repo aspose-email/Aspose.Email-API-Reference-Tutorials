@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET을 사용하여 Exchange 서버 메일 그룹을 관리하는 방법을 알아보세요. 이 가이드에서는 연결 설정, 목록 관리 및 자동화 기술을 다룹니다."
-"title": "Aspose.Email .NET을 활용한 Exchange Server 관리 마스터하기&#58; 메일링 리스트 처리 완벽 가이드"
+"title": "Aspose.Email .NET을 활용한 Exchange Server 관리 마스터하기: 메일링 리스트 처리 완벽 가이드"
 "url": "/ko/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

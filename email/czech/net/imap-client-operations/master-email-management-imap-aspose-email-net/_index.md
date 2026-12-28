@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se připojit k serveru IMAP a filtrovat e-maily s rozlišováním velkých a malých písmen pomocí Aspose.Email pro .NET. Vylepšete si své dovednosti v oblasti správy e-mailů s tímto podrobným návodem."
-"title": "Hlavní správa e-mailů&#58; Připojení a filtrování e-mailů IMAP pomocí Aspose.Email pro .NET"
+"title": "Hlavní správa e-mailů: Připojení a filtrování e-mailů IMAP pomocí Aspose.Email pro .NET"
 "url": "/cs/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---

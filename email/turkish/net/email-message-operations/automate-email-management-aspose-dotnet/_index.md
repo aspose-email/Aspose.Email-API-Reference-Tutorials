@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, bir Exchange istemcisini başlatmayı, posta kutusu bilgilerini almayı, e-postaları filtrelemeyi ve mesajları sorunsuz bir şekilde taşımayı kapsar."
-"title": "Aspose.Email ile .NET'te E-posta Yönetimini Otomatikleştirin&#58; Exchange Server Entegrasyonu için Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile .NET'te E-posta Yönetimini Otomatikleştirin: Exchange Server Entegrasyonu için Kapsamlı Bir Kılavuz"
 "url": "/tr/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 개인화된 대량 이메일을 프로그래밍 방식으로 만들고 발송하는 방법을 알아보세요. HTML 및 SMTP 통합으로 이메일 캠페인을 간소화하세요."
-"title": "Aspose.Email for .NET&#58; HTML 및 SMTP 통합을 통한 대량 이메일 작성 및 전송 마스터하기"
+"title": "Aspose.Email for .NET: HTML 및 SMTP 통합을 통한 대량 이메일 작성 및 전송 마스터하기"
 "url": "/ko/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---

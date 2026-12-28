@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membaca beberapa acara kalender dari file ICS secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan kinerja."
-"title": "Cara Membaca Beberapa Peristiwa dari File ICS Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membaca Beberapa Peristiwa dari File ICS Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/read-multiple-ics-events-aspose-email-net/"
 "weight": 1
 ---

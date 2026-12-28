@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a cargar, modificar y guardar archivos MSG de forma eficiente con Aspose.Email para .NET. Esta guía paso a paso cubre todos los aspectos esenciales de la manipulación de mensajes de correo electrónico."
-"title": "Cómo cargar y modificar archivos MSG con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo cargar y modificar archivos MSG con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/email-message-operations/aspose-email-dotnet-load-modify-msg-files/"
 "weight": 1
 ---

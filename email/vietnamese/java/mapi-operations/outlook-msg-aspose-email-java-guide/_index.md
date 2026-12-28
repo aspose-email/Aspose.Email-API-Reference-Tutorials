@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tải và phân tích cú pháp các tệp MSG của Outlook một cách hiệu quả bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, truy cập các thuộc tính email và các ứng dụng thực tế."
-"title": "Cách tải và phân tích tệp MSG của Outlook bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tải và phân tích tệp MSG của Outlook bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/outlook-msg-aspose-email-java-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master POP3 Connections in Java Using Aspose.Email&#58; Step-by-Step Guide"
+title: "Master POP3 Connections in Java Using Aspose.Email: Step-by-Step Guide"
 description: "Learn how to connect to a POP3 server using Aspose.Email for Java. This guide covers setup, secure connections, and retrieving mailbox info."
 date: "2025-05-29"
 weight: 1

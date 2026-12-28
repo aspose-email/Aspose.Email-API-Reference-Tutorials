@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een IMAP-client initialiseert met Aspose.Email voor .NET. Deze handleiding behandelt authenticatie, mapselectie, berichtenoverzicht en tips voor probleemoplossing."
-"title": "Hoe u een IMAP-client initialiseert en configureert met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Hoe u een IMAP-client initialiseert en configureert met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/imap-client-operations/imap-client-initialization-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "SMTP Email Forwarding Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "SMTP Email Forwarding Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to configure SMTP clients with Aspose.Email for Java and forward emails efficiently. Ideal for developers in enterprise applications."
 date: "2025-05-29"
 weight: 1

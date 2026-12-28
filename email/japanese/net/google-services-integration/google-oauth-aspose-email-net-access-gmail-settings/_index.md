@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET と Google OAuth を統合して、Gmail 設定に安全にアクセスする方法を学びましょう。セットアップ、トークンの取得、そして実際の応用方法については、このガイドをご覧ください。"
-"title": ".NET で Google OAuth を実装する &#58; Aspose.Email for .NET を使用して Gmail 設定にアクセスする"
+"title": ".NET で Google OAuth を実装する: Aspose.Email for .NET を使用して Gmail 設定にアクセスする"
 "url": "/ja/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---

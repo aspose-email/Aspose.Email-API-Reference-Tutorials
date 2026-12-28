@@ -1,8 +1,8 @@
 ---
 "description": "Apprenez à extraire les en-têtes d'e-mails en C# avec Aspose.Email pour .NET. Guide étape par étape avec code source pour une analyse efficace des e-mails."
-"linktitle": "Guide C# &#58; Extraction des en-têtes d'e-mails"
+"linktitle": "Guide C#: Extraction des en-têtes d'e-mails"
 "second_title": "API de traitement des e-mails Aspose.Email .NET"
-"title": "Guide C# &#58; Extraction des en-têtes d'e-mails"
+"title": "Guide C#: Extraction des en-têtes d'e-mails"
 "url": "/fr/net/email-header-manipulation/csharp-guide-extracting-email-headers/"
 "weight": 15
 ---

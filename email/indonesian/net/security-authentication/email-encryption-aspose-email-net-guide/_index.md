@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengamankan komunikasi email menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, proses enkripsi, dan praktik terbaik."
-"title": "Enkripsi Email dalam .NET dengan Aspose.Email&#58; Panduan Lengkap untuk Pengembang"
+"title": "Enkripsi Email dalam .NET dengan Aspose.Email: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---

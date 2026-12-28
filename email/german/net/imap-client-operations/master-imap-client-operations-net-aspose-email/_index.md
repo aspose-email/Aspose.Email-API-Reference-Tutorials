@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie E-Mail-Vorgänge mit Aspose.Email für .NET effizient verwalten. Diese Anleitung beschreibt das sichere Verbinden, Löschen und Umbenennen von IMAP-Ordnern."
-"title": "Meistern Sie IMAP-Client-Operationen in .NET mit Aspose.Email&#58; Ordner verbinden, löschen und umbenennen"
+"title": "Meistern Sie IMAP-Client-Operationen in .NET mit Aspose.Email: Ordner verbinden, löschen und umbenennen"
 "url": "/de/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

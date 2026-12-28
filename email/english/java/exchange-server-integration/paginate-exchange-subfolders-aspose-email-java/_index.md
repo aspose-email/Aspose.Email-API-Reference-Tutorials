@@ -1,5 +1,5 @@
 ---
-title: "Paginate Exchange Subfolders Using Aspose.Email Java&#58; An Efficient Guide"
+title: "Paginate Exchange Subfolders Using Aspose.Email Java: An Efficient Guide"
 description: "Learn how to efficiently paginate subfolders in Exchange using Aspose.Email for Java. This guide covers setup, connection, and pagination techniques."
 date: "2025-05-29"
 weight: 1

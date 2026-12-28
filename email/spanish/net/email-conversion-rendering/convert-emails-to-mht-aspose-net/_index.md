@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a convertir correos electrónicos a archivos MHT utilizando Aspose.Email para .NET con configuraciones personalizables, incluida la exclusión opcional de imágenes en línea."
-"title": "Convertir correos electrónicos a archivos MHT con Aspose.Email .NET&#58; una guía completa"
+"title": "Convertir correos electrónicos a archivos MHT con Aspose.Email .NET: una guía completa"
 "url": "/es/net/email-conversion-rendering/convert-emails-to-mht-aspose-net/"
 "weight": 1
 ---

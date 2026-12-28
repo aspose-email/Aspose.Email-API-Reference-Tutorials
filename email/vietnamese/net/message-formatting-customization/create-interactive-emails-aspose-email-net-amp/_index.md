@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo email tương tác và hấp dẫn bằng công nghệ AMP của Aspose.Email cho .NET. Nâng cao chiến lược tiếp thị qua email của bạn bằng nội dung động như hoạt ảnh, băng chuyền và biểu mẫu."
-"title": "Tạo Email Tương tác với Aspose.Email .NET AMP&#58; Hướng dẫn Toàn diện"
+"title": "Tạo Email Tương tác với Aspose.Email .NET AMP: Hướng dẫn Toàn diện"
 "url": "/vi/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---

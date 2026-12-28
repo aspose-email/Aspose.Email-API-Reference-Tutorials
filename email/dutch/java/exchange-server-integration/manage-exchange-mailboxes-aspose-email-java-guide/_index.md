@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Microsoft Exchange Server-mailboxen kunt automatiseren en beheren met Aspose.Email voor Java. Stroomlijn e-mailverwerking, haal mailboxgegevens op, bekijk berichten en verwijder e-mails moeiteloos."
-"title": "Beheer Exchange-mailboxen efficiënt met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer Exchange-mailboxen efficiënt met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---

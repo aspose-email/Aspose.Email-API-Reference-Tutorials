@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách lưu và quản lý tin nhắn PST bằng Aspose.Email for Java. Hướng dẫn này đề cập đến việc lưu email dưới dạng luồng hoặc tệp, nâng cao quy trình quản lý email của bạn."
-"title": "Lưu tin nhắn PST vào luồng và tệp bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Lưu tin nhắn PST vào luồng và tệp bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---

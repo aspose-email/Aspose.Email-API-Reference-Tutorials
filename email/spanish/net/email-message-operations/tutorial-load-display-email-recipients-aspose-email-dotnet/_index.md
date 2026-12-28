@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a utilizar Aspose.Email para .NET para cargar y mostrar de manera eficiente la información del destinatario del correo electrónico con esta guía paso a paso."
-"title": "Cargar y mostrar destinatarios de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cargar y mostrar destinatarios de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Connect and Read Configurations from EWS Using Aspose.Email for .NET&#58; Exchange Server Integration Guide"
+title: "How to Connect and Read Configurations from EWS Using Aspose.Email for .NET: Exchange Server Integration Guide"
 description: "Learn how to connect to Microsoft's Exchange Web Services using Aspose.Email for .NET. This guide covers setting up an EWS client, reading user configurations, and optimizing performance."
 date: "2025-05-30"
 weight: 1

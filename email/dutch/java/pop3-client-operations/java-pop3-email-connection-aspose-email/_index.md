@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Java POP3-e-mailverbindingen implementeert met Aspose.Email. Deze handleiding behandelt het instellen van een client, het verbinden met servers en het efficiënt ophalen van e-mailheaders."
-"title": "Java POP3-e-mailverbinding met Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "Java POP3-e-mailverbinding met Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---

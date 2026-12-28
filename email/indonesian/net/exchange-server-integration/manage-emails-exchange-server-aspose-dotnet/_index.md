@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan mengelola email dengan Exchange Server menggunakan Aspose.Email untuk .NET. Panduan ini membahas cara menghubungkan, mengambil, dan menyimpan email secara efisien."
-"title": "Cara Mengelola Email di Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengelola Email di Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/manage-emails-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

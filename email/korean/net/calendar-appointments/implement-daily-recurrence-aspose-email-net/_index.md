@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 일일 반복 패턴을 구현하는 방법을 알아보세요. 이 가이드에서는 반복 이벤트 생성, 예외 처리, PST 파일에 이벤트 저장 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 일일 반복 패턴 구현하기&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 일일 반복 패턴 구현하기: 단계별 가이드"
 "url": "/ko/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---

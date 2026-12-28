@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java için Aspose.Email kullanarak MAPI mesajlarındaki birden fazla özelliği etkili bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, float, double, long ve daha fazla türün ayarlanmasını kapsar."
-"title": "Aspose.Email ile Java'da Çoklu MAPI Özelliklerini Ayarlama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile Java'da Çoklu MAPI Özelliklerini Ayarlama: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/mapi-operations/aspose-email-java-set-mapi-properties/"
 "weight": 1
 ---

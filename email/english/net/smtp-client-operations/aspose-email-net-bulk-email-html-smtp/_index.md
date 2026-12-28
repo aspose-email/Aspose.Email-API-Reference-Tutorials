@@ -1,5 +1,5 @@
 ---
-title: "Master Bulk Email Creation and Sending with Aspose.Email for .NET&#58; HTML & SMTP Integration"
+title: "Master Bulk Email Creation and Sending with Aspose.Email for .NET: HTML & SMTP Integration"
 description: "Learn how to create and send personalized bulk emails programmatically using Aspose.Email for .NET. Streamline your email campaigns with HTML and SMTP integration."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "जानें कि .NET के लिए Aspose.Email का उपयोग करके Outlook PST फ़ाइलों को अपने .NET अनुप्रयोगों में कुशलतापूर्वक कैसे लोड किया जाए। यह मार्गदर्शिका चरण-दर-चरण निर्देश और प्रदर्शन युक्तियाँ प्रदान करती है।"
-"title": "Aspose.Email का उपयोग करके .NET में PST फ़ाइल कैसे लोड करें&#58; एक डेवलपर गाइड"
+"title": "Aspose.Email का उपयोग करके .NET में PST फ़ाइल कैसे लोड करें: एक डेवलपर गाइड"
 "url": "/hi/net/outlook-pst-ost-operations/load-pst-file-aspose-email-net-guide/"
 "weight": 1
 ---

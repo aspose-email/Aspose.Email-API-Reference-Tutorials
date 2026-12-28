@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить и создать экземпляр EWSClient с помощью Aspose.Email для Java, обеспечивающий бесшовную интеграцию с сервером Exchange и улучшенную автоматизацию электронной почты."
-"title": "Как создать экземпляр EWSClient с помощью Aspose.Email для Java&#58; Руководство по интеграции Exchange Server"
+"title": "Как создать экземпляр EWSClient с помощью Aspose.Email для Java: Руководство по интеграции Exchange Server"
 "url": "/ru/java/exchange-server-integration/ewsclient-instance-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как загружать и управлять сообщениями MAPI с помощью Aspose.Email для .NET. Это полное руководство охватывает загрузку сообщений MAPI, создание заметок и управление файлами PST."
-"title": "Загрузка и управление сообщениями MAPI с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Загрузка и управление сообщениями MAPI с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---

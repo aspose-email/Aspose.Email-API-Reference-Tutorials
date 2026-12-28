@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir Exchange Web Services (EWS) sunucusuna nasıl verimli bir şekilde bağlanacağınızı öğrenin. Bu eğitim, bağlantı kurulumunu, listelemeyi ve dağıtım listelerini silmeyi kapsar."
-"title": "Aspose.Email for .NET ile EWS Yönetiminde Ustalaşın&#58; Dağıtım Listelerini Bağlayın ve Yönetin"
+"title": "Aspose.Email for .NET ile EWS Yönetiminde Ustalaşın: Dağıtım Listelerini Bağlayın ve Yönetin"
 "url": "/tr/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---

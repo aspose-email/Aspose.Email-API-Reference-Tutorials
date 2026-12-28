@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-postaları sıra numaraları veya benzersiz URI'ler ile nasıl etkili bir şekilde alacağınızı öğrenin. E-posta alımını ayarlama, uygulama ve optimize etme konusunda bu ayrıntılı kılavuzu izleyin."
-"title": "Sıra Numaraları ve Benzersiz URI'leri Kullanarak Aspose.Email Java&#58; ile E-posta Alımını Ustalaştırın"
+"title": "Sıra Numaraları ve Benzersiz URI'leri Kullanarak Aspose.Email Java: ile E-posta Alımını Ustalaştırın"
 "url": "/tr/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---

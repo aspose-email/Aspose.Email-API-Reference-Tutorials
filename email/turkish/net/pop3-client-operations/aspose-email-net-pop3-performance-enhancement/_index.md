@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "POP3'te çoklu bağlantı modunu kullanarak Aspose.Email for .NET ile e-posta alma hızlarını nasıl artıracağınızı öğrenin. Bu kılavuz kurulum, yapılandırma ve performans karşılaştırmasını kapsar."
-"title": "E-posta Alma Hızını Artırın&#58; Aspose.Email .NET'in POP3 Çoklu Bağlantı Modu"
+"title": "E-posta Alma Hızını Artırın: Aspose.Email .NET'in POP3 Çoklu Bağlantı Modu"
 "url": "/tr/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---

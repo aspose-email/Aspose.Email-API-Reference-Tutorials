@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการดึงอีเมลแบบอะซิงโครนัสอย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET รวมถึงการใช้ประโยชน์ของกลุ่มเธรดและแนวทางปฏิบัติที่ดีที่สุด"
-"title": "การดึงอีเมล IMAP แบบอะซิงโครนัสด้วย Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การดึงอีเมล IMAP แบบอะซิงโครนัสด้วย Aspose.Email .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---

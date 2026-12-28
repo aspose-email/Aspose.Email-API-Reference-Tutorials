@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Мастер применения лицензии Aspose.Email в Java с использованием двух методов. Изучите файловые и потоковые приложения для бесперебойной обработки электронной почты."
-"title": "Как применить лицензию Aspose.Email в Java&#58; Полное руководство и советы"
+"title": "Как применить лицензию Aspose.Email в Java: Полное руководство и советы"
 "url": "/ru/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---

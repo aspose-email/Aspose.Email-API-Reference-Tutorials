@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla platformy .NET do efektywnego ładowania i wyświetlania informacji o odbiorcach wiadomości e-mail, korzystając z tego przewodnika krok po kroku."
-"title": "Ładowanie i wyświetlanie odbiorców wiadomości e-mail przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ładowanie i wyświetlanie odbiorców wiadomości e-mail przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---

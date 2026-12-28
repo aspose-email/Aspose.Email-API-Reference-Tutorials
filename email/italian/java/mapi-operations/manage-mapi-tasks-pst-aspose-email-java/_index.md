@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come creare e gestire attività MAPI in un file PST utilizzando Aspose.Email per Java. Segui questa guida passo passo per migliorare le tue capacità di gestione delle attività."
-"title": "Gestire le attività MAPI in PST con Aspose.Email per Java&#58; una guida completa"
+"title": "Gestire le attività MAPI in PST con Aspose.Email per Java: una guida completa"
 "url": "/it/java/mapi-operations/manage-mapi-tasks-pst-aspose-email-java/"
 "weight": 1
 ---

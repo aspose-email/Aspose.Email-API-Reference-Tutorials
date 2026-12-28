@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u MailMessage kunt maken en configureren met Aspose.Email voor .NET. Beheer de e-mailinstellingen, inclusief ontvangers, CC's en BCC's, en optimaliseer de prestaties."
-"title": "MailMessage maken en configureren met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "MailMessage maken en configureren met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---

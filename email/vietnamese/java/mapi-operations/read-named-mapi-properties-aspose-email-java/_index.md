@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách trích xuất hiệu quả các thuộc tính MAPI có tên từ email và tệp đính kèm bằng Aspose.Email for Java. Hướng dẫn từng bước này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Đọc Thuộc tính MAPI có tên trong Java với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Đọc Thuộc tính MAPI có tên trong Java với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

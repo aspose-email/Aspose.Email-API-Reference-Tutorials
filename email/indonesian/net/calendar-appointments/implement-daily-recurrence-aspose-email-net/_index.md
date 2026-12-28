@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan pola pengulangan harian menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pembuatan acara berulang, penanganan pengecualian, dan penyimpanan acara dalam file PST."
-"title": "Menerapkan Pola Pengulangan Harian dengan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menerapkan Pola Pengulangan Harian dengan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---

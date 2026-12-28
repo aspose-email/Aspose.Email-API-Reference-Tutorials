@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách nhập tệp EML vào đối tượng MailMessage một cách hiệu quả và cấu hình máy khách SMTP bằng Aspose.Email cho .NET, giúp hợp lý hóa các tác vụ quản lý email."
-"title": "Quản lý Email chuyên nghiệp trong .NET&#58; Nhập tệp EML và cấu hình SMTP với Aspose.Email"
+"title": "Quản lý Email chuyên nghiệp trong .NET: Nhập tệp EML và cấu hình SMTP với Aspose.Email"
 "url": "/vi/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

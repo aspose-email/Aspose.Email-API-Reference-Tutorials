@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan mengelola kotak surat Microsoft Exchange menggunakan Aspose.Email untuk .NET. Sederhanakan otomatisasi email dengan panduan langkah demi langkah kami."
-"title": "Cara Mengelola Kotak Surat Exchange dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengelola Kotak Surat Exchange dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý tác vụ MAPI trong tệp PST bằng Aspose.Email for Java. Thực hiện theo hướng dẫn từng bước này để nâng cao khả năng quản lý tác vụ của bạn."
-"title": "Quản lý tác vụ MAPI trong PST với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý tác vụ MAPI trong PST với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/manage-mapi-tasks-pst-aspose-email-java/"
 "weight": 1
 ---

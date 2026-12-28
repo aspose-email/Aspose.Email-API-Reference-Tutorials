@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email untuk .NET agar dapat terhubung dengan aman dan mengambil kemampuan server SMTP. Ikuti panduan langkah demi langkah ini untuk otomatisasi email yang efisien."
-"title": "Cara Mendapatkan Kemampuan Server SMTP Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mendapatkan Kemampuan Server SMTP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---

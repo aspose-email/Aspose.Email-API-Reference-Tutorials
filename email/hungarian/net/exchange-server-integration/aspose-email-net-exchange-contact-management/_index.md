@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan kezelheti és oldhatja fel a névjegyeket Exchange-kiszolgálón az Aspose.Email for .NET használatával. Egyszerűsítse a névjegykezelést zökkenőmentes integrációval."
-"title": "Aspose.Email .NET-hez&#5; Hatékony Exchange kapcsolatkezelés és -megoldás"
+"title": "Aspose.Email .NET-hez: Hatékony Exchange kapcsolatkezelés és -megoldás"
 "url": "/hu/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---

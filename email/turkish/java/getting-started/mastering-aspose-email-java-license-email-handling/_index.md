@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Ölçülü lisans uygulamasını öğrenin ve Aspose.Email for Java ile e-posta işlemlerini yönetin. Sistemlerinizi verimli bir şekilde optimize edin."
-"title": "Java için Aspose.Email'i Ustalaştırma&#58; Lisansı ve E-posta İşleme Kılavuzu"
+"title": "Java için Aspose.Email'i Ustalaştırma: Lisansı ve E-posta İşleme Kılavuzu"
 "url": "/tr/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

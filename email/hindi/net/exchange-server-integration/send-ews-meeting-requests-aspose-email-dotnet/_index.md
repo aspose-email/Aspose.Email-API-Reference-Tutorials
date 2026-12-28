@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET और EWS के लिए Aspose.Email के साथ मीटिंग अनुरोधों को स्वचालित करने का तरीका जानें। शेड्यूलिंग को सरल बनाएँ, पुनरावृत्ति पैटर्न को परिभाषित करें और प्रदर्शन को अनुकूलित करें।"
-"title": "Aspose.Email का उपयोग करके EWS मीटिंग अनुरोध भेजें .NET&#58; Exchange सर्वर एकीकरण के लिए एक संपूर्ण मार्गदर्शिका"
+"title": "Aspose.Email का उपयोग करके EWS मीटिंग अनुरोध भेजें .NET: Exchange सर्वर एकीकरण के लिए एक संपूर्ण मार्गदर्शिका"
 "url": "/hi/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---

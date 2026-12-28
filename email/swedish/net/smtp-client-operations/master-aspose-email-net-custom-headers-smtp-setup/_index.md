@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du lägger till anpassade e-postrubriker och konfigurerar en SMTP-klient med Aspose.Email för .NET med den här omfattande guiden."
-"title": "Master Aspose.Email .NET&#50; Lägg till anpassade rubriker och konfigurera SMTP-klient"
+"title": "Master Aspose.Email .NET: Lägg till anpassade rubriker och konfigurera SMTP-klient"
 "url": "/sv/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

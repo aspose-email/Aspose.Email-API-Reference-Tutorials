@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente las operaciones de correo electrónico con Aspose.Email para .NET. Esta guía explica cómo conectar, eliminar y renombrar carpetas IMAP de forma segura."
-"title": "Domine las operaciones del cliente IMAP en .NET con Aspose.Email&#58; Conectar, eliminar y renombrar carpetas"
+"title": "Domine las operaciones del cliente IMAP en .NET con Aspose.Email: Conectar, eliminar y renombrar carpetas"
 "url": "/es/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

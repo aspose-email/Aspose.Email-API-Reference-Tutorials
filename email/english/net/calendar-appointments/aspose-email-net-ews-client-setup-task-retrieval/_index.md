@@ -1,5 +1,5 @@
 ---
-title: "Master Task Management with Aspose.Email for .NET&#58; Efficient EWS Client Setup and Task Retrieval"
+title: "Master Task Management with Aspose.Email for .NET: Efficient EWS Client Setup and Task Retrieval"
 description: "Learn how to set up an efficient EWS client using Aspose.Email for .NET to retrieve tasks from Microsoft Exchange Server based on specific criteria."
 date: "2025-05-30"
 weight: 1

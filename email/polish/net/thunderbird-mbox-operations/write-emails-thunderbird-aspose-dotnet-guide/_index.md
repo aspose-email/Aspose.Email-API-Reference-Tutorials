@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak pisać nowe wiadomości do Thunderbirda za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki dla bezproblemowej integracji poczty e-mail."
-"title": "Jak pisać wiadomości e-mail do Thunderbirda za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak pisać wiadomości e-mail do Thunderbirda za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

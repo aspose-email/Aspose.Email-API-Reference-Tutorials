@@ -1,5 +1,5 @@
 ---
-title: "How to Read Outlook Distribution Lists Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Read Outlook Distribution Lists Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to efficiently read and manage distribution lists in Outlook PST files using Aspose.Email for .NET with this detailed guide. Enhance your email automation skills today."
 date: "2025-05-30"
 weight: 1

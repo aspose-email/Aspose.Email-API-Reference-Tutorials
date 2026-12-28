@@ -1,5 +1,5 @@
 ---
-title: "Mastering Email Management&#58; Connect and Filter Emails Using Aspose.Email for .NET"
+title: "Mastering Email Management: Connect and Filter Emails Using Aspose.Email for .NET"
 description: "Learn how to automate email management with Aspose.Email for .NET by connecting to POP3 servers and filtering emails efficiently."
 date: "2025-05-30"
 weight: 1

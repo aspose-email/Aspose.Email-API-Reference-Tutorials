@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente le operazioni di posta elettronica utilizzando Aspose.Email per .NET. Questa guida illustra come connettere, eliminare e rinominare le cartelle IMAP in modo sicuro."
-"title": "Padroneggia le operazioni del client IMAP in .NET con Aspose.Email&#58; connetti, elimina e rinomina le cartelle"
+"title": "Padroneggia le operazioni del client IMAP in .NET con Aspose.Email: connetti, elimina e rinomina le cartelle"
 "url": "/it/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

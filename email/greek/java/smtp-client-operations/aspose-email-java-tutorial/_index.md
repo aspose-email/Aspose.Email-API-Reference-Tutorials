@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να εξοικειωθείτε με την αυτοματοποίηση email χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο ολοκληρωμένος οδηγός καλύπτει τη ρύθμιση, τη δημιουργία email, τη διαμόρφωση ρυθμίσεων SMTP και την αποτελεσματική αποστολή email."
-"title": "Master Email Automation με Aspose.Email για Java&#58; Ένας ολοκληρωμένος οδηγός προγράμματος-πελάτη SMTP"
+"title": "Master Email Automation με Aspose.Email για Java: Ένας ολοκληρωμένος οδηγός προγράμματος-πελάτη SMTP"
 "url": "/el/java/smtp-client-operations/aspose-email-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình proxy HTTP với Aspose.Email cho các ứng dụng .NET để đảm bảo liên lạc email liền mạch trên các mạng hạn chế."
-"title": "Cách thiết lập Proxy HTTP cho SMTP trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách thiết lập Proxy HTTP cho SMTP trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---

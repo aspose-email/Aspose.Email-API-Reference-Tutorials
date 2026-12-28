@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Operations with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master IMAP Operations with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manage emails programmatically using Aspose.Email for .NET. Connect, append, list, and delete messages on an IMAP server with ease."
 date: "2025-05-30"
 weight: 1

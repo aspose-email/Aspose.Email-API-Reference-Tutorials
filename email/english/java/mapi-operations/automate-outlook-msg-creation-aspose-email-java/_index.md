@@ -1,5 +1,5 @@
 ---
-title: "Automate Outlook MSG Creation in Java with Aspose.Email&#58; A Complete Guide"
+title: "Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide"
 description: "Learn how to automate creating and managing Outlook MSG files using Aspose.Email for Java. Master techniques like body compression and format conversion."
 date: "2025-05-29"
 weight: 1

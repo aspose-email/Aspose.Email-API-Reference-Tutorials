@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan autentikasi Google OAuth dan mengelola kalender Gmail menggunakan Aspose.Email untuk .NET. Sederhanakan proses manajemen kalender dan autentikasi pengguna secara efisien."
-"title": "Manajemen Kalender Google OAuth & Gmail dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Manajemen Kalender Google OAuth & Gmail dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---

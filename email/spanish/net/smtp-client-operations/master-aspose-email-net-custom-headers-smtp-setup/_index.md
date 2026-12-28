@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a agregar encabezados de correo electrónico personalizados y a configurar un cliente SMTP usando Aspose.Email para .NET con esta guía completa."
-"title": "Domine Aspose.Email .NET&#58; agregue encabezados personalizados y configure el cliente SMTP"
+"title": "Domine Aspose.Email .NET: agregue encabezados personalizados y configure el cliente SMTP"
 "url": "/es/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

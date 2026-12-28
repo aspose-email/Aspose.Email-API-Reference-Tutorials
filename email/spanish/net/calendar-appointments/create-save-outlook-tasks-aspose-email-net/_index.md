@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a optimizar la gestión de tareas en Microsoft Outlook con Aspose.Email para .NET. Esta guía completa abarca todo, desde la configuración hasta el guardado de tareas mediante programación."
-"title": "Cómo crear y guardar tareas de Outlook con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo crear y guardar tareas de Outlook con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---

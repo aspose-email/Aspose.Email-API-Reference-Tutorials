@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u contactbeheer in Exchange Server kunt stroomlijnen met Aspose.Email voor Java. Verbind, haal op en verwijder contacten efficiënt."
-"title": "Beheer Exchange Server-contacten met Aspose.Email voor Java&#58; een complete gids"
+"title": "Beheer Exchange Server-contacten met Aspose.Email voor Java: een complete gids"
 "url": "/nl/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---

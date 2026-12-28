@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie E-Mails programmgesteuert in Java mit Aspose.Email verwalten. Diese Anleitung behandelt das Erstellen von PST-Dateien, das Hinzufügen von Kontakten und die Verwaltung von Verteilerlisten."
-"title": "E-Mail-Verwaltung in Java&#58; Erstellen Sie PST-Dateien und Verteilerlisten mit Aspose.Email"
+"title": "E-Mail-Verwaltung in Java: Erstellen Sie PST-Dateien und Verteilerlisten mit Aspose.Email"
 "url": "/de/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---

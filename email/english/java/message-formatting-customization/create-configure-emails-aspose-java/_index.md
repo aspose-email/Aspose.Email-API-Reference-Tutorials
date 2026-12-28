@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Configure Emails Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "How to Create and Configure Emails Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to use Aspose.Email for Java to create, configure, and send emails with ease. Discover best practices for message formatting and customization."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails ondertekent met Aspose.Email voor .NET. Deze handleiding behandelt het laden van X.509-certificaten en het maken en digitaal ondertekenen van MailMessage-objecten in C#. Verbeter vandaag nog de e-mailbeveiliging."
-"title": "E-mails ondertekenen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "E-mails ondertekenen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 프로그래밍 방식으로 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 환경 설정, SMTP 클라이언트 구성 등을 다룹니다."
-"title": "SMTP를 사용하여 Aspose.Email for .NET으로 이메일을 보내는 방법&#58; 종합 가이드"
+"title": "SMTP를 사용하여 Aspose.Email for .NET으로 이메일을 보내는 방법: 종합 가이드"
 "url": "/ko/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---

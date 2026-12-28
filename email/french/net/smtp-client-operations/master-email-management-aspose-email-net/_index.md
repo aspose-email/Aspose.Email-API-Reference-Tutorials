@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer efficacement vos e-mails avec Aspose.Email pour ExchangeClient de .NET. Filtrez vos e-mails par date, expéditeur, etc."
-"title": "Maîtrisez la gestion des e-mails avec Aspose.Email .NET &#58; Guide d'utilisation efficace du client SMTP"
+"title": "Maîtrisez la gestion des e-mails avec Aspose.Email .NET: Guide d'utilisation efficace du client SMTP"
 "url": "/fr/net/smtp-client-operations/master-email-management-aspose-email-net/"
 "weight": 1
 ---

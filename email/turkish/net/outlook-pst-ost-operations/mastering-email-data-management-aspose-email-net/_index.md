@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET kullanarak e-posta verilerini verimli bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, OLM dosyalarındaki alt klasörleri yüklemeyi, çıkarmayı ve okumayı kapsar."
-"title": "Verimli E-posta Veri Yönetimi&#58; Aspose.Email .NET ile OLM Dosyalarını Yükleme ve Çıkarma"
+"title": "Verimli E-posta Veri Yönetimi: Aspose.Email .NET ile OLM Dosyalarını Yükleme ve Çıkarma"
 "url": "/tr/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---

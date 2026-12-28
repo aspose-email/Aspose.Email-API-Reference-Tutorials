@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan manajemen kontak dengan server Exchange menggunakan Aspose.Email untuk .NET melalui EWS. Panduan ini mencakup penyiapan, penyambungan, dan pengambilan kontak secara efisien."
-"title": "Mengambil Kontak Menggunakan Aspose.Email dan EWS di .NET&#58; Panduan Lengkap"
+"title": "Mengambil Kontak Menggunakan Aspose.Email dan EWS di .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---

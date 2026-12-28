@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a contar mensajes eficientemente en un archivo MBOX con la biblioteca Aspose.Email en Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Contar mensajes en un archivo MBOX con Aspose.Email Java&#58; una guía completa para operaciones con Thunderbird y MBOX"
+"title": "Contar mensajes en un archivo MBOX con Aspose.Email Java: una guía completa para operaciones con Thunderbird y MBOX"
 "url": "/es/java/thunderbird-mbox-operations/count-messages-mbox-aspose-email-java/"
 "weight": 1
 ---

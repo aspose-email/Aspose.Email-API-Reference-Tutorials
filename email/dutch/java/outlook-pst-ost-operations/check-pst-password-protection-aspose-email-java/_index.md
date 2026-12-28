@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u met Aspose.Email in Java programmatisch de wachtwoordbeveiliging van PST-bestanden kunt controleren en valideren, zodat u uw e-mailgegevens veilig kunt beheren."
-"title": "Controleer PST-wachtwoordbeveiliging met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Controleer PST-wachtwoordbeveiliging met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---

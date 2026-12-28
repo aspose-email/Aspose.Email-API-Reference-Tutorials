@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Aspose.Email for Java का उपयोग करके Microsoft Exchange सर्वर से संपर्क पुनर्प्राप्ति को स्वचालित कैसे करें। यह चरण-दर-चरण मार्गदर्शिका सेटअप, कनेक्शन और सर्वोत्तम अभ्यासों को कवर करती है।"
-"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर से संपर्क कैसे प्राप्त करें&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर से संपर्क कैसे प्राप्त करें: एक संपूर्ण गाइड"
 "url": "/hi/java/exchange-server-integration/retrieve-contacts-exchange-server-aspose-email-java/"
 "weight": 1
 ---

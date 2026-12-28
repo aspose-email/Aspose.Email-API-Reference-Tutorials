@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer taken efficiënt beheren met Aspose.Email voor .NET. Deze tutorial behandelt het maken van MapiTasks, het aanpassen van datums in verschillende tijdzones en het configureren van eindeloze maandelijkse herhalingen."
-"title": "Master Taakbeheer in .NET&#58; Maak een MapiTask met maandelijkse herhaling met behulp van Aspose.E-mail"
+"title": "Master Taakbeheer in .NET: Maak een MapiTask met maandelijkse herhaling met behulp van Aspose.E-mail"
 "url": "/nl/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

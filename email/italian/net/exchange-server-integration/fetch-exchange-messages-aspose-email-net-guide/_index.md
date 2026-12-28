@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come recuperare in modo efficiente le email da un server Exchange utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, la connessione e il recupero dei messaggi."
-"title": "Come recuperare messaggi di Exchange utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come recuperare messaggi di Exchange utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

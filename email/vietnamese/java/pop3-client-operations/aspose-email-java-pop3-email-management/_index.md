@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý email bằng thư viện Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập máy khách POP3, lấy tin nhắn và tích hợp các chức năng này vào ứng dụng."
-"title": "Làm chủ quản lý email POP3 trong Java với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý email POP3 trong Java với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/pop3-client-operations/aspose-email-java-pop3-email-management/"
 "weight": 1
 ---

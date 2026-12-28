@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET का उपयोग करके ईमेल डेटा को कुशलतापूर्वक प्रबंधित करना सीखें। यह मार्गदर्शिका OLM फ़ाइलों में सबफ़ोल्डर्स को लोड करना, निकालना और पढ़ना शामिल करती है।"
-"title": "कुशल ईमेल डेटा प्रबंधन&#58; Aspose.Email .NET के साथ OLM फ़ाइलें लोड करना और निकालना"
+"title": "कुशल ईमेल डेटा प्रबंधन: Aspose.Email .NET के साथ OLM फ़ाइलें लोड करना और निकालना"
 "url": "/hi/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---

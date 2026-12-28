@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menginisialisasi klien IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup autentikasi, pemilihan folder, pencantuman pesan, dan kiat pemecahan masalah."
-"title": "Cara Menginisialisasi dan Mengonfigurasi Klien IMAP dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menginisialisasi dan Mengonfigurasi Klien IMAP dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/imap-client-initialization-aspose-email-dotnet/"
 "weight": 1
 ---

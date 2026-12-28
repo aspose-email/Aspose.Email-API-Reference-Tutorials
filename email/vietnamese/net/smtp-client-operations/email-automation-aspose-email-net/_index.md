@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các tác vụ quản lý email bằng Aspose.Email cho .NET. Kết nối với máy chủ IMAP, đặt cờ tin nhắn và hợp lý hóa quy trình làm việc của bạn."
-"title": "Tự động hóa Email với Aspose.Email .NET&#58; Kết nối và Quản lý Email Hiệu quả"
+"title": "Tự động hóa Email với Aspose.Email .NET: Kết nối và Quản lý Email Hiệu quả"
 "url": "/vi/net/smtp-client-operations/email-automation-aspose-email-net/"
 "weight": 1
 ---

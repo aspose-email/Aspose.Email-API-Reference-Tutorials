@@ -1,5 +1,5 @@
 ---
-title: "How to Set Alternate Text in Emails Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Set Alternate Text in Emails Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to set alternate text in emails using Aspose.Email for .NET. Enhance email accessibility and compatibility across various clients."
 date: "2025-05-29"
 weight: 1

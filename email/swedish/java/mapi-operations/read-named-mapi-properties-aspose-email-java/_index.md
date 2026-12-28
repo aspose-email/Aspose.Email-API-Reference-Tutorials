@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt extraherar namngivna MAPI-egenskaper från e-postmeddelanden och bilagor med Aspose.Email för Java. Den här steg-för-steg-guiden täcker installation, kodexempel och praktiska tillämpningar."
-"title": "Läs namngivna MAPI-egenskaper i Java med Aspose.Email &#5; En omfattande guide"
+"title": "Läs namngivna MAPI-egenskaper i Java med Aspose.Email: En omfattande guide"
 "url": "/sv/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

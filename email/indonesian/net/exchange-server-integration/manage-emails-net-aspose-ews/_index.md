@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola email dengan Aspose.Email dan Exchange Web Services (EWS) di .NET. Panduan ini mencakup cara menghubungkan ke Exchange, membuat, menambahkan, dan menyalin pesan email."
-"title": "Mengelola Email di .NET Menggunakan Aspose.Email EWS&#58; Panduan Lengkap untuk Integrasi Exchange Server"
+"title": "Mengelola Email di .NET Menggunakan Aspose.Email EWS: Panduan Lengkap untuk Integrasi Exchange Server"
 "url": "/id/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---

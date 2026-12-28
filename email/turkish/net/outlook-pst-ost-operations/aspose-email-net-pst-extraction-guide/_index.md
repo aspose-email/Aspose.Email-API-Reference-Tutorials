@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook PST dosyalarından mesajları etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu kılavuz adım adım talimatlar, en iyi uygulamalar ve teknik içgörüler sağlar."
-"title": "PST Mesaj Çıkarımı için Aspose.Email .NET'te Ustalaşma&#58; Bir Geliştiricinin Kılavuzu"
+"title": "PST Mesaj Çıkarımı için Aspose.Email .NET'te Ustalaşma: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/outlook-pst-ost-operations/aspose-email-net-pst-extraction-guide/"
 "weight": 1
 ---

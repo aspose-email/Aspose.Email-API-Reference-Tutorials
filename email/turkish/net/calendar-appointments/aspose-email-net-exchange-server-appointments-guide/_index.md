@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Exchange sunucusu randevularını etkin bir şekilde yönetmek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin; sayfalama desteğiyle etkinlik oluşturma ve listeleme konusunda adım adım kılavuza göz atın."
-"title": "Exchange Server Randevularını Yönetmek İçin Aspose.Email .NET'te Ustalaşma&#58; Kapsamlı Bir Kılavuz"
+"title": "Exchange Server Randevularını Yönetmek İçin Aspose.Email .NET'te Ustalaşma: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

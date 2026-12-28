@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u de IMAP-client in .NET efficiënt kunt configureren en gebruiken met Aspose.Email. Deze handleiding behandelt initialisatie, het ophalen van berichten en het opslaan van e-mails als EML-bestanden."
-"title": "IMAP-clientbewerkingen in .NET onder de knie krijgen met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "IMAP-clientbewerkingen in .NET onder de knie krijgen met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/mastering-imap-client-aspose-email-net/"
 "weight": 1
 ---

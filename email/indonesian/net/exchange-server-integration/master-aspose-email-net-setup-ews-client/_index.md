@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan klien Exchange Web Service (EWS) secara efisien menggunakan Aspose.Email untuk .NET. Otomatiskan alur kerja email dan kelola kalender dengan mudah."
-"title": "Master Aspose.Email untuk .NET&#58; Menyiapkan Klien EWS untuk Integrasi Exchange Server"
+"title": "Master Aspose.Email untuk .NET: Menyiapkan Klien EWS untuk Integrasi Exchange Server"
 "url": "/id/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---

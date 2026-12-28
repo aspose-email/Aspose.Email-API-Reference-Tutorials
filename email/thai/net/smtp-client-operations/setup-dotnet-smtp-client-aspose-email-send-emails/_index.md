@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการตั้งค่าและกำหนดค่าไคลเอนต์ .NET SMTP โดยใช้ Aspose.Email คู่มือนี้ครอบคลุมถึงการเริ่มต้น การตั้งค่าความปลอดภัย การส่งอีเมล และการแก้ไขปัญหา"
-"title": "การตั้งค่าไคลเอนต์ .NET SMTP ด้วย Aspose.Email สำหรับการส่งอีเมล&#58; คู่มือฉบับสมบูรณ์"
+"title": "การตั้งค่าไคลเอนต์ .NET SMTP ด้วย Aspose.Email สำหรับการส่งอีเมล: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 멤버를 나열하지 않고 Exchange 배포 목록을 삭제하는 방법을 알아보고, 개인 정보 보호와 효율성을 확보하세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 메일링 리스트 삭제하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 메일링 리스트 삭제하기: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---

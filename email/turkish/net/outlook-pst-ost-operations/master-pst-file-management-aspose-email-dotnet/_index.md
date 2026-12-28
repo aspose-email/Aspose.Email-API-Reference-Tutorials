@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook PST dosyalarını nasıl oluşturacağınızı, güvence altına alacağınızı ve yöneteceğinizi öğrenin. Bu eğitim, PST dosyalarından parola oluşturmayı, parola korumayı ve parolaları kaldırmayı kapsar."
-"title": "Aspose.Email for .NET ile PST Dosya Yönetiminde Ustalaşın&#58; Outlook Verilerinizi Güvence Altına Alın"
+"title": "Aspose.Email for .NET ile PST Dosya Yönetiminde Ustalaşın: Outlook Verilerinizi Güvence Altına Alın"
 "url": "/tr/net/outlook-pst-ost-operations/master-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---

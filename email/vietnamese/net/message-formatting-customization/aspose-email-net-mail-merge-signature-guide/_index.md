@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để tự động hóa các hoạt động trộn thư, cá nhân hóa email bằng chữ ký và gửi chúng qua SMTP. Nâng cao quy trình tự động hóa email của bạn ngay hôm nay!"
-"title": "Hướng dẫn Aspose.Email .NET&#58; Triển khai Mail Merge với Chữ ký cho Email được Cá nhân hóa"
+"title": "Hướng dẫn Aspose.Email .NET: Triển khai Mail Merge với Chữ ký cho Email được Cá nhân hóa"
 "url": "/vi/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

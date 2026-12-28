@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonversi file OST Outlook ke format PST yang kompatibel secara universal menggunakan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah kami dan tingkatkan kemampuan pengelolaan data email Anda."
-"title": "Konversi OST ke PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Pengembang"
+"title": "Konversi OST ke PST Menggunakan Aspose.Email untuk .NET: Panduan Pengembang"
 "url": "/id/net/outlook-pst-ost-operations/convert-ost-to-pst-aspose-email-dotnet/"
 "weight": 1
 ---

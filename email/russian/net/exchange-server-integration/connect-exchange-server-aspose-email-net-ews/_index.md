@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как легко подключаться и перечислять сообщения с сервера Exchange с помощью Aspose.Email для .NET EWS. Следуйте этому подробному руководству для эффективного управления электронной почтой в ваших приложениях .NET."
-"title": "Интеграция Exchange Server с Aspose.Email .NET EWS&#58; Пошаговое руководство"
+"title": "Интеграция Exchange Server с Aspose.Email .NET EWS: Пошаговое руководство"
 "url": "/ru/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---

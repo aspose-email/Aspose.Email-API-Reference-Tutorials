@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menggunakan Aspose.Email untuk .NET untuk terhubung ke Exchange Server menggunakan ImapClient, mengambil subjek email, dan mengunduh lampiran secara efisien."
-"title": "Aspose.Email .NET&#58; Terhubung ke Exchange Server melalui IMAP - Panduan Lengkap"
+"title": "Aspose.Email .NET: Terhubung ke Exchange Server melalui IMAP - Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

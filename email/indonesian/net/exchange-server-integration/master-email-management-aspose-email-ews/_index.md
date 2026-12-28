@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola daftar distribusi email secara efisien menggunakan Aspose.Email dan EWS di .NET. Mulailah dengan panduan langkah demi langkah kami."
-"title": "Manajemen Email Utama&#58; Terhubung ke Layanan Web Exchange dengan Aspose.Email untuk .NET"
+"title": "Manajemen Email Utama: Terhubung ke Layanan Web Exchange dengan Aspose.Email untuk .NET"
 "url": "/id/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

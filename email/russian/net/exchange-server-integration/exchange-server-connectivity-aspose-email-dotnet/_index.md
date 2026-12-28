@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключаться, выводить списки папок и управлять электронной почтой на сервере Microsoft Exchange с помощью Aspose.Email для .NET. Это руководство содержит пошаговые инструкции, примеры кода и передовые практики."
-"title": "Подключение к Exchange Server с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Подключение к Exchange Server с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---

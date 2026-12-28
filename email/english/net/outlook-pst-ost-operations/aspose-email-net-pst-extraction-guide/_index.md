@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email .NET for PST Message Extraction&#58; A Developer's Guide"
+title: "Mastering Aspose.Email .NET for PST Message Extraction: A Developer's Guide"
 description: "Learn how to efficiently extract messages from Outlook PST files using Aspose.Email for .NET. This guide provides step-by-step instructions, best practices, and technical insights."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как интегрировать функции электронной почты в ваши приложения .NET, подключившись к Microsoft Exchange Web Service с помощью Aspose.Email. В этом руководстве рассматриваются настройка, подключение и доступ к пользовательским папкам."
-"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET&#58; Доступ к пользовательским папкам и управление электронной почтой"
+"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET: Доступ к пользовательским папкам и управление электронной почтой"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---

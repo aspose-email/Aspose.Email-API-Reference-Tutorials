@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 클라이언트를 설정하는 방법, SOCKS 프록시를 구성하는 방법, 이메일 폴더를 안전하게 관리하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET&#58; IMAP 클라이언트 설정 및 프록시 구성"
+"title": "Aspose.Email for .NET: IMAP 클라이언트 설정 및 프록시 구성"
 "url": "/ko/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---

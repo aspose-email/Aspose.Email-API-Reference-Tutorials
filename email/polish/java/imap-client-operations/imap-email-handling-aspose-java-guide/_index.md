@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie zarządzać wiadomościami e-mail za pomocą Aspose.Email for Java. Ten przewodnik obejmuje łączenie, pobieranie i wyświetlanie wiadomości e-mail za pośrednictwem protokołu IMAP, zapewniając bezpieczne i zoptymalizowane przetwarzanie wiadomości e-mail."
-"title": "Efektywne przetwarzanie wiadomości e-mail IMAP w Javie przy użyciu Aspose.Email&#58; Przewodnik po pobieraniu i wyświetlaniu stronicowanym"
+"title": "Efektywne przetwarzanie wiadomości e-mail IMAP w Javie przy użyciu Aspose.Email: Przewodnik po pobieraniu i wyświetlaniu stronicowanym"
 "url": "/pl/java/imap-client-operations/imap-email-handling-aspose-java-guide/"
 "weight": 1
 ---

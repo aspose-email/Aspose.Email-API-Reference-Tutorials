@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u bijlagen toevoegt aan Outlook-agenda-afspraken met Aspose.Email voor .NET. Deze uitgebreide handleiding bevat tips voor installatie, implementatie en optimalisatie."
-"title": "Bijlagen toevoegen aan Outlook-agenda-evenementen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Bijlagen toevoegen aan Outlook-agenda-evenementen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/calendar-appointments/add-attachments-outlook-calendar-aspose-email/"
 "weight": 1
 ---

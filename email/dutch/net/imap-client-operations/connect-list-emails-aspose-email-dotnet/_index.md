@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding maakt met Exchange Web Services met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het weergeven van e-mails in uw inbox en het oplossen van veelvoorkomende problemen."
-"title": "E-mails verbinden en weergeven met Aspose.Email voor .NET&#58; een uitgebreide handleiding voor IMAP-clientbewerkingen"
+"title": "E-mails verbinden en weergeven met Aspose.Email voor .NET: een uitgebreide handleiding voor IMAP-clientbewerkingen"
 "url": "/nl/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

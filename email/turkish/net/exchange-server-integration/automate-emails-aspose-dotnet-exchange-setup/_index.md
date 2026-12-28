@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, Microsoft Exchange Server'dan mesajların ayarlanmasını, kimlik doğrulamasını ve listelenmesini kapsar."
-"title": ".NET&#58;te E-posta Yönetimini Otomatikleştirin Aspose.Email for Exchange Server Entegrasyon Kılavuzu"
+"title": ".NET:te E-posta Yönetimini Otomatikleştirin Aspose.Email for Exchange Server Entegrasyon Kılavuzu"
 "url": "/tr/net/exchange-server-integration/automate-emails-aspose-dotnet-exchange-setup/"
 "weight": 1
 ---

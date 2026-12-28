@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать извлечение контактов с серверов Microsoft Exchange с помощью Aspose.Email для Java. Это пошаговое руководство охватывает настройку, подключение и лучшие практики."
-"title": "Как извлечь контакты из Exchange Server с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Как извлечь контакты из Exchange Server с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/exchange-server-integration/retrieve-contacts-exchange-server-aspose-email-java/"
 "weight": 1
 ---

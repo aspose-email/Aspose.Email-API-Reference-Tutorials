@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir Exchange posta kutusundaki mesajları nasıl bağlayacağınızı, başlıkları nasıl özelleştireceğinizi ve listeleyeceğinizi öğrenin. Bu kapsamlı kılavuzla e-posta yönetimi yeteneklerinizi geliştirin."
-"title": "Java için Aspose.Email'de Ustalaşma&#58; EWS İsteklerini Bağlama ve Özelleştirme"
+"title": "Java için Aspose.Email'de Ustalaşma: EWS İsteklerini Bağlama ve Özelleştirme"
 "url": "/tr/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

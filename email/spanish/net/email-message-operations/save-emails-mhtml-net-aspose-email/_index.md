@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a guardar correos electrónicos de manera eficiente como archivos MHT usando Aspose.Email para .NET con opciones de representación personalizables."
-"title": "Cómo guardar correos electrónicos como MHTML en .NET con Aspose.Email&#58; guía paso a paso"
+"title": "Cómo guardar correos electrónicos como MHTML en .NET con Aspose.Email: guía paso a paso"
 "url": "/es/net/email-message-operations/save-emails-mhtml-net-aspose-email/"
 "weight": 1
 ---

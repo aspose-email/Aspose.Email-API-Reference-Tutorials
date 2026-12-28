@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come convertire le attività VCalendar (.ics) in formato MSG con Aspose.Email per .NET. Questa guida fornisce un approccio passo passo per una conversione fluida delle attività."
-"title": "Convertire le attività ICS in formato MSG utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Convertire le attività ICS in formato MSG utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/calendar-appointments/convert-ics-task-to-msg-aspose-email-net/"
 "weight": 1
 ---

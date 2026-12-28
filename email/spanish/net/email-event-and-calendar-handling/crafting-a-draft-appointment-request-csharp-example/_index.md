@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a usar Aspose.Email para .NET para crear borradores de correos electrónicos de solicitud de citas en C#. Mejore la comunicación y la eficiencia empresarial."
-"linktitle": "Elaboración de un borrador de solicitud de cita&#58; ejemplo en C#"
+"linktitle": "Elaboración de un borrador de solicitud de cita: ejemplo en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Elaboración de un borrador de solicitud de cita&#58; ejemplo en C#"
+"title": "Elaboración de un borrador de solicitud de cita: ejemplo en C#"
 "url": "/es/net/email-event-and-calendar-handling/crafting-a-draft-appointment-request-csharp-example/"
 "weight": 14
 ---

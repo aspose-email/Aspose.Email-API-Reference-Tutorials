@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation with Aspose.Email for .NET&#58; Sending Emails with Delivery Notifications"
+title: "Master Email Automation with Aspose.Email for .NET: Sending Emails with Delivery Notifications"
 description: "Learn how to automate email communication using Aspose.Email for .NET. This guide covers setting up delivery notifications and secure SMTP client operations."
 date: "2025-05-29"
 weight: 1

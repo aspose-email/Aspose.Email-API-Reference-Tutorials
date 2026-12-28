@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come accedere alle caselle di posta POP3 tramite un proxy HTTP con Aspose.Email per .NET. Questa guida completa include istruzioni di configurazione, esempi di codice e suggerimenti per la risoluzione dei problemi."
-"title": "Accedere alle caselle di posta POP3 tramite proxy HTTP utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Accedere alle caselle di posta POP3 tramite proxy HTTP utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---

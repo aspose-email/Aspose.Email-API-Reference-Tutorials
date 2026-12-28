@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีโหลดไฟล์ Outlook PST ลงในแอปพลิเคชัน .NET อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ให้คำแนะนำทีละขั้นตอนและเคล็ดลับประสิทธิภาพการทำงาน"
-"title": "วิธีโหลดไฟล์ PST ใน .NET โดยใช้ Aspose.Email&#58; คู่มือสำหรับนักพัฒนา"
+"title": "วิธีโหลดไฟล์ PST ใน .NET โดยใช้ Aspose.Email: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/outlook-pst-ost-operations/load-pst-file-aspose-email-net-guide/"
 "weight": 1
 ---

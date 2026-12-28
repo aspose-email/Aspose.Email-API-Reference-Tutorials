@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके Exchange ईमेल को कनेक्ट और प्रबंधित करना सीखें। यह मार्गदर्शिका आपके सर्वर से कनेक्ट करना, संदेशों को सूचीबद्ध करना और उन्हें MSG फ़ाइलों के रूप में सहेजना शामिल करती है।"
-"title": ".NET&#58; EWS एकीकरण गाइड के लिए Aspose.Email के साथ मास्टर एक्सचेंज ईमेल प्रबंधन"
+"title": ".NET: EWS एकीकरण गाइड के लिए Aspose.Email के साथ मास्टर एक्सचेंज ईमेल प्रबंधन"
 "url": "/hi/net/exchange-server-integration/manage-exchange-emails-aspose-dotnet/"
 "weight": 1
 ---

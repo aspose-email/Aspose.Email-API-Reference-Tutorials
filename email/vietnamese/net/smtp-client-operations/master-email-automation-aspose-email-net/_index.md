@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các hoạt động email với Aspose.Email cho .NET. Làm chủ kết nối với EWS, mở rộng danh sách phân phối và quản lý email hiệu quả."
-"title": "Tự động hóa Email chính&#58; Kết nối và quản lý danh sách trao đổi bằng Aspose.Email cho .NET"
+"title": "Tự động hóa Email chính: Kết nối và quản lý danh sách trao đổi bằng Aspose.Email cho .NET"
 "url": "/vi/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---

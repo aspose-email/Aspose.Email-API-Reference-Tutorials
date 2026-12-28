@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pengiriman email menggunakan Aspose.Email .NET dengan manajemen antrean dan penanganan peristiwa yang efisien. Kuasai operasi klien SMTP hari ini."
-"title": "Menguasai SMTP Automation&#58; Aspose.Email .NET untuk Manajemen Antrean Email yang Efisien"
+"title": "Menguasai SMTP Automation: Aspose.Email .NET untuk Manajemen Antrean Email yang Efisien"
 "url": "/id/net/smtp-client-operations/mastering-smtp-automation-aspose-email-net/"
 "weight": 1
 ---

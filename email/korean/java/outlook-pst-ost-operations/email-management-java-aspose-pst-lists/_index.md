@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java에서 프로그래밍 방식으로 이메일을 관리하는 방법을 알아보세요. 이 가이드에서는 PST 파일 생성, 연락처 추가, 메일링 리스트 관리에 대해 다룹니다."
-"title": "Java로 이메일 관리하기&#58; Aspose.Email로 PST 파일 및 배포 목록 만들기"
+"title": "Java로 이메일 관리하기: Aspose.Email로 PST 파일 및 배포 목록 만들기"
 "url": "/ko/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---

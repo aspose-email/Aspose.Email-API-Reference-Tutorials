@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u aangepaste e-mailheaders toevoegt en een SMTP-client configureert met Aspose.Email voor .NET met deze uitgebreide handleiding."
-"title": "Master Aspose.Email .NET&#58; aangepaste headers toevoegen en SMTP-client configureren"
+"title": "Master Aspose.Email .NET: aangepaste headers toevoegen en SMTP-client configureren"
 "url": "/nl/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

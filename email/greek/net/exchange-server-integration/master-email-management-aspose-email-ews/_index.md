@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαχειρίζεστε αποτελεσματικά λίστες διανομής email χρησιμοποιώντας το Aspose.Email και το EWS σε .NET. Ξεκινήστε με τον αναλυτικό οδηγό μας."
-"title": "Κύριο εργαλείο διαχείρισης email&#58; Σύνδεση με τις υπηρεσίες Exchange Web Services με το Aspose.Email για .NET"
+"title": "Κύριο εργαλείο διαχείρισης email: Σύνδεση με τις υπηρεσίες Exchange Web Services με το Aspose.Email για .NET"
 "url": "/el/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---

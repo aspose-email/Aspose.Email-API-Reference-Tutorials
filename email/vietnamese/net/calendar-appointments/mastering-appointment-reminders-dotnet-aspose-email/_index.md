@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai lời nhắc cuộc hẹn bằng âm thanh, hiển thị, email và thủ tục trong các ứng dụng .NET của bạn bằng Aspose.Email."
-"title": "Triển khai nhắc nhở cuộc hẹn trong .NET với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Triển khai nhắc nhở cuộc hẹn trong .NET với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

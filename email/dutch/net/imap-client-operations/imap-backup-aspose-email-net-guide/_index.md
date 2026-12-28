@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt een back-up van e-mails kunt maken vanaf een IMAP-server met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van verbindingen, het maken van back-ups van mappen en het optimaliseren van de prestaties."
-"title": "IMAP-back-up met Aspose.Email voor .NET&#58; een handleiding voor ontwikkelaars voor veilige e-mailarchivering"
+"title": "IMAP-back-up met Aspose.Email voor .NET: een handleiding voor ontwikkelaars voor veilige e-mailarchivering"
 "url": "/nl/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

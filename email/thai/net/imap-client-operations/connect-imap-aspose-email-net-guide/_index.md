@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีใช้ Aspose.Email สำหรับ .NET เพื่อเชื่อมต่อ จัดการ และแสดงรายการอีเมลจากเซิร์ฟเวอร์ IMAP ด้วย C# เหมาะสำหรับนักพัฒนาที่ต้องการบูรณาการอีเมลอย่างมีประสิทธิภาพ"
-"title": "เชื่อมต่อกับเซิร์ฟเวอร์ IMAP โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือสำหรับนักพัฒนา"
+"title": "เชื่อมต่อกับเซิร์ฟเวอร์ IMAP โดยใช้ Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/imap-client-operations/connect-imap-aspose-email-net-guide/"
 "weight": 1
 ---

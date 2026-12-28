@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du uppdaterar kontakter på en Exchange-server med Aspose.Email för Java. Den här guiden beskriver hur du enkelt ansluter, hämtar och ändrar kontaktuppgifter."
-"title": "Bemästra Aspose.Email för Java &#50; Uppdatera Exchange Server-kontakter effektivt"
+"title": "Bemästra Aspose.Email för Java: Uppdatera Exchange Server-kontakter effektivt"
 "url": "/sv/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---

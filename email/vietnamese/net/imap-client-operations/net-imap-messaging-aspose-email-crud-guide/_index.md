@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Làm chủ tin nhắn .NET IMAP bằng Aspose.Email. Hướng dẫn này bao gồm kiểm tra hỗ trợ UID, thêm tin nhắn và nhiều hơn nữa để nâng cao kỹ năng quản lý email của bạn."
-"title": "Nhắn tin IMAP .NET với Aspose.Email&#58; Hướng dẫn vận hành CRUD hoàn chỉnh để quản lý email hiệu quả"
+"title": "Nhắn tin IMAP .NET với Aspose.Email: Hướng dẫn vận hành CRUD hoàn chỉnh để quản lý email hiệu quả"
 "url": "/vi/net/imap-client-operations/net-imap-messaging-aspose-email-crud-guide/"
 "weight": 1
 ---

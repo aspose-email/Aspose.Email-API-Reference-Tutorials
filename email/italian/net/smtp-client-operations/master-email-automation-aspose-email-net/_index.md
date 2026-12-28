@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare le operazioni di posta elettronica con Aspose.Email per .NET. Padroneggia la connessione a EWS, l'espansione delle liste di distribuzione e la gestione efficiente delle email."
-"title": "Padroneggia l'automazione della posta elettronica&#58; connetti e gestisci gli elenchi di Exchange utilizzando Aspose.Email per .NET"
+"title": "Padroneggia l'automazione della posta elettronica: connetti e gestisci gli elenchi di Exchange utilizzando Aspose.Email per .NET"
 "url": "/it/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---

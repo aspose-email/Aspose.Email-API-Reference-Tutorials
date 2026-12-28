@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีใช้ Aspose.Email สำหรับ .NET เพื่อทำให้การดำเนินการผสานจดหมายเป็นแบบอัตโนมัติ ปรับแต่งอีเมลด้วยลายเซ็น และส่งผ่าน SMTP ปรับปรุงกระบวนการอัตโนมัติอีเมลของคุณวันนี้!"
-"title": "คู่มือ Aspose.Email .NET&#58; การนำการผสานจดหมายพร้อมลายเซ็นไปใช้กับอีเมลส่วนบุคคล"
+"title": "คู่มือ Aspose.Email .NET: การนำการผสานจดหมายพร้อมลายเซ็นไปใช้กับอีเมลส่วนบุคคล"
 "url": "/th/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

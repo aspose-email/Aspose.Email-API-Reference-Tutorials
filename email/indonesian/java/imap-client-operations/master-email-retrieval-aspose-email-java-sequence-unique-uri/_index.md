@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengambil email secara efisien menggunakan Aspose.Email untuk Java berdasarkan nomor urut atau URI unik. Ikuti panduan terperinci ini tentang cara menyiapkan, menerapkan, dan mengoptimalkan pengambilan email."
-"title": "Menguasai Pengambilan Email dengan Aspose.Email Java&#58; Menggunakan Nomor Urut dan URI Unik"
+"title": "Menguasai Pengambilan Email dengan Aspose.Email Java: Menggunakan Nomor Urut dan URI Unik"
 "url": "/id/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Load and Display Email Content Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Load and Display Email Content Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to effectively load and display email text and RTF bodies in .NET applications using Aspose.Email. This tutorial covers setup, code examples, and practical use cases."
 date: "2025-05-30"
 weight: 1

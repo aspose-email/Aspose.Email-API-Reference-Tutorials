@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Domine la mensajería IMAP .NET con Aspose.Email. Esta guía explica cómo comprobar la compatibilidad con UID, añadir mensajes y más para mejorar sus habilidades de gestión de correo electrónico."
-"title": "Mensajería IMAP .NET con Aspose.Email&#58; una guía completa de operaciones CRUD para una gestión eficiente del correo electrónico"
+"title": "Mensajería IMAP .NET con Aspose.Email: una guía completa de operaciones CRUD para una gestión eficiente del correo electrónico"
 "url": "/es/net/imap-client-operations/net-imap-messaging-aspose-email-crud-guide/"
 "weight": 1
 ---

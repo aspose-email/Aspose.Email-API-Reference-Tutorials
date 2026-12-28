@@ -1,5 +1,5 @@
 ---
-title: "Master EWS Management with Aspose.Email for .NET&#58; Connect and Manage Distribution Lists"
+title: "Master EWS Management with Aspose.Email for .NET: Connect and Manage Distribution Lists"
 description: "Learn how to efficiently connect to an Exchange Web Services (EWS) server using Aspose.Email for .NET. This tutorial covers connection setup, listing, and deleting distribution lists."
 date: "2025-05-30"
 weight: 1

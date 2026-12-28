@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email Java IMAP Setup&#58; Secure Configuration and Usage Guide for Developers"
+title: "Aspose.Email Java IMAP Setup: Secure Configuration and Usage Guide for Developers"
 description: "Master Aspose.Email for Java by setting up an IMAP client with secure protocols, building queries, and leveraging read-only mode. Ideal for automating email tasks in Java applications."
 date: "2025-05-29"
 weight: 1

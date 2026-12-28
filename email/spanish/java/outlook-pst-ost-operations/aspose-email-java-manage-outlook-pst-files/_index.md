@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar eficientemente los archivos PST de Outlook con Aspose.Email para Java. Esta guía explica cómo configurar, cargar, explorar y recuperar fácilmente los detalles de los mensajes."
-"title": "Domine Aspose.Email para Java&#58; administre eficientemente archivos PST de Outlook"
+"title": "Domine Aspose.Email para Java: administre eficientemente archivos PST de Outlook"
 "url": "/es/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/"
 "weight": 1
 ---

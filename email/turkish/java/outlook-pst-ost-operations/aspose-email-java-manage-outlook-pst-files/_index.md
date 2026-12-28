@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Outlook PST dosyalarını nasıl verimli bir şekilde yöneteceğinizi öğrenin. Bu kılavuz, mesaj ayrıntılarını kolayca kurmayı, yüklemeyi, keşfetmeyi ve almayı kapsar."
-"title": "Master Aspose.Email for Java&#58; Outlook PST Dosyalarını Verimli Şekilde Yönetin"
+"title": "Master Aspose.Email for Java: Outlook PST Dosyalarını Verimli Şekilde Yönetin"
 "url": "/tr/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/"
 "weight": 1
 ---

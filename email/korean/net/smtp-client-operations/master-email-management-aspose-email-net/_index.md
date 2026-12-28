@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET의 ExchangeClient를 사용하여 이메일을 효과적으로 관리하는 방법을 알아보세요. 날짜, 발신자 등으로 이메일을 필터링할 수 있습니다."
-"title": "Aspose.Email .NET을 활용한 이메일 관리 마스터하기&#58; 효율적인 SMTP 클라이언트 운영 가이드"
+"title": "Aspose.Email .NET을 활용한 이메일 관리 마스터하기: 효율적인 SMTP 클라이언트 운영 가이드"
 "url": "/ko/net/smtp-client-operations/master-email-management-aspose-email-net/"
 "weight": 1
 ---

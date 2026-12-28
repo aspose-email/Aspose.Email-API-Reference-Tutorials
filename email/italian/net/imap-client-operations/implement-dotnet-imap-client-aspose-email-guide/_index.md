@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come implementare un client IMAP .NET utilizzando Aspose.Email. Questa guida illustra l'installazione, la configurazione e l'elenco dei messaggi nelle applicazioni .NET."
-"title": "Implementazione del client IMAP .NET con Aspose.Email&#58; guida passo passo per sviluppatori"
+"title": "Implementazione del client IMAP .NET con Aspose.Email: guida passo passo per sviluppatori"
 "url": "/it/net/imap-client-operations/implement-dotnet-imap-client-aspose-email-guide/"
 "weight": 1
 ---

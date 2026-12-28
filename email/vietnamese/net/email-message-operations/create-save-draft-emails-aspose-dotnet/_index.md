@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động tạo email và lưu bản nháp hiệu quả với Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, tạo email, chuyển đổi chúng thành bản nháp và khắc phục sự cố."
-"title": "Tạo & Lưu Email Nháp Sử Dụng Aspose.Email cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Tạo & Lưu Email Nháp Sử Dụng Aspose.Email cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---

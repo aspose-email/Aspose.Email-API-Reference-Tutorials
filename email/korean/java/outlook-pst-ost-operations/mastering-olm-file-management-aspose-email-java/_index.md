@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook 오프라인 저장소 파일(OLM)을 간편하게 관리하는 방법을 알아보세요. 이 가이드에서는 폴더 계층 구조 로드, 검색 및 모범 사례를 다룹니다."
-"title": "Aspose.Email for Java를 활용한 OLM 파일 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 활용한 OLM 파일 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---

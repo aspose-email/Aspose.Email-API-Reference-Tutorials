@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการดึงอีเมลจากไฟล์ PST อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java กรองตามความสำคัญ ขนาด และอื่นๆ ด้วยคู่มือที่ครอบคลุมนี้"
-"title": "การดึงอีเมล Java จากไฟล์ PST&#58; เพิ่มประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java"
+"title": "การดึงอีเมล Java จากไฟล์ PST: เพิ่มประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java"
 "url": "/th/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---

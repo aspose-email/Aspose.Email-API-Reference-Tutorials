@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java ile PST dosyalarının güvenliğini nasıl sağlayacağınızı öğrenin, parola koruması ve yönetimi dahil. Bu kılavuz parolaları kontrol etmeyi, yenilerini ayarlamayı ve daha fazlasını kapsar."
-"title": "Aspose.Email for Java Kullanarak PST Dosyalarını Güvence Altına Alın&#58; Güvenlik ve Kimlik Doğrulama İçin Bir Geliştirici Kılavuzu"
+"title": "Aspose.Email for Java Kullanarak PST Dosyalarını Güvence Altına Alın: Güvenlik ve Kimlik Doğrulama İçin Bir Geliştirici Kılavuzu"
 "url": "/tr/java/security-authentication/secure-pst-files-aspose-email-java-guide/"
 "weight": 1
 ---

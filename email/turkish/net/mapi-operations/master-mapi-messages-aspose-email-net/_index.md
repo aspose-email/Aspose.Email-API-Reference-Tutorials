@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MAPI mesajlarının nasıl oluşturulacağını, yapılandırılacağını ve yönetileceğini öğrenin. C# uygulamalarınızda oylama düğmeleri ekleme ve e-posta iş akışlarını optimize etme tekniklerini keşfedin."
-"title": "Aspose.Email for .NET ile MAPI Mesajlarını Yönetin&#58; E-postaları Programatik Olarak Oluşturun ve Yönetin"
+"title": "Aspose.Email for .NET ile MAPI Mesajlarını Yönetin: E-postaları Programatik Olarak Oluşturun ve Yönetin"
 "url": "/tr/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---

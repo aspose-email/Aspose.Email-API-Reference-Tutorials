@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du konfigurerar Aspose.Email för .NETs IMAP-klient, hanterar e-postmappar effektivt och optimerar dina .NET-applikationer med den här omfattande guiden."
-"title": "Aspose.Email .NET&#58; Steg-för-steg-guide för att konfigurera en IMAP-klient och mapphantering"
+"title": "Aspose.Email .NET: Steg-för-steg-guide för att konfigurera en IMAP-klient och mapphantering"
 "url": "/sv/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

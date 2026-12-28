@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memuat dan mengelola kontak dari file MSG menggunakan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengintegrasikan ekstraksi kontak ke dalam aplikasi .NET Anda."
-"title": "Memuat Kontak dari File MSG Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat Kontak dari File MSG Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "掌握如何使用 Aspose.Email for .NET 进行电子邮件检索。学习如何连接和查询 IMAP 服务器，按日期、发件人或域名过滤电子邮件，以及如何优化性能。"
-"title": "终极指南&#58;使用 Aspose.Email for .NET 和 IMAP 客户端操作检索电子邮件"
+"title": "终极指南:使用 Aspose.Email for .NET 和 IMAP 客户端操作检索电子邮件"
 "url": "/zh/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

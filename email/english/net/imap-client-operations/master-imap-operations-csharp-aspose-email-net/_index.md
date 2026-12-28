@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Operations in C# Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master IMAP Operations in C# Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to automate email management tasks such as connecting, creating folders, and moving messages using Aspose.Email with C#. Perfect for developers looking to streamline their email operations."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wdrożyć asynchroniczną listę wiadomości e-mail IMAP przy użyciu Aspose.Email dla platformy .NET. Zwiększ wydajność swojej aplikacji i ulepsz doświadczenia użytkowników."
-"title": "Async IMAP Email Listing w .NET z Aspose.Email&#58; Przewodnik krok po kroku"
+"title": "Async IMAP Email Listing w .NET z Aspose.Email: Przewodnik krok po kroku"
 "url": "/pl/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---

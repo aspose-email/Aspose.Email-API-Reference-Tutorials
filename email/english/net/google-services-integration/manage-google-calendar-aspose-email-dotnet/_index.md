@@ -1,5 +1,5 @@
 ---
-title: "Manage Google Calendar Appointments with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Manage Google Calendar Appointments with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly manage your Google Calendar appointments using Aspose.Email for .NET. This guide covers authentication, listing calendars, and appointment management."
 date: "2025-05-30"
 weight: 1

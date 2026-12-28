@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai máy khách .NET IMAP bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập, cấu hình và liệt kê tin nhắn trong các ứng dụng .NET."
-"title": "Triển khai .NET IMAP Client với Aspose.Email&#58; Hướng dẫn từng bước dành cho nhà phát triển"
+"title": "Triển khai .NET IMAP Client với Aspose.Email: Hướng dẫn từng bước dành cho nhà phát triển"
 "url": "/vi/net/imap-client-operations/implement-dotnet-imap-client-aspose-email-guide/"
 "weight": 1
 ---

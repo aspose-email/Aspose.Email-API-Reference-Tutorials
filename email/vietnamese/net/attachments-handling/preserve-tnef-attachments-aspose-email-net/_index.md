@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách bảo quản tệp đính kèm TNEF khi lưu email dưới dạng EML bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các trường hợp sử dụng thực tế."
-"title": "Bảo quản tệp đính kèm TNEF bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Bảo quản tệp đính kèm TNEF bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---

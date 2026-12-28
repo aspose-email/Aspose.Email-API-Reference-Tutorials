@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET에서 명명된 MAPI 속성을 읽는 방법을 단계별 가이드로 익혀 보세요. 지금 바로 이메일 처리 역량을 강화하세요."
-"title": "Aspose.Email for .NET을 사용하여 명명된 MAPI 속성을 읽는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 명명된 MAPI 속성을 읽는 방법: 종합 가이드"
 "url": "/ko/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---

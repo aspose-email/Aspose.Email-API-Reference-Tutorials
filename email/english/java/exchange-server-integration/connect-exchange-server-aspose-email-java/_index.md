@@ -1,5 +1,5 @@
 ---
-title: "Connect to Exchange Server Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Connect to Exchange Server Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to integrate your Java applications with Microsoft's Exchange Server using Aspose.Email for Java. This guide covers setup, connection, authentication, and performance optimization."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Opanuj czytanie i zarządzanie plikami OLM w Javie za pomocą Aspose.Email. Ten przewodnik zawiera samouczek krok po kroku dotyczący ładowania, przetwarzania i wyodrębniania danych z plików OLM."
-"title": "Samouczek Java&#58; Odczyt plików OLM za pomocą Aspose.Email w celu efektywnego zarządzania pocztą e-mail"
+"title": "Samouczek Java: Odczyt plików OLM za pomocą Aspose.Email w celu efektywnego zarządzania pocztą e-mail"
 "url": "/pl/java/outlook-pst-ost-operations/java-read-olm-files-aspose-email-guide/"
 "weight": 1
 ---

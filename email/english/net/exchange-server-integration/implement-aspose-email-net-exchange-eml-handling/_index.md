@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET for Exchange Server and EML Handling&#58; A Comprehensive Guide"
+title: "Aspose.Email .NET for Exchange Server and EML Handling: A Comprehensive Guide"
 description: "Learn how to integrate Aspose.Email .NET with Exchange Servers, manage emails, and save them as EML files. Enhance your email handling capabilities today."
 date: "2025-05-30"
 weight: 1

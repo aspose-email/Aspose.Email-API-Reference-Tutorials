@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u uw Google Agenda-afspraken naadloos kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt authenticatie, het weergeven van agenda's en het beheren van afspraken."
-"title": "Beheer Google Agenda-afspraken met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheer Google Agenda-afspraken met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/google-services-integration/manage-google-calendar-aspose-email-dotnet/"
 "weight": 1
 ---

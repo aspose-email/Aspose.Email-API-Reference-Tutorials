@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente i file PST di Outlook utilizzando Aspose.Email per .NET. Questa guida illustra come caricare, leggere ed eliminare le email con facilità."
-"title": "Padroneggia la gestione dei file PST di Outlook con Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggia la gestione dei file PST di Outlook con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/mastering-outlook-pst-management-aspose-email-net/"
 "weight": 1
 ---

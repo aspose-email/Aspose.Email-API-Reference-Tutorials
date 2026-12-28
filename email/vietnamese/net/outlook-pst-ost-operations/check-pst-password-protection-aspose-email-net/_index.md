@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kiểm tra xem tệp PST có được bảo vệ bằng mật khẩu hay không bằng Aspose.Email cho .NET. Bảo mật dữ liệu email của bạn bằng hướng dẫn từng bước này."
-"title": "Cách kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-net/"
 "weight": 1
 ---

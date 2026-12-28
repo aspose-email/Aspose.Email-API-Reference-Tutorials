@@ -1,5 +1,5 @@
 ---
-title: "How to Create an ExchangeClient Instance Using Aspose.Email for Java&#58; A Step-by-Step Guide"
+title: "How to Create an ExchangeClient Instance Using Aspose.Email for Java: A Step-by-Step Guide"
 description: "Learn how to create and configure an ExchangeClient instance with Aspose.Email for Java. This guide covers setup, integration techniques, and performance optimization tips."
 date: "2025-05-29"
 weight: 1

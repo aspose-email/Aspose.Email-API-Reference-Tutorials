@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a optimizar las operaciones de correo electrónico en Microsoft Exchange con Aspose.Email para .NET. Esta guía abarca la inicialización, la carga de mensajes y el envío de correos electrónicos."
-"title": "Dominar la gestión del correo electrónico de Exchange con Aspose.Email .NET&#58; una guía completa"
+"title": "Dominar la gestión del correo electrónico de Exchange con Aspose.Email .NET: una guía completa"
 "url": "/es/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---

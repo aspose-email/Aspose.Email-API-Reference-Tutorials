@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการแยกคุณสมบัติ MAPI ที่มีชื่อจากอีเมลและไฟล์แนบอย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java คำแนะนำทีละขั้นตอนนี้ครอบคลุมถึงการตั้งค่า ตัวอย่างโค้ด และการใช้งานจริง"
-"title": "อ่านคุณสมบัติ MAPI ที่ตั้งชื่อใน Java ด้วย Aspose.Email&#58; คู่มือที่ครอบคลุม"
+"title": "อ่านคุณสมบัติ MAPI ที่ตั้งชื่อใน Java ด้วย Aspose.Email: คู่มือที่ครอบคลุม"
 "url": "/th/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

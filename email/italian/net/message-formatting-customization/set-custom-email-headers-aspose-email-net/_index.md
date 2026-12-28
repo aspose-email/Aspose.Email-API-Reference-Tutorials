@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come impostare intestazioni email personalizzate come ReplyTo, From, CC e BCC utilizzando Aspose.Email per .NET. Questa guida illustra installazione, configurazione e applicazioni pratiche."
-"title": "Come impostare intestazioni email personalizzate utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come impostare intestazioni email personalizzate utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a proteger las comunicaciones por correo electrónico con Aspose.Email para .NET. Esta guía abarca la configuración, los procesos de cifrado y las prácticas recomendadas."
-"title": "Cifrado de correo electrónico en .NET con Aspose.Email&#58; Guía completa para desarrolladores"
+"title": "Cifrado de correo electrónico en .NET con Aspose.Email: Guía completa para desarrolladores"
 "url": "/es/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---

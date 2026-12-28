@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Opanuj Aspose.Email for Java dzięki temu szczegółowemu przewodnikowi na temat konfiguracji klienta SMTP i pobierania możliwości serwera. Ulepsz bezpieczną komunikację e-mail w swoich aplikacjach."
-"title": "Aspose.Email Java&#58; Kompleksowy przewodnik po konfiguracji klienta SMTP i pobieraniu możliwości serwera"
+"title": "Aspose.Email Java: Kompleksowy przewodnik po konfiguracji klienta SMTP i pobieraniu możliwości serwera"
 "url": "/pl/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Save Exchange Messages as EML/MSG with Aspose.Email for Java&#58; A Complete Guide"
+title: "How to Save Exchange Messages as EML/MSG with Aspose.Email for Java: A Complete Guide"
 description: "Learn how to save Exchange messages as EML or MSG using Aspose.Email for Java. This guide covers setup, implementation, and practical applications."
 date: "2025-05-29"
 weight: 1

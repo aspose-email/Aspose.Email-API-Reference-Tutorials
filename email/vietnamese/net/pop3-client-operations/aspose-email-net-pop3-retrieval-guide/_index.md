@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thu thập email hiệu quả bằng thư viện Aspose.Email cho .NET, bao gồm kết nối với máy chủ POP3 và lọc theo ngày, người gửi, tên miền và người nhận."
-"title": "Truy xuất email POP3 hiệu quả bằng Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy xuất email POP3 hiệu quả bằng Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/aspose-email-net-pop3-retrieval-guide/"
 "weight": 1
 ---

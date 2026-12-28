@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk membaca ukuran pesan dari file MBOX secara efisien. Kuasai keterampilan ini dengan panduan langkah demi langkah kami dan tingkatkan kemampuan pengelolaan email Anda."
-"title": "Membaca Ukuran Pesan MBOX Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap untuk Operasi Thunderbird & MBOX"
+"title": "Membaca Ukuran Pesan MBOX Menggunakan Aspose.Email untuk .NET: Panduan Lengkap untuk Operasi Thunderbird & MBOX"
 "url": "/id/net/thunderbird-mbox-operations/aspose-email-dotnet-read-mbox-message-sizes/"
 "weight": 1
 ---

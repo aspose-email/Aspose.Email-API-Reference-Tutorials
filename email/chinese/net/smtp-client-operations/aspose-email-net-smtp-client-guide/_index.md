@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email .NET 的 SMTP 客户端高效地创建和发送电子邮件。本指南涵盖电子邮件的创建、配置和故障排除，以提高工作效率。"
-"title": "Aspose.Email .NET SMTP 客户端 &#58; 使用 C# 中的 Aspose.Email 构建和发送电子邮件"
+"title": "Aspose.Email .NET SMTP 客户端: 使用 C# 中的 Aspose.Email 构建和发送电子邮件"
 "url": "/zh/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

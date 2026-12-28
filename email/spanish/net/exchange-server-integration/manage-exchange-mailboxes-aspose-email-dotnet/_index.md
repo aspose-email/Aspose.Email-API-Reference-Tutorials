@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectar y administrar buzones de Microsoft Exchange con Aspose.Email para .NET. Optimice la automatización del correo electrónico con nuestra guía paso a paso."
-"title": "Cómo administrar buzones de Exchange con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo administrar buzones de Exchange con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---

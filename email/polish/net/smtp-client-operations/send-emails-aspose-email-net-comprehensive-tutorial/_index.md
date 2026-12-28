@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Opanuj wysyłanie wiadomości e-mail za pomocą Aspose.Email w .NET, korzystając z tego kompleksowego przewodnika. Poznaj konfigurację, ustawienia i implementację."
-"title": "Jak wysyłać wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak wysyłać wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---

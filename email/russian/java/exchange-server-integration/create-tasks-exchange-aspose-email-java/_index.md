@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать создание задач в Microsoft Exchange с помощью Aspose.Email для Java. Оптимизируйте свой рабочий процесс и повысьте производительность."
-"title": "Создание задач в Microsoft Exchange с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Создание задач в Microsoft Exchange с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/"
 "weight": 1
 ---

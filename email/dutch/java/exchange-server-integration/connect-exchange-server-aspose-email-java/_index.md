@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u uw Java-applicaties kunt integreren met Microsoft Exchange Server met behulp van Aspose.Email voor Java. Deze handleiding behandelt installatie, verbinding, authenticatie en prestatieoptimalisatie."
-"title": "Verbinding maken met Exchange Server met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Verbinding maken met Exchange Server met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/connect-exchange-server-aspose-email-java/"
 "weight": 1
 ---

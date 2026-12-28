@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động tạo email được cá nhân hóa bằng Aspose.Email for Java. Hướng dẫn toàn diện này bao gồm các mẫu trộn thư, chuẩn bị dữ liệu và tích hợp hiệu quả."
-"title": "Master Mail Merge trong Java&#58; Email được cá nhân hóa với Aspose.Email"
+"title": "Master Mail Merge trong Java: Email được cá nhân hóa với Aspose.Email"
 "url": "/vi/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

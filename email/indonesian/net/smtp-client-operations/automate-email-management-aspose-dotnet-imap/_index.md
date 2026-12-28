@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pengelolaan email menggunakan Aspose.Email untuk .NET. Hubungkan ke server IMAP, jalankan kueri penelusuran, dan sederhanakan kotak masuk Anda secara terprogram."
-"title": "Otomatiskan Manajemen Email dengan Aspose.Email .NET&#58; Hubungkan dan Cari Server IMAP Secara Efisien"
+"title": "Otomatiskan Manajemen Email dengan Aspose.Email .NET: Hubungkan dan Cari Server IMAP Secara Efisien"
 "url": "/id/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---

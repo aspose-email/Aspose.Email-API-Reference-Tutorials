@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire programmaticamente i file PST di Outlook utilizzando Aspose.Email per Java. Questa guida illustra come caricare, navigare e modificare efficacemente le strutture dei file PST."
-"title": "Manipolare file PST utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Manipolare file PST utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/"
 "weight": 1
 ---

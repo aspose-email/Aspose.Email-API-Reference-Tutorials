@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일 헤더를 설정하고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 코딩 방법, 그리고 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email을 사용하여 Java에서 이메일 헤더 사용자 정의 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 이메일 헤더 사용자 정의 마스터하기: 완벽한 가이드"
 "url": "/ko/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---

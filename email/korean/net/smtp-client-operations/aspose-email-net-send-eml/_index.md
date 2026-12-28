@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 EML로 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 .NET 환경에서 메시지 로드, SMTP 클라이언트 구성, 이메일 발송 자동화에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 EML을 통해 이메일을 보내는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 EML을 통해 이메일을 보내는 방법: 종합 가이드"
 "url": "/ko/net/smtp-client-operations/aspose-email-net-send-eml/"
 "weight": 1
 ---

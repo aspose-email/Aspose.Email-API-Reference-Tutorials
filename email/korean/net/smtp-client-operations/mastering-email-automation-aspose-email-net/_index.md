@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 작업을 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, 주요 기능 및 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email을 사용한 .NET에서의 이메일 자동화 마스터하기&#58; SMTP 클라이언트 작업에 대한 포괄적인 가이드"
+"title": "Aspose.Email을 사용한 .NET에서의 이메일 자동화 마스터하기: SMTP 클라이언트 작업에 대한 포괄적인 가이드"
 "url": "/ko/net/smtp-client-operations/mastering-email-automation-aspose-email-net/"
 "weight": 1
 ---

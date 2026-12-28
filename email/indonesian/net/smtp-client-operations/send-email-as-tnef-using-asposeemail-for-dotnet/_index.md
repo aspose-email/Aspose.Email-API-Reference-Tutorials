@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email dengan lampiran lengkap menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, konfigurasi SMTP, dan aplikasi praktis."
-"title": "Cara Mengirim Email sebagai TNEF Menggunakan Aspose.Email untuk .NET&#58; Panduan Pengembang"
+"title": "Cara Mengirim Email sebagai TNEF Menggunakan Aspose.Email untuk .NET: Panduan Pengembang"
 "url": "/id/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---

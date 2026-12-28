@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเริ่มต้น ExchangeClient โดยใช้ Aspose.Email สำหรับ .NET และแสดงรายการข้อความตาม ID อย่างมีประสิทธิภาพ จัดการอีเมลอย่างเชี่ยวชาญสำหรับแอปพลิเคชัน .NET ของคุณ"
-"title": "วิธีการเริ่มต้น ExchangeClient ด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการเริ่มต้น ExchangeClient ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/initialize-exchange-client-aspose-email-net/"
 "weight": 1
 ---

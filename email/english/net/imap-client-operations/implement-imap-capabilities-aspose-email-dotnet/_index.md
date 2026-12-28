@@ -1,5 +1,5 @@
 ---
-title: "Retrieve IMAP Capabilities Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Retrieve IMAP Capabilities Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to use Aspose.Email for .NET to connect to an IMAP server and retrieve its capabilities. Follow this comprehensive guide for seamless email management."
 date: "2025-05-30"
 weight: 1

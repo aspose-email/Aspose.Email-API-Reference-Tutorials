@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie czytać i zarządzać listami dystrybucyjnymi w plikach Outlook PST przy użyciu Aspose.Email dla .NET dzięki temu szczegółowemu przewodnikowi. Udoskonal swoje umiejętności automatyzacji poczty e-mail już dziś."
-"title": "Jak czytać listy dystrybucyjne programu Outlook za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak czytać listy dystrybucyjne programu Outlook za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---

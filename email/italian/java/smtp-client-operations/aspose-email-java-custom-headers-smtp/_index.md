@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come impostare intestazioni email personalizzate e inviare email tramite SMTP con Aspose.Email per Java. Migliora la funzionalità e la deliverability delle tue email."
-"title": "Padroneggiare Aspose.Email Java&#58; impostare intestazioni email personalizzate e inviare email tramite SMTP"
+"title": "Padroneggiare Aspose.Email Java: impostare intestazioni email personalizzate e inviare email tramite SMTP"
 "url": "/it/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---

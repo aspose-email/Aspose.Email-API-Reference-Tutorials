@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar eficientemente las tareas de Outlook con Aspose.Email para .NET. Esta guía completa explica la creación, configuración y administración de tareas MAPI en aplicaciones .NET."
-"title": "Domine la gestión de tareas de Outlook con Aspose.Email para .NET&#58; su guía completa"
+"title": "Domine la gestión de tareas de Outlook con Aspose.Email para .NET: su guía completa"
 "url": "/es/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---

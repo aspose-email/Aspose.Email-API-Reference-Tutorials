@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να στέλνετε email χρησιμοποιώντας το Aspose.Email σε Java με αυτόν τον ολοκληρωμένο οδηγό. Ανακαλύψτε τα βήματα εγκατάστασης, σύνδεσης και ενσωμάτωσης για αποτελεσματικό αυτοματισμό email."
-"title": "Πώς να στέλνετε email χρησιμοποιώντας το Aspose.Email σε Java&#58; Ένας πλήρης οδηγός για λειτουργίες πελατών SMTP"
+"title": "Πώς να στέλνετε email χρησιμοποιώντας το Aspose.Email σε Java: Ένας πλήρης οδηγός για λειτουργίες πελατών SMTP"
 "url": "/el/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/"
 "weight": 1
 ---

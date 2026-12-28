@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a extraer mensajes de archivos PST de Outlook de forma eficiente con Aspose.Email para .NET. Esta guía ofrece instrucciones paso a paso, prácticas recomendadas y conocimientos técnicos."
-"title": "Dominar Aspose.Email .NET para la extracción de mensajes PST&#58; Guía para desarrolladores"
+"title": "Dominar Aspose.Email .NET para la extracción de mensajes PST: Guía para desarrolladores"
 "url": "/es/net/outlook-pst-ost-operations/aspose-email-net-pst-extraction-guide/"
 "weight": 1
 ---

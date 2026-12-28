@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "이 포괄적인 가이드를 통해 Aspose.Email for .NET을 사용하여 사용자 지정 이메일 헤더를 추가하고 SMTP 클라이언트를 구성하는 방법을 알아보세요."
-"title": "Aspose.Email .NET 마스터하기&#58; 사용자 정의 헤더 추가 및 SMTP 클라이언트 구성"
+"title": "Aspose.Email .NET 마스터하기: 사용자 정의 헤더 추가 및 SMTP 클라이언트 구성"
 "url": "/ko/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Fetch Emails from IMAP Server Using Aspose.Email for Java&#58; A Step-by-Step Guide"
+title: "Fetch Emails from IMAP Server Using Aspose.Email for Java: A Step-by-Step Guide"
 description: "Learn how to programmatically fetch emails from an IMAP server using Aspose.Email for Java. This step-by-step guide covers setup, connection, and email fetching techniques."
 date: "2025-05-29"
 weight: 1

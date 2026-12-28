@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hanterar e-postmeddelanden med Aspose.Email för .NET. Den här guiden beskriver hur du skapar, lägger till och hanterar anpassade flaggor i IMAP-postlådor med praktiska C#-exempel."
-"title": "Bemästra e-posthantering med Aspose.Email .NET&#50; Skapa, lägg till och hantera anpassade flaggor i IMAP-postlådor"
+"title": "Bemästra e-posthantering med Aspose.Email .NET: Skapa, lägg till och hantera anpassade flaggor i IMAP-postlådor"
 "url": "/sv/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

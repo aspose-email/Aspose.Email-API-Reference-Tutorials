@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять вложениями электронной почты с помощью Aspose.Email для .NET. В этом руководстве рассматривается загрузка, извлечение и отображение вложений EML в C#."
-"title": "Эффективная обработка вложений EML с помощью Aspose.Email .NET&#58; Подробное руководство"
+"title": "Эффективная обработка вложений EML с помощью Aspose.Email .NET: Подробное руководство"
 "url": "/ru/net/attachments-handling/aspose-email-net-master-eml-attachments/"
 "weight": 1
 ---

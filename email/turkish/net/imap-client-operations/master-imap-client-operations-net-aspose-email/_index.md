@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta işlemlerini verimli bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, IMAP klasörlerini güvenli bir şekilde bağlamayı, silmeyi ve yeniden adlandırmayı kapsar."
-"title": "Aspose.Email ile .NET'te IMAP İstemci İşlemlerinde Ustalaşın&#58; Klasörleri Bağlayın, Silin ve Yeniden Adlandırın"
+"title": "Aspose.Email ile .NET'te IMAP İstemci İşlemlerinde Ustalaşın: Klasörleri Bağlayın, Silin ve Yeniden Adlandırın"
 "url": "/tr/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

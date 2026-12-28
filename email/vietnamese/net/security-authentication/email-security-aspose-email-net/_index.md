@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách bảo mật email của bạn bằng mã hóa và giải mã bằng Aspose.Email cho .NET, đảm bảo tính bảo mật trong truyền thông kỹ thuật số."
-"title": "Bảo mật Email&#58; Mã hóa và Giải mã Email Sử dụng Aspose.Email cho .NET"
+"title": "Bảo mật Email: Mã hóa và Giải mã Email Sử dụng Aspose.Email cho .NET"
 "url": "/vi/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---

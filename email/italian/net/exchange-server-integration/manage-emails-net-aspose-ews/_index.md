@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire le email con Aspose.Email ed Exchange Web Services (EWS) in .NET. Questa guida illustra come connettersi a Exchange, creare, aggiungere e copiare messaggi email."
-"title": "Gestire le email in .NET utilizzando Aspose.Email EWS&#58; una guida completa per l'integrazione di Exchange Server"
+"title": "Gestire le email in .NET utilizzando Aspose.Email EWS: una guida completa per l'integrazione di Exchange Server"
 "url": "/it/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---

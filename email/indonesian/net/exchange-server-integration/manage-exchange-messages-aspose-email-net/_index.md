@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Sederhanakan pengelolaan email di lingkungan Microsoft Exchange dengan Aspose.Email .NET. Pelajari cara menghubungkan, membuat daftar, dan menyimpan pesan secara efisien."
-"title": "Menguasai Manajemen Email Exchange&#58; Menggunakan Aspose.Email .NET untuk Integrasi yang Mulus"
+"title": "Menguasai Manajemen Email Exchange: Menggunakan Aspose.Email .NET untuk Integrasi yang Mulus"
 "url": "/id/net/exchange-server-integration/manage-exchange-messages-aspose-email-net/"
 "weight": 1
 ---

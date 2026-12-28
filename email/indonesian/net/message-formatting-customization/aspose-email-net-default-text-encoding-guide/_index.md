@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memastikan penyandian teks yang konsisten untuk email dalam .NET menggunakan Aspose.Email. Panduan ini mencakup instalasi, konfigurasi, dan implementasi."
-"title": "Mengatur Pengodean Teks Default di .NET Menggunakan Aspose.Email&#58; Panduan Lengkap"
+"title": "Mengatur Pengodean Teks Default di .NET Menggunakan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/message-formatting-customization/aspose-email-net-default-text-encoding-guide/"
 "weight": 1
 ---

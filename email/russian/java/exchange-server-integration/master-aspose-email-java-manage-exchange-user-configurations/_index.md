@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Научитесь управлять пользовательскими конфигурациями Microsoft Exchange с помощью Aspose.Email для Java. Упростите чтение, создание, обновление и удаление настроек для эффективного управления электронной почтой."
-"title": "Освоение Aspose.Email Java&#58; Управление конфигурациями пользователей Exchange для эффективного управления электронной почтой"
+"title": "Освоение Aspose.Email Java: Управление конфигурациями пользователей Exchange для эффективного управления электронной почтой"
 "url": "/ru/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---

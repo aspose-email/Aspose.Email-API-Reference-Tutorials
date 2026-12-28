@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Kuasai pembuatan dan pengelolaan email secara terprogram dengan Aspose.Email untuk .NET. Pelajari langkah demi langkah untuk meningkatkan kemampuan email aplikasi Anda."
-"title": "Cara Membuat Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---

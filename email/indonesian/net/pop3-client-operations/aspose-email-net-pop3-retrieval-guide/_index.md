@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil email secara efisien menggunakan pustaka Aspose.Email untuk .NET, termasuk menghubungkan ke server POP3 dan memfilter menurut tanggal, pengirim, domain, dan penerima."
-"title": "Pengambilan Email POP3 yang Efisien Menggunakan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Pengambilan Email POP3 yang Efisien Menggunakan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/pop3-client-operations/aspose-email-net-pop3-retrieval-guide/"
 "weight": 1
 ---

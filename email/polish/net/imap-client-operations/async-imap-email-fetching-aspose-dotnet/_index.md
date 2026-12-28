@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Poznaj sposób efektywnego asynchronicznego pobierania wiadomości e-mail za pomocą Aspose.Email dla .NET, obejmujący wykorzystanie puli wątków i najlepsze praktyki."
-"title": "Asynchroniczne pobieranie wiadomości e-mail IMAP za pomocą Aspose.Email .NET&#58; Kompletny przewodnik"
+"title": "Asynchroniczne pobieranie wiadomości e-mail IMAP za pomocą Aspose.Email .NET: Kompletny przewodnik"
 "url": "/pl/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---

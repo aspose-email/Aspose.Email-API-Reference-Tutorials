@@ -1,5 +1,5 @@
 ---
-title: "Manage Exchange Server Contacts with Aspose.Email for Java&#58; A Complete Guide"
+title: "Manage Exchange Server Contacts with Aspose.Email for Java: A Complete Guide"
 description: "Learn to streamline Exchange server contact management using Aspose.Email for Java. Connect, retrieve, and delete contacts efficiently."
 date: "2025-05-29"
 weight: 1

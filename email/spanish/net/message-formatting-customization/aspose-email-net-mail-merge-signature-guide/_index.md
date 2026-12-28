@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a usar Aspose.Email para .NET para automatizar operaciones de combinación de correspondencia, personalizar correos electrónicos con firmas y enviarlos por SMTP. ¡Mejore sus procesos de automatización de correo electrónico hoy mismo!"
-"title": "Guía de Aspose.Email .NET&#58; Implementación de la combinación de correspondencia con firma para correos electrónicos personalizados"
+"title": "Guía de Aspose.Email .NET: Implementación de la combinación de correspondencia con firma para correos electrónicos personalizados"
 "url": "/es/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

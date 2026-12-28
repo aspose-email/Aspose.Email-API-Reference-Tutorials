@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать свойства MAPI, такие как строки темы, из файлов MSG с помощью Aspose.Email для .NET. Следуйте этому пошаговому руководству для бесшовной интеграции и управления."
-"title": "Извлечение свойств MAPI из файлов MSG с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Извлечение свойств MAPI из файлов MSG с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

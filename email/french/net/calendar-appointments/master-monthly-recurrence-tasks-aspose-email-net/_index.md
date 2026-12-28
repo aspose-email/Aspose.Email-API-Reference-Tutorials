@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment automatiser les tâches mensuelles récurrentes dans vos applications .NET avec Aspose.Email. Ce guide fournit des instructions étape par étape et des bonnes pratiques."
-"title": "Maîtriser les tâches récurrentes mensuelles avec Aspose.Email pour .NET &#58; un guide complet"
+"title": "Maîtriser les tâches récurrentes mensuelles avec Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---

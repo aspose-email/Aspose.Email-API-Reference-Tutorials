@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Manage PST Files Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "How to Create and Manage PST Files Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to create and manage Outlook PST files with Aspose.Email for Java. This guide covers setup, creating PST files, adding folders, and inserting documents."
 date: "2025-05-29"
 weight: 1

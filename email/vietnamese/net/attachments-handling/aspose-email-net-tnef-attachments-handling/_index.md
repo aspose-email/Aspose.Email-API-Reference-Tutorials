@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách xử lý hiệu quả các tệp đính kèm TNEF trong các ứng dụng .NET với Aspose.Email. Hướng dẫn này bao gồm việc tải, cập nhật và lưu các tin nhắn email trong khi vẫn bảo toàn các tệp đính kèm phức tạp."
-"title": "Xử lý tệp đính kèm TNEF trong .NET&#58; Hướng dẫn toàn diện sử dụng Aspose.Email"
+"title": "Xử lý tệp đính kèm TNEF trong .NET: Hướng dẫn toàn diện sử dụng Aspose.Email"
 "url": "/vi/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---

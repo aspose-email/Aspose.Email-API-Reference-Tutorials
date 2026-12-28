@@ -1,6 +1,6 @@
 ---
 "description": "Stapsgewijze handleidingen voor het werken met Outlook PST/OST-bestanden, het extraheren van berichten en het beheren van persoonlijke mappen met Aspose.Email voor Java."
-"title": "Outlook PST- en OST-bestandsbewerkingen&#58; handleidingen voor Aspose.Email Java"
+"title": "Outlook PST- en OST-bestandsbewerkingen: handleidingen voor Aspose.Email Java"
 "url": "/nl/net/outlook-pst-ost-operations/"
 "weight": 10
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email ile .NET'te EML dosyalarının nasıl verimli bir şekilde işleneceğini öğrenin. Bu kılavuz, sorunsuz e-posta veri yönetimi için yükleme, kaydetme ve ilerlemeyi izlemeyi kapsar."
-"title": "Aspose.Email Kullanarak .NET'te EML Dosya İşlemede Ustalaşın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak .NET'te EML Dosya İşlemede Ustalaşın: Adım Adım Kılavuz"
 "url": "/tr/net/email-message-operations/master-eml-handling-net-aspose-email-guide/"
 "weight": 1
 ---

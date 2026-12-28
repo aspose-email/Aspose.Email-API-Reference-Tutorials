@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email 在 Java 中格式化电子邮件，以实现可自定义的文本和 HTML 输出。本指南涵盖分步说明、最佳实践和实际应用。"
-"title": "使用 Aspose.Email 进行 Java 电子邮件格式化&#58;文本和 HTML 自定义指南"
+"title": "使用 Aspose.Email 进行 Java 电子邮件格式化:文本和 HTML 自定义指南"
 "url": "/zh/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come estrarre in modo efficiente i messaggi dai file PST di Outlook utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
-"title": "Come estrarre i messaggi PST di Outlook utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come estrarre i messaggi PST di Outlook utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/"
 "weight": 1
 ---

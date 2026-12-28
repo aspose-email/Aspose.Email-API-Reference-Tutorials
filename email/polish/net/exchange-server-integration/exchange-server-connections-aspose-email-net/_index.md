@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak bezproblemowo połączyć się z serwerem Exchange za pomocą Aspose.Email dla .NET. Ten samouczek obejmuje łączenie, zarządzanie wiadomościami e-mail w folderach, takich jak Elementy usunięte, i praktyczne zastosowania."
-"title": "Integracja serwera Exchange z Aspose.Email .NET&#58; Łatwe łączenie i zarządzanie wiadomościami e-mail"
+"title": "Integracja serwera Exchange z Aspose.Email .NET: Łatwe łączenie i zarządzanie wiadomościami e-mail"
 "url": "/pl/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u dagelijkse terugkeerpatronen implementeert met Aspose.Email voor .NET. Deze handleiding behandelt het maken van terugkerende gebeurtenissen, het verwerken van uitzonderingen en het opslaan van gebeurtenissen in PST-bestanden."
-"title": "Implementeer dagelijkse terugkeerpatronen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Implementeer dagelijkse terugkeerpatronen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để lấy email an toàn qua IMAP. Hướng dẫn từng bước này bao gồm thiết lập, khởi tạo và lấy tin nhắn."
-"title": "Làm chủ việc lấy lại email IMAP với Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc lấy lại email IMAP với Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---

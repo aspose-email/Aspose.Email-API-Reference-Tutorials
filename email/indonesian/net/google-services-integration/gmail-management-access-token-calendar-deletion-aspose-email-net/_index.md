@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk mengelola kalender Gmail secara efisien dengan mengambil token akses dan mengotomatiskan penghapusan kalender. Optimalkan alur kerja email Anda dengan lancar."
-"title": "Manajemen Kalender Gmail dengan Aspose.Email .NET&#58; Pengambilan Token Akses dan Penghapusan Otomatis"
+"title": "Manajemen Kalender Gmail dengan Aspose.Email .NET: Pengambilan Token Akses dan Penghapusan Otomatis"
 "url": "/id/net/google-services-integration/gmail-management-access-token-calendar-deletion-aspose-email-net/"
 "weight": 1
 ---

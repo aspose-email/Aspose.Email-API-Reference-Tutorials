@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và quản lý hiệu quả các tạp chí MAPI trong .NET với Aspose.Email. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách tạo Nhật ký MAPI trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách tạo Nhật ký MAPI trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---

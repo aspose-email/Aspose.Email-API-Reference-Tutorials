@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить и использовать клиенты IMAP в Java с Aspose.Email. Откройте для себя пошаговое руководство по эффективной настройке и управлению протоколами электронной почты."
-"title": "Освоение клиентов IMAP в Java&#58; подробное руководство с использованием Aspose.Email"
+"title": "Освоение клиентов IMAP в Java: подробное руководство с использованием Aspose.Email"
 "url": "/ru/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET에서 IMAP 클라이언트를 효율적으로 구성하고 사용하는 방법을 알아보세요. 이 가이드에서는 초기화, 메시지 검색, 이메일을 EML 파일로 저장하는 방법을 다룹니다."
-"title": "Aspose.Email을 사용한 .NET에서의 IMAP 클라이언트 작업 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 사용한 .NET에서의 IMAP 클라이언트 작업 마스터하기: 종합 가이드"
 "url": "/ko/net/imap-client-operations/mastering-imap-client-aspose-email-net/"
 "weight": 1
 ---

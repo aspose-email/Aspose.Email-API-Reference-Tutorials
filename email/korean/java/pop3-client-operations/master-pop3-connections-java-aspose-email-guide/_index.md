@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 POP3 서버에 연결하는 방법을 알아보세요. 이 가이드에서는 설정, 보안 연결, 사서함 정보 검색 방법을 다룹니다."
-"title": "Aspose.Email을 사용하여 Java에서 POP3 연결 마스터하기&#58; 단계별 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 POP3 연결 마스터하기: 단계별 가이드"
 "url": "/ko/java/pop3-client-operations/master-pop3-connections-java-aspose-email-guide/"
 "weight": 1
 ---

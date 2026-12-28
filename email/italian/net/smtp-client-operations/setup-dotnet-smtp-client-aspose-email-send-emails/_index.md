@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare un client SMTP .NET utilizzando Aspose.Email. Questa guida tratta l'inizializzazione, le impostazioni di sicurezza, l'invio di email e la risoluzione dei problemi."
-"title": "Configurazione del client SMTP .NET con Aspose.Email per l'invio di e-mail&#58; una guida completa"
+"title": "Configurazione del client SMTP .NET con Aspose.Email per l'invio di e-mail: una guida completa"
 "url": "/it/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---

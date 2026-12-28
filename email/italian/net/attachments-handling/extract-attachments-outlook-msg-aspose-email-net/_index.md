@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come estrarre e salvare in modo efficiente gli allegati dai file MSG di Outlook utilizzando Aspose.Email per .NET in C#. Segui questa guida passo passo per un'integrazione perfetta."
-"title": "Come estrarre allegati dai file MSG di Outlook utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come estrarre allegati dai file MSG di Outlook utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/attachments-handling/extract-attachments-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

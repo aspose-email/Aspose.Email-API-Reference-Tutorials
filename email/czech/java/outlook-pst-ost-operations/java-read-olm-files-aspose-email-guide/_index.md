@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Zvládněte čtení a správu souborů OLM v Javě s Aspose.Email. Tato příručka poskytuje podrobný návod na načítání, zpracování a extrakci dat ze souborů OLM."
-"title": "Výukový program v Javě&#58; Čtení souborů OLM pomocí Aspose.Email pro efektivní správu e-mailů"
+"title": "Výukový program v Javě: Čtení souborů OLM pomocí Aspose.Email pro efektivní správu e-mailů"
 "url": "/cs/java/outlook-pst-ost-operations/java-read-olm-files-aspose-email-guide/"
 "weight": 1
 ---

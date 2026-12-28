@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके ईमेल प्रक्रियाओं को स्वचालित करने का तरीका जानें। यह मार्गदर्शिका सेटअप करना, EWSClient के माध्यम से ईमेल भेजना और संदेशों को कुशलतापूर्वक सिंक करना शामिल करती है।"
-"title": "Aspose.Email for Java के साथ मास्टर ईमेल ऑटोमेशन&#58; SMTP क्लाइंट ऑपरेशन पर व्यापक गाइड"
+"title": "Aspose.Email for Java के साथ मास्टर ईमेल ऑटोमेशन: SMTP क्लाइंट ऑपरेशन पर व्यापक गाइड"
 "url": "/hi/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Exchange e-postalarını nasıl bağlayıp yöneteceğinizi öğrenin. Bu kılavuz sunucunuza bağlanmayı, mesajları listelemeyi ve bunları MSG dosyaları olarak kaydetmeyi kapsar."
-"title": "Aspose.Email for .NET&#58; EWS Entegrasyon Kılavuzu ile Master Exchange E-posta Yönetimi"
+"title": "Aspose.Email for .NET: EWS Entegrasyon Kılavuzu ile Master Exchange E-posta Yönetimi"
 "url": "/tr/net/exchange-server-integration/manage-exchange-emails-aspose-dotnet/"
 "weight": 1
 ---

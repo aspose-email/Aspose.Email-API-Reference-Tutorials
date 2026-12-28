@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Outlook .msg-bestanden kunt lezen en verwerken met Aspose.Email voor .NET. Ontdek stapsgewijze tutorials met codevoorbeelden, waarin de installatie, het lezen van berichten en het efficiënt extraheren van gegevens worden behandeld."
-"title": "Hoe u Outlook .msg-bestanden kunt lezen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Hoe u Outlook .msg-bestanden kunt lezen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/email-message-operations/read-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

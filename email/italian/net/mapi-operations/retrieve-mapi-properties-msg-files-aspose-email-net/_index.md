@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come estrarre in modo efficiente le proprietà MAPI, come le righe dell'oggetto, dai file MSG utilizzando Aspose.Email per .NET. Segui questa guida passo passo per un'integrazione e una gestione senza interruzioni."
-"title": "Estrarre le proprietà MAPI dai file MSG utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Estrarre le proprietà MAPI dai file MSG utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---

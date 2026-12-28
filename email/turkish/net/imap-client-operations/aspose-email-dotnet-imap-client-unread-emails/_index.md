@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Bu kapsamlı kılavuzla, okunmamış e-postaları etkin bir şekilde yönetmek için Aspose.Email for .NET kullanarak bir IMAP istemcisinin nasıl kurulacağını öğrenin."
-"title": "Master Aspose.Email .NET&#58; IMAP ile Okunmamış E-postaları Verimli Şekilde Getirin"
+"title": "Master Aspose.Email .NET: IMAP ile Okunmamış E-postaları Verimli Şekilde Getirin"
 "url": "/tr/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

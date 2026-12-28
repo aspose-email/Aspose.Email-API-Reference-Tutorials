@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u mapgegevens efficiënt kunt beheren en ophalen uit een Exchange Server met Aspose.Email voor .NET, met de nadruk op pagineringondersteuning."
-"title": "Efficiënt mappen ophalen van Exchange Server met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Efficiënt mappen ophalen van Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---

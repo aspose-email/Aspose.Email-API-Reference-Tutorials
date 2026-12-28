@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak połączyć serwer Exchange przez IMAP za pomocą Aspose.Email for Java. Ten przewodnik obejmuje konfigurację, implementację i optymalizację wydajności dla zarządzania pocztą e-mail."
-"title": "Łączenie serwera Exchange z protokołem IMAP przy użyciu Aspose.Email dla Java&#58; Kompletny przewodnik"
+"title": "Łączenie serwera Exchange z protokołem IMAP przy użyciu Aspose.Email dla Java: Kompletny przewodnik"
 "url": "/pl/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---

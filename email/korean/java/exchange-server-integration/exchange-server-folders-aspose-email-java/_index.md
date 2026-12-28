@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange 서버에서 폴더를 관리하는 방법을 알아보세요. EWS를 통해 연결하고, 하위 폴더를 나열하고, 폴더 유형을 효율적으로 처리하세요."
-"title": "Aspose.Email for Java를 사용하여 Exchange Server 폴더 관리하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange Server 폴더 관리하기: 종합 가이드"
 "url": "/ko/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a mejorar el contenido de sus correos electrónicos usando HTML en Aspose.Email para .NET. Guía paso a paso con ejemplos de C#. ¡Mejore sus comunicaciones por correo electrónico!"
-"linktitle": "Cómo añadir un cuerpo HTML a los correos electrónicos&#58; ejemplo en C#"
+"linktitle": "Cómo añadir un cuerpo HTML a los correos electrónicos: ejemplo en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Cómo añadir un cuerpo HTML a los correos electrónicos&#58; ejemplo en C#"
+"title": "Cómo añadir un cuerpo HTML a los correos electrónicos: ejemplo en C#"
 "url": "/es/net/email-composition-and-creation/adding-html-body-to-emails-csharp-example/"
 "weight": 18
 ---

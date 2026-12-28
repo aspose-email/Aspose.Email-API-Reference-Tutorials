@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola catatan digital secara efisien dengan membuat dan menyimpannya ke dalam file PST menggunakan C# dengan Aspose.Email. Ikuti tutorial langkah demi langkah ini."
-"title": "Membuat dan Menyimpan Catatan MAPI ke File PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Menyimpan Catatan MAPI ke File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---

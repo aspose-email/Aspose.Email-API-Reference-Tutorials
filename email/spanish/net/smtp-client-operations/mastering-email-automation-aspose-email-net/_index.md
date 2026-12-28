@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar las tareas de correo electrónico con Aspose.Email para .NET. Esta guía abarca la configuración, las características principales y las aplicaciones prácticas."
-"title": "Domine la automatización del correo electrónico en .NET con Aspose.Email&#58; Guía completa para las operaciones del cliente SMTP"
+"title": "Domine la automatización del correo electrónico en .NET con Aspose.Email: Guía completa para las operaciones del cliente SMTP"
 "url": "/es/net/smtp-client-operations/mastering-email-automation-aspose-email-net/"
 "weight": 1
 ---

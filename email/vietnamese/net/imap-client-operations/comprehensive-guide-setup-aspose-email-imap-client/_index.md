@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP Aspose.Email trong C# với bảo mật nâng cao. Hướng dẫn toàn diện này bao gồm khởi tạo, cấu hình và khắc phục sự cố."
-"title": "Thiết lập Aspose.Email IMAP Client trong C#&#58; Hướng dẫn đầy đủ cho các nhà phát triển .NET"
+"title": "Thiết lập Aspose.Email IMAP Client trong C#: Hướng dẫn đầy đủ cho các nhà phát triển .NET"
 "url": "/vi/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---

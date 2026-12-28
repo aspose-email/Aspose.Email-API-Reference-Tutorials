@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u mappen op een Exchange-server beheert met Aspose.Email voor Java. Maak verbinding via EWS, geef submappen weer en verwerk maptypen efficiënt."
-"title": "Beheer Exchange Server-mappen met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer Exchange Server-mappen met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---

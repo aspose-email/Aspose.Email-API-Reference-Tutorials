@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการอีเมลอย่างมีประสิทธิภาพด้วยโปรแกรมโดยใช้ Aspose.Email สำหรับ .NET เชื่อมต่อ ผนวก แสดงรายการ และลบข้อความบนเซิร์ฟเวอร์ IMAP ได้อย่างง่ายดาย"
-"title": "เรียนรู้การใช้งาน IMAP อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เรียนรู้การใช้งาน IMAP อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---

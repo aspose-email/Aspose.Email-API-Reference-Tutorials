@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Microsoft Exchange Server'da e-postaları nasıl bağlayacağınızı, klasörleri nasıl listeleyeceğinizi ve yöneteceğinizi öğrenin. Bu kılavuz adım adım talimatları, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": "Aspose.Email for .NET ile Exchange Server Bağlantısı&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email for .NET ile Exchange Server Bağlantısı: Tam Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---

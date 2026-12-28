@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for .NET&#58; How to Create and Configure Emails Efficiently"
+title: "Aspose.Email for .NET: How to Create and Configure Emails Efficiently"
 description: "Learn how to create and configure email messages with Aspose.Email for .NET. This guide covers setting up emails, configuring properties, and saving in multiple formats."
 date: "2025-05-29"
 weight: 1

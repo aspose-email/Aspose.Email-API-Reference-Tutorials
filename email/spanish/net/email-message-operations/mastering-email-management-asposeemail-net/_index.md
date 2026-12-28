@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar correos electrónicos de forma eficiente con Aspose.Email para .NET. Esta guía explica cómo crear, añadir y gestionar indicadores personalizados en buzones IMAP con ejemplos prácticos de C#."
-"title": "Domine la gestión del correo electrónico con Aspose.Email .NET&#58; cree, agregue y administre indicadores personalizados en buzones IMAP"
+"title": "Domine la gestión del correo electrónico con Aspose.Email .NET: cree, agregue y administre indicadores personalizados en buzones IMAP"
 "url": "/es/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

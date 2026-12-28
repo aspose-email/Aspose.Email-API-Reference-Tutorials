@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan ImapClient Aspose.Email untuk operasi IMAP, mengonfigurasi pengaturan, dan memulihkan email dari file PST secara efisien. Tingkatkan kemampuan pengelolaan email Anda."
-"title": "Master Aspose.Email .NET&#58; Menyiapkan ImapClient dan Memulihkan Email dari File PST"
+"title": "Master Aspose.Email .NET: Menyiapkan ImapClient dan Memulihkan Email dari File PST"
 "url": "/id/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---

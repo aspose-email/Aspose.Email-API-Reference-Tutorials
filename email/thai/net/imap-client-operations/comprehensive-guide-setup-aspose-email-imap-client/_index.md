@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีตั้งค่าไคลเอนต์ IMAP ของ Aspose.Email ใน C# พร้อมความปลอดภัยขั้นสูง คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการเริ่มต้น การกำหนดค่า และการแก้ไขปัญหา"
-"title": "การตั้งค่าไคลเอนต์ IMAP ของ Aspose.Email ใน C#&#58; คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา .NET"
+"title": "การตั้งค่าไคลเอนต์ IMAP ของ Aspose.Email ใน C#: คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา .NET"
 "url": "/th/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---

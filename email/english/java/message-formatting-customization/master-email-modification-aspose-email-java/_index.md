@@ -1,5 +1,5 @@
 ---
-title: "Master Email Modification Using Aspose.Email for Java&#58; A Comprehensive Guide to Message Formatting & Customization"
+title: "Master Email Modification Using Aspose.Email for Java: A Comprehensive Guide to Message Formatting & Customization"
 description: "Learn how to modify email properties efficiently with Aspose.Email for Java. Update subjects, bodies, and recipient lists in your Java applications."
 date: "2025-05-29"
 weight: 1

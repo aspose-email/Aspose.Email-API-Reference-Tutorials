@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email .NET&#58; Efficiently Fetch Unread Emails via IMAP"
+title: "Master Aspose.Email .NET: Efficiently Fetch Unread Emails via IMAP"
 description: "Learn how to set up an IMAP client using Aspose.Email for .NET to efficiently manage unread emails with this comprehensive guide."
 date: "2025-05-30"
 weight: 1

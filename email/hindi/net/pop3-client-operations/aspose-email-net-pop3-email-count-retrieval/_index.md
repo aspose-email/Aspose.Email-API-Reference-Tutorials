@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET और POP3 प्रोटोकॉल के लिए Aspose.Email का उपयोग करके ईमेल गणना को कुशलतापूर्वक प्राप्त करना सीखें। वर्कफ़्लो को स्वचालित करें और अपने ईमेल प्रबंधन को सुव्यवस्थित करें।"
-"title": "POP3 का उपयोग करके Aspose.Email .NET के साथ ईमेल गणना प्राप्त करें&#58; एक व्यापक गाइड"
+"title": "POP3 का उपयोग करके Aspose.Email .NET के साथ ईमेल गणना प्राप्त करें: एक व्यापक गाइड"
 "url": "/hi/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 인덱스별로 POP3 이메일을 자동으로 삭제하는 방법을 알아보세요. 이 종합 가이드에서는 설정, 연결 및 스크립팅 방법과 모범 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 인덱스별로 POP3 이메일을 삭제하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 인덱스별로 POP3 이메일을 삭제하는 방법: 종합 가이드"
 "url": "/ko/net/pop3-client-operations/delete-pop3-emails-using-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET을 사용하여 MAPI 속성을 효율적으로 조작하는 방법을 알아보세요. 여러 값 속성을 설정하고, 명명된 속성을 사용하여 사용자 지정하고, 이메일 워크플로를 최적화하는 기술을 알아보세요."
-"title": "Aspose.Email .NET&#58; 향상된 이메일 관리를 위한 MAPI 속성 조작 마스터링"
+"title": "Aspose.Email .NET: 향상된 이메일 관리를 위한 MAPI 속성 조작 마스터링"
 "url": "/ko/net/mapi-operations/mastering-mapi-property-manipulation-aspose-email-net/"
 "weight": 1
 ---

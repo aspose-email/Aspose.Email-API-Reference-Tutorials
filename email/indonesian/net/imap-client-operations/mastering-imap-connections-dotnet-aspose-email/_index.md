@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan mengautentikasi dengan server IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan pemecahan masalah."
-"title": "Menguasai Koneksi IMAP di .NET Menggunakan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menguasai Koneksi IMAP di .NET Menggunakan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/mastering-imap-connections-dotnet-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengakses kotak surat POP3 melalui proxy HTTP dengan Aspose.Email untuk .NET. Panduan lengkap ini mencakup penyiapan, contoh kode, dan kiat pemecahan masalah."
-"title": "Mengakses Kotak Surat POP3 melalui Proxy HTTP Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengakses Kotak Surat POP3 melalui Proxy HTTP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---

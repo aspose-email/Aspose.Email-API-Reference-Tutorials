@@ -1,5 +1,5 @@
 ---
-title: "Handling TNEF Attachments in .NET&#58; A Comprehensive Guide Using Aspose.Email"
+title: "Handling TNEF Attachments in .NET: A Comprehensive Guide Using Aspose.Email"
 description: "Learn how to efficiently handle TNEF attachments in .NET applications with Aspose.Email. This guide covers loading, updating, and saving email messages while preserving intricate attachments."
 date: "2025-05-29"
 weight: 1

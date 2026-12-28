@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать и управлять задачами MAPI в файле PST с помощью Aspose.Email для Java. Следуйте этому пошаговому руководству, чтобы улучшить возможности управления задачами."
-"title": "Управление задачами MAPI в PST с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Управление задачами MAPI в PST с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/mapi-operations/manage-mapi-tasks-pst-aspose-email-java/"
 "weight": 1
 ---

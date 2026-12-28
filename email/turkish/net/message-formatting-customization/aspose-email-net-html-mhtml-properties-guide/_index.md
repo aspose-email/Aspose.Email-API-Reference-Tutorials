@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": ".NET uygulamalarınızı Aspose.Email ile geliştirin. HTML gövdelerini ayarlamayı, e-postaları MHTML'ye dönüştürmeyi ve e-posta özelliklerini zahmetsizce yönetmeyi öğrenin."
-"title": "Aspose.Email for .NET&#58; HTML, MHTML ve E-posta Özelliklerini Yönetme"
+"title": "Aspose.Email for .NET: HTML, MHTML ve E-posta Özelliklerini Yönetme"
 "url": "/tr/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

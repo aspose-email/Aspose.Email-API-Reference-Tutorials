@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange Server 사서함을 자동화하고 관리하는 방법을 알아보세요. 이메일 처리를 간소화하고, 사서함 정보를 검색하고, 메시지를 나열하고, 이메일을 손쉽게 삭제할 수 있습니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange 사서함을 효율적으로 관리하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange 사서함을 효율적으로 관리하기: 포괄적인 가이드"
 "url": "/ko/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email का उपयोग करके जावा में वोटिंग विकल्पों के साथ कुशलतापूर्वक ईमेल भेजने का तरीका जानें, जिससे निर्णय लेने और संचार रणनीतियों में सुधार हो।"
-"title": "Aspose.Email for Java का उपयोग करके वोटिंग विकल्पों के साथ ईमेल भेजें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java का उपयोग करके वोटिंग विकल्पों के साथ ईमेल भेजें: एक व्यापक गाइड"
 "url": "/hi/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---

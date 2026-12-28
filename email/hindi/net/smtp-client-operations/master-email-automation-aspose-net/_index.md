@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके ईमेल भेजने को स्वचालित करने और Exchange इनबॉक्स को प्रबंधित करने का तरीका जानें। इस व्यापक गाइड के साथ अपने वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": ".NET&#58; SMTP क्लाइंट ऑपरेशन गाइड के लिए Aspose.Email के साथ मास्टर ईमेल स्वचालन"
+"title": ".NET: SMTP क्लाइंट ऑपरेशन गाइड के लिए Aspose.Email के साथ मास्टर ईमेल स्वचालन"
 "url": "/hi/net/smtp-client-operations/master-email-automation-aspose-net/"
 "weight": 1
 ---

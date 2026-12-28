@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wydajnie odczytywać wiele zdarzeń kalendarza z pliku ICS przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i wydajności."
-"title": "Jak odczytać wiele zdarzeń z pliku ICS przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak odczytać wiele zdarzeń z pliku ICS przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/read-multiple-ics-events-aspose-email-net/"
 "weight": 1
 ---

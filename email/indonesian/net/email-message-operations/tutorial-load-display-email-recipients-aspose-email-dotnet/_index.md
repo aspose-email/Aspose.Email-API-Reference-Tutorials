@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email untuk .NET untuk memuat dan menampilkan informasi penerima email secara efisien dengan panduan langkah demi langkah ini."
-"title": "Memuat dan Menampilkan Penerima Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Menampilkan Penerima Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---

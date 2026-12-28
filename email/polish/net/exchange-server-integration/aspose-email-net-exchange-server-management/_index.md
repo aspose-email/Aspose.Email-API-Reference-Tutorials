@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zarządzać listami dystrybucyjnymi serwera Exchange przy użyciu Aspose.Email .NET. Ten przewodnik obejmuje konfigurację połączenia, zarządzanie listami i techniki automatyzacji."
-"title": "Zarządzanie serwerem Exchange Server za pomocą Aspose.Email .NET&#58; Kompletny przewodnik po obsłudze list dystrybucyjnych"
+"title": "Zarządzanie serwerem Exchange Server za pomocą Aspose.Email .NET: Kompletny przewodnik po obsłudze list dystrybucyjnych"
 "url": "/pl/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

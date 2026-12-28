@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να ενημερώνετε μαζικά αποτελεσματικά τα μηνύματα PST του Outlook χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την ενημέρωση θεμάτων, επιπέδων σπουδαιότητας και προσαρμοσμένων ιδιοτήτων."
-"title": "Μαζική ενημέρωση μηνυμάτων PST με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Μαζική ενημέρωση μηνυμάτων PST με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---

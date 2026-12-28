@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके IMAP क्लाइंट सेट अप और प्रबंधित करना सीखें। यह मार्गदर्शिका पेजिंग समर्थन के साथ कनेक्ट करना, संदेश जोड़ना और ईमेल सूचीबद्ध करना शामिल करती है।"
-"title": "अंतिम गाइड&#58; .NET के लिए Aspose.Email के साथ IMAP क्लाइंट सेट अप करना"
+"title": "अंतिम गाइड: .NET के लिए Aspose.Email के साथ IMAP क्लाइंट सेट अप करना"
 "url": "/hi/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---

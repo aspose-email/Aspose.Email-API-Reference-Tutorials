@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập và tạo phiên bản EWSClient bằng Aspose.Email for Java, cho phép tích hợp máy chủ Exchange liền mạch và tự động hóa email nâng cao."
-"title": "Cách tạo một phiên bản EWSClient bằng Aspose.Email cho Java&#58; Hướng dẫn tích hợp Exchange Server"
+"title": "Cách tạo một phiên bản EWSClient bằng Aspose.Email cho Java: Hướng dẫn tích hợp Exchange Server"
 "url": "/vi/java/exchange-server-integration/ewsclient-instance-aspose-email-java/"
 "weight": 1
 ---

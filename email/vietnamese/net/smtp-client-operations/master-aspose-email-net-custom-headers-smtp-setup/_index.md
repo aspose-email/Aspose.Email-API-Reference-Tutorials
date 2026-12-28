@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thêm tiêu đề email tùy chỉnh và cấu hình máy khách SMTP bằng Aspose.Email cho .NET với hướng dẫn toàn diện này."
-"title": "Master Aspose.Email .NET&#58; Thêm Tiêu đề Tùy chỉnh & Cấu hình Máy khách SMTP"
+"title": "Master Aspose.Email .NET: Thêm Tiêu đề Tùy chỉnh & Cấu hình Máy khách SMTP"
 "url": "/vi/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

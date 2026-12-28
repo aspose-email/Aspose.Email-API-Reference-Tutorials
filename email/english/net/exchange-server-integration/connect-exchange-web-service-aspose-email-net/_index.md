@@ -1,5 +1,5 @@
 ---
-title: "Connecting to Exchange Web Service Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Connecting to Exchange Web Service Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to integrate your application with Microsoft's Exchange Web Service using Aspose.Email for .NET. This guide covers setup, connection, and message retrieval."
 date: "2025-05-30"
 weight: 1

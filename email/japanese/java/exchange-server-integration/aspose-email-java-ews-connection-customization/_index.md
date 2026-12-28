@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使用して、Exchange メールボックスへの接続、ヘッダーのカスタマイズ、メッセージの一覧表示を行う方法を学びましょう。この包括的なガイドで、メール管理機能を強化しましょう。"
-"title": "Aspose.Email for Java のマスター&#58; EWS リクエストの接続とカスタマイズ"
+"title": "Aspose.Email for Java のマスター: EWS リクエストの接続とカスタマイズ"
 "url": "/ja/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

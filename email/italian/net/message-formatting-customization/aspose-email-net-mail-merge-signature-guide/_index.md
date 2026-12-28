@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come utilizzare Aspose.Email per .NET per automatizzare le operazioni di stampa unione, personalizzare le email con firme e inviarle tramite SMTP. Migliora i tuoi processi di automazione delle email oggi stesso!"
-"title": "Guida Aspose.Email .NET&#58; Implementazione della stampa unione con firma per e-mail personalizzate"
+"title": "Guida Aspose.Email .NET: Implementazione della stampa unione con firma per e-mail personalizzate"
 "url": "/it/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

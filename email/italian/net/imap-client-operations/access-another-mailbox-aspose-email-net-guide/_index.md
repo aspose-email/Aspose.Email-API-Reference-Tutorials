@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire più account email con Aspose.Email .NET nelle tue applicazioni .NET. Questa guida illustra la configurazione, l'accesso alle caselle di posta e la risoluzione dei problemi."
-"title": "Accedi a un'altra casella di posta utilizzando Aspose.Email .NET&#58; una guida completa"
+"title": "Accedi a un'altra casella di posta utilizzando Aspose.Email .NET: una guida completa"
 "url": "/it/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---

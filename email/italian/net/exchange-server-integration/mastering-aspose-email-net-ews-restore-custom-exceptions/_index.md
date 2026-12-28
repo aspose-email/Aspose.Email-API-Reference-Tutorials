@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire in modo efficiente il ripristino della posta elettronica utilizzando Aspose.Email per .NET, con gestione delle eccezioni personalizzata e integrazione con Exchange Web Services."
-"title": "Master Aspose.Email .NET&#58; Implementa il ripristino EWS con eccezioni personalizzate"
+"title": "Master Aspose.Email .NET: Implementa il ripristino EWS con eccezioni personalizzate"
 "url": "/it/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

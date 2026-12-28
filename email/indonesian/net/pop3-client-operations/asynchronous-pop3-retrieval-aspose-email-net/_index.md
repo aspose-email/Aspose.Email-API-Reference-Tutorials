@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan pengambilan email POP3 asinkron dengan Aspose.Email di .NET untuk aplikasi responsif. Panduan ini mencakup penyiapan, koneksi, dan penanganan pengecualian."
-"title": "Pengambilan POP3 Asinkron di .NET Menggunakan Aspose.Email&#58; Panduan Lengkap"
+"title": "Pengambilan POP3 Asinkron di .NET Menggunakan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/pop3-client-operations/asynchronous-pop3-retrieval-aspose-email-net/"
 "weight": 1
 ---

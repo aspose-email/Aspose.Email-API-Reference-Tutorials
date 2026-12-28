@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email .NET을 사용하여 이메일 첨부 파일을 인라인 또는 일반으로 효율적으로 분류하는 방법을 알아보세요. 이 자세한 가이드를 통해 이메일 관리 역량을 향상시켜 보세요."
-"title": "Aspose.Email .NET을 사용하여 이메일 첨부 파일 분류하기&#58; 인라인 및 일반 첨부 파일 식별"
+"title": "Aspose.Email .NET을 사용하여 이메일 첨부 파일 분류하기: 인라인 및 일반 첨부 파일 식별"
 "url": "/ko/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

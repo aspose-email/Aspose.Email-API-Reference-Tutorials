@@ -1,5 +1,5 @@
 ---
-title: "Load VCF Contacts Using Aspose.Email for .NET&#58; A Step-by-Step Guide to Google Services Integration"
+title: "Load VCF Contacts Using Aspose.Email for .NET: A Step-by-Step Guide to Google Services Integration"
 description: "Learn how to efficiently load and manage VCF contacts with Aspose.Email for .NET. This guide covers setup, encoding, integration, and performance optimization."
 date: "2025-05-30"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Efficient IMAP Email Handling in Java using Aspose.Email&#58; A Guide to Paginated Retrieval and Display"
+title: "Efficient IMAP Email Handling in Java using Aspose.Email: A Guide to Paginated Retrieval and Display"
 description: "Learn how to manage emails efficiently with Aspose.Email for Java. This guide covers connecting, retrieving, and displaying emails via IMAP, ensuring secure and optimized email processing."
 date: "2025-05-29"
 weight: 1

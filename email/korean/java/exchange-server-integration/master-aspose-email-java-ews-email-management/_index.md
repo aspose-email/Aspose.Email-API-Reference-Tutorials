@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java와 함께 Aspose.Email을 사용하여 Exchange Web Services에 연결하고, 이메일을 관리하고, 이메일 작업을 효율적으로 자동화하는 방법을 알아보세요."
-"title": "EWS용 Aspose.Email Java 마스터하기&#58; 이메일 관리 및 통합 가이드"
+"title": "EWS용 Aspose.Email Java 마스터하기: 이메일 관리 및 통합 가이드"
 "url": "/ko/java/exchange-server-integration/master-aspose-email-java-ews-email-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý tác vụ trên máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, lọc tác vụ và xóa."
-"title": "Cách quản lý tác vụ Exchange với Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách quản lý tác vụ Exchange với Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

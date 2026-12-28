@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động khám phá URL của Dịch vụ Web Exchange bằng Aspose.Email cho .NET, giúp hợp lý hóa các tác vụ tích hợp email của bạn một cách hiệu quả."
-"title": "Tự động khám phá URL EWS với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động khám phá URL EWS với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/automate-ews-url-discovery-aspose-email-net/"
 "weight": 1
 ---

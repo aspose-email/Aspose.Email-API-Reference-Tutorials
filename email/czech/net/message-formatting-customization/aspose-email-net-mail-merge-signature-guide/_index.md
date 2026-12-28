@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak používat Aspose.Email pro .NET k automatizaci operací hromadné korespondence, personalizaci e-mailů pomocí podpisů a jejich odesílání přes SMTP. Vylepšete své procesy automatizace e-mailů ještě dnes!"
-"title": "Průvodce Aspose.Email .NET&#58; Implementace hromadné korespondence s podpisem pro personalizované e-maily"
+"title": "Průvodce Aspose.Email .NET: Implementace hromadné korespondence s podpisem pro personalizované e-maily"
 "url": "/cs/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

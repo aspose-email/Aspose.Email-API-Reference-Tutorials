@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come migliorare la sicurezza della posta elettronica inviando email con certificati separati utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come inviare e-mail con certificati scollegati utilizzando Aspose.Email per .NET&#58; un approccio sicuro"
+"title": "Come inviare e-mail con certificati scollegati utilizzando Aspose.Email per .NET: un approccio sicuro"
 "url": "/it/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email có tệp đính kèm phong phú bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình SMTP và các ứng dụng thực tế."
-"title": "Cách gửi email dưới dạng TNEF bằng Aspose.Email cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách gửi email dưới dạng TNEF bằng Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---

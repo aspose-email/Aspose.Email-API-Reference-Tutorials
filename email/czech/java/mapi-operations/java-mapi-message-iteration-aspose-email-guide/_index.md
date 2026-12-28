@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně iterovat přes zprávy MAPI v Javě pomocí Aspose.Email. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi pro automatizaci e-mailů."
-"title": "Iterace zpráv Java MAPI s Aspose.Email&#58; Kompletní průvodce"
+"title": "Iterace zpráv Java MAPI s Aspose.Email: Kompletní průvodce"
 "url": "/cs/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---

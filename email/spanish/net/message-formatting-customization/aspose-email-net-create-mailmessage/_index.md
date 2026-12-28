@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y configurar MailMessage con Aspose.Email para .NET. Domine la configuración del correo electrónico, incluyendo destinatarios, CC y CCO, y optimice el rendimiento."
-"title": "Creación y configuración de MailMessage con Aspose.Email para .NET&#58; una guía completa"
+"title": "Creación y configuración de MailMessage con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---

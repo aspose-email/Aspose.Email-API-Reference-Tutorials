@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và lưu tệp MSG Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, mã hóa và ứng dụng thực tế."
-"title": "Tạo và lưu tệp MSG Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và lưu tệp MSG Outlook bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/create-save-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

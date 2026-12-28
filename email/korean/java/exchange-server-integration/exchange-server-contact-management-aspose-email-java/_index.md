@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange 서버 연락처 관리를 간소화하는 방법을 알아보세요. 연락처를 효율적으로 연결, 검색 및 삭제하세요."
-"title": "Aspose.Email for Java를 사용하여 Exchange Server 연락처 관리하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange Server 연락처 관리하기: 완벽한 가이드"
 "url": "/ko/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---

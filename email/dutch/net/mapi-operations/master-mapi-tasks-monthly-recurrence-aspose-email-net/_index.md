@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-taken met maandelijkse herhaling efficiënt kunt maken en beheren met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het maken van taken en het instellen van herhalingspatronen."
-"title": "MAPI-taken met maandelijkse herhaling onder de knie krijgen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "MAPI-taken met maandelijkse herhaling onder de knie krijgen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/mapi-operations/master-mapi-tasks-monthly-recurrence-aspose-email-net/"
 "weight": 1
 ---

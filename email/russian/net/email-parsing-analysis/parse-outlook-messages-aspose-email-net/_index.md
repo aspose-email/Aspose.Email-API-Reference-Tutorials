@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как анализировать и управлять сообщениями Outlook с помощью Aspose.Email для .NET. В этом руководстве рассматривается загрузка писем, извлечение свойств и эффективная обработка вложений."
-"title": "Как анализировать сообщения Outlook с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как анализировать сообщения Outlook с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/email-parsing-analysis/parse-outlook-messages-aspose-email-net/"
 "weight": 1
 ---

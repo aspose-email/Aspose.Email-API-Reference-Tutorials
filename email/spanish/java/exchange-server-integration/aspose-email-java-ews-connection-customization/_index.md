@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar, personalizar encabezados y listar mensajes en un buzón de Exchange con Aspose.Email para Java. Mejore sus capacidades de gestión de correo electrónico con esta guía completa."
-"title": "Dominando Aspose.Email para Java&#58; Conexión y personalización de solicitudes EWS"
+"title": "Dominando Aspose.Email para Java: Conexión y personalización de solicitudes EWS"
 "url": "/es/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

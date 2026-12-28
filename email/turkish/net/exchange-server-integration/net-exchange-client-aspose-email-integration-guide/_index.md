@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak .NET uygulamalarınızı Microsoft Exchange Server ile entegre etme konusunda uzmanlaşın. Bu kılavuz kurulum, kimlik doğrulama ve e-posta yönetimini kapsar."
-"title": ".NET Exchange İstemcisini Aspose.Email ile Entegre Etme&#58; Geliştiriciler İçin Kapsamlı Bir Kılavuz"
+"title": ".NET Exchange İstemcisini Aspose.Email ile Entegre Etme: Geliştiriciler İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---

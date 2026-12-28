@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 정액제 라이선스를 적용하고 이메일 작업을 관리하는 방법을 알아보세요. 시스템을 효율적으로 최적화하세요."
-"title": "Aspose.Email for Java 마스터링&#58; 라이선스 및 이메일 처리 가이드"
+"title": "Aspose.Email for Java 마스터링: 라이선스 및 이메일 처리 가이드"
 "url": "/ko/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

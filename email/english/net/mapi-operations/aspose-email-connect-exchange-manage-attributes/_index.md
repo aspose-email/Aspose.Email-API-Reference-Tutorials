@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email&#58; Manage Custom Email Attributes in Exchange Server with .NET"
+title: "Mastering Aspose.Email: Manage Custom Email Attributes in Exchange Server with .NET"
 description: "Learn to connect and manage extended email attributes on Exchange servers using Aspose.Email for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-05-30"
 weight: 1

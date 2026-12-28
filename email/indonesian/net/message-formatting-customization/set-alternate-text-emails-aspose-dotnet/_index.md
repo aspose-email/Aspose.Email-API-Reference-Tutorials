@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengatur teks alternatif dalam email menggunakan Aspose.Email untuk .NET. Tingkatkan aksesibilitas dan kompatibilitas email di berbagai klien."
-"title": "Cara Mengatur Teks Alternatif dalam Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Teks Alternatif dalam Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---

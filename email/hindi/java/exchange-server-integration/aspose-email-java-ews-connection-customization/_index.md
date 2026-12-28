@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Exchange मेलबॉक्स में कनेक्ट करना, हेडर कस्टमाइज़ करना और संदेशों को सूचीबद्ध करना सीखें। इस व्यापक गाइड के साथ अपनी ईमेल प्रबंधन क्षमताओं को बढ़ाएँ।"
-"title": "Java के लिए Aspose.Email में महारत हासिल करना&#58; EWS अनुरोधों को जोड़ना और अनुकूलित करना"
+"title": "Java के लिए Aspose.Email में महारत हासिल करना: EWS अनुरोधों को जोड़ना और अनुकूलित करना"
 "url": "/hi/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

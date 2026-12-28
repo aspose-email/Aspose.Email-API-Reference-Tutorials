@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola kumpulan data email besar secara efisien dengan membuat halaman pesan dari kotak masuk Exchange Web Services (EWS) menggunakan Aspose.Email untuk .NET."
-"title": "Manajemen Email yang Efisien&#58; Hitung Pesan dengan Paging di EWS menggunakan Aspose.Email untuk .NET"
+"title": "Manajemen Email yang Efisien: Hitung Pesan dengan Paging di EWS menggunakan Aspose.Email untuk .NET"
 "url": "/id/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Exchange Server फ़ोल्डर्स को कुशलतापूर्वक कनेक्ट और बैकअप करना सीखें। IT पेशेवरों, डेवलपर्स और व्यवसाय मालिकों के लिए आदर्श।"
-"title": "Aspose.Email for Java के साथ आसानी से एक्सचेंज फ़ोल्डर्स का बैकअप लें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java के साथ आसानी से एक्सचेंज फ़ोल्डर्स का बैकअप लें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj pobieranie wiadomości e-mail za pomocą Aspose.Email dla .NET. Naucz się łączyć i wysyłać zapytania do serwera IMAP, filtrować wiadomości e-mail według daty, nadawcy lub domeny i optymalizować wydajność."
-"title": "Przewodnik Ultimate Guide&#58; Odzyskiwanie poczty e-mail przy użyciu Aspose.Email dla .NET z operacjami klienta IMAP"
+"title": "Przewodnik Ultimate Guide: Odzyskiwanie poczty e-mail przy użyciu Aspose.Email dla .NET z operacjami klienta IMAP"
 "url": "/pl/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

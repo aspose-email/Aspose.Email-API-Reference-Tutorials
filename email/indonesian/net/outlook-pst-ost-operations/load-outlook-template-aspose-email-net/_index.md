@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pemuatan templat Outlook menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Cara Memuat Template Outlook dalam .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Cara Memuat Template Outlook dalam .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---

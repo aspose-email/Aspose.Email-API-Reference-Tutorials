@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно импортировать файлы EML в объекты MailMessage и настраивать SMTP-клиенты с помощью Aspose.Email для .NET, оптимизируя задачи управления электронной почтой."
-"title": "Мастер управления электронной почтой в .NET&#58; Импорт файлов EML и настройка SMTP с помощью Aspose.Email"
+"title": "Мастер управления электронной почтой в .NET: Импорт файлов EML и настройка SMTP с помощью Aspose.Email"
 "url": "/ru/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

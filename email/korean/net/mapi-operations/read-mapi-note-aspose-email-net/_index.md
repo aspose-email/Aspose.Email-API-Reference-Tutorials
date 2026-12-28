@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MAPI 노트를 읽는 방법을 알아보세요. 이 가이드에서는 설정 및 코드 예제를 포함한 단계별 지침을 제공합니다."
-"title": "Aspose.Email for .NET을 사용하여 MAPI 노트를 읽는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MAPI 노트를 읽는 방법: 단계별 가이드"
 "url": "/ko/net/mapi-operations/read-mapi-note-aspose-email-net/"
 "weight": 1
 ---

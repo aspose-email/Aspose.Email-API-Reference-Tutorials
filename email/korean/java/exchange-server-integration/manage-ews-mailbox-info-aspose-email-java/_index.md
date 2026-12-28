@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange Web Services에서 사서함 정보를 연결하고 검색하는 방법을 알아보세요. 사서함 크기 검색 및 URI 관리 자동화를 마스터하세요."
-"title": "Aspose.Email for Java를 사용하여 EWS 사서함 정보 관리하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 EWS 사서함 정보 관리하기: 종합 가이드"
 "url": "/ko/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---

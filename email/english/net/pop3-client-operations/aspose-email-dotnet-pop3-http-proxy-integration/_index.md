@@ -1,5 +1,5 @@
 ---
-title: "Access POP3 Mailboxes via HTTP Proxy Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Access POP3 Mailboxes via HTTP Proxy Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to access POP3 mailboxes through an HTTP proxy with Aspose.Email for .NET. This comprehensive guide includes setup, code examples, and troubleshooting tips."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να συνδέεστε και να διαχειρίζεστε απρόσκοπτα επαφές στον Microsoft Exchange Server χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει τα πάντα, από την εγκατάσταση έως την προηγμένη διαχείριση επαφών."
-"title": "Πώς να διαχειριστείτε τις επαφές του Exchange χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να διαχειριστείτε τις επαφές του Exchange χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1
 ---

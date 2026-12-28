@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách triển khai SMTP và tạo cuộc hẹn trong Java bằng thư viện Aspose.Email mạnh mẽ. Hướng dẫn này bao gồm khởi tạo máy khách SMTP, tạo thư, lên lịch họp và gửi yêu cầu email."
-"title": "Hướng dẫn sử dụng SMTP & Tự động hóa cuộc hẹn trong Java&#58; Aspose.Email"
+"title": "Hướng dẫn sử dụng SMTP & Tự động hóa cuộc hẹn trong Java: Aspose.Email"
 "url": "/vi/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---

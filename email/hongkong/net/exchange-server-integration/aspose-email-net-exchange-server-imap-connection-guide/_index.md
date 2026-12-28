@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for .NET 透過 ImapClient 連接到 Exchange Server、檢索電子郵件主題以及高效下載附件。"
-"title": "Aspose.Email .NET&#58; 透過 IMAP 連接到 Exchange 伺服器 - 完整指南"
+"title": "Aspose.Email .NET: 透過 IMAP 連接到 Exchange 伺服器 - 完整指南"
 "url": "/zh-hant/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

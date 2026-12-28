@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come inviare email visivamente accattivanti con contenuto HTML utilizzando Aspose.Email per .NET. Questa guida completa illustra l'impostazione, la configurazione di SMTP e la gestione delle eccezioni."
-"title": "Come impostare il corpo HTML in un'e-mail utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come impostare il corpo HTML in un'e-mail utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---

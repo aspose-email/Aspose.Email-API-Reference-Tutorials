@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti e gestire in modo efficiente le configurazioni utente su un server Exchange con Aspose.Email per .NET. Questa guida completa illustra la configurazione, l'implementazione e le best practice."
-"title": "Connessioni Master Exchange Server tramite Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Connessioni Master Exchange Server tramite Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/exchange-server-integration/master-exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

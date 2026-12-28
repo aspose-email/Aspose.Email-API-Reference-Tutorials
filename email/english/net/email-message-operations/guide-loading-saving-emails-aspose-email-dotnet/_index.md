@@ -1,5 +1,5 @@
 ---
-title: "Master Email Handling&#58; Load and Save Emails with Aspose.Email .NET"
+title: "Master Email Handling: Load and Save Emails with Aspose.Email .NET"
 description: "Learn how to load EML files and save them as MSG using Aspose.Email for .NET while preserving original timestamps. Enhance your email management skills today."
 date: "2025-05-29"
 weight: 1

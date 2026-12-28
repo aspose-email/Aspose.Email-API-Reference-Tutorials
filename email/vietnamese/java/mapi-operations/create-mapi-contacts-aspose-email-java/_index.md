@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý danh bạ MAPI hiệu quả với Aspose.Email for Java. Hướng dẫn này bao gồm mọi thứ từ việc tạo danh bạ cơ bản đến quản lý chi tiết, bao gồm cả việc thêm thông tin chuyên nghiệp."
-"title": "Tạo danh bạ MAPI trong Java bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Tạo danh bạ MAPI trong Java bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/java/mapi-operations/create-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---

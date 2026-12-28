@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email を使用して .NET アプリケーションと Microsoft Exchange Server を統合する方法を習得します。このガイドでは、セットアップ、認証、メール管理について説明します。"
-"title": ".NET Exchange Client と Aspose.Email の統合&#58; 開発者向け総合ガイド"
+"title": ".NET Exchange Client と Aspose.Email の統合: 開発者向け総合ガイド"
 "url": "/ja/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---

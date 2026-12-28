@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan menyesuaikan pesan MAPI menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan detail penerima, properti khusus, dan tanda pesan."
-"title": "Menguasai Properti Pesan MAPI di .NET Menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Menguasai Properti Pesan MAPI di .NET Menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---

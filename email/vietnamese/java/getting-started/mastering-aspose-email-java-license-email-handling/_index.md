@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách áp dụng giấy phép tính phí và quản lý hoạt động email với Aspose.Email for Java. Tối ưu hóa hệ thống của bạn một cách hiệu quả."
-"title": "Làm chủ Aspose.Email cho Java&#58; Giấy phép & Hướng dẫn xử lý email"
+"title": "Làm chủ Aspose.Email cho Java: Giấy phép & Hướng dẫn xử lý email"
 "url": "/vi/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

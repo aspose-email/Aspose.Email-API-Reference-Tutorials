@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách xử lý hiệu quả các tệp EML trong .NET với Aspose.Email. Hướng dẫn này bao gồm tải, lưu và theo dõi tiến trình để quản lý dữ liệu email liền mạch."
-"title": "Làm chủ việc xử lý tệp EML trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Làm chủ việc xử lý tệp EML trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/email-message-operations/master-eml-handling-net-aspose-email-guide/"
 "weight": 1
 ---

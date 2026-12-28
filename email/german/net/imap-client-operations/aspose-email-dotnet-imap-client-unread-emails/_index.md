@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie in diesem umfassenden Handbuch, wie Sie mit Aspose.Email für .NET einen IMAP-Client einrichten, um ungelesene E-Mails effizient zu verwalten."
-"title": "Master Aspose.Email .NET&#58; Ungelesene E-Mails effizient über IMAP abrufen"
+"title": "Master Aspose.Email .NET: Ungelesene E-Mails effizient über IMAP abrufen"
 "url": "/de/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---

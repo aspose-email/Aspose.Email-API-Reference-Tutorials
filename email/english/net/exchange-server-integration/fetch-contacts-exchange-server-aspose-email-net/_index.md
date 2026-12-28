@@ -1,5 +1,5 @@
 ---
-title: "How to Fetch Contacts from Exchange Server Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Fetch Contacts from Exchange Server Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently fetch contacts from an Exchange server using the powerful Aspose.Email for .NET API. Follow our step-by-step guide for seamless integration and management."
 date: "2025-05-30"
 weight: 1

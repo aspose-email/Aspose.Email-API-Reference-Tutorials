@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menguasai pengelolaan server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan melalui EWS, membuat daftar subfolder, dan mengoptimalkan alur kerja email Anda."
-"title": "Kuasai Manajemen Exchange Server dengan Aspose.Email .NET&#58; Panduan Lengkap untuk Integrasi EWS dan Penanganan Folder"
+"title": "Kuasai Manajemen Exchange Server dengan Aspose.Email .NET: Panduan Lengkap untuk Integrasi EWS dan Penanganan Folder"
 "url": "/id/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

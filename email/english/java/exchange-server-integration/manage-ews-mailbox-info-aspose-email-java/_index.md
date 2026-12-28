@@ -1,5 +1,5 @@
 ---
-title: "Manage EWS Mailbox Information Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Manage EWS Mailbox Information Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to connect and retrieve mailbox information from Exchange Web Services using Aspose.Email for Java. Master automation of mailbox size retrieval and URI management."
 date: "2025-05-29"
 weight: 1

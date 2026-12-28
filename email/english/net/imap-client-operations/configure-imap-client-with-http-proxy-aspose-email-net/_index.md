@@ -1,5 +1,5 @@
 ---
-title: "How to Configure an IMAP Client with HTTP Proxy Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Configure an IMAP Client with HTTP Proxy Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to configure an IMAP client with an HTTP proxy using Aspose.Email for .NET. This comprehensive guide covers setup, configuration, and practical applications."
 date: "2025-05-30"
 weight: 1

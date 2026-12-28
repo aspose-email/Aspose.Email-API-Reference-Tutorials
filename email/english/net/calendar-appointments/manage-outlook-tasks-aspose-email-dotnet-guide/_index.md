@@ -1,5 +1,5 @@
 ---
-title: "Master Outlook Task Management with Aspose.Email for .NET&#58; Your Complete Guide"
+title: "Master Outlook Task Management with Aspose.Email for .NET: Your Complete Guide"
 description: "Learn how to efficiently manage Outlook tasks using Aspose.Email for .NET. This comprehensive guide covers creating, configuring, and managing MAPI tasks within .NET applications."
 date: "2025-05-30"
 weight: 1

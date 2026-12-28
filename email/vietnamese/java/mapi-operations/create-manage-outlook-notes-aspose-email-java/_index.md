@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý ghi chú Outlook bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, tạo ghi chú MAPI, lưu chúng ở định dạng MSG và đọc ghi chú hiện có."
-"title": "Cách tạo và quản lý ghi chú Outlook bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và quản lý ghi chú Outlook bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/create-manage-outlook-notes-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 여러 캘린더 이벤트를 하나의 ICS 파일로 효율적으로 생성하고 내보내는 방법을 알아보세요. 코드 예제와 함께 자세한 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 ICS 파일에 여러 이벤트를 작성하는 방법&#58; 완전한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 ICS 파일에 여러 이벤트를 작성하는 방법: 완전한 가이드"
 "url": "/ko/net/calendar-appointments/write-multiple-events-ics-aspose-email-net/"
 "weight": 1
 ---

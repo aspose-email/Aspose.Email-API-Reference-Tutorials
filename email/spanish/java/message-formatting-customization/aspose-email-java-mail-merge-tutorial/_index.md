@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la creación de correos electrónicos personalizados con Aspose.Email para Java. Esta guía completa abarca las plantillas de combinación de correspondencia, la preparación de datos y la integración eficiente."
-"title": "Combinación de correspondencia en Java&#58; correos electrónicos personalizados con Aspose.Email"
+"title": "Combinación de correspondencia en Java: correos electrónicos personalizados con Aspose.Email"
 "url": "/es/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menguasai manajemen email IMAP menggunakan pustaka Aspose.Email for .NET yang canggih. Panduan ini mencakup cara menghubungkan ke server IMAP, mengambil informasi kotak surat seperti Kotak Masuk dan Item Terkirim, dan memecahkan masalah umum."
-"title": "Kuasai Manajemen Email IMAP dengan Aspose.Email .NET&#58; Hubungkan dan Ambil Informasi Kotak Surat"
+"title": "Kuasai Manajemen Email IMAP dengan Aspose.Email .NET: Hubungkan dan Ambil Informasi Kotak Surat"
 "url": "/id/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---

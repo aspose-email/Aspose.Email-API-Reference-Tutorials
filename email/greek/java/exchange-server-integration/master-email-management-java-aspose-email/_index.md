@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαχειρίζεστε αποτελεσματικά μορφές email όπως EML και MSG χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Email για Java. Ανακαλύψτε τεχνικές για απρόσκοπτη ενσωμάτωση στις εφαρμογές σας."
-"title": "Master Email Management σε Java&#58; Μετατροπή EML σε MSG με τη βιβλιοθήκη Aspose.Email"
+"title": "Master Email Management σε Java: Μετατροπή EML σε MSG με τη βιβλιοθήκη Aspose.Email"
 "url": "/el/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---

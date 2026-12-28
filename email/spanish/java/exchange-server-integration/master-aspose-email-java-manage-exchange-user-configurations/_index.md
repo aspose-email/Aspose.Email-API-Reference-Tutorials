@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar las configuraciones de usuario de Microsoft Exchange con Aspose.Email para Java. Simplifique la lectura, creación, actualización y eliminación de configuraciones para una gestión eficaz del correo electrónico."
-"title": "Dominar Aspose.Email Java&#58; Administrar las configuraciones de usuario de Exchange para una gestión eficiente del correo electrónico"
+"title": "Dominar Aspose.Email Java: Administrar las configuraciones de usuario de Exchange para una gestión eficiente del correo electrónico"
 "url": "/es/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---

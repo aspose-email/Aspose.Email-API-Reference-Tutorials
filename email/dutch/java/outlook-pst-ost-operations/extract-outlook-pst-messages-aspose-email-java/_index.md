@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt berichten uit Outlook PST-bestanden kunt extraheren met Aspose.Email voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Hoe u Outlook PST-berichten kunt extraheren met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Hoe u Outlook PST-berichten kunt extraheren met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/"
 "weight": 1
 ---

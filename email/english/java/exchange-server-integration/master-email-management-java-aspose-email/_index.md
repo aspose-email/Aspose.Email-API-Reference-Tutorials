@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management in Java&#58; Convert EML to MSG with Aspose.Email Library"
+title: "Master Email Management in Java: Convert EML to MSG with Aspose.Email Library"
 description: "Learn how to efficiently manage email formats like EML and MSG using the powerful Aspose.Email for Java library. Discover techniques for seamless integration into your applications."
 date: "2025-05-29"
 weight: 1

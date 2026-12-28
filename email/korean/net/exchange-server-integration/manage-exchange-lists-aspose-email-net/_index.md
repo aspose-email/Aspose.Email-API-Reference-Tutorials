@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 메일링 리스트를 효과적으로 관리하는 방법을 알아보세요. .NET 프로젝트에서 메일링 리스트를 손쉽게 연결하고, 만들고, 업데이트하세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 메일링 리스트를 관리하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 메일링 리스트를 관리하는 방법: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---

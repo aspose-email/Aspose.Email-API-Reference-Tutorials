@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके Exchange संदेशों को EML या MSG के रूप में सहेजना सीखें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.Email के साथ एक्सचेंज संदेशों को EML/MSG के रूप में कैसे सहेजें&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Email के साथ एक्सचेंज संदेशों को EML/MSG के रूप में कैसे सहेजें: एक संपूर्ण गाइड"
 "url": "/hi/java/exchange-server-integration/save-exchange-messages-eml-msg-aspose-email-java/"
 "weight": 1
 ---

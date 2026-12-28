@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Exchange sunucularında genişletilmiş e-posta özniteliklerini bağlamayı ve yönetmeyi öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Email&#58;i .NET ile Exchange Server'da Özel E-posta Niteliklerini Yönetme konusunda uzmanlaşma"
+"title": "Aspose.Email:i .NET ile Exchange Server'da Özel E-posta Niteliklerini Yönetme konusunda uzmanlaşma"
 "url": "/tr/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

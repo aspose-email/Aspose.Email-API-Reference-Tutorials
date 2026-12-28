@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเข้าถึงและดึงคุณสมบัติ MAPI ที่มีชื่อจากไฟล์แนบอีเมลโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้จะทำให้กระบวนการนี้ง่ายขึ้น ทำให้นักพัฒนาทุกระดับสามารถเข้าถึงได้"
-"title": "เข้าถึงคุณสมบัติ MAPI ใน .NET ด้วย Aspose.Email&#58; คู่มือฉบับสมบูรณ์"
+"title": "เข้าถึงคุณสมบัติ MAPI ใน .NET ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---

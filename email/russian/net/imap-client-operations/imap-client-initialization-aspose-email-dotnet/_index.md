@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как инициализировать клиент IMAP с помощью Aspose.Email для .NET. Это руководство охватывает аутентификацию, выбор папки, список сообщений и советы по устранению неполадок."
-"title": "Как инициализировать и настроить клиент IMAP с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как инициализировать и настроить клиент IMAP с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/imap-client-operations/imap-client-initialization-aspose-email-dotnet/"
 "weight": 1
 ---

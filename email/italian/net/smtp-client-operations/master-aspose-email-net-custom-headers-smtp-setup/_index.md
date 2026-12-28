@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come aggiungere intestazioni email personalizzate e configurare un client SMTP utilizzando Aspose.Email per .NET con questa guida completa."
-"title": "Master Aspose.Email .NET&#58; Aggiungi intestazioni personalizzate e configura il client SMTP"
+"title": "Master Aspose.Email .NET: Aggiungi intestazioni personalizzate e configura il client SMTP"
 "url": "/it/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---

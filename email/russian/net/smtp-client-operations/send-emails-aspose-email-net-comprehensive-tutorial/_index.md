@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Освойте отправку писем с помощью Aspose.Email в .NET, используя это всеобъемлющее руководство. Изучите настройку, конфигурацию и реализацию."
-"title": "Как отправлять электронные письма с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как отправлять электронные письма с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---

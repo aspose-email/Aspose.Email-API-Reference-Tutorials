@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "تعرّف على كيفية إدارة الأحداث المتكررة بكفاءة في تطبيقات .NET باستخدام مكتبة Aspose.Email. يتناول هذا الدليل إنشاء أحداث التقويم، وتحديد قواعد التكرار، ومعالجة الاستثناءات."
-"title": "كيفية تنفيذ الأحداث المتكررة في .NET باستخدام Aspose.Email&#58; دليل خطوة بخطوة"
+"title": "كيفية تنفيذ الأحداث المتكررة في .NET باستخدام Aspose.Email: دليل خطوة بخطوة"
 "url": "/ar/net/calendar-appointments/implement-recurring-events-aspose-email-net/"
 "weight": 1
 ---

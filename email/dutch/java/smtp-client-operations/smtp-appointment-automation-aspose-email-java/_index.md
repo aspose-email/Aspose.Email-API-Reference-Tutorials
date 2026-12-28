@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u SMTP implementeert en afspraken maakt in Java met behulp van de krachtige Aspose.Email-bibliotheek. Deze handleiding behandelt het initialiseren van een SMTP-client, het maken van e-mailberichten, het plannen van vergaderingen en het verzenden van e-mailverzoeken."
-"title": "SMTP- en afspraakautomatisering in Java&#58; Aspose.E-mailtutorial"
+"title": "SMTP- en afspraakautomatisering in Java: Aspose.E-mailtutorial"
 "url": "/nl/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---

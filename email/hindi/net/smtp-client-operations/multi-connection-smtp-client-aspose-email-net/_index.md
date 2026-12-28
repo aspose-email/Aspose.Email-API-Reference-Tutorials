@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके बहु-कनेक्शन क्षमताओं के साथ SMTP क्लाइंट को कॉन्फ़िगर और अनुकूलित करना सीखें, जिससे ईमेल भेजने की दक्षता बढ़े।"
-"title": ".NET&#58; मल्टी-कनेक्शन SMTP क्लाइंट सेटअप गाइड के लिए Aspose.Email"
+"title": ".NET: मल्टी-कनेक्शन SMTP क्लाइंट सेटअप गाइड के लिए Aspose.Email"
 "url": "/hi/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการการหมดอายุของโทเค็น OAuth2 และการนำโทเค็นการรีเฟรชไปใช้โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "การนำการเข้าถึง Refresh Token ไปใช้งานใน .NET ด้วย Aspose.Email&#58; คู่มือฉบับสมบูรณ์"
+"title": "การนำการเข้าถึง Refresh Token ไปใช้งานใน .NET ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---

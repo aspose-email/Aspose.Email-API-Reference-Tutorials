@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET eine nahtlose Verbindung zu einem Exchange-Server herstellen. Dieses Tutorial behandelt das Verbinden, die Verwaltung von E-Mails in Ordnern wie „Gelöschte Elemente“ und praktische Anwendungen."
-"title": "Exchange Server-Integration mit Aspose.Email .NET&#58; Einfaches Verbinden und Verwalten von E-Mails"
+"title": "Exchange Server-Integration mit Aspose.Email .NET: Einfaches Verbinden und Verwalten von E-Mails"
 "url": "/de/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

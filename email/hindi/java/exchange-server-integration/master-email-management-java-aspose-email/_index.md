@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "शक्तिशाली Aspose.Email for Java लाइब्रेरी का उपयोग करके EML और MSG जैसे ईमेल प्रारूपों को कुशलतापूर्वक प्रबंधित करना सीखें। अपने अनुप्रयोगों में सहज एकीकरण के लिए तकनीकों की खोज करें।"
-"title": "जावा में ईमेल प्रबंधन में महारत हासिल करें&#58; Aspose.Email लाइब्रेरी के साथ EML को MSG में बदलें"
+"title": "जावा में ईमेल प्रबंधन में महारत हासिल करें: Aspose.Email लाइब्रेरी के साथ EML को MSG में बदलें"
 "url": "/hi/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---

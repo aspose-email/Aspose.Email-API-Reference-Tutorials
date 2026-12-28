@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Gestisci in modo efficiente le attività su Microsoft Exchange Server utilizzando Aspose.Email per .NET. Impara a connettere, elencare, analizzare ed eliminare attività con facilità."
-"title": "Master Aspose.Email .NET per la gestione delle attività di Exchange&#58; integrazione e operazioni senza interruzioni"
+"title": "Master Aspose.Email .NET per la gestione delle attività di Exchange: integrazione e operazioni senza interruzioni"
 "url": "/it/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

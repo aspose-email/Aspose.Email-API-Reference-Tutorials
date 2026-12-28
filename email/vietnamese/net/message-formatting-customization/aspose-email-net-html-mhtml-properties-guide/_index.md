@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Nâng cao ứng dụng .NET của bạn với Aspose.Email. Học cách thiết lập nội dung HTML, chuyển đổi email sang MHTML và quản lý thuộc tính email dễ dàng."
-"title": "Aspose.Email cho .NET&#58; Làm chủ HTML, MHTML & Thao tác thuộc tính Email"
+"title": "Aspose.Email cho .NET: Làm chủ HTML, MHTML & Thao tác thuộc tính Email"
 "url": "/vi/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---

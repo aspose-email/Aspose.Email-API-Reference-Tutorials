@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a descargar mensajes de carpetas públicas de Microsoft Exchange mediante programación con Aspose.Email para .NET. Esta guía explica cómo autenticar, listar y descargar correos electrónicos de forma eficiente."
-"title": "Cómo descargar mensajes de carpetas públicas de Exchange con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo descargar mensajes de carpetas públicas de Exchange con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/download-messages-exchange-public-folders-aspose-email/"
 "weight": 1
 ---

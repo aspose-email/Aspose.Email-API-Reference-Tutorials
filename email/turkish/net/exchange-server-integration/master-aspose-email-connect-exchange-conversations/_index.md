@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Exchange sunucusuna bağlanmak, görüşmeleri yönetmek, e-posta görevlerini otomatikleştirmek ve üretkenliği artırmak için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin."
-"title": "Master Aspose.Email .NET&#58; Exchange Server Konuşmalarını Verimli Şekilde Bağlayın ve Yönetin"
+"title": "Master Aspose.Email .NET: Exchange Server Konuşmalarını Verimli Şekilde Bağlayın ve Yönetin"
 "url": "/tr/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---

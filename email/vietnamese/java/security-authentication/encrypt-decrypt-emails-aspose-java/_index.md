@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email for Java để mã hóa và giải mã tin nhắn email. Bảo mật thông tin liên lạc của bạn với hướng dẫn toàn diện này về mã hóa email."
-"title": "Cách mã hóa và giải mã email bằng Aspose.Email cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách mã hóa và giải mã email bằng Aspose.Email cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/security-authentication/encrypt-decrypt-emails-aspose-java/"
 "weight": 1
 ---

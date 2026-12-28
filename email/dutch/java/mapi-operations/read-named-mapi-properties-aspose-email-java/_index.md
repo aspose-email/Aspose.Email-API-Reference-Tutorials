@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt benoemde MAPI-eigenschappen uit e-mails en bijlagen kunt extraheren met Aspose.Email voor Java. Deze stapsgewijze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Lees Named MAPI-eigenschappen in Java met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Lees Named MAPI-eigenschappen in Java met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---

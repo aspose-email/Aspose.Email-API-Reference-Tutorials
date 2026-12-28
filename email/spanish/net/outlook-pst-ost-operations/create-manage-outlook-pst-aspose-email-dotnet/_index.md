@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear, modificar y administrar archivos PST de Microsoft Outlook con Aspose.Email para .NET. Esta guía abarca todo, desde la configuración hasta las operaciones avanzadas."
-"title": "Cómo crear y administrar archivos PST de Outlook con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo crear y administrar archivos PST de Outlook con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/create-manage-outlook-pst-aspose-email-dotnet/"
 "weight": 1
 ---

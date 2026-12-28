@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và cấu hình email với Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập email, cấu hình thuộc tính và lưu ở nhiều định dạng."
-"title": "Aspose.Email cho .NET&#58; Cách tạo và cấu hình email hiệu quả"
+"title": "Aspose.Email cho .NET: Cách tạo và cấu hình email hiệu quả"
 "url": "/vi/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

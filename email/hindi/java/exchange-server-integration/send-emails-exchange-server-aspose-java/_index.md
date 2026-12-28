@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके Microsoft के Exchange सर्वर के माध्यम से ईमेल भेजने का तरीका जानें। यह मार्गदर्शिका सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर के माध्यम से ईमेल भेजें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर के माध्यम से ईमेल भेजें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---

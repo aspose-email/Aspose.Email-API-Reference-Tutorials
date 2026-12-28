@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-berichten kunt maken en aanpassen met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van ontvangersgegevens, aangepaste eigenschappen en berichtvlaggen."
-"title": "MAPI-berichteigenschappen in .NET beheersen met Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "MAPI-berichteigenschappen in .NET beheersen met Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---

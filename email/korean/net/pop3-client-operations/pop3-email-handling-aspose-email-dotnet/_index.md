@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET에서 Aspose.Email 라이브러리를 사용하여 이메일을 연결하고 관리하는 방법을 알아보세요. 이 가이드에서는 설정부터 실제 적용까지 POP3 이메일 처리의 모든 측면을 다룹니다."
-"title": "Aspose.Email for .NET을 활용한 POP3 이메일 처리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 활용한 POP3 이메일 처리 마스터하기: 종합 가이드"
 "url": "/ko/net/pop3-client-operations/pop3-email-handling-aspose-email-dotnet/"
 "weight": 1
 ---

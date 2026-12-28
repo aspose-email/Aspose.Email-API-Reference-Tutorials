@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear y enviar correos electrónicos masivos personalizados mediante programación con Aspose.Email para .NET. Optimice sus campañas de correo electrónico con la integración de HTML y SMTP."
-"title": "Domine la creación y el envío masivo de correos electrónicos con Aspose.Email para .NET&#58; integración HTML y SMTP"
+"title": "Domine la creación y el envío masivo de correos electrónicos con Aspose.Email para .NET: integración HTML y SMTP"
 "url": "/es/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---

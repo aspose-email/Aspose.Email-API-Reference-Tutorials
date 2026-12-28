@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการสร้างรายชื่อการแจกจ่ายส่วนตัวบน Microsoft Exchange โดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงการจัดการอีเมลของคุณด้วยบทช่วยสอนที่ครอบคลุมนี้"
-"title": "การสร้างรายชื่อการแจกจ่ายส่วนตัวด้วย Aspose.Email สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "การสร้างรายชื่อการแจกจ่ายส่วนตัวด้วย Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

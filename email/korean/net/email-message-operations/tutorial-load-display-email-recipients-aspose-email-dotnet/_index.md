@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "이 단계별 가이드를 통해 Aspose.Email for .NET을 사용하여 이메일 수신자 정보를 효율적으로 로드하고 표시하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일 수신자 로드 및 표시하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 수신자 로드 및 표시하기: 종합 가이드"
 "url": "/ko/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola daftar distribusi Exchange secara efektif dengan Aspose.Email untuk .NET. Hubungkan, buat, dan perbarui daftar dengan mudah di proyek .NET Anda."
-"title": "Cara Mengelola Daftar Distribusi Exchange Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengelola Daftar Distribusi Exchange Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---

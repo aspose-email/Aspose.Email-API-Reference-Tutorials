@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menulis pesan baru ke Thunderbird menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik untuk integrasi email yang lancar."
-"title": "Cara Menulis Email ke Thunderbird Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menulis Email ke Thunderbird Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

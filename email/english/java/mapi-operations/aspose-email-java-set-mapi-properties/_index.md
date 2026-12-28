@@ -1,5 +1,5 @@
 ---
-title: "Set Multiple MAPI Properties in Java with Aspose.Email&#58; A Comprehensive Guide"
+title: "Set Multiple MAPI Properties in Java with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to efficiently manage multiple properties in MAPI messages using Aspose.Email for Java. This guide covers setting float, double, long, and more types."
 date: "2025-05-29"
 weight: 1

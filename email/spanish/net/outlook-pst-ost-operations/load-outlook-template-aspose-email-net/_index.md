@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar la carga de plantillas de Outlook con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y la solución de problemas."
-"title": "Cómo cargar plantillas de Outlook en .NET con Aspose.Email&#58; una guía completa"
+"title": "Cómo cargar plantillas de Outlook en .NET con Aspose.Email: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à automatiser la gestion des e-mails en créant et en mettant à jour des règles de boîte de réception Exchange avec Aspose.Email pour Java. Améliorez la productivité de votre flux de travail numérique."
-"title": "Maîtrisez l'automatisation des e-mails &#58; créez et gérez les règles de la boîte de réception Exchange avec Aspose.Email pour Java"
+"title": "Maîtrisez l'automatisation des e-mails: créez et gérez les règles de la boîte de réception Exchange avec Aspose.Email pour Java"
 "url": "/fr/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---

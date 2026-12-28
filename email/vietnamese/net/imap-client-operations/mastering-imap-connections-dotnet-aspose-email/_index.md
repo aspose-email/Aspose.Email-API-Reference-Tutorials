@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và xác thực với máy chủ IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và khắc phục sự cố."
-"title": "Làm chủ kết nối IMAP trong .NET bằng Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ kết nối IMAP trong .NET bằng Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/mastering-imap-connections-dotnet-aspose-email/"
 "weight": 1
 ---

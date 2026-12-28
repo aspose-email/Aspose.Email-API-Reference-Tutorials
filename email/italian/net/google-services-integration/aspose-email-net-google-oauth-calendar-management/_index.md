@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire Google Calendars in modo semplice utilizzando Aspose.Email per .NET. Questa guida illustra l'autenticazione OAuth e le operazioni di calendario in modo efficiente."
-"title": "Aspose.Email per .NET&#58; gestione del calendario di Google con integrazione OAuth"
+"title": "Aspose.Email per .NET: gestione del calendario di Google con integrazione OAuth"
 "url": "/it/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---

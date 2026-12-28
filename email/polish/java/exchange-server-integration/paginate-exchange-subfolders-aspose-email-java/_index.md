@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wydajnie paginować podfoldery w Exchange przy użyciu Aspose.Email dla Java. Ten przewodnik obejmuje konfigurację, połączenie i techniki paginacji."
-"title": "Stronicowanie podfolderów Exchange przy użyciu Aspose.Email Java&#58; Efektywny przewodnik"
+"title": "Stronicowanie podfolderów Exchange przy użyciu Aspose.Email Java: Efektywny przewodnik"
 "url": "/pl/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come integrare Aspose.Email .NET con Exchange Server, gestire le email e salvarle come file EML. Migliora le tue capacità di gestione delle email oggi stesso."
-"title": "Aspose.Email .NET per Exchange Server e gestione EML&#58; una guida completa"
+"title": "Aspose.Email .NET per Exchange Server e gestione EML: una guida completa"
 "url": "/it/net/exchange-server-integration/implement-aspose-email-net-exchange-eml-handling/"
 "weight": 1
 ---

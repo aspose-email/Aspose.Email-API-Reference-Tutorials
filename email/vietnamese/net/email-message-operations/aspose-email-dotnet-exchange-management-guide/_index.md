@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách hợp lý hóa hoạt động email trong Microsoft Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm khởi tạo, tải tin nhắn và gửi email."
-"title": "Làm chủ quản lý email Exchange với Aspose.Email .NET&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ quản lý email Exchange với Aspose.Email .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---

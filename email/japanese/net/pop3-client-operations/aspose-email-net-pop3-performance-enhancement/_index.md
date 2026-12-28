@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET の POP3 マルチ接続モードを使用して、メールの取得速度を向上させる方法を学びましょう。このガイドでは、セットアップ、構成、パフォーマンス比較について説明します。"
-"title": "メールの取得速度を向上&#58; Aspose.Email .NET の POP3 マルチ接続モード"
+"title": "メールの取得速度を向上: Aspose.Email .NET の POP3 マルチ接続モード"
 "url": "/ja/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---

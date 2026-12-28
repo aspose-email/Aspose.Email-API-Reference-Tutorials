@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và tối ưu hóa giao tiếp máy chủ IMAP bằng Aspose.Email cho Java. Nâng cao hoạt động email với chế độ kết nối đơn và đa."
-"title": "Tối ưu hóa kết nối IMAP bằng Aspose.Email Java&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa kết nối IMAP bằng Aspose.Email Java: Hướng dẫn toàn diện"
 "url": "/vi/java/imap-client-operations/aspose-email-java-imap-optimization-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как создавать и автоматизировать повторяющиеся задачи в Microsoft Outlook с помощью Aspose.Email для .NET. Это руководство охватывает установку, настройку и практические приложения."
-"title": "Создание повторяющихся задач Outlook с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Создание повторяющихся задач Outlook с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---

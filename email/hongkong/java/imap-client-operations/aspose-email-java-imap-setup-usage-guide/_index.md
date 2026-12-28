@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "掌握 Aspose.Email for Java 的使用方法，包括設定 IMAP 用戶端、建置查詢以及使用唯讀模式。非常適合在 Java 應用程式中自動執行電子郵件任務。"
-"title": "Aspose.Email Java IMAP 設定&#58;開發人員安全設定與使用指南"
+"title": "Aspose.Email Java IMAP 設定:開發人員安全設定與使用指南"
 "url": "/zh-hant/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/"
 "weight": 1
 ---

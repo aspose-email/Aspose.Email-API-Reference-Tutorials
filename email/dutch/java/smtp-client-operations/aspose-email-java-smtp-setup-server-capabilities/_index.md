@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer Aspose.Email voor Java kennen met deze gedetailleerde handleiding over het instellen van een SMTP-client en het ophalen van serverfunctionaliteit. Verbeter de veilige e-mailcommunicatie in uw applicaties."
-"title": "Aspose.Email Java&#58; uitgebreide handleiding voor SMTP-clientinstallatie en servercapaciteiten ophalen"
+"title": "Aspose.Email Java: uitgebreide handleiding voor SMTP-clientinstallatie en servercapaciteiten ophalen"
 "url": "/nl/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

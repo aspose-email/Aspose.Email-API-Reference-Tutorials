@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u Outlook-notities maakt en beheert met Aspose.Email voor Java. Deze handleiding behandelt de installatie, het maken van MAPI-notities, het opslaan ervan in MSG-formaat en het lezen van bestaande notities."
-"title": "Outlook-notities maken en beheren met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Outlook-notities maken en beheren met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/create-manage-outlook-notes-aspose-email-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Contacts from Exchange Server Using Aspose.Email for Java&#58; A Complete Guide"
+title: "How to Retrieve Contacts from Exchange Server Using Aspose.Email for Java: A Complete Guide"
 description: "Learn how to automate contact retrieval from Microsoft Exchange servers using Aspose.Email for Java. This step-by-step guide covers setup, connection, and best practices."
 date: "2025-05-29"
 weight: 1

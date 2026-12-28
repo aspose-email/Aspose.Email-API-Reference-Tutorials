@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Bu adım adım kılavuzla Aspose.Email for .NET kullanarak TGZ dosyalarını nasıl verimli bir şekilde okuyup dışa aktaracağınızı öğrenin. E-posta arşivlerini ve sıkıştırılmış formatları yönetmek için mükemmeldir."
-"title": "Aspose.Email for .NET Kullanarak TGZ Dosyaları Nasıl Okunur ve Dışa Aktarılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak TGZ Dosyaları Nasıl Okunur ve Dışa Aktarılır: Adım Adım Kılavuz"
 "url": "/tr/net/thunderbird-mbox-operations/read-export-tgz-files-aspose-email-net/"
 "weight": 1
 ---

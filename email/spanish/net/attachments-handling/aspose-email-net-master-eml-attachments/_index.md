@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar archivos adjuntos de correo electrónico con Aspose.Email para .NET. Esta guía explica cómo cargar, extraer y mostrar archivos adjuntos EML en C#."
-"title": "Manejo eficiente de archivos adjuntos EML con Aspose.Email .NET&#58; una guía completa"
+"title": "Manejo eficiente de archivos adjuntos EML con Aspose.Email .NET: una guía completa"
 "url": "/es/net/attachments-handling/aspose-email-net-master-eml-attachments/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการแสดงรายการและจัดการข้อความบนเซิร์ฟเวอร์ Exchange โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ให้คำแนะนำแบบทีละขั้นตอนสำหรับการผสานรวมที่ราบรื่น"
-"title": "วิธีการแสดงรายการข้อความ Exchange Server โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการแสดงรายการข้อความ Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---

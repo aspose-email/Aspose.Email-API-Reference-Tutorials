@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách khởi tạo máy khách IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm xác thực, chọn thư mục, liệt kê tin nhắn và mẹo khắc phục sự cố."
-"title": "Cách khởi tạo và cấu hình IMAP Client với Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách khởi tạo và cấu hình IMAP Client với Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/imap-client-operations/imap-client-initialization-aspose-email-dotnet/"
 "weight": 1
 ---

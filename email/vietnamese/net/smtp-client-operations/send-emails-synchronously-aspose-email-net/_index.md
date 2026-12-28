@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email đồng bộ với Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và các biện pháp thực hành tốt nhất để gửi email đáng tin cậy."
-"title": "Cách gửi email đồng bộ bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách gửi email đồng bộ bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/send-emails-synchronously-aspose-email-net/"
 "weight": 1
 ---

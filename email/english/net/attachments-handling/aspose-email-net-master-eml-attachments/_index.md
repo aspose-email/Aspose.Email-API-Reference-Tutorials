@@ -1,5 +1,5 @@
 ---
-title: "Efficient EML Attachment Handling with Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "Efficient EML Attachment Handling with Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to manage email attachments using Aspose.Email for .NET. This guide covers loading, extracting, and displaying EML attachments in C#."
 date: "2025-05-29"
 weight: 1

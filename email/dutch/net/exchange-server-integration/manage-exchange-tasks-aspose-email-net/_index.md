@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u taken op een Exchange-server beheert met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het filteren van taken en het verwijderen ervan."
-"title": "Exchange-taken beheren met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Exchange-taken beheren met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---

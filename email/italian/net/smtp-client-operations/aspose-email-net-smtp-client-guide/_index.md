@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come creare e inviare email in modo efficiente utilizzando il client SMTP di Aspose.Email .NET. Questa guida illustra la creazione, la configurazione e la risoluzione dei problemi delle email per una maggiore produttività."
-"title": "Client SMTP Aspose.Email .NET&#58; crea e invia email con Aspose.Email in C#"
+"title": "Client SMTP Aspose.Email .NET: crea e invia email con Aspose.Email in C#"
 "url": "/it/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

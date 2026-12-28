@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile Exchange Sunucularında e-posta yönetiminde ustalaşın. E-postaları etkili bir şekilde oluşturmayı, doğrulamayı ve almayı öğrenin."
-"title": "Aspose.Email .NET&#58; Exchange Server'da Verimli E-posta Yönetimi"
+"title": "Aspose.Email .NET: Exchange Server'da Verimli E-posta Yönetimi"
 "url": "/tr/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---

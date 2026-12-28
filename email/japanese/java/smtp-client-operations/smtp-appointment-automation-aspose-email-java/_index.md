@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "強力なAspose.Emailライブラリを使用して、JavaでSMTPを実装し、予定を作成する方法を学びます。このガイドでは、SMTPクライアントの初期化、メールメッセージの作成、会議のスケジュール設定、メールリクエストの送信について説明します。"
-"title": "SMTP と Java での予約自動化 &#58; Aspose.Email チュートリアル"
+"title": "SMTP と Java での予約自動化: Aspose.Email チュートリアル"
 "url": "/ja/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---

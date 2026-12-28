@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email for Java để tạo, cấu hình và gửi email dễ dàng. Khám phá các phương pháp hay nhất để định dạng và tùy chỉnh tin nhắn."
-"title": "Cách tạo và cấu hình email bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và cấu hình email bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/message-formatting-customization/create-configure-emails-aspose-java/"
 "weight": 1
 ---

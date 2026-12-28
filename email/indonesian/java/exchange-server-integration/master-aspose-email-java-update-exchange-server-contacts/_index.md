@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memperbarui kontak di server Exchange menggunakan Aspose.Email untuk Java. Panduan ini mencakup cara menghubungkan, mengambil, dan mengubah detail kontak dengan mudah."
-"title": "Master Aspose.Email untuk Java&#58; Memperbarui Kontak Exchange Server Secara Efisien"
+"title": "Master Aspose.Email untuk Java: Memperbarui Kontak Exchange Server Secara Efisien"
 "url": "/id/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně zálohovat e-maily ze serveru IMAP pomocí Aspose.Email pro .NET. Tato příručka se zabývá nastavením připojení, zálohováním složek a optimalizací výkonu."
-"title": "Zálohování IMAP s Aspose.Email pro .NET&#58; Průvodce vývojáře pro bezpečnou archivaci e-mailů"
+"title": "Zálohování IMAP s Aspose.Email pro .NET: Průvodce vývojáře pro bezpečnou archivaci e-mailů"
 "url": "/cs/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---

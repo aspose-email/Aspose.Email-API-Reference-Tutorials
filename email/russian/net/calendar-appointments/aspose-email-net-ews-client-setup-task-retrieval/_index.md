@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить эффективный клиент EWS с помощью Aspose.Email для .NET для извлечения задач из Microsoft Exchange Server на основе определенных критериев."
-"title": "Управление основными задачами с помощью Aspose.Email для .NET&#58; Эффективная настройка клиента EWS и извлечение задач"
+"title": "Управление основными задачами с помощью Aspose.Email для .NET: Эффективная настройка клиента EWS и извлечение задач"
 "url": "/ru/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---

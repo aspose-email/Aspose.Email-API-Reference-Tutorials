@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการส่งอีเมลที่มีเนื้อหา HTML ที่น่าสนใจโดยใช้ Aspose.Email สำหรับ .NET คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการตั้งค่า การกำหนดค่า SMTP และการจัดการข้อยกเว้น"
-"title": "วิธีตั้งค่าเนื้อหา HTML ในอีเมลโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีตั้งค่าเนื้อหา HTML ในอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---

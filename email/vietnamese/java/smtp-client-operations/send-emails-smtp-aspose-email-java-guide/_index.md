@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email bằng SMTP với Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, cấu hình và gửi email an toàn."
-"title": "Cách gửi email qua SMTP bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách gửi email qua SMTP bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u VCF-contacten efficiënt kunt laden en beheren met Aspose.Email voor .NET. Deze handleiding behandelt installatie, codering, integratie en prestatieoptimalisatie."
-"title": "VCF-contacten laden met Aspose.Email voor .NET&#58; een stapsgewijze handleiding voor Google Services-integratie"
+"title": "VCF-contacten laden met Aspose.Email voor .NET: een stapsgewijze handleiding voor Google Services-integratie"
 "url": "/nl/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---

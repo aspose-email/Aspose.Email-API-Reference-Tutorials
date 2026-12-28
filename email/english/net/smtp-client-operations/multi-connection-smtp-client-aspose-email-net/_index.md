@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for .NET&#58; Multi-Connection SMTP Client Setup Guide"
+title: "Aspose.Email for .NET: Multi-Connection SMTP Client Setup Guide"
 description: "Learn how to configure and optimize an SMTP client with multi-connection capabilities using Aspose.Email for .NET, boosting email sending efficiency."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się i zarządzać wiadomościami e-mail Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie się z serwerem, wyświetlanie wiadomości i zapisywanie ich jako plików MSG."
-"title": "Przewodnik po integracji zarządzania pocztą elektroniczną programu Master Exchange z programem Aspose.Email dla platformy .NET&#58; EWS"
+"title": "Przewodnik po integracji zarządzania pocztą elektroniczną programu Master Exchange z programem Aspose.Email dla platformy .NET: EWS"
 "url": "/pl/net/exchange-server-integration/manage-exchange-emails-aspose-dotnet/"
 "weight": 1
 ---

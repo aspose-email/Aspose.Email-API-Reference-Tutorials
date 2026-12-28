@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "अपने व्यवसाय में कुशल संचार सुनिश्चित करने के लिए .NET के लिए Aspose.Email का उपयोग करके Outlook ईमेल टेम्पलेट्स बनाना और प्रबंधित करना सीखें।"
-"title": ".NET&#58; मास्टर ईमेल ऑटोमेशन के लिए Aspose.Email के साथ Outlook टेम्पलेट्स बनाएँ"
+"title": ".NET: मास्टर ईमेल ऑटोमेशन के लिए Aspose.Email के साथ Outlook टेम्पलेट्स बनाएँ"
 "url": "/hi/net/outlook-pst-ost-operations/create-outlook-templates-aspose-email-net/"
 "weight": 1
 ---

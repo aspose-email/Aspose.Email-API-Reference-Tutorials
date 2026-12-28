@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java'da Aspose.Email ile verimli bir e-posta sisteminin nasıl kurulacağını öğrenin. Bu kılavuz, gelişmiş performans için SMTP istemci yapılandırmasını, toplu işlemeyi ve çoklu bağlantı modunu kapsar."
-"title": "Java'da Aspose.Email&#58; SMTP İstemcisi Kurulum Kılavuzu Kullanarak Verimli E-posta Sistemi"
+"title": "Java'da Aspose.Email: SMTP İstemcisi Kurulum Kılavuzu Kullanarak Verimli E-posta Sistemi"
 "url": "/tr/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---

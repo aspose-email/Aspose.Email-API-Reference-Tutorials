@@ -1,5 +1,5 @@
 ---
-title: "Automate Email Management in .NET&#58; Aspose.Email for Exchange Server Integration Guide"
+title: "Automate Email Management in .NET: Aspose.Email for Exchange Server Integration Guide"
 description: "Learn how to automate email management with Aspose.Email for .NET. This guide covers setting up, authenticating, and listing messages from Microsoft Exchange Server."
 date: "2025-05-30"
 weight: 1

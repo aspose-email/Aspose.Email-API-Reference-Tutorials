@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan penjadwalan rapat dengan Aspose.Email untuk .NET dengan membuat dan mengirim undangan email. Panduan ini mencakup instalasi, konfigurasi, dan integrasi."
-"title": "Cara Membuat dan Mengirim Permintaan Rapat Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Mengirim Permintaan Rapat Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/calendar-appointments/aspose-email-net-creating-sending-meeting-requests/"
 "weight": 1
 ---

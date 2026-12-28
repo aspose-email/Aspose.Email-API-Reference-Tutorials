@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 메일 병합 작업을 자동화하고, 서명을 사용하여 이메일을 개인화하고, SMTP를 통해 전송하는 방법을 알아보세요. 지금 바로 이메일 자동화 프로세스를 개선하세요!"
-"title": "Aspose.Email .NET 가이드&#58; 개인화된 이메일을 위한 서명을 사용한 메일 병합 구현"
+"title": "Aspose.Email .NET 가이드: 개인화된 이메일을 위한 서명을 사용한 메일 병합 구현"
 "url": "/ko/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

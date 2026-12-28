@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động tạo và cấu hình email trong Java bằng Aspose.Email. Tối ưu hóa khả năng email của ứng dụng của bạn với hướng dẫn chi tiết này."
-"title": "Làm chủ Aspose.Email cho Java&#58; Hướng dẫn toàn diện về Tự động hóa email và Hoạt động của máy khách SMTP"
+"title": "Làm chủ Aspose.Email cho Java: Hướng dẫn toàn diện về Tự động hóa email và Hoạt động của máy khách SMTP"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-automation-guide/"
 "weight": 1
 ---

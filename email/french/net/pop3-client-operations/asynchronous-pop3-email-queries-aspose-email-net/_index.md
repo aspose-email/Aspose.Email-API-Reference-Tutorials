@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment implémenter des requêtes e-mail POP3 asynchrones avec Aspose.Email pour .NET. Ce guide couvre l'installation, la configuration et les bonnes pratiques pour améliorer les performances de vos applications de messagerie."
-"title": "Requêtes de messagerie POP3 asynchrones avec Aspose.Email pour .NET &#58; un guide complet"
+"title": "Requêtes de messagerie POP3 asynchrones avec Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/pop3-client-operations/asynchronous-pop3-email-queries-aspose-email-net/"
 "weight": 1
 ---

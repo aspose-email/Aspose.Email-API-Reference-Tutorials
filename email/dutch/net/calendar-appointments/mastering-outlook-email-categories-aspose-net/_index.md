@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u uw e-mails in Outlook efficiënt kunt beheren en categoriseren met Aspose.Email voor .NET. Volg deze handleiding om de organisatie en productiviteit van uw e-mail te verbeteren."
-"title": "Beheers Outlook-e-mailcategorieën met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Beheers Outlook-e-mailcategorieën met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

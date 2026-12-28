@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일 첨부 파일을 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, 여러 첨부 파일 추가, 효율적인 이메일 저장 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 이메일 첨부 파일 자동화하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 첨부 파일 자동화하기: 종합 가이드"
 "url": "/ko/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---

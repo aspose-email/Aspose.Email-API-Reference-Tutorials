@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีจัดการอีเมลโดยใช้ไลบรารี Aspose.Email สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่าไคลเอนต์ POP3 การดึงข้อความ และการรวมฟังก์ชันเหล่านี้เข้าในแอปพลิเคชัน"
-"title": "เชี่ยวชาญการจัดการอีเมล POP3 ใน Java ด้วย Aspose.Email&#58; คู่มือฉบับสมบูรณ์"
+"title": "เชี่ยวชาญการจัดการอีเมล POP3 ใน Java ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/pop3-client-operations/aspose-email-java-pop3-email-management/"
 "weight": 1
 ---

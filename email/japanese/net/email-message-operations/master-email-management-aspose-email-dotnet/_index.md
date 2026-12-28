@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して EML ファイルを MailMessage オブジェクトに効率的にインポートし、SMTP クライアントを構成して電子メール管理タスクを効率化する方法を学びます。"
-"title": ".NET でメール管理をマスターする&#58; Aspose.Email で EML ファイルをインポートし、SMTP を構成する"
+"title": ".NET でメール管理をマスターする: Aspose.Email で EML ファイルをインポートし、SMTP を構成する"
 "url": "/ja/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---

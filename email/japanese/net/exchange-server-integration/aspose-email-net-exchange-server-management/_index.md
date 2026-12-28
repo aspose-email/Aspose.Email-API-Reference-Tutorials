@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET を使用して Exchange サーバーの配布リストを管理する方法を学びます。このガイドでは、接続の設定、リスト管理、自動化のテクニックについて説明します。"
-"title": "Aspose.Email .NET で Exchange Server 管理をマスターする&#58; 配布リストの取り扱いに関する完全ガイド"
+"title": "Aspose.Email .NET で Exchange Server 管理をマスターする: 配布リストの取り扱いに関する完全ガイド"
 "url": "/ja/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---

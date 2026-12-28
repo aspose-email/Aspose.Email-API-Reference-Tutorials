@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách đọc và quản lý danh sách phân phối hiệu quả trong các tệp Outlook PST bằng Aspose.Email cho .NET với hướng dẫn chi tiết này. Nâng cao kỹ năng tự động hóa email của bạn ngay hôm nay."
-"title": "Cách đọc danh sách phân phối Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách đọc danh sách phân phối Outlook bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---

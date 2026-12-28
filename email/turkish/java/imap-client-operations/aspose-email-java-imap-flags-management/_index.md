@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-posta işaretlerini etkili bir şekilde yönetmeyi öğrenin. Java uygulamalarınızda IMAP mesaj işaretlerini zahmetsizce ayarlayın ve kaldırın."
-"title": "Aspose.Email Java ile IMAP Bayraklarını Yönetin&#58; Verimli E-posta Bayrağı Yönetimi"
+"title": "Aspose.Email Java ile IMAP Bayraklarını Yönetin: Verimli E-posta Bayrağı Yönetimi"
 "url": "/tr/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---

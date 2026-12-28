@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động tạo và quản lý tệp MSG của Outlook bằng Aspose.Email cho Java. Nắm vững các kỹ thuật như nén nội dung và chuyển đổi định dạng."
-"title": "Tự động tạo MSG Outlook trong Java với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Tự động tạo MSG Outlook trong Java với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---

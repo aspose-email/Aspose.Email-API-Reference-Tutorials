@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lernen Sie, MBOX-Dateien mit Aspose.Email für Java effizient zu lesen und zu schreiben. Diese Anleitung behandelt die Einrichtung, Implementierung und Optimierung Ihrer Java-E-Mail-Anwendungen."
-"title": "Master Aspose.Email Java für MBOX-Dateien&#58; Effizientes Lesen und Schreiben in Ihren Anwendungen"
+"title": "Master Aspose.Email Java für MBOX-Dateien: Effizientes Lesen und Schreiben in Ihren Anwendungen"
 "url": "/de/java/thunderbird-mbox-operations/master-aspose-email-java-mbox-files/"
 "weight": 1
 ---

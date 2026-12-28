@@ -1,5 +1,5 @@
 ---
-title: "Load Contacts from MSG Files Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Load Contacts from MSG Files Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to load and manage contacts from MSG files using Aspose.Email for .NET. Follow this step-by-step guide to integrate contact extraction into your .NET applications."
 date: "2025-05-30"
 weight: 1

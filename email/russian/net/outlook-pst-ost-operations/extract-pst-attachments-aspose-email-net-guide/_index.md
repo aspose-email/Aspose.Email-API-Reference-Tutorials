@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать вложения из файлов Outlook PST с помощью Aspose.Email для .NET. Это руководство содержит всестороннее пошаговое руководство с примерами кода и передовыми методами."
-"title": "Как извлечь вложения из файлов Outlook PST с помощью Aspose.Email .NET&#58; Пошаговое руководство"
+"title": "Как извлечь вложения из файлов Outlook PST с помощью Aspose.Email .NET: Пошаговое руководство"
 "url": "/ru/net/outlook-pst-ost-operations/extract-pst-attachments-aspose-email-net-guide/"
 "weight": 1
 ---

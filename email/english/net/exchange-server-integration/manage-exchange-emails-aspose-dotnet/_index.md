@@ -1,5 +1,5 @@
 ---
-title: "Master Exchange Email Management with Aspose.Email for .NET&#58; EWS Integration Guide"
+title: "Master Exchange Email Management with Aspose.Email for .NET: EWS Integration Guide"
 description: "Learn how to connect and manage Exchange emails using Aspose.Email for .NET. This guide covers connecting to your server, listing messages, and saving them as MSG files."
 date: "2025-05-30"
 weight: 1

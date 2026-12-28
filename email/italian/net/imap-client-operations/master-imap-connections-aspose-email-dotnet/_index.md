@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti a un server IMAP, creare query e-mail complesse e gestire le e-mail in modo efficiente utilizzando Aspose.Email per .NET in questa guida dettagliata."
-"title": "Padroneggia le connessioni e le query IMAP con Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggia le connessioni e le query IMAP con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---

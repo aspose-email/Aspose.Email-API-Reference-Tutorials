@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare la pianificazione delle riunioni con Aspose.Email per .NET creando e inviando inviti via email. Questa guida illustra installazione, configurazione e integrazione."
-"title": "Come creare e inviare richieste di riunione utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come creare e inviare richieste di riunione utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/calendar-appointments/aspose-email-net-creating-sending-meeting-requests/"
 "weight": 1
 ---

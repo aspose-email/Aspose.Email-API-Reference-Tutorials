@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "تعرّف على كيفية تطبيق تسجيل الدخول عبر البريد المُعرَّف بمفاتيح النطاق (DKIM) في .NET باستخدام Aspose.Email لضمان أمان اتصالات البريد الإلكتروني. يغطي هذا الدليل الشامل تحميل المفاتيح الخاصة، وتكوين توقيعات DKIM، وإرسال رسائل البريد الإلكتروني المُوقَّعة عبر SMTP."
-"title": "تنفيذ توقيع .NET DKIM باستخدام Aspose.Email&#58; دليل خطوة بخطوة"
+"title": "تنفيذ توقيع .NET DKIM باستخدام Aspose.Email: دليل خطوة بخطوة"
 "url": "/ar/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---

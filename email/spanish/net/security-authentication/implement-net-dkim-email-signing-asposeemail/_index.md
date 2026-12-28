@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar la firma de correo identificado con claves de dominio (DKIM) en .NET con Aspose.Email para comunicaciones de correo electrónico seguras. Esta guía completa explica cómo cargar claves privadas, configurar firmas DKIM y enviar correos electrónicos firmados por SMTP."
-"title": "Implementación de la firma DKIM .NET con Aspose.Email&#58; guía paso a paso"
+"title": "Implementación de la firma DKIM .NET con Aspose.Email: guía paso a paso"
 "url": "/es/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać zadaniami programu Outlook przy użyciu Aspose.Email dla .NET. Ten kompleksowy przewodnik obejmuje tworzenie, konfigurowanie i zarządzanie zadaniami MAPI w aplikacjach .NET."
-"title": "Opanuj zarządzanie zadaniami programu Outlook dzięki Aspose.Email dla .NET&#58; Twój kompletny przewodnik"
+"title": "Opanuj zarządzanie zadaniami programu Outlook dzięki Aspose.Email dla .NET: Twój kompletny przewodnik"
 "url": "/pl/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---

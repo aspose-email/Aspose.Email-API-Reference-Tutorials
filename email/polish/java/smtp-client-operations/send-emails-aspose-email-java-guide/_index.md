@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wysyłać e-maile za pomocą Aspose.Email for Java. Ten przewodnik obejmuje konfigurację, konfigurowanie klientów SMTP i wydajne radzenie sobie z wyjątkami."
-"title": "Kompleksowy przewodnik po wysyłaniu wiadomości e-mail za pomocą Aspose.Email Java&#58; Operacje klienta SMTP"
+"title": "Kompleksowy przewodnik po wysyłaniu wiadomości e-mail za pomocą Aspose.Email Java: Operacje klienta SMTP"
 "url": "/pl/java/smtp-client-operations/send-emails-aspose-email-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een IMAP-client configureert met een HTTP-proxy met Aspose.Email voor .NET. Deze uitgebreide handleiding behandelt installatie, configuratie en praktische toepassingen."
-"title": "Een IMAP-client configureren met HTTP-proxy met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Een IMAP-client configureren met HTTP-proxy met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta görevlerinin nasıl otomatikleştirileceğini öğrenin. Bu kılavuz kurulumu, temel özellikleri ve pratik uygulamaları kapsar."
-"title": "Aspose.Email ile .NET'te E-posta Otomasyonunda Ustalaşın&#58; SMTP İstemci İşlemlerine Kapsamlı Kılavuz"
+"title": "Aspose.Email ile .NET'te E-posta Otomasyonunda Ustalaşın: SMTP İstemci İşlemlerine Kapsamlı Kılavuz"
 "url": "/tr/net/smtp-client-operations/mastering-email-automation-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy số lượng email hiệu quả bằng Aspose.Email cho .NET và giao thức POP3. Tự động hóa quy trình làm việc và hợp lý hóa việc quản lý email của bạn."
-"title": "Lấy số lượng email với Aspose.Email .NET sử dụng POP3&#58; Hướng dẫn toàn diện"
+"title": "Lấy số lượng email với Aspose.Email .NET sử dụng POP3: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---

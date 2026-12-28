@@ -1,5 +1,5 @@
 ---
-title: "How to Create an EWSClient Instance Using Aspose.Email for Java&#58; Exchange Server Integration Guide"
+title: "How to Create an EWSClient Instance Using Aspose.Email for Java: Exchange Server Integration Guide"
 description: "Learn how to set up and create an EWSClient instance with Aspose.Email for Java, enabling seamless Exchange server integration and enhanced email automation."
 date: "2025-05-29"
 weight: 1

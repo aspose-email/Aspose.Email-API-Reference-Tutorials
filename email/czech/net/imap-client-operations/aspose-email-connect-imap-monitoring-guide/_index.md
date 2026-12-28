@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak se připojit a monitorovat server IMAP pomocí Aspose.Email pro .NET. Tato příručka se zabývá připojením, monitorováním v reálném čase, odesíláním e-mailů pomocí SMTP a dalšími informacemi."
-"title": "Aspose.Email pro .NET&#58; Připojení a monitorování IMAP serveru - Komplexní průvodce"
+"title": "Aspose.Email pro .NET: Připojení a monitorování IMAP serveru - Komplexní průvodce"
 "url": "/cs/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

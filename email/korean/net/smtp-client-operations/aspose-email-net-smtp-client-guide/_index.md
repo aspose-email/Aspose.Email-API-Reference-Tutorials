@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET의 SMTP 클라이언트를 사용하여 효율적으로 이메일을 작성하고 전송하는 방법을 알아보세요. 이 가이드에서는 생산성 향상을 위한 이메일 작성, 구성 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.Email .NET SMTP 클라이언트&#58; C#에서 Aspose.Email을 사용하여 이메일 빌드 및 전송"
+"title": "Aspose.Email .NET SMTP 클라이언트: C#에서 Aspose.Email을 사용하여 이메일 빌드 및 전송"
 "url": "/ko/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

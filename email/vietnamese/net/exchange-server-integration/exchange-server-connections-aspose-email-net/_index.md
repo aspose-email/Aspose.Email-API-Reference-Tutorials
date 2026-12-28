@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối liền mạch với máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, quản lý email trong các thư mục như Deleted Items và các ứng dụng thực tế."
-"title": "Tích hợp Exchange Server với Aspose.Email .NET&#58; Kết nối và quản lý email dễ dàng"
+"title": "Tích hợp Exchange Server với Aspose.Email .NET: Kết nối và quản lý email dễ dàng"
 "url": "/vi/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

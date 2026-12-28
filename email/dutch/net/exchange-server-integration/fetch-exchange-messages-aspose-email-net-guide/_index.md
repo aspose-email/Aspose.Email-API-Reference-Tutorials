@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mails kunt ophalen van een Exchange-server met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, verbinding en het ophalen van berichten."
-"title": "Hoe u Exchange-berichten kunt ophalen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Hoe u Exchange-berichten kunt ophalen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---

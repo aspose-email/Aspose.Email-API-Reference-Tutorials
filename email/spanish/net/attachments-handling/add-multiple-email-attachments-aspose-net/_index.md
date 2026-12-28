@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a agregar varios archivos adjuntos a correos electrónicos de forma eficiente con Aspose.Email para .NET. Esta guía ofrece instrucciones paso a paso y recomendaciones."
-"title": "Cómo agregar varios archivos adjuntos de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo agregar varios archivos adjuntos de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Preserve TNEF Attachments Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "Preserve TNEF Attachments Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to preserve TNEF attachments when saving emails as EML with Aspose.Email for .NET. This guide offers step-by-step instructions and practical use cases."
 date: "2025-05-29"
 weight: 1

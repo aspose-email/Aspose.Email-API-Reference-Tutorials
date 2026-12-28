@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come proteggere i file PST con Aspose.Email per Java, inclusa la protezione e la gestione delle password. Questa guida illustra come controllare le password, impostarne di nuove e altro ancora."
-"title": "Proteggere i file PST con Aspose.Email per Java&#58; guida per sviluppatori alla sicurezza e all'autenticazione"
+"title": "Proteggere i file PST con Aspose.Email per Java: guida per sviluppatori alla sicurezza e all'autenticazione"
 "url": "/it/java/security-authentication/secure-pst-files-aspose-email-java-guide/"
 "weight": 1
 ---

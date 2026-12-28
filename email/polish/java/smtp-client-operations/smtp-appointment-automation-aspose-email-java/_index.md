@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wdrożyć SMTP i tworzyć spotkania w Javie, korzystając z potężnej biblioteki Aspose.Email. Ten przewodnik obejmuje inicjowanie klienta SMTP, tworzenie wiadomości e-mail, planowanie spotkań i wysyłanie żądań e-mail."
-"title": "SMTP i automatyzacja spotkań w Java&#58; Aspose.Email Tutorial"
+"title": "SMTP i automatyzacja spotkań w Java: Aspose.Email Tutorial"
 "url": "/pl/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---

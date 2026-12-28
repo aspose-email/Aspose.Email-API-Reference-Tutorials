@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u afspraken in de Exchange-agenda beheert met Aspose.Email voor .NET, inclusief het maken, bijwerken en verwijderen van vergaderingen. Ideaal voor .NET-ontwikkelaars die integreren met Microsoft Exchange."
-"title": "Exchange-agendabeheer met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Exchange-agendabeheer met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Impara a connettere e gestire gli attributi email estesi sui server Exchange utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Padroneggiare Aspose.Email&#58; gestire gli attributi di posta elettronica personalizzati in Exchange Server con .NET"
+"title": "Padroneggiare Aspose.Email: gestire gli attributi di posta elettronica personalizzati in Exchange Server con .NET"
 "url": "/it/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---

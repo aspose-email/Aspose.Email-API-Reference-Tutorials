@@ -1,5 +1,5 @@
 ---
-title: "Embedding Images in Emails Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Embedding Images in Emails Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to embed images in emails using Aspose.Email for .NET with this comprehensive guide. Enhance your email marketing by integrating visual content seamlessly."
 date: "2025-05-29"
 weight: 1

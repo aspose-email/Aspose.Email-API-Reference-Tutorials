@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se efektivně spravovat úkoly pomocí Aspose.Email pro .NET. Tento tutoriál se zabývá vytvářením MapiTasks, úpravou dat v různých časových pásmech a konfigurací nekonečných měsíčních opakování."
-"title": "Správa hlavních úloh v .NET&#58; Vytvoření MapiTasku s měsíčním opakováním pomocí Aspose.Email"
+"title": "Správa hlavních úloh v .NET: Vytvoření MapiTasku s měsíčním opakováním pomocí Aspose.Email"
 "url": "/cs/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

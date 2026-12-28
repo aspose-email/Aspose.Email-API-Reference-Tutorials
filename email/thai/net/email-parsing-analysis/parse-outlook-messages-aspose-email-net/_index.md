@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีแยกและจัดการข้อความ Outlook โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการโหลดอีเมล การแยกคุณสมบัติ และการจัดการไฟล์แนบอย่างมีประสิทธิภาพ"
-"title": "วิธีการแยกวิเคราะห์ข้อความ Outlook ด้วย Aspose.Email สำหรับ .NET&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "วิธีการแยกวิเคราะห์ข้อความ Outlook ด้วย Aspose.Email สำหรับ .NET: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/email-parsing-analysis/parse-outlook-messages-aspose-email-net/"
 "weight": 1
 ---

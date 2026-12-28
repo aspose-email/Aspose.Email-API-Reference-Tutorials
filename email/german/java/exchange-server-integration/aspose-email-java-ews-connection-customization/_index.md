@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java eine Verbindung zu einem Exchange-Postfach herstellen, Header anpassen und Nachrichten auflisten. Verbessern Sie Ihre E-Mail-Verwaltung mit diesem umfassenden Leitfaden."
-"title": "Aspose.Email für Java beherrschen&#58; Verbinden und Anpassen von EWS-Anfragen"
+"title": "Aspose.Email für Java beherrschen: Verbinden und Anpassen von EWS-Anfragen"
 "url": "/de/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

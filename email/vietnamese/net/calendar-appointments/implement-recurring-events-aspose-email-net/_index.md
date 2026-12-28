@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả các sự kiện định kỳ trong ứng dụng .NET của bạn bằng thư viện Aspose.Email. Hướng dẫn này bao gồm việc tạo sự kiện lịch, xác định các quy tắc định kỳ và xử lý các ngoại lệ."
-"title": "Cách triển khai sự kiện định kỳ trong .NET với Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai sự kiện định kỳ trong .NET với Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/calendar-appointments/implement-recurring-events-aspose-email-net/"
 "weight": 1
 ---

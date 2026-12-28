@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Send Emails Using Aspose.Email for .NET&#58; Step-by-Step Guide"
+title: "How to Create and Send Emails Using Aspose.Email for .NET: Step-by-Step Guide"
 description: "Learn how to create and send emails in C# with Aspose.Email for .NET, including SMTP client operations and handling delivery notifications."
 date: "2025-05-29"
 weight: 1

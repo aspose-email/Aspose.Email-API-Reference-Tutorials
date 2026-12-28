@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire in modo efficiente i file PST di Outlook utilizzando Aspose.Email per Java. Questa guida illustra come configurare, caricare, esplorare e recuperare i dettagli dei messaggi con facilità."
-"title": "Master Aspose.Email per Java&#58; gestione efficiente dei file PST di Outlook"
+"title": "Master Aspose.Email per Java: gestione efficiente dei file PST di Outlook"
 "url": "/it/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/"
 "weight": 1
 ---

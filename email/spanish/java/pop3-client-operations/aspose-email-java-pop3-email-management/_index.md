@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar correos electrónicos con la biblioteca Aspose.Email para Java. Esta guía explica cómo configurar un cliente POP3, obtener mensajes e integrar estas funciones en las aplicaciones."
-"title": "Domine la gestión del correo electrónico POP3 en Java con Aspose.Email&#58; una guía completa"
+"title": "Domine la gestión del correo electrónico POP3 en Java con Aspose.Email: una guía completa"
 "url": "/es/java/pop3-client-operations/aspose-email-java-pop3-email-management/"
 "weight": 1
 ---

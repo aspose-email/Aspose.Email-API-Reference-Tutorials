@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menginisialisasi ExchangeClient menggunakan Aspose.Email untuk .NET dan daftarkan pesan berdasarkan ID secara efisien. Kuasai manajemen email di aplikasi .NET Anda."
-"title": "Cara Menginisialisasi ExchangeClient dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menginisialisasi ExchangeClient dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/initialize-exchange-client-aspose-email-net/"
 "weight": 1
 ---

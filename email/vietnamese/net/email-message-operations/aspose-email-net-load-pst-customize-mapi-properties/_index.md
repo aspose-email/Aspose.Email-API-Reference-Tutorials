@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý dữ liệu email hiệu quả bằng Aspose.Email cho .NET bằng cách tải tệp PST và tùy chỉnh thuộc tính MAPI. Nâng cao ứng dụng .NET của bạn ngay hôm nay."
-"title": "Quản lý Email chuyên nghiệp&#58; Tải tệp PST và tùy chỉnh thuộc tính MAPI với Aspose.Email .NET"
+"title": "Quản lý Email chuyên nghiệp: Tải tệp PST và tùy chỉnh thuộc tính MAPI với Aspose.Email .NET"
 "url": "/vi/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---

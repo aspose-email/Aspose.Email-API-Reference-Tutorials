@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u grote Outlook PST-bestanden efficiënt kunt splitsen en meerdere bestanden kunt samenvoegen met Aspose.Email voor Java, waarmee u uw e-mailbeheerproces kunt verbeteren."
-"title": "Aspose.Email Java onder de knie krijgen&#58; PST-bestanden splitsen en samenvoegen voor Outlook-beheer"
+"title": "Aspose.Email Java onder de knie krijgen: PST-bestanden splitsen en samenvoegen voor Outlook-beheer"
 "url": "/nl/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---

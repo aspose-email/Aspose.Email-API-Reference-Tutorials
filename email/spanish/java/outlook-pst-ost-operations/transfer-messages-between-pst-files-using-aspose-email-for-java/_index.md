@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a transferir mensajes entre archivos PST de Outlook sin problemas con Aspose.Email para Java. Esta guía ofrece instrucciones paso a paso, prácticas recomendadas y consejos para la solución de problemas."
-"title": "Transferir mensajes entre archivos PST con Aspose.Email para Java&#58; una guía completa"
+"title": "Transferir mensajes entre archivos PST con Aspose.Email para Java: una guía completa"
 "url": "/es/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/"
 "weight": 1
 ---

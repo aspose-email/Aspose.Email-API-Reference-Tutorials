@@ -1,5 +1,5 @@
 ---
-title: "Email Encryption in .NET with Aspose.Email&#58; A Developer's Comprehensive Guide"
+title: "Email Encryption in .NET with Aspose.Email: A Developer's Comprehensive Guide"
 description: "Learn how to secure email communications using Aspose.Email for .NET. This guide covers setup, encryption processes, and best practices."
 date: "2025-05-29"
 weight: 1

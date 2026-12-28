@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Kuasai pengiriman email dengan Aspose.Email dalam .NET menggunakan panduan lengkap ini. Pelajari pengaturan, konfigurasi, dan implementasi."
-"title": "Cara Mengirim Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengirim Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---

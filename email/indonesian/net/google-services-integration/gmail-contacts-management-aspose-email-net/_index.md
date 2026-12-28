@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola kontak Gmail secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, autentikasi OAuth, pengambilan dan penghapusan kontak."
-"title": "Menguasai Manajemen Kontak Gmail dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Manajemen Kontak Gmail dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/google-services-integration/gmail-contacts-management-aspose-email-net/"
 "weight": 1
 ---

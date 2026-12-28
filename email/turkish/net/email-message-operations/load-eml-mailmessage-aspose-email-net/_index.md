@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak bir EML dosyasını bir MailMessage nesnesine nasıl verimli bir şekilde yükleyeceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Email for .NET Kullanarak EML'yi MailMessage'a Yükleme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak EML'yi MailMessage'a Yükleme: Adım Adım Kılavuz"
 "url": "/tr/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---

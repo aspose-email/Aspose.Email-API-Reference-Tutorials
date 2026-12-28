@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a inicializar un ExchangeClient con Aspose.Email para .NET y a listar mensajes por ID de forma eficiente. Domine la gestión del correo electrónico en sus aplicaciones .NET."
-"title": "Cómo inicializar un ExchangeClient con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo inicializar un ExchangeClient con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/initialize-exchange-client-aspose-email-net/"
 "weight": 1
 ---

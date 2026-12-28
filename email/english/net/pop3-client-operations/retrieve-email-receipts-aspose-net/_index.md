@@ -1,5 +1,5 @@
 ---
-title: "Retrieve Email Receipts with Aspose.Email for .NET&#58; A Comprehensive Guide to POP3 Client Operations"
+title: "Retrieve Email Receipts with Aspose.Email for .NET: A Comprehensive Guide to POP3 Client Operations"
 description: "Learn how to efficiently retrieve email read and delivery receipts using Aspose.Email for .NET. Enhance your email communication strategies with this detailed guide."
 date: "2025-05-30"
 weight: 1

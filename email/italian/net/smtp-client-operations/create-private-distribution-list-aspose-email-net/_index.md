@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come creare liste di distribuzione private su Microsoft Exchange utilizzando Aspose.Email per .NET. Semplifica la gestione della posta elettronica con questo tutorial completo."
-"title": "Creazione di un elenco di distribuzione privato con Aspose.Email per .NET&#58; guida passo passo"
+"title": "Creazione di un elenco di distribuzione privato con Aspose.Email per .NET: guida passo passo"
 "url": "/it/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---

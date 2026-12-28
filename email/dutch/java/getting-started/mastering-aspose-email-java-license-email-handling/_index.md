@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u een gedoseerde licentie toepast en e-mailbewerkingen beheert met Aspose.Email voor Java. Optimaliseer uw systemen efficiënt."
-"title": "Aspose.Email voor Java onder de knie krijgen&#58; licentie en handleiding voor e-mailverwerking"
+"title": "Aspose.Email voor Java onder de knie krijgen: licentie en handleiding voor e-mailverwerking"
 "url": "/nl/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---

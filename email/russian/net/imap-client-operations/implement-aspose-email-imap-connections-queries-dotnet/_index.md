@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно реализовать IMAP-подключения и запросы с помощью Aspose.Email для .NET. Это руководство охватывает методы настройки, подключения, запросов и оптимизации."
-"title": "Освойте IMAP-подключения и запросы в .NET с помощью Aspose.Email&#58; Полное руководство"
+"title": "Освойте IMAP-подключения и запросы в .NET с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---

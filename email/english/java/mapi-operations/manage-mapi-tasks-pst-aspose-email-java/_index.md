@@ -1,5 +1,5 @@
 ---
-title: "Manage MAPI Tasks in PST with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Manage MAPI Tasks in PST with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to create and manage MAPI tasks in a PST file using Aspose.Email for Java. Follow this step-by-step guide to enhance your task management capabilities."
 date: "2025-05-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách quản lý email bị trả lại hiệu quả và cấu hình máy khách POP3 an toàn bằng Aspose.Email cho .NET. Nâng cao hoạt động email của bạn với hướng dẫn toàn diện này."
-"title": "Quản lý Email chuyên nghiệp với Aspose.Email cho .NET&#58; Tải và Kiểm tra Email bị trả lại & Cấu hình POP3"
+"title": "Quản lý Email chuyên nghiệp với Aspose.Email cho .NET: Tải và Kiểm tra Email bị trả lại & Cấu hình POP3"
 "url": "/vi/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---

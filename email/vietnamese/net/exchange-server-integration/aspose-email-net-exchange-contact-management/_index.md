@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý và giải quyết các liên hệ trên máy chủ Exchange bằng Aspose.Email cho .NET. Tối ưu hóa việc quản lý liên hệ với tích hợp liền mạch."
-"title": "Aspose.Email cho .NET&#58; Quản lý và giải quyết liên hệ trao đổi hiệu quả"
+"title": "Aspose.Email cho .NET: Quản lý và giải quyết liên hệ trao đổi hiệu quả"
 "url": "/vi/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---

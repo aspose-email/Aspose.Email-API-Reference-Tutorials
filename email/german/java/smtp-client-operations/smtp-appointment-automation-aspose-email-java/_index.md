@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie SMTP implementieren und Termine in Java mit der leistungsstarken Aspose.Email-Bibliothek erstellen. Diese Anleitung behandelt die Initialisierung eines SMTP-Clients, das Erstellen von E-Mail-Nachrichten, das Planen von Meetings und das Senden von E-Mail-Anfragen."
-"title": "SMTP & Terminautomatisierung in Java&#58; Aspose.Email-Tutorial"
+"title": "SMTP & Terminautomatisierung in Java: Aspose.Email-Tutorial"
 "url": "/de/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---

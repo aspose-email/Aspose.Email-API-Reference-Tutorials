@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng cách kết nối với máy chủ Exchange bằng Aspose.Email cho .NET. Hợp lý hóa quy trình làm việc của bạn bằng cách tạo các quy tắc hộp thư đến một cách dễ dàng."
-"title": "Tự động hóa Quản lý Email&#58; Kết nối với Exchange Server với Aspose.Email cho .NET và Tạo Quy tắc Hộp thư đến"
+"title": "Tự động hóa Quản lý Email: Kết nối với Exchange Server với Aspose.Email cho .NET và Tạo Quy tắc Hộp thư đến"
 "url": "/vi/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

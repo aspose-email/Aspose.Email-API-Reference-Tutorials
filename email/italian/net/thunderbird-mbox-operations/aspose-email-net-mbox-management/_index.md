@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Impara a gestire in modo efficiente i file MBOX utilizzando Aspose.Email per .NET. Questa guida illustra come leggere e scrivere archivi MBOX, ottimizzare le prestazioni e integrarli nelle tue applicazioni."
-"title": "Padroneggia la gestione dei file MBOX in .NET con Aspose.Email&#58; una guida completa per gli utenti di Thunderbird"
+"title": "Padroneggia la gestione dei file MBOX in .NET con Aspose.Email: una guida completa per gli utenti di Thunderbird"
 "url": "/it/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---

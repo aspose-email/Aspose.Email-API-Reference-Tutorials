@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके IMAP सर्वर से कनेक्ट और मॉनिटर करना सीखें। यह गाइड कनेक्ट करना, रीयल-टाइम मॉनिटरिंग, SMTP के साथ ईमेल भेजना, और बहुत कुछ कवर करता है।"
-"title": ".NET&#58; कनेक्ट और मॉनिटर IMAP सर्वर के लिए Aspose.Email - व्यापक गाइड"
+"title": ".NET: कनेक्ट और मॉनिटर IMAP सर्वर के लिए Aspose.Email - व्यापक गाइड"
 "url": "/hi/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---

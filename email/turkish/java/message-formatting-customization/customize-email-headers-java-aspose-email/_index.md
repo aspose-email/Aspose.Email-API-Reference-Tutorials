@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-posta başlıklarını nasıl ayarlayacağınızı ve özelleştireceğinizi öğrenin. Bu kılavuz, kurulumu, kodlama uygulamalarını ve pratik uygulamaları kapsar."
-"title": "Aspose.Email ile Java'da E-posta Başlıklarını Özelleştirmede Ustalaşın&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email ile Java'da E-posta Başlıklarını Özelleştirmede Ustalaşın: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---

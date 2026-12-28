@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять разрешениями для папок на сервере Microsoft Exchange с помощью Aspose.Email для Java. Это пошаговое руководство охватывает настройку, перечисление папок и управление разрешениями."
-"title": "Управление разрешениями для папок Exchange с помощью Aspose.Email для Java&#58; Пошаговое руководство"
+"title": "Управление разрешениями для папок Exchange с помощью Aspose.Email для Java: Пошаговое руководство"
 "url": "/ru/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---

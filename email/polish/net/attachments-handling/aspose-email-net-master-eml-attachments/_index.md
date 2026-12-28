@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zarządzać załącznikami e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje ładowanie, wyodrębnianie i wyświetlanie załączników EML w C#."
-"title": "Efektywne przetwarzanie załączników EML za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Efektywne przetwarzanie załączników EML za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/attachments-handling/aspose-email-net-master-eml-attachments/"
 "weight": 1
 ---

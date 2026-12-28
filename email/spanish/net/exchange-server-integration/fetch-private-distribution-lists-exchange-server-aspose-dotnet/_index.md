@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a obtener eficientemente listas de distribución privadas y sus miembros desde un servidor Exchange con Aspose.Email para .NET. Optimice la gestión del correo electrónico en sus aplicaciones con esta guía paso a paso."
-"title": "Cómo obtener listas de distribución privadas de Exchange Server mediante Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo obtener listas de distribución privadas de Exchange Server mediante Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

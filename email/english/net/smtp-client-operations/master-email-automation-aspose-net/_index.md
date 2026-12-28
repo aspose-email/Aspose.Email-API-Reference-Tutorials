@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation with Aspose.Email for .NET&#58; SMTP Client Operations Guide"
+title: "Master Email Automation with Aspose.Email for .NET: SMTP Client Operations Guide"
 description: "Learn how to automate email sending and manage Exchange inboxes using Aspose.Email for .NET. Streamline your workflows with this comprehensive guide."
 date: "2025-05-30"
 weight: 1

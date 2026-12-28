@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à vous connecter à un serveur Exchange et à gérer les conversations par programmation avec Aspose.Email pour .NET. Découvrez les bonnes pratiques, des exemples de code et des applications concrètes."
-"title": "Maîtrisez la gestion d'Exchange Server avec Aspose.Email pour .NET &#58; intégration transparente et gestion des conversations"
+"title": "Maîtrisez la gestion d'Exchange Server avec Aspose.Email pour .NET: intégration transparente et gestion des conversations"
 "url": "/fr/net/exchange-server-integration/exchange-server-management-aspose-email-net/"
 "weight": 1
 ---

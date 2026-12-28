@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "SMTP क्लाइंट सेट अप करने और सर्वर क्षमताओं को पुनः प्राप्त करने पर इस विस्तृत गाइड के साथ Java के लिए Aspose.Email को मास्टर करें। अपने अनुप्रयोगों में सुरक्षित ईमेल संचार को बढ़ाएँ।"
-"title": "Aspose.Email Java&#58; SMTP क्लाइंट सेटअप और सर्वर क्षमता पुनर्प्राप्ति के लिए व्यापक गाइड"
+"title": "Aspose.Email Java: SMTP क्लाइंट सेटअप और सर्वर क्षमता पुनर्प्राप्ति के लिए व्यापक गाइड"
 "url": "/hi/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---

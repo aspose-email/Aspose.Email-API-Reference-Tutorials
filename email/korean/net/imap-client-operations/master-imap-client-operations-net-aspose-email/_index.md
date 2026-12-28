@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 작업을 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 IMAP 폴더를 안전하게 연결, 삭제 및 이름 변경하는 방법을 다룹니다."
-"title": "Aspose.Email을 사용하여 .NET에서 IMAP 클라이언트 작업 마스터하기&#58; 폴더 연결, 삭제 및 이름 바꾸기"
+"title": "Aspose.Email을 사용하여 .NET에서 IMAP 클라이언트 작업 마스터하기: 폴더 연결, 삭제 및 이름 바꾸기"
 "url": "/ko/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---

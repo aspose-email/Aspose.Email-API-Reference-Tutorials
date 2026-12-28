@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u naadloos e-mails kunt koppelen en toevoegen met Aspose.Email voor .NET. Deze handleiding behandelt het verbinden met IMAP-servers, het maken van e-mailberichten en praktische toepassingen."
-"title": "E-mails verbinden en toevoegen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "E-mails verbinden en toevoegen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---

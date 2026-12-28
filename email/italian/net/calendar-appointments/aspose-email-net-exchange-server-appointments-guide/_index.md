@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come utilizzare Aspose.Email per .NET per gestire in modo efficace gli appuntamenti del server Exchange, con istruzioni dettagliate sulla creazione e l'elencazione degli eventi con supporto per il paging."
-"title": "Padroneggiare Aspose.Email .NET per la gestione degli appuntamenti di Exchange Server&#58; una guida completa"
+"title": "Padroneggiare Aspose.Email .NET per la gestione degli appuntamenti di Exchange Server: una guida completa"
 "url": "/it/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---

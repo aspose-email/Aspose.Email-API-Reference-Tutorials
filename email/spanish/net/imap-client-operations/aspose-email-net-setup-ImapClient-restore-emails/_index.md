@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar ImapClient de Aspose.Email para operaciones IMAP, configurar ajustes y restaurar correos electrónicos desde archivos PST de forma eficiente. Mejore sus capacidades de gestión de correo electrónico."
-"title": "Domine Aspose.Email .NET&#58; configure ImapClient y restaure correos electrónicos desde archivos PST"
+"title": "Domine Aspose.Email .NET: configure ImapClient y restaure correos electrónicos desde archivos PST"
 "url": "/es/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---

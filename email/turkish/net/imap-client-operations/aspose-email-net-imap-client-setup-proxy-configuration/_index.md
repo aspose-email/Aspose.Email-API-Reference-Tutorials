@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile bir IMAP istemcisinin nasıl kurulacağını, bir SOCKS proxy'sinin nasıl yapılandırılacağını ve e-posta klasörlerinin güvenli bir şekilde nasıl yönetileceğini öğrenin."
-"title": "Aspose.Email for .NET&#58; IMAP İstemcisini Kurun ve Proxy'yi Yapılandırın"
+"title": "Aspose.Email for .NET: IMAP İstemcisini Kurun ve Proxy'yi Yapılandırın"
 "url": "/tr/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---

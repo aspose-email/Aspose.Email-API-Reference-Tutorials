@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se efektivně načítat a extrahovat e-maily, včetně položek kalendáře, ze souborů PST aplikace Outlook pomocí Aspose.Email pro .NET."
-"title": "Zvládnutí Aspose.Email .NET&#58; Načítání a extrahování e-mailů ze souborů PST"
+"title": "Zvládnutí Aspose.Email .NET: Načítání a extrahování e-mailů ze souborů PST"
 "url": "/cs/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---

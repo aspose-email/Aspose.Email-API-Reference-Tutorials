@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectarse de forma segura a un servidor IMAP con Aspose.Email para Java con esta guía completa. Descubra instrucciones paso a paso, consejos de rendimiento y aplicaciones prácticas."
-"title": "Cómo conectarse a un servidor IMAP mediante Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo conectarse a un servidor IMAP mediante Aspose.Email para Java: una guía completa"
 "url": "/es/java/imap-client-operations/aspose-email-java-imap-connection-guide/"
 "weight": 1
 ---

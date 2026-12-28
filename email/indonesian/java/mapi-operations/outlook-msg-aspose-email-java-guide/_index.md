@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memuat dan mengurai file MSG Outlook secara efisien menggunakan Aspose.Email untuk Java. Panduan ini mencakup pengaturan, akses ke properti email, dan aplikasi praktis."
-"title": "Cara Memuat dan Memproses File MSG Outlook Menggunakan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Cara Memuat dan Memproses File MSG Outlook Menggunakan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/mapi-operations/outlook-msg-aspose-email-java-guide/"
 "weight": 1
 ---

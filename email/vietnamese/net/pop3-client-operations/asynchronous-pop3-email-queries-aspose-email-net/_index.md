@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai truy vấn email POP3 không đồng bộ bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và các biện pháp thực hành tốt nhất để cải thiện hiệu suất trong các ứng dụng email của bạn."
-"title": "Truy vấn email POP3 không đồng bộ sử dụng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy vấn email POP3 không đồng bộ sử dụng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/asynchronous-pop3-email-queries-aspose-email-net/"
 "weight": 1
 ---

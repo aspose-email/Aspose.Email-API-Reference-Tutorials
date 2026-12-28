@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Làm chủ việc tạo và quản lý email theo chương trình với Aspose.Email cho .NET. Tìm hiểu từng bước để nâng cao khả năng email của ứng dụng."
-"title": "Cách tạo email bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo email bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีโหลดและจัดการข้อความ MAPI โดยใช้ Aspose.Email สำหรับ .NET คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการโหลดข้อความ MAPI การสร้างบันทึก และการจัดการไฟล์ PST"
-"title": "โหลดและจัดการข้อความ MAPI ด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "โหลดและจัดการข้อความ MAPI ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---

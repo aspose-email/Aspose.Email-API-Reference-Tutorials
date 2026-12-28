@@ -1,5 +1,5 @@
 ---
-title: "Mastering IMAP Client Operations in .NET with Aspose.Email&#58; A Comprehensive Guide"
+title: "Mastering IMAP Client Operations in .NET with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to efficiently configure and use the IMAP client in .NET using Aspose.Email. This guide covers initialization, message retrieval, and saving emails as EML files."
 date: "2025-05-30"
 weight: 1

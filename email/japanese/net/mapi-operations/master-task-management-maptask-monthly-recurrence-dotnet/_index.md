@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使ってタスクを効率的に管理する方法を学びましょう。このチュートリアルでは、MapiTasks の作成、タイムゾーン間の日付調整、毎月の繰り返し設定について説明します。"
-"title": ".NET でのタスク管理のマスター&#58; Aspose.Email を使用して毎月の繰り返しタスクを実行する MapiTask を作成する"
+"title": ".NET でのタスク管理のマスター: Aspose.Email を使用して毎月の繰り返しタスクを実行する MapiTask を作成する"
 "url": "/ja/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

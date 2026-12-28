@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tăng tốc độ truy xuất email bằng Aspose.Email cho .NET sử dụng chế độ đa kết nối trong POP3. Hướng dẫn này bao gồm thiết lập, cấu hình và so sánh hiệu suất."
-"title": "Tăng tốc độ truy xuất email&#58; Chế độ kết nối đa POP3 của Aspose.Email .NET"
+"title": "Tăng tốc độ truy xuất email: Chế độ kết nối đa POP3 của Aspose.Email .NET"
 "url": "/vi/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---

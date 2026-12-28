@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý email với Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, xác thực và liệt kê các tin nhắn từ Microsoft Exchange Server."
-"title": "Tự động hóa quản lý email trong .NET&#58; Hướng dẫn tích hợp Aspose.Email cho Exchange Server"
+"title": "Tự động hóa quản lý email trong .NET: Hướng dẫn tích hợp Aspose.Email cho Exchange Server"
 "url": "/vi/net/exchange-server-integration/automate-emails-aspose-dotnet-exchange-setup/"
 "weight": 1
 ---

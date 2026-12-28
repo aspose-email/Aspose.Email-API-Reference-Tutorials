@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt afspraken kunt filteren met Aspose.Email voor .NET en Exchange Web Service (EWS) met deze stapsgewijze handleiding."
-"title": "Master Afspraakfiltering in EWS met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Master Afspraakfiltering in EWS met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/master-appointment-filtering-aspose-email-ews/"
 "weight": 1
 ---

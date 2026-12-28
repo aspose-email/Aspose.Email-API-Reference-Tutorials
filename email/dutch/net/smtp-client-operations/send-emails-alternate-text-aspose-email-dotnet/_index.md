@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails met alternatieve tekst kunt verzenden met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en SMTP-configuratie voor verbeterde e-mailcompatibiliteit."
-"title": "E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/smtp-client-operations/send-emails-alternate-text-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách nhúng email dưới dạng tệp đính kèm một cách liền mạch bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Nhúng Email dưới dạng Tệp đính kèm với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Nhúng Email dưới dạng Tệp đính kèm với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naucz się zarządzać spotkaniami w kalendarzu Exchange za pomocą Aspose.Email dla .NET, w tym tworzyć, aktualizować i usuwać spotkania. Idealne dla programistów .NET integrujących się z Microsoft Exchange."
-"title": "Zarządzanie kalendarzem Exchange za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Zarządzanie kalendarzem Exchange za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---

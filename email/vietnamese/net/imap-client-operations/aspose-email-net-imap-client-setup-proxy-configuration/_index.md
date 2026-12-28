@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP với Aspose.Email cho .NET, cấu hình proxy SOCKS và quản lý thư mục email một cách an toàn."
-"title": "Aspose.Email cho .NET&#58; Thiết lập IMAP Client và Cấu hình Proxy"
+"title": "Aspose.Email cho .NET: Thiết lập IMAP Client và Cấu hình Proxy"
 "url": "/vi/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---

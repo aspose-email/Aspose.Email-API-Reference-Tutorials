@@ -1,5 +1,5 @@
 ---
-title: "Master Mail Merge in Java&#58; Personalized Emails with Aspose.Email"
+title: "Master Mail Merge in Java: Personalized Emails with Aspose.Email"
 description: "Learn how to automate personalized email creation using Aspose.Email for Java. This comprehensive guide covers mail merge templates, data preparation, and efficient integration."
 date: "2025-05-29"
 weight: 1

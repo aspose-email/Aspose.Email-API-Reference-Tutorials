@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用してメール通信を安全に行う方法を学びましょう。このガイドでは、設定、暗号化プロセス、ベストプラクティスについて説明します。"
-"title": "Aspose.Email を使用した .NET でのメール暗号化&#58; 開発者向け総合ガイド"
+"title": "Aspose.Email を使用した .NET でのメール暗号化: 開発者向け総合ガイド"
 "url": "/ja/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---

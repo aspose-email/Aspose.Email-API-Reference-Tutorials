@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie die E-Mail-Verwaltung automatisieren, indem Sie Exchange-Posteingangsregeln mit Aspose.Email für Java erstellen und aktualisieren. Steigern Sie die Produktivität Ihres digitalen Workflows."
-"title": "Meistern Sie die E-Mail-Automatisierung&#58; Erstellen und verwalten Sie Exchange-Posteingangsregeln mit Aspose.Email für Java"
+"title": "Meistern Sie die E-Mail-Automatisierung: Erstellen und verwalten Sie Exchange-Posteingangsregeln mit Aspose.Email für Java"
 "url": "/de/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---

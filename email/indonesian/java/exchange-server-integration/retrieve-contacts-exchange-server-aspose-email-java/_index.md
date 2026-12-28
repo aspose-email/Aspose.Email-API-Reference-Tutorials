@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan pengambilan kontak dari server Microsoft Exchange menggunakan Aspose.Email untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, koneksi, dan praktik terbaik."
-"title": "Cara Mengambil Kontak dari Exchange Server Menggunakan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengambil Kontak dari Exchange Server Menggunakan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/exchange-server-integration/retrieve-contacts-exchange-server-aspose-email-java/"
 "weight": 1
 ---

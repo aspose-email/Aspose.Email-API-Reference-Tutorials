@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się z serwerem Microsoft Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, uwierzytelnianie i praktyczne zastosowania."
-"title": "Łączenie się z serwerem Microsoft Exchange przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Łączenie się z serwerem Microsoft Exchange przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---

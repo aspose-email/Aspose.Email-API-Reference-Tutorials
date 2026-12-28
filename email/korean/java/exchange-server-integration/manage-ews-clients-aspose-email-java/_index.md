@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange Web Services 클라이언트를 효율적으로 생성하고 관리하는 방법을 알아보세요. 이 튜토리얼에서는 설정, 통합 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 EWS 클라이언트를 관리하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 EWS 클라이언트를 관리하는 방법: 포괄적인 가이드"
 "url": "/ko/java/exchange-server-integration/manage-ews-clients-aspose-email-java/"
 "weight": 1
 ---

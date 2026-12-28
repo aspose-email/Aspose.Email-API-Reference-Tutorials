@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar ImapClient con Aspose.Email para .NET y administrar las alertas de correo electrónico eficazmente. Siga esta guía paso a paso para una integración perfecta."
-"title": "Cómo configurar ImapClient y eliminar indicadores de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo configurar ImapClient y eliminar indicadores de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/imap-client-operations/configure-imapclient-remove-email-flags-asposeemail-net/"
 "weight": 1
 ---

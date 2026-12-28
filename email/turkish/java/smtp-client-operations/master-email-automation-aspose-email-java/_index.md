@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Exchange gelen kutusu kurallarını oluşturup güncelleyerek e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Dijital iş akışınızda üretkenliği artırın."
-"title": "Master E-posta Otomasyonu&#58; Java için Aspose.Email ile Exchange Gelen Kutusu Kuralları Oluşturun ve Yönetin"
+"title": "Master E-posta Otomasyonu: Java için Aspose.Email ile Exchange Gelen Kutusu Kuralları Oluşturun ve Yönetin"
 "url": "/tr/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---

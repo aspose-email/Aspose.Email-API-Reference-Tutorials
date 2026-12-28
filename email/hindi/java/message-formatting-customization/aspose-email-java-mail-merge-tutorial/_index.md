@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके वैयक्तिकृत ईमेल निर्माण को स्वचालित करने का तरीका जानें। यह व्यापक गाइड मेल मर्ज टेम्प्लेट, डेटा तैयारी और कुशल एकीकरण को कवर करती है।"
-"title": "जावा में मास्टर मेल मर्ज&#58; Aspose.Email के साथ व्यक्तिगत ईमेल"
+"title": "जावा में मास्टर मेल मर्ज: Aspose.Email के साथ व्यक्तिगत ईमेल"
 "url": "/hi/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---

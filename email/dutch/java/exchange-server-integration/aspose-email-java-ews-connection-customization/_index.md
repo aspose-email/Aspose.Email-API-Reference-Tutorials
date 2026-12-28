@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding kunt maken met een Exchange-mailbox, headers kunt aanpassen en berichten kunt weergeven met Aspose.Email voor Java. Verbeter uw e-mailbeheermogelijkheden met deze uitgebreide handleiding."
-"title": "Aspose.Email voor Java onder de knie krijgen&#58; EWS-verzoeken verbinden en aanpassen"
+"title": "Aspose.Email voor Java onder de knie krijgen: EWS-verzoeken verbinden en aanpassen"
 "url": "/nl/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

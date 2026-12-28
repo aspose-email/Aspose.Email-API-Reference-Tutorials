@@ -1,5 +1,5 @@
 ---
-title: "How to Check PST Password Protection Using Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "How to Check PST Password Protection Using Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to check if a PST file is password protected using Aspose.Email for .NET. Secure your email data with this step-by-step guide."
 date: "2025-05-30"
 weight: 1

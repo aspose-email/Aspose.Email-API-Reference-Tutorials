@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conservar archivos adjuntos TNEF al guardar correos electrónicos como EML con Aspose.Email para .NET. Esta guía ofrece instrucciones paso a paso y casos prácticos."
-"title": "Cómo conservar archivos adjuntos TNEF con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo conservar archivos adjuntos TNEF con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---

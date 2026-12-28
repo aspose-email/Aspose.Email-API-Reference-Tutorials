@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как преобразовывать электронные письма в файлы MHT с помощью Aspose.Email для .NET с настраиваемыми параметрами, включая опциональное исключение встроенных изображений."
-"title": "Преобразование писем в файлы MHT с помощью Aspose.Email .NET&#58; Подробное руководство"
+"title": "Преобразование писем в файлы MHT с помощью Aspose.Email .NET: Подробное руководство"
 "url": "/ru/net/email-conversion-rendering/convert-emails-to-mht-aspose-net/"
 "weight": 1
 ---

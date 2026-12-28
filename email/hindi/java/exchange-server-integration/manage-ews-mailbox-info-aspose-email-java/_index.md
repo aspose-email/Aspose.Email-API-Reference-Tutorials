@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Exchange Web Services से मेलबॉक्स जानकारी कनेक्ट और पुनर्प्राप्त करना सीखें। मेलबॉक्स आकार पुनर्प्राप्ति और URI प्रबंधन का मास्टर स्वचालन।"
-"title": "Java के लिए Aspose.Email का उपयोग करके EWS मेलबॉक्स जानकारी प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.Email का उपयोग करके EWS मेलबॉक्स जानकारी प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---

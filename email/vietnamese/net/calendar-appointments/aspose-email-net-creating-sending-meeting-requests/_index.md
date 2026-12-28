@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa lịch họp với Aspose.Email cho .NET bằng cách tạo và gửi lời mời qua email. Hướng dẫn này bao gồm cài đặt, cấu hình và tích hợp."
-"title": "Cách tạo và gửi yêu cầu họp bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và gửi yêu cầu họp bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/calendar-appointments/aspose-email-net-creating-sending-meeting-requests/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come semplificare la gestione delle attività in Microsoft Outlook con Aspose.Email per .NET. Questa guida completa copre tutto, dalla configurazione al salvataggio delle attività a livello di codice."
-"title": "Come creare e salvare attività di Outlook utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come creare e salvare attività di Outlook utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---

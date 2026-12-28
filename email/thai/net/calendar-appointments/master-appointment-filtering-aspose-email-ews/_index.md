@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีกรองการนัดหมายอย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET และ Exchange Web Service (EWS) ด้วยคู่มือทีละขั้นตอนนี้"
-"title": "การกรองนัดหมายหลักใน EWS ด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การกรองนัดหมายหลักใน EWS ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/calendar-appointments/master-appointment-filtering-aspose-email-ews/"
 "weight": 1
 ---

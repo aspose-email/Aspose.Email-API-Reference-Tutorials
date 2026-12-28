@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Освойте чтение именованных свойств MAPI в .NET с помощью этого пошагового руководства с использованием Aspose.Email. Расширьте свои возможности обработки электронной почты сегодня."
-"title": "Как читать именованные свойства MAPI с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как читать именованные свойства MAPI с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---

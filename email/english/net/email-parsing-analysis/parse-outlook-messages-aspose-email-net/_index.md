@@ -1,5 +1,5 @@
 ---
-title: "How to Parse Outlook Messages with Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Parse Outlook Messages with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to parse and manage Outlook messages using Aspose.Email for .NET. This guide covers loading emails, extracting properties, and handling attachments efficiently."
 date: "2025-05-30"
 weight: 1

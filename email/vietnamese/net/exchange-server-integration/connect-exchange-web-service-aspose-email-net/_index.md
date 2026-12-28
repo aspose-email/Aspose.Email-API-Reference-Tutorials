@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp ứng dụng của bạn với Microsoft Exchange Web Service bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, kết nối và truy xuất tin nhắn."
-"title": "Kết nối với dịch vụ web Exchange bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Kết nối với dịch vụ web Exchange bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---

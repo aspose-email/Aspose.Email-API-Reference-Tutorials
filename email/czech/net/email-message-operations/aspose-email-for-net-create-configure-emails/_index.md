@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak vytvářet a konfigurovat e-mailové zprávy pomocí Aspose.Email pro .NET. Tato příručka popisuje nastavení e-mailů, konfiguraci vlastností a ukládání v různých formátech."
-"title": "Aspose.Email pro .NET&#58; Jak efektivně vytvářet a konfigurovat e-maily"
+"title": "Aspose.Email pro .NET: Jak efektivně vytvářet a konfigurovat e-maily"
 "url": "/cs/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---

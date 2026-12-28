@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan manajemen email dengan menguasai kueri kompleks menggunakan operasi logika AND/OR di Aspose.Email untuk .NET. Hubungkan ke Exchange Web Service (EWS) dan optimalkan alur kerja Anda."
-"title": "Kuasai Kueri EWS dengan Logika AND/OR Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap tentang Otomatisasi Email"
+"title": "Kuasai Kueri EWS dengan Logika AND/OR Menggunakan Aspose.Email untuk .NET: Panduan Lengkap tentang Otomatisasi Email"
 "url": "/id/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

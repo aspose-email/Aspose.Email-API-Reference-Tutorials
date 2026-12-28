@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java için Aspose.Email kullanarak bir Exchange Server'da kişileri nasıl bağlayacağınızı ve yöneteceğinizi öğrenin. Bu kılavuz, kişileri oluşturmayı, güncellemeyi ve ayrıntılı bilgilerle senkronize etmeyi kapsar."
-"title": "Java için Aspose.Email Kullanarak Exchange Server Kişilerini Yönetin&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.Email Kullanarak Exchange Server Kişilerini Yönetin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/manage-exchange-server-contacts-aspose-email-java/"
 "weight": 1
 ---

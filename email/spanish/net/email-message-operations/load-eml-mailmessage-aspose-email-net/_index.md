@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a cargar eficientemente un archivo EML en un objeto MailMessage con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo cargar EML en MailMessage con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo cargar EML en MailMessage con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---

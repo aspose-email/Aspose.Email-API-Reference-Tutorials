@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak se připojit k webovým službám Exchange pomocí Aspose.Email pro .NET. Tato příručka popisuje nastavení, zobrazení e-mailů ve schránce a řešení běžných problémů."
-"title": "Propojení a zobrazení e-mailů pomocí Aspose.Email pro .NET&#58; Komplexní průvodce operacemi s klienty IMAP"
+"title": "Propojení a zobrazení e-mailů pomocí Aspose.Email pro .NET: Komplexní průvodce operacemi s klienty IMAP"
 "url": "/cs/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---

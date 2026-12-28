@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用してメールを効率的に管理する方法を学びましょう。このガイドでは、実用的な C# の例を用いて、IMAP メールボックスでのカスタムフラグの作成、追加、管理について説明します。"
-"title": "Aspose.Email .NET でメール管理をマスターする&#58; IMAP メールボックスにカスタム フラグを作成、追加、管理する"
+"title": "Aspose.Email .NET でメール管理をマスターする: IMAP メールボックスにカスタム フラグを作成、追加、管理する"
 "url": "/ja/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---

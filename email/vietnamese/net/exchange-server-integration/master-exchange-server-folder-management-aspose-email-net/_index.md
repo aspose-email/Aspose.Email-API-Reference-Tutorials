@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý thư mục trên máy chủ Exchange của bạn bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, tạo thư mục và kỹ thuật quản lý."
-"title": "Quản lý thư mục Master Exchange Server với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý thư mục Master Exchange Server với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---

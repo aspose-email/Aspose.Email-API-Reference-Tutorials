@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET&#58; Mastering MAPI Property Manipulation for Enhanced Email Management"
+title: "Aspose.Email .NET: Mastering MAPI Property Manipulation for Enhanced Email Management"
 description: "Learn how to efficiently manipulate MAPI properties using Aspose.Email .NET. Discover techniques for setting multiple value properties, customizing with named properties, and optimizing email workflows."
 date: "2025-05-30"
 weight: 1

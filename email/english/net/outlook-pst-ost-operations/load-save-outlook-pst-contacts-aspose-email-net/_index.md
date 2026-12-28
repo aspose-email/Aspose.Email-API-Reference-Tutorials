@@ -1,5 +1,5 @@
 ---
-title: "How to Load and Save Outlook PST Contacts Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Load and Save Outlook PST Contacts Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently manage Outlook PST contacts using Aspose.Email for .NET. This guide covers loading, extracting, and saving contact data in vCard format."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как реализовать звуковые, визуальные, электронные и процедурные напоминания в приложениях .NET с помощью Aspose.Email."
-"title": "Реализация напоминаний о встречах в .NET с помощью Aspose.Email&#58; Полное руководство"
+"title": "Реализация напоминаний о встречах в .NET с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

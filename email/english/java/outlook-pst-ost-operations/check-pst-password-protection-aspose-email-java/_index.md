@@ -1,5 +1,5 @@
 ---
-title: "Check PST Password Protection Using Aspose.Email for Java&#58; A Complete Guide"
+title: "Check PST Password Protection Using Aspose.Email for Java: A Complete Guide"
 description: "Learn how to programmatically check and validate PST file password protection using Aspose.Email in Java, ensuring secure email data management."
 date: "2025-05-29"
 weight: 1

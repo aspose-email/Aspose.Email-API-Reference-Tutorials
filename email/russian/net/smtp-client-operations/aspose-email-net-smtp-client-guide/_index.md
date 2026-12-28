@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать и отправлять электронные письма с помощью SMTP-клиента Aspose.Email .NET. В этом руководстве рассматривается создание, настройка и устранение неполадок электронной почты для повышения производительности."
-"title": "Клиент Aspose.Email .NET SMTP&#58; создание и отправка писем с помощью Aspose.Email на языке C#"
+"title": "Клиент Aspose.Email .NET SMTP: создание и отправка писем с помощью Aspose.Email на языке C#"
 "url": "/ru/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---

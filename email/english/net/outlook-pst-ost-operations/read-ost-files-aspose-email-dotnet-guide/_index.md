@@ -1,5 +1,5 @@
 ---
-title: "How to Read OST Files Using Aspose.Email for .NET&#58; A Developer's Guide"
+title: "How to Read OST Files Using Aspose.Email for .NET: A Developer's Guide"
 description: "Learn how to read and manage Outlook OST files with Aspose.Email for .NET in this comprehensive developer guide. Streamline your email data operations effectively."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak tworzyć i zapisywać pliki MSG programu Outlook przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, kodowanie i praktyczne zastosowania."
-"title": "Tworzenie i zapisywanie plików MSG programu Outlook za pomocą Aspose.Email dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i zapisywanie plików MSG programu Outlook za pomocą Aspose.Email dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/mapi-operations/create-save-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как легко управлять назначениями в Google Calendar с помощью Aspose.Email для .NET. Это руководство охватывает аутентификацию, листинг календарей и управление назначениями."
-"title": "Управление встречами в Google Календаре с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Управление встречами в Google Календаре с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/google-services-integration/manage-google-calendar-aspose-email-dotnet/"
 "weight": 1
 ---

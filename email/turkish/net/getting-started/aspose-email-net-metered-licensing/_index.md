@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Ölçülü lisanslamayı nasıl uygulayacağınızı ve Aspose.Email for .NET ile e-postaları nasıl yükleyeceğinizi öğrenin. E-posta işlevlerini verimli bir şekilde yönetmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Email for .NET&#58;te Ölçülü Lisanslamayı Uygulama Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET:te Ölçülü Lisanslamayı Uygulama Kapsamlı Bir Kılavuz"
 "url": "/tr/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Microsoft Exchange Server'daki görevleri verimli bir şekilde yönetin. Görevleri kolayca bağlamayı, listelemeyi, ayrıştırmayı ve silmeyi öğrenin."
-"title": "Exchange Görev Yönetimi için Master Aspose.Email .NET&#58; Kusursuz Entegrasyon ve İşlemler"
+"title": "Exchange Görev Yönetimi için Master Aspose.Email .NET: Kusursuz Entegrasyon ve İşlemler"
 "url": "/tr/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---

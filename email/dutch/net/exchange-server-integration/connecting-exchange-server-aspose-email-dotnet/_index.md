@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding maakt met een Microsoft Exchange-server met Aspose.Email voor .NET. Deze handleiding behandelt installatie, authenticatie en praktische toepassingen."
-"title": "Verbinding maken met Microsoft Exchange Server met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Verbinding maken met Microsoft Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Outlook PST-contacten efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt het laden, extraheren en opslaan van contactgegevens in vCard-formaat."
-"title": "Hoe u Outlook PST-contacten kunt laden en opslaan met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u Outlook PST-contacten kunt laden en opslaan met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java effizient E-Mails aus PST-Dateien abrufen. Filtern Sie mit dieser umfassenden Anleitung nach Wichtigkeit, Größe und mehr."
-"title": "Java-E-Mail-Abruf aus PST-Dateien&#58; Optimieren mit Aspose.Email für Java"
+"title": "Java-E-Mail-Abruf aus PST-Dateien: Optimieren mit Aspose.Email für Java"
 "url": "/de/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---

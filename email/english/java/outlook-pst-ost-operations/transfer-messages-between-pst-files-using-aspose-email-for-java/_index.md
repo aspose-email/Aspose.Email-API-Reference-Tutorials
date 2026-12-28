@@ -1,5 +1,5 @@
 ---
-title: "Transfer Messages Between PST Files Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Transfer Messages Between PST Files Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to seamlessly transfer messages between Outlook PST files using Aspose.Email for Java. This guide provides step-by-step instructions, best practices, and troubleshooting tips."
 date: "2025-05-29"
 weight: 1

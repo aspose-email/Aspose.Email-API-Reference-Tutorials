@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để kết nối an toàn và truy xuất khả năng của máy chủ SMTP. Thực hiện theo hướng dẫn từng bước này để tự động hóa email hiệu quả."
-"title": "Cách lấy lại khả năng của máy chủ SMTP bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách lấy lại khả năng của máy chủ SMTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---

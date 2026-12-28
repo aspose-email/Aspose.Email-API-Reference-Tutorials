@@ -1,5 +1,5 @@
 ---
-"description": "Bemästra hantering av e-postdata med hjälp av Aspose.Email för .NET&#58;s handledningar. Konvertera, exportera e-postmeddelanden, bibehåll integritet, hantera bilagor. Lyft med exempel."
+"description": "Bemästra hantering av e-postdata med hjälp av Aspose.Email för .NET:s handledningar. Konvertera, exportera e-postmeddelanden, bibehåll integritet, hantera bilagor. Lyft med exempel."
 "linktitle": "E-postkonvertering och export"
 "second_title": "Aspose.Email .NET e-postbehandlings-API"
 "title": "Utforska e-postkonvertering och export"

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "C# के साथ IMAP सर्वर से ईमेल कनेक्ट करने, प्रबंधित करने और सूचीबद्ध करने के लिए Aspose.Email for .NET का उपयोग करना सीखें। कुशल ईमेल एकीकरण चाहने वाले डेवलपर्स के लिए आदर्श।"
-"title": ".NET के लिए Aspose.Email का उपयोग करके IMAP सर्वर से कनेक्ट करें&#58; एक डेवलपर गाइड"
+"title": ".NET के लिए Aspose.Email का उपयोग करके IMAP सर्वर से कनेक्ट करें: एक डेवलपर गाइड"
 "url": "/hi/net/imap-client-operations/connect-imap-aspose-email-net-guide/"
 "weight": 1
 ---

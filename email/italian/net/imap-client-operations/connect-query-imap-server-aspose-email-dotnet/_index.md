@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti e interrogare un server IMAP utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, la connessione, le tecniche di query e le best practice."
-"title": "Connessione e interrogazione di un server IMAP con Aspose.Email per .NET&#58; una guida completa"
+"title": "Connessione e interrogazione di un server IMAP con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---

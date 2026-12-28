@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как создавать и настраивать сообщения MAPI с помощью Aspose.Email для .NET. В этом руководстве рассматривается настройка данных получателя, пользовательских свойств и флагов сообщений."
-"title": "Освойте свойства сообщений MAPI в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Освойте свойства сообщений MAPI в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---

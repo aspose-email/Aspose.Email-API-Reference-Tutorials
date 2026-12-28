@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно разделять большие файлы Outlook PST и объединять несколько файлов с помощью Aspose.Email для Java, улучшая процесс управления электронной почтой."
-"title": "Освоение Aspose.Email Java&#58; Разделение и слияние PST-файлов для управления Outlook"
+"title": "Освоение Aspose.Email Java: Разделение и слияние PST-файлов для управления Outlook"
 "url": "/ru/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---

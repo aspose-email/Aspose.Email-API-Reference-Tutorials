@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε να βελτιστοποιείτε τη διαχείριση επαφών του Exchange server χρησιμοποιώντας το Aspose.Email για Java. Συνδεθείτε, ανακτήστε και διαγράψτε επαφές αποτελεσματικά."
-"title": "Διαχείριση επαφών Exchange Server με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Διαχείριση επαφών Exchange Server με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---

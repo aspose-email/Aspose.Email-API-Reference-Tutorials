@@ -1,5 +1,5 @@
 ---
-title: "Manage Exchange Messages Using Aspose.Email Java&#58; A Comprehensive Guide for SAAJ API Integration"
+title: "Manage Exchange Messages Using Aspose.Email Java: A Comprehensive Guide for SAAJ API Integration"
 description: "Learn how to use Aspose.Email with the SAAJ API in Java to manage Exchange messages efficiently. Connect, list, and automate email processing seamlessly."
 date: "2025-05-29"
 weight: 1

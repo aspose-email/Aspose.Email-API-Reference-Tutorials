@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengonversi email ke file MHT menggunakan Aspose.Email untuk .NET dengan pengaturan yang dapat disesuaikan, termasuk pengecualian opsional gambar sebaris."
-"title": "Konversi Email ke File MHT Menggunakan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Konversi Email ke File MHT Menggunakan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/email-conversion-rendering/convert-emails-to-mht-aspose-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Configuring IMAP Client with Aspose.Email for Java&#58; A Complete Guide"
+title: "Configuring IMAP Client with Aspose.Email for Java: A Complete Guide"
 description: "Learn how to configure an IMAP client using Aspose.Email for Java, ensuring secure and efficient email server communication in your applications."
 date: "2025-05-29"
 weight: 1

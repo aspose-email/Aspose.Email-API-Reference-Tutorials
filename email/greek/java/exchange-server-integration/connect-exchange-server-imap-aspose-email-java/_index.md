@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να συνδέσετε έναν διακομιστή Exchange μέσω IMAP χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τη βελτιστοποίηση της απόδοσης για τη διαχείριση email."
-"title": "Σύνδεση του Exchange Server με το IMAP χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Σύνδεση του Exchange Server με το IMAP χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---

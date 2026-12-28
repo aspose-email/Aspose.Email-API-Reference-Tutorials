@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola dan mengkategorikan email Anda secara efisien di Outlook menggunakan Aspose.Email for .NET. Ikuti panduan ini untuk meningkatkan pengaturan dan produktivitas email."
-"title": "Kuasai Kategori Email Outlook dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Kuasai Kategori Email Outlook dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się i zarządzać wiadomościami e-mail z Exchange Server przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje wydajne łączenie, pobieranie i zapisywanie wiadomości e-mail."
-"title": "Jak zarządzać wiadomościami e-mail na serwerze Exchange przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak zarządzać wiadomościami e-mail na serwerze Exchange przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/manage-emails-exchange-server-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Creating and Configuring MailMessage with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Creating and Configuring MailMessage with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to create and configure MailMessage using Aspose.Email for .NET. Master email setup, including recipients, CCs, BCCs, and optimize performance."
 date: "2025-05-29"
 weight: 1

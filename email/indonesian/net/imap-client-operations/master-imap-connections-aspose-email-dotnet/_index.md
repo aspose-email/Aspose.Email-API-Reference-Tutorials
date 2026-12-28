@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyambung ke server IMAP, membuat kueri email kompleks, dan mengelola email secara efisien menggunakan Aspose.Email untuk .NET dalam panduan langkah demi langkah ini."
-"title": "Menguasai Koneksi dan Kueri IMAP dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Koneksi dan Kueri IMAP dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---

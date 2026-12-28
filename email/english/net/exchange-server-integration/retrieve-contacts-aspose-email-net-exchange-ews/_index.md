@@ -1,5 +1,5 @@
 ---
-title: "Retrieve Contacts Using Aspose.Email and EWS in .NET&#58; A Comprehensive Guide"
+title: "Retrieve Contacts Using Aspose.Email and EWS in .NET: A Comprehensive Guide"
 description: "Learn how to integrate contact management with Exchange servers using Aspose.Email for .NET via EWS. This guide covers setup, connection, and retrieval of contacts efficiently."
 date: "2025-05-30"
 weight: 1

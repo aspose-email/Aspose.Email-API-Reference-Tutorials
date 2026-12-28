@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar licencias con límite de uso y a cargar correos electrónicos con Aspose.Email para .NET. Siga esta guía paso a paso para gestionar eficientemente las funcionalidades de correo electrónico."
-"title": "Implementar licencias medidas en Aspose.Email para .NET&#58; una guía completa"
+"title": "Implementar licencias medidas en Aspose.Email para .NET: una guía completa"
 "url": "/es/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---

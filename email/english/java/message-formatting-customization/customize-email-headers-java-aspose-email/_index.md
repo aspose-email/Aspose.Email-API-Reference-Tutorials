@@ -1,5 +1,5 @@
 ---
-title: "Master Customizing Email Headers in Java with Aspose.Email&#58; A Complete Guide"
+title: "Master Customizing Email Headers in Java with Aspose.Email: A Complete Guide"
 description: "Learn how to set and customize email headers using Aspose.Email for Java. This guide covers setup, coding practices, and practical applications."
 date: "2025-05-29"
 weight: 1

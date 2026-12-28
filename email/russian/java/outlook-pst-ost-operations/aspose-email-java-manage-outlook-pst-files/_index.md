@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно управлять файлами Outlook PST с помощью Aspose.Email для Java. Это руководство охватывает настройку, загрузку, исследование и извлечение данных сообщений с легкостью."
-"title": "Мастер Aspose.Email для Java&#58; эффективное управление файлами Outlook PST"
+"title": "Мастер Aspose.Email для Java: эффективное управление файлами Outlook PST"
 "url": "/ru/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/"
 "weight": 1
 ---

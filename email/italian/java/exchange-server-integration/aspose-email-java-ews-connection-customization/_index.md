@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connetterti, personalizzare le intestazioni ed elencare i messaggi in una casella di posta di Exchange utilizzando Aspose.Email per Java. Migliora le tue capacità di gestione della posta elettronica con questa guida completa."
-"title": "Padroneggiare Aspose.Email per Java&#58; connessione e personalizzazione delle richieste EWS"
+"title": "Padroneggiare Aspose.Email per Java: connessione e personalizzazione delle richieste EWS"
 "url": "/it/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---

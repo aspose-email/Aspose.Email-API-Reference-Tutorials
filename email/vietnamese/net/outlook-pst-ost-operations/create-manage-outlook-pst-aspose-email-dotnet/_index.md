@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, sửa đổi và quản lý tệp PST của Microsoft Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến các hoạt động nâng cao."
-"title": "Cách tạo và quản lý tệp PST của Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và quản lý tệp PST của Outlook bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/create-manage-outlook-pst-aspose-email-dotnet/"
 "weight": 1
 ---

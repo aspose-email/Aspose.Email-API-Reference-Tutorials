@@ -1,5 +1,5 @@
 ---
-title: "Connect to IMAP Server using Aspose.Email for .NET&#58; A Developer’s Guide"
+title: "Connect to IMAP Server using Aspose.Email for .NET: A Developer’s Guide"
 description: "Learn how to use Aspose.Email for .NET to connect, manage, and list emails from an IMAP server with C#. Ideal for developers seeking efficient email integration."
 date: "2025-05-30"
 weight: 1

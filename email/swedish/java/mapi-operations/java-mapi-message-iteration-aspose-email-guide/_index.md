@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt itererar över MAPI-meddelanden i Java med Aspose.Email. Den här guiden täcker installation, implementering och praktiska tillämpningar för e-postautomation."
-"title": "Java MAPI-meddelandeiteration med Aspose.Email &#5; En komplett guide"
+"title": "Java MAPI-meddelandeiteration med Aspose.Email: En komplett guide"
 "url": "/sv/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---

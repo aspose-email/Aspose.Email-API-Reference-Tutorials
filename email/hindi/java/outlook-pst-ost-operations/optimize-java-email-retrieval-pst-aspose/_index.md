@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके PST फ़ाइलों से ईमेल को कुशलतापूर्वक पुनर्प्राप्त करना सीखें। इस व्यापक गाइड के साथ महत्व, आकार और अधिक के आधार पर फ़िल्टर करें।"
-"title": "PST फ़ाइलों से जावा ईमेल पुनर्प्राप्ति&#58; जावा के लिए Aspose.Email का उपयोग करके अनुकूलन करें"
+"title": "PST फ़ाइलों से जावा ईमेल पुनर्प्राप्ति: जावा के लिए Aspose.Email का उपयोग करके अनुकूलन करें"
 "url": "/hi/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---

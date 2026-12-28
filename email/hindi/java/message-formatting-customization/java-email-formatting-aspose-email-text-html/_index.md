@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "कस्टमाइज़ करने योग्य टेक्स्ट और HTML आउटपुट के लिए Aspose.Email का उपयोग करके जावा में ईमेल को फ़ॉर्मेट करना सीखें। यह गाइड चरण-दर-चरण निर्देश, सर्वोत्तम अभ्यास और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Email&#58; टेक्स्ट और HTML अनुकूलन गाइड के साथ जावा ईमेल स्वरूपण"
+"title": "Aspose.Email: टेक्स्ट और HTML अनुकूलन गाइड के साथ जावा ईमेल स्वरूपण"
 "url": "/hi/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---

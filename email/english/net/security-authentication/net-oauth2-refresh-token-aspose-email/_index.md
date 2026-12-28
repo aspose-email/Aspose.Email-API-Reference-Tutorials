@@ -1,5 +1,5 @@
 ---
-title: "Implementing Refresh Token Access in .NET with Aspose.Email&#58; A Comprehensive Guide"
+title: "Implementing Refresh Token Access in .NET with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to handle OAuth2 token expiration and implement refresh tokens using Aspose.Email for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-05-30"
 weight: 1

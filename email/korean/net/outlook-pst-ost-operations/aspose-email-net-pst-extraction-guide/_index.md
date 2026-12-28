@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일에서 메시지를 효율적으로 추출하는 방법을 알아보세요. 이 가이드에서는 단계별 지침, 모범 사례 및 기술적 통찰력을 제공합니다."
-"title": "PST 메시지 추출을 위한 Aspose.Email .NET 마스터링&#58; 개발자 가이드"
+"title": "PST 메시지 추출을 위한 Aspose.Email .NET 마스터링: 개발자 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/aspose-email-net-pst-extraction-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate Email Management&#58; Connect to Exchange Server with Aspose.Email for .NET and Create Inbox Rules"
+title: "Automate Email Management: Connect to Exchange Server with Aspose.Email for .NET and Create Inbox Rules"
 description: "Learn how to automate email management by connecting to an Exchange server using Aspose.Email for .NET. Streamline your workflow by creating inbox rules effortlessly."
 date: "2025-05-29"
 weight: 1

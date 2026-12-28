@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và thêm email liền mạch bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối với máy chủ IMAP, tạo tin nhắn email và các ứng dụng thực tế."
-"title": "Cách kết nối và thêm email bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách kết nối và thêm email bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---

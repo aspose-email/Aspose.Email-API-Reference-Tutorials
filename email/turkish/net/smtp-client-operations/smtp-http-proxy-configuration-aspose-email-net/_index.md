@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Kısıtlayıcı ağlar arasında kesintisiz e-posta iletişimini sağlamak için .NET uygulamaları için Aspose.Email ile bir HTTP proxy'sinin nasıl yapılandırılacağını öğrenin."
-"title": "Aspose.Email Kullanarak .NET'te SMTP için HTTP Proxy Nasıl Kurulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak .NET'te SMTP için HTTP Proxy Nasıl Kurulur: Adım Adım Kılavuz"
 "url": "/tr/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---

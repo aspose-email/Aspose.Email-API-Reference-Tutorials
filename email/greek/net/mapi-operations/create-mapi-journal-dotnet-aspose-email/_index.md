@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να δημιουργείτε και να διαχειρίζεστε αποτελεσματικά ημερολόγια MAPI σε .NET με το Aspose.Email. Αυτός ο οδηγός βήμα προς βήμα καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές."
-"title": "Πώς να δημιουργήσετε ένα MAPI Journal σε .NET χρησιμοποιώντας το Aspose.Email®&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να δημιουργήσετε ένα MAPI Journal σε .NET χρησιμοποιώντας το Aspose.Email®: Οδηγός βήμα προς βήμα"
 "url": "/el/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---

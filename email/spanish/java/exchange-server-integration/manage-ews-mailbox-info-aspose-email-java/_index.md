@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar y recuperar información del buzón desde los servicios web de Exchange con Aspose.Email para Java. Domine la automatización de la recuperación del tamaño del buzón y la gestión de URI."
-"title": "Administrar la información del buzón de EWS con Aspose.Email para Java&#58; una guía completa"
+"title": "Administrar la información del buzón de EWS con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola pemulihan email secara efisien menggunakan Aspose.Email untuk .NET, yang menampilkan penanganan pengecualian khusus dan integrasi Exchange Web Services."
-"title": "Master Aspose.Email .NET&#58; Terapkan Pemulihan EWS dengan Pengecualian Kustom"
+"title": "Master Aspose.Email .NET: Terapkan Pemulihan EWS dengan Pengecualian Kustom"
 "url": "/id/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---

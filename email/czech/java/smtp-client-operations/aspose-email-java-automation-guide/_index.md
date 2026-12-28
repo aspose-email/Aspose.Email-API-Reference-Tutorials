@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak automatizovat vytváření a konfiguraci e-mailů v Javě pomocí Aspose.Email. Zjednodušte e-mailové funkce vaší aplikace s tímto podrobným průvodcem."
-"title": "Zvládnutí Aspose.Email pro Javu&#58; Komplexní průvodce automatizací e-mailů a operacemi s klienty SMTP"
+"title": "Zvládnutí Aspose.Email pro Javu: Komplexní průvodce automatizací e-mailů a operacemi s klienty SMTP"
 "url": "/cs/java/smtp-client-operations/aspose-email-java-automation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Làm chủ việc truy xuất email bằng Aspose.Email cho .NET. Học cách kết nối và truy vấn máy chủ IMAP, lọc email theo ngày, người gửi hoặc tên miền và tối ưu hóa hiệu suất."
-"title": "Hướng dẫn cuối cùng&#58; Truy xuất email bằng Aspose.Email cho .NET với các hoạt động của máy khách IMAP"
+"title": "Hướng dẫn cuối cùng: Truy xuất email bằng Aspose.Email cho .NET với các hoạt động của máy khách IMAP"
 "url": "/vi/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan menyimpan file MSG Outlook menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, pengodean, dan aplikasi praktis."
-"title": "Membuat dan Menyimpan File MSG Outlook dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Menyimpan File MSG Outlook dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/create-save-outlook-msg-aspose-email-net/"
 "weight": 1
 ---

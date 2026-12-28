@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak se bez problémů připojit k serveru Exchange pomocí Aspose.Email pro .NET. Tento tutoriál se zabývá připojením, správou e-mailů ve složkách, jako je Smazaná pošta, a praktickými aplikacemi."
-"title": "Integrace Exchange Serveru s Aspose.Email .NET&#58; Snadné připojení a správa e-mailů"
+"title": "Integrace Exchange Serveru s Aspose.Email .NET: Snadné připojení a správa e-mailů"
 "url": "/cs/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---

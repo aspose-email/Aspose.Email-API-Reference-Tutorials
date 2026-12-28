@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u een IMAP-client configureert met Aspose.Email voor Java, zodat u veilige en efficiënte e-mailservercommunicatie in uw toepassingen garandeert."
-"title": "IMAP-client configureren met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "IMAP-client configureren met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/imap-client-operations/configuring-imap-client-aspose-email-java-guide/"
 "weight": 1
 ---

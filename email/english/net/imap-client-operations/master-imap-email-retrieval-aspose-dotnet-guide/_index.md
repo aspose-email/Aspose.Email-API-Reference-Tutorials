@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Email Retrieval with Aspose.Email .NET&#58; A Comprehensive Guide"
+title: "Master IMAP Email Retrieval with Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to use Aspose.Email for .NET to securely retrieve emails via IMAP. This step-by-step guide covers setup, initialization, and message fetching."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Maîtrisez la récupération des e-mails avec Aspose.Email pour .NET. Apprenez à vous connecter et à interroger un serveur IMAP, à filtrer les e-mails par date, expéditeur ou domaine, et à optimiser les performances."
-"title": "Guide ultime &#58; Récupération d'e-mails avec Aspose.Email pour .NET avec opérations client IMAP"
+"title": "Guide ultime: Récupération d'e-mails avec Aspose.Email pour .NET avec opérations client IMAP"
 "url": "/fr/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola pengambilan email secara efisien di aplikasi .NET Anda menggunakan pustaka Aspose.Email dan protokol POP3. Panduan ini mencakup penyiapan, konfigurasi, dan kasus penggunaan praktis."
-"title": "Master Email Retrieval Menggunakan Aspose.Email .NET & POP3&#58; Panduan Pengembang"
+"title": "Master Email Retrieval Menggunakan Aspose.Email .NET & POP3: Panduan Pengembang"
 "url": "/id/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---

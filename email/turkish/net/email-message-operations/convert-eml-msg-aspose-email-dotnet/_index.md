@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak EML dosyalarını MSG formatına nasıl dönüştüreceğinizi öğrenin. Bu adım adım kılavuz, e-postaları verimli bir şekilde kurmayı, yüklemeyi ve kaydetmeyi kapsar."
-"title": "Aspose.Email for .NET ile EML'yi MSG'ye Kolayca Dönüştürün&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET ile EML'yi MSG'ye Kolayca Dönüştürün: Adım Adım Kılavuz"
 "url": "/tr/net/email-message-operations/convert-eml-msg-aspose-email-dotnet/"
 "weight": 1
 ---

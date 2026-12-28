@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để kết nối với Exchange Server bằng ImapClient, lấy chủ đề email và tải xuống tệp đính kèm một cách hiệu quả."
-"title": "Aspose.Email .NET&#58; Kết nối với Exchange Server qua IMAP - Hướng dẫn đầy đủ"
+"title": "Aspose.Email .NET: Kết nối với Exchange Server qua IMAP - Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---

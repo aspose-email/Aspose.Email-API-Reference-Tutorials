@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email के साथ EWSClient इंस्टेंस को सेट अप करना और बनाना सीखें, जिससे निर्बाध Exchange सर्वर एकीकरण और उन्नत ईमेल स्वचालन सक्षम हो सके।"
-"title": "Java&#58; Exchange Server एकीकरण गाइड के लिए Aspose.Email का उपयोग करके EWSClient इंस्टेंस कैसे बनाएं"
+"title": "Java: Exchange Server एकीकरण गाइड के लिए Aspose.Email का उपयोग करके EWSClient इंस्टेंस कैसे बनाएं"
 "url": "/hi/java/exchange-server-integration/ewsclient-instance-aspose-email-java/"
 "weight": 1
 ---

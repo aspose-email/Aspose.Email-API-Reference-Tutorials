@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come caricare file EML e salvarli come MSG utilizzando Aspose.Email per .NET, mantenendo i timestamp originali. Migliora le tue competenze di gestione delle email oggi stesso."
-"title": "Padroneggia la gestione delle email&#58; carica e salva le email con Aspose.Email .NET"
+"title": "Padroneggia la gestione delle email: carica e salva le email con Aspose.Email .NET"
 "url": "/it/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---

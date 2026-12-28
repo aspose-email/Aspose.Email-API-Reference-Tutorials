@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memuat, memproses, dan menyimpan file EML secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga operasi email tingkat lanjut."
-"title": "Cara Memuat dan Menyimpan File EML dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memuat dan Menyimpan File EML dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-message-operations/mastering-aspose-email-loading-saving-eml-files/"
 "weight": 1
 ---

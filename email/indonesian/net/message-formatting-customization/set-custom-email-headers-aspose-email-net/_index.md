@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengatur header email kustom seperti ReplyTo, From, CC, dan BCC menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, konfigurasi, dan aplikasi praktis."
-"title": "Cara Mengatur Header Email Kustom Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Header Email Kustom Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---

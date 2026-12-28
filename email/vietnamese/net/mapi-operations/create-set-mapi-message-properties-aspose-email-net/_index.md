@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và tùy chỉnh tin nhắn MAPI bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập chi tiết người nhận, thuộc tính tùy chỉnh và cờ tin nhắn."
-"title": "Thuộc tính tin nhắn MAPI chính trong .NET bằng cách sử dụng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Thuộc tính tin nhắn MAPI chính trong .NET bằng cách sử dụng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---

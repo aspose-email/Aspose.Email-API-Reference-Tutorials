@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak bezproblemowo zarządzać spotkaniami w Kalendarzu Google za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje uwierzytelnianie, tworzenie list kalendarzy i zarządzanie spotkaniami."
-"title": "Zarządzaj spotkaniami w Kalendarzu Google za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zarządzaj spotkaniami w Kalendarzu Google za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/google-services-integration/manage-google-calendar-aspose-email-dotnet/"
 "weight": 1
 ---

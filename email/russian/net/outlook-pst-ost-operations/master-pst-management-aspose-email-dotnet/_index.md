@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять файлами PST, перемещая подпапки и сообщения с помощью Aspose.Email для .NET. Оптимизируйте организацию электронной почты с помощью практических примеров кода."
-"title": "Мастер управления PST&#58; перемещение подпапок и сообщений Outlook с помощью Aspose.Email для .NET"
+"title": "Мастер управления PST: перемещение подпапок и сообщений Outlook с помощью Aspose.Email для .NET"
 "url": "/ru/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---

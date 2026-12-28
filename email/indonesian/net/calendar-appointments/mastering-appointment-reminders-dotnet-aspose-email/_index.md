@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan pengingat janji temu audio, tampilan, email, dan prosedural di aplikasi .NET Anda menggunakan Aspose.Email."
-"title": "Menerapkan Pengingat Janji Temu di .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menerapkan Pengingat Janji Temu di .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---

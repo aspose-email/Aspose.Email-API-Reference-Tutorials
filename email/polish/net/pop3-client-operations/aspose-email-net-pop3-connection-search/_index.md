@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać wiadomościami e-mail POP3 za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie się z serwerem, stosowanie filtrów wyszukiwania uwzględniających wielkość liter i optymalizację przepływu pracy zarządzania wiadomościami e-mail."
-"title": "Jak połączyć się i przeszukiwać wiadomości e-mail POP3 za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak połączyć się i przeszukiwać wiadomości e-mail POP3 za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/pop3-client-operations/aspose-email-net-pop3-connection-search/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Microsoft Exchange'de Aspose.Email for Java ile görev oluşturmayı nasıl otomatikleştireceğinizi öğrenin. İş akışınızı kolaylaştırın ve üretkenliği artırın."
-"title": "Microsoft Exchange'de Aspose.Email for Java Kullanarak Görevler Oluşturun&#58; Eksiksiz Bir Kılavuz"
+"title": "Microsoft Exchange'de Aspose.Email for Java Kullanarak Görevler Oluşturun: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/"
 "weight": 1
 ---

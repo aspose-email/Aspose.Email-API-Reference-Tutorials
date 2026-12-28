@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u nieuwe berichten naar Thunderbird schrijft met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures voor naadloze e-mailintegratie."
-"title": "E-mails schrijven naar Thunderbird met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "E-mails schrijven naar Thunderbird met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---

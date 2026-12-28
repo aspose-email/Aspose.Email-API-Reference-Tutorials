@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Leer programmatisch e-mails maken en beheren met Aspose.Email voor .NET. Leer stap voor stap hoe u de e-mailmogelijkheden van uw applicatie kunt verbeteren."
-"title": "E-mails maken met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "E-mails maken met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---

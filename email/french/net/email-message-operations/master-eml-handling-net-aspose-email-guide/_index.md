@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer efficacement les fichiers EML dans .NET avec Aspose.Email. Ce guide couvre le chargement, l'enregistrement et le suivi de la progression pour une gestion fluide des données de messagerie."
-"title": "Maîtriser la gestion des fichiers EML dans .NET avec Aspose.Email &#58; un guide étape par étape"
+"title": "Maîtriser la gestion des fichiers EML dans .NET avec Aspose.Email: un guide étape par étape"
 "url": "/fr/net/email-message-operations/master-eml-handling-net-aspose-email-guide/"
 "weight": 1
 ---

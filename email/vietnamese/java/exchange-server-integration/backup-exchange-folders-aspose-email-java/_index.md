@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và sao lưu hiệu quả các thư mục Exchange Server bằng Aspose.Email for Java. Lý tưởng cho các chuyên gia CNTT, nhà phát triển và chủ doanh nghiệp."
-"title": "Sao lưu thư mục Exchange dễ dàng với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Sao lưu thư mục Exchange dễ dàng với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---

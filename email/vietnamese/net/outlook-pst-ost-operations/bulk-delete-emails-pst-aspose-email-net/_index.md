@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách xóa hàng loạt email hiệu quả khỏi tệp Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách xóa hàng loạt email khỏi tệp PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa hàng loạt email khỏi tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---

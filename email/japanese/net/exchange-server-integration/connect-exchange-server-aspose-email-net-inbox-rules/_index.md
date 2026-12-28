@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用して Exchange サーバーに接続し、メール管理を自動化する方法を学びましょう。受信トレイルールを簡単に作成して、ワークフローを効率化できます。"
-"title": "電子メール管理の自動化&#58; Aspose.Email for .NET で Exchange Server に接続し、受信トレイ ルールを作成します。"
+"title": "電子メール管理の自動化: Aspose.Email for .NET で Exchange Server に接続し、受信トレイ ルールを作成します。"
 "url": "/ja/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---

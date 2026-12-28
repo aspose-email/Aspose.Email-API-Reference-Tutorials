@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membaca dan mengelola daftar distribusi dalam file PST Outlook secara efisien menggunakan Aspose.Email untuk .NET dengan panduan terperinci ini. Tingkatkan keterampilan otomatisasi email Anda hari ini."
-"title": "Cara Membaca Daftar Distribusi Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membaca Daftar Distribusi Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---

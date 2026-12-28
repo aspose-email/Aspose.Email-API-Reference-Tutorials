@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u terugkerende taken in Microsoft Outlook kunt aanmaken en automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Terugkerende Outlook-taken maken met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Terugkerende Outlook-taken maken met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---

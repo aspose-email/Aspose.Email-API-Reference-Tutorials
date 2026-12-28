@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 自动化 Exchange 服务器连接并检索收件箱规则。按照本分步指南，高效管理电子邮件。"
-"title": "使用 Aspose.Email for .NET 实现 Exchange Server 自动化&#58; 连接和检索规则"
+"title": "使用 Aspose.Email for .NET 实现 Exchange Server 自动化: 连接和检索规则"
 "url": "/zh/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "تعرّف على كيفية استخدام Aspose.Email لـ .NET لأتمتة عمليات دمج البريد، وتخصيص رسائل البريد الإلكتروني بالتوقيعات، وإرسالها عبر SMTP. حسّن عمليات أتمتة بريدك الإلكتروني اليوم!"
-"title": "دليل Aspose.Email .NET&#58; تنفيذ دمج البريد مع التوقيع لرسائل البريد الإلكتروني الشخصية"
+"title": "دليل Aspose.Email .NET: تنفيذ دمج البريد مع التوقيع لرسائل البريد الإلكتروني الشخصية"
 "url": "/ar/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---

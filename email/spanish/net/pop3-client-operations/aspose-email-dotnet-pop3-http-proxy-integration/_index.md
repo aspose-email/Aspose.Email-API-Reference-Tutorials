@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a acceder a buzones POP3 mediante un proxy HTTP con Aspose.Email para .NET. Esta guía completa incluye configuración, ejemplos de código y consejos para la resolución de problemas."
-"title": "Acceda a buzones POP3 a través de un proxy HTTP con Aspose.Email para .NET&#58; una guía paso a paso"
+"title": "Acceda a buzones POP3 a través de un proxy HTTP con Aspose.Email para .NET: una guía paso a paso"
 "url": "/es/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---

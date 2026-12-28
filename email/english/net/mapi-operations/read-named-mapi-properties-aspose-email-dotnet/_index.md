@@ -1,5 +1,5 @@
 ---
-title: "How to Read Named MAPI Properties Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Read Named MAPI Properties Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Master reading named MAPI properties in .NET with this step-by-step guide using Aspose.Email. Boost your email processing capabilities today."
 date: "2025-05-30"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a agregar archivos adjuntos a las tareas MAPI con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo agregar archivos adjuntos a tareas MAPI con Aspose.Email para .NET&#58; guía para desarrolladores"
+"title": "Cómo agregar archivos adjuntos a tareas MAPI con Aspose.Email para .NET: guía para desarrolladores"
 "url": "/es/net/attachments-handling/add-attachments-mapi-tasks-aspose-email-dotnet/"
 "weight": 1
 ---

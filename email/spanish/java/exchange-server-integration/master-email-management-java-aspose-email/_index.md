@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar eficientemente formatos de correo electrónico como EML y MSG con la potente biblioteca Aspose.Email para Java. Descubra técnicas para una integración fluida en sus aplicaciones."
-"title": "Domine la gestión del correo electrónico en Java&#58; convierta EML a MSG con la biblioteca Aspose.Email"
+"title": "Domine la gestión del correo electrónico en Java: convierta EML a MSG con la biblioteca Aspose.Email"
 "url": "/es/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý hiệu quả các máy khách Exchange Web Services bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, tích hợp và ứng dụng thực tế."
-"title": "Cách quản lý máy khách EWS bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách quản lý máy khách EWS bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/manage-ews-clients-aspose-email-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Lernen Sie, Aufgaben effizient mit Aspose.Email für .NET zu verwalten. Dieses Tutorial behandelt das Erstellen von MapiTasks, das Anpassen von Daten über Zeitzonen hinweg und das Konfigurieren endloser monatlicher Wiederholungen."
-"title": "Meistern Sie die Aufgabenverwaltung in .NET&#58; Erstellen Sie MapiTask mit monatlicher Wiederholung mithilfe von Aspose.Email"
+"title": "Meistern Sie die Aufgabenverwaltung in .NET: Erstellen Sie MapiTask mit monatlicher Wiederholung mithilfe von Aspose.Email"
 "url": "/de/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---

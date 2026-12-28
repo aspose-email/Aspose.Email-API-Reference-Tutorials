@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie pocztą e-mail, opanowując złożone zapytania przy użyciu logicznych operacji AND/OR w Aspose.Email dla platformy .NET. Połącz się z usługą Exchange Web Service (EWS) i zoptymalizuj swój przepływ pracy."
-"title": "Opanuj zapytania EWS z logiką AND/OR przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik po automatyzacji poczty e-mail"
+"title": "Opanuj zapytania EWS z logiką AND/OR przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik po automatyzacji poczty e-mail"
 "url": "/pl/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---

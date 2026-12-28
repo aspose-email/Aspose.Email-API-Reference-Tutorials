@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengimplementasikan koneksi dan kueri IMAP secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup teknik penyiapan, koneksi, kueri, dan pengoptimalan."
-"title": "Kuasai Koneksi dan Kueri IMAP di .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Kuasai Koneksi dan Kueri IMAP di .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---

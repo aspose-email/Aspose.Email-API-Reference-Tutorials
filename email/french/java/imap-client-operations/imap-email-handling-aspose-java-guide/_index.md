@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer efficacement vos e-mails avec Aspose.Email pour Java. Ce guide explique comment connecter, récupérer et afficher les e-mails via IMAP, garantissant ainsi un traitement sécurisé et optimisé."
-"title": "Gestion efficace des e-mails IMAP en Java avec Aspose.Email &#58; Guide de récupération et d'affichage paginés"
+"title": "Gestion efficace des e-mails IMAP en Java avec Aspose.Email: Guide de récupération et d'affichage paginés"
 "url": "/fr/java/imap-client-operations/imap-email-handling-aspose-java-guide/"
 "weight": 1
 ---

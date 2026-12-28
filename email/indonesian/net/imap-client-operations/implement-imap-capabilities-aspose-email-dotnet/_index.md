@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk terhubung ke server IMAP dan mengambil kapabilitasnya. Ikuti panduan lengkap ini untuk manajemen email yang lancar."
-"title": "Mendapatkan Kemampuan IMAP Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mendapatkan Kemampuan IMAP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---

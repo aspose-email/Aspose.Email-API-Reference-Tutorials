@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và gửi email theo chương trình bằng Aspose.Email cho Java. Làm chủ hoạt động của máy khách SMTP với hướng dẫn chi tiết này, có các ví dụ về mã và mẹo cấu hình."
-"title": "Aspose.Email cho Java&#58; Hướng dẫn toàn diện về cách tạo và gửi email qua SMTP"
+"title": "Aspose.Email cho Java: Hướng dẫn toàn diện về cách tạo và gửi email qua SMTP"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---

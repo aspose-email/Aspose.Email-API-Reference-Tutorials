@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menyematkan gambar dalam email menggunakan Aspose.Email untuk .NET dengan panduan lengkap ini. Tingkatkan pemasaran email Anda dengan mengintegrasikan konten visual secara mulus."
-"title": "Menyisipkan Gambar dalam Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menyisipkan Gambar dalam Email Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membaca catatan MAPI dengan Aspose.Email untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah, termasuk contoh penyiapan dan kode."
-"title": "Cara Membaca Catatan MAPI Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membaca Catatan MAPI Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/mapi-operations/read-mapi-note-aspose-email-net/"
 "weight": 1
 ---

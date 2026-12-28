@@ -1,7 +1,7 @@
 ---
 "date": "2025-05-29"
 "description": "두 가지 방법을 사용하여 Java에서 Aspose.Email 라이선스를 적용하는 방법을 익혀보세요. 원활한 이메일 처리를 위한 파일 및 스트림 애플리케이션에 대해 알아보세요."
-"title": "Java에서 Aspose.Email 라이선스를 적용하는 방법&#58; 완벽한 가이드 및 팁"
+"title": "Java에서 Aspose.Email 라이선스를 적용하는 방법: 완벽한 가이드 및 팁"
 "url": "/ko/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---
