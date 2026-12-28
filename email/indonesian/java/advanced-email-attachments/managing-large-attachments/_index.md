@@ -1,22 +1,23 @@
 ---
-date: 2026-10-23
-description: Pelajari cara menangani batas ukuran lampiran email, membuat lampiran
-  email dengan Java, dan mengunduh lampiran email dengan Java menggunakan Aspose.Email
-  for Java.
+date: 2026-12-28
+description: Pelajari cara mengirim lampiran email besar dengan Aspose.Email untuk
+  Java, mengelola batas ukuran, mengompres file, dan mengunduh lampiran secara efisien.
+images:
+- /java/advanced-email-attachments/managing-large-attachments/og-image.png
 keywords:
+- send large email attachments
 - email attachment size limit
-- zip multiple attachments
-- create email attachment java
-lastmod: 2026-10-23
+- compress email attachments
+lastmod: 2026-12-28
 linktitle: Manajemen batas ukuran lampiran email dengan Aspose.Email
-og_description: Pelajari cara mengelola batas ukuran lampiran email menggunakan Aspose.Email
-  for Java—membuat, mengirim, dan mengunduh lampiran besar secara efisien.
+og_description: Kirim lampiran email besar dengan Aspose.Email untuk Java—kelola batas
+  ukuran lampiran, alirkan file, kompres data, dan unduh lampiran tanpa masalah memori.
 og_image_alt: Guide showing how to handle large email attachments with Aspose.Email
   in Java
-og_title: Manajemen batas ukuran lampiran email dengan Aspose.Email for Java
+og_title: Cara mengirim lampiran email besar dengan Aspose.Email
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
+  dateModified: '2026-12-28'
   description: Learn how to handle email attachment size limit, create email attachment
     java, and download email attachment java using Aspose.Email for Java.
   headline: Email attachment size limit management with Aspose.Email
@@ -43,7 +44,7 @@ tags:
 - email attachment size limit
 - Aspose.Email
 - Java email handling
-title: Manajemen batas ukuran lampiran email dengan Aspose.Email
+title: Cara mengirim lampiran email besar dengan Aspose.Email
 url: /id/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
@@ -52,92 +53,78 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Manajemen batas ukuran lampiran email dengan Aspose.Email
+# Cara mengirim lampiran email besar dengan Aspose.Email
 
-Mengelola **batas ukuran lampiran email** dapat menjadi rumit, terutama ketika Anda perlu mengirim atau menerima file besar dalam aplikasi Java. Dalam tutorial ini kami akan membahas cara membuat, mengirim, dan mengunduh lampiran email besar dengan Aspose.Email untuk Java, sambil menjaga ukuran lampiran tetap terkendali. Pada akhir tutorial Anda akan tahu cara **membuat objek lampiran email java**, melakukan streaming file besar secara efisien, dan **mengunduh file lampiran email java** tanpa menghabiskan memori.
+Dalam tutorial ini Anda akan belajar cara **mengirim lampiran email besar** menggunakan Aspose.Email untuk Java sambil tetap berada dalam batas ukuran lampiran email yang umum. Anda akan melihat cara membuat objek lampiran, men‑stream file besar tanpa menghabiskan memori, dan mengunduh lampiran yang diterima dengan aman. Pada akhir tutorial Anda akan dapat menangani file hingga **2 GB**, mengompresnya hingga **70 %**, dan menjaga aplikasi Anda tetap responsif.
 
-## Jawaban cepat
-- **Berapa batas ukuran lampiran email?** Kebanyakan server mail membatasi lampiran antara 10 MB hingga 25 MB, meskipun layanan premium memungkinkan hingga 50 MB.  
-- **Apakah Aspose.Email dapat menangani file besar?** Ya – ia melakukan streaming data sehingga Anda tidak pernah memuat seluruh file ke RAM.  
-- **Apakah saya memerlukan lisensi?** Versi trial gratis cukup untuk pengujian; lisensi komersial diperlukan untuk penggunaan produksi.  
+## Jawaban Cepat
+- **Berapa batas ukuran lampiran email yang umum?** Sebagian besar server email menerima 10 MB – 25 MB; layanan premium dapat mengizinkan hingga 50 MB.  
+- **Apakah Aspose.Email dapat men‑stream file yang lebih besar dari batas?** Ya – ia men‑stream data, sehingga Anda tidak pernah memuat seluruh file ke RAM.  
+- **Apakah saya memerlukan lisensi untuk produksi?** Versi percobaan gratis dapat digunakan untuk pengujian; lisensi komersial diperlukan untuk penyebaran produksi.  
 - **Versi Java apa yang diperlukan?** Java 8 atau lebih tinggi.  
-- **Apakah konfigurasi SMTP diperlukan?** Tentu – Anda harus menyediakan host, username, dan password.
+- **Apakah konfigurasi SMTP wajib?** Ya – Anda harus menyediakan host, nama pengguna, dan kata sandi untuk server SMTP.  
 
 ## Apa itu batas ukuran lampiran email?
-Batas ukuran lampiran email adalah ukuran file maksimum yang akan diterima atau dikirimkan oleh server mail. Kebanyakan penyedia memberlakukan batas antara 10 MB hingga 25 MB, dengan layanan premium mencapai 50 MB atau lebih. Melebihi ambang batas ini akan memicu kegagalan pengiriman, bounce‑back, atau memaksa Anda menggunakan metode transfer alternatif seperti tautan penyimpanan cloud. Mengetahui batas ini memungkinkan Anda merancang strategi fallback dan menjaga pesan tetap sesuai.
+
+Batas ukuran lampiran email adalah ukuran file maksimum yang akan diterima atau dikirim oleh server email. Sebagian besar penyedia memberlakukan batas antara 10 MB hingga 25 MB, dengan layanan premium mencapai 50 MB atau lebih. Melebihi ambang batas ini menyebabkan kegagalan pengiriman atau bounce‑back, memaksa Anda menggunakan alternatif seperti tautan penyimpanan cloud.
 
 ## Mengapa mengelola lampiran besar dengan Aspose.Email?
-Aspose.Email melakukan streaming data lampiran, mencegah error OutOfMemory bahkan untuk file hingga **2 GB**. Ia juga menawarkan kompresi bawaan yang dapat memperkecil dokumen tipikal hingga **hingga 70 %**, dan berfungsi sama pada Windows, Linux, dan macOS. API memungkinkan Anda membuat, mengirim, dan mengunduh lampiran dengan hanya beberapa pernyataan Java, mengurangi waktu pengembangan secara signifikan.
+
+Aspose.Email men‑stream data lampiran, mencegah **OutOfMemoryError** bahkan untuk file hingga **2 GB**. Ia juga menyediakan kompresi bawaan yang dapat memperkecil dokumen tipikal hingga **70 %**, dan dapat dijalankan di Windows, Linux, serta macOS tanpa ketergantungan khusus platform. API memungkinkan Anda membuat, mengirim, dan mengunduh lampiran dengan hanya beberapa pernyataan Java, secara signifikan mengurangi waktu pengembangan.
 
 ## Prasyarat
 
 - [Aspose.Email for Java](https://releases.aspose.com/email/java/) – unduh dan tambahkan JAR ke proyek Anda.  
 - Lingkungan pengembangan Java 8+.  
-- Akses ke server SMTP untuk mengirim email.
-
-## Langkah 1: buat email dengan lampiran besar (create email attachment java)
-
-`MailMessage` adalah objek tingkat atas yang mewakili pesan email, termasuk subjek, isi, dan lampirannya.  
-`Attachment` mewakili satu file yang dilampirkan ke `MailMessage`. Kedua kelas ringan dan mendukung streaming.
-
-Kelas `MailMessage` adalah kontainer Aspose.Email untuk semua bagian pesan, sementara kelas `Attachment` menyimpan data biner dan metadata setiap file yang Anda lampirkan.
-
-Pertama, kami akan membangun sebuah `MailMessage` dan melampirkan PDF besar. Kode (ditunjukkan dalam sumber asli) membuat `MailMessage`, memuat PDF melalui `InputStream`, dan menambahkan `Attachment` ke koleksi `Attachments` pesan. Pendekatan ini memastikan file tidak pernah dimuat sepenuhnya ke memori.
-
-> **Pro tip:** Jika file melebihi batas tipikal, pertimbangkan untuk mengompresinya terlebih dahulu atau membaginya menjadi bagian‑bagian lebih kecil menggunakan metode `AttachmentCollection`.
+- Akses ke server SMTP untuk mengirim email.  
 
 ## Cara mengirim lampiran email besar dengan Aspose.Email
 
-Aspose.Email melakukan streaming lampiran selama transaksi SMTP, sehingga seluruh file tidak pernah berada di memori. Muat file besar Anda ke dalam `InputStream`, lampirkan ke `MailMessage`, dan panggil `SmtpClient.send`. Kelas `SmtpClient` menangani protokol SMTP tingkat rendah, otentikasi, dan negosiasi TLS.
+Untuk mengirim lampiran besar, buka file sebagai `InputStream`, buat `Attachment` dari aliran tersebut, tambahkan ke `MailMessage`, dan kemudian panggil `SmtpClient.send`. Karena Aspose.Email men‑stream data selama transaksi SMTP, file lengkap tidak pernah berada di memori, memungkinkan Anda mentransmisikan file berukuran ratusan megabyte tanpa menghabiskan RAM.
 
-`SmtpClient` adalah komponen yang terhubung ke server SMTP, melakukan otentikasi, dan mentransmisikan pesan yang telah di‑encode MIME. Ia mendukung TLS, OAuth, dan port khusus.
+`MailMessage` adalah objek tingkat‑atas Aspose.Email yang mewakili email lengkap, termasuk subjek, isi, dan lampiran.  
+`Attachment` adalah kelas yang menyimpan data biner dan metadata untuk setiap file yang Anda lampirkan.  
+`SmtpClient` menangani protokol SMTP tingkat‑rendah, otentikasi, negosiasi TLS, dan transmisi pesan.
 
-Ganti host SMTP, username, dan password dengan kredensial Anda sendiri. API secara otomatis menangani encoding MIME dan streaming, memungkinkan Anda mengirim file berukuran ratusan megabyte tanpa mencapai batas memori.
+## Cara menerima dan mengunduh lampiran email besar dengan Aspose.Email
 
-## Langkah 3: terima dan unduh lampiran (download email attachment java)
+Untuk mengambil lampiran besar, ambil `MailMessage` yang masuk dan iterasi koleksi `Attachments`‑nya, menulis masing‑masing ke `OutputStream` seperti aliran file. Dengan men‑stream setiap lampiran langsung ke disk, perpustakaan menghindari memuat seluruh file ke memori, memungkinkan pemrosesan aman file yang sangat besar tanpa menyebabkan OutOfMemoryError.
 
-Saat penerima menerima pesan, Anda mungkin perlu mengekstrak file besar tersebut. Kelas `MailMessage` menyediakan koleksi `Attachments` yang dapat Anda iterasi. Untuk setiap `Attachment`, Anda dapat memanggil `save` dengan `OutputStream` untuk menulis file langsung ke disk, kembali menghindari buffering penuh di memori.
-
-Objek `Attachment` mengekspos properti seperti `getName()` dan `getContentId()` yang memungkinkan Anda mengidentifikasi file yang tepat ketika ada banyak lampiran.
-
-Loop memeriksa nama setiap lampiran, memastikan Anda hanya mengunduh file yang dimaksud. Pendekatan ini bekerja bahkan ketika email berisi banyak lampiran.
+Attachment mewakili satu file yang dilampirkan pada email, berisi data biner dan metadata terkait.  
+`Attachment` menyediakan properti seperti `getName()` dan `getContentId()` yang memungkinkan Anda mengidentifikasi file yang tepat ketika ada beberapa lampiran. Gunakan `attachment.save(outputStream)` untuk menulis file ke disk secara efisien.
 
 ## Masalah umum & solusi
 
-| Masalah | Penyebab | Solusi |
+| Issue | Cause | Fix |
 |-------|-------|-----|
-| **Lampiran melebihi batas server** | File lebih besar dari ukuran yang diizinkan | Kompres file atau bagi menjadi bagian menggunakan `AttachmentCollection` |
-| **OutOfMemoryError** | Seluruh file dimuat ke memori | Gunakan API streaming (`Attachment(String name, InputStream stream)`) |
-| **Kegagalan otentikasi** | Kredensial SMTP salah | Verifikasi host, username, password, dan aktifkan TLS bila diperlukan |
-| **Lampiran tidak diunduh** | Nama tidak cocok | Gunakan `attachment.getContentId()` atau periksa tipe MIME |
+| **Lampiran melebihi batas server** | File lebih besar dari ukuran yang diizinkan | Kompres file atau bagi menjadi beberapa bagian menggunakan `AttachmentCollection` |
+| **OutOfMemoryError** | Seluruh file dimuat ke memori | Gunakan konstruktor streaming `new Attachment(String name, InputStream stream)` |
+| **Kegagalan otentikasi** | Kredensial SMTP salah | Verifikasi host, nama pengguna, kata sandi, dan aktifkan TLS jika diperlukan |
+| **Lampiran tidak diunduh** | Nama tidak cocok | Gunakan `attachment.getContentId()` atau periksa tipe MIME sebelum menyimpan |
 
 ## Pertanyaan yang sering diajukan
 
-**T: Bagaimana cara mengurangi ukuran lampiran besar?**  
-J: Gunakan konstruktor `Attachment` yang menerima `java.io.InputStream` dan kompres data sebelum menambahkannya ke pesan.
+**Q: Bagaimana saya dapat mengurangi ukuran lampiran besar?**  
+A: Gunakan konstruktor `Attachment` yang menerima `java.io.InputStream` dan kompres data sebelum menambahkannya ke pesan.
 
-**T: Apakah ada batas keras yang diberlakukan oleh Aspose.Email?**  
-J: Tidak. Batas ditentukan oleh server mail yang Anda gunakan; Aspose.Email hanya melakukan streaming data.
+**Q: Apakah ada batas keras yang diberlakukan oleh Aspose.Email?**  
+A: Tidak. Batas ditentukan oleh server email yang Anda gunakan; Aspose.Email hanya men‑stream data.
 
-**T: Bisakah saya mengirim beberapa lampiran besar dalam satu email?**  
-J: Ya, tetapi perhatikan ukuran total; pertimbangkan untuk meng‑zip mereka menjadi satu arsip.
+**Q: Bisakah saya mengirim beberapa lampiran besar dalam satu email?**  
+A: Ya, tetapi perhatikan ukuran total; pertimbangkan untuk mengompresnya menjadi satu arsip zip.
 
-**T: Apakah Aspose.Email mendukung pengiriman async?**  
-J: Perpustakaan menyediakan API sinkron; Anda dapat membungkus pemanggilan dalam thread terpisah atau menggunakan `CompletableFuture` untuk perilaku async.
+**Q: Apakah Aspose.Email mendukung pengiriman async?**  
+A: Perpustakaan menyediakan API sinkron; Anda dapat membungkus pemanggilan dalam thread terpisah atau menggunakan `CompletableFuture` untuk perilaku async.
 
-**T: Bagaimana jika server penerima menolak lampiran?**  
-J: Tawarkan tautan unduhan (misalnya ke bucket penyimpanan cloud) sebagai fallback dalam isi email.
+**Q: Bagaimana jika server penerima menolak lampiran?**  
+A: Tawarkan tautan unduhan (misalnya, ke bucket penyimpanan cloud) sebagai alternatif dalam isi email.
 
-**T: Bagaimana cara memantau ukuran lampiran sebelum mengirim?**  
-J: Panggil `new File("path/to/file").length()` dan bandingkan dengan batas server yang diketahui.
-
-## Kesimpulan
-
-Dengan memanfaatkan Aspose.Email untuk Java, Anda dapat secara efisien **mengelola batas ukuran lampiran email**, **membuat objek lampiran email java**, dan **mengunduh file lampiran email java** tanpa mengalami kendala memori atau batas sisi server. Terapkan teknik streaming dan kompresi yang ditunjukkan di sini untuk menjaga aplikasi Anda tetap tangguh dan pengguna Anda puas.
+**Q: Bagaimana cara memantau ukuran lampiran sebelum mengirim?**  
+A: Panggil `new File("path/to/file").length()` dan bandingkan dengan batas server yang diketahui.
 
 ---
 
-**Terakhir Diperbarui:** 2026-10-23  
+**Terakhir Diperbarui:** 2026-12-28  
 **Diuji Dengan:** Aspose.Email for Java 24.12  
 **Penulis:** Aspose  
 

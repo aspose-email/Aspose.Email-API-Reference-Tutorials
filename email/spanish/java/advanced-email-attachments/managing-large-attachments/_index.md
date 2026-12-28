@@ -1,22 +1,25 @@
 ---
-date: 2026-10-23
-description: Aprenda cómo manejar el límite de tamaño de email attachment, crear email
-  attachment java y descargar email attachment java usando Aspose.Email for Java.
+date: 2026-12-28
+description: Aprenda cómo enviar archivos adjuntos de correo electrónico grandes con
+  Aspose.Email para Java, gestionar los size limits, compress files y download attachments
+  de manera eficiente.
+images:
+- /java/advanced-email-attachments/managing-large-attachments/og-image.png
 keywords:
+- send large email attachments
 - email attachment size limit
-- zip multiple attachments
-- create email attachment java
-lastmod: 2026-10-23
-linktitle: Gestión del límite de tamaño de email attachment con Aspose.Email
-og_description: Aprenda cómo gestionar el límite de tamaño de email attachment usando
-  Aspose.Email for Java—crear, enviar y descargar archivos adjuntos grandes de manera
-  eficiente.
+- compress email attachments
+lastmod: 2026-12-28
+linktitle: Gestión del email attachment size limit con Aspose.Email
+og_description: Envíe archivos adjuntos de correo electrónico grandes con Aspose.Email
+  para Java—gestione los attachment size limits, stream files, compress data y download
+  attachments sin problemas de memory issues.
 og_image_alt: Guide showing how to handle large email attachments with Aspose.Email
   in Java
-og_title: Gestión del límite de tamaño de email attachment con Aspose.Email for Java
+og_title: Cómo enviar archivos adjuntos de correo electrónico grandes con Aspose.Email
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
+  dateModified: '2026-12-28'
   description: Learn how to handle email attachment size limit, create email attachment
     java, and download email attachment java using Aspose.Email for Java.
   headline: Email attachment size limit management with Aspose.Email
@@ -43,7 +46,7 @@ tags:
 - email attachment size limit
 - Aspose.Email
 - Java email handling
-title: Gestión del límite de tamaño de email attachment con Aspose.Email
+title: Cómo enviar archivos adjuntos de correo electrónico grandes con Aspose.Email
 url: /es/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
@@ -52,100 +55,86 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Gestión del límite de tamaño de adjuntos de correo electrónico con Aspose.Email
+# Cómo enviar archivos adjuntos de correo electrónico grandes con Aspose.Email
 
-Gestionar **email attachment size limit** puede ser complicado, especialmente cuando necesitas enviar o recibir archivos grandes en aplicaciones Java. En este tutorial recorreremos la creación, el envío y la descarga de grandes adjuntos de correo electrónico con Aspose.Email para Java, manteniendo el tamaño del adjunto bajo control. Al final sabrás cómo crear objetos **create email attachment java**, transmitir archivos grandes de manera eficiente y **download email attachment java** sin agotar la memoria.
+En este tutorial aprenderá a **enviar archivos adjuntos de correo electrónico grandes** usando Aspose.Email para Java mientras se mantiene dentro de los límites típicos de tamaño de archivos adjuntos. Verá cómo crear objetos de adjunto, transmitir archivos masivos sin agotar la memoria y descargar los adjuntos recibidos de forma segura. Al final podrá manejar archivos de hasta **2 GB**, comprimirlos **hasta un 70 %** y mantener sus aplicaciones responsivas.
 
 ## Respuestas rápidas
-- **¿Cuál es el límite de tamaño de los adjuntos de correo electrónico?** La mayoría de los servidores de correo limitan los adjuntos entre 10 MB y 25 MB, aunque los servicios premium permiten hasta 50 MB.  
-- **¿Puede Aspose.Email manejar archivos grandes?** Sí – transmite los datos para que nunca cargues el archivo completo en RAM.  
-- **¿Necesito una licencia?** Una prueba gratuita funciona para pruebas; se requiere una licencia comercial para uso en producción.  
+- **¿Cuál es el límite típico de tamaño de archivo adjunto en el correo electrónico?** La mayoría de los servidores de correo aceptan de 10 MB – 25 MB; los servicios premium pueden permitir hasta 50 MB.  
+- **¿Puede Aspose.Email transmitir archivos más grandes que el límite?** Sí – transmite los datos, por lo que nunca carga el archivo completo en RAM.  
+- **¿Necesito una licencia para producción?** Una prueba gratuita funciona para pruebas; se requiere una licencia comercial para implementaciones en producción.  
 - **¿Qué versión de Java se requiere?** Java 8 o superior.  
-- **¿Se necesita configuración SMTP?** Absolutamente – debes proporcionar host, nombre de usuario y contraseña.
+- **¿Es obligatoria la configuración de SMTP?** Sí – debe proporcionar host, nombre de usuario y contraseña para el servidor SMTP.
 
-## ¿Qué es un límite de tamaño de adjunto de correo electrónico?
-El límite de tamaño de adjunto de correo electrónico es el tamaño máximo de archivo que un servidor de correo aceptará o entregará. La mayoría de los proveedores imponen límites que van de 10 MB a 25 MB, y los servicios premium alcanzan 50 MB o más. Superar este umbral provoca fallos de entrega, rebotes, o te obliga a recurrir a métodos de transferencia alternativos como enlaces de almacenamiento en la nube. Conocer el límite te permite diseñar estrategias de contingencia y mantener tus mensajes en cumplimiento.
+## ¿Qué es un límite de tamaño de archivo adjunto en el correo electrónico?
 
-## ¿Por qué gestionar grandes adjuntos con Aspose.Email?
-Aspose.Email transmite los datos del adjunto, evitando errores OutOfMemory incluso para archivos de hasta **2 GB**. También ofrece compresión incorporada que puede reducir documentos típicos **hasta un 70 %**, y funciona de la misma manera en Windows, Linux y macOS. La API te permite crear, enviar y descargar adjuntos con solo unas pocas instrucciones Java, reduciendo drásticamente el tiempo de desarrollo.
+El límite de tamaño de archivo adjunto en el correo electrónico es el tamaño máximo de archivo que un servidor de correo aceptará o entregará. La mayoría de los proveedores imponen límites que van de 10 MB a 25 MB, y los servicios premium alcanzan 50 MB o más. Superar este umbral provoca fallos de entrega o rebotes, obligándolo a usar alternativas como enlaces de almacenamiento en la nube.
+
+## ¿Por qué gestionar archivos adjuntos grandes con Aspose.Email?
+
+Aspose.Email transmite los datos de los adjuntos, evitando **OutOfMemoryError** incluso para archivos de hasta **2 GB**. También ofrece compresión incorporada que puede reducir documentos típicos **hasta un 70 %**, y funciona en Windows, Linux y macOS sin dependencias específicas de la plataforma. La API le permite crear, enviar y descargar adjuntos con solo unas pocas instrucciones Java, reduciendo drásticamente el tiempo de desarrollo.
 
 ## Requisitos previos
 
-- [Aspose.Email for Java](https://releases.aspose.com/email/java/) – descarga y agrega el JAR a tu proyecto.  
+- [Aspose.Email for Java](https://releases.aspose.com/email/java/) – descargue y agregue el JAR a su proyecto.  
 - Entorno de desarrollo Java 8+.  
 - Acceso a un servidor SMTP para enviar correo.
 
-## Paso 1: crear un correo con un adjunto grande (create email attachment java)
+## Cómo enviar archivos adjuntos de correo electrónico grandes con Aspose.Email
 
-`MailMessage` es el objeto de nivel superior que representa un mensaje de correo electrónico, incluyendo su asunto, cuerpo y adjuntos.  
-`Attachment` representa un único archivo adjunto a un `MailMessage`. Ambas clases son ligeras y soportan transmisión.
+Para enviar un adjunto grande, abra el archivo como un `InputStream`, cree un `Attachment` a partir de ese flujo, agréguelo a un `MailMessage` y luego invoque `SmtpClient.send`. Debido a que Aspose.Email transmite los datos durante la transacción SMTP, el archivo completo nunca reside en la memoria, lo que le permite transmitir archivos de varios cientos de megabytes sin agotar la RAM.
 
-La clase `MailMessage` es el contenedor de Aspose.Email para todas las partes del mensaje, mientras que la clase `Attachment` almacena los datos binarios y los metadatos de cada archivo que adjuntas.
+`MailMessage` es el objeto de nivel superior de Aspose.Email que representa un correo electrónico completo, incluyendo asunto, cuerpo y adjuntos.  
+`Attachment` es la clase que contiene los datos binarios y los metadatos de cada archivo que adjunta.  
+`SmtpClient` maneja el protocolo SMTP de bajo nivel, la autenticación, la negociación TLS y la transmisión del mensaje.
 
-Primero, construiremos un `MailMessage` y adjuntaremos un PDF grande. El código (mostrado en la fuente original) crea un `MailMessage`, carga el PDF a través de un `InputStream` y agrega el `Attachment` a la colección `Attachments` del mensaje. Este enfoque garantiza que el archivo nunca se cargue completamente en memoria.
+## Cómo recibir y descargar archivos adjuntos de correo electrónico grandes con Aspose.Email
 
-> **Consejo profesional:** Si el archivo supera los límites típicos, considera comprimirlo primero o dividirlo en partes más pequeñas usando los métodos de `AttachmentCollection`.
+Para obtener adjuntos grandes, recupere el `MailMessage` entrante y recorra su colección `Attachments`, escribiendo cada uno en un `OutputStream` como un flujo de archivo. Al transmitir cada adjunto directamente al disco, la biblioteca evita cargar el archivo completo en memoria, lo que permite procesar de forma segura archivos muy grandes sin provocar OutOfMemoryError.
 
-## Cómo enviar un gran adjunto de correo electrónico con Aspose.Email
-
-Aspose.Email transmite el adjunto durante la transacción SMTP, de modo que el archivo completo nunca reside en memoria. Carga tu archivo grande en un `InputStream`, adjúntalo a un `MailMessage` y llama a `SmtpClient.send`. La clase `SmtpClient` gestiona el protocolo SMTP de bajo nivel, la autenticación y la negociación TLS.
-
-`SmtpClient` es el componente que se conecta a un servidor SMTP, se autentica y transmite el mensaje codificado en MIME. Soporta TLS, OAuth y puertos personalizados.
-
-Reemplaza el host SMTP, el nombre de usuario y la contraseña con tus propias credenciales. La API maneja automáticamente la codificación MIME y la transmisión, permitiéndote enviar archivos de varios cientos de megabytes sin alcanzar los límites de memoria.
-
-## Paso 3: recibir y descargar el adjunto (download email attachment java)
-
-Cuando el destinatario recibe el mensaje, puede que necesites extraer el archivo grande. La clase `MailMessage` proporciona una colección `Attachments` que puedes iterar. Para cada `Attachment`, puedes llamar a `save` con un `OutputStream` para escribir el archivo directamente en disco, evitando nuevamente el almacenamiento completo en memoria.
-
-Los objetos `Attachment` exponen propiedades como `getName()` y `getContentId()` que te permiten identificar el archivo correcto cuando hay varios adjuntos.
-
-El bucle verifica el nombre de cada adjunto, asegurando que solo descargues el archivo deseado. Este enfoque funciona incluso cuando el correo contiene varios adjuntos.
+Attachment representa un solo archivo adjunto a un correo electrónico, conteniendo sus datos binarios y metadatos asociados.  
+Los objetos `Attachment` exponen propiedades como `getName()` y `getContentId()` que le permiten identificar el archivo correcto cuando hay varios adjuntos. Use `attachment.save(outputStream)` para escribir el archivo al disco de manera eficiente.
 
 ## Problemas comunes y soluciones
 
 | Problema | Causa | Solución |
 |----------|-------|----------|
-| **El adjunto supera el límite del servidor** | Archivo más grande que el tamaño permitido | Comprime el archivo o divídelo usando `AttachmentCollection` |
-| **OutOfMemoryError** | Archivo completo cargado en memoria | Usa streaming APIs (`Attachment(String name, InputStream stream)`) |
-| **Fallo de autenticación** | Credenciales SMTP incorrectas | Verifica el host, nombre de usuario, contraseña y habilita TLS si es necesario |
-| **El adjunto no se descargó** | Desajuste de nombre | Usa `attachment.getContentId()` o verifica el tipo MIME |
+| **El adjunto supera el límite del servidor** | Archivo más grande que el tamaño permitido | Comprima el archivo o divídalo usando `AttachmentCollection` |
+| **OutOfMemoryError** | Archivo completo cargado en memoria | Utilice constructores de transmisión `new Attachment(String name, InputStream stream)` |
+| **Fallo de autenticación** | Credenciales SMTP incorrectas | Verifique host, nombre de usuario, contraseña y habilite TLS si es necesario |
+| **El adjunto no se descargó** | Desajuste de nombre | Use `attachment.getContentId()` o verifique el tipo MIME antes de guardar |
 
 ## Preguntas frecuentes
 
-**P: ¿Cómo puedo reducir el tamaño de un adjunto grande?**  
-R: Usa constructores de `Attachment` que acepten un `java.io.InputStream` y comprime los datos antes de agregarlos al mensaje.
+**Q: ¿Cómo puedo reducir el tamaño de un adjunto grande?**  
+A: Use constructores `Attachment` que acepten un `java.io.InputStream` y comprima los datos antes de agregarlos al mensaje.
 
-**P: ¿Existe un límite estricto impuesto por Aspose.Email?**  
-R: No. El límite lo define el servidor de correo que uses; Aspose.Email simplemente transmite los datos.
+**Q: ¿Existe un límite estricto impuesto por Aspose.Email?**  
+A: No. El límite lo define el servidor de correo que utiliza; Aspose.Email simplemente transmite los datos.
 
-**P: ¿Puedo enviar varios adjuntos grandes en un solo correo?**  
-R: Sí, pero ten en cuenta el tamaño acumulado; considera comprimirlos en un solo archivo.
+**Q: ¿Puedo enviar varios adjuntos grandes en un solo correo?**  
+A: Sí, pero tenga en cuenta el tamaño acumulado; considere comprimirlos en un solo archivo zip.
 
-**P: ¿Aspose.Email admite envío asíncrono?**  
-R: La biblioteca ofrece APIs sincrónicas; puedes envolver las llamadas en un hilo separado o usar `CompletableFuture` para comportamiento asíncrono.
+**Q: ¿Aspose.Email admite el envío asíncrono?**  
+A: La biblioteca ofrece APIs sincrónicas; puede envolver las llamadas en un hilo separado o usar `CompletableFuture` para comportamiento asíncrono.
 
-**P: ¿Qué pasa si el servidor del destinatario rechaza el adjunto?**  
-R: Ofrece un enlace de descarga (p.ej., a un bucket de almacenamiento en la nube) como alternativa en el cuerpo del correo.
+**Q: ¿Qué pasa si el servidor del destinatario rechaza el adjunto?**  
+A: Ofrezca un enlace de descarga (p. ej., a un bucket de almacenamiento en la nube) como alternativa en el cuerpo del correo.
 
-**P: ¿Cómo puedo monitorizar el tamaño de un adjunto antes de enviarlo?**  
-R: Llama a `new File("path/to/file").length()` y compáralo con el límite conocido del servidor.
-
-## Conclusión
-
-Al aprovechar Aspose.Email para Java, puedes gestionar eficientemente las preocupaciones sobre **manage email attachment size limit**, crear objetos **create email attachment java** y **download email attachment java** sin encontrarte con restricciones de memoria o del servidor. Aplica las técnicas de transmisión y compresión mostradas aquí para mantener tus aplicaciones robustas y a tus usuarios satisfechos.
+**Q: ¿Cómo puedo monitorizar el tamaño de un adjunto antes de enviarlo?**  
+A: Llame a `new File("path/to/file").length()` y compárelo con el límite conocido del servidor.
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-12-28  
+**Probado con:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 
-- [Enviar correo con adjunto Java usando Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
-- [Cómo extraer adjuntos de correo electrónico de mensajes usando Aspose.Email para Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-- [Cómo enviar correo con imagen incrustada usando Aspose.Email para Java](/email/java/advanced-email-attachments/working-with-inline-attachments/)
+- [Enviar correo electrónico con adjunto Java usando Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
+- [Cómo extraer archivos adjuntos de correos electrónicos usando Aspose.Email para Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
+- [Cómo enviar correo electrónico con imagen incrustada usando Aspose.Email para Java](/email/java/advanced-email-attachments/working-with-inline-attachments/)
 
 ```java
 // Import the required Aspose.Email classes

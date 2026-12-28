@@ -1,21 +1,24 @@
 ---
-date: 2026-10-23
-description: Zjistěte, jak pracovat s limitem velikosti přílohy e‑mailu, vytvářet
-  email attachment java a stahovat email attachment java pomocí Aspose.Email for Java.
+date: 2026-12-28
+description: Naučte se, jak odesílat velké email attachments pomocí Aspose.Email pro
+  Java, spravovat size limits, compress files a efektivně download attachments.
+images:
+- /java/advanced-email-attachments/managing-large-attachments/og-image.png
 keywords:
+- send large email attachments
 - email attachment size limit
-- zip multiple attachments
-- create email attachment java
-lastmod: 2026-10-23
-linktitle: Správa limitu velikosti přílohy e‑mailu s Aspose.Email
-og_description: Zjistěte, jak spravovat limit velikosti přílohy e‑mailu pomocí Aspose.Email
-  for Java — vytvářejte, odesílejte a efektivně stahujte velké přílohy.
+- compress email attachments
+lastmod: 2026-12-28
+linktitle: Správa limitu velikosti email attachments s Aspose.Email
+og_description: Odešlete velké email attachments pomocí Aspose.Email pro Java — spravujte
+  attachment size limits, stream files, compress data a download attachments bez memory
+  issues.
 og_image_alt: Guide showing how to handle large email attachments with Aspose.Email
   in Java
-og_title: Správa limitu velikosti přílohy e‑mailu s Aspose.Email for Java
+og_title: Jak odeslat velké email attachments pomocí Aspose.Email
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
+  dateModified: '2026-12-28'
   description: Learn how to handle email attachment size limit, create email attachment
     java, and download email attachment java using Aspose.Email for Java.
   headline: Email attachment size limit management with Aspose.Email
@@ -42,7 +45,7 @@ tags:
 - email attachment size limit
 - Aspose.Email
 - Java email handling
-title: Správa limitu velikosti přílohy e‑mailu s Aspose.Email
+title: Jak odeslat velké email attachments pomocí Aspose.Email
 url: /cs/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
@@ -51,64 +54,52 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Správa limitu velikosti přílohy e‑mailu s Aspose.Email
-
-Správa **email attachment size limit** může být složitá, zejména když potřebujete v Java aplikacích odesílat nebo přijímat velké soubory. V tomto tutoriálu vás provedeme vytvářením, odesíláním a stahováním velkých příloh e‑mailu pomocí Aspose.Email pro Java, přičemž udržíme velikost přílohy pod kontrolou. Na konci budete vědět, jak **create email attachment java** objekty, efektivně streamovat velké soubory a **download email attachment java** soubory bez vyčerpání paměti.
+# Jak odeslat velké přílohy e‑mailu pomocí Aspose.Email
 
 ## Rychlé odpovědi
-- **Jaký je limit velikosti přílohy e‑mailu?** Většina poštovních serverů omezuje přílohy mezi 10 MB a 25 MB, ačkoliv prémiové služby umožňují až 50 MB.  
-- **Umí Aspose.Email pracovat s velkými soubory?** Ano – data streamuje, takže nikdy nenačítáte celý soubor do RAM.  
-- **Potřebuji licenci?** Bezplatná zkušební verze funguje pro testování; pro produkční použití je vyžadována komerční licence.  
+- **Jaký je typický limit velikosti přílohy e‑mailu?** Většina poštovních serverů přijímá 10 MB – 25 MB; prémiové služby mohou povolit až 50 MB.  
+- **Umí Aspose.Email streamovat soubory větší než limit?** Ano – streamuje data, takže nikdy nenačítáte celý soubor do RAM.  
+- **Potřebuji licenci pro produkci?** Bezplatná zkušební verze funguje pro testování; pro nasazení do produkce je vyžadována komerční licence.  
 - **Jaká verze Javy je vyžadována?** Java 8 nebo vyšší.  
-- **Je potřeba konfigurace SMTP?** Rozhodně – musíte zadat hostitele, uživatelské jméno a heslo.
+- **Je konfigurace SMTP povinná?** Ano – musíte zadat hostitele, uživatelské jméno a heslo pro SMTP server.
 
 ## Co je limit velikosti přílohy e‑mailu?
-Limit velikosti přílohy e‑mailu je maximální velikost souboru, kterou poštovní server přijme nebo doručí. Většina poskytovatelů uplatňuje limity v rozmezí 10 MB až 25 MB, přičemž prémiové služby dosahují 50 MB nebo více. Překročení tohoto prahu způsobí selhání doručení, odrazy nebo vás přinutí použít alternativní metody přenosu, jako jsou odkazy na cloudové úložiště. Znalost limitu vám umožní navrhnout záložní strategie a udržet vaše zprávy v souladu s pravidly.
+
+Limit velikosti přílohy e‑mailu je maximální velikost souboru, kterou poštovní server přijme nebo doručí. Většina poskytovatelů vynucuje limity v rozmezí 10 MB až 25 MB, přičemž prémiové služby dosahují 50 MB nebo více. Překročení tohoto prahu způsobí selhání doručení nebo odrazy (bounce‑back), což vás nutí použít alternativy, jako jsou odkazy na cloudové úložiště.
 
 ## Proč spravovat velké přílohy pomocí Aspose.Email?
-Aspose.Email streamuje data přílohy, čímž zabraňuje chybám OutOfMemory i u souborů až do **2 GB**. Nabízí také vestavěnou kompresi, která může zmenšit typické dokumenty až **o 70 %**, a funguje stejně na Windows, Linuxu i macOS. API vám umožní vytvářet, odesílat a stahovat přílohy pomocí několika Java příkazů, což dramaticky zkracuje vývojový čas.
+
+Aspose.Email streamuje data příloh, čímž zabraňuje **OutOfMemoryError** i u souborů až do **2 GB**. Nabízí také vestavěnou kompresi, která může zmenšit typické dokumenty **o až 70 %**, a běží na Windows, Linuxu a macOS bez závislostí na konkrétní platformě. API vám umožní vytvářet, odesílat a stahovat přílohy pomocí několika Java příkazů, což dramaticky zkracuje vývojový čas.
 
 ## Požadavky
 
-- [Aspose.Email pro Java](https://releases.aspose.com/email/java/) – stáhněte a přidejte JAR do svého projektu.  
+- [Aspose.Email for Java](https://releases.aspose.com/email/java/) – stáhněte a přidejte JAR do svého projektu.  
 - Vývojové prostředí Java 8+.  
 - Přístup k SMTP serveru pro odesílání pošty.
 
-## Krok 1: vytvořit e‑mail s velkou přílohou (create email attachment java)
+## Jak odeslat velké přílohy e‑mailu pomocí Aspose.Email
 
-`MailMessage` je objekt nejvyšší úrovně, který představuje e‑mailovou zprávu, včetně předmětu, těla a příloh.  
-`Attachment` představuje jeden soubor připojený k `MailMessage`. Obě třídy jsou lehké a podporují streamování.
+Pro odeslání velké přílohy otevřete soubor jako `InputStream`, vytvořte `Attachment` z tohoto proudu, přidejte jej do `MailMessage` a poté zavolejte `SmtpClient.send`. Protože Aspose.Email streamuje data během SMTP transakce, celý soubor se nikdy nenachází v paměti, což vám umožní přenášet soubory o velikosti stovek megabytů, aniž byste vyčerpali RAM.
 
-Třída `MailMessage` je kontejner Aspose.Email pro všechny části zprávy, zatímco třída `Attachment` uchovává binární data a metadata každého souboru, který připojíte.
+`MailMessage` je nejvyšší objekt Aspose.Email, který představuje kompletní e‑mail, včetně předmětu, těla a příloh.  
+`Attachment` je třída, která drží binární data a metadata pro každý soubor, který připojíte.  
+`SmtpClient` zpracovává nízkoúrovňový SMTP protokol, autentizaci, TLS vyjednávání a přenos zprávy.
 
-Nejprve vytvoříme `MailMessage` a připojíme velký PDF. Kód (zobrazený v původním zdroji) vytvoří `MailMessage`, načte PDF pomocí `InputStream` a přidá `Attachment` do kolekce `Attachments` zprávy. Tento přístup zajišťuje, že soubor není nikdy plně načten do paměti.
+## Jak přijímat a stahovat velké přílohy e‑mailu pomocí Aspose.Email
 
-> **Pro tip:** Pokud soubor překračuje typické limity, zvažte jeho kompresi nebo rozdělení na menší části pomocí metod `AttachmentCollection`.
+Pro získání velkých příloh načtěte příchozí `MailMessage` a iterujte přes jeho kolekci `Attachments`, zapisujíc každou do `OutputStream`, například souborového proudu. Streamováním každé přílohy přímo na disk knihovna zabraňuje načtení celého souboru do paměti, což umožňuje bezpečné zpracování velmi velkých souborů bez vyvolání OutOfMemoryError.
 
-## Jak odeslat velkou přílohu e‑mailu pomocí Aspose.Email
-
-Aspose.Email streamuje přílohu během SMTP transakce, takže celý soubor nikdy neexistuje v paměti. Načtěte svůj velký soubor do `InputStream`, připojte jej k `MailMessage` a zavolejte `SmtpClient.send`. Třída `SmtpClient` zpracovává nízkoúrovňový SMTP protokol, autentizaci a TLS vyjednávání.
-
-`SmtpClient` je komponenta, která se připojuje k SMTP serveru, autentizuje se a přenáší MIME‑kódovanou zprávu. Podporuje TLS, OAuth a vlastní porty.
-
-Nahraďte SMTP hostitele, uživatelské jméno a heslo svými vlastními přihlašovacími údaji. API automaticky zpracovává MIME kódování a streamování, což vám umožní odesílat soubory o několika stovkách megabajtů bez překročení paměťových limitů.
-
-## Krok 3: přijmout a stáhnout přílohu (download email attachment java)
-
-Když příjemce obdrží zprávu, může být potřeba extrahovat velký soubor. Třída `MailMessage` poskytuje kolekci `Attachments`, kterou můžete iterovat. Pro každou `Attachment` můžete zavolat `save` s `OutputStream`, aby se soubor přímo zapsal na disk, opět se vyhýbá plnému bufferování v paměti.
-
-Objekty `Attachment` vystavují vlastnosti jako `getName()` a `getContentId()`, které vám umožní identifikovat správný soubor, když je přítomno více příloh.
-
-Smyčka kontroluje název každé přílohy a zajišťuje, že stáhnete pouze zamýšlený soubor. Tento přístup funguje i při více přílohách v e‑mailu.
+Attachment představuje jediný soubor připojený k e‑mailu, obsahující jeho binární data a související metadata.  
+`Attachment` objekty poskytují vlastnosti jako `getName()` a `getContentId()`, které vám umožní identifikovat správný soubor, když je přítomno více příloh. Použijte `attachment.save(outputStream)` pro efektivní zápis souboru na disk.
 
 ## Časté problémy a řešení
 
 | Problém | Příčina | Řešení |
 |-------|-------|-----|
-| **Příloha překračuje limit serveru** | Soubor je větší než povolená velikost | Komprimujte soubor nebo jej rozdělte pomocí `AttachmentCollection` |
-| **OutOfMemoryError** | Celý soubor načten do paměti | Použijte streamingové API (`Attachment(String name, InputStream stream)`) |
+| **Příloha překračuje limit serveru** | Soubor větší než povolená velikost | Komprimujte soubor nebo jej rozdělte pomocí `AttachmentCollection` |
+| **OutOfMemoryError** | Celý soubor načten do paměti | Použijte streamovací konstruktory `new Attachment(String name, InputStream stream)` |
 | **Selhání autentizace** | Špatné SMTP přihlašovací údaje | Ověřte hostitele, uživatelské jméno, heslo a povolte TLS, pokud je vyžadováno |
-| **Příloha nebyla stažena** | Neshoda názvu | Použijte `attachment.getContentId()` nebo zkontrolujte MIME typ |
+| **Příloha nebyla stažena** | Neshoda názvu | Použijte `attachment.getContentId()` nebo před uložením zkontrolujte MIME typ |
 
 ## Často kladené otázky
 
@@ -116,35 +107,31 @@ Smyčka kontroluje název každé přílohy a zajišťuje, že stáhnete pouze z
 A: Použijte konstruktory `Attachment`, které přijímají `java.io.InputStream`, a před přidáním do zprávy data komprimujte.
 
 **Q: Existuje pevný limit uvalený Aspose.Email?**  
-A: Ne. Limit je definován poštovním serverem, který používáte; Aspose.Email data pouze streamuje.
+A: Ne. Limit je definován poštovním serverem, který používáte; Aspose.Email pouze streamuje data.
 
 **Q: Mohu odeslat více velkých příloh v jednom e‑mailu?**  
-A: Ano, ale mějte na paměti kumulativní velikost; zvažte jejich zabalení do jednoho archivu.
+A: Ano, ale mějte na paměti kumulativní velikost; zvažte jejich zabalení do jednoho archivu (zip).
 
 **Q: Podporuje Aspose.Email asynchronní odesílání?**  
 A: Knihovna poskytuje synchronní API; můžete volání zabalit do samostatného vlákna nebo použít `CompletableFuture` pro asynchronní chování.
 
 **Q: Co když server příjemce odmítne přílohu?**  
-A: Nabídněte odkaz ke stažení (např. na cloudové úložiště) jako záložní možnost v těle e‑mailu.
+A: Nabídněte odkaz ke stažení (např. na cloudové úložiště) jako náhradní řešení v těle e‑mailu.
 
-**Q: Jak mohu před odesláním sledovat velikost přílohy?**  
+**Q: Jak mohu sledovat velikost přílohy před odesláním?**  
 A: Zavolejte `new File("path/to/file").length()` a porovnejte ji s známým limitem serveru.
-
-## Závěr
-
-Využitím Aspose.Email pro Java můžete efektivně řešit **správu limitu velikosti přílohy e‑mailu**, **create email attachment java** objekty a **download email attachment java** soubory, aniž byste narazili na omezení paměti nebo serveru. Použijte zde ukázané techniky streamování a komprese, aby vaše aplikace byly robustní a uživatelé spokojení.
 
 ---
 
-**Poslední aktualizace:** 2026-10-23  
-**Testováno s:** Aspose.Email pro Java 24.12  
+**Poslední aktualizace:** 2026-12-28  
+**Testováno s:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
 
 ## Související tutoriály
 
 - [Odeslat e‑mail s přílohou v Javě pomocí Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
-- [Jak extrahovat přílohy e‑mailů ze zpráv pomocí Aspose.Email pro Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-- [Jak odeslat e‑mail s vloženým obrázkem pomocí Aspose.Email pro Java](/email/java/advanced-email-attachments/working-with-inline-attachments/)
+- [Jak extrahovat přílohy e‑mailových zpráv pomocí Aspose.Email pro Javu](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
+- [Jak odeslat e‑mail s vloženým obrázkem pomocí Aspose.Email pro Javu](/email/java/advanced-email-attachments/working-with-inline-attachments/)
 
 ```java
 // Import the required Aspose.Email classes
