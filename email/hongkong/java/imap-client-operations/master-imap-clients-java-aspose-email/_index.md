@@ -185,7 +185,7 @@ String trashFolder = mailboxInfo.getTrash();
 
 **後續步驟：**
 
-- 嘗試更進階的功能 `Aspose。Email`.
+- 嘗試更進階的功能 `Aspose.Email`.
 - 探索庫支援的其他協議，如 POP3 或 SMTP。
 - 查看所提供的其他資源以加深您的理解。
 

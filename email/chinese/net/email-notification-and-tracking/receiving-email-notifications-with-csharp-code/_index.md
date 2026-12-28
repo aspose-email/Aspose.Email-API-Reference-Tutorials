@@ -21,7 +21,7 @@
 
 1. 安装 Aspose.Email：首先在您的项目中安装 Aspose.Email for .NET 库。您可以通过 NuGet 包管理器安装。
 
-2. 导入 Aspose.Email 命名空间：在您的 C# 代码中，确保包含必要的命名空间： `using Aspose。Email;`.
+2. 导入 Aspose.Email 命名空间：在您的 C# 代码中，确保包含必要的命名空间： `using Aspose.Email;`.
 
 ## 创建电子邮件消息
 

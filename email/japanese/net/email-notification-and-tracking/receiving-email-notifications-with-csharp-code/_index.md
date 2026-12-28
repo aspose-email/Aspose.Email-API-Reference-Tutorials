@@ -21,7 +21,7 @@
 
 1. Aspose.Email をインストールします。まず、Aspose.Email for .NET ライブラリをプロジェクトにインストールします。NuGet パッケージ マネージャーからインストールできます。
 
-2. Aspose.Email 名前空間をインポート: C# コードでは、必要な名前空間を必ず含めてください。 `using Aspose。Email;`.
+2. Aspose.Email 名前空間をインポート: C# コードでは、必要な名前空間を必ず含めてください。 `using Aspose.Email;`.
 
 ## 電子メールメッセージの作成
 

@@ -54,7 +54,7 @@ Install-Package Aspose.Email
 
 ### 基本初始化
 
-安裝 Aspose.Email for .NET 並取得許可證後，請在專案中初始化它。這通常涉及設定許可證文件並導入必要的命名空間，例如 `Aspose。Email.Mapi`.
+安裝 Aspose.Email for .NET 並取得許可證後，請在專案中初始化它。這通常涉及設定許可證文件並導入必要的命名空間，例如 `Aspose.Email.Mapi`.
 
 ```csharp
 // 初始化許可證
